@@ -1,0 +1,30 @@
+{
+  "capturedAt": "2026-10-18T13:08:32.614375+00:00",
+  "officialUrl": "https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+  "access": "Anonymous public requests, no cookies or credentials",
+  "requests": [
+    {
+      "name": "official-page",
+      "url": "https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "bodyFile": "official-page.html"
+    },
+    {
+      "name": "graphql",
+      "url": "https://leetcode.com/graphql/",
+      "status": 200,
+      "finalUrl": "https://leetcode.com/graphql/",
+      "bodyFile": "graphql.json"
+    }
+  ],
+  "observed": {
+    "questionFrontendId": "158",
+    "isPaidOnly": true,
+    "difficulty": "Hard",
+    "content": null,
+    "translatedContent": null,
+    "codeSnippets": null
+  },
+  "contractAccessible": false
+}
