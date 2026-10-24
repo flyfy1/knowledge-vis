@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path'),vm=require('vm');const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(__dirname,'..','core.js'),'utf8'),c);const t=c.window.Strobo248.trace('50','100');if(t.values.join(',')!=='69,88,96')throw Error(t.values);console.log('ok');

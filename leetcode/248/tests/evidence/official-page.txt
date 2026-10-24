@@ -1,0 +1,5 @@
+Access date: 2026-10-24 Asia/Singapore
+URL: https://leetcode.com/problems/strobogrammatic-number-iii/
+Observed public page text: Description / Editorial / Solutions / Submissions / Code / Testcase / Test Result; “Subscribe to unlock.”; “To view this question you must subscribe to premium.”
+The page did not expose the paid statement, constraints, examples, or language selector. No paywall bypass was attempted. Catalog metadata is the authorized local source for id 248, slug strobogrammatic-number-iii, title, paidOnly=true, category algorithms.
+A public GraphQL response exposed only title, Hard, isPaidOnly=true, and example input fragments; it did not expose code snippets or selector data. Publicly known contract used in the lesson: count strobogrammatic numbers in inclusive [low, high], lengths 1..15, decimal strings without leading zero except “0”.
