@@ -1,0 +1,10 @@
+{
+  "problemId": 1194,
+  "language": "MySQL",
+  "officialSource": "https://leetcode.com/problems/tournament-winners/",
+  "supportedLanguages": ["MySQL"],
+  "interface": "MySQL query statement over Players(player_id INT PRIMARY KEY, group_id INT) and Matches(match_id INT PRIMARY KEY, first_player INT, second_player INT, first_score INT, second_score INT); return group_id, player_id in any order.",
+  "rationale": "This is a Database problem whose original submission interface is a SQL query. Public GraphQL exposed no Python/Pandas or TypeScript callable snippets; preserve the required SQL interface rather than inventing a translation.",
+  "verifiedAt": "2026-10-27T00:00:00+08:00",
+  "verificationEvidence": "provenance/official.json"
+}
