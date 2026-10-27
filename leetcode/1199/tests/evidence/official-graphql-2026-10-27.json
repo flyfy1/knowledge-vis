@@ -1,0 +1,33 @@
+{
+  "accessDate": "2026-10-27",
+  "timezone": "Asia/Singapore",
+  "officialUrl": "https://leetcode.com/problems/minimum-time-to-build-blocks/",
+  "pageFetch": {
+    "status": 403,
+    "note": "Cloudflare challenge page"
+  },
+  "graphqlEndpoint": "https://leetcode.com/graphql",
+  "query": "query questionData($titleSlug: String!) { question(titleSlug: $titleSlug) { questionId title titleSlug content difficulty isPaidOnly exampleTestcases codeSnippets { lang langSlug code } } }",
+  "variables": {
+    "titleSlug": "minimum-time-to-build-blocks"
+  },
+  "observed": {
+    "questionId": "1167",
+    "title": "Minimum Time to Build Blocks",
+    "titleSlug": "minimum-time-to-build-blocks",
+    "difficulty": "Hard",
+    "isPaidOnly": true,
+    "content": null,
+    "codeSnippets": null,
+    "exampleTestcases": "[1]\\n1\\n[1,2]\\n5\\n[1,2,3]\\n1"
+  },
+  "blocker": "Official statement, constraints, exceptions, and supported submission interface are not exposed without authorized access.",
+  "additionalBlockers": [
+    "Supplied metadata id 1199 conflicts with official GraphQL questionId 1167 for the same slug; mapping must be clarified or evidenced by authorized capture."
+  ],
+  "preflight": {
+    "command": "python3 -B scripts/register_leetcode_lesson.py 1199 --validate-only",
+    "exitCode": 2,
+    "output": "Metadata validation failed: [Errno 2] No such file or directory: '/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/1199/lesson-entry.json'"
+  }
+}
