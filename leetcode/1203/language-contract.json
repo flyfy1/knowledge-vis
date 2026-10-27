@@ -1,0 +1,10 @@
+{
+  "problemId": 1203,
+  "language": "Python",
+  "officialSource": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+  "supportedLanguages": ["C++", "Java", "Python", "JavaScript", "TypeScript", "C#", "C", "Go", "Kotlin", "Swift", "Rust", "Ruby", "PHP", "Dart", "Scala", "Elixir", "Erlang", "Racket"],
+  "interface": "class Solution: def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]",
+  "rationale": "The official GraphQL codeSnippets expose a faithful Python3 class method; Python is preferred by the repository policy.",
+  "verifiedAt": "2026-10-27T00:00:00+08:00",
+  "verificationEvidence": "tests/evidence/official-graphql.json"
+}
