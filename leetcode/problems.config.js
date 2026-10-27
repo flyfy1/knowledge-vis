@@ -4909,6 +4909,32 @@ window.LEETCODE_PROBLEMS = [
     "complexity": "O(nm log m) time; O(m) space"
   },
   {
+    "id": 1192,
+    "title": {
+      "zh": "关键连接",
+      "en": "Critical Connections in a Network"
+    },
+    "desc": {
+      "zh": "用 DFS 时间戳与 low-link 不变量找出网络中的桥。",
+      "en": "Use DFS timestamps and the low-link invariant to find bridges in a network."
+    },
+    "difficulty": "hard",
+    "topics": [
+      {
+        "zh": "图",
+        "en": "Graph"
+      },
+      {
+        "zh": "深度优先搜索",
+        "en": "Depth-first search"
+      }
+    ],
+    "path": "1192/",
+    "leetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/",
+    "language": "Python",
+    "complexity": "O(n+m) time; O(n+m) space"
+  },
+  {
     "id": 2916,
     "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/",
     "title": {

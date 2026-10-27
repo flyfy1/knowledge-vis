@@ -2191,3 +2191,13 @@ The LeetCode lesson links back to `sorting/#step0` (growth and Big O) and
 | Smallest feasible replacement | `leetcode/1187/#step2` | Sorted arr2 and binary search preserve the most future room. |
 
 <!-- /leetcode-1187-campaign -->
+
+
+<!-- leetcode-1192-campaign -->
+
+| Concept | Deep link | What the step teaches |
+| --- | --- | --- |
+| Low-link bridge invariant | `leetcode/1192/#step2` | Use low[child] > tin[parent] to identify a bridge. |
+| Undirected DFS | `leetcode/1192/#step0` | A critical connection is an edge whose removal breaks reachability. |
+
+<!-- /leetcode-1192-campaign -->
