@@ -8,3 +8,5 @@
 - Source parity: preflight verifies `python-code.js` is the exact JSON-encoded contents of `solution.py`; copy/download use the same `window.PYTHON_SOURCE`.
 - Boundary notes: all `-1`, no edges, cross-group cycle, and within-group cycle are covered by the implementation/tests/presets. Browser trace is explicitly a simulation and not execution of the submission.
 - Status: author self-check only. Independent review is required and not claimed here.
+
+- Finding closure candidate (REV-1203-01): added the rendered `code-bridge` under the trace. After the first **Add next group**, both locales show frame 1 (`6 → 3 → 4`) and exact source statements for `queue.popleft()`, the `nxt in allowed` zero-indegree guard, `answer.extend(order)`, and the generic `indegree[nxt] -= 1` release (instantiated as group indegree after the block). `tests/browser-check.js` now asserts those strings in zh and the frame label in en; the browser run passed with no errors. This maps the visible transition to the causal Python operations without claiming independent acceptance.
