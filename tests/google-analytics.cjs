@@ -16,7 +16,11 @@ function browser(host = 'visual.integ.life', route = '/computing/systems/example
 }
 const production = browser();
 assert.equal(production.scripts.length, 1);
-assert.deepEqual(production.commands.map(c => c[0]), ['consent', 'set', 'js', 'config', 'event']);
+assert.deepEqual(production.commands.map(c => c[0]), ['consent', 'set', 'js', 'config', 'config', 'event']);
+// Also reports to the shared integ.life rollup property with the same safe settings.
+assert.deepEqual(production.commands.filter(c => c[0] === 'config').map(c => c[1]), ['G-LPRZ9XLGWX', 'G-S3SWEL5RC8']);
+assert.deepEqual(production.commands[4][2], production.commands[3][2]);
+assert.deepEqual(Array.from(production.commands.find(c => c[1] === 'page_view')[2].send_to), ['G-LPRZ9XLGWX', 'G-S3SWEL5RC8']);
 assert.equal(production.commands[0][1], 'default');
 for (const key of ['ad_storage', 'ad_user_data', 'ad_personalization']) assert.equal(production.commands[0][2][key], 'denied');
 assert.equal(production.commands[0][2].analytics_storage, 'granted');

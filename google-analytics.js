@@ -8,6 +8,7 @@
   if (!path || !/^\/[a-zA-Z0-9/_\.\-]*$/.test(path)) return;
   window.__visualGA = true;
   var id = 'G-LPRZ9XLGWX';
+  var rollupId = 'G-S3SWEL5RC8'; // shared integ.life rollup property (all sites, split by hostname)
   var page = {page_location: 'https://visual.integ.life' + path, page_title: 'Integ Visual', page_referrer: ''};
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -24,7 +25,8 @@
   gtag('set', settings);
   gtag('js', new Date());
   gtag('config', id, settings);
-  gtag('event', 'page_view', Object.assign({}, page, {send_to: id}));
+  gtag('config', rollupId, settings);
+  gtag('event', 'page_view', Object.assign({}, page, {send_to: [id, rollupId]}));
   var script = document.createElement('script');
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
