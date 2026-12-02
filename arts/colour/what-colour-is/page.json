@@ -1,0 +1,27 @@
+{
+  "slug": "what-colour-is",
+  "kind": "essay",
+  "tags": [
+    { "zh": "色彩", "en": "Colour" },
+    { "zh": "色觉", "en": "Colour Vision" },
+    { "zh": "色度学", "en": "Colorimetry" },
+    { "zh": "显示与印刷", "en": "Displays & Print" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "arts",
+  "subtopic": "colour",
+  "stage": "senior",
+  "path": "arts/colour/what-colour-is/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；视锥和配色曲线取自公开的标准数据表，模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the cone and colour-matching curves come from published standard tables, and every model number comes from the page's own code and is pinned by tests."
+  }
+}

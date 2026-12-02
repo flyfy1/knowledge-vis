@@ -1,0 +1,231 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-colour-is",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "why-notes-sound-good-together",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "eye-vision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "inside-a-phone",
+   "anchor": "screen"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "inside-a-phone",
+   "anchor": "screen"
+  },
+  {
+   "from": "ch1.p9",
+   "to": "genetics-probability",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "eigenvectors",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p9",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p10",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-soy-sauce-gets-its-flavor",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "inside-a-phone",
+   "anchor": "screen"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-threejs-draws-a-scene",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "blackbody-radiation",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-threejs-draws-a-scene",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "interference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "frozen-bubble",
+   "anchor": "step0"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "eye-vision",
+  "inside-a-phone",
+  "genetics-probability",
+  "why-the-sky-is-blue",
+  "eigenvectors",
+  "linear-transform",
+  "exponents-logarithms",
+  "how-soy-sauce-gets-its-flavor",
+  "how-pixels-reach-a-screen",
+  "how-threejs-draws-a-scene",
+  "signal-detection",
+  "blackbody-radiation",
+  "interference",
+  "why-atoms-stick-together",
+  "frozen-bubble"
+ ],
+ "bindings": [
+  "ch1.pL",
+  "ch1.pM",
+  "ch1.pS",
+  "ch1.L580",
+  "ch1.M580",
+  "ch1.S580",
+  "ch1.wR",
+  "ch1.wG",
+  "ch1.wB",
+  "ch1.pooled",
+  "ch1.female",
+  "ch1.protan",
+  "ch1.deutan",
+  "ch2.yel",
+  "ch2.yelP",
+  "ch2.mgx",
+  "ch2.mgy",
+  "ch2.mgComp",
+  "ch2.c480",
+  "ch2.wShare",
+  "ch3.rgDom",
+  "ch3.rg",
+  "ch3.r",
+  "ch3.g",
+  "ch3.b",
+  "ch3.cY",
+  "ch3.mY",
+  "ch3.yY",
+  "ch3.cyDom",
+  "ch3.cyY",
+  "ch3.cmyY",
+  "ch4.srgb",
+  "ch4.p3",
+  "ch4.r2020",
+  "ch4.srgbUV",
+  "ch4.p3UV",
+  "ch4.r2020UV",
+  "ch4.ink",
+  "ch4.inkOut",
+  "ch4.row",
+  "ch5.L18",
+  "ch5.Y50",
+  "ch5.lin8",
+  "ch5.enc8",
+  "ch5.lin10",
+  "ch5.lin12",
+  "ch5.dkLin",
+  "ch5.dkEnc",
+  "ch5.c128",
+  "ch5.avg",
+  "ch5.c50",
+  "ch6.bbx",
+  "ch6.bby",
+  "ch6.cct",
+  "ch6.T0",
+  "ch6.T1",
+  "ch6.n0b",
+  "ch6.n0l",
+  "ch6.n1b",
+  "ch6.n1l",
+  "ch7.d550",
+  "ch7.Rmax",
+  "ch7.pk0",
+  "ch7.pk30",
+  "ch8.dxy"
+ ]
+}

@@ -1,0 +1,169 @@
+{
+  "slug": "what-colour-is",
+  "path": "arts/colour/what-colour-is/",
+  "category": "arts",
+  "subtopic": "colour",
+  "stage": "senior",
+  "title": { "zh": "颜色到底是什么", "en": "What Colour Is" },
+  "desc": {
+    "zh": "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。",
+    "en": "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots."
+  },
+  "tags": [
+    { "zh": "色彩", "en": "Colour" },
+    { "zh": "色觉", "en": "Colour Vision" },
+    { "zh": "色度学", "en": "Colorimetry" },
+    { "zh": "显示与印刷", "en": "Displays & Print" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "cone-response-trichromacy",
+      "title": { "zh": "三种视锥，三个数：三色视觉与色盲", "en": "Three cones, three numbers: trichromacy and colour blindness" },
+      "desc": {
+        "zh": "每种视锥只报告光谱与自己灵敏度曲线乘积的总和，一整条光谱在眼睛里只剩 L、M、S 三个数；三个数相同的光看起来一样。红绿色觉缺陷来自 X 染色体上的视蛋白基因，L 型和 M 型分属两个基因，所以女性的比例是两个平方之和。",
+        "en": "Each kind of cone reports only the sum of the spectrum times its own sensitivity curve, so a whole spectrum leaves just three numbers, L, M and S; lights with the same three numbers look the same. Red–green colour deficiency comes from opsin genes on the X chromosome, and since the L and M types are separate genes, the female rate is a sum of two squares."
+      },
+      "aliases": {
+        "zh": ["颜色是什么", "颜色到底是什么", "三色视觉", "三色学说", "视锥灵敏度曲线", "色盲原理", "红绿色盲", "为什么男性色盲多", "色觉缺陷"],
+        "en": ["what is colour", "what is color", "trichromacy", "trichromatic vision", "cone sensitivity", "colour blindness", "color blindness", "red-green colour blindness", "why are more men colour blind"]
+      },
+      "anchor": "#ch1",
+      "relatedPages": ["eye-vision", "inside-a-phone", "genetics-probability"]
+    },
+    {
+      "id": "chromaticity-diagram-colour-space",
+      "title": { "zh": "色度图与颜色空间：品红为什么不在彩虹里", "en": "The chromaticity diagram and colour spaces: why magenta is not in the rainbow" },
+      "desc": {
+        "zh": "颜色服从向量加法（格拉斯曼定律），所以所有颜色住在一个三维空间里；除掉亮度得到 CIE 1931 色度图，单色光排成马蹄形，混合色落在两点连线上。品红在紫线上，没有主波长，只有补色波长。换一套颜色坐标就是乘一个 3×3 矩阵。",
+        "en": "Colours add like vectors (Grassmann's law), so every colour lives in a three-dimensional space; dividing out brightness gives the CIE 1931 chromaticity diagram, where single wavelengths form a horseshoe and mixtures fall on straight lines. Magenta sits on the line of purples, with no dominant wavelength, only a complementary one. Changing colour coordinates is a 3×3 matrix."
+      },
+      "aliases": {
+        "zh": ["色彩空间", "颜色空间", "品红为什么不在彩虹里", "紫线", "补色波长", "格拉斯曼定律", "CIE XYZ"],
+        "en": ["colour space", "why magenta is not in the rainbow", "line of purples", "complementary wavelength", "Grassmann's law", "CIE XYZ"]
+      },
+      "anchor": "#ch2",
+      "relatedPages": ["why-the-sky-is-blue", "eigenvectors", "linear-transform"]
+    },
+    {
+      "id": "additive-subtractive-mixing",
+      "title": { "zh": "加色混合与减色混合：灯越加越亮，墨越叠越暗", "en": "Additive and subtractive mixing: lights add up, inks multiply down" },
+      "desc": {
+        "zh": "几束光的光谱相加，红绿蓝能混出白；墨和滤光片按比尔–朗伯定律在每个波长上把透过率相乘，青、品红、黄各拿走屏幕三原色中的一种，叠在一起接近黑，所以印刷要加黑墨，成为 CMYK。",
+        "en": "The spectra of lights add, so red, green and blue can make white; inks and filters multiply the transmittance at every wavelength by the Beer–Lambert law, cyan, magenta and yellow each removing one of the screen primaries, and all three together come close to black, which is why printing adds black ink and becomes CMYK."
+      },
+      "aliases": {
+        "zh": ["加色混合", "减色混合", "CMYK", "为什么打印机用青品红黄", "颜料混合为什么变暗"],
+        "en": ["additive and subtractive mixing", "additive colour mixing", "subtractive colour mixing", "CMYK", "why printers use cyan magenta and yellow"]
+      },
+      "anchor": "#ch3",
+      "relatedPages": ["inside-a-phone", "exponents-logarithms", "how-soy-sauce-gets-its-flavor"]
+    },
+    {
+      "id": "device-gamut-colour-management",
+      "title": { "zh": "设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵", "en": "Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix" },
+      "desc": {
+        "zh": "三种原色在色度图上围成的三角形就是一块屏幕能显示的颜色；sRGB、Display P3、Rec. 2020 依次更大，墨的色域是另一种形状。由原色和白点可以算出 RGB 到 XYZ 的 3×3 矩阵，它的第二行就是亮度权重；颜色管理就是在设备之间做这种换算。",
+        "en": "The triangle three primaries span on the chromaticity diagram is what a screen can show; sRGB, Display P3 and Rec. 2020 are successively larger, and an ink gamut has a different shape. The primaries and white point give the 3×3 RGB-to-XYZ matrix, whose second row is the luminance weights; colour management is this conversion between devices."
+      },
+      "aliases": {
+        "zh": ["广色域", "sRGB 是什么", "Display P3", "Rec. 2020", "RGB 转 XYZ", "为什么打印出来颜色不一样"],
+        "en": ["wide colour gamut", "wide color gamut", "what is sRGB", "Display P3", "Rec. 2020", "RGB to XYZ matrix", "why prints look different from the screen"]
+      },
+      "anchor": "#ch4",
+      "relatedPages": ["how-pixels-reach-a-screen", "inside-a-phone", "linear-transform"]
+    },
+    {
+      "id": "gamma-perceptual-lightness",
+      "title": { "zh": "伽马与感知亮度：为什么一半亮的灰只反射 18%", "en": "Gamma and perceived lightness: why mid-grey reflects only 18 percent" },
+      "desc": {
+        "zh": "感觉上的亮度近似是物理亮度的立方根（CIE L*），所以图片按伽马曲线编码，把更多码值留给暗部，8 位就不出台阶；直接平均编码后的码值会让缩小的图发暗，要先解码到线性再计算。",
+        "en": "Perceived lightness is roughly the cube root of physical luminance (CIE L*), so images are gamma-encoded to give the shadows more code values and 8 bits show no banding; averaging encoded values darkens a downscaled image, so calculations must decode to linear first."
+      },
+      "aliases": {
+        "zh": ["伽马校正", "伽马编码", "感知亮度", "18% 灰", "渐变色带断层"],
+        "en": ["gamma correction", "gamma encoding", "perceived lightness", "CIE L*", "18% grey", "colour banding"]
+      },
+      "anchor": "#ch5",
+      "relatedPages": ["how-pixels-reach-a-screen", "how-threejs-draws-a-scene", "signal-detection"]
+    },
+    {
+      "id": "colour-constancy",
+      "title": { "zh": "色温与色彩恒常：同一条裙子为什么有两种颜色", "en": "Colour temperature and colour constancy: why one dress has two colours" },
+      "desc": {
+        "zh": "进入眼睛的光是光源乘反射率；大脑猜光源再把它除掉（冯·克里斯模型），所以白纸在各种灯下都是白的。光源常用黑体的色温描述。照片里光源不明确时，猜阴影的人把裙子看成白金，猜暖光的人看成蓝黑。",
+        "en": "Light reaching the eye is the illuminant times the reflectance; the brain guesses the illuminant and divides it out (von Kries), so white paper looks white under any lamp. Illuminants are described by the colour temperature of a black body. When a photo hides its light source, people who assume shade see the dress as white and gold, people who assume warm light see blue and black."
+      },
+      "aliases": {
+        "zh": ["色彩恒常性", "色温", "白平衡原理", "那条裙子是什么颜色", "蓝黑还是白金"],
+        "en": ["colour constancy", "color constancy", "colour temperature", "color temperature", "white balance", "the dress", "blue and black or white and gold"]
+      },
+      "anchor": "#ch6",
+      "relatedPages": ["blackbody-radiation", "why-the-sky-is-blue", "how-threejs-draws-a-scene"]
+    },
+    {
+      "id": "pigment-structural-colour",
+      "title": { "zh": "颜料色与结构色：吸收，还是干涉", "en": "Pigment and structural colour: absorption or interference" },
+      "desc": {
+        "zh": "颜料靠共轭分子吸收一段波长，我们看到的是剩下的光；结构色靠薄膜和周期结构的干涉，某些波长反射加强。肥皂膜极薄时两束反射光抵消成黑，变厚时依次出现牛顿色序，斜着看颜色向短波移。",
+        "en": "Pigments absorb a band of wavelengths through conjugated molecules and we see what is left; structural colour comes from interference in thin films and periodic structures, which strengthens some reflected wavelengths. A very thin soap film cancels to black, thicker films run through Newton's colour sequence, and tilting shifts the colour toward shorter wavelengths."
+      },
+      "aliases": {
+        "zh": ["结构色", "薄膜干涉", "肥皂泡为什么是彩色的", "颜料为什么有颜色", "牛顿色序"],
+        "en": ["structural colour", "structural color", "thin-film interference", "why soap bubbles are colourful", "pigment colour", "Newton's colour sequence"]
+      },
+      "anchor": "#ch7",
+      "relatedPages": ["interference", "why-atoms-stick-together", "frozen-bubble"]
+    },
+    {
+      "id": "colour-frontier",
+      "title": { "zh": "颜色的前沿：量子点、色觉基因治疗与新颜色", "en": "The colour frontier: quantum dots, gene therapy for colour vision and a new colour" },
+      "desc": {
+        "zh": "截至 2026 年 12 月：量子点获 2023 年诺贝尔化学奖并用于广色域显示；Rec. 2020 的原色是单色光；2009 年基因治疗让成年松鼠猴获得三色视觉；2025 年只刺激 M 视锥的实验让受试者看到色度图之外的“olo”；一项 48 人的对照测试没有发现色盲眼镜改善色觉测试成绩。",
+        "en": "As of December 2026: quantum dots won the 2023 Nobel Prize in Chemistry and are used in wide-gamut displays; Rec. 2020's primaries are single wavelengths; in 2009 gene therapy gave adult squirrel monkeys trichromatic vision; in 2025 stimulating only M cones let subjects see 'olo', outside the chromaticity diagram; a 48-person controlled test found no improvement in colour-vision test scores with colour-blind glasses."
+      },
+      "aliases": {
+        "zh": ["量子点显示", "色盲眼镜有用吗", "四色视觉", "olo 颜色"],
+        "en": ["quantum dot display", "do colour blind glasses work", "tetrachromacy", "olo colour"]
+      },
+      "anchor": "#ch8",
+      "relatedPages": ["inside-a-phone", "genetics-probability", "how-pixels-reach-a-screen"]
+    }
+  ],
+  "proposedEdges": [
+    "eye-vision>cone-response-trichromacy:foundation",
+    "spectrum>cone-response-trichromacy:foundation",
+    "metamerism-rgb-subpixels>cone-response-trichromacy:foundation",
+    "mendelian-inheritance>cone-response-trichromacy:application",
+    "integral>cone-response-trichromacy:application",
+    "cone-response-trichromacy>chromaticity-diagram-colour-space:foundation",
+    "vectors>chromaticity-diagram-colour-space:foundation",
+    "matrix-transform>chromaticity-diagram-colour-space:foundation",
+    "why-the-sky-is-not-violet>chromaticity-diagram-colour-space:foundation",
+    "mie-scattering-white-clouds>chromaticity-diagram-colour-space:connection",
+    "chromaticity-diagram-colour-space>additive-subtractive-mixing:foundation",
+    "exp-log>additive-subtractive-mixing:foundation",
+    "soy-sauce-browning>additive-subtractive-mixing:connection",
+    "additive-subtractive-mixing>device-gamut-colour-management:foundation",
+    "chromaticity-diagram-colour-space>device-gamut-colour-management:foundation",
+    "metamerism-rgb-subpixels>device-gamut-colour-management:foundation",
+    "device-gamut-colour-management>display-engine:foundation",
+    "device-gamut-colour-management>dsc-chroma:connection",
+    "signal-detection-theory>gamma-perceptual-lightness:connection",
+    "gamma-perceptual-lightness>framebuffer:foundation",
+    "gamma-perceptual-lightness>mipmap-texture-filtering:foundation",
+    "gamma-perceptual-lightness>hdr-pq:foundation",
+    "display-link>gamma-perceptual-lightness:connection",
+    "blackbody-radiation>colour-constancy:foundation",
+    "cone-response-trichromacy>colour-constancy:foundation",
+    "rayleigh-inverse-fourth-power>colour-constancy:connection",
+    "skylight-spectrum-peaks-in-uv>colour-constancy:connection",
+    "standard-material-brdf>colour-constancy:connection",
+    "interference>pigment-structural-colour:foundation",
+    "huckel-aromaticity>pigment-structural-colour:foundation",
+    "frozen-bubble>pigment-structural-colour:connection",
+    "chromaticity-diagram-colour-space>pigment-structural-colour:connection",
+    "device-gamut-colour-management>colour-frontier:application",
+    "cone-response-trichromacy>colour-frontier:application"
+  ]
+}
