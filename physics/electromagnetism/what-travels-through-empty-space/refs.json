@@ -113,6 +113,11 @@
    "anchor": null
   },
   {
+   "from": "ch9.p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.p5",
    "to": "fourier",
    "anchor": "step5"
@@ -251,9 +256,28 @@
    "from": "ch13.links",
    "to": "why-chips-are-hard",
    "anchor": null
+  },
+  {
+   "from": "ch13.links",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch14",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "electric-fields",
   "magnets",

@@ -60,6 +60,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step5"
+    }
+   ]
   }
  ],
  "related": [],

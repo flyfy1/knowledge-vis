@@ -462,6 +462,10 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../psychology/cognition/why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../../../psychology/cognition/why-we-forget/#ch2">该文第 2 章</a> → <a href="#ch8">本页第 8 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../systems/how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a></li>
@@ -475,10 +479,10 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>数据结构布局、常量与算法对照 <strong>Redis 8.0</strong>（2025 年 5 月 1 日 GA 发布，tag `8.0.0`）源码与官方规范：`src/ae.c`（事件循环）、`src/networking.c`（`readQueryFromClient`、RESP2/RESP3 解析与 `io-threads` 异步 I/O）、`src/object.c` 与 `src/sds.h`（`redisObject` 16 B、`sdshdr8` 3 B、`OBJ_ENCODING_EMBSTR_SIZE_LIMIT = 44`）、`src/listpack.c`（紧凑变长编码与 `backlen`）、`src/dict.c` 与 `src/siphash.c`（渐进式 `dictRehash`、`dictScan` 逆二进制游标、SipHash-1-2）、`src/t_zset.c`（`ZSKIPLIST_MAXLEVEL = 32`、`ZSKIPLIST_P = 0.25` 与 `span`）、`src/rdb.c` 与 `src/aof.c`（`BGSAVE` `fork()` 与 Multi-Part AOF）、`src/expire.c` 与 `src/evict.c`（`activeExpireCycle` 20 键采样与 10% 容忍率、`EVPOOL_SIZE = 16` 近似 LRU、`LFU_INIT_VAL = 5` Morris 计数器）、`src/cluster.c`（CRC16-CCITT/XMODEM 与 `{hash-tag}` 16,384 槽）。前沿一章另对照 Redis 官方发布日志（Redis 8.0 / 8.2 / 8.8 / 8.10）、antirez 关于 Vector Sets 的设计文章、Valkey 官方博客（Valkey 9.0 / 9.2）及 DragonflyDB 架构说明（均于 2026 年 11 月核对）。详细出处与未验证项见本页目录中的 `BRIEF.md`。</p><p><strong>模型与交叉验证。</strong>页面不连接后台 `redis-server`（本构建环境未安装本地 `redis-server` 二进制），全部 11 个模型由 `models.js` 以零依赖脚本重现，并由 `tools/crosscheck.cjs` 核对了 RESP2/RESP3 编解码往返、SipHash-2-4 官方测试向量、CRC16 `"123456789" -&gt; 0x31C3` 规范向量、扩缩容下的逆二进制 `SCAN` 零漏键数学性质、跳表 `p=1/4` 与跨度名次恒等式、以及 `LFULogIncr` 期望对数表。本文由 Antigravity（AI）从零编写。</p></div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261202a"></script>
+<script src="copy.zh.js?v=20261202a"></script>
+<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
+<script src="app.js?v=20261202a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

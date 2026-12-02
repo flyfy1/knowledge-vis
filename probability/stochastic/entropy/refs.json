@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "hashing",
    "links": [
     {
@@ -89,6 +102,23 @@
     {
      "from": null,
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch3",
+     "to": "step5"
+    },
+    {
+     "from": "ch14",
+     "to": null
     }
    ]
   }

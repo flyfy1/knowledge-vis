@@ -21,6 +21,24 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

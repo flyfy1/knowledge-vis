@@ -384,7 +384,8 @@ const P = M.prose();
       if (fs.existsSync(rp)) { const R2 = JSON.parse(fs.readFileSync(rp, 'utf8')); check(d + ' draft English title quoted exactly', allEn.includes('“' + R2.title.en), true); check(d + ' draft Chinese title quoted exactly', all.includes('《' + R2.title.zh + '》'), true); }
     }
   }
-  check('the two network drafts are named, not linked', [all.includes('《网页是怎么来到你手机上的》'), all.includes('《一根线到底能传多少信息》'), /how-a-web-page-arrives|how-much-a-wire-carries/.test(hrefs.join())].join(), 'true,true,false');
+  // how-much-a-wire-can-carry registered 2026-12-02 (batch w1b) and is linked; how-a-web-page-arrives is still a draft
+  check('the wire essay is linked, the web-page draft named but not linked', [all.includes('《网页是怎么来到你手机上的》'), all.includes('《一根线到底能传多少信息》'), /tech\/networks\/how-much-a-wire-can-carry\//.test(all), /how-a-web-page-arrives/.test(all)].join(), 'true,true,true,false');
 
   const ectx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, 'copy.en.js'), 'utf8'), ectx);
   const EN = ectx.window.ESSAY_COPY.en, stub = ectx.window.ESSAY_COPY.enStub === true, ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');

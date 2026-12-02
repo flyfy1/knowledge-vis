@@ -452,7 +452,7 @@
     <div class="num">14</div>
     <h2 data-i18n="ch14.title">看一张网卡时问的三件事</h2>
     <p class="law" data-i18n-html="ch14.law">规格表上最大的那个数（多少 G）最不说明问题。要问的是：小包时每秒多少个，PCIe 和缓存装不装得下，CPU 要为每个包做什么。</p>
-    <ol class="plain qs"><li data-i18n-html="ch14.q1"><strong>小包时每秒多少个包？</strong>拿线速除以帧在线上的长度（帧长加 20 字节）算出每个包的纳秒数，和一个核心、一次内存访问比一比（第 2 章）。如果你的流量是小包，还要看网卡和驱动能不能把它分到足够多的队列上，以及流够不够多、分得匀不匀（第 5 章）。</li><li data-i18n-html="ch14.q2"><strong>PCIe 和缓存装不装得下？</strong>按每个包多出来的 TLP 头和描述符字节算一算 PCIe 要多少（第 4 章）；看接收环有多大、几个队列，乘起来的缓冲区放不放得进 DDIO 的那几路（第 8 章）。环不是越大越好：收的一边会漏缓存，发的一边会让小包排长队（第 9 章）。</li><li data-i18n-html="ch14.q3"><strong>CPU 要为每个包做什么？</strong>能交给网卡的有校验、分段、合并（第 7 章）；能提前处理的有 XDP（第 10 章）；能整个绕开的有 DPDK 和 RDMA（第 10、11 章）。每往前一步，省下的是按包的开销，付出的是通用性：越往后，操作系统替你做的事越少。</li></ol><div class="sum" data-i18n-html="ch14.sum">一张网卡跟得上线速，不是因为它快，而是因为它<em>早</em>（缓冲区地址早就在手里）、<em>宽</em>（几百个包同时在路上，几十个队列各走各的）、<em>懒得叫人</em>（能自己做完的就不交给 CPU）。下次看到「每秒几千万个包」，可以想想：这些包里，有几个真的让 CPU 看见了？</div><p style="margin-top:2em" data-i18n-html="ch14.links">相关的文章：<a href='../how-the-os-talks-to-hardware/'>《操作系统是怎么和硬件说话的》</a>（中断、NAPI、描述符环、绕开内核），<a href='../how-pcie-works/'>《PCIe 为什么能一代一代翻倍》</a>（TLP、MSI、带宽），<a href='../storage-over-a-network/'>《隔着网线的硬盘》</a>（RDMA、无损以太网、NVMe-oF），<a href='../coherent-interconnects/'>《芯片之间怎么共用内存》</a>（NVLink、全归约、纵向和横向扩展），<a href='../how-cpu-caches-work/'>《CPU 的三级缓存是怎么工作的》</a>，<a href='../how-a-gpu-computes/'>《GPU 是怎么算的》</a>，<a href='../tcp-congestion/'>《网络流 · 一封消息的旅程》</a>。网络本身的物理层和协议栈，另有两篇还在写的文章：《一根线到底能传多少信息》和《网页是怎么来到你手机上的》。</p>
+    <ol class="plain qs"><li data-i18n-html="ch14.q1"><strong>小包时每秒多少个包？</strong>拿线速除以帧在线上的长度（帧长加 20 字节）算出每个包的纳秒数，和一个核心、一次内存访问比一比（第 2 章）。如果你的流量是小包，还要看网卡和驱动能不能把它分到足够多的队列上，以及流够不够多、分得匀不匀（第 5 章）。</li><li data-i18n-html="ch14.q2"><strong>PCIe 和缓存装不装得下？</strong>按每个包多出来的 TLP 头和描述符字节算一算 PCIe 要多少（第 4 章）；看接收环有多大、几个队列，乘起来的缓冲区放不放得进 DDIO 的那几路（第 8 章）。环不是越大越好：收的一边会漏缓存，发的一边会让小包排长队（第 9 章）。</li><li data-i18n-html="ch14.q3"><strong>CPU 要为每个包做什么？</strong>能交给网卡的有校验、分段、合并（第 7 章）；能提前处理的有 XDP（第 10 章）；能整个绕开的有 DPDK 和 RDMA（第 10、11 章）。每往前一步，省下的是按包的开销，付出的是通用性：越往后，操作系统替你做的事越少。</li></ol><div class="sum" data-i18n-html="ch14.sum">一张网卡跟得上线速，不是因为它快，而是因为它<em>早</em>（缓冲区地址早就在手里）、<em>宽</em>（几百个包同时在路上，几十个队列各走各的）、<em>懒得叫人</em>（能自己做完的就不交给 CPU）。下次看到「每秒几千万个包」，可以想想：这些包里，有几个真的让 CPU 看见了？</div><p style="margin-top:2em" data-i18n-html="ch14.links">相关的文章：<a href='../how-the-os-talks-to-hardware/'>《操作系统是怎么和硬件说话的》</a>（中断、NAPI、描述符环、绕开内核），<a href='../how-pcie-works/'>《PCIe 为什么能一代一代翻倍》</a>（TLP、MSI、带宽），<a href='../storage-over-a-network/'>《隔着网线的硬盘》</a>（RDMA、无损以太网、NVMe-oF），<a href='../coherent-interconnects/'>《芯片之间怎么共用内存》</a>（NVLink、全归约、纵向和横向扩展），<a href='../how-cpu-caches-work/'>《CPU 的三级缓存是怎么工作的》</a>，<a href='../how-a-gpu-computes/'>《GPU 是怎么算的》</a>，<a href='../tcp-congestion/'>《网络流 · 一封消息的旅程》</a>。网络本身的物理层见<a href="../../../tech/networks/how-much-a-wire-can-carry/">《一根线到底能传多少信息》</a>；协议栈另有一篇还在写的文章：《网页是怎么来到你手机上的》。</p>
   </div>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
@@ -472,10 +472,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer">网卡是怎么搬运数据包的 · 一篇可以动手的长文。规则：IEEE 802.3 帧格式（公开摘要），微软《RSS Hashing Functions》《Verifying the RSS Hash Calculation》《RSS Configuration》，Linux 内核文档《Scaling in the Linux Networking Stack》、分段卸载、XDP 与 AF_XDP，LWN《Network transmit queue limits》（2011），NVIDIA ConnectX-7 用户手册。测量：Neugebauer 等，《Understanding PCIe performance for end host networking》，SIGCOMM 2018；Høiland-Jørgensen 等，《The eXpress Data Path》，CoNEXT 2018；Farshin 等，《Reexamining Direct Cache Access…》，USENIX ATC 2020；Cai 等，《Understanding Host Network Stack Overheads》，SIGCOMM 2021。前沿：超以太网联盟、IEEE 802.3 工作组、NVIDIA、Broadcom 的公开资料和新闻报道。来源、日期和没有核实的地方见本目录的 BRIEF.md。</div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261202a"></script>
+<script src="copy.zh.js?v=20261202a"></script>
+<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
+<script src="app.js?v=20261202a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

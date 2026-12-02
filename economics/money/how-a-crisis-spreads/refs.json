@@ -169,6 +169,15 @@
      "to": "ch6"
     }
    ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [

@@ -104,7 +104,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "物理与电路",
-    "site.crumb.sub": "力学"
+    "site.crumb.sub": "力学",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -209,7 +211,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Physics & Circuits",
-    "site.crumb.sub": "Mechanics"
+    "site.crumb.sub": "Mechanics",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

@@ -524,6 +524,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>: <a href=\"../how-the-os-talks-to-hardware/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-the-os-talks-to-hardware/#ch14\">its chapter 14</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.8": "<a href=\"../how-usb-drives-talk/\">Why a USB Drive Never Hits Its Label</a>: <a href=\"../how-usb-drives-talk/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.9": "<a href=\"../how-virtual-memory-works/\">How Virtual Memory Works</a>: <a href=\"../how-virtual-memory-works/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.10": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>"
 };

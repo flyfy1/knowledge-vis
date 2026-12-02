@@ -93,7 +93,7 @@
       "id": "quantum-error-correction",
       "title": { "zh": "量子纠错：重复码与表面码", "en": "Quantum error correction: repetition and surface codes" },
       "desc": { "zh": "不看数据只看奇偶校验就能找出错误；物理错误率低于阈值时，码距越大逻辑错误越少，代价是每个逻辑比特上千个物理比特。", "en": "Parity checks find errors without looking at the data; below threshold a larger code distance means fewer logical errors, at a cost of about a thousand physical qubits per logical one." },
-      "aliases": { "zh": ["量子纠错", "表面码", "逻辑量子比特", "纠错阈值", "重复码", "码距", "物理比特和逻辑比特"], "en": ["quantum error correction", "surface code", "logical qubit", "error threshold", "repetition code", "code distance", "physical vs logical qubits"] },
+      "aliases": { "zh": ["量子纠错", "表面码", "逻辑量子比特", "纠错阈值", "码距", "物理比特和逻辑比特"], "en": ["quantum error correction", "surface code", "logical qubit", "error threshold", "code distance", "physical vs logical qubits"] },
       "anchor": "#ch10",
       "relatedPages": []
     },

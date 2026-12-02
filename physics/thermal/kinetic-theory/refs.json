@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "blackbody-radiation",
    "links": [
     {

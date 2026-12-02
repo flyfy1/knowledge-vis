@@ -1,6 +1,18 @@
 {
   "slug": "how-electricity-reaches-you",
   "kind": "essay",
+  "category": "tech",
+  "subtopic": "energy",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/energy/how-electricity-reaches-you/",
+  "created": "2026-11-18",
+  "tags": [
+    { "zh": "电网", "en": "Power Grid" },
+    { "zh": "电网频率", "en": "Grid Frequency" },
+    { "zh": "可再生能源", "en": "Renewable Energy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202",
+  "version": "20261202a",
   "legacyLayout": {
     "_note": "Whitespace of the hand-written HTML this page was converted from, so the conversion could be checked byte for byte. Safe to delete: only whitespace between block elements changes.",
     "gaps": {

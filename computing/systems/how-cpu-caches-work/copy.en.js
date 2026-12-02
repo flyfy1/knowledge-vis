@@ -569,5 +569,6 @@ window.ESSAY_COPY.en = {
   "site.bl.10": "<a href=\"../how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../how-power-reaches-the-cpu/#ch2\">its chapter 2</a>",
   "site.bl.11": "<a href=\"../how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>: <a href=\"../how-the-os-talks-to-hardware/#ch4\">its chapter 4</a>",
   "site.bl.12": "<a href=\"../how-virtual-memory-works/\">How Virtual Memory Works</a>: <a href=\"../how-virtual-memory-works/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../how-virtual-memory-works/#ch5\">its chapter 5</a> → <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../how-virtual-memory-works/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../how-virtual-memory-works/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../how-virtual-memory-works/#ch13\">its chapter 13</a>",
-  "site.bl.13": "<a href=\"../why-compute-waits-for-memory/\">Why Compute Waits for Memory</a>: <a href=\"../why-compute-waits-for-memory/#ch2\">its chapter 2</a>"
+  "site.bl.13": "<a href=\"../why-compute-waits-for-memory/\">Why Compute Waits for Memory</a>: <a href=\"../why-compute-waits-for-memory/#ch2\">its chapter 2</a>",
+  "site.bl.14": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>"
 };

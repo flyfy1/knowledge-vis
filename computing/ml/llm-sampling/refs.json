@@ -26,6 +26,15 @@
    ]
   },
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-a-frontier-model-takes",
    "links": [
     {

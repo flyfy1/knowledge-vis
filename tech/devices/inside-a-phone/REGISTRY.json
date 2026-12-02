@@ -80,7 +80,7 @@
       "id": "path-loss-shannon-capacity",
       "title": { "zh": "路径损耗与香农容量", "en": "Path loss and Shannon capacity" },
       "desc": { "zh": "信号随距离按幂律衰减，速率上限 B·log₂(1+S/N)；小区边缘缺的是信噪比，加宽带宽帮不上忙。", "en": "Signal power falls as a power of distance and capacity is B·log₂(1+S/N); at the cell edge you lack signal-to-noise, not bandwidth." },
-      "aliases": { "zh": ["信号差为什么网速慢", "香农公式", "信噪比", "带宽和网速", "基站距离"], "en": ["why is my signal slow", "Shannon capacity", "signal to noise ratio", "bandwidth vs speed", "path loss exponent"] },
+      "aliases": { "zh": ["信号差为什么网速慢", "带宽和网速", "基站距离"], "en": ["why is my signal slow", "Shannon capacity", "bandwidth vs speed", "path loss exponent"] },
       "anchor": "#radio",
       "relatedPages": ["modulation", "entropy"]
     },

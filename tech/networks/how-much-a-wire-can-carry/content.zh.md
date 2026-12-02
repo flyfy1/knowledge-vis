@@ -310,7 +310,7 @@ read.both: 带宽和功率都翻倍
 
 默认的 20 MHz、20 dB：容量 133.16 Mbit/s。功率翻倍只到 153.02 Mbit/s；带宽翻倍而总功率不变（信噪比降到 17 dB），却到 226.90 Mbit/s。这就是 Wi-Fi 和移动网络一代代争更宽频段的原因：Wi-Fi 7 的信道宽到 320 MHz。可是信噪比降到 −10 dB 时，带宽翻倍只从 2.75 到 2.82 Mbit/s，此时容量几乎只取决于收到的总功率。手机离基站越远，收到的功率按距离的若干次方衰减，信噪比跟着掉，网速就是这样掉下来的（[[inside-a-phone#radio|路径损耗与香农容量]]）。
 
-把带宽一直推到无穷，容量收敛到 P/(N₀·ln 2)，其中 N₀ 是每赫兹的噪声功率。这正是深空通信的处境：信号弱到埋在噪声底下，只能靠收集能量。下面用 NASA 公开的旅行者号链路预算来算。发射功率、天线增益和距离平方衰减怎样串成一张链路预算表，同一批新文章里讲电磁波怎样穿过真空的那一篇（What Travels Through Empty Space）有推导；这里只用表里的结果。
+把带宽一直推到无穷，容量收敛到 P/(N₀·ln 2)，其中 N₀ 是每赫兹的噪声功率。这正是深空通信的处境：信号弱到埋在噪声底下，只能靠收集能量。下面用 NASA 公开的旅行者号链路预算来算。发射功率、天线增益和距离平方衰减怎样串成一张链路预算表，讲电磁波怎样穿过真空的那一篇在[[what-travels-through-empty-space#ch9|链路预算一章]]有推导；这里只用表里的结果。
 
 ::: lab ch5-lab
 vy.title: 旅行者号：一个在噪声底下说话的信道
@@ -865,7 +865,7 @@ say.over: {claim} 超过了香农上限 {bound}（是它的 {share}）。{b} 带
 
 压缩的底是熵，传输的顶是容量，两者都由*不确定性*来量。今天的码已经离单个信道的极限只差零点几到一个分贝，所以下一倍的速率要到*更多的赫兹、更多的天线、更多的光纤芯*里去找。 {#sum .sum tag=div}
 
-站内相关的页面：[[entropy|熵]]（第 1–3 章的基础）、[[how-a-chatbot-writes|聊天 AI 是怎么“写”出一句话的]]（第 3 章：语言模型就是预测器）、[[inside-a-phone#radio|一部手机里的十个道理]]（距离和信噪比、汉明码）、[[modulation|调制与频移]]（第 11 章）、[[eigenvectors|特征值与特征向量]]（第 12 章）、[[monte-carlo|蒙特卡洛]]（第 9 章的模拟方法）、[[how-pcie-works|PCIe 为什么能一代一代翻倍]]（有线链路上的 PAM4 和前向纠错）。电磁波本身怎样穿过真空、链路预算怎样一项项算出来，是同一批新文章里 What Travels Through Empty Space 那一篇的话题。比特出了这根线以后怎样被路由、排队和重传，是同一批新文章里讲网页怎样送达的那一篇（How a Web Page Arrives）的话题。 {#links style="margin-top:2em"}
+站内相关的页面：[[entropy|熵]]（第 1–3 章的基础）、[[how-a-chatbot-writes|聊天 AI 是怎么“写”出一句话的]]（第 3 章：语言模型就是预测器）、[[inside-a-phone#radio|一部手机里的十个道理]]（距离和信噪比、汉明码）、[[modulation|调制与频移]]（第 11 章）、[[eigenvectors|特征值与特征向量]]（第 12 章）、[[monte-carlo|蒙特卡洛]]（第 9 章的模拟方法）、[[how-pcie-works|PCIe 为什么能一代一代翻倍]]（有线链路上的 PAM4 和前向纠错）。电磁波本身怎样穿过真空、链路预算怎样一项项算出来，见[[what-travels-through-empty-space|信号穿过真空的时候，到底是什么在传]]。比特出了这根线以后怎样被路由、排队和重传，是另一篇还在写的、讲网页怎样送达的文章（How a Web Page Arrives）的话题。 {#links style="margin-top:2em"}
 
 ::: footer wrap=none
 一根线到底能传多少信息 · visual.integ.life<br>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、复核第 13 章的出处、补上示意图。<br>页面里的模型：香农 1951 年的猜字母界、Witten–Bell 平滑的 n 阶模型、哈夫曼码、整数算术编码（Witten、Neal 与 Cleary 1987）、鸽笼计数、二元对称信道的互信息与容量、香农–哈特利公式与弗里斯链路预算（旅行者 2 号 1996 年设计表，NASA JPL DESCANSO 第 4 卷）、重复码、E<sub>b</sub>/N₀ 的香农界与二元输入 AWGN 容量、汉明 (7,4) 码、GF(16) 上的 RS(15, 9) 码与 Berlekamp–Welch 译码、约束长度 7 的卷积码与维特比译码、双对角结构的 LDPC 码与和积置信传播、删除信道上的 Arıkan 极化、方形 QAM 的符号错误率、Clarke 瑞利衰落上的自适应调制（3GPP TS 38.214 CQI 表 4）与外环余量调整、独立瑞利 MIMO 信道的容量（Telatar 1999）。所有随机过程都用固定种子。<br>文字语料：Lewis Carroll《爱丽丝漫游奇境》（1865，公有领域，Project Gutenberg 第 11 号电子书），只保留 26 个字母和空格。<br>第 13 章各条事实的出处、网址与查阅日期见本页目录下的 BRIEF.md。

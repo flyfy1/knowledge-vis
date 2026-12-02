@@ -153,6 +153,8 @@ async function diagrams(page, tag) {
     const enTitle = await page.evaluate(() => window.ESSAY_COPY && window.ESSAY_COPY.en && window.ESSAY_COPY.en['hero.title']);
     ok(enTitle && await text(page, 'h1') === enTitle && enTitle !== title, `title comes from copy.en.js (h1 "${await text(page, 'h1')}")`);
     ok(await page.evaluate(() => document.title === window.ESSAY_COPY.en['doc.title']), 'document title comes from copy.en.js');
+    // site-nav (added at registration) rewrites its breadcrumb from a debounced observer of <html lang>
+    await page.waitForFunction(() => [...document.querySelectorAll('nav.site-nav')].every(n => n.getAttribute('lang') === 'en'), null, { timeout: 3000 }).catch(() => {});
     const realLeaks = await page.evaluate(re => { const rx = new RegExp(re), out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       for (let n; (n = w.nextNode());) { const el = n.parentElement; if (!rx.test(n.textContent) || !el.getClientRects().length) continue; if (el.closest('#langToggle') && n.textContent.trim() === '中') continue; out.push(n.textContent.trim().slice(0, 30)); }
       return out.slice(0, 5); }, CJK.source);

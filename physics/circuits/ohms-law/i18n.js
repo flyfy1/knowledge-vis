@@ -95,7 +95,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../series-parallel/\">串联与并联 · 电流的分与合</a>：<a href=\"../series-parallel/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../series-parallel/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch9\">该文第 9 章</a>"
+    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>",
+    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -191,7 +192,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../series-parallel/\">Series & Parallel · Splitting and Merging Current</a>: <a href=\"../series-parallel/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../series-parallel/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch9\">its chapter 9</a>"
+    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>",
+    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';

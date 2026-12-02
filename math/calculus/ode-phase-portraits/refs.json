@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-some-countries-got-rich",
    "links": [
     {

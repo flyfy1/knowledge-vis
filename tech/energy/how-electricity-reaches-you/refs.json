@@ -238,7 +238,30 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-power-reaches-the-cpu",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "electromagnetic-induction",
   "mechanical-energy",
@@ -246,11 +269,9 @@
   "pid-control",
   "step-response",
   "inverted-pendulum",
-  "how-electricity-is-priced",
   "ohms-law",
   "power-converters",
   "series-parallel",
-  "how-power-reaches-the-cpu",
   "trigonometry",
   "complex-numbers",
   "inside-a-phone",

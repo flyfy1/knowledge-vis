@@ -78,6 +78,11 @@
    "anchor": "radio"
   },
   {
+   "from": "ch5.p4",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p1",
    "to": "what-quantum-computers-do",
    "anchor": "ch10"
@@ -191,9 +196,37 @@
    "from": "ch14.links",
    "to": "how-pcie-works",
    "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "what-travels-through-empty-space",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-nic-moves-packets",
+   "links": [
+    {
+     "from": "ch14",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    },
+    {
+     "from": "ch13",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "entropy",
   "binary-search",

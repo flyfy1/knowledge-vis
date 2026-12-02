@@ -22,11 +22,33 @@
    ]
   },
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-a-frontier-model-takes",
    "links": [
     {
      "from": "ch13",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   }

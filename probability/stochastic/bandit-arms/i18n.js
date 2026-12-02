@@ -111,7 +111,8 @@ const STR = {
     "site.crumb.sub": "随机过程与信息",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Multi-Armed Bandits · Explore or Exploit",
@@ -224,7 +225,8 @@ const STR = {
     "site.crumb.sub": "Stochastic Processes & Information",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

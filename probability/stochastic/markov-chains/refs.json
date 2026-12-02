@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    },
+    {
+     "from": "ch11",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-the-yield-curve-says",
    "links": [
     {

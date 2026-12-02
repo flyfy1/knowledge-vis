@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1085,
-    "edges": 1929,
+    "nodes": 1134,
+    "edges": 2013,
     "trails": 14,
     "questions": 124,
-    "fragments": 258
+    "fragments": 263
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -20,6 +20,10 @@
     "atlas-investment"
   ],
   "decisionsApplied": [
+    {
+      "slug": "how-much-a-wire-can-carry",
+      "attachTo": "information-entropy"
+    },
     {
       "slug": "neuroscience-basics",
       "attachTo": "action-potential"
@@ -51,6 +55,10 @@
       "conceptId": "vectors-lesson",
       "attachTo": "vectors",
       "switchSource": false
+    },
+    {
+      "slug": "how-much-a-wire-can-carry",
+      "attachTo": "hamming-code"
     }
   ],
   "edgeCandidates": [
@@ -2027,6 +2035,215 @@
       ]
     },
     {
+      "concept": "grid-inertia-swing-equation",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "grid-inertia-swing-equation",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "grid-inertia-swing-equation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "governor-droop-agc",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "governor-droop-agc",
+      "page": "step-response",
+      "taughtBy": [
+        "step-response"
+      ]
+    },
+    {
+      "concept": "governor-droop-agc",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "load-following-dispatch",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "high-voltage-line-loss",
+      "page": "ohms-law",
+      "taughtBy": [
+        "ohms-law"
+      ]
+    },
+    {
+      "concept": "high-voltage-line-loss",
+      "page": "power-converters",
+      "taughtBy": [
+        "boost",
+        "buck",
+        "capacitor",
+        "inductor",
+        "power",
+        "pwm",
+        "switch-diode"
+      ]
+    },
+    {
+      "concept": "high-voltage-line-loss",
+      "page": "series-parallel",
+      "taughtBy": [
+        "series-parallel"
+      ]
+    },
+    {
+      "concept": "transformer-ac-dc",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "transformer-ac-dc",
+      "page": "power-converters",
+      "taughtBy": [
+        "boost",
+        "buck",
+        "capacitor",
+        "inductor",
+        "power",
+        "pwm",
+        "switch-diode"
+      ]
+    },
+    {
+      "concept": "transformer-ac-dc",
+      "page": "how-power-reaches-the-cpu",
+      "taughtBy": [
+        "power-delivery-chain",
+        "dynamic-power",
+        "psu-efficiency",
+        "multiphase-vrm",
+        "load-line-decoupling",
+        "current-into-die",
+        "dvfs-race-to-idle",
+        "c-states",
+        "power-limits-thermal",
+        "datacenter-power",
+        "power-frontier",
+        "throttle-checklist"
+      ]
+    },
+    {
+      "concept": "three-phase-power",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
+      "concept": "three-phase-power",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "duck-curve-net-load",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "grid-storage-round-trip",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "grid-storage-round-trip",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "grid-storage-round-trip",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cascading-blackout-ufls",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
       "concept": "git-repository-regions",
       "page": "how-threejs-draws-a-scene",
       "taughtBy": [
@@ -2450,6 +2667,196 @@
         "retirement-age-levers",
         "fiscal-multiplier",
         "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "source-coding-huffman-arithmetic",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "source-coding-huffman-arithmetic",
+      "page": "binary-search",
+      "taughtBy": [
+        "binary-search"
+      ]
+    },
+    {
+      "concept": "compression-is-prediction",
+      "page": "llm-sampling",
+      "taughtBy": [
+        "llm-sampling"
+      ]
+    },
+    {
+      "concept": "compression-is-prediction",
+      "page": "probability-distribution",
+      "taughtBy": [
+        "probability-distribution"
+      ]
+    },
+    {
+      "concept": "binary-symmetric-channel-capacity",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "binary-symmetric-channel-capacity",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "shannon-hartley",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "shannon-hartley",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "shannon-hartley",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "noisy-channel-coding-theorem",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "noisy-channel-coding-theorem",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "reed-solomon",
+      "page": "rsa-encryption",
+      "taughtBy": [
+        "rsa-encryption"
+      ]
+    },
+    {
+      "concept": "reed-solomon",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "ldpc-belief-propagation",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "ldpc-belief-propagation",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "ldpc-belief-propagation",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "polar-codes",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "qam-adaptive-modulation",
+      "page": "modulation",
+      "taughtBy": [
+        "modulation"
+      ]
+    },
+    {
+      "concept": "qam-adaptive-modulation",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "qam-adaptive-modulation",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "mimo-capacity",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "mimo-capacity",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "capacity-frontier",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
       ]
     },
     {
@@ -3907,6 +4314,111 @@
       "page": "electrochemistry",
       "taughtBy": [
         "electrochemistry"
+      ]
+    },
+    {
+      "concept": "generation-as-sampling",
+      "page": "probability-distribution",
+      "taughtBy": [
+        "probability-distribution"
+      ]
+    },
+    {
+      "concept": "generation-as-sampling",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "forward-diffusion-process",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "forward-diffusion-process",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "score-and-langevin",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "score-and-langevin",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "denoising-objective-tweedie",
+      "page": "backpropagation",
+      "taughtBy": [
+        "backpropagation"
+      ]
+    },
+    {
+      "concept": "denoising-objective-tweedie",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "ddpm-vs-ddim",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "probability-flow-and-flow-matching",
+      "page": "ode-phase-portraits",
+      "taughtBy": [
+        "ode-phase-portraits"
+      ]
+    },
+    {
+      "concept": "classifier-free-guidance",
+      "page": "llm-sampling",
+      "taughtBy": [
+        "llm-sampling"
+      ]
+    },
+    {
+      "concept": "diffusion-memorisation",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "latent-diffusion-cross-attention",
+      "page": "attention-mechanism",
+      "taughtBy": [
+        "attention-mechanism"
+      ]
+    },
+    {
+      "concept": "generative-model-frontier-2026",
+      "page": "attention-mechanism",
+      "taughtBy": [
+        "attention-mechanism"
+      ]
+    },
+    {
+      "concept": "generative-model-frontier-2026",
+      "page": "llm-sampling",
+      "taughtBy": [
+        "llm-sampling"
       ]
     },
     {
@@ -6593,6 +7105,211 @@
       ]
     },
     {
+      "concept": "spontaneity-total-entropy",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "spontaneity-total-entropy",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "entropy-counting-microstates",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "entropy-counting-microstates",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "entropy-counting-microstates",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "boltzmann-factor",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "boltzmann-factor",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "gibbs-free-energy",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "gibbs-free-energy",
+      "page": "chemical-equilibrium",
+      "taughtBy": [
+        "dynamic-equilibrium"
+      ]
+    },
+    {
+      "concept": "chemical-potential",
+      "page": "chemical-equilibrium",
+      "taughtBy": [
+        "dynamic-equilibrium"
+      ]
+    },
+    {
+      "concept": "reaction-quotient-equilibrium-constant",
+      "page": "chemical-equilibrium",
+      "taughtBy": [
+        "dynamic-equilibrium"
+      ]
+    },
+    {
+      "concept": "reaction-quotient-equilibrium-constant",
+      "page": "acid-base-equilibrium",
+      "taughtBy": [
+        "weak-acid-equilibrium"
+      ]
+    },
+    {
+      "concept": "reaction-quotient-equilibrium-constant",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "kinetics-vs-thermodynamics",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "kinetics-vs-thermodynamics",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "kinetics-vs-thermodynamics",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "coupled-reactions-ellingham",
+      "page": "electrochemistry",
+      "taughtBy": [
+        "electrochemistry"
+      ]
+    },
+    {
+      "concept": "coupled-reactions-ellingham",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "coupled-reactions-ellingham",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "coupled-reactions-ellingham",
+      "page": "photosynthesis",
+      "taughtBy": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "concept": "haber-bosch",
+      "page": "chemical-equilibrium",
+      "taughtBy": [
+        "dynamic-equilibrium"
+      ]
+    },
+    {
+      "concept": "haber-bosch",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "phase-separation-regular-solution",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "phase-separation-regular-solution",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "thermodynamic-minimum-frontier",
+      "page": "electrochemistry",
+      "taughtBy": [
+        "electrochemistry"
+      ]
+    },
+    {
+      "concept": "thermodynamic-minimum-frontier",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
       "concept": "tariff-incidence-pass-through",
       "page": "supply-demand",
       "taughtBy": [
@@ -8164,46 +8881,110 @@
       "taughtBy": [
         "climate-energy"
       ]
+    },
+    {
+      "concept": "forgetting-curve",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "forgetting-curve",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "forgetting-curve",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "mixture-of-exponentials",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "mixture-of-exponentials",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "spacing-effect",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "optimal-review-gap",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "testing-effect",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2352541,
+  "sizeBytes": 2470603,
   "questionsBytes": 173006,
-  "combinedBytes": 2525547,
-  "indexBytes": 125233,
+  "combinedBytes": 2643609,
+  "indexBytes": 130531,
   "chunkBytes": {
     "math.nodes": 51475,
-    "math.edges": 138936,
+    "math.edges": 141274,
     "math.questions": 36438,
-    "waves.nodes": 65399,
-    "waves.edges": 118159,
+    "waves.nodes": 65353,
+    "waves.edges": 122138,
     "waves.questions": 24627,
     "circuits.nodes": 24103,
-    "circuits.edges": 49788,
+    "circuits.edges": 52988,
     "circuits.questions": 12351,
     "systems.nodes": 21522,
-    "systems.edges": 71828,
+    "systems.edges": 76052,
     "systems.questions": 21577,
-    "measurement.nodes": 39926,
-    "measurement.edges": 115493,
+    "measurement.nodes": 39996,
+    "measurement.edges": 125270,
     "measurement.questions": 30126,
-    "matter.nodes": 52717,
-    "matter.edges": 67178,
+    "matter.nodes": 61665,
+    "matter.edges": 82059,
     "matter.questions": 7898,
-    "life.nodes": 26735,
-    "life.edges": 30971,
+    "life.nodes": 32674,
+    "life.edges": 40656,
     "life.questions": 2806,
     "earth.nodes": 31774,
     "earth.edges": 42875,
     "earth.questions": 6822,
-    "computing.nodes": 389826,
-    "computing.edges": 384021,
+    "computing.nodes": 398224,
+    "computing.edges": 400482,
     "computing.questions": 2766,
     "society.nodes": 209969,
-    "society.edges": 323792,
+    "society.edges": 326347,
     "society.questions": 3743,
-    "tech.nodes": 16858,
-    "tech.edges": 34984,
+    "tech.nodes": 31549,
+    "tech.edges": 64623,
     "trails": 16459,
     "question-list": 28915
   }

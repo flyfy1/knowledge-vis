@@ -63,7 +63,17 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-the-os-talks-to-hardware",
   "why-compute-waits-for-memory",

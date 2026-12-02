@@ -96,8 +96,9 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">该文第 3 章</a>",
-    "site.bl.2": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../../../computing/ml/noise-into-pictures/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">该文第 3 章</a>",
+    "site.bl.3": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -194,8 +195,9 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">its chapter 3</a>",
-    "site.bl.2": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../../../computing/ml/noise-into-pictures/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">its chapter 3</a>",
+    "site.bl.3": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

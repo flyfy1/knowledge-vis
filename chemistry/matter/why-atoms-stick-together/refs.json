@@ -100,6 +100,32 @@
  ],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {

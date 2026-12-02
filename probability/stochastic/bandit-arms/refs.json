@@ -20,6 +20,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

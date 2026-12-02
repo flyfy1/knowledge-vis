@@ -4,6 +4,24 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-a-drive-is-made-of",
    "links": [
     {

@@ -410,7 +410,6 @@
           "表面码",
           "逻辑量子比特",
           "纠错阈值",
-          "重复码",
           "码距",
           "物理比特和逻辑比特"
         ],
@@ -419,7 +418,6 @@
           "surface code",
           "logical qubit",
           "error threshold",
-          "repetition code",
           "code distance",
           "physical vs logical qubits"
         ]

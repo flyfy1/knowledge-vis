@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "carbon-cycle",
    "links": [
     {

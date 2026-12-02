@@ -181,13 +181,14 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li><li><a href="../../../?category=tech&amp;subtopic=networks" data-crumb="sub" data-i18n="site.crumb.sub">网络与通信</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">技术原理 · 网络与通信 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">一根线到底能传多少信息</h1>
     <p class="sub" data-i18n-html="hero.sub">以及我们是怎么一步步逼近那个极限的</p>
     <p class="lead" data-i18n-html="hero.lead">网线、光纤、你和基站之间的那段空气，都是“线”。它们每秒能送多少比特，有没有一个谁也越不过去的上限？1948 年，香农给出了答案：有，而且能算出来。更出人意料的是，他还证明了，只要不超过这个上限，出错的概率就能压到任意小。这篇文章沿着一条梯子往上爬：先弄清“信息”怎么用比特量，再看压缩的底线、噪声信道的容量，然后看一代代纠错码怎样把差距从近十个分贝缩到零点几分贝，最后看 5G、Wi-Fi 7 和光纤的纪录离极限还有多远。<strong>页面里的每个算法都在真的运行</strong>：哈夫曼码、算术编码、汉明码、有限域上的里德–所罗门码、维特比译码、LDPC 的置信传播，都在你的浏览器里一位一位地算。</p>
     <p class="note" data-i18n-html="hero.note">这一页由一个 AI 写成。模型用的是这个领域真正使用的公式和算法，只是规模缩小了（比如码长 1024 位，而不是几万位），所以成绩会比工业系统差一些，文中会说明差在哪里。第 13 章“前沿”里的每条事实都标了日期和出处，截至 2026 年 11 月，它们会过时。文中把三种东西分开写：已经证明的数学，已经由谁在什么时候做出来的成果，以及利益相关方的说法和目标。</p>
     <div class="partx" data-i18n-html="hero.part1"><span class="pk">第一部分 · 信息</span><span class="pt">比特是什么，一段话最少要几个比特</span>前三章只谈信源：一段文字、一串硬币。还没有噪声，问题只有一个：把它写下来，最少要几个比特？</div>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-much-a-wire-can-carry-20261202" data-source-revision="7959c899da57c96a5161d83168eedba6507182dd" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How many bits is a surprise; Compression has a floor; Compression is prediction; Noise flips bits; Bandwidth and signal-to-noise ratio; The most astonishing half of Shannon's theorem; Hamming codes: trading distance for correction; Reed–Solomon: polynomials over a finite field; Approaching the limit: belief propagation on sparse graphs; Polar codes: sorting the channel into good and bad; Modulation: several bits per symbol; Multiple antennas: parallel channels in space; Where the frontier is; Reading a spec sheet.</span></p><p>claude-code-how-much-a-wire-can-carry-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/7959c899da57c96a5161d83168eedba6507182dd"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 7959c899</a></p></details>
   </div>
 </header>
 
@@ -435,7 +436,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch5.p3">默认的 20 MHz、20 dB：容量 133.16 Mbit/s。功率翻倍只到 153.02 Mbit/s；带宽翻倍而总功率不变（信噪比降到 17 dB），却到 226.90 Mbit/s。这就是 Wi-Fi 和移动网络一代代争更宽频段的原因：Wi-Fi 7 的信道宽到 320 MHz。可是信噪比降到 −10 dB 时，带宽翻倍只从 2.75 到 2.82 Mbit/s，此时容量几乎只取决于收到的总功率。手机离基站越远，收到的功率按距离的若干次方衰减，信噪比跟着掉，网速就是这样掉下来的（<a href="../../devices/inside-a-phone/#radio">路径损耗与香农容量</a>）。</p>
-    <p data-i18n-html="ch5.p4">把带宽一直推到无穷，容量收敛到 P/(N₀·ln 2)，其中 N₀ 是每赫兹的噪声功率。这正是深空通信的处境：信号弱到埋在噪声底下，只能靠收集能量。下面用 NASA 公开的旅行者号链路预算来算。发射功率、天线增益和距离平方衰减怎样串成一张链路预算表，同一批新文章里讲电磁波怎样穿过真空的那一篇（What Travels Through Empty Space）有推导；这里只用表里的结果。</p>
+    <p data-i18n-html="ch5.p4">把带宽一直推到无穷，容量收敛到 P/(N₀·ln 2)，其中 N₀ 是每赫兹的噪声功率。这正是深空通信的处境：信号弱到埋在噪声底下，只能靠收集能量。下面用 NASA 公开的旅行者号链路预算来算。发射功率、天线增益和距离平方衰减怎样串成一张链路预算表，讲电磁波怎样穿过真空的那一篇在<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch9">链路预算一章</a>有推导；这里只用表里的结果。</p>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch5.vy.title">旅行者号：一个在噪声底下说话的信道</h3>
@@ -862,12 +863,17 @@
   <div class="wrap">
     <p data-i18n-html="ch14.p2">第一个例子：Wi-Fi 7 的 46 Gbit/s 是 16 个空间流、320 MHz、4096-QAM 的名义峰值，按 38 dB（发射机 EVM 的上限）算出的香农上限是 64.6 Gbit/s，所以说得通；可它要求收发两端各有 16 根天线，手机做不到。第三个例子没那么夸张的版本也很常见：把几个频段、几根天线的峰值加在一起，印在盒子最显眼的地方。香农公式不会告诉你一台设备好不好用，但它能告诉你一个数字是不是在讲物理学不允许的事。</p>
     <div class="sum" data-i18n-html="ch14.sum">压缩的底是熵，传输的顶是容量，两者都由<em>不确定性</em>来量。今天的码已经离单个信道的极限只差零点几到一个分贝，所以下一倍的速率要到<em>更多的赫兹、更多的天线、更多的光纤芯</em>里去找。</div>
-    <p style="margin-top:2em" data-i18n-html="ch14.links">站内相关的页面：<a href="../../../variants/claude-code/entropy/">熵</a>（第 1–3 章的基础）、<a href="../../../computing/ml/how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a>（第 3 章：语言模型就是预测器）、<a href="../../devices/inside-a-phone/#radio">一部手机里的十个道理</a>（距离和信噪比、汉明码）、<a href="../../../variants/claude-code/modulation/">调制与频移</a>（第 11 章）、<a href="../../../variants/claude-code/eigenvectors/">特征值与特征向量</a>（第 12 章）、<a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛</a>（第 9 章的模拟方法）、<a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a>（有线链路上的 PAM4 和前向纠错）。电磁波本身怎样穿过真空、链路预算怎样一项项算出来，是同一批新文章里 What Travels Through Empty Space 那一篇的话题。比特出了这根线以后怎样被路由、排队和重传，是同一批新文章里讲网页怎样送达的那一篇（How a Web Page Arrives）的话题。</p>
+    <p style="margin-top:2em" data-i18n-html="ch14.links">站内相关的页面：<a href="../../../variants/claude-code/entropy/">熵</a>（第 1–3 章的基础）、<a href="../../../computing/ml/how-a-chatbot-writes/">聊天 AI 是怎么“写”出一句话的</a>（第 3 章：语言模型就是预测器）、<a href="../../devices/inside-a-phone/#radio">一部手机里的十个道理</a>（距离和信噪比、汉明码）、<a href="../../../variants/claude-code/modulation/">调制与频移</a>（第 11 章）、<a href="../../../variants/claude-code/eigenvectors/">特征值与特征向量</a>（第 12 章）、<a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛</a>（第 9 章的模拟方法）、<a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a>（有线链路上的 PAM4 和前向纠错）。电磁波本身怎样穿过真空、链路预算怎样一项项算出来，见<a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>。比特出了这根线以后怎样被路由、排队和重传，是另一篇还在写的、讲网页怎样送达的文章（How a Web Page Arrives）的话题。</p>
   </div>
 </section>
 
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../computing/systems/how-a-nic-moves-packets/">网卡是怎么搬运数据包的</a>：<a href="../../../computing/systems/how-a-nic-moves-packets/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch9">该文第 9 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch13">该文第 13 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/entropy/">熵 · 惊讶的平均值</a></li>
@@ -896,11 +902,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer">一根线到底能传多少信息 · visual.integ.life<br>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、复核第 13 章的出处、补上示意图。<br>页面里的模型：香农 1951 年的猜字母界、Witten–Bell 平滑的 n 阶模型、哈夫曼码、整数算术编码（Witten、Neal 与 Cleary 1987）、鸽笼计数、二元对称信道的互信息与容量、香农–哈特利公式与弗里斯链路预算（旅行者 2 号 1996 年设计表，NASA JPL DESCANSO 第 4 卷）、重复码、E<sub>b</sub>/N₀ 的香农界与二元输入 AWGN 容量、汉明 (7,4) 码、GF(16) 上的 RS(15, 9) 码与 Berlekamp–Welch 译码、约束长度 7 的卷积码与维特比译码、双对角结构的 LDPC 码与和积置信传播、删除信道上的 Arıkan 极化、方形 QAM 的符号错误率、Clarke 瑞利衰落上的自适应调制（3GPP TS 38.214 CQI 表 4）与外环余量调整、独立瑞利 MIMO 信道的容量（Telatar 1999）。所有随机过程都用固定种子。<br>文字语料：Lewis Carroll《爱丽丝漫游奇境》（1865，公有领域，Project Gutenberg 第 11 号电子书），只保留 26 个字母和空格。<br>第 13 章各条事实的出处、网址与查阅日期见本页目录下的 BRIEF.md。</div></footer>
 
-<script src="corpus.js"></script>
-<script src="models.js"></script>
-<script src="copy.zh.js"></script>
-<script src="copy.en.js" onerror="void 0"></script>
-<script src="app.js"></script>
+<script src="corpus.js?v=20261202a"></script>
+<script src="models.js?v=20261202a"></script>
+<script src="copy.zh.js?v=20261202a"></script>
+<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
+<script src="app.js?v=20261202a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

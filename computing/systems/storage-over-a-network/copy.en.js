@@ -531,6 +531,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../how-sata-works/\">Why SATA Has Lasted Over Twenty Years</a>: <a href=\"../how-sata-works/#ch10\">its chapter 10</a>",
   "site.bl.6": "<a href=\"../how-usb-drives-talk/\">Why a USB Drive Never Hits Its Label</a>: <a href=\"../how-usb-drives-talk/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../how-usb-drives-talk/#ch11\">its chapter 11</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.7": "<a href=\"../what-a-drive-is-made-of/\">What a Drive Is Made Of</a>: <a href=\"../what-a-drive-is-made-of/#ch7\">its chapter 7</a>",
+  "site.bl.8": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/tcp-congestion/\">Network Flow · A Message’s Journey</a>",
   "site.rel.2": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>",

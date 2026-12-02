@@ -144,8 +144,8 @@
     "en": ["redox", "oxidation and reduction", "electrolysis", "how do batteries work", "electrode potential"]
   },
   "kinetic-theory": {
-    "zh": ["理想气体定律", "理想气体", "麦克斯韦分布", "玻尔兹曼分布"],
-    "en": ["ideal gas law", "ideal gas", "maxwell-boltzmann distribution", "boltzmann distribution"]
+    "zh": ["理想气体定律", "理想气体", "麦克斯韦分布"],
+    "en": ["ideal gas law", "ideal gas", "maxwell-boltzmann distribution"]
   },
   "activation-energy": {
     "zh": ["玻尔兹曼因子"],
@@ -220,8 +220,8 @@
     "en": ["data compression", "file compression"]
   },
   "path-loss-shannon-capacity": {
-    "zh": ["信道容量", "香农容量", "手机信号", "手机信号是怎么传的"],
-    "en": ["channel capacity", "phone signal"]
+    "zh": ["香农容量", "手机信号", "手机信号是怎么传的"],
+    "en": ["phone signal"]
   },
   "pagerank": {
     "zh": ["搜索引擎", "搜索引擎是怎么排名的", "网页排名", "谷歌搜索"],

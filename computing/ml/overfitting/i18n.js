@@ -104,7 +104,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../decision-trees/\">决策树与信息增益</a>：<a href=\"../decision-trees/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../how-a-chatbot-writes/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.3": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
   },
   en: {
     docTitle: "Overfitting · Training Error Keeps Falling, Test Error Turns Back",
@@ -210,7 +212,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../decision-trees/\">Decision Trees and Information Gain</a>: <a href=\"../decision-trees/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../how-a-chatbot-writes/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.3": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

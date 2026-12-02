@@ -479,5 +479,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-sata-works/\">SATA 为什么用了二十多年</a>：<a href=\"../how-sata-works/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../how-sata-works/#ch10\">该文第 10 章</a>",
   "site.bl.3": "<a href=\"../how-usb-drives-talk/\">移动硬盘为什么跑不满</a>：<a href=\"../how-usb-drives-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../how-usb-drives-talk/#ch11\">该文第 11 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../storage-over-a-network/\">隔着网线的硬盘</a>：<a href=\"../storage-over-a-network/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../storage-over-a-network/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../storage-over-a-network/#ch11\">该文第 11 章</a>",
-  "site.bl.5": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>：<a href=\"../what-a-drive-is-made-of/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.5": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>：<a href=\"../what-a-drive-is-made-of/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>"
 };

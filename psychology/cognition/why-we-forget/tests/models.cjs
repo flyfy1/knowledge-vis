@@ -357,6 +357,7 @@ for (const k of Object.keys(Z).filter(k => /\.say\./.test(k))) ok(reached.has(k)
     lines.forEach((l, i) => ok(!CJK.test(l), `${f}:${i + 1} has no Chinese`));
   }
   const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8')
+    .replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '') // bilingual provenance label (registration, 2026-12-02)
     .replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/<button[^>]*data-lang="zh"[^>]*>中<\/button>/, '');
   html.split('\n').forEach((l, i) => ok(!CJK.test(l), `index.html:${i + 1} has no Chinese outside title, description and the 中 button`));
 }

@@ -43,6 +43,31 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
+    },
+    {
+     "from": "ch5",
+     "to": "step1"
+    },
+    {
+     "from": "ch5",
+     "to": "step4"
+    },
+    {
+     "from": "ch5",
+     "to": "step5"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

@@ -4,10 +4,28 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "decision-trees",
    "links": [
     {
      "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step1"
     }
    ]
@@ -142,6 +160,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step1"
     }
    ]
   }

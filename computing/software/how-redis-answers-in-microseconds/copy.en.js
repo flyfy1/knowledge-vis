@@ -382,6 +382,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>",
   "site.rel.2": "<a href=\"../../systems/why-compute-waits-for-memory/\">Why Compute Waits for Memory</a>",

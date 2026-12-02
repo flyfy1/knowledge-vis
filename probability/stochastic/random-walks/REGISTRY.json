@@ -188,14 +188,12 @@
         "zh": [
           "扩散模型",
           "扩散模型原理",
-          "DDPM",
           "加噪去噪",
           "AI 画图原理"
         ],
         "en": [
           "diffusion model",
           "how diffusion models work",
-          "DDPM",
           "forward noising process",
           "denoising diffusion"
         ]

@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "mechanical-energy",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

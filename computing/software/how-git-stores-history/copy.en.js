@@ -417,6 +417,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>",
   "site.rel.2": "<a href=\"../../systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>",

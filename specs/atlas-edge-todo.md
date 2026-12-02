@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1219 linked page pairs · 751 covered by an atlas edge · 14 with no concept on one side · **454 to do**.
+1317 linked page pairs · 795 covered by an atlas edge · 14 with no concept on one side · **508 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -326,6 +326,10 @@ anchor; a link to the page top has no anchor).
 ## 网卡是怎么搬运数据包的 / How a Network Card Moves Packets → GPU 是怎么算的 / How a GPU Computes
 
 - `how-a-nic-moves-packets#ch14` → `how-a-gpu-computes`: nic-checklist → ?
+
+## 网卡是怎么搬运数据包的 / How a Network Card Moves Packets → 一根线到底能传多少信息 / How Much a Wire Can Carry
+
+- `how-a-nic-moves-packets#ch14` → `how-much-a-wire-can-carry`: nic-checklist → ?
 
 ## 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
@@ -1316,6 +1320,53 @@ anchor; a link to the page top has no anchor).
 
 - `why-atoms-stick-together#ch11` → `why-batteries-hold-so-little`: four-questions-for-a-material → ?
 
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `which-way-reactions-go` → `exponents-logarithms#step2`: ? → exp-log
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
+
+- `which-way-reactions-go` → `reaction-rates`
+- `which-way-reactions-go#ch7` → `reaction-rates`: kinetics-vs-thermodynamics → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along
+
+- `which-way-reactions-go` → `electrochemistry`
+- `which-way-reactions-go#ch8` → `electrochemistry`: coupled-reactions-ellingham → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `which-way-reactions-go#ch2` → `bayes-updating#step0`: entropy-counting-microstates → probability
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `which-way-reactions-go#ch2` → `binomial-normal#step3`: entropy-counting-microstates → binomial-normal
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `which-way-reactions-go#ch2` → `carnot-cycle#step4`: entropy-counting-microstates → carnot-cycle
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
+
+- `which-way-reactions-go#ch3` → `why-fusion-is-hard#ch2`: boltzmann-factor → coulomb-barrier
+- `which-way-reactions-go#ch3` → `why-fusion-is-hard#ch3`: boltzmann-factor → gamow-peak-reactivity
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 溶解与饱和 / Dissolution & Saturation
+
+- `which-way-reactions-go#ch6` → `dissolution-saturation`: reaction-quotient-equilibrium-constant → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+
+- `which-way-reactions-go#ch7` → `enzymes`: kinetics-vs-thermodynamics → ?
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
+
+- `which-way-reactions-go#ch8` → `photosynthesis#step1`: coupled-reactions-ellingham → photosynthesis
+
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `which-way-reactions-go#ch11` → `carbon-cycle#step2`: thermodynamic-minimum-frontier → carbon-cycle
+
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
 
 - `why-batteries-hold-so-little#ch4` → `membrane-transport`: solid-state-diffusion-particle → ?
@@ -1349,6 +1400,63 @@ anchor; a link to the page top has no anchor).
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 过拟合 / Overfitting
 
 - `how-a-chatbot-writes#ch7` → `overfitting#step0`: training-cross-entropy → ?
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `noise-into-pictures#ch1` → `monte-carlo#step3`: generation-as-sampling → montecarlo
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `noise-into-pictures#ch2` → `binomial-normal#step3`: forward-diffusion-process → binomial-normal
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+
+- `noise-into-pictures#ch2` → `central-limit-theorem#step2`: forward-diffusion-process → gaussian
+- `noise-into-pictures#ch2` → `central-limit-theorem#step3`: forward-diffusion-process → variance
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
+
+- `noise-into-pictures#ch3` → `derivative#step2`: score-and-langevin → derivative
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `noise-into-pictures#ch3` → `why-atoms-stick-together#ch7`: score-and-langevin → intermolecular-forces, lennard-jones-md
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
+
+- `noise-into-pictures#ch3` → `markov-chains#step3`: score-and-langevin → markov-chains
+- `noise-into-pictures#ch11` → `markov-chains#step3`: ? → markov-chains
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
+
+- `noise-into-pictures#ch4` → `backpropagation#step2`: denoising-objective-tweedie → backpropagation
+- `noise-into-pictures#ch11` → `backpropagation#step2`: ? → backpropagation
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `noise-into-pictures#ch4` → `what-a-frontier-model-takes#ch3`: denoising-objective-tweedie → parameters-flops
+- `noise-into-pictures#ch10` → `what-a-frontier-model-takes#ch9`: generative-model-frontier-2026 → inference-roofline, quantization
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 卷积神经网络的特征图 · 小窗口怎样“看”图 / CNN Feature Maps · How a Small Window “Sees” an Image
+
+- `noise-into-pictures#ch4` → `cnn-feature-maps#step0`: denoising-objective-tweedie → cnn-feature-maps
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `noise-into-pictures#ch6` → `a-fair-price-for-a-bet#ch5`: probability-flow-and-flow-matching → geometric-brownian-motion
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
+
+- `noise-into-pictures#ch9` → `attention-mechanism#step2`: latent-diffusion-cross-attention → attention-mechanism
+- `noise-into-pictures#ch11` → `attention-mechanism#step2`: ? → attention-mechanism
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
+
+- `noise-into-pictures#ch9` → `embeddings#step1`: latent-diffusion-cross-attention → embeddings
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
+
+- `noise-into-pictures#ch11` → `llm-sampling#step1`: ? → llm-sampling
 
 ## 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
 
@@ -1839,6 +1947,11 @@ anchor; a link to the page top has no anchor).
 - `what-travels-through-empty-space#ch7` → `blackbody-radiation`: em-spectrum-photon-energy → ?
 - `what-travels-through-empty-space#ch13` → `blackbody-radiation`
 
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 一根线到底能传多少信息 / How Much a Wire Can Carry
+
+- `what-travels-through-empty-space#ch9` → `how-much-a-wire-can-carry#ch5`: friis-link-budget → shannon-hartley
+- `what-travels-through-empty-space#ch13` → `how-much-a-wire-can-carry`
+
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
 - `what-travels-through-empty-space#ch9` → `fourier#step5`: friis-link-budget → fourier, spectrum
@@ -1905,6 +2018,131 @@ anchor; a link to the page top has no anchor).
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `random-walks#ch4` → `diversification`
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
+
+- `why-we-forget#ch1` → `overfitting`: forgetting-curve → ?
+- `why-we-forget#ch10` → `overfitting`
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `why-we-forget#ch2` → `numbers-lie#c8`: mixture-of-exponentials → mean-vs-median-long-tail
+- `why-we-forget#ch8` → `numbers-lie#c9`: illusion-of-learning → goodharts-law
+- `why-we-forget#ch9` → `numbers-lie#c2`: ? → small-sample-variability
+- `why-we-forget#ch9` → `numbers-lie#c4`: ? → multiple-comparisons
+- `why-we-forget#ch9` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
+
+- `why-we-forget#ch2` → `how-cpu-caches-work#ch4`: mixture-of-exponentials → cache-replacement
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `why-we-forget#ch2` → `how-redis-answers-in-microseconds#ch8`: mixture-of-exponentials → redis-active-expire, redis-approx-lru-morris-lfu
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember
+
+- `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch3`: mixture-of-exponentials → fast-weight-capacity
+- `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch5`: mixture-of-exponentials → gated-deltanet-forgetting
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `why-we-forget#ch9` → `hypothesis-testing`
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+
+- `why-we-forget#ch10` → `bandit-arms#step2`: ? → bandit-arms
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+
+- `how-electricity-reaches-you#ch1` → `magnetic-force#step1`: grid-inertia-swing-equation → magnetic-force
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `how-electricity-reaches-you#ch1` → `mechanical-energy#step1`: grid-inertia-swing-equation → mechanical-energy
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-electricity-reaches-you#ch1` → `resonance#step0`: grid-inertia-swing-equation → ?
+- `how-electricity-reaches-you#ch1` → `resonance#step1`: grid-inertia-swing-equation → ?
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `how-electricity-reaches-you#ch1` → `frequency-response#step5`: grid-inertia-swing-equation → resonance
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
+
+- `how-electricity-reaches-you#ch2` → `pid-control#step1`: governor-droop-agc → pid-controller
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `how-electricity-reaches-you#ch2` → `step-response#step2`: governor-droop-agc → step-response
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 串联与并联 · 电流的分与合 / Series & Parallel · Splitting and Merging Current
+
+- `how-electricity-reaches-you#ch4` → `series-parallel#step2`: high-voltage-line-loss → series-parallel
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
+
+- `how-electricity-reaches-you#ch6` → `complex-numbers#step4`: three-phase-power → complex
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `how-electricity-reaches-you#ch9` → `inside-a-phone#battery`: grid-storage-round-trip → battery-internal-resistance
+- `how-electricity-reaches-you#ch11` → `inside-a-phone`
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
+
+- `how-electricity-reaches-you#ch9` → `why-batteries-hold-so-little#ch2`: grid-storage-round-trip → specific-capacity-energy-density
+- `how-electricity-reaches-you#ch9` → `why-batteries-hold-so-little#ch5`: grid-storage-round-trip → cc-cv-fast-charging
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `how-electricity-reaches-you#ch10` → `how-a-crisis-spreads#ch7`: cascading-blackout-ufls → contagion-financial-network
+
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `how-electricity-reaches-you#ch11` → `carnot-cycle`
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
+
+- `how-much-a-wire-can-carry#ch3` → `how-git-stores-history#ch8`: compression-is-prediction → git-packfile-delta
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
+
+- `how-much-a-wire-can-carry#ch3` → `how-pixels-reach-a-screen#ch7`: compression-is-prediction → dsc-chroma
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+
+- `how-much-a-wire-can-carry#ch5` → `sampling#step3`: shannon-hartley → sampling
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+
+- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step2`: shannon-hartley → gaussian
+- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step3`: shannon-hartley → variance
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `how-much-a-wire-can-carry#ch5` → `what-travels-through-empty-space#ch9`: shannon-hartley → friis-link-budget
+- `how-much-a-wire-can-carry#ch14` → `what-travels-through-empty-space`
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `how-much-a-wire-can-carry#ch9` → `monte-carlo`: ldpc-belief-propagation → ?
+- `how-much-a-wire-can-carry#ch14` → `monte-carlo`
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
+
+- `how-much-a-wire-can-carry#ch11` → `complex-numbers`: qam-adaptive-modulation → ?
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 雷电接口是怎么工作的 / How Thunderbolt Works
+
+- `how-much-a-wire-can-carry#ch11` → `how-thunderbolt-works#ch5`: qam-adaptive-modulation → usb4-pam3-asymmetric
+
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
+
+- `how-much-a-wire-can-carry#ch12` → `eigenvectors#step1`: mimo-capacity → eigen, vectors
+- `how-much-a-wire-can-carry#ch14` → `eigenvectors`
 
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

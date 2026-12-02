@@ -417,6 +417,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "软件原理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>",
   "site.rel.2": "<a href=\"../../systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>",

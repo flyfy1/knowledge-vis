@@ -36,7 +36,7 @@ window.ESSAY_COPY.zh = {
   "ch1.title": "从插座到晶粒：一路降压",
   "toc.ch1": "从插座到晶粒：一路降压",
   "ch1.law": "电从插座到晶粒要换四次形态：220 伏交流，约 400 伏直流，12 伏直流，一伏左右的直流。电压每降一级，电流就涨一级；每一级都丢掉几个百分点，丢掉的全变成热。",
-  "ch1.p1": "自来水厂不会把水按水龙头的水压送出来：干管用高压，进小区减一次压，进楼再减一次。电也是这样分段降的。插座里是 220 伏、50 赫兹的交流电（电是怎么到插座的，另一篇稿子《按下开关的那一刻，电是从哪儿来的》在写）。电脑电源把它变成 12 伏直流；主板上 CPU 插座旁边那一圈电感和芯片，叫<strong>稳压模块</strong>（VRM），再把 12 伏变成 CPU 要的一伏左右。",
+  "ch1.p1": "自来水厂不会把水按水龙头的水压送出来：干管用高压，进小区减一次压，进楼再减一次。电也是这样分段降的。插座里是 220 伏、50 赫兹的交流电（电是怎么到插座的，见另一篇<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">《按下开关的那一刻，电是从哪儿来的》</a>）。电脑电源把它变成 12 伏直流；主板上 CPU 插座旁边那一圈电感和芯片，叫<strong>稳压模块</strong>（VRM），再把 12 伏变成 CPU 要的一伏左右。",
   "dg.chain.cap": "电从插座一路走到核心，电压一级比一级低，电流一级比一级大。数字是模型在默认情况（CPU 253 瓦，850 瓦金牌电源）下算出来的。",
   "dg.chain.aria": "示意图：从 220 伏插座到电源、12 伏线缆、稳压模块、CPU 核心，每一段的电压和电流",
   "dg.chain.wall": "插座",
@@ -431,7 +431,7 @@ window.ESSAY_COPY.zh = {
   "ch12.q2": "<strong>电压是不是给多了？</strong>功率按电压平方涨（第 2 章）。很多主板为了稳定默认给偏高的电压、偏小的负载线；适当降压（undervolt）：频率不变，电压降 5%，动态功率就降约 {uv}，温度也跟着降。降得太多，负载猛跳的那一沉（第 5 章）会让程序崩溃。",
   "ch12.q3": "<strong>电源和稳压模块够不够？</strong>按 CPU 和显卡的最大功率加上余量选电源，但不必大太多（第 3 章）；主板的稳压模块太弱时会过热、限流，表现为满载时频率忽高忽低（第 4 章）。笔记本空闲时耗电高，多半是某个设备不让芯片睡深（第 8 章）。",
   "ch12.sum": "回到开头的问题。一伏，是因为<em>功率跟电压的平方走</em>，而晶体管再快也只要一伏左右就够。两百安，是因为功率等于电压乘电流。于是电先在<em>电源</em>里变成 12 伏，经短而粗的线到<em>稳压模块</em>，十几相轮流降到一伏；负载一跳，<em>负载线</em>和一层层<em>去耦电容</em>撑住电压；几百个触点和几千个凸点把电流分进晶粒。芯片自己按<em>P-state</em> 调频调压、按 <em>C-state</em> 睡觉；最后降不降频，由<em>PL1、PL2</em> 的功率墙和散热器的<em>热阻</em>决定。",
-  "ch12.links": "相关的文章：<a href='../how-a-computer-boots/#ch1'>《电脑是怎么开机的》</a>（各路电压怎么按顺序起来），<a href='../../../physics/circuits/power-converters/'>《升压与降压 · 能量去哪了？》</a>（降压电路本身），<a href='../how-thunderbolt-works/#ch7'>《雷电接口是怎么工作的》</a>（USB-C 上的供电协商），<a href='../how-a-gpu-computes/'>《GPU 是怎么算的》</a>，<a href='../why-compute-waits-for-memory/'>《为什么计算一直在等内存》</a>（数据搬运的能耗），<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">《芯片为什么越来越难做》</a>（晶体管、漏电和背面供电的工艺）。还在写的：《按下开关的那一刻，电是从哪儿来的》（电网）。",
+  "ch12.links": "相关的文章：<a href='../how-a-computer-boots/#ch1'>《电脑是怎么开机的》</a>（各路电压怎么按顺序起来），<a href='../../../physics/circuits/power-converters/'>《升压与降压 · 能量去哪了？》</a>（降压电路本身），<a href='../how-thunderbolt-works/#ch7'>《雷电接口是怎么工作的》</a>（USB-C 上的供电协商），<a href='../how-a-gpu-computes/'>《GPU 是怎么算的》</a>，<a href='../why-compute-waits-for-memory/'>《为什么计算一直在等内存》</a>（数据搬运的能耗），<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">《芯片为什么越来越难做》</a>（晶体管、漏电和背面供电的工艺），<a href=\"../../../tech/energy/how-electricity-reaches-you/\">《按下开关的那一刻，电是从哪儿来的》</a>（电网）。",
   "footer": "电是怎么送进 CPU 的 · 一篇可以动手的长文。规则与数据：Intel《ATX 第 3 版多路台式机电源设计指南》修订 2.1a（2023 年 11 月）；CLEAResult 80 PLUS 认证表；Intel 酷睿 i9-14900K 规格页与 Intel 酷睿第 3 代数据手册「Package Power Control」；Linux 内核文档 schedutil、cpuidle 与 drivers/idle/intel_idle.c；德州仪器 SLVA882B《Multiphase Buck Design From Start to Finish》；Burton 等，FIVR，APEC 2014；Smith 等，IEEE Trans. Advanced Packaging 1999（目标阻抗）；NVIDIA DGX B200 用户手册。前沿：Intel、TSMC、NVIDIA、Google、Infineon 的公告和博客，日期见正文。模型里的芯片、稳压模块、供电网络和热路的参数是示意的。",
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
@@ -442,5 +442,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href=\"../how-a-cpu-does-math/#ch11\">该文第 11 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch11\">该文第 11 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch11\">该文第 11 章</a> → <a href=\"#ch10\">本页第 10 章</a>"
+  "site.bl.5": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch11\">该文第 11 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch3\">本页第 3 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>"
 };

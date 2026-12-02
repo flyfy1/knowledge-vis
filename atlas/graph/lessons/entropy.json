@@ -32,7 +32,6 @@
      "香农熵",
      "信息量",
      "比特",
-     "哈夫曼编码",
      "压缩的极限",
      "不确定性怎么量化"
     ],
@@ -41,7 +40,6 @@
      "Shannon entropy",
      "information content / surprisal",
      "bit",
-     "Huffman coding",
      "limit of compression",
      "how to measure uncertainty"
     ]

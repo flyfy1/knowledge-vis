@@ -112,7 +112,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "计算与智能",
-    "site.crumb.sub": "机器学习"
+    "site.crumb.sub": "机器学习",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -225,7 +227,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Computing & AI",
-    "site.crumb.sub": "Machine Learning"
+    "site.crumb.sub": "Machine Learning",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

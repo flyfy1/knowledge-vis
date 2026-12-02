@@ -524,6 +524,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../how-the-os-talks-to-hardware/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-the-os-talks-to-hardware/#ch14\">该文第 14 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.8": "<a href=\"../how-usb-drives-talk/\">移动硬盘为什么跑不满</a>：<a href=\"../how-usb-drives-talk/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.9": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.10": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>"
 };

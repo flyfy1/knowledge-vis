@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1056 个概念 · 1490 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1134 个概念 · 2013 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2786,6 +2786,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 声音是波 / Sound Is a Wave | ../physics/waves/sound-waves/#step1 | sound-waves#step1 |
 | 速度–时间图 / Velocity–time graphs | ../physics/mechanics/velocity-vt/#step1 | velocity-vt#step1 |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
+| 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
@@ -2796,14 +2797,23 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
+| 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
+| 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
+| 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
+| 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | ../arts/music/why-notes-sound-good-together/#ch5 | why-notes-sound-good-together |
+| 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
+| 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
+| 十二平均律与纯律 / Equal temperament and just intonation | ../arts/music/why-notes-sound-good-together/#ch8 | why-notes-sound-good-together |
 | 火星的天空：黄褐的白天、蓝色的日落 / The Martian sky: butterscotch by day, blue at sunset | ../physics/optics/why-the-sky-is-blue/#ch8 | why-the-sky-is-blue |
+| 协和偏好与文化 / Consonance preference and culture | ../arts/music/why-notes-sound-good-together/#ch9 | why-notes-sound-good-together |
 | 多次散射与臭氧：简单模型漏掉的 / Multiple scattering and ozone: what the simple model misses | ../physics/optics/why-the-sky-is-blue/#ch9 | why-the-sky-is-blue |
 | 双缝实验 / The double-slit experiment | ../physics/modern/double-slit/#step2 | double-slit#step2 |
+| 场是真实的东西：ε₀ 与 μ₀ / Fields are real: ε₀ and μ₀ | ../physics/electromagnetism/what-travels-through-empty-space/#ch1 | what-travels-through-empty-space |
 | 傅里叶分析 / Fourier analysis | ../signal/transforms/fourier/#step5 | fourier#step5 |
 | 引力透镜 / Gravitational lensing | ../earth/astronomy/gravitational-lensing/#step2 | gravitational-lensing#step2 |
 | 气体动理论 / Kinetic theory of gases | ../physics/thermal/kinetic-theory/#step0 | kinetic-theory#step0 |
@@ -2818,6 +2828,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 应力–应变曲线 · 屈服、韧性与断裂 / Stress–strain curves · yield, toughness and fracture | ../physics/matter/materials-science/#step1 | materials-science#step1 |
 | 波的叠加 / Superposition | ../signal/transforms/fourier/#step2 | fourier#step2 |
 | 小波与时频分析 / Wavelets & time-frequency analysis | ../signal/transforms/wavelets/#step2 | wavelets#step2 |
+| 麦克斯韦方程组（积分形式）与位移电流 / Maxwell's equations in integral form, and the displacement current | ../physics/electromagnetism/what-travels-through-empty-space/#ch2 | what-travels-through-empty-space |
+| 电磁波的波动方程与光速 / The electromagnetic wave equation and the speed of light | ../physics/electromagnetism/what-travels-through-empty-space/#ch3 | what-travels-through-empty-space |
+| 折射率与菲涅耳反射 / Refractive index and Fresnel reflection | ../physics/electromagnetism/what-travels-through-empty-space/#ch4 | what-travels-through-empty-space |
+| 加速电荷的辐射与天线：拉莫尔公式、sin²θ、半波偶极子 / Radiation from accelerating charges and antennas: Larmor, sin²θ, the half-wave dipole | ../physics/electromagnetism/what-travels-through-empty-space/#ch5 | what-travels-through-empty-space |
+| 坡印廷矢量、平方反比律、辐射压与偏振 / Poynting vector, inverse-square law, radiation pressure and polarisation | ../physics/electromagnetism/what-travels-through-empty-space/#ch6 | what-travels-through-empty-space |
+| 电磁波谱与光子能量 / The electromagnetic spectrum and photon energy | ../physics/electromagnetism/what-travels-through-empty-space/#ch7 | what-travels-through-empty-space |
+| 大气窗口与毫米波吸收 / Atmospheric windows and millimetre-wave absorption | ../physics/electromagnetism/what-travels-through-empty-space/#ch8 | what-travels-through-empty-space |
+| 弗里斯公式与链路预算 / The Friis equation and link budgets | ../physics/electromagnetism/what-travels-through-empty-space/#ch9 | what-travels-through-empty-space |
+| 光纤：全反射、损耗与 1550 纳米 / Optical fibre: total internal reflection, loss and 1550 nm | ../physics/electromagnetism/what-travels-through-empty-space/#ch10 | what-travels-through-empty-space |
+| 衍射极限、瑞利判据与相控阵 / The diffraction limit, the Rayleigh criterion and phased arrays | ../physics/electromagnetism/what-travels-through-empty-space/#ch11 | what-travels-through-empty-space |
+| 电磁波技术的前沿（2026 年 11 月） / The frontier of electromagnetic-wave technology (November 2026) | ../physics/electromagnetism/what-travels-through-empty-space/#ch12 | what-travels-through-empty-space |
 
 ### 03 电路与能量 / Circuits & energy
 
@@ -2918,7 +2939,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 决策树与信息增益 / Decision trees & information gain | ../computing/ml/decision-trees/#step1 | decision-trees#step1 |
 | 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step2 | central-limit-theorem#step2 |
 | 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step2 |
-| 信息熵 · 惊讶的平均值 / Information entropy · the average surprise | ../probability/stochastic/entropy/#step2 | entropy#step2 |
+| 信息熵 · 惊讶的平均值 / Information entropy · the average surprise | ../probability/stochastic/entropy/#step2 | entropy#step2, how-much-a-wire-can-carry |
 | 卡尔曼滤波 / Kalman filtering | ../signal/control/kalman/#step2 | kalman#step2 |
 | 大语言模型的逐词采样 / LLM next-word sampling | ../computing/ml/llm-sampling/#step1 | llm-sampling#step1 |
 | 马尔可夫链 / Markov chains | ../probability/stochastic/markov-chains/#step3 | markov-chains#step3 |
@@ -2973,24 +2994,35 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 酱油为什么那么咸 / Why soy sauce is so salty | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch9 | how-soy-sauce-gets-its-flavor |
 | 电池电压与半反应 / Cell voltage from two half-reactions | ../chemistry/reactions/why-batteries-hold-so-little/#ch1 | why-batteries-hold-so-little |
 | 关得越紧动能越高：盒子里的电子 / Confinement costs kinetic energy: the particle in a box | ../chemistry/matter/why-atoms-stick-together/#ch1 | why-atoms-stick-together |
+| 自发性：看总熵，不看放热吸热 / Spontaneity: total entropy, not heat released | ../chemistry/reactions/which-way-reactions-go/#ch1 | which-way-reactions-go |
+| 熵是排法数的对数：S = k ln W / Entropy counts arrangements: S = k ln W | ../chemistry/reactions/which-way-reactions-go/#ch2 | which-way-reactions-go |
 | H₂⁺ 与原子轨道线性组合 / H₂⁺ and the linear combination of atomic orbitals | ../chemistry/matter/why-atoms-stick-together/#ch2 | why-atoms-stick-together |
 | 比容量与电芯能量密度 / Specific capacity and cell energy density | ../chemistry/reactions/why-batteries-hold-so-little/#ch2 | why-batteries-hold-so-little |
+| 玻尔兹曼因子 e^(−ε/kT) / The Boltzmann factor e^(−ε/kT) | ../chemistry/reactions/which-way-reactions-go/#ch3 | which-way-reactions-go |
 | 分子轨道填充与键级 / Filling molecular orbitals and bond order | ../chemistry/matter/why-atoms-stick-together/#ch3 | why-atoms-stick-together |
 | 电压曲线：固溶体与两相 / Voltage curves: solid solution versus two phases | ../chemistry/reactions/why-batteries-hold-so-little/#ch3 | why-batteries-hold-so-little |
+| 吉布斯自由能 ΔG = ΔH − TΔS / Gibbs free energy ΔG = ΔH − TΔS | ../chemistry/reactions/which-way-reactions-go/#ch4 | which-way-reactions-go |
 | Hückel 模型、离域能与芳香性 / The Hückel model, delocalisation energy and aromaticity | ../chemistry/matter/why-atoms-stick-together/#ch3 | why-atoms-stick-together |
 | 颗粒里的固相扩散 / Solid-state diffusion in an electrode particle | ../chemistry/reactions/why-batteries-hold-so-little/#ch4 | why-batteries-hold-so-little |
 | 恒流-恒压充电与快充极限 / CC-CV charging and the limits of fast charging | ../chemistry/reactions/why-batteries-hold-so-little/#ch5 | why-batteries-hold-so-little |
+| 化学势与反应进度 / Chemical potential and extent of reaction | ../chemistry/reactions/which-way-reactions-go/#ch5 | which-way-reactions-go |
 | 从共价键到离子键：电负性与极性 / From covalent to ionic: electronegativity and polarity | ../chemistry/matter/why-atoms-stick-together/#ch4 | why-atoms-stick-together |
 | 马德隆常数、晶格能与玻恩–哈伯循环 / Madelung constant, lattice energy and the Born–Haber cycle | ../chemistry/matter/why-atoms-stick-together/#ch4 | why-atoms-stick-together |
+| 反应商 Q、平衡常数 K 与范特霍夫方程 / Reaction quotient Q, equilibrium constant K and the van ’t Hoff equation | ../chemistry/reactions/which-way-reactions-go/#ch6 | which-way-reactions-go |
 | 热失控 / Thermal runaway | ../chemistry/reactions/why-batteries-hold-so-little/#ch6 | why-batteries-hold-so-little |
 | 电池衰老：SEI 与循环 / Battery ageing: SEI growth and cycling | ../chemistry/reactions/why-batteries-hold-so-little/#ch7 | why-batteries-hold-so-little |
 | 能带与带隙：导体、半导体、绝缘体 / Energy bands and the band gap: conductors, semiconductors, insulators | ../chemistry/matter/why-atoms-stick-together/#ch5 | why-atoms-stick-together |
+| 热力学与动力学：催化剂不改变平衡 / Thermodynamics versus kinetics: a catalyst does not move equilibrium | ../chemistry/reactions/which-way-reactions-go/#ch7 | which-way-reactions-go |
 | 电池价格的学习曲线 / The learning curve of battery prices | ../chemistry/reactions/why-batteries-hold-so-little/#ch8 | why-batteries-hold-so-little |
+| 反应耦合：ATP、ΔG = −nFE 与埃林厄姆图 / Coupled reactions: ATP, ΔG = −nFE and the Ellingham diagram | ../chemistry/reactions/which-way-reactions-go/#ch8 | which-way-reactions-go |
 | 电子对互斥与杂化轨道 / Electron-pair repulsion and hybrid orbitals | ../chemistry/matter/why-atoms-stick-together/#ch6 | why-atoms-stick-together |
 | 电池前沿（2026）：固态、硅负极、钠离子、快充 / The battery frontier (2026): solid-state, silicon, sodium-ion, fast charging | ../chemistry/reactions/why-batteries-hold-so-little/#ch9 | why-batteries-hold-so-little |
+| 合成氨：平衡与速率的折中 / Ammonia synthesis: the compromise between equilibrium and rate | ../chemistry/reactions/which-way-reactions-go/#ch9 | which-way-reactions-go |
 | 分子间作用力：色散力、偶极力、氢键 / Intermolecular forces: dispersion, dipole and hydrogen bonds | ../chemistry/matter/why-atoms-stick-together/#ch7 | why-atoms-stick-together |
 | Lennard-Jones 势与分子动力学 / The Lennard-Jones potential and molecular dynamics | ../chemistry/matter/why-atoms-stick-together/#ch7 | why-atoms-stick-together |
+| 相分离：正规溶液与公切线 / Phase separation: regular solution and the common tangent | ../chemistry/reactions/which-way-reactions-go/#ch10 | which-way-reactions-go |
 | 结构决定性质：金刚石、石墨、金属、陶瓷 / Structure decides properties: diamond, graphite, metals, ceramics | ../chemistry/matter/why-atoms-stick-together/#ch8 | why-atoms-stick-together |
+| 离热力学下限多远：绿氨、电解水、空气捕碳 / Distance from the thermodynamic minimum: green ammonia, electrolysis, direct air capture | ../chemistry/reactions/which-way-reactions-go/#ch11 | which-way-reactions-go |
 | 高分子链与熵弹性 / Polymer chains and entropic elasticity | ../chemistry/matter/why-atoms-stick-together/#ch8 | why-atoms-stick-together |
 | 蛋白质折叠、Levinthal 佯谬与 HP 模型 / Protein folding, Levinthal's paradox and the HP model | ../chemistry/matter/why-atoms-stick-together/#ch9 | why-atoms-stick-together |
 | 电子结构计算的前沿：DFT、机器学习势、AlphaFold、材料生成 / The frontier of electronic-structure calculation: DFT, ML potentials, AlphaFold, generative materials | ../chemistry/matter/why-atoms-stick-together/#ch10 | why-atoms-stick-together |
@@ -3006,6 +3038,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光合作用 / Photosynthesis | ../biology/cells/photosynthesis/#step1 | photosynthesis#step1 |
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | ../biology/body/action-potential/#step1 | action-potential#step1, neuroscience-basics#step1 |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
+| 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/ | membrane-transport |
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
@@ -3014,18 +3047,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 进出平衡与设定点 / Inflow, outflow and the set point | ../biology/body/body-in-balance/#ch1 | body-in-balance |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
+| 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
+| 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
+| 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
+| 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
 | 抗生素与耐药的筛选 / Antibiotics and selection for resistance | ../biology/body/body-in-balance/#ch8 | body-in-balance |
+| 学习错觉：觉得会了不等于记住了 / Feeling of knowing versus what you remember | ../psychology/cognition/why-we-forget/#ch8 | why-we-forget |
 | 读懂疫苗数字的三个问题 / Three questions for any vaccine number | ../biology/body/how-vaccines-work/#ch8 | how-vaccines-work |
 | 群体免疫阈值 / Herd immunity threshold | ../biology/body/body-in-balance/#ch9 | body-in-balance |
 
@@ -3045,18 +3085,26 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
+| 粘滑与弹性回跳 / Stick–slip and elastic rebound | ../earth/geo/what-magnitude-means/#ch1 | what-magnitude-means |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
+| 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
+| 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
+| S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
+| 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
+| 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
+| 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
+| 为什么地震报不准 / Why earthquakes can't be predicted | ../earth/geo/what-magnitude-means/#ch8 | what-magnitude-means |
 | 恒星 S2 称出人马座 A* / Weighing Sgr A* with the star S2 | ../earth/astronomy/what-is-a-black-hole/#ch8 | what-is-a-black-hole |
 | 引力波与黑洞合并 / Gravitational waves from merging black holes | ../earth/astronomy/what-is-a-black-hole/#ch9 | what-is-a-black-hole |
 | 黑洞到底是什么：霍金辐射与本页的边界 / What a black hole is: Hawking radiation and the limits | ../earth/astronomy/what-is-a-black-hole/#ch10 | what-is-a-black-hole |
@@ -3099,6 +3147,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复制还是共享：零拷贝的吸引力 / Copy or share: why zero-copy appeals | ../computing/systems/coherent-interconnects/#ch1 | coherent-interconnects |
 | 一个比特是一只会漏的电容：DRAM 刷新 / A bit is a leaking capacitor: DRAM refresh | ../computing/systems/how-memory-talks/#ch1 | how-memory-talks |
 | 帧缓冲：一帧就是一块内存 / The framebuffer: a frame is a block of memory | ../computing/systems/how-pixels-reach-a-screen/#ch1 | how-pixels-reach-a-screen |
+| 生成就是抽样：维数灾难 / Generation is sampling: the curse of dimension | ../computing/ml/noise-into-pictures/#ch1 | noise-into-pictures |
 | .git 目录的四个区与 Git 工作流程 / The four regions of a Git repository | ../computing/software/how-git-stores-history/#ch1 | how-git-stores-history |
 | 两种花晶体管的办法：缓存，还是更多线程 / Two ways to spend transistors: caches or more threads | ../computing/systems/how-a-gpu-computes/#ch1 | how-a-gpu-computes |
 | 图算法 / Graph algorithms | ../computing/algorithms/graph-algorithms/#step1 | graph-algorithms#step1 |
@@ -3147,6 +3196,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | bank、行、列与地址切分 / Banks, rows, columns and address mapping | ../computing/systems/how-memory-talks/#ch2 | how-memory-talks |
 | 动态功耗：功率随电压平方走 / Dynamic power: power goes with voltage squared | ../computing/systems/how-power-reaches-the-cpu/#ch2 | how-power-reaches-the-cpu |
 | 一帧以太网，和线速下每个包的时间 / One Ethernet frame, and the time per packet at line rate | ../computing/systems/how-a-nic-moves-packets/#ch2 | how-a-nic-moves-packets |
+| 前向加噪过程 / The forward (noising) process | ../computing/ml/noise-into-pictures/#ch2 | noise-into-pictures |
 | Git Blob 对象与内容寻址哈希 / Git blob objects and content addressing | ../computing/software/how-git-stores-history/#ch2 | how-git-stores-history |
 | 机械硬盘：寻道、转动等待与外圈更快 / Hard disks: seek, rotational latency and faster outer tracks | ../computing/systems/what-a-drive-is-made-of/#ch2 | what-a-drive-is-made-of |
 | 归纳头 / Induction heads | ../computing/ml/what-a-frontier-model-takes/#ch1 | what-a-frontier-model-takes |
@@ -3204,6 +3254,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 残差连接与层归一化 / Residual connections and layer normalisation | ../computing/ml/what-a-frontier-model-takes/#ch2 | what-a-frontier-model-takes |
 | 舍入模式：落在两格之间怎么选 / Rounding modes: choosing between two neighbours | ../computing/systems/how-a-cpu-does-math/#ch3 | how-a-cpu-does-math |
 | 收一个包要走的路：描述符要提前取 / The receive path: descriptors fetched ahead | ../computing/systems/how-a-nic-moves-packets/#ch3 | how-a-nic-moves-packets |
+| 分数与朗之万动力学 / The score and Langevin dynamics | ../computing/ml/noise-into-pictures/#ch3 | noise-into-pictures |
 | 叠瓦式记录（SMR）与热辅助记录（HAMR） / Shingled (SMR) and heat-assisted (HAMR) recording | ../computing/systems/what-a-drive-is-made-of/#ch3 | what-a-drive-is-made-of |
 | 总线窥探：MSI、MESI 与 MOESI / Snooping: MSI, MESI and MOESI | ../computing/systems/how-cores-share-memory/#ch3 | how-cores-share-memory |
 | SPI 闪存：固件放在哪，读一行要多久 / SPI flash: where firmware lives and how long a read takes | ../computing/systems/how-a-computer-boots/#ch3 | how-a-computer-boots |
@@ -3221,6 +3272,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Linux Namespaces 与 Rootless UID 映射 / Linux Namespaces and Rootless UID mapping | ../computing/software/how-containers-isolate-a-process/#ch4 | how-containers-isolate-a-process |
 | CXL 的三类设备 / The three CXL device types | ../computing/systems/coherent-interconnects/#ch4 | coherent-interconnects |
 | Delta 规则：先擦后写的投影更新 / The Delta Rule: Erase Before Writing | ../computing/ml/how-hybrid-attention-remembers/#ch4 | how-hybrid-attention-remembers |
+| 去噪目标、后验均值与 Tweedie 公式 / The denoising objective, the posterior mean and Tweedie's formula | ../computing/ml/noise-into-pictures/#ch4 | noise-into-pictures |
 | Diffie–Hellman 密钥交换与中间人攻击 / Diffie–Hellman key exchange and the man in the middle | ../computing/systems/a-secret-in-public/#ch3 | a-secret-in-public |
 | 目录协议：核心多了怎么办 / Directory coherence for many cores | ../computing/systems/how-cores-share-memory/#ch4 | how-cores-share-memory |
 | 双端口与多路径的可用度算术 / Availability Arithmetic of Dual Port and Multipath | ../computing/systems/how-sas-works/#ch4 | how-sas-works |
@@ -3264,6 +3316,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 最慢的那条指令定了时钟 / The slowest instruction sets the clock | ../computing/systems/how-a-cpu-runs-a-program/#ch5 | how-a-cpu-runs-a-program |
 | 容器网络：veth pair、网桥与 VXLAN MTU / Container networking: veth, bridge, NAT, and MTU | ../computing/software/how-containers-isolate-a-process/#ch5 | how-containers-isolate-a-process |
 | 内存扩展卡与冷热分层 / Memory expansion and hot/cold tiering | ../computing/systems/coherent-interconnects/#ch5 | coherent-interconnects |
+| DDPM 与 DDIM：步数和质量 / DDPM vs DDIM: steps against quality | ../computing/ml/noise-into-pictures/#ch5 | noise-into-pictures |
 | 64 字节一次突发与 DDR5 子通道 / 64-byte bursts and DDR5 subchannels | ../computing/systems/how-memory-talks/#ch5 | how-memory-talks |
 | 德意志–约萨算法 / The Deutsch–Jozsa algorithm | ../computing/quantum/what-quantum-computers-do/#ch5 | what-quantum-computers-do |
 | 显示引擎、合成器与颜色管线 / Display engine, compositor and colour pipeline | ../computing/systems/how-pixels-reach-a-screen/#ch5 | how-pixels-reach-a-screen |
@@ -3319,6 +3372,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 平滑加权轮询（SWRR）均衡算法 / Smooth Weighted Round-Robin (SWRR) | ../computing/software/how-nginx-handles-ten-thousand-connections/#ch6 | how-nginx-handles-ten-thousand-connections |
 | 开机枚举、配置空间与 BAR / Enumeration, Configuration Space and BARs | ../computing/systems/how-pcie-works/#ch6 | how-pcie-works |
 | shared_buffers 时钟扫描与双缓冲 / shared_buffers Clock Sweep & Double Buffering | ../computing/software/how-postgresql-runs-a-query/#ch6 | how-postgresql-runs-a-query |
+| 概率流、流匹配与再拉直 / Probability flow, flow matching and rectified flow | ../computing/ml/noise-into-pictures/#ch6 | noise-into-pictures |
 | RDMA、RoCE v2 与无损以太网 / RDMA, RoCE v2 and lossless Ethernet | ../computing/systems/storage-over-a-network/#ch6 | storage-over-a-network |
 | beginWork / completeWork 与子树脏标记 / beginWork, completeWork, and subtreeFlags | ../computing/software/how-react-updates-the-dom/#ch6 | how-react-updates-the-dom |
 | Redis 8 多线程网络 I/O（io-threads） / Redis 8 threaded network I/O (io-threads) | ../computing/software/how-redis-answers-in-microseconds/#ch6 | how-redis-answers-in-microseconds |
@@ -3336,6 +3390,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 背向作废：几台主机共用一行 / Back-invalidate: several hosts sharing one line | ../computing/systems/coherent-interconnects/#ch7 | coherent-interconnects |
 | 签名、证书链与 TLS 握手 / Signatures, certificate chains and the TLS handshake | ../computing/systems/a-secret-in-public/#ch6 | a-secret-in-public |
 | TileManager 分块光栅化、双缓冲树与棋盘格 / TileManager tiling, OOP-R raster & checkerboarding | ../computing/software/how-chromium-renders-a-web-page/#ch7 | how-chromium-renders-a-web-page |
+| 无分类器引导 / Classifier-free guidance | ../computing/ml/noise-into-pictures/#ch7 | noise-into-pictures |
 | cgroups v2 统一内存、页缓存与 OOM Kill / cgroups v2 unified memory, PSI, and OOM kill | ../computing/software/how-containers-isolate-a-process/#ch7 | how-containers-isolate-a-process |
 | 核心之间搬一行要多久 / How long a line takes to move between cores | ../computing/systems/how-cores-share-memory/#ch7 | how-cores-share-memory |
 | 数据冒险与转发路径 / Data hazards and the forwarding paths | ../computing/systems/how-a-cpu-runs-a-program/#ch7 | how-a-cpu-runs-a-program |
@@ -3380,6 +3435,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 控制冒险：分支的代价 / Control hazards: the cost of a branch | ../computing/systems/how-a-cpu-runs-a-program/#ch8 | how-a-cpu-runs-a-program |
 | DDIO：包写进缓存，和漏掉的那部分 / DDIO: packets written into the cache, and the leak | ../computing/systems/how-a-nic-moves-packets/#ch8 | how-a-nic-moves-packets |
 | 片上 ECC 和旁路 ECC / On-die ECC and side-band ECC | ../computing/systems/how-memory-talks/#ch8 | how-memory-talks |
+| 完美的去噪器只会抄：记忆与泛化 / A perfect denoiser only copies: memorisation and generalisation | ../computing/ml/noise-into-pictures/#ch8 | noise-into-pictures |
 | 给设备装一张页表 / A page table for devices | ../computing/systems/how-the-os-talks-to-hardware/#ch8 | how-the-os-talks-to-hardware |
 | Packfile 增量压缩与 .idx 扇出索引 / Packfile delta compression and .idx fanout | ../computing/software/how-git-stores-history/#ch8 | how-git-stores-history |
 | 屋顶线下的长上下文吐字加速 / Roofline Decode Speedup at Long Context | ../computing/ml/how-hybrid-attention-remembers/#ch8 | how-hybrid-attention-remembers |
@@ -3424,6 +3480,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 混合注意力前沿谱系（2026 年 11 月） / Hybrid Attention Landscape (Nov 2026) | ../computing/ml/how-hybrid-attention-remembers/#ch9 | how-hybrid-attention-remembers |
 | 互连的前沿（截至 2026 年 11 月）：UCIe 3.0 与 4.0、3D 堆叠、CXL 4.0 / The Interconnect Frontier (as of November 2026): UCIe 3.0 and 4.0, 3D Stacking, CXL 4.0 | ../computing/systems/how-a-computer-is-wired/#ch9 | how-a-computer-is-wired |
 | 性能的铁律 / The iron law of performance | ../computing/systems/how-a-cpu-runs-a-program/#ch9 | how-a-cpu-runs-a-program |
+| 潜扩散与交叉注意力 / Latent diffusion and cross-attention | ../computing/ml/noise-into-pictures/#ch9 | noise-into-pictures |
 | PGO 与 ThinLTO 链接时跨文件优化 / PGO & ThinLTO cross-translation-unit optimization | ../computing/software/how-llvm-compiles-your-code/#ch9 | how-llvm-compiles-your-code |
 | LPDDR、GDDR7、CAMM2 与 MRDIMM / LPDDR, GDDR7, CAMM2 and MRDIMM | ../computing/systems/how-memory-talks/#ch9 | how-memory-talks |
 | 纹理过滤、mipmap 和颜色空间 / Texture filtering, mipmaps and colour space | ../computing/software/how-threejs-draws-a-scene/#ch9 | how-threejs-draws-a-scene |
@@ -3454,6 +3511,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿沙盒与镜像演化：ID-map、MicroVM、EROFS 与 WASI 0.3 / Container frontiers: idmapped mounts, MicroVMs, EROFS, and WASI 0.3 | ../computing/software/how-containers-isolate-a-process/#ch10 | how-containers-isolate-a-process |
 | 进程切换、PCID 和 KPTI / Context switches, PCID and KPTI | ../computing/systems/how-virtual-memory-works/#ch10 | how-virtual-memory-works |
 | 数据中心供电：48 伏与 800 伏直流 / Data-center power: 48 V and 800 V DC | ../computing/systems/how-power-reaches-the-cpu/#ch10 | how-power-reaches-the-cpu |
+| 图像与视频生成的前沿（2026 年 11 月） / The image and video generation frontier (November 2026) | ../computing/ml/noise-into-pictures/#ch10 | noise-into-pictures |
 | Reftable 引用后端、SHA-256 与稀疏索引前沿 / Reftable backend, SHA-256 transition & sparse index | ../computing/software/how-git-stores-history/#ch10 | how-git-stores-history |
 | GPU 的存储层次，和不做的一致性 / The GPU memory hierarchy, and the coherence it skips | ../computing/systems/how-a-gpu-computes/#ch10 | how-a-gpu-computes |
 | HDR 与 PQ 曲线 / HDR and the PQ curve | ../computing/systems/how-pixels-reach-a-screen/#ch10 | how-pixels-reach-a-screen |
@@ -3795,27 +3853,47 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
 | GPS 怎样定位：伪距与钟差 / How GPS finds you: pseudoranges and clock bias | ../tech/devices/inside-a-phone/#gps | inside-a-phone |
+| 转动惯量与电网频率 / Inertia and grid frequency | ../tech/energy/how-electricity-reaches-you/#ch1 | how-electricity-reaches-you |
 | 加速度计：弹簧上的检测质量 / Accelerometer: a proof mass on a spring | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 惯性导航为什么会漂 / Why dead reckoning drifts | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
+| 为什么用高压输电 / Why transmission uses high voltage | ../tech/energy/how-electricity-reaches-you/#ch4 | how-electricity-reaches-you |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
+| 变压器与交直流之争 / The transformer and AC vs DC | ../tech/energy/how-electricity-reaches-you/#ch5 | how-electricity-reaches-you |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
+| 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
+| 鸭子曲线与净负荷 / The duck curve and net load | ../tech/energy/how-electricity-reaches-you/#ch8 | how-electricity-reaches-you |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
+| 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
 | 路径损耗与香农容量 / Path loss and Shannon capacity | ../tech/devices/inside-a-phone/#radio | inside-a-phone |
-| 汉明码：多发三个比特改正一个错 / Hamming code: three extra bits fix one error | ../tech/devices/inside-a-phone/#ecc | inside-a-phone |
+| 连锁停电与低频减载 / Cascading blackouts and load shedding | ../tech/energy/how-electricity-reaches-you/#ch10 | how-electricity-reaches-you |
+| 汉明码：多发三个比特改正一个错 / Hamming code: three extra bits fix one error | ../tech/devices/inside-a-phone/#ecc | inside-a-phone, how-much-a-wire-can-carry |
 | 基站切换与迟滞 / Cell handover and hysteresis | ../tech/devices/inside-a-phone/#handover | inside-a-phone |
 | 电池内阻：电量为什么会跳 / Battery internal resistance: why the percentage jumps | ../tech/devices/inside-a-phone/#battery | inside-a-phone |
 | 看懂任何设备的三个问题 / Three questions for any device | ../tech/devices/inside-a-phone/#method | inside-a-phone |
 | 掺杂与载流子 / Doping and carriers | ../tech/semiconductors/why-chips-are-hard/#ch1 | why-chips-are-hard |
+| 压缩的底：哈夫曼与算术编码 / The floor of compression: Huffman and arithmetic coding | ../tech/networks/how-much-a-wire-can-carry/#ch2 | how-much-a-wire-can-carry |
+| 压缩就是预测 / Compression is prediction | ../tech/networks/how-much-a-wire-can-carry/#ch3 | how-much-a-wire-can-carry |
 | pn 结与二极管 / The pn junction and diode | ../tech/semiconductors/why-chips-are-hard/#ch2 | why-chips-are-hard |
+| 噪声信道与容量 / Noisy channels and capacity | ../tech/networks/how-much-a-wire-can-carry/#ch4 | how-much-a-wire-can-carry |
 | MOSFET 与亚阈值摆幅 / MOSFET and subthreshold swing | ../tech/semiconductors/why-chips-are-hard/#ch3 | why-chips-are-hard |
 | 登纳德缩放的终结 / The end of Dennard scaling | ../tech/semiconductors/why-chips-are-hard/#ch4 | why-chips-are-hard |
+| 香农–哈特利公式：带宽和信噪比 / Shannon–Hartley: bandwidth and signal-to-noise ratio | ../tech/networks/how-much-a-wire-can-carry/#ch5 | how-much-a-wire-can-carry |
+| 信道编码定理与 −1.59 dB / The noisy-channel coding theorem and −1.59 dB | ../tech/networks/how-much-a-wire-can-carry/#ch6 | how-much-a-wire-can-carry |
 | 光刻分辨率 / Lithographic resolution | ../tech/semiconductors/why-chips-are-hard/#ch5 | why-chips-are-hard |
 | EUV 光刻 / EUV lithography | ../tech/semiconductors/why-chips-are-hard/#ch6 | why-chips-are-hard |
+| 里德–所罗门码 / Reed–Solomon codes | ../tech/networks/how-much-a-wire-can-carry/#ch8 | how-much-a-wire-can-carry |
+| LDPC 码与置信传播 / LDPC codes and belief propagation | ../tech/networks/how-much-a-wire-can-carry/#ch9 | how-much-a-wire-can-carry |
 | 工艺节点与晶体管密度 / Process nodes and transistor density | ../tech/semiconductors/why-chips-are-hard/#ch7 | why-chips-are-hard |
 | FinFET、全环绕栅极与 CFET / FinFET, gate-all-around and CFET | ../tech/semiconductors/why-chips-are-hard/#ch8 | why-chips-are-hard |
+| 极化码 / Polar codes | ../tech/networks/how-much-a-wire-can-carry/#ch10 | how-much-a-wire-can-carry |
 | 导线电阻与 RC 延迟 / Wire resistance and RC delay | ../tech/semiconductors/why-chips-are-hard/#ch9 | why-chips-are-hard |
+| QAM 调制与自适应编码 / QAM and adaptive modulation | ../tech/networks/how-much-a-wire-can-carry/#ch11 | how-much-a-wire-can-carry |
 | 良率与晶圆成本 / Yield and wafer cost | ../tech/semiconductors/why-chips-are-hard/#ch10 | why-chips-are-hard |
+| 多天线 MIMO 的容量 / MIMO capacity | ../tech/networks/how-much-a-wire-can-carry/#ch12 | how-much-a-wire-can-carry |
+| 离极限还有多远：光纤、5G、6G / How close to the limit: fibre, 5G and 6G | ../tech/networks/how-much-a-wire-can-carry/#ch13 | how-much-a-wire-can-carry |
 | 半导体前沿（2026） / Semiconductor frontier (2026) | ../tech/semiconductors/why-chips-are-hard/#ch11 | why-chips-are-hard |
 
 <!-- /GENERATED:atlas-nodes -->
@@ -3823,7 +3901,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-287 个页面拥有 1082 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+292 个页面拥有 1131 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6229,6 +6307,24 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电子结构计算的前沿：DFT、机器学习势、AlphaFold、材料生成 / The frontier of electronic-structure calculation: DFT, ML potentials, AlphaFold, generative materials | `chemistry/matter/why-atoms-stick-together/#ch10` |
 | 看一样材料先问四件事 / Four questions to ask of any material | `chemistry/matter/why-atoms-stick-together/#ch11` |
 
+### 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+`chemistry/reactions/which-way-reactions-go/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 自发性：看总熵，不看放热吸热 / Spontaneity: total entropy, not heat released | `chemistry/reactions/which-way-reactions-go/#ch1` |
+| 熵是排法数的对数：S = k ln W / Entropy counts arrangements: S = k ln W | `chemistry/reactions/which-way-reactions-go/#ch2` |
+| 玻尔兹曼因子 e^(−ε/kT) / The Boltzmann factor e^(−ε/kT) | `chemistry/reactions/which-way-reactions-go/#ch3` |
+| 吉布斯自由能 ΔG = ΔH − TΔS / Gibbs free energy ΔG = ΔH − TΔS | `chemistry/reactions/which-way-reactions-go/#ch4` |
+| 化学势与反应进度 / Chemical potential and extent of reaction | `chemistry/reactions/which-way-reactions-go/#ch5` |
+| 反应商 Q、平衡常数 K 与范特霍夫方程 / Reaction quotient Q, equilibrium constant K and the van ’t Hoff equation | `chemistry/reactions/which-way-reactions-go/#ch6` |
+| 热力学与动力学：催化剂不改变平衡 / Thermodynamics versus kinetics: a catalyst does not move equilibrium | `chemistry/reactions/which-way-reactions-go/#ch7` |
+| 反应耦合：ATP、ΔG = −nFE 与埃林厄姆图 / Coupled reactions: ATP, ΔG = −nFE and the Ellingham diagram | `chemistry/reactions/which-way-reactions-go/#ch8` |
+| 合成氨：平衡与速率的折中 / Ammonia synthesis: the compromise between equilibrium and rate | `chemistry/reactions/which-way-reactions-go/#ch9` |
+| 相分离：正规溶液与公切线 / Phase separation: regular solution and the common tangent | `chemistry/reactions/which-way-reactions-go/#ch10` |
+| 离热力学下限多远：绿氨、电解水、空气捕碳 / Distance from the thermodynamic minimum: green ammonia, electrolysis, direct air capture | `chemistry/reactions/which-way-reactions-go/#ch11` |
+
 ### 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
 
 `chemistry/reactions/why-batteries-hold-so-little/` · essay
@@ -6260,6 +6356,23 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 训练：用梯度下降压低交叉熵 / Training: gradient descent on cross-entropy | `computing/ml/how-a-chatbot-writes/#ch7` |
 | 一次一个 token 的生成循环与规模 / The token-by-token loop, and scale | `computing/ml/how-a-chatbot-writes/#ch8` |
 | 带着三个问题用聊天 AI / Three questions to bring to a chatbot | `computing/ml/how-a-chatbot-writes/#ch9` |
+
+### AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture
+
+`computing/ml/noise-into-pictures/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 生成就是抽样：维数灾难 / Generation is sampling: the curse of dimension | `computing/ml/noise-into-pictures/#ch1` |
+| 前向加噪过程 / The forward (noising) process | `computing/ml/noise-into-pictures/#ch2` |
+| 分数与朗之万动力学 / The score and Langevin dynamics | `computing/ml/noise-into-pictures/#ch3` |
+| 去噪目标、后验均值与 Tweedie 公式 / The denoising objective, the posterior mean and Tweedie's formula | `computing/ml/noise-into-pictures/#ch4` |
+| DDPM 与 DDIM：步数和质量 / DDPM vs DDIM: steps against quality | `computing/ml/noise-into-pictures/#ch5` |
+| 概率流、流匹配与再拉直 / Probability flow, flow matching and rectified flow | `computing/ml/noise-into-pictures/#ch6` |
+| 无分类器引导 / Classifier-free guidance | `computing/ml/noise-into-pictures/#ch7` |
+| 完美的去噪器只会抄：记忆与泛化 / A perfect denoiser only copies: memorisation and generalisation | `computing/ml/noise-into-pictures/#ch8` |
+| 潜扩散与交叉注意力 / Latent diffusion and cross-attention | `computing/ml/noise-into-pictures/#ch9` |
+| 图像与视频生成的前沿（2026 年 11 月） / The image and video generation frontier (November 2026) | `computing/ml/noise-into-pictures/#ch10` |
 
 ### 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
 
@@ -6897,6 +7010,55 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 肥尾与稳定分布：方差不够用的时候 / Fat Tails and Stable Laws: When Variance Is Not Enough | `probability/stochastic/random-walks/#ch5` |
 | 赌徒破产与首次到达 / Gambler's Ruin and First Passage | `probability/stochastic/random-walks/#ch6` |
 | AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | `probability/stochastic/random-walks/#ch7` |
+
+### 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+
+`psychology/cognition/why-we-forget/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 遗忘曲线 / The forgetting curve | `psychology/cognition/why-we-forget/#ch1` |
+| 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | `psychology/cognition/why-we-forget/#ch2` |
+| 间隔效应 / The spacing effect | `psychology/cognition/why-we-forget/#ch3` |
+| 最优复习间隔 / The optimal gap between study sessions | `psychology/cognition/why-we-forget/#ch4` |
+| 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | `psychology/cognition/why-we-forget/#ch5` |
+| 复习工作量与目标保持率 / Review workload and target retention | `psychology/cognition/why-we-forget/#ch6` |
+| 测试效应（提取练习） / The testing effect (retrieval practice) | `psychology/cognition/why-we-forget/#ch7` |
+| 学习错觉：觉得会了不等于记住了 / Feeling of knowing versus what you remember | `psychology/cognition/why-we-forget/#ch8` |
+
+### 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch
+
+`tech/energy/how-electricity-reaches-you/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 转动惯量与电网频率 / Inertia and grid frequency | `tech/energy/how-electricity-reaches-you/#ch1` |
+| 调速器下垂与自动发电控制 / Governor droop and automatic generation control | `tech/energy/how-electricity-reaches-you/#ch2` |
+| 跟着负荷曲线调度 / Following the load curve | `tech/energy/how-electricity-reaches-you/#ch3` |
+| 为什么用高压输电 / Why transmission uses high voltage | `tech/energy/how-electricity-reaches-you/#ch4` |
+| 变压器与交直流之争 / The transformer and AC vs DC | `tech/energy/how-electricity-reaches-you/#ch5` |
+| 三相电 / Three-phase power | `tech/energy/how-electricity-reaches-you/#ch6` |
+| 鸭子曲线与净负荷 / The duck curve and net load | `tech/energy/how-electricity-reaches-you/#ch8` |
+| 储能与往返效率 / Grid storage and round-trip efficiency | `tech/energy/how-electricity-reaches-you/#ch9` |
+| 连锁停电与低频减载 / Cascading blackouts and load shedding | `tech/energy/how-electricity-reaches-you/#ch10` |
+
+### 一根线到底能传多少信息 / How Much a Wire Can Carry
+
+`tech/networks/how-much-a-wire-can-carry/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 压缩的底：哈夫曼与算术编码 / The floor of compression: Huffman and arithmetic coding | `tech/networks/how-much-a-wire-can-carry/#ch2` |
+| 压缩就是预测 / Compression is prediction | `tech/networks/how-much-a-wire-can-carry/#ch3` |
+| 噪声信道与容量 / Noisy channels and capacity | `tech/networks/how-much-a-wire-can-carry/#ch4` |
+| 香农–哈特利公式：带宽和信噪比 / Shannon–Hartley: bandwidth and signal-to-noise ratio | `tech/networks/how-much-a-wire-can-carry/#ch5` |
+| 信道编码定理与 −1.59 dB / The noisy-channel coding theorem and −1.59 dB | `tech/networks/how-much-a-wire-can-carry/#ch6` |
+| 里德–所罗门码 / Reed–Solomon codes | `tech/networks/how-much-a-wire-can-carry/#ch8` |
+| LDPC 码与置信传播 / LDPC codes and belief propagation | `tech/networks/how-much-a-wire-can-carry/#ch9` |
+| 极化码 / Polar codes | `tech/networks/how-much-a-wire-can-carry/#ch10` |
+| QAM 调制与自适应编码 / QAM and adaptive modulation | `tech/networks/how-much-a-wire-can-carry/#ch11` |
+| 多天线 MIMO 的容量 / MIMO capacity | `tech/networks/how-much-a-wire-can-carry/#ch12` |
+| 离极限还有多远：光纤、5G、6G / How close to the limit: fibre, 5G and 6G | `tech/networks/how-much-a-wire-can-carry/#ch13` |
 
 ### 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make
 

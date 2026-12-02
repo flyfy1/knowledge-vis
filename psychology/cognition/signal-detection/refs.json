@@ -31,6 +31,19 @@
    ]
   },
   {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    },
+    {
+     "from": "ch10",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

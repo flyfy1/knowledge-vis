@@ -382,6 +382,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "软件原理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>",
   "site.rel.2": "<a href=\"../../systems/why-compute-waits-for-memory/\">为什么计算一直在等内存</a>",

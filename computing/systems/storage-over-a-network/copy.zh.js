@@ -531,6 +531,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-sata-works/\">SATA 为什么用了二十多年</a>：<a href=\"../how-sata-works/#ch10\">该文第 10 章</a>",
   "site.bl.6": "<a href=\"../how-usb-drives-talk/\">移动硬盘为什么跑不满</a>：<a href=\"../how-usb-drives-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../how-usb-drives-talk/#ch11\">该文第 11 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>：<a href=\"../what-a-drive-is-made-of/#ch7\">该文第 7 章</a>",
+  "site.bl.8": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/tcp-congestion/\">网络流 · 一封消息的旅程</a>",
   "site.rel.2": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>",

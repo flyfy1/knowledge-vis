@@ -131,11 +131,12 @@ const STRINGS = {
     "site.crumb.sub": "溶液与酸碱",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶 · 生物体内的催化剂</a>：<a href=\"../../../biology/cells/enzymes/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../buffer-capacity/\">缓冲溶液 · 把 pH 稳住</a>：<a href=\"../buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../ph-scale/\">pH 标度</a>：<a href=\"../ph-scale/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../titration-curves/\">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
+    "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
+    "site.bl.3": "<a href=\"../buffer-capacity/\">缓冲溶液 · 把 pH 稳住</a>：<a href=\"../buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../ph-scale/\">pH 标度</a>：<a href=\"../ph-scale/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../titration-curves/\">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
   },
   en: {
     pageTitle: "Acid–Base Equilibrium · Splitting and Rejoining Never Stop",
@@ -253,11 +254,12 @@ const STRINGS = {
     "site.crumb.sub": "Solutions, Acids & Bases",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes · Catalysts of the Living World</a>: <a href=\"../../../biology/cells/enzymes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../buffer-capacity/\">Buffer Capacity · Holding pH Steady</a>: <a href=\"../buffer-capacity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../ph-scale/\">The pH Scale</a>: <a href=\"../ph-scale/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../titration-curves/\">Titration Curves · The pH Cliff Near the End Point</a>: <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
+    "site.bl.2": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
+    "site.bl.3": "<a href=\"../buffer-capacity/\">Buffer Capacity · Holding pH Steady</a>: <a href=\"../buffer-capacity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../ph-scale/\">The pH Scale</a>: <a href=\"../ph-scale/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../titration-curves/\">Titration Curves · The pH Cliff Near the End Point</a>: <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
   }
 };
 

@@ -30,6 +30,15 @@
    ]
   },
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-batteries-hold-so-little",
    "links": [
     {
@@ -192,6 +201,28 @@
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch10",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
     }
    ]
   }

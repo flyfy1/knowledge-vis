@@ -83,6 +83,15 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [],

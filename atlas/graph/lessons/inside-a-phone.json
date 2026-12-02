@@ -331,15 +331,12 @@
       "aliases": {
         "zh": [
           "信号差为什么网速慢",
-          "香农公式",
-          "信噪比",
           "带宽和网速",
           "基站距离"
         ],
         "en": [
           "why is my signal slow",
           "Shannon capacity",
-          "signal to noise ratio",
           "bandwidth vs speed",
           "path loss exponent"
         ]

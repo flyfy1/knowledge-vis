@@ -8,7 +8,17 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

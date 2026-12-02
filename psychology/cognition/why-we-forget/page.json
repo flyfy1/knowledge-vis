@@ -1,0 +1,36 @@
+{
+  "slug": "why-we-forget",
+  "kind": "essay",
+  "title": {
+    "zh": "背过的东西为什么会忘，怎样才记得住",
+    "en": "Why We Forget What We Studied, and What Makes It Stick"
+  },
+  "desc": {
+    "zh": "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。",
+    "en": "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up."
+  },
+  "tags": [
+    {
+      "zh": "记忆",
+      "en": "Memory"
+    },
+    {
+      "zh": "学习方法",
+      "en": "Learning"
+    },
+    {
+      "zh": "间隔重复",
+      "en": "Spaced Repetition"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "category": "psychology",
+  "subtopic": "cognition",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/cognition/why-we-forget/",
+  "created": "2026-11-18"
+}

@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "overfitting",
    "links": [
     {
@@ -170,6 +179,19 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    },
+    {
+     "from": "ch14",
+     "to": null
     }
    ]
   }

@@ -226,7 +226,7 @@ const cross = (series, lvl) => { const p = series.find(q => q[1] < lvl); return 
   for (const k of keys) ok('copy has ' + k, Z[k] != null);
   ok('no CJK in app.js', !/[一-鿿]/.test(app));
   ok('no CJK in models.js', !/[一-鿿]/.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
-  ok('no CJK in index.html outside title/meta and the 中 toggle', !/[一-鿿]/.test(html.replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace('>中<', '><')));
+  ok('no CJK in index.html outside title/meta and the 中 toggle', !/[一-鿿]/.test(html.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace('>中<', '><')));
 }
 
 console.log(`${n - fails}/${n} checks passed`);

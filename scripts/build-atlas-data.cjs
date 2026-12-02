@@ -160,6 +160,7 @@ const fragFiles = (fs.existsSync(lessonsDir)
   .concat(extraLessonsArg ? fs.readdirSync(extraLessonsArg).filter(f => f.endsWith('.json')).sort().map(f => path.resolve(extraLessonsArg, f)) : []);
 const newEdges = []; // {edge, owner}
 const newQuestions = [];
+const deferredAttach = []; // {node, entry}: v2 attaches whose target node comes from a later fragment
 
 function mapGroup(frag, page) {
   if (overrides[frag.slug]) return overrides[frag.slug];
@@ -189,11 +190,14 @@ for (const file of fragFiles) {
       nodesById.set(n.id, { ...n, stage: n.stage || stage });
     }
     for (const at of (frag.attach || [])) {
+      // An essay chapter attaches by anchor ({node, anchor: "ch7"}). A target defined in a later
+      // fragment (alphabetical order) is attached after the loop.
+      const entry = { slug: frag.slug, step: at.step ?? null, ...(at.anchor ? { anchor: at.anchor } : {}), category, stage, primary: false };
       const target = nodesById.get(at.node);
       if (target) {
-        (target.lessons = target.lessons || []).push({ slug: frag.slug, step: at.step ?? null, category, stage, primary: false });
+        (target.lessons = target.lessons || []).push(entry);
         report.decisionsApplied.push({ slug: frag.slug, attachTo: at.node });
-      }
+      } else deferredAttach.push({ node: at.node, entry });
     }
     for (const e of (frag.edges || [])) {
     const from = rewrite(e.from), to = rewrite(e.to);
@@ -260,6 +264,12 @@ for (const file of fragFiles) {
       source: frag.source, lesson: frag.slug, stage, group: mapGroup(frag, page),
     });
   });
+}
+for (const { node, entry } of deferredAttach) {
+  const target = nodesById.get(node);
+  if (!target) { report.conflicts.push({ kind: 'attach-target-missing', id: node, from: entry.slug }); continue; }
+  (target.lessons = target.lessons || []).push(entry);
+  report.decisionsApplied.push({ slug: entry.slug, attachTo: node });
 }
 
 // ---- edges: merge with core, resolve conflicts, suspend dangling ----------

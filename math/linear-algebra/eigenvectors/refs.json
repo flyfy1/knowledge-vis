@@ -126,6 +126,19 @@
      "to": "step5"
     }
    ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "step1"
+    },
+    {
+     "from": "ch14",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

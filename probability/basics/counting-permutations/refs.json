@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "counting-permutations",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

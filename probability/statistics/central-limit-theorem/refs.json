@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -150,6 +163,19 @@
    "links": [
     {
      "from": null,
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    },
+    {
+     "from": "ch5",
      "to": "step3"
     }
    ]

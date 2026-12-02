@@ -43,7 +43,7 @@ const log = (...a) => console.log('  ', ...a);
   ok(list('rec').length >= 4 && list('rec').every(i => ['what', 'nfe', 'fid', 'when'].every(f => ZH[`ch10.rec.${i}.${f}`] != null)), 'records table present');
   const CJK = /[　-〿㐀-鿿＀-￯]/;
   for (const f of ['app.js', 'models.js', 'train.cjs', 'weights.js']) ok(!CJK.test(fs.readFileSync(path.join(DIR, f), 'utf8')), `${f} contains Chinese`);
-  const htmlRest = html.replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/>中<\/button>/, '></button>');
+  const htmlRest = html.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/>中<\/button>/, '></button>');
   const leak = htmlRest.match(new RegExp('.{0,30}' + CJK.source + '.{0,10}'));
   ok(!leak, 'index.html has Chinese outside <title>/meta description: ' + (leak && leak[0]));
   ok(html.includes('<title>' + ZH['doc.title'] + '</title>'), 'static <title> equals doc.title');

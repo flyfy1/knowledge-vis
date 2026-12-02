@@ -140,6 +140,15 @@
  ],
  "backlinks": [
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-is-priced",
    "links": [
     {

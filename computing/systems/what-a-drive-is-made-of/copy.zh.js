@@ -408,6 +408,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.10": "<a href=\"../how-usb-drives-talk/\">移动硬盘为什么跑不满</a>：<a href=\"../how-usb-drives-talk/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../how-usb-drives-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../how-usb-drives-talk/#ch11\">该文第 11 章</a>",
   "site.bl.11": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-virtual-memory-works/#ch13\">该文第 13 章</a>",
   "site.bl.12": "<a href=\"../storage-over-a-network/\">隔着网线的硬盘</a>：<a href=\"../storage-over-a-network/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch7\">本页第 7 章</a>；<a href=\"../storage-over-a-network/#ch11\">该文第 11 章</a>",
+  "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/quantum-tunneling/\">量子隧穿 · 穿墙的是概率，不是子弹</a>",

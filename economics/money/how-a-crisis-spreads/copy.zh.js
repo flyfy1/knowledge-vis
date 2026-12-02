@@ -329,6 +329,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../investment/basics/why-markets-go-mad/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../investment/basics/why-markets-go-mad/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.6": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch11\">该文第 11 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",

@@ -146,7 +146,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a>；<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.2": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     docTitle: "Modulation & Frequency Shifting · Moving Signals Up in Frequency · One Interaction per Step",
@@ -286,7 +287,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">its chapter 9</a>; <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.2": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step1\">this page step 1</a>, <a href=\"#step4\">this page step 4</a>"
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step1\">this page step 1</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

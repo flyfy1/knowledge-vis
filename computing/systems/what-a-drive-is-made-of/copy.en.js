@@ -408,6 +408,7 @@ window.ESSAY_COPY.en = {
   "site.bl.10": "<a href=\"../how-usb-drives-talk/\">Why a USB Drive Never Hits Its Label</a>: <a href=\"../how-usb-drives-talk/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../how-usb-drives-talk/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../how-usb-drives-talk/#ch11\">its chapter 11</a>",
   "site.bl.11": "<a href=\"../how-virtual-memory-works/\">How Virtual Memory Works</a>: <a href=\"../how-virtual-memory-works/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-virtual-memory-works/#ch13\">its chapter 13</a>",
   "site.bl.12": "<a href=\"../storage-over-a-network/\">Drives Across a Wire</a>: <a href=\"../storage-over-a-network/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../storage-over-a-network/#ch11\">its chapter 11</a>",
+  "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/quantum-tunneling/\">Quantum Tunnelling · What Passes Through the Wall Is a Probability</a>",

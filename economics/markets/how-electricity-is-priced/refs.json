@@ -3,6 +3,11 @@
  "page": "how-electricity-is-priced",
  "refs": [
   {
+   "from": "hero.note",
+   "to": "how-electricity-reaches-you",
+   "anchor": null
+  },
+  {
    "from": "ch1.p1",
    "to": "electromagnetic-induction",
    "anchor": "step1"
@@ -133,7 +138,65 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "ch4"
+    },
+    {
+     "from": "ch7",
+     "to": null
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "supply-demand",
   "scarcity-moves",

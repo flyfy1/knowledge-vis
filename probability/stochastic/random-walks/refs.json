@@ -125,6 +125,23 @@
  ],
  "backlinks": [
   {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch3"
+    },
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {
@@ -203,6 +220,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
     }
    ]
   }

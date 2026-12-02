@@ -470,5 +470,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch10\">该文第 10 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-a-gpu-computes/#ch12\">该文第 12 章</a>",
   "site.bl.4": "<a href=\"../how-cpu-caches-work/\">CPU 的三级缓存是怎么工作的</a>：<a href=\"../how-cpu-caches-work/#ch12\">该文第 12 章</a>",
   "site.bl.5": "<a href=\"../how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../how-pixels-reach-a-screen/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-pixels-reach-a-screen/#ch13\">该文第 13 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.6": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>"
+  "site.bl.6": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.7": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>"
 };

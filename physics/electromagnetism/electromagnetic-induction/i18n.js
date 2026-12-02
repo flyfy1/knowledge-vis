@@ -64,7 +64,8 @@ const STR={
     "site.crumb.sub": "电磁",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch2\">该文第 2 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch2\">该文第 2 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>"
   },
   en: {
     pageTitle: "Electromagnetic Induction · Change the Flux, Get a Voltage",
@@ -130,7 +131,8 @@ const STR={
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch2\">its chapter 2</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch2\">its chapter 2</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>"
   }
 };
 

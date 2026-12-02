@@ -132,12 +132,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li><li><a href="../../../?category=tech&amp;subtopic=energy" data-crumb="sub" data-i18n="site.crumb.sub">能源与电网</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">技术原理 · 能源 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">按下开关的那一刻，电是从哪儿来的</h1>
     <p class="sub" data-i18n-html="hero.sub">灯一下就亮了。<br>可那一瞬间多用的电，是谁、从哪里、怎么送来的？</p>
     <p class="lead" data-i18n-html="hero.lead">你按下开关，灯在你察觉之前就亮了。没有人知道你要开灯，也没有哪个仓库替你存着这份电。这篇文章只问一个问题：<strong>那一刻多出来的电，从哪儿来？</strong>答案分成几层：第一秒来自几百公里外所有正在转的发电机的转动；几秒后，发电厂的调速器把汽门开大；几分钟后，自动发电控制把频率拉回原位；再往后，是调度员提前几小时安排好的机组。它走的是几十万伏的高压线，过几道变压器，最后从三根线里的一根进到你家。下面有九个模型，每个都可以拖动。</p>
     <p class="note" data-i18n-html="hero.note">这一页由一个 AI 写成。每个模型都是为了看清一个机制而做的简化：<strong>单母线（全网只有一个频率）和直流潮流近似的玩具模型，不是任何国家电网的模型</strong>。页面里会写明哪些数是模型算出来的，哪些是从机构文件和教材里查到的实测或规定值（出处列在页尾，能给范围的给范围）。本页只讲电在物理上怎么平衡、怎么送到；电价怎么定，见<a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a>。本页也不讨论该用哪种能源。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-electricity-reaches-you-20261202" data-source-revision="d999850479f584353edcef8595547c7e99afee54" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: There is no warehouse in the wires; Governors: opening the valves within seconds; You play grid operator for a day; Why go up to hundreds of kilovolts; The transformer, and why AC won; Why three wires are enough; Who generates: a queue already set; The three hours after sunset; Moving midday power to the evening; How a blackout happens; Next time you flip the switch.</span></p><p>claude-code-how-electricity-reaches-you-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/d999850479f584353edcef8595547c7e99afee54"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · d9998504</a></p></details>
   </div>
 </header>
 
@@ -536,6 +537,11 @@
 
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../computing/systems/how-power-reaches-the-cpu/">电是怎么送进 CPU 的</a>：<a href="../../../computing/systems/how-power-reaches-the-cpu/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../../../computing/systems/how-power-reaches-the-cpu/#ch12">该文第 12 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/electromagnetic-induction/">电磁感应 · 磁通量一变，电压就来</a></li>
@@ -544,16 +550,14 @@
       <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/pid-control/">反馈控制 · 先看差多少，再决定推多少</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../../engineering/control/step-response/">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/inverted-pendulum/">反馈与控制 · 双轮车为什么倒不下去</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/ohms-law/">欧姆定律 · 电流是调出来的</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../physics/circuits/power-converters/">升压与降压 · 能量去哪了？</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/series-parallel/">串联与并联 · 电流的分与合</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../computing/systems/how-power-reaches-the-cpu/">电是怎么送进 CPU 的</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/trigonometry/">三角函数 · 单位圆</a></li>
-      <li data-i18n-html="site.rel.13"><a href="../../../variants/claude-code/complex-numbers/">复数 · 平面上的旋转</a></li>
-      <li data-i18n-html="site.rel.14"><a href="../../devices/inside-a-phone/">一部手机里的十个道理</a></li>
-      <li data-i18n-html="site.rel.15"><a href="../../../chemistry/reactions/why-batteries-hold-so-little/">电池为什么就是装不下更多电</a></li>
-      <li data-i18n-html="site.rel.16"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/ohms-law/">欧姆定律 · 电流是调出来的</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../physics/circuits/power-converters/">升压与降压 · 能量去哪了？</a></li>
+      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/series-parallel/">串联与并联 · 电流的分与合</a></li>
+      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/trigonometry/">三角函数 · 单位圆</a></li>
+      <li data-i18n-html="site.rel.11"><a href="../../../variants/claude-code/complex-numbers/">复数 · 平面上的旋转</a></li>
+      <li data-i18n-html="site.rel.12"><a href="../../devices/inside-a-phone/">一部手机里的十个道理</a></li>
+      <li data-i18n-html="site.rel.13"><a href="../../../chemistry/reactions/why-batteries-hold-so-little/">电池为什么就是装不下更多电</a></li>
+      <li data-i18n-html="site.rel.14"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
     </ul>
   </div>
 </section>
@@ -561,10 +565,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>关于这一页。</strong>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、核对来源、补示意图，并把价格一章让给<a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a>。所有模型都在页面的 models.js 里，可以逐行核对。文中凡是“模型里”的数，都由这些模型算出，并由页面目录下的测试固定；凡是查来的数，出处如下。</p><p><strong>模型来源。</strong>摇摆方程、下垂调速器、再热汽轮机和自动发电控制：P. Kundur, <em>Power System Stability and Control</em>（1994），第 9、11 章；A. Bergen &amp; V. Vittal, <em>Power Systems Analysis</em>。线损 P²R/V²、理想变压器、三相恒等式：电工教材的标准结果。储能：按功率、能量和往返效率的调度。连锁故障：直流潮流近似加单母线频率模型。</p><p><strong>查到的数据。</strong></p><p>转动惯量 H 2–7 秒、负荷让步 1–2、美国低频减载 59.5 赫兹（得州 59.3）：P. Denholm 等，<em>Inertia and the Power Grid: A Guide Without the Spin</em>，NREL/TP-6A20-73856，2020 年 5 月。</p><p>下垂不超过 5%（联合循环燃气轮机不超过 4%）：NERC, <em>Reliability Guideline: Primary Frequency Control</em>，2023 年 9 月版，表 4.2。</p><p>中国电网频率偏差限值 ±0.2 赫兹（系统容量较小时可放宽到 ±0.5）：GB/T 15945-2008（只见到标准网站的摘录，未打开标准原文）。低压 220/380 伏：GB/T 156-2017（同样只见到摘录）。</p><p>2019 年 8 月 9 日英国停电：Ofgem, <em>9 August 2019 power outage report</em>，2020 年 1 月 3 日。</p><p>美国输配电损耗约 5%（2018–2022）：EIA，常见问题“How much electricity is lost in transmission and distribution in the United States?”，2023 年 11 月更新。输电电压 110 千伏以上、长距离 115–1200 千伏：维基百科 Electric power transmission 条目。</p><p>导线电阻：Southwire 产品规格表（Drake 795 千圆密耳级）。</p><p>电流之战、尼亚加拉、高压直流：美国能源部，<em>The War of the Currents: AC vs. DC Power</em>。</p><p>用电、太阳能、风电曲线：CAISO Today's Outlook 历史数据，2024 年 7 月 16 日和 4 月 14 日，每 5 分钟值取小时平均；“用电”不含正在充电的电池和抽水蓄能水泵（CAISO Today's Outlook 页面说明）。</p><p>储能往返效率 82%（电池）、79%（抽水蓄能），2019 年；加州电池 4.9 吉瓦（2023 年 4 月）：EIA Today in Energy，2021 年 2 月 12 日和 2023 年 6 月 21 日。加州电池 21,112 兆瓦：加州能源委员会（CEC）新闻稿，2026 年 8 月 7 日。</p><p>全网规模、备用、爬坡速度、小电网的参数都是示意值，正文里已标明。本页不讨论能源政策。</p></div></footer>
 
-<script src="models.js?v=20261202"></script>
-<script src="copy.zh.js?v=20261202"></script>
-<script src="copy.en.js?v=20261202" onerror="void 0"></script>
-<script src="app.js?v=20261202"></script>
+<script src="models.js?v=20261202a"></script>
+<script src="copy.zh.js?v=20261202a"></script>
+<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
+<script src="app.js?v=20261202a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

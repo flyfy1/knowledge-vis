@@ -3007,14 +3007,14 @@
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
       "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
         "en": "Whole essay written from scratch: GPS and clock bias, battery internal resistance, RGB subpixels, the accelerometer, capacitive touch, shot noise, error-correcting codes and cell handover"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "tech/devices/inside-a-phone/index.html",
-      "originalSourceRevision": "0aaff1eb7f82d10381b7e0a5a575633fb520ded7",
-      "previousSourceRevision": "0aaff1eb7f82d10381b7e0a5a575633fb520ded7"
+      "originalSourceRevision": "0aaff1eb7f82d10381b7e0a5a575633fb520ded7"
     },
     "where-money-comes-from": {
       "developer": "Claude Code",
@@ -3487,28 +3487,28 @@
       "edition": "claude-code-how-power-reaches-the-cpu-20261115",
       "kind": "original",
       "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：从插座到晶粒的供电链、动态功耗与 V/f 曲线、电源与 80 PLUS、多相稳压、负载线与去耦、几百安怎么进到晶粒、调频调压与冲刺再睡、C-state、功率墙与温度墙、数据中心供电、供电前沿",
         "en": "Whole essay written from scratch: the power chain from the wall to the die, dynamic power and the V/f curve, the PSU and 80 PLUS, multiphase regulators, load lines and decoupling, getting hundreds of amps into the die, DVFS and race to idle, C-states, power and temperature limits, data-centre power, the power-delivery frontier"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-power-reaches-the-cpu-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-power-reaches-the-cpu/index.html",
-      "originalSourceRevision": "e8b05fa7f3ce0516bcde4b56a5966b5ec3d278e4",
-      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
+      "originalSourceRevision": "e8b05fa7f3ce0516bcde4b56a5966b5ec3d278e4"
     },
     "how-a-nic-moves-packets": {
       "developer": "Claude Code",
       "edition": "claude-code-how-a-nic-moves-packets-20261115",
       "kind": "original",
       "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
       "scope": {
         "zh": "整篇长文从零编写：网卡里有什么、以太网帧与线速预算、收包路径与描述符预取、每个包的 PCIe 开销、RSS 与托普利茨哈希、RFS 与 aRFS、校验和、TSO 与 GRO 卸载、DDIO、发包与 BQL、XDP 与 AF_XDP、网卡里的 RDMA、训练集群里的 ECMP 与包喷洒、网卡前沿",
         "en": "Whole essay written from scratch: inside a network card, the Ethernet frame and line-rate budget, the receive path and descriptor prefetch, PCIe overhead per packet, RSS and the Toeplitz hash, RFS and aRFS, checksum, TSO and GRO offloads, DDIO, the transmit path and BQL, XDP and AF_XDP, RDMA inside the NIC, ECMP and packet spraying in training clusters, the NIC frontier"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-a-nic-moves-packets-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-a-nic-moves-packets/index.html",
-      "originalSourceRevision": "230d5aac25726c824b51e8046b52564a025d7f9a",
-      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
+      "originalSourceRevision": "230d5aac25726c824b51e8046b52564a025d7f9a"
     },
     "how-a-cpu-does-math": {
       "developer": "Claude Code",
@@ -3678,14 +3678,14 @@
       "edition": "claude-code-what-quantum-computers-do-20261118",
       "kind": "original",
       "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：一个量子比特、干涉、纠缠与 CHSH、n 个比特的状态空间、最小的量子算法、格罗弗搜索、周期与肖尔算法、哪些问题会变快、噪声、纠错与表面码、截至 2026 年的前沿、读量子新闻的五个问题",
         "en": "Whole essay written from scratch: one qubit, interference, entanglement and CHSH, the state space of n qubits, the smallest quantum algorithm, Grover's search, period finding and Shor's algorithm, which problems speed up, noise, error correction and the surface code, the frontier as of 2026, five questions for quantum news"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished by Claude Code (claude-fable-5-2); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2) and revised accordingly, with the review completed by a third session. See the page BRIEF.md and specs/reviews/what-quantum-computers-do-review-20261118.md.",
       "path": "computing/quantum/what-quantum-computers-do/index.html",
-      "originalSourceRevision": "b9d1df7825f875358aaeee911285509a339fb216",
-      "previousSourceRevision": "b9d1df7825f875358aaeee911285509a339fb216"
+      "originalSourceRevision": "b9d1df7825f875358aaeee911285509a339fb216"
     },
     "how-threejs-draws-a-scene": {
       "developer": "Claude Code",
@@ -3909,7 +3909,7 @@
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
       "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -4164,6 +4164,7 @@
       "edition": "claude-code-how-electricity-is-priced-20261202",
       "kind": "original",
       "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：每一秒都要平衡；优先顺序：机组按边际成本排队；最后一台定价，所有人都按这个价拿钱；需求几乎不动，小缺口就是大价格；风和太阳：零边际成本把中午压塌；负电价：谁愿意倒贴钱发电；储能：低买高卖，再把自己的价差压平；缺失的钱：谁为一年只开五十小时的电站买单；电线：位置、阻塞与节点电价；度电成本：为什么 LCOE 不是一座电站的价值；前沿在哪（2026 年 12 月）；听到“电价要涨”或“电价要跌”时问的五件事",
         "en": "Whole essay written from scratch: Balance Every Second; The Merit Order: Plants Queue by Marginal Cost; The Last Plant Sets the Price, and Everyone Is Paid It; Demand Barely Moves, So a Small Gap Is a Big Price; Wind and Sun: Zero Marginal Cost Flattens the Noon Price; Negative Prices: Who Will Pay to Keep Generating; Storage: Buy Low, Sell High, and Flatten Your Own Spread; The Missing Money: Who Pays for a Plant That Runs Fifty Hours a Year; Wires: Location, Congestion and Nodal Prices; LCOE: Why Cost per Kilowatt-Hour Is Not a Plant's Value; Where the Frontier Is (December 2026); Five Questions to Ask When Someone Says Power Prices Will Rise or Fall"
@@ -4171,15 +4172,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary sources checked, English against Chinese), see the page BRIEF.md",
       "path": "economics/markets/how-electricity-is-priced/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default",
-      "previousSourceRevision": "de81f6ad009f29f8d5d9d125dfbfac7919cad5fe"
+      "thinking": "thinking default"
     },
     "what-travels-through-empty-space": {
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
       "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
-      "previousSourceRevision": "3b0dea87b302141b5713988d492269c5ef66168c",
+      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
         "en": "Whole essay written from scratch: Something Is in the Vacuum: Fields; Four Laws, and the Term Maxwell Added; The Wave Falls Out by Itself; Into a Material: Slower, and Partly Bounced Back; How a Wave Is Shaken Off: Accelerating Charges; What a Wave Carries: Energy, Momentum and Direction; One Spectrum, from Radio to Gamma Rays; The Atmosphere Opens Only a Few Windows; Putting Information On, and Working Out How Far It Goes; Holding Light Inside a Glass Thread; Aperture Decides Sharpness: Diffraction and Antenna Arrays; Where the Frontier Is (November 2026); Wrap-up: Four Questions to Ask First"
@@ -4216,6 +4216,81 @@
       },
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-18 and finished by Claude Code (claude-opus-5-5) on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sources checked, English against Chinese), see the page BRIEF.md",
       "path": "arts/music/why-notes-sound-good-together/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "which-way-reactions-go": {
+      "developer": "Claude Code",
+      "edition": "claude-code-which-way-reactions-go-20261202",
+      "kind": "original",
+      "sourceRevision": "0c8188e8e1a4b48d8b6a20c6d7d98d1c6c7afc9d",
+      "previousSourceRevision": "0c8188e8e1a4b48d8b6a20c6d7d98d1c6c7afc9d",
+      "scope": {
+        "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
+        "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-fable-5-2) directly in the Markdown site template on 2026-11-18; labs wired and finished on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (thermodynamics recomputed from raw tables, sources spot-checked, English against Chinese), see the page BRIEF.md",
+      "path": "chemistry/reactions/which-way-reactions-go/index.html",
+      "model": "claude-fable-5-2 (finish: claude-opus-5-5; English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-electricity-reaches-you": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-electricity-reaches-you-20261202",
+      "kind": "original",
+      "sourceRevision": "d999850479f584353edcef8595547c7e99afee54",
+      "previousSourceRevision": "d999850479f584353edcef8595547c7e99afee54",
+      "scope": {
+        "zh": "整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关",
+        "en": "Whole essay written from scratch: There is no warehouse in the wires; Governors: opening the valves within seconds; You play grid operator for a day; Why go up to hundreds of kilovolts; The transformer, and why AC won; Why three wires are enough; Who generates: a queue already set; The three hours after sunset; Moving midday power to the evening; How a blackout happens; Next time you flip the switch"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-11 and finished and converted to the Markdown site template on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, CAISO data re-downloaded, seven sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "tech/energy/how-electricity-reaches-you/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-we-forget": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-forget-20261202",
+      "kind": "original",
+      "sourceRevision": "1ef059be0612cd175422065be81cb93dc975ef37",
+      "previousSourceRevision": "1ef059be0612cd175422065be81cb93dc975ef37",
+      "scope": {
+        "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
+        "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-11 and finished on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, FSRS checked against the py-fsrs source, six papers read in full, English against Chinese), see the page BRIEF.md",
+      "path": "psychology/cognition/why-we-forget/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "noise-into-pictures": {
+      "developer": "Claude Code",
+      "edition": "claude-code-noise-into-pictures-20261202",
+      "kind": "original",
+      "sourceRevision": "336b6e74c698b340055060ca4296f4955e936f07",
+      "previousSourceRevision": "336b6e74c698b340055060ca4296f4955e936f07",
+      "scope": {
+        "zh": "整篇长文从零编写：生成就是抽样；毁掉数据很容易；指向数据的箭头；学会去掉一点噪声；倒着走回去；连续的视角：从扩散到流；引导：用多样性换像不像；完美的去噪器只会抄；压缩成潜空间，用文字指挥；前沿在哪里（截至 2026 年 11 月）；读一篇新的生成模型新闻时，问这五个问题",
+        "en": "Whole essay written from scratch: Generating is sampling; Destroying data is easy; The arrow that points to the data; Learning to remove a little noise; Walking back; A continuous view: from diffusion to flow; Guidance: trading diversity for resemblance; A perfect denoiser only copies; Compress into a latent space, steer with text; Where the frontier is (as of November 2026); Five questions to ask when you read news about a new generative model"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-11 and finished and converted to the Markdown site template on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (maths re-derived, nine sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "computing/ml/noise-into-pictures/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-much-a-wire-can-carry": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-much-a-wire-can-carry-20261202",
+      "kind": "original",
+      "sourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
+      "previousSourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
+      "scope": {
+        "zh": "整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表",
+        "en": "Whole essay written from scratch: How many bits is a surprise; Compression has a floor; Compression is prediction; Noise flips bits; Bandwidth and signal-to-noise ratio; The most astonishing half of Shannon's theorem; Hamming codes: trading distance for correction; Reed–Solomon: polynomials over a finite field; Approaching the limit: belief propagation on sparse graphs; Polar codes: sorting the channel into good and bad; Modulation: several bits per symbol; Multiple antennas: parallel channels in space; Where the frontier is; Reading a spec sheet"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-11 and finished and converted to the Markdown site template on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (information theory re-derived, sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "tech/networks/how-much-a-wire-can-carry/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
     }

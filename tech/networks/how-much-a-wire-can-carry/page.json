@@ -1,6 +1,18 @@
 {
   "slug": "how-much-a-wire-can-carry",
   "kind": "essay",
+  "category": "tech",
+  "subtopic": "networks",
+  "stage": "university",
+  "status": "live",
+  "path": "tech/networks/how-much-a-wire-can-carry/",
+  "created": "2026-11-18",
+  "tags": [
+    { "zh": "信息论", "en": "Information Theory" },
+    { "zh": "纠错码", "en": "Error-Correcting Codes" },
+    { "zh": "无线通信", "en": "Wireless Communication" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "corpus.js",
@@ -9,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": null,
+  "version": "20261202a",
   "legacyLayout": {
     "_note": "Whitespace of the hand-written HTML this page was converted from, so the conversion could be checked byte for byte. Safe to delete: only whitespace between block elements changes.",
     "gaps": {

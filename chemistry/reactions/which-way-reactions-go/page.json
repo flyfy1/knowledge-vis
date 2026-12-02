@@ -1,9 +1,21 @@
 {
   "slug": "which-way-reactions-go",
   "kind": "essay",
+  "category": "chemistry",
+  "subtopic": "reactions",
+  "stage": "university",
+  "status": "live",
+  "path": "chemistry/reactions/which-way-reactions-go/",
+  "created": "2026-11-18",
+  "tags": [
+    { "zh": "化学热力学", "en": "Chemical Thermodynamics" },
+    { "zh": "吉布斯自由能", "en": "Gibbs Free Energy" },
+    { "zh": "化学平衡", "en": "Chemical Equilibrium" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261202a",
+  "version": "20261202b",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "dynamicKeys": {
     "ch1.say": ["goes", "stays", "even"],

@@ -373,7 +373,8 @@ const P = M.prose();
   // drafts that are not live are named in plain text only
   // why-chips-are-hard is live since 2026-11-18 (essay registrar): ch2.p1 links its chapter 3 (leakage), ch12.links the page
   check('why-chips-are-hard named and linked', [all.includes('《芯片为什么越来越难做》'), Z['ch2.p1'].includes('why-chips-are-hard/#ch3'), /why-chips-are-hard\//.test(Z['ch12.links'])].join(), 'true,true,true');
-  check('how-electricity-reaches-you named in plain text, not linked', [all.includes('《按下开关的那一刻，电是从哪儿来的》'), /how-electricity-reaches-you/.test(all)].join(), 'true,false');
+  // how-electricity-reaches-you is live since 2026-12-02 (registrar batch w1b): ch1 links its chapter 5 (the socket), ch12.links the page
+  check('how-electricity-reaches-you named and linked', [all.includes('《按下开关的那一刻，电是从哪儿来的》'), /how-electricity-reaches-you\/#ch5/.test(all), /how-electricity-reaches-you\//.test(Z['ch12.links'])].join(), 'true,true,true');
 
   const ectx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, 'copy.en.js'), 'utf8'), ectx);
   const EN = ectx.window.ESSAY_COPY.en, stub = ectx.window.ESSAY_COPY.enStub === true, ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');

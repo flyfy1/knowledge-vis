@@ -568,7 +568,7 @@ q: 正交分量 Q
 bits: 16 个点，每个点 4 比特
 :::
 
-**调幅**（AM）让载波的幅度跟着信息起伏（[[modulation]]一页用乘法讲了为什么这等于把信号搬到载波旁边）。**调频**（FM）幅度不变，让频率跟着信息快慢变化。数字通信用得最多的是**正交幅度调制**（QAM）：同时改幅度和相位，把每一种组合当作一个符号；16-QAM 有 16 种组合，一个符号带 4 比特，Wi-Fi 7 用到的 4096-QAM 一个符号带 {=ch9.bits4096} 比特。点排得越密，一个符号带的比特越多，也越容易被噪声推到邻居的位置上。能排多密由信噪比决定，这是香农定理管的事，另一篇长文《一根线到底能传多少信息》专门讲它。
+**调幅**（AM）让载波的幅度跟着信息起伏（[[modulation]]一页用乘法讲了为什么这等于把信号搬到载波旁边）。**调频**（FM）幅度不变，让频率跟着信息快慢变化。数字通信用得最多的是**正交幅度调制**（QAM）：同时改幅度和相位，把每一种组合当作一个符号；16-QAM 有 16 种组合，一个符号带 4 比特，Wi-Fi 7 用到的 4096-QAM 一个符号带 {=ch9.bits4096} 比特。点排得越密，一个符号带的比特越多，也越容易被噪声推到邻居的位置上。能排多密由信噪比决定，这是香农定理管的事，另一篇长文[[how-much-a-wire-can-carry#ch5|《一根线到底能传多少信息》]]专门讲它。
 
 调制有一个躲不开的后果：**占频带**。看下面的模型。
 
@@ -831,7 +831,7 @@ toc: 收尾：先问四件事
 
 一句话：电磁波的物理在 1865 年就写完了，此后的一百六十年，是在频率、带宽、功率和口径这四个量上做文章。 {#sum .sum}
 
-相关的文章：[[electric-fields]]、[[magnets]]、[[magnetic-force]]和[[electromagnetic-induction]]（场和四条定律的中学版本），[[reflection-refraction]]和[[interference]]（折射和干涉），[[photoelectric-effect]]和[[blackbody-radiation]]（光子和热辐射），[[why-the-sky-is-blue]]（散射），[[why-the-planet-warms]]（红外和温室气体），[[inside-a-phone]]（定位、路径损耗和香农容量），[[relativity]]（光速不变之后的事），[[modulation]]和[[sampling]]（调制和采样），[[why-chips-are-hard]]（光刻）。另一篇还没有登记的长文《一根线到底能传多少信息》（香农定理和编码），登记后这里会加上链接。 {#links}
+相关的文章：[[electric-fields]]、[[magnets]]、[[magnetic-force]]和[[electromagnetic-induction]]（场和四条定律的中学版本），[[reflection-refraction]]和[[interference]]（折射和干涉），[[photoelectric-effect]]和[[blackbody-radiation]]（光子和热辐射），[[why-the-sky-is-blue]]（散射），[[why-the-planet-warms]]（红外和温室气体），[[inside-a-phone]]（定位、路径损耗和香农容量），[[relativity]]（光速不变之后的事），[[modulation]]和[[sampling]]（调制和采样），[[why-chips-are-hard]]（光刻），[[how-much-a-wire-can-carry]]（香农定理和编码）。 {#links}
 
 ::: footer
 **来源。**常数：CODATA 2022（μ₀、ε₀）；国际天文学联合会 2015 年 B3 号决议（标称太阳光度和太阳常数）。电磁学：D. J. Griffiths，Introduction to Electrodynamics，第 4 版（位移电流、波动方程、坡印廷矢量、拉莫尔公式）；E. Hecht，Optics，第 5 版（菲涅耳公式、马吕斯定律、艾里斑）。时域有限差分：K. S. Yee，IEEE Trans. Antennas Propag. 14(3)，1966；A. Taflove、S. Hagness，Computational Electrodynamics，第 3 版；G. Mur，IEEE Trans. EMC 23(4)，1981。天线：C. A. Balanis，Antenna Theory，第 4 版，第 4、6 章；H. T. Friis，Proc. IRE 34(5)，1946。水的介电弛豫：U. Kaatze，J. Chem. Eng. Data 34，371（1989）。大气吸收：国际电信联盟 ITU-R P.676-13（2022 年 8 月）和 P.835-6。光纤损耗：G. Keiser，Optical Fiber Communications，第 3 章。

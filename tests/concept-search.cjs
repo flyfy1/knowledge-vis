@@ -878,7 +878,7 @@ chapters.push(
   ['布朗运动', 'brownian motion', RWK + '#ch3'],
   ['肥尾', 'black swan', RWK + '#ch5'],
   ['赌徒破产', "gambler's ruin", RWK + '#ch6'],
-  ['扩散模型', 'DDPM', RWK + '#ch7'],
+  ['扩散模型', 'denoising diffusion', RWK + '#ch7'],
   ['财政赤字', 'primary deficit', BKR + '#ch2'],
   ['国家破产', 'sovereign default', BKR + '#ch5'],
   ['养老金会不会发完', 'dependency ratio', BKR + '#ch6'],
@@ -948,6 +948,45 @@ chapters.push(
   ['十二平均律', 'equal temperament', MUS + '#ch8'],
 );
 for (const [q, href] of [['全反射', 'physics/optics/reflection-refraction/'], ['total internal reflection', 'physics/optics/reflection-refraction/'], ['协和音程', 'math/applied/music-theory/#step0'], ['光刻', 'tech/semiconductors/why-chips-are-hard/#ch5']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
+// Graph round 3, wave 1b (2026-12-02): which-way-reactions-go, how-electricity-reaches-you, why-we-forget,
+// noise-into-pictures, how-much-a-wire-can-carry (TASK-graph-r3 §3.B2, B5, B6, B7, B4). Moved aliases: 玻尔兹曼分布 off
+// kinetic-theory; 遗忘曲线 off working-memory-attention; DDPM off diffusion-models-forward-process; 信道容量 / 香农公式 /
+// 信噪比 off path-loss-shannon-capacity; 重复码 off quantum-error-correction. 哈夫曼编码 / Huffman coding also moved off
+// information-entropy, but the entropy page's own tag 哈夫曼编码 still wins the homepage query (left for the lead).
+const RXN = 'chemistry/reactions/which-way-reactions-go/', GRID = 'tech/energy/how-electricity-reaches-you/',
+  FGT = 'psychology/cognition/why-we-forget/', NIP = 'computing/ml/noise-into-pictures/', WIRE = 'tech/networks/how-much-a-wire-can-carry/';
+chapters.push(
+  ['玻尔兹曼分布', 'Boltzmann distribution', RXN + '#ch3'],
+  ['吉布斯自由能', 'Gibbs free energy', RXN + '#ch4'],
+  ['化学势', 'chemical potential', RXN + '#ch5'],
+  ['埃林厄姆图', 'Ellingham diagram', RXN + '#ch8'],
+  ['合成氨为什么要高温高压', 'Haber-Bosch', RXN + '#ch9'],
+  ['电网频率', 'swing equation', GRID + '#ch1'],
+  ['高压输电', 'line loss', GRID + '#ch4'],
+  ['三相电', 'three-phase power', GRID + '#ch6'],
+  ['鸭子曲线', 'duck curve', GRID + '#ch8'],
+  ['大停电', 'blackout', GRID + '#ch10'],
+  ['遗忘曲线', 'forgetting curve', FGT + '#ch1'],
+  ['间隔效应', 'spacing effect', FGT + '#ch3'],
+  ['间隔重复', 'spaced repetition', FGT + '#ch5'],
+  ['测试效应', 'testing effect', FGT + '#ch7'],
+  ['DDPM', 'DDIM', NIP + '#ch5'],
+  ['流匹配', 'flow matching', NIP + '#ch6'],
+  ['无分类器引导', 'classifier-free guidance', NIP + '#ch7'],
+  ['潜扩散', 'latent diffusion', NIP + '#ch9'],
+  ['算术编码', 'arithmetic coding', WIRE + '#ch2'],
+  ['信道容量', 'channel capacity', WIRE + '#ch4'],
+  ['香农公式', 'signal to noise ratio', WIRE + '#ch5'],
+  ['重复码', 'repetition code', WIRE + '#ch6'],
+  ['里德所罗门码', 'reed-solomon code', WIRE + '#ch8'],
+  ['极化码', 'polar codes', WIRE + '#ch10'],
+  ['QAM', 'quadrature amplitude modulation', WIRE + '#ch11'],
+  ['MIMO', 'multiple antennas', WIRE + '#ch12'],
+);
+for (const [q, href] of [['麦克斯韦分布', 'physics/thermal/kinetic-theory/'], ['汉明码', 'tech/devices/inside-a-phone/#ecc'], ['transformer', 'computing/ml/attention-mechanism/'], ['变压器', GRID + '#ch5']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }

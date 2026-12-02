@@ -113,7 +113,9 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "tech": [
     { id: "devices", name: { zh: "身边的设备", en: "Everyday Devices" } },
-    { id: "semiconductors", name: { zh: "半导体", en: "Semiconductors" } }
+    { id: "semiconductors", name: { zh: "半导体", en: "Semiconductors" } },
+    { id: "energy", name: { zh: "能源与电网", en: "Energy & the Grid" } },
+    { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -243,6 +245,11 @@ window.KNOWLEDGE_ESSAYS = [
   "what-travels-through-empty-space",
   "what-magnitude-means",
   "why-notes-sound-good-together",
+  "which-way-reactions-go",
+  "how-electricity-reaches-you",
+  "why-we-forget",
+  "noise-into-pictures",
+  "how-much-a-wire-can-carry",
   "scarcity-moves"
 ];
 
@@ -2232,6 +2239,13 @@ window.KNOWLEDGE_PAGES = [
     category: "chemistry", subtopic: "matter", stage: "university", status: "live", path: "chemistry/matter/why-atoms-stick-together/", created: "2026-11-18"
   },
   {
+    slug: "which-way-reactions-go",
+    title: { zh: "一个反应往哪边走，能走多远", en: "Which Way a Reaction Goes, and How Far" },
+    desc: { zh: "冰会自己化，铁会自己锈，氮气和氢气却要高温高压才肯变成氨。一个反应会不会发生、能走多远，由谁决定？这篇从数排法讲起：熵，玻尔兹曼因子，吉布斯自由能，化学势，平衡常数，催化剂为什么不改变终点，碳为什么炼得出铁却炼不出铝，合成氨的塔为什么又热又压，再到绿氨、电解水和从空气里捕集二氧化碳离热力学下限还有多远。十二个可以动手的模型，数据来自 NIST 的热化学表。", en: "Ice melts by itself and iron rusts by itself, yet nitrogen and hydrogen need heat and pressure to become ammonia. What decides whether a reaction goes, and how far? This essay starts from counting arrangements: entropy, the Boltzmann factor, Gibbs free energy, chemical potential, the equilibrium constant, why a catalyst does not move the end point, why carbon smelts iron but not aluminium, why an ammonia converter is hot and pressurised, and how far green ammonia, water electrolysis and direct air capture are from their thermodynamic minimum. Twelve hands-on models, with data from the NIST thermochemical tables." },
+    tags: [{ zh: "化学热力学", en: "Chemical Thermodynamics" }, { zh: "吉布斯自由能", en: "Gibbs Free Energy" }, { zh: "化学平衡", en: "Chemical Equilibrium" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "reactions", stage: "university", status: "live", path: "chemistry/reactions/which-way-reactions-go/", created: "2026-11-18"
+  },
+  {
     slug: "why-batteries-hold-so-little",
     title: { zh: "电池为什么就是装不下更多电", en: "Why Batteries Just Can't Hold More Charge" },
     desc: { zh: "从半反应、法拉第常数和能斯特方程出发，一路算到电芯的能量密度、快充、热失控、衰老和成本，最后看 2026 年的前沿：每一步都有可以推动的模型。", en: "Starting from half-reactions, the Faraday constant and the Nernst equation, we work all the way through a cell's energy density, fast charging, thermal runaway, aging and cost, and end with the 2026 frontier: every step has a model you can push around." },
@@ -2244,6 +2258,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一次只写一个 token：切字、数次数、把词变成数、注意力、温度采样和训练。八个在页面里真正运行的小模型，从零训练，不联网。", en: "One token at a time: cutting text, counting pairs, turning words into numbers, attention, temperature sampling, and training. Eight small models run for real on this page, trained from scratch in your browser with no network access." },
     tags: [{ zh: "大语言模型", en: "Large Language Models" }, { zh: "自然语言处理", en: "Natural Language Processing" }, { zh: "生成式 AI", en: "Generative AI" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "ml", stage: "senior", status: "live", path: "computing/ml/how-a-chatbot-writes/", created: "2026-11-18"
+  },
+  {
+    slug: "noise-into-pictures",
+    title: { zh: "AI 是怎么把一团噪声变成一张图的", en: "How a Machine Turns Noise into a Picture" },
+    desc: { zh: "从“生成就是抽样”讲到扩散模型和流匹配：加噪、分数、去噪、DDPM 与 DDIM、概率流、流匹配与再拉直、无分类器引导、潜空间，以及截至 2026 年 11 月的前沿。每个模型都在页面里真的运行。", en: "From \"generating is sampling\" to diffusion and flow models: noising, the score, denoising, DDPM and DDIM, the probability-flow ODE, flow matching and reflow, classifier-free guidance, latent space, and the frontier as of November 2026. Every model really runs in the page." },
+    tags: [{ zh: "扩散模型", en: "Diffusion Models" }, { zh: "生成模型", en: "Generative Models" }, { zh: "流匹配", en: "Flow Matching" }, { zh: "AI 绘图", en: "AI Image Generation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/noise-into-pictures/", created: "2026-11-18"
   },
   {
     slug: "what-a-frontier-model-takes",
@@ -2517,6 +2538,27 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "抛硬币走路的人平均哪儿也不去，却离起点越来越远，距离按步数的平方根长。从这一条出发，讲方差为什么相加、爱因斯坦和佩兰怎样用花粉旁的小颗粒数出分子、股价的几何布朗运动和年化波动率 σ√T、真实指数在哪里不像随机游走，再到赌徒破产、期权定价和 AI 扩散模型。八个可以动手的模型，只讲数学和证据，不是投资建议。", en: "A walker who flips a coin for every step goes nowhere on average, yet drifts ever further from the start, by the square root of the number of steps. From that one fact: why variances add, how Einstein and Perrin counted molecules from jiggling grains, geometric Brownian motion and annualised volatility σ√T, where a real index stops looking like a random walk, and on to gambler's ruin, option pricing and AI diffusion models. Eight hands-on models; mathematics and evidence only, not investment advice." },
     tags: [{ zh: "概率与统计", en: "Probability & Statistics" }, { zh: "随机过程", en: "Stochastic Processes" }, { zh: "长文", en: "Long-form Essay" }],
     category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/random-walks/", created: "2026-11-25"
+  },
+  {
+    slug: "why-we-forget",
+    title: { zh: "背过的东西为什么会忘，怎样才记得住", en: "Why We Forget What We Studied, and What Makes It Stick" },
+    desc: { zh: "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。", en: "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up." },
+    tags: [{ zh: "记忆", en: "Memory" }, { zh: "学习方法", en: "Learning" }, { zh: "间隔重复", en: "Spaced Repetition" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-forget/", created: "2026-11-18"
+  },
+  {
+    slug: "how-electricity-reaches-you",
+    title: { zh: "按下开关的那一刻，电是从哪儿来的", en: "Where the Power Comes From the Instant You Flip the Switch" },
+    desc: { zh: "电线里不存电，每一秒发的电都要等于用的电。九个可以拖动的模型：转动惯量与频率、调速器、当一天调度员、高压输电、变压器、三相电、鸭子曲线、储能和大停电。", en: "Wires store no electricity, so every second the power generated must equal the power used. Nine models you can push: inertia and frequency, governors, a day as grid operator, high-voltage transmission, the transformer, three-phase power, the duck curve, storage and a blackout." },
+    tags: [{ zh: "电网", en: "Power Grid" }, { zh: "电网频率", en: "Grid Frequency" }, { zh: "可再生能源", en: "Renewable Energy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "energy", stage: "senior", status: "live", path: "tech/energy/how-electricity-reaches-you/", created: "2026-11-18"
+  },
+  {
+    slug: "how-much-a-wire-can-carry",
+    title: { zh: "一根线到底能传多少信息", en: "How Much a Wire Can Carry" },
+    desc: { zh: "香农算出了一根线、一段空气能传的比特上限，七十年后的编码已经离它不到一分贝。从熵、压缩、噪声信道到汉明码、里德–所罗门、LDPC、极化码、QAM 和多天线，每个算法都在页面里真跑。", en: "Shannon computed how many bits a wire or a stretch of air can carry; seventy years on, codes sit within a decibel of that limit. From entropy, compression and noisy channels to Hamming, Reed–Solomon, LDPC, polar codes, QAM and MIMO, every algorithm runs live in the page." },
+    tags: [{ zh: "信息论", en: "Information Theory" }, { zh: "纠错码", en: "Error-Correcting Codes" }, { zh: "无线通信", en: "Wireless Communication" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "networks", stage: "university", status: "live", path: "tech/networks/how-much-a-wire-can-carry/", created: "2026-11-18"
   },
   {
     slug: "why-chips-are-hard",

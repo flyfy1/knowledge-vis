@@ -575,6 +575,7 @@ window.ESSAY_COPY.en = {
   "site.bl.12": "<a href=\"../what-a-drive-is-made-of/\">What a Drive Is Made Of</a>: <a href=\"../what-a-drive-is-made-of/#ch7\">its chapter 7</a>",
   "site.bl.13": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>: <a href=\"../why-nvme-is-fast/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.14": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch10\">its chapter 10</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.15": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch8\">its chapter 8</a> → <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-sata-works/\">Why SATA Has Lasted Over Twenty Years</a>",
   "site.rel.2": "<a href=\"../storage-over-a-network/\">Drives Across a Wire</a>",
