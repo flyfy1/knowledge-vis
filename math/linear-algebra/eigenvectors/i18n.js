@@ -195,9 +195,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../calculus/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../../calculus/ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../geometry/conic-sections/\">圆锥曲线</a>：<a href=\"../../geometry/conic-sections/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.10": "<a href=\"../../geometry/pythagoras/\">勾股定理 · 一步一交互</a>：<a href=\"../../geometry/pythagoras/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../../../signal/control/kalman/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch12\">该文第 12 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
+    "site.bl.11": "<a href=\"../how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-much-is-in-a-table/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../how-much-is-in-a-table/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.13": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../../../signal/control/kalman/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch12\">该文第 12 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     docTitle: "Eigenvalues & Eigenvectors · The Directions a Matrix Won’t Turn · One Interaction per Step",
@@ -386,9 +387,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../calculus/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../../calculus/ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../geometry/conic-sections/\">Conic Sections</a>: <a href=\"../../geometry/conic-sections/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.10": "<a href=\"../../geometry/pythagoras/\">The Pythagorean Theorem · One Interaction at a Time</a>: <a href=\"../../geometry/pythagoras/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../linear-transform/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../../signal/control/kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../../../signal/control/kalman/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch12\">its chapter 12</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
+    "site.bl.11": "<a href=\"../how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-much-is-in-a-table/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../how-much-is-in-a-table/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../linear-transform/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.13": "<a href=\"../../../signal/control/kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../../../signal/control/kalman/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.14": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch12\">its chapter 12</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

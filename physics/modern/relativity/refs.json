@@ -30,6 +30,15 @@
    ]
   },
   {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-fusion-is-hard",
    "links": [
     {

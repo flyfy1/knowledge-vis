@@ -125,7 +125,8 @@ const chapters = [
   ['辛普森悖论', "Simpson's paradox", 'probability/everyday/numbers-lie/#c5'],
   ['为什么平均数会骗人', 'why is the average misleading', 'probability/everyday/numbers-lie/#c8'],
   ['幸存者偏差', 'survivorship bias', 'probability/everyday/numbers-lie/#c3'],
-  ['半衰期', 'half-life', 'biology/body/body-in-balance/#ch2'],
+  // The bare 半衰期 / half-life moved to how-a-reactor-stays-critical #ch1 (graph round 3, wave 2); the drug terms stay.
+  ['药物半衰期', 'drug half-life', 'biology/body/body-in-balance/#ch2'],
   ['吃药为什么要按时', 'why take medicine at regular times', 'biology/body/body-in-balance/#ch2'],
   ['发烧', 'fever', 'biology/body/body-in-balance/#ch5'],
   ['群体免疫', 'herd immunity', 'biology/body/body-in-balance/#ch9'],
@@ -986,6 +987,53 @@ chapters.push(
   ['QAM', 'quadrature amplitude modulation', WIRE + '#ch11'],
   ['MIMO', 'multiple antennas', WIRE + '#ch12'],
 );
+// Graph round 3, wave 2 (2026-12-02): how-we-know-what-causes-what, how-much-is-in-a-table, how-a-reactor-stays-critical,
+// how-a-solar-cell-works, why-housing-costs-so-much, how-small-choices-become-big-patterns (TASK-graph-r3 §4.C1, C2, C5,
+// C7, C9, C11). Moved aliases: RCT / 随机对照试验 / randomized controlled trial off simpsons-paradox and
+// vaccine-efficacy-relative-risk; 混杂因素 / confounder off simpsons-paradox; 双重差分 / difference in differences off
+// measuring-tariff-pass-through; the bare 半衰期 / half-life off drug-half-life-plateau.
+const CAUSE = 'probability/inference/how-we-know-what-causes-what/', TABLE = 'math/linear-algebra/how-much-is-in-a-table/',
+  REACT = 'physics/modern/how-a-reactor-stays-critical/', SOLAR = 'tech/energy/how-a-solar-cell-works/',
+  HOUSE = 'economics/markets/why-housing-costs-so-much/', NETS = 'society/networks/how-small-choices-become-big-patterns/';
+chapters.push(
+  ['混杂因素', 'confounder', CAUSE + '#ch1'],
+  ['因果推断', 'causal inference', CAUSE + '#ch1'],
+  ['随机对照试验', 'RCT', CAUSE + '#ch2'],
+  ['双重差分', 'difference in differences', CAUSE + '#ch3'],
+  ['工具变量', 'instrumental variable', CAUSE + '#ch4'],
+  ['断点回归', 'regression discontinuity', CAUSE + '#ch5'],
+  ['统计功效', 'replication crisis', CAUSE + '#ch6'],
+  ['合成控制', 'synthetic control', CAUSE + '#ch7'],
+  ['奇异值分解', 'singular value decomposition', TABLE + '#ch1'],
+  ['低秩近似', 'low-rank approximation', TABLE + '#ch2'],
+  ['主成分分析', 'PCA', TABLE + '#ch3'],
+  ['伪逆', 'pseudoinverse', TABLE + '#ch4'],
+  ['矩阵分解', 'matrix factorisation', TABLE + '#ch5'],
+  ['随机矩阵', 'Marchenko-Pastur distribution', TABLE + '#ch6'],
+  ['半衰期', 'half-life', REACT + '#ch1'],
+  ['核裂变', 'chain reaction', REACT + '#ch2'],
+  ['慢化剂', 'moderator', REACT + '#ch3'],
+  ['缓发中子', 'delayed neutrons', REACT + '#ch4'],
+  ['衰变热', 'decay heat', REACT + '#ch6'],
+  ['核废料', 'nuclear waste', REACT + '#ch7'],
+  ['小型模块化反应堆', 'SMR', REACT + '#ch8'],
+  ['太阳能电池', 'solar cell', SOLAR + '#ch1'],
+  ['肖克利–奎伊瑟极限', 'Shockley–Queisser limit', SOLAR + '#ch3'],
+  ['容量因子', 'capacity factor', SOLAR + '#ch5'],
+  ['叠层电池', 'perovskite solar cell', SOLAR + '#ch6'],
+  ['房价收入比', 'price-to-income ratio', HOUSE + '#ch1'],
+  ['住房供给弹性', 'housing supply elasticity', HOUSE + '#ch2'],
+  ['租售比', 'price-to-rent ratio', HOUSE + '#ch3'],
+  ['谢林隔离模型', 'Schelling segregation model', NETS + '#ch1'],
+  ['阈值模型', 'threshold model', NETS + '#ch2'],
+  ['六度分隔', 'small-world network', NETS + '#ch3'],
+  ['无标度网络', 'scale-free network', NETS + '#ch4'],
+  ['友谊悖论', 'friendship paradox', NETS + '#ch5'],
+);
+for (const [q, href] of [['相关不等于因果', 'probability/everyday/numbers-lie/#c5'], ['随机分配', 'probability/everyday/numbers-lie/#c5'], ['最小二乘', 'probability/statistics/regression-correlation/'], ['光伏为什么便宜', 'economics/growth/why-some-countries-got-rich/#ch7'], ['羊群效应', 'investment/basics/why-markets-go-mad/'], ['网络效应', 'economics/markets/why-a-few-firms-win/']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [q, href] of [['麦克斯韦分布', 'physics/thermal/kinetic-theory/'], ['汉明码', 'tech/devices/inside-a-phone/#ecc'], ['transformer', 'computing/ml/attention-mechanism/'], ['变压器', GRID + '#ch5']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);

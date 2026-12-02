@@ -475,6 +475,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../reactions/which-way-reactions-go/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../../../computing/ml/noise-into-pictures/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.4": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/quantum-basics/\">量子基础 · 可能性先于结果</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/atomic-structure/\">原子结构 · 质子数定它是谁</a>",

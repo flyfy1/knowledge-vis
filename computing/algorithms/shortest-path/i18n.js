@@ -101,7 +101,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "计算与智能",
-    "site.crumb.sub": "算法"
+    "site.crumb.sub": "算法",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -203,7 +205,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Computing & AI",
-    "site.crumb.sub": "Algorithms"
+    "site.crumb.sub": "Algorithms",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

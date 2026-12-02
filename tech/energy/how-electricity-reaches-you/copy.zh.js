@@ -421,6 +421,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>：<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">该文第 12 章</a>",
   "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>",
+  "site.bl.3": "<a href=\"../how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",

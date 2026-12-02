@@ -109,6 +109,11 @@
   },
   {
    "from": "ch5.p4",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p4",
    "to": "how-electricity-is-priced",
    "anchor": "ch2"
   },

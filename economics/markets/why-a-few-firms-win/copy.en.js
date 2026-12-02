@@ -593,6 +593,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../money/what-makes-a-stablecoin-stable/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../../public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../public-finance/where-taxes-fall/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.7": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",

@@ -79,7 +79,8 @@ const STR={
     "site.bl.3": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">该文第 2 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
     "site.bl.4": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">该文第 14 章</a>",
     "site.bl.5": "<a href=\"../../algebra/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../../algebra/simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.6": "<a href=\"../how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-much-is-in-a-table/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "2D Linear Maps · One Interaction at a Time",
@@ -159,7 +160,8 @@ const STR={
     "site.bl.3": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">its chapter 2</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
     "site.bl.4": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">its chapter 14</a>",
     "site.bl.5": "<a href=\"../../algebra/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>: <a href=\"../../algebra/simultaneous-equations/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.6": "<a href=\"../how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../how-much-is-in-a-table/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let lang=(typeof localStorage!=='undefined'&&localStorage.getItem('knowledge-lang'))||((navigator.language||'zh').toLowerCase().startsWith('zh')?'zh':'en');

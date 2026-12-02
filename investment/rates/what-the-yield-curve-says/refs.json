@@ -224,6 +224,15 @@
      "to": "ch5"
     }
    ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [

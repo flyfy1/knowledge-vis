@@ -31,10 +31,28 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "where-taxes-fall",
    "links": [
     {
      "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step3"
     }
    ]

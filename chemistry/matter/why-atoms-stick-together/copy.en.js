@@ -475,6 +475,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../reactions/which-way-reactions-go/#ch10\">its chapter 10</a> → <a href=\"#ch7\">this page chapter 7</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../../../computing/ml/noise-into-pictures/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.3": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/quantum-basics/\">Quantum Basics · Possibility Before Outcome</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/atomic-structure/\">Atomic Structure · The Proton Count Decides What It Is</a>",

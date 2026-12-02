@@ -598,5 +598,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../software/how-threejs-draws-a-scene/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../software/how-threejs-draws-a-scene/#ch14\">该文第 14 章</a>",
   "site.bl.4": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../how-thunderbolt-works/\">雷电接口是怎么工作的</a>：<a href=\"../how-thunderbolt-works/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.6": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>"
 };

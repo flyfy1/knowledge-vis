@@ -2979,28 +2979,28 @@
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
       "sourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
+      "previousSourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "probability/everyday/numbers-lie/index.html",
-      "originalSourceRevision": "3176f906c779ccf19f8f3d987a7ac77387f3b44c",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "originalSourceRevision": "3176f906c779ccf19f8f3d987a7ac77387f3b44c"
     },
     "body-in-balance": {
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
       "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "biology/body/body-in-balance/index.html",
-      "originalSourceRevision": "caa17d8341776b9d95680996ea8f26e3c6e5a990",
-      "previousSourceRevision": "caa17d8341776b9d95680996ea8f26e3c6e5a990"
+      "originalSourceRevision": "caa17d8341776b9d95680996ea8f26e3c6e5a990"
     },
     "inside-a-phone": {
       "developer": "Claude Code",
@@ -3077,14 +3077,14 @@
       "edition": "claude-code-how-vaccines-work-20261111",
       "kind": "original",
       "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：初次与二次免疫应答、防感染与防重症、疫苗效力、病例里的接种者比例、群体免疫所需接种率、保护消退与加强针",
         "en": "Whole essay written from scratch: primary and secondary immune responses, infection versus severe disease, vaccine efficacy, the vaccinated share of cases, the coverage needed for herd immunity, waning and boosters"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "biology/body/how-vaccines-work/index.html",
-      "originalSourceRevision": "b6c1c7f8c6d8cbd027ea8810071fcbab8decbaff",
-      "previousSourceRevision": "b6c1c7f8c6d8cbd027ea8810071fcbab8decbaff"
+      "originalSourceRevision": "b6c1c7f8c6d8cbd027ea8810071fcbab8decbaff"
     },
     "why-the-planet-warms": {
       "developer": "Claude Code",
@@ -3999,6 +3999,7 @@
       "edition": "claude-code-who-pays-a-tariff-20261202",
       "kind": "original",
       "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
         "en": "Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news"
@@ -4006,8 +4007,7 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
       "path": "economics/trade/who-pays-a-tariff/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default",
-      "previousSourceRevision": "c9b10aab3e6c94d215556fd2d6e3a709d54eb85c"
+      "thinking": "thinking default"
     },
     "how-much-risk-is-worth-taking": {
       "developer": "Claude Code",
@@ -4291,6 +4291,96 @@
       },
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-11 and finished and converted to the Markdown site template on 2026-12-02 by Claude Code (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (information theory re-derived, sources checked, English against Chinese), see the page BRIEF.md",
       "path": "tech/networks/how-much-a-wire-can-carry/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-we-know-what-causes-what": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-we-know-what-causes-what-20261202",
+      "kind": "original",
+      "sourceRevision": "70b690a88e027fb5819d69a0770e2896ad3e7328",
+      "previousSourceRevision": "70b690a88e027fb5819d69a0770e2896ad3e7328",
+      "scope": {
+        "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
+        "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (six models re-derived, SCORE, Protzko and Lee et al. sources opened, English against Chinese), see the page BRIEF.md",
+      "path": "probability/inference/how-we-know-what-causes-what/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-much-is-in-a-table": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-much-is-in-a-table-20261202",
+      "kind": "original",
+      "sourceRevision": "3e5626c0ae6880ef4fed19e000a5ad02783d73e3",
+      "previousSourceRevision": "3e5626c0ae6880ef4fed19e000a5ad02783d73e3",
+      "scope": {
+        "zh": "整篇长文从零编写：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸：最好的低秩近似；数据的主方向；方程比未知数多的时候；给一张填不满的表补空；噪声自己也有奇异值；前沿在哪：2026 年 12 月",
+        "en": "Whole essay written from scratch: Every Matrix Is a Rotation, a Stretch and a Rotation; Cut the Small Stretches: The Best Low-Rank Approximation; The Principal Directions of Data; When There Are More Equations Than Unknowns; Filling In a Table That Is Mostly Blank; Noise Has Singular Values Too; Where the Frontier Is: December 2026"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (maths of all seven models re-derived, seven sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "math/linear-algebra/how-much-is-in-a-table/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-a-reactor-stays-critical": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-reactor-stays-critical-20261202",
+      "kind": "original",
+      "sourceRevision": "2dae9c901a5b1497d63b94a0d6f867762366f614",
+      "previousSourceRevision": "2dae9c901a5b1497d63b94a0d6f867762366f614",
+      "scope": {
+        "zh": "整篇长文从零编写：不稳定的原子核：衰变与半衰期；一个中子换两三个：链式反应和 k；中子要先慢下来：慢化与截面；不到百分之一的缓发中子，是全部的操作余地；温度升高，反应自己变弱；停堆之后还在发热；乏燃料和废料的时间尺度；前沿在哪（2026 年 12 月）：小型堆、第四代堆、建设成本；收尾：看到核电新闻，问三件事",
+        "en": "Whole essay written from scratch: Unstable Nuclei: Decay and Half-Life; One Neutron In, Two or Three Out: The Chain Reaction and k; Neutrons Must Slow Down: Moderation and Cross Sections; Less Than One Per Cent of Neutrons Are Delayed, and They Give All the Room to Operate; Rising Temperature Weakens the Reaction by Itself; Still Hot After Shutdown; Spent Fuel and Waste: Time Scales; Where the Frontier Is (December 2026): SMRs, Generation IV and Construction Cost; Closing: Three Questions to Ask About Any Nuclear News"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (eight models re-derived, eight sources spot-checked, English against Chinese), see the page BRIEF.md",
+      "path": "physics/modern/how-a-reactor-stays-critical/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-a-solar-cell-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-solar-cell-works-20261202",
+      "kind": "original",
+      "sourceRevision": "a7ac6abae7523c09e82babb8341d59efe8de2ff7",
+      "previousSourceRevision": "a7ac6abae7523c09e82babb8341d59efe8de2ff7",
+      "scope": {
+        "zh": "整篇长文从零编写：光子把电子踢过带隙；结把电子和空穴分开：电流、电压和 I–V 曲线；带隙选大选小都亏：肖克利–奎伊瑟极限；从电池到组件到电站：损失一层层扣；一年发多少电：日照、倾角和容量因子；叠起来越过极限；前沿在哪（2026 年 12 月）：效率纪录、钙钛矿寿命、产业；收尾：看到光伏新闻，问三件事",
+        "en": "Whole essay written from scratch: Photons kick electrons across the band gap; The junction separates electrons and holes: current, voltage and the I–V curve; A gap that is too large or too small both lose: the Shockley–Queisser limit; From cell to module to plant: losses stack up layer by layer; How much electricity in a year: insolation, tilt and capacity factor; Stacking to get past the limit; The frontier (December 2026): efficiency records, perovskite lifetime, industry; Closing: when you see solar news, ask three questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (seven models re-derived, frontier sources spot-checked, English against Chinese), see the page BRIEF.md",
+      "path": "tech/energy/how-a-solar-cell-works/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-housing-costs-so-much": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-housing-costs-so-much-20261202",
+      "kind": "original",
+      "sourceRevision": "3ed45c6799f57f82fdf5e4ec1680ca30812c272c",
+      "previousSourceRevision": "3ed45c6799f57f82fdf5e4ec1680ca30812c272c",
+      "scope": {
+        "zh": "整篇长文从零编写：房价是地价加造价；供给能不能跟上；买和租怎么比：使用成本与租售比；利率和信贷怎样推房价；人口与结构：需求从哪来；房子同时是住处和资产；前沿在哪（2026 年 12 月）；读一条房价新闻时问的五件事",
+        "en": "Whole essay written from scratch: House price = land + construction; Can supply keep up?; Buying vs renting: user cost and the price-to-rent ratio; How interest rates and credit push house prices; Population and structure: where demand comes from; A house is both a home and an asset; Where the frontier lies (December 2026); Five questions to ask when reading a house-price story"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (six models re-derived, eight sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "economics/markets/why-housing-costs-so-much/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-small-choices-become-big-patterns": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
+      "kind": "original",
+      "sourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
+      "previousSourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
+      "scope": {
+        "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
+        "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (eight models re-derived over many seeds, sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "society/networks/how-small-choices-become-big-patterns/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
     }

@@ -1,9 +1,21 @@
 {
   "slug": "how-we-know-what-causes-what",
   "kind": "essay",
+  "category": "probability",
+  "subtopic": "inference",
+  "stage": "university",
+  "status": "live",
+  "path": "probability/inference/how-we-know-what-causes-what/",
+  "created": "2026-12-02",
+  "tags": [
+    { "zh": "因果推断", "en": "Causal Inference" },
+    { "zh": "计量经济学", "en": "Econometrics" },
+    { "zh": "实验设计", "en": "Experimental Design" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261202b",
+  "version": "20261202c",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。英文稿由 Claude（Haiku 5.5）译出；另一个 Claude Code 实例（claude-opus-5-5）于 2026-12-02 做了独立评审并修订了中英文。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); every number comes from the page's own models and is pinned by tests. The English text was translated by Claude (Haiku 5.5); another Claude Code instance (claude-opus-5-5) reviewed it independently on 2026-12-02 and revised both languages."

@@ -108,6 +108,15 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {
@@ -185,6 +194,15 @@
     {
      "from": "ch6",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
     }
    ]
   }

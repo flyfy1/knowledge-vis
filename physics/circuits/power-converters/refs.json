@@ -45,6 +45,27 @@
    ]
   },
   {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    },
+    {
+     "from": "ch4",
+     "to": "step4"
+    },
+    {
+     "from": "ch4",
+     "to": "step5"
+    },
+    {
+     "from": "ch4",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

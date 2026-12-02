@@ -1,6 +1,18 @@
 {
   "slug": "how-much-is-in-a-table",
   "kind": "essay",
+  "category": "math",
+  "subtopic": "linear-algebra",
+  "stage": "university",
+  "status": "live",
+  "path": "math/linear-algebra/how-much-is-in-a-table/",
+  "created": "2026-12-02",
+  "tags": [
+    { "zh": "线性代数", "en": "Linear Algebra" },
+    { "zh": "奇异值分解", "en": "SVD" },
+    { "zh": "主成分分析", "en": "PCA" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202",
+  "version": "20261202a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，交互模型和示意图同日完成（2026-12-02）。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template, with its interactive models and diagrams, on 2026-12-02."

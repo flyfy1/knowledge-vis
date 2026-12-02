@@ -42,6 +42,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

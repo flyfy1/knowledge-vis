@@ -146,7 +146,7 @@ const eq = (k, want) => { const v = B[k]; const s = typeof v === 'object' ? JSON
   const missing = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key app.js uses exists', missing.length === 0, missing.join());
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json has no status while a draft', !('status' in pj));
+  ok('page.json status live (registered)', pj.status === 'live');
   for (const [pre, ks] of Object.entries(pj.dynamicKeys)) for (const k of ks) ok(`dynamic key ${pre}.${k}`, Z[`${pre}.${k}`] != null);
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');

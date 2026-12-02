@@ -127,6 +127,23 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch10"
+    }
+   ]
   }
  ],
  "related": [

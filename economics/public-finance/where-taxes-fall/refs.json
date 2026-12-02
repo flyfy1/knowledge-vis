@@ -108,11 +108,45 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    },
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "can-a-country-go-bankrupt",
    "links": [
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch11"
+    },
+    {
+     "from": "ch7",
+     "to": "ch11"
     }
    ]
   }

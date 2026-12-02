@@ -19,11 +19,29 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "markov-chains",
    "links": [
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   }

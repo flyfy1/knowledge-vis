@@ -41,7 +41,7 @@
     { "id": "simpsons-paradox", "anchor": "#c5",
       "title": { "zh": "辛普森悖论与混杂因素", "en": "Simpson's paradox and confounding" },
       "desc": { "zh": "各组人员构成不同时，合计的结论可以和每一组的结论相反。", "en": "When groups are made up differently, the pooled result can point the opposite way from every group." },
-      "aliases": { "zh": ["辛普森悖论", "合并数据结论反转", "分组都更好合起来更差", "混杂因素", "相关不等于因果", "肾结石", "分开看都更好合起来更差", "合起来结论相反"], "en": ["Simpson's paradox", "reversal when pooling", "confounder", "lurking variable", "correlation is not causation", "kidney stone treatment", "combining data flips the result"] },
+      "aliases": { "zh": ["辛普森悖论", "合并数据结论反转", "分组都更好合起来更差", "相关不等于因果", "肾结石", "分开看都更好合起来更差", "合起来结论相反"], "en": ["Simpson's paradox", "reversal when pooling", "lurking variable", "correlation is not causation", "kidney stone treatment", "combining data flips the result"] },
       "relatedPages": ["regression-correlation"] },
     { "id": "base-rate-neglect", "anchor": "#c6",
       "title": { "zh": "忽视基础比率", "en": "Base-rate neglect" },

@@ -48,6 +48,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

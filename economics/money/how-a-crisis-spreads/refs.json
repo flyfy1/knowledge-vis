@@ -118,6 +118,19 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "what-makes-a-stablecoin-stable",
    "links": [
     {
@@ -167,6 +180,19 @@
     {
      "from": "ch11",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
     }
    ]
   },

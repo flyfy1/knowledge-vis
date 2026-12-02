@@ -52,6 +52,19 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": null,
+     "to": "step3"
+    },
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "binomial-normal",
    "links": [
     {

@@ -155,6 +155,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {
@@ -169,6 +178,19 @@
     {
      "from": "ch6",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch2",
+     "to": "ch9"
     }
    ]
   }

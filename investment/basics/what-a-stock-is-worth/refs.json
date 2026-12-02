@@ -170,6 +170,19 @@
  ],
  "backlinks": [
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    },
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {
@@ -254,6 +267,15 @@
     {
      "from": "ch5",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
     }
    ]
   },

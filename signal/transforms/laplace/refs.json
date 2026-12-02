@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "inverted-pendulum",
    "links": [
     {

@@ -260,6 +260,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [

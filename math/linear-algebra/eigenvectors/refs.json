@@ -106,6 +106,27 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch3",
+     "to": "step5"
+    },
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "linear-transform",
    "links": [
     {

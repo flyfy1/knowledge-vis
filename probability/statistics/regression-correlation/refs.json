@@ -49,6 +49,15 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {
@@ -58,6 +67,15 @@
     {
      "from": null,
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
     }
    ]
   }

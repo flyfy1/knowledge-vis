@@ -17,6 +17,19 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "bayes-updating",
    "links": [
     {

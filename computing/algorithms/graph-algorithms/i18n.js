@@ -73,7 +73,8 @@ const STR={
     "site.bl.1": "<a href=\"../pagerank/\">PageRank · 随机冲浪者最后停在哪</a>：<a href=\"../pagerank/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../shortest-path/\">最短路 · 从起点像洪水一样漫开</a>：<a href=\"../shortest-path/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../../software/how-git-stores-history/\">Git 如何存下全部历史</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../software/how-git-stores-history/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../software/how-git-stores-history/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../../economics/money/how-a-crisis-spreads/#ch7\">该文第 7 章</a>"
+    "site.bl.4": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../../economics/money/how-a-crisis-spreads/#ch7\">该文第 7 章</a>",
+    "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -147,7 +148,8 @@ const STR={
     "site.bl.1": "<a href=\"../pagerank/\">PageRank · Where the Random Surfer Ends Up</a>: <a href=\"../pagerank/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../shortest-path/\">Shortest Path · Flooding Out From the Start</a>: <a href=\"../shortest-path/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../../software/how-git-stores-history/\">How Git Stores All History</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../software/how-git-stores-history/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../software/how-git-stores-history/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch7\">its chapter 7</a>"
+    "site.bl.4": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch7\">its chapter 7</a>",
+    "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 const STORE=typeof localStorage!=='undefined'?localStorage:null;

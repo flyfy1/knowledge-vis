@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1134,
-    "edges": 2013,
+    "nodes": 1177,
+    "edges": 2199,
     "trails": 14,
     "questions": 124,
-    "fragments": 263
+    "fragments": 269
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -1324,6 +1324,423 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "radioactive-decay-half-life",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "radioactive-decay-half-life",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "radioactive-decay-half-life",
+      "page": "quantum-tunneling",
+      "taughtBy": [
+        "quantum-tunneling"
+      ]
+    },
+    {
+      "concept": "radioactive-decay-half-life",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "radioactive-decay-half-life",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "fission-chain-reaction-k",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "neutron-moderation-cross-section",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "delayed-neutrons-reactor-control",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "negative-temperature-coefficient",
+      "page": "laplace",
+      "taughtBy": [
+        "laplace",
+        "poles"
+      ]
+    },
+    {
+      "concept": "negative-temperature-coefficient",
+      "page": "step-response",
+      "taughtBy": [
+        "step-response"
+      ]
+    },
+    {
+      "concept": "negative-temperature-coefficient",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "negative-temperature-coefficient",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "decay-heat",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "fission-frontier",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "fission-frontier",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "fission-frontier",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "photoelectric-effect",
+      "taughtBy": [
+        "photoelectric-effect"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "photovoltaic-effect",
+      "page": "why-chips-are-hard",
+      "taughtBy": [
+        "semiconductor-doping",
+        "pn-junction",
+        "mosfet-subthreshold-swing",
+        "dennard-scaling",
+        "optical-lithography-resolution",
+        "euv-lithography",
+        "process-node-density",
+        "finfet-gaa",
+        "interconnect-rc-delay",
+        "die-yield-cost",
+        "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "solar-cell-iv-curve",
+      "page": "ohms-law",
+      "taughtBy": [
+        "ohms-law"
+      ]
+    },
+    {
+      "concept": "shockley-queisser-limit",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "shockley-queisser-limit",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "module-system-losses",
+      "page": "series-parallel",
+      "taughtBy": [
+        "series-parallel"
+      ]
+    },
+    {
+      "concept": "module-system-losses",
+      "page": "power-converters",
+      "taughtBy": [
+        "boost",
+        "buck",
+        "capacitor",
+        "inductor",
+        "power",
+        "pwm",
+        "switch-diode"
+      ]
+    },
+    {
+      "concept": "module-system-losses",
+      "page": "ohms-law",
+      "taughtBy": [
+        "ohms-law"
+      ]
+    },
+    {
+      "concept": "module-system-losses",
+      "page": "why-chips-are-hard",
+      "taughtBy": [
+        "semiconductor-doping",
+        "pn-junction",
+        "mosfet-subthreshold-swing",
+        "dennard-scaling",
+        "optical-lithography-resolution",
+        "euv-lithography",
+        "process-node-density",
+        "finfet-gaa",
+        "interconnect-rc-delay",
+        "die-yield-cost",
+        "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "capacity-factor-insolation",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "capacity-factor-insolation",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "capacity-factor-insolation",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "pv-frontier",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "pv-frontier",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "pv-frontier",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
       ]
     },
     {
@@ -2860,6 +3277,168 @@
       ]
     },
     {
+      "concept": "svd-geometry",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "svd-geometry",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "low-rank-approximation",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "low-rank-approximation",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "pca-principal-components",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "pca-principal-components",
+      "page": "what-the-yield-curve-says",
+      "taughtBy": [
+        "curve-builder-observational-equivalence",
+        "holding-period-return-rolldown",
+        "term-premium-acm-kim-wright",
+        "immunisation-barbell-bullet",
+        "level-slope-curvature",
+        "inversion-decomposition",
+        "credit-spread-triangle",
+        "junk-bonds-default-clustering",
+        "yield-curve-2022-2026"
+      ]
+    },
+    {
+      "concept": "pca-principal-components",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
+      ]
+    },
+    {
+      "concept": "least-squares-pseudoinverse",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "least-squares-pseudoinverse",
+      "page": "pythagoras",
+      "taughtBy": [
+        "pythagorean-theorem"
+      ]
+    },
+    {
+      "concept": "least-squares-pseudoinverse",
+      "page": "kalman",
+      "taughtBy": [
+        "kalman"
+      ]
+    },
+    {
+      "concept": "random-matrix-noise-floor",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "random-matrix-noise-floor",
+      "page": "diversification",
+      "taughtBy": [
+        "diversification"
+      ]
+    },
+    {
+      "concept": "low-rank-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "low-rank-frontier",
+      "page": "how-hybrid-attention-remembers",
+      "taughtBy": [
+        "kv-cache-vs-fixed-state",
+        "linear-attention-associativity",
+        "fast-weight-capacity",
+        "delta-rule-memory-update",
+        "gated-deltanet-forgetting",
+        "chunkwise-ssd-parallelism",
+        "hybrid-ratio-exact-recall",
+        "hybrid-decode-roofline",
+        "hybrid-attention-frontier-2026"
+      ]
+    },
+    {
       "concept": "mean-variance-efficient-frontier",
       "page": "diversification",
       "taughtBy": [
@@ -3548,6 +4127,266 @@
       ]
     },
     {
+      "concept": "schelling-segregation",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "schelling-segregation",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "schelling-segregation",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "threshold-cascade",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "threshold-cascade",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "threshold-cascade",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "threshold-cascade",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "threshold-cascade",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "small-world-network",
+      "page": "shortest-path",
+      "taughtBy": [
+        "shortest-path"
+      ]
+    },
+    {
+      "concept": "small-world-network",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "preferential-attachment-hubs",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "preferential-attachment-hubs",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "preferential-attachment-hubs",
+      "page": "pagerank",
+      "taughtBy": [
+        "pagerank"
+      ]
+    },
+    {
+      "concept": "preferential-attachment-hubs",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "friendship-paradox",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "friendship-paradox",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "network-contagion-threshold",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "network-contagion-threshold",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "network-contagion-threshold",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "network-contagion-threshold",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "collective-behaviour-frontier",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "collective-behaviour-frontier",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
       "concept": "koji-making-heat",
       "page": "enzymes",
       "taughtBy": [
@@ -4213,6 +5052,176 @@
       "taughtBy": [
         "positive-predictive-value",
         "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "confounding-causal-diagram",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "confounding-causal-diagram",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "randomised-controlled-trial",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "randomised-controlled-trial",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "randomised-controlled-trial",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "difference-in-differences",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "difference-in-differences",
+      "page": "who-pays-a-tariff",
+      "taughtBy": [
+        "tariff-incidence-pass-through",
+        "tariff-welfare-accounting",
+        "saving-investment-current-account",
+        "tariff-offsets-currency-retaliation-diversion",
+        "export-controls-chokepoints",
+        "measuring-tariff-pass-through",
+        "tariff-evidence-frontier-2026"
+      ]
+    },
+    {
+      "concept": "instrumental-variables",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "instrumental-variables",
+      "page": "what-makes-prices-rise",
+      "taughtBy": [
+        "aggregate-demand-supply-shocks",
+        "phillips-curve-slope-evidence",
+        "inflation-expectations-anchoring",
+        "wage-price-spiral-disinflation",
+        "deflation-debt-deflation",
+        "hyperinflation-seigniorage",
+        "inflation-decomposition-2021-2026"
+      ]
+    },
+    {
+      "concept": "regression-discontinuity",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "statistical-power-replication",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "statistical-power-replication",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "statistical-power-replication",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "causal-inference-frontier",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "causal-inference-frontier",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
       ]
     },
     {
@@ -8112,6 +9121,230 @@
       ]
     },
     {
+      "concept": "land-value-location-rent",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "land-value-location-rent",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "housing-supply-elasticity",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "housing-supply-elasticity",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "housing-supply-elasticity",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "user-cost-price-to-rent",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "user-cost-price-to-rent",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "user-cost-price-to-rent",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "mortgage-credit-house-prices",
+      "page": "where-a-mortgage-payment-goes",
+      "taughtBy": [
+        "nominal-vs-effective-rate",
+        "annuity-payment-formula",
+        "amortisation-schedule",
+        "equal-principal-vs-equal-payment",
+        "mortgage-prepayment",
+        "floating-rate-reset",
+        "apr-irr-flat-fee",
+        "inflation-opportunity-cost-loan",
+        "reading-a-loan-contract"
+      ]
+    },
+    {
+      "concept": "mortgage-credit-house-prices",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "mortgage-credit-house-prices",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "housing-demand-demographics",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "housing-wealth-collateral",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "housing-wealth-collateral",
+      "page": "why-recessions-happen",
+      "taughtBy": [
+        "paradox-of-thrift",
+        "accelerator-principle",
+        "multiplier-accelerator-cycle",
+        "inventory-bullwhip-cycle",
+        "balance-sheet-recession",
+        "automatic-stabilisers-countercyclical-policy",
+        "leading-indicators-forecasting-record",
+        "recession-calls-2020s"
+      ]
+    },
+    {
+      "concept": "housing-wealth-collateral",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "housing-frontier",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
       "concept": "bubbles-limits-to-arbitrage",
       "page": "what-a-stock-is-worth",
       "taughtBy": [
@@ -8948,43 +10181,43 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2470603,
+  "sizeBytes": 2648757,
   "questionsBytes": 173006,
-  "combinedBytes": 2643609,
-  "indexBytes": 130531,
+  "combinedBytes": 2821763,
+  "indexBytes": 136608,
   "chunkBytes": {
-    "math.nodes": 51475,
-    "math.edges": 141274,
+    "math.nodes": 58137,
+    "math.edges": 164237,
     "math.questions": 36438,
     "waves.nodes": 65353,
-    "waves.edges": 122138,
+    "waves.edges": 125302,
     "waves.questions": 24627,
-    "circuits.nodes": 24103,
-    "circuits.edges": 52988,
+    "circuits.nodes": 31833,
+    "circuits.edges": 79605,
     "circuits.questions": 12351,
     "systems.nodes": 21522,
-    "systems.edges": 76052,
+    "systems.edges": 79150,
     "systems.questions": 21577,
-    "measurement.nodes": 39996,
-    "measurement.edges": 125270,
+    "measurement.nodes": 46144,
+    "measurement.edges": 149191,
     "measurement.questions": 30126,
     "matter.nodes": 61665,
-    "matter.edges": 82059,
+    "matter.edges": 84465,
     "matter.questions": 7898,
-    "life.nodes": 32674,
-    "life.edges": 40656,
+    "life.nodes": 32599,
+    "life.edges": 46232,
     "life.questions": 2806,
     "earth.nodes": 31774,
-    "earth.edges": 42875,
+    "earth.edges": 44674,
     "earth.questions": 6822,
     "computing.nodes": 398224,
-    "computing.edges": 400482,
+    "computing.edges": 405108,
     "computing.questions": 2766,
-    "society.nodes": 209969,
-    "society.edges": 326347,
+    "society.nodes": 223811,
+    "society.edges": 375395,
     "society.questions": 3743,
-    "tech.nodes": 31549,
-    "tech.edges": 64623,
+    "tech.nodes": 38315,
+    "tech.edges": 86171,
     "trails": 16459,
     "question-list": 28915
   }

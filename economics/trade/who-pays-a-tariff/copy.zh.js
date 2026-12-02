@@ -413,6 +413,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../markets/why-a-few-firms-win/#ch1\">该文第 1 章</a> → <a href=\"#elasticity\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../money/what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../../money/what-sets-an-exchange-rate/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../money/what-sets-an-exchange-rate/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.4": "<a href=\"../../public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../public-finance/where-taxes-fall/#ch2\">该文第 2 章</a> → <a href=\"#elasticity\">本页第 1 章</a>、<a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../public-finance/where-taxes-fall/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",

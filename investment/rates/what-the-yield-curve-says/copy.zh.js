@@ -472,6 +472,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.8": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：→ <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>"
 };

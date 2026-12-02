@@ -412,6 +412,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch3\">its chapter 3</a>",
   "site.bl.5": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch12\">its chapter 12</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../money/where-money-comes-from/\">Where Money Comes From</a>",
   "site.rel.2": "<a href=\"../../money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",

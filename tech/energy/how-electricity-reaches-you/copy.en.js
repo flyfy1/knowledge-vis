@@ -421,6 +421,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">its chapter 12</a>",
   "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>",
+  "site.bl.3": "<a href=\"../how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",

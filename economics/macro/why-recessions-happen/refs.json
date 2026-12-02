@@ -154,6 +154,15 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "can-a-country-go-bankrupt",
    "links": [
     {

@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

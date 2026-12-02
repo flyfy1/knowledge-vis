@@ -8,7 +8,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202b",
+  "version": "20261202c",
   "provenanceNote": {
     "zh": "本文中文由 Claude Code（claude-opus-5-5）于 2026-11-11 从零编写；英文以 Antigravity（gemini-4-hydrogen）的译本为底稿；2026-11-25 由另一个 Claude Code（claude-opus-5-5）会话转成 Markdown 站点模板、更正数字和来源、补写示意图并改写了改动处的英文；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（与线上版逐项对照、重算模型、核对第 12 章来源）。",
     "en": "The Chinese text was written from scratch with Claude Code (claude-opus-5-5) on 2026-11-11; the English started from a translation by Antigravity (gemini-4-hydrogen); on 2026-11-25 a separate Claude Code (claude-opus-5-5) session converted it to the Markdown site template, corrected figures and sources, added the diagrams and rewrote the English wherever it changed the text; independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (checked against the live version, models re-derived, chapter 12 sources checked)."

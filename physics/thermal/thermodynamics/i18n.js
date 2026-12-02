@@ -80,8 +80,9 @@ const STR = {
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/electric-fields/\">电场 · 看不见的力画成图</a>：<a href=\"../../electromagnetism/electric-fields/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.4": "<a href=\"../../modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -162,8 +163,9 @@ const STR = {
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/electric-fields/\">Electric Fields · Drawing an Invisible Force</a>: <a href=\"../../electromagnetism/electric-fields/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../kinetic-theory/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.4": "<a href=\"../../modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../kinetic-theory/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 function getLang() { try { const x = localStorage.getItem('knowledge-lang'); if (x && STR[x]) return x; } catch (_) {} return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'; }

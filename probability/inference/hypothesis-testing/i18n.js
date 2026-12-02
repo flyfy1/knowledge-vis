@@ -107,8 +107,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch4\">该文第 4 章</a>",
     "site.bl.4": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
+    "site.bl.6": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -216,8 +217,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch4\">its chapter 4</a>",
     "site.bl.4": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
+    "site.bl.6": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';

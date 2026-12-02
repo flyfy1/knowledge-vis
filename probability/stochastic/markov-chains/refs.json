@@ -42,6 +42,15 @@
      "to": "step5"
     }
    ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

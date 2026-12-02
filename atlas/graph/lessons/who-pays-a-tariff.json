@@ -238,12 +238,10 @@
       "aliases": {
         "zh": [
           "关税转嫁率",
-          "双重差分",
           "关税转嫁到消费者了吗"
         ],
         "en": [
           "measuring tariff pass-through",
-          "difference in differences",
           "did tariffs pass through to consumers"
         ]
       }

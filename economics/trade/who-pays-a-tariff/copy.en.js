@@ -413,6 +413,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../markets/why-a-few-firms-win/#ch1\">its chapter 1</a> → <a href=\"#elasticity\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../../money/what-sets-an-exchange-rate/\">What Sets an Exchange Rate</a>: <a href=\"../../money/what-sets-an-exchange-rate/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../../money/what-sets-an-exchange-rate/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.4": "<a href=\"../../public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../public-finance/where-taxes-fall/#ch2\">its chapter 2</a> → <a href=\"#elasticity\">this page chapter 1</a>, <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../public-finance/where-taxes-fall/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",

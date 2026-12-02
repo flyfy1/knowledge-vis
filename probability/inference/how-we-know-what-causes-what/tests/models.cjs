@@ -166,10 +166,14 @@ const eq = (name, key, want) => ok(name, B[key] === want, `${key} = ${B[key]}, e
   const idx = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   ok('every registry anchor is a chapter', reg.concepts.every(c => /^#ch\d+$/.test(c.anchor) && idx.includes(`id="${c.anchor.slice(1)}"`)));
   ok('seven concepts, the closing chapter is not one', reg.concepts.length === 7 && !reg.concepts.some(c => c.anchor === '#ch8'));
-  const banned = ['相关不等于因果', 'RCT', 'confounder', '混杂因素', '随机对照试验', '双重差分', 'difference in differences', 'random assignment'];
+  // At registration (graph round 3, wave 2) RCT, confounder, 混杂因素, 随机对照试验 and 双重差分 / difference in
+  // differences moved here; 相关不等于因果 and random assignment stay on simpsons-paradox.
+  const banned = ['相关不等于因果', 'random assignment', '随机分配'];
   const all = reg.concepts.flatMap(c => [...c.aliases.zh, ...c.aliases.en].map(a => a.toLowerCase()));
   ok('no alias reserved for another page', banned.every(b => !all.includes(b.toLowerCase())), banned.filter(b => all.includes(b.toLowerCase())).join());
-  ok('page.json has no status while a draft', !('status' in PJ));
+  const moved = { 'confounding-causal-diagram': ['混杂因素', 'confounder'], 'randomised-controlled-trial': ['随机对照试验', 'RCT', 'randomized controlled trial'], 'difference-in-differences': ['双重差分', 'difference in differences'] };
+  ok('moved aliases sit on their chapters', Object.entries(moved).every(([id, as]) => { const c = reg.concepts.find(x => x.id === id); return c && as.every(a => [...c.aliases.zh, ...c.aliases.en].includes(a)); }));
+  ok('page.json status live (registered)', PJ.status === 'live');
 }
 
 console.log(`${n - fails}/${n} checks passed`);

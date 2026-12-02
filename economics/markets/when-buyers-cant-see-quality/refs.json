@@ -143,6 +143,15 @@
    ]
   },
   {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {

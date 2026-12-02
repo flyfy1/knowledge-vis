@@ -28,6 +28,15 @@
    ]
   },
   {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

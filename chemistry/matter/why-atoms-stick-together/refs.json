@@ -133,6 +133,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
   }
  ],
  "related": [

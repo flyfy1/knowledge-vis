@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1317 linked page pairs · 795 covered by an atlas edge · 14 with no concept on one side · **508 to do**.
+1416 linked page pairs · 891 covered by an atlas edge · 14 with no concept on one side · **511 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1917,6 +1917,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
+## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
+
+- `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
+
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 
 - `what-travels-through-empty-space` → `magnets`
@@ -1986,6 +1990,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
 
+## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `how-we-know-what-causes-what` → `bayes-updating#step0`: ? → probability
+
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `random-walks#ch1` → `probability-distribution`
@@ -2052,6 +2060,10 @@ anchor; a link to the page top has no anchor).
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-we-forget#ch10` → `bandit-arms#step2`: ? → bandit-arms
+
+## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
+
+- `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
 

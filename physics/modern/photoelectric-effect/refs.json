@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-chips-are-hard",
    "links": [
     {

@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "shortest-path",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

@@ -93,6 +93,15 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "magnets",
    "links": [
     {

@@ -130,7 +130,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } }
   ],
   "society": [
-    { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } }
+    { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
+    { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } }
   ],
   "earth": [
     { id: "astronomy", name: { zh: "天文", en: "Astronomy" } },
@@ -250,6 +251,12 @@ window.KNOWLEDGE_ESSAYS = [
   "why-we-forget",
   "noise-into-pictures",
   "how-much-a-wire-can-carry",
+  "how-we-know-what-causes-what",
+  "how-much-is-in-a-table",
+  "how-a-reactor-stays-critical",
+  "how-a-solar-cell-works",
+  "why-housing-costs-so-much",
+  "how-small-choices-become-big-patterns",
   "scarcity-moves"
 ];
 
@@ -2421,6 +2428,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/why-a-few-firms-win/", created: "2026-11-11"
   },
   {
+    slug: "why-housing-costs-so-much",
+    title: { zh: "房价为什么这么贵", en: "Why Housing Costs So Much" },
+    desc: { zh: "盖一套房的成本在哪儿都差不多，为什么有的城市房价是收入的四倍，有的是二十倍？从“房价是地价加造价”讲起：单中心城市里离市中心越近地越贵，供给弹性决定同样的需求冲击变成房子还是变成价格，使用成本把房价和房租连起来，利率与首付给买家能出的价封顶，人口与城镇化决定每年要盖多少，房子作为抵押品让价格和信贷互相推，六个可以动手的模型，最后是放松管制、租金管制的新证据和 2020 年以来各国房价的走势。", en: "Building a home costs about the same everywhere, so why do homes cost four times income in some cities and twenty times in others? Starting from \"house price = land + construction\": in a monocentric city, land is dearer the closer it is to the centre; supply elasticity decides whether the same demand shock becomes more homes or higher prices; the user cost of housing ties prices to rents; interest rates and down payments cap what buyers can bid; population and urbanisation decide how much must be built each year; and housing as collateral lets prices and credit push each other. Six hands-on models, ending with the new evidence on zoning, rent control and house-price paths since 2020." },
+    tags: [{ zh: "住房经济学", en: "Housing Economics" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "房贷与信贷", en: "Mortgages & Credit" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/why-housing-costs-so-much/", created: "2026-12-02"
+  },
+  {
     slug: "how-a-crisis-spreads",
     title: { zh: "一家出事，为什么全市场一起缺钱", en: "Why the Whole Market Runs Short of Cash When One Firm Fails" },
     desc: { zh: "没有储户排队，挤兑怎么发生？回购和折扣率是什么？为什么大家会同时抛售，连美国国债也卖？从交易商的资产负债表出发，经过折扣率螺旋、杠杆目标、共同持仓、2022 年英国养老金的追保螺旋、Eisenberg–Noe 清算网络、明斯基的信贷周期和证券化的分层，走到 2020 年 3 月的“抢现金”和 2026 年的非银行金融。八个可以拖动的模型，八张示意图。", en: "No depositors queue, yet a run still happens. What are repo and haircuts? Why does everyone sell at once, even US Treasuries? Starting from a dealer's balance sheet, through the haircut spiral, leverage targets, common holdings, the 2022 UK pension margin spiral, the Eisenberg–Noe clearing network, Minsky's credit cycle and securitisation tranches, to the March 2020 dash for cash and non-bank finance in 2026. Eight models you can drag, eight diagrams." },
@@ -2519,6 +2533,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
   },
   {
+    slug: "how-much-is-in-a-table",
+    title: { zh: "一张大表里到底有多少信息", en: "How Much Is Really in a Big Table?" },
+    desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
+    tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
     slug: "what-travels-through-empty-space",
     title: { zh: "信号穿过真空的时候，到底是什么在传", en: "What Is Actually Travelling When a Signal Crosses Empty Space" },
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
@@ -2526,11 +2547,25 @@ window.KNOWLEDGE_PAGES = [
     category: "physics", subtopic: "electromagnetism", stage: "university", status: "live", path: "physics/electromagnetism/what-travels-through-empty-space/", created: "2026-11-18"
   },
   {
+    slug: "how-a-reactor-stays-critical",
+    title: { zh: "核反应堆怎么做到既不灭也不炸", en: "How a Reactor Stays Critical" },
+    desc: { zh: "链式反应每一代都在翻倍，反应堆凭什么能稳稳停在“正好一倍”？这篇从原子核的衰变与半衰期讲起：一个中子换两三个、中子为什么要先慢下来、不到百分之一的缓发中子怎样留出操作余地、温度系数为什么决定稳不稳、停堆后的衰变热和乏燃料的时间尺度，八个可以动手的模型，最后是小型堆、第四代堆和建设成本的前沿。", en: "A chain reaction can double every generation, so how does a reactor sit at exactly one for decades? Starting from radioactive decay and half-life: two or three neutrons per neutron, why neutrons must be slowed down, how delayed neutrons (under one per cent) give all the room for control, why the sign of the temperature coefficient decides stability, decay heat after shutdown and the time scales of spent fuel; eight hands-on models, ending at the frontier of small modular reactors, Generation IV designs and construction cost." },
+    tags: [{ zh: "核裂变", en: "Nuclear Fission" }, { zh: "核反应堆", en: "Nuclear Reactors" }, { zh: "放射性衰变", en: "Radioactive Decay" }, { zh: "核电", en: "Nuclear Power" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/how-a-reactor-stays-critical/", created: "2026-12-02"
+  },
+  {
     slug: "why-fusion-is-hard",
     title: { zh: "核聚变为什么总是“还要三十年”", en: "Why Fusion Is Always “Thirty Years Away”" },
     desc: { zh: "从原子质量、库仑势垒、隧穿和劳森判据，一路走到托卡马克、惯性约束、氚与中子，再到截至 2026 年的实验记录和 1976 年的经费规划：聚变为什么这么难，又为什么总是“还要三十年”。", en: "From atomic masses, the Coulomb barrier, tunnelling and the Lawson criterion, through tokamaks, inertial confinement, tritium and neutrons, to the experimental record as of 2026 and the 1976 funding plans: why fusion is so hard, and why it is always “thirty years away”." },
     tags: [{ zh: "核聚变", en: "Nuclear Fusion" }, { zh: "等离子体", en: "Plasma" }, { zh: "劳森判据", en: "Lawson Criterion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/why-fusion-is-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "how-we-know-what-causes-what",
+    title: { zh: "怎么知道是 A 导致了 B", en: "How Do We Know What Causes What?" },
+    desc: { zh: "吃早饭的孩子成绩好，是早饭的功劳吗？两件事总是一起出现，怎么判断是一个引起了另一个？这篇从因果图讲起：混杂、反向因果和选择，随机对照试验，双重差分，工具变量，断点回归，统计功效和可重复性危机，六个可以动手的模型，最后是合成控制、因果森林和 2026 年大规模重复研究的前沿。", en: "Do children who eat breakfast do better at school because of the breakfast? When two things always appear together, how can we tell that one causes the other? Starting from causal diagrams: confounding, reverse causation and selection, randomised trials, difference in differences, instrumental variables, regression discontinuity, statistical power and the replication crisis, with six hands-on models, ending at the frontier of synthetic control, causal forests and the large replication projects of 2026." },
+    tags: [{ zh: "因果推断", en: "Causal Inference" }, { zh: "计量经济学", en: "Econometrics" }, { zh: "实验设计", en: "Experimental Design" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/how-we-know-what-causes-what/", created: "2026-12-02"
   },
   {
     slug: "random-walks",
@@ -2545,6 +2580,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。", en: "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up." },
     tags: [{ zh: "记忆", en: "Memory" }, { zh: "学习方法", en: "Learning" }, { zh: "间隔重复", en: "Spaced Repetition" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-forget/", created: "2026-11-18"
+  },
+  {
+    slug: "how-small-choices-become-big-patterns",
+    title: { zh: "每个人只动一小步，为什么结果这么极端", en: "How Small Choices Become Big Patterns" },
+    desc: { zh: "没有人想要隔离、踩踏或一夜爆红，它们为什么还是发生？这篇从“每个人只看身边几个人”讲起：谢林隔离模型、格兰诺维特的阈值与雪崩、六度分隔的小世界、富者愈富长出的枢纽、你的朋友为什么比你朋友多、东西在网络上怎么传，八个可以动手的模型，最后是在几千万人身上做的社交网络实验。", en: "Nobody wants segregation, a stampede or an overnight hit, so why do they happen anyway? Starting from people who only look at the few people around them: Schelling's segregation model, Granovetter's thresholds and avalanches, the small world of six degrees, hubs grown by the rich getting richer, why your friends have more friends than you, and how things spread on a network, with eight hands-on models, ending with social-network experiments run on tens of millions of people." },
+    tags: [{ zh: "社会网络", en: "Social Networks" }, { zh: "集体行为", en: "Collective Behaviour" }, { zh: "传播与扩散", en: "Contagion & Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/how-small-choices-become-big-patterns/", created: "2026-12-02"
+  },
+  {
+    slug: "how-a-solar-cell-works",
+    title: { zh: "一块硅片怎么把阳光变成电", en: "How a Solar Cell Turns Light into Current" },
+    desc: { zh: "为什么单结硅电池的效率卡在三成上下，光伏电站的装机成本却十几年降了将近九成？这篇从光子把电子踢过带隙讲起：pn 结怎样把电子和空穴分开、I–V 曲线和最大功率点、带隙选大选小都亏的肖克利–奎伊瑟极限、从电池到组件到电站一层层扣掉的损失、一千瓦光伏板一年能发多少电，以及把两块电池叠起来越过极限。七个可以动手的模型，最后是效率纪录、钙钛矿寿命和产业现状的前沿。", en: "Why is a single-junction silicon cell stuck at around 30 per cent efficiency, while the installed cost of solar plants fell by almost 90 per cent in fourteen years? Starting from photons kicking electrons across the band gap: how a pn junction separates electrons and holes, the I–V curve and the maximum power point, the Shockley–Queisser limit that punishes both small and large gaps, the losses from cell to module to plant, how much a kilowatt of panels makes in a year, and stacking two cells to beat the limit; seven hands-on models, ending at the frontier of efficiency records, perovskite lifetime and the state of the industry." },
+    tags: [{ zh: "太阳能电池", en: "Solar Cells" }, { zh: "光伏", en: "Photovoltaics" }, { zh: "半导体", en: "Semiconductors" }, { zh: "能源", en: "Energy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "energy", stage: "university", status: "live", path: "tech/energy/how-a-solar-cell-works/", created: "2026-12-02"
   },
   {
     slug: "how-electricity-reaches-you",

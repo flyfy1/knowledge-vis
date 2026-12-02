@@ -25,8 +25,8 @@
       "title": { "zh": "混杂与因果图：相关从哪里来", "en": "Confounding and causal diagrams: where correlation comes from" },
       "desc": { "zh": "相关可能来自因果、反向因果、共同原因或选择；该控制共同原因，不能控制中间环节和共同结果。", "en": "A correlation can come from causation, reverse causation, a common cause or selection; control for common causes, never for mediators or common effects." },
       "aliases": {
-        "zh": ["因果推断", "因果图", "有向无环图", "后门准则", "反向因果", "对撞偏差", "伯克森悖论", "该控制哪些变量", "控制变量越多越好吗"],
-        "en": ["causal inference", "causal diagram", "causal DAG", "backdoor criterion", "reverse causation", "collider bias", "Berkson's paradox", "which variables to control for"]
+        "zh": ["因果推断", "因果图", "有向无环图", "后门准则", "反向因果", "对撞偏差", "伯克森悖论", "该控制哪些变量", "控制变量越多越好吗", "混杂因素"],
+        "en": ["causal inference", "causal diagram", "causal DAG", "backdoor criterion", "reverse causation", "collider bias", "Berkson's paradox", "which variables to control for", "confounder"]
       },
       "relatedPages": ["numbers-lie", "regression-correlation"]
     },
@@ -36,8 +36,8 @@
       "title": { "zh": "随机对照试验：为什么抛硬币分组管用", "en": "Randomised controlled trials: why a coin toss works" },
       "desc": { "zh": "随机分组让测到和测不到的差别都在两组间平均分开，偏差消失，只剩随人数按平方根缩小的运气。", "en": "Random assignment spreads measured and unmeasured differences evenly between groups, removing bias and leaving only chance, which shrinks with the square root of the sample size." },
       "aliases": {
-        "zh": ["随机分组", "随机化", "为什么要随机分组", "双盲试验", "意向性分析", "安慰剂对照", "自己选的分组为什么不行"],
-        "en": ["randomization", "why randomize", "double-blind trial", "intention to treat", "placebo-controlled trial", "selection into treatment"]
+        "zh": ["随机分组", "随机化", "为什么要随机分组", "双盲试验", "意向性分析", "安慰剂对照", "自己选的分组为什么不行", "随机对照试验"],
+        "en": ["randomization", "why randomize", "double-blind trial", "intention to treat", "placebo-controlled trial", "selection into treatment", "randomized controlled trial", "RCT"]
       },
       "relatedPages": ["how-vaccines-work", "statistical-inference", "bandit-arms"]
     },
@@ -47,8 +47,8 @@
       "title": { "zh": "双重差分：前后对比加对照组", "en": "Difference in differences: before and after, against a control group" },
       "desc": { "zh": "用对照组的前后变化扣掉政策组的前后变化，同时去掉共同趋势和两组的原有差别；前提是平行趋势。", "en": "Subtract the control group's change from the treated group's change to remove both the common trend and the groups' baseline gap; it rests on parallel trends." },
       "aliases": {
-        "zh": ["平行趋势", "事件研究图", "前后对比加对照组", "卡德和克鲁格", "新泽西最低工资研究", "自然实验"],
-        "en": ["DiD estimator", "parallel trends", "event study", "natural experiment", "Card and Krueger", "New Jersey minimum wage study"]
+        "zh": ["平行趋势", "事件研究图", "前后对比加对照组", "卡德和克鲁格", "新泽西最低工资研究", "自然实验", "双重差分"],
+        "en": ["DiD estimator", "parallel trends", "event study", "natural experiment", "Card and Krueger", "New Jersey minimum wage study", "difference in differences"]
       },
       "relatedPages": ["where-wages-come-from", "who-pays-a-tariff"]
     },

@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "why-fusion-is-hard",
    "links": [
     {
@@ -31,6 +40,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-solar-cell-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step4"
     }
    ]
   },

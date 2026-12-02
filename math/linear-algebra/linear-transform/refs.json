@@ -63,6 +63,27 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch1",
+     "to": "step0"
+    },
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "vectors",
    "links": [
     {

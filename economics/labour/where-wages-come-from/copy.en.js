@@ -360,6 +360,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Labour",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../public-finance/where-taxes-fall/#ch9\">its chapter 9</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",

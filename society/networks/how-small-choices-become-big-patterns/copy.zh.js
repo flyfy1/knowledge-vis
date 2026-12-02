@@ -276,6 +276,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "社会与公共选择",
+  "site.crumb.sub": "网络与集体行为",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">外部性与公地悲剧 · 账记在谁头上</a>",
   "site.rel.2": "<a href=\"../../civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",

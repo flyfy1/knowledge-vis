@@ -42,6 +42,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

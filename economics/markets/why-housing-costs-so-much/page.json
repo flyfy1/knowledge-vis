@@ -1,6 +1,7 @@
 {
   "slug": "why-housing-costs-so-much",
   "kind": "essay",
+  "status": "live",
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261202b",
   "category": "economics",
   "subtopic": "markets",
   "stage": "university",

@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {

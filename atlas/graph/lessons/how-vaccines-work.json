@@ -179,7 +179,6 @@
           "保护率",
           "相对风险降低",
           "需要接种人数",
-          "随机对照试验",
           "置信区间"
         ],
         "en": [
@@ -187,7 +186,6 @@
           "what does 95% effective mean",
           "relative risk reduction",
           "number needed to vaccinate",
-          "randomized controlled trial",
           "confidence interval",
           "efficacy vs effectiveness"
         ]

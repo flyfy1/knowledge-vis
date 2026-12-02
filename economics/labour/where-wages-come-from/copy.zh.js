@@ -360,6 +360,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "劳动",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../public-finance/where-taxes-fall/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",

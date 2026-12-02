@@ -85,6 +85,15 @@
    ]
   },
   {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-much-a-wire-can-carry",
    "links": [
     {

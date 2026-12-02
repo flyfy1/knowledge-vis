@@ -598,5 +598,6 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../software/how-threejs-draws-a-scene/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../software/how-threejs-draws-a-scene/#ch14\">its chapter 14</a>",
   "site.bl.4": "<a href=\"../how-a-gpu-computes/\">How a GPU Computes</a>: <a href=\"../how-a-gpu-computes/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../how-thunderbolt-works/\">How Thunderbolt Works</a>: <a href=\"../how-thunderbolt-works/#ch6\">its chapter 6</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>"
+  "site.bl.6": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.7": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>"
 };

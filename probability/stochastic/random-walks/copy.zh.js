@@ -290,6 +290,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",

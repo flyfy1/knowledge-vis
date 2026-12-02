@@ -276,6 +276,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Society & Collective Choice",
+  "site.crumb.sub": "Networks & Collective Behaviour",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">Externalities & the Tragedy of the Commons · Who Pays the Bill</a>",
   "site.rel.2": "<a href=\"../../civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>",

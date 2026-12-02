@@ -593,6 +593,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../money/what-makes-a-stablecoin-stable/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../public-finance/where-taxes-fall/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.7": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",

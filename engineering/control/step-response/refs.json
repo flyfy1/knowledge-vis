@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

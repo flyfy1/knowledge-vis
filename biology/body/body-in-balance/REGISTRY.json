@@ -29,7 +29,7 @@
       "id": "drug-half-life-plateau",
       "title": { "zh": "半衰期与给药平台", "en": "Half-life and the dosing plateau" },
       "desc": { "zh": "按时服药，体内药量约五个半衰期后到平台；漏服与补双倍各有什么后果。", "en": "Regular doses climb to a plateau in about five half-lives; what a missed dose or a double dose does." },
-      "aliases": { "zh": ["半衰期", "药物半衰期", "为什么每8小时吃一次药", "漏服了要不要补", "稳态血药浓度", "药为什么要吃几天才见效", "按时吃药", "吃药为什么要按时"], "en": ["half-life", "drug half-life", "steady state concentration", "why take every 8 hours", "missed dose double up", "why does medicine take days to work", "take medicine at regular times"] },
+      "aliases": { "zh": ["药物半衰期", "为什么每8小时吃一次药", "漏服了要不要补", "稳态血药浓度", "药为什么要吃几天才见效", "按时吃药", "吃药为什么要按时"], "en": ["drug half-life", "steady state concentration", "why take every 8 hours", "missed dose double up", "why does medicine take days to work", "take medicine at regular times"] },
       "anchor": "#ch2",
       "relatedPages": ["exponents-logarithms"]
     },

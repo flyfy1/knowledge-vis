@@ -3901,7 +3901,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-292 个页面拥有 1131 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+298 个页面拥有 1174 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6747,6 +6747,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 测量市场势力与反垄断的几派立场 / Measuring market power and the antitrust schools | `economics/markets/why-a-few-firms-win/#ch11` |
 | AI 产业链的市场结构与各地反垄断 / Market structure of the AI stack and antitrust worldwide | `economics/markets/why-a-few-firms-win/#ch12` |
 
+### 房价为什么这么贵 / Why Housing Costs So Much
+
+`economics/markets/why-housing-costs-so-much/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 房价是地价加造价：区位与竞租曲线 / House price = land + construction: location and the bid-rent curve | `economics/markets/why-housing-costs-so-much/#ch1` |
+| 住房供给弹性与规划管制 / Housing supply elasticity and zoning | `economics/markets/why-housing-costs-so-much/#ch2` |
+| 住房使用成本与租售比 / The user cost of housing and the price-to-rent ratio | `economics/markets/why-housing-costs-so-much/#ch3` |
+| 月供上限、首付与信贷推房价 / Payment caps, down payments and credit-driven prices | `economics/markets/why-housing-costs-so-much/#ch4` |
+| 人口、城镇化与住房建设量 / Population, urbanisation and how much gets built | `economics/markets/why-housing-costs-so-much/#ch5` |
+| 房子作为资产与抵押品：价格与信贷的回路 / Housing as asset and collateral: the price–credit loop | `economics/markets/why-housing-costs-so-much/#ch6` |
+| 住房前沿（2026 年 12 月） / The housing frontier (December 2026) | `economics/markets/why-housing-costs-so-much/#ch7` |
+
 ### 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
 
 `economics/money/how-a-crisis-spreads/` · essay
@@ -6962,6 +6976,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | `investment/rates/what-the-yield-curve-says/#ch11` |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | `investment/rates/what-the-yield-curve-says/#ch12` |
 
+### 一张大表里到底有多少信息 / How Much Is Really in a Big Table?
+
+`math/linear-algebra/how-much-is-in-a-table/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 奇异值分解：旋转、拉伸、再旋转 / The SVD: rotate, stretch, rotate | `math/linear-algebra/how-much-is-in-a-table/#ch1` |
+| 低秩近似与埃卡特–杨定理 / Low-rank approximation and Eckart–Young | `math/linear-algebra/how-much-is-in-a-table/#ch2` |
+| 主成分分析：数据的主方向 / PCA: the main directions of data | `math/linear-algebra/how-much-is-in-a-table/#ch3` |
+| 最小二乘的几何与伪逆 / The geometry of least squares and the pseudoinverse | `math/linear-algebra/how-much-is-in-a-table/#ch4` |
+| 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | `math/linear-algebra/how-much-is-in-a-table/#ch5` |
+| 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | `math/linear-algebra/how-much-is-in-a-table/#ch6` |
+| 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | `math/linear-algebra/how-much-is-in-a-table/#ch7` |
+
 ### 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 `physics/electromagnetism/what-travels-through-empty-space/` · essay
@@ -6981,6 +7009,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 衍射极限、瑞利判据与相控阵 / The diffraction limit, the Rayleigh criterion and phased arrays | `physics/electromagnetism/what-travels-through-empty-space/#ch11` |
 | 电磁波技术的前沿（2026 年 11 月） / The frontier of electromagnetic-wave technology (November 2026) | `physics/electromagnetism/what-travels-through-empty-space/#ch12` |
 
+### 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+`physics/modern/how-a-reactor-stays-critical/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 放射性衰变与半衰期 / Radioactive decay and half-life | `physics/modern/how-a-reactor-stays-critical/#ch1` |
+| 核裂变与链式反应：增殖系数 k / Fission and the chain reaction: the multiplication factor k | `physics/modern/how-a-reactor-stays-critical/#ch2` |
+| 中子慢化与截面 / Neutron moderation and cross sections | `physics/modern/how-a-reactor-stays-critical/#ch3` |
+| 缓发中子与反应堆控制 / Delayed neutrons and reactor control | `physics/modern/how-a-reactor-stays-critical/#ch4` |
+| 温度系数与反应堆的自稳 / Temperature coefficient and self-stabilising reactors | `physics/modern/how-a-reactor-stays-critical/#ch5` |
+| 衰变热：停堆之后还在发热 / Decay heat: still hot after shutdown | `physics/modern/how-a-reactor-stays-critical/#ch6` |
+| 乏燃料与核废料的时间尺度 / Spent fuel and the time scales of nuclear waste | `physics/modern/how-a-reactor-stays-critical/#ch7` |
+| 裂变前沿：小型堆、第四代堆与建设成本（2026） / The fission frontier: small modular reactors, Generation IV and construction cost (2026) | `physics/modern/how-a-reactor-stays-critical/#ch8` |
+
 ### 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 
 `physics/modern/why-fusion-is-hard/` · essay
@@ -6998,6 +7041,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 氚增殖、中子损伤与偏滤器 / Tritium breeding, neutron damage and the divertor | `physics/modern/why-fusion-is-hard/#ch9` |
 | 聚变前沿：纪录与开放问题 / The fusion frontier: records and open problems | `physics/modern/why-fusion-is-hard/#ch10` |
 | “还要三十年”从哪来 / Where “thirty years away” comes from | `physics/modern/why-fusion-is-hard/#ch11` |
+
+### 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+`probability/inference/how-we-know-what-causes-what/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 混杂与因果图：相关从哪里来 / Confounding and causal diagrams: where correlation comes from | `probability/inference/how-we-know-what-causes-what/#ch1` |
+| 随机对照试验：为什么抛硬币分组管用 / Randomised controlled trials: why a coin toss works | `probability/inference/how-we-know-what-causes-what/#ch2` |
+| 双重差分：前后对比加对照组 / Difference in differences: before and after, against a control group | `probability/inference/how-we-know-what-causes-what/#ch3` |
+| 工具变量：借一个只影响原因的变量 / Instrumental variables: borrowing something that moves only the cause | `probability/inference/how-we-know-what-causes-what/#ch4` |
+| 断点回归：门槛两边的人 / Regression discontinuity: people on either side of a cut-off | `probability/inference/how-we-know-what-causes-what/#ch5` |
+| 统计功效与可重复性危机 / Statistical power and the replication crisis | `probability/inference/how-we-know-what-causes-what/#ch6` |
+| 因果推断的前沿（2026） / The frontier of causal inference (2026) | `probability/inference/how-we-know-what-causes-what/#ch7` |
 
 ### 随机游走与布朗运动 / Random Walks and Brownian Motion
 
@@ -7025,6 +7082,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复习工作量与目标保持率 / Review workload and target retention | `psychology/cognition/why-we-forget/#ch6` |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | `psychology/cognition/why-we-forget/#ch7` |
 | 学习错觉：觉得会了不等于记住了 / Feeling of knowing versus what you remember | `psychology/cognition/why-we-forget/#ch8` |
+
+### 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+`society/networks/how-small-choices-become-big-patterns/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | `society/networks/how-small-choices-become-big-patterns/#ch1` |
+| 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | `society/networks/how-small-choices-become-big-patterns/#ch2` |
+| 小世界网络与六度分隔 / Small-world networks and six degrees | `society/networks/how-small-choices-become-big-patterns/#ch3` |
+| 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | `society/networks/how-small-choices-become-big-patterns/#ch4` |
+| 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | `society/networks/how-small-choices-become-big-patterns/#ch5` |
+| 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | `society/networks/how-small-choices-become-big-patterns/#ch6` |
+| 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | `society/networks/how-small-choices-become-big-patterns/#ch7` |
+
+### 一块硅片怎么把阳光变成电 / How a Solar Cell Turns Light into Current
+
+`tech/energy/how-a-solar-cell-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 光伏效应：光子把电子踢过带隙 / The photovoltaic effect: photons lift electrons across the band gap | `tech/energy/how-a-solar-cell-works/#ch1` |
+| 太阳能电池的 I–V 曲线与最大功率点 / The solar cell I–V curve and the maximum power point | `tech/energy/how-a-solar-cell-works/#ch2` |
+| 肖克利–奎伊瑟极限 / The Shockley–Queisser limit | `tech/energy/how-a-solar-cell-works/#ch3` |
+| 组件、遮挡与光伏系统损失 / Modules, shading and PV system losses | `tech/energy/how-a-solar-cell-works/#ch4` |
+| 日照、倾角与光伏的容量因子 / Insolation, tilt and the capacity factor of solar | `tech/energy/how-a-solar-cell-works/#ch5` |
+| 叠层电池与钙钛矿 / Tandem cells and perovskites | `tech/energy/how-a-solar-cell-works/#ch6` |
+| 光伏前沿：效率纪录、钙钛矿寿命与产业（2026） / The PV frontier: efficiency records, perovskite lifetime and the industry (2026) | `tech/energy/how-a-solar-cell-works/#ch7` |
 
 ### 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch
 

@@ -76,8 +76,8 @@
     "en": ["linear regression", "correlation", "least squares", "line of best fit"]
   },
   "simpsons-paradox": {
-    "zh": ["随机对照试验", "随机分配"],
-    "en": ["randomized controlled trial", "random assignment", "RCT"]
+    "zh": ["随机分配"],
+    "en": ["random assignment"]
   },
   "newton-laws": {
     "zh": ["牛顿定律", "牛顿三大定律", "牛顿第一定律", "牛顿第三定律", "惯性定律", "作用力与反作用力"],
