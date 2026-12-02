@@ -1,0 +1,25 @@
+{
+  "slug": "what-a-stock-is-worth",
+  "kind": "essay",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "path": "investment/basics/what-a-stock-is-worth/",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261125a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文由 Claude Haiku（claude-haiku-5-5）翻译；2026 年 12 月 2 日由另一个 Claude Code 会话（claude-opus-5-5）做了一次独立的内容评审：重算模型数字、核对来源。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English translation was made by Claude Haiku (claude-haiku-5-5); on 2 December 2026 a separate Claude Code session (claude-opus-5-5) gave it one independent content review, re-deriving the model numbers and checking the sources."
+  },
+  "tags": [
+    {"zh": "股票估值", "en": "Stock Valuation"},
+    {"zh": "现金流折现", "en": "DCF"},
+    {"zh": "市盈率", "en": "P/E Ratio"},
+    {"zh": "有效市场", "en": "Efficient Markets"},
+    {"zh": "长文", "en": "Long-form Essay"}
+  ],
+  "dynamicKeys": {
+    "ch7.ind": ["power", "food", "drugs", "software", "auto", "semi"]
+  }
+}
