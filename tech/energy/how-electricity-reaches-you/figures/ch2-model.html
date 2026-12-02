@@ -1,0 +1,22 @@
+<figure class="lab">
+    <h3 data-i18n="ch2.model.title"></h3>
+    <p class="how" data-i18n-html="ch2.model.how"></p>
+    <canvas class="cv" id="s2Cv" role="img" data-i18n-aria="ch2.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch2.leg.f"></span></span><span style="color:var(--mute)"><i class="dash"></i><span data-i18n="ch2.leg.nogov"></span></span><span style="color:var(--red)"><i class="dash"></i><span data-i18n="ch1.leg.ufls"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch1.ctl.dp"></span><input type="range" id="s2P" min="100" max="3000" step="100" value="1000"><output id="s2Po"></output></label>
+      <label class="rng"><span data-i18n="ch2.ctl.droop"></span><input type="range" id="s2R" min="3" max="10" step="1" value="5"><output id="s2Ro"></output></label>
+    </div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch2.ctl.res"></span><input type="range" id="s2Res" min="250" max="3000" step="250" value="1500"><output id="s2Reso"></output></label>
+      <label class="chk"><input type="checkbox" id="s2Agc"><span data-i18n="ch2.ctl.agc"></span></label>
+      <button type="button" class="b" id="s2Go" data-i18n="common.replay"></button>
+    </div>
+    <div class="read">
+      <div><b class="r" id="s2Nadir"></b><span data-i18n="ch2.read.nadir"></span></div>
+      <div><b class="c" id="s2End"></b><span data-i18n="ch2.read.end"></span></div>
+      <div><b class="g" id="s2Gov"></b><span data-i18n="ch2.read.gov"></span></div>
+      <div><b id="s2Use"></b><span data-i18n="ch2.read.use"></span></div>
+    </div>
+    <p class="say" id="s2Say" aria-live="polite"></p>
+  </figure>

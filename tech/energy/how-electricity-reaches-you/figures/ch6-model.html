@@ -1,0 +1,18 @@
+<figure class="lab">
+    <h3 data-i18n="ch6.model.title"></h3>
+    <p class="how" data-i18n-html="ch6.model.how"></p>
+    <canvas class="cv" id="tpCv" role="img" data-i18n-aria="ch6.model.aria1"></canvas>
+    <canvas class="cv short" id="tp2Cv" role="img" data-i18n-aria="ch6.model.aria2"></canvas>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch6.leg.a"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch6.leg.b"></span></span><span><i style="background:var(--violet)"></i><span data-i18n="ch6.leg.c"></span></span><span style="color:var(--ink)"><i class="dash"></i><span data-i18n="ch6.leg.sum"></span></span><span><i style="background:var(--green)"></i><span data-i18n="ch6.leg.p"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch6.ctl.phi"></span><input type="range" id="tpPhi" min="0" max="180" step="5" value="120"><output id="tpPhio"></output></label>
+      <label class="rng"><span data-i18n="ch6.ctl.t"></span><input type="range" id="tpT" min="0" max="360" step="5" value="40"><output id="tpTo"></output></label>
+    </div>
+    <div class="read">
+      <div><b id="tpVals"></b><span data-i18n="ch6.read.vals"></span></div>
+      <div><b class="g" id="tpSum"></b><span data-i18n="ch6.read.sum"></span></div>
+      <div><b class="n" id="tpRip"></b><span data-i18n="ch6.read.ripple"></span></div>
+      <div><b class="c" id="tpLine"></b><span data-i18n="ch6.read.line"></span></div>
+    </div>
+    <p class="say" id="tpSay" aria-live="polite"></p>
+  </figure>

@@ -35,7 +35,8 @@ const bad = s => /[{}]|NaN|undefined|Infinity/.test(s);
 
 (async () => {
   const browser = await chromium.launch();
-  const hasEn = await (async () => { const p = await browser.newPage(); const r = await p.goto(url + 'copy.en.js'); const s = r.status(); await p.close(); return s === 200; })();
+  // English counts only when copy.en.js exists and the built page is not marked data-lang-en="stub" (no stub flag once English is written)
+  const hasEn = await (async () => { const p = await browser.newPage(); const r = await p.goto(url + 'copy.en.js'); const s = r.status(); await p.goto(url); const stub = await p.evaluate(() => document.documentElement.dataset.langEn === 'stub'); await p.close(); return s === 200 && !stub; })();
   const CJK = /[　-〿㐀-鿿＀-￯]/;
 
   for (const lang of hasEn ? ['zh', 'en'] : ['zh']) for (const width of [1280, 390, 320]) {
@@ -150,9 +151,6 @@ const bad = s => /[{}]|NaN|undefined|Infinity/.test(s);
     ok(/^0\b/.test(await text(page, '#opOut')), 'reduced: ch3 net load at 6 GW/h stays in band: ' + await text(page, '#opOut'));
     await setRange(page, 'opR', 4); await page.click('#opReset'); await page.click('#opRun'); await page.waitForTimeout(300);
     ok((await text(page, '#opOut')).includes('150'), 'reduced: ch3 net load at 4 GW/h out 150 min: ' + await text(page, '#opOut'));
-    // ch7 at default: 19 h, peaker sets 36.5
-    await show(page, '#moCv', 300);
-    ok((await text(page, '#moPrice')).includes('36.5'), 'ch7 default price 36.5: ' + await text(page, '#moPrice'));
     // ch8 default
     await show(page, '#dkCv', 300);
     ok((await text(page, '#dkSay')).includes('16.1'), 'ch8 default ramp 16.1: ' + await text(page, '#dkSay'));

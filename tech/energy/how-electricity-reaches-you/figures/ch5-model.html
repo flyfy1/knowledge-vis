@@ -1,0 +1,23 @@
+<figure class="lab">
+    <h3 data-i18n="ch5.model.title"></h3>
+    <p class="how" data-i18n-html="ch5.model.how"></p>
+    <canvas class="cv" id="txCv" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch5.leg.v1"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch5.leg.v2"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.src">
+        <label><input type="radio" name="txSrc" value="ac" checked><span data-i18n="ch5.src.ac"></span></label>
+        <label><input type="radio" name="txSrc" value="dc"><span data-i18n="ch5.src.dc"></span></label>
+      </div>
+    </div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch5.ctl.ratio"></span><input type="range" id="txN" min="0" max="12" step="1" value="2"><output id="txNo"></output></label>
+      <label class="rng"><span data-i18n="ch5.ctl.p"></span><input type="range" id="txP" min="10" max="500" step="10" value="100"><output id="txPo"></output></label>
+    </div>
+    <div class="read">
+      <div><b class="g" id="txV1"></b><span data-i18n="ch5.read.v1"></span></div>
+      <div><b class="c" id="txV2"></b><span data-i18n="ch5.read.v2"></span></div>
+      <div><b id="txI"></b><span data-i18n="ch5.read.i"></span></div>
+      <div><b class="n" id="txPw"></b><span data-i18n="ch5.read.p"></span></div>
+    </div>
+    <p class="say" id="txSay" aria-live="polite"></p>
+  </figure>

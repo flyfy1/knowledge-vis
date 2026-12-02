@@ -1,0 +1,17 @@
+<figure class="lab">
+    <h3 data-i18n="ch8.model.title"></h3>
+    <p class="how" data-i18n-html="ch8.model.how"></p>
+    <canvas class="cv tall" id="dkCv" role="img" data-i18n-aria="ch8.model.aria"></canvas>
+    <div class="legend"><span style="color:var(--mute)"><i class="dash"></i><span data-i18n="ch8.leg.demand"></span></span><span><i class="band" style="background:rgba(233,185,73,.35)"></i><span data-i18n="ch8.leg.solar"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch8.leg.net"></span></span><span style="color:var(--red)"><i class="dash"></i><span data-i18n="ch8.leg.floor"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch8.ctl.k"></span><input type="range" id="dkK" min="0" max="2.5" step="0.1" value="1"><output id="dkKo"></output></label>
+      <label class="chk"><input type="checkbox" id="dkW" checked><span data-i18n="ch8.ctl.wind"></span></label>
+    </div>
+    <div class="read">
+      <div><b class="c" id="dkMin"></b><span data-i18n="ch8.read.min"></span></div>
+      <div><b id="dkMax"></b><span data-i18n="ch8.read.max"></span></div>
+      <div><b class="r" id="dkRamp"></b><span data-i18n="ch8.read.ramp"></span></div>
+      <div><b class="g" id="dkCurt"></b><span data-i18n="ch8.read.curt"></span></div>
+    </div>
+    <p class="say" id="dkSay" aria-live="polite"></p>
+  </figure>

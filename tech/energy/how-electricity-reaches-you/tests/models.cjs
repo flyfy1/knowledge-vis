@@ -7,7 +7,9 @@ const dir = path.join(__dirname, '..');
 const M = require(path.join(dir, 'models.js'));
 const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(dir, 'copy.zh.js'), 'utf8'), ctx);
 const Z = ctx.window.ESSAY_COPY.zh;
-const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
+// index.html is built from the template with the zh copy pre-filled; unprefill removes exactly those values.
+const { unprefill } = require(path.join(dir, '../../../scripts/lib/prefill.cjs'));
+const html = unprefill(fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), Z), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 const attr = (id, a) => { const m = html.match(new RegExp(`id="${id}"[^>]*\\s${a}="([^"]+)"`)); if (!m) throw new Error('no ' + a + ' on #' + id); return +m[1]; };
 const val = id => attr(id, 'value');
 
@@ -48,7 +50,7 @@ const cross = (series, lvl) => { const p = series.find(q => q[1] < lvl); return 
 /* ── ch2 governors ── */
 {
   check('ch2 default droop', val('s2R'), 5); check('ch2 default reserve', val('s2Res'), 1500); check('ch2 default gap', val('s2P'), 1000);
-  says('ch2.p3', '缺口 1000 兆瓦，下垂 5%，备用 1500 兆瓦'); says('ch2.p2', '推荐的常用设定是 5%');
+  says('ch2.p3', '缺口 1000 兆瓦，下垂 5%，备用 1500 兆瓦'); says('ch2.p2', '下垂设定不超过 5%');
   const d = { governor: true, reserve: 1500 }, r = S.run(d, 120, 0.1);
   check('ch2 nadir', f(r.nadir, 2), '49.75'); says('ch2.p3', '最低点 49.75 赫兹');
   check('ch2 nadir time', f(r.tNadir, 1), '3.9'); says('ch2.p3', '约 3.9 秒时');
@@ -126,25 +128,32 @@ const cross = (series, lvl) => { const p = series.find(q => q[1] < lvl); return 
   says('ch6.p3', '= 3/2'); check('ch6 single-phase ripple', f(s1.ripple * 100, 0), '200'); says('ch6.p3', '起伏 200%');
   check('ch6 60 ripple 0', f(s60.ripple * 100, 6), '0.000000'); check('ch6 60 neutral 2', f(s60.neutral, 2), '2.00');
   check('ch6 0 ripple', f(s0.ripple * 100, 0), '200'); check('ch6 90 ripple', f(s90.ripple * 100, 0), '67');
-  check('ch6 √3', f(T3.lineRatio(120 * D2R), 3), '1.732'); says('ch6.p4', '√3 ≈ 1.732');
-  check('ch6 220·√3', f(220 * T3.lineRatio(120 * D2R), 0), '381'); says('ch6.p4', '220 × 1.732 ≈ 381');
+  check('ch6 √3', f(T3.lineRatio(120 * D2R), 3), '1.732'); says('ch6.p5', '√3 ≈ 1.732');
+  check('ch6 220·√3', f(220 * T3.lineRatio(120 * D2R), 0), '381'); says('ch6.p5', '220 × 1.732 ≈ 381');
   check('ch6 default spacing', val('tpPhi'), 120);
 }
 
-/* ── ch7 merit order ── */
+/* ── ch7: a prose recap since 2026-12-02 (TASK-graph-r3 §3.B5). Pricing belongs to how-electricity-is-priced. ── */
 {
-  check('ch7 default gas', val('moG'), 3); check('ch7 default hour', val('moH'), 19);
-  const d3 = G.day(3), d6 = G.day(6);
-  ok('ch7 gas 3: night set by coal at 35', [0, 1, 2, 3, 4, 5, 6].every(h => d3[h].marginal === 'coal' && d3[h].price === 35)); says('ch7.p3', '由煤电定（35 美元/兆瓦时）');
-  ok('ch7 gas 3: midday 24 by CCGT', [10, 11, 12, 13, 14].every(h => d3[h].marginal === 'ccgt' && d3[h].price === 24)); says('ch7.p3', '降到 24（燃气联合循环）');
-  ok('ch7 gas 3: 19–22 h peaker 36.5', [19, 20, 21, 22].every(h => d3[h].marginal === 'peak' && d3[h].price === 36.5)); says('ch7.p3', '晚上七点到十点要叫上燃气调峰机组，涨到 36.5');
-  ok('ch7 gas 6: evening 68', [19, 20, 21, 22].every(h => d6[h].price === 68)); says('ch7.p3', '晚高峰涨到 68');
-  ok('ch7 gas 6: daytime coal 35', [8, 9, 10, 11, 12, 13, 14, 15].every(h => d6[h].marginal === 'coal' && d6[h].price === 35)); says('ch7.p3', '白天的价格停在煤电的 35');
-  check('ch7 CCGT = coal at', f((35 - 3) / 7, 1), '4.6'); says('ch7.p3', '超过约 4.6 美元');
-  check('ch7 peaker = coal at', f((35 - 5) / 10.5, 1), '2.9'); says('ch7.p3', '低于约 2.9 美元');
-  check('ch7 heat rates', G.plants.find(p => p.id === 'ccgt').cost(1) - 3 + ',' + (G.plants.find(p => p.id === 'peak').cost(1) - 5), '7,10.5'); says('ch7.limit', '热耗率取 7 和 10.5');
-  // branches at extremes: no hour in July is short or curtailed; in April at ×1 midday is curtailed (price 0)
-  ok('ch7 July never short or curtailed', [1.5, 12].every(g => G.day(g).every(x => x.unserved === 0 && x.curtailed === 0)));
+  ok('ch7 has no lab', !/id="(moCv|mo2Cv|moH|moG)"/.test(html) && !Object.keys(Z).some(k => /^ch7\.(model|ctl|read|say|cv)\./.test(k)));
+  ok('ch7 links the pricing essay (merit order)', /how-electricity-is-priced\/#ch2/.test(Z['ch7.p3'] || ''));
+  ok('no price figures left in the copy', !Object.values(Z).some(v => /美元\/兆瓦时|美元\/百万英热/.test(v)));
+  ok('no plant.* keys left', !Object.keys(Z).some(k => k.startsWith('plant.')));
+}
+
+/* ── static diagrams: drawn numbers equal the model parameters (STANDARD §4a, honest scale) ── */
+{
+  const fig = n => fs.readFileSync(path.join(dir, 'figures', n + '.html'), 'utf8');
+  const uf = fig('dg-ufls');
+  ok('dg-ufls draws the first UFLS stage', uf.includes('>' + N.P.uf[0].toFixed(1) + '<'));
+  ok('dg-ufls draws the last modelled stage', uf.includes('>' + N.P.uf[N.P.uf.length - 1].toFixed(1) + '<'));
+  ok('dg-ufls draws the generator trip', uf.includes('>' + N.P.genTrip.toFixed(1) + '<'));
+  says('dg.ufls.more', '每降 0.2'); ok('model stages are 0.2 Hz apart', Math.abs(N.P.uf[0] - N.P.uf[1] - 0.2) < 1e-9);
+  says('dg.ufls.band', '±0.2'); check('ch3 band = diagram band', O.P.band, 0.2);
+  const dr = fig('dg-droop');
+  check('dg-droop: 5% droop reaches full output at', f(50 * (1 - 0.05), 1), '47.5'); ok('dg-droop draws 47.5', dr.includes('>47.5<'));
+  says('dg.droop.cap', '频率每降 0.5 赫兹多发 20%'); check('droop 5%: 0.5 Hz → share', f(0.5 / (50 * 0.05), 2), '0.20');
+  for (const n of ['dg-droop', 'dg-time', 'dg-ladder', 'dg-xfmr', 'dg-phasor', 'dg-ufls']) ok(n + ' is in index.html', html.includes(`id="${n}"`));
 }
 
 /* ── ch8 net load ── */
@@ -159,8 +168,7 @@ const cross = (series, lvl) => { const p = series.find(q => q[1] < lvl); return 
   check('ch8 ×2 ramp', f(s2.ramp3, 1), '27.4'); says('ch8.p3', '爬坡涨到约 27.4 吉瓦');
   ok('ch8 evening peak unchanged at every k', [0, 0.5, 1, 1.5, 2, 2.5].every(k => f(Dk.stats(Dk.net(k)).max, 1) === '20.0')); says('ch8.p3', '晚高峰一直是 20.0');
   check('ch8 curtailment ×1', f(s1.curtail, 1), '9.2'); says('ch9.p3', '要弃掉的 9.2 吉瓦时');
-  check('ch8 floor = nuclear', Dk.floor, G.plants.find(p => p.id === 'nuc').cap); says('ch8.limit', '出力底线 3 吉瓦');
-  ok('ch8 midday price 0 when curtailing', G.dispatch(CA.aprDemand[14], CA.aprSolar[14] + CA.aprWind[14], 3).price === 0);
+  check('ch8 floor', Dk.floor, 3); says('ch8.limit', '出力底线 3 吉瓦'); says('ch8.model.how', '这里取 3 吉瓦');
   ok('ch8 dip branch reachable (k>0 without curtailment)', Dk.stats(Dk.net(0.5)).curtail === 0);
 }
 
@@ -214,7 +222,6 @@ const cross = (series, lvl) => { const p = series.find(q => q[1] < lvl); return 
 /* ── the copy has every key the page asks for, and only whole-sentence templates ── */
 {
   const keys = new Set([...html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)].map(m => m[1]).concat([...app.matchAll(/\bt\('([\w.]*\w)'/g)].map(m => m[1])));
-  for (const p of M.merit.plants) keys.add('plant.' + p.id);
   for (const b of M.net6.buses) keys.add('bus.' + b.id);
   for (const k of keys) ok('copy has ' + k, Z[k] != null);
   ok('no CJK in app.js', !/[一-鿿]/.test(app));

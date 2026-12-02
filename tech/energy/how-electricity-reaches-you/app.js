@@ -2,7 +2,9 @@
 (() => {
 'use strict';
 const M = window.GridModels;
-const COPY = window.ESSAY_COPY || {};
+const COPY = Object.assign({}, window.ESSAY_COPY || {});
+// While page.json has "languages": {"en": "stub"} the build writes data-lang-en="stub": treat English as absent.
+if (document.documentElement.dataset.langEn === 'stub') delete COPY.en;
 const $ = s => document.querySelector(s);
 const C = { bg: '#0f1219', line: '#2b3242', grid: '#1f2533', ink: '#ebe8e0', mute: '#a3aab8', gold: '#e9b949', cyan: '#63c7e6', red: '#f07a6d', green: '#7ad6a0', violet: '#b39dfb', orange: '#f0a35e', dimfill: '#3a4254' };
 const FONT = '12px -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif';
@@ -368,60 +370,11 @@ const crossTime = (series, level) => { const p = series.find(q => q[1] < level);
   text();
 })();
 
-/* ───────── 07 merit order ───────── */
-const PLANT_COL = { ren: C.green, nuc: C.violet, coal: '#8b93a6', ccgt: C.cyan, peak: C.orange, oil: C.red };
-(() => {
-  const cv = $('#moCv'), cv2 = $('#mo2Cv'), G = M.merit, D = M.caiso;
-  const sH = $('#moH'), sG = $('#moG'), YM = 140, XM = 62;
-  const ren = h => D.julySolar[h] + D.julyWind[h];
-  const sim = reg([cv, cv2], {
-    draw() {
-      const h = +sH.value, g = +sG.value, r = G.dispatch(D.julyDemand[h], ren(h), g);
-      { const { c, w, h: hh } = fit(cv), f = frame(w, hh, [30, 16, 38, 46], 0, XM, 0, YM);
-        yTicks(c, f, [0, 40, 80, 120], v => fmt(v)); axes(c, f, t('ch7.cv.x'), t('ch7.cv.y'));
-        xTicks(c, f, [0, 20, 40, 60], v => fmt(v));
-        let x = 0;
-        const order = r.stack.slice().sort((a, b) => (a.id === 'nuc' ? -1 : b.id === 'nuc' ? 1 : 0) || 0); // must-run first, as dispatched
-        for (const u of order) {
-          if (u.cap <= 0) continue;
-          const x0 = f.X(x), x1 = f.X(Math.min(XM, x + u.cap)), y = f.Y(Math.min(YM, u.cost)), used = r.run[u.id] || 0;
-          c.globalAlpha = 0.28; c.fillStyle = PLANT_COL[u.id]; c.fillRect(x0, Math.min(y, f.B - 3), Math.max(1, x1 - x0 - 1), Math.max(3, f.B - y));
-          c.globalAlpha = 0.9; const xu = f.X(Math.min(XM, x + used)); c.fillRect(x0, Math.min(y, f.B - 3), Math.max(0, xu - x0 - (used >= u.cap ? 1 : 0)), Math.max(3, f.B - y));
-          c.globalAlpha = 1;
-          if (u.cost > YM) { c.fillStyle = C.ink; c.textAlign = 'center'; c.fillText(fmt(u.cost), (x0 + x1) / 2, f.T + 24); } // clipped bar: its cost sits inside it, a row below the demand label
-          if (u.id === r.marginal) { c.strokeStyle = C.ink; c.lineWidth = 1.5; c.strokeRect(x0 + 0.5, Math.min(y, f.B - 3) + 0.5, Math.max(1, x1 - x0 - 2), Math.max(3, f.B - y) - 1); }
-          x += u.cap;
-        }
-        const xd = f.X(D.julyDemand[h]); c.strokeStyle = C.ink; c.lineWidth = 2; c.beginPath(); c.moveTo(xd, f.T + 14); c.lineTo(xd, f.B); c.stroke();
-        c.fillStyle = C.ink; c.textAlign = xd > f.R - 40 ? 'right' : 'center'; c.fillText(t('ch7.cv.demand'), xd, f.T + 6);
-        hline(c, f, r.price, C.gold, [3, 3], 1); }
-      { const { c, w, h: hh } = fit(cv2), day = G.day(g), f = frame(w, hh, [26, 16, 30, 46], -0.5, 23.5, 0, YM);
-        yTicks(c, f, [0, 70, 140], v => fmt(v)); axes(c, f, '', t('ch7.cv.day'));
-        xTicks(c, f, [0, 6, 12, 18], v => t('unit.hour', { h: v }));
-        const bw = (f.X(1) - f.X(0)) * 0.7;
-        day.forEach((d, i) => { const y = f.Y(Math.min(YM, d.price)); c.fillStyle = PLANT_COL[d.marginal] || C.mute; c.globalAlpha = i === h ? 1 : 0.45; c.fillRect(f.X(i) - bw / 2, y, bw, f.B - y); });
-        c.globalAlpha = 1; }
-    }
-  });
-  function text() {
-    const h = +sH.value, g = +sG.value, d = D.julyDemand[h], rn = ren(h), r = G.dispatch(d, rn, g);
-    put('#moHo', t('unit.hour', { h })); put('#moGo', t('unit.gas', { v: fmt(g, 1) }));
-    put('#moD', t('unit.gw', { v: fmt(d, 1) })); put('#moRen', t('unit.gw', { v: fmt(rn, 1) }));
-    put('#moPrice', t('unit.price', { v: fmt(r.price, r.price % 1 ? 1 : 0) })); put('#moMarg', t('plant.' + r.marginal));
-    const key = r.unserved > 1e-6 ? 'ch7.say.short' : r.marginal === 'ren' ? 'ch7.say.ren' : 'ch7.say.marg';
-    putHTML('#moSay', t(key, { h, d: fmt(d, 1), ren: fmt(rn, 1), res: fmt(Math.max(0, d - rn), 1), plant: t('plant.' + r.marginal), p: fmt(r.price, r.price % 1 ? 1 : 0), c: fmt(r.curtailed, 1), u: fmt(r.unserved, 1) }));
-  }
-  sim.text = () => {
-    text();
-    $('#moLegend').innerHTML = M.merit.plants.map(p => `<span><i class="band" style="background:${PLANT_COL[p.id]}"></i>${t('plant.' + p.id)}</span>`).join('');
-  };
-  [sH, sG].forEach(e => e.addEventListener('input', () => { sim.dirty = true; text(); }));
-  sim.text();
-})();
+/* ───────── 07 merit order: a prose recap since 2026-12-02 (pricing lives in how-electricity-is-priced); no model ───────── */
 
 /* ───────── 08 net load (duck) ───────── */
 (() => {
-  const cv = $('#dkCv'), Dk = M.duck, D = M.caiso, G = M.merit;
+  const cv = $('#dkCv'), Dk = M.duck, D = M.caiso;
   const sK = $('#dkK'), cW = $('#dkW');
   const sim = reg(cv, {
     draw() {
@@ -444,12 +397,11 @@ const PLANT_COL = { ren: C.green, nuc: C.violet, coal: '#8b93a6', ccgt: C.cyan, 
   });
   function text() {
     const k = +sK.value, wind = cW.checked, net = Dk.net(k, wind), st = Dk.stats(net);
-    const pr = G.dispatch(D.aprDemand[st.tMin], D.aprSolar[st.tMin] * k + (wind ? D.aprWind[st.tMin] : 0), 3);
     put('#dkKo', t('unit.times', { v: fmt(k, 1) }));
     put('#dkMin', t('unit.gwat', { v: fmt(st.min, 1), h: st.tMin })); put('#dkMax', t('unit.gwat', { v: fmt(st.max, 1), h: st.tMax }));
     put('#dkRamp', t('unit.gw', { v: fmt(st.ramp3, 1) })); put('#dkCurt', t('unit.gwh2', { v: fmt(st.curtail, 1) }));
     const key = k === 0 ? 'ch8.say.none' : st.curtail > 1e-9 ? 'ch8.say.curt' : 'ch8.say.dip';
-    putHTML('#dkSay', t(key, { k: fmt(k, 1), min: fmt(st.min, 1), max: fmt(st.max, 1), th: st.tMax, tr: st.tRamp, ramp: fmt(st.ramp3, 1), curt: fmt(st.curtail, 1), tm: st.tMin, price: t('unit.price', { v: fmt(pr.price, pr.price % 1 ? 1 : 0) }) }));
+    putHTML('#dkSay', t(key, { k: fmt(k, 1), min: fmt(st.min, 1), max: fmt(st.max, 1), th: st.tMax, tr: st.tRamp, ramp: fmt(st.ramp3, 1), curt: fmt(st.curtail, 1) }));
   }
   sim.text = text;
   sK.addEventListener('input', () => { sim.dirty = true; text(); }); cW.addEventListener('change', () => { sim.dirty = true; text(); });

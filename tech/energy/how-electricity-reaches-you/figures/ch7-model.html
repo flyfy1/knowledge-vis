@@ -1,0 +1,18 @@
+<figure class="lab">
+    <h3 data-i18n="ch7.model.title"></h3>
+    <p class="how" data-i18n-html="ch7.model.how"></p>
+    <canvas class="cv" id="moCv" role="img" data-i18n-aria="ch7.model.aria1"></canvas>
+    <canvas class="cv short" id="mo2Cv" role="img" data-i18n-aria="ch7.model.aria2"></canvas>
+    <div class="legend" id="moLegend"></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch7.ctl.hour"></span><input type="range" id="moH" min="0" max="23" step="1" value="19"><output id="moHo"></output></label>
+      <label class="rng"><span data-i18n="ch7.ctl.gas"></span><input type="range" id="moG" min="1.5" max="12" step="0.5" value="3"><output id="moGo"></output></label>
+    </div>
+    <div class="read">
+      <div><b id="moD"></b><span data-i18n="ch7.read.d"></span></div>
+      <div><b class="n" id="moRen"></b><span data-i18n="ch7.read.ren"></span></div>
+      <div><b class="g" id="moPrice"></b><span data-i18n="ch7.read.price"></span></div>
+      <div><b class="c" id="moMarg"></b><span data-i18n="ch7.read.marg"></span></div>
+    </div>
+    <p class="say" id="moSay" aria-live="polite"></p>
+  </figure>

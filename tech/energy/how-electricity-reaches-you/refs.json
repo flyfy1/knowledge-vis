@@ -1,0 +1,261 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-electricity-reaches-you",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-electricity-is-priced",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "magnetic-force",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "mechanical-energy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "resonance",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "resonance",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "frequency-response",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "step-response",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "power-converters",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "ohms-law",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "series-parallel",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "power-converters",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "power-converters",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "power-converters",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "trigonometry",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "trigonometry",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "complex-numbers",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "inside-a-phone",
+   "anchor": "battery"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.q3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.w1",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-electricity-is-priced",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "electromagnetic-induction",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "ohms-law",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "power-converters",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "carnot-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "inside-a-phone",
+   "anchor": null
+  },
+  {
+   "from": "footer",
+   "to": "how-electricity-is-priced",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "electromagnetic-induction",
+  "mechanical-energy",
+  "resonance",
+  "pid-control",
+  "step-response",
+  "inverted-pendulum",
+  "how-electricity-is-priced",
+  "ohms-law",
+  "power-converters",
+  "series-parallel",
+  "how-power-reaches-the-cpu",
+  "trigonometry",
+  "complex-numbers",
+  "inside-a-phone",
+  "why-batteries-hold-so-little",
+  "how-a-crisis-spreads"
+ ],
+ "bindings": []
+}
