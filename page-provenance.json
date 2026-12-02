@@ -3020,7 +3020,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-money-comes-from-20261111",
       "kind": "original",
-      "sourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
       "scope": {
         "zh": "整篇长文从零编写：钱作为借据、贷款创造存款、挤兑、货币数量论与通胀、利率传导、房贷摊还与购买力平价",
@@ -3649,7 +3649,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-one-rate-moves-everything-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：折现、债券与久期、收益率曲线与倒挂记录、预期与期限溢价、央行怎样钉住隔夜利率、泰勒规则与 r*、新凯恩斯三方程模型、股票与房价、汇率与套利交易、零利率之后、r − g、2026 年底各大央行的位置、读加息新闻的五个问题",
@@ -3893,7 +3893,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "b75aefb3e0bde33c3b777d526817360367f97a23",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "b75aefb3e0bde33c3b777d526817360367f97a23",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
@@ -3937,7 +3937,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
@@ -3966,7 +3966,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "452b2f211744bf59fc734f906eeecee3b113009e",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "452b2f211744bf59fc734f906eeecee3b113009e",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
@@ -4023,7 +4023,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-crisis-spreads-20261202",
       "kind": "original",
-      "sourceRevision": "767a0406fbd5781e4ef9244981809bad4e4e8cbb",
+      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "previousSourceRevision": "767a0406fbd5781e4ef9244981809bad4e4e8cbb",
       "scope": {
         "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
@@ -4094,7 +4094,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "f14cd7a39a1f310e2cae744fe248c5de9999b144",
+      "sourceRevision": "07e86f37c2368ac834f9e7381a771947d06b548b",
       "previousSourceRevision": "f14cd7a39a1f310e2cae744fe248c5de9999b144",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
