@@ -171,3 +171,10 @@ Chinese-only badge) and
   denied.
 - The footer is a visitor-facing line with the number of live pages.
 - The root page has no `page-provenance.json` entry and no provenance label.
+- Layout stability (2026-12-02): the chips, cards and footer are rendered by script
+  after the 300 KB `pages.config.js` loads, so the first paint has empty rows. Each
+  `.chips` row reserves one row of chips (`min-height` 48 px; 58 px below 560 px,
+  with the row padding) and the footer is `display:none` while empty. Lighthouse
+  mobile CLS was 0.238 (the empty footer, then the chip rows, pushed the search box
+  and the page down); measured after the fix 0.008 in English (the intro wraps to
+  one more line once translated) and 0 in Chinese and at 1280 px.
