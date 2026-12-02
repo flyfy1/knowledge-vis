@@ -1,0 +1,246 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-carbon-should-cost",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "scarcity-moves",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "scarcity-moves",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "scarcity-moves",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "where-taxes-fall",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "where-taxes-fall",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p2",
+   "to": "auction-basics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "carbon-cycle",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-the-planet-warms",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-the-planet-warms",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-the-planet-warms",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-the-planet-warms",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "where-money-comes-from",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "veil-of-ignorance",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p6",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "why-the-planet-warms",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "expected-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "game-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "externalities",
+  "supply-demand",
+  "where-taxes-fall",
+  "scarcity-moves",
+  "auction-basics",
+  "mechanism-design",
+  "how-electricity-is-priced",
+  "why-some-countries-got-rich",
+  "why-the-planet-warms",
+  "carbon-cycle",
+  "why-one-rate-moves-everything",
+  "where-money-comes-from",
+  "veil-of-ignorance",
+  "random-walks",
+  "expected-value",
+  "when-buyers-cant-see-quality",
+  "who-pays-a-tariff",
+  "prisoners-dilemma",
+  "game-theory"
+ ],
+ "bindings": [
+  "ch7.rev",
+  "ch7.cn0",
+  "ch7.cn1",
+  "ch7.ets",
+  "ch1.d",
+  "ch1.qm",
+  "ch1.qs",
+  "ch1.over",
+  "ch1.loss0",
+  "ch1.rev",
+  "ch1.buy",
+  "ch1.sell",
+  "ch1.half",
+  "ch1.loss15",
+  "ch2.th",
+  "ch2.qtax",
+  "ch2.qopt",
+  "ch2.qcap",
+  "ch2.pcap",
+  "ch2.ltax",
+  "ch2.lcap",
+  "ch2.sigma",
+  "ch2.etax",
+  "ch2.ecap",
+  "ch2.etax4",
+  "ch2.ecap4",
+  "ch2.collar",
+  "ch2.lhyb",
+  "ch2.ehyb",
+  "ch3.p",
+  "ch3.a",
+  "ch3.cost",
+  "ch3.unif",
+  "ch3.ratio",
+  "ch3.solar0",
+  "ch3.solar2",
+  "ch3.a2",
+  "ch3.eff",
+  "ch4.s20",
+  "ch4.late20",
+  "ch4.s14",
+  "ch4.s44",
+  "ch4.ratio",
+  "ch4.sS45",
+  "ch4.sA6",
+  "ch4.warm50",
+  "ch4.pv14",
+  "ch4.pv44",
+  "ch5.med",
+  "ch5.p45",
+  "ch5.p6",
+  "ch5.edQ",
+  "ch5.dmQ",
+  "ch5.edS",
+  "ch5.dmS",
+  "ch5.tailS",
+  "ch5.ce10",
+  "ch5.ce20",
+  "ch6.eH",
+  "ch6.eF",
+  "ch6.tau",
+  "ch6.dh",
+  "ch6.df",
+  "ch6.rate",
+  "ch6.dw",
+  "ch6.rate3",
+  "ch6.dhC",
+  "ch6.dfC",
+  "ch6.dwC",
+  "ch6.phC",
+  "ch6.ph"
+ ]
+}

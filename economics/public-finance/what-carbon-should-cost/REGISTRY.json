@@ -1,0 +1,139 @@
+{
+  "slug": "what-carbon-should-cost",
+  "path": "economics/public-finance/what-carbon-should-cost/",
+  "category": "economics",
+  "subtopic": "public-finance",
+  "stage": "university",
+  "title": {
+    "zh": "排一吨碳该付多少钱",
+    "en": "What a Tonne of Carbon Should Cost"
+  },
+  "desc": {
+    "zh": "排放的代价落在别人身上、落在几十年后，怎么算成今天的一个价格？这篇从外部成本讲起：碳税和总量交易、边际减排成本曲线、碳的社会成本和决定一切的折现率、气候敏感度的肥尾、碳泄漏与边境调节，六个可以动手的模型，最后是各国碳市场的价格、覆盖率和实测减排效果。",
+    "en": "The harm from emissions falls on other people and on decades to come, so how does it become one price today? Starting from external cost: carbon taxes against cap and trade, the marginal abatement cost curve, the social cost of carbon and the discount rate that decides it, the fat tail of climate sensitivity, carbon leakage and border adjustment; six hands-on models, ending at the frontier of carbon prices, coverage and measured emission cuts around the world."
+  },
+  "tags": [
+    { "zh": "碳定价", "en": "Carbon Pricing" },
+    { "zh": "气候经济学", "en": "Climate Economics" },
+    { "zh": "公共财政", "en": "Public Finance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "pigouvian-carbon-tax",
+      "anchor": "#ch1",
+      "title": { "zh": "碳税：把外部成本放回价格里", "en": "A carbon tax: putting the external cost back in the price" },
+      "desc": { "zh": "按每吨排放造成的损害收税，市场会自己减到“多排一吨的好处等于它的损害”；税比损害低多少，剩下的福利损失按平方增长；税负由买卖双方按弹性分担，收上来的钱怎么用是另一个决定。", "en": "Tax each tonne at the damage it does and the market cuts back by itself until the benefit of one more tonne equals its damage; the welfare loss left grows with the square of the gap between tax and damage; buyers and sellers share the tax by elasticity, and how the revenue is used is a separate decision." },
+      "aliases": {
+        "zh": ["碳税", "碳定价", "碳价", "什么是碳税", "为什么要收碳税", "碳税谁来付", "碳税收入怎么用"],
+        "en": ["carbon tax", "carbon pricing", "carbon price", "why tax carbon", "who pays a carbon tax", "carbon tax revenue"]
+      },
+      "relatedPages": ["externalities", "supply-demand", "where-taxes-fall", "scarcity-moves"]
+    },
+    {
+      "id": "cap-and-trade-prices-vs-quantities",
+      "anchor": "#ch2",
+      "title": { "zh": "碳税还是总量交易：价格与数量", "en": "Carbon tax or cap and trade: prices against quantities" },
+      "desc": { "zh": "成本已知时两种工具等价；成本看不清时，魏茨曼（1974）证明碳税平均少损失 σ²(C − B)/(2C²)：损害线比成本线平就定价格，更陡就定数量；带价格上下限的总量介于两者之间。", "en": "With known costs the two tools are equivalent; with uncertain costs Weitzman (1974) showed a tax beats a cap on average by σ²(C − B)/(2C²): fix the price when damage is flatter than cost, the quantity when it is steeper; a cap with a price floor and ceiling sits in between." },
+      "aliases": {
+        "zh": ["碳交易", "碳排放权", "碳排放权交易", "总量交易", "总量控制与交易", "碳市场", "价格还是数量", "碳配额"],
+        "en": ["emissions trading", "cap and trade", "emissions trading system", "prices vs quantities", "Weitzman prices vs quantities", "carbon market", "emission allowances"]
+      },
+      "relatedPages": ["auction-basics", "mechanism-design"]
+    },
+    {
+      "id": "marginal-abatement-cost",
+      "anchor": "#ch3",
+      "title": { "zh": "边际减排成本曲线与等边际原则", "en": "The marginal abatement cost curve and the equimarginal principle" },
+      "desc": { "zh": "一个统一的碳价让所有排放者的边际减排成本相等，同样的减排总成本最低；按部门平摊同样比例要贵得多；学习效应让清洁技术的台阶往左移。", "en": "One carbon price equalises everyone's marginal abatement cost, which makes a given cut cheapest; splitting the same share across sectors costs far more; learning moves clean technologies down the curve." },
+      "aliases": {
+        "zh": ["边际减排成本", "减排成本曲线", "边际减排成本曲线", "等边际原则", "减排从哪里开始", "负成本减排"],
+        "en": ["marginal abatement cost", "MAC curve", "abatement cost curve", "equimarginal principle", "negative-cost abatement"]
+      },
+      "relatedPages": ["how-electricity-is-priced", "why-some-countries-got-rich"]
+    },
+    {
+      "id": "social-cost-of-carbon-discounting",
+      "anchor": "#ch4",
+      "title": { "zh": "碳的社会成本与折现率之争", "en": "The social cost of carbon and the discount-rate dispute" },
+      "desc": { "zh": "跟着一吨二氧化碳走完碳循环、对数强迫、敏感度和海洋拖延，再用损失函数和折现率折回今天；折现率从 4.4% 换成 1.4%，社会成本相差十倍以上；拉姆齐公式 r = ρ + η·g 把分歧拆成伦理和增长两部分。", "en": "Follow one tonne of CO2 through the carbon cycle, log forcing, sensitivity and ocean lag, then a damage function and a discount rate back to today; moving the discount rate from 4.4% to 1.4% changes the social cost more than tenfold; the Ramsey rule r = ρ + η·g splits the dispute into ethics and growth." },
+      "aliases": {
+        "zh": ["碳的社会成本", "碳社会成本", "一吨碳值多少钱", "一吨二氧化碳的损失", "斯特恩评论", "拉姆齐公式", "纯时间偏好", "气候政策的折现率"],
+        "en": ["social cost of carbon", "SCC", "social cost of CO2", "Stern Review", "Ramsey discounting formula", "pure rate of time preference", "climate discount rate", "DICE model"]
+      },
+      "relatedPages": ["why-the-planet-warms", "carbon-cycle", "why-one-rate-moves-everything", "where-money-comes-from", "veil-of-ignorance"]
+    },
+    {
+      "id": "climate-tail-risk-pricing",
+      "anchor": "#ch5",
+      "title": { "zh": "气候的尾部风险怎么计价", "en": "Pricing climate tail risk" },
+      "desc": { "zh": "反馈因子的对称不确定让气候敏感度向右拖尾；损失越往高温越陡，期望损失越由尾巴决定；加上风险厌恶，结论可以被尾巴的截断点左右（魏茨曼 2009 的沮丧定理）以及诺德豪斯的反驳。", "en": "Symmetric uncertainty in the feedback factor gives climate sensitivity a long right tail; the steeper damage gets at high warming, the more the tail decides expected damage; with risk aversion the answer can hinge on where the tail is cut off (Weitzman's 2009 dismal theorem) and Nordhaus's reply." },
+      "aliases": {
+        "zh": ["气候尾部风险", "沮丧定理", "魏茨曼沮丧定理", "气候灾难的概率", "小概率大灾难怎么算"],
+        "en": ["dismal theorem", "climate tail risk", "catastrophic climate risk", "Weitzman dismal theorem"]
+      },
+      "relatedPages": ["why-the-planet-warms", "random-walks", "expected-value", "when-buyers-cant-see-quality"]
+    },
+    {
+      "id": "carbon-leakage-border-adjustment",
+      "anchor": "#ch6",
+      "title": { "zh": "碳泄漏与碳边境调节", "en": "Carbon leakage and border carbon adjustment" },
+      "desc": { "zh": "只有一部分国家定价时，减产的一部分转到不定价的地方；泄漏率随外国扩产的灵活程度和排放强度上升；边境调节对进口补收碳价，堵住泄漏、把成本转给本国买家，本质是一种按碳含量的关税。", "en": "When only some countries price carbon, part of the lost output moves where it is unpriced; the leakage rate rises with how easily the other side expands and how dirty it is; a border adjustment charges imports the carbon price, plugging the leak and passing the cost to home buyers, in effect a tariff on carbon content." },
+      "aliases": {
+        "zh": ["碳泄漏", "碳边境调节机制", "碳边境调节", "碳关税", "碳边境税", "气候俱乐部"],
+        "en": ["carbon leakage", "CBAM", "carbon border adjustment mechanism", "border carbon adjustment", "carbon border tax", "climate club"]
+      },
+      "relatedPages": ["who-pays-a-tariff", "prisoners-dilemma", "game-theory"]
+    },
+    {
+      "id": "carbon-pricing-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "碳定价的前沿：覆盖、价格与实测效果", "en": "The carbon-pricing frontier: coverage, prices and measured effects" },
+      "desc": { "zh": "2026 年：87 个碳定价工具覆盖全球约 29% 的排放，平均约每吨 21 美元；欧盟碳市场、碳边境调节、中国全国碳市场扩容；事后评估的减排幅度；各方的碳社会成本估算。", "en": "2026: 87 carbon-pricing instruments cover about 29% of global emissions at an average near US$21 a tonne; the EU ETS, CBAM and China's expanded national ETS; measured emission cuts in ex-post studies; the parties' estimates of the social cost of carbon." },
+      "aliases": {
+        "zh": ["欧盟碳市场", "全国碳市场", "全国碳排放权交易市场", "碳价现在多少钱", "碳定价有没有用", "碳定价现状"],
+        "en": ["EU ETS", "China national ETS", "does carbon pricing work", "state of carbon pricing", "carbon prices around the world"]
+      },
+      "relatedPages": []
+    }
+  ],
+  "proposedEdges": [
+    "externalities>pigouvian-carbon-tax:foundation",
+    "supply-demand>pigouvian-carbon-tax:foundation",
+    "market-failure>pigouvian-carbon-tax:foundation",
+    "price-signal>pigouvian-carbon-tax:connection",
+    "incentives>pigouvian-carbon-tax:connection",
+    "tax-incidence-elasticity-shares>pigouvian-carbon-tax:foundation",
+    "deadweight-loss-revenue-hump>pigouvian-carbon-tax:foundation",
+    "pigouvian-carbon-tax>cap-and-trade-prices-vs-quantities:foundation",
+    "auctions>cap-and-trade-prices-vs-quantities:connection",
+    "mechanism-auction>cap-and-trade-prices-vs-quantities:connection",
+    "pigouvian-carbon-tax>marginal-abatement-cost:foundation",
+    "merit-order-marginal-pricing>marginal-abatement-cost:connection",
+    "wrights-law-cost-curve>marginal-abatement-cost:connection",
+    "lcoe-capture-price>marginal-abatement-cost:connection",
+    "pigouvian-carbon-tax>social-cost-of-carbon-discounting:foundation",
+    "carbon-cycle>social-cost-of-carbon-discounting:foundation",
+    "planetary-energy-balance>social-cost-of-carbon-discounting:connection",
+    "co2-saturation-log-forcing>social-cost-of-carbon-discounting:foundation",
+    "climate-feedbacks>social-cost-of-carbon-discounting:foundation",
+    "ocean-lag>social-cost-of-carbon-discounting:foundation",
+    "present-value-discounting>social-cost-of-carbon-discounting:foundation",
+    "interest-price-of-time>social-cost-of-carbon-discounting:connection",
+    "debt-dynamics-r-minus-g>social-cost-of-carbon-discounting:connection",
+    "veil-of-ignorance>social-cost-of-carbon-discounting:connection",
+    "social-cost-of-carbon-discounting>climate-tail-risk-pricing:foundation",
+    "sensitivity-uncertainty>climate-tail-risk-pricing:foundation",
+    "expected-value>climate-tail-risk-pricing:foundation",
+    "fat-tails-levy-stable>climate-tail-risk-pricing:connection",
+    "certainty-equivalent-insurance>climate-tail-risk-pricing:foundation",
+    "pigouvian-carbon-tax>carbon-leakage-border-adjustment:foundation",
+    "prisoners-dilemma>carbon-leakage-border-adjustment:foundation",
+    "game-theory>carbon-leakage-border-adjustment:connection",
+    "tariff-incidence-pass-through>carbon-leakage-border-adjustment:foundation",
+    "tariff-welfare-accounting>carbon-leakage-border-adjustment:connection",
+    "cap-and-trade-prices-vs-quantities>carbon-pricing-frontier:application",
+    "social-cost-of-carbon-discounting>carbon-pricing-frontier:application",
+    "carbon-leakage-border-adjustment>carbon-pricing-frontier:application"
+  ]
+}

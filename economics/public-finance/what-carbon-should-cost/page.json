@@ -1,0 +1,37 @@
+{
+  "slug": "what-carbon-should-cost",
+  "kind": "essay",
+  "tags": [
+    { "zh": "碳定价", "en": "Carbon Pricing" },
+    { "zh": "气候经济学", "en": "Climate Economics" },
+    { "zh": "公共财政", "en": "Public Finance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "economics",
+  "subtopic": "public-finance",
+  "stage": "university",
+  "path": "economics/public-finance/what-carbon-should-cost/",
+  "created": "2026-12-02",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["none", "under", "exact", "over", "zero"],
+    "ch2.say": ["tax", "cap", "tie", "zero"],
+    "ch3.say": ["some", "free", "all"],
+    "ch3.m": ["eff", "meth", "solar", "forest", "ev", "ind", "ccs", "dac"],
+    "ch4.say": ["low", "high"],
+    "ch5.say": ["mild", "tail", "dismal"],
+    "ch6.say": ["leak", "neg", "none"],
+    "ch6.cv": ["home", "for", "world"]
+  }
+}
