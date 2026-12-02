@@ -3609,7 +3609,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-chips-are-hard-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：硅什么时候导电、pn 结、晶体管与亚阈值摆幅、登纳德缩放的终结、光刻分辨率、EUV、“3 纳米”的含义、FinFET 与全环绕栅、导线与 RC 延迟、良率与成本、截至 2026 年 11 月的前沿、怎么读芯片新闻",
@@ -4178,7 +4178,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
-      "sourceRevision": "3b0dea87b302141b5713988d492269c5ef66168c",
+      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "previousSourceRevision": "3b0dea87b302141b5713988d492269c5ef66168c",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
@@ -4193,7 +4193,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-magnitude-means-20261202",
       "kind": "original",
-      "sourceRevision": "290a25c1caa00cd969ff204b8cf52b7523c7d2dc",
+      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "previousSourceRevision": "290a25c1caa00cd969ff204b8cf52b7523c7d2dc",
       "scope": {
         "zh": "整篇长文从零编写：慢慢攒，一下子放；“7 级”量的是断层；震级不是震感；先到的波报信；一整片木块；小震多，大震少；余震越来越少；猜猜下一次；看懂一条地震新闻",
@@ -4208,7 +4208,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-notes-sound-good-together-20261202",
       "kind": "original",
-      "sourceRevision": "a645fe093e9021228777ec2d6477cea950ad7f88",
+      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "previousSourceRevision": "a645fe093e9021228777ec2d6477cea950ad7f88",
       "scope": {
         "zh": "整篇长文从零编写：一个音，其实是一叠音；简单的比，共用的泛音；拍和粗糙；把粗糙加起来；换一种音色，低谷就搬家；一个五度接一个五度；为什么偏偏是十二；平均律：每个调都一样地有点不准；这套解释能走多远；自己去听",
