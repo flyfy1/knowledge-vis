@@ -9,8 +9,8 @@
 // console or page errors, no horizontal overflow, no clipped text, every control at least 48×48 px, no raw copy keys in
 // the DOM or on a canvas, every readout and live sentence filled; the twelve static diagrams (STANDARD §4a): the
 // visible SVG variant for the width, role=img with an aria-label from the copy, every label non-empty, inside the
-// drawing, not overlapping another label, and rendered at 11 px or more. Then: the English stub falls back to Chinese
-// and says so in <html lang>; every branch of every live sentence, driven through the controls, matches its template;
+// drawing, not overlapping another label, and rendered at 11 px or more. Then: English is a full translation (not a
+// stub) and EN shows it with <html lang="en">; every branch of every live sentence, driven through the controls, matches its template;
 // readouts against the models; keyboard operation of a slider; reduced motion.
 const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs'), vm = require('vm');
@@ -153,12 +153,15 @@ function diagramCheck() {
     await page.close();
   }
 
-  /* the English stub: choosing EN keeps Chinese and says so in <html lang> */
-  if (stub) {
+  /* the English is a full translation (since 2026-11-18): choosing EN shows English, not the Chinese fallback */
+  ok(!stub, 'English is a full translation, not a stub (copy.en.js present, no data-lang-en="stub")');
+  {
+    const ectx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, 'copy.en.js'), 'utf8'), ectx);
+    const E = ectx.window.ESSAY_COPY.en;
     const page = await open(browser, 1280, { lang: 'en' });
-    ok(await page.evaluate(() => document.documentElement.lang) === 'zh-CN', 'en stub: falls back to Chinese (html lang zh-CN)');
-    ok((await text(page, 'h1')) === Z['hero.title'], 'en stub: Chinese title shown');
-    ok(await page.$eval('#langToggle button[data-lang=en]', b => b.getAttribute('aria-pressed')) === 'true', 'en stub: toggle still records the choice');
+    ok(await page.evaluate(() => document.documentElement.lang) === 'en', 'en: html lang is en');
+    ok((await text(page, 'h1')) === E['hero.title'] && E['hero.title'] !== Z['hero.title'], 'en: English title shown');
+    ok(await page.$eval('#langToggle button[data-lang=en]', b => b.getAttribute('aria-pressed')) === 'true', 'en: toggle records the choice');
     await page.close();
   }
 

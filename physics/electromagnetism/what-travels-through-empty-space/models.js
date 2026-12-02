@@ -442,7 +442,7 @@
     fibreMcf: { year: 2025, pbps: 1.02, km: 1808, cores: 19, claddingUm: 125 }, // NICT, Sumitomo et al., OFC 2025
     hollow: { year: 2025, dBkm: 0.091, lamNm: 1550, thzBelow02: 66 },   // Petrovich et al., Nature Photonics 2025
     dsoc: { peakMbps: 267, peakMkm: 31, farMkm: 494, totalTb: 13.6, passes: 65 }, // NASA/JPL, 2023-12 to 2025-09
-    d2c: { starlinkSats: 650, asOf: '2026-10' },
+    d2c: { starlinkSats: 636, launched: 674, asOf: '2026-12-01' },      // in orbit, J. McDowell, planet4589.org/space/con/star/stats.html (DTC shells 1+2: 309+327 in orbit, 337+337 launched; updated 2026-12-01)
     euv: { lamNm: 13.5, na: 0.55, resNm: 8, naLow: 0.33 },
     lcls: { firstLight: '2023-09', heGeV: 8, heFirstLightPlan: '2027-10' },
     voyager: { lightDay: '2026-11-18', au: 173.14 }

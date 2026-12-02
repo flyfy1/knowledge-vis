@@ -38,6 +38,16 @@
    "anchor": null
   },
   {
+   "from": "ch1.f3",
+   "to": "power-converters",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.f3",
+   "to": "power-converters",
+   "anchor": "step1"
+  },
+  {
    "from": "ch2.l3",
    "to": "electromagnetic-induction",
    "anchor": null
@@ -59,8 +69,8 @@
   },
   {
    "from": "ch5.p4",
-   "to": "quantum-basics",
-   "anchor": null
+   "to": "why-atoms-stick-together",
+   "anchor": "ch1"
   },
   {
    "from": "ch5.p5",
@@ -71,6 +81,11 @@
    "from": "ch5.p7",
    "to": "why-the-sky-is-blue",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch7"
   },
   {
    "from": "ch7.p2",
@@ -88,8 +103,23 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch7.p7",
+   "to": "why-the-planet-warms",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "modulation",
+   "anchor": null
+  },
+  {
    "from": "ch9.p5",
    "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "sampling",
    "anchor": null
   },
   {
@@ -108,6 +138,16 @@
    "anchor": "radio"
   },
   {
+   "from": "ch10.p2",
+   "to": "reflection-refraction",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p6",
+   "to": "how-pcie-works",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.p2",
    "to": "interference",
    "anchor": null
@@ -121,6 +161,21 @@
    "from": "ch11.p4",
    "to": "what-is-a-black-hole",
    "anchor": null
+  },
+  {
+   "from": "ch11.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch12.d8",
+   "to": "why-chips-are-hard",
+   "anchor": "ch11"
   },
   {
    "from": "ch13.links",
@@ -181,6 +236,21 @@
    "from": "ch13.links",
    "to": "relativity",
    "anchor": null
+  },
+  {
+   "from": "ch13.links",
+   "to": "modulation",
+   "anchor": null
+  },
+  {
+   "from": "ch13.links",
+   "to": "sampling",
+   "anchor": null
+  },
+  {
+   "from": "ch13.links",
+   "to": "why-chips-are-hard",
+   "anchor": null
   }
  ],
  "backlinks": [],
@@ -189,6 +259,7 @@
   "magnets",
   "magnetic-force",
   "electromagnetic-induction",
+  "power-converters",
   "relativity",
   "sound-waves",
   "reflection-refraction",
@@ -199,13 +270,14 @@
   "blackbody-radiation",
   "photoelectric-effect",
   "why-the-planet-warms",
-  "resonance",
-  "fourier",
   "inside-a-phone",
   "exponents-logarithms",
+  "modulation",
+  "how-pcie-works",
   "double-slit",
   "what-is-a-black-hole",
-  "lens"
+  "lens",
+  "why-chips-are-hard"
  ],
  "bindings": [
   "ch1.eps0",
