@@ -1,0 +1,172 @@
+{
+  "slug": "how-a-blockchain-agrees",
+  "path": "computing/systems/how-a-blockchain-agrees/",
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "university",
+  "title": { "zh": "没有人管账，账本怎么对得上", "en": "How a Blockchain Agrees" },
+  "desc": {
+    "zh": "一群互不信任、随时可以加入和退出的机器，怎么对“谁先付的钱”达成一致？这篇从哈希链讲起：改一页账为什么要重做后面的每一页，默克尔证明怎样用几百字节证明一笔交易在块里，工作量证明在算什么、难度怎样自动调整，商家为什么要等几个确认（中本聪的追赶概率就是赌徒破产），权益证明和拜占庭容错为什么要三分之二，矿工为什么守规矩、什么时候不守，以及账本上的程序为什么让“排序”变成权力。八个可以动手的模型，最后是吞吐量、最终性时间和能耗的实测数字。只讲机制，不是投资建议。",
+    "en": "How can a crowd of machines that do not trust each other, and that may join or leave at any moment, agree on who paid first? This essay starts from the hash chain: why changing one page of the ledger means redoing every page after it, how a Merkle proof shows in a few hundred bytes that a transaction is in a block, what proof-of-work miners actually compute and how the difficulty adjusts itself, why merchants wait for confirmations (Nakamoto's catch-up probability is gambler's ruin), why proof of stake and Byzantine fault tolerance need two thirds, why miners follow the rules and when they don't, and why programs on the ledger turn ordering into power. Eight hands-on models, ending with measured throughput, finality times and energy use. Mechanisms only, not investment advice."
+  },
+  "tags": [
+    { "zh": "区块链", "en": "Blockchain" },
+    { "zh": "分布式共识", "en": "Distributed Consensus" },
+    { "zh": "密码学哈希", "en": "Cryptographic Hashing" },
+    { "zh": "博弈与激励", "en": "Games and Incentives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "hash-chain-tamper-evidence",
+      "title": { "zh": "哈希链：改一页，后面每一页都要重做", "en": "Hash chains: change one page and every later page must be redone" },
+      "desc": {
+        "zh": "每个块记着前一块的密码学哈希，改动任何一块都会让它之后的链接对不上，所以只要记住最新一块的哈希就能检查全部历史；签名证明是谁写的，但不能决定两张冲突单子的先后。",
+        "en": "Each block records the cryptographic hash of the one before, so changing any block breaks every link after it and the latest hash is enough to check the whole history; signatures prove who wrote an entry but cannot order two conflicting ones."
+      },
+      "aliases": {
+        "zh": ["区块链", "区块链是什么", "哈希链", "区块链为什么不能篡改", "防篡改账本", "密码学哈希函数", "SHA-256 是什么", "区块头"],
+        "en": ["blockchain", "what is a blockchain", "hash chain", "why can't a blockchain be changed", "tamper-evident ledger", "cryptographic hash function", "what is SHA-256", "block header"]
+      },
+      "anchor": "#ch1",
+      "relatedPages": ["hashing", "a-secret-in-public", "how-git-stores-history", "how-a-computer-boots"]
+    },
+    {
+      "id": "merkle-proof",
+      "title": { "zh": "默克尔树与默克尔证明", "en": "Merkle trees and Merkle proofs" },
+      "desc": {
+        "zh": "交易两两求哈希、逐层合并成一个根写进块头；证明一笔交易在块里只需从它到根路上的兄弟哈希，个数是交易数的对数，轻钱包靠它只下载块头。",
+        "en": "Transactions are hashed in pairs and merged level by level into one root in the block header; proving a transaction is in the block takes only the sibling hashes on its path to the root, logarithmic in the number of transactions, which lets light wallets keep only headers."
+      },
+      "aliases": {
+        "zh": ["默克尔证明", "默克尔树", "Merkle 树", "简化支付验证", "SPV", "轻钱包怎么验证交易", "默克尔根"],
+        "en": ["Merkle proof", "Merkle tree", "Merkle root", "simplified payment verification", "SPV light client", "how do light wallets verify transactions"]
+      },
+      "anchor": "#ch2",
+      "relatedPages": ["how-git-stores-history", "hashing"]
+    },
+    {
+      "id": "proof-of-work-difficulty",
+      "title": { "zh": "工作量证明、出块间隔与难度调整", "en": "Proof of work, block intervals and difficulty adjustment" },
+      "desc": {
+        "zh": "按算力而不是人头投票以挡住女巫攻击：块头哈希要小于目标值，只能逐个试；出块是泊松过程，每 2016 块按实际用时调整难度（上下限 4 倍），节点跟随累计工作量最多的链，出块越快分叉越多。",
+        "en": "Voting by computation rather than by head count defeats Sybil attacks: the header hash must fall below a target and can only be found by trial; blocks arrive as a Poisson process, the difficulty is reset every 2016 blocks from the time taken (within a factor of 4), nodes follow the chain with the most work, and faster blocks mean more forks."
+      },
+      "aliases": {
+        "zh": ["工作量证明", "挖矿是在算什么", "比特币挖矿", "难度调整", "挖矿难度", "女巫攻击", "比特币为什么十分钟一个块", "孤块", "最长链规则"],
+        "en": ["proof of work", "what is bitcoin mining", "mining difficulty", "difficulty adjustment", "Sybil attack", "why are bitcoin blocks ten minutes apart", "orphan block", "longest chain rule"]
+      },
+      "anchor": "#ch3",
+      "relatedPages": ["poisson-process"]
+    },
+    {
+      "id": "double-spend-confirmation",
+      "title": { "zh": "双花与确认数：中本聪的追赶概率", "en": "Double spends and confirmations: Nakamoto's catch-up probability" },
+      "desc": {
+        "zh": "商家等 z 个块后，算力占比 q 的攻击者要从落后的位置追平，这是赌徒破产：追平概率 (q/p)^d；中本聪用泊松近似算出风险随 z 指数下降，精确的负二项公式给出更高的风险；工作量证明的最终性是概率性的。",
+        "en": "After a merchant waits z blocks, an attacker with hash share q must catch up from behind, a gambler's-ruin race with catch-up probability (q/p)^d; Nakamoto's Poisson approximation shows the risk falling exponentially in z, the exact negative-binomial formula gives a higher risk, and proof-of-work finality is probabilistic."
+      },
+      "aliases": {
+        "zh": ["双花", "双重支付", "确认数", "为什么要等6个确认", "比特币交易多久才算确认", "中本聪追赶概率", "概率最终性"],
+        "en": ["double spend", "double spending", "block confirmations", "why wait for 6 confirmations", "Nakamoto double spend probability", "probabilistic finality"]
+      },
+      "anchor": "#ch4",
+      "relatedPages": ["random-walks", "poisson-process", "bayes-updating", "what-makes-a-stablecoin-stable"]
+    },
+    {
+      "id": "proof-of-stake-bft",
+      "title": { "zh": "权益证明与拜占庭容错：为什么要三分之二", "en": "Proof of stake and Byzantine fault tolerance: why two thirds" },
+      "desc": {
+        "zh": "在登记过、押了钱的名单里投票：门槛超过三分之二时任意两个多数至少重叠三分之一，坏人不到三分之一就不会有两个矛盾的决定（n ≥ 3f + 1）；以太坊按押金加权投票、约两个周期最终确定，并罚没给矛盾检查点投票的人。",
+        "en": "Voting within a registered, staked set: with a threshold above two thirds any two majorities overlap by a third, so fewer than a third of faulty voters can never finalise two conflicting decisions (n ≥ 3f + 1); Ethereum weights votes by stake, finalises in about two epochs and slashes anyone who votes for conflicting checkpoints."
+      },
+      "aliases": {
+        "zh": ["权益证明", "拜占庭容错", "拜占庭将军问题", "PBFT", "罚没", "以太坊怎么达成共识", "区块链最终性", "为什么要三分之二"],
+        "en": ["proof of stake", "Byzantine fault tolerance", "Byzantine generals problem", "PBFT", "slashing", "how does Ethereum reach consensus", "blockchain finality", "Casper FFG"]
+      },
+      "anchor": "#ch5",
+      "relatedPages": ["distributed-systems"]
+    },
+    {
+      "id": "consensus-incentives-51-attack",
+      "title": { "zh": "激励、自私挖矿与 51% 攻击的成本", "en": "Incentives, selfish mining and the cost of a 51% attack" },
+      "desc": {
+        "zh": "奖励只发给留在链上的块，所以守规矩通常是均衡；但算力超过 (1 − γ)/(3 − 2γ) 的矿池藏块更赚，超过一半能改写历史，其代价是按区块奖励计的租算力开支（Budish）；手续费是一个拍卖，耗电是外部性。",
+        "en": "Rewards go only to blocks that stay in the chain, so following the rules is usually an equilibrium; but a pool above (1 − γ)/(3 − 2γ) of the hashrate earns more by withholding blocks, above half it can rewrite history, and the price is rented hashrate measured in block rewards (Budish); fees are an auction and the electricity is an externality."
+      },
+      "aliases": {
+        "zh": ["51% 攻击", "自私挖矿", "藏块攻击", "矿工为什么不作恶", "攻击比特币要多少钱", "区块链的安全预算", "EIP-1559"],
+        "en": ["51% attack", "selfish mining", "block withholding", "why do miners stay honest", "cost of attacking bitcoin", "blockchain security budget", "EIP-1559"]
+      },
+      "anchor": "#ch6",
+      "relatedPages": ["game-theory", "prisoners-dilemma", "scarcity-moves", "mechanism-design", "externalities"]
+    },
+    {
+      "id": "smart-contract-state-machine",
+      "title": { "zh": "智能合约：账本上的状态机", "en": "Smart contracts: a state machine on the ledger" },
+      "desc": {
+        "zh": "合约是存在账本上的确定性程序，每个节点按同样的顺序执行同样的交易得到同样的状态；燃料费给计算定价并让循环停下，交易要么完整执行要么整体撤销；顺序决定结果，所以排序是权力（MEV）。",
+        "en": "A contract is a deterministic program stored on the ledger; every node runs the same transactions in the same order and reaches the same state; gas prices computation and stops loops, and a transaction runs completely or reverts; order decides the outcome, so ordering is power (MEV)."
+      },
+      "aliases": {
+        "zh": ["智能合约", "智能合约是什么", "以太坊 gas", "燃料费", "MEV", "最大可提取价值", "抢跑交易", "三明治攻击", "滑点保护"],
+        "en": ["smart contract", "what is a smart contract", "Ethereum gas", "MEV", "maximal extractable value", "front-running", "sandwich attack", "slippage protection"]
+      },
+      "anchor": "#ch7",
+      "relatedPages": ["switches-that-compute"]
+    },
+    {
+      "id": "blockchain-frontier",
+      "title": { "zh": "区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗", "en": "Blockchain frontier (December 2026): throughput, finality and energy" },
+      "desc": {
+        "zh": "2026 年 12 月的实测：比特币约每秒 6.7 笔、以太坊主链约 25 笔、二层网络约 3,560 次用户操作；以太坊约 13–15 分钟最终确定；比特币用电约 138 TWh/年（剑桥 2025），以太坊合并后降到约 7.87 GWh/年；以及 Glamsterdam、单时隙最终性和抗量子签名的计划。",
+        "en": "Measured in December 2026: Bitcoin about 6.7 transactions per second, Ethereum mainnet about 25, layer-2 networks about 3,560 user operations; Ethereum finality in about 13–15 minutes; Bitcoin about 138 TWh a year (Cambridge 2025), Ethereum about 7.87 GWh a year after the Merge; and the plans for Glamsterdam, single-slot finality and quantum-resistant signatures."
+      },
+      "aliases": {
+        "zh": ["区块链吞吐量", "比特币每秒多少笔交易", "比特币耗电", "比特币挖矿耗电量", "以太坊合并", "二层网络 rollup", "区块链前沿"],
+        "en": ["blockchain throughput", "bitcoin transactions per second", "bitcoin energy consumption", "Ethereum Merge", "layer 2 rollups", "blockchain frontier"]
+      },
+      "anchor": "#ch8",
+      "relatedPages": ["what-makes-a-stablecoin-stable", "a-secret-in-public", "what-quantum-computers-do"]
+    }
+  ],
+  "proposedEdges": [
+    "hashing>hash-chain-tamper-evidence:foundation",
+    "rsa-signatures-padding>hash-chain-tamper-evidence:foundation",
+    "elliptic-curve-cryptography>hash-chain-tamper-evidence:connection",
+    "certificates-chain-of-trust>hash-chain-tamper-evidence:connection",
+    "bits-of-security>hash-chain-tamper-evidence:connection",
+    "git-blob-content-addressing>hash-chain-tamper-evidence:connection",
+    "git-commit-dag>hash-chain-tamper-evidence:connection",
+    "secure-boot-chain>hash-chain-tamper-evidence:connection",
+    "measured-boot-tpm>hash-chain-tamper-evidence:connection",
+    "hash-chain-tamper-evidence>merkle-proof:foundation",
+    "git-tree-snapshots>merkle-proof:connection",
+    "hash-chain-tamper-evidence>proof-of-work-difficulty:foundation",
+    "poisson-process>proof-of-work-difficulty:application",
+    "proof-of-work-difficulty>double-spend-confirmation:foundation",
+    "probability>double-spend-confirmation:foundation",
+    "random-walk-sqrt-t>double-spend-confirmation:foundation",
+    "gamblers-ruin-first-passage>double-spend-confirmation:application",
+    "double-spend-confirmation>payment-rails-settlement-finality:connection",
+    "quorum-replication>proof-of-stake-bft:foundation",
+    "double-spend-confirmation>proof-of-stake-bft:connection",
+    "game-theory>consensus-incentives-51-attack:foundation",
+    "incentives>consensus-incentives-51-attack:foundation",
+    "prisoners-dilemma>consensus-incentives-51-attack:connection",
+    "mechanism-auction>consensus-incentives-51-attack:application",
+    "externalities>consensus-incentives-51-attack:connection",
+    "proof-of-work-difficulty>consensus-incentives-51-attack:foundation",
+    "double-spend-confirmation>consensus-incentives-51-attack:foundation",
+    "stored-program-machine>smart-contract-state-machine:foundation",
+    "hash-chain-tamper-evidence>smart-contract-state-machine:foundation",
+    "hash-chain-tamper-evidence>bitcoin-unit-of-account:foundation",
+    "proof-of-work-difficulty>blockchain-frontier:application",
+    "proof-of-stake-bft>blockchain-frontier:application",
+    "smart-contract-state-machine>blockchain-frontier:application",
+    "quantum-threat-shor-grover>blockchain-frontier:connection",
+    "blockchain-frontier>stablecoin-peg-reserves:connection",
+    "blockchain-frontier>money-hierarchy-settlement:connection",
+    "blockchain-frontier>cbdc-design:connection"
+  ]
+}

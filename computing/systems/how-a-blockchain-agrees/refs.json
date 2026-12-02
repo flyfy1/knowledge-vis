@@ -1,0 +1,228 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-blockchain-agrees",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "hashing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "a-secret-in-public",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-git-stores-history",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-git-stores-history",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-a-computer-boots",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-a-computer-boots",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "a-secret-in-public",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "a-secret-in-public",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "a-secret-in-public",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "how-git-stores-history",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "random-walks",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "scarcity-moves",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p6",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "switches-that-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.c3",
+   "to": "a-secret-in-public",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.c3",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.c4",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.c4",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.c4",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.c4",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "hashing",
+  "a-secret-in-public",
+  "how-git-stores-history",
+  "how-a-computer-boots",
+  "poisson-process",
+  "random-walks",
+  "bayes-updating",
+  "what-makes-a-stablecoin-stable",
+  "distributed-systems",
+  "game-theory",
+  "prisoners-dilemma",
+  "scarcity-moves",
+  "mechanism-design",
+  "externalities",
+  "switches-that-compute",
+  "what-quantum-computers-do"
+ ],
+ "bindings": [
+  "ch1.bits",
+  "ch1.flip",
+  "ch1.exp",
+  "ch1.tries",
+  "ch1.re",
+  "ch1.re4",
+  "ch2.n8",
+  "ch2.p4k",
+  "ch2.b4k",
+  "ch2.p1m",
+  "ch2.b1m",
+  "ch2.hdr",
+  "ch2.yr",
+  "ch2.mb",
+  "ch3.w10",
+  "ch3.w1",
+  "ch3.h60",
+  "ch3.yr",
+  "ch3.n60",
+  "ch3.f600",
+  "ch3.f60",
+  "ch3.f12",
+  "ch3.m1",
+  "ch3.d1",
+  "ch3.x8a",
+  "ch3.x8b",
+  "ch4.p1",
+  "ch4.p5",
+  "ch4.p6",
+  "ch4.q5",
+  "ch4.q10",
+  "ch4.z10",
+  "ch4.z30",
+  "ch4.z40",
+  "ch4.z45",
+  "ch4.e5",
+  "ch4.ez10",
+  "ch4.ez30",
+  "ch5.maj7",
+  "ch5.ov7m",
+  "ch5.q7",
+  "ch5.ov7",
+  "ch5.f7",
+  "ch5.f100",
+  "ch6.th0",
+  "ch6.th5",
+  "ch6.r30",
+  "ch6.r40",
+  "ch6.r30h",
+  "ch6.t6",
+  "ch6.c6",
+  "ch6.c60",
+  "ch7.q",
+  "ch7.ub",
+  "ch7.fg",
+  "ch7.fl"
+ ]
+}
