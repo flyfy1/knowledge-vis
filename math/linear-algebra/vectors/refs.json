@@ -8,7 +8,17 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

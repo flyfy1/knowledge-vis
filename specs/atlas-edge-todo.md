@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-953 linked page pairs · 486 covered by an atlas edge · 14 with no concept on one side · **453 to do**.
+1022 linked page pairs · 539 covered by an atlas edge · 14 with no concept on one side · **469 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1792,6 +1792,21 @@ anchor; a link to the page top has no anchor).
 
 - `how-to-crack-an-encrypted-image#ch8` → `how-a-cpu-runs-a-program`: libcpp-std-string-sret → ?
 
+## 为什么有的国家富 / Why Some Countries Got Rich → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `why-some-countries-got-rich` → `compound-interest`
+- `why-some-countries-got-rich#ch1` → `compound-interest`
+
+## 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-makes-prices-rise#ch6` → `can-a-country-go-bankrupt#ch8`: ? → fiscal-multiplier
+- `what-makes-prices-rise#ch6` → `can-a-country-go-bankrupt#ch4`: ? → public-debt-holders-currency
+
+## 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
+
+- `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch6`: deflation-debt-deflation → floating-rate-reset
+- `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch8`: deflation-debt-deflation → inflation-opportunity-cost-loan
+
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
 
 - `when-buyers-cant-see-quality#ch5` → `auction-basics#step2`: deductible-screening → auctions
@@ -1804,6 +1819,10 @@ anchor; a link to the page top has no anchor).
 
 - `when-buyers-cant-see-quality#ch8` → `why-one-rate-moves-everything`: credit-rationing → ?
 
+## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
+
 ## 汇率是谁定的 / What Sets an Exchange Rate → 经济是怎样被计量的 / How an Economy Is Measured
 
 - `what-sets-an-exchange-rate#ch1` → `how-an-economy-is-measured#ch5`: balance-of-payments → ppp-balassa-samuelson-gini
@@ -1812,6 +1831,34 @@ anchor; a link to the page top has no anchor).
 ## 汇率是谁定的 / What Sets an Exchange Rate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
 - `what-sets-an-exchange-rate#ch8` → `game-theory`: currency-crisis-speculative-attack → ?
+
+## 关税到底谁付 / Who Pays a Tariff → 稀缺会搬家 / Scarcity Moves
+
+- `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
+- `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
+- `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 一只股票值多少钱 / What a Stock Is Worth → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `what-a-stock-is-worth` → `compound-interest`
+- `what-a-stock-is-worth#ch2` → `compound-interest`
+- `what-a-stock-is-worth#ch12` → `compound-interest`
+
+## 一只股票值多少钱 / What a Stock Is Worth → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `what-a-stock-is-worth#ch5` → `what-the-yield-curve-says#ch5`: cape-shiller-pe → term-premium-acm-kim-wright
+
+## 一只股票值多少钱 / What a Stock Is Worth → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-a-stock-is-worth#ch7` → `hypothesis-testing`: capm-beta, factor-models-alpha → ?
+
+## 一只股票值多少钱 / What a Stock Is Worth → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
+
+- `what-a-stock-is-worth#ch12` → `interest-rates-bonds`
+
+## 一只股票值多少钱 / What a Stock Is Worth → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `what-a-stock-is-worth#ch12` → `expected-value`
 
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -1825,6 +1872,31 @@ anchor; a link to the page top has no anchor).
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `how-much-risk-is-worth-taking` → `random-walks`
+- `how-much-risk-is-worth-taking#ch7` → `random-walks#ch4`: volatility-drag-geometric-return → ?
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
+
+- `how-much-risk-is-worth-taking#ch1` → `risk-pooling`
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
+
+- `how-much-risk-is-worth-taking#ch3` → `why-one-rate-moves-everything`: sharpe-ratio-capital-market-line → ?
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `how-much-risk-is-worth-taking#ch4` → `hypothesis-testing`
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
+
+- `how-much-risk-is-worth-taking#ch5` → `regression-correlation`
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns
+
+- `how-much-risk-is-worth-taking#ch7` → `fees-compounding`: volatility-drag-geometric-return → ?
 
 ## 收益率曲线在说什么 / What the Yield Curve Says → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
 

@@ -194,7 +194,7 @@ window.ESSAY_COPY.zh = {
   "ch5.say.over": "货币量增加 {m}%，汇率<em>当下贬值 {j}%</em>，比长期的 {m}% 多出 {o} 个百分点；本国利率下降 {i} 个百分点，此后汇率每年按利差慢慢升回去，超调回落一半要 {h} 年。",
   "ch5.say.fast": "物价调整得很快（θ = {t}），汇率当下贬值 {j}%，几乎一步跳到长期终点 {m}%，超调很小。",
   "ch5.p3": "默认设置是货币量增加 5%、λ = 2 年、θ = 每年 0.5。汇率当下贬值 10%，是长期贬值 5% 的两倍；本国利率下降 2.5 个百分点；超调部分回落一半要 1.39 年。把 θ 拖到每年 5，当下贬值只有 5.5%。这就是第七章不可能三角模型里“浮动汇率下本币当下贬值 Δ × H”的同一个逻辑：利差要维持多久，汇率就要先跳多远。",
-  "ch5.p4": "超调解释了一个让人困惑的现象：汇率的短期波动比两国物价、利率的波动大得多（Rogoff 2002 的综述）。但它的实证并不干净。Eichenbaum 和 Evans（1995）发现，美国收紧货币政策以后，美元往往要过一两年才升到最高，而不是立刻跳到顶，这叫“延迟超调”；后来的研究认为这和人们对政策会持续多久的预期有关。预期在这里是关键：如果人们相信央行会守住通胀目标，长期物价的终点就更确定，汇率的跳动也更小（通胀预期怎样被锚定，见本系列<a href=\"../../macro/what-makes-prices-rise/\">讲通胀和通胀预期的长文</a>）。本国利率本身是怎么定的，见<a href=\"../why-one-rate-moves-everything/#ch5\">《央行调一个利率，为什么所有东西的价格都跟着动》第 5 章</a>的利率走廊和<a href=\"../why-one-rate-moves-everything/#ch6\">第 6 章</a>的泰勒规则。",
+  "ch5.p4": "超调解释了一个让人困惑的现象：汇率的短期波动比两国物价、利率的波动大得多（Rogoff 2002 的综述）。但它的实证并不干净。Eichenbaum 和 Evans（1995）发现，美国收紧货币政策以后，美元往往要过一两年才升到最高，而不是立刻跳到顶，这叫“延迟超调”；后来的研究认为这和人们对政策会持续多久的预期有关。预期在这里是关键：如果人们相信央行会守住通胀目标，长期物价的终点就更确定，汇率的跳动也更小（通胀预期怎样被锚定，见本系列<a href=\"../../macro/what-makes-prices-rise/#ch4\">讲通胀和通胀预期的长文</a>）。本国利率本身是怎么定的，见<a href=\"../why-one-rate-moves-everything/#ch5\">《央行调一个利率，为什么所有东西的价格都跟着动》第 5 章</a>的利率走廊和<a href=\"../why-one-rate-moves-everything/#ch6\">第 6 章</a>的泰勒规则。",
   "ch5.limit": "模型是完全预见的线性版本：一次性、永久的货币冲击，外国不动，没有风险溢价，产出固定。",
   "ch6.title": "套息交易：在压路机前捡硬币",
   "toc.ch6": "套息交易：在压路机前捡硬币",
@@ -479,10 +479,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "货币与银行",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.1": "<a href=\"../../macro/what-makes-prices-rise/\">物价为什么会涨，又为什么会跌</a>：<a href=\"../../macro/what-makes-prices-rise/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../how-a-crisis-spreads/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",
-  "site.rel.2": "<a href=\"../why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",
-  "site.rel.3": "<a href=\"../where-money-comes-from/\">钱是从哪里来的</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>"
+  "site.rel.1": "<a href=\"../../trade/who-pays-a-tariff/\">关税到底谁付</a>",
+  "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",
+  "site.rel.3": "<a href=\"../why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",
+  "site.rel.4": "<a href=\"../where-money-comes-from/\">钱是从哪里来的</a>",
+  "site.rel.5": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>"
 };

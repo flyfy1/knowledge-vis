@@ -21,6 +21,15 @@
    ]
   },
   {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": null,
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "bar-charts",
    "links": [
     {

@@ -4,6 +4,24 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

@@ -84,6 +84,11 @@
   },
   {
    "from": "ch8.p2",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
    "to": "a-fair-price-for-a-bet",
    "anchor": "ch5"
   },
@@ -153,7 +158,34 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "compound-interest",
   "why-one-rate-moves-everything",

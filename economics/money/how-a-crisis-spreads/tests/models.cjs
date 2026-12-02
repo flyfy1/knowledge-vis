@@ -179,7 +179,7 @@ says('ch11.d1', '最多 2 倍杠杆');
 }
 
 /* ── markup hygiene ── */
-ok('no CJK left in index.html after unprefill (except the toggle)', !/[一-鿿]/.test(html.replace(/>中</g, '><')));
+ok('no CJK left in index.html after unprefill (except the toggle)', !/[一-鿿]/.test(html.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/>中</g, '><')));
 const appSrc = fs.readFileSync(path.join(dir, 'app.js'), 'utf8'), modSrc = fs.readFileSync(path.join(dir, 'models.js'), 'utf8');
 ok('no CJK in app.js', !/[一-鿿]/.test(appSrc)); ok('no CJK in models.js', !/[一-鿿]/.test(modSrc));
 const figs = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('dg-'));

@@ -29,6 +29,19 @@
      "to": "step5"
     }
    ]
+  },
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

@@ -389,6 +389,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "市场",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../money/how-a-crisis-spreads/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../money/how-a-crisis-spreads/#ch11\">该文第 11 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>",

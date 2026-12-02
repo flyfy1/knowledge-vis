@@ -9,10 +9,15 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261125a",
+  "version": "20261202d",
   "category": "economics",
   "subtopic": "macro",
   "stage": "university",
+  "status": "live",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话补完模型与图；英文稿由 Claude Code（claude-haiku-5-5）从中文翻译；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（模型重算、来源抽查、中英对照）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template, and finished on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (models and figures); the English copy was translated from the Chinese by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (models re-derived, sources spot-checked, English against Chinese)."
+  },
   "path": "economics/macro/what-makes-prices-rise/",
   "created": "2026-11-25",
   "tags": [

@@ -1,7 +1,7 @@
 {
   "compound-interest": {
-    "zh": ["利息", "复利", "利滚利", "贴现", "现值", "现金流折现", "贴现率", "折现率"],
-    "en": ["interest", "compounding", "present value", "discounting", "discounted cash flow", "discount rate", "DCF", "net present value"]
+    "zh": ["利息", "复利", "利滚利", "贴现", "现值", "贴现率", "折现率"],
+    "en": ["interest", "compounding", "present value", "discounting", "discount rate", "net present value"]
   },
   "gaussian": {
     "zh": ["中心极限定理"],

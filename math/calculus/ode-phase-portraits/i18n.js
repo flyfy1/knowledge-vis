@@ -94,7 +94,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "微积分与分析"
+    "site.crumb.sub": "微积分与分析",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">该文第 3 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -189,7 +191,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Calculus & Analysis"
+    "site.crumb.sub": "Calculus & Analysis",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

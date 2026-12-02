@@ -893,6 +893,32 @@ chapters.push(
   ['美元霸权', 'dollar dominance', FXR + '#ch11'],
   ['去美元化', 'de-dollarisation', FXR + '#ch12'],
 );
+// Econ graph round 2, second batch (2026-12-02): six more essays. Ruling 3: the tariff page holds only tariff-prefixed
+// aliases; ruling 4: 影子银行 / shadow banking go to how-a-crisis-spreads #ch9; ruling 5: the stock essay drops 随机游走.
+// DCF moved off compound-interest (atlas/graph/aliases.json) to the stock essay; 菲利普斯曲线 stays with why-one-rate #ch7.
+const STK = 'investment/basics/what-a-stock-is-worth/', GRW = 'economics/growth/why-some-countries-got-rich/',
+  PRC = 'economics/macro/what-makes-prices-rise/', TRF = 'economics/trade/who-pays-a-tariff/',
+  PFL = 'investment/portfolio/how-much-risk-is-worth-taking/', CRS = 'economics/money/how-a-crisis-spreads/';
+chapters.push(
+  ['DCF', 'discounted cash flow', STK + '#ch3'],
+  ['席勒市盈率', 'CAPE', STK + '#ch5'],
+  ['股权风险溢价', 'equity risk premium', STK + '#ch6'],
+  ['有效市场', 'efficient market hypothesis', STK + '#ch8'],
+  ['索洛模型', 'solow model', GRW + '#ch3'],
+  ['赖特定律', "wright's law", GRW + '#ch7'],
+  ['通胀预期', 'inflation expectations', PRC + '#ch4'],
+  ['债务通缩', 'debt deflation', PRC + '#ch7'],
+  ['恶性通胀', 'hyperinflation', PRC + '#ch9'],
+  ['出口管制', 'export controls', TRF + '#ch7'],
+  ['有效前沿', 'efficient frontier', PFL + '#ch2'],
+  ['夏普比率', 'sharpe ratio', PFL + '#ch3'],
+  ['波动拖累', 'volatility drag', PFL + '#ch7'],
+  ['凯利公式', 'kelly criterion', PFL + '#ch9'],
+  ['回购', 'repo', CRS + '#ch2'],
+  ['甩卖', 'fire sale', CRS + '#ch3'],
+  ['影子银行', 'shadow banking', CRS + '#ch9'],
+  ['明斯基', 'minsky moment', CRS + '#ch8'],
+);
 for (const [q, href] of [['几何布朗运动', 'investment/derivatives/a-fair-price-for-a-bet/#ch5'], ['购买力平价', 'economics/money/where-money-comes-from/#ch9'], ['VIX', 'investment/derivatives/a-fair-price-for-a-bet/#ch8']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);

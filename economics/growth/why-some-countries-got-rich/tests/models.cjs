@@ -160,7 +160,7 @@ ok('ch8 BR flat', B['ch8.br78'] === B['ch8.br22']);
 ok('no CJK in models.js', !/[㐀-鿿]/.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
 ok('no CJK in app.js', !/[㐀-鿿]/.test(appSrc));
 ok('no CJK in data.js', !/[㐀-鿿]/.test(fs.readFileSync(path.join(dir, 'data.js'), 'utf8')));
-ok('no CJK in index.html after unprefill (except toggle)', !/[㐀-鿿]/.test(html.replace(/<head>[\s\S]*?<\/head>/, '').replace(/>中</g, '><')));
+ok('no CJK in index.html after unprefill (except toggle)', !/[㐀-鿿]/.test(html.replace(/<head>[\s\S]*?<\/head>/, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/>中</g, '><')));
 for (const m of appSrc.matchAll(/[^\w.]t\('([a-z0-9.]+)'/gi)) if (!m[1].endsWith('.')) ok('key exists ' + m[1], Z[m[1]] != null);
 const DK = JSON.parse(fs.readFileSync(path.join(dir, 'page.json'), 'utf8')).dynamicKeys;
 for (const [pre, vals] of Object.entries(DK)) for (const v of vals) ok(`dynamic key ${pre}.${v}`, Z[`${pre}.${v}`] != null);

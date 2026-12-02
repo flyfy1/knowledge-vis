@@ -120,6 +120,41 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

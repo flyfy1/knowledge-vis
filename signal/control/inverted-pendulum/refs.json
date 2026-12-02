@@ -4,6 +4,24 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "pid-control",
    "links": [
     {

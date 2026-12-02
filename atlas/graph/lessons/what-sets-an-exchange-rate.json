@@ -388,6 +388,34 @@
   ],
   "edges": [
     {
+      "from": "saving-investment-current-account",
+      "to": "balance-of-payments",
+      "type": "foundation",
+      "label": {
+        "zh": "国际收支建在 S − I = CA 上",
+        "en": "The balance of payments rests on S − I = CA"
+      },
+      "reason": {
+        "zh": "《汇率是谁定的》第 1 章：讲以年计的顺差、逆差和资金流量；储蓄、投资和经常账户的关系（S − I = CA）链接《关税到底谁付》第 5 章。",
+        "en": "What Sets an Exchange Rate, Chapter 1: covers yearly surpluses, deficits and capital flows; the link between saving, investment and the current account (S − I = CA) points to Who Pays a Tariff, Chapter 5."
+      },
+      "source": "../economics/money/what-sets-an-exchange-rate/#ch1"
+    },
+    {
+      "from": "tariff-offsets-currency-retaliation-diversion",
+      "to": "trilemma-exchange-rate-regimes",
+      "type": "connection",
+      "label": {
+        "zh": "汇率抵消多少关税，要看选了哪两样",
+        "en": "How much the currency offsets a tariff depends on the regime"
+      },
+      "reason": {
+        "zh": "第 7 章：汇率能抵掉多少关税效果，要看一个国家选了不可能三角的哪两样，链接《关税到底谁付》第 6 章。",
+        "en": "Chapter 7: how much of a tariff the exchange rate offsets depends on which two corners of the trilemma a country has chosen, linking Who Pays a Tariff, Chapter 6."
+      },
+      "source": "../economics/money/what-sets-an-exchange-rate/#ch7"
+    },
+    {
       "from": "interest-parity-carry-trade",
       "to": "balance-of-payments",
       "type": "connection",
@@ -424,7 +452,7 @@
         "en": "Overshooting follows from interest parity"
       },
       "reason": {
-        "zh": "第 5 章的多恩布什模型：本国利率低于外国时，非抛补利率平价要求本币之后预期升值，所以汇率先一次跳到比长期值更贬的位置；利率平价见第 4 章及其链接的《央行调一个利率》第 9 章。",
+        "zh": "第 5 章的多恩布什模型：本国利率低于外国时，非抛补利率平价要求本币之后预期升值，所以汇率先一次跳到比长期值更贬的位置；利率平价见第 4 章及其链接的《央行调一个利率，为什么所有东西的价格都跟着动》第 9 章。",
         "en": "Chapter 5’s Dornbusch model: with the home rate below the foreign rate, uncovered parity requires expected appreciation afterwards, so the currency first jumps past its long-run level; interest parity is Chapter 4 and the linked Chapter 9 of Why One Central-Bank Rate Moves the Price of Everything."
       },
       "source": "../economics/money/what-sets-an-exchange-rate/#ch5"

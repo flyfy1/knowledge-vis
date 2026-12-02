@@ -3909,6 +3909,7 @@
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
       "sourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3937,6 +3938,7 @@
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
       "sourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
         "en": "Whole essay written from scratch: the exchange rate as a price and the balance of payments, the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and balance-sheet effects, the renminbi fixing and managed float, why the dollar is the world's currency, the de-dollarisation evidence at the end of 2026, reading an exchange-rate headline"
@@ -3945,6 +3947,90 @@
       "path": "economics/money/what-sets-an-exchange-rate/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
+    },
+    "what-a-stock-is-worth": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-a-stock-is-worth-20261202",
+      "kind": "original",
+      "sourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
+      "scope": {
+        "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
+        "en": "Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
+      "path": "investment/basics/what-a-stock-is-worth/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking unavailable"
+    },
+    "why-some-countries-got-rich": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-some-countries-got-rich-20261202",
+      "kind": "original",
+      "sourceRevision": "452b2f211744bf59fc734f906eeecee3b113009e",
+      "scope": {
+        "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
+        "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
+      "path": "economics/growth/why-some-countries-got-rich/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "what-makes-prices-rise": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-makes-prices-rise-20261202",
+      "kind": "original",
+      "sourceRevision": "25bdda4c42788c1f84a65c4b00f330a8336f627c",
+      "scope": {
+        "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
+        "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template, models and figures finished on 2026-12-02 by a separate Claude Code session (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
+      "path": "economics/macro/what-makes-prices-rise/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking unavailable"
+    },
+    "who-pays-a-tariff": {
+      "developer": "Claude Code",
+      "edition": "claude-code-who-pays-a-tariff-20261202",
+      "kind": "original",
+      "sourceRevision": "c9b10aab3e6c94d215556fd2d6e3a709d54eb85c",
+      "scope": {
+        "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
+        "en": "Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
+      "path": "economics/trade/who-pays-a-tariff/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-much-risk-is-worth-taking": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
+      "kind": "original",
+      "sourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
+      "scope": {
+        "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
+        "en": "Whole essay written from scratch: the risk floor from two assets to N, the mean–variance efficient frontier, the risk-free asset and the capital market line, the estimation error of Sharpe ratios and multiple comparisons, CAPM, why estimation error makes optimal portfolios unstable, volatility drag and geometric returns, the diversification return from rebalancing, the Kelly criterion, the frontier in November 2026, five questions to ask about a high-Sharpe strategy"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template, interactive models and diagrams wired on 2026-12-02 (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5) on 2026-12-02; independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
+      "path": "investment/portfolio/how-much-risk-is-worth-taking/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking unavailable"
+    },
+    "how-a-crisis-spreads": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-crisis-spreads-20261202",
+      "kind": "original",
+      "sourceRevision": "767a0406fbd5781e4ef9244981809bad4e4e8cbb",
+      "scope": {
+        "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
+        "en": "Whole essay written from scratch: banks without deposits, repo and haircuts, the run on repo and the haircut spiral, leverage targets and procyclicality, common holdings and fire-sale contagion, the 2022 UK pensions crisis, the Eisenberg–Noe debt network, Minsky and the credit cycle, securitisation and shadow banking, the March 2020 Treasury sell-off, the non-bank frontier in December 2026, five questions to ask when told the risk is under control"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary-source dates checked), see the page BRIEF.md",
+      "path": "economics/money/how-a-crisis-spreads/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

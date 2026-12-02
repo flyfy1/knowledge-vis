@@ -50,8 +50,6 @@
     "zh": [
      "现金流折现",
      "DCF",
-     "股利折现模型",
-     "戈登增长模型",
      "股票估值",
      "股票怎么估值",
      "为什么利率上升股票下跌",
@@ -63,8 +61,6 @@
     "en": [
      "discounted cash flow",
      "DCF",
-     "dividend discount model",
-     "Gordon growth model",
      "stock valuation",
      "how to value a stock",
      "why do stocks fall when rates rise",
@@ -161,7 +157,6 @@
    "aliases": {
     "zh": [
      "股权风险溢价",
-     "风险溢价",
      "ERP",
      "隐含风险溢价",
      "要求回报率",
@@ -200,15 +195,13 @@
      "贝塔",
      "β系数",
      "证券市场线",
-     "beta怎么算",
-     "系统性风险"
+     "beta怎么算"
     ],
     "en": [
      "CAPM",
      "capital asset pricing model",
      "beta",
      "security market line",
-     "systematic risk",
      "how is beta calculated"
     ]
    },
@@ -273,7 +266,6 @@
      "有效市场",
      "有效市场假说",
      "EMH",
-     "随机游走",
      "股价能预测吗",
      "过度波动",
      "席勒",
@@ -282,7 +274,6 @@
     "en": [
      "efficient market hypothesis",
      "EMH",
-     "random walk",
      "can stock prices be predicted",
      "excess volatility",
      "Shiller",
@@ -308,7 +299,6 @@
     "zh": [
      "指数基金为什么跑赢大多数基金",
      "主动基金跑不赢指数",
-     "指数基金",
      "被动投资",
      "SPIVA",
      "基金经理能跑赢大盘吗",
@@ -318,7 +308,6 @@
     "en": [
      "why index funds win",
      "active vs passive",
-     "index fund",
      "SPIVA",
      "can fund managers beat the market",
      "arithmetic of active management"

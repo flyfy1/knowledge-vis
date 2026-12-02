@@ -53,7 +53,38 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch1",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "supply-demand",
   "how-an-economy-is-measured",

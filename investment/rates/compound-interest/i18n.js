@@ -90,14 +90,17 @@ const STR = {
     "site.crumb.cat": "投资",
     "site.crumb.sub": "利率与成本",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../economics/money/where-a-mortgage-payment-goes/\">每个月的房贷，钱到底还到哪儿去了</a>：<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch9\">该文第 9 章</a>",
-    "site.bl.2": "<a href=\"../../../economics/money/where-money-comes-from/\">钱是从哪里来的</a>：→ <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.3": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>：<a href=\"../../../economics/money/why-one-rate-moves-everything/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">该文第 13 章</a>",
-    "site.bl.4": "<a href=\"../../basics/stocks-bonds/\">股票与债券 · 买到的到底是什么</a>：<a href=\"../../basics/stocks-bonds/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
-    "site.bl.6": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>"
+    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch1\">该文第 1 章</a>",
+    "site.bl.2": "<a href=\"../../../economics/money/where-a-mortgage-payment-goes/\">每个月的房贷，钱到底还到哪儿去了</a>：<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch9\">该文第 9 章</a>",
+    "site.bl.3": "<a href=\"../../../economics/money/where-money-comes-from/\">钱是从哪里来的</a>：→ <a href=\"#step3\">本页第 3 步</a>、<a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.4": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>：<a href=\"../../../economics/money/why-one-rate-moves-everything/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">该文第 13 章</a>",
+    "site.bl.5": "<a href=\"../../basics/stocks-bonds/\">股票与债券 · 买到的到底是什么</a>：<a href=\"../../basics/stocks-bonds/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch2\">该文第 2 章</a>；<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
+    "site.bl.7": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
+    "site.bl.8": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>",
+    "site.bl.9": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -188,14 +191,17 @@ const STR = {
     "site.crumb.cat": "Investment",
     "site.crumb.sub": "Rates & Costs",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../economics/money/where-a-mortgage-payment-goes/\">Where Does Your Mortgage Payment Actually Go?</a>: <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch9\">its chapter 9</a>",
-    "site.bl.2": "<a href=\"../../../economics/money/where-money-comes-from/\">Where Money Comes From</a>: → <a href=\"#step3\">this page step 3</a>, <a href=\"#step5\">this page step 5</a>",
-    "site.bl.3": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>: <a href=\"../../../economics/money/why-one-rate-moves-everything/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">its chapter 13</a>",
-    "site.bl.4": "<a href=\"../../basics/stocks-bonds/\">Stocks & Bonds · What Do You Actually Buy</a>: <a href=\"../../basics/stocks-bonds/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
-    "site.bl.6": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>"
+    "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch1\">its chapter 1</a>",
+    "site.bl.2": "<a href=\"../../../economics/money/where-a-mortgage-payment-goes/\">Where Does Your Mortgage Payment Actually Go?</a>: <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../economics/money/where-a-mortgage-payment-goes/#ch9\">its chapter 9</a>",
+    "site.bl.3": "<a href=\"../../../economics/money/where-money-comes-from/\">Where Money Comes From</a>: → <a href=\"#step3\">this page step 3</a>, <a href=\"#step5\">this page step 5</a>",
+    "site.bl.4": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>: <a href=\"../../../economics/money/why-one-rate-moves-everything/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">its chapter 13</a>",
+    "site.bl.5": "<a href=\"../../basics/stocks-bonds/\">Stocks & Bonds · What Do You Actually Buy</a>: <a href=\"../../basics/stocks-bonds/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch2\">its chapter 2</a>; <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
+    "site.bl.7": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
+    "site.bl.8": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>",
+    "site.bl.9": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>"
   }
 };
 let currentLang = 'en';

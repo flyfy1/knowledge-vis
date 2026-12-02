@@ -191,7 +191,7 @@ const P = (x, d) => M.fmt(x * 100, d || 0) + '%';
   for (const id of M.INDUSTRIES.map(i => i.id)) ok('industry key ' + id, Z['ch7.ind.' + id] != null);
   const cjk = /[㐀-鿿＀-￯]/;
   const bare = unprefill(html, Z).replace(/<!--[\s\S]*?-->/g, '').replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description" content="[^"]*">/, '').replace(/<button type="button" data-lang="zh"[^>]*>中<\/button>/, '');
-  const stripped = bare.replace(/<div class="provenance[\s\S]*?<\/div>/g, '');
+  const stripped = bare.replace(/<div class="provenance[\s\S]*?<\/div>/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, ''); // the bilingual provenance label (added at registration)
   ok('no Chinese in index.html outside the copy', !cjk.test(stripped), (stripped.match(/.{30}[㐀-鿿].{30}/) || [''])[0]);
   ok('no Chinese in app.js', !cjk.test(app.replace(/\/\*[\s\S]*?\*\//g, '')));
   ok('no Chinese in models.js', !cjk.test(mjs.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '')));

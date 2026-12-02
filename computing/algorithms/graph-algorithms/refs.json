@@ -37,6 +37,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

@@ -61,6 +61,15 @@
    ]
   },
   {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {

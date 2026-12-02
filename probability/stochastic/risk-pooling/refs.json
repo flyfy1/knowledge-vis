@@ -58,6 +58,15 @@
    ]
   },
   {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

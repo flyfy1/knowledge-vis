@@ -389,6 +389,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Economics & Money",
   "site.crumb.sub": "Markets",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../money/how-a-crisis-spreads/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../money/how-a-crisis-spreads/#ch11\">its chapter 11</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>",

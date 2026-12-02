@@ -9,10 +9,11 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261125a",
+  "version": "20261202d",
   "category": "economics",
   "subtopic": "growth",
   "stage": "university",
+  "status": "live",
   "path": "economics/growth/why-some-countries-got-rich/",
   "created": "2026-11-25",
   "provenanceNote": {

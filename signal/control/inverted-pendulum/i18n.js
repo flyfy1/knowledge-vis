@@ -139,12 +139,14 @@ const STR = {
     "site.crumb.cat": "信号与系统",
     "site.crumb.sub": "控制与估计",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/control/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../../../engineering/control/pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../physics/circuits/power-converters/\">升压与降压 · 能量去哪了？</a>：<a href=\"../../../physics/circuits/power-converters/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../economics/macro/what-makes-prices-rise/\">物价为什么会涨，又为什么会跌</a>：<a href=\"../../../economics/macro/what-makes-prices-rise/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../../economics/money/how-a-crisis-spreads/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/control/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../../../engineering/control/pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../physics/circuits/power-converters/\">升压与降压 · 能量去哪了？</a>：<a href=\"../../../physics/circuits/power-converters/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Feedback & Control · One Interaction at a Time",
@@ -277,12 +279,14 @@ const STR = {
     "site.crumb.cat": "Signals & Systems",
     "site.crumb.sub": "Control & Estimation",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/control/pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../../../engineering/control/pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../physics/circuits/power-converters/\">Buck & Boost · Follow the Energy</a>: <a href=\"../../../physics/circuits/power-converters/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../economics/macro/what-makes-prices-rise/\">What Makes Prices Rise, and Fall</a>: <a href=\"../../../economics/macro/what-makes-prices-rise/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../engineering/control/pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../../../engineering/control/pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../physics/circuits/power-converters/\">Buck & Boost · Follow the Energy</a>: <a href=\"../../../physics/circuits/power-converters/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

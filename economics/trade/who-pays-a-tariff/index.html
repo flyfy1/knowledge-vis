@@ -161,12 +161,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=economics" data-crumb="cat" data-i18n="site.crumb.cat">经济与金钱</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=economics" data-crumb="cat" data-i18n="site.crumb.cat">经济与金钱</a></li><li><a href="../../../?category=economics&amp;subtopic=trade" data-crumb="sub" data-i18n="site.crumb.sub">贸易</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">经济 · 贸易 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">关税到底谁付</h1>
     <p class="sub" data-i18n-html="hero.sub">关税的税单寄给进口商。<br>可这笔钱最后从谁的口袋里出，税单上不写。</p>
     <p class="lead" data-i18n-html="hero.lead">一台从外国进口的洗衣机要交 20% 的关税。交钱的是进口它的公司，这一点海关记得清清楚楚。可是公司会把价格提高，商店会跟着提价，外国工厂也可能为了保住订单而降价。最后，这 20% 里有多少落在你身上，多少落在商店，多少落在外国工厂？这篇文章只问这一个问题：<strong>一笔关税，到底是谁付的？</strong>答案分三段。第 1–3 章讲一个市场里负担怎么分，用的是弹性和供求图；第 4–6 章把视线放到整个国家：为什么要贸易、逆差是什么、汇率和报复怎样把关税的效果抵掉一部分；第 7 章讲另一种贸易武器，出口管制；第 8–9 章讲经济学家怎么从数据里量出“谁付的”，以及 2026 年 11 月时证据的样子。</p>
     <p class="note" data-i18n-html="hero.note">前置知识只有一点：<a href="../../../variants/claude-code/supply-demand/">供需与市场均衡 · 价格线如何相交</a>里的供求曲线和<a href="../../../demos/scarcity-moves/#c3">《稀缺会搬家》第 3 章</a>里两个人之间的比较优势。关税是政治上争论很大的话题。这篇文章只讲模型怎么推、数据怎么量，每个模型最后一段说它省掉了什么；它不判断哪一国的政策对，也不构成任何投资建议。文章是 AI 写的。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-who-pays-a-tariff-20261202" data-source-revision="c9b10aab3e6c94d215556fd2d6e3a709d54eb85c" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文由 Claude Code（claude-haiku-5-5）从中文翻译；2026-12-02 经 Claude Code（claude-opus-5-5）独立评审（模型、部分来源与中英对照），评审者也是 AI。</span><span class="provenance-en" lang="en">This essay was written from scratch by Claude Code (claude-opus-5-5), directly in the Markdown site template; the English was translated from the Chinese by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by Claude Code (claude-opus-5-5) (models, selected sources and the zh/en match); the reviewer is also an AI.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news.</span></p><p>claude-code-who-pays-a-tariff-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/c9b10aab3e6c94d215556fd2d6e3a709d54eb85c"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · c9b10aab</a></p></details>
   </div>
 </header>
 
@@ -446,6 +447,11 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../macro/what-makes-prices-rise/">物价为什么会涨，又为什么会跌</a>：<a href="../../macro/what-makes-prices-rise/#ch10">该文第 10 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../money/what-sets-an-exchange-rate/">汇率是谁定的</a>：<a href="../../money/what-sets-an-exchange-rate/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch6">本页第 6 章</a>；<a href="../../money/what-sets-an-exchange-rate/#ch7">该文第 7 章</a> → <a href="#ch6">本页第 6 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/supply-demand/">供需与市场均衡 · 价格线如何相交</a></li>
@@ -459,10 +465,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p>来源：李嘉图《政治经济学及赋税原理》（1817）第 7 章；Amiti, Redding & Weinstein (2019), Journal of Economic Perspectives 33(4)；Fajgelbaum, Goldberg, Kennedy & Khandelwal (2020), Quarterly Journal of Economics 135(1)；Cavallo, Gopinath, Neiman & Tang (2021), AER: Insights 3(1)；Flaaen, Hortaçsu & Tintelnot (2020), American Economic Review 110(7)；Acemoglu, Autor, Dorn, Hanson & Price (2016), Journal of Labor Economics 34(S1)；Fajgelbaum & Khandelwal (2026), Brookings Papers on Economic Activity（2026 年 3 月会议稿）；Gopinath & Neiman (2026), NBER w34620；Fajgelbaum, Goldberg, Kennedy, Khandelwal & Taglioni (2024), AER: Insights 6(2)；Minton, Ray & Somale (2026-04-08), FEDS Notes；Cavallo, Llamas & Vazquez (2026-01-30), Tracking the Short-Run Price Impact of U.S. Tariffs；Freund (2026), CEPR DP21798；BEA 国际收支季报（2026-03-25）；中国海关 2025 年全年进出口数据（2026-01-14）；IEA 稀土报告与 2026 年关键矿产展望；IMF 博客 “Taming the Currency Hype”（2019-08-21）；中国商务部、海关总署公告 2025 年第 18 号。每条的链接和核对情况见本页目录下的 BRIEF.md。</p><p>模型：常弹性需求与供给下的从价关税归宿（精确解）；线性局部均衡的关税福利分析与最优关税；李嘉图两国两商品模型（柯布–道格拉斯偏好）；国民账户恒等式 S − I = CA 与按 IMF 系数的汇率调整；CES（阿明顿）两供货国采购模型；对称两国关税博弈；弹性随时间增长的出口限制模型；按种子生成的模拟面板与双重差分。所有模型都是简化的教学模型。</p><p>这篇文章由 AI（Claude）写成，只讲模型和证据，不代表对任何政策的立场，也不构成投资建议。</p></div></footer>
 
-<script src="models.js?v=20261125a"></script>
-<script src="copy.zh.js?v=20261125a"></script>
-<script src="copy.en.js?v=20261125a" onerror="void 0"></script>
-<script src="app.js?v=20261125a"></script>
+<script src="models.js?v=20261202d"></script>
+<script src="copy.zh.js?v=20261202d"></script>
+<script src="copy.en.js?v=20261202d" onerror="void 0"></script>
+<script src="app.js?v=20261202d"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

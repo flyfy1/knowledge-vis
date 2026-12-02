@@ -53,6 +53,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p3",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch7"
@@ -78,9 +83,19 @@
    "anchor": "ch12"
   },
   {
+   "from": "ch6.p1",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p4",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch4"
   },
   {
    "from": "ch7.p1",
@@ -108,6 +123,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch10.e7",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch10.e9",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch12"
@@ -118,13 +138,24 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "where-money-comes-from",
   "why-one-rate-moves-everything",
   "how-an-economy-is-measured",
   "what-the-yield-curve-says",
-  "where-a-mortgage-payment-goes"
+  "where-a-mortgage-payment-goes",
+  "who-pays-a-tariff"
  ],
  "bindings": [
   "hero.base",

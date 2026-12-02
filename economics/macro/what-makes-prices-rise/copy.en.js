@@ -406,10 +406,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Economics & Money",
   "site.crumb.sub": "Macroeconomics & Measurement",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../money/what-sets-an-exchange-rate/\">What Sets an Exchange Rate</a>: <a href=\"../../money/what-sets-an-exchange-rate/#ch5\">its chapter 5</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../money/where-money-comes-from/\">Where Money Comes From</a>",
   "site.rel.2": "<a href=\"../../money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",
   "site.rel.3": "<a href=\"../how-an-economy-is-measured/\">How an Economy Is Measured</a>",
   "site.rel.4": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>",
-  "site.rel.5": "<a href=\"../../money/where-a-mortgage-payment-goes/\">Where Does Your Mortgage Payment Actually Go?</a>"
+  "site.rel.5": "<a href=\"../../money/where-a-mortgage-payment-goes/\">Where Does Your Mortgage Payment Actually Go?</a>",
+  "site.rel.6": "<a href=\"../../trade/who-pays-a-tariff/\">Who Pays a Tariff</a>"
 };

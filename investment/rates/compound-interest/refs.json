@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "where-a-mortgage-payment-goes",
    "links": [
     {
@@ -60,6 +73,23 @@
    ]
   },
   {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch2",
+     "to": null
+    },
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -68,6 +98,15 @@
     },
     {
      "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch7",
      "to": null
     }
    ]

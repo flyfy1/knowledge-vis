@@ -53,6 +53,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch10.limit",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.c3",
    "to": "when-buyers-cant-see-quality",
    "anchor": "ch7"

@@ -16,7 +16,7 @@
     {"id":"computing","label":{"en":"Computing & AI","zh":"计算与智能"},"mark":"09"},
     {"id":"society","label":{"en":"Economy & society","zh":"经济与社会"},"mark":"10"},
     {"id":"tech","label":{"en":"Technology & devices","zh":"技术与设备"},"mark":"11"}];
-  const L = ["area-model","equation-scale","perimeter-area","symmetry-rotation","number-combinatorics","circle-angles","pythagoras","linear-functions","complex-numbers","exponents-logarithms","music-theory","linear-transform","eigenvectors","limits-epsilon","mandelbrot","trigonometry","pinhole-camera","lens","reflection-refraction","why-the-sky-is-blue","quantum-basics","frequency-response","fourier","materials-science","why-fusion-is-hard","power-converters","thermodynamics","pid-control","inverted-pendulum","lti-systems","laplace","probability-frequency","statistical-inference","titration-curves","genetics-probability","bayes-diagnostics","public-health","numbers-lie","bayes-updating","entropy","central-limit-theorem","monte-carlo","random-walks","signal-detection","mass-conservation","atomic-structure","buffer-capacity","reaction-rates","chemical-equilibrium","why-fermented-tofu-tastes-good","how-soy-sauce-gets-its-flavor","acid-base-equilibrium","why-batteries-hold-so-little","why-atoms-stick-together","neuroscience-basics","population-ecology","how-vaccines-work","body-in-balance","memory-attention","day-night-rotation","why-the-planet-warms","what-is-a-black-hole","cosmology-expansion","switches-that-compute","how-a-chatbot-writes","sorting","what-a-drive-is-made-of","storage-over-a-network","how-cores-share-memory","how-cpu-caches-work","how-chromium-renders-a-web-page","how-containers-isolate-a-process","coherent-interconnects","how-memory-talks","how-pixels-reach-a-screen","how-git-stores-history","how-a-gpu-computes","computer-graphics","how-to-crack-an-encrypted-image","how-a-cpu-does-math","how-a-cpu-runs-a-program","a-secret-in-public","how-hybrid-attention-remembers","tcp-congestion","how-llvm-compiles-your-code","how-a-cpu-guesses-ahead","how-nginx-handles-ten-thousand-connections","how-a-nic-moves-packets","why-nvme-is-fast","how-pcie-works","how-postgresql-runs-a-query","why-compute-waits-for-memory","how-power-reaches-the-cpu","how-a-computer-boots","how-the-os-talks-to-hardware","what-quantum-computers-do","distributed-systems","how-react-updates-the-dom","how-redis-answers-in-microseconds","how-sas-works","how-sata-works","how-a-computer-is-wired","how-threejs-draws-a-scene","what-a-frontier-model-takes","how-thunderbolt-works","how-usb-drives-talk","how-v8-runs-javascript","how-virtual-memory-works","auction-basics","ethics-decisions","where-money-comes-from","where-a-mortgage-payment-goes","same-votes-different-winner","vowel-space","what-sets-an-exchange-rate","when-buyers-cant-see-quality","what-the-yield-curve-says","can-a-country-go-bankrupt","a-fair-price-for-a-bet","how-an-economy-is-measured","mechanism-design","scarcity-moves","why-one-rate-moves-everything","inside-a-phone","why-chips-are-hard"];
+  const L = ["area-model","equation-scale","perimeter-area","symmetry-rotation","number-combinatorics","circle-angles","pythagoras","linear-functions","complex-numbers","exponents-logarithms","music-theory","linear-transform","eigenvectors","limits-epsilon","mandelbrot","trigonometry","pinhole-camera","lens","reflection-refraction","why-the-sky-is-blue","quantum-basics","frequency-response","fourier","materials-science","why-fusion-is-hard","power-converters","thermodynamics","pid-control","inverted-pendulum","lti-systems","laplace","probability-frequency","statistical-inference","titration-curves","genetics-probability","bayes-diagnostics","public-health","numbers-lie","bayes-updating","entropy","central-limit-theorem","monte-carlo","random-walks","signal-detection","mass-conservation","atomic-structure","buffer-capacity","reaction-rates","chemical-equilibrium","why-fermented-tofu-tastes-good","how-soy-sauce-gets-its-flavor","acid-base-equilibrium","why-batteries-hold-so-little","why-atoms-stick-together","neuroscience-basics","population-ecology","how-vaccines-work","body-in-balance","memory-attention","day-night-rotation","why-the-planet-warms","what-is-a-black-hole","cosmology-expansion","switches-that-compute","how-a-chatbot-writes","sorting","what-a-drive-is-made-of","storage-over-a-network","how-cores-share-memory","how-cpu-caches-work","how-chromium-renders-a-web-page","how-containers-isolate-a-process","coherent-interconnects","how-memory-talks","how-pixels-reach-a-screen","how-git-stores-history","how-a-gpu-computes","computer-graphics","how-to-crack-an-encrypted-image","how-a-cpu-does-math","how-a-cpu-runs-a-program","a-secret-in-public","how-hybrid-attention-remembers","tcp-congestion","how-llvm-compiles-your-code","how-a-cpu-guesses-ahead","how-nginx-handles-ten-thousand-connections","how-a-nic-moves-packets","why-nvme-is-fast","how-pcie-works","how-postgresql-runs-a-query","why-compute-waits-for-memory","how-power-reaches-the-cpu","how-a-computer-boots","how-the-os-talks-to-hardware","what-quantum-computers-do","distributed-systems","how-react-updates-the-dom","how-redis-answers-in-microseconds","how-sas-works","how-sata-works","how-a-computer-is-wired","how-threejs-draws-a-scene","what-a-frontier-model-takes","how-thunderbolt-works","how-usb-drives-talk","how-v8-runs-javascript","how-virtual-memory-works","auction-basics","ethics-decisions","where-money-comes-from","where-a-mortgage-payment-goes","same-votes-different-winner","vowel-space","what-makes-prices-rise","what-sets-an-exchange-rate","when-buyers-cant-see-quality","how-a-crisis-spreads","what-the-yield-curve-says","what-a-stock-is-worth","can-a-country-go-bankrupt","a-fair-price-for-a-bet","how-an-economy-is-measured","how-much-risk-is-worth-taking","mechanism-design","scarcity-moves","why-one-rate-moves-everything","why-some-countries-got-rich","who-pays-a-tariff","inside-a-phone","why-chips-are-hard"];
   const N = {
 "math": `0
 area-model-multiplication|乘法的面积模型 · 交换律与分配律|Multiplication as area · commutative and distributive laws|0
@@ -885,118 +885,163 @@ reading-a-loan-contract|拿到贷款合同时能自己算的事|What you can wor
 condorcet-jury-theorem|孔多塞陪审团定理|Condorcet's jury theorem|34
 reading-fairness-claims|怎样读“这个制度很公平”|How to read a claim that a system is fair|34
 3
-balance-of-payments|国际收支与外汇市场的供求|The balance of payments and the FX market|36
-certainty-equivalent-insurance|风险厌恶与确定性等价：为什么买平均亏钱的保险|Risk aversion and the certainty equivalent: why buy insurance that loses on average|37
-curve-builder-observational-equivalence|同一条曲线，两种读法：预期和期限溢价为什么分不开|One curve, two readings: why expectations and the term premium cannot be told apart|38
-deficit-primary-balance|赤字、债务与基本收支|Deficits, debt and the primary balance|39
-forward-price-cost-of-carry|远期价格与持有成本|Forward price and cost of carry|3a
+aggregate-demand-supply-shocks|需求拉动与成本推动：两种通胀|Demand-pull and cost-push: two kinds of inflation|36
+balance-of-payments|国际收支与外汇市场的供求|The balance of payments and the FX market|37
+certainty-equivalent-insurance|风险厌恶与确定性等价：为什么买平均亏钱的保险|Risk aversion and the certainty equivalent: why buy insurance that loses on average|38
+collateral-haircut-repo|抵押品、折扣率与回购|Collateral, haircuts and repo|39
+curve-builder-observational-equivalence|同一条曲线，两种读法：预期和期限溢价为什么分不开|One curve, two readings: why expectations and the term premium cannot be told apart|3a
+dcf-valuation|现金流折现与戈登增长模型|Discounted cash flow and the Gordon growth model|3b
+deficit-primary-balance|赤字、债务与基本收支|Deficits, debt and the primary balance|3c
+forward-price-cost-of-carry|远期价格与持有成本|Forward price and cost of carry|3d
 game-theory|博弈论|Game theory|=
-gdp-three-ways|GDP 三面等价与增加值|GDP Three Ways & Value Added|3b
-mechanism-auction|机制设计与拍卖 · 报价如何改变结果|Mechanism Design & Auctions · How Bids Change Outcomes|3c
-opportunity-cost|稀缺与机会成本|Scarcity and opportunity cost|3d
-present-value-discounting|明天的钱今天值多少：折现|What tomorrow's money is worth today|3e
+gdp-three-ways|GDP 三面等价与增加值|GDP Three Ways & Value Added|3e
+mean-variance-efficient-frontier|均值–方差与有效前沿|The mean–variance efficient frontier|3f
+mechanism-auction|机制设计与拍卖 · 报价如何改变结果|Mechanism Design & Auctions · How Bids Change Outcomes|3g
+opportunity-cost|稀缺与机会成本|Scarcity and opportunity cost|3h
+present-value-discounting|明天的钱今天值多少：折现|What tomorrow's money is worth today|3i
+solow-steady-state-convergence|索洛模型：稳态、收敛与资本的极限|Solow Model: Steady State, Convergence and the Limits of Capital|3j
 supply-demand|供需均衡|Supply & demand equilibrium|=
-bond-duration-convexity|债券久期与凸性|Bond duration and convexity|3e
-exchange-rate-overshooting|汇率超调（多恩布什模型）|Exchange-rate overshooting (Dornbusch)|36
-holding-period-return-rolldown|持有期回报、骑乘曲线与远期利率的打平点|Holding-period return, roll-down and the forward as break-even|38
-lemons-market|柠檬市场与逆向选择|The market for lemons and adverse selection|37
-marginal-thinking|边际：再多一点值不值|The margin: is one more step worth it?|3d
-option-payoffs-put-call-parity|期权收益与看涨–看跌平价|Option payoffs and put–call parity|3a
-price-indexes-chain-fisher|名义与实际、链式费雪指数与替代偏差|Nominal vs Real, Chained Fisher & Substitution Bias|3b
-public-debt-holders-currency|本币债与外币债：谁持有国债|Own-currency vs foreign-currency debt|39
-binomial-replication-risk-neutral|一步二叉树：复制与风险中性概率|One-step binomial: replication and risk-neutral probability|3a
-cpi-oer-hedonic-core|CPI 权重、等价租金 OER 与质量调整|CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment|3b
-insurance-death-spiral|死亡螺旋、强制参保与核保|Death spirals, mandates and underwriting|37
-sovereign-default-restructuring|主权违约与债务重组|Sovereign default and restructuring|39
-sunk-cost|沉没成本|Sunk cost|3d
-term-premium-acm-kim-wright|ACM 与 Kim–Wright：期限溢价的两种估计|ACM and Kim–Wright: two estimates of the term premium|38
-trilemma-exchange-rate-regimes|不可能三角与汇率制度|The trilemma and exchange-rate regimes|36
-yield-curve-bootstrapping|收益率曲线、即期利率与远期利率|Yield curve, spot and forward rates|3e
-comparative-advantage|交换与比较优势|Trade and comparative advantage|3d
-crr-binomial-tree|CRR 二叉树与美式期权|The CRR binomial tree and American options|3a
-currency-crisis-speculative-attack|货币危机与投机攻击|Currency crises and speculative attacks|36
-deductible-screening|免赔额菜单与筛选|Deductible menus and screening|37
-growth-traps-saar-revisions|折年率、基数效应、季节调整与数据修订|Annualised Rates, Base Effects, Seasonal Adjustment & Revisions|3b
-immunisation-barbell-bullet|凸性、免疫与哑铃型组合|Convexity, immunisation and the barbell|38
-pension-paygo-dependency|现收现付养老金与抚养比|Pay-as-you-go pensions and the dependency ratio|39
-term-premium-curve-inversion|预期假说、期限溢价与收益率曲线倒挂|Expectations, term premium and yield-curve inversion|3e
-foreign-currency-debt-balance-sheet|外币债与资产负债表效应|Foreign-currency debt and balance-sheet effects|36
-geometric-brownian-motion|几何布朗运动与波动率|Geometric Brownian motion and volatility|3a
-level-slope-curvature|曲线的三种动法：水平、斜率、曲率|Level, slope and curvature|38
-ppp-balassa-samuelson-gini|购买力平价 PPP、均值与中位数及基尼系数|Purchasing Power Parity, Mean vs Median & Gini Coefficient|3b
-price-signal|价格是一条信息|Price is a piece of information|3d
-reserves-floor-system|准备金、利率走廊与地板体系|Reserves, the corridor and the floor system|3e
-retirement-age-levers|延迟退休这根杠杆|The retirement-age lever|39
-signaling|信号：文凭、保修、口碑与花钱证明自己|Signalling: diplomas, warranties, reputation and costly proof|37
-black-scholes-formula-pde|布莱克–斯科尔斯公式与方程|The Black–Scholes formula and equation|3a
-fiscal-multiplier|财政乘数|The fiscal multiplier|39
-incentives|激励|Incentives|3d
-inversion-decomposition|倒挂是降息预期还是期限溢价太低|Is an inversion rate-cut expectations or a low term premium?|38
-labour-u3-u6-beveridge-okun|U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律|U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law|3b
-moral-hazard|道德风险、自付比例与委托—代理|Moral hazard, co-payment and principal–agent|37
-rmb-fixing-managed-float|人民币中间价与有管理的浮动|The renminbi fixing and the managed float|36
-taylor-rule-neutral-rate|泰勒规则与自然利率 r*|The Taylor rule and the neutral rate r*|3e
-business-cycle-sahm-potential|经济周期、潜在产出与萨姆规则|Business Cycles, Potential Output & the Sahm Rule|3b
-credit-rationing|信贷配给：银行为什么不随便放贷|Credit rationing: why banks refuse rather than raise rates|37
-credit-spread-triangle|信用利差：违约概率 × 违约损失|Credit spread: default probability × loss given default|38
-greeks-delta-hedging|希腊字母与 Delta 对冲|The Greeks and delta hedging|3a
-market-failure|市场会失灵|Markets can fail|3d
-new-keynesian-model|新凯恩斯模型与菲利普斯曲线|The New Keynesian model and the Phillips curve|3e
-public-debt-2026-frontier|2026 年的国债读数：美国、日本、中国|Public debt in 2026: US, Japan, China|39
-reserve-currency-dollar|美元为什么是世界货币|Why the dollar is the world's currency|36
-credit-score|信用分是怎么来的|Where a credit score comes from|37
-dollar-rmb-dedollarisation-2026|2026 年底的美元、人民币和去美元化证据|The dollar, the renminbi and de-dollarisation evidence in late 2026|36
-equity-duration-house-affordability|股票久期与房贷可负担性|Equity duration and mortgage affordability|3e
-growth-from-ideas|增长来自思想|Growth comes from ideas|3d
-implied-volatility-smile-fat-tails|隐含波动率、微笑与肥尾|Implied volatility, the smile and fat tails|3a
-junk-bonds-default-clustering|评级、垃圾债与违约扎堆|Ratings, junk bonds and clustered defaults|38
-solow-growth-accounting-tfp|索洛增长核算与全要素生产率（TFP）|Solow Growth Accounting & Total Factor Productivity|3b
-beyond-gdp-boundaries|GDP 之外：家务、折旧、灾难悖论与卫星账户|Beyond GDP: Home Production, Depreciation & Disaster Paradox|3b
-heston-stochastic-volatility|赫斯顿随机波动率模型|The Heston stochastic volatility model|3a
-information-pricing-frontier|大数据定价、基因信息与参保规则的前沿|Data-driven pricing, genetic information and enrolment rules: the frontier|37
-interest-parity-carry-trade|利率平价与套利交易|Interest parity and the carry trade|3e
-spending-is-income|你的支出是别人的收入|Your spending is someone else's income|3d
-yield-curve-2022-2026|2022–2026 年：倒挂、解除倒挂与美债收益率上涨|2022–2026: inversion, un-inversion and rising Treasury yields|38
-frontier-gdpb-2025sna-nowcasting|前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测|Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting|3b
-income-to-the-scarce|收入流向稀缺的一方|Income flows to the scarce|3d
-margin-leverage-central-clearing|保证金、杠杆与中央清算|Margin, leverage and central clearing|3a
-zero-lower-bound-qe|零利率下限、前瞻指引与量化宽松|Zero lower bound, forward guidance and QE|3e
-debt-dynamics-r-minus-g|政府债务动态与 r − g|Government debt dynamics and r − g|3e
-hedging-basis-risk-notional|套期保值、基差风险与名义本金|Hedging, basis risk and notional amounts|3a
-institutions-trust|制度与信任|Institutions and trust|3d
-ai-cheap-thinking|AI：思考的价格崩塌|AI: the price of thinking collapses|3d
-central-banks-2026|2026 年底的主要央行与仍在争论的问题|Major central banks in late 2026 and the open debates|3e
-derivatives-frontier-2026|衍生品市场的前沿（2026 年 11 月）|The frontier of derivatives markets (November 2026)|3a
-ai-tasks-wages|工作与工资：AI 替代的是任务|Work and wages: AI replaces tasks|3d
-relative-prices-after-ai|什么变便宜，什么变贵|What gets cheaper, what gets dearer|3d
-ai-forecast|AI 之后的整体预言|A forecast for after AI|3d`,
+tariff-incidence-pass-through|关税归宿：楔子怎么分|Tariff incidence|3k
+bond-duration-convexity|债券久期与凸性|Bond duration and convexity|3i
+exchange-rate-overshooting|汇率超调（多恩布什模型）|Exchange-rate overshooting (Dornbusch)|37
+fire-sales-liquidity-spiral|甩卖与流动性螺旋|Fire sales and liquidity spirals|39
+holding-period-return-rolldown|持有期回报、骑乘曲线与远期利率的打平点|Holding-period return, roll-down and the forward as break-even|3a
+ideas-nonrival-increasing-returns|想法的非竞争性与半内生增长|Non-rival Ideas and Semi-endogenous Growth|3j
+lemons-market|柠檬市场与逆向选择|The market for lemons and adverse selection|38
+marginal-thinking|边际：再多一点值不值|The margin: is one more step worth it?|3h
+option-payoffs-put-call-parity|期权收益与看涨–看跌平价|Option payoffs and put–call parity|3d
+phillips-curve-slope-evidence|菲利普斯曲线的斜率：变平、移动和弯曲的证据|The Phillips curve's slope: evidence that it flattened, shifted and bends|36
+price-indexes-chain-fisher|名义与实际、链式费雪指数与替代偏差|Nominal vs Real, Chained Fisher & Substitution Bias|3e
+public-debt-holders-currency|本币债与外币债：谁持有国债|Own-currency vs foreign-currency debt|3c
+sharpe-ratio-capital-market-line|夏普比率与资本市场线|Sharpe ratio and the capital market line|3f
+tariff-welfare-accounting|关税福利账本与最优关税|Tariff welfare and the optimal tariff|3k
+valuation-multiples-pe|市盈率与反向 DCF|The P/E ratio and reverse DCF|3b
+binomial-replication-risk-neutral|一步二叉树：复制与风险中性概率|One-step binomial: replication and risk-neutral probability|3d
+cape-shiller-pe|席勒市盈率（CAPE）|Shiller's cyclically adjusted P/E (CAPE)|3b
+cpi-oer-hedonic-core|CPI 权重、等价租金 OER 与质量调整|CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment|3e
+estimation-error-portfolio|估计误差：最优组合为什么不稳|Estimation error: why optimal portfolios are unstable|3f
+inflation-expectations-anchoring|通胀预期：锚住与松动|Inflation expectations: anchored and de-anchored|36
+insurance-death-spiral|死亡螺旋、强制参保与核保|Death spirals, mandates and underwriting|38
+procyclical-leverage|杠杆目标与顺周期|Leverage targeting and procyclicality|39
+saving-investment-current-account|S − I = CA：逆差是储蓄减投资|S − I = CA|3k
+sovereign-default-restructuring|主权违约与债务重组|Sovereign default and restructuring|3c
+sunk-cost|沉没成本|Sunk cost|3h
+term-premium-acm-kim-wright|ACM 与 Kim–Wright：期限溢价的两种估计|ACM and Kim–Wright: two estimates of the term premium|3a
+trilemma-exchange-rate-regimes|不可能三角与汇率制度|The trilemma and exchange-rate regimes|37
+wrights-law-cost-curve|赖特定律：累计产量翻倍，成本降一截|Wright's Law: Each Doubling of Output Cuts Cost|3j
+yield-curve-bootstrapping|收益率曲线、即期利率与远期利率|Yield curve, spot and forward rates|3i
+common-holdings-contagion|共同持仓与甩卖传染|Common holdings and fire-sale contagion|39
+comparative-advantage|交换与比较优势|Trade and comparative advantage|3h
+crr-binomial-tree|CRR 二叉树与美式期权|The CRR binomial tree and American options|3d
+currency-crisis-speculative-attack|货币危机与投机攻击|Currency crises and speculative attacks|37
+deductible-screening|免赔额菜单与筛选|Deductible menus and screening|38
+demographics-dependency-growth|人口与增长：劳动年龄人口见顶以后|Demographics and Growth: After the Working-Age Peak|3j
+equity-risk-premium|股权风险溢价|The equity risk premium|3b
+growth-traps-saar-revisions|折年率、基数效应、季节调整与数据修订|Annualised Rates, Base Effects, Seasonal Adjustment & Revisions|3e
+immunisation-barbell-bullet|凸性、免疫与哑铃型组合|Convexity, immunisation and the barbell|3a
+pension-paygo-dependency|现收现付养老金与抚养比|Pay-as-you-go pensions and the dependency ratio|3c
+tariff-offsets-currency-retaliation-diversion|汇率抵消、贸易改道与报复|Exchange-rate offset, trade diversion and retaliation|3k
+term-premium-curve-inversion|预期假说、期限溢价与收益率曲线倒挂|Expectations, term premium and yield-curve inversion|3i
+volatility-drag-geometric-return|波动拖累：算术平均与几何平均|Volatility drag: arithmetic and geometric returns|3f
+wage-price-spiral-disinflation|工资–物价螺旋与压通胀的代价|Wage–price spirals and the cost of disinflation|36
+capm-beta|CAPM 与 β|CAPM and beta|3b
+contagion-financial-network|传染：一家倒下怎么带倒别家|Contagion: how one failure topples others|39
+deflation-debt-deflation|通缩与债务通缩：日本与中国|Deflation and debt deflation: Japan and China|36
+export-controls-chokepoints|出口管制与卡脖子点|Export controls and chokepoints|3k
+foreign-currency-debt-balance-sheet|外币债与资产负债表效应|Foreign-currency debt and balance-sheet effects|37
+geometric-brownian-motion|几何布朗运动与波动率|Geometric Brownian motion and volatility|3d
+institutions-growth-evidence|制度、追赶与中等收入陷阱|Institutions, Catch-up and the Middle-Income Trap|3j
+level-slope-curvature|曲线的三种动法：水平、斜率、曲率|Level, slope and curvature|3a
+ppp-balassa-samuelson-gini|购买力平价 PPP、均值与中位数及基尼系数|Purchasing Power Parity, Mean vs Median & Gini Coefficient|3e
+price-signal|价格是一条信息|Price is a piece of information|3h
+rebalancing-diversification-return|再平衡与分散收益|Rebalancing and the diversification return|3f
+reserves-floor-system|准备金、利率走廊与地板体系|Reserves, the corridor and the floor system|3i
+retirement-age-levers|延迟退休这根杠杆|The retirement-age lever|3c
+signaling|信号：文凭、保修、口碑与花钱证明自己|Signalling: diplomas, warranties, reputation and costly proof|38
+ai-productivity-frontier|AI 能把生产率提高多少：任务模型、J 曲线与证据|How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence|3j
+black-scholes-formula-pde|布莱克–斯科尔斯公式与方程|The Black–Scholes formula and equation|3d
+credit-cycle-minsky|信贷周期与明斯基时刻|The credit cycle and the Minsky moment|39
+factor-models-alpha|因子模型与 α|Factor models and alpha|3b
+fiscal-multiplier|财政乘数|The fiscal multiplier|3c
+hyperinflation-seigniorage|铸币税与恶性通胀|Seigniorage and hyperinflation|36
+incentives|激励|Incentives|3h
+inversion-decomposition|倒挂是降息预期还是期限溢价太低|Is an inversion rate-cut expectations or a low term premium?|3a
+kelly-criterion|凯利公式：下多大注|The Kelly criterion|3f
+labour-u3-u6-beveridge-okun|U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律|U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law|3e
+measuring-tariff-pass-through|转嫁率与双重差分|Measuring pass-through|3k
+moral-hazard|道德风险、自付比例与委托—代理|Moral hazard, co-payment and principal–agent|38
+rmb-fixing-managed-float|人民币中间价与有管理的浮动|The renminbi fixing and the managed float|37
+taylor-rule-neutral-rate|泰勒规则与自然利率 r*|The Taylor rule and the neutral rate r*|3i
+business-cycle-sahm-potential|经济周期、潜在产出与萨姆规则|Business Cycles, Potential Output & the Sahm Rule|3e
+credit-rationing|信贷配给：银行为什么不随便放贷|Credit rationing: why banks refuse rather than raise rates|38
+credit-spread-triangle|信用利差：违约概率 × 违约损失|Credit spread: default probability × loss given default|3a
+efficient-markets-random-walk|有效市场与过度波动|Efficient markets and excess volatility|3b
+greeks-delta-hedging|希腊字母与 Delta 对冲|The Greeks and delta hedging|3d
+inflation-decomposition-2021-2026|2021–2026 年通胀的分解证据|Decomposing the 2021–2026 inflations|36
+market-failure|市场会失灵|Markets can fail|3h
+new-keynesian-model|新凯恩斯模型与菲利普斯曲线|The New Keynesian model and the Phillips curve|3i
+portfolio-frontier-2026|组合研究的前沿（2026）|Portfolio research frontier (2026)|3f
+public-debt-2026-frontier|2026 年的国债读数：美国、日本、中国|Public debt in 2026: US, Japan, China|3c
+reserve-currency-dollar|美元为什么是世界货币|Why the dollar is the world's currency|37
+securitisation-shadow-banking|证券化与影子银行|Securitisation and shadow banking|39
+tariff-evidence-frontier-2026|关税实证前沿（2026）|Tariff evidence frontier (2026)|3k
+active-management-arithmetic|主动管理的算术与指数基金|The arithmetic of active management and index funds|3b
+credit-score|信用分是怎么来的|Where a credit score comes from|38
+dash-for-cash-2020|2020 年 3 月的“抢现金”|The March 2020 dash for cash|39
+dollar-rmb-dedollarisation-2026|2026 年底的美元、人民币和去美元化证据|The dollar, the renminbi and de-dollarisation evidence in late 2026|37
+equity-duration-house-affordability|股票久期与房贷可负担性|Equity duration and mortgage affordability|3i
+growth-from-ideas|增长来自思想|Growth comes from ideas|3h
+implied-volatility-smile-fat-tails|隐含波动率、微笑与肥尾|Implied volatility, the smile and fat tails|3d
+junk-bonds-default-clustering|评级、垃圾债与违约扎堆|Ratings, junk bonds and clustered defaults|3a
+solow-growth-accounting-tfp|索洛增长核算与全要素生产率（TFP）|Solow Growth Accounting & Total Factor Productivity|3e
+beyond-gdp-boundaries|GDP 之外：家务、折旧、灾难悖论与卫星账户|Beyond GDP: Home Production, Depreciation & Disaster Paradox|3e
+heston-stochastic-volatility|赫斯顿随机波动率模型|The Heston stochastic volatility model|3d
+information-pricing-frontier|大数据定价、基因信息与参保规则的前沿|Data-driven pricing, genetic information and enrolment rules: the frontier|38
+interest-parity-carry-trade|利率平价与套利交易|Interest parity and the carry trade|3i
+non-bank-intermediation-leverage|非银行金融与杠杆（2026）|Non-bank finance and leverage (2026)|39
+spending-is-income|你的支出是别人的收入|Your spending is someone else's income|3h
+stock-market-frontier-2026|2026 年的估值、集中度与 AI 投资之争|Valuations, concentration and the AI-investment debate in 2026|3b
+yield-curve-2022-2026|2022–2026 年：倒挂、解除倒挂与美债收益率上涨|2022–2026: inversion, un-inversion and rising Treasury yields|3a
+frontier-gdpb-2025sna-nowcasting|前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测|Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting|3e
+income-to-the-scarce|收入流向稀缺的一方|Income flows to the scarce|3h
+margin-leverage-central-clearing|保证金、杠杆与中央清算|Margin, leverage and central clearing|3d
+zero-lower-bound-qe|零利率下限、前瞻指引与量化宽松|Zero lower bound, forward guidance and QE|3i
+debt-dynamics-r-minus-g|政府债务动态与 r − g|Government debt dynamics and r − g|3i
+hedging-basis-risk-notional|套期保值、基差风险与名义本金|Hedging, basis risk and notional amounts|3d
+institutions-trust|制度与信任|Institutions and trust|3h
+ai-cheap-thinking|AI：思考的价格崩塌|AI: the price of thinking collapses|3h
+central-banks-2026|2026 年底的主要央行与仍在争论的问题|Major central banks in late 2026 and the open debates|3i
+derivatives-frontier-2026|衍生品市场的前沿（2026 年 11 月）|The frontier of derivatives markets (November 2026)|3d
+ai-tasks-wages|工作与工资：AI 替代的是任务|Work and wages: AI replaces tasks|3h
+relative-prices-after-ai|什么变便宜，什么变贵|What gets cheaper, what gets dearer|3h
+ai-forecast|AI 之后的整体预言|A forecast for after AI|3h`,
 "tech": `2
-gps-pseudorange-clock-bias|GPS 怎样定位：伪距与钟差|How GPS finds you: pseudoranges and clock bias|3f
-accelerometer-proof-mass|加速度计：弹簧上的检测质量|Accelerometer: a proof mass on a spring|3f
-dead-reckoning-drift|惯性导航为什么会漂|Why dead reckoning drifts|3f
-capacitive-touch-interpolation|电容触摸屏与插值定位|Capacitive touch and interpolation|3f
-shot-noise-frame-stacking|散粒噪声与多帧叠加|Shot noise and frame stacking|3f
-metamerism-rgb-subpixels|同色异谱：屏幕怎样骗过眼睛|Metamerism: how a screen fools the eye|3f
-predictive-compression-entropy|压缩：只存猜不中的部分|Compression: store only the surprise|3f
-path-loss-shannon-capacity|路径损耗与香农容量|Path loss and Shannon capacity|3f
-hamming-code|汉明码：多发三个比特改正一个错|Hamming code: three extra bits fix one error|3f
-handover-hysteresis|基站切换与迟滞|Cell handover and hysteresis|3f
-battery-internal-resistance|电池内阻：电量为什么会跳|Battery internal resistance: why the percentage jumps|3f
-measurement-signal-noise-method|看懂任何设备的三个问题|Three questions for any device|3f
+gps-pseudorange-clock-bias|GPS 怎样定位：伪距与钟差|How GPS finds you: pseudoranges and clock bias|3l
+accelerometer-proof-mass|加速度计：弹簧上的检测质量|Accelerometer: a proof mass on a spring|3l
+dead-reckoning-drift|惯性导航为什么会漂|Why dead reckoning drifts|3l
+capacitive-touch-interpolation|电容触摸屏与插值定位|Capacitive touch and interpolation|3l
+shot-noise-frame-stacking|散粒噪声与多帧叠加|Shot noise and frame stacking|3l
+metamerism-rgb-subpixels|同色异谱：屏幕怎样骗过眼睛|Metamerism: how a screen fools the eye|3l
+predictive-compression-entropy|压缩：只存猜不中的部分|Compression: store only the surprise|3l
+path-loss-shannon-capacity|路径损耗与香农容量|Path loss and Shannon capacity|3l
+hamming-code|汉明码：多发三个比特改正一个错|Hamming code: three extra bits fix one error|3l
+handover-hysteresis|基站切换与迟滞|Cell handover and hysteresis|3l
+battery-internal-resistance|电池内阻：电量为什么会跳|Battery internal resistance: why the percentage jumps|3l
+measurement-signal-noise-method|看懂任何设备的三个问题|Three questions for any device|3l
 3
-semiconductor-doping|掺杂与载流子|Doping and carriers|3g
-pn-junction|pn 结与二极管|The pn junction and diode|3g
-mosfet-subthreshold-swing|MOSFET 与亚阈值摆幅|MOSFET and subthreshold swing|3g
-dennard-scaling|登纳德缩放的终结|The end of Dennard scaling|3g
-optical-lithography-resolution|光刻分辨率|Lithographic resolution|3g
-euv-lithography|EUV 光刻|EUV lithography|3g
-process-node-density|工艺节点与晶体管密度|Process nodes and transistor density|3g
-finfet-gaa|FinFET、全环绕栅极与 CFET|FinFET, gate-all-around and CFET|3g
-interconnect-rc-delay|导线电阻与 RC 延迟|Wire resistance and RC delay|3g
-die-yield-cost|良率与晶圆成本|Yield and wafer cost|3g
-semiconductor-frontier|半导体前沿（2026）|Semiconductor frontier (2026)|3g`
+semiconductor-doping|掺杂与载流子|Doping and carriers|3m
+pn-junction|pn 结与二极管|The pn junction and diode|3m
+mosfet-subthreshold-swing|MOSFET 与亚阈值摆幅|MOSFET and subthreshold swing|3m
+dennard-scaling|登纳德缩放的终结|The end of Dennard scaling|3m
+optical-lithography-resolution|光刻分辨率|Lithographic resolution|3m
+euv-lithography|EUV 光刻|EUV lithography|3m
+process-node-density|工艺节点与晶体管密度|Process nodes and transistor density|3m
+finfet-gaa|FinFET、全环绕栅极与 CFET|FinFET, gate-all-around and CFET|3m
+interconnect-rc-delay|导线电阻与 RC 延迟|Wire resistance and RC delay|3m
+die-yield-cost|良率与晶圆成本|Yield and wafer cost|3m
+semiconductor-frontier|半导体前沿（2026）|Semiconductor frontier (2026)|3m`
   };
-  const E = "6f6M6f6P6fAl6f7j6f7B472G263N2628262G262_EGEKEJEL4I4M7t6ACgCjCgCpCgCoCdCgCdD-00030009Bt5n8V9A8VBM3B3D3B3F545z2C2zCTD6CTD8CTCrAu8A2R2S2D2IChDUChDnChDJ2S322mDy2mDl2m4N2s2r2s2m2s2w2s2y2s2b2s2d2sDhE3E9505E50525H505H0X2XC_2XDT2X2v2X332X36DKDTDiDtDiE01g1S1g4e1g1G5I9J5IB25J6t5J6K9j9w434QDCChDCEDDCDXDCDR1m2G373A37Db1n7X3L2h629E625iDqDlDqDp63Au636h63AQ639L7v9k7v926hAv6h7G6h9p5K65Av8H5L8X5LAv5L6n5L5T5L6d7G9l7GA26iAv6i8k6i9e7w5K7xAu1o1m1o1n4b4c4b4d4b4s1p1E7HB_4427444A443I44463Z3cD2DM976C010O646j7I7z8Y987zAL7z8Y5M645MBS6j7I989m9mAw9m5R020F020t4c4a4c4d4c4e4d4n4n4q2T0t587-586A7-8f5N0W6576666m3M263M3N6k5d0S1O0S0m0TED0TCV0TCq0TCW0TCu0T2_0TCY0TDA0T36CmCt2Y2w0U4x0U173D3G8a9999AM7J9n7J7_676l5O8a5O7J5O679nAy9A66Az799oAW9o5e9o6Z0z0-2F5N2F0W2F2H2F2v0C4Y0C0O5P660V2s0V32DLDpDLE8DrDyDsE12t2IDTDiDTDb688D68Ae687s687EDUDa8bBlD3DED3Dl7K80808o6m7K6mAV6mBi9B5kAN9DANB7ANA0817t818W816mEDD4EDDjEDDw2u2ZDVDnD4DYD4DJ7L87Eb7t0W2D0W1o0W4X0W1j0W280WDt0W0c0W180W0o0W190W2A0W0s0W2h9C9r9C740g0h0g5s0g0N9D9A9DBZEh9DEhB79E7v9E809EAY7N967NB083BU8c9F8d8c8d9F8d6RCQE0CQ34030D03052732154w151O151Y1N1a696n6n8W6n7H5QBHAPB24G4S4G4O7O9-7O9a9G9k3N3E3N3Q6A9G6ABd6AAf4V4W4V4Z0h0U0hDc0h2-0h0p0h320h361h1i1h1j1h1k1h0c1h0e1h4D1h1E1iEW1i1j1i321j193F0e0i2C4k4l3uEY242G240a284I282G484U484PBW5r040E040N6B7eCUCa0D0q0X5G0X4l0X0T0X480XD50X2x0X490X0d0XCY0X3K0X0q0XCc0YDK0YD20YDs0YCU0Y390Y2_0Y340YCR0Y350Y360YCa0jDFAQ9AAQ766q7L6q9K38E02G2E2G4d2G2A2G5xCVCs7Q8u1q1p8f9o8f9B8f9185AE8gAd8g900v175E5Y4524AS9YD5EBD5DH1O2F1O1Y1O1b050L5RB15R6R86BV86A78iBdD6ChD60jD6Ck878Z2v2Y2vDb2v322v332v342v35D7E3D7EDD7D4D7DjD7DIDbDi6C9s6C6r7R8j7R9I9sAT8jA_5S6C6r7R6r884K4Q4K4M2pDy2pDmEMEOBYA-5T7E8k9z8k9Z8k7E5U2P5V5R1P4r1P1E294j29EM294xDtEE4i4kD_E26s7m6D5I6D8E6D756DAD4U4P9KAU2w2k9u775Y9N5Y7l5Y6aDXDcE0E42J2F2J2HDk2pDkDuDkDnEAEJEAE21r1m1r1n1r1o0E0OCnCwCnCqCnCuCnDJ2x2t2x2u2xES0F0KEFCXDME50aEO0a1q0a1r0a190a2A0a1Z0a1EE6D1E6DDE6DQCqDrCqCxCqDACWDCCWE0CWCqCWDN161N163H161K161D161a898p06080G0OB2BWAW5e5Z6V4m4r4m4u6t9P0b260b0c2yEO2y2GBxBQBcAPBc6Y1Q1g1Q1q5b9t5b6FDmDqDmDv0k1O0k2M0k2Q56585c7V5c6K5c5xDFDrDFDVDFDMDFDhDcE80l0W0l0f6F6q9w9t9wB39MB59M9x8A8n6G6u7U9M7U8A9xAX6u7U5d6G8B8bCuCgCeChCeCxCeClCeDf492E494B8C8V9N9j9N9zAY5RAYB02K2J2K1a1k191c0uEBEEDGDODGDBDu0jDuDF2-392-E10n0g0n5V2V2o2VDd2V362o382517D8DVD8D6D82NCkCt2a2b4A4D8D8_6I636I5L6I6i6IAN6I5Q6I7V6I7o8o96B7Bw7V7t7V5L7V7H7V5P7V5T7V8k7V7a7VAtER835e6Z9zC67W9C1RET1R1X3I3D102J101ECxCpCxDvCXCe2_CT2_2r2_272_E42_1Q2_2a4W0tDnDr3V3d3V3aCoCwEa6A7X8B0d0Z5B5C7Y854-528pBx8p742c4S2c2G8E9W070C070E070L0755Bg9rBgAF170y1729170_1710171A171V170u171E8q9D8q7N8F9P8F8u18EN18170o5H5f6v5f6L6v7Z6vB96v9_7Z9O7Z8G7Z8r8GAb5g6B5g74CYCd6w7y6w7a7a667a9A7a8h7a8qA0BYA0BZA0Ak6MAG6M8R6M7p9QBW9Q8p5h8F7b9C7b9P7bAF2L0W2L0h2L4B3X3e1eEW1e1f1e1E9SAAD9DSD9EAD9CqD9DGD9DeDHDK192E1917191W192B302u9TA29TAA8H8m6N7F0H0U0H1A6O6f6O626O9E6O5i3J3B3J3M3J3H3J1Q3J4A3J3I3J23ETEUETEV080O8IBAA48cA4Ac9U5P9U899UBg9U7b8sAP8s7W8s92BA6mBA7e6P7y6P6M6P6z6P7CAcAYAcBA6z6m6z8I6z7d6z7e5i8s5iAGDYDg090M0e2v0e0c6QA56Q9V6Q6-7f8J5j6Q5jBj8tBB8tAd6-7f6-8t3K3QCZCc1S161S1Y464b2A4K2A2B0w0z0w0-5k6I6R8c6RA36R7AAe5RAeA70A000A500A084e4i312_318O31EQ2M2H2M2B2M2Q0I0F0I0t2d2m2dDy2d355lA-5l7X5l6_AfC75m7X5m6_5m6U1s1o1s1r4B2GDADCDAD-DAD5111Z111EDIDLDIDWDIDdDIE2DeDkDeDB4C4H0J0D0J0q2ND62N2c2NDh5n6Y2e2v2e362W2Y2W2_2W322W1T2W2i3226322C322s322X322u320Y322w322x320b321Q322z322-322a322b322_322c320p3231322e32367g867gA77gB-7gBK3O3R3O3UDJDaDJDNCzD1CzDDCzE6CzDd1t1m1t1n0K0C0K0L0K0Q0K0tClCnClCxClDIClCz1T1N1U161U1X5pAj333733DT33383339A75RA7B-1F1K1F1GBnBs8uBx8uBn8uBJ708K707h70Ah708v8KA86SBD6S708v9X5q6SBE930L0t5F5L2O5H2O0X2O5wA9Ai9YA9717i5r8w5r6TBGBq7i9Y7iBq7i8L6T712fCQ2fDm2f2g2f2l2f0O2g2k2g2i2g2j2n4L1VEM1V4p1V1Y4y4-DxDzDfDpDfDQ6U771W2H1W2B1WCc4D47AkBsAkBJ5258525B525F52556V6k6V7k34EE34DM34DF34DYCRD2CRCQCRDZAAACAABLAAAt9ZBd9Z9w9ZBe9Z9z9Z9e737x738i0q5W0qAB8MAB8NBs8N8h74AK749p747e74BQ1X2Q8O8x5t8R7j9W7j787jAI5u9aBJBs6W7g4g4h6X6t6X786X934Z4a4H4JABB6ABAnAnC91B4f1B1a0f0aACAr8-BV8-CM5v625v7y8_9e9bAg2P0pEQES35Dy35EV352wAoAuAoBdAoC60M0w1d1e1d1s1d1f0N0O0r1O0r160r1R0r190r5s0r4Z7k7-1J1L1C1M1G1H0O5G0O4w0O2U0O5V0O5c0O0w0O0f0O1Z2iDE120z120-121P121B7666767N76B076BM0P0a5w5G0x190xCZ131O130d3Y3a3T3V3T3YBLAz1Y1R1Y1X1YCc1Y1bE7DjE7D7E7Cl777SCfCtCfCiCfCk8PARAD5hAD9T9093788O1D1W4E4I4E4G4E4UCSD-CSCWCSDHCSCR9d5J9d5t9d5u9d9a9d5_5C5Z5C5k1I1J1a151a1h1a1O1a131a1D919SDB0jDBD6DBCS1u1m1u1n0B0C0B0H79BW79Bx6Y9n6YB26Y79AEBoDpEHDpCxDpDvDpE8DpEC0s1O5xAb7ABU7A9X7A7rDPDlDZD3DZDlDZDPDZEC0R0P0R0u5y5MAF9rAG8cAG7nAG7CAqAG9e9z2h2Z7oAz7o8m7o9L7o8HDQDUDQDxDQDoAr9C6Z6s6ZAo6ZBL555C557l92AP929J92Bc92AB6a733U3c0t0S0t4Y0t0r0t1293AG7pAR7p8R5-9g7BAq7B939g6_5_937C8d8SAY8SAq8S7C6c7n6cAG6c7C949h94BP7D7q8T947q8T6d7D6dAH60As606d4P4R4L4N36CQ362v362y362_362c36303633362f363436CR36EQ0u2C0u0h0u1h0u0i0u5V0u1k0u0n0u0c0u5sCaDMCaD0141AC880CbCtCbCr232G3Q3LAIBI616NAt5T1E1p1E241E291E1Q1E0_1E251E1S4F357FBc7FBg7F5n7F7oDRDsDRDEDRE6DRDcDRDZ2Q0fECEHECDJECE8";
+  const E = "6f6M6f6P6fAl6f7j6f7B472G263N2628262G262_D1ETEzEAEzF1F0F24I4M7t6ACgCjCgCpCgCoCdCgCdEf00030009Bt5n8V9A8VBM3B3D3B3F545z2C2zCTD9CTDCCTCrAu8A2R2S2D2IChDnChDKChELChDS2S322mEc2mEH2m4N2s2r2s2m2s2w2sDa2s2y2s2b2s2d2sE9EkEs505E50525H505H0X2XC_2XDm2X2v2X332X36DWDmEBESEBEh1g1S1g4e1g1G5I9J5IB25J6t5J6K9j9w434QDIChDIEwDIDsDIDj1m2G373A37E11n7X3L2h629E625iEOD1EOEHEOEN63Au636h63AQ639L7v9k7v926hAv6h7G6h9p5K65Av8H5L8X5LAv5L6n5L5T5L6d7G9l7GA26iAv6i8k6i9e7w5K7xAu1o1m1o1nDyED4b4c4b4d4b4s1p1E7HB_4427444A443I44463Z3cD3Db976C010O646j7I7z8Y987zAL7z8Y5M645MBS6j7I989m9mAw9m5R020F020t4c4a4c4d4c4e4d4n4n4q2T0t587-586A7-8f5N0W6576666mD4ECD4DK3M263M3NDkDzDkEd6k5d0S1O0S0m0TEw0TCV0TCq0TCW0TCu0T2_0TCY0TDE0T360TDwCmCt2Y2w0U4x0U173D3G8a9999AM7J9n7J7_676l5O8a5O7J5O679nAy9A66Az799oAW9o5e9o6Z0z0-2F5N2F0W2F2H2F2v0C4Y0C0O5P660V2s0V32DYENDYErEPEcEQEiEQEZ2t2IDmEBDmE1688D68Ae687s687EDnEdDnE08bBlD5DLD5EH7K80808o6m7K6mAV6mBiEdEo9B5kAN9DANB7ANA0D6DqD6DV817t818W816mEwD7EwEEEwEX2u2ZDoELD7DtD7DS7L87FI7t0W2D0W1o0W4X0W1j0W280WES0W0c0W180W0o0W190W2A0W0s0W2h9C9r9C740g0h0g5s0g0N9D9A9DBZFO9DFOB7FODi9E7v9E809EAY7N967NB083BU8c9F8d8c8d9F8d6RCQDyCQDkCQEhCQDBCQ34030D03052732154w151O151Y1N1a696n6n8W6n7H5QBHAPB24G4S4G4O7O9-7O9a9G9k3N3E3N3Q6A9G6ABd6AAf4V4W4V4Z0h0U0hE30h2-0h0p0h320h361h1i1h1j1h1k1h0c1h0e1h4D1h1E1iFD1i1j1i321j193F0e0i2C4k4l3uFF242G240a284I282G484U484PBW5r040E040NEfD6DqDyDZEIDZEW6B7eCUCa0D0qFKD_0X5G0X4l0X0T0X480XD80X2x0XEI0X490X0d0XCY0X3K0X0q0XCc0XDi0YDW0YD30YEQ0YCU0Y390YEI0Y2_0Y340YCR0Y350Y360YCa0jDNAQ9AAQ766q7L6q9K38Eh2G2E2G4d2GD-2G2A2GDc2G5xCVEbCVCs7Q8uDKDc1q1p8f9o8f9B8f9185AE8gAd8g900v175E5Y4524AS9YD8EuD8DP1O2F1O1Y1O1b050L5RB15R6R86BV86A78iBdD9ChD90jD9Ck878Z2v2Y2vE12v322v332v342v35DAEkDAEwDAD7DAEEDADRDADdE1EBE1ERE1Dw6C9s6C6r7R8j7R9I9sAT8jA_5S6C6r7R6r884K4Q4K4M2pEc2pEJF3F5BYA-5T7E8k9z8k9Z8k7E5UDz5U2P5V5R1P4r1P1E294j29F3294xESEx4i4kEgDMEgEj6s7m6D5I6D8E6D756DAD4U4P9KAU2w2k9u77DMEA5Y9N5Y7l5Y6aDsE3EhEl2J2F2J2HEG2pEGEUEGELEtF0EtEj1r1m1r1n1r1o0E0ODaEFDaDxCwDXCnD-CnCwCnCqCnCuCnDS2x2t2x2u2xF90F0KEyE2EyCXDbEm0aF50a1q0a1r0a190a2A0a1Z0a1EEnD2EnDJEnDhCqEPCqCxCqDECWDICWEhCWCqCWDe161N163H161K161D161a898p06080G0OB2BWAW5e5Z6V4m4r4m4u6t9P0b260b0c2yF52y2GBxBQBcAPBc6Y1Q1g1Q1q5b9t5b6FEJEOEJEVEJDQ0k1O0k2M0k2Q56585c7V5c6K5c5xDNEPDNDoDNDbDNEZDNE9E3Er0l0W0l0f6F6q9w9t9wB39MB59M9x8A8n6G6u7U9M7U8A9xAX6u7U5d6G8B8bCuCgCeChCeCxCeClCeE7492E494B8C8V9N9j9N9zAY5RAYB02K2J2K1a1k191c0uEuExDODfDODGEU0jEUDN2-392-Ei0n0g0n5V2V2o2VE42V36DBDZDBDT2o382oDwEKEa2517DCDoDCD9DC2NCkCt2a2b4A4D8D8_6I636I5L6I6i6IAN6I5Q6I7V6I7o8o96B7Bw7V7t7V5L7V7H7V5P7V5T7V8k7V7a7VAtF8835e6Z9zC67W9C1RFA1R1X3I3D102J101ECxD1CxCpCxEVCXCe2_CT2_2r2_272_DZ2_El2_1Q2_2a4W0tELEPELEo3V3d3V3aCoCwFH6A7X8B2kED2kDT0d0Z5B5C7Y854-528pBx8p742c4S2c2G8E9W070C070E070L0755Bg9rBgAF170y1729170_1710171A171V170u171E8q9D8q7N8F9P8F8uEVDaEVDQ18F418170o5H5f6v5f6L6v7Z6vB96v9_7Z9O7Z8G7Z8r8GAb5g6B5g74CYCd6w7y6w7a7a667a9A7a8h7a8qA0BYA0BZA0Ak6MAG6M8R6M7p9QBW9Q8p5h8F7b9C7b9P7bAF2L0W2L0h2L4B2LDF3X3e1eFD1e1f1e1E9SAADDDlDDEtDDCqDDDODDE5DPDW192E1917191W192B302u9TA29TAA8H8m6N7F0H0U0H1A6O6f6O626O9E6O5i3J3B3J3M3J3H3J1Q3J4A3J3I3J23FAFBFAFC080O8IBAA48cA4Ac9U5P9U899UBg9U7b8sAP8s7W8s92BA6mBA7e6P7y6P6M6P6z6P7CAcAYAcBA6z6m6z8I6z7d6z7e5i8s5iAGDtDpDtE8090M0e2v0e0c6QA56Q9V6Q6-7f8J5j6Q5jBj8tBB8tAd6-7f6-8t3K3QDQDaCZCc1S161S1Y464b2A4K2A2B0w0z0w0-5k6I6R8c6RA36R7AAe5RAeA70A000A500A084e4i312_318O31F72M2H2M2B2M2Q0I0F0I0t2d2m2dEc2d355lA-5l7X5l6_AfC75m7X5m6_5m6U1s1o1s1r4B2GDEDIDED6DEEfDED8111Z111EDRDYDRDrDRE4DREjE5EGE5DG4C4H0J0D0J0q2ND92N2c2NE95n6Y2e2v2e362W2Y2W2_2W322W1T2W2i3226322C322s322X322u320Y322w322x320b321Q322z322-322a322b322_322c320p3231322e3236DcDkDcEd7g867gA77gB-7gBK3O3R3O3UDSE0DSDeCzD2CzDJCzEnCzE41t1m1t1n0K0C0K0L0K0Q0K0tClD1ClEFClCnClCxClDRClCz1T1N1U161U1X5pAj333733Dm33ER33383339A75RA7B-1F1K1F1GBnBs8uBx8uBn8uBJ708K707h70Ah708v8KA86SBD6S708v9X5q6SBE930L0t5F5L2O5H2O0X2O5wA9Ai9YA9717i5r8w5r6TBGBq7i9Y7iBq7i8L6T712fDy2fCQ2fEJ2f2g2f2l2f0O2fDF2gEb2g2k2g2i2g2jF1EA2n4L1VF31V4p1V1Y4y4-EYEeE7ENE7Dh6U771W2H1W2B1WCc4D47AkBsAkBJ5258525B525F52556V6k6V7k34Ex34Db34DN34DtCRD3CRCQCRDqCRDTCRDvAAACAABLAAAt9ZBd9Z9w9ZBe9Z9z9Z9e737x738i0q5W0qAB8MAB8NBs8N8h74AK749p747e74BQ1X2Q8O8x5t8R7j9W7j787jAI5u9aDdD2DdDuBJBs6W7g4g4h6X6t6X786X934Z4a4H4JABB6ABAnAnC91B4f1B1a0f0aACAr8-BV8-CM5v625v7y8_9eDTDyDTEW9bAg2P0pF7F935Ec35FC352wAoAuAoBdAoC60M0w1d1e1d1s1d1f0N0O0r1O0r160r1R0r190r5s0r4Z7k7-1J1L1C1M1G1H0O5G0O4w0O2U0O5V0O5c0O0w0O0f0O1Z2iEb2iDL2iDT120z120-121P121B7666767N76B076BM0P0aDFDpDFDMDFEj5w5G0x190xCZ131O130d3Y3a3T3V3T3YBLAz1Y1R1Y1X1YCc1Y1bEpEEEpDAEpCl777SCfCtCfCiCfCk8PARAD5hAD9T9093788O1D1W4E4I4E4G4E4UCSD6CSEfCSCWCSDPCSCR9d5J9d5t9d5u9d9a9d5_5C5Z5C5k1I1J1a151a1h1a1O1a131a1D919SDGD1DG0jDGD9DGDcDGCSDGDH2jEb2jDF1u1m1u1n0B0C0B0H79BW79Bx6Y9n6YB26Y79AEBoEaETDHEKDHDuDHDUDuDhENE-ENCxENEVENErENEv0s1O5xAb7ABU7A9X7A7rDgEHDvD5DvEHDvDgDvEv0R0P0R0u5y5MAF9rAG8cAG7nAG7CAqAG9e9z2h2Z7oAz7o8m7o9L7o8HDhD1DhDnDhEYDhEMAr9C6Z6s6ZAo6ZBL555C557l92AP929J92Bc92AB6a733U3c0t0S0t4Y0t0r0t1293AG7pAR7p8R5-9g7BAq7B939g6_5_937C8d8SAY8SAq8S7C6c7n6cAG6c7C949h94BP7D7q8T947q8T6d7D6dAH60As606d4P4R4L4NDVDXDVEq36CQ362v362y36DB362_362c36303633362f363436CR36F70u2C0u0h0u1h0u0i0u5V0u1k0u0n0uDB0u0c0u5sCaDbCaD0141AC880DwEIDwE6CbCtCbCr232G3Q3LAIBI616NAt5T1E1p1E241E291E1Q1E0_1E251E1S4F357FBc7FBg7F5n7F7oErDaDjEQDjDLDjEnDjE3DjDv2Q0fEvE-EvEdEvD-EvDSEvEr";
   const Q = `q-averaging-leveling-0|0|平均数为什么是总数除以个数？|Why is the mean the total divided by the count?|2R2S|4
 q-bar-charts-0|0|平均数在图上到底是什么？|What is the mean on a chart?|2S32|4
 q-chicken-rabbit-0|0|不用方程怎样解鸡兔同笼？|How do you solve chickens-and-rabbits without algebra?|010O|0
@@ -1046,7 +1091,7 @@ q-sound-waves-0|1|同一个音，为什么钢琴和小提琴听起来不同？|W
 q-three-views-0|1|为什么两个视图不够，要三个？|Why are two views not enough, and why do we need three?|0R0u|0
 q-activation-energy-0|2|为什么升温能让反应快这么多？|Why does warming speed a reaction up so much?|32262_|3
 q-atmospheric-circulation-0|2|为什么赤道多雨、副热带多沙漠？|Why is the equator rainy and the subtropics desert-prone?|4a4Z|7
-q-auction-basics-0|2|怎样的拍卖规则能让人说真话？|Which auction rule makes people bid truthfully?|CTD6|9
+q-auction-basics-0|2|怎样的拍卖规则能让人说真话？|Which auction rule makes people bid truthfully?|CTD9|9
 q-bayes-diagnostics-0|2|体检结果阳性，我真的患病的可能性有多大？|My screening test came back positive — how likely is it that I really have the disease?|2d2s|4
 q-binomial-normal-0|2|为什么扔很多次硬币，正面数像一口钟？|Why does the head count of many coin flips look like a bell?|2X2v32|4
 q-blackbody-radiation-0|2|为什么经典物理需要量子？|Why did classical physics need the quantum?|1g1S|2
@@ -1096,7 +1141,7 @@ q-decision-trees-0|3|怎样用最少的问题把两类分开？|How can two clas
 q-double-slit-0|3|为什么一个电子也会“同时”走两条缝？|Why does a single electron behave as if it takes both slits?|1N161a|1
 q-embeddings-0|3|词怎样变成可计算的向量？|How does a word become a computable vector?|0u0i2C|0
 q-entropy-0|3|一个文件最多能压缩到多小？|How small can a file possibly be compressed?|2x32|4
-q-externalities-0|3|为什么污染和过度捕捞很难靠市场自己解决？|Why are pollution and overfishing so hard for markets to fix by themselves?|0jDBD6|0
+q-externalities-0|3|为什么污染和过度捕捞很难靠市场自己解决？|Why are pollution and overfishing so hard for markets to fix by themselves?|0jDGD9|0
 q-gravitational-lensing-0|3|为什么遥远的星系会变成一个光环？|Why does a distant galaxy turn into a ring of light?|1P12|1
 q-hypothesis-testing-0|3|“p < 0.05”到底说明了什么？|What does “p < 0.05” really tell us?|2w2s32|4
 q-kinetic-theory-0|3|压强和温度从哪里来？|Where do pressure and temperature come from?|1E1Q32|1
@@ -1110,7 +1155,7 @@ q-overfitting-0|3|为什么训练得越好，新数据反而更差？|Why can be
 q-pagerank-0|3|谁被链接，谁就重要吗？|Is a page important just because it is linked to?|320p0h|0
 q-photoelectric-effect-0|3|为什么光再亮也打不出电子？|Why can bright light still fail to free electrons?|1Y1S16|1
 q-poisson-process-0|3|随机到达的事件有什么规律？|What regularities do random arrivals have?|32312_|4
-q-prisoners-dilemma-0|3|为什么合作能在自私者中存活？|How can cooperation survive among selfish players?|D62N2c|3
+q-prisoners-dilemma-0|3|为什么合作能在自私者中存活？|How can cooperation survive among selfish players?|D92N2c|3
 q-quantum-tunneling-0|3|粒子没有足够能量，为什么还能穿过去？|Why can a particle pass without enough energy?|161U|1
 q-recursion-divide-0|3|为什么有的递归瞬间完成，有的永远算不完？|Why do some recursions finish instantly and others never finish?|2O5H0X|3
 q-relativity-0|3|为什么光速不能被超过？|Why can’t the speed of light be exceeded?|171V|1
@@ -1121,7 +1166,7 @@ q-signal-detection-0|3|两位检测者都对了 80%，为什么分辨能力可�
 q-sorting-0|3|同一副乱牌，为什么归并排序比冒泡排序快那么多？|Given the same shuffled cards, why is merge sort so much faster than bubble sort?|5w5G|8
 q-taylor-series-0|3|为什么复杂的函数能被多项式代替？|Why can a complicated function be replaced by a polynomial?|0W0s1O|0
 q-wavelets-0|3|频率什么时候出现？|When does a frequency occur?|1O1Y1b|1`;
-  const H = {"math.nodes":"e2604c5fbd","math.edges":"87d4a0b3af","math.questions":"45d6b4219d","waves.nodes":"3e3dbb94cf","waves.edges":"f057eda9c4","waves.questions":"2c8eefed10","circuits.nodes":"f670f77833","circuits.edges":"a8f469b942","circuits.questions":"f49c21c00e","systems.nodes":"25c2aa8cdd","systems.edges":"4ee3793161","systems.questions":"bd10c759fb","measurement.nodes":"c7a8391e81","measurement.edges":"3715811d35","measurement.questions":"d613f677a0","matter.nodes":"25624979be","matter.edges":"746dc0bb1e","matter.questions":"c2ff191d9e","life.nodes":"667bde75bf","life.edges":"780dd3b25c","life.questions":"ca4a3c5b64","earth.nodes":"fa6bec8e4d","earth.edges":"c497dfecd2","earth.questions":"99b4186b88","computing.nodes":"f9db558142","computing.edges":"0b42d19631","computing.questions":"34b588ec95","society.nodes":"1df309db66","society.edges":"8b6beb5f61","society.questions":"7a49ca20c7","tech.nodes":"31683931b1","tech.edges":"a7348bf836","trails":"496fe49aba"};
+  const H = {"math.nodes":"a8123536fd","math.edges":"ef82378fab","math.questions":"45d6b4219d","waves.nodes":"3e3dbb94cf","waves.edges":"f057eda9c4","waves.questions":"2c8eefed10","circuits.nodes":"f670f77833","circuits.edges":"a8f469b942","circuits.questions":"f49c21c00e","systems.nodes":"25c2aa8cdd","systems.edges":"08f4f8db6b","systems.questions":"bd10c759fb","measurement.nodes":"c7a8391e81","measurement.edges":"05a6ad705e","measurement.questions":"d613f677a0","matter.nodes":"25624979be","matter.edges":"746dc0bb1e","matter.questions":"c2ff191d9e","life.nodes":"667bde75bf","life.edges":"780dd3b25c","life.questions":"ca4a3c5b64","earth.nodes":"fa6bec8e4d","earth.edges":"c497dfecd2","earth.questions":"99b4186b88","computing.nodes":"f9db558142","computing.edges":"21dbebd422","computing.questions":"34b588ec95","society.nodes":"404afba304","society.edges":"6711d0838a","society.questions":"7a49ca20c7","tech.nodes":"31683931b1","tech.edges":"20457dcf21","trails":"496fe49aba"};
   const ix = (s, i) => K.indexOf(s[i]) * 64 + K.indexOf(s[i + 1]);
   const pairs = s => { const a = []; for (let i = 0; i < s.length; i += 2) a.push(ix(s, i)); return a; };
   const nodes = [];

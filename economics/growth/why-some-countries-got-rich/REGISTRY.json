@@ -24,7 +24,7 @@
       "anchor": "#ch3",
       "title": { "zh": "索洛模型：稳态、收敛与资本的极限", "en": "Solow Model: Steady State, Convergence and the Limits of Capital" },
       "desc": { "zh": "储蓄、折旧和人口增长决定稳态；资本边际报酬递减让增长在稳态停下，穷国离稳态远所以长得快（条件收敛），提高储蓄率只换来一次性的台阶。", "en": "Saving, depreciation and population growth set the steady state; diminishing returns stop growth there, poor economies far from it grow faster (conditional convergence), and a higher saving rate buys only a one-off step." },
-      "aliases": { "zh": ["索洛模型", "稳态", "收敛", "条件收敛", "边际报酬递减", "生产函数", "柯布道格拉斯", "黄金律储蓄率", "为什么光靠投资不能一直增长", "储蓄率越高越好吗", "70法则", "翻倍时间", "人均产出"], "en": ["solow model", "steady state", "convergence", "conditional convergence", "diminishing returns to capital", "cobb douglas production function", "golden rule saving rate", "rule of 70", "doubling time", "why can't investment alone sustain growth", "output per worker"] },
+      "aliases": { "zh": ["索洛模型", "索洛稳态", "收敛", "条件收敛", "边际报酬递减", "生产函数", "柯布道格拉斯", "黄金律储蓄率", "为什么光靠投资不能一直增长", "储蓄率越高越好吗", "70法则", "翻倍时间", "人均产出"], "en": ["solow model", "solow steady state", "convergence", "conditional convergence", "diminishing returns to capital", "cobb douglas production function", "golden rule saving rate", "rule of 70", "doubling time", "why can't investment alone sustain growth", "output per worker"] },
       "relatedPages": ["how-an-economy-is-measured", "compound-interest", "ode-phase-portraits"]
     },
     {
@@ -32,7 +32,7 @@
       "anchor": "#ch6",
       "title": { "zh": "想法的非竞争性与半内生增长", "en": "Non-rival Ideas and Semi-endogenous Growth" },
       "desc": { "zh": "想法可以同时给所有人用，带来规模报酬递增；Jones 模型里技术进步取决于研究者人数，想法越来越难找时，要越来越多的研究者才能维持增长。", "en": "Ideas can be used by everyone at once, giving increasing returns; in the Jones model technical progress depends on the number of researchers, and as ideas get harder to find it takes ever more of them to keep growth constant." },
-      "aliases": { "zh": ["罗默", "内生增长", "非竞争性", "规模报酬递增", "想法越来越难找", "研发和增长", "琼斯模型", "半内生增长", "技术进步从哪来"], "en": ["romer", "endogenous growth", "non-rival ideas", "nonrivalry", "increasing returns", "are ideas getting harder to find", "semi-endogenous growth", "jones model", "where does technological progress come from"] },
+      "aliases": { "zh": ["罗默", "非竞争性", "规模报酬递增", "想法越来越难找", "研发和增长", "琼斯模型", "半内生增长", "技术进步从哪来"], "en": ["romer", "non-rival ideas", "nonrivalry", "increasing returns", "are ideas getting harder to find", "semi-endogenous growth", "jones model", "where does technological progress come from"] },
       "relatedPages": ["scarcity-moves"]
     },
     {
@@ -40,7 +40,7 @@
       "anchor": "#ch7",
       "title": { "zh": "赖特定律：累计产量翻倍，成本降一截", "en": "Wright's Law: Each Doubling of Output Cuts Cost" },
       "desc": { "zh": "单位成本随累计产量按幂律下降，在双对数图上是一条直线；用 1975–2025 年真实数据拟合，光伏组件的学习率约 24%，并随时期变化；电池价格走在类似的曲线上。", "en": "Unit cost falls as a power of cumulative output, a straight line on a log-log plot; fitted on real 1975–2025 data, solar modules show a learning rate of about 24% that varies by period; battery prices follow a similar curve." },
-      "aliases": { "zh": ["赖特定律", "学习曲线", "学习率", "经验曲线", "为什么光伏变便宜了", "光伏组件价格", "电池为什么越来越便宜", "斯旺森定律"], "en": ["wright's law", "wrights law", "learning curve", "learning rate", "experience curve", "why did solar get cheap", "solar module prices", "why are batteries getting cheaper", "swanson's law"] },
+      "aliases": { "zh": ["赖特定律", "学习曲线", "为什么光伏变便宜了", "光伏组件价格", "斯旺森定律"], "en": ["wrights law", "learning curve", "why did solar get cheap", "solar module prices", "swanson's law"] },
       "relatedPages": ["why-chips-are-hard"]
     },
     {
@@ -56,7 +56,7 @@
       "anchor": "#ch8",
       "title": { "zh": "制度、追赶与中等收入陷阱", "en": "Institutions, Catch-up and the Middle-Income Trap" },
       "desc": { "zh": "落后国家能借用技术，但真正追上来的很少；Maddison 数据里的追赶轨迹、世界银行 2024 年的中等收入陷阱、制度研究的证据和它的识别难题，以及对中国放缓的几种读法。", "en": "Laggards can borrow technology, yet few catch up: catch-up paths in the Maddison data, the World Bank's 2024 middle-income trap, the evidence on institutions and its identification problems, and competing readings of China's slowdown." },
-      "aliases": { "zh": ["中等收入陷阱", "追赶", "东亚奇迹", "制度与增长", "为什么有的国家富有的国家穷", "亚洲奇迹的神话", "3i战略"], "en": ["middle income trap", "catch-up growth", "east asian miracle", "institutions and growth", "why are some countries rich and others poor", "myth of asia's miracle", "3i strategy"] },
+      "aliases": { "zh": ["中等收入陷阱", "追赶", "东亚奇迹", "制度与增长", "亚洲奇迹的神话", "3i战略"], "en": ["middle income trap", "catch-up growth", "east asian miracle", "institutions and growth", "why are some countries rich and others poor", "myth of asia's miracle", "3i strategy"] },
       "relatedPages": ["scarcity-moves", "how-an-economy-is-measured"]
     },
     {

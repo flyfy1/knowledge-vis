@@ -113,7 +113,21 @@
    "anchor": "c9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    },
+    {
+     "from": "ch11",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "expected-value",
   "risk-return",

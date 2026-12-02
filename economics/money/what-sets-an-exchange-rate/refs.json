@@ -13,9 +13,24 @@
    "anchor": null
   },
   {
+   "from": "hero.note",
+   "to": "who-pays-a-tariff",
+   "anchor": null
+  },
+  {
    "from": "ch1.p2",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch6"
   },
   {
    "from": "ch1.p2",
@@ -25,6 +40,11 @@
   {
    "from": "ch1.p2",
    "to": "how-an-economy-is-measured",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "who-pays-a-tariff",
    "anchor": "ch5"
   },
   {
@@ -45,6 +65,11 @@
   {
    "from": "ch5.p1",
    "to": "where-money-comes-from",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "what-makes-prices-rise",
    "anchor": "ch4"
   },
   {
@@ -78,6 +103,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch7.p3",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.p5",
    "to": "where-money-comes-from",
    "anchor": "ch3"
@@ -100,6 +130,24 @@
  ],
  "backlinks": [
   {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "can-a-country-go-bankrupt",
    "links": [
     {
@@ -110,6 +158,7 @@
   }
  ],
  "related": [
+  "who-pays-a-tariff",
   "how-an-economy-is-measured",
   "why-one-rate-moves-everything",
   "where-money-comes-from",

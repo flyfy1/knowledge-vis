@@ -157,7 +157,7 @@ const says = (key, phrase) => { n++; if (!Z[key] || !Z[key].includes(phrase)) { 
   ok('no Chinese in models.js', !cjk.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
   ok('no Chinese in figures', fs.readdirSync(path.join(dir, 'figures')).every(f => !cjk.test(fs.readFileSync(path.join(dir, 'figures', f), 'utf8'))));
   // the layout writes doc.title and doc.desc into <title> and the meta description; everything else must come from copy
-  const body = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta name="description"[^>]*>/, '');
+  const body = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, ''); // the bilingual provenance label (added at registration)
   const left = body.match(/[㐀-鿿][^<]{0,20}/g) || [];
   ok('no hand-typed Chinese in index.html (except the toggle and provenance)', left.every(s => /^中/.test(s)));
   ok('diagrams: at least six', (html.match(/<figure class="dia"/g) || []).length >= 6);

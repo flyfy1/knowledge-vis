@@ -62,6 +62,15 @@
    ]
   },
   {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "where-a-mortgage-payment-goes",
    "links": [
     {
@@ -75,6 +84,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch9",
      "to": null
     }
    ]

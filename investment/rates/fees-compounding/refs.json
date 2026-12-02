@@ -11,6 +11,28 @@
      "to": "step5"
     }
    ]
+  },
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    },
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

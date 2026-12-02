@@ -118,7 +118,35 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch12"
+    }
+   ]
+  },
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "why-one-rate-moves-everything"
  ],

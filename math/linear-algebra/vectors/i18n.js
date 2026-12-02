@@ -94,7 +94,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "线性代数"
+    "site.crumb.sub": "线性代数",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -189,7 +191,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Linear Algebra"
+    "site.crumb.sub": "Linear Algebra",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>"
   }
 };
 let currentLang = 'en';

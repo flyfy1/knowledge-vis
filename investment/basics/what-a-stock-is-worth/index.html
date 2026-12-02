@@ -154,6 +154,7 @@
     <p class="sub" data-i18n-html="hero.sub">一家公司的生意一年里几乎没变，<br>它的股价却可以涨三成、再跌三成。价格到底在为什么付钱？</p>
     <p class="lead" data-i18n-html="hero.lead">一家卖调味品的公司，今年和去年卖的东西差不多，利润也差不多，可它的股价一年里可以从 40 元涨到 52 元，再跌回 38 元。如果股价是“公司值多少钱”，那公司本身没怎么变，价格为什么变这么多？这篇文章只问一个问题：<strong>一只股票的价格，到底在为什么付钱？</strong>答案分四段。第 1–4 章讲价格的骨架：一股是对未来现金的索取权，价格是这些现金折回今天的总和，市盈率只是同一件事的另一种写法。第 5–7 章讲折现用的那个利率从哪来：无风险利率加上承担风险要的补偿，以及“哪种风险才有补偿”。第 8–10 章讲市场怎么把这些东西算进价格、为什么大多数专业选股的人跑不赢一个什么都不选的指数，以及价格什么时候会脱离现金。第 11 章是 2026 年 11 月的现状。</p>
     <p class="note" data-i18n-html="hero.note">前置知识：<a href="../../../variants/claude-code/compound-interest/">复利与贴现 · 时间是钱的形状</a>（折现）、<a href="../../../variants/claude-code/risk-return/">风险与回报 · 为什么风险大承诺回报高</a>和<a href="../../../variants/claude-code/diversification/">分散投资 · 为什么不把鸡蛋放一个篮子里</a>（风险、回报和相关性）。利率怎样传到所有资产上，见<a href="../../../economics/money/why-one-rate-moves-everything/">央行调一个利率，为什么所有东西的价格都跟着动</a>。每个模型都是教科书或原始论文里的真东西，只是规模小，每章最后一段说明它省掉了什么。<strong>这篇文章只解释估值的原理和证据，不对任何公司、行业或市场的买卖给出判断，不构成投资建议。</strong>文章是 AI 写的。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-what-a-stock-is-worth-20261202" data-source-revision="2d3d515aefa10e1d0279055e6c37b74060bc4555" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文由 Claude Haiku（claude-haiku-5-5）翻译；2026 年 12 月 2 日由另一个 Claude Code 会话（claude-opus-5-5）做了一次独立的内容评审：重算模型数字、核对来源。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English translation was made by Claude Haiku (claude-haiku-5-5); on 2 December 2026 a separate Claude Code session (claude-opus-5-5) gave it one independent content review, re-deriving the model numbers and checking the sources.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation.</span></p><p>claude-code-what-a-stock-is-worth-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/2d3d515aefa10e1d0279055e6c37b74060bc4555"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 2d3d515a</a></p></details>
   </div>
 </header>
 
@@ -359,7 +360,7 @@
     <h2 data-i18n="ch8.title">有效市场：价格里已经有了什么</h2>
     <p class="law" data-i18n-html="ch8.law">如果所有公开的信息都已经反映在价格里，靠这些信息就赚不到超额的回报，价格的变动只来自新的、无法预测的消息。可是价格的波动，比它所代表的现金流本身的波动大得多。</p>
     <p data-i18n-html="ch8.p1">一条消息“某公司明年利润会翻倍”，如果你在报纸上读到，它多半已经不值钱了：在你读到之前，成千上万的人已经读到、已经买过，价格已经涨上去了。人行道上有一张百元钞票，经济学家的笑话是：“不用捡，如果是真的，早被人捡走了。”</p>
-    <p data-i18n-html="ch8.p2">尤金·法玛 1970 年把这个想法整理成<strong>有效市场假说</strong>，分三个强度：弱式（过去的价格里没有可以赚钱的规律），半强式（公开信息已经在价格里），强式（连内幕消息也在价格里，这一条没人相信）。它有一个推论：价格的变动应该近乎随机，因为可预测的部分已经被提前买卖掉了。用概率的语言说，价格近似一个<strong>随机游走</strong>：每一步的方向不可预测，偏离起点的幅度按 √t 增长（站内的“随机游走”页面正在写，位置是 probability/stochastic/random-walks）。期权定价用的几何布朗运动就是这个假设的连续版本（见<a href="../../derivatives/a-fair-price-for-a-bet/#ch5">衍生品那篇的第 5 章</a>）。桑福德·格罗斯曼和约瑟夫·斯蒂格利茨 1980 年指出了它的悖论：如果价格完全有效，就没人有动力花钱去研究；没人研究，价格又怎么会有效？所以市场只能是“差不多有效”，有效到研究的收益刚好抵上研究的成本。</p>
+    <p data-i18n-html="ch8.p2">尤金·法玛 1970 年把这个想法整理成<strong>有效市场假说</strong>，分三个强度：弱式（过去的价格里没有可以赚钱的规律），半强式（公开信息已经在价格里），强式（连内幕消息也在价格里，这一条没人相信）。它有一个推论：价格的变动应该近乎随机，因为可预测的部分已经被提前买卖掉了。用概率的语言说，价格近似一个<strong>随机游走</strong>：每一步的方向不可预测，偏离起点的幅度按 √t 增长（数学上的随机游走和 √t 见<a href="../../../probability/stochastic/random-walks/#ch2">《随机游走与布朗运动》第 2 章</a>）。期权定价用的几何布朗运动就是这个假设的连续版本（见<a href="../../derivatives/a-fair-price-for-a-bet/#ch5">衍生品那篇的第 5 章</a>）。桑福德·格罗斯曼和约瑟夫·斯蒂格利茨 1980 年指出了它的悖论：如果价格完全有效，就没人有动力花钱去研究；没人研究，价格又怎么会有效？所以市场只能是“差不多有效”，有效到研究的收益刚好抵上研究的成本。</p>
     <p data-i18n-html="ch8.p3">罗伯特·席勒 1981 年做了一个检验。如果价格是对未来股息的最好预测，那么事后用<strong>真实发生的</strong>股息折现算出的“事后理性价格” P* ，应该比价格本身波动得<strong>更大</strong>：预测总比被预测的东西平滑。他拿美国一百多年的数据去算，结果反过来，价格的波动比 P* 大得多。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab8">
@@ -477,6 +478,11 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：<a href="../../portfolio/how-much-risk-is-worth-taking/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../portfolio/how-much-risk-is-worth-taking/#ch5">该文第 5 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/compound-interest/">复利与贴现 · 时间是钱的形状</a></li>
@@ -498,10 +504,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>J. B. Williams，The Theory of Investment Value，1938。M. J. Gordon，Dividends, Earnings, and Stock Prices，Review of Economics and Statistics 41(2)，1959。B. Graham、D. Dodd，Security Analysis，1934。J. Y. Campbell、R. J. Shiller，The Dividend-Price Ratio and Expectations of Future Dividends and Discount Factors，Review of Financial Studies 1(3)，1988；Valuation Ratios and the Long-Run Stock Market Outlook，Journal of Portfolio Management 24(2)，1998。W. F. Sharpe，Capital Asset Prices，Journal of Finance 19(3)，1964；J. Lintner，Review of Economics and Statistics 47(1)，1965；W. F. Sharpe，The Arithmetic of Active Management，Financial Analysts Journal 47(1)，1991。F. Black、M. C. Jensen、M. Scholes，The Capital Asset Pricing Model: Some Empirical Tests，1972。E. F. Fama、K. R. French，Journal of Finance 47(2)，1992；Journal of Financial Economics 33，1993 与 116，2015。A. Frazzini、L. H. Pedersen，Betting Against Beta，Journal of Financial Economics 111，2014。R. D. McLean、J. Pontiff，Does Academic Research Destroy Stock Return Predictability?，Journal of Finance 71(1)，2016。E. F. Fama，Efficient Capital Markets，Journal of Finance 25(2)，1970。S. J. Grossman、J. E. Stiglitz，American Economic Review 70(3)，1980。R. J. Shiller，Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?，American Economic Review 71(3)，1981；Narrative Economics，2019。R. Mehra、E. C. Prescott，The Equity Premium: A Puzzle，Journal of Monetary Economics 15，1985。O. J. Blanchard、M. W. Watson，Bubbles, Rational Expectations and Financial Markets，NBER 工作论文 945，1982。J. Tirole，Asset Bubbles and Overlapping Generations，Econometrica 53(6)，1985。J. B. Berk、R. C. Green，Mutual Fund Flows and Performance in Rational Markets，Journal of Political Economy 112(6)，2004。J. H. Cochrane，Discount Rates，Journal of Finance 66(4)，2011。T. A. Marsh、R. C. Merton，American Economic Review 76(3)，1986。</p><p><strong>数据。</strong>SPIVA U.S. Scorecard Year-End 2025（标普道琼斯指数公司，数据截至 2025 年 12 月 31 日）。A. Damodaran 的网站（行业 β，2026 年 1 月；隐含风险溢价，2026 年 11 月 1 日）。RBC 财富管理、CFA 协会博客、CNBC、贝恩公司的文章；纳斯达克综合指数收盘价。网址和打开日期见本页目录下的 BRIEF.md。</p><p><strong>模型与说明。</strong>所有模型都在浏览器里即时计算，随机数用固定种子。每个模型省掉了什么，写在各章最后一段。这篇文章只解释估值的原理和证据，不构成投资建议，不对任何公司、行业或市场的买卖给出判断，也不预测任何价格。它由 Claude（Anthropic 的 AI）在 2026 年 11 月写成，2026 年 12 月 2 日经过一次独立的内容评审（另一个 Claude 会话：重算模型数字、核对来源）。</p></div></footer>
 
-<script src="models.js?v=20261125a"></script>
-<script src="copy.zh.js?v=20261125a"></script>
-<script src="copy.en.js?v=20261125a" onerror="void 0"></script>
-<script src="app.js?v=20261125a"></script>
+<script src="models.js?v=20261202d"></script>
+<script src="copy.zh.js?v=20261202d"></script>
+<script src="copy.en.js?v=20261202d" onerror="void 0"></script>
+<script src="app.js?v=20261202d"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

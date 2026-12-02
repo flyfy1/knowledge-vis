@@ -406,10 +406,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "宏观经济与国民核算",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../money/what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../../money/what-sets-an-exchange-rate/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../money/where-money-comes-from/\">钱是从哪里来的</a>",
   "site.rel.2": "<a href=\"../../money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",
   "site.rel.3": "<a href=\"../how-an-economy-is-measured/\">经济是怎样被计量的</a>",
   "site.rel.4": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>",
-  "site.rel.5": "<a href=\"../../money/where-a-mortgage-payment-goes/\">每个月的房贷，钱到底还到哪儿去了</a>"
+  "site.rel.5": "<a href=\"../../money/where-a-mortgage-payment-goes/\">每个月的房贷，钱到底还到哪儿去了</a>",
+  "site.rel.6": "<a href=\"../../trade/who-pays-a-tariff/\">关税到底谁付</a>"
 };

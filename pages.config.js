@@ -118,7 +118,9 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
     { id: "macro", name: { zh: "宏观经济与国民核算", en: "Macroeconomics & Measurement" } },
     { id: "markets", name: { zh: "市场", en: "Markets" } },
-    { id: "public-finance", name: { zh: "公共财政", en: "Public Finance" } }
+    { id: "public-finance", name: { zh: "公共财政", en: "Public Finance" } },
+    { id: "trade", name: { zh: "贸易", en: "Trade" } },
+    { id: "growth", name: { zh: "增长", en: "Growth" } }
   ],
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } }
@@ -134,7 +136,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "investment": [
     { id: "basics", name: { zh: "入门", en: "Basics" } },
     { id: "rates", name: { zh: "利率与成本", en: "Rates & Costs" } },
-    { id: "derivatives", name: { zh: "衍生品", en: "Derivatives" } }
+    { id: "derivatives", name: { zh: "衍生品", en: "Derivatives" } },
+    { id: "portfolio", name: { zh: "组合与定价", en: "Portfolios and Pricing" } }
   ],
   "psychology": [
     { id: "cognition", name: { zh: "认知", en: "Cognition" } },
@@ -216,6 +219,12 @@ window.KNOWLEDGE_ESSAYS = [
   "random-walks",
   "can-a-country-go-bankrupt",
   "what-sets-an-exchange-rate",
+  "what-a-stock-is-worth",
+  "why-some-countries-got-rich",
+  "what-makes-prices-rise",
+  "who-pays-a-tariff",
+  "how-much-risk-is-worth-taking",
+  "how-a-crisis-spreads",
   "scarcity-moves"
 ];
 
@@ -2310,11 +2319,32 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/"
   },
   {
+    slug: "why-some-countries-got-rich",
+    title: { zh: "为什么有的国家富", en: "Why Some Countries Got Rich" },
+    desc: { zh: "1950 年韩国比阿根廷穷得多，七十年后反过来了。一个国家怎样变富？从人均产出和 70 法则出发，经过生产函数、索洛模型与收敛、增长核算和全要素生产率、罗默的“想法”、光伏的学习曲线、东亚和中国的追赶与中等收入陷阱，走到 AI 能把生产率提高多少：任务模型、J 曲线和最早的实证证据。十一个可以拖动的模型，九张示意图，真实数据来自 Maddison、宾大世界表和 IRENA。", en: "In 1950 South Korea was far poorer than Argentina; seventy years later the order was reversed. How does a country get rich? Starting from output per person and the rule of 70, through the production function, the Solow model and convergence, growth accounting and total factor productivity, Romer's ideas, the learning curve of solar power, the catch-up of East Asia and China and the middle-income trap, to how much AI could raise productivity: a task model, the J-curve and the earliest empirical evidence. Eleven models you can drag, nine diagrams, real data from Maddison, the Penn World Table and IRENA." },
+    tags: [{ zh: "经济增长", en: "Economic Growth" }, { zh: "生产率", en: "Productivity" }, { zh: "索洛模型", en: "Solow Model" }, { zh: "学习曲线", en: "Learning Curves" }, { zh: "AI 与经济", en: "AI & the Economy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "growth", stage: "university", status: "live", path: "economics/growth/why-some-countries-got-rich/", created: "2026-11-25"
+  },
+  {
+    slug: "what-makes-prices-rise",
+    title: { zh: "物价为什么会涨，又为什么会跌", en: "What Makes Prices Rise, and Fall" },
+    desc: { zh: "通胀和通缩是怎么来的：印钱为什么时灵时不灵，需求拉动和成本推动，菲利普斯曲线和预期，工资物价螺旋，财政与铸币税，债务通缩，日本和中国的低通胀，恶性通胀，以及 2021–2026 年两轮通胀的分解证据。六个可以拖动的模型和三张真实数据图。", en: "Where inflation and deflation come from: why printing money sometimes moves prices and sometimes does not, demand-pull and cost-push, the Phillips curve and expectations, wage–price spirals, deficits and seigniorage, debt deflation, low inflation in Japan and China, hyperinflation, and the evidence that decomposes the 2021–2026 inflations. Six models to drag and three charts of real data." },
+    tags: [{ zh: "宏观经济", en: "Macroeconomics" }, { zh: "通胀", en: "Inflation" }, { zh: "通缩", en: "Deflation" }, { zh: "菲利普斯曲线", en: "Phillips Curve" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "macro", stage: "university", status: "live", path: "economics/macro/what-makes-prices-rise/", created: "2026-11-25"
+  },
+  {
     slug: "when-buyers-cant-see-quality",
     title: { zh: "看不清质量的时候：柠檬市场与保险", en: "When Buyers Can't See Quality: Lemons and Insurance" },
     desc: { zh: "二手车市场为什么烂车多？保险为什么要免赔额、要体检？医保为什么要大家都参加？银行为什么宁可不借也不涨利率？这篇从期望和风险厌恶讲起：风险池化、柠檬市场、保险的死亡螺旋、免赔额菜单、信号、道德风险、信贷配给和信用分，八个可以动手的模型，最后是大数据定价、基因信息和医保参保规则的前沿。", en: "Why are used-car lots full of lemons? Why does insurance come with deductibles and medical exams? Why should everyone join public health insurance, and why will a bank refuse a loan rather than raise the rate? Starting from expected value and risk aversion: risk pooling, the market for lemons, the insurance death spiral, deductible menus, signalling, moral hazard, credit rationing and credit scores, with eight hands-on models, ending at the frontier of data-driven pricing, genetic information and enrolment rules." },
     tags: [{ zh: "信息经济学", en: "Information Economics" }, { zh: "保险市场", en: "Insurance Markets" }, { zh: "信贷与信用分", en: "Credit & Credit Scores" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/when-buyers-cant-see-quality/", created: "2026-11-25"
+  },
+  {
+    slug: "how-a-crisis-spreads",
+    title: { zh: "一家出事，为什么全市场一起缺钱", en: "Why the Whole Market Runs Short of Cash When One Firm Fails" },
+    desc: { zh: "没有储户排队，挤兑怎么发生？回购和折扣率是什么？为什么大家会同时抛售，连美国国债也卖？从交易商的资产负债表出发，经过折扣率螺旋、杠杆目标、共同持仓、2022 年英国养老金的追保螺旋、Eisenberg–Noe 清算网络、明斯基的信贷周期和证券化的分层，走到 2020 年 3 月的“抢现金”和 2026 年的非银行金融。八个可以拖动的模型，八张示意图。", en: "No depositors queue, yet a run still happens. What are repo and haircuts? Why does everyone sell at once, even US Treasuries? Starting from a dealer's balance sheet, through the haircut spiral, leverage targets, common holdings, the 2022 UK pension margin spiral, the Eisenberg–Noe clearing network, Minsky's credit cycle and securitisation tranches, to the March 2020 dash for cash and non-bank finance in 2026. Eight models you can drag, eight diagrams." },
+    tags: [{ zh: "金融危机", en: "Financial Crises" }, { zh: "系统性风险", en: "Systemic Risk" }, { zh: "影子银行", en: "Shadow Banking" }, { zh: "金融监管", en: "Financial Regulation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/how-a-crisis-spreads/", created: "2026-12-02"
   },
   {
     slug: "what-sets-an-exchange-rate",
@@ -2338,11 +2368,32 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/can-a-country-go-bankrupt/", created: "2026-11-25"
   },
   {
+    slug: "who-pays-a-tariff",
+    title: { zh: "关税到底谁付", en: "Who Pays a Tariff" },
+    desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
+    tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "what-a-stock-is-worth",
+    title: { zh: "一只股票值多少钱", en: "What a Stock Is Worth" },
+    desc: { zh: "同一家公司，生意几乎没变，股价一年里却能上下差三成。这篇从“一股是对未来现金的一份索取权”讲起，经过折现、戈登增长模型、市盈率和席勒市盈率、股权风险溢价、CAPM 与因子、有效市场与过度波动、主动基金为什么大多跑不赢指数，再到泡沫和 2026 年 11 月的市场集中度与 AI 投资之争。十个可以动手的模型，八张示意图；只讲道理和证据，不是投资建议。", en: "The same company, its business barely changed, can see its share price swing thirty percent in a year. Starting from “a share is a claim on future cash”, the essay works through discounting, the Gordon growth model, P/E and Shiller's CAPE, the equity risk premium, CAPM and factors, efficient markets and excess volatility, why most active funds trail the index, bubbles, and the market concentration and AI-investment debate of November 2026. Ten models you can push, eight diagrams; mechanisms and evidence only, not investment advice." },
+    tags: [{ zh: "股票估值", en: "Stock Valuation" }, { zh: "现金流折现", en: "DCF" }, { zh: "市盈率", en: "P/E Ratio" }, { zh: "有效市场", en: "Efficient Markets" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/what-a-stock-is-worth/", created: "2026-11-25"
+  },
+  {
     slug: "a-fair-price-for-a-bet",
     title: { zh: "对未来的一个赌注，怎么可能有“公道价”", en: "How Can a Bet on the Future Have a Fair Price?" },
     desc: { zh: "没人知道一年后的股价，期权却每天有成千上万笔按差不多的价格成交。这篇从“远期价不是预测”讲起，一步步走到二叉树、几何布朗运动、布莱克–斯科尔斯公式和它的偏微分方程、希腊字母与对冲，再看它在哪里失灵：波动率微笑、肥尾、保证金与清算，最后是 2026 年 11 月的市场现状。十三个可以动手的模型，只讲数学和市场结构，不是投资建议。", en: "Nobody knows next year's share price, yet options on it trade thousands of times a day at nearly the same price. This essay starts from \"a forward price is not a forecast\" and climbs through the binomial tree, geometric Brownian motion, the Black–Scholes formula and its partial differential equation, the Greeks and hedging, then shows where it fails: the volatility smile, fat tails, margin and clearing, and the state of the market in November 2026. Thirteen hands-on models. Mathematics and market structure only; not investment advice." },
     tags: [{ zh: "期权定价", en: "Option Pricing" }, { zh: "布莱克–斯科尔斯", en: "Black–Scholes" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/a-fair-price-for-a-bet/", created: "2026-11-18"
+  },
+  {
+    slug: "how-much-risk-is-worth-taking",
+    title: { zh: "多少风险值得冒", en: "How Much Risk Is Worth Taking" },
+    desc: { zh: "分散能消掉一部分风险，剩下的那部分才有人付钱。这篇从 N 只资产的风险地板讲起，推出有效前沿、无风险资产加进来之后的资本市场线和夏普比率，再说明为什么测出来的夏普比率和“最优组合”都很不可靠；然后离开一期模型：波动拖累、杠杆 ETF 为什么长期会缩水、再平衡多出来的那一点回报，以及凯利公式告诉你下多大注、又为什么没人敢用满。九个可以动手的模型，只讲机制，不是投资建议。", en: "Diversification removes part of the risk; only what is left gets paid. Starting from the risk floor of N assets, this essay derives the efficient frontier, the capital market line and the Sharpe ratio once a risk-free asset is added, then shows why measured Sharpe ratios and “optimal” portfolios are so unreliable. It then leaves the one-period world: volatility drag, why leveraged ETFs shrink over time, the small extra return from rebalancing, and the Kelly criterion, which says how much to bet and why nobody bets the full amount. Nine hands-on models; mechanisms only, not investment advice." },
+    tags: [{ zh: "投资组合", en: "Portfolios" }, { zh: "夏普比率", en: "Sharpe Ratio" }, { zh: "凯利公式", en: "Kelly Criterion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "portfolio", stage: "university", status: "live", path: "investment/portfolio/how-much-risk-is-worth-taking/", created: "2026-11-25"
   },
   {
     slug: "what-the-yield-curve-says",

@@ -462,6 +462,10 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "投资",
   "site.crumb.sub": "利率与成本",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../economics/macro/what-makes-prices-rise/\">物价为什么会涨，又为什么会跌</a>：<a href=\"../../../economics/macro/what-makes-prices-rise/#ch4\">该文第 4 章</a> → <a href=\"#ch12\">本页第 12 章</a>",
+  "site.bl.2": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../../economics/money/how-a-crisis-spreads/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.3": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>"
 };

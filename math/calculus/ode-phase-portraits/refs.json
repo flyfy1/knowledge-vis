@@ -13,7 +13,17 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

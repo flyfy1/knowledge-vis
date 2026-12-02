@@ -109,8 +109,9 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch6\">该文第 6 章</a>",
     "site.bl.3": "<a href=\"../../../investment/basics/diversification/\">分散投资 · 为什么不把鸡蛋放一个篮子里</a>：<a href=\"../../../investment/basics/diversification/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../../investment/basics/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>：<a href=\"../../../investment/basics/risk-return/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>；<a href=\"../random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.6": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.5": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
+    "site.bl.6": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>；<a href=\"../random-walks/#ch6\">该文第 6 章</a>",
+    "site.bl.7": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -220,8 +221,9 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch6\">its chapter 6</a>",
     "site.bl.3": "<a href=\"../../../investment/basics/diversification/\">Diversification · Why Not Put All Eggs in One Basket</a>: <a href=\"../../../investment/basics/diversification/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../../investment/basics/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>: <a href=\"../../../investment/basics/risk-return/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>; <a href=\"../random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.6": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.5": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
+    "site.bl.6": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>; <a href=\"../random-walks/#ch6\">its chapter 6</a>",
+    "site.bl.7": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

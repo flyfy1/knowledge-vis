@@ -19,6 +19,11 @@
   },
   {
    "from": "hero.note",
+   "to": "what-a-stock-is-worth",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
    "to": "random-walks",
    "anchor": null
   },
@@ -66,6 +71,16 @@
    "from": "ch4.p5",
    "to": "hypothesis-testing",
    "anchor": null
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch7"
   },
   {
    "from": "ch5.p4",

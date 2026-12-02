@@ -462,6 +462,10 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Investment",
   "site.crumb.sub": "Rates & Costs",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../economics/macro/what-makes-prices-rise/\">What Makes Prices Rise, and Fall</a>: <a href=\"../../../economics/macro/what-makes-prices-rise/#ch4\">its chapter 4</a> → <a href=\"#ch12\">this page chapter 12</a>",
+  "site.bl.2": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.3": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>"
 };

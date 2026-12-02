@@ -100,6 +100,28 @@
  ],
  "backlinks": [
   {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "what-sets-an-exchange-rate",
    "links": [
     {
