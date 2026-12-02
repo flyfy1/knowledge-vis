@@ -73,3 +73,7 @@ Everything else with a number is the page's own model output (cents, ratios, bea
 Checked: `node tests/models.cjs` (11,700 checks: every prose number recomputed, every live-sentence branch walked over each control's full range, an allow-list of every number in the chapter prose); `tests/browser.cjs` (zh at 1280/390/320, sound gating/mute/volume, muted visual twins, keyboard, toggle without `copy.en.js`, all eight models at extremes, reduced motion); canvas sweep; screenshots at 1280/390/320.
 
 Not checked: how the synthesised sounds actually sound on real speakers (headless runs only; no human listening test); the English copy (not written); the beat rates on a real piano (stated on the page as model values); the full text of Plomp & Levelt 1965 and of McDermott 2016 (abstracts only).
+
+## 2026-12-02: no request for the missing English copy
+
+The page used to load `<script src="copy.en.js" onerror="void 0">` although `copy.en.js` does not exist yet, so every visit logged a 404 (site audit 2026-12-02). The tag is now a comment in `index.html`; the EN toggle still falls back to Chinese, as `tests/browser.cjs` expects. Put the tag back when the translation is added.
