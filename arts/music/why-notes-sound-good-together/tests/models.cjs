@@ -168,7 +168,15 @@ const sgn = (x, d) => (x < 0 ? '−' : '+') + Math.abs(x).toFixed(d);
   // ch3: base 0..36, delta 0..100 step 0.5
   for (let i = 0; i <= 36; i++) { const fr = 110 * Math.pow(2, i / 12); for (let d = 0; d <= 100; d += 0.5) need(M.say.ch3(d, R.peakDelta(fr), R.pair(fr, fr + d) / R.peakValue())); }
   // ch4: N 1..10, cursor 0..1250 (every 5 cents plus every dip)
-  for (let N = 1; N <= 10; N++) { const dips = R.dips(R.spectrum('harmonic', N), M.C4, 0, 1250); const cs = []; for (let c = 0; c <= 1250; c += 5) cs.push(c); dips.forEach(d => cs.push(Math.round(d.cents))); for (const c of cs) need(M.say.ch4(N, c, dips)[0]); }
+  for (let N = 1; N <= 10; N++) {
+    const sp = R.spectrum('harmonic', N), dips = R.dips(sp, M.C4, 0, 1250); const cs = []; for (let c = 0; c <= 1250; c += 1) cs.push(c); dips.forEach(d => cs.push(Math.round(d.cents)));
+    for (const c of cs) {
+      const v = R.dissonance(sp, M.C4, M.fromCents(c)), [k, nd] = M.say.ch4(N, c, dips, v); need(k);
+      // "between": moving toward the nearest dip lowers roughness (v above it); "slope": the dip on the other side is deeper than here
+      if (k === 'ch4.say.between') check(`ch4 between N=${N} c=${c} above nearest dip`, v >= nd.value, true);
+      if (k === 'ch4.say.slope') { const other = c < nd.cents ? dips.filter(d => d.cents < c).pop() : dips.find(d => d.cents > c); check(`ch4 slope N=${N} c=${c} other side deeper`, !!other && other.value < v, true); }
+    }
+  }
   // ch5: kinds × stretch 1.85..2.15
   for (const k of ['harmonic', 'stretched', 'bar']) for (let a = 185; a <= 215; a++) need(M.say.ch5(k, a / 100));
   // ch6: k 1..12
@@ -195,13 +203,47 @@ const sgn = (x, d) => (x < 0 ? '−' : '+') + Math.abs(x).toFixed(d);
 /* ── prose numbers that are not the model's: none may slip in unpinned (spot list of digits sequences in ch prose) ── */
 {
   // every number in a chapter's p/law text must appear in this allow-list of model-pinned or definitional values
-  const allowed = new Set(['0', '967', '1.4', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '13', '16', '19', '20', '23', '24', '29', '30', '31', '41', '53', '66', '99', '100', '702', '720', '688', '1200', '1284', '1584', '1965', '2010', '2016', '2020',
+  const allowed = new Set(['0', '967', '1.4', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '13', '16', '19', '20', '23', '24', '29', '30', '31', '41', '53', '66', '99', '100', '702', '720', '688', '1200', '1284', '1584', '1965', '2010', '2016', '2020', '2024',
     '130.81', '7.64', '25.8', '19.5', '283', '34.1', '440', '110', '880', '3.51', '5.75', '0.24', '0.0207', '18.96', '0.60', '1.11', '0.88', '261.63', '2.76', '5.40', '8.93', '2.1', '36.6',
     '23.46', '531441', '524288', '1.01364', '294.13', '203.91', '90.22', '113.69', '0.58496', '1.96', '0.07', '1.41', '1.955', '13.69', '7.37', '7.22', '0.78', '5.18', '1.05946', '10.4', '5.2', '0.89', '0.44', '11', '15', '45', '32', '81', '64']);
   for (const k of Object.keys(Z).filter(k => /^ch\d+\.(p\d|law|limit|c\d|t\d|q\d)$/.test(k))) {
     const txt = Z[k].replace(/<[^>]+>/g, ' ').replace(/#step\d/g, '');
     for (const m of txt.match(/\d+(?:\.\d+)?/g) || []) { n++; if (!allowed.has(m)) { fails++; console.error(`FAIL ${k}: number ${m} is not pinned`); } }
   }
+}
+
+/* ── round 3 (2026-12-02): the ch7 tie sentence, the static diagrams, the must-links ── */
+{
+  // N = 24 is not a record, and its best fifth equals 12's exactly: the narration must not say "worse than 12"
+  const recs = E.records(1.5, 60);
+  check('ch7 24 says tie', M.say.ch7(24, recs), 'ch7.say.tie');
+  check('ch7 24 fifth = 12 fifth', f(E.best(24, 1.5).err, 9), f(E.best(12, 1.5).err, 9));
+  for (let N = 5; N <= 60; N++) if (M.say.ch7(N, recs) === 'ch7.say.norecord') {
+    const prev = recs.filter(x => x < N).pop();
+    check(`ch7 norecord ${N} really worse than ${prev}`, Math.abs(E.best(N, 1.5).err) > Math.abs(E.best(prev, 1.5).err), true);
+  }
+  // numbers drawn or written on the diagrams come from the models
+  says('dg5.cap', '2.76、5.40、8.93'); says('dg5.st', '2.1');
+  check('dg6 comma', f(Y.comma(), 2), '23.46'); says('dg6.gap', '23.46'); says('dg6.cap', '702 音分'); says('dg6.cap', '23.46 音分');
+  check('dg6 about one fiftieth of the circle', Math.round(1200 / Y.comma()), 51); says('dg6.cap', '五十分之一');
+  const tab = Object.fromEntries(T.etVsJust().map(r => [r.semis, r.err]));
+  check('dg7 M3', f(tab[4], 2), '13.69'); says('dg7.M3d', '宽 13.69');
+  check('dg7 m3', f(tab[3], 2), '-15.64'); says('dg7.m3d', '窄 15.64');
+  check('dg7 p5', f(tab[7], 2), '-1.96'); says('dg7.p5d', '窄 1.96');
+  // the diagram geometry in index.html: each zoomed row is 290 px for 40 cents, so 13.69 cents is 99.2 px
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  check('dg7 third gap drawn to scale', html.includes('M135.4 34 V58') && html.includes('M234.6 34 V58') && Math.abs((234.6 - 135.4) * 40 / 290 - 13.69) < 0.05, true);
+  check('dg7 fifth gap drawn to scale', html.includes('M192.1 194 V218') && html.includes('M177.9 194 V218') && Math.abs((192.1 - 177.9) * 40 / 290 - 1.96) < 0.05, true);
+  for (const id of ['dgModes', 'dgCombs', 'dgBeats', 'dgPairs', 'dgSpectra', 'dgCircle', 'dgEtJust']) check('diagram present ' + id, html.includes(`id="${id}"`), true);
+  for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) { n++; if (Z[m[1]] == null) { fails++; console.error('FAIL index.html names a missing copy key ' + m[1]); } }
+  // the ruled must-links (TASK-graph-r3 §3.B9), as raw hrefs the converter turns into [[refs]]
+  const all = Object.values(Z).join('\n');
+  for (const h of ['math/applied/music-theory/#step0', 'math/applied/music-theory/#step2', 'physics/waves/standing-wave/', 'physics/waves/sound-waves/', 'physics/waves/sound-vibration/',
+    'signal/systems/frequency-response/#step5', 'signal/transforms/fourier/#step5', 'signal/transforms/fourier/#step2', 'physics/waves/interference/#step1', 'math/arithmetic/fractions/#step1',
+    'math/algebra/exponents-logarithms/#step2', 'math/arithmetic/number-combinatorics/#step1', 'language/phonology/vowel-space/#step1', 'signal/sampling/sampling/#step3',
+    'psychology/cognition/signal-detection/#step3', 'signal/transforms/wavelets/#step2']) { n++; if (!all.includes('href="../../../' + h)) { fails++; console.error('FAIL must-link missing: ' + h); } }
+  // every relative link points at a directory that exists
+  for (const m of all.matchAll(/href="(\.\.\/[^"#]+)/g)) { n++; if (!fs.existsSync(path.join(__dirname, '..', m[1], 'index.html'))) { fails++; console.error('FAIL dead link ' + m[1]); } }
 }
 
 if (fails) { console.error(`${fails} of ${n} checks failed`); process.exit(1); }

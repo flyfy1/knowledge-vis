@@ -436,6 +436,48 @@
   ],
   "edges": [
     {
+      "from": "graph-algorithms",
+      "to": "git-commit-dag",
+      "type": "foundation",
+      "label": {
+        "zh": "历史是一张有向无环图",
+        "en": "History is a directed acyclic graph"
+      },
+      "reason": {
+        "zh": "每个提交对象记着零个或多个父提交的哈希，提交连成一张有向无环图；合并基、可达性、log 的遍历都是图算法课里的遍历和祖先查找。",
+        "en": "Each commit records the hashes of zero or more parents, so commits form a directed acyclic graph; merge bases, reachability and walking the log are the traversal and ancestor searches of the graph-algorithms lesson."
+      },
+      "source": "../computing/software/how-git-stores-history/#ch4"
+    },
+    {
+      "from": "hashing",
+      "to": "git-blob-content-addressing",
+      "type": "foundation",
+      "label": {
+        "zh": "对象用自己的哈希命名",
+        "en": "Objects are named by their hash"
+      },
+      "reason": {
+        "zh": "Git 在文件内容前加上“类型 大小\\0”，对整段字节算 SHA-1 或 SHA-256，用哈希值的前两位做目录、其余做文件名；内容相同哈希就相同，所以同样的文件只存一份。",
+        "en": "Git prefixes a file’s bytes with “type size\\0”, hashes the whole buffer with SHA-1 or SHA-256, and stores it under a directory named by the first two hex digits; identical content gives an identical hash, so the same file is stored once."
+      },
+      "source": "../computing/software/how-git-stores-history/#ch2"
+    },
+    {
+      "from": "predictive-compression-entropy",
+      "to": "git-packfile-delta",
+      "type": "connection",
+      "label": {
+        "zh": "差分压缩只存差异",
+        "en": "Delta compression stores only the difference"
+      },
+      "reason": {
+        "zh": "打包时 Git 把旧版本写成指向新版本的 COPY/INSERT 指令，只存两者不同的部分，再用 zlib 压缩；这和预测编码一样，先用已有内容预测，再只记录预测不中的部分。",
+        "en": "When packing, Git writes an older version as COPY/INSERT instructions against a newer base, storing only what differs, then compresses with zlib; like predictive coding, it predicts from what is already there and records only what the prediction misses."
+      },
+      "source": "../computing/software/how-git-stores-history/#ch8"
+    },
+    {
       "from": "git-repository-regions",
       "to": "git-blob-content-addressing",
       "type": "foundation",

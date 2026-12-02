@@ -504,6 +504,34 @@
   ],
   "edges": [
     {
+      "from": "directory-coherence",
+      "to": "coherence-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "几百个核靠目录撑着",
+        "en": "Hundreds of cores held up by directories"
+      },
+      "reason": {
+        "zh": "第 11 章说两三百核共享一份一致内存，靠分层集群、监听过滤器和目录撑住；研究里的 Tardis 用时间戳代替第 4 章目录里的共享者名单。",
+        "en": "Chapter 11 says two or three hundred cores share one coherent memory, held up by clusters, snoop filters and directories; the research design Tardis replaces Chapter 4’s list of sharers with timestamps."
+      },
+      "source": "../computing/systems/how-cores-share-memory/#ch11"
+    },
+    {
+      "from": "tso-weak-ordering-fences",
+      "to": "coherence-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "内存模型已定，TSO 可切换",
+        "en": "Memory models settled, TSO switchable"
+      },
+      "reason": {
+        "zh": "第 11 章说 x86-TSO 和 Arm、RISC-V 的弱模型都已有正式定义，并记录 Apple M 系列可把线程切到 TSO 模式运行转译的 x86 程序，Linux 补丁把这个开关交给模拟器。",
+        "en": "Chapter 11 says x86-TSO and the Arm and RISC-V weak models all have formal definitions, and records that Apple’s M-series can switch a thread into TSO mode for translated x86 code, with a Linux patch exposing the switch to emulators."
+      },
+      "source": "../computing/systems/how-cores-share-memory/#ch11"
+    },
+    {
       "from": "cache-coherence-problem",
       "to": "coherence-invariants",
       "type": "foundation",

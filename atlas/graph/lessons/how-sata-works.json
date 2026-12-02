@@ -408,6 +408,48 @@
   ],
   "edges": [
     {
+      "from": "sata-protocol-layers",
+      "to": "sata-link-power-hotplug",
+      "type": "foundation",
+      "label": {
+        "zh": "省电状态在链路这一层",
+        "en": "Link power states live in the link layer"
+      },
+      "reason": {
+        "zh": "第 1 章把 SATA 拆成线缆信号、ATA 命令和 AHCI 三层；第 6 章的热插拔握手和 Partial、Slumber、DevSleep 三档睡眠都发生在最底下的线路层，由 AHCI 一侧的链路电源策略来选。",
+        "en": "Chapter 1 splits SATA into the wire, the ATA commands and AHCI; Chapter 6’s hot-plug handshake and the Partial, Slumber and DevSleep states all happen in the wire layer, chosen by the host’s AHCI link power policy."
+      },
+      "source": "../computing/systems/how-sata-works/#ch6"
+    },
+    {
+      "from": "c-states",
+      "to": "sata-link-power-hotplug",
+      "type": "connection",
+      "label": {
+        "zh": "睡得越深醒得越慢",
+        "en": "Deeper sleep, slower wake"
+      },
+      "reason": {
+        "zh": "CPU 的 C-state 和 SATA 链路的三档睡眠是同一笔账：睡得越深越省电、醒得越慢，空闲时间超过“唤醒耗能 ÷ 每秒省下的功率”这个打平点才值得睡。",
+        "en": "CPU C-states and SATA’s three link sleep states are the same trade: deeper sleep saves more and wakes more slowly, and it pays only when the idle gap is longer than the break-even time."
+      },
+      "source": "../computing/systems/how-sata-works/#ch6"
+    },
+    {
+      "from": "why-sata-stopped-at-6g",
+      "to": "sata-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "停在 6G 之后的现状",
+        "en": "Where SATA stands after stopping at 6G"
+      },
+      "reason": {
+        "zh": "第 8 章解释 SATA 为什么停在 6 Gb/s（机械盘读不满它，闪存改走 PCIe）；第 9 章的现状正是这个结论的延续：规范五年没出新版，靠数据中心的大容量机械盘活着。",
+        "en": "Chapter 8 explains why SATA stopped at 6 Gb/s (hard disks never fill it and flash moved to PCIe); Chapter 9’s state of play follows from it: no new specification in five years, kept alive by large data-centre hard disks."
+      },
+      "source": "../computing/systems/how-sata-works/#ch9"
+    },
+    {
       "from": "storage-interface-layer-map",
       "to": "sata-protocol-layers",
       "type": "foundation",

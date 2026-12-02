@@ -298,7 +298,176 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "hybrid-encrypted-container",
+      "to": "xor-involution",
+      "type": "foundation",
+      "label": {
+        "zh": "容器的尾部只用异或",
+        "en": "The container’s tail is only XORed"
+      },
+      "reason": {
+        "zh": "第 1 章拆出容器结构：前 1024 字节用 AES 加密，剩下九万多字节只用单字节异或；第 2 章攻的就是这段尾部。",
+        "en": "Chapter 1 takes the container apart: the first 1024 bytes are AES-encrypted and the remaining 98 KB only single-byte XORed; Chapter 2 attacks that tail."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch2"
+    },
+    {
+      "from": "binary-numbers",
+      "to": "xor-involution",
+      "type": "foundation",
+      "label": {
+        "zh": "按位异或，做两次就还原",
+        "en": "Bitwise XOR undoes itself"
+      },
+      "reason": {
+        "zh": "第 2 章用到的是按位运算的两条恒等式：K ⊕ K = 0、P ⊕ 0 = P，所以 C ⊕ P = K，已知图片格式固定结尾的两个字节就能反推出密钥。",
+        "en": "Chapter 2 uses two bitwise identities, K ⊕ K = 0 and P ⊕ 0 = P, so C ⊕ P = K, and the two fixed trailing bytes of an image format give the key away."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch2"
+    },
+    {
+      "from": "hybrid-encrypted-container",
+      "to": "ecb-vs-cbc-fingerprint",
+      "type": "foundation",
+      "label": {
+        "zh": "头部用的是哪种分组模式",
+        "en": "Which block mode the header uses"
+      },
+      "reason": {
+        "zh": "第 1 章确定文件头是 AES 加密的、带 PKCS#7 填充；第 3 章接着问用的是哪种分组模式，比较几张无关图片同一偏移处的 16 字节密文，完全相同就说明是 ECB、所有图片共用一个密钥。",
+        "en": "Chapter 1 establishes that the header is AES-encrypted with PKCS#7 padding; Chapter 3 asks which block mode is used, and identical 16-byte ciphertext at the same offset in unrelated images shows ECB with one shared key."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch3"
+    },
+    {
+      "from": "xor-involution",
+      "to": "known-plaintext-oracle",
+      "type": "connection",
+      "label": {
+        "zh": "已知明文：对异或是钥匙，对 AES 只是试金石",
+        "en": "Known plaintext: a key for XOR, only a test for AES"
+      },
+      "reason": {
+        "zh": "第 2 章用已知的文件结尾直接从异或里算出密钥；第 4 章说明同样的明文–密文对用在 AES 上解不出密钥，只能当作零误报的校验器去检验候选密钥。",
+        "en": "Chapter 2 computes the XOR key directly from a known file trailer; Chapter 4 explains that the same plaintext–ciphertext pair cannot solve for an AES key and serves only as a zero-false-positive check on candidate keys."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch4"
+    },
+    {
+      "from": "ecb-vs-cbc-fingerprint",
+      "to": "known-plaintext-oracle",
+      "type": "foundation",
+      "label": {
+        "zh": "ECB 让一个块就够用",
+        "en": "ECB makes a single block enough"
+      },
+      "reason": {
+        "zh": "第 3 章确认是 ECB、没有链接也没有 IV，所以第 4 章只要一块 16 字节的明文（PNG 文件头）和对应的密文块，就能独立检验一个候选密钥，误报率 2⁻¹²⁸。",
+        "en": "Chapter 3 established ECB with no chaining and no IV, so in Chapter 4 a single 16-byte plaintext block (the PNG header) and its ciphertext block test a candidate key on their own, with a false-positive rate of 2⁻¹²⁸."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch4"
+    },
+    {
+      "from": "why-virtual-addresses",
+      "to": "ephemeral-memory-window",
+      "type": "foundation",
+      "label": {
+        "zh": "扫内存就是扫地址空间",
+        "en": "Scanning memory means walking an address space"
+      },
+      "reason": {
+        "zh": "第 5 章的扫描器用 mach_vm_region、mach_vm_read_overwrite 逐个遍历目标进程可读的虚拟内存区域，读的是那个进程自己的地址空间。",
+        "en": "Chapter 5’s scanner uses mach_vm_region and mach_vm_read_overwrite to walk every readable virtual-memory region of the target process, reading that process’s own address space."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch5"
+    },
+    {
+      "from": "known-plaintext-oracle",
+      "to": "ephemeral-memory-window",
+      "type": "connection",
+      "label": {
+        "zh": "用校验器在内存里找钥匙",
+        "en": "The oracle tests what the scan finds"
+      },
+      "reason": {
+        "zh": "文件本身给不出 AES 密钥后转向内存：第 5 章扫了 2.3 GB、用第 4 章的已知明文校验器试了 5.5 亿个候选，仍一无所获，因为密钥只在内存里停留不到 1 毫秒。",
+        "en": "Once the file yields no AES key, the search moves to memory: Chapter 5 scans 2.3 GB and tests 550 million candidates with Chapter 4’s known-plaintext oracle, and still finds nothing because the key lives in RAM for under a millisecond."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch5"
+    },
+    {
+      "from": "compile-a-loop",
+      "to": "arm64-calling-convention",
+      "type": "foundation",
+      "label": {
+        "zh": "先手编过机器码，再读真实 ABI",
+        "en": "Hand-compiled code before a real ABI"
+      },
+      "reason": {
+        "zh": "手工把循环译成机器码时学会了寄存器怎么分工；第 6 章读的是真实的 ARM64 调用约定，前八个参数放在 x0–x7，断在函数入口直接读寄存器就知道谁在解密什么。",
+        "en": "Hand-compiling a loop teaches how registers divide the work; Chapter 6 reads a real ARM64 calling convention, with the first eight arguments in x0–x7, so a breakpoint at a function entry shows who is decrypting what."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch6"
+    },
+    {
+      "from": "riscv-instruction-formats",
+      "to": "arm64-calling-convention",
+      "type": "connection",
+      "label": {
+        "zh": "另一种寄存器机器",
+        "en": "Another register machine"
+      },
+      "reason": {
+        "zh": "RISC-V 的参数也放在固定的寄存器里（a0–a7），指令定长 32 位；第 6 章的 ARM64 是同样思路的另一套指令集，参数放在 x0–x7。",
+        "en": "RISC-V also passes arguments in fixed registers (a0–a7) with fixed 32-bit instructions; Chapter 6’s ARM64 is another instruction set built on the same ideas, with arguments in x0–x7."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch6"
+    },
+    {
+      "from": "arm64-calling-convention",
+      "to": "arm64-adrp-aslr",
+      "type": "foundation",
+      "label": {
+        "zh": "先找到函数，再下断点",
+        "en": "Find the function, then break on it"
+      },
+      "reason": {
+        "zh": "第 6 章发现解密不走系统 CCCrypt，断点下不着；第 7 章改为在 160 MB 机器码里用 ADRP 引用找到 GetAesKey，再加上 ASLR 的加载基址算出断点该下的地址。",
+        "en": "Chapter 6 finds that decryption does not call the system CCCrypt, so the breakpoint misses; Chapter 7 instead finds GetAesKey in 160 MB of machine code through ADRP references and adds the ASLR load base to place the breakpoint."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch7"
+    },
+    {
+      "from": "pages-and-flat-tables",
+      "to": "arm64-adrp-aslr",
+      "type": "foundation",
+      "label": {
+        "zh": "ADRP 按 4 KiB 页寻址",
+        "en": "ADRP addresses 4 KiB pages"
+      },
+      "reason": {
+        "zh": "第 7 章的 ADRP 指令给出目标所在 4 KB 页相对当前页的偏移，再由下一条指令补上页内 12 位偏移，正是“页号加页内偏移”的地址拆法；ASLR 按页整体平移，库内偏移不变。",
+        "en": "Chapter 7’s ADRP gives the target’s 4 KB page relative to the current one and the next instruction adds the 12-bit in-page offset, the page-plus-offset split of virtual addresses; ASLR slides whole pages and leaves offsets inside the library unchanged."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch7"
+    },
+    {
+      "from": "arm64-calling-convention",
+      "to": "libcpp-std-string-sret",
+      "type": "foundation",
+      "label": {
+        "zh": "sret 是调用约定的一条规则",
+        "en": "sret is a rule of the calling convention"
+      },
+      "reason": {
+        "zh": "第 8 章用到 ARM64 调用约定的另一条规则：大于 16 字节的返回值放不进寄存器，由调用者分配空间、把地址放在 x8 传入，所以读 GetAesKey 的返回值要先跟住 x8。",
+        "en": "Chapter 8 uses another rule of the ARM64 calling convention: return values over 16 bytes do not fit in registers, so the caller allocates them and passes the address in x8, which is why reading GetAesKey’s result means following x8."
+      },
+      "source": "../computing/systems/how-to-crack-an-encrypted-image/#ch8"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "hybrid-encrypted-container": [

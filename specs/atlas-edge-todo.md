@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1167 linked page pairs · 642 covered by an atlas edge · 14 with no concept on one side · **511 to do**.
+1167 linked page pairs · 726 covered by an atlas edge · 14 with no concept on one side · **427 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -45,10 +45,6 @@ anchor; a link to the page top has no anchor).
 
 - `switches-that-compute#ch11` → `hashing`: real-processor-scale → ?
 
-## 黑洞到底是什么 / What Is a Black Hole, Really? → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
-
-- `what-is-a-black-hole#ch10` → `kepler-orbits`: hawking-radiation-limits → ?
-
 ## 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You → 贝叶斯诊断 · 阳性结果说明什么？ / Bayes Diagnostics · What Does a Positive Mean?
 
 - `how-vaccines-work#ch8` → `bayes-diagnostics`: reading-vaccine-numbers → ?
@@ -69,21 +65,6 @@ anchor; a link to the page top has no anchor).
 
 - `where-a-mortgage-payment-goes#ch9` → `interest-rates-bonds`: reading-a-loan-contract → ?
 
-## 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
-
-- `why-fermented-tofu-tastes-good#ch2` → `enzymes`: endo-exo-peptidase → ?
-- `why-fermented-tofu-tastes-good#ch9` → `enzymes`: fermented-tofu-safety → ?
-
-## 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good → 溶解与饱和 / Dissolution & Saturation
-
-- `why-fermented-tofu-tastes-good#ch4` → `dissolution-saturation`: salt-water-activity → ?
-- `why-fermented-tofu-tastes-good#ch9` → `dissolution-saturation`: fermented-tofu-safety → ?
-
-## 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
-
-- `why-fermented-tofu-tastes-good#ch4` → `membrane-transport`: salt-water-activity → ?
-- `why-fermented-tofu-tastes-good#ch9` → `membrane-transport`: fermented-tofu-safety → ?
-
 ## 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good → pH 标度 / The pH Scale
 
 - `why-fermented-tofu-tastes-good#ch6` → `ph-scale`: century-egg-alkali → ?
@@ -97,33 +78,15 @@ anchor; a link to the page top has no anchor).
 
 - `why-fermented-tofu-tastes-good#ch9` → `acid-base-equilibrium`: fermented-tofu-safety → ?
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
-
-- `how-soy-sauce-gets-its-flavor#ch2` → `why-fermented-tofu-tastes-good#ch1`: koji-making-heat → protein-hydrolysis-taste
-- `how-soy-sauce-gets-its-flavor#ch4` → `why-fermented-tofu-tastes-good#ch4`: moromi-microbial-relay → salt-water-activity
-- `how-soy-sauce-gets-its-flavor#ch6` → `why-fermented-tofu-tastes-good#ch5`: soy-sauce-aroma-sources → odour-activity-value
-- `how-soy-sauce-gets-its-flavor#ch7` → `why-fermented-tofu-tastes-good#ch3`: amino-acid-nitrogen-label → umami-synergy
-- `how-soy-sauce-gets-its-flavor#ch9` → `why-fermented-tofu-tastes-good#ch4`: soy-sauce-sodium → salt-water-activity
-- `how-soy-sauce-gets-its-flavor#ch10` → `why-fermented-tofu-tastes-good`
-
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
 
 - `how-soy-sauce-gets-its-flavor#ch4` → `population-ecology`: moromi-microbial-relay → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `population-ecology`
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
-
-- `how-soy-sauce-gets-its-flavor#ch5` → `activation-energy`: soy-sauce-browning → ?
-- `how-soy-sauce-gets-its-flavor#ch10` → `activation-energy`
-
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
 
 - `how-soy-sauce-gets-its-flavor#ch7` → `titration-curves`: amino-acid-nitrogen-label → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `titration-curves`
-
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
-
-- `how-soy-sauce-gets-its-flavor#ch10` → `enzymes`
 
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
 
@@ -178,20 +141,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-nvme-is-fast` → `switches-that-compute#ch7`: ? → clock-counter
 
-## 硬盘里到底是什么 / What a Drive Is Made Of → 量子隧穿 · 穿墙的是概率，不是子弹 / Quantum Tunnelling · What Passes Through the Wall Is a Probability
-
-- `what-a-drive-is-made-of#ch4` → `quantum-tunneling`: nand-cell-levels-slc-qlc → ?
-- `what-a-drive-is-made-of#ch10` → `quantum-tunneling`
-
 ## 硬盘里到底是什么 / What a Drive Is Made Of → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `what-a-drive-is-made-of#ch4` → `binomial-normal`: nand-cell-levels-slc-qlc → ?
 - `what-a-drive-is-made-of#ch10` → `binomial-normal`
-
-## 硬盘里到底是什么 / What a Drive Is Made Of → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `what-a-drive-is-made-of#ch5` → `inside-a-phone`: flash-endurance-ecc-tbw → ?
-- `what-a-drive-is-made-of#ch10` → `inside-a-phone`
 
 ## 硬盘里到底是什么 / What a Drive Is Made Of → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
@@ -217,10 +170,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-sas-works` → `why-nvme-is-fast`
 - `how-sas-works#ch11` → `why-nvme-is-fast`: reading-sas-specs → ?
-
-## 服务器硬盘为什么用 SAS / Why Server Drives Use SAS → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `how-sas-works#ch8` → `inside-a-phone#ecc`: t10-pi-dif → hamming-code
 
 ## 移动硬盘为什么跑不满 / Why a USB Drive Never Hits Its Label → 隔着网线的硬盘 / Drives Across a Wire
 
@@ -250,10 +199,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-pcie-works#ch8` → `frequency-response`: pcie-channel-loss → ?
 
-## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `how-pcie-works#ch10` → `inside-a-phone#ecc`: pcie-flit → hamming-code
-
 ## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 服务器硬盘为什么用 SAS / Why Server Drives Use SAS
 
 - `how-pcie-works#ch10` → `how-sas-works#ch9`: pcie-flit → sas4-fec
@@ -269,10 +214,6 @@ anchor; a link to the page top has no anchor).
 ## 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together → NVMe 为什么这么快 / Why NVMe Is So Fast
 
 - `how-a-computer-is-wired#ch10` → `why-nvme-is-fast`: reading-a-system → ?
-
-## 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together → 移动硬盘为什么跑不满 / Why a USB Drive Never Hits Its Label
-
-- `how-a-computer-is-wired#ch10` → `how-usb-drives-talk`: reading-a-system → ?
 
 ## 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together → 硬盘里到底是什么 / What a Drive Is Made Of
 
@@ -311,17 +252,9 @@ anchor; a link to the page top has no anchor).
 - `how-a-cpu-does-math` → `how-a-cpu-runs-a-program`
 - `how-a-cpu-does-math#ch14` → `how-a-cpu-runs-a-program`
 
-## CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
-
-- `how-a-cpu-does-math#ch14` → `what-a-frontier-model-takes`
-
 ## 内存是怎么和 CPU 说话的 / How Memory Talks to the CPU → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
 - `how-memory-talks#ch1` → `switches-that-compute#ch6`: dram-refresh → latch-metastability
-
-## 内存是怎么和 CPU 说话的 / How Memory Talks to the CPU → 硬盘里到底是什么 / What a Drive Is Made Of
-
-- `how-memory-talks#ch1` → `what-a-drive-is-made-of#ch4`: dram-refresh → nand-cell-levels-slc-qlc
 
 ## 芯片之间怎么共用内存 / How Chips Share Memory → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
@@ -546,11 +479,6 @@ anchor; a link to the page top has no anchor).
 
 - `velocity-vt#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
-
-- `integral#step2` → `velocity-vt#step2`: integral → ?
-- `integral#step5` → `velocity-vt#step2`
-
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
 - `integral#step5` → `derivative#step2`: ? → derivative
@@ -559,11 +487,6 @@ anchor; a link to the page top has no anchor).
 
 - `derivative#step3` → `parabola#step2`: ? → parabola
 - `derivative#step5` → `parabola#step2`: ? → parabola
-
-## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
-
-- `derivative#step3` → `velocity-vt#step1`: ? → velocity-vt
-- `derivative#step5` → `velocity-vt#step1`: ? → velocity-vt
 
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
@@ -625,10 +548,6 @@ anchor; a link to the page top has no anchor).
 
 - `photosynthesis#step6` → `mass-conservation#step1`
 
-## 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
-
-- `photosynthesis#step6` → `energy-pyramid#step0`
-
 ## 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `logistic-growth#step5` → `chemical-equilibrium#step2`
@@ -688,18 +607,9 @@ anchor; a link to the page top has no anchor).
 
 - `veil-of-ignorance#step5` → `risk-pooling#step1`: ? → risk-pooling
 
-## 血液循环 / Blood Circulation → 压强 / Pressure
-
-- `blood-circulation#step5` → `pressure#step0`: ? → pressure
-- `blood-circulation#step5` → `pressure#step2`
-
 ## 血液循环 / Blood Circulation → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
 
 - `blood-circulation#step5` → `cell-structure#step0`
-
-## 浮力与阿基米德 / Buoyancy & Archimedes → 压强 / Pressure
-
-- `buoyancy-archimedes#step5` → `pressure#step2`
 
 ## 浮力与阿基米德 / Buoyancy & Archimedes → 密度 / Density
 
@@ -719,18 +629,9 @@ anchor; a link to the page top has no anchor).
 
 - `conic-sections#step5` → `circle-angles#step0`
 
-## 等高线 / Contour Lines → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
-
-- `contour-lines#step5` → `gradient-descent#step0`: ? → gradient-descent
-
 ## 等高线 / Contour Lines → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
 - `contour-lines#step5` → `coordinate-plane#step0`
-
-## 密度 / Density → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
-
-- `density#step5` → `particles-states#step0`
-- `density#step5` → `particles-states#step2`
 
 ## 密度 / Density → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
 
@@ -776,29 +677,13 @@ anchor; a link to the page top has no anchor).
 
 - `electrochemistry#step5` → `activation-energy#step4`
 
-## 电磁感应 · 磁通量一变，电压就来 / Electromagnetic Induction · Change the Flux, Get a Voltage → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
-
-- `electromagnetic-induction#step5` → `magnetic-force#step0`
-
-## 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
-
-- `energy-pyramid#step5` → `photosynthesis#step1`: ? → photosynthesis
-
 ## 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
 
 - `energy-pyramid#step5` → `population-ecology#step3`
 
-## 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
-
-- `enzymes#step5` → `reaction-rates#step4`
-
 ## 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
-
-## 化学方程式配平 / Balancing Chemical Equations → 分子与原子 / Molecules & Atoms
-
-- `equation-balancing#step5` → `molecules-atoms#step4`
 
 ## 化学方程式配平 / Balancing Chemical Equations → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
@@ -812,21 +697,9 @@ anchor; a link to the page top has no anchor).
 
 - `food-web#step5` → `logistic-growth#step3`
 
-## 食物网 / Food Webs → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
-
-- `food-web#step5` → `population-ecology#step2`: ? → predator-prey
-
 ## 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
 - `isomers#step5` → `particles-states#step4`
-
-## 经纬网 / Latitude & Longitude → 昼夜交替 · 地球自己在转 / Day and Night · The Earth Itself Is Turning
-
-- `latitude-longitude#step5` → `day-night-rotation#step2`: ? → earth-rotation-day-night
-
-## 经纬网 / Latitude & Longitude → 地球公转与四季 / Earth’s Orbit & the Seasons
-
-- `latitude-longitude#step5` → `seasons-orbit#step1`
 
 ## 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
@@ -945,10 +818,6 @@ anchor; a link to the page top has no anchor).
 
 - `bar-charts#step5` → `coordinate-plane#step1`
 
-## 鸡兔同笼 · 先假设，差额会说话 / Chickens & Rabbits · Assume First, Let the Gap Speak → 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides
-
-- `chicken-rabbit#step5` → `equation-scale#step3`
-
 ## 鸡兔同笼 · 先假设，差额会说话 / Chickens & Rabbits · Assume First, Let the Gap Speak → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
 
 - `chicken-rabbit#step5` → `patterns-sequences#step1`
@@ -1025,10 +894,6 @@ anchor; a link to the page top has no anchor).
 
 - `mean-median-mode#step5` → `bar-charts#step3`: ? → bar-charts
 
-## 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories → 平均数 · 移多补少 / Averages · Level by Pouring
-
-- `mean-median-mode#step5` → `averaging-leveling#step1`
-
 ## 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `mean-median-mode#step5` → `probability-distribution#step1`
@@ -1044,10 +909,6 @@ anchor; a link to the page top has no anchor).
 ## 过拟合 / Overfitting → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
 - `overfitting#step5` → `monte-carlo#step2`
-
-## PageRank · 随机冲浪者最后停在哪 / PageRank · Where the Random Surfer Ends Up → 图算法 · 让边带你走 / Graph Algorithms · Let Edges Lead
-
-- `pagerank#step5` → `graph-algorithms#step0`
 
 ## PageRank · 随机冲浪者最后停在哪 / PageRank · Where the Random Surfer Ends Up → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
@@ -1128,10 +989,6 @@ anchor; a link to the page top has no anchor).
 ## 水的循环 · 一滴水的旅行 / The Water Cycle · One Drop’s Journey → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `water-cycle#step5` → `climate-feedback#step0`
-
-## 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
-
-- `wavelets#step5` → `convolution#step1`
 
 ## 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
 
@@ -1249,10 +1106,6 @@ anchor; a link to the page top has no anchor).
 
 - `hypothesis-testing#step5` → `binomial-normal#step0`
 
-## 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now → PageRank · 随机冲浪者最后停在哪 / PageRank · Where the Random Surfer Ends Up
-
-- `markov-chains#step5` → `pagerank#step0`
-
 ## 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `markov-chains#step5` → `binomial-normal#step0`
@@ -1265,23 +1118,9 @@ anchor; a link to the page top has no anchor).
 
 - `mechanical-energy#step5` → `lever-pulley#step3`
 
-## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
-
-- `mechanical-energy#step5` → `momentum-collision#step0`
-
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
 
 - `mechanical-energy#step5` → `velocity-vt#step3`
-
-## 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
-
-- `newton-laws#step0` → `velocity-vt#step1`: ? → velocity-vt
-- `newton-laws#step5` → `velocity-vt#step1`: ? → velocity-vt
-
-## 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
-
-- `newton-laws#step4` → `momentum-collision#step1`
-- `newton-laws#step5` → `momentum-collision#step1`
 
 ## 牛顿法求根 · 沿切线一刀跳向零点 / Newton’s Method · Leap to the Root Along a Tangent → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -1311,10 +1150,6 @@ anchor; a link to the page top has no anchor).
 ## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
-
-## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
-
-- `projectile-circular#step5` → `newton-laws#step0`
 
 ## 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing → 地球公转与四季 / Earth’s Orbit & the Seasons
 
@@ -1439,38 +1274,6 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
-
-- `why-atoms-stick-together` → `atomic-structure`
-- `why-atoms-stick-together#ch11` → `atomic-structure`: four-questions-for-a-material → ?
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 元素周期律 · 周期表上的渐变 / Periodic Trends · Gradients Across the Periodic Table
-
-- `why-atoms-stick-together` → `periodic-trends`
-- `why-atoms-stick-together#ch4` → `periodic-trends`: polar-to-ionic-bond, madelung-lattice-energy → ?
-- `why-atoms-stick-together#ch11` → `periodic-trends`: four-questions-for-a-material → ?
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
-
-- `why-atoms-stick-together` → `quantum-basics`
-- `why-atoms-stick-together#ch1` → `quantum-basics`: confinement-kinetic-energy → ?
-- `why-atoms-stick-together#ch11` → `quantum-basics`: four-questions-for-a-material → ?
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
-
-- `why-atoms-stick-together#ch3` → `eigenvectors`: bond-order-mo-filling, huckel-aromaticity → ?
-- `why-atoms-stick-together#ch11` → `eigenvectors`: four-questions-for-a-material → ?
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other\
-
-- `why-atoms-stick-together#ch6` → `molecular-shapes`: vsepr-hybridisation → ?
-- `why-atoms-stick-together#ch11` → `molecular-shapes`: four-questions-for-a-material → ?
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
-
-- `why-atoms-stick-together#ch7` → `particles-states`: intermolecular-forces, lennard-jones-md → ?
-- `why-atoms-stick-together#ch11` → `particles-states`: four-questions-for-a-material → ?
-
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
@@ -1480,12 +1283,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-atoms-stick-together#ch11` → `why-batteries-hold-so-little`: four-questions-for-a-material → ?
 
-## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 电化学 · 电子沿导线跑，还是被电推着跑 / Electrochemistry · Electrons Running Down the Wire, or Pushed Along
-
-- `why-batteries-hold-so-little#ch1` → `electrochemistry#step0`: cell-voltage-half-reactions → ?
-- `why-batteries-hold-so-little#ch3` → `electrochemistry#step2`: open-circuit-voltage-curve → electrochemistry
-- `why-batteries-hold-so-little#ch10` → `electrochemistry`
-
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
 
 - `why-batteries-hold-so-little#ch4` → `membrane-transport`: solid-state-diffusion-particle → ?
@@ -1494,16 +1291,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch5` → `ohms-law#step4`: cc-cv-fast-charging → ?
 - `why-batteries-hold-so-little#ch10` → `ohms-law`
-
-## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `why-batteries-hold-so-little#ch5` → `inside-a-phone#battery`: cc-cv-fast-charging → battery-internal-resistance
-- `why-batteries-hold-so-little#ch10` → `inside-a-phone#battery`: ? → battery-internal-resistance
-
-## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
-
-- `why-batteries-hold-so-little#ch6` → `activation-energy#step2`: thermal-runaway → activation-energy
-- `why-batteries-hold-so-little#ch10` → `activation-energy`
 
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
@@ -1521,41 +1308,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch10` → `exponents-logarithms`
 
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
-
-- `how-a-chatbot-writes#ch4` → `embeddings#step1`: word-vectors → embeddings
-- `how-a-chatbot-writes#ch9` → `embeddings#step0`: using-chatbots-wisely → ?
-
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
 - `how-a-chatbot-writes#ch5` → `attention-mechanism#step0`: attention-head → ?
 - `how-a-chatbot-writes#ch9` → `attention-mechanism#step0`: using-chatbots-wisely → ?
 
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
-
-- `how-a-chatbot-writes#ch6` → `llm-sampling#step1`: temperature-top-p → llm-sampling
-- `how-a-chatbot-writes#ch9` → `llm-sampling#step0`: using-chatbots-wisely → ?
-
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
-
-- `how-a-chatbot-writes#ch7` → `gradient-descent#step0`: training-cross-entropy → gradient-descent
-- `how-a-chatbot-writes#ch9` → `gradient-descent#step0`: using-chatbots-wisely → gradient-descent
-
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
-
-- `how-a-chatbot-writes#ch7` → `backpropagation#step0`: training-cross-entropy → ?
-
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 过拟合 / Overfitting
 
 - `how-a-chatbot-writes#ch7` → `overfitting#step0`: training-cross-entropy → ?
-
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
-
-- `how-a-chatbot-writes#ch9` → `entropy#step0`: using-chatbots-wisely → ?
-
-## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
-
-- `how-a-chatbot-writes#ch9` → `markov-chains#step0`: using-chatbots-wisely → ?
 
 ## 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
 
@@ -1587,19 +1347,9 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-frontier-model-takes#ch13` → `overfitting#step0`: reading-ai-news → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
-
-- `what-quantum-computers-do#ch1` → `complex-numbers`: qubit-born-rule → ?
-- `what-quantum-computers-do#ch12` → `complex-numbers`: reading-quantum-news → ?
-
 ## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 
 - `what-quantum-computers-do#ch1` → `probability-frequency`: qubit-born-rule → ?
-
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
-
-- `what-quantum-computers-do#ch1` → `quantum-basics`: qubit-born-rule → ?
-- `what-quantum-computers-do#ch12` → `quantum-basics`: reading-quantum-news → ?
 
 ## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
 
@@ -1610,11 +1360,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-quantum-computers-do#ch2` → `interference`: mach-zehnder-interference → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
-
-- `what-quantum-computers-do#ch2` → `double-slit`: mach-zehnder-interference → ?
-- `what-quantum-computers-do#ch12` → `double-slit`: reading-quantum-news → ?
-
 ## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
 
 - `what-quantum-computers-do#ch6` → `binary-search`: grover-search → ?
@@ -1624,39 +1369,16 @@ anchor; a link to the page top has no anchor).
 - `what-quantum-computers-do#ch7` → `rsa-encryption`: shor-factoring → ?
 - `what-quantum-computers-do#ch12` → `rsa-encryption`: reading-quantum-news → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
-
-- `what-quantum-computers-do#ch7` → `fourier`: shor-factoring → ?
-- `what-quantum-computers-do#ch12` → `fourier`: reading-quantum-news → ?
-
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
-
-- `what-quantum-computers-do#ch12` → `eigenvectors`: reading-quantum-news → ?
-
 ## Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page → GPU 是怎么算的 / How a GPU Computes
 
 - `how-chromium-renders-a-web-page#ch7` → `how-a-gpu-computes#ch9`: chromium-tiling-checkerboarding → pixel-quads
 - `how-chromium-renders-a-web-page#ch11` → `how-a-gpu-computes#ch9`: chromium-jank-troubleshooting → pixel-quads
-
-## 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process → 虚拟内存是怎么工作的 / How Virtual Memory Works
-
-- `how-containers-isolate-a-process` → `how-virtual-memory-works`
-- `how-containers-isolate-a-process#ch1` → `how-virtual-memory-works#ch11`: container-process-not-vm → nested-paging
-- `how-containers-isolate-a-process#ch3` → `how-virtual-memory-works#ch9`: container-overlayfs-copyup → fork-copy-on-write
-- `how-containers-isolate-a-process#ch7` → `how-virtual-memory-works#ch7`: container-cgroups-memory-oom → page-faults
-- `how-containers-isolate-a-process#ch11` → `how-virtual-memory-works`
 
 ## 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process → 网卡是怎么搬运数据包的 / How a Network Card Moves Packets
 
 - `how-containers-isolate-a-process#ch5` → `how-a-nic-moves-packets#ch3`: container-veth-bridge-nat → rx-path
 - `how-containers-isolate-a-process#ch5` → `how-a-nic-moves-packets#ch10`: container-veth-bridge-nat → xdp
 - `how-containers-isolate-a-process#ch11` → `how-a-nic-moves-packets`
-
-## Git 如何存下全部历史 / How Git Stores All History → 图算法 · 让边带你走 / Graph Algorithms · Let Edges Lead
-
-- `how-git-stores-history` → `graph-algorithms#step0`
-- `how-git-stores-history#ch4` → `graph-algorithms#step0`: git-commit-dag → ?
-- `how-git-stores-history#ch11` → `graph-algorithms#step0`
 
 ## Git 如何存下全部历史 / How Git Stores All History → 硬盘里到底是什么 / What a Drive Is Made Of
 
@@ -1678,25 +1400,12 @@ anchor; a link to the page top has no anchor).
 - `how-llvm-compiles-your-code#ch8` → `how-a-cpu-guesses-ahead#ch7`: llvm-register-allocation-spill → ooo-renaming
 - `how-llvm-compiles-your-code#ch11` → `how-a-cpu-guesses-ahead`
 
-## Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
-
-- `how-nginx-handles-ten-thousand-connections` → `how-the-os-talks-to-hardware`
-- `how-nginx-handles-ten-thousand-connections#ch3` → `how-the-os-talks-to-hardware#ch11`: nginx-epoll-reuseport → epoll-io-uring
-- `how-nginx-handles-ten-thousand-connections#ch9` → `how-the-os-talks-to-hardware#ch7`: nginx-sendfile-proxy-buffering → descriptor-ring
-- `how-nginx-handles-ten-thousand-connections#ch11` → `how-the-os-talks-to-hardware`
-
 ## Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections → 虚拟内存是怎么工作的 / How Virtual Memory Works
 
 - `how-nginx-handles-ten-thousand-connections` → `how-virtual-memory-works`
 - `how-nginx-handles-ten-thousand-connections#ch1` → `how-virtual-memory-works#ch1`: nginx-c10k-architecture → why-virtual-addresses
 - `how-nginx-handles-ten-thousand-connections#ch2` → `how-virtual-memory-works#ch9`: nginx-master-worker-reload → fork-copy-on-write
 - `how-nginx-handles-ten-thousand-connections#ch11` → `how-virtual-memory-works`
-
-## Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections → 网卡是怎么搬运数据包的 / How a Network Card Moves Packets
-
-- `how-nginx-handles-ten-thousand-connections` → `how-a-nic-moves-packets`
-- `how-nginx-handles-ten-thousand-connections#ch3` → `how-a-nic-moves-packets#ch5`: nginx-epoll-reuseport → rss
-- `how-nginx-handles-ten-thousand-connections#ch11` → `how-a-nic-moves-packets`
 
 ## PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
 
@@ -1730,16 +1439,6 @@ anchor; a link to the page top has no anchor).
 - `how-redis-answers-in-microseconds#ch1` → `why-compute-waits-for-memory#ch1`: redis-event-loop → pipeline-memory-stall
 - `how-redis-answers-in-microseconds#ch11` → `why-compute-waits-for-memory`
 
-## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 计算机图形学 · 从坐标到画面 / Computer Graphics · From Coordinates to Pixels
-
-- `how-threejs-draws-a-scene` → `computer-graphics`
-- `how-threejs-draws-a-scene#ch14` → `computer-graphics`
-
-## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
-
-- `how-threejs-draws-a-scene` → `linear-transform`
-- `how-threejs-draws-a-scene#ch14` → `linear-transform`
-
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
 - `how-threejs-draws-a-scene#ch14` → `robot-kinematics`
@@ -1749,33 +1448,6 @@ anchor; a link to the page top has no anchor).
 - `how-v8-runs-javascript` → `how-a-cpu-runs-a-program`
 - `how-v8-runs-javascript#ch11` → `how-a-cpu-runs-a-program`
 
-## V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript → CPU 是怎么猜着往前跑的 / How a CPU Guesses Ahead
-
-- `how-v8-runs-javascript` → `how-a-cpu-guesses-ahead`
-- `how-v8-runs-javascript#ch4` → `how-a-cpu-guesses-ahead#ch1`: v8-inline-caches → mispredict-cost-wide-core
-- `how-v8-runs-javascript#ch11` → `how-a-cpu-guesses-ahead`
-
-## V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
-
-- `how-v8-runs-javascript` → `how-a-cpu-does-math`
-- `how-v8-runs-javascript#ch2` → `how-a-cpu-does-math#ch1`: v8-pointer-tagging-compression → ieee754-bit-layout
-- `how-v8-runs-javascript#ch11` → `how-a-cpu-does-math`
-
-## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
-
-- `a-secret-in-public#ch2` → `rsa-encryption`: one-way-function-discrete-log → ?
-- `a-secret-in-public#ch4` → `rsa-encryption`: rsa-signatures-padding → ?
-- `a-secret-in-public#ch11` → `rsa-encryption`
-
-## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
-
-- `a-secret-in-public#ch6` → `hashing`: certificates-chain-of-trust → ?
-- `a-secret-in-public#ch11` → `hashing`
-
-## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 数论与组合 · 把结构算出来 / Number Theory & Counting · Compute the Structure
-
-- `a-secret-in-public#ch11` → `number-combinatorics`
-
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
 - `a-secret-in-public#ch11` → `quantum-basics`
@@ -1783,14 +1455,6 @@ anchor; a link to the page top has no anchor).
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
-
-## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 虚拟内存是怎么工作的 / How Virtual Memory Works
-
-- `how-to-crack-an-encrypted-image#ch8` → `how-virtual-memory-works`: libcpp-std-string-sret → ?
-
-## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
-
-- `how-to-crack-an-encrypted-image#ch8` → `how-a-cpu-runs-a-program`: libcpp-std-string-sret → ?
 
 ## 为什么有的国家富 / Why Some Countries Got Rich → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -2083,31 +1747,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
-
-- `why-fusion-is-hard#ch1` → `relativity`: binding-energy-fusion-yield → ?
-- `why-fusion-is-hard#ch11` → `relativity`: fusion-thirty-years → ?
-
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force
-
-- `why-fusion-is-hard#ch2` → `electric-fields`: coulomb-barrier → ?
-- `why-fusion-is-hard#ch11` → `electric-fields`: fusion-thirty-years → ?
-
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
-
-- `why-fusion-is-hard#ch2` → `kinetic-theory#step3`: coulomb-barrier → ?
-- `why-fusion-is-hard#ch11` → `kinetic-theory`: fusion-thirty-years → ?
-
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 量子隧穿 · 穿墙的是概率，不是子弹 / Quantum Tunnelling · What Passes Through the Wall Is a Probability
-
-- `why-fusion-is-hard#ch3` → `quantum-tunneling#step1`: gamow-peak-reactivity → quantum-tunneling
-- `why-fusion-is-hard#ch11` → `quantum-tunneling`: fusion-thirty-years → ?
-
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
-
-- `why-fusion-is-hard#ch5` → `magnetic-force#step1`: magnetic-confinement-drift → magnetic-force
-- `why-fusion-is-hard#ch11` → `magnetic-force`: fusion-thirty-years → ?
-
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
 - `why-fusion-is-hard#ch8` → `carnot-cycle`: fusion-gain-definitions → ?
@@ -2116,10 +1755,6 @@ anchor; a link to the page top has no anchor).
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
-
-## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
-
-- `why-fusion-is-hard#ch11` → `atomic-structure`: fusion-thirty-years → ?
 
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -2137,14 +1772,6 @@ anchor; a link to the page top has no anchor).
 
 - `random-walks#ch2` → `risk-pooling`: random-walk-sqrt-t → ?
 - `random-walks#ch6` → `risk-pooling`: gamblers-ruin-first-passage → ?
-
-## 随机游走与布朗运动 / Random Walks and Brownian Motion → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
-
-- `random-walks#ch3` → `kinetic-theory`: brownian-motion-diffusion → ?
-
-## 随机游走与布朗运动 / Random Walks and Brownian Motion → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
-
-- `random-walks#ch3` → `membrane-transport`: brownian-motion-diffusion → ?
 
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
@@ -2170,20 +1797,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-chips-are-hard#ch1` → `quantum-basics`: semiconductor-doping → ?
 
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force
-
-- `why-chips-are-hard#ch2` → `electric-fields`: pn-junction → ?
-
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `why-chips-are-hard#ch3` → `switches-that-compute#ch1`: mosfet-subthreshold-swing → relay-logic-gates
-- `why-chips-are-hard#ch7` → `switches-that-compute#ch2`: process-node-density → nand-universality
-- `why-chips-are-hard#ch12` → `switches-that-compute`
-
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
-
-- `why-chips-are-hard#ch5` → `interference`: optical-lithography-resolution → ?
-
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
 
 - `why-chips-are-hard#ch5` → `double-slit`: optical-lithography-resolution → ?
@@ -2192,24 +1805,11 @@ anchor; a link to the page top has no anchor).
 
 - `why-chips-are-hard#ch6` → `photoelectric-effect`: euv-lithography → ?
 
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
-
-- `why-chips-are-hard#ch6` → `poisson-process`: euv-lithography → ?
-- `why-chips-are-hard#ch10` → `poisson-process`: die-yield-cost → ?
-
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 量子隧穿 · 穿墙的是概率，不是子弹 / Quantum Tunnelling · What Passes Through the Wall Is a Probability
 
 - `why-chips-are-hard#ch8` → `quantum-tunneling`: finfet-gaa → ?
 - `why-chips-are-hard#ch12` → `quantum-tunneling`
 
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
-
-- `why-chips-are-hard#ch9` → `ohms-law`: interconnect-rc-delay → ?
-
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
-
-## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
-
-- `why-chips-are-hard#ch12` → `lens`

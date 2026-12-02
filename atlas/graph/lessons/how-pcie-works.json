@@ -496,6 +496,48 @@
   ],
   "edges": [
     {
+      "from": "modulation",
+      "to": "pcie-pam4",
+      "type": "foundation",
+      "label": {
+        "zh": "PAM4 是四电平的幅度调制",
+        "en": "PAM4 is four-level amplitude modulation"
+      },
+      "reason": {
+        "zh": "第 9 章不再提高符号率，而是改调制方式：NRZ 用两个电平每个符号带 1 位，PAM4 用四个电平带 2 位，代价是眼图只剩三分之一高。",
+        "en": "Chapter 9 changes the modulation instead of raising the symbol rate: NRZ carries one bit per symbol on two levels, PAM4 carries two on four, at the cost of eyes a third as tall."
+      },
+      "source": "../computing/systems/how-pcie-works/#ch9"
+    },
+    {
+      "from": "spectrum",
+      "to": "pcie-channel-loss",
+      "type": "foundation",
+      "label": {
+        "zh": "损耗按频率算",
+        "en": "Loss is counted per frequency"
+      },
+      "reason": {
+        "zh": "第 8 章的损耗预算是在奈奎斯特频率（符号率的一半）上给的：铜损随频率平方根增长、介质损耗随频率线性增长，所以每代都要按频谱上的那一点重新分账。",
+        "en": "Chapter 8 states loss budgets at the Nyquist frequency, half the symbol rate: copper loss grows with the square root of frequency and dielectric loss linearly, so each generation re-divides the budget at that point of the spectrum."
+      },
+      "source": "../computing/systems/how-pcie-works/#ch8"
+    },
+    {
+      "from": "hamming-code",
+      "to": "pcie-flit",
+      "type": "foundation",
+      "label": {
+        "zh": "前向纠错的基本思路",
+        "en": "The basic idea of forward error correction"
+      },
+      "reason": {
+        "zh": "第 10 章给 Gen6 加前向纠错时直接指向《一部手机里的十个想法》的汉明码：发送方多加几个校验字节，接收方当场改正坏字节，不必等重发。",
+        "en": "When Chapter 10 adds forward error correction for Gen6, it points to the Hamming code in “Ten Ideas Inside One Phone”: the sender adds a few check bytes and the receiver corrects bad bytes on the spot without waiting for a resend."
+      },
+      "source": "../computing/systems/how-pcie-works/#ch10"
+    },
+    {
       "from": "pcie-topology",
       "to": "pcie-enumeration",
       "type": "foundation",

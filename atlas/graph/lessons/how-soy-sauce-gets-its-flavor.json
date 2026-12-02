@@ -381,6 +381,132 @@
   ],
   "edges": [
     {
+      "from": "soy-sauce-process-timeline",
+      "to": "koji-making-heat",
+      "type": "foundation",
+      "label": {
+        "zh": "三段工艺的第一段",
+        "en": "Stage one of three"
+      },
+      "reason": {
+        "zh": "第 1 章的时间线把酱油分成制曲、发酵和加热三段；第 2 章细讲第一段：两三天里让曲霉长出切蛋白和淀粉的酶。",
+        "en": "Chapter 1’s timeline splits soy sauce into koji making, the brine stage and heating; Chapter 2 opens up stage one, the two or three days in which the mould makes enzymes that cut protein and starch."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch2"
+    },
+    {
+      "from": "koji-making-heat",
+      "to": "moromi-microbial-relay",
+      "type": "foundation",
+      "label": {
+        "zh": "曲霉死了，酶留下来",
+        "en": "The mould dies, its enzymes stay"
+      },
+      "reason": {
+        "zh": "曲倒进盐水后曲霉很快死亡，留下它做出的酶；接下来几个月乳酸菌和酵母的接力，吃的就是这些酶切出来的氨基酸和糖。",
+        "en": "Once the koji goes into brine the mould soon dies, leaving its enzymes behind; the months-long relay of lactic bacteria and yeast that follows runs on the amino acids and sugars those enzymes free."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch4"
+    },
+    {
+      "from": "enzymes",
+      "to": "koji-making-heat",
+      "type": "foundation",
+      "label": {
+        "zh": "养曲就是为了产酶",
+        "en": "Koji is grown to make enzymes"
+      },
+      "reason": {
+        "zh": "第 2 章说明养霉不是为了留在酱油里，而是让它在两三天里分泌切蛋白和淀粉的酶；酶是什么、怎样加速反应，在酶那一课。",
+        "en": "Chapter 2 says the mould is grown not to stay in the sauce but to secrete enzymes that cut protein and starch within two or three days; what an enzyme is and how it speeds a reaction is the enzymes lesson."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch2"
+    },
+    {
+      "from": "protein-hydrolysis-taste",
+      "to": "amino-acid-nitrogen-label",
+      "type": "foundation",
+      "label": {
+        "zh": "标签数的是水解放出的氨基",
+        "en": "The label counts amino groups freed by hydrolysis"
+      },
+      "reason": {
+        "zh": "蛋白质要切成游离氨基酸才有味道（腐乳篇第 1 章）；瓶上的“氨基酸态氮”用甲醛滴定数游离氨基的多少，所以它衡量的是切了多少。",
+        "en": "Protein must be cut into free amino acids before it has taste (fermented-tofu essay, Chapter 1); the bottle’s amino-acid nitrogen counts free amino groups by formol titration, so it measures how much was cut."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch7"
+    },
+    {
+      "from": "amino-acid-nitrogen-label",
+      "to": "brewed-vs-hydrolysed-soy-sauce",
+      "type": "connection",
+      "label": {
+        "zh": "同一个数，两条路",
+        "en": "One number, two routes"
+      },
+      "reason": {
+        "zh": "氨基酸态氮只数氨基、不问来源；酿造几个月和用盐酸几天水解都能把它做高，所以第 8 章要靠工艺而不是这个数来区分两者。",
+        "en": "Amino-acid nitrogen counts amino groups regardless of where they came from; months of brewing and a few days of hydrochloric-acid hydrolysis can both raise it, so Chapter 8 tells them apart by process, not by this number."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch8"
+    },
+    {
+      "from": "salt-water-activity",
+      "to": "soy-sauce-sodium",
+      "type": "foundation",
+      "label": {
+        "zh": "咸是为了压住杂菌",
+        "en": "Salty because salt keeps spoilage out"
+      },
+      "reason": {
+        "zh": "第 9 章用腐乳篇的水分活度公式算出 17% 盐水的 aw 约 0.873，低到只有耐盐乳酸菌和酵母能长；酱油的钠含量高，是这道防线的代价。",
+        "en": "Chapter 9 uses the fermented-tofu essay’s water-activity formula to get aw ≈ 0.873 for 17% brine, low enough that only salt-tolerant lactic bacteria and yeast grow; the high sodium is the price of that barrier."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch9"
+    },
+    {
+      "from": "salt-water-activity",
+      "to": "moromi-microbial-relay",
+      "type": "foundation",
+      "label": {
+        "zh": "高盐决定谁能活",
+        "en": "Strong brine selects who survives"
+      },
+      "reason": {
+        "zh": "盐降低水分活度，绝大多数杂菌长不了；在 17% 左右的盐水里只剩耐盐乳酸菌先跑、耐盐酵母接棒，盐太多第一棒就跑不动。",
+        "en": "Salt lowers water activity so most microbes cannot grow; in brine of about 17% only salt-tolerant lactic bacteria run first and salt-tolerant yeast take over, and with too much salt the first runner cannot start."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch4"
+    },
+    {
+      "from": "fermented-food-family",
+      "to": "soy-sauce-process-timeline",
+      "type": "connection",
+      "label": {
+        "zh": "发酵食品家族的一员",
+        "en": "One member of the fermented-food family"
+      },
+      "reason": {
+        "zh": "腐乳篇用“谁来切、切了什么、靠什么挡住杂菌”比较发酵食品；酱油的三段工艺正好逐项回答：曲霉的酶来切，切蛋白和淀粉，靠高盐挡菌。",
+        "en": "The fermented-tofu essay compares fermented foods by who cuts, what is cut and what keeps spoilage out; soy sauce’s three stages answer each in turn: the mould’s enzymes cut protein and starch, and strong brine keeps spoilage out."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch1"
+    },
+    {
+      "from": "activation-energy",
+      "to": "soy-sauce-browning",
+      "type": "foundation",
+      "label": {
+        "zh": "褐变快慢按阿伦尼乌斯",
+        "en": "Browning speed follows Arrhenius"
+      },
+      "reason": {
+        "zh": "第 5 章用阿伦尼乌斯方程 k(T)/k(25 °C) = exp[−Ea/R·(1/T − 1/298.15 K)] 把加热、存放和冷藏换算成 25 °C 下的等效天数，结论取决于美拉德反应的活化能。",
+        "en": "Chapter 5 uses the Arrhenius equation k(T)/k(25 °C) = exp[−Ea/R·(1/T − 1/298.15 K)] to convert heating, storage and refrigeration into equivalent days at 25 °C, and the answer hinges on the Maillard reaction’s activation energy."
+      },
+      "source": "../food/flavor/how-soy-sauce-gets-its-flavor/#ch5"
+    },
+    {
       "from": "soybean-wheat-ratio",
       "to": "moromi-microbial-relay",
       "type": "foundation",

@@ -204,7 +204,7 @@ const dB = x => 10 * Math.log10(x);
 {
   const F = M.FIBRE, loss = l => F.A / Math.pow(l, 4) + F.irA * Math.exp(-F.irB / l);
   for (const l of [0.85, 1.31, 1.55, 1.65]) near(`fibre loss model at ${l} µm`, M.fibreLoss(l).total, loss(l), 1e-12);
-  // typical standard single-mode fibre (ITU-T G.652 class): 0.32–0.35 dB/km at 1310, 0.18–0.20 at 1550; the model must be within 0.05 dB/km of those bands
+  // typical standard single-mode fibre (ITU-T G.652 class): 0.32–0.35 dB/km at 1310, 0.18–0.22 at 1550 (Corning SMF-28e+ LL, Prysmian datasheets); the model must be within 0.05 dB/km of those bands
   ok('1550 nm: 0.17–0.20 dB/km', M.fibreLoss(1.55).total > 0.17 && M.fibreLoss(1.55).total < 0.2, M.fibreLoss(1.55).total);
   ok('1310 nm: 0.30–0.35 dB/km', M.fibreLoss(1.31).total > 0.3 && M.fibreLoss(1.31).total < 0.35, M.fibreLoss(1.31).total);
   ok('850 nm: about 1.7 dB/km (Rayleigh 0.9/λ⁴)', Math.abs(M.fibreLoss(0.85).ray - 0.9 / Math.pow(0.85, 4)) < 1e-12);
@@ -276,7 +276,7 @@ const dB = x => 10 * Math.log10(x);
   Object.assign(want, { 'fr.fr1': '410 MHz – 7.125 GHz', 'fr.fr2': '24.25–71 GHz', 'fr.wrc1': '4.4–4.8 GHz', 'fr.wrc2': '7.125–8.4 GHz', 'fr.wrc3': '14.8–15.35 GHz', 'fr.wifi7Bw': '320', 'fr.wifi7Qam': '4096', 'fr.wifi8Year': '2028',
     'fr.smfYear': '2026', 'fr.smfKm': '39', 'fr.smfTb': '450', 'fr.smfThz': '42.4', 'fr.mcfYear': '2025', 'fr.mcfClad': '125', 'fr.mcfCores': '19', 'fr.mcfPb': '1.02', 'fr.mcfKm': '1,808',
     'fr.hollowYear': '2025', 'fr.hollowDb': '0.091', 'fr.hollowThz': '66', 'fr.thzYear': '2024', 'fr.thzBand1': '100', 'fr.thzBand2': '300', 'fr.thzM': '100', 'fr.thzGb': '100',
-    'fr.dsocPeakKm': fx(Math.round(19e6 * 1.609344 / 1e6) * 100, 0), 'fr.dsocMbps': '267', 'fr.dsocFarKm': fx(307e6 * 1.609344 / 1e8, 2), 'fr.dsocPasses': '65', 'fr.dsocTb': '13.6', 'fr.d2cSats': '650',
+    'fr.dsocPeakKm': fx(Math.round(19e6 * 1.609344 / 1e6) * 100, 0), 'fr.dsocMbps': '267', 'fr.dsocFarKm': fx(307e6 * 1.609344 / 1e8, 2), 'fr.dsocPasses': '65', 'fr.dsocTb': '13.6', 'fr.d2cSats': '636',
     'fr.euvLam': '13.5', 'fr.euvNa': '0.55', 'fr.euvNaLow': '0.33', 'fr.euvRes': '8', 'fr.lclsGeV': '8', 'fr.voyAu': '173.14' });
   for (const k of Object.keys(want)) check(`binding ${k}`, B[k], want[k]);
   // bound numbers that only the simulation can give: pinned to what the simulation returns, and bracketed by the theory
@@ -318,9 +318,14 @@ const dB = x => 10 * Math.log10(x);
   const F = M.FRONTIER;
   ok('date: Voyager light-day', F.voyager.lightDay === '2026-11-18' && has('2026 年 11 月 18 日'));
   ok('date: 802.11be published', F.wifi7.published === '2025-07-22' && has('2025 年 7 月 22 日'));
-  ok('date: direct-to-cell count', F.d2c.asOf === '2026-10' && has('截至 2026 年 10 月'));
+  ok('date: direct-to-cell count', F.d2c.asOf === '2026-12-01' && has('截至 2026 年 12 月 1 日'));
   ok('date: LCLS-II', F.lcls.firstLight === '2023-09' && has('2023 年 9 月') && F.lcls.heFirstLightPlan === '2027-10' && has('2027 年 10 月'));
   ok('date: frontier as of', F.asOf === '2026-11' && has('2026 年 11 月'));
+  // round 3 finish (2026-12-02): rechecked facts written out in the prose
+  ok('prose: 418 Tb/s decoded vs 450 GMI estimate', has('约每秒 418 太比特') && F.fibreSmf.tbps === 450);
+  ok('prose: direct-to-cell launched count', has('已发射 674 颗') && F.d2c.launched === 674 && F.d2c.starlinkSats < F.d2c.launched);
+  ok('prose: solid-fibre record 0.1397 (OFC 2024), 0.2 in 1979', has('0.1397') && has('1979 年'));
+  ok('prose: High-NA release date and CEO attribution', has('2026 年 7 月 15 日') && has('傅恪礼 2025 年 12 月'));
   check('4096-QAM carries 12 bits', Math.log2(F.wifi7.qam), F.wifi7.bitsPerSymbol);
   // hollow-core claim is consistent with the solid-fibre floor the page gives
   ok('hollow-core 0.091 dB/km is below the solid-silica model minimum', F.hollow.dBkm < M.fibreMin().a);
@@ -356,7 +361,7 @@ const dB = x => 10 * Math.log10(x);
   for (const f of dgs) ok(`${f} is inline SVG with wide and narrow drawings`, (fs.readFileSync(path.join(DIR, 'figures', f), 'utf8').match(/<svg /g) || []).length === 2);
   check('14 labs in the page', (html.match(/<canvas /g) || []).length >= 14 && (html.match(/class="[^"]*\bsay\b/g) || []).length, 14);
   ok('no "left/right figure" wording', !/左图|右图|上图|下图/.test(md));
-  ok('scripts are versioned', /app\.js\?v=20261118a/.test(html));
+  ok('scripts are versioned with page.json version', html.includes('app.js?v=' + PJ.version));
 }
 
 /* ── 15. registry ── */
@@ -366,7 +371,7 @@ const dB = x => 10 * Math.log10(x);
   check('registry title = hero title', R.title.zh, Z['hero.title']);
   check('registry title', R.title.zh, '信号穿过真空的时候，到底是什么在传');
   ok('registry has an English title and description', R.title.en.length > 10 && R.desc.en.length > 50 && !/[㐀-鿿]/.test(R.title.en + R.desc.en));
-  ok('at least 15 concepts', R.concepts.length >= 15, R.concepts.length);
+  check('12 concepts, one per chapter 1–12 (TASK-graph-r3 §3.B1)', R.concepts.map(cpt => cpt.anchor).join(), [...Array(12)].map((_, i) => '#ch' + (i + 1)).join());
   for (const cpt of R.concepts) {
     ok(`concept ${cpt.id} anchor ${cpt.anchor} exists`, html.includes(`id="${cpt.anchor.slice(1)}"`));
     ok(`concept ${cpt.id} has zh and en names and aliases`, cpt.title && cpt.title.zh && cpt.title.en && cpt.desc.zh && cpt.desc.en && cpt.aliases.zh.length >= 2 && cpt.aliases.en.length >= 2);

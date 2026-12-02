@@ -469,6 +469,34 @@
   ],
   "edges": [
     {
+      "from": "modular-arithmetic-finite-fields",
+      "to": "twos-complement-overflow",
+      "type": "connection",
+      "label": {
+        "zh": "机器整数是模 2ⁿ 的算术",
+        "en": "Machine integers are arithmetic modulo 2ⁿ"
+      },
+      "reason": {
+        "zh": "第 5 章把 8 个开关的 256 种状态排成一个圆：减 3 和加 253 落在同一点，这正是模 256 的同余，补码就是模 2ⁿ 里的负数。",
+        "en": "Chapter 5 arranges the 256 patterns of eight switches on a circle where subtracting 3 and adding 253 land on the same spot: congruence modulo 256, with two’s complement as the negatives modulo 2ⁿ."
+      },
+      "source": "../computing/systems/switches-that-compute/#ch5"
+    },
+    {
+      "from": "mosfet-subthreshold-swing",
+      "to": "relay-logic-gates",
+      "type": "connection",
+      "label": {
+        "zh": "晶体管就是那个开关",
+        "en": "The transistor is the switch"
+      },
+      "reason": {
+        "zh": "第 1 章用继电器搭逻辑门并说今天的芯片用晶体管代替继电器、做的是同一件事；《芯片为什么越来越难造》第 3 章讲这个电压控制的开关（MOSFET）怎么开、为什么关不彻底。",
+        "en": "Chapter 1 builds gates from relays and says chips now use transistors that do the same job; Chapter 3 of “Why Chips Are Getting Harder to Make” explains how that voltage-controlled switch, the MOSFET, turns on and why it never fully turns off."
+      },
+      "source": "../computing/systems/switches-that-compute/#ch1"
+    },
+    {
       "from": "relay-logic-gates",
       "to": "nand-universality",
       "type": "foundation",

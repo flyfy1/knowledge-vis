@@ -52,6 +52,20 @@
  ],
  "edges": [
   {
+   "from": "structure-determines-properties",
+   "to": "stress-strain",
+   "type": "connection",
+   "label": {
+    "zh": "键型和结构解释强度与延展性",
+    "en": "Bond type and structure explain strength and ductility"
+   },
+   "reason": {
+    "zh": "应力—应变曲线测的是脆还是韧；为什么这样要看原子层面：金属键没有方向，一排原子滑过一格不会断键，所以金属先屈服、能拉丝；离子晶体错开半格就同号相对、整面排斥，所以硬而脆。",
+    "en": "A stress–strain curve measures whether a material is brittle or tough; why comes from the atoms: metallic bonds have no direction, so a row slipping by one step breaks nothing and metals yield and draw into wire, while in an ionic crystal a half-step shift puts like charges face to face and the crystal cracks."
+   },
+   "source": "../physics/matter/materials-science/#step3"
+  },
+  {
    "from": "slope",
    "to": "stress-strain",
    "type": "application",

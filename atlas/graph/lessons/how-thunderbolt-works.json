@@ -514,6 +514,34 @@
   ],
   "edges": [
     {
+      "from": "usb4-pam3-asymmetric",
+      "to": "thunderbolt-frontier",
+      "type": "application",
+      "label": {
+        "zh": "80 Gb/s 已经成了标准",
+        "en": "80 Gb/s is now in the standard"
+      },
+      "reason": {
+        "zh": "第 5 章算出 PAM3 和 3+1 非对称怎样把 40 Gb/s 变成 80、120 Gb/s；第 10 章的前沿记录 USB4 2.0 已写进这两项、雷电 5 产品已经出货，下一步不再是更快的线。",
+        "en": "Chapter 5 works out how PAM3 and the 3+1 asymmetric mode turn 40 Gb/s into 80 and 120 Gb/s; Chapter 10 records that USB4 2.0 has standardised both and Thunderbolt 5 products ship, so the next step is not faster wires."
+      },
+      "source": "../computing/systems/how-thunderbolt-works/#ch10"
+    },
+    {
+      "from": "thunderbolt-vs-usb4-requirements",
+      "to": "thunderbolt-frontier",
+      "type": "application",
+      "label": {
+        "zh": "必选清单还在加码",
+        "en": "The mandatory list keeps growing"
+      },
+      "reason": {
+        "zh": "第 9 章说雷电是在 USB4 之上把可选项变成必选的清单；第 10 章的前沿正是这份清单在加码：雷电 5 要求 64 Gb/s 的 PCIe 和至少 140 W 充电，安全上要靠内核 DMA 保护。",
+        "en": "Chapter 9 describes Thunderbolt as a list that makes USB4’s options mandatory; Chapter 10’s frontier is that list growing: Thunderbolt 5 requires 64 Gb/s of PCIe and at least 140 W of charging, with Kernel DMA Protection as the security side."
+      },
+      "source": "../computing/systems/how-thunderbolt-works/#ch10"
+    },
+    {
       "from": "usb4-router-tunnel",
       "to": "usb4-bandwidth-allocation",
       "type": "foundation",

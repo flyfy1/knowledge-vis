@@ -475,6 +475,20 @@
   ],
   "edges": [
     {
+      "from": "hamming-code",
+      "to": "sas4-fec",
+      "type": "connection",
+      "label": {
+        "zh": "多发校验位，就地改错",
+        "en": "Extra check bits fix errors in place"
+      },
+      "reason": {
+        "zh": "汉明码多发 3 个校验位就能找出并改正 1 个错位；24G SAS 用的是同一思路的大号版本：RS(30,26) 码给每 150 位加 20 位校验，一组里错 2 个符号也能就地改正，不必重传。",
+        "en": "A Hamming code adds three check bits to find and fix one flipped bit; 24G SAS uses a larger code on the same idea, RS(30,26), which adds 20 check bits to every 150 and corrects up to two wrong symbols without a retransmission."
+      },
+      "source": "../computing/systems/how-sas-works/#ch9"
+    },
+    {
       "from": "storage-interface-layer-map",
       "to": "sas-protocol-layers",
       "type": "foundation",

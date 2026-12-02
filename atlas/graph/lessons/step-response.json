@@ -50,6 +50,20 @@
  ],
  "edges": [
   {
+   "from": "ode-phase-portraits",
+   "to": "step-response",
+   "type": "connection",
+   "label": {
+    "zh": "同一种衰减振荡",
+    "en": "The same damped approach to equilibrium"
+   },
+   "reason": {
+    "zh": "阻尼比 ζ 决定输出是冲过头再来回摆着收敛，还是不过冲地慢慢爬向目标；相图一课里猎物加入拥挤项后，闭合的环变成收向平衡点的螺旋，同样是二维系统的衰减振荡，只是那里是非线性方程。",
+    "en": "The damping ratio ζ decides whether the output overshoots and swings back and forth as it settles or creeps up without overshoot; in the phase-portrait lesson, adding prey crowding turns the closed loops into a spiral into equilibrium, the same damped oscillation of a two-variable system, though there the equations are nonlinear."
+   },
+   "source": "../engineering/control/step-response/#step1"
+  },
+  {
    "from": "oscillation",
    "to": "step-response",
    "type": "foundation",

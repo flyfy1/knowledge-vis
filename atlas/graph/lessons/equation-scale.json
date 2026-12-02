@@ -50,6 +50,20 @@
  ],
  "edges": [
   {
+   "from": "chicken-rabbit",
+   "to": "equation-balance",
+   "type": "foundation",
+   "label": {
+    "zh": "从假设法到列方程",
+    "en": "From the trick to the equation"
+   },
+   "reason": {
+    "zh": "鸡兔同笼的“先假设全是鸡，再看差几只脚”可以写成方程：设兔有 x 只，两边同做一件事解出 x；鸡兔一课的延伸链接正指向这里。",
+    "en": "The chickens-and-rabbits trick of assuming all chickens and reading the shortfall in legs can be written as an equation: let x be the rabbits and do the same to both sides; the chicken-rabbit lesson links here for exactly this."
+   },
+   "source": "../math/algebra/equation-scale/#step1"
+  },
+  {
    "from": "equation-balance",
    "to": "simultaneous-equations",
    "type": "foundation",

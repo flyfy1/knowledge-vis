@@ -14,6 +14,34 @@
  "source": "../physics/mechanics/momentum-collision/#step2",
  "edges": [
   {
+   "from": "mechanical-energy",
+   "to": "momentum-collision",
+   "type": "connection",
+   "label": {
+    "zh": "弹性碰撞与非弹性碰撞：动能守不守恒",
+    "en": "Elastic against inelastic: is kinetic energy kept?"
+   },
+   "reason": {
+    "zh": "碰撞中总动量总是守恒，动能则不一定：弹性碰撞前后动能相等，粘在一起的碰撞损失一部分动能变成热和形变，这是机械能课里能量转化的一个例子。",
+    "en": "In a collision total momentum is always conserved but kinetic energy need not be: an elastic collision keeps it, while a sticky one loses part of it to heat and deformation, an instance of the energy conversion in the mechanical-energy lesson."
+   },
+   "source": "../physics/mechanics/momentum-collision/#step2"
+  },
+  {
+   "from": "newton-laws",
+   "to": "momentum-collision",
+   "type": "foundation",
+   "label": {
+    "zh": "冲量就是牛顿第二定律，守恒来自第三定律",
+    "en": "Impulse is the second law; conservation comes from the third"
+   },
+   "reason": {
+    "zh": "冲量 J = F·Δt = Δp 是牛顿第二定律对时间的累积；碰撞时两物体相互作用的力大小相等、方向相反、作用时间相同，两者的动量变化互相抵消，于是总动量守恒。",
+    "en": "Impulse J = F·Δt = Δp is Newton’s second law accumulated over time; in a collision the two bodies push on each other with equal and opposite forces for the same time, so their momentum changes cancel and the total is conserved."
+   },
+   "source": "../physics/mechanics/momentum-collision/#step1"
+  },
+  {
    "from": "net-force",
    "to": "momentum-collision",
    "type": "foundation",

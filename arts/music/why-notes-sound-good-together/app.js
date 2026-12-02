@@ -358,7 +358,7 @@ function drawCurve(c, f, pts, col, lw) { path(c, pts, f.X, f.Y, col, lw); }
     put('#dcRatio', t('ch4.unit.ratio', { r: fmt(M.fromCents(cc), 3), c: fmt(cc) }));
     put('#dcVal', fmt(v, 2)); put('#dcNear', nd ? dipLabel(nd) : '—'); put('#dcCount', fmt(dips.filter(d => d.cents > 0).length));
     putHTML('#dcDips', t('ch4.dips') + ' ' + dips.map(d => `<span class="k${nd === d && Math.abs(d.cents - cc) < 3 ? ' on' : ''}">${dipLabel(d)}</span>`).join(''));
-    const [key] = M.say.ch4(+sN.value, cc, dips), ns = R.nearestSimple(nd.ratio);
+    const [key] = M.say.ch4(+sN.value, cc, dips, v), ns = R.nearestSimple(nd.ratio);
     const vars = { n: fmt(+sN.value), v: fmt(v, 2), p: ns.p, q: ns.q, c: fmt(nd.cents, 0), dip: dipLabel(nd), x: fmt(v / nd.value, 1) };
     putHTML('#dcSay', t(key, vars));
   }

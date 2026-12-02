@@ -534,6 +534,62 @@
   "edges": [
     {
       "from": "isa-contract",
+      "to": "cisc-risc-micro-ops",
+      "type": "foundation",
+      "label": {
+        "zh": "合同不变，里面换成微操作",
+        "en": "The contract kept, micro-ops inside"
+      },
+      "reason": {
+        "zh": "第 1 章说指令集是软硬件之间的合同；第 10 章的 x86 对外仍守着可读写内存、变长的复杂指令这份合同，芯片内部却在译码时拆成类 RISC 的小操作来执行。",
+        "en": "Chapter 1 calls the instruction set a contract between software and hardware; in Chapter 10 x86 still honours its contract of complex, variable-length instructions that touch memory, while the chip splits them at decode into RISC-like small operations."
+      },
+      "source": "../computing/systems/how-a-cpu-runs-a-program/#ch10"
+    },
+    {
+      "from": "riscv-instruction-formats",
+      "to": "cisc-risc-micro-ops",
+      "type": "foundation",
+      "label": {
+        "zh": "定长格式是对照的一方",
+        "en": "Fixed-length formats are the comparison"
+      },
+      "reason": {
+        "zh": "第 10 章把 x86 指令和第 2 章的 RV32I 编码逐字节对照：RISC-V 每条固定 4 字节、下一条从哪开始一目了然，x86 要先译出前几个字节才知道指令多长。",
+        "en": "Chapter 10 compares x86 instructions byte by byte with Chapter 2’s RV32I encodings: every RISC-V instruction is 4 bytes, so the next one’s start is obvious, while x86 must decode the leading bytes to learn an instruction’s length."
+      },
+      "source": "../computing/systems/how-a-cpu-runs-a-program/#ch10"
+    },
+    {
+      "from": "cisc-risc-micro-ops",
+      "to": "isa-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "x86 补上 RISC 早有的东西",
+        "en": "x86 adds what RISC always had"
+      },
+      "reason": {
+        "zh": "第 11 章的 x86 APX 把通用寄存器加倍并允许三操作数，正是第 10 章里 RISC-V 和 Arm 一开始就有的设计；同章还列出 Arm 年度版本和 RISC-V 的 RVA23。",
+        "en": "Chapter 11’s x86 APX doubles the general-purpose registers and adds three-operand forms, which Chapter 10’s RISC-V and Arm had from the start; the chapter also covers Arm’s yearly versions and RISC-V’s RVA23."
+      },
+      "source": "../computing/systems/how-a-cpu-runs-a-program/#ch11"
+    },
+    {
+      "from": "isa-contract",
+      "to": "isa-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "扩展合同而不改旧条款",
+        "en": "Extending the contract, not rewriting it"
+      },
+      "reason": {
+        "zh": "第 11 章说基础指令集冻结后不再改，新功能以扩展加入；RVA23 这样的配置把一组扩展定为必选，让同一个二进制在更多芯片上运行，这正是第 1 章合同存在的理由。",
+        "en": "Chapter 11 says a frozen base ISA never changes and new features arrive as extensions; profiles such as RVA23 make a set of extensions mandatory so one binary runs on more chips, which is the reason Chapter 1’s contract exists."
+      },
+      "source": "../computing/systems/how-a-cpu-runs-a-program/#ch11"
+    },
+    {
+      "from": "isa-contract",
       "to": "riscv-instruction-formats",
       "type": "foundation",
       "label": {

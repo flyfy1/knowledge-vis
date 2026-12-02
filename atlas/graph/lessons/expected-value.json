@@ -15,6 +15,20 @@
  "source": "../probability/basics/expected-value/#step1",
  "edges": [
   {
+   "from": "averaging-leveling",
+   "to": "expected-value",
+   "type": "foundation",
+   "label": {
+    "zh": "期望是加权的“移多补少”",
+    "en": "Expected value is a weighted levelling"
+   },
+   "reason": {
+    "zh": "期望值是每个结果乘以它的概率再相加；把概率看成份量，就是平均数“移多补少”的加权版本，也是长期平均的落点。",
+    "en": "Expected value multiplies each outcome by its probability and adds them; reading probabilities as shares, it is the weighted version of levelling an average, and where the long-run average settles."
+   },
+   "source": "../probability/basics/expected-value/#step0"
+  },
+  {
    "from": "probability",
    "to": "expected-value",
    "type": "foundation",

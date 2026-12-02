@@ -669,6 +669,202 @@
   ],
   "edges": [
     {
+      "from": "threejs-render-call",
+      "to": "buffer-geometry",
+      "type": "foundation",
+      "label": {
+        "zh": "一次渲染调用要消费的数据",
+        "en": "What a render call consumes"
+      },
+      "reason": {
+        "zh": "renderer.render() 每帧画出的每个网格都要用到它的几何数据：顶点位置、法线、纹理坐标和索引；第一次绘制时上传到显存，之后不改就不再上传。",
+        "en": "Every mesh that renderer.render() draws each frame uses its geometry: vertex positions, normals, texture coordinates and indices, uploaded to video memory the first time it is drawn and not again unless changed."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch3"
+    },
+    {
+      "from": "graphics-pipeline",
+      "to": "buffer-geometry",
+      "type": "foundation",
+      "label": {
+        "zh": "顶点是流水线的输入",
+        "en": "Vertices are the pipeline’s input"
+      },
+      "reason": {
+        "zh": "图形管线先变换顶点、再光栅化成像素、最后算颜色；GPU 不认识“立方体”，只认识一行行顶点数据和把顶点三个一组连成三角形的索引，这就是流水线的输入。",
+        "en": "The graphics pipeline transforms vertices, rasterises them into pixels and then computes colour; the GPU knows nothing of a “cube”, only rows of vertex data and an index grouping vertices three at a time into triangles, and that is the pipeline’s input."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch3"
+    },
+    {
+      "from": "buffer-geometry",
+      "to": "draw-call-cost",
+      "type": "foundation",
+      "label": {
+        "zh": "绑定缓冲是绘制调用代价的一部分",
+        "en": "Binding buffers is part of a draw call’s cost"
+      },
+      "reason": {
+        "zh": "每次绘制调用前，three.js 要切换着色器程序、上传这个物体的矩阵和材质参数、绑定它的顶点缓冲；物体一多 CPU 先撑不住，实例化把 N 个物体的矩阵放进一个缓冲、一次画完。",
+        "en": "Before each draw call three.js switches programs, uploads the object’s matrix and material parameters and binds its vertex buffers; with many objects the CPU gives out first, and instancing puts N objects’ matrices in one buffer and draws them in one call."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch11"
+    },
+    {
+      "from": "shader-program-cache",
+      "to": "standard-material-brdf",
+      "type": "foundation",
+      "label": {
+        "zh": "材质的公式就是着色器程序算的东西",
+        "en": "The material’s formula is what the shader computes"
+      },
+      "reason": {
+        "zh": "第 6 章讲材质只是一组参数，真正在 GPU 上运行的是拼装、编译并缓存的着色器程序；第 7 章的 GGX、Smith、Fresnel 光照公式就写在这个程序的片元着色器里，每个像素算一次。",
+        "en": "Chapter 6 shows a material is only a set of parameters and what runs on the GPU is an assembled, compiled, cached shader program; Chapter 7’s GGX, Smith and Fresnel lighting formula lives in that program’s fragment shader, evaluated once per pixel."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch7"
+    },
+    {
+      "from": "snell",
+      "to": "standard-material-brdf",
+      "type": "connection",
+      "label": {
+        "zh": "菲涅耳反射来自折射率不同的界面",
+        "en": "Fresnel reflectance comes from interface optics"
+      },
+      "reason": {
+        "zh": "光照公式里的 F 项是菲涅耳反射：光掠射时反射更强；正视反射率 F₀ 由界面两侧的折射率决定，非金属取的 0.04 正对应折射率约 1.5 的玻璃或塑料，与反射折射页讲的是同一个界面。",
+        "en": "The F term in the lighting formula is Fresnel reflectance, stronger at grazing angles; the head-on value F₀ is set by the refractive indices on either side of the surface, and the 0.04 used for non-metals corresponds to glass or plastic with an index near 1.5, the same interface the reflection-and-refraction page treats."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch7"
+    },
+    {
+      "from": "rasterization-depth-test",
+      "to": "mipmap-texture-filtering",
+      "type": "foundation",
+      "label": {
+        "zh": "纹理按光栅化出的片元逐个采样",
+        "en": "Texture lookups happen per rasterised fragment"
+      },
+      "reason": {
+        "zh": "光栅化把三角形变成片元，并在片元之间插值出纹理坐标 uv；第 9 章的每个片元用插值得到的 uv 去纹理里取颜色，取哪一级 mipmap 也按片元决定。",
+        "en": "Rasterisation turns triangles into fragments and interpolates the texture coordinate uv across them; in Chapter 9 each fragment uses its interpolated uv to fetch a colour, and the mipmap level is also chosen per fragment."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch9"
+    },
+    {
+      "from": "sampling",
+      "to": "mipmap-texture-filtering",
+      "type": "foundation",
+      "label": {
+        "zh": "Mipmap 是防混叠的预滤波",
+        "en": "Mipmaps are a pre-filter against aliasing"
+      },
+      "reason": {
+        "zh": "远处一个像素覆盖很多纹素，只取一个就会闪烁，这是采样率不足造成的混叠；mipmap 预先把纹理逐级缩小一半，相当于采样前先低通滤波。",
+        "en": "A distant pixel covers many texels and fetching just one makes it flicker, aliasing from too low a sampling rate; mipmaps shrink the texture by half level after level in advance, a low-pass filter applied before sampling."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch9"
+    },
+    {
+      "from": "pixel-quads",
+      "to": "mipmap-texture-filtering",
+      "type": "connection",
+      "label": {
+        "zh": "2×2 像素块就是为了算 mip 级别",
+        "en": "2×2 quads exist to compute the mip level"
+      },
+      "reason": {
+        "zh": "GPU 选 mip 级别要看 uv 在相邻像素之间变化多少，λ = log₂ρ；这个差分正是靠片元按 2×2 像素块一起执行才算得出来，所以三角形边缘的空像素也要陪着跑。",
+        "en": "The GPU picks the mip level from how much uv changes between neighbouring pixels, λ = log₂ρ; that difference is only available because fragments run together in 2×2 quads, which is why empty pixels at triangle edges run too."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch9"
+    },
+    {
+      "from": "scene-graph-world-matrix",
+      "to": "quaternion-slerp",
+      "type": "foundation",
+      "label": {
+        "zh": "节点变换里的旋转存成四元数",
+        "en": "Rotations in a node’s transform are stored as quaternions"
+      },
+      "reason": {
+        "zh": "第 2 章每个 Object3D 的 matrix 由 compose(position, quaternion, scale) 拼成，旋转存的是四元数；第 12 章解释为什么：欧拉角有万向锁、插值不走最短路径，四元数的 slerp 沿最短弧匀速转动。",
+        "en": "In Chapter 2 each Object3D’s matrix is composed from position, quaternion and scale, with rotation stored as a quaternion; Chapter 12 explains why: Euler angles suffer gimbal lock and interpolate along the wrong path, while quaternion slerp follows the shortest arc at constant speed."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch12"
+    },
+    {
+      "from": "complex",
+      "to": "quaternion-slerp",
+      "type": "connection",
+      "label": {
+        "zh": "四元数把复数旋转推广到三维",
+        "en": "Quaternions extend complex-number rotation to 3D"
+      },
+      "reason": {
+        "zh": "单位复数 e^(iθ) 乘上去就是平面旋转；四元数有一个实部和三个虚部，单位四元数同样用乘法表示三维旋转，q 和 −q 表示同一个旋转，slerp 在单位球面上沿大圆插值。",
+        "en": "Multiplying by a unit complex number e^(iθ) rotates the plane; a quaternion has one real and three imaginary parts, a unit quaternion likewise rotates 3D space by multiplication, q and −q give the same rotation, and slerp interpolates along a great circle of the unit sphere."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch12"
+    },
+    {
+      "from": "similarity-scaling",
+      "to": "projection-depth-precision",
+      "type": "foundation",
+      "label": {
+        "zh": "透视除法就是相似三角形",
+        "en": "The perspective divide is similar triangles"
+      },
+      "reason": {
+        "zh": "投影矩阵把视点坐标变成四个数，w 等于点到相机的距离；除以 w 后，同样大小的物体离得越远在屏幕上越小，比例就是相似三角形的对应边之比。",
+        "en": "The projection matrix turns a view-space point into four numbers with w equal to its distance from the camera; after dividing by w an object of a given size looks smaller the farther away it is, in exactly the ratio of corresponding sides of similar triangles."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch4"
+    },
+    {
+      "from": "pinhole-ratio",
+      "to": "projection-depth-precision",
+      "type": "foundation",
+      "label": {
+        "zh": "相机投影就是小孔成像",
+        "en": "A camera projection is the pinhole model"
+      },
+      "reason": {
+        "zh": "透视相机的视锥从一个点出发，近平面上的上边缘是 near × tan(fov/2)；三维点沿着穿过这个点的直线落到屏幕上，像的大小与物距成反比，和小孔成像课的比例关系相同。",
+        "en": "A perspective camera’s frustum starts from a single point, with the top edge of the near plane at near × tan(fov/2); each 3D point lands on the screen along a line through that point, and image size falls inversely with distance, the same ratio as the pinhole lesson."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch4"
+    },
+    {
+      "from": "matrix-transform",
+      "to": "scene-graph-world-matrix",
+      "type": "foundation",
+      "label": {
+        "zh": "世界矩阵是线性变换的复合",
+        "en": "World matrices are composed linear maps"
+      },
+      "reason": {
+        "zh": "每个节点的 matrix 是先缩放、再旋转、再平移的 T×R×S，世界矩阵是父节点的世界矩阵再乘上自己的 matrix；矩阵变换课里“变换的复合就是矩阵相乘”是这一章的全部基础。",
+        "en": "Each node’s matrix is T×R×S, scale then rotate then translate, and its world matrix is the parent’s world matrix times its own; the matrix-transform lesson’s rule that composing transforms means multiplying matrices is the whole basis of this chapter."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch2"
+    },
+    {
+      "from": "three-views",
+      "to": "shadow-mapping",
+      "type": "connection",
+      "label": {
+        "zh": "平行光的阴影图就是一张正投影视图",
+        "en": "A directional light’s shadow map is an orthographic view"
+      },
+      "reason": {
+        "zh": "三视图是物体沿平行光线投到三个面上的影子；阴影贴图先从光源方向再画一遍场景，平行光用的正是正交相机，记录的深度图就是沿光线方向的一张正投影。",
+        "en": "Three views are an object’s shadows cast by parallel rays onto three planes; a shadow map draws the scene again from the light, and for a directional light it uses an orthographic camera, so its depth map is an orthographic projection along the light."
+      },
+      "source": "../computing/software/how-threejs-draws-a-scene/#ch10"
+    },
+    {
       "from": "scene-graph-world-matrix",
       "to": "projection-depth-precision",
       "type": "foundation",

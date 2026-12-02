@@ -52,6 +52,20 @@
  ],
  "edges": [
   {
+   "from": "counting-permutations",
+   "to": "mendelian-inheritance",
+   "type": "connection",
+   "label": {
+    "zh": "Punnett 方格是在计数",
+    "en": "Punnett squares are counting"
+   },
+   "reason": {
+    "zh": "Punnett 方格把两个亲本的配子排成行和列，每格等可能；3:1 就是数出四格里有几格显出显性性状，用的是乘法原理和等可能计数。",
+    "en": "A Punnett square sets the two parents’ gametes along rows and columns with every cell equally likely; 3:1 is counting how many of the four cells show the dominant trait, using the multiplication rule and equal-chance counting."
+   },
+   "source": "../probability/basics/genetics-probability/#step1"
+  },
+  {
    "from": "meiosis",
    "to": "mendelian-inheritance",
    "type": "foundation",

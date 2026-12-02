@@ -21,9 +21,9 @@
       "id": "stick-slip-elastic-rebound",
       "title": { "zh": "粘滑与弹性回跳", "en": "Stick–slip and elastic rebound" },
       "desc": { "zh": "断层被摩擦咬住，几十年攒下弹性变形，再在几秒里一下子滑过去；间隔 = 每次滑多远 ÷ 板块速度。", "en": "Friction locks a fault while strain builds for decades, then it slips in seconds; the interval is slip divided by plate speed." },
-      "aliases": { "zh": ["弹性回跳", "粘滑", "地震是怎么发生的", "断层为什么会突然滑动", "地震的成因"], "en": ["elastic rebound", "stick-slip", "what causes earthquakes", "why do faults slip suddenly", "how do earthquakes happen"] },
+      "aliases": { "zh": ["弹性回跳", "粘滑", "断层为什么会突然滑动"], "en": ["elastic rebound", "stick-slip", "why do faults slip suddenly"] },
       "anchor": "#ch1",
-      "relatedPages": ["plate-tectonics"]
+      "relatedPages": ["plate-tectonics", "materials-science"]
     },
     {
       "id": "moment-magnitude",
@@ -47,7 +47,7 @@
       "desc": { "zh": "S 波比 P 波每晚到 1 秒，距离约多 8 千米；三个台站定出震中。预警抢的是 S 波到达前的几秒，震中附近是盲区。", "en": "Each second of S−P lag is about 8 km; three stations fix the epicentre. Early warning wins the seconds before the S wave, except in a blind zone near the epicentre." },
       "aliases": { "zh": ["地震预警", "震中怎么定", "P 波 S 波", "预警盲区", "地震预警能提前几秒", "三台站定位"], "en": ["earthquake early warning", "how is the epicentre located", "P wave S wave", "blind zone", "how many seconds of warning", "triangulating an earthquake"] },
       "anchor": "#ch4",
-      "relatedPages": ["seismic-waves"]
+      "relatedPages": ["seismic-waves", "inside-a-phone"]
     },
     {
       "id": "burridge-knopoff-ofc",
@@ -63,7 +63,7 @@
       "desc": { "zh": "log₁₀N = a − bM，b 约为 1：震级每大 1 级，次数约少到十分之一。", "en": "log₁₀N = a − bM with b near 1: each unit up, about a tenth as many quakes." },
       "aliases": { "zh": ["b 值", "每年有多少次地震", "全球每年几次 7 级地震", "大地震多久一次", "震级频度关系"], "en": ["b-value", "how many earthquakes per year", "magnitude 7 earthquakes per year", "how often big earthquakes happen", "frequency-magnitude distribution"] },
       "anchor": "#ch6",
-      "relatedPages": []
+      "relatedPages": ["random-walks"]
     },
     {
       "id": "omori-aftershocks",
@@ -71,7 +71,7 @@
       "desc": { "zh": "余震率约按 1/(t + c)^p 下降；一段时间内至少来一次的概率是 1 − e^(−N)。", "en": "Aftershock rate falls as 1/(t + c)^p; the chance of at least one in a window is 1 − e^(−N)." },
       "aliases": { "zh": ["余震", "大森定律", "余震还会有多大", "余震概率", "前震和主震"], "en": ["aftershocks", "Omori law", "will there be a bigger aftershock", "aftershock forecast", "foreshock and mainshock"] },
       "anchor": "#ch7",
-      "relatedPages": []
+      "relatedPages": ["poisson-process"]
     },
     {
       "id": "earthquake-prediction",
@@ -79,7 +79,7 @@
       "desc": { "zh": "长期发生率是稳的，具体日子猜不中：在木块网格上，按“上一次 + 平均间隔”放窗口并不比随手放更准。", "en": "Long-run rates are stable but dates are not: on the block sheet, a window at “last event + mean interval” does no better than one placed at random." },
       "aliases": { "zh": ["地震能预测吗", "地震预报", "地震为什么报不准", "帕克菲尔德", "未来 30 年地震概率", "地震周期"], "en": ["can earthquakes be predicted", "earthquake prediction", "why can't we predict earthquakes", "Parkfield", "30-year earthquake probability", "earthquake cycle"] },
       "anchor": "#ch8",
-      "relatedPages": []
+      "relatedPages": ["bayes-diagnostics", "chaos-threebody"]
     }
   ]
 }

@@ -8,6 +8,15 @@ Start with [WORKFLOW](../WORKFLOW.md), [UI/bilingual policy](../UI-I18N-SPEC.md)
 
 ## Current state
 
+- **Lazy question list (Claude Code, 2026-12-02, TASK-graph-r3 §5.1 E0):** the question titles
+  (`Q`, 15,194 bytes) left `atlas-index.js` for `details/question-list.js`, which app.js requests
+  on first render; the "Questions to start from" panel shows "Loading questions…" until it
+  arrives. `atlas-index.js` 135,788 → 120,505 bytes (gzip 68,690 → 60,958) at 1,056 concepts /
+  1,490 edges / 124 questions, measured in a scratch build; limit unchanged at 160,000.
+  `ATLAS.loadDetails()` still yields the complete `ATLAS.questions`. Test:
+  `node atlas/tests/index-format.cjs`. Contract: [specs/atlas-search-index.md](../specs/atlas-search-index.md)
+  "Lazy question list".
+
 - **Index format v3 (Claude Code, 2026-11-25):** `atlas-index.js` went from 152,887 to
   115,425 bytes (gzip 68,542 → 58,691) at 891 concepts / 1,029 edges / 124 questions, before the
   next economics/investment import. Readers see the same page: the index still expands to the
@@ -200,6 +209,7 @@ node --check atlas/data.js
 node scripts/build-atlas-data.cjs --check
 node tests/concept-search.cjs
 node atlas/tests/registry-import.cjs
+node atlas/tests/index-format.cjs
 node --check atlas/motion-model.js
 node --check atlas/motion-bridge.js
 node atlas/tests/work-core.cjs

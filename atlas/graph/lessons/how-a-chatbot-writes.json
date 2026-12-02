@@ -435,7 +435,190 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "tokens-bpe",
+      "to": "next-token-bigram",
+      "type": "foundation",
+      "label": {
+        "zh": "先切成 token，再数谁跟谁",
+        "en": "Cut into tokens first, then count what follows"
+      },
+      "reason": {
+        "zh": "第 2 章把第 1 章用 BPE 切好的语料逐对记下相邻的 token，每一行除以总数就是“下一个 token”的概率。",
+        "en": "Chapter 2 records every pair of neighbouring tokens in the corpus that Chapter 1 cut with BPE, and dividing each row by its total gives the next-token probabilities."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch2"
+    },
+    {
+      "from": "markov-chains",
+      "to": "next-token-bigram",
+      "type": "connection",
+      "label": {
+        "zh": "二元模型就是 token 上的马尔可夫链",
+        "en": "A bigram model is a Markov chain on tokens"
+      },
+      "reason": {
+        "zh": "第 2 章的计数表只看前一个 token 定下一个的概率，正是以 token 为状态、以这张表为转移矩阵的马尔可夫链，按表抽签写句子就是让链走下去。",
+        "en": "Chapter 2’s count table sets the next token’s probabilities from the previous token alone, which is a Markov chain with tokens as states and the table as its transition matrix; writing by drawing from the table is running the chain."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch2"
+    },
+    {
+      "from": "next-token-bigram",
+      "to": "ngram-sparsity",
+      "type": "foundation",
+      "label": {
+        "zh": "多看几个 token，表就变稀",
+        "en": "Look further back and the table thins out"
+      },
+      "reason": {
+        "zh": "第 3 章把第 2 章只看前一个 token 的计数表推广到看前两三个：句子更通顺，但上下文越长，同样的上下文在语料里重复得越少，表就越稀、越像照抄。",
+        "en": "Chapter 3 extends Chapter 2’s one-token count table to two or three tokens of context: the sentences get smoother, but the longer the context, the less often it repeats in the corpus, so the table goes sparse and the model copies."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch3"
+    },
+    {
+      "from": "ngram-sparsity",
+      "to": "word-vectors",
+      "type": "foundation",
+      "label": {
+        "zh": "让相似的词共享统计",
+        "en": "Letting similar words share statistics"
+      },
+      "reason": {
+        "zh": "第 4 章从计数表的毛病出发：表里“猫”和“狗”的差别跟“猫”和“咖啡”一样大；把词变成一串数，常在相似位置出现的词得到相近的数，没见过的组合也能借到相似词的统计。",
+        "en": "Chapter 4 starts from the count table’s flaw, that “cat” is as far from “dog” as from “coffee”; turning words into lists of numbers gives words used in similar places similar numbers, so unseen combinations can borrow from similar words."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch4"
+    },
+    {
+      "from": "embeddings",
+      "to": "word-vectors",
+      "type": "foundation",
+      "label": {
+        "zh": "词向量那课是这一章的入门",
+        "en": "The word-embeddings lesson introduces this chapter"
+      },
+      "reason": {
+        "zh": "“词向量”一课讲向量和余弦相似度；第 4 章在本页的小语料上用共现表压出每个词的向量，用的是同一个“方向越接近、意思越接近”的读法。",
+        "en": "The word-embeddings lesson covers vectors and cosine similarity; Chapter 4 compresses a co-occurrence table from this page’s small corpus into a vector per word and reads it the same way: the closer the direction, the closer the meaning."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch4"
+    },
+    {
+      "from": "word-vectors",
+      "to": "attention-head",
+      "type": "foundation",
+      "label": {
+        "zh": "注意力混合的是词向量",
+        "en": "Attention mixes token vectors"
+      },
+      "reason": {
+        "zh": "第 5 章的每个 token 由它的向量算出查询、键和值，按打分把前面各 token 的值加权相加，得到当前 token 的新向量；没有第 4 章的向量就无从混合。",
+        "en": "In Chapter 5 each token’s query, key and value are computed from its vector, and the values of earlier tokens are added with the score weights to form the current token’s new vector; without Chapter 4’s vectors there is nothing to mix."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch5"
+    },
+    {
+      "from": "next-token-bigram",
+      "to": "temperature-top-p",
+      "type": "foundation",
+      "label": {
+        "zh": "先有概率表，才能抽签",
+        "en": "Sampling needs a probability table first"
+      },
+      "reason": {
+        "zh": "第 6 章的温度和截断只改变怎样从下一个 token 的概率表里抽签，这张表就是第 2 章计数表那样的“下一个是谁”的分布。",
+        "en": "Chapter 6’s temperature and truncation only change how a token is drawn from the next-token probability table, the kind of distribution Chapter 2’s count table first produced."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch6"
+    },
+    {
+      "from": "llm-sampling",
+      "to": "temperature-top-p",
+      "type": "foundation",
+      "label": {
+        "zh": "逐词采样那课是这一章的入门",
+        "en": "The sampling lesson introduces this chapter"
+      },
+      "reason": {
+        "zh": "“大语言模型的逐词采样”一课讲温度、top-k 与 top-p 怎样改变抽签；第 6 章在本页真模型的概率表上重做这一步，并指出它只改抽法、不改模型知道什么。",
+        "en": "The LLM sampling lesson covers how temperature, top-k and top-p change the draw; Chapter 6 redoes this on the probability table of the page’s real model and stresses that it changes the drawing rule, not what the model knows."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch6"
+    },
+    {
+      "from": "cross-entropy",
+      "to": "training-cross-entropy",
+      "type": "foundation",
+      "label": {
+        "zh": "训练的损失就是交叉熵",
+        "en": "The training loss is cross-entropy"
+      },
+      "reason": {
+        "zh": "第 7 章给正确答案的概率 p 记 −ln p，再对语料里每一步取平均，这就是模型分布相对真实下一个 token 的交叉熵损失。",
+        "en": "Chapter 7 scores the probability p given to the correct answer as −ln p and averages it over every step of the corpus, which is the cross-entropy loss of the model’s distribution against the real next token."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch7"
+    },
+    {
+      "from": "gradient-descent",
+      "to": "training-cross-entropy",
+      "type": "foundation",
+      "label": {
+        "zh": "训练就是对这个损失做梯度下降",
+        "en": "Training is gradient descent on that loss"
+      },
+      "reason": {
+        "zh": "第 7 章算出每个参数往哪边动能让损失变小，全体走一小步再重算，学习率拉太大时每步都冲过头、损失飙升，这正是梯度下降。",
+        "en": "Chapter 7 works out which way each parameter should move to shrink the loss, moves all of them a small step and repeats; with too large a learning rate every step overshoots and the loss soars, which is gradient descent."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch7"
+    },
+    {
+      "from": "backpropagation",
+      "to": "training-cross-entropy",
+      "type": "connection",
+      "label": {
+        "zh": "每个参数的梯度由反向传播算出",
+        "en": "Backpropagation supplies the gradients"
+      },
+      "reason": {
+        "zh": "第 7 章只说“算出每个参数该往哪边动”，并指向本站的反向传播一课；在多层网络里，这些梯度就是由误差从输出层一层层往回传算出来的。",
+        "en": "Chapter 7 says only that each parameter’s direction is worked out and points to the site’s backpropagation lesson; in a layered network those gradients are computed by passing the error back from the output layer by layer."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch7"
+    },
+    {
+      "from": "attention-head",
+      "to": "generation-loop-scale",
+      "type": "foundation",
+      "label": {
+        "zh": "真模型的每一步都要过一叠注意力",
+        "en": "Each step of a real model runs an attention stack"
+      },
+      "reason": {
+        "zh": "第 8 章指出，真聊天模型与本页循环的差别几乎都在“给出概率表”这一步：那张表由很多层第 4 章的向量和第 5 章的注意力叠起来算出，每写一个 token 跑一遍。",
+        "en": "Chapter 8 notes that real chat models differ from the page’s loop almost entirely in the step that gives the probability table, which is computed by many stacked layers of Chapter 4’s vectors and Chapter 5’s attention, once per token written."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch8"
+    },
+    {
+      "from": "temperature-top-p",
+      "to": "generation-loop-scale",
+      "type": "foundation",
+      "label": {
+        "zh": "循环的每一圈都以抽签结束",
+        "en": "Each turn of the loop ends in a draw"
+      },
+      "reason": {
+        "zh": "第 8 章的生成循环是读上下文、给出概率表、按第 6 章的规则抽一个 token、接到末尾，再来一遍；温度可以在循环里直接调。",
+        "en": "Chapter 8’s loop reads the context, gives a probability table, draws one token by Chapter 6’s rule and appends it, then repeats; the temperature can be changed inside the loop."
+      },
+      "source": "../computing/ml/how-a-chatbot-writes/#ch8"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "tokens-bpe": [

@@ -395,6 +395,20 @@
   ],
   "edges": [
     {
+      "from": "veil-of-ignorance",
+      "to": "certainty-equivalent-insurance",
+      "type": "connection",
+      "label": {
+        "zh": "最大最小是风险厌恶的极限",
+        "en": "Maximin is the limit of risk aversion"
+      },
+      "reason": {
+        "zh": "第 1 章用风险厌恶系数解释为什么人愿意买平均亏钱的保险；无知之幕一课里的“最大最小”只看最坏结果，正是风险厌恶推到极端。第 4 章也用第 1 章的逻辑说明，幕后选“一个价人人都保”等于为出生成高风险投保。",
+        "en": "Chapter 1 explains with a risk-aversion coefficient why people buy insurance that loses on average; the veil lesson’s maximin looks only at the worst outcome, risk aversion taken to its limit. Chapter 4 uses Chapter 1’s logic to say that choosing one price for all behind the veil insures against being born high-risk."
+      },
+      "source": "../economics/markets/when-buyers-cant-see-quality/#ch4"
+    },
+    {
       "from": "expected-value",
       "to": "certainty-equivalent-insurance",
       "type": "foundation",

@@ -56,6 +56,20 @@
  ],
  "edges": [
   {
+   "from": "food-web",
+   "to": "predator-prey",
+   "type": "foundation",
+   "label": {
+    "zh": "把食物网的一条边建成模型",
+    "en": "One link of the web, modelled"
+   },
+   "reason": {
+    "zh": "食物网列出谁吃谁；捕食者—猎物模型只取其中一条边，写成两个相互影响的增长方程，看数量怎样因延迟而振荡。",
+    "en": "A food web lists who eats whom; the predator–prey model takes one of its links and writes it as two coupled growth equations to show how delay makes the numbers oscillate."
+   },
+   "source": "../biology/ecology/population-ecology/#step2"
+  },
+  {
    "from": "predator-prey",
    "to": "feedback",
    "type": "connection",

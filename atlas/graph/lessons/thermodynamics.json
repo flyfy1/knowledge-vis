@@ -50,6 +50,20 @@
  ],
  "edges": [
   {
+   "from": "mechanical-energy",
+   "to": "first-law-thermodynamics",
+   "type": "foundation",
+   "label": {
+    "zh": "能量守恒扩展到热",
+    "en": "Energy conservation extended to heat"
+   },
+   "reason": {
+    "zh": "机械能守恒只算动能和势能；热力学第一定律把热量和内能也记进账本：内能的变化等于吸收的热量减去对外做的功，每一焦耳都要对得上。",
+    "en": "Conservation of mechanical energy counts only kinetic and potential energy; the first law of thermodynamics adds heat and internal energy to the ledger: the change in internal energy equals heat absorbed minus work done, and every joule must balance."
+   },
+   "source": "../physics/thermal/thermodynamics/#step1"
+  },
+  {
    "from": "first-law-thermodynamics",
    "to": "carnot-cycle",
    "type": "foundation",

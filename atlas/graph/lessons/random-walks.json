@@ -228,6 +228,20 @@
   ],
   "edges": [
     {
+      "from": "kinetic-theory",
+      "to": "brownian-motion-diffusion",
+      "type": "foundation",
+      "label": {
+        "zh": "布朗运动来自分子撞击",
+        "en": "Brownian motion is molecular bombardment"
+      },
+      "reason": {
+        "zh": "爱因斯坦 1905 年的解释：水分子从各个方向撞击微粒，每次很小但不平衡，微粒于是做随机游走；本章为分子撞击指向气体压强的微观图景一课。",
+        "en": "Einstein’s 1905 explanation: water molecules strike the particle from every side, each blow tiny but never balanced, so it random-walks; the chapter points to the kinetic picture of gas pressure for the molecular impacts."
+      },
+      "source": "../probability/stochastic/random-walks/#ch3"
+    },
+    {
       "from": "binomial-normal",
       "to": "random-walk-sqrt-t",
       "type": "foundation",

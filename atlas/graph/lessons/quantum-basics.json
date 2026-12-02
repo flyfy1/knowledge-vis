@@ -52,6 +52,20 @@
  ],
  "edges": [
   {
+   "from": "photoelectric-effect",
+   "to": "quantum-amplitude",
+   "type": "connection",
+   "label": {
+    "zh": "光一份一份地来：通往量子态的第一步",
+    "en": "Light comes in lumps: the first step to quantum states"
+   },
+   "reason": {
+    "zh": "光电效应说明光以光子为单位被吸收，一次只给出一个离散的结果；量子基础页把这种离散性写成一般规则：状态用振幅描述，测量时按振幅平方的概率随机给出一个结果。",
+    "en": "The photoelectric effect shows light absorbed one photon at a time, each event a single discrete outcome; the quantum-basics page states that discreteness as a general rule: a state is described by amplitudes, and a measurement returns one outcome at random with probability equal to the amplitude squared."
+   },
+   "source": "../physics/modern/quantum-basics/#step1"
+  },
+  {
    "from": "probability-vs-frequency",
    "to": "quantum-amplitude",
    "type": "foundation",

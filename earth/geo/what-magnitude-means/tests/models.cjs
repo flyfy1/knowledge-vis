@@ -237,6 +237,35 @@ for (const k of sayKeys) ok(used.has(k), 'branch exercised: ' + k);
 for (const m of appSrc.matchAll(/'(ch\d\.say[\w.]*)'/g)) ok(Z[m[1]] != null, 'app key exists: ' + m[1]);
 for (const m of appSrc.matchAll(/\bt\('([a-z]\w*\.[\w.]*\w)'/g)) ok(Z[m[1]] != null, 'copy key exists: ' + m[1]);
 
+/* ───── static diagrams, index.html keys, links (round 3 finish, 2026-12-02) ───── */
+{ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(Z[m[1]] != null, 'index.html key exists: ' + m[1]);
+  const dias = [...html.matchAll(/<figure class="dia" id="(\w+)">([\s\S]*?)<\/figure>/g)];
+  ok(dias.length >= 6, `at least six static diagrams (${dias.length})`);
+  for (const [, id, body] of dias) {
+    ok(/<svg viewBox="0 0 320 \d+" role="img" data-i18n-aria="dg\.\w+\.aria"/.test(body), id + ': svg has viewBox 320 wide, role=img and an aria key');
+    ok(/<figcaption data-i18n-html="dg\.\w+\.cap">/.test(body), id + ': has a caption key');
+    const cap = Z[(body.match(/data-i18n-html="(dg\.\w+\.cap)"/) || [])[1]] || '';
+    ok(/^示意/.test(cap), id + ': caption says it is schematic');
+  }
+  // numbers drawn on diagrams come from models.js
+  says('dg.ck.r1', `每 ${r0(T0)} 年一次`);
+  says('dg.ft.mu', `${r0(G.MU / 1e9)} 吉帕`);
+  { const a = Q.sheet.ALPHA; says('dg.of.cap', `α 取 ${r1(a)}`); ok(Math.abs(1.0 * a + 0.85 - 1.05) < 1e-9 && Math.abs(0.9 + a - 1.1) < 1e-9, 'OFC diagram cells add α'); }
+  // ch8 classifier example: sensitivity 1, false-alarm rate 1 %, base rate 1 in 10 000 → PPV ≈ 1 %
+  { const base = 1e-4, fpr = 0.01, ppv = base / (base + fpr * (1 - base)); says('ch8.p4b', `只有约 ${r0(ppv * 100)}%`); says('ch8.p4b', '误报率也只有百分之一'); says('ch8.p4b', '万分之一'); }
+  // G–R as a power law in moment: exponent b / 1.5
+  ok(Math.abs(1 / 1.5 - 2 / 3) < 1e-12, 'moment exponent b/1.5 = 2/3 at b = 1'); says('ch6.p5', 'b 取 1 时约为 ⅔');
+  // every relative link resolves to a page on disk and its #anchor exists there
+  const root = path.join(dir, '..', '..', '..');
+  for (const [k, v] of Object.entries(Z)) for (const m of String(v).matchAll(/href="([^"]+)"/g)) {
+    const [p, anchor] = m[1].split('#'); const f = path.join(dir, p, 'index.html');
+    ok(p.startsWith('../') && fs.existsSync(f), `${k}: link target exists ${m[1]}`);
+    if (anchor && fs.existsSync(f)) ok(new RegExp(`id="${anchor}"`).test(fs.readFileSync(f, 'utf8')), `${k}: anchor #${anchor} exists in ${p}`);
+    ok(path.resolve(dir, p).startsWith(root), `${k}: link stays in the site`);
+  }
+}
+
 /* ───── language hygiene ───── */
 ok(!/[一-鿿]/.test(appSrc), 'no Chinese in app.js');
 ok(!/[一-鿿]/.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')), 'no Chinese in models.js');

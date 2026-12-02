@@ -475,6 +475,76 @@
   ],
   "edges": [
     {
+      "from": "division-remainder",
+      "to": "apportionment-alabama-paradox",
+      "type": "foundation",
+      "label": {
+        "zh": "最大余数法就是带余除法",
+        "en": "Largest remainder is division with remainders"
+      },
+      "reason": {
+        "zh": "最大余数法先让每个州拿到应得席位的整数部分，剩下的席位按小数部分从大到小分；阿拉巴马悖论就出在这些余数的排序会随总席位变化。",
+        "en": "The largest remainder method gives each state the whole-number part of its entitlement and hands the leftover seats to the largest fractional parts; the Alabama paradox comes from those remainders reordering as the total changes."
+      },
+      "source": "../society/civics/same-votes-different-winner/#ch7"
+    },
+    {
+      "from": "voting-rules-disagree",
+      "to": "apportionment-alabama-paradox",
+      "type": "connection",
+      "label": {
+        "zh": "分席位也是一种规则选择",
+        "en": "Seat allocation is another choice of rule"
+      },
+      "reason": {
+        "zh": "第 1 章同一批选票按五种规则选出不同赢家；第 7 章同一张人口表按最大余数法和亨廷顿—希尔法分出不同席位，换规则就换结果。",
+        "en": "In Chapter 1 the same ballots elect different winners under five rules; in Chapter 7 the same population table gives different seats under largest remainder and Huntington–Hill, so changing the rule changes the outcome."
+      },
+      "source": "../society/civics/same-votes-different-winner/#ch7"
+    },
+    {
+      "from": "arrow-impossibility",
+      "to": "apportionment-alabama-paradox",
+      "type": "connection",
+      "label": {
+        "zh": "分席位版的不可能定理",
+        "en": "The apportionment counterpart of Arrow"
+      },
+      "reason": {
+        "zh": "第 6 章的阿罗定理说没有排名规则能同时满足几条合理要求；第 7 章的 Balinski–Young 定理说四个州以上没有分席方法能同时守住配额又避免人口悖论。",
+        "en": "Chapter 6’s Arrow theorem says no ranking rule meets a few reasonable requirements at once; Chapter 7’s Balinski–Young theorem says that with four or more states no apportionment method can both stay within quota and avoid the population paradox."
+      },
+      "source": "../society/civics/same-votes-different-winner/#ch7"
+    },
+    {
+      "from": "voting-rules-disagree",
+      "to": "gerrymandering",
+      "type": "foundation",
+      "label": {
+        "zh": "划区是投票前就定下的计票规则",
+        "en": "Districting is a counting rule set before the votes"
+      },
+      "reason": {
+        "zh": "选票不变，只改选区边界，席位就能从一方移到另一方；划区决定谁和谁一起计票，是第 1 章“规则决定结果”在地图上的版本。",
+        "en": "Keep the votes and change only the district lines, and seats move from one side to the other; districting decides whose votes are counted together, the map version of Chapter 1’s point that the rule decides the result."
+      },
+      "source": "../society/civics/same-votes-different-winner/#ch8"
+    },
+    {
+      "from": "duverger-tendency",
+      "to": "gerrymandering",
+      "type": "connection",
+      "label": {
+        "zh": "两者都发生在单议席选区",
+        "en": "Both live in single-member districts"
+      },
+      "reason": {
+        "zh": "迪韦尔热倾向说单议席、相对多数制会把选民挤向两大党；第 8 章的选区每区只选一人，打包和拆分正是利用了这种赢者通吃。",
+        "en": "Duverger’s tendency says single-member plurality pushes voters toward two parties; Chapter 8’s districts each elect one member, and packing and cracking exploit exactly that winner-take-all count."
+      },
+      "source": "../society/civics/same-votes-different-winner/#ch8"
+    },
+    {
       "from": "voting-rules-disagree",
       "to": "strategic-voting",
       "type": "foundation",

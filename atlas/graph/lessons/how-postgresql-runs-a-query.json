@@ -455,6 +455,90 @@
   ],
   "edges": [
     {
+      "from": "hashing",
+      "to": "pg-hash-join-work-mem",
+      "type": "foundation",
+      "label": {
+        "zh": "哈希连接先建一张哈希表",
+        "en": "A hash join builds a hash table"
+      },
+      "reason": {
+        "zh": "哈希连接用较小的一侧按连接键建哈希表，再用另一侧逐行查表；哈希表超出 work_mem 时，PostgreSQL 按哈希值把桶分批写到临时文件。",
+        "en": "A hash join builds a hash table on the join key from the smaller side, then probes it row by row with the other side; when the table outgrows work_mem, PostgreSQL splits the buckets into batches by hash value and spills them to temporary files."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch8"
+    },
+    {
+      "from": "binary-search",
+      "to": "pg-nbtree-lehman-yao",
+      "type": "foundation",
+      "label": {
+        "zh": "B 树是宽节点的二分查找",
+        "en": "A B-tree is binary search with wide nodes"
+      },
+      "reason": {
+        "zh": "B 树的每一页存一组有序的键，查找时在页内二分定位、再下到子页，就像二分查找每步排除一大半；节点很宽，几层就能覆盖上亿行。",
+        "en": "Each B-tree page holds a sorted run of keys; a search bisects within the page and descends to a child, like binary search discarding most of the range at each step, and because the nodes are wide a few levels cover hundreds of millions of rows."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch7"
+    },
+    {
+      "from": "sorting-algorithms",
+      "to": "pg-hash-join-work-mem",
+      "type": "connection",
+      "label": {
+        "zh": "归并连接和外部排序是哈希之外的另一条路",
+        "en": "Merge join and external sort are the alternative to hashing"
+      },
+      "reason": {
+        "zh": "第 8 章比较三种连接：归并连接要先把两边按键排好序再像拉拉链一样合并；排序节点和哈希节点一样各占一份 work_mem，超出时也要写临时文件做外部排序。",
+        "en": "Chapter 8 compares three joins: a merge join sorts both sides on the key and zips them together; each sort node, like each hash node, gets its own work_mem and spills to temporary files for an external sort when it overflows."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch8"
+    },
+    {
+      "from": "block-device-lba-sectors",
+      "to": "pg-wal-full-page-writes",
+      "type": "foundation",
+      "label": {
+        "zh": "8 KiB 页跨好几个扇区，断电会撕裂",
+        "en": "An 8 KiB page spans several sectors and can tear"
+      },
+      "reason": {
+        "zh": "驱动器只保证 4 KiB 或 512 字节的块原子写入（第 9 章引用驱动器一文），8 KiB 的页写到一半断电，就会一半新一半旧；所以检查点后第一次修改要把整页写进 WAL。",
+        "en": "A drive commits only 4 KiB or 512-byte blocks atomically (Chapter 9 cites the drive essay), so power loss halfway through an 8 KiB page leaves half new and half old bytes; that is why the first change after a checkpoint writes the whole page into the WAL."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch9"
+    },
+    {
+      "from": "page-replacement",
+      "to": "pg-shared-buffers-clock",
+      "type": "connection",
+      "label": {
+        "zh": "时钟扫描是操作系统的换页思路搬到用户态",
+        "en": "Clock sweep is the OS page-replacement idea in user space"
+      },
+      "reason": {
+        "zh": "shared_buffers 不用全局加锁的 LRU 链表，而用时钟扫描：每个缓冲帧有 0–5 的使用计数，指针转一圈逐个减一，减到 0 的就被换出，这正是操作系统页面置换里的时钟算法。",
+        "en": "shared_buffers avoids a globally locked LRU list and uses a clock sweep instead: each frame has a usage count from 0 to 5, the hand decrements it on each pass, and a frame at 0 is evicted, the clock algorithm of OS page replacement."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch6"
+    },
+    {
+      "from": "hdd-seek-rotation-latency",
+      "to": "pg-cost-planner",
+      "type": "connection",
+      "label": {
+        "zh": "random_page_cost 记的是寻道代价",
+        "en": "random_page_cost encodes seek time"
+      },
+      "reason": {
+        "zh": "规划器默认随机读一页的代价是顺序读的 4 倍，这个数来自机械硬盘随机访问要寻道和等盘片转到位；匹配的行一旦散在太多页上，跳着读就比整表顺序扫描更贵。",
+        "en": "The planner by default prices a random page read at 4 times a sequential one, a number that comes from the seek and rotational wait of spinning disks; once matching rows scatter over too many pages, hopping between them costs more than scanning the whole table."
+      },
+      "source": "../computing/software/how-postgresql-runs-a-query/#ch2"
+    },
+    {
       "from": "pg-query-pipeline",
       "to": "pg-cost-planner",
       "type": "foundation",

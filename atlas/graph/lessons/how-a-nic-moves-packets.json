@@ -537,6 +537,76 @@
   ],
   "edges": [
     {
+      "from": "ethernet-frame",
+      "to": "offloads",
+      "type": "foundation",
+      "label": {
+        "zh": "卸载作用在一帧一帧上",
+        "en": "Offloads act on frames"
+      },
+      "reason": {
+        "zh": "第 7 章的 TSO 把一大块按 MSS 切成多帧、给每帧复制头并重算校验和，GRO/LRO 把同一流的多帧合成一块；它们省的是第 2 章那种每帧都要付的开销。",
+        "en": "Chapter 7’s TSO cuts a large block into frames by the MSS, copying the header and recomputing checksums for each, and GRO/LRO merge frames of one flow; what they save is Chapter 2’s per-frame cost."
+      },
+      "source": "../computing/systems/how-a-nic-moves-packets/#ch7"
+    },
+    {
+      "from": "rx-path",
+      "to": "offloads",
+      "type": "foundation",
+      "label": {
+        "zh": "合并发生在收包路上",
+        "en": "Merging happens on the receive path"
+      },
+      "reason": {
+        "zh": "第 3 章讲收到的包怎样按预取的描述符写进内存；第 7 章的 GRO 和 LRO 就在这条路上，把同一流里序号相连的帧合成一个大 skb 再交给 TCP。",
+        "en": "Chapter 3 follows a received packet into memory through prefetched descriptors; Chapter 7’s GRO and LRO sit on that path, merging consecutive frames of one flow into one large skb before TCP sees them."
+      },
+      "source": "../computing/systems/how-a-nic-moves-packets/#ch7"
+    },
+    {
+      "from": "hashing",
+      "to": "rss",
+      "type": "connection",
+      "label": {
+        "zh": "按哈希分队列",
+        "en": "Queues chosen by a hash"
+      },
+      "reason": {
+        "zh": "第 5 章的 RSS 对源、目的地址和端口做托普利茨哈希来选接收队列：同一连接总落在同一队列，不同连接大致均匀散开，大流少时也会像哈希碰撞一样挤在一起。",
+        "en": "Chapter 5’s RSS picks a receive queue with a Toeplitz hash of the addresses and ports: one connection always lands in the same queue, different connections spread roughly evenly, and a few big flows can collide like hash keys."
+      },
+      "source": "../computing/systems/how-a-nic-moves-packets/#ch5"
+    },
+    {
+      "from": "ai-nic",
+      "to": "nic-frontier",
+      "type": "application",
+      "label": {
+        "zh": "训练集群推着网卡往前走",
+        "en": "Training clusters drive the frontier"
+      },
+      "reason": {
+        "zh": "第 13 章的前沿几乎都来自第 12 章的训练集群：每块 GPU 配一块 800G 或 1.6T 的网卡，超以太网联盟的传输规范支持逐包多路径和网卡内重排。",
+        "en": "Most of Chapter 13’s frontier comes from Chapter 12’s training clusters: an 800G or 1.6T card per GPU, and an Ultra Ethernet transport with per-packet multipathing and reordering in the card."
+      },
+      "source": "../computing/systems/how-a-nic-moves-packets/#ch13"
+    },
+    {
+      "from": "rdma-nic",
+      "to": "nic-frontier",
+      "type": "application",
+      "label": {
+        "zh": "RoCE 之后的传输",
+        "en": "The transport after RoCE"
+      },
+      "reason": {
+        "zh": "第 11 章的 RoCE 怕丢包，常配 PFC 做无损以太网；第 13 章的超以太网传输规范则让拥塞控制不依赖无损网络，UEC 还是 RoCE 成为主流仍未定。",
+        "en": "Chapter 11’s RoCE fears packet loss and is usually paired with PFC for lossless Ethernet; Chapter 13’s Ultra Ethernet transport makes congestion control independent of a lossless network, and whether UEC or RoCE wins is still open."
+      },
+      "source": "../computing/systems/how-a-nic-moves-packets/#ch13"
+    },
+    {
       "from": "nic-anatomy",
       "to": "ethernet-frame",
       "type": "foundation",

@@ -305,7 +305,106 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "nvme-protocol-overhead",
+      "to": "nvme-64k-queues",
+      "type": "foundation",
+      "label": {
+        "zh": "协议省下的第二半：队列",
+        "en": "Queues: the second half of the saving"
+      },
+      "reason": {
+        "zh": "第 1 章说介质快了一百倍后，协议和驱动成了瓶颈；第 3 章拆开 AHCI 最深的那一处：全盘只有一个 32 槽的队列，NVMe 换成 64K 个队列、每个 64K 槽。",
+        "en": "Chapter 1 shows that once the medium is a hundred times faster, protocol and driver become the bottleneck; Chapter 3 takes apart AHCI’s deepest one, a single 32-slot queue for the whole drive, which NVMe replaces with 64K queues of 64K slots."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch3"
+    },
+    {
+      "from": "ncq-rotational-scheduling",
+      "to": "nvme-64k-queues",
+      "type": "foundation",
+      "label": {
+        "zh": "一条 32 深的队列对 64K 条",
+        "en": "One 32-deep queue against 64K queues"
+      },
+      "reason": {
+        "zh": "NCQ 让机械盘在一条最多 32 个命令的队列里自己排序，是为一个磁头设计的；第 3 章说几十个核心和几十个闪存晶粒挤进这一条队列就成了锁竞争，NVMe 因此给每个核心一对自己的队列。",
+        "en": "NCQ lets a hard disk reorder up to 32 commands in one queue, a design for one actuator arm; Chapter 3 shows dozens of cores and flash dies squeezed through that one queue becoming lock contention, so NVMe gives each core its own queue pair."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch3"
+    },
+    {
+      "from": "nvme-64k-queues",
+      "to": "nvme-ring-doorbell-dma",
+      "type": "foundation",
+      "label": {
+        "zh": "每个队列是一只环和一个门铃",
+        "en": "Each queue is a ring with a doorbell"
+      },
+      "reason": {
+        "zh": "第 3 章给每个核心一对提交和完成队列；第 4 章讲这对队列怎么实现：都是放在主机内存里的环形缓冲，CPU 写完命令只敲一下门铃，SSD 自己用 DMA 取命令、送数据、回完成。",
+        "en": "Chapter 3 gives each core a submission and completion queue pair; Chapter 4 shows how that pair works: both are ring buffers in host memory, the CPU writes a command and rings a doorbell, and the SSD fetches it, moves the data and posts the completion by DMA."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch4"
+    },
+    {
+      "from": "spinlock-scaling",
+      "to": "nvme-64k-queues",
+      "type": "connection",
+      "label": {
+        "zh": "每核一队，去掉共享锁",
+        "en": "Per-core queues remove the shared lock"
+      },
+      "reason": {
+        "zh": "锁的扩展性那一章说，多核抢一把自旋锁时缓存行来回弹跳，吞吐会不升反降；AHCI 的单队列正是这样塌下去的，NVMe 让每个核心写自己的队列，就没有这把锁了。",
+        "en": "The lock-scaling chapter shows cache lines bouncing between cores when many fight over one spinlock, so throughput falls as cores are added; AHCI’s single queue collapses exactly this way, and NVMe removes the lock by giving each core its own queue."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch3"
+    },
+    {
+      "from": "rss",
+      "to": "nvme-64k-queues",
+      "type": "connection",
+      "label": {
+        "zh": "网卡早就这样分队列",
+        "en": "NICs solved it with per-core queues too"
+      },
+      "reason": {
+        "zh": "网卡的 RSS 用哈希把连接分到多个接收队列、每个核心处理自己的那一条；NVMe 的每核一对队列是存储这边的同一个解法：让核心之间不必抢同一条队列。",
+        "en": "A NIC’s RSS hashes connections onto several receive queues, one per core; NVMe’s per-core queue pairs are the storage side of the same answer: cores no longer contend for one shared queue."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch3"
+    },
+    {
+      "from": "nvme-pcie-lanes-littles-law",
+      "to": "nvme-pcie6-zns-gpudirect",
+      "type": "application",
+      "label": {
+        "zh": "车道算术的下一步",
+        "en": "The next step of the lane arithmetic"
+      },
+      "reason": {
+        "zh": "第 2 章用车道数乘每道速率算出 PCIe 盘的带宽上限；第 8 章前沿的第一件事就是这笔账再翻一倍：PCIe 6.0 用 PAM4 跑到每道 64 GT/s，一块 ×4 盘的上限约 28.5 GB/s。",
+        "en": "Chapter 2 multiplies lanes by per-lane rate to get a PCIe drive’s ceiling; the first item of Chapter 8’s frontier doubles that sum again: PCIe 6.0 runs 64 GT/s per lane with PAM4, putting one ×4 drive near 28.5 GB/s."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch8"
+    },
+    {
+      "from": "ssd-write-amplification-trim",
+      "to": "nvme-pcie6-zns-gpudirect",
+      "type": "application",
+      "label": {
+        "zh": "ZNS 对付写放大",
+        "en": "Zoned namespaces attack write amplification"
+      },
+      "reason": {
+        "zh": "第 6 章说 SSD 按块擦除，随机写要搬数据、产生写放大；第 8 章的 ZNS 把这些物理区直接交给数据库和文件系统顺序写，消掉随机写放大，也省下控制器的 DRAM。",
+        "en": "Chapter 6 shows that SSDs erase whole blocks, so random writes force data moves and write amplification; Chapter 8’s zoned namespaces expose those zones to databases and file systems to write sequentially, removing random write amplification and saving controller DRAM."
+      },
+      "source": "../computing/systems/why-nvme-is-fast/#ch8"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "nvme-pcie-lanes-littles-law": [

@@ -315,6 +315,34 @@
   ],
   "edges": [
     {
+      "from": "step-response",
+      "to": "ocean-lag",
+      "type": "connection",
+      "label": {
+        "zh": "对一个阶跃的滞后响应",
+        "en": "A lagging response to a step"
+      },
+      "reason": {
+        "zh": "第 7 章把上层海洋当成一口锅：强迫一加上，温度按时间常数（热容 ÷ 净反馈）追赶，走完差距的 63%；这是一阶响应，阶跃响应一课讲的是二阶情形，过阻尼时同样单调地慢慢逼近。",
+        "en": "Chapter 7 treats the upper ocean as one pot: after the forcing steps up, temperature catches up with a time constant (heat capacity ÷ net feedback), covering 63% of the gap in one constant; this is first-order, while the step-response lesson treats the second-order case, which also creeps up monotonically when overdamped."
+      },
+      "source": "../earth/climate/why-the-planet-warms/#ch7"
+    },
+    {
+      "from": "feedback",
+      "to": "climate-feedbacks",
+      "type": "connection",
+      "label": {
+        "zh": "增益 1/(1 − f) 就是回路增益",
+        "en": "Gain 1/(1 − f) is loop gain"
+      },
+      "reason": {
+        "zh": "第 5 章用话筒啸叫打比方：水汽、冰雪和云把 1.2 度放大到约 3 度，放大倍数 1/(1 − f)，f 到 1 就失控；这与反馈控制里的回路增益是同一个式子。",
+        "en": "Chapter 5 uses microphone howl as the picture: water vapour, ice and clouds amplify 1.2 degrees to about 3 by 1/(1 − f), running away as f reaches 1; it is the same expression as loop gain in feedback control."
+      },
+      "source": "../earth/climate/why-the-planet-warms/#ch5"
+    },
+    {
       "from": "planetary-energy-balance",
       "to": "greenhouse-one-layer",
       "type": "foundation",

@@ -399,7 +399,204 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "electrochemistry",
+      "to": "cell-voltage-half-reactions",
+      "type": "foundation",
+      "label": {
+        "zh": "原电池就是两个半反应",
+        "en": "A galvanic cell is two half-reactions"
+      },
+      "reason": {
+        "zh": "电化学课里的锌铜原电池在第 1 章被拆成两个半反应：电压是两个半反应标准电极电势之差，锌铜电池只有 1.10 V，每摩尔电子做 106 kJ 的功。",
+        "en": "The zinc–copper cell of the electrochemistry lesson is split in Chapter 1 into two half-reactions: the voltage is the difference of their standard electrode potentials, 1.10 V for zinc–copper, or 106 kJ of work per mole of electrons."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch1"
+    },
+    {
+      "from": "cell-voltage-half-reactions",
+      "to": "specific-capacity-energy-density",
+      "type": "foundation",
+      "label": {
+        "zh": "能量密度 = 电压 × 容量",
+        "en": "Energy density is voltage times capacity"
+      },
+      "reason": {
+        "zh": "第 1 章给出每个电子带的能量等于电压；第 2 章再数每千克材料能放出多少电子（比容量），两者相乘就是电芯的能量密度，所以高电压和轻原子都能提高能量。",
+        "en": "Chapter 1 shows that the energy each electron carries equals the voltage; Chapter 2 counts how many electrons a kilogram of material can release (specific capacity), and the product is the cell’s energy density, so both higher voltage and lighter atoms raise it."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch2"
+    },
+    {
+      "from": "cell-voltage-half-reactions",
+      "to": "open-circuit-voltage-curve",
+      "type": "foundation",
+      "label": {
+        "zh": "电压曲线是电压随充电状态变化",
+        "en": "The voltage curve is cell voltage against state of charge"
+      },
+      "reason": {
+        "zh": "第 1 章的电压是两个半反应在标准状态下的差；第 3 章指出电极里锂的含量一变，电势也跟着变，于是电芯电压成了充电状态的函数，固溶体是斜线，两相反应是平台。",
+        "en": "Chapter 1’s voltage is the gap between two half-reactions under standard conditions; Chapter 3 shows that the electrode potential shifts as the lithium content changes, so cell voltage becomes a function of state of charge: a slope for a solid solution, a plateau for a two-phase reaction."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch3"
+    },
+    {
+      "from": "open-circuit-voltage-curve",
+      "to": "cc-cv-fast-charging",
+      "type": "foundation",
+      "label": {
+        "zh": "端电压碰到上限，恒压阶段开始",
+        "en": "The CV phase starts where the curve meets the limit"
+      },
+      "reason": {
+        "zh": "第 5 章把电芯看成随电量变化的开路电压加上各种过电位；充电器只能盯着 4.2 V 上限，开路电压曲线越往满越高，电流越大越早碰到上限，之后只能转入恒压、电流慢慢减小。",
+        "en": "Chapter 5 treats a cell as an open-circuit voltage that varies with charge plus several overpotentials; the charger can only watch the 4.2 V limit, the open-circuit curve climbs towards full, and a larger current reaches the limit sooner, after which charging switches to constant voltage with a falling current."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch5"
+    },
+    {
+      "from": "solid-state-diffusion-particle",
+      "to": "cc-cv-fast-charging",
+      "type": "foundation",
+      "label": {
+        "zh": "颗粒内部扩散限制了充电电流",
+        "en": "Diffusion inside the particle limits charging current"
+      },
+      "reason": {
+        "zh": "第 5 章用单颗粒模型，在每个颗粒里解第 4 章的扩散方程；充得太快，颗粒表面先满、中心还空，表面电势先碰到上限，所以扩散时间 R²/D 决定了能用多大的电流快充。",
+        "en": "Chapter 5’s single-particle model solves Chapter 4’s diffusion equation inside each particle; charge too fast and the surface fills while the centre is still empty, so the surface potential hits the limit first, and the diffusion time R²/D sets how much current fast charging can use."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch5"
+    },
+    {
+      "from": "brownian-motion-diffusion",
+      "to": "solid-state-diffusion-particle",
+      "type": "foundation",
+      "label": {
+        "zh": "扩散时间 L²/D 来自随机游走",
+        "en": "The L²/D time scale comes from the random walk"
+      },
+      "reason": {
+        "zh": "第 4 章里锂靠浓度差在颗粒中扩散，遵循菲克第二定律，特征时间 τ = R²/D：半径减半，时间降到四分之一；这个平方关系和布朗运动里位移随 √t 增长是同一件事。",
+        "en": "In Chapter 4 lithium diffuses through the particle down a concentration gradient by Fick’s second law, with characteristic time τ = R²/D: halve the radius and the time falls to a quarter; this square law is the same fact as Brownian displacement growing as √t."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch4"
+    },
+    {
+      "from": "battery-internal-resistance",
+      "to": "cc-cv-fast-charging",
+      "type": "connection",
+      "label": {
+        "zh": "IR 压降和发热限制充电电流",
+        "en": "IR drop and heating bound the charging current"
+      },
+      "reason": {
+        "zh": "第 5 章的端电压公式里有一项 I·R：电流越大，欧姆压降越大，端电压越早碰到上限；模型同时给出峰值欧姆发热 I²R，这是快充电流的另一道限制。",
+        "en": "Chapter 5’s terminal-voltage formula has an I·R term: the larger the current, the larger the ohmic drop and the sooner the voltage hits the limit; the model also reports peak ohmic heating I²R, another bound on fast-charging current."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch5"
+    },
+    {
+      "from": "activation-energy",
+      "to": "thermal-runaway",
+      "type": "foundation",
+      "label": {
+        "zh": "放热按阿伦尼乌斯指数增长，散热只是线性",
+        "en": "Arrhenius heat release outruns linear cooling"
+      },
+      "reason": {
+        "zh": "第 6 章里电池内部每个副反应的速率都服从阿伦尼乌斯定律，升温 10 度速率可翻倍；放热随温度指数增长，散热只随温差线性增长，在反应物耗尽前放热追上散热就是热失控。",
+        "en": "In Chapter 6 every side reaction in the cell follows the Arrhenius law, so 10 degrees can double its rate; heat release grows exponentially with temperature while cooling grows linearly with the temperature difference, and runaway is heat release overtaking cooling before the reactants run out."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch6"
+    },
+    {
+      "from": "feedback",
+      "to": "thermal-runaway",
+      "type": "connection",
+      "label": {
+        "zh": "热让反应更快，反应放出更多热：正反馈",
+        "en": "Heat speeds the reaction that makes the heat"
+      },
+      "reason": {
+        "zh": "第 6 章描述的是一个正反馈回路：反应放热使温度升高，温度升高又让反应更快、放热更多；散热是唯一的负反馈，散热跟不上时温度就停不下来。",
+        "en": "Chapter 6 describes a positive feedback loop: reaction heat raises the temperature, and the higher temperature speeds the reaction and releases more heat; cooling is the only negative feedback, and when it cannot keep up the temperature cannot stop climbing."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch6"
+    },
+    {
+      "from": "combustion-triangle",
+      "to": "thermal-runaway",
+      "type": "connection",
+      "label": {
+        "zh": "电芯自带燃料、热和氧气",
+        "en": "A cell supplies its own fuel, heat and oxygen"
+      },
+      "reason": {
+        "zh": "燃烧三要素在热失控里全由电芯自己提供：电解液是燃料，副反应放热提供温度，层状氧化物正极在高温下释放氧气助燃；磷酸铁锂的磷氧键把氧锁得很牢，所以热失控更温和。",
+        "en": "In thermal runaway the cell supplies all three legs of the fire triangle itself: the electrolyte is the fuel, side reactions supply the heat, and a layered-oxide cathode releases oxygen at high temperature; LFP’s phosphorus–oxygen bond holds its oxygen tightly, so its runaway is milder."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch6"
+    },
+    {
+      "from": "activation-energy",
+      "to": "battery-ageing-sei",
+      "type": "connection",
+      "label": {
+        "zh": "日历老化随温度按阿伦尼乌斯加快",
+        "en": "Calendar ageing speeds up with temperature, Arrhenius-style"
+      },
+      "reason": {
+        "zh": "第 7 章使用的老化模型里，日历老化系数含有 e^(−6976/T) 这样的阿伦尼乌斯因子，所以温度是影响寿命最大的旋钮：同样用法在 35 °C 下十年后只剩 45%。",
+        "en": "The ageing model used in Chapter 7 has an Arrhenius factor, e^(−6976/T), in its calendar-ageing coefficient, so temperature is the biggest knob on life: the same use at 35 °C leaves only 45% after ten years."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch7"
+    },
+    {
+      "from": "solid-state-diffusion-particle",
+      "to": "battery-ageing-sei",
+      "type": "connection",
+      "label": {
+        "zh": "扩散控制的增长按 √t 进行",
+        "en": "Diffusion-limited growth goes as √t"
+      },
+      "reason": {
+        "zh": "第 4 章锂在颗粒里扩散，距离的平方与时间成正比；第 7 章的 SEI 膜也是扩散控制：溶剂分子要穿过膜才能反应，dL/dt ∝ 1/L，于是膜厚和容量损失都随 √t 增长。",
+        "en": "In Chapter 4 lithium diffuses through the particle with distance squared proportional to time; Chapter 7’s SEI film is also diffusion-limited, since solvent must cross the film to react, so dL/dt ∝ 1/L and both film thickness and capacity loss grow as √t."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch7"
+    },
+    {
+      "from": "cc-cv-fast-charging",
+      "to": "battery-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "快充是衡量新电池的一根轴",
+        "en": "Fast charging is one axis new cells are judged on"
+      },
+      "reason": {
+        "zh": "第 9 章要求比较电池时先问五个数，充电倍率是其中之一；它指出“几分钟充到 80%”的说法多来自厂商，第 5 章的恒流恒压模型和扩散极限正是检验这些说法的工具。",
+        "en": "Chapter 9 asks for five numbers when comparing batteries, and charging rate is one; it notes that “80% in a few minutes” claims come mostly from manufacturers, and Chapter 5’s CC-CV model and diffusion limit are the tools for checking them."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch9"
+    },
+    {
+      "from": "specific-capacity-energy-density",
+      "to": "battery-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "固态、硅负极和钠电池都按能量密度比较",
+        "en": "Solid-state, silicon and sodium cells are compared by energy density"
+      },
+      "reason": {
+        "zh": "第 9 章把量产电芯 250–270 Wh/kg、企业公布的 381 和 450 Wh/kg、实验室 700 Wh/kg 放在一起，并用第 2 章的模型说明只换锂金属负极约到 363 Wh/kg，再高就得同时改正极。",
+        "en": "Chapter 9 sets mass-produced cells at 250–270 Wh/kg beside company figures of 381 and 450 Wh/kg and a 700 Wh/kg lab cell, and uses Chapter 2’s model to show that a lithium-metal anode alone reaches about 363 Wh/kg, and going higher means changing the cathode too."
+      },
+      "source": "../chemistry/reactions/why-batteries-hold-so-little/#ch9"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "cell-voltage-half-reactions": [

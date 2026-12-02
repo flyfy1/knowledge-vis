@@ -412,6 +412,76 @@
   ],
   "edges": [
     {
+      "from": "ddr5-ecc",
+      "to": "flash-endurance-ecc-tbw",
+      "type": "connection",
+      "label": {
+        "zh": "用多存的位换原始错误率",
+        "en": "Spare bits traded for raw error rate"
+      },
+      "reason": {
+        "zh": "内存的片上 ECC 和闪存的 BCH、LDPC 纠错是同一笔交易：每块数据多存一些校验位，介质本身的原始错误率就可以更高，闪存能撑多少次擦写就由纠错能力决定。",
+        "en": "Memory’s on-die ECC and flash’s BCH or LDPC codes make the same trade: store some check bits with every block and the medium can tolerate a higher raw error rate; in flash, the correction strength sets how many erase cycles a cell survives."
+      },
+      "source": "../computing/systems/what-a-drive-is-made-of/#ch5"
+    },
+    {
+      "from": "quantum-tunneling",
+      "to": "nand-cell-levels-slc-qlc",
+      "type": "connection",
+      "label": {
+        "zh": "电子靠隧穿进出",
+        "en": "Electrons get in by tunnelling"
+      },
+      "reason": {
+        "zh": "闪存单元写入时用高电压让电子隧穿过绝缘层、困在里面，困住的电子多少决定阈值电压；每次擦写都损伤这层绝缘，读裕量随之变窄。",
+        "en": "A flash cell is written by a high voltage that pushes electrons through the insulating layer by tunnelling, where they stay trapped and set the threshold voltage; each program and erase damages that layer and narrows the read margin."
+      },
+      "source": "../computing/systems/what-a-drive-is-made-of/#ch4"
+    },
+    {
+      "from": "hamming-code",
+      "to": "flash-endurance-ecc-tbw",
+      "type": "foundation",
+      "label": {
+        "zh": "闪存离不开纠错码",
+        "en": "Flash is usable only behind ECC"
+      },
+      "reason": {
+        "zh": "第 5 章说闪存靠纠错码才能用：每块数据带校验位，读出时找出并改正最多 t 个错位，并明说这和手机无线接收里的纠错是同一类技术，汉明码就是那一章的入门例子。",
+        "en": "Chapter 5 says flash is usable only behind error correction: each block carries check bits that find and fix up to t wrong bits, the same kind of technique as error correction in a phone’s radio, which the Hamming code chapter introduces."
+      },
+      "source": "../computing/systems/what-a-drive-is-made-of/#ch5"
+    },
+    {
+      "from": "smr-shingled-recording-hamr",
+      "to": "storage-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "HAMR 出货是机械盘这一半",
+        "en": "HAMR shipping is the disk half"
+      },
+      "reason": {
+        "zh": "第 3 章讲叠瓦式和热辅助记录怎样提高磁道密度；第 9 章前沿里机械盘这一半正是它们：希捷 44 TB HAMR 已批量出货，西数的 40 TB UltraSMR 也开始出货。",
+        "en": "Chapter 3 explains how shingled and heat-assisted recording raise track density; the disk half of Chapter 9’s frontier is exactly these: Seagate’s 44 TB HAMR drive ships in volume and Western Digital’s 40 TB UltraSMR has begun shipping."
+      },
+      "source": "../computing/systems/what-a-drive-is-made-of/#ch9"
+    },
+    {
+      "from": "nand-cell-levels-slc-qlc",
+      "to": "storage-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "层数和每格位数是闪存这一半",
+        "en": "Layers and bits per cell are the flash half"
+      },
+      "reason": {
+        "zh": "第 4 章说每格多存一位就要把电压窗口多切一倍、读裕量更窄；第 9 章前沿里闪存这一半就是层数加到 321、400 层以上，QLC 出了 245 TB 的盘，PLC 还没有商用产品。",
+        "en": "Chapter 4 shows that each extra bit per cell doubles the levels in the voltage window and narrows the read margin; the flash half of Chapter 9’s frontier is layer counts past 321 and 400, 245 TB QLC drives, and no shipping PLC product yet."
+      },
+      "source": "../computing/systems/what-a-drive-is-made-of/#ch9"
+    },
+    {
       "from": "hdd-seek-rotation-latency",
       "to": "block-device-lba-sectors",
       "type": "connection",

@@ -490,6 +490,48 @@
   ],
   "edges": [
     {
+      "from": "hamming-code",
+      "to": "replication-vs-erasure-coding",
+      "type": "connection",
+      "label": {
+        "zh": "纠删码也是多发校验",
+        "en": "Erasure codes also send extra checks"
+      },
+      "reason": {
+        "zh": "汉明码多发几个校验位，能找出并改正翻转的位；纠删码给 k 块数据算 m 块校验，丢了哪几块是已知的，任意 m 块都能从剩下的算回来。两者都是用冗余换可靠。",
+        "en": "A Hamming code adds check bits to find and fix flipped bits; an erasure code computes m parity blocks for k data blocks, and because the lost blocks are known, any m of them can be recomputed from the rest. Both buy reliability with redundancy."
+      },
+      "source": "../computing/systems/storage-over-a-network/#ch9"
+    },
+    {
+      "from": "nvme-over-fabrics",
+      "to": "network-storage-frontier",
+      "type": "application",
+      "label": {
+        "zh": "NVMe-oF 进了主流系统",
+        "en": "NVMe-oF reaches the mainstream systems"
+      },
+      "reason": {
+        "zh": "第 7 章讲 NVMe-oF 的胶囊和 TCP、RDMA 两种传输；第 10 章记录它的进展：NVMe 2.4 更新了这两份传输规范，Linux 自 5.0 起内置 NVMe/TCP，Windows Server 预览版也加了发起端。",
+        "en": "Chapter 7 explains NVMe-oF capsules over TCP and RDMA; Chapter 10 records its progress: NVMe 2.4 updated both transport specifications, Linux has had NVMe/TCP since 5.0, and a Windows Server preview added an initiator."
+      },
+      "source": "../computing/systems/storage-over-a-network/#ch10"
+    },
+    {
+      "from": "rdma-roce-lossless",
+      "to": "network-storage-frontier",
+      "type": "application",
+      "label": {
+        "zh": "不再依赖无损网络的传输",
+        "en": "A transport that no longer needs a lossless network"
+      },
+      "reason": {
+        "zh": "第 6 章讲 RoCE v2 要靠无损以太网；第 10 章的前沿里，超以太网联盟 1.0 规范走的是第 6 章提到的另一条路：传输层自己处理丢包，不依赖无损网络。",
+        "en": "Chapter 6 shows RoCE v2 relying on lossless Ethernet; in Chapter 10’s frontier, the Ultra Ethernet 1.0 specification takes the other route from Chapter 6, a transport that handles loss itself instead of depending on a lossless network."
+      },
+      "source": "../computing/systems/storage-over-a-network/#ch10"
+    },
+    {
       "from": "block-file-object-storage",
       "to": "nas-file-protocols",
       "type": "foundation",

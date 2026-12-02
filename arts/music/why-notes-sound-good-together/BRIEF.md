@@ -74,6 +74,87 @@ Checked: `node tests/models.cjs` (11,700 checks: every prose number recomputed, 
 
 Not checked: how the synthesised sounds actually sound on real speakers (headless runs only; no human listening test); the English copy (not written); the beat rates on a real piano (stated on the page as model values); the full text of Plomp & Levelt 1965 and of McDermott 2016 (abstracts only).
 
-## 2026-12-02: no request for the missing English copy
+## Round 3 finish (2026-12-02)
 
-The page used to load `<script src="copy.en.js" onerror="void 0">` although `copy.en.js` does not exist yet, so every visit logged a 404 (site audit 2026-12-02). The tag is now a comment in `index.html`; the EN toggle still falls back to Chinese, as `tests/browser.cjs` expects. Put the tag back when the translation is added.
+- Built-By: Claude Code (claude-opus-5-5), round 3 finisher, ruling TASK-graph-r3.md §3.B9. zh only; English is left to the translator. No `page.json` was written, and the page stays in the old format.
+
+### What changed
+
+- **Format.** The page is still old-format (`index.html` + `copy.zh.js`). `scripts/convert-essay.cjs` only runs on a page that is live in `pages.config.js` and has a `copy.en.js`. Convert after translation and registration. All links are bare `<a href="../../../…">text</a>`, which the converter's resolver turns into `[[refs]]`.
+- **Narration bug fixed (ch7).** At N = 24 the sentence said "还不如 12 等分（−1.96）", but 24-EDO's best fifth is exactly 12-EDO's.
+  - Added `ch7.say.tie`, chosen in `models.js` `say.ch7` when the best-fifth error equals the previous record's.
+  - N = 24 is the only such case in 5–60. The test now also asserts that every `norecord` N is strictly worse than its previous record.
+- **Narration bug fixed (ch4).** `ch4.say.between` said that moving toward the nearest dip lowers roughness. At N = 6, 926 cents, the nearest dip by cents is the shallow 967 one, which sits higher than the cursor (x = 0.975).
+  - Added `ch4.say.slope`. `say.ch4` now takes the curve value.
+  - The test walks N 1–10 × every cent and asserts that "between" is above its dip, and that "slope" has a deeper dip on the other side.
+- **Wording fix.** `ch4.say.indip` no longer says "许多泛音正好重合": most dips have only one coinciding pair among the first N partials.
+- **Other branches checked by sweep.** The ch5 stretched ratio is at least 6.36 over the whole slider. The ch2 partial numbering and the ch8 per-key claims were recomputed in `rederive.py` and are correct: "比平均律还糟" appears only on keys whose third is +41.06, and Pythagorean "off" keys are exactly 81:64. The ch1 and ch3 branches were read in code only.
+- **Seven static diagrams** (inline SVG before each lab, text in `dg1`–`dg7` keys in `copy.zh.js`):
+  - ch1: string modes 1–4 with their nodes.
+  - ch2: the 3:2 combs.
+  - ch3: beats as two waves and their sum.
+  - ch4: pairs of partials, with coinciding, rough and far pairs.
+  - ch5: harmonic, stretched ×2.1 and free–free bar partials.
+  - ch6: twelve fifths on the octave circle, with the 23.46-cent gap drawn to scale.
+  - ch8: ET against just intonation, zoomed for M3, m3 and P5.
+  - Diagram numbers are pinned in tests. Note letters (C, G…) and digits are literal SVG text, not copy keys, because they are the same in both languages.
+- **Must-links added** (all live; the test checks each one):
+  - `music-theory#step0` (ch2) and `music-theory#step2` (ch8, harmonic function).
+  - `sound-vibration#step2`, `sound-waves#step1` (ch1).
+  - `frequency-response#step5` (the `resonance` concept; ch1 limit) and `vowel-space#step1` (ch1 limit).
+  - `interference#step1` (ch3) and `wavelets#step2` (ch3 critical band).
+  - `fractions#step1` (ch6), `exponents-logarithms#step2` and `number-combinatorics#step1` (ch7: the continued fraction is the Euclidean algorithm).
+  - `signal-detection#step3` (ch8, discrimination threshold, qualitative only) and `sampling#step3` (hero sound note).
+  - Already linked: standing-wave, fourier #step5 (spectrum) and #step2 (superposition).
+- **Frontier fact added (ch5.p3).** Marjieh, Harrison, Lee, Deligiannaki, Jacoby, *Nat Commun* 2024, doi:10.1038/s41467-024-45812-z (US and Korean listeners, about 235k judgments).
+  - Changing timbre reshapes preferred intervals, even towards inharmonic ones.
+  - With bonang timbre, the preferred intervals correspond to slendro.
+  - The page labels the timbre effect as demonstrated, and the origin of gamelan scales as inference. The source is in the footer.
+- **Tests.** `tests/models.cjs` passes 32,877 checks. New checks: the tie, the ch4 slope/between semantics, the diagram numbers and geometry, every `data-i18n` key in index.html exists, the must-links, and no dead relative links. Every anchored must-link target was grepped for its `id="stepN"`, and all exist.
+
+### Fact check (2026-12-02)
+
+- **Sethares constants** re-opened on sethares.engr.wisc.edu/comprog.html: Dstar 0.24, S1 0.0207, S2 18.96, C1 5, C2 −5, A1 −3.51, A2 −5.75. The pair weight is `min` of the amplitudes, and Fmin is the lower frequency. These match `models.js`.
+- **McPherson 2020** full text (PMC7270137): both groups fuse the octave most, then the fifth and fourth; the third is less fused; fusion does not predict pleasantness. This matches ch9.c2.
+- **Zhu Zaiyu 1584 and Stevin c. 1605**: consistent across secondary sources (Wikipedia, a search summary of Britannica and other references). Britannica itself returned 403. Still secondary-sourced; the prose already says priority is disputed.
+- **Model numbers** re-derived independently in `.agent/graph-r3/b9-music/rederive.py`. All prose numbers agree: Sethares peaks, dips at N = 1/2/6/8/9/10, 0.60 → 1.11, 1284 cents and ×36.6, bar ratios, comma, step sizes, CF terms, records, EDO errors, ET/just/Pythagorean triads and beat rates.
+- **Still unverified:**
+  - Full texts of Plomp & Levelt 1965 and McDermott 2016. Attempted on 2026-12-02 and blocked: the only open Plomp & Levelt PDF (math.miami.edu course page) redirects away, and no open copy of McDermott 2016 was found. Abstracts only.
+  - The Marjieh paper's body: nature.com and its PDF redirect to a login, and the PMC and MPG mirrors returned a browser check or 403. The claims come from the abstract (Cambridge music faculty page) and the Cambridge news release of 27 Feb 2024; volume and article number are not stated.
+  - 管子·地员, slendro and maqam rest on Wikipedia.
+  - No listening test.
+
+### Concepts (9, as ruled) and aliases
+
+`harmonics-and-timbre` #ch1, `simple-ratios-shared-harmonics` #ch2, `beats-and-roughness` #ch3, `dissonance-curve` #ch4, `timbre-moves-consonance` #ch5, `pythagorean-tuning-comma` #ch6, `why-twelve-notes` #ch7, `equal-temperament` #ch8, `consonance-culture` #ch9. Ch10 (ending) owns none.
+
+Alias changes in REGISTRY.json:
+- **Dropped:** "fundamental frequency", which stays with `standing-wave`; 协和音程, which stays with `musical-intervals`; and its en mirror "consonant intervals".
+- **Kept:**
+  - On `dissonance-curve`: 为什么有些音放在一起好听, "why do some notes sound good together" and "consonance".
+  - On `equal-temperament`: 十二平均律.
+- **The registrar must remove from `musical-intervals` (shared file):** 为什么有些音放在一起好听, "why do some notes sound good together", "consonance", 十二平均律, and probably the en mirror "twelve-tone equal temperament". The ruling names only the zh term for that last one; decide.
+- **Near-duplicates left, flagged for the registrar:**
+  - 为什么八度听起来像同一个音 / "why do octaves sound the same" (ch2) against `musical-intervals`' 为什么高八度听起来像同一个音 / "why does an octave sound like the same note".
+  - 连分数 / "continued fraction" lands here; no live concept owns it (quantum's Shor concept only mentions it in desc).
+
+`relatedPages` updated to match the new links: sound-vibration, frequency-response, vowel-space, wavelets, fractions, number-combinatorics and signal-detection were added.
+
+### Edges (as ruled, for the registrar)
+
+`standing-wave>+harmonics-and-timbre:foundation`, `fourier>+harmonics-and-timbre:foundation`, `+harmonics-and-timbre>+simple-ratios-shared-harmonics:foundation`, `musical-intervals>+simple-ratios-shared-harmonics:foundation`, `interference>+beats-and-roughness:foundation`, `+beats-and-roughness>+dissonance-curve:foundation`, `+simple-ratios-shared-harmonics>+dissonance-curve:connection`, `+dissonance-curve>+timbre-moves-consonance:foundation`, `fractions>+pythagorean-tuning-comma:foundation`, `+pythagorean-tuning-comma>+why-twelve-notes:foundation`, `euclidean-algorithm>+why-twelve-notes:connection`, `+why-twelve-notes>+equal-temperament:foundation`, `exp-log>+equal-temperament:foundation`, `+equal-temperament>harmonic-function:connection`, `+dissonance-curve>+consonance-culture:connection`.
+
+### For the registrar
+
+- Plain-text mentions of unregistered drafts: none.
+- The `arts` category, the `music` subtopic, an `arts/index.html` redirect and the atlas region (TASK §5.3) are needed before import.
+- `tests/browser.cjs` was not re-run. Only a file:// smoke load was done (`.agent/graph-r3/b9-music/smoke.cjs`): no errors except the expected missing `copy.en.js`. Labels in all 7 diagrams are non-empty, inside the SVG, non-overlapping and at least 11 px at 1280 and 320. The translator should re-run browser.cjs after `copy.en.js` exists.
+- Ready for translation.
+
+## Status 2026-12-02 (reviewer)
+
+- Verified-By: Claude Code (claude-opus-5-5), independent reviewer. Scope: models, sources, en against zh, English terminology, one en smoke load.
+- **Models re-derived** in my own script (`.agent/graph-r3/rev-b9-music/rd.py`): Sethares peaks 25.8 Hz / 99 c at 440, 19.5 Hz / 283 c at 110, 34.1 Hz / 66 c at 880; dips for N = 1, 2 (688), 6 (6/5…2/1, plus 967.45 c, 1.38 c from 7/4), 9 (9/8); fifth ±12 c ratio 1.85 (0.60 → 1.11); stretched 2.1 dip 1284.47 c, ratio 36.6; bar 2.757 / 5.404 / 8.933; comma 23.46; three-gap steps; CF convergents and records 1, 2, 3, 5, 7, 12, 29, 41, 53; EDO errors for 12/19/31/53; triad beats 10.4 / 5.2 / 0.89 / 0.44. All agree.
+- **Sources checked:** Marjieh 2024 (Europe PMC record and abstract: Nat Commun 15:1482, 235k judgements, US and South Korea, inharmonic preferences, slendro; bonang from the Cambridge release); McDermott 2016 (Europe PMC abstract: equal pleasantness for consonant, dissonant and vocal harmonies; Western-like discrimination and response to roughness; town residents weaker than US); Zhu Zaiyu 1584, 律学新说 (Wikipedia); slendro five roughly equal notes, tuning varies per gamelan (Wikipedia); Sethares constants and Plomp–Levelt citation match the footer.
+- **Fixes:** the footer now reads Nat Commun 2024;15:1482 (zh and en). In en: ch1 overtones/partials terminology; ch2.p3 phrasing; ch5.limit "piano plates" changed to "metallophone bars" (琴片); ch6.limit restores the dropped 三分损益 reference; ch8.say.pyth.near now says "back (downward)" for 往回; four SVG labels shortened because they overflowed or overlapped (dg1.node, dg2.up/lo, dg3.sum, dg4.near).
+- **Smoke (en, http, 320 and 1280):** 0 console errors, 68 SVG labels inside, no overlaps, no horizontal scroll, and the only CJK text is the 中 toggle. `tests/browser.cjs` was not run.

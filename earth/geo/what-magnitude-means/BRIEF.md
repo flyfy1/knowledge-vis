@@ -72,3 +72,55 @@ Not checked:
 - Real Parkfield, ShakeAlert and Northridge numbers were taken from the pages listed, not re-derived.
 - English copy does not exist yet; English layout untested.
 - Whether OFC at α = 0.2 is truly critical (the prose flags the debate).
+
+## Round 3 finish (2026-12-02)
+
+Finisher: Claude Code (claude-opus-5-5), per `.agent/graph-r3/FINISHER.md` and TASK-graph-r3.md §3.B8. Still old format (index.html + copy.zh.js, zh only). **Not converted**: `scripts/convert-essay.cjs` needs a live page and a `copy.en.js`; site-template.md §10 converts old-pattern drafts after registration. Scratch, re-derivation and smoke script: `.agent/graph-r3/fin-b8/`.
+
+### What changed
+- **Fact corrections.**
+  - ch4.p4 + ch9.c1 + footer: ShakeAlert. Fact sheet 2014-3083 (2014 edition per PDF metadata; Berkeley mirror rallen.berkeley.edu, text extracted; pubs.usgs.gov returned 403) says "seconds to minutes" and "users in Pasadena received about 6 seconds of warning" for La Habra M5.1; Berkeley 5 s for South Napa M6.0. The old "alert within 4 s of rupture" and "几秒到几十秒" attributed to USGS were not in that source and are gone. ch9.c1 now says "通常几秒到几十秒" (the page's own model: 9–53 s) and "minutes only far away".
+  - ch8.p2: Parkfield. USGS pages bakunLindh85.html ("1988.0 ± 5.2", 95 %, "before 1993") and scibasis.php ("between 1985 and 1993"; method "endorsed by NEPEC in 1984"). The page said "USGS 在 1984 年预测"; now: NEPEC endorsed the method 1984, two USGS scientists published it in Science 1985. Page numbers of the Science paper not verified, so not cited.
+  - ch7.limit: the "later studies found lower productivity" line now names Hardebeck et al. (SRL 90:262–270, online 2018, issue 2019; abstract via USGS pubs page). USGS OAF background page (fetched 2026-12-02): California uses Hardebeck et al., elsewhere Page et al. 2016.
+  - ch8.p4: the chaos link sentence says only "rules deterministic, the present state is unmeasurable" (no sensitivity claim, which was not tested on the sheet). ch8.p5: the correlated-loss sentence names no specific instrument.
+  - The source table above (2026-11-11) still lists "La Habra alert within ~4 s" and "1984 forecast for 1988 ± 5 yr": both superseded by these rows.
+- **Must-links** (relative `<a href>`, since old-format copy has no `[[...]]`): plate-tectonics#step1 and materials-science#step1 (stress-strain) in ch1.p2; sound-waves#step1 in ch3.p1 and ch4.p1; inside-a-phone#gps (GPS pseudorange) in ch4.p2; random-walks#ch5 (fat tails) and numbers-lie#c8 (mean vs median) in new ch6.p5 (G–R as a power law in moment, exponent b/1.5); poisson-process#step2 in ch7.p2; what-the-yield-curve-says#ch11 (default clustering, analogy only) in ch8.p3; chaos-threebody#step3 in ch8.p4; new ch8.p4b (prediction as a classifier with base rate 1/10 000 and 1 % false alarms → PPV ≈ 1 %) links numbers-lie#c6, bayes-diagnostics#step3, why-recessions-happen#ch8; risk-pooling#step1 in ch8.p5 (correlated losses). Existing: exponents-logarithms#step2 (exp-log), seismic-waves#step1.
+  - `work-energy` is not a live concept or page; not linked (ch1.p2 says 弹性势能 in plain text). Registrar: link it if such a node appears; `mechanical-energy` is the nearest live page.
+- **Static diagrams** (7, inline SVG in index.html, viewBox 320 wide, strings `dg.*` in copy.zh.js, every caption starts 示意): ch1 elastic rebound (fence, 3 stages), ch2 fault plane L × W × D and M₀ = μLWD, ch3 epicentre/hypocentre/R = √(r²+h²) with soft basin, ch4 seismogram S−P + P/S particle motion, ch4 warning time sequence, ch5 OFC rule (slip, +α, cascade), ch8 regular vs clustered timelines. Numbers drawn (67 yr, 32 GPa, α 0.2, OFC cells) are pinned in tests/models.cjs.
+- **REGISTRY.json**: dropped 地震是怎么发生的 / what causes earthquakes and the near-synonyms 地震的成因 / how do earthquakes happen (stay with `plate-tectonics`); relatedPages filled. No other alias collides with live concepts (mechanical check 2026-12-02).
+- **tests/models.cjs**: + every data-i18n key in index.html exists, ≥ 6 diagrams with role/aria/caption, diagram numbers, PPV example, every href resolves to a page on disk and its anchor exists.
+
+### Models
+Re-derived independently in python (`fin-b8/rederive.py`): Mw 6.99, E 1.92 × 10¹⁵ J ≈ 31 Hiroshima, M6 ≈ 1, M9 0.32 % of 620 EJ, 2 m → 7.07; T 66.7 yr, ratio 5.26 × 10⁸; 7.99 km per s of S−P; alert 6.44 s, blind 19.2 km, 8.7 / 23.5 / 53.2 s; R–J 0.206, 0.604, 0.818, 0.042; OFC block 4.60, grid 7.61. All match the page. OFC rule read in models.js (α × dropped stress to four neighbours, open edges). Narration branches read in app.js: ch8 hit rate uses the current window width (longRun keyed on W). No bugs found.
+
+### Checks
+- `node earth/geo/what-magnitude-means/tests/models.cjs` → `models.cjs: 1311 passed, 0 failed`.
+- `node tests/google-analytics.cjs` passes.
+- Smoke (`NODE_PATH=… node .agent/graph-r3/fin-b8/smoke.cjs`, own server, 1280 and 320): no console errors (copy.en.js 404 excluded), 7 diagrams, labels non-empty, inside the SVG, no overlaps, ≥ 11 px at 320. Screenshots of each diagram looked at. tests/browser.cjs was not rerun (light acceptance).
+
+### Still unverified
+- USGS 2000–2021 annual-count table: the usgs.gov Lists page returned 405 to WebFetch and web.archive.org is blocked for the fetcher this round; numbers stand on the 2026-11-11 copy.
+- Northridge / Nisqually depths, 32 GPa caption, MMI wording, Hiroshima 15 kt, 620 EJ: from the 2026-11-11 checks, not reopened.
+- Reid 1906 fence/road offsets (dg.rb.cap) is textbook history, not reopened from a primary source.
+
+### Final concept list (8, per §3.B8)
+`+stick-slip-elastic-rebound` #ch1, `+moment-magnitude` #ch2, `+intensity-attenuation` #ch3, `+sp-location-early-warning` #ch4, `+burridge-knopoff-ofc` #ch5, `+gutenberg-richter` #ch6, `+omori-aftershocks` #ch7, `+earthquake-prediction` #ch8.
+
+### Edges (as ruled)
+`plate-tectonics>+stick-slip-elastic-rebound:foundation`, `stress-strain>+stick-slip-elastic-rebound:foundation`, `+stick-slip-elastic-rebound>+moment-magnitude:foundation`, `exp-log>+moment-magnitude:foundation`, `+moment-magnitude>+intensity-attenuation:foundation`, `seismic-waves>+sp-location-early-warning:foundation`, `+stick-slip-elastic-rebound>+burridge-knopoff-ofc:foundation`, `+burridge-knopoff-ofc>+gutenberg-richter:foundation`, `fat-tails-levy-stable>+gutenberg-richter:connection`, `+gutenberg-richter>+omori-aftershocks:foundation`, `poisson-process>+omori-aftershocks:connection`, `+omori-aftershocks>+earthquake-prediction:foundation`, `base-rate-neglect>+earthquake-prediction:foundation`.
+
+### Plain-text mentions of drafts
+None: the page names no unregistered draft. At conversion, the `<a href>` links above become `[[slug#anchor|text]]` refs.
+
+### Next
+Haiku translation (`copy.en.js`, incl. the 56 `dg.*` keys; English labels must stay within the 320-unit viewBox, so keep them short and rerun the smoke script), independent review, registration, then template conversion.
+
+## Status 2026-12-02 (reviewer)
+
+Verified-By: Claude Code (claude-opus-5-5). Scope: model re-derivation, 7 source spot checks, en vs zh key by key (384 keys), English SVG labels, tests/browser.cjs. Scratch: `.agent/graph-r3/rev-b8/`.
+
+- **Models re-derived** (own node + python): Mw 6.99, E 1.92e15 J ≈ 30.7 Hiroshima, M6 ≈ 1.0, M9 0.32 % of 620 EJ, 2 m → 7.07, M9 fault 8.99; ×31.6 per step, 10^4.5 ≈ 32 000; T 66.7 yr, ratio 5.26e8, v 15 → 13.3 yr; 7.99 km per s S−P; alert 6.44 s, blind 19.2 km, 200 km → 53.2 s; MMI 7.80 / 5.65 / 7.07 / 8.22 / 6.82, site +1.04 / +2.09; G–R bin means 1613 / 137 / 13.8 / 1.23, b 1.048; R–J 0.604, 0.818, 0.042, table cell 0.206; PPV 0.99 %. OFC diagram arithmetic (α 0.2 × 1.0) checks. All match the page.
+- **Sources checked**: (1) USGS annual counts, via ComCat count API per year/bin for 2000, 2004, 2007, 2010, 2011, 2015, 2017, 2021: M7 and M8+ identical to the table; M5/M6 within live-catalogue drift (largest gap 2011 M5: 2494 live vs 2276 in the frozen USGS table). (2) ShakeAlert FS 2014-3083 PDF (pubs.usgs.gov, now version 1.2, Feb 2017): "seconds to minutes", Berkeley 5 s for South Napa, Drop/Cover/Hold On, stoves confirmed; v1.2 says La Habra "alerts within 4 seconds of the beginning" and no longer has Pasadena 6 s, so the footer (zh + en) now names both editions. (3) USGS learn/parkfield/scibasis.php: NEPEC endorsed 1984, Bakun & Lindh 1985 "between 1985 and 1993", 95 %. (4) Bakun & Lindh 1985 text on USGS: events 1857, 1881, 1901, 1922, 1934, 1966, mean 21.9 yr. (5) USGS OAF background page + pubs 70201775: Hardebeck et al. SRL 90:262–270, lower productivity, California uses it, Page et al. 2016 elsewhere. (6) IASP91 (ObsPy tvel): 5.80 / 3.36 km/s to 20 km. (7) ComCat depths: Northridge 18.2 km, Nisqually 51.8 km (consistent with the page's ranges). Not reopened: Hiroshima 15 kt, 620 EJ, 32 GPa, R–J 0.206 table cell (usgs.gov pages return 403/405 to scripts).
+- **en fixes** (zh meaning kept): ch3.p2 "ground-motion prediction equations" → "intensity prediction equations" (ch3.p4 distinguishes the two); ch4.p1 "the distance is about 8 km" → "the source is about 8 km farther away"; ch6.read.nmodel "real number" → "actual count"; ch6.p5 tautology "heavy tails, just like heavy-tailed distributions" fixed; ch8.p1 grammar (Neither … nor); ch8.p3 "any 30-year window" → "the 30 years after a randomly chosen moment" (matches 从任意一刻起); ch8.p5 "more distant pools" → "more diversified pools"; dg.rb.t3 restores 错开 ("offset"); dg.of.t2 shortened ("2. Reset, each +α") because it overflowed the SVG. 万/亿 conversions (5.3 亿 → 530 million, 1.5 万吨 → 15 kilotons, 3.2 万 → 32,000, 万分之一, 两万) all correct. No CJK in en copy; placeholders and hrefs identical across languages.
+- **Checks**: `models.cjs: 1311 passed, 0 failed`; `browser.cjs: 94 passed, 0 failed` (own server on 18987, closed by the script); en diagram labels at 1280 and 320: 7 diagrams, 0 console errors, no overflow/overlap/small text after the fix.
+- `work-energy` still unlinked (no live page); registrar note above stands.

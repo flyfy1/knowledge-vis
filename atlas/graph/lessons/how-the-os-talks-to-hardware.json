@@ -564,6 +564,34 @@
   ],
   "edges": [
     {
+      "from": "epoll-io-uring",
+      "to": "os-hardware-frontier",
+      "type": "application",
+      "label": {
+        "zh": "io_uring 的安全代价",
+        "en": "The security cost of io_uring"
+      },
+      "reason": {
+        "zh": "第 11 章讲 io_uring 让一次系统调用办几百件事；第 13 章的前沿先讲它的代价：它是谷歌内核漏洞悬赏里被利用最多的部分，ChromeOS、安卓和谷歌生产服务器因此关掉或挡住了它。",
+        "en": "Chapter 11 shows io_uring doing hundreds of operations per system call; Chapter 13 opens with its cost: it was the kernel component most often exploited in Google’s bug bounty, so ChromeOS, Android and Google’s servers disable or block it."
+      },
+      "source": "../computing/systems/how-the-os-talks-to-hardware/#ch13"
+    },
+    {
+      "from": "kernel-bypass",
+      "to": "os-hardware-frontier",
+      "type": "application",
+      "label": {
+        "zh": "设备逻辑搬到用户态",
+        "en": "Device logic moves to user space"
+      },
+      "reason": {
+        "zh": "第 12 章的绕开内核把设备队列直接交给用户程序；第 13 章记录这条路的新进展：ublk 让块设备逻辑在用户态实现，io_uring 零拷贝接收让数据直接落进用户内存，内核只负责发钥匙。",
+        "en": "Chapter 12’s kernel bypass hands device queues straight to a user program; Chapter 13 records where that path has gone: ublk runs block-device logic in user space and io_uring zero-copy receive lands data directly in user memory, with the kernel only handing out the keys."
+      },
+      "source": "../computing/systems/how-the-os-talks-to-hardware/#ch13"
+    },
+    {
       "from": "privilege-levels",
       "to": "system-call",
       "type": "foundation",
