@@ -1,0 +1,136 @@
+{
+  "slug": "how-small-choices-become-big-patterns",
+  "path": "society/networks/how-small-choices-become-big-patterns/",
+  "category": "society",
+  "subtopic": "networks",
+  "stage": "senior",
+  "title": {
+    "zh": "每个人只动一小步，为什么结果这么极端",
+    "en": "How Small Choices Become Big Patterns"
+  },
+  "desc": {
+    "zh": "没有人想要隔离、踩踏或一夜爆红，它们为什么还是发生？这篇从“每个人只看身边几个人”讲起：谢林隔离模型、格兰诺维特的阈值与雪崩、六度分隔的小世界、富者愈富长出的枢纽、你的朋友为什么比你朋友多、东西在网络上怎么传，八个可以动手的模型，最后是在几千万人身上做的社交网络实验。",
+    "en": "Nobody wants segregation, a stampede or an overnight hit, so why do they happen anyway? Starting from people who only look at the few people around them: Schelling's segregation model, Granovetter's thresholds and avalanches, the small world of six degrees, hubs grown by the rich getting richer, why your friends have more friends than you, and how things spread on a network, with eight hands-on models, ending with social-network experiments run on tens of millions of people."
+  },
+  "tags": [
+    { "zh": "社会网络", "en": "Social Networks" },
+    { "zh": "集体行为", "en": "Collective Behaviour" },
+    { "zh": "传播与扩散", "en": "Contagion & Diffusion" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "schelling-segregation",
+      "anchor": "#ch1",
+      "title": { "zh": "谢林隔离模型：温和偏好推出强烈格局", "en": "Schelling's segregation model: mild preferences, strong patterns" },
+      "desc": { "zh": "每人只要求三成邻居同类，各自搬家以后同类邻居的平均占比仍从一半涨到七成多；从结果反推动机容易推错。", "en": "If each person only wants three in ten neighbours to be like them, moving one by one still lifts the average share of like neighbours from half to about three quarters; results are a poor guide to motives." },
+      "aliases": {
+        "zh": ["谢林隔离模型", "谢林模型", "居住隔离为什么会出现", "为什么同一类人会住在一起", "涌现", "微观动机与宏观行为", "隔离模型"],
+        "en": ["Schelling segregation model", "Schelling model", "emergence", "residential segregation model", "micromotives and macrobehavior", "why do neighbourhoods segregate"]
+      },
+      "relatedPages": ["externalities", "same-votes-different-winner", "game-theory"]
+    },
+    {
+      "id": "threshold-cascade",
+      "anchor": "#ch2",
+      "title": { "zh": "阈值模型：多少人先动我才跟", "en": "Threshold models: how many must go first" },
+      "desc": { "zh": "每人有一个“至少几人先动我才动”的阈值；结果由阈值的排列决定，改一个人就可能让雪崩停在第一步，平均阈值不变时结果也会突然跳变。", "en": "Each person joins once enough others have; the outcome depends on how thresholds line up, so changing one person can stop an avalanche, and the result can jump with the average unchanged." },
+      "aliases": {
+        "zh": ["阈值模型", "格兰诺维特阈值模型", "集体行为的阈值", "为什么群体会突然失控", "信息级联 网络"],
+        "en": ["threshold model", "Granovetter threshold model", "threshold models of collective behavior", "why do crowds suddenly riot", "cascade of adoption"]
+      },
+      "relatedPages": ["why-markets-go-mad", "why-a-few-firms-win", "why-banks-run", "logistic-growth", "prisoners-dilemma"]
+    },
+    {
+      "id": "small-world-network",
+      "anchor": "#ch3",
+      "title": { "zh": "小世界网络与六度分隔", "en": "Small-world networks and six degrees" },
+      "desc": { "zh": "成团的人际网里加入极少的远方关系，平均距离大降、聚类几乎不变（瓦茨—斯特罗加茨）；弱关系常常就是这样的捷径。", "en": "A few long-range ties in a clustered network cut the average distance sharply while clustering barely moves (Watts–Strogatz); weak ties are often such shortcuts." },
+      "aliases": {
+        "zh": ["小世界网络", "六度分隔", "六度空间", "小世界现象", "米尔格拉姆小世界实验", "弱关系的力量", "聚类系数", "瓦茨斯特罗加茨模型"],
+        "en": ["small-world network", "six degrees of separation", "small world phenomenon", "Milgram small-world experiment", "strength of weak ties", "clustering coefficient", "Watts-Strogatz model"]
+      },
+      "relatedPages": ["shortest-path", "graph-algorithms"]
+    },
+    {
+      "id": "preferential-attachment-hubs",
+      "anchor": "#ch4",
+      "title": { "zh": "优先连接与枢纽：无标度网络", "en": "Preferential attachment and hubs: scale-free networks" },
+      "desc": { "zh": "新节点更愿意连已经连得多的节点，网络就长出少数枢纽和按 k⁻³ 下降的重尾；真实网络多是重尾，严格幂律却少见（布罗伊多—克劳塞特 2019）。", "en": "When newcomers favour well-connected nodes, a few hubs and a k⁻³ heavy tail grow; real networks are mostly heavy-tailed, but strict power laws are rare (Broido and Clauset 2019)." },
+      "aliases": {
+        "zh": ["无标度网络", "优先连接", "富者愈富", "马太效应", "巴拉巴西阿尔伯特模型", "度分布", "网络枢纽"],
+        "en": ["scale-free network", "preferential attachment", "rich get richer", "Matthew effect", "Barabasi-Albert model", "degree distribution", "network hubs"]
+      },
+      "relatedPages": ["numbers-lie", "random-walks", "pagerank", "markov-chains"]
+    },
+    {
+      "id": "friendship-paradox",
+      "anchor": "#ch5",
+      "title": { "zh": "友谊悖论：你的朋友比你朋友多", "en": "The friendship paradox: your friends have more friends" },
+      "desc": { "zh": "沿友谊抽到的人平均有 ⟨k²⟩/⟨k⟩ 个朋友，多于平均数；朋友数越不均差距越大，可用来做疫情哨兵和“打朋友”的疫苗策略。", "en": "A person reached along a friendship has ⟨k²⟩/⟨k⟩ friends on average, more than the mean; the more unequal the degrees the bigger the gap, which powers outbreak sensors and acquaintance immunisation." },
+      "aliases": {
+        "zh": ["友谊悖论", "为什么朋友的朋友比我多", "朋友悖论", "熟人免疫", "社交网络哨兵"],
+        "en": ["friendship paradox", "why do my friends have more friends than me", "acquaintance immunization", "social network sensors"]
+      },
+      "relatedPages": ["numbers-lie", "body-in-balance"]
+    },
+    {
+      "id": "network-contagion-threshold",
+      "anchor": "#ch6",
+      "title": { "zh": "网络上的传播：门槛、枢纽和复杂传染", "en": "Spreading on networks: thresholds, hubs and complex contagion" },
+      "desc": { "zh": "网络上爆发的门槛是 T > ⟨k⟩/(⟨k²⟩−⟨k⟩)，有枢纽时更低，“打朋友”更省疫苗；要多个朋友确认的复杂传染需要成团的网络，远方捷径帮不上。", "en": "An outbreak on a network needs T > ⟨k⟩/(⟨k²⟩−⟨k⟩), lower when there are hubs, and vaccinating friends saves doses; complex contagions that need several friends spread through clustered ties, not long shortcuts." },
+      "aliases": {
+        "zh": ["网络传播", "复杂传染", "简单传染", "渗流", "网络上的流行病阈值", "为什么有的东西传不开", "社会传染"],
+        "en": ["network contagion", "complex contagion", "simple contagion", "percolation", "epidemic threshold on networks", "social contagion", "spreading on networks"]
+      },
+      "relatedPages": ["public-health", "how-vaccines-work", "body-in-balance", "how-a-crisis-spreads"]
+    },
+    {
+      "id": "collective-behaviour-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "前沿：真实社交网络上的大规模实验", "en": "Frontier: large-scale experiments on real social networks" },
+      "desc": { "zh": "平行世界的音乐市场显示社会影响让成功更不平等也更难预测；6,100 万人投票实验、LinkedIn 弱关系实验、Meta 2020 大选研究和 2025 年信息流重排实验，测到的影响往往比故事小。", "en": "A parallel-worlds music market shows social influence makes success more unequal and less predictable; the 61-million-person voting test, the LinkedIn weak-ties test, the Meta 2020 election studies and a 2025 feed-reranking test find effects often smaller than the stories." },
+      "aliases": {
+        "zh": ["音乐实验室实验", "一夜爆红能预测吗", "社交媒体会加剧极化吗", "信息流算法实验", "社交网络实验"],
+        "en": ["MusicLab experiment", "can virality be predicted", "does social media cause polarization", "feed algorithm experiments", "social network experiments"]
+      },
+      "relatedPages": ["same-votes-different-winner", "numbers-lie"]
+    }
+  ],
+  "proposedEdges": [
+    "graph-algorithms>small-world-network:foundation",
+    "shortest-path>small-world-network:foundation",
+    "probability>network-contagion-threshold:foundation",
+    "externalities>schelling-segregation:connection",
+    "game-theory>schelling-segregation:connection",
+    "schelling-segregation>gerrymandering:connection",
+    "schelling-segregation>threshold-cascade:connection",
+    "threshold-cascade>network-contagion-threshold:foundation",
+    "information-cascade-herding>threshold-cascade:connection",
+    "network-effects-critical-mass>threshold-cascade:connection",
+    "threshold-cascade>lock-in-switching-costs:connection",
+    "threshold-cascade>bank-run-diamond-dybvig:connection",
+    "threshold-cascade>duverger-tendency:connection",
+    "logistic-growth>threshold-cascade:connection",
+    "prisoners-dilemma>threshold-cascade:connection",
+    "reflexivity-price-feedback>threshold-cascade:connection",
+    "small-world-network>preferential-attachment-hubs:foundation",
+    "small-world-network>network-contagion-threshold:foundation",
+    "preferential-attachment-hubs>friendship-paradox:foundation",
+    "mean-vs-median-long-tail>preferential-attachment-hubs:connection",
+    "fat-tails-levy-stable>preferential-attachment-hubs:connection",
+    "preferential-attachment-hubs>pagerank:connection",
+    "survivorship-bias>friendship-paradox:connection",
+    "friendship-paradox>network-contagion-threshold:foundation",
+    "friendship-paradox>herd-immunity-threshold:connection",
+    "epidemic-r0>network-contagion-threshold:foundation",
+    "network-contagion-threshold>vaccination-coverage-needed:connection",
+    "network-contagion-threshold>contagion-financial-network:connection",
+    "network-contagion-threshold>common-holdings-contagion:connection",
+    "network-contagion-threshold>collective-behaviour-frontier:application",
+    "small-world-network>collective-behaviour-frontier:application",
+    "threshold-cascade>collective-behaviour-frontier:application",
+    "collective-behaviour-frontier>median-voter:connection",
+    "survivorship-bias>collective-behaviour-frontier:connection"
+  ]
+}

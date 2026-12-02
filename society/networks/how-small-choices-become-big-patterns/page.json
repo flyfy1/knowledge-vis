@@ -1,0 +1,36 @@
+{
+  "slug": "how-small-choices-become-big-patterns",
+  "kind": "essay",
+  "tags": [
+    { "zh": "社会网络", "en": "Social Networks" },
+    { "zh": "集体行为", "en": "Collective Behaviour" },
+    { "zh": "传播与扩散", "en": "Contagion & Diffusion" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "society",
+  "subtopic": "networks",
+  "stage": "senior",
+  "path": "society/networks/how-small-choices-become-big-patterns/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["mix", "run", "done", "stuck"],
+    "ch2.say": ["full", "one", "small", "big"],
+    "ch3.say": ["ring", "small", "random"],
+    "ch4.say": ["pa", "mix", "uni"],
+    "ch5.say": ["none", "some"],
+    "ch6.say": ["below", "between", "above", "hubsafe"],
+    "ch6.x.say": ["spread", "stall"],
+    "ch7.say": ["low", "mid", "high"]
+  }
+}

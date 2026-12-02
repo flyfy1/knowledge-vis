@@ -1,0 +1,216 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-small-choices-become-big-patterns",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "same-votes-different-winner",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "game-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-banks-run",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "same-votes-different-winner",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-markets-go-mad",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "shortest-path",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "graph-algorithms",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "pagerank",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "public-health",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-vaccines-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.c3",
+   "to": "same-votes-different-winner",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.q3",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "externalities",
+  "same-votes-different-winner",
+  "game-theory",
+  "why-markets-go-mad",
+  "why-a-few-firms-win",
+  "why-banks-run",
+  "logistic-growth",
+  "prisoners-dilemma",
+  "shortest-path",
+  "graph-algorithms",
+  "numbers-lie",
+  "random-walks",
+  "pagerank",
+  "markov-chains",
+  "body-in-balance",
+  "public-health",
+  "how-vaccines-work",
+  "how-a-crisis-spreads"
+ ],
+ "bindings": [
+  "ch1.start",
+  "ch1.rounds",
+  "ch1.like",
+  "ch1.lo",
+  "ch1.hi",
+  "ch1.l25",
+  "ch1.l50",
+  "ch2.full",
+  "ch2.one",
+  "ch2.crit",
+  "ch2.s12",
+  "ch2.s123",
+  "ch3.L0",
+  "ch3.C0",
+  "ch3.l01",
+  "ch3.c01",
+  "ch3.l10",
+  "ch3.c10",
+  "ch3.six",
+  "ch4.mean",
+  "ch4.maxPA",
+  "ch4.topPA",
+  "ch4.maxU",
+  "ch4.topU",
+  "ch4.medPA",
+  "ch4.atMin",
+  "ch5.mean",
+  "ch5.edge",
+  "ch5.local",
+  "ch5.fewer",
+  "ch5.edgeU",
+  "ch5.fewerU",
+  "ch6.tcER",
+  "ch6.tcBA",
+  "ch6.maxBA",
+  "ch6.maxER",
+  "ch6.er20",
+  "ch6.ba20",
+  "ch6.er40",
+  "ch6.ba40",
+  "ch6.vERr",
+  "ch6.vERf",
+  "ch6.vBAr",
+  "ch6.vBAf",
+  "ch6.sR0",
+  "ch6.sR10",
+  "ch6.cR0",
+  "ch6.c30",
+  "ch6.c100",
+  "ch7.win0",
+  "ch7.g0",
+  "ch7.u0",
+  "ch7.g9",
+  "ch7.u9",
+  "ch7.win9",
+  "ch7.b9lo",
+  "ch7.b9hi"
+ ]
+}
