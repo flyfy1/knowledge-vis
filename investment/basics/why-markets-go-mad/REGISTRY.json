@@ -1,0 +1,136 @@
+{
+  "slug": "why-markets-go-mad",
+  "path": "investment/basics/why-markets-go-mad/",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "title": {
+    "zh": "价格可以离谱多久",
+    "en": "How Long Can a Price Stay Wrong?"
+  },
+  "desc": {
+    "zh": "如果很多聪明人都看得出价格不对，它为什么还能不对好几年？从“价格 = 价值 + 差距”出发，经过理性的人也会买的泡沫、套利者为什么会先被清出场、做空与逼空、信息瀑布式的羊群、前景理论与损失厌恶、处置效应与过度交易、实验室里人人知道价值却照样出现的泡沫、价格反过来改变基本面，再按证据强弱排一遍历史上的泡沫，走到 2026 年的研究前沿。八个可以拖动的模型，九张示意图；只讲机制和证据，不判断任何资产是不是泡沫，不是投资建议。",
+    "en": "If many smart people can see a price is wrong, why can it stay wrong for years? Starting from price = value + gap, through bubbles that rational people buy, why arbitrageurs get forced out first, short selling and squeezes, herding as an information cascade, prospect theory and loss aversion, the disposition effect and overtrading, laboratory bubbles where everyone knows the value, and prices that change the fundamentals, to historical bubbles sorted by the strength of the evidence and the research frontier in 2026. Eight models you can drag, nine diagrams; mechanisms and evidence only, no verdict on whether any asset is a bubble, not investment advice."
+  },
+  "tags": [
+    { "zh": "泡沫", "en": "Bubbles" },
+    { "zh": "行为金融", "en": "Behavioural Finance" },
+    { "zh": "前景理论", "en": "Prospect Theory" },
+    { "zh": "做空", "en": "Short Selling" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "bubbles-limits-to-arbitrage",
+      "anchor": "#ch2",
+      "title": { "zh": "泡沫与转售期权", "en": "Bubbles and the resale option" },
+      "desc": {
+        "zh": "看法不一又不能做空时，价格包含“转卖给更乐观的人”的期权，比任何一方自己愿意买来一直拿着的价格都高。",
+        "en": "With disagreement and no short sales, the price includes the option to resell to someone more optimistic, and sits above what any group would pay to hold the asset for good."
+      },
+      "aliases": {
+        "zh": ["泡沫", "股市泡沫", "股市泡沫是怎么形成的", "泡沫是怎么形成的", "资产泡沫", "理性泡沫", "再售期权", "转售期权"],
+        "en": ["bubble", "stock market bubble", "how do bubbles form", "asset bubble", "rational bubble", "resale option", "Harrison Kreps"]
+      },
+      "relatedPages": ["what-a-stock-is-worth"]
+    },
+    {
+      "id": "limits-to-arbitrage",
+      "anchor": "#ch3",
+      "title": { "zh": "套利的极限", "en": "The limits to arbitrage" },
+      "desc": {
+        "zh": "纠正价格的人用的是会被收回的钱：差距收敛前先扩大时，他们会被追保、被赎回，在最该加仓的时候被迫平仓。",
+        "en": "Those who correct prices use money that can be withdrawn: if the gap widens before it closes, margin calls and redemptions force them out just when they should be adding."
+      },
+      "aliases": {
+        "zh": ["套利的极限", "套利限制", "为什么价格错了没人纠正"],
+        "en": ["limits to arbitrage", "limits of arbitrage"]
+      },
+      "relatedPages": ["random-walks", "how-a-crisis-spreads"]
+    },
+    {
+      "id": "short-selling-squeeze",
+      "anchor": "#ch4",
+      "title": { "zh": "做空与逼空", "en": "Short selling and the short squeeze" },
+      "desc": {
+        "zh": "做空最多赚 100%、亏损没有上限；空头比例高时，被迫买回会把价格推得更高，形成一个反馈回路。",
+        "en": "A short seller can make at most 100% and lose without limit; with high short interest, forced buy-backs push the price higher in a feedback loop."
+      },
+      "aliases": {
+        "zh": ["做空", "卖空", "做空是什么", "做空为什么危险", "逼空", "轧空", "逼空是什么", "空头比例", "游戏驿站逼空", "大众汽车逼空"],
+        "en": ["short selling", "what is short selling", "why is shorting risky", "short squeeze", "what is a short squeeze", "short interest", "GameStop short squeeze", "Volkswagen short squeeze"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet", "how-a-crisis-spreads"]
+    },
+    {
+      "id": "information-cascade-herding",
+      "anchor": "#ch5",
+      "title": { "zh": "信息瀑布与羊群效应", "en": "Information cascades and herding" },
+      "desc": {
+        "zh": "看得见前人选择的人，在前两人选了同一边后会理性地忽略自己的信息；一整串人可能一起走错，也可能因一条新消息一起掉头。",
+        "en": "People who see earlier choices rationally ignore their own information once two have chosen the same side; a whole sequence can go wrong together, and turn together on one piece of news."
+      },
+      "aliases": {
+        "zh": ["羊群效应", "信息瀑布", "信息级联", "什么是羊群效应", "为什么大家都跟风", "跟风买股票", "为什么散户追涨杀跌"],
+        "en": ["herd behaviour", "herd behavior", "what is herding", "information cascade", "informational cascade", "why do investors follow the crowd"]
+      },
+      "relatedPages": ["bayes-updating", "same-votes-different-winner"]
+    },
+    {
+      "id": "prospect-theory-loss-aversion",
+      "anchor": "#ch6",
+      "title": { "zh": "前景理论与损失厌恶", "en": "Prospect theory and loss aversion" },
+      "desc": {
+        "zh": "人按相对参照点的得失做决定；亏的痛大约是同样大小的赚的两倍，小概率被高估。",
+        "en": "People decide by gains and losses against a reference point; a loss hurts about twice as much as an equal gain pleases, and small probabilities are overweighted."
+      },
+      "aliases": {
+        "zh": ["前景理论", "展望理论", "损失厌恶", "什么是损失厌恶", "损失厌恶系数", "参照点", "概率权重", "卡尼曼", "四重模式"],
+        "en": ["prospect theory", "loss aversion", "what is loss aversion", "loss aversion coefficient", "reference point", "probability weighting", "Kahneman Tversky", "fourfold pattern"]
+      },
+      "relatedPages": ["expected-value", "numbers-lie"]
+    },
+    {
+      "id": "disposition-effect-overtrading",
+      "anchor": "#ch7",
+      "title": { "zh": "处置效应与过度交易", "en": "The disposition effect and overtrading" },
+      "desc": {
+        "zh": "散户更愿意卖掉赚钱的股票、留着亏钱的；交易最多的家庭，扣掉成本后回报最低。",
+        "en": "Retail investors sell winners more readily than losers; the households that trade most earn the least after costs."
+      },
+      "aliases": {
+        "zh": ["处置效应", "什么是处置效应", "为什么赚了就卖亏了就拿", "舍不得割肉", "不肯止损", "过度交易", "交易越多亏越多", "过度自信"],
+        "en": ["disposition effect", "why do investors sell winners and hold losers", "overtrading", "trading is hazardous to your wealth", "overconfidence in trading"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "fees-compounding"]
+    },
+    {
+      "id": "reflexivity-price-feedback",
+      "anchor": "#ch9",
+      "title": { "zh": "反身性：价格反过来改变价值", "en": "Reflexivity: prices that change the fundamentals" },
+      "desc": {
+        "zh": "股价高的公司能按高价增发、融资和收购，股价低的公司被迫低价融资；价格的错误会部分地把自己变成真的。",
+        "en": "A firm with a high share price can issue, borrow and buy cheaply, while one with a low price may be forced to sell shares at that low price; a mispricing can partly make itself true."
+      },
+      "aliases": {
+        "zh": ["反身性", "索罗斯反身性", "什么是反身性"],
+        "en": ["reflexivity", "Soros reflexivity", "what is reflexivity"]
+      },
+      "relatedPages": ["how-a-crisis-spreads"]
+    },
+    {
+      "id": "behavioural-finance-frontier-2026",
+      "anchor": "#ch11",
+      "title": { "zh": "2026 年的行为金融前沿", "en": "Behavioural finance in 2026" },
+      "desc": {
+        "zh": "损失厌恶的元分析和反驳、游戏驿站事件的官方复盘、人工智能交易者会不会吹泡沫；已确立、已演示和争论分开。",
+        "en": "Meta-analyses of loss aversion and their critics, the official review of GameStop, whether AI traders blow bubbles; established results, model readings and disputes kept apart."
+      },
+      "aliases": {
+        "zh": ["行为金融", "行为金融学", "损失厌恶可以复现吗", "AI交易会产生泡沫吗"],
+        "en": ["behavioural finance", "behavioral finance", "does loss aversion replicate", "can AI traders create bubbles"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    }
+  ]
+}
