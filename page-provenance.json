@@ -3006,7 +3006,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-inside-a-phone-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：GPS 与钟差、电池内阻、三原色与子像素、加速度计、电容触摸、散粒噪声、纠错码与基站切换",
@@ -3486,7 +3486,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-power-reaches-the-cpu-20261115",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：从插座到晶粒的供电链、动态功耗与 V/f 曲线、电源与 80 PLUS、多相稳压、负载线与去耦、几百安怎么进到晶粒、调频调压与冲刺再睡、C-state、功率墙与温度墙、数据中心供电、供电前沿",
@@ -3500,7 +3500,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-nic-moves-packets-20261115",
       "kind": "original",
-      "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
       "scope": {
         "zh": "整篇长文从零编写：网卡里有什么、以太网帧与线速预算、收包路径与描述符预取、每个包的 PCIe 开销、RSS 与托普利茨哈希、RFS 与 aRFS、校验和、TSO 与 GRO 卸载、DDIO、发包与 BQL、XDP 与 AF_XDP、网卡里的 RDMA、训练集群里的 ECMP 与包喷洒、网卡前沿",
@@ -3677,7 +3677,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-quantum-computers-do-20261118",
       "kind": "original",
-      "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：一个量子比特、干涉、纠缠与 CHSH、n 个比特的状态空间、最小的量子算法、格罗弗搜索、周期与肖尔算法、哪些问题会变快、噪声、纠错与表面码、截至 2026 年的前沿、读量子新闻的五个问题",
@@ -3908,7 +3908,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
@@ -4163,7 +4163,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-is-priced-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：每一秒都要平衡；优先顺序：机组按边际成本排队；最后一台定价，所有人都按这个价拿钱；需求几乎不动，小缺口就是大价格；风和太阳：零边际成本把中午压塌；负电价：谁愿意倒贴钱发电；储能：低买高卖，再把自己的价差压平；缺失的钱：谁为一年只开五十小时的电站买单；电线：位置、阻塞与节点电价；度电成本：为什么 LCOE 不是一座电站的价值；前沿在哪（2026 年 12 月）；听到“电价要涨”或“电价要跌”时问的五件事",
@@ -4178,7 +4178,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-travels-through-empty-space-20261202",
       "kind": "original",
-      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "scope": {
         "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
@@ -4223,7 +4223,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "0c8188e8e1a4b48d8b6a20c6d7d98d1c6c7afc9d",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "0c8188e8e1a4b48d8b6a20c6d7d98d1c6c7afc9d",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
@@ -4238,7 +4238,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-reaches-you-20261202",
       "kind": "original",
-      "sourceRevision": "d999850479f584353edcef8595547c7e99afee54",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "d999850479f584353edcef8595547c7e99afee54",
       "scope": {
         "zh": "整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关",
@@ -4253,7 +4253,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "1ef059be0612cd175422065be81cb93dc975ef37",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "1ef059be0612cd175422065be81cb93dc975ef37",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
@@ -4268,7 +4268,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-noise-into-pictures-20261202",
       "kind": "original",
-      "sourceRevision": "336b6e74c698b340055060ca4296f4955e936f07",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "336b6e74c698b340055060ca4296f4955e936f07",
       "scope": {
         "zh": "整篇长文从零编写：生成就是抽样；毁掉数据很容易；指向数据的箭头；学会去掉一点噪声；倒着走回去；连续的视角：从扩散到流；引导：用多样性换像不像；完美的去噪器只会抄；压缩成潜空间，用文字指挥；前沿在哪里（截至 2026 年 11 月）；读一篇新的生成模型新闻时，问这五个问题",
@@ -4283,7 +4283,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-a-wire-can-carry-20261202",
       "kind": "original",
-      "sourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
+      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "previousSourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
       "scope": {
         "zh": "整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表",
