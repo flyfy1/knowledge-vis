@@ -1,0 +1,224 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-electricity-is-priced",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "power-converters",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "auction-basics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "supply-demand",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "supply-demand",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "scarcity-moves",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "where-taxes-fall",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-the-planet-warms",
+   "anchor": null
+  },
+  {
+   "from": "ch5.limit",
+   "to": "climate-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "where-taxes-fall",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "ohms-law",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "simple-circuits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.c1",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "supply-demand",
+  "scarcity-moves",
+  "auction-basics",
+  "mechanism-design",
+  "carnot-cycle",
+  "why-a-few-firms-win",
+  "why-the-planet-warms",
+  "climate-energy",
+  "why-batteries-hold-so-little",
+  "a-fair-price-for-a-bet",
+  "where-taxes-fall",
+  "why-one-rate-moves-everything",
+  "why-some-countries-got-rich",
+  "how-power-reaches-the-cpu"
+ ],
+ "bindings": [
+  "ch2.mcHydro",
+  "ch2.mcNuc",
+  "ch2.mcCoalA",
+  "ch2.mcCoalB",
+  "ch2.mcCcgt",
+  "ch2.mcOcgt",
+  "ch2.P",
+  "ch2.gasQ",
+  "ch2.gasShare",
+  "ch2.P600",
+  "ch2.rise600",
+  "ch2.P55",
+  "ch2.swB",
+  "ch2.swA",
+  "ch3.uni",
+  "ch3.cost",
+  "ch3.pab",
+  "ch3.save",
+  "ch4.m1",
+  "ch4.m01",
+  "ch4.m005",
+  "ch4.m002",
+  "ch5.noon0",
+  "ch5.eve0",
+  "ch5.avg0",
+  "ch5.zeroH",
+  "ch5.avg40",
+  "ch5.eve40",
+  "ch5.curt40",
+  "ch6.min0",
+  "ch6.curt0",
+  "ch6.h50",
+  "ch6.min50",
+  "ch6.min150",
+  "ch6.curt150",
+  "ch6.curtMr0",
+  "ch6.curtMr20",
+  "ch7.p05",
+  "ch7.p10",
+  "ch7.p20",
+  "ch7.p30",
+  "ch7.s0",
+  "ch7.s20",
+  "ch7.s30",
+  "ch8.mc",
+  "ch8.margin",
+  "ch8.gap",
+  "ch8.capStar",
+  "ch8.hStar",
+  "ch9.pN",
+  "ch9.pS",
+  "ch9.rent",
+  "ch9.redis",
+  "ch9.curtW30",
+  "ch9.pNW30",
+  "ch9.pT30",
+  "ch10.L6",
+  "ch10.L3",
+  "ch10.L10",
+  "ch10.sh20",
+  "ch10.c20",
+  "ch10.v20",
+  "ch10.sh30",
+  "ch10.c30",
+  "ch10.v30",
+  "ch10.sh40",
+  "ch10.c40",
+  "ch10.v40",
+  "ch11.h10k"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "how-electricity-is-priced",
+  "path": "economics/markets/how-electricity-is-priced/",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "university",
+  "title": {
+    "zh": "电价是怎么定出来的",
+    "en": "How Electricity Is Priced"
+  },
+  "desc": {
+    "zh": "同一度电，中午可以是负的，傍晚可以是平时的好几倍。一种存不住的商品，价格怎么每隔几分钟定一次？从“每一秒都要平衡”出发，经过优先顺序与边际定价、统一出清和按报价付费之争、几乎不动的需求与稀缺电价、风光把中午电价压到零以下、储能低买高卖又把自己的利润压平、“缺失的钱”与容量电价、输电阻塞与节点电价，走到度电成本 LCOE 为什么不等于一座电站的价值，以及 2026 年的数据中心负荷与市场改革。九个可以拖动的模型，九张示意图。",
+    "en": "The same kilowatt-hour can be worth less than nothing at noon and several times the usual price at dusk. How is a good that cannot be stored priced every few minutes? From a grid that must balance every second, through the merit order and marginal pricing, uniform price against pay-as-bid, near-vertical demand and scarcity prices, wind and sun pushing midday prices below zero, storage that buys low, sells high and flattens its own profit, the missing money and capacity payments, congestion and nodal prices, to why LCOE is not the value of a plant, and the data-centre load and market reforms of 2026. Nine models you can drag, nine diagrams."
+  },
+  "tags": [
+    { "zh": "电力市场", "en": "Electricity Markets" },
+    { "zh": "边际定价", "en": "Marginal Pricing" },
+    { "zh": "储能", "en": "Energy Storage" },
+    { "zh": "能源转型", "en": "Energy Transition" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "merit-order-marginal-pricing",
+      "anchor": "#ch2",
+      "title": { "zh": "优先顺序与边际定价", "en": "The merit order and marginal pricing" },
+      "desc": {
+        "zh": "机组按边际成本排队，最后被用上的那台定下所有人的电价；气价、碳价只在它们的机组是边际机组时传到电价上。统一出清价与按报价付费之争见第 3 章。",
+        "en": "Plants queue by marginal cost and the last one dispatched sets the price for all; fuel and carbon prices reach the power price only when their plants are marginal. Uniform price against pay-as-bid is in chapter 3."
+      },
+      "aliases": {
+        "zh": ["电价是怎么定的", "电价怎么定", "优先顺序", "边际电价", "边际定价", "出清价格", "电力市场", "为什么气价涨电价也涨", "统一出清", "按报价付费", "边际内租金", "电力现货市场", "现货市场是什么"],
+        "en": ["how are electricity prices set", "merit order", "what is the merit order", "marginal pricing", "what is marginal pricing", "clearing price", "electricity market", "why do gas prices drive power prices", "pay as bid", "uniform price auction electricity", "inframarginal rent", "power spot market"]
+      },
+      "relatedPages": ["supply-demand", "scarcity-moves", "auction-basics", "mechanism-design", "carnot-cycle"]
+    },
+    {
+      "id": "scarcity-pricing-inelastic-demand",
+      "anchor": "#ch4",
+      "title": { "zh": "稀缺电价：需求几乎不动时的价格", "en": "Scarcity pricing with near-vertical demand" },
+      "desc": {
+        "zh": "短期需求弹性接近零，缺口 5% 就要价格涨到 (0.95)^(1/ε) 倍；电价因此在紧张的几小时里竖起来，也给持留容量留下空间。",
+        "en": "With short-run elasticity near zero, a 5% shortfall needs the price to rise to (0.95)^(1/ε) times; power prices spike in the tight hours, which also leaves room for withholding."
+      },
+      "aliases": {
+        "zh": ["稀缺电价", "电价为什么会暴涨", "尖峰电价", "电价飙升", "用电高峰电价", "电力需求弹性"],
+        "en": ["scarcity pricing", "why do power prices spike", "electricity price spike", "price spike electricity", "demand elasticity of electricity"]
+      },
+      "relatedPages": ["supply-demand", "why-a-few-firms-win"]
+    },
+    {
+      "id": "negative-prices-renewables",
+      "anchor": "#ch6",
+      "title": { "zh": "风光、鸭子曲线与负电价", "en": "Renewables, the duck curve and negative prices" },
+      "desc": {
+        "zh": "零边际成本的风光把中午电价压塌；不灵活的机组和按电量给的补贴把它压到零以下，负电价的深度等于最便宜的“让人停下来”的代价。",
+        "en": "Zero-marginal-cost wind and sun collapse the midday price; inflexible plants and output-based subsidies push it below zero, and the depth equals the cheapest cost of making someone stop."
+      },
+      "aliases": {
+        "zh": ["负电价", "为什么会有负电价", "电价为什么是负的", "新能源为什么压低电价", "优先顺序效应", "弃风弃光", "峰谷电价"],
+        "en": ["negative electricity prices", "why are power prices negative", "negative power prices", "merit order effect", "renewables lower power prices", "curtailment"]
+      },
+      "relatedPages": ["why-the-planet-warms", "climate-energy"]
+    },
+    {
+      "id": "storage-arbitrage",
+      "anchor": "#ch7",
+      "title": { "zh": "储能套利：低买高卖，再压平价差", "en": "Storage arbitrage: buying the trough, selling the peak" },
+      "desc": {
+        "zh": "利润 = Σ(p_卖·η − p_买)·q；储能越多，充电抬高低谷、放电压低高峰，价差收窄，边际利润趋向零。",
+        "en": "Profit = Σ(p_sell·η − p_buy)·q; as storage grows, charging lifts the trough and discharging lowers the peak, the spread narrows and marginal profit tends to zero."
+      },
+      "aliases": {
+        "zh": ["储能怎么赚钱", "储能套利", "电池储能赚钱吗", "峰谷套利", "削峰填谷", "储能收益", "虚拟电厂是什么", "虚拟电厂"],
+        "en": ["how does battery storage make money", "storage arbitrage", "battery arbitrage", "energy arbitrage", "peak shaving", "virtual power plant", "what is a virtual power plant"]
+      },
+      "relatedPages": ["why-batteries-hold-so-little", "a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "missing-money-capacity-payment",
+      "anchor": "#ch8",
+      "title": { "zh": "缺失的钱与容量电价", "en": "The missing money and capacity payments" },
+      "desc": {
+        "zh": "调峰机组一年毛利 = 稀缺小时 × (价格上限 − 边际成本)；上限低于 c + F/H 就没人建，容量市场、容量电价或高上限是补这笔钱的三种办法。",
+        "en": "A peaker's annual margin = scarcity hours × (price cap − marginal cost); below a cap of c + F/H nobody builds it, and capacity markets, capacity prices or a high cap are three ways to fill the gap."
+      },
+      "aliases": {
+        "zh": ["容量电价", "容量市场", "缺失的钱", "调峰电站怎么赚钱", "煤电容量电价", "什么是容量市场", "电价上限"],
+        "en": ["capacity market", "what is a capacity market", "missing money", "capacity payment", "how do peaker plants make money", "electricity price cap"]
+      },
+      "relatedPages": ["where-taxes-fall"]
+    },
+    {
+      "id": "lcoe-capture-price",
+      "anchor": "#ch10",
+      "title": { "zh": "度电成本 LCOE 与捕获价格", "en": "LCOE and the capture price" },
+      "desc": {
+        "zh": "LCOE 是成本现值除以电量现值；电站卖到的是它发电时的电价（捕获价格），同类电源越多，捕获价格越低，两者的差距越大。",
+        "en": "LCOE is the present value of costs over the present value of output; a plant earns the price when it runs (its capture price), which falls as its own technology's share grows."
+      },
+      "aliases": {
+        "zh": ["度电成本", "LCOE", "平准化度电成本", "LCOE是什么", "捕获价格", "价值系数", "光伏为什么越来越难赚钱"],
+        "en": ["LCOE", "what is LCOE", "levelised cost of electricity", "levelized cost of energy", "capture price", "solar value factor","cannibalisation effect solar"]
+      },
+      "relatedPages": ["why-one-rate-moves-everything", "why-some-countries-got-rich"]
+    },
+    {
+      "id": "electricity-markets-frontier-2026",
+      "anchor": "#ch11",
+      "title": { "zh": "电力市场前沿（2026 年 12 月）", "en": "The electricity-market frontier (December 2026)" },
+      "desc": {
+        "zh": "德国负电价小时数、欧洲日前市场的价格上下限、ERCOT 的高上限、中国的煤电容量电价、新能源入市与现货全覆盖、欧盟双向差价合约、储能装机和数据中心用电预测。",
+        "en": "Negative-price hours in Germany, the EU day-ahead price limits, ERCOT's high cap, China's coal capacity price, renewables entering the market and spot markets everywhere, EU two-way contracts for difference, storage capacity and data-centre demand forecasts."
+      },
+      "aliases": {
+        "zh": ["电力市场改革", "电力现货市场建设", "新能源上网电价市场化", "136号文", "机制电价", "数据中心用电", "双向差价合约", "负电价有多少小时"],
+        "en": ["electricity market reform", "EU electricity market design", "two-way contract for difference", "data center electricity demand", "China power market reform"]
+      },
+      "relatedPages": ["how-power-reaches-the-cpu"]
+    }
+  ],
+  "proposedEdges": [
+    "supply-demand>merit-order-marginal-pricing:foundation",
+    "marginal-thinking>merit-order-marginal-pricing:foundation",
+    "auctions>merit-order-marginal-pricing:connection",
+    "merit-order-marginal-pricing>scarcity-pricing-inelastic-demand:foundation",
+    "scarcity-pricing-inelastic-demand>missing-money-capacity-payment:foundation",
+    "price-controls-shortage>missing-money-capacity-payment:connection",
+    "merit-order-marginal-pricing>negative-prices-renewables:foundation",
+    "negative-prices-renewables>storage-arbitrage:foundation",
+    "negative-prices-renewables>lcoe-capture-price:foundation",
+    "present-value-discounting>lcoe-capture-price:foundation",
+    "wrights-law-cost-curve>lcoe-capture-price:connection",
+    "battery-learning-curve>storage-arbitrage:connection",
+    "forward-price-cost-of-carry>storage-arbitrage:connection",
+    "externalities>merit-order-marginal-pricing:connection",
+    "monopoly-pricing-lerner>scarcity-pricing-inelastic-demand:connection",
+    "datacenter-power>electricity-markets-frontier-2026:connection",
+    "electromagnetic-induction>merit-order-marginal-pricing:connection"
+  ]
+}

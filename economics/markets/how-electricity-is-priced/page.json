@@ -1,0 +1,38 @@
+{
+  "slug": "how-electricity-is-priced",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202c",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "university",
+  "path": "economics/markets/how-electricity-is-priced/",
+  "created": "2026-12-02",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住；英文稿由 Claude Code（claude-haiku-5-5）翻译。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every number comes from the page's own models and is pinned by tests; the English translation was made by Claude Code (claude-haiku-5-5)."
+  },
+  "tags": [
+    { "zh": "电力市场", "en": "Electricity Markets" },
+    { "zh": "边际定价", "en": "Marginal Pricing" },
+    { "zh": "储能", "en": "Energy Storage" },
+    { "zh": "能源转型", "en": "Energy Transition" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "dynamicKeys": {
+    "ch2.say": ["ok", "shed"],
+    "ch2.name": ["vre", "hydro", "nuclear", "coalA", "coalB", "ccgt", "ocgt", "shed"],
+    "ch5.say": ["ok", "curt"],
+    "ch6.say": ["none", "neg"],
+    "ch7.say": ["ok", "zero"],
+    "ch8.say": ["gap", "ok"],
+    "ch9.say": ["free", "bind", "curt"],
+    "ch10.say": ["above", "below"]
+  }
+}
