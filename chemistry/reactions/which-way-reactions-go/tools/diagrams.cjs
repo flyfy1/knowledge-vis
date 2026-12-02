@@ -195,7 +195,7 @@ figure('loop', (g, wide) => {
 
 /* ── ch11: the voltages of a water electrolyser, bars to scale ── */
 figure('volt', (g, wide) => {
-  const W = wide ? 720 : 360, L = wide ? 250 : 14, R = W - 70, rowH = wide ? 44 : 62, top = 14;
+  const W = wide ? 720 : 360, L = wide ? 250 : 22, R = W - 70, rowH = wide ? 44 : 62, top = 14;
   const real = M.FRONTIER.electrolysis.doeStack2022 / M.kWhPerKgH2(1);
   const rows = [['rev', M.E_REV, C.green, 'n', 'revV'], ['tn', M.E_TN, C.cyan, 'c', 'tnV'], ['real', real, C.gold, 'g', 'realV']];
   const X = v => L + (R - L) * v / 2.0;

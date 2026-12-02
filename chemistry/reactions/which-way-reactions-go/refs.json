@@ -4,6 +4,11 @@
  "refs": [
   {
    "from": "hero.note",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
    "to": "chemical-equilibrium",
    "anchor": null
   },
@@ -28,19 +33,64 @@
    "anchor": null
   },
   {
+   "from": "ch2.p1",
+   "to": "counting-permutations",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
    "from": "ch2.p6",
    "to": "entropy",
-   "anchor": null
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "entropy",
+   "anchor": "step5"
   },
   {
    "from": "ch2.p6",
    "to": "thermodynamics",
-   "anchor": null
+   "anchor": "step1"
   },
   {
    "from": "ch2.p6",
    "to": "carnot-cycle",
-   "anchor": null
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "kinetic-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch3"
   },
   {
    "from": "ch5.p1",
@@ -73,9 +123,34 @@
    "anchor": null
   },
   {
+   "from": "ch8.p2",
+   "to": "photosynthesis",
+   "anchor": "step1"
+  },
+  {
    "from": "ch8.p4",
    "to": "electrochemistry",
    "anchor": null
+  },
+  {
+   "from": "ch8.p6",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "carbon-cycle",
+   "anchor": "step2"
   }
  ],
  "backlinks": [],
@@ -90,7 +165,11 @@
   "dissolution-saturation",
   "reaction-rates",
   "enzymes",
-  "electrochemistry"
+  "electrochemistry",
+  "why-batteries-hold-so-little",
+  "photosynthesis",
+  "why-atoms-stick-together",
+  "carbon-cycle"
  ],
  "bindings": [
   "ch1.iceH",
@@ -193,6 +272,7 @@
   "ch11.liJ",
   "ch11.liFE",
   "ch11.liEE",
-  "ch11.liH"
+  "ch11.liH",
+  "ch11.liFE40"
  ]
 }

@@ -1,5 +1,7 @@
 // Numbers in the prose and on the diagrams, computed from models.js at build time ({=name} in content.*.md).
-// Language-neutral: the same string goes into both languages. tests/models.cjs re-derives the key ones independently.
+// Mostly language-neutral; tonnage/count figures are per-language { zh, en } (scripts/lib/template.cjs) so zh reads in
+// 万/亿 and en in tonnes/million. tests/models.cjs re-derives the key ones independently.
+const NF = require('../../../scripts/lib/num-format.cjs');
 module.exports = M => {
   const b = {};
   const f = (x, d) => M.fmt(x, d, 'en');
@@ -64,7 +66,7 @@ module.exports = M => {
   b['ch9.best'] = f(C(best.T), 0); b['ch9.bestOut'] = pct(best.y, 0); b['ch9.bestEq'] = pct(best.yEq, 0);
   b['ch9.best10'] = f(C(best10.T), 0); b['ch9.bestOut10'] = pct(best10.y, 0);
   b['ch9.lhv'] = f(M.lhvNH3() * 1000, 1); b['ch9.avg'] = String(A.avgGJt); b['ch9.bat'] = String(A.batGJt);
-  b['ch9.ej'] = String(A.energyEJ); b['ch9.share'] = String(A.sharePct); b['ch9.co2'] = f(A.co2Mt / 100, 1); b['ch9.ea'] = f(M.TP.Ea, 0);
+  b['ch9.ej'] = String(A.energyEJ); b['ch9.share'] = String(A.sharePct); b['ch9.co2'] = { zh: NF.yi(A.co2Mt * 1e6, 1), en: NF.num(A.co2Mt, 0) }; /* zh 4.5 (亿吨), en 450 (million tonnes) */ b['ch9.ea'] = f(M.TP.Ea, 0);
 
   /* ch10 */
   const dm = M.demix(0.4, 0.8);
@@ -77,9 +79,14 @@ module.exports = M => {
   b['ch11.minKwh'] = f(M.kWhPerKgH2(M.E_REV), 1); b['ch11.hhvKwh'] = f(M.kWhPerKgH2(M.E_TN), 1);
   b['ch11.doeX'] = f(E.doeSys2022 / M.kWhPerKgH2(M.E_REV), 1);
   b['ch11.ppm'] = String(F.dac.ppm); b['ch11.w'] = f(w, 1); b['ch11.wt'] = f(M.perTonneKWh(w), 0); b['ch11.wFlue'] = f(M.minWorkCO2(0.12), 1);
-  b['ch11.gw'] = String(E.gw); b['ch11.envision'] = f(F.envision.kt / 10, 0); b['ch11.neom'] = f(F.neom.mt * 100, 0);
-  b['ch11.mammoth'] = f(F.dac.mammothKt / 10, 1); b['ch11.stratos'] = f(F.dac.stratosKt / 10, 0);
-  b['ch11.ocSamples'] = String(F.ocx24.samples); b['ch11.ocTested'] = String(F.ocx24.tested); b['ch11.ocRelax'] = f(F.ocx24.relax / 100, 2);
-  b['ch11.liJ'] = String(F.liNRR.mAcm2); b['ch11.liFE'] = String(F.liNRR.fe); b['ch11.liEE'] = String(F.liNRR.ee); b['ch11.liH'] = String(F.liNRR.hours);
+  // Per-language scale: zh prose says 万吨 / 亿次, en prose says tonnes / million (unit words stay in the prose).
+  b['ch11.gw'] = String(E.gw);
+  b['ch11.envision'] = { zh: NF.wan(F.envision.kt * 1e3, 0), en: NF.num(F.envision.kt * 1e3, 0) };       // zh 32 (万吨), en 320,000 (tonnes)
+  b['ch11.neom'] = { zh: NF.wan(F.neom.mt * 1e6, 0), en: NF.num(F.neom.mt, 1) };                          // zh 120 (万吨), en 1.2 (million tonnes)
+  b['ch11.mammoth'] = { zh: NF.wan(F.dac.mammothKt * 1e3, 1), en: NF.num(F.dac.mammothKt * 1e3, 0) };     // zh 3.6 (万吨), en 36,000 (tonnes)
+  b['ch11.stratos'] = { zh: NF.wan(F.dac.stratosKt * 1e3, 0), en: NF.num(F.dac.stratosKt * 1e3, 0) };     // zh 50 (万吨), en 500,000 (tonnes)
+  b['ch11.ocSamples'] = String(F.ocx24.samples); b['ch11.ocTested'] = String(F.ocx24.tested);
+  b['ch11.ocRelax'] = { zh: NF.yi(F.ocx24.relax * 1e6, 2), en: NF.num(F.ocx24.relax, 0) };                // zh 6.85 (亿次), en 685 (million)
+  b['ch11.liJ'] = String(F.liNRR.mAcm2); b['ch11.liFE'] = String(F.liNRR.fe); b['ch11.liEE'] = String(F.liNRR.ee); b['ch11.liH'] = String(F.liNRR.hours); b['ch11.liFE40'] = String(F.liNRR.feFlow);
   return b;
 };

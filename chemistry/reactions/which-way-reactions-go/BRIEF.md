@@ -102,3 +102,141 @@ around year end (Q3 2026 call, 2026-11-09); Twelve AirPlant One (June 2026); Li-
 - `node scripts/build-pages.cjs chemistry/reactions/which-way-reactions-go` builds (503 keys, 12 chapters, 15 refs,
   101 bound numbers; warnings: draft, en stub).
 - `node chemistry/reactions/which-way-reactions-go/tests/models.cjs`: 296/296.
+
+## Round 3 finish (2026-12-02)
+
+Scope given by the lead: wire the labs, write and run tests/browser.cjs, verify the unverified list, keep zh keys
+complete. English stays a stub for the translator. Must-links, REGISTRY concepts/aliases/edges (TASK-graph-r3 §3.B2)
+and extra static diagrams were NOT done in this pass.
+
+**Built**
+- `app.js`: all twelve labs wired (ch1–ch11 plus ch3b populations): canvas drawing, controls, readouts and live
+  sentences, IntersectionObserver gating, redraw only when visible and dirty. ch2 (Einstein solids) and ch7
+  (400 molecules) animate only while on screen; under prefers-reduced-motion they jump to the end state. A language
+  switch re-labels without restarting either run.
+- Slider mappings decided here: ch1 temperature is re-ranged per process (ice 223–323 K, vapour 293–473 K, limestone
+  573–1573 K); ch3 bath size slider is log scale, 2 to 1000 oscillators; ch3b ΔE slider is log10 eV (default now
+  0.5 eV, matching ch3.p4); ch5 pressure is log10 bar; ch9 catalyst amount is log10 of the bed size; ch11 CO2
+  concentration is log10 ppm.
+- Branch thresholds: ch1 "even" within 0.3% of the crossing T; ch3 "small" when max error > 0.01; ch3b hot / mid /
+  frozen at ΔE/kT < 1 / < 10 / above; ch5 "at" within 0.015 of ξeq; ch7 fast / mid / slow at half-life < 1 s / ≤ 30 s /
+  above (uses the barrier after the catalyst cut); ch9 "mid" within 15 °C of the best temperature.
+- Partial fixes: duplicate id `c7Go` (ΔG° output and the restart button) → button is now `c7Run`; seven keys holding
+  `<sub>/<sup>` were bound with data-i18n (shown as literal tags) → data-i18n-html; ch1 slider attributes now a real
+  range. page.json: `dynamicKeys` declared, version 20261202a. No new string keys were needed; every key app.js uses
+  exists in content.zh.md (and in the en stub, which mirrors it).
+- `tests/browser.cjs`: in-process server, zh at 1280 (motion) and 390 (reduced motion); checks console errors,
+  overflow, empty readouts, unfilled placeholders, blank canvases, 44 px targets, the default sentences the prose
+  describes (ice +10 °C melts, ch7 half-life 9 s, ch9 best 455 °C, ch10 14% / 86%, ch11 19.2 kJ/mol) and one branch
+  switch per lab. Result: `browser smoke OK`. Screenshots: .agent/graph-r3/which-way/shots/.
+
+**Fact-check (opened 2026-12-02)**
+- Li-mediated N2 reduction, Science 391 (6786) p. 724, doi 10.1126/science.adw5462 (abstract via a library record;
+  science.org returned 403): 98% FE and 21% EE at 100 mA/cm²; **80% FE sustained over 40 h, then declining**. The page
+  said 98% "in a continuous-flow cell for 40 h" → corrected (new binding ch11.liFE40 = FRONTIER.liNRR.feFlow); the flow
+  cell claim was dropped. Still from abstract only.
+- Stratos: TradingKey transcript of the Q3 2026 call, CEO Richard Jackson: "captured over 2,000 metric tons … full
+  plant start-up around the end of the year as we transition to operations in 2027". Verified. The call date "11 月 9 日"
+  could not be confirmed (one listing says Tuesday 10 Nov) → the page now says "2026 年 11 月".
+- Envision Chifeng 320 kt/yr, July 2025: confirmed by several outlets (SCMP, Caixin, SMM, China Daily; 8–16 July).
+- NEOM: MEED / pv-magazine 2026-08-14: construction complete, commissioning; up to 1.2 Mt/yr; first product 2027.
+  Page wording matches.
+- Twelve AirPlant One opened 2026-06-10 (twelve.co release and trade press). Confirmed.
+- IEA GHR 2026 executive summary: >4 GW, doubled in 2025; low-emissions H2 almost 1 Mt; demand >100 Mt. Confirmed.
+- DOE PEM targets: system 55 (2022) / 51 (2026) / 46 (ultimate); stack 51 (2022). Confirmed.
+- IEA Ammonia Roadmap: 8.6 EJ ≈ 2%, 450 Mt, 41 / 28 GJ/t, ~70% fertiliser, just over 70% gas. Confirmed.
+  (FRONTIER.ammonia.co2SharePct 1.3 is not in that summary; it is not shown on the page.)
+- Climeworks Gen 3 "half the energy": Canary Media article confirmed; Mammoth 36,000 t/yr confirmed (inaugurated
+  May 2024). The Canary article date (4 June 2024) matches Climeworks' 2024-06-04 release.
+- OCx24: arXiv abstract confirms 572 samples, 441 gas diffusion electrodes, 685 million relaxations, Pt for HER; the
+  weaker CO2RR correlation is stated in the paper body (intro, §5.2–5.3, conclusion). Verified.
+- Fe S° 27.3 J/(mol K): reproduced from the WebBook Shomate (JANAF). Graphite 5.74 is the CODATA value; the WebBook
+  lists 6.20 (Lutcov 1970, dense graphite) instead. The difference moves the CO line by < 1 J/(mol K); kept 5.74.
+
+**Still unverified**: SiO2 S°, CaCO3 ΔfH°/S°, ice ΔfusH, diamond ΔfG°, ATP / glucose-6-P ΔG°′, Hall–Héroult ~4 V,
+Larson & Dodge yields (test reference), Ellingham 1944, aluminium 1886, the real-gas remark, Dyson & Simon Ea, the
+isotope-protocol history (Andersen et al. 2019), the "~2,000 kWh/t" DAC figure (labelled on the page), and the FeO
+crossing (model 1,019 K with WebBook FeO, not wüstite). These are textbook values and look right, but no primary
+source was opened.
+
+**§3.B2 rulings (applied in a second pass, same day)**
+- Static diagrams: 9 already (ledger, count, bath, quad, mu, barrier, couple, loop, volt); none added.
+- Must-links added as `[[slug#anchor|text]]`, all live: exponents-logarithms#step2 (hero.note);
+  counting-permutations#step3, bayes-updating#step0 (probability), binomial-normal#step3 (ch2.p1);
+  entropy#step2 + entropy#step5 (information-entropy, cross-entropy: shared −Σp ln p / ln W, different in that S carries
+  k and trades with heat), thermodynamics#step1, carnot-cycle#step4, why-atoms-stick-together#ch8 (ch2.p6);
+  why-batteries-hold-so-little#ch1, kinetic-theory#step0, why-fusion-is-hard#ch2 and #ch3 (ch3.p5);
+  why-batteries-hold-so-little#ch1 (ch8.p6); photosynthesis#step1 (ch8, ATP paragraph);
+  why-atoms-stick-together#ch7 and #ch9 (ch10.p7); carbon-cycle#step2 (ch11.p2). Already linked before: chemical-equilibrium
+  (dynamic-equilibrium), acid-base-equilibrium, dissolution-saturation, activation-energy, reaction-rates
+  (collision-theory), enzymes, electrochemistry. Not linked: wrights-law-cost-curve (ch11 does not discuss
+  electrolyser cost, which was the ruling's condition). Both content files were edited identically, so the en stub
+  still mirrors zh.
+- REGISTRY.json: 11 concepts (four-questions-for-a-reaction dropped; tests/models.cjs now expects 11).
+  Aliases: removed "ΔG=-nFE", "电压和自由能的关系", "cell voltage and Gibbs energy" (stay with
+  cell-voltage-half-reactions), and "油和水为什么不相溶" / "why oil and water do not mix" (stay with intermolecular-forces).
+  Kept 玻尔兹曼分布 / Boltzmann distribution on boltzmann-factor: **the registrar must remove them from kinetic-theory**
+  (they collide now). Did not take 熵 / entropy (information-entropy) or 热力学第二定律 / second law (carnot-cycle), because
+  live concepts hold them. relatedPages added: why-batteries-hold-so-little and photosynthesis (ch8),
+  why-atoms-stick-together (ch10), carbon-cycle (ch11).
+
+**Final concepts**: +spontaneity-total-entropy #ch1, +entropy-counting-microstates #ch2, +boltzmann-factor #ch3,
++gibbs-free-energy #ch4, +chemical-potential #ch5, +reaction-quotient-equilibrium-constant #ch6,
++kinetics-vs-thermodynamics #ch7, +coupled-reactions-ellingham #ch8, +haber-bosch #ch9,
++phase-separation-regular-solution #ch10, +thermodynamic-minimum-frontier #ch11.
+
+**Edges (as ruled, for the registrar)**: first-law-thermodynamics>+spontaneity-total-entropy:foundation,
+counting-permutations>+entropy-counting-microstates:foundation, +entropy-counting-microstates>information-entropy:connection,
++entropy-counting-microstates>+boltzmann-factor:foundation, activation-energy>+boltzmann-factor:connection,
++boltzmann-factor>kinetic-theory:connection, +spontaneity-total-entropy>+gibbs-free-energy:foundation,
++gibbs-free-energy>+chemical-potential:foundation, +chemical-potential>+reaction-quotient-equilibrium-constant:foundation,
+dynamic-equilibrium>+reaction-quotient-equilibrium-constant:foundation,
+weak-acid-equilibrium>+reaction-quotient-equilibrium-constant:connection,
+activation-energy>+kinetics-vs-thermodynamics:foundation, +gibbs-free-energy>+coupled-reactions-ellingham:foundation,
++coupled-reactions-ellingham>cell-voltage-half-reactions:foundation, +kinetics-vs-thermodynamics>+haber-bosch:application,
++gibbs-free-energy>+phase-separation-regular-solution:foundation, +entropy-counting-microstates>polymer-entropic-spring:foundation,
++gibbs-free-energy>protein-folding-hp:foundation, +gibbs-free-energy>+thermodynamic-minimum-frontier:application.
+
+**Plain-text draft mentions to convert at registration**: none found. Checks after this pass: build --check OK (30 refs,
+15 related), models 298/298, browser smoke OK. English translation pending.
+
+Status 2026-12-02 (translator): content.en.md is a full English translation mirroring content.zh.md line for line (722 lines,
+same keys, refs, bindings, placeholders and figure markers; no CJK). page.json "languages" stub flag removed. Diagram labels
+shortened to fit the fixed viewBoxes. Build, --check, tests/models.cjs (298/298) and tests/browser.cjs (zh smoke, run with NODE_PATH pointing at integ-games
+node_modules) pass. The browser test forces zh, so the English rendering was not checked in a browser. Bindings are language-neutral English numbers; "{=ch9.co2} hundred million tonnes" and the 万 units read as "ten thousand tonnes".
+
+## Status 2026-12-02 (reviewer)
+
+Verified-By: Claude Code (claude-opus-5-5). Scope: units, model re-derivation, lab cut-offs against prose, 6 source spot-checks,
+en-vs-zh meaning (token diff per line plus reading of the mismatches and frontier chapter), English render at 1280 and 390.
+
+**Fixed**
+- Units: the en prose rendered 万/亿 bindings as "32 ten thousand tonnes", "4.5 hundred million tonnes", "6.85 hundred million
+  calculations" etc. ch9.co2, ch11.envision, ch11.neom, ch11.mammoth, ch11.stratos and ch11.ocRelax are now per-language
+  `{ zh, en }` bindings via scripts/lib/num-format.cjs; en reads 450 million t CO2, 320,000 t, 1.2 million t, 36,000 t,
+  500,000 t, 685 million. zh unchanged (4.5 亿吨, 32 / 120 / 3.6 / 50 万吨, 6.85 亿次). tests/models.cjs pins each pair and
+  checks zh×(1e4|1e8) = en×(1|1e6).
+- 390 px English: dg-quad "Goes only when cold enough" → "Goes when cold"; dg-couple "Glucose + phosphate" → "Glucose + Pi";
+  dg-volt narrow left margin 14 → 22 (the "0.0 V" tick was clipped in both languages); ch8 Ellingham canvas right margin now
+  measured from the label text (English "Copper"/"Silicon"/"Aluminium" were cut off).
+
+- ch3b "hot" branch (ΔE < kT) said the two levels are about half and half; at ΔE ≈ kT the upper level holds only ~27%. Both
+  languages now say the upper level is well populated and approaches half and half as ΔE shrinks (browser test regex kept).
+
+**Re-derived (independent script from the raw ΔfH°/S° table, .agent/graph-r3/which-way-review/rederive.py)**: ice ledger ±0.8;
+CaCO3 1,119 K; vapour 370 K; NH3 ΔG°=0 at 463 K, ΔG°298 −32.7; N2O4 ΔG° 4.74, ξ 0.19 / 32% NO2; Boltzmann 4.0e-9 → 6.3e-5
+(×15,800); Eyring half-life 9.1 s, ×57, 8 h; ATP −48.3; Ellingham Fe 1,019 K, Si 1,910 K, Al 2,312 K, 2.23 V / 1.20 V; NH3 K298
+5.4e5, y 94%; 1-bar and 200-bar yields at 450 °C 0.23% / 25% (from the page's K723 = 4.9e-5, which rests on the page's
+JANAF-pinned Shomate test, not re-derived here); binodal χ=2.5 14.5% (spinodal 27.6%); DAC 19.2 kJ/mol, 121 kWh/t. All match.
+Lab branch cut-offs checked against the live sentences; zh/en live sentences and .take lines read side by side for direction
+words (no reversals).
+
+**Sources**: opened — IEA Ammonia Roadmap exec summary (8.6 EJ ≈ 2%, 450 Mt, 41 / 28 GJ/t, ~70%, just over 70% gas); IEA GHR
+2026 exec summary (>4 GW doubled, ~1 Mt, >100 Mt); arXiv:2411.11783 abstract (572, 441, 685 million, Pt/HER); TradingKey
+transcript of the Q3 2026 call (Jackson: "over 2,000 metric tons", "full plant start-up around the end of the year",
+operations 2027; third-party, AI-assisted page). Search summaries only — Science 391(6786) Li-NRR (98% FE, 21% EE,
+100 mA/cm², 80% over 40 h; EBSCO record 403); Envision Chifeng 320 kt/yr July 2025 (China Daily, SCMP listings).
+
+**Left for the lead (minor)**: en ch8 live sentence capitalises "the Iron line" (radio label reused); ch11 CO2 slider default shows
+427 ppm while prose says 425 (log-slider step); `°` renders with odd spacing in live sentences (font); the sources paragraph
+points readers to BRIEF.md.

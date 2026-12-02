@@ -3,7 +3,20 @@
   "kind": "essay",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261118a",
-  "languages": { "en": "stub" },
-  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+  "version": "20261202a",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "ch1.say": ["goes", "stays", "even"],
+    "ch2.say": ["run", "eq"],
+    "ch3.say": ["small", "close"],
+    "ch3.pop.say": ["hot", "mid", "frozen"],
+    "ch4.say": ["always", "never", "coldOk", "coldNo", "hotOk", "hotNo"],
+    "ch5.say": ["fwd", "back", "at"],
+    "ch6.say": ["endo", "exo"],
+    "ch7.say": ["fast", "mid", "slow"],
+    "ch8.say": ["win", "lose"],
+    "ch8.m": ["oxCu", "oxFe", "oxSi", "oxAl"],
+    "ch9.say": ["kin", "mid", "eq"],
+    "ch10.say": ["one", "out", "meta", "spin"]
+  }
 }

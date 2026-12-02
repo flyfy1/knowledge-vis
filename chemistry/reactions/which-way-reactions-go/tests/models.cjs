@@ -131,9 +131,16 @@ const used = new Set([...zh.matchAll(/\{=([\w.]+)\}/g)].map(m => m[1]));
 for (const k of used) ok('binding defined: ' + k, B[k] != null && !/NaN|undefined|∞/.test(B[k]), B[k]);
 for (const k in B) ok('binding used: ' + k, used.has(k));
 ok('ch11.wt is 121 or 122', /^12[12]$/.test(B['ch11.wt']), B['ch11.wt']);
+// per-language scale (zh 万/亿 in the prose, en plain tonnes / million): 1 万 = 1e4, 1 亿 = 1e8
+{ const F = M.FRONTIER, pl = (k, zhV, enV, zhUnit, enUnit) => ok(`binding ${k} zh ${zhV}×${zhUnit} = en ${enV}×${enUnit}`,
+    B[k] && Math.abs(Number(B[k].zh.replace(/,/g, '')) * zhUnit / (Number(B[k].en.replace(/,/g, '')) * enUnit) - 1) < 1e-9 && B[k].zh === zhV && B[k].en === enV, B[k]);
+  pl('ch9.co2', '4.5', '450', 1e8, 1e6); ok('ch9.co2 from IEA 450 Mt', F.ammonia.co2Mt === 450);
+  pl('ch11.envision', '32', '320,000', 1e4, 1); pl('ch11.neom', '120', '1.2', 1e4, 1e6);
+  pl('ch11.mammoth', '3.6', '36,000', 1e4, 1); pl('ch11.stratos', '50', '500,000', 1e4, 1);
+  pl('ch11.ocRelax', '6.85', '685', 1e8, 1e6); }
 // registry
 const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
-ok('registry: 12 concepts with anchors', REG.concepts.length === 12 && REG.concepts.every(c => /^#ch\d+$/.test(c.anchor) && zh.includes(`{${c.anchor}}`)));
+ok('registry: 11 concepts with anchors (ch12 not registered, TASK-graph-r3 §3.B2)', REG.concepts.length === 11 && REG.concepts.every(c => /^#ch\d+$/.test(c.anchor) && zh.includes(`{${c.anchor}}`)));
 
 if (fails) { console.error(`${n - fails}/${n} checks passed`); process.exit(1); }
 console.log(`${n}/${n} checks passed`);

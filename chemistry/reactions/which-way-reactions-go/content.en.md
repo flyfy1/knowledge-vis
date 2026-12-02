@@ -5,717 +5,717 @@ desc: Ice melts by itself and iron rusts by itself, yet nitrogen and hydrogen ne
 ---
 
 ::: strings
-nav.back: ← 知识索引
-nav.lang: 语言
-toc.label: 目录
-toc.title: 目录
+nav.back: ← Index
+nav.lang: Language
+toc.label: Contents
+toc.title: Contents
 u.pct: {v}%
 u.K: {v} K
 u.C: {v} °C
-u.KC: {k} K（{c} °C）
+u.KC: {k} K ({c} °C)
 u.bar: {v} bar
 u.kJ: {v} kJ/mol
 u.JK: {v} J/(mol·K)
 u.V: {v} V
 u.eV: {v} eV
 u.meV: {v} meV
-u.x: {v} 倍
+u.x: {v} times
 u.ppm: {v} ppm
 u.kWhkg: {v} kWh/kg
-u.kWht: {v} kWh/吨
-u.GJt: {v} GJ/吨
-u.ps: 每秒 {v} 次
-u.us: {v} 微秒
-u.ms: {v} 毫秒
-u.s: {v} 秒
-u.min: {v} 分钟
-u.h: {v} 小时
-u.d: {v} 天
-u.y: {v} 年
-u.none: 不变号
-u.p10: 10 的 {v} 次方
+u.kWht: {v} kWh/t
+u.GJt: {v} GJ/t
+u.ps: {v} times per second
+u.us: {v} µs
+u.ms: {v} ms
+u.s: {v} s
+u.min: {v} min
+u.h: {v} h
+u.d: {v} d
+u.y: {v} y
+u.none: sign unchanged
+u.p10: 10<sup>{v}</sup>
 :::
 
 # Which Way a Reaction Goes, and How Far {#hero}
 
 ::: strings
-kicker: 化学 · 热力学 · 一篇可以动手的长文
+kicker: Chemistry · Thermodynamics · a long essay to work through by hand
 :::
 
-冰会自己化，铁会自己锈，氮气和氢气却要高温高压才肯变成氨。<br>一个反应会不会发生、能走多远，是谁说了算？ {.sub}
+Ice melts on its own, iron rusts on its own, yet nitrogen and hydrogen need high heat and pressure before they become ammonia.<br>Who decides whether a reaction happens, and how far it gets? {.sub}
 
-把一块冰放在桌上，它自己会化；把水放在桌上，它不会自己结冰。铁放着会生锈，铁锈不会自己变回铁。空气里有的是氮气，可要把它变成化肥，得建一座又热又压的工厂。这篇文章只问一个问题：**一个反应会不会自己发生、能走多远、有多快，分别由什么决定？**答案是三件事，梯子一级一级往上搭：先数排法，得到熵（第 1–3 章）；再把熵换成一个只用看反应物自己的量，吉布斯自由能，和它按物质分摊的份额，化学势（第 4–6 章）；然后把"多快"单独拿出来（第 7 章）；最后用它们去看炼铁、电池、合成氨、材料分相，以及今天的绿氨、电解水和空气捕碳（第 8–11 章）。 {.lead}
+Leave a block of ice on the table and it melts by itself; leave water on the table and it does not freeze by itself. Iron left in the air rusts, and the rust does not turn back into iron by itself. The air is full of nitrogen, but turning it into fertiliser takes a hot, pressurised factory. This essay asks only one question: **what decides whether a reaction happens on its own, how far it goes, and how fast?** The answer has three parts, and the ladder is built one rung at a time. First, counting arrangements gives entropy (chapters 1–3). Then entropy is turned into a quantity that needs only the reacting system itself, the Gibbs free energy, and its share per substance, the chemical potential (chapters 4–6). Next, "how fast" is taken on its own (chapter 7). Finally, all of this is used to look at iron smelting, batteries, ammonia synthesis, phase separation in materials, and today's green ammonia, water electrolysis and carbon capture from air (chapters 8–11). {.lead}
 
-需要的预备知识不多：会用对数和指数，知道温度、压强和摩尔。站内相关的页面有[[chemical-equilibrium]]、[[activation-energy]]、[[reaction-rates]]、[[electrochemistry]]和[[thermodynamics]]，这里不重复它们，只把它们背后共同的那条线讲透。每个模型都是真东西的缩小版：公式是教科书上的原式，数据是 NIST 表里的实测值。这篇文章是 AI 写的；每章最后一段说明模型省掉了什么。 {.note}
+You need little background: how to use [[exponents-logarithms#step2|exponentials and logarithms]], and what temperature, pressure and the mole are. Related pages on this site are [[chemical-equilibrium]], [[activation-energy]], [[reaction-rates]], [[electrochemistry]] and [[thermodynamics]]. This essay does not repeat them; it spells out the thread that runs underneath all of them. Each model is a scaled-down version of something real: the formulas are the textbook ones, and the data are measured values from the NIST tables. This essay was written by AI; the last paragraph of each chapter says what the model leaves out. {.note}
 
-## 能量不是裁判 {#ch1}
+## Energy is not the judge {#ch1}
 
 ::: strings
-toc: 能量不是裁判
+toc: Energy is not the judge
 :::
 
-一个过程会不会自己发生，不看它放热还是吸热，看的是系统和周围加在一起的熵有没有增加。 {.law}
+Whether a process happens on its own depends not on whether it releases or absorbs heat, but on whether the entropy of the system and its surroundings, added together, increases. {.law}
 
-很多人学化学时得到一个印象：东西总往能量低的地方去，所以放热的反应会发生，吸热的不会。运动受伤时用的速冷袋可以马上推翻它：捏破里面的水袋，硝酸铵溶进水里，袋子一下变得冰凉。这个溶解过程从周围吸热，却一捏就发生。冰在桌上融化也一样：每摩尔冰要从周围吸 {=ch1.iceH} kJ 的热，它照样化。
+Many people learn chemistry with the impression that things always move toward lower energy, so exothermic reactions happen and endothermic ones do not. The instant cold pack used for sports injuries overturns that. Squeeze the inner water pouch, and the ammonium nitrate dissolves in the water and the bag turns cold at once. This dissolution draws heat from its surroundings, yet it happens as soon as you squeeze. Ice melting on a table is the same: each mole of ice takes {=ch1.iceH} kJ of heat from its surroundings, and it melts anyway.
 
-能量当然是守恒的，但守恒只说"总量不变"，不说"往哪边走"。说方向的是另一个量：**熵**。下一章会说清它到底是什么；这一章先把它当成一本账来记。热力学第二定律说的是：一个过程自己发生，当且仅当系统和周围的熵加起来变大了。
+Energy is of course conserved, but conservation says only that the total stays the same, not which way things go. The quantity that sets the direction is another one: **entropy**. The next chapter explains what it really is; for now, treat it as an account book. The second law of thermodynamics says that a process happens on its own if and only if the entropy of the system and its surroundings, added together, increases.
 
 ::: diagram dg-ledger keys=dg.ledger
-cap: 图 1　记熵的账要记两笔：系统自己的，和周围的。周围是一个温度为 T 的大热库，它给出热量 q，熵就减少 q/T（示意，不按比例）。
-aria: 示意图：系统在周围的大热库里面，热量从周围流进系统；系统的熵变是 ΔS，周围的熵变是负的 ΔH 除以 T，两者相加是总熵变
-surr: 周围：温度 T 的大热库
-sys: 系统
-sysS: ΔS（系统）
-heat: 热量 q = ΔH
-surrS: ΔS（周围）= −ΔH / T
-surrWhy: 给出热量，熵就减少
-total: ΔS（总）= ΔS（系统）− ΔH / T
+cap: Figure 1. The entropy ledger has two entries, one for the system and one for the surroundings. The surroundings are a large heat reservoir at temperature T; when it gives up heat q, its entropy falls by q/T (schematic, not to scale).
+aria: Schematic: the system sits inside a large heat reservoir that is the surroundings; heat flows from the surroundings into the system; the system's entropy change is ΔS, the surroundings' entropy change is minus ΔH over T, and their sum is the total entropy change
+surr: Surroundings: large reservoir at T
+sys: System
+sysS: ΔS (system)
+heat: Heat q = ΔH
+surrS: ΔS (surroundings) = −ΔH / T
+surrWhy: Giving up heat lowers entropy
+total: ΔS (total) = ΔS (system) − ΔH / T
 :::
 
-冰化成水，水分子从排得整整齐齐变成到处乱跑，系统的熵增加，每摩尔 {=ch1.iceS} J/K。同时周围给出了 {=ch1.iceH} kJ 的热，周围的熵减少，减少的量是这份热除以温度。关键就在"除以温度"：同样一份热，从冷的周围拿走，周围的熵掉得多；从热的周围拿走，掉得少。所以温度一高，周围付出的代价变小，系统那一笔就赢了。
+When ice melts, water molecules go from neat rows to wandering everywhere, so the system's entropy rises by {=ch1.iceS} J/K per mole. At the same time the surroundings supply {=ch1.iceH} kJ of heat, so their entropy falls by that heat divided by the temperature. The key is the division by temperature: the same amount of heat taken from a cold surrounding costs it more entropy than taken from a warm one. So at a higher temperature the surroundings pay less, and the system's side of the account wins.
 
 ::: lab ch1-model
-model.title: 记一笔熵的账：系统一笔，周围一笔
-model.how: 选一个吸热的过程，拖动温度。金线是系统的熵变（不随温度变），青线是周围的熵变（−ΔH/T，越冷越负），绿线是两者之和。绿线过零的地方，过程刚好能发生。
-ctl.p: 过程
-p.ice: 冰融化
-p.vap: 水蒸发成 1 bar 的水蒸气
-p.lime: 石灰石分解
-ctl.t: 温度
-cv.aria: 图：系统、周围和总的熵变随温度的变化，标出当前温度
-cv.x: 温度（K）→
-cv.y: 熵变 J/(mol·K)
+model.title: Keep the entropy account: one line for the system, one for the surroundings
+model.how: Pick an endothermic process and drag the temperature. The gold line is the system's entropy change (it does not vary with temperature); the cyan line is the surroundings' entropy change (−ΔH/T, more negative the colder it is); the green line is their sum. Wherever the green line crosses zero, the process can just happen.
+ctl.p: Process
+p.ice: Ice melting
+p.vap: Water evaporating to 1 bar steam
+p.lime: Limestone decomposition
+ctl.t: Temperature
+cv.aria: Chart of the entropy changes of the system, the surroundings and the total against temperature, with the current temperature marked
+cv.x: Temperature (K) →
+cv.y: Entropy change J/(mol·K)
 cv.zero: 0
-lg.sys: 系统的熵变
-lg.surr: 周围的熵变
-lg.tot: 总熵变
-read.t: 温度
-read.sys: 系统
-read.surr: 周围
-read.tot: 合计
-say.goes: 在 {T}，系统多出 {sys}，周围少了 {surr}，合计 <em>{tot}</em>，是正的：这个过程吸着热也会自己发生。
-say.stays: 在 {T}，系统多出 {sys}，周围却少了 {surr}，合计 <em>{tot}</em>，是负的：这个过程不会自己发生，反过来的那个会。
-say.even: 在 {T}，两笔账几乎打平：这里是分界点（{Tx}），两个方向谁也不占上风。
+lg.sys: System entropy change
+lg.surr: Surroundings entropy change
+lg.tot: Total entropy change
+read.t: Temperature
+read.sys: System
+read.surr: Surroundings
+read.tot: Total
+say.goes: At {T}, the system gains {sys} while the surroundings lose {surr}; the total, <em>{tot}</em>, is positive, so this process happens on its own even though it absorbs heat.
+say.stays: At {T}, the system gains {sys} but the surroundings lose {surr}; the total, <em>{tot}</em>, is negative, so this process does not happen on its own and the reverse one does.
+say.even: At {T}, the two entries nearly balance. This is the dividing point ({Tx}), where neither direction has the upper hand.
 :::
 
-把冰的温度拖到 −10 °C：周围少掉 {=ch1.iceSurrCold} J/K，比系统多出的 {=ch1.iceS} 多，合计 {=ch1.iceTotCold}，冰不化，反过来水会结冰。拖到 +10 °C：周围只少掉 {=ch1.iceSurrWarm}，合计 +{=ch1.iceTotWarm}，冰化。两笔账打平的温度就是熔点，273.15 K。换成石灰石（CaCO<sub>3</sub> → CaO + CO<sub>2</sub>）：它吸的热多得多，要到 {=ch1.limeT} K 左右才翻过来，所以烧石灰、烧水泥要用窑。
+Drag the ice temperature to −10 °C: the surroundings lose {=ch1.iceSurrCold} J/K, more than the {=ch1.iceS} gained by the system, so the total is {=ch1.iceTotCold}; the ice does not melt, and water would freeze instead. Drag it to +10 °C: the surroundings lose only {=ch1.iceSurrWarm}, the total is +{=ch1.iceTotWarm}, and the ice melts. The temperature at which the two entries balance is the melting point, 273.15 K. Switch to limestone (CaCO<sub>3</sub> → CaO + CO<sub>2</sub>): it absorbs far more heat and only flips at about {=ch1.limeT} K, which is why lime and cement are made in a kiln.
 
-放热的过程为什么常常能发生，现在也清楚了：它把热交给周围，周围的熵增加。放热只是让总熵增加的一种办法，不是唯一的办法。
+Why exothermic processes often happen is clear now too: they hand heat to the surroundings, which raises the surroundings' entropy. Releasing heat is one way to increase the total entropy, not the only way.
 
-这个模型把 ΔH 和 ΔS 当成不随温度变的常数，取的是表里 298 K（冰取熔点）的值。所以水蒸发的分界点算出来是 {=ch1.vapT} K，而不是实测的 373.15 K；石灰石算出来是 {=ch1.limeC} °C，工业上说的分解温度在 900 °C 上下。差的这一点来自热容，第 9 章会把它补上。 {.take}
+This model treats ΔH and ΔS as constants taken from table values at 298 K (for ice, at its melting point). So the calculated dividing point for evaporating water is {=ch1.vapT} K, not the measured 373.15 K; for limestone the calculation gives {=ch1.limeC} °C, while the industrial decomposition temperature is around 900 °C. The gap comes from heat capacity, which chapter 9 adds back. {.take}
 
-## 熵是在数排法 {#ch2}
+## Entropy is counting arrangements {#ch2}
 
 ::: strings
-toc: 熵是在数排法
+toc: Entropy is counting arrangements
 :::
 
-熵是排法数的对数：S = k ln W。系统总是走向排法最多的那种状态，原因只有一个：那样的状态占了几乎全部的可能。 {.law}
+Entropy is the logarithm of the number of arrangements: S = k ln W. Systems always move toward the state with the most arrangements, for one reason: that state takes up almost all the possibilities. {.law}
 
-把四个小球随手扔进一个盒子，盒子中间有一条虚线。四个球全在左边，只有 1 种扔法；左三右一，有 4 种（哪一个在右边）；左右各两个，有 6 种。总共 16 种扔法，每一种同样可能。所以你看到"各一半"的机会是 6/16，看到"全在左边"的机会是 1/16。没有任何力把球推向均匀，只是均匀的排法多。
+Toss four balls at random into a box with a dashed line down the middle. All four on the left: 1 way. Three on the left and one on the right: 4 ways (which ball is on the right). Two on each side: 6 ways. In total there are 16 ways to toss them, each equally likely. So the chance of seeing an even split is 6/16, and the chance of seeing all four on the left is 1/16. No force pushes the balls toward an even split; an even split just has more arrangements. Counting these arrangements uses [[counting-permutations#step3|permutations and combinations]]; the phrase "each equally likely" turns counting into [[bayes-updating#step0|probability]]; and with more balls the distribution narrows into the bell curve of [[binomial-normal#step3|the binomial becoming normal]].
 
 ::: diagram dg-count keys=dg.count
-cap: 图 2　四个球、两个半边的全部 {=ch2.w4} 种排法，按"左边几个"分成五组。柱高按排法数画。
-aria: 示意图：四个球分在盒子左右两半，左边 0 到 4 个球对应的排法数分别是 1、4、6、4、1
-top: 左边 : 右边
-bottom: 每一组的排法数 W，各一半的最多
+cap: Figure 2. The {=ch2.w4} arrangements of four balls across two halves, grouped into five by how many are on the left. Bar heights are drawn to the number of arrangements.
+aria: Schematic: four balls split between the left and right halves of a box; the number of arrangements with 0 to 4 balls on the left is 1, 4, 6, 4 and 1
+top: Left : right
+bottom: Arrangements W per group
 :::
 
-四个球时，差别只有六倍。换成 100 个球，"全在左边"的机会是 {=ch2.p100}；换成一摩尔气体分子，这个数小到写不下。所以一瓶香水打开以后，香味会散满房间，而不会自己缩回瓶子里：缩回去不违反任何力学定律，只是排法太少，等到宇宙结束也等不到。
+With four balls the difference is only a factor of six. With 100 balls, the chance of "all on the left" is {=ch2.p100}; with one mole of gas molecules the number is too small to write down. So when you open a bottle of perfume, the scent spreads through the room and does not gather itself back into the bottle. Going back violates no law of mechanics; it simply has too few arrangements, and you would wait longer than the age of the universe.
 
-玻尔兹曼把这件事写成一个公式：**S = k ln W**。W 是排法数，k 是玻尔兹曼常数。取对数是因为两个系统放在一起，排法数相乘，而我们希望熵相加。两种气体各一摩尔混在一起，每个分子多了一倍的地方可去，熵增加 2R ln 2，也就是每摩尔气体 R ln 2 = {=ch2.rln2} J/K。这叫**混合熵**，第 5 章要靠它。
+Boltzmann wrote this as a formula: **S = k ln W**. W is the number of arrangements, and k is Boltzmann's constant. The logarithm is there because when two systems are put together their arrangements multiply, while we want their entropies to add. If one mole each of two gases are mixed, each molecule now has twice as many places to be, and the entropy rises by 2R ln 2, which is R ln 2 = {=ch2.rln2} J/K per mole of gas. This is the **entropy of mixing**, which chapter 5 needs.
 
-能量也可以数排法。把固体想成一排小弹簧，能量是一份一份的（量子），一份能量可以放在任何一个弹簧上。N 个弹簧分 q 份能量，排法数是 (q + N − 1)! / [q! (N − 1)!]：3 个弹簧分 3 份，是 {=ch2.w33} 种。这个模型叫**爱因斯坦固体**。让两块这样的固体挨在一起，能量可以来回传，看会发生什么。
+Energy can also be counted as arrangements. Treat a solid as a row of tiny springs, with energy coming in packets (quanta) and any packet able to sit on any spring. Sharing q packets among N springs can be done in (q + N − 1)! / [q! (N − 1)!] ways: three springs sharing three packets give {=ch2.w33} arrangements. This model is called the **Einstein solid**. Put two such solids next to each other, let energy pass back and forth, and see what happens.
 
 ::: lab ch2-model
-model.title: 两块固体分一堆能量
-model.how: A 有 N<sub>A</sub> 个振子，B 有 N<sub>B</sub> 个，共 q 份能量，开始时全在 A 里。模型每一步随机挑两个振子，把一份能量从一个挪到另一个，不偏向任何一边。青色曲线是按排法数算出来的概率，金线是模拟现在的位置。
-ctl.a: A 的振子数
-ctl.b: B 的振子数
-ctl.q: 能量份数
-ctl.go: 重新开始
-cv.aria: 图：A 拿到的能量份数的概率分布，以及模拟当前的位置
-cv.x: A 里的能量份数 →
-cv.y: 概率
-cv.now: 现在
-read.w: 总排法数
-read.mode: 最可能：A 里有
-read.now: 模拟现在：A 里有
-read.all: 全回到 A 的概率
-say.run: 能量正在从 A 流向 B：A 里还有 {now} 份，最可能的是 {mode} 份。没有谁在推它，只是 A 少一点的排法多得多。
-say.eq: A 里有 {now} 份，在最可能的 {mode} 份附近晃（正常的晃动幅度约 ±{sd}）。每个振子平均分到的能量，两边差不多了：这就是温度相等。全部能量碰巧回到 A 的概率是 {all}。
+model.title: Two solids share a pile of energy
+model.how: A has N<sub>A</sub> oscillators and B has N<sub>B</sub>; there are q packets of energy in total, all of them in A at the start. At each step the model picks two oscillators at random and moves one packet from one to the other, favouring neither side. The cyan curve is the probability computed from the arrangement counts; the gold line is where the simulation is now.
+ctl.a: Oscillators in A
+ctl.b: Oscillators in B
+ctl.q: Energy packets
+ctl.go: Restart
+cv.aria: Chart of the probability distribution of the number of energy packets in A, with the simulation's current position
+cv.x: Energy packets in A →
+cv.y: Probability
+cv.now: Now
+read.w: Total arrangements
+read.mode: Most likely: A holds
+read.now: Simulation now: A holds
+read.all: Chance that all the energy returns to A
+say.run: Energy is flowing from A to B: A still holds {now} packets, and the most likely number is {mode}. Nothing is pushing it; there are simply many more arrangements with less energy in A.
+say.eq: A holds {now} packets, wobbling around the most likely {mode} (a normal wobble of about ±{sd}). The energy per oscillator on average is about the same on both sides, which is equal temperature. The chance that all the energy happens to return to A is {all}.
 :::
 
-不管怎么设，能量最后都停在"每个振子平均分到的一样多"附近。这就是"热从热的地方流到冷的地方"，也是温度的定义：两个系统交换能量，直到再挪一份能量，一边排法数增加的比例等于另一边减少的比例。写成公式是 1/T = dS/dE：温度低的东西，得到一份能量，熵涨得多。振子越多，那个峰越窄，偏离它的机会越小；默认设置下，全部能量回到 A 的概率是 {=ch2.pAll}。
+However you set it, the energy ends up near "the same average on each oscillator". This is heat flowing from hot to cold, and it is also the definition of temperature: two systems exchange energy until moving one more packet changes the arrangement count by the same fraction on either side. In formula, 1/T = dS/dE: something at a lower temperature gains a lot of entropy from one packet of energy. More oscillators make the peak narrower and the chance of straying from it smaller; with the default settings, the chance that all the energy returns to A is {=ch2.pAll}.
 
-站内的[[entropy]]讲的是信息论里的熵，"惊讶的平均值"，和这里是同一个公式；[[thermodynamics]]和[[carnot-cycle]]从热机的角度讲了第二定律。
+The [[entropy#step2|information entropy]] on this site is the entropy of information theory, the "average surprise". The two share one mathematics: both are −Σ p ln p, which reduces to ln W when every arrangement is equally likely, and both take the logarithm of a count. The difference is that the entropy here is multiplied by k, has units, and is tied to energy and temperature, so heat can be converted into it; information entropy is a pure number measuring uncertainty about a message. [[entropy#step5|Cross-entropy]] is also this logarithm, and measures the extra cost of guessing with the wrong probabilities. [[thermodynamics#step1|The first law of thermodynamics]] and the [[carnot-cycle#step4|Carnot cycle]] treat the second law from the viewpoint of heat engines. Entropy from counting can also pull directly: when a rubber band is stretched, the polymer chains have fewer arrangements, and it springs back when released; see [[why-atoms-stick-together#ch8|polymer chains and entropic elasticity]].
 
-这个模型里每个振子的能量份一样大，也不管量子怎么从一个振子传到另一个（这里是随机挑的）。真实固体的振动有许多种频率，但数排法的逻辑不变。 {.take}
+In this model every oscillator's energy packet has the same size, and packets move from one oscillator to another at random. Real solids have many vibration frequencies, but the logic of counting arrangements is the same. {.take}
 
-## 向周围借能量要付多少：玻尔兹曼因子 {#ch3}
+## The cost of borrowing energy from the surroundings: the Boltzmann factor {#ch3}
 
 ::: strings
-toc: 玻尔兹曼因子
+toc: The Boltzmann factor
 :::
 
-一个小系统从温度为 T 的周围借走能量 ε，周围的排法数就乘上 e<sup>−ε/kT</sup>。所以处在高能量状态的机会，就是这个因子。 {.law}
+When a small system borrows energy ε from surroundings at temperature T, the surroundings' arrangement count is multiplied by e<sup>−ε/kT</sup>. So the chance of being in a high-energy state is this factor. {.law}
 
-山顶的空气比山脚稀薄。空气分子爬高要能量，能量得从周围的热运动里借。借得起的分子少，所以高处的分子少。少多少？每升高一段，少的比例是固定的。这个"固定比例"不是空气特有的，它来自上一章的数排法。
+The air on a mountain top is thinner than at its foot. Air molecules need energy to climb, and that energy has to be borrowed from the thermal motion of the surroundings. Fewer molecules can afford to borrow it, so fewer are up high. How many fewer? For each equal height step, the fraction lost is fixed. This "fixed fraction" is not special to air; it comes from the counting of the previous chapter.
 
 ::: diagram dg-bath keys=dg.bath
-cap: 图 3　小系统只有几个能级，周围是一个很大的热库。小系统往上跳一级，热库就少一份能量，热库的排法数变少。少掉的比例，就是小系统待在上面那一级的相对机会（示意）。
-aria: 示意图：左边是一个有三个能级的小系统，右边是一个大热库；能量 ε 从热库流到小系统，热库的排法数乘上 e 的负 ε 除以 kT 次方
-sys: 小系统
-bath: 热库：很多振子，很多份能量
-less: 少一份能量，排法就少一些
-take: 借走 ε
-factor: 上一级的机会 ÷ 这一级的机会 = e^(−ε/kT)
+cap: Figure 3. The small system has only a few energy levels; the surroundings are a very large heat reservoir. When the small system steps up one level, the reservoir gives up one packet of energy and its arrangement count falls. The fraction it falls by is the relative chance of the small system being on the upper level (schematic).
+aria: Schematic: on the left, a small system with three energy levels; on the right, a large reservoir; energy ε flows from the reservoir to the small system, and the reservoir's arrangement count is multiplied by e to the power minus ε over kT
+sys: Small system
+bath: Reservoir: many oscillators
+less: One packet fewer, so fewer arrangements
+take: Borrow ε
+factor: Upper ÷ lower = e^(−ε/kT)
 :::
 
-推导只有三步。第一，小系统处在某个状态的机会，正比于这时候热库有多少种排法（小系统自己只有这一种）。第二，小系统拿走能量 ε，热库的熵减少 ε/T，这是上一章的 1/T = dS/dE。第三，熵是 k ln W，所以热库的排法数乘上 e<sup>−ε/kT</sup>。这就是**玻尔兹曼因子**。下面的模型不用这个公式，直接数：把上一章的一块固体当成热库，另一边只留一个振子，看这一个振子拿到 0、1、2…… 份能量的机会各是多少。
+The derivation takes three steps. First, the chance of the small system being in a given state is proportional to how many arrangements the reservoir has at that moment (the small system itself has only one). Second, when the small system takes energy ε, the reservoir's entropy falls by ε/T, which is 1/T = dS/dE from the previous chapter. Third, entropy is k ln W, so the reservoir's arrangement count is multiplied by e<sup>−ε/kT</sup>. This is the **Boltzmann factor**. The model below does not use the formula; it counts directly. It treats one of the solids from the previous chapter as the reservoir, keeps only one oscillator on the other side, and asks how likely that single oscillator is to hold 0, 1, 2, … packets of energy.
 
 ::: lab ch3-model
-model.title: 直接数出来的机会，和 e<sup>−ε/kT</sup> 比一比
-model.how: 小系统是一个振子，热库是 N 个振子。拖动热库的大小，和热库里平均每个振子有几份能量（这决定温度）。金点是把热库的排法一种一种数出来得到的机会，青线是玻尔兹曼因子给的。纵轴是对数刻度，所以指数规律是一条直线。
-ctl.n: 热库的振子数
-ctl.u: 热库里每个振子平均几份
-cv.aria: 图：小系统拿到 n 份能量的概率，数出来的点和玻尔兹曼因子给的直线
-cv.x: 小系统拿到的能量份数 n →
-cv.y: 概率（对数刻度）
-lg.exact: 数排法得到的
-lg.boltz: 玻尔兹曼因子
-read.kt: kT（以一份能量为单位）
-read.r1: 数出来：多拿一份，机会乘以
-read.rb: 公式：e<sup>−ε/kT</sup>
-read.err: 两者最大相差
-say.small: 热库只有 {N} 个振子，太小：小系统多拿一份，热库就明显变"冷"，数出来的点比直线掉得快，最大相差 {err}。
-say.close: 热库有 {N} 个振子，数出来的每一级机会和公式最多只差 {err}。热库越大，越分不出来：多拿一份能量，机会就乘以 {rb}。
+model.title: Counted chances, compared with e<sup>−ε/kT</sup>
+model.how: The small system is one oscillator and the reservoir is N oscillators. Drag the size of the reservoir and the average number of energy packets per reservoir oscillator (this sets the temperature). Gold dots are the chances obtained by counting the reservoir's arrangements one by one; the cyan line is what the Boltzmann factor gives. The vertical axis is logarithmic, so an exponential law is a straight line.
+ctl.n: Oscillators in the reservoir
+ctl.u: Average packets per reservoir oscillator
+cv.aria: Chart of the chance that the small system holds n packets of energy, the counted points and the line the Boltzmann factor gives
+cv.x: Energy packets held by the small system n →
+cv.y: Probability (log scale)
+lg.exact: From counting arrangements
+lg.boltz: Boltzmann factor
+read.kt: kT (in units of one energy packet)
+read.r1: Counted: one more packet multiplies the chance by
+read.rb: Formula: e<sup>−ε/kT</sup>
+read.err: Largest difference between the two
+say.small: The reservoir has only {N} oscillators, which is too small. When the small system takes one more packet, the reservoir visibly gets colder, and the counted points fall off faster than the line, by up to {err}.
+say.close: The reservoir has {N} oscillators, and each counted level's chance differs from the formula by at most {err}. The bigger the reservoir, the harder the two are to tell apart: one more packet of energy multiplies the chance by {rb}.
 :::
 
-热库一大，金点就落在直线上。这条直线的斜率只取决于温度，和热库是什么做的无关，这正是"温度"这个词有意义的原因。有了这个因子，就能回答一个到处都会遇到的问题：两个状态差着能量 ΔE，各有多少分子待在上面？
+With a large reservoir the gold points fall on the line. The slope of this line depends only on temperature, not on what the reservoir is made of, which is why the word "temperature" means something. With this factor we can answer a question that comes up everywhere: for two states separated by an energy ΔE, how many molecules sit in each?
 
 ::: lab ch3-pop keys=ch3.pop
-model.title: 两个能级，各站多少
-model.how: 拖动两个能级的能量差和温度。曲线是上面那一级占的比例随温度的变化，金点是当前温度。先看 kT 有多大，再看能量差是它的几倍。
-ctl.e: 能量差 ΔE
-ctl.t: 温度
-cv.aria: 图：上能级占的比例随温度的变化，标出当前温度
-cv.x: 温度（K）→
-cv.y: 上能级占的比例（对数刻度）
+model.title: Two levels, and how many sit on each
+model.how: Drag the energy gap between the two levels and the temperature. The curve is the fraction on the upper level as the temperature changes; the gold dot is the current temperature. First see how big kT is, then see how many times kT the gap is.
+ctl.e: Energy gap ΔE
+ctl.t: Temperature
+cv.aria: Chart of the fraction on the upper level against temperature, with the current temperature marked
+cv.x: Temperature (K) →
+cv.y: Fraction on the upper level (log scale)
 read.kt: kT
-read.x: ΔE 是 kT 的
-read.r: 上 ÷ 下
-read.one: 也就是每多少个里有一个在上面
-say.hot: ΔE 只有 kT 的 {x} 倍，热运动随手就能付：上下两级差不多各占一半（上 ÷ 下 = {r}）。
-say.mid: ΔE 是 kT 的 {x} 倍：上面那一级有人，但不多，上 ÷ 下 = <em>{r}</em>。温度稍变，这个数就变很多。
-say.frozen: ΔE 是 kT 的 {x} 倍：上 ÷ 下只有 <em>{r}</em>，大约每 {one} 个里才有一个在上面。在这个温度，上面那一级等于冻住了。
+read.x: ΔE is
+read.r: Upper ÷ lower
+read.one: that is, one molecule in every
+say.hot: ΔE is only {x} times kT, so thermal motion can pay it easily: the upper level is well populated (upper ÷ lower = {r}), and the smaller ΔE gets, the closer the two levels come to half and half.
+say.mid: ΔE is {x} times kT: the upper level has some occupants, but not many; upper ÷ lower = <em>{r}</em>. A small change in temperature changes this number a lot.
+say.frozen: ΔE is {x} times kT: upper ÷ lower is only <em>{r}</em>, and roughly one in every {one} is up there. At this temperature the upper level is effectively frozen out.
 :::
 
-室温（300 K）下 kT 是 {=ch3.kT300} meV，按摩尔算就是 RT = {=ch3.RT300} kJ/mol。记住这个数：化学里的能量和它一比，就知道热运动"付不付得起"。能量差 0.5 eV（约 {=ch3.half} kJ/mol）在 300 K 时，上 ÷ 下是 {=ch3.r300}；升到 600 K，变成 {=ch3.r600}，多了 {=ch3.rX} 倍。温度只翻了一倍。
+At room temperature (300 K), kT is {=ch3.kT300} meV, or RT = {=ch3.RT300} kJ/mol per mole. Remember this number: set an energy in chemistry against it and you know whether thermal motion can afford it. An energy gap of 0.5 eV (about {=ch3.half} kJ/mol) gives an upper-to-lower ratio of {=ch3.r300} at 300 K; heating to 600 K raises it to {=ch3.r600}, a factor of {=ch3.rX} more. The temperature only doubled.
 
-这个因子后面会反复出现：第 5 章的平衡常数是它，第 7 章的反应速率是它，半导体里有多少电子被热运动激发到能导电的状态是它，电池的电压随浓度怎么变（《电池为什么就是装不下更多电》里的能斯特方程）也是它。
+This factor keeps coming back. It is the equilibrium constant of chapter 5 and the reaction rate of chapter 7; it sets how many electrons in a semiconductor are thermally lifted into conducting states; and it is the Nernst equation in [[why-batteries-hold-so-little#ch1|Why Batteries Just Can't Hold More Charge]], which makes battery voltage depend on concentration. The distribution of gas molecular speeds ([[kinetic-theory#step0|the microscopic picture of gas pressure]]) is also this factor. In stars, two nuclei must get over the [[why-fusion-is-hard#ch2|Coulomb barrier]], and they rely on the small fast tail of this same exponential ([[why-fusion-is-hard#ch3|the Gamow peak]]).
 
-第二个模型只有两个能级，而且每级只有一种状态。真实的分子有很多能级，高的能级往往状态也多（排法多），那时候比例里还要乘上状态数之比：这正是下一章的 ΔS 那一项。 {.take}
+The second model has only two levels, with one state per level. Real molecules have many levels, and higher levels often have more states (more arrangements); then the ratio must also be multiplied by the ratio of state counts. That is exactly the ΔS term of the next chapter. {.take}
 
-## 把总熵换成只看系统：吉布斯自由能 {#ch4}
+## Turning total entropy into a system-only quantity: Gibbs free energy ΔG {#ch4}
 
 ::: strings
-toc: 吉布斯自由能 ΔG
+toc: Gibbs free energy ΔG
 :::
 
-在恒温恒压下，ΔG = ΔH − TΔS 小于零，就等于系统和周围的总熵在增加。它是第二定律换了一个只用看系统自己的写法。 {.law}
+At constant temperature and pressure, ΔG = ΔH − TΔS below zero is the same as the total entropy of the system and surroundings increasing. It is the second law written so that only the system's own quantities appear. {.law}
 
-第 1 章的账要记两笔，一笔系统的，一笔周围的。周围是整个实验室、整个大气，没法逐个分子去数。但周围那一笔很简单：它只是给出或收下了热 ΔH，熵变是 −ΔH/T。所以总熵变是 ΔS − ΔH/T，只用到系统自己的两个量。把这个式子两边乘上 −T：
+The ledger in chapter 1 has two entries, one for the system and one for the surroundings. The surroundings are the whole laboratory and the whole atmosphere, which cannot be counted molecule by molecule. But that entry is simple: it just gives or takes heat ΔH, so its entropy change is −ΔH/T. The total entropy change is therefore ΔS − ΔH/T, which uses only two quantities of the system itself. Multiply both sides by −T:
 
-−T × ΔS（总）= ΔH − TΔS。
+−T × ΔS (total) = ΔH − TΔS.
 
-右边这个量，美国物理学家吉布斯在 1870 年代给了它一个名字，现在叫**吉布斯自由能**的变化，写作 **ΔG**。总熵增加，就是 ΔG 小于零。它没有引进新的物理，只是把"周围"那一笔折算进来，于是化学家只要查系统自己的 ΔH（焓变，恒压下吸或放的热）和 ΔS（熵变），就能判断方向。ΔG 的单位是能量，可它不是系统里存着的什么能量：它是总熵变乘了个 −T。
+The American physicist Gibbs gave the right-hand side a name in the 1870s; today it is the change in **Gibbs free energy**, written **ΔG**. A total entropy increase means ΔG is below zero. It introduces no new physics; it simply folds the surroundings' entry in, so a chemist need only look up the system's ΔH (enthalpy change, the heat absorbed or released at constant pressure) and ΔS (entropy change) to judge direction. ΔG has units of energy, but it is not energy stored in the system: it is the total entropy change multiplied by −T.
 
-两个量各有正负，所以一共四种情形。
+Each of the two quantities can be positive or negative, which gives four cases.
 
 ::: diagram dg-quad keys=dg.quad
-cap: 图 4　ΔH 和 ΔS 的四种符号组合，各举一个真实的反应。左边一列放热，右边一列吸热；上面一行熵增，下面一行熵减。
-aria: 示意图：按焓变和熵变的正负分成四格，放热熵增总能发生，吸热熵减不会自己发生，放热熵减低温才发生，吸热熵增高温才发生
-exo: 放热 ΔH < 0
-endo: 吸热 ΔH > 0
-alwaysS: 熵增 ΔS > 0
-always: 什么温度都走
-hotS: 熵增 ΔS > 0
-hot: 够热才走
-coldS: 熵减 ΔS < 0
-cold: 够冷才走
-neverS: 熵减 ΔS < 0
-never: 自己不会走
+cap: Figure 4. The four sign combinations of ΔH and ΔS, each with a real reaction as an example. The left column releases heat and the right column absorbs it; the top row raises entropy and the bottom row lowers it.
+aria: Schematic: four boxes by the sign of enthalpy and entropy change. Releasing heat with entropy rising always goes; absorbing heat with entropy falling never goes on its own; releasing heat with entropy falling goes only when cold; absorbing heat with entropy rising goes only when hot
+exo: Exothermic ΔH < 0
+endo: Endothermic ΔH > 0
+alwaysS: Entropy rises ΔS > 0
+always: Goes at any temperature
+hotS: Entropy rises ΔS > 0
+hot: Goes when hot
+coldS: Entropy falls ΔS < 0
+cold: Goes when cold
+neverS: Entropy falls ΔS < 0
+never: Never goes on its own
 :::
 
-下面的图把十个真实的反应按它们的 ΔH 和 ΔS 画成点。ΔG = 0 是一条过原点的直线 ΔH = TΔS，温度就是它的斜率：温度升高，这条线转动，扫过一些点，这些点代表的反应就换了方向。
+The diagram below plots ten real reactions as points on the plane of their ΔH and ΔS. ΔG = 0 is a straight line through the origin, ΔH = TΔS, and temperature is its slope: as temperature rises, the line turns and sweeps past some points, and the reactions those points represent change direction.
 
 ::: lab ch4-model
-model.title: 十个真实的反应，一条随温度转动的线
-model.how: 拖动温度，看 ΔG = 0 那条线转动。线的绿色一侧是 ΔG 小于零（会自己发生），另一侧不会。点一个反应看它的数。每个反应都按写出来的那个式子算一摩尔，各物质都取标准状态（气体 1 bar）。
-ctl.r: 反应
-ctl.t: 温度
-cv.aria: 图：横轴是焓变，纵轴是熵变，十个反应各是一个点；过原点的直线是自由能变为零的地方，随温度转动
-cv.x: ΔH°（kJ/mol）→
+model.title: Ten real reactions, and a line that turns with temperature
+model.how: Drag the temperature and watch the ΔG = 0 line turn. The green side of the line is where ΔG is below zero (happens on its own); the other side does not. Click a reaction to see its numbers. Each reaction is computed for one mole as written, with every substance in its standard state (gases at 1 bar).
+ctl.r: Reaction
+ctl.t: Temperature
+cv.aria: Chart with enthalpy change on the horizontal axis and entropy change on the vertical axis, ten reactions as points; the line through the origin, where the free energy change is zero, turns with temperature
+cv.x: ΔH° (kJ/mol) →
 cv.y: ΔS° J/(mol·K)
 cv.line: ΔG° = 0
-cv.go: 这一侧会自己发生
+cv.go: This side goes on its own
 read.h: ΔH°
 read.s: ΔS°
-read.g: 这个温度下的 ΔG°
-read.st: 折合总熵变 −ΔG°/T
-read.x: 变号的温度
-say.always: 这个反应放热，熵也增加：两笔账都是赚的。任何温度下 ΔG° 都小于零，现在是 {g}。
-say.never: 这个反应吸热，熵还减少：两笔账都是亏的。任何温度下 ΔG° 都大于零，现在是 {g}；它不会自己发生，得有别的东西推着（第 8 章）。
-say.coldOk: 这个反应放热但熵减少。现在 {T}，周围得到的熵还盖得过系统丢掉的，ΔG° = <em>{g}</em>，会发生。升到 {Tx} 以上就反过来。
-say.coldNo: 这个反应放热但熵减少。现在 {T}，已经高过 {Tx}：系统丢掉的熵盖过了放热带来的好处，ΔG° = <em>{g}</em>，反过来的方向才会发生。
-say.hotOk: 这个反应吸热但熵增加。现在 {T}，已经高过 {Tx}：熵那一项赢了，ΔG° = <em>{g}</em>，会发生。
-say.hotNo: 这个反应吸热但熵增加。现在 {T}，TΔS 还抵不上要吸的热，ΔG° = <em>{g}</em>，不会发生。要升到 {Tx} 以上。
+read.g: ΔG° at this temperature
+read.st: Total entropy change, −ΔG°/T
+read.x: Temperature where the sign changes
+say.always: This reaction releases heat and increases entropy, so both entries are in its favour. ΔG° is below zero at every temperature, and right now it is {g}.
+say.never: This reaction absorbs heat and decreases entropy, so both entries work against it. ΔG° is above zero at every temperature, and right now it is {g}; it does not happen on its own and needs something to push it (chapter 8).
+say.coldOk: This reaction releases heat but decreases entropy. At {T}, the entropy the surroundings receive still outweighs what the system loses, so ΔG° = <em>{g}</em> and it happens. Above {Tx} it reverses.
+say.coldNo: This reaction releases heat but decreases entropy. At {T}, already above {Tx}, the entropy the system loses outweighs the benefit of releasing heat: ΔG° = <em>{g}</em>, so the reverse direction is the one that happens.
+say.hotOk: This reaction absorbs heat but increases entropy. At {T}, already above {Tx}, the entropy term wins: ΔG° = <em>{g}</em>, and it happens.
+say.hotNo: This reaction absorbs heat but increases entropy. At {T}, TΔS does not yet cover the heat it must absorb: ΔG° = <em>{g}</em>, so it does not happen. It has to be heated above {Tx}.
 :::
 
-石灰石在 300 K 时 ΔG° 是 +{=ch4.lime300} kJ/mol，纹丝不动；升到 {=ch1.limeT} K 以上变成负的。合成氨（3 号）正相反：它放热，但 4 个气体分子变成 2 个，熵减少，所以只在 {=ch4.nh3T} K（{=ch4.nh3C} °C）以下才"愿意"走。这一点第 9 章会变成一个大麻烦。臭氧和二氧化氮的生成（9、10 号）在右下角，哪个温度都不会自己发生；大气里有它们，是因为有阳光和闪电在推。
+Limestone at 300 K has a ΔG° of +{=ch4.lime300} kJ/mol and does not budge; above {=ch1.limeT} K it turns negative. Ammonia synthesis (reaction 3) is the opposite: it releases heat, but four gas molecules become two, so entropy falls, and it is only "willing" to go below {=ch4.nh3T} K ({=ch4.nh3C} °C). Chapter 9 turns this into a major headache. Ozone and nitrogen dioxide formation (reactions 9 and 10) sit in the bottom right corner and never go on their own at any temperature; they exist in the atmosphere because sunlight and lightning push them.
 
-"ΔG° 小于零"里那个小圆圈很要紧：它说的是所有物质都处在标准状态（每种气体都是 1 bar）时的情形。真实的反应里各物质的量在变，ΔG 也跟着变，下一章就讲这个。另外，这里的线是直的，因为把 ΔH° 和 ΔS° 当成了常数；真实的值随温度慢慢变（第 9 章）。数据来自 NIST 化学数据库收录的 NIST-JANAF 表和 CODATA 关键值；碳酸钙的两个数取自 CRC 手册。 {.take}
+The little circle in "ΔG° below zero" matters: it means every substance is in its standard state (each gas at 1 bar). In real reactions the amounts of each substance change, and ΔG changes with them; the next chapter covers this. The lines here are also straight, because ΔH° and ΔS° are treated as constants; real values change slowly with temperature (chapter 9). The data come from the NIST-JANAF tables in the NIST Chemistry WebBook and CODATA key values; the two numbers for calcium carbonate are taken from the CRC Handbook. {.take}
 
-## 每种物质的那一份：化学势 {#ch5}
+## Each substance's share: chemical potential {#ch5}
 
 ::: strings
-toc: 化学势与反应进度
+toc: Chemical potential and extent of reaction
 :::
 
-化学势是一种物质每多一摩尔，自由能增加多少。物质越稀，化学势越低。反应一路把 G 往下带，带到谷底就停，谷底就是平衡。 {.law}
+The chemical potential of a substance is how much the free energy rises per extra mole of that substance. The more dilute a substance, the lower its chemical potential. The reaction carries G downhill until it reaches the bottom of the valley, and the bottom is equilibrium. {.law}
 
-如果只看上一章的 ΔG°，一个反应要么全走完，要么一点不走。可真实的反应很少这样：棕色的二氧化氮气体里总混着无色的四氧化二氮，两样都有，谁也没赢干净（站内的[[chemical-equilibrium]]演示了这种"人数不变，人还在跑"的状态）。为什么停在半路？
+Looking only at ΔG° from the last chapter, a reaction either goes all the way or not at all. Real reactions rarely behave like this. Brown nitrogen dioxide gas always contains some colourless dinitrogen tetroxide, with both present and neither winning outright ([[chemical-equilibrium]] on this site demonstrates the state where the numbers stay constant while the molecules keep moving). Why does it stop halfway?
 
-因为第 2 章的混合熵。纯的 N<sub>2</sub>O<sub>4</sub> 里只要有一点点变成 NO<sub>2</sub>，两种分子混在一起，排法数就大增。这份好处在刚开始的时候特别大（x ln x 在 x 接近 0 时斜率是无穷大），所以没有哪个反应会真的一点不走；同理，也没有哪个反应会真的走到一点不剩。
+It is the mixing entropy of chapter 2. In pure N<sub>2</sub>O<sub>4</sub>, as soon as even a little turns into NO<sub>2</sub>, the two kinds of molecules mix and the number of arrangements rises sharply. This benefit is especially large at the start (the slope of x ln x is infinite as x approaches 0), so no reaction can stay completely still; likewise, none goes all the way to nothing left.
 
-要把这件事算清楚，得把 G 分摊到每种物质头上。一种物质每多一摩尔，G 增加多少，叫这种物质的**化学势**，记作 μ。对理想气体，
+To make this exact, G has to be divided among the substances. The change in G per extra mole of one substance is called that substance's **chemical potential**, written μ. For an ideal gas,
 
-μ = μ° + RT ln(p / p°)，
+μ = μ° + RT ln(p / p°),
 
-p 是这种气体自己的分压，p° 是 1 bar。前一项是这种物质在标准状态下的值（上一章的 ΔG° 就是由它们加减出来的）；后一项就是稀释带来的熵：分压越低，分子可去的地方相对越多，μ 越低。物质总是从 μ 高的地方、μ 高的形态，流向 μ 低的。它之于物质，就像温度之于热、压强之于体积。
+where p is the gas's own partial pressure and p° is 1 bar. The first term is the substance's value in its standard state (the ΔG° of the last chapter is built by adding and subtracting these). The second term is the entropy of dilution: the lower the partial pressure, the more places the molecules have relative to one another, and the lower μ. Substances always flow from higher μ to lower μ, from the high-μ form to the low-μ form. For a substance, μ plays the role that temperature plays for heat and pressure plays for volume.
 
 ::: diagram dg-mu keys=dg.mu
-cap: 图 5　把化学势画成高度。反应前，一摩尔 N<sub>2</sub>O<sub>4</sub> 的化学势比它能变成的两摩尔 NO<sub>2</sub> 高，物质往低处走；NO<sub>2</sub> 变多、N<sub>2</sub>O<sub>4</sub> 变少，两边一升一降，直到相等（示意，不按比例）。
-aria: 示意图：左边是反应前，四氧化二氮一侧的化学势高，二氧化氮一侧的低，箭头从高指向低；右边是平衡时，两侧一样高
-before: 没到平衡
-after: 平衡
-high: μ 高
-low: μ 低
-same: 一样高
+cap: Figure 5. Chemical potential drawn as height. Before reaction, one mole of N<sub>2</sub>O<sub>4</sub> has a higher chemical potential than the two moles of NO<sub>2</sub> it can become, so matter flows downhill. As NO<sub>2</sub> increases and N<sub>2</sub>O<sub>4</sub> decreases, the two sides move until they are level (schematic, not to scale).
+aria: Schematic: before reaction, the dinitrogen tetroxide side has the higher chemical potential and the nitrogen dioxide side the lower, with an arrow from high to low; at equilibrium the two sides are level
+before: Not yet at equilibrium
+after: Equilibrium
+high: μ high
+low: μ low
+same: Level
 :::
 
-用一个数记反应走了多远：**反应进度** ξ。从一摩尔 N<sub>2</sub>O<sub>4</sub> 出发，ξ = 0 是一点没变，ξ = 1 是全变成了 NO<sub>2</sub>。把两种气体的 μ 乘上各自的量加起来，就是整个体系的 G。把它对 ξ 画出来：
+One number records how far the reaction has gone: the **extent of reaction** ξ. Starting from one mole of N<sub>2</sub>O<sub>4</sub>, ξ = 0 means nothing has changed, and ξ = 1 means it has all become NO<sub>2</sub>. Multiply each gas's μ by its amount and add them up, and you get the G of the whole system. Plot it against ξ:
 
 ::: lab ch5-model
-model.title: N<sub>2</sub>O<sub>4</sub> ⇌ 2NO<sub>2</sub>：G 随反应进度的变化
-model.how: 金线是体系的 G，灰色虚线是假设两种气体不混合时的 G（一条直线）。两者之差全是混合熵。绿点是谷底，也就是平衡。拖动第三个滑杆把体系放到任意进度，看那里的斜率：斜率为负，反应往前走；为正，往回走。再拖温度和压强，看谷底往哪边移。
-ctl.t: 温度
-ctl.p: 总压
-ctl.x: 把体系放在进度 ξ =
-cv.aria: 图：吉布斯自由能随反应进度的曲线，有一个最低点；一条直线表示不混合时的情形；标出读者选的进度和那里的切线
-cv.x: 反应进度 ξ →
-cv.y: G（kJ，相对于纯 N₂O₄）
-cv.eq: 平衡
-cv.you: 你放的位置
-lg.g: 体系的 G
-lg.pure: 假如不混合
-lg.min: 谷底：平衡
-read.k: 平衡常数 K
-read.xe: 平衡时的进度
-read.y: 平衡时 NO₂ 占
-read.q: 你这里的 Q
-read.s: 你这里的斜率 Δ<sub>r</sub>G
-say.fwd: 你把体系放在 ξ = {xi}，这里 Q = {Q}，比 K = {K} 小，斜率是 <em>{s}</em>：G 还在往下走，反应向右，直到 ξ = {xe}。
-say.back: 你把体系放在 ξ = {xi}，这里 Q = {Q}，比 K = {K} 大，斜率是 <em>{s}</em>：往右走 G 会升高，所以反应向左退，退到 ξ = {xe}。
-say.at: 你把体系放在 ξ = {xi}，几乎就在谷底（ξ = {xe}）：Q 和 K 相等，斜率是零，两个方向都没有好处可图。这就是平衡。
+model.title: N<sub>2</sub>O<sub>4</sub> ⇌ 2NO<sub>2</sub>: G against extent of reaction
+model.how: The gold curve is the system's G; the grey dashed line is the G one would have if the two gases did not mix (a straight line). The gap between them is entirely mixing entropy. The green dot is the bottom of the valley, which is equilibrium. Drag the third slider to place the system at any extent and look at the slope there: negative means the reaction goes forward, positive means it goes back. Then drag temperature and pressure to see where the bottom moves.
+ctl.t: Temperature
+ctl.p: Total pressure
+ctl.x: Place the system at extent ξ =
+cv.aria: Chart of Gibbs free energy against extent of reaction, a curve with one lowest point; a straight line shows the unmixed case; the chosen extent and its tangent are marked
+cv.x: Extent of reaction ξ →
+cv.y: G (kJ, relative to pure N₂O₄)
+cv.eq: Equilibrium
+cv.you: Your position
+lg.g: System G
+lg.pure: If not mixed
+lg.min: Bottom of valley: equilibrium
+read.k: Equilibrium constant K
+read.xe: Extent at equilibrium
+read.y: NO₂ fraction at equilibrium
+read.q: Your Q
+read.s: Your slope Δ<sub>r</sub>G
+say.fwd: You placed the system at ξ = {xi}. Here Q = {Q}, which is less than K = {K}, and the slope is <em>{s}</em>: G is still falling, so the reaction goes right, until ξ = {xe}.
+say.back: You placed the system at ξ = {xi}. Here Q = {Q}, which is greater than K = {K}, and the slope is <em>{s}</em>: going right would raise G, so the reaction runs back to the left, to ξ = {xe}.
+say.at: You placed the system at ξ = {xi}, almost exactly at the bottom of the valley (ξ = {xe}). Q and K are equal and the slope is zero; neither direction offers any gain. This is equilibrium.
 :::
 
-在 298 K、1 bar 下，这个反应的 ΔG° 是 +{=ch5.dG} kJ/mol，是正的，按上一章的说法"不会发生"。可曲线的谷底在 ξ = {=ch5.xi}：有 {=ch5.xiPct} 的 N<sub>2</sub>O<sub>4</sub> 分解了，气体里 {=ch5.yPct} 是 NO<sub>2</sub>。谷底比起点低 {=ch5.gmin} kJ，全靠混合熵。ΔG° 是正的，只说明谷底偏在左边，不是说反应不走。
+At 298 K and 1 bar, this reaction's ΔG° is +{=ch5.dG} kJ/mol, positive, so by the previous chapter's rule it "does not happen". But the bottom of the curve sits at ξ = {=ch5.xi}: {=ch5.xiPct} of the N<sub>2</sub>O<sub>4</sub> has decomposed, and {=ch5.yPct} of the gas is NO<sub>2</sub>. The bottom is {=ch5.gmin} kJ lower than the start, and this comes entirely from mixing entropy. A positive ΔG° only means the bottom sits toward the left; it does not mean the reaction will not run.
 
-把压强从 1 bar 加到 10 bar，谷底退到 ξ = {=ch5.xi10}；减到 0.1 bar，进到 {=ch5.xi01}。把温度升到 350 K，谷底到了 {=ch5.xi350}。平衡被挤了一下，就往能把这一挤化解掉的方向挪。这就是**勒夏特列原理**，下一章给它一个定量的说法。
+Raise the pressure from 1 bar to 10 bar and the bottom moves back to ξ = {=ch5.xi10}; lower it to 0.1 bar and it moves forward to {=ch5.xi01}. Raise the temperature to 350 K and the bottom goes to {=ch5.xi350}. Equilibrium is nudged and shifts in the direction that undoes the nudge. This is **Le Chatelier's principle**, which the next chapter gives a quantitative form.
 
-这里把两种气体都当成理想气体，ΔH° 和 ΔS° 取 298 K 的值不变。在 250–400 K 这个范围里误差很小；N<sub>2</sub>O<sub>4</sub> 在 294 K 以下会液化，那时候要另算。液体和溶液里的化学势形式一样，只是把分压换成浓度或者"活度"。 {.take}
+Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. {.take}
 
-## Q、K 和平衡往哪边挪 {#ch6}
+## Q, K and which way equilibrium shifts {#ch6}
 
 ::: strings
-toc: Q、K 与平衡移动
+toc: Q, K and equilibrium shifts
 :::
 
-反应的推动力是 Δ<sub>r</sub>G = ΔG° + RT ln Q。它等于零时 Q 就是平衡常数，K = e<sup>−ΔG°/RT</sup>：又一个玻尔兹曼因子。 {.law}
+The driving force is Δ<sub>r</sub>G = ΔG° + RT ln Q. When it is zero, Q is the equilibrium constant, K = e<sup>−ΔG°/RT</sup>: another Boltzmann factor. {.law}
 
-上一章曲线的斜率，就是反应每往前走一点，G 变多少。把各物质的化学势代进去，得到整篇文章里最有用的一个式子：
+The slope of the curve in the last chapter is how much G changes per small step of the reaction. Substituting the chemical potentials of each substance gives the most useful equation in this essay:
 
-Δ<sub>r</sub>G = ΔG° + RT ln Q。
+Δ<sub>r</sub>G = ΔG° + RT ln Q.
 
-**Q 叫反应商**：把产物的分压（以 bar 计）按方程式里的系数乘起来，除以反应物的。对 N<sub>2</sub>O<sub>4</sub> ⇌ 2NO<sub>2</sub>，Q = p(NO<sub>2</sub>)² / p(N<sub>2</sub>O<sub>4</sub>)。ΔG° 是反应本身的脾气，RT ln Q 是眼下的处境：产物还很少的时候 Q 很小，ln Q 是个很大的负数，再不情愿的反应也会往前走一点。
+**Q is called the reaction quotient**: multiply the partial pressures of the products (in bar), each raised to its stoichiometric coefficient, and divide by those of the reactants. For N<sub>2</sub>O<sub>4</sub> ⇌ 2NO<sub>2</sub>, Q = p(NO<sub>2</sub>)² / p(N<sub>2</sub>O<sub>4</sub>). ΔG° is the reaction's own temperament; RT ln Q is its present circumstance. When little product has formed, Q is small and ln Q is a large negative number, so even a reluctant reaction moves forward a little.
 
-走到斜率为零就停。那时 Q 的值叫**平衡常数** K，由 0 = ΔG° + RT ln K 得到 K = e<sup>−ΔG°/RT</sup>。所以推动力也可以写成 Δ<sub>r</sub>G = RT ln(Q/K)：Q 比 K 小，往右；Q 比 K 大，往左。上一章的三句解说词就是这个。ΔG° 每负 {=ch6.decade} kJ/mol（室温），K 就大十倍。
+It stops where the slope is zero. The value of Q at that point is the **equilibrium constant** K, from 0 = ΔG° + RT ln K, so K = e<sup>−ΔG°/RT</sup>. The driving force can therefore also be written Δ<sub>r</sub>G = RT ln(Q/K): if Q is less than K the reaction goes right, and if Q is greater than K it goes left. The three sentences of the last chapter's explanation are exactly this. Each decrease of ΔG° by {=ch6.decade} kJ/mol (at room temperature) makes K ten times larger.
 
-勒夏特列原理现在是推论。加压：对 N<sub>2</sub>O<sub>4</sub> 的分解，所有分压一起翻倍，Q 的分子是平方，Q 翻倍而 K 不变，于是 Q 大于 K，反应退回去，退向分子数少的一边。加入产物：Q 变大，往回走。抽走产物：Q 变小，继续往前，工业上常靠这一手把"不情愿"的反应一直拖着走。只有温度改变的是 K 本身：把 ΔG° = ΔH° − TΔS° 代进去，
+Le Chatelier's principle is now a consequence. Add pressure to the decomposition of N<sub>2</sub>O<sub>4</sub>: all partial pressures double together, the numerator of Q is squared, so Q doubles while K does not change. Q is now greater than K, and the reaction runs back toward the side with fewer molecules. Add product and Q grows, so the reaction runs back. Remove product and Q falls, so it keeps going forward; industry often uses this trick to drag a reluctant reaction along. Only a change in temperature changes K itself. Substituting ΔG° = ΔH° − TΔS° gives
 
-ln K = −ΔH°/(RT) + ΔS°/R。
+ln K = −ΔH°/(RT) + ΔS°/R.
 
-ln K 对 1/T 画出来是一条直线，斜率是 −ΔH°/R。这叫**范特霍夫方程**。吸热反应（ΔH° 大于零）升温 K 变大，放热反应升温 K 变小。
+Plotting ln K against 1/T gives a straight line with slope −ΔH°/R. This is the **van 't Hoff equation**. For an endothermic reaction (ΔH° greater than zero), raising the temperature makes K larger; for an exothermic one, raising the temperature makes K smaller.
 
 ::: lab ch6-model
-model.title: 温度怎么改变 K
-model.how: 三个反应的 ln K 对 1000/T 画成三条直线（注意横轴：往右是变冷）。选一个反应，拖动温度。合成氨那条线旁边的圆点，是不把 ΔH° 当常数、用完整的热容数据算出来的 K，看直线偏了多少。
-ctl.r: 反应
-ctl.t: 温度
-cv.aria: 图：三个反应的平衡常数的对数随温度倒数的变化，三条直线，标出当前温度
-cv.x: 1000 / T（1/K）　← 热　　冷 →
+model.title: How temperature changes K
+model.how: Three reactions' ln K plotted against 1000/T as three straight lines (note the horizontal axis: moving right means colder). Pick a reaction and drag the temperature. The dot beside the ammonia line is K computed without treating ΔH° as constant, using full heat-capacity data; compare it with the straight line to see how far the line deviates.
+ctl.r: Reaction
+ctl.t: Temperature
+cv.aria: Chart of the logarithm of the equilibrium constant against reciprocal temperature for three reactions, three straight lines, with the current temperature marked
+cv.x: 1000 / T (1/K)   ← hot          cold →
 cv.y: log₁₀ K
 cv.k1: K = 1
-cv.full: 完整数据
-read.k: 这个温度下的 K
+cv.full: Full data
+read.k: K at this temperature
 read.h: ΔH°
-read.sl: 直线的斜率 −ΔH°/R
-read.t1: K = 1 的温度
-say.endo: 这个反应吸热（ΔH° = {h}）。升温让 K 变大：在 {T}，K = <em>{K}</em>。{T1} 以上 K 大于 1，产物占上风。
-say.exo: 这个反应放热（ΔH° = {h}）。升温让 K 变小：在 {T}，直线给的 K = <em>{K}</em>，用完整数据算是 {Kfull}。{T1} 以下 K 才大于 1。
+read.sl: Slope of the line, −ΔH°/R
+read.t1: Temperature where K = 1
+say.endo: This reaction is endothermic (ΔH° = {h}). Raising the temperature makes K larger: at {T}, K = <em>{K}</em>. Above {T1}, K is greater than 1 and the products dominate.
+say.exo: This reaction is exothermic (ΔH° = {h}). Raising the temperature makes K smaller: at {T}, the straight line gives K = <em>{K}</em>, while full data give {Kfull}. Only below {T1} is K greater than 1.
 :::
 
-合成氨在 298 K 时 K 有 {=ch6.nh3K298}，到 700 K 只剩 {=ch6.nh3K700}：升温 400 度，掉了十个数量级。这一条是用完整数据算的；直线在 700 K 给的是 {=ch6.nh3K700line}，高了 {=ch6.nh3off} 倍。直线偏高是因为 ΔH° 本身随温度在变（700 K 时它是 {=ch6.nh3H700} kJ/mol，不是 298 K 的 {=ch6.nh3H298}）。在一二百度的范围里用直线没问题，跨几百度就要用完整的数据，第 9 章就是这么做的。
+At 298 K, the K for ammonia is {=ch6.nh3K298}; at 700 K it is only {=ch6.nh3K700}. Raising the temperature by 400 degrees drops it by ten orders of magnitude. This value uses full data; the straight line gives {=ch6.nh3K700line} at 700 K, which is {=ch6.nh3off} times too high. The straight line runs high because ΔH° itself changes with temperature (at 700 K it is {=ch6.nh3H700} kJ/mol, not the {=ch6.nh3H298} of 298 K). Over a range of a hundred or two degrees a straight line is fine; across several hundred degrees, full data are needed, which is what chapter 9 does.
 
-站内的[[acid-base-equilibrium]]和[[dissolution-saturation]]是同一个 K 在溶液里的两个例子。
+The [[acid-base-equilibrium]] and [[dissolution-saturation]] pages on this site show the same K in solutions.
 
-Q 里用的是分压，这只对理想气体成立；高压气体和浓溶液要把分压和浓度换成"逸度"和"活度"。K 没有单位，是因为每个分压都除过 1 bar。 {.take}
+Q uses partial pressures, which holds only for ideal gases; high-pressure gases and concentrated solutions need fugacities and activities in place of partial pressures and concentrations. K has no units because each partial pressure is divided by 1 bar. {.take}
 
-## 多快是另一回事 {#ch7}
+## How fast is a separate question {#ch7}
 
 ::: strings
-toc: 多快是另一回事
+toc: How fast is a separate question
 :::
 
-ΔG 只说终点在哪，不说多久能到。速率由路上最高的那道坎决定；催化剂把坎削低，终点一步不挪。 {.law}
+ΔG says where the end point is, not how long it takes to get there. The rate is set by the highest hill on the path; a catalyst lowers the hill and leaves the end point where it was. {.law}
 
-钻石在室温下变成石墨，ΔG° 是 −2.9 kJ/mol（CRC 手册的值），是负的。所以钻石"应该"变成石墨，可没有人见过戒指上的钻石变黑。氢气和氧气混在一起，生成水的 ΔG° 是 {=ch7.h2o} kJ/mol，负得厉害，可这瓶混合气可以安安静静放很多年，直到有一个火星。热力学说它们想走，没说它们走得动。
+Diamond turns into graphite at room temperature: ΔG° is −2.9 kJ/mol (CRC Handbook value), which is negative. So diamond "should" turn into graphite, yet no one has seen the diamond in a ring go black. Hydrogen and oxygen mixed together have a ΔG° of {=ch7.h2o} kJ/mol for forming water, strongly negative, yet this mixture can sit quietly for years until a spark arrives. Thermodynamics says they want to react; it does not say they can react quickly.
 
-走不动是因为路上有一道坎。原子要重新搭配，先得把旧的键拉松，中间那个半拆半建的状态能量很高，叫**过渡态**。能爬上去的分子有多少？又是玻尔兹曼因子。把坎的高度记作 ΔG<sup>‡</sup>，速率常数是
+They cannot, because there is a hill in the path. Atoms must rearrange, and first the old bonds must be stretched. The half-broken, half-formed state in between has high energy and is called the **transition state**. How many molecules can climb up there? Again, a Boltzmann factor. Write the height of the hill as ΔG<sup>‡</sup>; the rate constant is
 
-k = (k<sub>B</sub>T / h) × e<sup>−ΔG‡/RT</sup>。
+k = (k<sub>B</sub>T / h) × e<sup>−ΔG‡/RT</sup>.
 
-这是**艾林方程**。前面那个因子 k<sub>B</sub>T/h 在室温下大约是每秒 {=ch7.pref} 次，可以理解成分子每秒"试"多少次；指数是试成功的比例。它和更早的经验公式**阿伦尼乌斯方程** k = A e<sup>−Ea/RT</sup> 是一回事（站内的[[activation-energy]]和[[reaction-rates]]讲了活化能和碰撞）。
+This is the **Eyring equation**. The prefactor k<sub>B</sub>T/h is about {=ch7.pref} per second at room temperature, and can be read as how many times per second a molecule "tries"; the exponential is the fraction of tries that succeed. It is the same thing as the older empirical **Arrhenius equation** k = A e<sup>−Ea/RT</sup> (the [[activation-energy]] and [[reaction-rates]] pages on this site cover activation energy and collisions).
 
 ::: diagram dg-barrier keys=dg.barrier
-cap: 图 6　反应路上的能量。红线是没有催化剂的路，紫色虚线是有催化剂的路。两条路的起点和终点一样高（示意，不按比例）。
-aria: 示意图：能量沿反应路径先升到过渡态再降到产物；催化剂的路径峰更低，但反应物和产物的高度不变
-react: 反应物
-prod: 产物
-ts: 过渡态
-cat: 有催化剂的路
-same: 两头的高度差 ΔG° 不变，所以 K 不变
+cap: Figure 6. Energy along the reaction path. The red line is the path without a catalyst; the violet dashed line is the path with a catalyst. Both paths start and end at the same height (schematic, not to scale).
+aria: Schematic: energy rises along the reaction path to the transition state, then falls to the products; the catalyst path has a lower peak, but the reactants and products stay at the same height
+react: Reactants
+prod: Products
+ts: Transition state
+cat: Path with catalyst
+same: Same ends, same ΔG°, so K is unchanged
 :::
 
-催化剂给反应另找一条坎低一些的路。它同时降低了正反应和逆反应的坎，降得一样多，所以两个方向一起变快，快的倍数相同，K 不变。下面的模型有 400 个分子，各自按艾林方程给的速率在 A 和 B 之间来回变。
+A catalyst gives the reaction a different path with a lower hill. It lowers both the forward and the reverse hill by the same amount, so both directions speed up together by the same factor, and K is unchanged. The model below has 400 molecules, each moving between A and B at the rate the Eyring equation gives.
 
 ::: lab ch7-model
-model.title: A ⇌ B：400 个分子，一道坎
-model.how: 上面的小图是能量的高低（按比例画）。下面是 B 占的比例随时间的变化，只画头 60 秒；虚线是平衡时的比例。拖动坎的高度和催化剂削掉多少，看曲线变快还是变慢，再看虚线动没动。然后拖 ΔG°，看虚线怎么动。
-ctl.b: 坎的高度 ΔG<sup>‡</sup>
-ctl.c: 催化剂削掉
-ctl.g: 反应的 ΔG°
-ctl.t: 温度
-ctl.go: 重新开始
-cvp.aria: 图：A、过渡态和 B 的能量高低，有催化剂和没有催化剂两条路
-cv.aria: 图：B 占的比例随时间的变化，和平衡比例的虚线
-cv.x: 时间（秒）→
-cv.y: B 占的比例
-cv.eq: 平衡
+model.title: A ⇌ B: 400 molecules, one hill
+model.how: The small picture on top shows energy levels, drawn to scale. Below it is the fraction of B over time, shown only for the first 60 seconds; the dashed line is the fraction at equilibrium. Drag the height of the hill and how much the catalyst removes, and watch whether the curve speeds up or slows down, and whether the dashed line moves. Then drag ΔG° to see how the dashed line moves.
+ctl.b: Hill height ΔG<sup>‡</sup>
+ctl.c: Catalyst removes
+ctl.g: Reaction ΔG°
+ctl.t: Temperature
+ctl.go: Restart
+cvp.aria: Chart of the energy levels of A, the transition state and B, with the path with and without a catalyst
+cv.aria: Chart of the fraction of B over time, with a dashed line at the equilibrium fraction
+cv.x: Time (s) →
+cv.y: Fraction of B
+cv.eq: Equilibrium
 cv.a: A
 cv.b: B
-cv.ts: 过渡态
-cv.cat: 加催化剂
-read.kf: A → B 的速率常数
-read.half: 走完一半要
-read.sp: 催化剂让它快了
+cv.ts: Transition state
+cv.cat: With catalyst
+read.kf: Rate constant for A → B
+read.half: Time to go halfway
+read.sp: Catalyst speeds it up by
 read.k: K
-read.xe: 平衡时 B 占
-read.now: 模拟现在 B 占
-say.fast: 坎只有 {b}：走完一半只要 {half}，一眨眼就到了平衡，B 占 {xe}。
-say.mid: 坎高 {b}：走完一半要 {half}，60 秒里能看着它爬向平衡，B 最终占 {xe}。
-say.slow: 坎高 {b}：走完一半要 <em>{half}</em>。60 秒里几乎看不出动静，可终点没变，还是 B 占 {xe}。热力学允许，动力学不放行。
+read.xe: Fraction of B at equilibrium
+read.now: Simulated fraction of B now
+say.fast: The hill is only {b} high, so halfway takes just {half}. It reaches equilibrium in a blink, with B at {xe}.
+say.mid: The hill is {b} high: halfway takes {half}. Over 60 seconds you can watch it climb toward equilibrium, and B ends at {xe}.
+say.slow: The hill is {b} high: halfway takes <em>{half}</em>. Within 60 seconds you can barely see anything move, but the end point is unchanged, still B at {xe}. Thermodynamics allows it; kinetics does not let it through.
 :::
 
-默认设置下，坎高 80 kJ/mol，走完一半要 {=ch7.half} 秒。让催化剂削掉 10 kJ/mol，快了 {=ch7.cat10} 倍；每削掉 {=ch6.decade} kJ/mol，快十倍。虚线一动不动。把坎加到 100 kJ/mol，走完一半要 {=ch7.half100} 小时，曲线贴在底上。这三种情况的 ΔG° 完全相同。
+At the default settings the hill is 80 kJ/mol high, and halfway takes {=ch7.half} seconds. Let a catalyst remove 10 kJ/mol and it is {=ch7.cat10} times faster; every {=ch6.decade} kJ/mol removed makes it ten times faster. The dashed line does not move. Raise the hill to 100 kJ/mol and halfway takes {=ch7.half100} hours, and the curve sits flat on the floor. All three cases have exactly the same ΔG°.
 
-生物体里的催化剂是酶（站内的[[enzymes]]）。酶不能让一个 ΔG 大于零的反应发生，它只能让本来就会发生的反应在体温下快到够用。要让"不会发生"的反应发生，得靠下一章的办法。
+The biological catalysts are enzymes ([[enzymes]]). An enzyme cannot make a reaction with ΔG greater than zero happen; it only makes a reaction that would happen anyway fast enough at body temperature. To make a "will not happen" reaction happen, you need the method of the next chapter.
 
-模型把反应当成只有一道坎的一步反应，每个分子互不影响。真实的反应常常有好几步，催化剂表面的位置也有限。艾林方程前面还可以有一个接近 1 的修正因子，这里取 1。 {.take}
+The model treats the reaction as a single step with one hill, with each molecule independent. Real reactions often involve several steps, and catalyst surfaces have limited sites. The Eyring equation may carry a transmission factor close to 1; here it is taken as 1. {.take}
 
-## 把上坡的反应拖上去：耦合 {#ch8}
+## Pulling uphill reactions along: coupling {#ch8}
 
 ::: strings
-toc: 耦合：ATP、电池与炼铁
+toc: Coupling: ATP, batteries and iron smelting
 :::
 
-ΔG 可以相加。一个上坡的反应，只要和一个下坡更多的反应绑在一起，合起来是下坡，就会发生。 {.law}
+ΔG values can be added. An uphill reaction, tied to a downhill reaction that is more downhill, makes the combination downhill, so it happens. {.law}
 
-水不会自己往高处流，但水车可以把一部分水提上去，只要有更多的水往下流。化学里也一样。生命、电池和冶金，用的都是这一招，只是"绑"的办法不同。
+Water does not flow uphill on its own, but a water wheel can lift some water if more water flows downhill. Chemistry works the same way. Life, batteries and metallurgy all use this trick; only the way of "tying" them differs.
 
-**细胞里：ATP。**细胞要给葡萄糖接上一个磷酸基团，这一步的 ΔG°′ 是 +{=ch8.glu} kJ/mol（教科书值；撇号表示生物化学的标准状态，pH 7），自己不走。细胞把它和 ATP 的水解绑在一起。ATP 水解的 ΔG°′ 是 {=ch8.atp0} kJ/mol，但细胞里的数更负，原因就是第 6 章的 RT ln Q：细胞把 ATP 维持得远多于 ADP。取 ATP 是 ADP 的 10 倍、磷酸根 10 毫摩尔每升、37 °C，算出来是 {=ch8.atp} kJ/mol。实测的例子：大肠杆菌有氧生长时是 −47.7 kJ/mol（Tran 与 Unden，1998）。
+**In the cell: ATP.** The cell needs to attach a phosphate group to glucose. This step has a ΔG°′ of +{=ch8.glu} kJ/mol (a textbook value; the prime marks the standard state for biochemistry, pH 7) and does not go on its own. The cell ties it to the hydrolysis of ATP. ATP hydrolysis has a ΔG°′ of {=ch8.atp0} kJ/mol, but the value in the cell is more negative, for the reason in chapter 6, RT ln Q: the cell keeps far more ATP than ADP. Taking ATP at 10 times ADP, phosphate at 10 millimolar and 37 °C, the value comes out to {=ch8.atp} kJ/mol. A measured example: E. coli growing aerobically has −47.7 kJ/mol (Tran and Unden, 1998). Plants pay an even larger uphill bill to turn carbon dioxide and water into sugar, and the money comes from sunlight; see [[photosynthesis#step1|photosynthesis]].
 
 ::: diagram dg-couple keys=dg.couple
-cap: 图 7　ΔG 相加。给葡萄糖接磷酸要上坡，ATP 水解下坡更多，酶把两件事绑成一个反应，合起来下坡。柱高按 kJ/mol 画，数由页面的模型算出。
-aria: 示意图：三根柱子，葡萄糖磷酸化的自由能变是正的，三磷酸腺苷水解是负的而且更大，两者之和是负的
-up: 葡萄糖 + 磷酸
-up2: 上坡
+cap: Figure 7. Adding ΔG. Attaching phosphate to glucose is uphill; ATP hydrolysis is downhill and more so; the enzyme ties the two into one reaction, and together the result is downhill. Bar heights are drawn to kJ/mol; the numbers come from the page's model.
+aria: Schematic: three bars. The free-energy change of phosphorylating glucose is positive, the hydrolysis of ATP is negative and larger, and their sum is negative
+up: Glucose + Pi
+up2: Uphill
 upV: +{=ch8.glu}
-atp: ATP 水解
-atp2: 细胞里的值
+atp: ATP hydrolysis
+atp2: Value in cells
 atpV: {=ch8.atp}
-net: 两个绑在一起
-net2: 下坡
+net: Tied together
+net2: Downhill
 netV: {=ch8.net}
 :::
 
-"绑"不是把两个反应放在同一个试管里就行。酶（己糖激酶）让 ATP 的磷酸基团直接转到葡萄糖上，两件事成了同一个反应，要么一起发生，要么都不发生。
+Tying is not just putting two reactions in the same test tube. An enzyme (hexokinase) transfers the phosphate group from ATP directly onto glucose; the two steps become one reaction, so they either happen together or not at all.
 
-**电池里：电子走导线。**把一个反应拆成两半，一半交出电子，一半接收电子，中间用导线连起来，下坡的 ΔG 就变成电压（站内的[[electrochemistry]]）：
+**In a battery: electrons travel along a wire.** Split a reaction into two halves, one giving up electrons and the other receiving them, and connect them with a wire. The downhill ΔG then becomes a voltage (see [[electrochemistry]]):
 
-ΔG = −nFE。
+ΔG = −nFE.
 
-n 是每摩尔反应转移的电子数，F 是一摩尔电子的电量（法拉第常数，{=ch8.F} C/mol），E 是电压。氢气和氧气生成液态水，每摩尔氢气的 ΔG° 是 {=ch8.h2g} kJ，转移 2 个电子，所以氢燃料电池的电压上限是 {=ch8.erev} V。反过来，外加一个比它高的电压，就能把水拆开：电把上坡的反应推了上去。《电池为什么就是装不下更多电》从这个式子出发讲电池的电压和容量。
+Here n is the number of electrons transferred per mole of reaction, F is the charge of one mole of electrons (the Faraday constant, {=ch8.F} C/mol), and E is the voltage. For hydrogen and oxygen forming liquid water, ΔG° is {=ch8.h2g} kJ per mole of hydrogen, with 2 electrons transferred, so the upper limit of the voltage of a hydrogen fuel cell is {=ch8.erev} V. Conversely, applying a voltage higher than this splits water: electricity pushes the uphill reaction up. [[why-batteries-hold-so-little#ch1|Why Batteries Just Can't Hold More Charge]] starts from this equation to explain battery voltage and capacity.
 
-**炉子里：让碳去抢氧。**金属在矿石里大多是氧化物。要炼出金属，就得把氧拿走，这是上坡。办法是找一个更想要氧的东西。下面这张图是冶金学家埃林厄姆 1944 年的画法：把各种氧化反应都按"消耗一摩尔 O<sub>2</sub>"写出来，画 ΔG° 随温度的变化。谁的线在下面，谁就更想要氧，就能从上面那个手里抢。
+**In the furnace: make carbon compete for oxygen.** Most metals in ores are oxides. To get the metal, the oxygen has to be taken away, which is uphill. The method is to find something that wants oxygen more. The diagram below is the 1944 version by the metallurgist Ellingham: each oxidation is written as consuming one mole of O<sub>2</sub>, and ΔG° is plotted against temperature. Whichever line is lower wants oxygen more, and can take it from the one above.
 
 ::: lab ch8-model
-model.title: 谁抢得到氧：埃林厄姆图
-model.how: 四条往上走的线是四种金属的氧化；灰线是碳烧成 CO，它往下走。选一种金属，拖动温度。灰线落到金属的线下面，碳就能把氧从这种金属手里抢走。右下的两个读数是另一条路：不用碳，用电把氧化物拆开要多高的电压。
-ctl.m: 金属
-m.oxCu: 铜
-m.oxFe: 铁
-m.oxSi: 硅
-m.oxAl: 铝
-ctl.t: 温度
-cv.aria: 图：四种金属氧化物和碳的氧化反应的标准自由能变随温度的变化，标出当前温度
-cv.x: 温度（K）→
-cv.y: ΔG°（kJ，每摩尔 O₂）
-read.g: 金属氧化的 ΔG°
-read.c: 2C + O₂ → 2CO 的 ΔG°
-read.net: 用碳还原的 ΔG°
-read.x: 两条线交叉在
-read.v: 电解要的最低电压
-read.vc: 用碳阳极时
-say.win: 在 {T}，碳的线比{m}的线低 {d}：碳抢得到氧，氧化物 + 碳 → 金属 + CO 的 ΔG° 是 <em>{net}</em>。交叉点在 {Tx}。
-say.lose: 在 {T}，{m}的线比碳的线还低 {d}：{m}抓氧抓得更紧，碳抢不动，ΔG° 是 <em>+{net}</em>。要到 {Tx} 才交叉。不想烧到那么热，就用电：至少 {v}。
+model.title: Who wins the oxygen? The Ellingham diagram
+model.how: Four lines rising to the right are the oxidation of four metals; the grey line is carbon burning to CO, which falls. Pick a metal and drag the temperature. Where the grey line falls below the metal's line, carbon can take the oxygen away from that metal. The two readings at the lower right show the other route: without carbon, how high a voltage is needed to split the oxide with electricity.
+ctl.m: Metal
+m.oxCu: Copper
+m.oxFe: Iron
+m.oxSi: Silicon
+m.oxAl: Aluminium
+ctl.t: Temperature
+cv.aria: Chart of the standard free energy changes of oxidation of four metal oxides and of carbon against temperature, with the current temperature marked
+cv.x: Temperature (K) →
+cv.y: ΔG° (kJ per mol O₂)
+read.g: ΔG° of the metal's oxidation
+read.c: ΔG° of 2C + O₂ → 2CO
+read.net: ΔG° of reduction by carbon
+read.x: The two lines cross at
+read.v: Minimum voltage for electrolysis
+read.vc: With a carbon anode
+say.win: At {T}, the carbon line is {d} below the {m} line, so carbon wins the oxygen, and ΔG° for oxide + carbon → metal + CO is <em>{net}</em>. The crossing point is at {Tx}.
+say.lose: At {T}, the {m} line is {d} below the carbon line. {m} holds onto oxygen more tightly, carbon cannot take it, and ΔG° is <em>+{net}</em>. The lines cross only at {Tx}. If you do not want to heat to that point, use electricity: at least {v}.
 :::
 
-碳的线为什么往下走？2C + O<sub>2</sub> → 2CO 把一摩尔气体变成两摩尔，ΔS° 是正的，温度越高 −TΔS 越负。金属的氧化都是吃掉气体，ΔS° 是负的，线往上走。一下一上，早晚相交。铁的交点在 {=ch8.feT} K（{=ch8.feC} °C），普通的炉子烧得到，所以人类三千年前就会炼铁（高炉里实际起作用的还有 CO，这里不细分）。硅要 {=ch8.siT} K。铝要 {=ch8.alT} K，两千度以上，那时候铝已经快烧开了，而且会和碳生成碳化物，这条路走不通。
+Why does the carbon line fall? 2C + O<sub>2</sub> → 2CO turns one mole of gas into two, so ΔS° is positive, and the higher the temperature, the more negative −TΔS becomes. Oxidation of metals consumes gas, so ΔS° is negative and their lines slope upward. One line goes down and the others up, so they must cross eventually. Iron's crossing is at {=ch8.feT} K ({=ch8.feC} °C), which an ordinary furnace can reach, which is why people have been smelting iron for some three thousand years (in a blast furnace the CO also does real work; that is not broken down here). Silicon needs {=ch8.siT} K. Aluminium needs {=ch8.alT} K, above two thousand degrees, by which point aluminium is close to boiling and would form carbides with the carbon, so this route fails.
 
-所以铝用电解。在电解槽的 960 °C 下，把氧化铝拆成铝和氧气，最低要 {=ch8.alV} V；实际用碳做阳极，让碳把氧接走，烧成 CO<sub>2</sub>，这份下坡帮了忙，最低电压降到 {=ch8.alVc} V。这是一次电和碳的双重耦合。铝直到 1886 年有了便宜的电才成为日用金属，原因就在这张图上。
+So aluminium is made by electrolysis. In an electrolytic cell at 960 °C, splitting alumina into aluminium and oxygen needs at least {=ch8.alV} V. In practice the carbon is used as the anode, letting the carbon take the oxygen away and burn to CO<sub>2</sub>, and this downhill help lowers the minimum voltage to {=ch8.alVc} V. This is a double coupling of electricity and carbon. Aluminium became an everyday metal only once cheap electricity was available, in 1886, and the reason is on this diagram.
 
-埃林厄姆图上的线在这里都是直线，用的是 298 K 的 ΔH° 和 ΔS°，也没有画金属熔化、沸腾时线的转折。交点温度因此只准到几十度；真实的图上铝和碳的交点在两千度出头，结论不变。电解的"最低电压"是热力学下限，真实的电解槽还要克服电阻和电极上的坎（教科书给的铝电解槽电压在 4 V 上下）。 {.take}
+The lines on the Ellingham diagram are straight here, using ΔH° and ΔS° at 298 K, and the kinks where metals melt or boil are not drawn. The crossing temperatures are therefore accurate only to a few tens of degrees; on a real diagram the aluminium–carbon crossing is a little over two thousand degrees, and the conclusion stands. The "minimum voltage" for electrolysis is a thermodynamic lower limit; real cells must also overcome resistance and the barriers at the electrodes (textbook aluminium cells run at around 4 V). {.take}
 
-## 合成氨：两头都不讨好 {#ch9}
+## Ammonia synthesis: neither hot nor cold works {#ch9}
 
 ::: strings
-toc: 合成氨：两头都不讨好
+toc: Ammonia synthesis: neither hot nor cold works
 :::
 
-合成氨放热又减少气体分子，热力学要它冷、要它压；可冷了它不动。工厂的条件，是平衡和速率之间讨价还价的结果。 {.law}
+Ammonia synthesis releases heat and reduces the number of gas molecules, so thermodynamics wants it cold and pressurised; but when it is cold, it does not move. The conditions in the factory are the result of bargaining between equilibrium and rate. {.law}
 
-空气的五分之四是氮气，庄稼却常常缺氮。氮气分子里两个氮原子之间是三键，极难拆开。1909 年哈伯在实验室里用氮气和氢气合成了氨，博施把它放大成工厂，第一座 1913 年在德国奥堡投产。今天全世界大约七成的氨用来做化肥（国际能源署，2021 年）。
+Four-fifths of the air is nitrogen, yet crops often lack nitrogen. The two nitrogen atoms in an N<sub>2</sub> molecule are joined by a triple bond, which is extremely hard to break. In 1909 Haber synthesised ammonia from nitrogen and hydrogen in the laboratory, and Bosch scaled it up to a factory; the first plant started in 1913 at Oppau in Germany. Today about seven tenths of the world's ammonia goes into fertiliser (IEA, 2021).
 
-N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>，前面几章已经把它的脾气摸清了。室温下 ΔG° 是 {=ch9.dG298} kJ/mol，K = {=ch6.nh3K298}：按热力学，1 bar 的氮氢混合气在室温下应该有 {=ch9.y298} 变成氨。可是不加催化剂，放一万年也没有动静，因为要先拆开那个三键（第 7 章）。铁催化剂能帮忙，但也要四百度以上才够快。而一加热，K 就垮了（第 6 章）：到 450 °C，K 只剩 {=ch9.K723}，在 1 bar 下平衡时氨只占 {=ch9.y723p1}。
+N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, and the previous chapters have already mapped out its behaviour. At room temperature ΔG° is {=ch9.dG298} kJ/mol and K = {=ch6.nh3K298}, so thermodynamically a 1 bar mixture of nitrogen and hydrogen at room temperature should convert {=ch9.y298} into ammonia. But without a catalyst it does not move in ten thousand years, because the triple bond has to be broken first (chapter 7). An iron catalyst helps, but it still needs above four hundred degrees to be fast enough. And heating ruins K (chapter 6): at 450 °C, K is only {=ch9.K723}, and at 1 bar the equilibrium ammonia is only {=ch9.y723p1}.
 
-剩下能拧的只有压强。4 个气体分子变 2 个，加压对产物有利：Q 里压强是负二次方。200 bar、450 °C 下，平衡时氨占 {=ch9.y723p200}。这还是平衡的上限，气体穿过催化剂床的时间有限，实际到不了。工厂的办法是不求一次走完：让气体过一遍催化剂，冷下来把氨凝成液体取走，没反应的气体送回去再过一遍。
+What remains to adjust is pressure. Four gas molecules become two, so pressure favours the product: in Q, pressure enters to the power of minus two. At 200 bar and 450 °C, the equilibrium ammonia is {=ch9.y723p200}. That is still only the equilibrium ceiling; gas has limited time in the catalyst bed, so the ceiling is not reached. The factory's answer is not to aim for complete conversion in one pass. Let the gas pass the catalyst, cool it to condense the ammonia out as a liquid, and send the unreacted gas back for another pass.
 
 ::: diagram dg-loop keys=dg.loop
-cap: 图 8　合成氨的回路。每过一遍反应器只有一小部分变成氨；把氨冷凝取走（第 6 章：抽走产物，Q 变小），剩下的气体循环回去（示意）。
-aria: 示意图：氮气和氢气进料经压缩机进入装有铁催化剂的反应器，再到冷凝器分出液氨，未反应的气体循环回压缩机之后
-feed: 进料
+cap: Figure 8. The ammonia loop. Each pass through the reactor turns only a small part into ammonia; the ammonia is condensed out (chapter 6: removing product lowers Q), and the remaining gas is recycled (schematic).
+aria: Schematic: a nitrogen and hydrogen feed enters a compressor and then a reactor with an iron catalyst; a condenser separates liquid ammonia, and unreacted gas is recycled back to just after the compressor
+feed: Feed
 feed2: N₂ + 3H₂
-comp: 压缩机
-comp2: 加到一二百 bar
-react: 反应器
-react2: 铁催化剂，四五百度
-cond: 冷凝器
-cond2: 氨变成液体
-out: 液氨
-rec: 没反应的气体送回去
-recN: 循环
-recN2: 回去
+comp: Compressor
+comp2: Raised to 100–200 bar
+react: Reactor
+react2: Iron catalyst, 400–500 °C
+cond: Condenser
+cond2: Ammonia becomes liquid
+out: Liquid ammonia
+rec: Unreacted gas sent back
+recN: Recycle
+recN2: back
 :::
 
-下面你来开这座厂。平衡用的是 NIST 的完整热容数据；速率用的是 1940 年提出、工业上沿用至今的**焦姆金–佩热夫方程**，它描述铁催化剂上氨的合成速率：正向正比于 p(N<sub>2</sub>) p(H<sub>2</sub>)<sup>1.5</sup> / p(NH<sub>3</sub>)，逆向正比于 p(NH<sub>3</sub>) / p(H<sub>2</sub>)<sup>1.5</sup>。
+Now you run the plant. The equilibrium uses NIST's full heat-capacity data; the rate uses the **Temkin–Pyzhev equation**, proposed in 1940 and still used in industry, which describes the synthesis rate on iron catalysts: the forward rate is proportional to p(N<sub>2</sub>) p(H<sub>2</sub>)<sup>1.5</sup> / p(NH<sub>3</sub>), and the reverse rate is proportional to p(NH<sub>3</sub>) / p(H<sub>2</sub>)<sup>1.5</sup>.
 
 ::: lab ch9-model
-model.title: 开一座合成氨的反应器
-model.how: 青线是平衡时气体里氨占的比例，随温度升高一路下降。金线是气体过一遍催化剂床之后实际出来的比例：低温时反应太慢，高温时被平衡压住，中间有一个峰。拖动温度找峰，再改压强和催化剂的多少，看峰往哪边移。
-ctl.t: 反应器温度
-ctl.p: 压强
-ctl.b: 催化剂的量（相对于气流）
-cv.aria: 图：平衡时氨的比例和过一遍反应器后氨的比例随温度的变化，标出当前温度
-cv.x: 温度（°C）→
-cv.y: 氨占的比例
-lg.eq: 平衡上限
-lg.out: 过一遍之后
+model.title: Run an ammonia reactor
+model.how: The cyan line is the fraction of ammonia in the gas at equilibrium, falling steadily as temperature rises. The gold line is the fraction actually leaving after one pass through the catalyst bed: too slow at low temperature, held down by equilibrium at high temperature, with a peak in between. Drag the temperature to find the peak, then change the pressure and the amount of catalyst to see where the peak moves.
+ctl.t: Reactor temperature
+ctl.p: Pressure
+ctl.b: Amount of catalyst (relative to gas flow)
+cv.aria: Chart of the ammonia fraction at equilibrium and after one pass through the reactor against temperature, with the current temperature marked
+cv.x: Temperature (°C) →
+cv.y: Ammonia fraction
+lg.eq: Equilibrium ceiling
+lg.out: After one pass
 read.k: K
-read.eq: 平衡上限
-read.out: 出口的氨
-read.app: 走到了平衡的
-read.best: 这个床最合适的温度
-say.kin: {T}、{p}：平衡允许氨占到 {eq}，但催化剂上反应太慢，过一遍只到 <em>{out}</em>。这里是速率说了算，加热会更好。最合适的温度是 {best}，出口能到 {bestOut}。
-say.mid: {T}、{p}：出口的氨占 <em>{out}</em>，走到了平衡上限（{eq}）的 {app}。离峰不远：最合适的是 {best}，出口 {bestOut}。
-say.eq: {T}、{p}：反应够快，出口已经贴着平衡上限，<em>{out}</em>。这里是平衡说了算，再加热只会更低。最合适的温度是 {best}，出口能到 {bestOut}。
+read.eq: Equilibrium ceiling
+read.out: Ammonia at outlet
+read.app: Share of the equilibrium reached
+read.best: Best temperature for this bed
+say.kin: {T}, {p}: equilibrium would allow ammonia up to {eq}, but the reaction on the catalyst is too slow, and one pass only gets to <em>{out}</em>. Here the rate decides, and heating would help. The best temperature is {best}, where the outlet can reach {bestOut}.
+say.mid: {T}, {p}: ammonia at the outlet is <em>{out}</em>, which is {app} of the equilibrium ceiling ({eq}). It is not far from the peak: the best is {best}, with an outlet of {bestOut}.
+say.eq: {T}, {p}: the reaction is fast enough that the outlet is already close to the equilibrium ceiling, <em>{out}</em>. Here equilibrium decides, and more heat only lowers it. The best temperature is {best}, where the outlet can reach {bestOut}.
 :::
 
-默认设置（200 bar，催化剂量为 1）下，最合适的温度是 {=ch9.best} °C，出口的氨占 {=ch9.bestOut}，而那个温度的平衡上限是 {=ch9.bestEq}。把催化剂加到 10 倍，峰移到 {=ch9.best10} °C、{=ch9.bestOut10}：催化剂越好、越多，就能在越低的温度下工作，离热力学要的"冷"越近。这就是一百多年来人们一直在找更好的合成氨催化剂的原因。真实工厂的条件，公开资料给的是 300–500 °C、150–250 bar，每过一遍大约 15% 的气体变成氨（维基百科"Haber process"条目，2026 年 11 月查阅），和模型给的图像一致。
+At the default setting (200 bar, catalyst amount 1), the best temperature is {=ch9.best} °C, with ammonia at the outlet of {=ch9.bestOut}, while the equilibrium ceiling at that temperature is {=ch9.bestEq}. Raise the catalyst to 10 times, and the peak moves to {=ch9.best10} °C and {=ch9.bestOut10}: better and more catalyst let you work at lower temperatures, closer to the cold that thermodynamics wants. This is why people have been looking for better ammonia catalysts for more than a century. Published data give real factory conditions as 300–500 °C and 150–250 bar, with about 15% of the gas converted to ammonia per pass (Wikipedia, "Haber process", consulted November 2026), which matches the picture the model gives.
 
-代价是能量。氨本身"装着"的能量（低热值）是每吨 {=ch9.lhv} GJ。国际能源署 2021 年的路线图给的数字是：全球平均每吨氨耗能约 {=ch9.avg} GJ，最好的天然气工厂约 {=ch9.bat} GJ；全球合成氨用掉约 {=ch9.ej} EJ 的能量，约占终端能源消费的 {=ch9.share}%，直接排放约 {=ch9.co2} 亿吨二氧化碳。其中大头不在合成这一步，而在制氢：七成多的氨用天然气制氢，氢气里的能量和排放的碳都来自天然气。
+The cost is energy. The energy stored in ammonia (lower heating value) is {=ch9.lhv} GJ per tonne. The IEA's 2021 roadmap gives an average of about {=ch9.avg} GJ per tonne worldwide, and about {=ch9.bat} GJ for the best natural-gas plants. Global ammonia synthesis uses about {=ch9.ej} EJ, around {=ch9.share}% of final energy consumption, with direct emissions of about {=ch9.co2} million tonnes of CO<sub>2</sub>. Most of this is not in the synthesis step but in making the hydrogen: more than seven tenths of ammonia uses natural gas to make hydrogen, and both the energy in the hydrogen and the carbon emitted come from the gas.
 
-模型里的平衡把气体当成理想气体。在一二百 bar 下真实气体有偏差，教科书上说实测的平衡氨含量比理想气体算的略高。速率方程的活化能取自 Dyson 与 Simon 1968 年的论文（约 {=ch9.ea} kJ/mol）；前面的系数是我调的，让"催化剂量为 1"对应一个合理大小的床，所以金线的形状和它随压强、催化剂量的移动是可信的，绝对数值只是量级。模型还假设整个床温度相同，真实的反应器因为反应放热，要分段冷却。 {.take}
+The model's equilibrium treats the gas as ideal. At one or two hundred bar real gases deviate, and textbooks note that measured equilibrium ammonia is slightly higher than the ideal-gas prediction. The activation energy of the rate equation is taken from Dyson and Simon's 1968 paper (about {=ch9.ea} kJ/mol); the prefactor was tuned by hand, chosen so that "catalyst amount 1" corresponds to a reasonable bed size. So the shape of the gold line, and how it moves with pressure and catalyst amount, are credible, but the absolute numbers are only of the right order. The model also assumes the whole bed is at one temperature; a real reactor, heated by the reaction, is cooled in stages. {.take}
 
-## 混还是不混：相分离 {#ch10}
+## To mix or not: phase separation {#ch10}
 
 ::: strings
-toc: 混还是不混：相分离
+toc: To mix or not: phase separation
 :::
 
-混合熵总是劝两种东西混在一起，但如果它们彼此不喜欢，混合要多花能量。温度一低，能量那一项占上风，G 的曲线中间鼓起一个包，混合物就分成两相。 {.law}
+Mixing entropy always pushes two substances to mix, but if they dislike each other, mixing costs extra energy. When the temperature is low, the energy term wins, the middle of the G curve bulges into a hump, and the mixture separates into two phases. {.law}
 
-油和水不相溶，摇匀了放一会儿又分成两层。可酒精和水怎么兑都行。两者的区别不在混合熵，那一项对谁都差不多，区别在能量：油分子和水分子挨在一起，比各自和同类挨在一起要"亏"。
+Oil and water do not mix; shake them and they separate into two layers after a while. Alcohol and water mix in any proportion. The difference is not the mixing entropy, which is about the same for both; the difference is energy. An oil molecule next to a water molecule costs more than it would next to its own kind.
 
-最简单的模型叫**正规溶液**。A、B 两种分子随机混合，A 占的比例是 x。混合熵还是第 2 章那个；另外每对 A–B 邻居要多花一点能量，总共正比于 x(1 − x)。每摩尔的混合自由能是
+The simplest model is the **regular solution**. Molecules A and B mix at random, with A making up a fraction x. The mixing entropy is the same as in chapter 2; each A–B neighbour costs a little extra energy, in total proportional to x(1 − x). The free energy of mixing per mole is
 
-ΔG<sub>混</sub> / RT = x ln x + (1 − x) ln(1 − x) + χ x (1 − x)。
+ΔG<sub>mix</sub> / RT = x ln x + (1 − x) ln(1 − x) + χ x (1 − x).
 
-χ 是"不喜欢的程度"除以 RT，温度越低它越大。前两项是一个向下的碗；第三项是一个向上的拱。χ 小于 2，碗赢，任何比例都混得匀。χ 大于 2，中间拱起来，曲线有了两个谷。这时在两个谷之间的混合物，如果分成两份，一份贴着左边的谷，一份贴着右边的谷，总的 G 落在两个谷的公切线上，比不分开时低。这条线叫**公切线**，它的两个切点就是共存的两相的成分。
+χ is the degree of dislike divided by RT, and it grows as the temperature falls. The first two terms form a downward bowl; the third term is an upward arch. When χ is less than 2, the bowl wins and every proportion mixes uniformly. When χ is greater than 2, the middle arches up and the curve has two valleys. A mixture lying between the two valleys can then split into two portions, one sitting in the left valley and the other in the right; the total G lies on the common tangent of the two valleys, lower than without splitting. This line is the **common tangent**, and its two touching points give the compositions of the two coexisting phases.
 
-公切线的意思其实是第 5 章的那句话：每种物质在两相里的化学势相等。曲线上某点的切线，在左右两端的截距就是两种物质的化学势；两相共用一条切线，就是两相里的化学势都相等。
+The common tangent expresses the sentence from chapter 5: each substance has equal chemical potential in both phases. The tangent at any point on the curve has intercepts at the two ends equal to the two substances' chemical potentials; two phases sharing one tangent means their chemical potentials are equal.
 
 ::: lab ch10-model
-model.title: 一条自由能曲线，一张相图
-model.how: 第一张图是这个温度下的混合自由能曲线；第二张是相图，青线里面会分成两相，紫色虚线里面连一点点成分波动都会自己长大。拖动温度（以临界温度为 1）和总成分。看曲线什么时候鼓出包，看金点落进青线以后，体系沿公切线分成了哪两相、各占多少。
-ctl.t: 温度 T / T<sub>c</sub>
-ctl.x: A 占的总比例
-cvg.aria: 图：混合自由能随成分的变化，低温时有两个谷和一条公切线
-cvd.aria: 图：温度和成分的相图，有共存线和失稳线，标出当前状态
-cvg.x: A 占的比例 x →
+model.title: One free-energy curve, one phase diagram
+model.how: The first plot is the mixing free-energy curve at this temperature; the second is the phase diagram. Inside the cyan line the mixture separates into two phases; inside the purple dashed line even small composition fluctuations grow by themselves. Drag the temperature (with the critical temperature as 1) and the total composition. Watch when the curve bulges into a hump, and once the gold dot falls inside the cyan line, see which two phases the system splits into along the common tangent and how much of each there is.
+ctl.t: Temperature T / T<sub>c</sub>
+ctl.x: Overall fraction of A
+cvg.aria: Chart of mixing free energy against composition, with two valleys and a common tangent at low temperature
+cvd.aria: Chart of temperature against composition as a phase diagram, with the coexistence curve and the spinodal, marking the current state
+cvg.x: Fraction of A x →
 cvg.y: ΔG / RT
-cvg.tan: 公切线
-cvd.x: A 占的比例 x →
+cvg.tan: Common tangent
+cvd.x: Fraction of A x →
 cvd.y: T / Tc
-cvd.one: 一相
-cvd.two: 两相
+cvd.one: One phase
+cvd.two: Two phases
 read.chi: χ
-read.bin: 共存的两相
-read.spin: 失稳的范围
-read.frac: 富 A 的那一相占
-read.drop: 分相让 G 降低
-say.one: T 是 T<sub>c</sub> 的 {t} 倍，χ = {chi}，不到 2：混合熵赢，曲线是一个碗，任何比例都是均匀的一相。
-say.out: χ = {chi}，曲线中间已经鼓起来了，但总成分 {x} 落在两个谷的外侧（共存线在 {b1} 和 {b2}）：这里仍然是均匀的一相。
-say.meta: 总成分 {x} 在共存线里面：分成 A 占 {b1} 和 {b2} 的两相更划算，G 能降低 {drop} RT，富 A 的一相占 {f}。但这里曲线还是向上弯的，小的波动会自己消掉，要先有一个够大的"核"才分得开。这叫亚稳。
-say.spin: 总成分 {x} 在失稳线里面（{s1} 到 {s2}）：曲线向下弯，任何一点成分波动都会自己长大，混合物立刻分成 A 占 {b1} 和 {b2} 的两相，富 A 的一相占 {f}，G 降低 {drop} RT。
+read.bin: Coexisting phases
+read.spin: Range of instability
+read.frac: Fraction of the A-rich phase
+read.drop: G lowered by separating
+say.one: T is {t} times T<sub>c</sub>, and χ = {chi} is below 2. The mixing entropy wins, the curve is a bowl, and every proportion is a single uniform phase.
+say.out: χ = {chi}, and the middle of the curve has already bulged up, but the overall composition {x} sits outside the two valleys (the coexistence points are at {b1} and {b2}). It is still one uniform phase here.
+say.meta: The overall composition {x} lies inside the coexistence range. Splitting into two phases, with A at {b1} and {b2}, is more favourable: G falls by {drop} RT, and the A-rich phase makes up {f}. But the curve here still bends upward, so small fluctuations die out on their own; a large enough nucleus must form before separation can happen. This is called metastable.
+say.spin: The overall composition {x} lies inside the spinodal range ({s1} to {s2}). The curve bends downward, so any small fluctuation in composition grows by itself, and the mixture immediately splits into two phases, with A at {b1} and {b2}; the A-rich phase makes up {f}, and G falls by {drop} RT.
 :::
 
-临界点在 χ = 2、x = 0.5。把温度降到 T<sub>c</sub> 的 0.8 倍，χ = {=ch10.chi}，共存的两相是 A 占 {=ch10.b1} 和 {=ch10.b2}；这两个数只跟温度有关，跟你一开始放了多少 A 无关，总成分只决定两相各占多少（杠杆定则）。
+The critical point is at χ = 2, x = 0.5. Lower the temperature to 0.8 times T<sub>c</sub>, and χ = {=ch10.chi}; the coexisting phases have A at {=ch10.b1} and {=ch10.b2}. These two numbers depend only on temperature, not on how much A you started with; the overall composition only sets how much of each phase there is (the lever rule).
 
-这套图像在材料里到处都是：合金的时效硬化，高分子共混，细胞里无膜的"液滴"，都是自由能曲线上鼓了包。电池也用到它：有些电极材料充放电时不是成分连续地变，而是分成"满的"和"空的"两相，一相长、一相消。只要两相共存，锂的化学势就钉在公切线上不动，电压也就不动，所以放电曲线有一段是平的。
+This picture is everywhere in materials: age hardening of alloys, polymer blends, the membrane-free "droplets" in cells. All are free-energy curves with a hump. Batteries use it too. Some electrode materials, when charged or discharged, do not change composition continuously but split into a "full" phase and an "empty" phase, one growing while the other shrinks. As long as the two phases coexist, lithium's chemical potential is pinned on the common tangent and so the voltage stays still, which is why a discharge curve has a flat section. The sign of χ comes from which attractions between molecules are stronger; see [[why-atoms-stick-together#ch7|intermolecular forces]]. When a protein folds, its water-shunning parts hide inside, and the calculation is the same balance of enthalpy and entropy; see [[why-atoms-stick-together#ch9|protein folding and the HP model]].
 
-正规溶液假设两种分子一样大、随机排列，相图因此左右对称。真实的相图大多不对称，χ 也常常随温度和成分变。这里的"失稳线里面立刻分相"说的是热力学上没有坎，分得多快还要看分子扩散得多快。 {.take}
+The regular solution assumes the two molecules are the same size and mix at random, so its phase diagram is symmetric left to right. Real phase diagrams are mostly asymmetric, and χ often varies with temperature and composition. "Inside the spinodal, separation happens at once" means there is no barrier thermodynamically; how fast it happens still depends on how fast molecules diffuse. {.take}
 
-## 前沿在哪（2026 年 11 月） {#ch11}
+## Where the frontier is (November 2026) {#ch11}
 
 ::: strings
-toc: 前沿在哪（2026 年 11 月）
+toc: Where the frontier is (November 2026)
 :::
 
-热力学给每一种转化定了一个最低的能量价钱。今天的几项大工程，离这个价钱还有多远、差在哪里，是看懂它们的第一个问题。 {.law}
+Thermodynamics sets a minimum energy price for each conversion. How far today's large projects are from that price, and where the gap lies, is the first question to ask about them. {.law}
 
-前面十章的东西，今天正被用在几件很大的事情上：不烧天然气造氨，用电拆水制氢，从空气里把二氧化碳捞回来，用电把二氧化碳变回燃料。它们的共同点是：反应本身是上坡的，要拿电去推；而电有价钱。所以这个领域里人人都在报的那个数，就是**每产出一份东西用了多少电**，以及它是热力学下限的几倍。下限用前面的公式就能算。
+The ideas of the previous ten chapters are now being applied to several very large projects: making ammonia without burning natural gas, splitting water with electricity to make hydrogen, pulling carbon dioxide back out of the air, and turning carbon dioxide back into fuel with electricity. What they share is that the reaction itself is uphill and must be pushed with electricity, and electricity has a price. So the number everyone in the field reports is **how much electricity is used per unit of product**, and how many times the thermodynamic lower limit that is. The lower limit can be computed with the formulas above.
 
 ::: diagram dg-volt keys=dg.volt
-cap: 图 9　电解水的三个电压，按比例画。可逆电压对应 ΔG；热中性电压对应 ΔH，高过它电解槽才不用从外面吸热；第三根是按美国能源部给的 2022 年质子交换膜电解堆现状（每千克氢 {=ch11.doeStack} kWh）折算的。
-aria: 示意图：三根横条比较电解水的可逆电压、热中性电压和实际电解堆的电压
-rev: 可逆电压（ΔG）
+cap: Figure 9. Three voltages for water electrolysis, drawn to scale. The reversible voltage corresponds to ΔG; the thermoneutral voltage corresponds to ΔH, above which the cell does not need to draw heat from outside; the third bar is the 2022 proton-exchange-membrane stack from the US Department of Energy ({=ch11.doeStack} kWh per kg of hydrogen), converted to voltage.
+aria: Schematic: three horizontal bars comparing the reversible voltage, the thermoneutral voltage and the actual stack voltage for water electrolysis
+rev: Reversible voltage (ΔG)
 revV: {=ch8.erev} V
-tn: 热中性电压（ΔH）
+tn: Thermoneutral voltage (ΔH)
 tnV: {=ch11.etn} V
-real: 2022 年的电解堆
+real: 2022 electrolysis stack
 realV: {=ch11.ereal} V
 :::
 
 ::: lab ch11-model
-model.title: 离热力学下限有多远
-model.how: 上半部分是电解水：拖动每个电解池的电压，看每千克氢要多少电。下半部分是从混合气里分出纯的二氧化碳：拖动二氧化碳的浓度看最低要做多少功（曲线），再拖动实际耗能，看它是下限的几分之一。
-ctl.v: 电解池电压
-ctl.x: 气体里的 CO₂ 浓度
-ctl.e: 实际耗能
-cv.aria: 图：从混合气中分离出二氧化碳的最小功随浓度的变化，标出空气和烟气的位置
-cv.x: CO₂ 浓度（对数刻度）→
-cv.y: 最小功 kJ/mol
-cv.air: 空气
-cv.flue: 烟气
-read.kwh: 每千克氢耗电
-read.hhv: 效率（按高热值）
-read.lhv: 效率（按低热值）
-read.heat: 多出来变成热的
-read.w: 最小功
-read.wt: 折合每吨 CO₂
-read.eff: 下限 ÷ 实际
-sayE.low: 电压 {v}，比热中性电压 {tn} 低：电给的能量不够 ΔH，差的部分电解池要从周围吸热。每千克氢耗电 {kwh}。下限是 {rev}，对应 {min}。
-sayE.high: 电压 {v}：每千克氢耗电 <em>{kwh}</em>，是热力学下限（{min}）的 {x} 倍。高出热中性电压的那部分，{heat}，变成了废热。
-sayD.t: 浓度 {c}：把一摩尔 CO₂ 分出来最少要 {w}，折合每吨 <em>{wt}</em>。浓度每稀十倍，下限只多 {dec}。实际耗能 {e} 的话，热力学下限只占它的 {eff}。
+model.title: How far from the thermodynamic limit
+model.how: The top half is water electrolysis: drag the voltage of each cell to see how much electricity each kilogram of hydrogen takes. The bottom half separates pure carbon dioxide from a mixed gas: drag the CO₂ concentration to see the minimum work needed (the curve), then drag the actual energy use to see what fraction of the limit it is.
+ctl.v: Cell voltage
+ctl.x: CO₂ concentration in the gas
+ctl.e: Actual energy use
+cv.aria: Chart of the minimum work to separate carbon dioxide from a mixed gas against concentration, with air and flue gas marked
+cv.x: CO₂ concentration (log scale) →
+cv.y: Minimum work kJ/mol
+cv.air: Air
+cv.flue: Flue gas
+read.kwh: Electricity per kg of hydrogen
+read.hhv: Efficiency (higher heating value basis)
+read.lhv: Efficiency (lower heating value basis)
+read.heat: Extra energy released as heat
+read.w: Minimum work
+read.wt: Per tonne of CO₂
+read.eff: Limit ÷ actual
+sayE.low: Voltage {v}, below the thermoneutral voltage {tn}: the electricity does not supply the full ΔH, so the cell has to take heat from its surroundings. Electricity per kg of hydrogen: {kwh}. The limit is {rev}, which corresponds to {min}.
+sayE.high: Voltage {v}: electricity per kg of hydrogen is <em>{kwh}</em>, which is {x} times the thermodynamic limit ({min}). The part above the thermoneutral voltage, {heat}, becomes waste heat.
+sayD.t: Concentration {c}: separating one mole of CO₂ needs at least {w}, or <em>{wt}</em> per tonne. Each tenfold dilution adds only {dec} to the limit. If the actual energy use is {e}, the thermodynamic limit is only {eff} of it.
 :::
 
-把浓度拖到空气的 {=ch11.ppm} ppm：最小功是 {=ch11.w} kJ/mol，每吨二氧化碳 {=ch11.wt} kWh。拖到电厂烟气的 12%：{=ch11.wFlue} kJ/mol。空气比烟气稀了近三百倍，下限只高了不到三倍，因为下限是对数。真实的差距比这大得多，原因不在热力学，在工程：要让成吨的空气流过吸收剂，还要加热吸收剂把二氧化碳赶出来。
+Drag the concentration to air's {=ch11.ppm} ppm and the minimum work is {=ch11.w} kJ/mol, or {=ch11.wt} kWh per tonne of carbon dioxide. At the 12% of a power plant's flue gas it is {=ch11.wFlue} kJ/mol. Air is nearly three hundred times more dilute than flue gas, yet the limit is only a bit under three times higher, because the limit depends on the logarithm of concentration. Real gaps are much bigger, and the reason is engineering rather than thermodynamics: moving enormous volumes of air through a sorbent, then heating the sorbent to drive the carbon dioxide out. How much this recovered carbon matters in the large carbon cycle is covered in [[carbon-cycle#step2|the carbon cycle]].
 
-下面把今天的状况分成三类。每一条都带日期；来源和查阅日期记在本页的 BRIEF.md 里。
+Below, today's situation is sorted into three categories. Each item carries a date; sources and access dates are in this page's folder, in BRIEF.md.
 
-### 已经确立的 {#h.est .sub3}
+### Established {#h.est .sub3}
 
-- 把水拆成氢气和氧气，25 °C 下每千克氢最少要 {=ch11.minKwh} kWh 的电（对应 {=ch8.erev} V）；如果不从周围吸热，要 {=ch11.hhvKwh} kWh（{=ch11.etn} V）。这是第 8 章的 ΔG = −nFE，任何电解槽都绕不过。 {#e1}
-- 氮气加氢气变成氨，室温下 ΔG° 是负的（{=ch9.dG298} kJ/mol）。合成氨这一步本身不要能量，缺的是氢和够好的催化剂。所以"绿氨"的能量账几乎全是制氢的账。 {#e2}
-- 从 {=ch11.ppm} ppm 的空气里分出二氧化碳，最小功约 {=ch11.w} kJ/mol，即每吨约 {=ch11.wt} kWh。 {#e3}
-- 催化剂不改变平衡，只改变速率（第 7 章）。寻找新催化剂，找的是一条坎更低、又只通向想要的产物的路。 {#e4}
+- Splitting water into hydrogen and oxygen needs at least {=ch11.minKwh} kWh of electricity per kg of hydrogen at 25 °C (corresponding to {=ch8.erev} V). If the cell does not draw heat from its surroundings, it needs {=ch11.hhvKwh} kWh ({=ch11.etn} V). This is ΔG = −nFE from chapter 8, which no electrolyser can avoid. {#e1}
+- Nitrogen plus hydrogen to ammonia has a negative ΔG° at room temperature ({=ch9.dG298} kJ/mol). The synthesis step itself needs no energy input; what is missing is hydrogen and a good enough catalyst. So the energy budget of "green ammonia" is almost entirely the budget of making hydrogen. {#e2}
+- Separating carbon dioxide from air at {=ch11.ppm} ppm needs a minimum work of about {=ch11.w} kJ/mol, or about {=ch11.wt} kWh per tonne. {#e3}
+- A catalyst does not change equilibrium, only the rate (chapter 7). Looking for a new catalyst means looking for a path with a lower hill that leads only to the desired product. {#e4}
 
-### 已经做出来的 {#h.demo .sub3}
+### Demonstrated {#h.demo .sub3}
 
-- **电解水的规模。**国际能源署《全球氢能评论 2026》：全球电解槽装机在 2025 年翻了一番，超过 {=ch11.gw} GW；2025 年低排放氢的产量接近 100 万吨，而全球氢的需求超过 1 亿吨。 {#d1}
-- **电解水的效率。**美国能源部氢能项目的技术指标页：质子交换膜电解 2022 年的现状是电解堆每千克氢 {=ch11.doeStack} kWh、整个系统 {=ch11.doeSys} kWh。后者是热力学下限的 {=ch11.doeX} 倍。 {#d2}
-- **绿氨工厂。**远景能源 2025 年 7 月宣布，内蒙古赤峰的绿氢制氨项目投产，年产 {=ch11.envision} 万吨，电来自不并网的风电和光伏（企业发布，行业媒体报道）。沙特 NEOM 的项目设计年产 {=ch11.neom} 万吨，2026 年 8 月的报道说工厂已经建成，在调试。 {#d3}
-- **空气捕碳。**Climeworks 在冰岛的 Mammoth 工厂 2024 年启用，设计能力每年 {=ch11.mammoth} 万吨（Canary Media，2024 年 6 月 4 日）。西方石油公司在得克萨斯的 Stratos 设计能力每年 {=ch11.stratos} 万吨，原定 2024 年底投产，一再推迟；据 2026 年 11 月 9 日第三季度业绩会的纪要，它在试运行中已捕集两千多吨，全面开车预计在年底前后。 {#d4}
-- **二氧化碳电解。**Twelve 公司 2026 年 6 月 10 日宣布，它在华盛顿州摩西湖的工厂 AirPlant One 开始运行，用二氧化碳、水和电生产航空燃料（企业发布）。 {#d5}
-- **用计算找催化剂。**Meta、多伦多大学等 2024 年 11 月发表的 OCx24：合成了 {=ch11.ocSamples} 个催化剂样品，测试了 {=ch11.ocTested} 个电极，并用机器学习模型做了 {=ch11.ocRelax} 亿次表面吸附的计算，再把计算和实验对起来。对析氢反应，模型在没见过任何铂的实验数据的情况下把铂排在前列（arXiv:2411.11783）。 {#d6}
+- **Scale of water electrolysis.** The IEA's *Global Hydrogen Review 2026*: worldwide electrolyser capacity doubled in 2025 to more than {=ch11.gw} GW; low-emission hydrogen output in 2025 was close to 1 million tonnes, while global hydrogen demand is above 100 million tonnes. {#d1}
+- **Efficiency of water electrolysis.** The US Department of Energy hydrogen program's technical targets page: for proton-exchange-membrane electrolysis, the 2022 status was {=ch11.doeStack} kWh per kg of hydrogen for the stack and {=ch11.doeSys} kWh for the whole system. The latter is {=ch11.doeX} times the thermodynamic limit. {#d2}
+- **Green ammonia plants.** In July 2025 Envision announced that a green-hydrogen-to-ammonia project in Chifeng, Inner Mongolia, had started, with an annual output of {=ch11.envision} tonnes, powered by wind and solar that are not grid-connected (company announcement, reported by trade media). Saudi Arabia's NEOM project is designed for {=ch11.neom} million tonnes a year; an August 2026 report says the plant has been built and is being commissioned. {#d3}
+- **Carbon capture from air.** Climeworks' Mammoth plant in Iceland started in 2024, with a design capacity of {=ch11.mammoth} tonnes per year (Canary Media, 4 June 2024). Occidental's Stratos plant in Texas has a design capacity of {=ch11.stratos} tonnes a year. It was originally due to start at the end of 2024 and has been pushed back repeatedly. According to the transcript of the CEO's remarks on the third-quarter 2026 earnings call (November 2026), it has captured more than two thousand tonnes during trial operation, with full operation expected around the end of the year. {#d4}
+- **Carbon dioxide electrolysis.** On 10 June 2026 Twelve announced that its AirPlant One plant in Moses Lake, Washington, had begun operation, producing aviation fuel from carbon dioxide, water and electricity (company announcement). {#d5}
+- **Using computation to find catalysts.** OCx24, published in November 2024 by Meta, the University of Toronto and others: {=ch11.ocSamples} catalyst samples were synthesised, {=ch11.ocTested} electrodes were tested, and a machine-learning model was used for {=ch11.ocRelax} million surface-adsorption calculations, which were then matched against experiments. For the hydrogen evolution reaction, the model ranked platinum near the top without having seen any platinum experimental data (arXiv:2411.11783). {#d6}
 
-### 说法、目标和争议 {#h.claim .sub3}
+### Claims, targets and disputes {#h.claim .sub3}
 
-- **用电直接把氮气变成氨。**这是合成氨的"圣杯"：不要高温高压，不要先制氢。难处在第 7 章：在水里，电子更容易去生成氢气，而不是去拆 N<sub>2</sub> 的三键。这个领域有过教训，早年许多"成功"的报道后来被发现测到的氨来自污染，2019 年以后的规范要求用同位素标记的氮气做对照。目前公认可靠的是用锂做中介的路线。2026 年 2 月《科学》上的一篇论文报道，在每平方厘米 {=ch11.liJ} 毫安的电流密度下，{=ch11.liFE}% 的电子用在了生成氨上，能量效率 {=ch11.liEE}%，在连续流动的电解池里运行了 {=ch11.liH} 小时。这些数字我只看到了二手报道，没有打开原文，也没有看到独立的重复。离工业要的几千小时还很远。 {#c1}
-- **电解水的目标。**美国能源部给质子交换膜电解系统定的 2026 年目标是每千克氢 {=ch11.doeTarget} kWh，远期目标 {=ch11.doeUlt} kWh。这是目标，不是现状。 {#c2}
-- **空气捕碳的能耗。**Climeworks 称它的第三代技术每吨能耗和成本都减半；报道此事的 Canary Media（2024 年 6 月）写明结果未经独立核实，公司也没有公布工厂的实际能耗。公开资料里流传的量级是每吨一两千千瓦时，是下限的十几倍；模型里的默认值取的就是这个量级，它不是一个经过核实的实测数。 {#c3}
-- **二氧化碳变燃料。**从二氧化碳和水出发造燃料，至少要把燃烧放出的能量原样还回去，这是下限。企业公布的是产品认证和减排比例，我没有找到独立核实的全流程耗电数字。 {#c4}
-- **计算找催化剂能走多远。**OCx24 的作者自己写明，对二氧化碳还原，计算出的指标和实验的相关性比析氢反应弱。模型能很快筛掉坏的候选，离直接"算出"一个好催化剂还有距离。 {#c5}
+- **Making ammonia directly from nitrogen with electricity.** This is the holy grail of ammonia synthesis: no high temperature or pressure, and no prior hydrogen production. The difficulty lies in chapter 7: in water, electrons more readily go to make hydrogen than to break the triple bond of N<sub>2</sub>. The field has been burned before; many early "successes" were later found to have measured ammonia from contamination, and since 2019 the standards require isotope-labelled nitrogen as a control. The route currently accepted as reliable uses lithium as a mediator. A paper in *Science* in February 2026 reported that at a current density of {=ch11.liJ} mA per cm², {=ch11.liFE}% of the electrons went into making ammonia, with an energy efficiency of {=ch11.liEE}%; during {=ch11.liH} hours of continuous operation the fraction held at about {=ch11.liFE40}% before it began to decline. These figures come from the paper's abstract (*Science*, vol. 391, no. 6786); I have not read the full text and have not seen an independent replication. It is still far from the thousands of hours industry needs. {#c1}
+- **Electrolysis targets.** The US Department of Energy's 2026 target for proton-exchange-membrane electrolysis systems is {=ch11.doeTarget} kWh per kg of hydrogen, with an ultimate target of {=ch11.doeUlt} kWh. These are targets, not current status. {#c2}
+- **Energy use of air capture.** Climeworks says its third-generation technology halves both the energy and the cost per tonne. Canary Media, which reported this in June 2024, states that the result has not been independently verified, and the company has not published the actual energy use of its plant. Figures in public circulation are of the order of one to two thousand kilowatt-hours per tonne, roughly ten or more times the limit; the model's default uses this order of magnitude and is not a verified measured value. {#c3}
+- **Carbon dioxide to fuel.** Making fuel from carbon dioxide and water must at least return the energy released when it burns; that is the lower limit. Companies publish product certifications and emission-reduction ratios. I have not found an independently verified figure for the electricity use of the full process. {#c4}
+- **How far computational catalyst discovery can go.** The OCx24 authors themselves note that for carbon dioxide reduction, the agreement between calculated metrics and experiment is weaker than for hydrogen evolution. The model can quickly screen out bad candidates, but it is still some way from directly "computing out" a good catalyst. {#c5}
 
-读这类新闻时，这一章的模型给了一把尺子：先算热力学下限，再看报出来的数是它的几倍，然后问多出来的部分花在了哪里。差距是两倍的技术，改进的余地有限，拼的是设备的价钱；差距是十几倍的，还有很大的工程空间，但也可能有绕不过去的理由。这里不预测谁会成功，也不构成任何投资建议。
+When reading news of this kind, the model in this chapter offers a yardstick: first compute the thermodynamic lower limit, then see how many times it the reported number is, then ask where the surplus goes. A technology two times over the limit has little room left to improve and competes on the price of equipment; one more than ten times over leaves much more engineering room, but there may also be reasons it cannot be bypassed. This does not predict who will succeed, and it is not investment advice.
 
-## 收尾：看到一个反应，先问四件事 {#ch12}
+## Closing: four questions to ask about any reaction {#ch12}
 
 ::: strings
-toc: 收尾：先问四件事
+toc: Closing: four questions
 :::
 
-方向、限度、速度、代价，是四个不同的问题，各有各的量管着。 {.law}
+Direction, limit, speed and cost are four different questions, and each is governed by its own quantity. {.law}
 
-读到一条"新工艺""新催化剂""新电池"的消息，或者只是想弄明白厨房里、身体里的一个变化，可以按顺序问这四件事。
+When you read a headline about a "new process", "new catalyst" or "new battery", or simply want to understand a change in the kitchen or in the body, ask these four questions in order.
 
 {.qs}
-- **它自己会不会走？**看 ΔG，不是看放不放热（第 1、4 章）。ΔG 里有两项，谁占上风看温度：熵增的吸热过程，够热就走；熵减的放热过程，够冷才走。 {#q1}
-- **能走多远？**没有哪个反应走到底。平衡在 Q = K 的地方（第 5、6 章）。想多走一点，可以抽走产物、改压强，或者改温度去动 K 本身；催化剂帮不上这个忙。 {#q2}
-- **有多快？**这是另一道题，看坎有多高，和 ΔG 无关（第 7 章）。"热力学上可行"的东西很多一万年也不动；催化剂只管这一问。 {#q3}
-- **如果它自己不走，拿什么推它，要付多少？**下坡的反应、电、光都可以推（第 8 章）。最少要付的就是 ΔG；实际付的是它的几倍，是衡量一项技术的第一把尺子（第 11 章）。 {#q4}
+- **Will it happen on its own?** Look at ΔG, not at whether heat is released (chapters 1 and 4). ΔG has two terms, and temperature decides which one dominates: an endothermic process that increases entropy goes when it is hot enough; an exothermic process that decreases entropy goes only when it is cold enough. {#q1}
+- **How far will it go?** No reaction runs to completion. Equilibrium sits where Q = K (chapters 5 and 6). To go further, you can remove products, change the pressure, or change the temperature to shift K itself; a catalyst cannot help with this. {#q2}
+- **How fast?** That is a separate question, governed by how high the hill is, not by ΔG (chapter 7). Many things that are "thermodynamically possible" sit still for ten thousand years; a catalyst addresses only this one question. {#q3}
+- **If it will not happen on its own, what pushes it, and what does it cost?** Downhill reactions, electricity and light can all push (chapter 8). The minimum cost is ΔG; the multiple of that which is actually paid is the first yardstick of a technology (chapter 11). {#q4}
 
-把十二章压成一段话： {#sum.lead}
+The twelve chapters in one paragraph: {#sum.lead}
 
-世界往排法多的方向走。<em>熵</em>数的就是排法；向周围借能量要按<em>玻尔兹曼因子</em>付账；把周围折算进来，判据成了 <em>ΔG = ΔH − TΔS</em>；把它按物质分摊，得到<em>化学势</em>，物质从化学势高处流向低处，流到相等就是<em>平衡</em>，K = e<sup>−ΔG°/RT</sup>。走多快由<em>坎</em>的高度另算。自己不走的反应，可以<em>绑</em>在走得动的反应或者电上。 {#sum.body .sum}
+The world moves toward more arrangements. <em>Entropy</em> counts arrangements; borrowing energy from the surroundings is paid for with the <em>Boltzmann factor</em>; when the surroundings are brought into the account, the criterion becomes <em>ΔG = ΔH − TΔS</em>; splitting it across substances gives the <em>chemical potential</em>, and substances flow from high chemical potential to low until they are level, which is <em>equilibrium</em>, K = e<sup>−ΔG°/RT</sup>. How fast is worked out separately, from the height of the <em>hill</em>. A reaction that will not happen on its own can be <em>tied</em> to a reaction that does move, or to electricity. {#sum.body .sum}
 
 ::: footer
-数据来源：各物质 298.15 K 的标准生成焓和标准熵，以及氮气、氢气、氨的热容方程（Shomate 系数），取自 NIST 化学数据库（webbook.nist.gov）收录的 NIST-JANAF 热化学表第四版（Chase，1998）和 CODATA 关键值（Cox、Wagman、Medvedev，1984）；碳酸钙、冰的熔化热、钻石取自 CRC 化学与物理手册。合成氨的平衡常数用 JANAF 表里氨的生成自由能逐点核对过。行业数字来自国际能源署《氨技术路线图》（2021）和《全球氢能评论 2026》、美国能源部氢能项目的技术指标页，以及第 11 章各条注明的来源；网址和查阅日期（2026 年 11 月 18 日）记在本页目录的 BRIEF.md 里。 {#sources}
+Data sources: standard enthalpies of formation and standard entropies at 298.15 K for each substance, and the heat-capacity equations for nitrogen, hydrogen and ammonia (Shomate coefficients), are taken from the NIST-JANAF thermochemical tables, fourth edition (Chase, 1998), held in the NIST Chemistry WebBook (webbook.nist.gov), and from the CODATA Key Values (Cox, Wagman and Medvedev, 1984). The enthalpy of melting of ice, and the data for calcium carbonate and diamond, are from the CRC Handbook of Chemistry and Physics. The equilibrium constant for ammonia was checked point by point against the free energy of formation of ammonia in the JANAF tables. Industry figures come from the IEA's *Ammonia Technology Roadmap* (2021) and *Global Hydrogen Review 2026*, the US Department of Energy hydrogen program's technical targets page, and the sources listed for each item in chapter 11. URLs and access dates (18 November 2026) are recorded in BRIEF.md in this page's folder. {#sources}
 
-模型：熵的账本（克劳修斯不等式）；爱因斯坦固体的排法数和微正则随机行走；由热库排法数直接得到的玻尔兹曼分布；ΔG° = ΔH° − TΔS°；理想气体混合物的 G(ξ)；范特霍夫方程；艾林方程和两态随机动力学；埃林厄姆图与 ΔG = −nFE；Shomate 方程算出的合成氨平衡和焦姆金–佩热夫速率方程（活化能取自 Dyson 与 Simon，1968；前置系数是调的）；正规溶液模型；理想混合物的最小分离功。可参考的教科书：Atkins《物理化学》，Schroeder《热物理学导论》，Dill 与 Bromberg《分子驱动力》。 {#models}
+Models: the entropy ledger (Clausius inequality); the Einstein solid's arrangement count and a microcanonical random walk; the Boltzmann distribution obtained directly from reservoir counting; ΔG° = ΔH° − TΔS°; G(ξ) for an ideal-gas mixture; the van 't Hoff equation; the Eyring equation and two-state stochastic dynamics; the Ellingham diagram and ΔG = −nFE; ammonia equilibrium from the Shomate equations and the Temkin–Pyzhev rate equation (activation energy from Dyson and Simon, 1968; prefactor tuned); the regular-solution model; and the minimum separation work for an ideal mixture. Textbooks for reference: Atkins, *Physical Chemistry*; Schroeder, *An Introduction to Thermal Physics*; Dill and Bromberg, *Molecular Driving Forces*. {#models}
 
-这篇文章由 AI 撰写。模型都是简化，每章末尾写了省掉的东西；第 11 章的事实会过时，以所注日期为准。 {#ai}
+This essay was written by AI. The models are simplifications, and each chapter's end notes what was left out; the facts in chapter 11 will go stale, so go by the dates noted. {#ai}
 :::
