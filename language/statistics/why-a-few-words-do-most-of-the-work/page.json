@@ -1,0 +1,34 @@
+{
+  "slug": "why-a-few-words-do-most-of-the-work",
+  "kind": "essay",
+  "tags": [
+    { "zh": "语言统计", "en": "Language Statistics" },
+    { "zh": "信息论", "en": "Information Theory" },
+    { "zh": "幂律", "en": "Power Laws" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "language",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "path": "language/statistics/why-a-few-words-do-most-of-the-work/",
+  "layout": "essay",
+  "scripts": [
+    "corpus.en.js",
+    "corpus.zh.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码在两本公有领域的书上算出，并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number is computed by the page's own code on two public-domain books and pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.note": ["head", "mid", "tail", "all"],
+    "ch3.say": ["act", "shuf", "opt"],
+    "ch4.say": ["en", "zh"],
+    "ch5.say": ["eq", "eng"]
+  }
+}

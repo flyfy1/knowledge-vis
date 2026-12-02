@@ -1,0 +1,225 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-a-few-words-do-most-of-the-work",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "what-magnitude-means",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "hashing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "phonemes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "vowel-space",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "entropy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "inside-a-phone",
+   "anchor": "compress"
+  },
+  {
+   "from": "ch5.q2",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "embeddings",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "exponents-logarithms",
+  "regression-correlation",
+  "numbers-lie",
+  "random-walks",
+  "what-magnitude-means",
+  "hashing",
+  "how-a-chatbot-writes",
+  "how-much-a-wire-can-carry",
+  "phonemes",
+  "vowel-space",
+  "entropy",
+  "markov-chains",
+  "inside-a-phone",
+  "how-small-choices-become-big-patterns"
+ ],
+ "bindings": [
+  "ch1.N",
+  "ch1.V",
+  "ch1.the",
+  "ch1.and",
+  "ch1.to",
+  "ch1.zN",
+  "ch1.zV",
+  "ch1.de",
+  "ch1.le",
+  "ch1.top10",
+  "ch1.top100",
+  "ch1.ztop100",
+  "ch1.halfEn",
+  "ch1.halfZh",
+  "ch1.fitEn",
+  "ch1.fitZh",
+  "ch1.fitHead",
+  "ch1.fitAll",
+  "ch1.fitEnAbs",
+  "ch2.invEn",
+  "ch1.every",
+  "ch1.meanCount",
+  "ch1.medCount",
+  "ch2.v1k",
+  "ch2.v10k",
+  "ch2.new1k",
+  "ch2.new10k",
+  "ch2.new20k",
+  "ch2.betaEn",
+  "ch2.betaZh",
+  "ch2.shufEn",
+  "ch2.z15",
+  "ch2.z2",
+  "ch2.hapEn",
+  "ch2.once",
+  "ch2.hapZh",
+  "ch3.top20",
+  "ch3.once",
+  "ch3.act",
+  "ch3.shuf",
+  "ch3.opt",
+  "ch3.r",
+  "dg.morse.e",
+  "dg.morse.t",
+  "dg.morse.a",
+  "dg.morse.q",
+  "dg.morse.z",
+  "dg.morse.j",
+  "ch4.H0",
+  "ch4.H1",
+  "ch4.red1",
+  "ch4.redLo",
+  "ch4.redHi",
+  "ch4.zH0",
+  "ch4.zH1",
+  "ch4.enTest",
+  "ch4.zhTest",
+  "ch4.en25",
+  "ch4.en50",
+  "ch4.en75",
+  "ch4.zh25",
+  "ch4.zh50",
+  "ch5.psN",
+  "ch5.alpha",
+  "ch5.V",
+  "ch5.slope",
+  "ch5.slopeEng",
+  "ch5.book",
+  "dg.bpe.the0",
+  "dg.bpe.the1",
+  "dg.bpe.the2",
+  "dg.bpe.cur0",
+  "dg.bpe.cur1",
+  "dg.bpe.cur2",
+  "ch6.per0",
+  "ch6.per100",
+  "ch6.per1000",
+  "ch6.whole1000",
+  "ch6.vocab1000",
+  "ch6.hapax1000"
+ ]
+}

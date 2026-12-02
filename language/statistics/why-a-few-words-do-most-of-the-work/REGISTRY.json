@@ -1,0 +1,121 @@
+{
+  "slug": "why-a-few-words-do-most-of-the-work",
+  "path": "language/statistics/why-a-few-words-do-most-of-the-work/",
+  "category": "language",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "title": {
+    "zh": "为什么一百个词就占了一半的话",
+    "en": "Why a Few Words Do Most of the Work"
+  },
+  "desc": {
+    "zh": "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。",
+    "en": "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models."
+  },
+  "tags": [
+    { "zh": "语言统计", "en": "Language Statistics" },
+    { "zh": "信息论", "en": "Information Theory" },
+    { "zh": "幂律", "en": "Power Laws" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "zipf-law",
+      "anchor": "#ch1",
+      "title": { "zh": "齐夫定律：第二名是第一名的一半", "en": "Zipf's law: the second is half the first" },
+      "desc": { "zh": "按出现次数给词排名，次数约与名次成反比，在双对数图上是一条斜率约 −1 的直线；《爱丽丝》的前 100 个词占全书近六成。拟合斜率很依赖所选的名次段。", "en": "Rank words by count and the count falls roughly as one over the rank, a line of slope about −1 on log–log axes; the top 100 words of Alice make up almost 60% of the book. The fitted slope depends heavily on the range of ranks chosen." },
+      "aliases": {
+        "zh": ["齐夫定律", "词频", "长尾 词频", "齐夫分布", "排名次数图", "最常用的词有多常用", "为什么少数词占了大部分"],
+        "en": ["Zipf's law", "word frequency", "Zipf distribution", "rank-frequency plot", "most common words", "why a few words are so common"]
+      },
+      "relatedPages": ["exponents-logarithms", "regression-correlation", "numbers-lie", "random-walks", "what-magnitude-means"]
+    },
+    {
+      "id": "heaps-law-vocabulary-growth",
+      "anchor": "#ch2",
+      "title": { "zh": "希普斯定律：读得越多，新词来得越慢", "en": "Heaps' law: the more you read, the slower new words come" },
+      "desc": { "zh": "见过的不同词数约与读过的词数的 β 次方成正比，β 小于 1；独立按齐夫律抽词时 β ≈ 1/α。生词永远不会用完，近一半的词只出现一次。", "en": "The number of distinct words seen grows roughly as the β-th power of the words read, β below 1; drawing words independently from Zipf's law gives β ≈ 1/α. New words never run out, and nearly half of all words appear only once." },
+      "aliases": {
+        "zh": ["希普斯定律", "赫尔丹定律", "词汇量增长", "罕用词", "只出现一次的词", "生词为什么永远学不完"],
+        "en": ["Heaps' law", "Herdan's law", "vocabulary growth", "hapax legomena", "type-token growth", "words that appear only once"]
+      },
+      "relatedPages": ["hashing", "how-a-chatbot-writes"]
+    },
+    {
+      "id": "word-length-efficient-coding",
+      "anchor": "#ch3",
+      "title": { "zh": "常用词为什么短：齐夫简略律与高效编码", "en": "Why common words are short: Zipf's law of abbreviation and efficient coding" },
+      "desc": { "zh": "越常用的词越短，和压缩里给常见符号短码是同一个道理；把同样的词长随机分给各个词，《爱丽丝》要长一半，可它离最省的写法还很远。", "en": "The more often a word is used, the shorter it is, the same idea as giving common symbols short codes; shuffling the same lengths among the words would make Alice half as long again, yet the book is far from the shortest possible spelling." },
+      "aliases": {
+        "zh": ["齐夫简略律", "简略律", "常用词为什么短", "词长与词频", "最省力原则 词长", "莫尔斯电码为什么E最短"],
+        "en": ["Zipf's law of abbreviation", "brevity law", "why are common words short", "word length and frequency", "least effort word length", "why is E a single dot in Morse code"]
+      },
+      "relatedPages": ["how-much-a-wire-can-carry", "phonemes", "vowel-space"]
+    },
+    {
+      "id": "language-redundancy-entropy-rate",
+      "anchor": "#ch4",
+      "title": { "zh": "语言的冗余度与熵率", "en": "Redundancy and entropy rate of language" },
+      "desc": { "zh": "27 个符号随机要 4.75 比特一个，只看频率约 4.1，知道上文时人只需约 1 比特：英文约四分之三是冗余。删掉四分之一的字母，一个只看前后词的补字器能补回约四分之三；汉字每个信息多得多，补回得少。", "en": "Random over 27 symbols costs 4.75 bits each, letter frequencies alone about 4.1, and a reader who knows the context needs about 1: some three quarters of English is redundant. Erase a quarter of the letters and a filler that only looks at neighbouring words restores about three quarters; each Chinese character carries far more, so far fewer come back." },
+      "aliases": {
+        "zh": ["语言的冗余度", "语言的信息熵", "熵率", "语言的熵率", "删掉元音还能读懂", "语言为什么有冗余"],
+        "en": ["redundancy of language", "entropy rate of a language", "entropy rate", "why can you read text without vowels", "linguistic redundancy"]
+      },
+      "relatedPages": ["entropy", "markov-chains", "how-a-chatbot-writes", "how-much-a-wire-can-carry", "inside-a-phone"]
+    },
+    {
+      "id": "zipf-explanations",
+      "anchor": "#ch5",
+      "title": { "zh": "猴子打字也有齐夫律：什么解释才算解释", "en": "Monkeys typing obey Zipf too: what counts as an explanation" },
+      "desc": { "zh": "随机打字、富者愈富、最省力的权衡、话题混合都能造出齐夫曲线，所以曲线本身分不出谁对；好的解释要预测别的可检验的事。双对数图上用最小二乘拉直线判断幂律会系统出错。", "en": "Random typing, rich-get-richer, a least-effort trade-off and topic mixtures all produce the Zipf curve, so the curve alone cannot pick a winner; a good explanation must predict other testable facts. Fitting a straight line on a log–log plot by least squares misjudges power laws systematically." },
+      "aliases": {
+        "zh": ["猴子打字", "随机打字模型", "齐夫律的解释", "最省力原则", "幂律怎么拟合", "西蒙模型"],
+        "en": ["random typing", "monkey typing Zipf", "explanations of Zipf's law", "principle of least effort", "how to fit a power law", "Simon model"]
+      },
+      "relatedPages": ["how-small-choices-become-big-patterns", "regression-correlation", "numbers-lie"]
+    },
+    {
+      "id": "language-statistics-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "前沿：每秒多少比特，每字多少比特", "en": "Frontier: bits per second, bits per character" },
+      "desc": { "zh": "17 种语言的说话信息速率都在每秒约 39 比特（2019）；英文每字符比特数的上界从 1.75（1992）降到 0.709（2023，LLaMA-7B）；分词让同样内容的词元数在语言间最多差 15 倍；词长由词频还是信息量决定仍有争议。", "en": "Speech in 17 languages carries about 39 bits per second (2019); the upper bound for English fell from 1.75 bits per character (1992) to 0.709 (2023, LLaMA-7B); tokenizers make the same content up to 15 times longer in some languages; whether frequency or information content sets word length is still disputed." },
+      "aliases": {
+        "zh": ["语言的信息速率", "说话每秒多少比特", "语言模型每字比特数", "分词器的语言不公平", "各语言信息密度"],
+        "en": ["information rate of speech", "bits per second in speech", "bits per character of language models", "tokenizer unfairness between languages", "information density of languages"]
+      },
+      "relatedPages": ["how-much-a-wire-can-carry", "how-a-chatbot-writes"]
+    }
+  ],
+  "proposedEdges": [
+    "exp-log>zipf-law:foundation",
+    "probability>zipf-law:foundation",
+    "regression-correlation>zipf-law:connection",
+    "mean-vs-median-long-tail>zipf-law:connection",
+    "fat-tails-levy-stable>zipf-law:connection",
+    "zipf-law>gutenberg-richter:connection",
+    "zipf-law>heaps-law-vocabulary-growth:foundation",
+    "hashing>heaps-law-vocabulary-growth:connection",
+    "heaps-law-vocabulary-growth>ngram-sparsity:connection",
+    "zipf-law>word-length-efficient-coding:foundation",
+    "source-coding-huffman-arithmetic>word-length-efficient-coding:foundation",
+    "phonemes>word-length-efficient-coding:connection",
+    "vowel-formants>word-length-efficient-coding:connection",
+    "information-entropy>language-redundancy-entropy-rate:foundation",
+    "cross-entropy>language-redundancy-entropy-rate:foundation",
+    "markov-chains>language-redundancy-entropy-rate:connection",
+    "next-token-bigram>language-redundancy-entropy-rate:connection",
+    "language-redundancy-entropy-rate>compression-is-prediction:connection",
+    "language-redundancy-entropy-rate>predictive-compression-entropy:connection",
+    "word-length-efficient-coding>language-redundancy-entropy-rate:connection",
+    "zipf-law>zipf-explanations:foundation",
+    "regression-correlation>zipf-explanations:foundation",
+    "preferential-attachment-hubs>zipf-explanations:connection",
+    "survivorship-bias>zipf-explanations:connection",
+    "zipf-law>tokens-bpe:connection",
+    "heaps-law-vocabulary-growth>tokens-bpe:connection",
+    "language-redundancy-entropy-rate>language-statistics-frontier:application",
+    "word-length-efficient-coding>language-statistics-frontier:application",
+    "tokens-bpe>language-statistics-frontier:connection",
+    "phonemes>language-statistics-frontier:connection"
+  ]
+}
