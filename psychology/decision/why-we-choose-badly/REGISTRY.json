@@ -1,0 +1,111 @@
+{
+  "slug": "why-we-choose-badly",
+  "path": "psychology/decision/why-we-choose-badly/",
+  "category": "psychology",
+  "subtopic": "decision",
+  "stage": "senior",
+  "title": {
+    "zh": "明知道不划算，为什么还是这么选",
+    "en": "Why We Choose Badly, Predictably"
+  },
+  "desc": {
+    "zh": "先看到的数字会拖住估计，今天的耐心和下个月的耐心不一样，不选也是一种选，钱在心里分了账户，自以为有九成把握时常常对不到一半，容易想起的就觉得常见。这篇从锚定、现时偏好、默认选项、心理账户、过度自信和可得性讲起，七个可以动手的模型，再看大规模重复实验之后哪些结论站住了，最后是助推真实效果有多大的前沿。",
+    "en": "The first number you see drags your estimate, your patience today differs from your patience next month, not choosing is a choice, money gets split into mental accounts, \"90% sure\" is often right less than half the time, and what comes to mind easily seems common. Anchoring, present bias, defaults, mental accounting, overconfidence and availability, with seven hands-on models; then which findings survived large replications, and the frontier: how big the effect of a nudge really is."
+  },
+  "tags": [
+    { "zh": "行为经济学", "en": "Behavioural Economics" },
+    { "zh": "判断与决策", "en": "Judgement and Decision-Making" },
+    { "zh": "认知偏差", "en": "Cognitive Biases" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "anchoring-adjustment",
+      "anchor": "#ch1",
+      "title": { "zh": "锚定与调整：第一个数字会拖住估计", "en": "Anchoring and adjustment: the first number drags the estimate" },
+      "desc": { "zh": "估计时从手边的数出发、调整不足，哪怕那个数是随机的；锚定指数 = 两组答案差 ÷ 两个锚差。", "en": "Estimates start from a number at hand and adjust too little, even when that number is random; the anchoring index is the gap between answers divided by the gap between anchors." },
+      "aliases": {
+        "zh": ["认知偏差", "锚定效应", "锚定", "锚定指数", "调整不足", "先开价的人占便宜吗", "划掉的原价为什么有用", "轮盘实验"],
+        "en": ["cognitive bias", "anchoring", "anchoring effect", "anchoring index", "insufficient adjustment", "first offer in negotiation", "wheel of fortune experiment"]
+      },
+      "relatedPages": ["why-markets-go-mad", "expected-value"]
+    },
+    {
+      "id": "present-bias-hyperbolic-discounting",
+      "anchor": "#ch2",
+      "title": { "zh": "现时偏好与双曲贴现：不一致的耐心", "en": "Present bias and hyperbolic discounting: inconsistent patience" },
+      "desc": { "zh": "对未来的折扣眼前陡、远处平，远看选“等一等拿更多”、事到临头改选“现在就要”；指数折现不会翻转。", "en": "Discounting that is steep near now and flat further out picks the larger-later reward from afar and switches to the smaller-sooner one when it arrives; exponential discounting never switches." },
+      "aliases": {
+        "zh": ["现时偏好", "双曲贴现", "双曲折现", "拖延", "为什么总是拖延", "准双曲折现", "偏好反转", "承诺机制", "健身卡为什么白办"],
+        "en": ["present bias", "hyperbolic discounting", "quasi-hyperbolic discounting", "beta-delta model", "procrastination", "why do I procrastinate", "preference reversal", "commitment device", "time inconsistency"]
+      },
+      "relatedPages": ["why-one-rate-moves-everything", "where-money-comes-from"]
+    },
+    {
+      "id": "default-effect-choice-architecture",
+      "anchor": "#ch3",
+      "title": { "zh": "默认选项与选择架构：不选也是一种选", "en": "Defaults and choice architecture: not choosing is a choice" },
+      "desc": { "zh": "改变默认要花力气，于是很多人停在默认上；自动加入把养老金参与率从 37% 提到 86%，也让一部分人留在了不想要的选项里。", "en": "Changing a default takes effort, so many people stay put; automatic enrolment lifted pension participation from 37% to 86%, and also kept some people in an option they did not want." },
+      "aliases": {
+        "zh": ["行为经济学", "默认选项", "默认效应", "助推", "选择架构", "自动加入", "自动加入养老金", "选择退出和选择加入", "器官捐献默认同意", "明天存更多"],
+        "en": ["behavioural economics", "behavioral economics", "default effect", "nudge", "nudging", "choice architecture", "automatic enrolment", "auto-enrollment", "opt-out vs opt-in", "presumed consent organ donation", "Save More Tomorrow"]
+      },
+      "relatedPages": ["how-long-will-the-money-last", "can-a-country-go-bankrupt", "veil-of-ignorance"]
+    },
+    {
+      "id": "mental-accounting",
+      "anchor": "#ch4",
+      "title": { "zh": "心理账户：钱在心里分了账", "en": "Mental accounting: money in separate mental jars" },
+      "desc": { "zh": "人按来源和用途给钱分账、各账单独算盈亏，于是一边低息存钱一边高息欠债，丢票和丢钱的反应不同。", "en": "People label money by source and use and settle each account separately, so they save at low rates while borrowing at high ones and react differently to a lost ticket and lost cash." },
+      "aliases": {
+        "zh": ["心理账户", "心理会计", "一边存钱一边欠信用卡", "钱为什么不能互相替代", "意外之财为什么花得快", "丢票还是丢钱"],
+        "en": ["mental accounting", "fungibility of money", "saving while carrying credit card debt", "co-holding debt and savings", "house money effect"]
+      },
+      "relatedPages": ["how-long-will-the-money-last", "when-buyers-cant-see-quality", "scarcity-moves"]
+    },
+    {
+      "id": "overconfidence-calibration",
+      "anchor": "#ch5",
+      "title": { "zh": "过度自信与校准：九成把握的范围太窄", "en": "Overconfidence and calibration: 90% intervals that are too narrow" },
+      "desc": { "zh": "说“九成把握”的范围常常包含不到一半的正确答案；财务总监的八成区间只中 36%，宽度约为应有的三分之一。", "en": "Ranges stated with 90% confidence often hold the truth less than half the time; CFOs' 80% intervals held the outcome 36% of the time, about a third as wide as they should have been." },
+      "aliases": {
+        "zh": ["过度自信", "校准", "过度精确", "置信区间太窄", "我是不是太自信了", "九成把握测验", "高估自己"],
+        "en": ["overconfidence", "calibration", "overprecision", "overconfidence bias", "90% confidence interval quiz", "am I overconfident", "better-than-average effect"]
+      },
+      "relatedPages": ["why-markets-go-mad", "signal-detection"]
+    },
+    {
+      "id": "availability-representativeness",
+      "anchor": "#ch6",
+      "title": { "zh": "可得性与代表性：容易想到的就觉得常见", "en": "Availability and representativeness: what comes to mind seems common" },
+      "desc": { "zh": "按想起例子的难易估频率、按像不像估概率，于是高估醒目的风险、犯合取谬误；“手热谬误”本身又被一个隐蔽的统计偏差推翻。", "en": "Judging frequency by ease of recall and probability by resemblance overrates vivid risks and produces the conjunction fallacy; the classic hot-hand fallacy result was itself overturned by a hidden statistical bias." },
+      "aliases": {
+        "zh": ["可得性启发", "代表性启发", "启发式", "合取谬误", "琳达问题", "手热谬误", "为什么怕坐飞机不怕开车"],
+        "en": ["availability heuristic", "representativeness heuristic", "heuristics", "conjunction fallacy", "Linda problem", "hot hand fallacy"]
+      },
+      "relatedPages": ["numbers-lie", "bayes-updating"]
+    },
+    {
+      "id": "behavioural-replication-record",
+      "anchor": "#ch7",
+      "title": { "zh": "行为科学的重复记录：哪些结论站住了", "en": "The replication record of behavioural science: what held up" },
+      "desc": { "zh": "锚定、默认、框架和损失厌恶经受住了大规模重做；自我损耗、行为启动和顶部签名没有；发表偏差会把很小的效果在文献里抬高数倍。", "en": "Anchoring, defaults, framing and loss aversion survived large replications; ego depletion, behavioural priming and signing at the top did not; publication bias can inflate a small effect several times over in the literature." },
+      "aliases": {
+        "zh": ["认知偏差还可信吗", "行为经济学可信吗", "自我损耗", "启动效应重复失败", "漏斗图怎么看发表偏差", "助推有没有用"],
+        "en": ["cognitive biases replication", "is behavioral economics reliable", "ego depletion", "priming replication failure", "do nudges work"]
+      },
+      "relatedPages": ["numbers-lie", "hypothesis-testing"]
+    },
+    {
+      "id": "behavioural-frontier",
+      "anchor": "#ch8",
+      "title": { "zh": "行为经济学的前沿（2026）", "en": "The frontier of behavioural economics (2026)" },
+      "desc": { "zh": "助推规模化之后的真实效果、几十种干预同场比较的大型研究，以及校正发表偏差后助推平均效果的争论。", "en": "The real effect of nudges at scale, megastudies that test dozens of interventions side by side, and the dispute over the average effect of nudges after correcting for publication bias." },
+      "aliases": {
+        "zh": ["行为经济学前沿", "助推小组", "大型同场比较", "助推的真实效果"],
+        "en": ["behavioural economics frontier", "nudge units", "megastudy", "nudges at scale"]
+      },
+      "relatedPages": ["why-markets-go-mad"]
+    }
+  ]
+}

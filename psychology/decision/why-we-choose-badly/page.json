@@ -1,0 +1,20 @@
+{
+  "slug": "why-we-choose-badly",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261202",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。英文稿由 Claude Code（claude-haiku-5-5）翻译。模型数字、部分出处和中英文意思由另一个 Claude Code 代理（claude-opus-5-5）独立评审。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); every number comes from the page's own models and is pinned by tests. The English text was translated with Claude Code (claude-haiku-5-5). The model numbers, a sample of the sources and the English-Chinese meaning were reviewed independently by a separate Claude Code agent (claude-opus-5-5)."
+  },
+  "dynamicKeys": {
+    "ch1.me": ["none", "spun", "done", "bad"],
+    "ch2.say": ["exp", "hyp", "hypb", "qh", "qhb", "qhl"],
+    "ch2.pick": ["a", "b"],
+    "ch2.flip": ["never", "always"],
+    "ch3.say": ["in", "out", "active"],
+    "ch4.say": ["pos", "neg", "zero"],
+    "ch5.say": ["none", "good", "part", "mid", "low", "demo"]
+  }
+}

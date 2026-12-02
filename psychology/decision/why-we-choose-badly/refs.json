@@ -1,0 +1,231 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-we-choose-badly",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "expected-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-markets-go-mad",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "why-markets-go-mad",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p7",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "where-money-comes-from",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "scarcity-moves",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "veil-of-ignorance",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "ethics-decisions",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "scarcity-moves",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-markets-go-mad",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-markets-go-mad",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-markets-go-mad",
+  "expected-value",
+  "why-one-rate-moves-everything",
+  "where-money-comes-from",
+  "how-long-will-the-money-last",
+  "can-a-country-go-bankrupt",
+  "veil-of-ignorance",
+  "when-buyers-cant-see-quality",
+  "scarcity-moves",
+  "signal-detection",
+  "numbers-lie",
+  "bayes-updating",
+  "hypothesis-testing"
+ ],
+ "bindings": [
+  "ch1.idx",
+  "dg.anchor.idx",
+  "ch1.m",
+  "ch1.lo5",
+  "ch1.hi5",
+  "ch2.vb0",
+  "ch2.flip",
+  "ch2.kInd",
+  "ch2.ann",
+  "ch3.mu",
+  "ch3.c",
+  "ch3.sway",
+  "ch3.unw",
+  "ch3.miss",
+  "ch3.act",
+  "ch4.cost",
+  "ch4.cover",
+  "ch5.p8",
+  "ch5.p6",
+  "ch5.hit5",
+  "ch5.cfo",
+  "ch6.p41",
+  "ch6.p103",
+  "ch7.share",
+  "ch7.naive",
+  "ch7.infl",
+  "ch7.naive0",
+  "ch7.pet",
+  "ch7.pet0",
+  "ch7.pet3",
+  "dg.scale.acad",
+  "dg.scale.unit"
+ ]
+}
