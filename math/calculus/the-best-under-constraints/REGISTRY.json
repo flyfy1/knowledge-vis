@@ -1,0 +1,135 @@
+{
+ "slug": "the-best-under-constraints",
+ "path": "math/calculus/the-best-under-constraints/",
+ "category": "math",
+ "subtopic": "calculus",
+ "stage": "university",
+ "title": {
+  "zh": "有限制的时候，怎么找到最好的",
+  "en": "The Best You Can Do Under Constraints"
+ },
+ "desc": {
+  "zh": "预算、产能、时间都有上限，「最好」在哪里，放宽一点上限又值多少？这篇从碗和山地讲起：凸的问题只有一个谷底，所以好解；约束和等高线相切的地方就是最优，拉格朗日乘数是多一块钱能换来多少；不等式约束只有贴住的那几条才算数；线性规划的答案总在角上，每个问题都有一个给资源定价的影子问题，电力市场的出清价就是它的解；只看一小批数据也能下山，批量大到一定程度就不再省步数；整数一进来，问题就难得多。最后是求解器的规模、内点法和学习出来的启发式。八个可以动手的模型，其中一个是四台机组的电网。",
+  "en": "Budgets, capacity and time all have limits. Where is the best point, and what is it worth to loosen a limit a little? Starting from bowls and hills: convex problems have a single valley, which is why they are easy; the optimum sits where a constraint touches a contour, and the Lagrange multiplier says what one more yuan buys; with inequality constraints only the ones you press against count; a linear program's answer is always at a corner, and every such problem has a shadow problem that prices the resources, whose solution is the clearing price of an electricity market; a small batch of data is enough to walk downhill, until a larger batch stops saving steps; and once answers must be whole numbers, the problem gets much harder. Then the frontier: solver scale, interior-point methods and learned heuristics. Eight hands-on models, one of them a four-plant power grid."
+ },
+ "tags": [
+  { "zh": "微积分", "en": "Calculus" },
+  { "zh": "最优化", "en": "Optimisation" },
+  { "zh": "线性规划", "en": "Linear Programming" },
+  { "zh": "长文", "en": "Long-form Essay" }
+ ],
+ "concepts": [
+  {
+   "id": "convexity-local-global",
+   "anchor": "#ch1",
+   "title": { "zh": "凸函数：局部最低就是全局最低", "en": "Convex functions: a local minimum is the global one" },
+   "desc": {
+    "zh": "两点间的弦总在图像上方的函数是凸的；凸函数的局部最低就是全局最低，坡度为零即是答案；海森矩阵的特征值全非负时曲面处处弯向上，非凸地形上梯度下降停在哪个坑取决于出发点。",
+    "en": "A function is convex when every chord lies above its graph; then any local minimum is global and a zero slope is the answer; a Hessian with non-negative eigenvalues bends up everywhere, while on a non-convex landscape gradient descent stops in whichever pit its start leads to."
+   },
+   "aliases": {
+    "zh": ["凸优化", "最优化", "凸函数", "局部最优和全局最优", "局部最小值", "海森矩阵", "凸函数的判定", "为什么凸优化好解", "非凸优化"],
+    "en": ["convex optimisation", "convex optimization", "optimisation", "optimization", "convex function", "local minimum vs global minimum", "Hessian matrix", "non-convex optimisation", "why convex problems are easy"]
+   },
+   "relatedPages": ["gradient-descent", "taylor-series"]
+  },
+  {
+   "id": "lagrange-multiplier-shadow-price",
+   "anchor": "#ch2",
+   "title": { "zh": "拉格朗日乘数：约束值多少", "en": "Lagrange multipliers: what a constraint is worth" },
+   "desc": {
+    "zh": "在一条约束上求最优，最优点处目标的等高线和约束相切，两个梯度平行：∇f = λ∇g；乘数 λ 等于最优值对约束上限的导数，也就是放宽一个单位能多得多少。",
+    "en": "Optimising along a constraint, the optimum is where a contour of the objective touches the constraint and the two gradients are parallel, ∇f = λ∇g; the multiplier λ is the derivative of the optimum with respect to the limit, the gain from loosening it by one unit."
+   },
+   "aliases": {
+    "zh": ["拉格朗日乘数", "拉格朗日乘子", "拉格朗日乘数法", "条件极值", "约束优化", "包络定理", "等高线相切", "预算约束下的最优选择"],
+    "en": ["Lagrange multiplier", "Lagrange multipliers", "method of Lagrange multipliers", "constrained optimisation", "constrained optimization", "envelope theorem", "tangency condition"]
+   },
+   "relatedPages": ["contour-lines", "scarcity-moves", "why-a-few-firms-win"]
+  },
+  {
+   "id": "kkt-active-constraints",
+   "anchor": "#ch3",
+   "title": { "zh": "KKT 条件：哪条约束在起作用", "en": "KKT conditions: which constraints bind" },
+   "desc": {
+    "zh": "不等式约束下，最优点贴住的约束才有正的乘数，留有余量的约束乘数为零（互补松弛），乘数不能为负；条件合称 KKT。卡住的资源有价格，没用完的资源价格为零。",
+    "en": "With inequality constraints only those the optimum presses against get a positive multiplier; slack constraints have a zero multiplier (complementary slackness) and none is negative; together these are the KKT conditions. A binding resource has a price, an unused one is free."
+   },
+   "aliases": {
+    "zh": ["KKT 条件", "卡鲁什-库恩-塔克条件", "互补松弛", "不等式约束", "起作用的约束", "紧约束", "不许卖空的组合优化"],
+    "en": ["KKT conditions", "Karush-Kuhn-Tucker conditions", "complementary slackness", "inequality constraints", "binding constraint", "active constraint"]
+   },
+   "relatedPages": ["how-much-risk-is-worth-taking", "inequalities"]
+  },
+  {
+   "id": "linear-programming-vertices",
+   "anchor": "#ch4",
+   "title": { "zh": "线性规划与单纯形法：答案在角上", "en": "Linear programming and the simplex method: the answer is at a corner" },
+   "desc": {
+    "zh": "目标和约束都是一次式时，可行区域是多面体，最优解总能在一个角上找到；单纯形法从一个角沿边走到更好的相邻角；理论上有指数慢的例子（克利–明蒂），实际上通常很快。",
+    "en": "When the objective and constraints are linear, the feasible region is a polytope and an optimum can always be found at a corner; the simplex method walks along edges to better neighbouring corners; it has exponential worst cases (Klee–Minty) but is usually fast."
+   },
+   "aliases": {
+    "zh": ["线性规划", "单纯形法", "单纯形算法", "可行域", "生产计划问题", "线性规划怎么解", "克利-明蒂"],
+    "en": ["linear programming", "linear program", "simplex method", "simplex algorithm", "feasible region", "Klee-Minty cube", "how to solve a linear program"]
+   },
+   "relatedPages": ["simultaneous-equations", "linear-functions", "shortest-path", "how-postgresql-runs-a-query"]
+  },
+  {
+   "id": "lp-duality",
+   "anchor": "#ch5",
+   "title": { "zh": "对偶：每个问题都有一个影子问题", "en": "Duality: every problem has a shadow problem" },
+   "desc": {
+    "zh": "每个线性规划都有一个给约束定价的对偶问题，两者最优值相等（强对偶）；对偶解是各条约束的影子价格；电力市场的出清电价就是“发电等于需求”这条约束的对偶变量，碳排放上限的对偶变量就是碳价。",
+    "en": "Every linear program has a dual that prices its constraints, with the same optimal value (strong duality); the dual solution gives each constraint's shadow price; an electricity market's clearing price is the dual variable of 'generation equals demand', and a carbon cap's dual variable is the carbon price."
+   },
+   "aliases": {
+    "zh": ["对偶", "对偶问题", "线性规划对偶", "强对偶", "对偶价格", "电价是怎么算出来的 线性规划", "经济调度", "碳价 对偶变量"],
+    "en": ["duality", "linear programming duality", "dual problem", "strong duality", "dual price", "economic dispatch", "electricity price as a dual variable"]
+   },
+   "relatedPages": ["how-electricity-is-priced", "supply-demand", "auction-basics", "mechanism-design"]
+  },
+  {
+   "id": "stochastic-gradient-noise",
+   "anchor": "#ch6",
+   "title": { "zh": "随机梯度的噪声与临界批量", "en": "Stochastic gradient noise and the critical batch size" },
+   "desc": {
+    "zh": "小批量的平均坡度是全体坡度的无偏估计，方差与批量成反比；步长逐渐变小时随机迭代收敛（罗宾斯–门罗）；固定步长时误差停在大约与 η/B 成正比的高度；批量小于临界值时翻倍几乎省一半步数，大于后不再省。",
+    "en": "A minibatch gradient is an unbiased estimate of the full gradient with variance falling as 1/B; with decreasing steps the iteration converges (Robbins–Monro); with a fixed step the error settles at a level roughly proportional to η/B; below a critical batch size doubling the batch nearly halves the steps, above it it does not."
+   },
+   "aliases": {
+    "zh": ["批量大小", "批量大小怎么选", "临界批量", "线性缩放规则", "梯度噪声尺度", "随机逼近", "罗宾斯-门罗"],
+    "en": ["batch size", "how to choose batch size", "critical batch size", "linear scaling rule", "gradient noise scale", "stochastic approximation", "Robbins-Monro"]
+   },
+   "relatedPages": ["gradient-descent", "backpropagation", "how-a-chatbot-writes", "overfitting"]
+  },
+  {
+   "id": "integer-programming-hardness",
+   "anchor": "#ch7",
+   "title": { "zh": "整数规划与分支定界：为什么整数难", "en": "Integer programming and branch and bound: why whole numbers are hard" },
+   "desc": {
+    "zh": "变量只能取整数时，凸性和坡度都失效，组合数随变量个数指数增长，0-1 背包和整数规划是 NP 完全的；分支定界用放松后的线性规划给每一支估上限、剪掉不可能更好的分支；把连续解取整一般不是最优。",
+    "en": "When variables must be integers, convexity and slopes no longer help and the combinations grow exponentially; 0-1 knapsack and integer programming are NP-complete; branch and bound uses the relaxed linear program to bound each branch and prunes those that cannot do better; rounding the continuous answer is generally not optimal."
+   },
+   "aliases": {
+    "zh": ["整数规划", "混合整数规划", "分支定界", "背包问题", "0-1 背包", "NP 完全", "线性规划松弛", "为什么整数规划难"],
+    "en": ["integer programming", "mixed integer programming", "MILP", "branch and bound", "knapsack problem", "0-1 knapsack", "LP relaxation", "NP-complete"]
+   },
+   "relatedPages": ["sorting", "how-llvm-compiles-your-code", "how-postgresql-runs-a-query"]
+  },
+  {
+   "id": "optimisation-frontier",
+   "anchor": "#ch8",
+   "title": { "zh": "最优化的前沿：内点法、一阶求解器、学出来的启发式（2026）", "en": "The optimisation frontier: interior points, first-order solvers, learned heuristics (2026)" },
+   "desc": {
+    "zh": "内点法沿中心路径从内部穿向最优角，对偶间隙为 m/t；PDLP 等一阶方法和 GPU 把线性规划推到几十亿非零元；分支和启发式开始由模型学出来。出处与日期逐条标注。",
+    "en": "Interior-point methods follow the central path through the inside towards the optimal corner with a duality gap of m/t; first-order methods such as PDLP and GPUs push linear programs to billions of non-zeros; branching and heuristics are starting to be learned. Each fact dated and sourced."
+   },
+   "aliases": {
+    "zh": ["内点法", "对数障碍法", "中心路径", "PDLP", "光滑分析", "求解器", "机器学习求解整数规划"],
+    "en": ["interior point method", "log barrier method", "central path", "PDLP", "smoothed analysis", "optimisation solver", "learning to branch"]
+   },
+   "relatedPages": ["newton-method"]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "the-best-under-constraints",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "derivative",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "eigenvectors",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "inequalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "hero.note",
+   "to": "simultaneous-equations",
+   "anchor": "step4"
+  },
+  {
+   "from": "hero.note",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "taylor-series",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "gradient-descent",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "gradient-descent",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "contour-lines",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "where-taxes-fall",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "linear-functions",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "simultaneous-equations",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "shortest-path",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "how-llvm-compiles-your-code",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "scarcity-moves",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "auction-basics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p7",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "gradient-descent",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "backpropagation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "gradient-descent",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "gradient-descent",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "sorting",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-llvm-compiles-your-code",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "newton-method",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "gradient-descent",
+  "taylor-series",
+  "contour-lines",
+  "scarcity-moves",
+  "why-a-few-firms-win",
+  "how-much-risk-is-worth-taking",
+  "inequalities",
+  "simultaneous-equations",
+  "linear-functions",
+  "shortest-path",
+  "how-postgresql-runs-a-query",
+  "how-electricity-is-priced",
+  "supply-demand",
+  "auction-basics",
+  "mechanism-design",
+  "backpropagation",
+  "how-a-chatbot-writes",
+  "overfitting",
+  "sorting",
+  "how-llvm-compiles-your-code",
+  "newton-method"
+ ],
+ "bindings": [
+  "ch1.xs",
+  "ch1.fs",
+  "ch1.nmin",
+  "ch1.share",
+  "ch1.share2",
+  "ch1.share3",
+  "ch1.neg",
+  "ch2.I",
+  "ch2.px",
+  "ch2.py",
+  "ch2.I1",
+  "ch2.x",
+  "ch2.y",
+  "ch2.Q",
+  "ch2.lam",
+  "ch2.mc",
+  "ch2.dQ",
+  "ch2.Q4",
+  "ch2.r4",
+  "ch3.x",
+  "ch3.Q",
+  "ch3.loss",
+  "ch3.lam",
+  "ch3.mc",
+  "ch3.my",
+  "ch3.Qxy",
+  "ch3.slack",
+  "ch3.myxy",
+  "ch3.mxxy",
+  "ch4.v1",
+  "ch4.v2",
+  "ch4.v3",
+  "ch4.v4",
+  "ch4.x",
+  "ch4.y",
+  "ch4.obj",
+  "ch4.piv",
+  "ch4.flour",
+  "ch4.hx",
+  "ch4.hy",
+  "ch5.y1",
+  "ch5.y2",
+  "ch5.y3",
+  "ch5.dobj",
+  "ch5.D",
+  "ch5.g3",
+  "ch5.p0",
+  "ch5.cost0",
+  "ch5.lo28",
+  "ch5.hi28",
+  "ch5.co20",
+  "ch5.gc",
+  "ch5.gg",
+  "ch5.dcost",
+  "ch5.tau",
+  "ch5.p1",
+  "ch6.N",
+  "ch6.kappa",
+  "ch6.tgt",
+  "ch6.s1",
+  "ch6.s32",
+  "ch6.s512",
+  "ch6.e1",
+  "ch6.e32",
+  "ch6.e512",
+  "ch6.ratio",
+  "ch6.f8a",
+  "ch6.f8b",
+  "ch6.f64",
+  "ch7.cap",
+  "ch7.n",
+  "ch7.all",
+  "ch7.best",
+  "ch7.lp",
+  "ch7.nodes",
+  "ch7.down",
+  "ch7.nc",
+  "ch7.nodesc",
+  "ch8.t0",
+  "ch8.tmax",
+  "ch8.t1",
+  "ch8.g1",
+  "ch8.d1",
+  "ch8.newt"
+ ]
+}
