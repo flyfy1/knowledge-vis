@@ -3923,7 +3923,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
-      "sourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
@@ -3953,7 +3953,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-stock-is-worth-20261202",
       "kind": "original",
-      "sourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
+      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "previousSourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
       "scope": {
         "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
@@ -4011,7 +4011,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
       "kind": "original",
-      "sourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
+      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "previousSourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
       "scope": {
         "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
