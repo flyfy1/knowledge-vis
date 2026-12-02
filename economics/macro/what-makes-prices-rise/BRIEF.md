@@ -191,3 +191,46 @@ independently; slopes recomputed by independent OLS; 41 months Oct 2022–Feb 20
   warnings + draft warning); models "195/195 checks passed"; browser "browser smoke OK"; zh+en smoke on port 18926
   (scratch en-smoke.cjs, own server closed): 0 console errors, en has no CJK except the 中 toggle; GA "GA privacy,
   host/frame guards, deduplication and publication coverage passed."; page.json valid, no "status".
+
+## Round 3 fact-check (2026-12-02)
+
+- By: Claude Code sub-agent (claude-opus-5-5), round 3 gap closer.
+- Links: the four former raw links (what-sets-an-exchange-rate #ch7, can-a-country-go-bankrupt #ch4/#ch8,
+  who-pays-a-tariff #ch9) were already `[[...]]` refs in zh and en; all four pages are live and the anchors exist in
+  site-registry.json. Every §4.K must-link is now present (concept refs or page#anchor refs). No link added this pass.
+- Verified:
+  - **Error found and fixed: US CPI "October 2026 y/y 4.08%, core 2.87%".** BLS did not publish 12-month changes for
+    October 2026 (no October 2025 index after the shutdown):
+    https://www.bls.gov/cpi/notices/2026/12m-changes-202610.htm . The 4.08 / 2.87 equal October 2026 over
+    **September 2025** (a 13-month change) in FRED CPIAUCSL/CPILFESL (337.476/324.245, 339.900/330.418). Replaced with
+    the official September 2026 figures, 3.7% / core 2.6% (BLS release; FRED gives 3.72 / 2.57), plus a clause that
+    the October 12-month change was not published. models.js FACTS `us2610` → `us2609`, bindings `ch10.us/usCore`.
+    **The live sibling how-an-economy-is-measured (data.js usLatest cpiYY 4.08 / coreCpiYY 2.87, labelled 2026-10)
+    carries the same error; not my page, flagged for its owner.**
+  - China PPI turned positive in March 2026, +0.5%, first rise after 41 months of decline (NBS interpretation,
+    https://www.stats.gov.cn/sj/sjjd/202604/t20260410_1963265.html). Correct as written.
+  - China Oct 2026 CPI 0.7, core 0.8, PPI 5.7, released 2026-11-09 (https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261109_1965795.html);
+    footer date 2026-11-09 is right (the 11-11 English page is the translation).
+  - China 2023 PPI −3.0: consistent with the NBS 2024 interpretation ("降幅比上年收窄 0.8 个百分点" from −2.2), via
+    Xinhua https://www.news.cn/fortune/20250109/ade0986c267345009b9dadd89dc6e2e3/c.html .
+  - Hungary July 1946, doubling ~15 h: Hanke–Krus table (2013, amended 2020): 4.19×10^16 % monthly, 207 % daily,
+    15.0 hours (table reproduced in Hanke–Krus World Economics appendix; cato.org PDFs return 403). The 15.3/15.6 variants
+    are not in the table; "about 15 hours" stands.
+  - Zimbabwe mid-November 2008, 24.7 h doubling: Hanke–Bostrom (2017, JHU IAE), citing Hanke & Kwok (2009):
+    https://sites.krieger.jhu.edu/iae/files/2018/07/Zimbabwe-Hyperinflates-Again-Hanke-Bostrom-.pdf (peak 14 Nov 2008).
+  - Alvarez et al.: 79 episodes (working paper, https://www.imf.org/en/Publications/WP/Issues/2022/11/11/Wage-Price-Spirals-What-is-the-Historical-Evidence-525073
+    and RBA 2023 conference paper); 22 similar episodes from the authors' VoxEU column
+    https://cepr.org/voxeu/columns/wage-price-spirals-historical-evidence . Outcome wording matches the IMF summary.
+  - BoE raised Bank Rate 3.75 → 4% on 5 Nov 2026 (first since Aug 2023; BoE Nov 2026 Monetary Policy Summary,
+    https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-november-2026.pdf, via search);
+    BoJ raised 0.75 → 1% on 16 Jun and → 1.25% on 18 Sep 2026 (news reports; boj.or.jp statements not opened).
+    ch10.e9 now names the months for ECB / BoE / BoJ (zh + en).
+  - BIS AER 2026 (https://www.bis.org/publ/arpdf/ar2026e.pdf, via search excerpts): "rising energy prices once again
+    pushed inflation well above central banks' targets, echoing the post-Covid-19 inflation surge"; de-anchoring risk in
+    a world of more frequent supply shocks. Matches e10. Note: BIS gives Brent's early peak as $120 intraday within two
+    weeks of the conflict; the page's 126 (30 Apr 2026, Euronews/Reuters) is a later intraday high, not contradicted.
+- Changed: models.js, bindings.cjs, content.zh.md, content.en.md (e8 US CPI; e9 months), rebuilt copy.*.js.
+- Still unverified: BoJ statements at boj.or.jp and the BoE PDF itself (search excerpts only); Brent 126.41 primary
+  tick data; Hazell et al., Benigno–Eggertsson, Lorenzoni–Werning, Cagan α range (classic citations not reopened).
+- Checks: build "built economics/macro/what-makes-prices-rise: 416 keys/lang, 11 chapters, 27 refs, 3 backlinking pages,
+  6 related, 115 bound numbers"; `--check` "OK … outputs match the sources"; tests/models.cjs "195/195 checks passed".

@@ -181,6 +181,14 @@ const P = (x, d) => M.fmt(x * 100, d || 0) + '%';
   ok('prose: FCF 2,000 / 2,370 亿', md.includes('2,000 亿美元，2024 年是 2,370 亿美元') && X.capex.fcf25 === 200 && X.capex.fcf24 === 237);
   ok('prose: Bain 2 万亿 / 8,000 亿', md.includes('约 2 万亿美元') && md.includes('约 8,000 亿美元') && X.bain.need === 2 && X.bain.gap === 800);
   ok('prose: 97 signals', md.includes('97 个'));
+  // fact-check r3 2026-12-02: FRED NASDAQCOM (peak/trough are the series max/min 2000-03-10..2015-04-22; first close above
+  // the peak 2015-04-23); SPIVA mid-2026 H1 67% as quoted by TKer 2026-09-17.
+  check('nasdaq closes', [X.nasdaq.peak, X.nasdaq.trough].join(), '5048.62,1114.11');
+  ok('prose: Nasdaq back above the 2000 peak on 2015-04-23', md.includes('2015 年 4 月 23 日'));
+  ok('prose: SPIVA mid-2026 H1 67%, attributed', md.includes('上半年 67% 的大盘基金跑输标普 500') && md.includes('TKer 2026 年 9 月 17 日'));
+  const en = fs.readFileSync(path.join(DIR, 'content.en.md'), 'utf8');
+  ok('en prose: same Nasdaq date and SPIVA mid-2026 figure', en.includes('23 April 2015') && en.includes('67% of large-cap funds trailed') && en.includes('TKer on 17 September 2026'));
+  ok('random-walks #ch5 linked in zh and en', md.includes('[[random-walks#ch5|') && en.includes('[[random-walks#ch5|'));
 }
 
 /* ── copy keys used by app.js exist; language hygiene ── */

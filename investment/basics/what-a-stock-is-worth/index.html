@@ -360,7 +360,7 @@
     <h2 data-i18n="ch8.title">有效市场：价格里已经有了什么</h2>
     <p class="law" data-i18n-html="ch8.law">如果所有公开的信息都已经反映在价格里，靠这些信息就赚不到超额的回报，价格的变动只来自新的、无法预测的消息。可是价格的波动，比它所代表的现金流本身的波动大得多。</p>
     <p data-i18n-html="ch8.p1">一条消息“某公司明年利润会翻倍”，如果你在报纸上读到，它多半已经不值钱了：在你读到之前，成千上万的人已经读到、已经买过，价格已经涨上去了。人行道上有一张百元钞票，经济学家的笑话是：“不用捡，如果是真的，早被人捡走了。”</p>
-    <p data-i18n-html="ch8.p2">尤金·法玛 1970 年把这个想法整理成<strong>有效市场假说</strong>，分三个强度：弱式（过去的价格里没有可以赚钱的规律），半强式（公开信息已经在价格里），强式（连内幕消息也在价格里，这一条没人相信）。它有一个推论：价格的变动应该近乎随机，因为可预测的部分已经被提前买卖掉了。用概率的语言说，价格近似一个<strong>随机游走</strong>：每一步的方向不可预测，偏离起点的幅度按 √t 增长（数学上的随机游走和 √t 见<a href="../../../probability/stochastic/random-walks/#ch2">《随机游走与布朗运动》第 2 章</a>）。期权定价用的几何布朗运动就是这个假设的连续版本（见<a href="../../derivatives/a-fair-price-for-a-bet/#ch5">衍生品那篇的第 5 章</a>）。桑福德·格罗斯曼和约瑟夫·斯蒂格利茨 1980 年指出了它的悖论：如果价格完全有效，就没人有动力花钱去研究；没人研究，价格又怎么会有效？所以市场只能是“差不多有效”，有效到研究的收益刚好抵上研究的成本。</p>
+    <p data-i18n-html="ch8.p2">尤金·法玛 1970 年把这个想法整理成<strong>有效市场假说</strong>，分三个强度：弱式（过去的价格里没有可以赚钱的规律），半强式（公开信息已经在价格里），强式（连内幕消息也在价格里，这一条没人相信）。它有一个推论：价格的变动应该近乎随机，因为可预测的部分已经被提前买卖掉了。用概率的语言说，价格近似一个<strong>随机游走</strong>：每一步的方向不可预测，偏离起点的幅度按 √t 增长（数学上的随机游走和 √t 见<a href="../../../probability/stochastic/random-walks/#ch2">《随机游走与布朗运动》第 2 章</a>）。期权定价用的几何布朗运动就是这个假设的连续版本（见<a href="../../derivatives/a-fair-price-for-a-bet/#ch5">衍生品那篇的第 5 章</a>）。真实的指数在哪些地方不像随机游走（肥尾、波动率聚集），见<a href="../../../probability/stochastic/random-walks/#ch5">《随机游走与布朗运动》第 5 章</a>。桑福德·格罗斯曼和约瑟夫·斯蒂格利茨 1980 年指出了它的悖论：如果价格完全有效，就没人有动力花钱去研究；没人研究，价格又怎么会有效？所以市场只能是“差不多有效”，有效到研究的收益刚好抵上研究的成本。</p>
     <p data-i18n-html="ch8.p3">罗伯特·席勒 1981 年做了一个检验。如果价格是对未来股息的最好预测，那么事后用<strong>真实发生的</strong>股息折现算出的“事后理性价格” P* ，应该比价格本身波动得<strong>更大</strong>：预测总比被预测的东西平滑。他拿美国一百多年的数据去算，结果反过来，价格的波动比 P* 大得多。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab8">
@@ -424,7 +424,7 @@
   <p class="say" id="c10Say" aria-live="polite"></p>
 </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch10.p3">存活概率 0.9、要求回报 8% 时，泡沫在没破的年份每年要涨 20%，平均能撑 10 年。存活概率越高，泡沫涨得越慢、越像正常的上涨，也越难被认出来。纳斯达克综合指数 2000 年 3 月 10 日收于 5,048.62 点，2002 年 10 月 9 日收于 1,114.11 点，跌了 78%；它花了十五年才回到 2000 年的高点。</p>
+    <p data-i18n-html="ch10.p3">存活概率 0.9、要求回报 8% 时，泡沫在没破的年份每年要涨 20%，平均能撑 10 年。存活概率越高，泡沫涨得越慢、越像正常的上涨，也越难被认出来。纳斯达克综合指数 2000 年 3 月 10 日收于 5,048.62 点，2002 年 10 月 9 日收于 1,114.11 点，跌了 78%；直到 2015 年 4 月 23 日，它才第一次收在 2000 年的高点之上，用了十五年。</p>
     <p data-i18n-html="ch10.p4">理性泡沫的理论也给了泡沫一个上限：泡沫要按 r 的速度增长，如果 r 高于整个经济的增长率，泡沫迟早会大过整个经济，那是不可能的（让·梯若尔 1985 年的论证）。真实的泡沫更多来自另一种机制：<strong>叙事</strong>。席勒 2019 年的《叙事经济学》认为，一个好故事（“互联网改变一切”“这次不一样”）会像传染病一样传播，改变人们对 g 的看法；第 4 章说过，市盈率高的时候，g 的一点变化就对应价格的巨大变化。叙事不一定是错的：互联网确实改变了一切，只是 1999 年的价格里，已经提前付了远不止那么多的钱。</p>
     <p data-i18n-html="ch10.p5">用这篇文章的工具，可以把“是不是泡沫”改写成可以检验的问题，而不必给出判断：在一个合理的 r 下，今天的价格要求未来的现金增长多快、多久（第 4 章）？历史上同样规模的公司，有多少做到过？价格的上涨来自现金预期的提高，还是来自 r 的下降（第 6、8 章）？</p>
     <p class="take" data-i18n-html="ch10.limit">模型的边界：理性泡沫只是理论上可能存在的一种；现实中的泡沫往往伴随杠杆、卖空限制和投资者情绪（为什么看出价格不对的人也纠正不了它，见<a href="../why-markets-go-mad/#ch3">《价格可以离谱多久》第 3、4 章</a>），而且只有破了以后才能确定它是泡沫。尤金·法玛一直认为“泡沫”这个词无法检验：事前没有办法可靠地识别它。</p>
@@ -448,7 +448,7 @@
       <li data-i18n-html="ch11.d1"><span class="tag m">测量</span>集中度：标普 500 中市值最大的 10 家公司，2025 年 12 月 31 日占指数权重的 40.7%，而它们只贡献约 32% 的预期利润；互联网泡沫时的高点约 27%，1990–2015 年一般在 18%–23% 之间（RBC 财富管理，Tyler Frawley，2026 年 1 月 22 日）。这意味着买“整个市场”的指数基金，有四成的钱押在十家公司上，第 7 章的分散效果比它看起来的小。</li>
       <li data-i18n-html="ch11.d2"><span class="tag m">测量</span>席勒市盈率：约 40.3 倍，1999 年底的峰值是 44.2 倍（CFA 协会博客，Talley Leger，2026 年 11 月 18 日，图表数据截至 2026 年 9 月 9 日；其他二手来源给出的 2026 年读数在 40–43 倍之间，取决于月份）。倒过来是约 2.5% 的盈利收益率，这是一个实际（扣除通胀后）的数。</li>
       <li data-i18n-html="ch11.d3"><span class="tag m">测量</span>隐含风险溢价：达摩达兰 2026 年 11 月 1 日的估计是 4.41%，10 年期国债利率 4.94%；年初是 4.23%。他在 2026 年 3 月的文章里认为，这个溢价和美国股市过去 65 年实际给出的回报大体一致，尽管市盈率和股息率按传统标准看很贵。高 CAPE 和不算低的隐含溢价能同时出现，一个原因是两者的口径不同：后者用名义的现金收益（含回购）和分析师对未来几年的增长预期，前者用过去十年的实际利润。</li>
-      <li data-i18n-html="ch11.d4"><span class="tag m">测量</span>主动基金：SPIVA 美国 2025 年底报告，大盘基金 1 年跑输 78.78%，20 年跑输 92.89%；经风险调整后 20 年跑输 97.76%。2026 年年中报告的数字我只看到了二手的转述（上半年约三分之二跑输），没有核对原文。</li>
+      <li data-i18n-html="ch11.d4"><span class="tag m">测量</span>主动基金：SPIVA 美国 2025 年底报告，大盘基金 1 年跑输 78.78%，20 年跑输 92.89%；经风险调整后 20 年跑输 97.76%。2026 年年中报告（数据截至 6 月 30 日）：今年上半年 67% 的大盘基金跑输标普 500。这个数字是 TKer 2026 年 9 月 17 日的文章引用报告原文给出的；标普的网站拒绝了我们的抓取，原文没有打开。</li>
       <li data-i18n-html="ch11.d5"><span class="tag m">测量</span>资本开支：CNBC 2026 年 2 月 6 日汇总各公司的指引，Alphabet、微软、Meta 和亚马逊 2026 年的资本开支合计接近 7,000 亿美元，比 2025 年多六成以上，大部分投向人工智能的数据中心；这四家 2025 年的自由现金流合计约 2,000 亿美元，2024 年是 2,370 亿美元。之后各公司又多次上调或调整了指引，二手报道给出的年底数字在 7,000–7,500 亿美元之间，我没有逐家核对。</li>
     </ul>
     <h3 class="sub3" data-i18n="ch11.h.claim">某一方的说法，和还在争的</h3>
@@ -481,8 +481,10 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../why-markets-go-mad/">价格可以离谱多久</a>：→ <a href="#ch10">本页第 10 章</a>；<a href="../why-markets-go-mad/#ch1">该文第 1 章</a> → <a href="#ch3">本页第 3 章</a>、<a href="#ch4">本页第 4 章</a>、<a href="#ch8">本页第 8 章</a>、<a href="#ch10">本页第 10 章</a>；<a href="../why-markets-go-mad/#ch7">该文第 7 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../why-markets-go-mad/#ch10">该文第 10 章</a> → <a href="#ch10">本页第 10 章</a>；<a href="../why-markets-go-mad/#ch11">该文第 11 章</a> → <a href="#ch11">本页第 11 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：<a href="../../portfolio/how-much-risk-is-worth-taking/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../portfolio/how-much-risk-is-worth-taking/#ch5">该文第 5 章</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../../derivatives/a-fair-price-for-a-bet/#ch6">该文第 6 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：→ <a href="#ch6">本页第 6 章</a>；<a href="../../portfolio/how-much-risk-is-worth-taking/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../portfolio/how-much-risk-is-worth-taking/#ch5">该文第 5 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../portfolio/how-much-risk-is-worth-taking/#ch10">该文第 10 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../rates/what-the-yield-curve-says/">收益率曲线在说什么</a>：<a href="../../rates/what-the-yield-curve-says/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -505,10 +507,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>J. B. Williams，The Theory of Investment Value，1938。M. J. Gordon，Dividends, Earnings, and Stock Prices，Review of Economics and Statistics 41(2)，1959。B. Graham、D. Dodd，Security Analysis，1934。J. Y. Campbell、R. J. Shiller，The Dividend-Price Ratio and Expectations of Future Dividends and Discount Factors，Review of Financial Studies 1(3)，1988；Valuation Ratios and the Long-Run Stock Market Outlook，Journal of Portfolio Management 24(2)，1998。W. F. Sharpe，Capital Asset Prices，Journal of Finance 19(3)，1964；J. Lintner，Review of Economics and Statistics 47(1)，1965；W. F. Sharpe，The Arithmetic of Active Management，Financial Analysts Journal 47(1)，1991。F. Black、M. C. Jensen、M. Scholes，The Capital Asset Pricing Model: Some Empirical Tests，1972。E. F. Fama、K. R. French，Journal of Finance 47(2)，1992；Journal of Financial Economics 33，1993 与 116，2015。A. Frazzini、L. H. Pedersen，Betting Against Beta，Journal of Financial Economics 111，2014。R. D. McLean、J. Pontiff，Does Academic Research Destroy Stock Return Predictability?，Journal of Finance 71(1)，2016。E. F. Fama，Efficient Capital Markets，Journal of Finance 25(2)，1970。S. J. Grossman、J. E. Stiglitz，American Economic Review 70(3)，1980。R. J. Shiller，Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?，American Economic Review 71(3)，1981；Narrative Economics，2019。R. Mehra、E. C. Prescott，The Equity Premium: A Puzzle，Journal of Monetary Economics 15，1985。O. J. Blanchard、M. W. Watson，Bubbles, Rational Expectations and Financial Markets，NBER 工作论文 945，1982。J. Tirole，Asset Bubbles and Overlapping Generations，Econometrica 53(6)，1985。J. B. Berk、R. C. Green，Mutual Fund Flows and Performance in Rational Markets，Journal of Political Economy 112(6)，2004。J. H. Cochrane，Discount Rates，Journal of Finance 66(4)，2011。T. A. Marsh、R. C. Merton，American Economic Review 76(3)，1986。</p><p><strong>数据。</strong>SPIVA U.S. Scorecard Year-End 2025（标普道琼斯指数公司，数据截至 2025 年 12 月 31 日）。A. Damodaran 的网站（行业 β，2026 年 1 月；隐含风险溢价，2026 年 11 月 1 日）。RBC 财富管理、CFA 协会博客、CNBC、贝恩公司的文章；纳斯达克综合指数收盘价。网址和打开日期见本页目录下的 BRIEF.md。</p><p><strong>模型与说明。</strong>所有模型都在浏览器里即时计算，随机数用固定种子。每个模型省掉了什么，写在各章最后一段。这篇文章只解释估值的原理和证据，不构成投资建议，不对任何公司、行业或市场的买卖给出判断，也不预测任何价格。它由 Claude（Anthropic 的 AI）在 2026 年 11 月写成，2026 年 12 月 2 日经过一次独立的内容评审（另一个 Claude 会话：重算模型数字、核对来源）。</p></div></footer>
 
-<script src="models.js?v=20261202e"></script>
-<script src="copy.zh.js?v=20261202e"></script>
-<script src="copy.en.js?v=20261202e" onerror="void 0"></script>
-<script src="app.js?v=20261202e"></script>
+<script src="models.js?v=20261202r3"></script>
+<script src="copy.zh.js?v=20261202r3"></script>
+<script src="copy.en.js?v=20261202r3" onerror="void 0"></script>
+<script src="app.js?v=20261202r3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

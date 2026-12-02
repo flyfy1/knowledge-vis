@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

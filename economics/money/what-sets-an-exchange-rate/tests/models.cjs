@@ -152,6 +152,8 @@ const checked = name => (html.match(new RegExp(`name="${name}" value="([^"]+)" c
 {
   const F = M.FRONTIER;
   for (const [k, v] of Object.entries(F)) ok(`FRONTIER.${k} has source and kind`, typeof v.source === 'string' && /measured|claim/.test(v.kind));
+  check('CIPS 2025 tn', F.cips2025.trnYuan, 180.15); check('CIPS 2025 tx', F.cips2025.tx, 8.4419e6); says('ch12.c5', '844.19 万笔'); says('ch12.c5', '2025 年支付体系运行总体情况');
+  ok('Swift basis is ex-euro-area', /excluding intra-euro-area/.test(F.swift.basis)); says('ch12.c3', '不计欧元区内部的支付');
   check('fix pct', B['f.fixPct'], '0.8'); check('fix pips', Math.round((F.cnyFix.fix - F.cnyFix.est) * 10000), F.cnyFix.pips);
 }
 

@@ -280,6 +280,10 @@ const near = (name, got, want, tol) => ok(name, Math.abs(got - want) <= tol, `go
   has('FIA total', f(X.fia2025.totalBn * 10, 1) + ' 亿张'); has('FIA options', f(X.fia2025.optionsBn * 10, 1) + ' 亿张'); has('FIA futures', f(X.fia2025.futuresBn * 10, 1) + ' 亿张');
   has('US options ADV', f(X.usOptions.advMn * 100, 0) + ' 万张'); has('0DTE ADV', f(X.usOptions.zeroDteMn * 100, 0) + ' 万张'); has('SEBI traders', f(X.sebi.fy26TradersLakh * 10, 0) + ' 万');
   has('perpetuals claim', f(X.perpClaim.volumeTn, 1) + ' 万亿美元');
+  // round 3 fact-check (2026-12-02): pinned to CryptoQuant's own wording and to the BIS data portal (WS_OTC_DERIV2, 2025-S2)
+  check('perpetuals claim is CryptoQuant\'s 61.7', X.perpClaim.volumeTn, 61.7);
+  check('BIS end-2025 notional (tn)', X.bisOtcDec.notionalTn, 844.6); check('BIS end-2025 gross market value (tn)', X.bisOtcDec.gmvTn, 22.8);
+  ok('BIS end-2025 is no longer attributed to ISDA only', !/ISDA/.test(allZ));
   has('BIS date', zhDate(X.bisOtc.date) + '底'); has('LIBOR end', zhDate(X.libor.usdEnd)); has('SOFR date', zhDate(X.sofr.date));
   has('Treasury clearing decided', zhDate(X.treasuryClearing.decided)); has('cash', zhDate(X.treasuryClearing.cash)); has('repo', zhDate(X.treasuryClearing.repo));
   has('LTCM date', '9 月 23 日'); check('LTCM date in the block', X.ltcm.date, '1998-09-23'); has('AIG date', zhDate(X.aig.date));

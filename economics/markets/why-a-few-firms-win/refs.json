@@ -75,6 +75,23 @@
     {
      "from": "ch6",
      "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch7"
     }
    ]
   },

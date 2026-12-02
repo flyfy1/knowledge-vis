@@ -77,9 +77,19 @@ const near = (a, b, tol) => Math.abs(a - b) <= (tol || 1e-9);
   ok('ch3 more leverage, more ruin', M.arbRuin({ L: 3 }).pOut < M.arbRuin({ L: 6 }).pOut);
   ok('ch3 paths are seeded (same seed, same paths)', JSON.stringify(M.arbPaths({}, 3, 5)) === JSON.stringify(M.arbPaths({}, 3, 5)));
   ok('ch3 slider default draws 20 paths that end in the right places', M.arbPaths({}, 20, 11).every(p => p.end !== 'out' || near(p.pts[p.pts.length - 1], 20)));
-  says('ch3.p5', '约 500 亿美元'); says('ch3.p5', '约 280 亿美元'); says('ch3.p5', '负 220 亿美元'); says('ch3.p5', '14 家机构'); says('ch3.p5', '36.25 亿美元'); says('ch3.p5', '90% 的股份');
-  check('FACTS palm', [M.FACTS.palm.palmHeld, M.FACTS.palm.mcap3com, M.FACTS.palm.stub].join(), '50,28,-22');
-  ok('palm stub ≈ 28 − 50', M.FACTS.palm.mcap3com - M.FACTS.palm.palmHeld === M.FACTS.palm.stub);
+  says('ch3.p5', '1.525'); says('ch3.p5', '95.06 美元'); says('ch3.p5', '104.13 美元'); says('ch3.p5', '81.81 美元'); says('ch3.p5', '约 145 美元');
+  says('ch3.p5', '每股值负 63 美元'); says('ch3.p5', '负 220 亿美元'); says('ch3.p5', '持续了几个月'); says('ch3.p5', '14 家机构'); says('ch3.p5', '36.25 亿美元'); says('ch3.p5', '90% 的股份');
+  { const P = M.FACTS.palm;   // fact-check r3 2026-12-02: figures from Lamont & Thaler NBER w8302 (p. 5)
+    check('FACTS palm', [P.ratio, P.palm, P.com3, P.com3Prev, P.stubPerShare, P.stub].join(), '1.525,95.06,81.81,104.13,-63,-22');
+    ok('palm: 3Com should be worth ≥ 1.525 × Palm ≈ 145', near(P.ratio * P.palm, 145, 0.5));
+    ok('palm: stub per share = 81.81 − 1.525 × 95.06 ≈ −63', near(P.com3 - P.ratio * P.palm, P.stubPerShare, 0.5)); }
+  { const zh = fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8'), en = fs.readFileSync(path.join(dir, 'content.en.md'), 'utf8');
+    for (const [l, s] of [['zh', zh], ['en', en]]) {
+      ok(`${l}: links bandit-arms #step1 and signal-detection #step5`, s.includes('[[bandit-arms#step1|') && s.includes('[[signal-detection#step5|'));
+      ok(`${l}: Palm per-share figures from w8302`, ['1.525', '95.06', '81.81', '104.13', '63'].every(x => s.includes(x)) && !s.includes('500 亿') && !s.includes('$50 billion'));
+    }
+    ok('zh: Garber last-month caveat, Goldgar softened, Caginalp 1998', zh.includes('只有最后一个月普通球茎') && zh.includes('几乎找不到因此破产的人') && zh.includes('1998、2001'));
+    ok('en: Garber last-month caveat, Goldgar softened, Caginalp 1998', en.includes("only the last month's surge") && en.includes('found almost no one') && en.includes('1998 and 2001')); }
   check('FACTS ltcm', [M.FACTS.ltcm.recap, M.FACTS.ltcm.firms, M.FACTS.ltcm.own].join(), '3.625,14,90');
 }
 

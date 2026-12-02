@@ -229,8 +229,8 @@
     // Bain & Company Global Technology Report 2025 (press release 2025-09-23): $2 trillion of annual revenue needed by 2030,
     // $800 billion short even after AI savings.
     bain: { need: 2, gap: 800 },
-    // Nasdaq Composite close 2000-03-10 and 2002-10-09 (news reports, e.g. ABC News, Fox Business; re-checked by search
-    // 2026-12-02; FRED NASDAQCOM not opened).
+    // Nasdaq Composite close 2000-03-10 and 2002-10-09: FRED NASDAQCOM (opened 2026-12-02; these are the series max and
+    // min over 2000-03-10..2015-04-22; first close above the peak 5,056.06 on 2015-04-23).
     nasdaq: { peak: 5048.62, trough: 1114.11 },
     // McLean & Pontiff (2016): anomaly returns 26% lower out of sample, 58% lower after publication.
     mp: { oos: 26, post: 58 }

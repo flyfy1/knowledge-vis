@@ -83,6 +83,11 @@
    "anchor": null
   },
   {
+   "from": "ch5.p4",
+   "to": "bandit-arms",
+   "anchor": "step1"
+  },
+  {
    "from": "ch5.limit",
    "to": "why-a-few-firms-win",
    "anchor": "ch5"
@@ -123,6 +128,11 @@
    "anchor": "c1"
   },
   {
+   "from": "ch10.limit",
+   "to": "signal-detection",
+   "anchor": "step5"
+  },
+  {
    "from": "ch11.p1",
    "to": "what-a-stock-is-worth",
    "anchor": "ch11"
@@ -152,10 +162,18 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [
-  "random-walks",
   "how-a-crisis-spreads",
   "a-fair-price-for-a-bet",
   "bayes-updating",

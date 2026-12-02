@@ -93,6 +93,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.p4",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch9.p1",
    "to": "scarcity-moves",
    "anchor": "c11"

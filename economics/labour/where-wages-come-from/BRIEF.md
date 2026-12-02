@@ -298,3 +298,46 @@ tests/browser.cjs on port 18934 (self-closing server): "21/21 checks passed", ru
 **Process:** the alias removal in REGISTRY.json was done with a short python3 string replace (asserting one match each)
 rather than the Edit tool. Downloaded PDFs were copied to /tmp/agent-tasks/rev-wages-dl/ (outside the allowed paths) for
 text extraction; the extraction script and derive.py are in .agent/econ-graph-r2/rev-wages/.
+
+## Round 3 fact-check (2026-12-02)
+
+**Must-links.** The raw draft links listed above are already `[[...]]` refs (why-a-few-firms-win #ch1 / #ch12,
+why-some-countries-got-rich #ch9, both now live; anchors confirmed in site-registry.json). Every link in the TASK §4 N2
+"Links, never re-teaches" list is present. No missing must-links remain; nothing added.
+
+**Verified (primary or official page opened):**
+- Acemoglu–Restrepo, Robots and Jobs, JPE 128(6) 2020: −0.2 pp employment-to-population, −0.42% wages per robot per
+  thousand workers (published abstract via https://econpapers.repec.org/RePEc:ucp:jpolec:doi:10.1086/705716 and
+  https://dspace.mit.edu/handle/1721.1/130324; the NBER w23285 WP gave ranges 0.18–0.34 pp / 0.25–0.5%). Prose correct.
+- Cengiz et al.: 138 state-level changes, 1979–2016, low-wage jobs essentially unchanged over five years (https://www.nber.org/papers/w25434).
+- Sokolova–Sorensen ILR Review 74(1) 2021: 1,320 estimates from 53 studies; direct < inverse-converted; negative estimates
+  discarded (https://ideas.repec.org/a/sae/ilrrev/v74y2021i1p27-55.html, via search summary of the abstract).
+- Eloundou et al.: 80% / ≥10%, 19% / ≥50%, 15%, 47–56% (https://arxiv.org/abs/2303.10130).
+- IMF blog 2024-01-14: ~40% global, ~60% advanced, 40% emerging, 26% low-income
+  (https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity).
+- Epoch AI 2025-03-12: 9×–900× per year, ~40× for GPT-4 level on GPQA Diamond (https://epoch.ai/data-insights/llm-inference-price-trends).
+- 2027 graduates 1,299万, 2027届全国普通高校毕业生就业创业工作会议, 2026-11-19, hosted by 中央教育工作领导小组秘书组、教育部、人社部等
+  (https://m.gmw.cn/2026-11/19/content_1304587571.htm). 2026: 1,270万, 2025: 1,222万, so +48万 is consistent.
+- Humlum–Vestergaard: current BFI WP 2025-56 (v4) abstract says "ruling out effects larger than 2% two years after"
+  (https://bfi.uchicago.edu/working-paper/large-language-models-small-labor-market-effects/, https://www.nber.org/papers/w33777);
+  the first version (abstract quoted at https://marginalrevolution.com/marginalrevolution/2025/04/large-language-models-small-labor-market-effects.html)
+  said 11 occupations, 25,000 workers, 7,000 workplaces, ruling out effects > 1%, time savings 2.8%.
+- BLS OOH Tellers: ~339,200 tellers in 2025, −13% projected 2025–2035, mainly online banking
+  (https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm).
+
+**Changed (zh + en):**
+- ch10 e2 (Humlum): now says the 2% bound is the later revision's wording (first version 1%) and time saved "约 3% / about 3%"
+  (first version 2.8%). FRONTIER values unchanged (2, 3); tests still pin them.
+- ch5 ATM/teller paragraph: the later teller decline was attributed to Bessen 2015, which predates it. Now Bessen is cited for the
+  ATM stage only; the decline is sourced to the BLS OOH (339,200 in 2025, −13% projected 2025–35, online banking). The old
+  "mobile banking took over most of the remaining tasks" was softened. BLS OOH added to the sources footer.
+
+**Still secondary / unverified:** CBO July 2019 ($15 option: 17 m raised, 1.3 m median job loss, likely range ~0–3.7 m,
+1.3 m out of poverty): cbo.gov and PDF mirrors return 403; figures agree across NPR, Heritage, EPI and House committee summaries.
+Amodei/Axios 2025-05-28 (Axios 403; quote consistent across Fortune, The Register, Axios follow-up 2025-05-30). Humlum's current-version
+time-savings figure (3%) from search summaries only. Not reopened: Nordhaus 2008, Rognlie 2015, Autor et al. 2020, Burdett–Mortensen,
+Manning, Noy–Zhang / Peng / Brynjolfsson–Li–Raymond / METR (copied from E's bindings), Yale Budget Lab (tracker still snippet-only).
+
+**Checks:** `build-pages.cjs economics/labour/where-wages-come-from`: built, 366 keys/lang, 23 refs, 68 bound numbers;
+`--check`: "OK economics/labour/where-wages-come-from: outputs match the sources"; tests/models.cjs: "262/262 checks passed".
+No model numbers changed. Scratch dir /tmp/agent-tasks/wages-r3/ is empty and can be removed.

@@ -33,9 +33,34 @@
    "anchor": "ch11"
   },
   {
+   "from": "ch3.p2",
+   "to": "compound-interest",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p6",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-recessions-happen",
+   "anchor": null
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch4"
   },
   {
    "from": "ch4.p2",
@@ -58,9 +83,24 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch4.p6",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.limit",
    "to": "where-money-comes-from",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch9"
   },
   {
    "from": "ch5.p1",
@@ -78,6 +118,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.p1",
    "to": "scarcity-moves",
    "anchor": "c8"
@@ -88,9 +133,24 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch8.p4",
+   "to": "why-recessions-happen",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch9.d1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch10.q3",
+   "to": "same-votes-different-winner",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.q3",
+   "to": "where-taxes-fall",
+   "anchor": null
   },
   {
    "from": "ch10.q4",
@@ -110,6 +170,10 @@
     {
      "from": "ch8",
      "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
     }
    ]
   },
@@ -171,6 +235,15 @@
     {
      "from": "ch8",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-the-yield-curve-says",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch3"
     }
    ]
   }

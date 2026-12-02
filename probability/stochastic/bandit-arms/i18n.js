@@ -110,7 +110,8 @@ const STR = {
     "site.crumb.cat": "概率与统计",
     "site.crumb.sub": "随机过程与信息",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../basics/expected-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Multi-Armed Bandits · Explore or Exploit",
@@ -222,7 +223,8 @@ const STR = {
     "site.crumb.cat": "Probability & Statistics",
     "site.crumb.sub": "Stochastic Processes & Information",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../basics/expected-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

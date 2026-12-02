@@ -93,3 +93,28 @@ Verified-By: Claude Code reviewer sub-agent (claude-opus-5-5) — independent co
 **Checks:** build OK (336 keys/lang, 10 chapters, 18 refs, 94 bound numbers); `--check` "outputs match the sources"; `tests/models.cjs` 240/240 (no env options); `tests/browser.cjs` on 18919 (server spawned and stopped by `.agent/econ-graph-r2/rev-bankrupt/run-browser.cjs`) 96/96, zh + en, no console errors; page.json valid, no `status`; `tests/google-analytics.cjs` passed; no CJK in content.en.md / copy.en.js.
 
 **Unverified:** CBO Feb/Oct 2026 numbers (cbo.gov 403; inherited), IMF Fiscal Monitor Apr 2026 (94 %, 100 % by 2029, Japan interest doubling), China State Council 2025 debt figures (via CNA, not reopened), NBS ageing shares, Sri Lanka/Argentina details, Japan "long-term rates at multi-year highs in 2026" (unsourced), individual 8 % pension rate (from memory).
+
+## Round 3 fact-check (2026-12-02)
+
+Fact-check sub-agent (claude-opus-5-5). Scope: the "Unverified" list above plus the still-missing must-links.
+
+**Verified (opened or official text excerpted):**
+- NBS 2025 communiqué: end-2025 population 140,489 万; 60+ 32,338 万 = 23.0 %; 65+ 22,365 万 = 15.9 %. https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html ✔ (page fetched).
+- China State Council 2025 debt report via CNA (reopened): 102.5 tn total, central 41.2, local legal 54.8, hidden 6.5, legal ratio 68.5 %, incl. hidden 73.2 % (GDP 140.2 tn); disclosed 2026-08-31 by MoF's 中国财政 account. https://www.cna.com.tw/news/acn/202609030200.aspx ✔ (still a press report of the official text).
+- IMF Fiscal Monitor Apr 2026 executive summary: "nearly 94 percent of GDP in 2025", "100 percent by 2029" ✔. https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/execsum.pdf.md ; chapter 1 text https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/text.pdf.md : Japan 10-yr yield reached 2 % and 30-yr 3.4 % in Dec 2025, "remained above those levels thereafter" ✔. **No statement that Japan's interest payments double 2025→2031** was found in the executive summary or the full chapter text (the "interest approaching 5 % of GDP by 2031" line is about the US). ✘
+- CBO Feb 2026 baseline: debt 101 % (2026) → 120 % (2036), primary deficit 2.6 % (2026) via CBO pub 61882 search excerpts and CRFB; Oct 2026 rate scenarios: CRFB blog dated 2026-10-08 ("released today"): 124 % / 133 % in 2036; 133.1 seen in a CBO excerpt. https://www.crfb.org/blogs/cbo-finds-rising-rates-could-explode-debt , https://www.cbo.gov/publication/62809 (cbo.gov itself still not opened).
+- Moody's Aaa → Aa1 on 2025-05-16, outlook stable; Fitch and S&P already AA+ (AP/PBS, Reuters, Al Jazeera). Moody's own release not opened (news only, as the footer already says).
+- Individual pension contribution 8 %: 国发〔2005〕38号 sets the individual account at 8 % of the contribution wage, formed entirely from the individual's contribution (gov.cn text excerpt, https://www.gov.cn/zhengce/content/2008-03/28/content_7376.htm ); 国发〔2015〕2号 states 8 % directly for public-sector staff. ✔
+- Sri Lanka IMF EFF: approved 2023-03-20, SDR 2.286 bn ≈ US$3 bn, 48 months. https://www.imf.org/en/News/Articles/2023/03/20/pr2379-imf-executive-board-approves-under-the-new-eff-arrangement-for-sri-lanka ✔
+- Argentina 2020-05-22: missed ~US$500 m (503 m per S&P) of delayed coupons on three bonds; ~US$65–66 bn under restructuring (Reuters/S&P/Al Jazeera via search) ✔ consistent with "约 5 亿 / 约 660 亿".
+- Citation details look right: Laubach 2009 JEEA 7(4); Reinhart–Rogoff 2011 EJ 121(552); Ramey 2019 JEP 33(2); ZTG 2013 Economic Policy 28(75).
+
+**Changed (zh + en):**
+- ch9 #c2: removed the unsupported "日本的利息支出预计从 2025 年到 2031 年大约翻倍"; replaced with the Fiscal Monitor's JGB yields (10-yr 2 %, 30-yr 3.4 % in Dec 2025, above since; old cheap debt rolls over at higher rates).
+- ch9 #c3: "日本的长期利率在 2026 年已升到多年高位" (unsourced) → "已经在上升（见上一条）".
+- Footer: added 国发〔2005〕38号, IMF PR 2023-03-20 (Sri Lanka), IMF Fiscal Monitor Apr 2026.
+- Must-links added: compound-interest and how-an-economy-is-measured #ch2 (ch3 analogy / nominal g); why-recessions-happen and how-an-economy-is-measured #ch7 (ch3 take, recessions); why-one-rate #ch4 (ch3 take, term premium); how-a-crisis-spreads #ch6 (ch4, 2022 gilt/LDI); what-makes-prices-rise #ch6 and #ch9 (ch4 take, money-financed deficits / hyperinflation); how-an-economy-is-measured #ch6 (ch6 model take, employment/participation); why-recessions-happen #ch1 (ch8, demand shortfall); same-votes-different-winner #ch3 (median voter) and where-taxes-fall (ch10 q3). All targets are live, anchors checked in site-registry.json. Every addendum must-link is now in, except monte-carlo (fan chart still not built).
+
+**Still unverified:** exact CBO decimals 124.4 (only "124 %" seen) and the cbo.gov pages themselves; Moody's primary release; IMF PR 26/53 China figures and LGFV bankruptcy-framework recommendation (reviewer's search excerpt, not reopened); Greece ZTG published text (paywalled); Russia 1998 GKO details (standard history, not opened); Sri Lanka >98 % creditors (treasury.gov.lk via search).
+
+**Checks:** `node scripts/build-pages.cjs <dir>`: built, 344 keys/lang, 10 chapters, 32 refs, 94 bound numbers; `--check`: "outputs match the sources"; `tests/models.cjs` 240/240 (no model numbers touched). No CJK in content.en.md.

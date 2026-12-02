@@ -161,3 +161,42 @@ ch2/5/8, how-much-risk ch7/9, can-a-country-go-bankrupt ch6/7) are linked, not r
 
 **Unchecked.** Bengen, Pfau, Mitchell et al. and the CDC life table not re-opened (writer's research). The /tmp/agent-tasks/w-n6
 scratch from the writer's sub-agent is still there.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-planning (claude-opus-5-5). PDFs text-extracted with .agent/graph-r3/factcheck-r3/fc-planning/pdftext.py.
+
+**Verified against the primary text.**
+- Bengen 1994 (FPA "Best of 25 Years" reprint, financialplanningassociation.org/sites/default/files/2021-04/MAR04 Determining Withdrawal Rates Using Historical Data.pdf, marked October 1994): "In no past case has it caused a portfolio to be exhausted before 33 years"; "a stock allocation as close to 75 percent as possible, and in no cases less than 50 percent"; data from 1926. (The 1926–1976 start-year range is from the figures, not quoted in text.)
+- Pfau, JFP Dec 2010 (financialplanningassociation.org/sites/default/files/2021-10/DEC10%20JFP%20Pfau%20PDF.pdf): 17 countries, 109 years 1900–2008, 30-year retirements; "With the perfect foresight assumption, only 4 of 17 countries had a SAFEMAX above 4 percent"; Japan 1940 SAFEMAX 0.47 %.
+- CDC NVSR 75(5), 25 Aug 2026 (cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-05.pdf), tables 2–3: l65/l90/l95 men 80,401/20,201/6,890, women 87,990/31,379/13,135 → 25.1 / 8.6 / 35.7 / 14.9 %. Exact.
+- Mitchell, Poterba, Warshawsky, Brown, AER 89(5) 1299–1318 (economics.mit.edu/sites/default/files/publications/aer.89.5.1299.pdf): "between 80 and 85 cents for an individual chosen at random from the population, and between 90 and 94 cents for an individual chosen at random from the pool of individuals who purchase annuities." Exact.
+- Anarkulova, Cederburg, O'Doherty, "Beyond the Status Quo", 6 Dec 2024 (AEA 2025 paper PDF, aeaweb.org/conference/2025/program/paper/EFddaa8b): 33 % domestic / 67 % international, "Target-date fund investors need 61% more pre-retirement savings …". Exact.
+- Yaari 1965 RES 32(2) 137–150 and Cooley–Hubbard–Walz AAII Journal Feb 1998: bibliographic details confirmed (econpapers; aaii.com). Vanguard HAS 2025 84 % / 67 %: confirmed by Vanguard's own 2025 preview/commentary PDFs (search level; the reviewer had opened the report).
+
+**Changed (zh + en).**
+- #e2 Pfau: the 4-of-17 result is now stated with its conditions (30-year retirements, each year's retiree given the hindsight-best fixed allocation — Pfau's "perfect foresight" best case). Previously it read as unconditional.
+- #c3 and footer: author order of "Beyond the Status Quo" corrected to Anarkulova, Cederburg, O'Doherty (as on the paper).
+- #e1 Bengen: "从 1926 到 1976 年每一年" / "each year from 1926 to 1976" softened to "each year since then" (1926), since
+  the end year is not stated in the text I could extract.
+- page.json version 20261202r3.
+
+**Links.** Every "Links, never re-teaches" id in TASK-econ-series.md §3.11 N6 is already linked (present-value →
+why-one-rate-moves-everything#ch1, annuity formula / prepayment / inflation-opportunity-cost → where-a-mortgage-payment-goes
+#ch2/#ch5/#ch8, random-walks#ch2/#ch6, how-much-risk-is-worth-taking#ch7/#ch9, lemons → when-buyers-cant-see-quality#ch3,
+pension levers → can-a-country-go-bankrupt#ch6/#ch7, survivorship → numbers-lie#c3, etc.). Added: ch3 → 
+[[what-makes-prices-rise]] ("what drives inflation itself"), zh + en.
+
+**Still unverified / left out.** OECD Pensions at a Glance 2025: oecd.org, oecd-ilibrary.org and read.oecd-ilibrary.org all
+403; web.archive.org not fetchable. The OECD SDMX API does answer:
+`https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PRR,/CHN+OECD+USA........?lastNObservations=1&format=csv`
+(dataflow "Pension replacement rates", TIME_PERIOD 2024; e.g. CHN NPRR100 M 103.6 / F 80.2, USA NPRR100 51.3; no OECD-average
+row returned). The OPTIONALITY (M / MV) and sex codes were not decoded and the edition mapping is unconfirmed, so no figure
+was added; a later pass can decode the DSD and use it. Search snippets give an OECD-average net 63 % — not used. Morningstar
+2025 figures rest on the reviewer's check.
+
+**Checks (2026-12-02, fc-planning).**
+- build: `built investment/planning/how-long-will-the-money-last: 376 keys/lang, 12 chapters, 24 refs, 2 backlinking pages, 11 related, 76 bound numbers`
+- `--check`: `OK investment/planning/how-long-will-the-money-last: outputs match the sources`
+- `node …/tests/models.cjs`: `models: 712/712 checks passed`
+- `node tests/google-analytics.cjs`: passed.

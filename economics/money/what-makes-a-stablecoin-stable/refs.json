@@ -78,6 +78,16 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch8.p3",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch12"

@@ -53,3 +53,44 @@ Diagrams (8, `tools/diagrams.cjs`): strips, forward routes, stack (model), seesa
 - Test count: 277 (no RAW) vs 294 (RAW) was the 17 RAW-gated checks, nothing dropped. Now 286 without RAW, 305 with RAW.
 - Fixed: ch2 replication legs in say.lend/say.borrow were swapped, default arbitrage paragraph made explicit; ch4 take no longer calls a 1.4-standard-error mean "established"; ch9 "risk-neutral expectation" reworded to ACM's model-derived expectation; ch11 AAA/AA/A non-monotonic (0.34/0.28/0.39); Litterman–Scheinkman described as a factor analysis of returns; ch12 四种标签; real yield / breakeven item added (DFII10, T10YIE, RAW-pinned); representative studies named for the three 常见解释 (Greenwood–Vayanos 2014, Campbell–Sunderam–Viceira 2017; r* linked to sibling #ch6), still labelled 常见解释; owner links added at the top of ch1, ch2, ch6, ch7; must-links eigenvectors, markov-chains, numbers-lie #c2/#c6, how-an-economy-is-measured #ch3/#ch7; REGISTRY trimmed to nine concepts.
 - Not checked: GSW/ACM continuous-compounding convention (still taken from memory); the three representative studies were not opened; spot screenshots of the new text not taken.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-rates (claude-opus-5-5). Scratch: `.agent/graph-r3/factcheck-r3/fc-rates/` (raw/ holds fresh FRED CSVs and
+the ACM workbook converted to CSV, downloaded 2026-12-02, used for `RAW=` test runs).
+
+Verified (opened 2026-12-02):
+- First cut: FOMC statement 2024-09-18, https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm —
+  "lower the target range … by 1/2 percentage point to 4-3/4 to 5 percent". Matches ch12 (5.00% upper bound from 19 Sept
+  per DFEDTARU, the effective date).
+- GSW convention: Gürkaynak–Sack–Wright, FEDS 2006-28 (https://www.federalreserve.gov/pubs/feds/2006/200628/200628pap.pdf),
+  Table 1: zero-coupon yields SVENYxx "Continuously Comp.", par yields coupon-equivalent. The page's treatment of
+  GSW-based zero yields as continuously compounded is right. That the ACM fitted yields inherit this is from ACM's use of
+  GSW data (ACM 2013; the NY Fed page renders without text) — consistent, not separately stated by the NY Fed.
+- Diebold–Li: NBER w10048 (https://www.nber.org/system/files/working_papers/w10048/w10048.pdf): "we set λt = 0.0609";
+  chosen so the curvature loading peaks at 30 months. 1/(0.0609·12) = 1.368 y matches LAMBDA = 1.37. Note the loading
+  actually peaks at λτ ≈ 1.793, i.e. 29.4 months; the page says "about 30 months".
+- Greenwood–Vayanos, "Bond Supply and Excess Bond Returns", RFS 27(3) 663–713 (2014): maturity-weighted debt/GDP
+  positively related to yields and future excess returns (abstract, https://researchonline.lse.ac.uk/id/eprint/56564).
+  Supports the #e7 "representative study" wording.
+- Campbell–Sunderam–Viceira, "Inflation Bets or Deflation Hedges? The Changing Risks of Nominal Bonds", Critical Finance
+  Review 6(2) 263–301 (2017): the bond–stock covariance decline since the early 1980s drove down the model term premium
+  (abstract/NBER w14701). Supports #e8.
+- Moody's ~37.6% senior-unsecured recovery: still not found in a primary source. The page does not cite it (40% is a
+  model setting), so nothing to change.
+
+Changed (zh + en): ch8 λ sentence now states Diebold–Li's own parametrisation (λ = 0.0609 per month) and the conversion to
+1.37 years, instead of calling 1.37 years "the value used by Diebold and Li". tests/models.cjs literal list pins
+"λ = 0.0609" and "30 个月". page.json version 20261202r3.
+
+Links added (zh + en): ch2 take → [[a-fair-price-for-a-bet#ch1]] (same replication/no-arbitrage argument; review's missing
+must-link); ch5 → [[what-a-stock-is-worth#ch6]] (equity risk premium as the counterpart); ch6 → [[why-banks-run#ch5]]
+(2023 bank rate-risk case); ch12 #e3b → [[what-makes-prices-rise#ch4]] (inflation expectations); #e7 →
+[[can-a-country-go-bankrupt#ch3]] (r − g and debt sustainability).
+
+Still unverified: Moody's recovery figure (not used on the page); ACM's compounding stated by the NY Fed itself; Litterman–
+Scheinkman, Fama–Bliss, Campbell–Shiller, Huang–Huang, Vasicek not reopened this round; S&P study read from the
+maalot.co.il copy (spglobal 403) as before.
+
+Checks: `build-pages --check` → "OK investment/rates/what-the-yield-curve-says: outputs match the sources";
+tests/models.cjs → 290/290; with RAW=<scratch raw dir> → 309/309.

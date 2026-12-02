@@ -99,6 +99,10 @@
    "links": [
     {
      "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
      "to": "ch6"
     }
    ]
@@ -172,6 +176,15 @@
     {
      "from": "ch3",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-yield-curve-says",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
     }
    ]
   }

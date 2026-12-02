@@ -249,3 +249,40 @@ New sources opened 2026-11-25 (add to the table above when the registrar touches
 - ISDA "Key Trends … Second Half of 2025" (search summary only; PDF not opened): 844.6 tn / 22.8 tn. BIS's own
   end-2025 release still not found; page keeps "only ISDA's summary".
 - CryptoQuant FY2025 review page: 403. Secondary coverage gives 61.7 and 61.8 tn (spot 18.6 tn); prose now says so.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-rates (claude-opus-5-5). Scratch: `.agent/graph-r3/factcheck-r3/fc-rates/` (BIS CSVs, Diebold–Li/GSW PDFs).
+
+Verified (opened 2026-12-02):
+- BIS end-2025 OTC derivatives, from the BIS data portal SDMX API (dataflow WS_OTC_DERIV2, all instruments/counterparties,
+  `H.A.A.A.5J.A.5J.A.TO1.TO1.A.A.3.C` notional and `H.D.…` gross market value):
+  https://stats.bis.org/api/v1/data/WS_OTC_DERIV2/H.A.A.A.5J.A.5J.A.TO1.TO1.A.A.3.C/all?startPeriod=2024-S1&format=csv
+  → 2025-S2 notional 844,577.8 bn USD (844.6 tn), GMV 22,802.4 bn (22.8 tn); 2025-S1 845.7 tn / 21.8 tn, interest-rate
+  notional 665.8 tn (78.7%, page "79%"). ISDA's figures were right; the page now cites BIS, not "only ISDA's summary".
+- CryptoQuant FY2025 review: own page still 403; ForkLog (2026-01-13) quotes CryptoQuant verbatim: "perpetuals surged to
+  $61.7T (+29%)", "Spot volume reached $18.6T (+9% YoY)". https://forklog.com/en/spot-cryptocurrency-market-reaches-18-6-trillion-in-2025/
+- Bryzgalova–Pavlova–Sikorskaya, "Retail Trading in Options and the Rise of the Big Three Wholesalers", JF 78(6) 3465–3514
+  (2023): published abstract has the 12.6% average bid–ask spread and "lose money on average" (working papers said 12.3%).
+  https://lbsresearch.london.edu/id/eprint/2827
+- Dim–Eraker–Vilkov, "0DTEs: Trading, Gamma Risk and Volatility Propagation": abstract (Oxford seminar listing,
+  https://www.maths.ox.ac.uk/node/67396): high 0DTE open-interest gamma does not propagate past volatility. Matches the page.
+- Brogaard–Han–Won, "How Does Zero-Day-to-Expiry Options Trading Affect the Volatility of Underlying Assets?": only press
+  coverage (Bloomberg, 2023-05-18: one-sd rise in 0DTE volume followed by ~14% higher S&P 500 daily volatility). Matches
+  the page's qualitative wording.
+
+Changed (zh + en): ch11 #d1 end-2025 BIS figures now attributed to the BIS database; #c2 perpetuals 61.8 → 61.7 tn,
+attributed to CryptoQuant's January 2026 review as reported by the press (61.8 noted as a variant); #c1 says what was read
+(abstract of DEV, press coverage of BHW). models.js FRONTIER.bisOtcDec.src and perpClaim (61.7) updated; tests/models.cjs
+pins 61.7, 844.6, 22.8 and that "ISDA" no longer appears. page.json version 20261202r3.
+
+Links added (zh + en): ch1 → [[what-the-yield-curve-says#ch4]] (forwards are not forecasts, for rates); ch5 →
+[[how-much-risk-is-worth-taking#ch7]] (volatility drag, the μ − σ²/2 median); ch6 → [[what-a-stock-is-worth#ch6]] (where μ
+matters: the required return); ch11 #c3 → [[how-a-crisis-spreads#ch6]] (2022 UK pension margin spiral).
+why-one-rate-moves-everything and random-walks were already [[...]] links.
+
+Still unverified: Brogaard–Han–Won full text/abstract (press only); CryptoQuant's own page (403); Rubinstein (1994);
+Hull worked examples and Broadie–Kaya value (reproduced by tests, not reopened); SEBI/Cboe/AIG/1987 not reopened this round.
+
+Checks: `build-pages --check` → "OK investment/derivatives/a-fair-price-for-a-bet: outputs match the sources";
+tests/models.cjs → 1694/1694 (the file has no RAW option).

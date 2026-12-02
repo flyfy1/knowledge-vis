@@ -539,13 +539,13 @@
     asOf: '2026-11-13',
     us: D ? D.usLatest : {
       gdpDate: '2026Q3', gdpYY: 2.07, gdpQQSAAR: 3.37,
-      cpiDate: '2026-10', cpiYY: 4.08, coreCpiYY: 2.87,
+      cpiDate: '2026-09', cpiYY: 3.72, coreCpiYY: 2.57,   // Sep 2026: BLS did not publish Oct 2026 12-month changes (no Oct 2025 index)
       pceDate: '2026-09', pceYY: 3.65, corePceYY: 3.12,
       gdpDefYY: 3.73, u3Date: '2026-10', u3: 4.1, u6: 7.9, lfpr: 61.9,
       prodDate: '2026Q3', prodYY: 2.06, sahmLatest: 0
     },
     economies: [
-      { id: 'us', gdpDate: '2026Q3', gdpGrowth: 2.07, gdpNote: 'qq337', inflDate: '2026-10', infl: 4.08, inflIdx: 'CPI', inflAlt: 3.12, uDate: '2026-10', u: 4.1, uDef: 'U-3', prod: 2.06, rev: 1.3 },
+      { id: 'us', gdpDate: '2026Q3', gdpGrowth: 2.07, gdpNote: 'qq337', inflDate: '2026-09', infl: 3.72, inflIdx: 'CPI', inflAlt: 3.12, uDate: '2026-10', u: 4.1, uDef: 'U-3', prod: 2.06, rev: 1.3 },
       { id: 'cn', gdpDate: '2026Q3', gdpGrowth: 4.5, gdpNote: 'ytd46', inflDate: '2026-10', infl: 0.7, inflIdx: 'CPI', inflAlt: null, uDate: '2026-09', u: 5.2, uDef: 'urban', prod: null, rev: null },
       { id: 'ez', gdpDate: '2026 proj', gdpGrowth: 1.3, gdpNote: 'imf', inflDate: '2026-10', infl: 4.0, inflIdx: 'HICP', inflAlt: null, uDate: '2026-09', u: 6.5, uDef: 'ILO', prod: null, rev: null },
       { id: 'jp', gdpDate: '2026 proj', gdpGrowth: 0.7, gdpNote: 'imf', inflDate: '2026-10', infl: 2.8, inflIdx: 'TokyoCPI', inflAlt: 2.6, uDate: '2026-09', u: 2.4, uDef: 'LFS', prod: null, rev: null },

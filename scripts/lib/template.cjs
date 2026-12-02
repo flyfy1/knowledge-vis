@@ -145,6 +145,16 @@ function resolveRef(target, ctx) {
   return { p, anchor, text: titleOf(p, ctx.lang) };
 }
 
+// A binding is a primitive (the same string in both languages) or { zh, en }: one value per language, so each can
+// use its own scale (zh "50 万元" from { zh: '50', en: '500,000' }, the unit words staying in the prose). The English
+// value still goes through the CJK check on the English copy.
+const isPerLang = v => v !== null && typeof v === 'object';
+function bindingValue(v, lang, k) {
+  if (!isPerLang(v)) return v;
+  if (v[lang] == null) throw new TemplateError(`binding ${k} has no ${lang} value`);
+  return v[lang];
+}
+
 /* ───────── inline Markdown -> HTML ─────────
  * {=name} bound number, [[ref]], **bold**, *em*; everything else (inline HTML, {v} runtime placeholders) passes
  * through. Backslash escapes: \\ \* \[ \{ give the literal character.
@@ -156,7 +166,7 @@ function renderInline(md, ctx) {
   s = s.replace(/\{=([\w.-]+)\}/g, (m, k) => {
     if (!ctx.bindings || !(k in ctx.bindings)) throw new TemplateError(`unbound number {=${k}}`);
     if (ctx.used) ctx.used.add(k);
-    return String(ctx.bindings[k]);
+    return String(bindingValue(ctx.bindings[k], ctx.lang, k));
   });
   s = s.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, target, text) => {
     const r = resolveRef(target.trim(), ctx);
@@ -428,7 +438,13 @@ function loadBindings(dir, errors) {
   try {
     const bf = require.resolve(path.join(dir, 'bindings.cjs')), mf = require.resolve(path.join(dir, 'models.js'));
     delete require.cache[bf]; delete require.cache[mf];
-    return require(bf)(require(mf));
+    const b = require(bf)(require(mf));
+    for (const [k, v] of Object.entries(b)) {
+      if (!isPerLang(v)) continue;
+      const extra = Object.keys(v).filter(l => !LANGS.includes(l));
+      if (extra.length || LANGS.some(l => v[l] == null || isPerLang(v[l]))) errors.push(`bindings.cjs: binding ${k} must be a string or number, or { ${LANGS.join(', ')} } with one for each language (got ${JSON.stringify(v)})`);
+    }
+    return b;
   } catch (e) { errors.push('bindings.cjs: ' + e.message); return {}; }
 }
 

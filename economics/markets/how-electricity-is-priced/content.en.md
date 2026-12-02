@@ -16,7 +16,7 @@ u.gwh: {v} GWh
 u.x: {v}×
 u.h: {v} h
 u.kwyr: {v} yuan/kW·yr
-u.wanh: {v} ten thousand yuan/h
+u.wanh: {v} × 10,000 yuan/h
 u.t: {v} yuan/t
 u.yr: {v} yr
 u.none: none
@@ -134,7 +134,7 @@ Under a uniform clearing price, every plant is paid the marginal plant's price. 
 
 Each day the power exchange essentially runs a **uniform-price auction**. Each plant states how much it offers and at what price; the exchange adds the offers up from the cheapest, and the price at which they meet demand is what everyone is paid. Under competition, a plant's best bid is its own marginal cost. (The general logic of auctions is in [[auction-basics#step2|Auctions · Bidding and Telling the Truth]]; the wider design question is in [[mechanism-design|Mechanism Design & Auctions · How Bids Change Outcomes]].) If it bids too low, it may be forced to generate at a price below its cost; if it bids too high, it may be squeezed out and miss revenue it could have earned.
 
-So something that many find uncomfortable happens: cheap nuclear, hydro, wind and solar are paid the gas price. In the default toy hour, users pay {=ch3.uni} ten thousand yuan in total, while the variable costs of all plants online, such as fuel, add up to only {=ch3.cost} ten thousand yuan. The rest, roughly half, is inframarginal rent. This is what [[supply-demand#step3|producer surplus]] looks like in the power market.
+So something that many find uncomfortable happens: cheap nuclear, hydro, wind and solar are paid the gas price. In the default toy hour, users pay {=ch3.uni} million yuan in total, while the variable costs of all plants online, such as fuel, add up to only {=ch3.cost} million yuan. The rest, roughly half, is inframarginal rent. This is what [[supply-demand#step3|producer surplus]] looks like in the power market.
 
 ::: diagram dg-uniform keys=dg.uniform
 cap: Figure 3. Two ways of paying (schematic). Left: uniform clearing price, where every plant online is paid the marginal plant's price; the area between the price line and each plant's cost is rent. Right: pay-as-bid, where each plant receives only its own bid. Once everyone knows the rules, though, the bids drift toward the clearing price they expect, and the outcome looks much like the left.
@@ -151,18 +151,18 @@ Would switching to "each plant is paid only its own bid" (pay-as-bid) let users 
 
 ::: lab ch3-model
 model.title: Uniform clearing price vs pay-as-bid: who gets how much
-model.how: The bars are each class's inframarginal rent this hour (ten thousand yuan). Compare the total bill users face under three rules: uniform clearing price; pay-as-bid with everyone bidding cost; and pay-as-bid with everyone bidding the expected clearing price less a margin. The default margin is 30 yuan/MWh.
+model.how: The bars are each class's inframarginal rent this hour (in 10,000 yuan). Compare the total bill users face under three rules: uniform clearing price; pay-as-bid with everyone bidding cost; and pay-as-bid with everyone bidding the expected clearing price less a margin. The default margin is 30 yuan/MWh.
 ctl.D: Demand
 ctl.m: Bid margin (yuan/MWh)
 cv.aria: Bar chart of each class's inframarginal rent
-cv.y: Rent (ten thousand yuan/h)
+cv.y: Rent (10,000 yuan/h)
 read.uni: Uniform clearing price: users pay
 read.cost: Pay-as-bid, everyone bids cost
 read.pab: Pay-as-bid, everyone bids the expected price
 say.ok: Under the uniform clearing price users pay {uni}; if everyone naively bids cost, pay-as-bid costs only {cost}. But once everyone learns to bid the expected clearing price less {m}, the bill returns to {pab}, a saving of just {save}.
 :::
 
-At the default margin of 30 yuan/MWh, the pay-as-bid bill is {=ch3.pab} ten thousand yuan, only {=ch3.save}% below the uniform price, not the half a naive calculation suggests. The smaller the margin (the more accurately people guess), the closer the two rules become.
+At the default margin of 30 yuan/MWh, the pay-as-bid bill is {=ch3.pab} million yuan, only {=ch3.save}% below the uniform price, not the half a naive calculation suggests. The smaller the margin (the more accurately people guess), the closer the two rules become.
 
 The debate between the two rules is not settled, and the model shows what is at stake. Supporters of pay-as-bid say it strips away at least part of the rent and stops cheap plants from collecting a high price without lifting a finger. Opponents say it makes every plant **guess** the price. If it guesses wrong, a cheaper plant may bid too high, be replaced by a dearer one, and total system cost rises. Small plants, which lack the forecasting capacity of large firms, lose out more. (This is the line of argument in Kahn, Cramton, Porter and Tabors' analysis after the California electricity crisis, 2001.) Today most day-ahead markets in Europe and America use a uniform price; Britain's balancing mechanism and many ancillary-service markets use pay-as-bid. For what follows, one thing matters: **rent exists, and it is where low-marginal-cost plants recover their costs.** The negative prices and the "missing money" below both start from here. {.take}
 
@@ -439,7 +439,7 @@ say.bind: The line is jammed at {flow}: the north is at {pN} and the south at {p
 say.curt: The line is jammed at {flow}: northern wind is more than can be sent out, so {curt} is curtailed; the northern price falls to {pN}, and the south is still at {pS}.
 :::
 
-With the default 10 GW line, the north can generate cheaply but can send only 10 GW out. The northern price is {=ch9.pN} yuan/MWh, set by its coal, and the southern price is {=ch9.pS} yuan/MWh, set by gas. The gap times 10 GW gives this line a congestion rent of {=ch9.rent} ten thousand yuan per hour. Compared with an unconstrained line, the system spends {=ch9.redis} ten thousand yuan more an hour, because southern gas runs to produce power that northern coal could have supplied. Raise northern wind to 30 GW and the north can neither use it nor send it out: {=ch9.curtW30} GW must be curtailed, and the northern price falls to {=ch9.pNW30} yuan/MWh. Widen the line to 30 GW and it is no longer jammed; both sides sit at {=ch9.pT30} yuan/MWh.
+With the default 10 GW line, the north can generate cheaply but can send only 10 GW out. The northern price is {=ch9.pN} yuan/MWh, set by its coal, and the southern price is {=ch9.pS} yuan/MWh, set by gas. The gap times 10 GW gives this line a congestion rent of {=ch9.rent} million yuan per hour. Compared with an unconstrained line, the system spends {=ch9.redis} million yuan more an hour, because southern gas runs to produce power that northern coal could have supplied. Raise northern wind to 30 GW and the north can neither use it nor send it out: {=ch9.curtW30} GW must be curtailed, and the northern price falls to {=ch9.pNW30} yuan/MWh. Widen the line to 30 GW and it is no longer jammed; both sides sit at {=ch9.pT30} yuan/MWh.
 
 That is the idea of the **locational marginal price** (nodal price): the price at each node is what it costs the system to add one more megawatt there (Schweppe and colleagues, 1988; Hogan, 1992). PJM, ERCOT and California price by node. Germany as a whole is one price zone; when northern wind cannot reach the south, the system pays southern plants to generate more and northern plants to generate less afterwards ("redispatch"), and the bill is spread into grid charges. How China's provincial spot markets clear is set by each province's rules: some compute nodal prices, others use zones or one province-wide price. This essay has not checked them province by province.
 

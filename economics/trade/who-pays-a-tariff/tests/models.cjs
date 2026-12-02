@@ -152,6 +152,17 @@ check('no cut, no price change', M.chokeAt(1, { cut: 0 }).P, 1);
   ok('pinned values unchanged: b5.appr 8.3%, p8.ex 28.8%, i2.swap 25%', Bd['b5.appr'] === '8.3%' && Bd['p8.ex'] === '28.8%' && Bd['i2.swap'] === '25%');
   B('f.clvCons', '43%'); ok('CLV consumer share = full-pass-through gap (5.1 / 11.9 ≈ 43%)', Math.abs(5.1 / 11.9 * 100 - M.FRONTIER.clv.consumerShare) < 0.5);
   B('k7.p1', f(M.chokeAt(1 / 12).P, 1));
+  // US$ bn figures: zh 亿美元 (x10), en "US$… billion"; both from the same FRONTIER number
+  const Bj = (k, v) => check('binding ' + k, JSON.stringify(Bd[k]), JSON.stringify(v));
+  Bj('f.arwTax', { zh: '32', en: '3.2' }); Bj('f.arwDwl', { zh: '14', en: '1.4' }); Bj('f.fgLoss', { zh: '510', en: '51' }); Bj('f.fgNet', { zh: '72', en: '7.2' });
+  // toy-model money: zh in 万元 (unit in the prose), en "¥… million" / "¥…,000"
+  Bj('l3.cs', { zh: '1,490', en: '¥14.9 million' }); Bj('l3.net', { zh: '43', en: '¥430,000' }); Bj('l3.netInf', { zh: '280', en: '¥2.8 million' });
+  Bj('t6.win', { zh: '48', en: '¥480,000' }); Bj('t6.lose', { zh: '88', en: '¥880,000' }); Bj('t6.both', { zh: '40', en: '¥400,000' });
+  const En = load('en');
+  ok('en: toy-model money in yuan, not ¥10k', En['ch3.p3'].includes('Domestic buyers lose ¥14.9 million') && En['ch6.p5'].includes('gains ¥480,000 net') && !/× ¥10k/.test(En['ch3.p3'] + En['ch6.p5']));
+  ok('en: US$ bn amounts read "US$… billion"', En['ch9.e1'].includes('US$3.2 billion a month') && En['ch9.e1'].includes('US$1.4 billion a month') && En['ch9.e2'].includes('US$51 billion') && En['ch9.e2'].includes('US$7.2 billion'));
+  ok('en: no "00 million" or "ten thousand" forms', !Object.values(En).some(s => /\d00 million|ten thousand/i.test(s)));
+  ok('zh: US$ bn amounts read "… 亿美元"', Z['ch9.e1'].includes('32 亿美元') && Z['ch9.e2'].includes('510 亿美元') && Z['ch9.e2'].includes('72 亿美元'));
   const used = new Set([...md.matchAll(/\{=([\w.]+)\}/g)].map(m => m[1]));
   ok('every binding used', Object.keys(Bd).every(k => used.has(k)), Object.keys(Bd).filter(k => !used.has(k)).join());
   ok('every {=…} bound', [...used].every(k => k in Bd), [...used].filter(k => !(k in Bd)).join());
@@ -161,7 +172,8 @@ check('no cut, no price change', M.chokeAt(1, { cut: 0 }).P, 1);
 {
   const ALLOW = new Set(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '20', '25', '30', '40', '60', '70', '90', '100', '120', '80', '1817', '200', '240', '1999', '2011', '2016', '0.83', '1.13', '66.7', '0.85', '1.5', '0.5', '50', '2018', '2019', '2020', '2021', '2024', '2025', '2026', '2027', '2022', '2023', '12', '11', '14', '17', '18', '19', '21', '22', '23', '24', '232', '301', '122', '201', '150', '1974', '34620', '21798', '0.4', '3.6', '1.2', '2.7', '22.9', '11.2', '0.6', '33', '135', '110', '34', '13', '9', '15', '16', '03', '08', '91', '95', '2017']);
   const prose = Object.entries(Z).filter(([k]) => !/^(site\.|dg\.|u\.)/.test(k) && !/\.(say|cv|read|ctl|model|col|row|cell|cap)\b/.test(k)).map(([, v]) => v.replace(/<[^>]+>/g, '')).join('\n');
-  const bad = [...new Set((prose.match(/\d+(?:\.\d+)?/g) || []).filter(s => !ALLOW.has(s) && !Object.values(Bd).some(b => b.includes(s))))];
+  // the zh prose is checked, so a per-language binding ({ zh, en }) contributes its zh value
+  const bad = [...new Set((prose.match(/\d+(?:\.\d+)?/g) || []).filter(s => !ALLOW.has(s) && !Object.values(Bd).some(b => String(typeof b === 'object' ? b.zh : b).includes(s))))];
   ok('no unexplained literal numbers in the prose', !bad.length, bad.join(', '));
   ok('prose: 0.34% via binding', Z['ch6.p5'].includes(Bd['f.fkRetal']));
   ok('prose: Ricardo labour numbers', ['100', '120', '90', '80'].every(s => Z['ch4.p1'].includes(s)) && M.RICARDO.E.cloth === 100 && M.RICARDO.P.wine === 80);

@@ -233,8 +233,8 @@
 
   /* ═════════ frontier data (dated; sources in BRIEF.md) ═════════ */
   const FRONTIER = {
-    total: 286.9, totalDate: '2026-11-12', usdt: 175.66, usdc: 69.88,          // DefiLlama via search snapshot
-    peakA: 309.7, peakB: 315.5,                                                 // May 2026 peak, two reports
+    total: 287.8, totalDate: '2026-11-12', usdt: 175.66, usdc: 69.90,          // DefiLlama API stablecoincharts (peggedUSD), read 2026-12-02
+    peak: 312.3, peakDate: '2026-05-17',                                        // DefiLlama daily series max in 2026 (read 2026-12-02)
     tetherRes: 191.5, tetherUst: 132.4, tetherBills: 122.8, tetherLiab: 183.5, tetherProfitQ3: 1.5, tetherExcess: 7.95,
     circleRes: 658, circleAvg: 73.3, circleRate: 3.5,
     usdcLoss: 3.3, usdcLow: 0.87, usdcLowB: 0.88,

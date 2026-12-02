@@ -133,7 +133,7 @@ toc: 实际与名义
 
 退休规划里的每一个数，收益率、开支、目标，都应当用扣掉通胀之后的“实际”值。名义上的钱不缩水，它能买的东西会缩水。 {.law}
 
-“存款利率 3%、通胀 3%”的实际利率是 (1 + 3%) ÷ (1 + 3%) − 1 = 0：钱的数字在长，能买的东西没变。这叫费雪关系，实际利率 = (1 + 名义利率) ÷ (1 + 通胀) − 1，近似等于两者之差。本文所有的 r 都是实际收益率，所有的开支都是今天的购买力，这样才能把 30 年后的一块钱和今天的一块钱放在同一本账里。
+“存款利率 3%、通胀 3%”的实际利率是 (1 + 3%) ÷ (1 + 3%) − 1 = 0：钱的数字在长，能买的东西没变。这叫费雪关系，实际利率 = (1 + 名义利率) ÷ (1 + 通胀) − 1，近似等于两者之差。本文所有的 r 都是实际收益率，所有的开支都是今天的购买力，这样才能把 30 年后的一块钱和今天的一块钱放在同一本账里。通胀本身由什么决定，见[[what-makes-prices-rise|《物价为什么会涨，又为什么会跌》]]。
 
 ::: lab ch3-model
 model.title: 通胀吃掉多少
@@ -511,8 +511,8 @@ toc: 前沿在哪
 
 ### 已确立：发表过的数据与事实 {#h.est .sub3}
 
-- <span class="tag h">已确立</span> **“4% 法则”的出处。** Bengen 1994 年 10 月发表在《Journal of Financial Planning》的《Determining Withdrawal Rates Using Historical Data》用美国 1926 年起的数据，检验从 1926 到 1976 年每一年开始退休的情况，结论是第一年取 4%、之后每年按通胀调整，“在过去的任何情形下，都没有在 33 年之前把组合取完”；他建议股票比例尽量接近 75%，且不低于 50%。它是一个国家、一段样本里的最坏情形。 {#e1}
-- <span class="tag h">已确立</span> **样本换成其他国家。** Pfau 2010 年 12 月在同一期刊发表的《An International Perspective on Safe Withdrawal Rates》用 17 个发达国家 109 年（到 2008 年）的数据：按实际值取 4%，只在 17 国中的 4 国从没失败过；最低的安全比例是 0.47%（日本，1940 年退休）。（本文的解读：只用一个事后看来表现很好的市场的历史，有[[numbers-lie#c3|幸存者偏差]]的风险。） {#e2}
+- <span class="tag h">已确立</span> **“4% 法则”的出处。** Bengen 1994 年 10 月发表在《Journal of Financial Planning》的《Determining Withdrawal Rates Using Historical Data》用美国 1926 年起的数据，逐年检验从那以后每一年开始退休的情况，结论是第一年取 4%、之后每年按通胀调整，“在过去的任何情形下，都没有在 33 年之前把组合取完”；他建议股票比例尽量接近 75%，且不低于 50%。它是一个国家、一段样本里的最坏情形。 {#e1}
+- <span class="tag h">已确立</span> **样本换成其他国家。** Pfau 2010 年 12 月在同一期刊发表的《An International Perspective on Safe Withdrawal Rates》用 17 个发达国家 109 年（到 2008 年）的数据：退休期按 30 年算，即使每一年退休的人都按事后看最好的固定配置来选股债比例，按实际值取 4% 也只在 17 国中的 4 国从没失败过；最低的安全比例是 0.47%（日本，1940 年退休）。（本文的解读：只用一个事后看来表现很好的市场的历史，有[[numbers-lie#c3|幸存者偏差]]的风险。） {#e2}
 - <span class="tag h">已确立</span> **寿命表。** 美国国家卫生统计中心《United States Life Tables, 2024》（National Vital Statistics Reports 75 卷 5 期，2026 年 8 月 25 日）：65 岁男性活到 90 岁的比例约 25.1%、到 95 岁约 8.6%；女性分别约 35.7% 和 14.9%（由表中各年龄存活人数相除得到）。据新华社 2025 年 12 月 2 日报道，国家卫生健康委《2024 年我国卫生健康事业发展统计公报》显示，居民人均预期寿命 79.0 岁。 {#e3}
 - <span class="tag h">已确立</span> **年金的钱值比。** Mitchell、Poterba、Warshawsky 与 Brown 1999 年在《American Economic Review》89 卷 5 期估计，美国个人年金每 1 美元保费的期望价值，对随机选出的普通人是 80 到 85 美分，对随机选出的年金购买者是 90 到 94 美分；两者之差就是逆向选择。 {#e4}
 - <span class="tag h">已确立</span> **中国的制度变化。** 全国人大常委会 2024 年 9 月 13 日决定，自 2025 年 1 月 1 日起，用十五年时间把男职工法定退休年龄从 60 岁逐步延迟到 63 岁，女职工从 50、55 岁分别延迟到 55、58 岁；从 2030 年 1 月 1 日起，领取基本养老金的最低缴费年限由 15 年每年提高六个月，逐步到 20 年。人社部等五部门的通知（人社部发〔2024〕87 号）规定，自 2024 年 12 月 15 日起个人养老金制度在全国实施。 {#e5}
@@ -529,7 +529,7 @@ toc: 前沿在哪
 
 - <span class="tag l">研究估计</span> **更宽的样本，更低的比例。** Anarkulova、Cederburg、O'Doherty 与 Sias 在《Journal of Pension Economics and Finance》24 卷 3 期（2025 年 2 月 17 日在线发表）用 38 个发达国家的资产回报数据估计：一对 65 岁的夫妇，若愿意承担 5% 的破产概率，每年只能取 2.31%；其 2023 年的工作论文版本报告，4% 法则在 17.4% 的模拟中导致破产。结论依赖于他们的抽样方法和组合假设，不是定论。 {#c1}
 - <span class="tag l">机构估计</span> **每年都在变的“安全起始比例”。** 晨星（Morningstar）的年度报告按 30 年、90% 成功率、固定实际开支估算：2024 年 12 月 11 日的版本是 3.7%（前一年 4.0%），2025 年 12 月 3 日的版本是 3.9%（据晨星说明，这次上调主要来自它估算未来回报的方法改变）。数字随当时的估值、利率假设和方法而变，这本身就说明它是一个模型输出，不是常数。 {#c2}
-- <span class="tag l">争论</span> **目标日期基金的下滑路径。** Cederburg、Anarkulova 与 O'Doherty 的论文《Beyond the Status Quo: A Critical Assessment of Lifecycle Investment Advice》（2024 年 12 月 6 日版本，美国经济学会 2025 年年会）在他们的模拟里认为，全部持有股票（三分之一本国、三分之二外国）的策略优于目标日期基金，目标日期基金的投资者需要多存 61% 才能达到同样的期望效用。支持下滑路径的一方则以第 5 章的回报顺序风险和人在大跌时的行为为理由。这件事在本文写作时没有定论，本文不站队。 {#c3}
+- <span class="tag l">争论</span> **目标日期基金的下滑路径。** Anarkulova、Cederburg 与 O'Doherty 的论文《Beyond the Status Quo: A Critical Assessment of Lifecycle Investment Advice》（2024 年 12 月 6 日版本，美国经济学会 2025 年年会）在他们的模拟里认为，全部持有股票（三分之一本国、三分之二外国）的策略优于目标日期基金，目标日期基金的投资者需要多存 61% 才能达到同样的期望效用。支持下滑路径的一方则以第 5 章的回报顺序风险和人在大跌时的行为为理由。这件事在本文写作时没有定论，本文不站队。 {#c3}
 
 本章的数字都是 2026 年 12 月 2 日能查到的版本，出处列在页尾；“已演示”只是把读数放进本文的玩具模型，不是预测，也不对任何人、产品或比例做推荐。 {.take}
 
@@ -551,7 +551,7 @@ toc: 先问五件事
 回到开头的问题：收益低、活得长、坏年份来得早，三者都要紧，但方式不同。收益低让你要多存（第 1、2 章），可储蓄率比收益率更由自己决定；坏年份来得早，是平均数里看不见的风险，只在取钱时才显形（第 4、5 章）；活得长是一个人分散不了、一群人却能分摊的风险（第 6、7 章）。哪一个最可怕，取决于你的假设，而这篇文章能做的，只是把每个假设摆到台面上。 {#sum .sum}
 
 ::: footer
-**来源。**4% 法则：Bengen，《Determining Withdrawal Rates Using Historical Data》，Journal of Financial Planning（1994 年 10 月）；Cooley、Hubbard 与 Walz，《Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable》，AAII Journal（1998 年 2 月）。国际样本：Pfau，《An International Perspective on Safe Withdrawal Rates: The Demise of the 4 Percent Rule?》，Journal of Financial Planning（2010 年 12 月）；Anarkulova、Cederburg、O'Doherty 与 Sias，《The Safe Withdrawal Rate: Evidence from a Broad Sample of Developed Markets》，Journal of Pension Economics and Finance 24(3)，464–500（2025 年 2 月 17 日在线）。晨星《The State of Retirement Income》相关文章（2024 年 12 月 11 日、2025 年 12 月 3 日）。寿命：美国国家卫生统计中心《United States Life Tables, 2024》，NVSR 75(5)（2026 年 8 月 25 日）；国家卫生健康委《2024 年我国卫生健康事业发展统计公报》（据新华社 2025 年 12 月 2 日报道）。年金：Yaari，《Uncertain Lifetime, Life Insurance, and the Theory of the Consumer》，Review of Economic Studies 32(2)（1965）；Mitchell、Poterba、Warshawsky 与 Brown，《New Evidence on the Money's Worth of Individual Annuities》，American Economic Review 89(5)（1999）。制度：全国人大常委会关于实施渐进式延迟法定退休年龄的决定（2024 年 9 月 13 日）；人社部发〔2024〕87 号（2024 年 12 月）。其他：美联储《Economic Well-Being of U.S. Households in 2025》（2026 年 5 月 13 日）；先锋集团《How America Saves 2025》（2025 年 6 月）；Cederburg、Anarkulova 与 O'Doherty，《Beyond the Status Quo》（2024 年 12 月 6 日版本）。理论：Modigliani 与 Brumberg（1954）生命周期假说；Gompertz（1825）死亡率定律。
+**来源。**4% 法则：Bengen，《Determining Withdrawal Rates Using Historical Data》，Journal of Financial Planning（1994 年 10 月）；Cooley、Hubbard 与 Walz，《Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable》，AAII Journal（1998 年 2 月）。国际样本：Pfau，《An International Perspective on Safe Withdrawal Rates: The Demise of the 4 Percent Rule?》，Journal of Financial Planning（2010 年 12 月）；Anarkulova、Cederburg、O'Doherty 与 Sias，《The Safe Withdrawal Rate: Evidence from a Broad Sample of Developed Markets》，Journal of Pension Economics and Finance 24(3)，464–500（2025 年 2 月 17 日在线）。晨星《The State of Retirement Income》相关文章（2024 年 12 月 11 日、2025 年 12 月 3 日）。寿命：美国国家卫生统计中心《United States Life Tables, 2024》，NVSR 75(5)（2026 年 8 月 25 日）；国家卫生健康委《2024 年我国卫生健康事业发展统计公报》（据新华社 2025 年 12 月 2 日报道）。年金：Yaari，《Uncertain Lifetime, Life Insurance, and the Theory of the Consumer》，Review of Economic Studies 32(2)（1965）；Mitchell、Poterba、Warshawsky 与 Brown，《New Evidence on the Money's Worth of Individual Annuities》，American Economic Review 89(5)（1999）。制度：全国人大常委会关于实施渐进式延迟法定退休年龄的决定（2024 年 9 月 13 日）；人社部发〔2024〕87 号（2024 年 12 月）。其他：美联储《Economic Well-Being of U.S. Households in 2025》（2026 年 5 月 13 日）；先锋集团《How America Saves 2025》（2025 年 6 月）；Anarkulova、Cederburg 与 O'Doherty，《Beyond the Status Quo》（2024 年 12 月 6 日版本）。理论：Modigliani 与 Brumberg（1954）生命周期假说；Gompertz（1825）死亡率定律。
 
 **模型。**第 1、8 章是固定收入、固定开支的生命周期预算；第 2 章是从零开始的储蓄积累；第 4 章是固定实际开支下的耗尽公式和对数正态的蒙特卡洛；第 5 章是一组固定的假设回报及其随机排列；第 6、7 章是冈珀茨生存曲线、精算年金因子和一个有限人数的年金池模拟；第 9 章是指数分布的失业时长；第 10 章是同一组随机路径上的一次投入与分批投入。全部在 models.js 里，页面上的每个数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写，不构成任何理财、保险或投资建议；税收和养老金规则因国家和个人而异，模型没有计算。
 :::

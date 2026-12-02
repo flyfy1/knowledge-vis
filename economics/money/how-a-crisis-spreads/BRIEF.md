@@ -326,3 +326,39 @@ independently; 5 facts opened by me plus a delegated primary-source check (Sonne
   why-banks-run #ch6 should link to this page's #ch9 once live (alias-rulings §4).
 - **Unchecked:** Gorton–Metrick figures, BoE LDI staff paper (250 / 300–400 bp), SWES and Fed FSR May 2026 not
   re-opened (the writer opened them on 2026-11-25); no canvas-overlap sweep.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: Claude Code (claude-opus-5-5), round 3 gap-closing agent.
+
+- **Links.** All formerly-unregistered drafts are live now and the content already uses `[[...]]` refs for them
+  (no raw `<a href>` left): why-banks-run (root, #ch1 #ch2 #ch4 #ch5 #ch6 #ch7), what-makes-a-stablecoin-stable#ch5,
+  what-sets-an-exchange-rate#ch8; anchors checked in site-registry.json. Every "links, never re-teaches" item in
+  TASK §4 N4 is linked (margin-leverage-central-clearing via a-fair-price-for-a-bet#ch9, credit-spread-triangle via
+  what-the-yield-curve-says#ch10, feedback via inverted-pendulum#step2, etc.). No link added this round.
+- **Verified against primary sources:**
+  - Gorton & Metrick, NBER w15223 PDF (text extracted locally): haircut index "not including U.S. treasury
+    securities … rises from zero in early 2007 to nearly 50 percent at the peak of the crisis in late 2008"; repo
+    market "may be about $12 trillion (though that may involve double counting …), compared to the total assets in
+    the U.S. banking system of $10 trillion"; "run on repo". https://www.nber.org/system/files/working_papers/w15223/w15223.pdf
+    Prose correct as written.
+  - BoE "Bank staff paper: LDI minimum resilience" (29 Mar 2023): "at a minimum, around 250 basis points" is the FPC's
+    recommendation (staff paper explains it); in Dec 2022 the FPC asked funds to keep the ~300–400 bp they had reached.
+    https://www.bankofengland.co.uk/financial-policy-summary-and-record/2023/bank-staff-paper-ldi-minimum-resilience
+  - Fed FSR May 2026, leverage section: hedge-fund gross leverage "about unchanged at near all-time high levels"
+    (2025:Q3); "a decrease in the cash-futures basis trade was largely offset by other relative value trades, such as
+    swap spread trades"; bank commitments to NBFIs "$2.6 trillion" (2025:Q4).
+    https://www.federalreserve.gov/publications/2026-may-financial-stability-report-leverage.htm
+  - SEC Treasury clearing page: cash 31 Dec 2026, repo 30 Jun 2027, no 2026 change to the dates (2026 items are
+    exemptive orders only). https://www.sec.gov/featured-topics/treasury-clearing-implementation
+  - BoE SWES final report 29 Nov 2024 ("collective actions amplify the initial shock") and second SWES on private
+    markets launched Dec 2025: confirmed via the BoE SWES pages' summaries (search).
+    https://www.bankofengland.co.uk/financial-stability/boe-system-wide-exploratory-scenario-exercise
+- **Changed (zh + en):**
+  - ch6 LDI paragraph: "a staff paper proposed 250 bp" → the FPC recommended ~250 bp as a normal-times floor (with a
+    staff paper explaining it); Dec 2022: the FPC asked funds to keep the ~300–400 bp reached then.
+  - en #e3: Fed quote made verbatim ("largely offset by other relative value trades, such as swap spread trades");
+    zh paraphrase unchanged. No model number touched.
+- **Still unverified / not used:** Cunliffe letter (>100 bp; not used in prose); Duffie 2020 Hutchins WP (not cited
+  in the prose); He–Krishnamurthy $311bn/$419bn/$266bn (not used); Fed FSR Nov 2026 claims (not used); SWES read at
+  summary level only (prose says so).

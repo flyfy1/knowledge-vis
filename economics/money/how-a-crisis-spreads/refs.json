@@ -105,6 +105,19 @@
  ],
  "backlinks": [
   {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "what-makes-a-stablecoin-stable",
    "links": [
     {
@@ -119,6 +132,15 @@
     {
      "from": "ch6",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
     }
    ]
   },
@@ -138,10 +160,18 @@
      "to": "ch8"
     }
    ]
+  },
+  {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch6"
+    }
+   ]
   }
  ],
  "related": [
-  "a-fair-price-for-a-bet",
   "inverted-pendulum",
   "supply-demand",
   "diversification",

@@ -125,3 +125,38 @@ spot-checked. Not an acceptance pass (no screenshot matrix, no per-state sentenc
   abstracts; Perrin Nobel wording (Wikipedia; nobelprize.org returned 403).
 - Not checked: Bachelier, Brown 1827 details, Perrin's 30 s interval, Dubins & Savage, DDPM β schedule source,
   Song et al. 2021, Black–Scholes citation details.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-walks (claude-opus-5-5). Targets: the "from memory / not checked" list above, plus link debt.
+
+- Verified (opened or primary-record search, 2026-12-02):
+  - Brown 1827/1828: Wikipedia "Brownian motion" (pollen-released particles; glass and rock dust also moved, so not a
+    life cause) and the paper record: Phil. Mag. 2nd series 4 (no. 21, Sept 1828): 161–173, title "…made in the months
+    of June, July and August 1827 … organic and inorganic bodies" (rpgroup.caltech.edu Brown1828.pdf, Britannica,
+    BHL search results). "Summer of 1827" holds.
+  - Perrin: positions every 30 s in his figures, gamboge (Wikipedia "Brownian motion"); 1909 memoir Ann. Chim. Phys.
+    8e sér. 18 (Sept 1909), pages 5–114 per Wikipedia / 1–114 per Académie des sciences bibliography (kept 5–114);
+    Nobel 1926 "for his work on the discontinuous structure of matter" (Wikipedia; nobelprize.org 403 again).
+  - Bachelier 1900: Théorie de la spéculation, defended 29 March 1900, applied to speculation on the Paris Bourse
+    (rentes); his model lets the price go negative (search summaries of Taqqu, Sorbonne archive, Wikipedia
+    "Bachelier model"; thesis text itself not opened).
+  - DDPM schedule: ar5iv 2006.11239 §4 "We set T=1000 … linearly from β1=10−4 to βT=0.02". Confirmed.
+  - Song et al.: arXiv 2011.13456 abstract (ICLR 2021 oral; forward SDE + reverse-time SDE via score). Confirmed.
+  - Dubins & Savage 1965 (McGraw-Hill): bold play optimal in subfair red-and-black (via citing papers, Siegrist UNC
+    handout; book not opened).
+  - Citations confirmed by RePEc / publisher records: Black–Scholes JPE 81(3):637–654; Fama 1970 JF 25(2):383–417
+    ("fully reflect" available information); Fama–French 1988 JPE 96(2):246–273; Poterba–Summers 1988 JFE 22:27–59;
+    Cont 2001 QF 1(2):223–236.
+  - Pólya / 3D return probability: not used on this page. Market data (FRED NASDAQCOM through 2026-11-16) was
+    re-derived by the 2026-12-02 reviewer; dates are stated in text and footer. Not re-downloaded.
+- Changed (zh + en): footer adds Brown, R. (1828), Philosophical Magazine (2nd series) 4: 161–173. en link text to
+  a-fair-price-for-a-bet#ch5 now uses that page's English title "How Can a Bet on the Future Have a Fair Price?".
+  No factual errors found. page.json version 20261202r3.
+- Links: what-a-stock-is-worth#ch8 was already a [[…]] ref (converted at registration). Added
+  [[how-much-risk-is-worth-taking#ch7]] (ch4, volatility drag after median < mean) and [[why-markets-go-mad#ch3]]
+  (ch6, arbitrage fund forced out = first passage). Build now reports 24 refs.
+- Still unverified: Bachelier and Dubins–Savage primary texts not opened (secondary only); Perrin Nobel wording
+  from Wikipedia (nobelprize.org blocked); Perrin start page 1 vs 5.
+- Checks: "built … 24 refs, 63 bound numbers"; "OK probability/stochastic/random-walks: outputs match the sources";
+  "random-walks tests/models.cjs: 34 groups passed" (tests take no RAW option).

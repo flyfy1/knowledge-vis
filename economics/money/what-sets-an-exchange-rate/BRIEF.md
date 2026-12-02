@@ -109,3 +109,35 @@ Verified-By: Claude Code (claude-opus-5-5). Scope: full zh read; models re-deriv
 - **Checks:** build OK (warnings only for 7 links to unregistered drafts); `--check` "OK … outputs match the sources"; tests/models.cjs (no options) 346/346; page.json valid, no "status"; tests/google-analytics.cjs passed; no CJK in content.en.md / copy.en.js; Playwright smoke zh and en: 0 console errors, no CJK in en body.
 - **For the registrar:** links to drafts stay plain `<a href>` (build errors on unregistered [[refs]]): who-pays-a-tariff #ch5/#ch6, what-makes-prices-rise, why-banks-run #ch4, what-makes-a-stablecoin-stable, can-a-country-go-bankrupt #ch4/#ch5. Convert to [[...]] once they are live.
 - **Not checked:** Swift June 2026 figures, DXY 2025 −9.4–9.6%, CIPS ¥180tn, spot 6.6581, 2024 yen-carry market data (memory-consistent: USDJPY ~161.9 → ~141.7, Nikkei −12.4% on 2024-08-05, BoJ 0.25% on 2024-07-31), BIS Bulletin 90 ¥40tn; Gopinath 4.7× and other literature citations checked from memory only. No narrow-viewport visual check.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-money (claude-opus-5-5).
+
+- **CIPS 2025 (fixed source):** PBoC 《2025年支付体系运行总体情况》 via sznews 2026-02-27 (sznews.com/news/content/2026-02/27/content_31958202.htm):
+  "CIPS 处理业务844.19万笔，金额180.15万亿元" ✓. China Daily (2026-04-03) gives only H1 2025 (90.19tn). Text now cites the PBoC report and adds
+  the 844.19万笔; FRONTIER.cips2025.tx added and pinned.
+- **Swift June 2026 (basis fixed):** Swift PDFs return 403. Trade Treasury Payments (opened) gives USD 59.10, EUR 13.92, GBP 5.08, JPY 4.94,
+  CAD 2.58 (5th), CNY 2.18 (6th); trade finance USD 82.50, EUR 7.00, CNY 5.51. FXC Intelligence (fxcintel.com/research/analysis/swift-global-currency-tracker-jan-26)
+  shows USD ≈59% is the **excluding intra-euro-area** series; TTP's "USD ~75% excluding eurozone" is a mis-statement and the unused
+  FRONTIER.swift.usdExEuro: 75 was removed. Text (zh/en ch12 c3 and the lab's model.how) now says "不计欧元区内部的支付" and attributes the
+  numbers to TTP's account of Swift. cny2020 ≈1.5 is TTP's figure, not checked.
+- **DXY 2025:** Bloomberg/Fortune 2025-12-31 "worst year since 2017", NPR 2026-01-04 "over 9%", Barchart 9.37%, other reports ~9.6% ✓ for 9.4–9.6;
+  attribution changed from "路透、彭博" to "彭博 2025-12-31、NPR 2026-01-04 等".
+- **Spot 6.6581 on 2026-11-25:** not found (Business Recorder 403; no other hit). Softened to "据媒体报道" in ch10 and c1, zh and en.
+  Nearby Reuters spot: 6.6711 on ~2026-11-13 (The Star); fixes 6.7118–6.7132 in mid-Nov (Newsquawk), consistent with the 6.7088 fix.
+- **BIS Bulletin 90** (bis.org/publ/bisbull90.htm, opened): 27 Aug 2024, Aquilina, Lombardi, Schrimpf, Sushko; "¥40 trillion ($250 billion)",
+  "biased down due to data gaps" ✓.
+- **2024 yen carry:** USDJPY 38-year low for the yen 161.96 on 2024-07-03 (news via search; page 161.9 ✓ with "约"); 2024-08-05 low 141.675
+  (Reuters via search, minkabu 141.68) ✓; Nikkei −12.4% on 2024-08-05 ✓; BoJ to 0.25% on 2024-07-31 (BoJ statement k240731a, search) ✓.
+- **Gopinath (2015)** Jackson Hole / NBER WP 21646: dollar invoicing share 4.7× the US share of world imports (3.1× exports) ✓ (search of paper/slides/BLS).
+- **China reserves** peak $3.99tn June 2014 (SAFE statement safe.gov.cn/en/2017/0707/1288.html via search), Jan 2017 $2.998tn ✓.
+  **2015-08-11 fix** 6.2298 (RIETI) from 6.1162, ~1.9% ✓. **BIS 2022 CNY 7%** (BIS press release 2022-10-27) ✓. Yen REER lowest since
+  1970 in 2024 (Asia Economy 2024-07 citing BIS; text already attributes) ✓.
+- **Links:** all former raw `<a href>` drafts (who-pays-a-tariff #ch5/#ch6, what-makes-prices-rise #ch4, why-banks-run #ch4,
+  what-makes-a-stablecoin-stable #ch4, can-a-country-go-bankrupt #ch4/#ch5) are already [[...]] refs (registrar); anchors verified by build.
+  The stablecoin page links here (#ch8 currency board, #ch11 dollar) and this page links to it (#ch4). No new links needed.
+- **Checks:** build 27 refs, 98 bound numbers; --check OK; tests/models.cjs 352/352 (new pins for CIPS and Swift basis). version 20261202r3.
+- **Still unverified:** spot 6.6581; Swift numbers only via TTP (primary PDF 403) and the 2020 ≈1.5% comparison; BIS Triennial 2025 CNY 8.5%
+  (a search snippet mentions 8.8% in a BIS "December 2025 update"; the reviewer read 8.5 on rpfx25_fx.htm, not re-opened); PBOC 7-day 1.40%;
+  HK peg band, Thai baht, SNB 2015, Fed swap lines (well-known, not re-opened).

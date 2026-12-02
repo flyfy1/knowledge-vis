@@ -1,6 +1,10 @@
-// Prose numbers computed from models.js ({=name} in content.*.md). Language-neutral; pinned in tests/models.cjs.
+// Prose numbers computed from models.js ({=name} in content.*.md). Language-neutral, except round yuan amounts, which are
+// per-language { zh, en } (scripts/lib/template.cjs): zh in 10,000 yuan with the unit in the prose, en in yuan or
+// millions. Pinned in tests/models.cjs.
+const NF = require('../../../scripts/lib/num-format.cjs');
 module.exports = M => {
   const f = M.fmt, pc = (x, d) => f(x * 100, d == null ? 0 : d);
+  const wanYuan = x => ({ zh: NF.wan(x), en: f(x, 0) });   // zh 50 (wan yuan), en 500,000
   const c2 = M.CH2, i = M.incidence(c2.ed, c2.es, c2.t, 'seller'), iB = M.incidence(c2.ed, c2.es, c2.t, 'buyer');
   const iE = M.incidence(2, c2.es, c2.t), pr = M.incidence(M.PAYROLL.ed, M.PAYROLL.es, M.PAYROLL.t);
   const i20 = M.incidence(c2.ed, c2.es, 20), i5 = M.incidence(c2.ed, c2.es, 5);
@@ -25,7 +29,7 @@ module.exports = M => {
     'ch4.r50': f(c50.R, 1), 'ch4.d50': f(c50.D, 2), 'ch4.m50': f(c50.mcf, 2), 'ch4.m10': f(c10.mcf, 2), 'ch4.m100': f(c100.mcf, 1),
     'ch4.eLo': f(S.lo, 2), 'ch4.eHi': f(S.hi, 1), 'ch4.a': f(S.a, 1), 'ch4.s12': star(0.12), 'ch4.s25': star(0.25), 'ch4.s40': star(0.4), 'ch4.s50': star(0.5),
     'ch4.eEx': f(S.eEx, 1), 'ch4.tauEx': pc(S.tauEx), 'ch4.lost': pc(Lx.lost, 1), 'ch4.meb': pc(Lx.meb),
-    'ch5.inc': f(500000, 0), 'ch5.ti': f(I.ti, 0), 'ch5.tax': f(I.tax, 0), 'ch5.avg': pc(I.avg, 1), 'ch5.marg': pc(I.marg), 'ch5.avgTi': pc(I.tax / I.ti, 1),
+    'ch5.inc': wanYuan(500000), 'ch5.ti': wanYuan(I.ti), 'ch5.tax': f(I.tax, 0), 'ch5.avg': pc(I.avg, 1), 'ch5.marg': pc(I.marg), 'ch5.avgTi': pc(I.tax / I.ti, 1),
     'ch5.b0': f(N[0].before, 0), 'ch5.b1': f(N[0].after, 1), 'ch5.j1': f(N[0].jump, 1), 'ch5.e1': f(N[0].end, 2),
     'ch5.j2': f(N[1].jump, 1), 'ch5.e2': f(N[1].end, 0), 'ch5.cliff': pc(cliff.implied),
     'ch6.vat': f(V.total, 0), 'ch6.final': f(V.final, 0), 'ch6.s1': f(V.stage[0].collected, 1), 'ch6.s2': f(V.stage[1].collected, 1), 'ch6.s3': f(V.stage[2].collected, 1),
@@ -40,6 +44,6 @@ module.exports = M => {
     'ch11.fpsN': f(F.fps.changes, 0), 'ch11.fpsY': f(F.fps.years, 0),
     'ch11.sszO': f(F.ssz.owners, 0), 'ch11.sszW': f(F.ssz.workersLo, 0) + '–' + f(F.ssz.workersHi, 0), 'ch11.sszL': f(F.ssz.landLo, 0) + '–' + f(F.ssz.landHi, 0),
     'ch11.sssFrom': f(F.sss.from, 0), 'ch11.sssTo': f(F.sss.to, 0), 'ch11.sssAge': f(F.sss.age, 0), 'ch11.sssEmp': f(F.sss.empLo, 0) + '–' + f(F.sss.empHi, 0),
-    'ch11.p2min': f(F.p2.min, 0), 'ch11.vatSmall': f(F.vatSmall * 1e4, 0) /* units of 10,000 yuan -> yuan: zh "... yuan" and en "¥..." share the digits */, 'ch11.levy': f(F.cn.levy, 0)
+    'ch11.p2min': f(F.p2.min, 0), 'ch11.vatSmall': { zh: f(F.vatSmall, 0), en: NF.million(F.vatSmall * 1e4) } /* F.vatSmall is in 10,000 yuan: zh "500 (wan yuan)", en "¥5 million" */, 'ch11.levy': f(F.cn.levy, 0)
   };
 };

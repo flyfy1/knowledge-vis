@@ -87,7 +87,7 @@ const WANT = {
   'ch4.tMax': '266.7', 'ch4.tPeak': '133.3', 'ch4.rPeak': '6666.7', 'ch4.tCross': '177.8', 'ch4.r50': '4062.5', 'ch4.d50': '468.75',
   'ch4.m50': '0.30', 'ch4.m10': '0.04', 'ch4.m100': '1.5', 'ch4.eLo': '0.12', 'ch4.eHi': '0.4', 'ch4.a': '1.6',
   'ch4.s12': '83.9', 'ch4.s25': '71.4', 'ch4.s40': '61.0', 'ch4.s50': '55.6', 'ch4.eEx': '0.5', 'ch4.tauEx': '35', 'ch4.lost': '43.1', 'ch4.meb': '76',
-  'ch5.inc': '500,000', 'ch5.ti': '440,000', 'ch5.tax': '79,080', 'ch5.avg': '15.8', 'ch5.marg': '30', 'ch5.avgTi': '18.0',
+  'ch5.inc': { zh: '50', en: '500,000' }, 'ch5.ti': { zh: '44', en: '440,000' }, 'ch5.tax': '79,080', 'ch5.avg': '15.8', 'ch5.marg': '30', 'ch5.avgTi': '18.0',
   'ch5.b0': '1080', 'ch5.b1': '3390.1', 'ch5.j1': '2310.1', 'ch5.e1': '38,566.67', 'ch5.j2': '13,200.2', 'ch5.e2': '160,500', 'ch5.cliff': '603',
   'ch6.vat': '13', 'ch6.final': '113', 'ch6.s1': '3.9', 'ch6.s2': '3.9', 'ch6.s3': '5.2', 'ch6.t2': '7.8', 'ch6.turn': '26.79', 'ch6.merge': '17.41',
   'ch6.exMid': '17.41', 'ch6.exMidP': '117.41', 'ch6.exLast': '7.8', 'ch6.exLastP': '107.8',
@@ -98,9 +98,11 @@ const WANT = {
   'ch11.asym': '2', 'ch11.fnsN': '60,000', 'ch11.fnsDrop': '1.3', 'ch11.fnsPass': '70', 'ch11.pass7': '1.87', 'ch11.pass19': '2.52',
   'ch11.dmqStay': '20', 'ch11.dmqSup': '15', 'ch11.dmqRent': '5.1', 'ch11.fpsN': '6800', 'ch11.fpsY': '20',
   'ch11.sszO': '40', 'ch11.sszW': '30–35', 'ch11.sszL': '25–30', 'ch11.sssFrom': '31', 'ch11.sssTo': '15', 'ch11.sssAge': '26', 'ch11.sssEmp': '2–3',
-  'ch11.p2min': '15', 'ch11.vatSmall': '5,000,000', 'ch11.levy': '3'
+  'ch11.p2min': '15', 'ch11.vatSmall': { zh: '500', en: '5' }, 'ch11.levy': '3'
 };
-for (const k of Object.keys(B)) ok(`binding ${k} pinned`, WANT[k] === B[k], `got ${B[k]}, pinned ${WANT[k]}`);
+// per-language bindings ({ zh, en }) are pinned per language
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+for (const k of Object.keys(B)) ok(`binding ${k} pinned`, same(WANT[k], B[k]), `got ${JSON.stringify(B[k])}, pinned ${JSON.stringify(WANT[k])}`);
 for (const k of Object.keys(WANT)) ok(`pinned ${k} still bound`, k in B);
 // hand derivations of the model bindings (independent of models.js formulas)
 {

@@ -34,7 +34,7 @@ const FACTS = {
   gme: { siFloat: 122.97, closeHigh: 347.51, intraday: 483, riseFromJan11: 1600 }, // SEC staff report, 14 Oct 2021
   vw: { stake: 42.6, options: 31.5, total: 74.1 },                               // Porsche, 26 Oct 2008
   ltcm: { recap: 3.625, firms: 14, own: 90 },                                    // Federal Reserve History, 23 Sep 1998
-  palm: { stub: -22, mcap3com: 28, palmHeld: 50 },                               // Lamont & Thaler 2003, close of 2 Mar 2000, US$ bn
+  palm: { ratio: 1.525, palm: 95.06, com3: 81.81, com3Prev: 104.13, stubPerShare: -63, stub: -22 }, // Lamont & Thaler, NBER w8302 p. 5: closes 2 Mar 2000 (US$), stub US$ bn
   gsy: { r50: 20, r100: 53, r150: 80, n150: 15, drawdown: 40 },                  // Greenwood, Shleifer & You 2019, US industries
   loss: { meta: 1.955, lo: 1.820, hi: 2.102, est: 607, art: 150, walasek: 1.31, yz: 1.07 },
   nikkei: { peak: 38915.87, peakDate: '1989-12-29', back: 39098.68, backDate: '2024-02-22' }

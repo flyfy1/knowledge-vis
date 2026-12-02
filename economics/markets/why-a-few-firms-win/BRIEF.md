@@ -335,3 +335,22 @@ ch13 turns the ladder into five questions to ask of an antitrust headline, plus 
 - **Open.**
   - page.json has no `status`, but this page is live at HEAD and is not in site-registry.json. The registrar must add `"status": "live"`, or the next deploy builds it as an unregistered draft with no backlinks or provenance.
   - Not rechecked: China cases, NVIDIA/Mellanox, TSMC and NVIDIA figures, Menlo, and Epic Q1 wording.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: Claude Code (claude-opus-5-5), round-3 fact-check fork. Scope: the items this BRIEF lists as "not opened", "search excerpts only" or "missing link".
+
+**Verified against primary sources (no change needed):**
+- Wouters, McKee & Luyten, *JAMA* 2020: median capitalized R&D $1,141.7m (95% CI 888.1–1,480.8), mean $1,559.1m, 63 drugs approved 2009–2018, 2018 dollars; article corrected 2022-09-20. https://jamanetwork.com/journals/jama/fullarticle/2762311 . The prose already uses the corrected 11.4 亿 / $1.14bn (the "$985m" in the Sources list above is the pre-correction figure; superseded).
+- Besiroglu, Erdil, Barnett & You 2024 (arXiv:2404.10102), Table 1: β = 0.3658 (SE 0.02) vs Hoffmann et al. β = 0.2849; matches "≈ −0.37" and "−0.28". https://arxiv.org/html/2404.10102
+- De Loecker, Eeckhout & Unger, QJE 135(2) 2020 abstract: markups "from 21% above marginal cost to 61% now", median unchanged. https://econpapers.repec.org/RePEc:oup:qjecon:v:135:y:2020:i:2:p:561-644
+- Traina 2018: including marketing/management costs, market power "has remained relatively stable … about as high today as in the 1950s"; the prose's "上升幅度小得多 / shrinks dramatically" is consistent. https://www.promarket.org/2018/07/24/current-research-still-gets-wrong-market-power
+- Bond, Hashemi, Kaplan & Zoch, *JME* 121 (2021) pp. 1–14: with revenue elasticities the ratio estimator is identically one, uninformative about markups; matches the prose. https://econpapers.repec.org/RePEc:eee:moneco:v:121:y:2021:i:c:p:1-14 ; https://www.nber.org/papers/w27002
+- EU DMA cloud: preliminary position 2026-06-25 that AWS and Azure should be designated (qualitative, below thresholds); no final decision found as of 2026-12-02, so "截至 2026-11-25 未见最终决定" stands. https://digital-strategy.ec.europa.eu/en/news/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should
+- ch8 search-log claim (previously flagged as uncited) is now cited in the prose as Schäfer, Sapi & Lorincz 2018 (Yahoo! logs; more past-search data improves quality; personal data speeds learning). DIW DP 1730: https://www.diw.de/de/diw_01.c.581649.de/publikationen/diskussionspapiere/2018_1730/the_effect_of_big_data_on_recommendation_quality__the_example_of_internet_search.html
+
+**Must-links:** the three sibling links listed as missing at wrap-up are present as [[...]] refs to now-live pages: why-some-countries-got-rich #ch7, when-buyers-cant-see-quality #ch5, who-pays-a-tariff #elasticity. Remaining raw `<a href>` links go to live math/demos pages (not drafts) and resolve. No link added this round.
+
+**Changed:** nothing in content, models or tests; this section only.
+
+**Still unverified:** China cases (Alibaba/Meituan fines, AUCL, SAMR guidelines, NVIDIA/Mellanox), TSMC capex and NVIDIA quarter figures, Menlo/Ramp shares (Ramp rechecked by reviewer), Epic Q1 wording, Ohio v. American Express (general legal knowledge).

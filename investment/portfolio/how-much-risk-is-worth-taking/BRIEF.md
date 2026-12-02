@@ -185,3 +185,35 @@ ch9 Thorp halving could link random-walks#ch6 (gambler's ruin).
 
 **Not checked**: DeMiguel–Garlappi–Uppal, Chopra–Ziemba, Michaud, Booth–Fama, Bailey–López de Prado and HLZ were not
 re-opened (standard, low-risk attributions); en read in full only for laws, lead, ch9, ch10.
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: fc-planning (claude-opus-5-5).
+
+**State found.** The BRIEF's known gaps were mostly closed already: "首次过半" had been replaced by 48 % → 51 % (+52 %),
+Thorp §3.2 and Haghani–Dewey verified by the reviewer, and the registrar had converted every 《一只股票值多少钱》 /
+《随机游走与布朗运动》 mention into [[what-a-stock-is-worth…]] / [[random-walks…]] refs (anchors ch7, ch4 exist).
+
+**Re-verified (2026-12-02).**
+- Haghani & Dewey, arXiv:1701.01427 abstract (arxiv.org/abs/1701.01427): 61 subjects, $25, 60 % heads, 30 minutes, "About 30% of the subjects actually went bust"; paper dated 19 Oct 2016 (SSRN 2856963). Matches.
+- ICI 2026 Fact Book ch.2: $19.1 trillion and 52 % at year-end 2025 (2026 edition released 27 Apr 2026, ici.org news release). The PDF's text layer could not be extracted here; figures rest on search excerpts of the ch.2 PDF plus the reviewer's opening of it. 51 % (2024) / 48 % (2023) per reviewer.
+- Harvey, Liu, Zhu (nber.org/papers/w20592): "t-ratio greater than 3.0"; "most claimed research findings in financial economics are likely false". Matches #e4.
+- DeMiguel, Garlappi, Uppal RFS 22(5) 2009 (econpapers abstract): 14 models, seven datasets, none consistently better than 1/N; "around 3000 months for a portfolio with 25 assets". Matches ch6.
+- Nagel, NBER w34104 (Aug 2025): with P ≫ T the forecast becomes a weighted average of past returns → "volatility-timed momentum strategy"; on reversal data "still constructs the same … strategy, which then performs poorly". Matches #e8.
+- Kelly, Malamud, Zhou, JF 79(1) 459–503, 2024 (econpapers): citation confirmed.
+
+**Changed (zh + en).** Scope fix: #e6 "被动投资份额（已经过半）" and #o2 "被动投资过半之后" (en o2 said "exceeds half
+the market") now say more than half of *US long-term fund assets*, which is what ICI measures. No other factual errors.
+Links added (must-link ids from TASK §3 Q2 = N1 that went live): #e2 → [[what-a-stock-is-worth#ch9]] (index funds);
+ch9 Thorp halving → [[random-walks#ch6]] (first-passage with drift); lead-in risk premium → [[what-a-stock-is-worth#ch6]]
+(equity-risk-premium) and [[what-the-yield-curve-says#ch5]] (term premium); ch7 leveraged ETFs →
+[[a-fair-price-for-a-bet#ch9]] (margin and clearing). page.json version 20261202r3.
+
+**Still unverified.** Chopra–Ziemba 1993, Michaud 1989, Booth–Fama 1992, Bailey–López de Prado 2014 not re-opened
+(standard citations, no numbers quoted beyond the qualitative claims). GKX 2020 not re-opened this round.
+
+**Checks (2026-12-02, fc-planning).**
+- build: `built investment/portfolio/how-much-risk-is-worth-taking: 367 keys/lang, 11 chapters, 31 refs, 4 backlinking pages, 8 related, 97 bound numbers`
+- `--check`: `OK investment/portfolio/how-much-risk-is-worth-taking: outputs match the sources`
+- `node …/tests/models.cjs`: `3572/3572 checks passed`
+- `node tests/google-analytics.cjs`: passed.

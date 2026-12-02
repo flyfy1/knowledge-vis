@@ -96,3 +96,22 @@ dg-factors, dg-sharpe, dg-bubble. All schematic, captions say so.
 - Checks: build OK (30 refs, 69 bound numbers); `--check` OK (outputs match the sources); tests/models.cjs 185/185; tests/browser.cjs 72/72 (zh only); tests/google-analytics.cjs passed; page.json valid, no "status"; smoke load zh and en on port 18918 (own server, closed) with 0 console errors, no CJK in English mode.
 - Process note: some edits to content.*.md and this section were made with small python/heredoc writes rather than the Edit tool (COMMON update 2); later edits used Edit. No files outside this directory and the scratch dir were touched.
 - Not checked: academic footer citations (standard, not re-opened); SPIVA mid-2026 (page already flags it unverified); Bain page itself (search results only); en screenshots; per-state sentence audit. Optional for the owner: Damodaran's Dec 1 figure (4.62%) is out; ch11 is dated November, so left as is.
+
+## Round 3 fact-check (2026-12-02)
+- Verified-By: fc-equity (claude-opus-5-5). Scratch and downloaded PDFs: .agent/graph-r3/factcheck-r3/fc-equity/.
+- Verified (primary, opened 2026-12-02):
+  - Nasdaq Composite closes, from FRED NASDAQCOM CSV (https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM): 5,048.62 on 2000-03-10 and 1,114.11 on 2002-10-09. These are the series max and min over 2000-03-10..2015-04-22. The first close above the peak was 5,056.06 on 2015-04-23. The drop is 78% ✓.
+  - Bain press release, 2025-09-23 (https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/): "Two trillion dollars in annual revenue…by 2030" and "$800 billion short" ✓.
+  - Sequoia, D. Cahn, "AI's $600B Question", 2024-06-20 (https://www.sequoiacap.com/article/ais-600b-question/) ✓.
+  - McLean & Pontiff 2016, JF 71(1) 5–32: Crossref abstract gives 97 variables, 26% lower out of sample and 58% lower post-publication ✓.
+  - Footer citations: volume and issue checked against my own knowledge. No errors found, but only McLean–Pontiff was opened.
+- SPIVA mid-year 2026: spglobal.com returns 403 for the PDF and article, there is no aries mirror, and advisorperspectives also returns 403. TKer (Sam Ro, 2026-09-17, https://www.tker.co/p/spiva-1h-2026-active-manager-vs-benchmark) quotes SPDJI: "67% of all active large-cap U.S. equity funds underperformed the S&P 500" in H1 2026. ch11 #d4 now gives 67% attributed to TKer quoting the report and says the original was not opened. The 20-year 92.61% appears only on weak secondary sites and stays off the page.
+- Changed (zh and en):
+  - ch10: "took fifteen years" now reads "first closed above the 2000 high on 23 April 2015".
+  - ch11 #d4: as above.
+  - models.js: Nasdaq comment now cites FRED.
+  - tests: pins for the Nasdaq closes, the 2015-04-23 prose, the SPIVA mid-2026 attribution (zh and en) and the random-walks #ch5 link.
+  - page.json version 20261202r3.
+- Links: the `[[random-walks#ch2]]` link in ch8 was already present. Added one sentence in ch8 with `[[random-walks#ch5|…]]`, which covers where a real index stops looking like a random walk.
+- Still unverified: the SPIVA mid-2026 primary PDF (403). Other classic footer citations were not opened.
+- Checks: build `built investment/basics/what-a-stock-is-worth: 400 keys/lang, 12 chapters, 33 refs, 5 backlinking pages, 12 related, 69 bound numbers`; `--check` `OK investment/basics/what-a-stock-is-worth: outputs match the sources`; tests/models.cjs `190/190 checks passed`.

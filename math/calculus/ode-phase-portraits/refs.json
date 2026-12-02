@@ -22,6 +22,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

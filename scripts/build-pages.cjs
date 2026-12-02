@@ -65,7 +65,9 @@ function printBindings(rel, res) {
   if (!Object.keys(b).length) { console.log(`${rel}: no bindings.cjs`); return; }
   const uses = name => Object.keys(res.src.zh).filter(k => String(res.src.zh[k]).includes('{=' + name + '}'));
   console.log(`${rel}: ${Object.keys(b).length} bound numbers ({=name} = value  <- keys that use it)`);
-  for (const [k, v] of Object.entries(b)) console.log(`  {=${k}} = ${JSON.stringify(String(v))}  <- ${uses(k).join(', ') || '(unused)'}`);
+  // a per-language binding { zh, en } prints as zh "…" / en "…"
+  const show = v => v !== null && typeof v === 'object' ? Object.entries(v).map(([l, x]) => `${l} ${JSON.stringify(String(x))}`).join(' / ') : JSON.stringify(String(v));
+  for (const [k, v] of Object.entries(b)) console.log(`  {=${k}} = ${show(v)}  <- ${uses(k).join(', ') || '(unused)'}`);
   for (const e of res.errors) console.error(`ERROR ${rel}: ${e}`);
 }
 function printBudgets(rel, dir, res) {

@@ -134,7 +134,7 @@ for (let i = 0; i < D.acmM.y10.length; i += 37) { const s = M.split(i); near('sp
 
 /* 13. literal numbers in the prose that are not bindings: dates of the essay's facts and the S&P table */
 {
-  const lit = ['STRIPS', '0.34%', '46.53%', '9.89%', '1,250', '970', '280', '1.68%', '1.94%', '3.71%', '1.37 年', '5.25%', '3%', '4.5%', '60%', '3.6%', '3.9%', '101%', '120%'];
+  const lit = ['STRIPS', '0.34%', '46.53%', '9.89%', '1,250', '970', '280', '1.68%', '1.94%', '3.71%', '1.37 年', 'λ = 0.0609', '30 个月', '5.25%', '3%', '4.5%', '60%', '3.6%', '3.9%', '101%', '120%'];
   lit.forEach(s => ok('literal in prose: ' + s, md.includes(s)));
   if (process.env.RAW) { // literal market facts in the prose, against the raw downloads
     const rd = id => Object.fromEntries(fs.readFileSync(path.join(process.env.RAW, id + '.csv'), 'utf8').trim().split('\n').slice(1).map(l => l.split(',')));

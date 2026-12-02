@@ -154,3 +154,27 @@ Verified-By: Claude Code (claude-opus-5-5) — independent review: zh read in fu
 - zh + en smoke (port 18935, self-stopping server): no console errors, no `{placeholder}`, en shows only "中" (language toggle) as CJK, both new links resolve to ../../public-finance/can-a-country-go-bankrupt/#ch8
 - `tests/google-analytics.cjs`: `GA privacy, host/frame guards, deduplication and publication coverage passed.`
 - page.json and REGISTRY.json valid JSON; page.json has no "status".
+
+## Round 3 fact-check (2026-12-02)
+
+Verified-By: Claude Code (claude-opus-5-5), round 3 gap closer.
+
+**Verified (opened or primary)**
+- BEA 2025Q1 third estimate: GDP −0.5% saar; imports contribution −4.66 pp (BEA Survey of Current Business, "GDP and the Economy", July 2025, Table 1 line 19): https://apps.bea.gov/scb/issues/2025/07-july/0725-gdp-economy.htm . News release: https://www.bea.gov/news/2025/gross-domestic-product-1st-quarter-2025-third-estimate-gdp-industry-and-corporate-profits
+- Q1 2025 revised to −0.6% in the 2025 annual update (2Q25 third-estimate release, 25 Sep 2025; via search of bea.gov, release page not opened in full): https://bea.gov/news/2025/gross-domestic-product-2nd-quarter-2025-third-estimate-gdp-industry-corporate-profits
+- Bloomberg Economics model 2022-10-17: 12-month probability 100%, previous update 65% (Bloomberg original paywalled; same figures in the Bloomberg syndicated copy at Daily Maverick and in Business Insider/Time): https://www.dailymaverick.co.za/article/2022-10-17-forecast-for-us-recession-within-year-hits-100-in-blow-to-biden/ . Not to be confused with the 60% Bloomberg survey of 14 Oct 2022.
+- Conference Board Feb 2024, GSCPI, Dolls–Fuest–Peichl, NBER averages: already verified by the 2026-12-02 reviewer (above); not reopened.
+- Mian–Rao–Sufi auto sales: the ">40% fall in high-debt counties" is from the 2011 WP "Household Balance Sheets, Consumption, and the Economic Slump" as summarised by Chicago Booth Review (https://www.chicagobooth.edu/review/consumption-crunch), not the QJE abstract. "Low-debt counties barely fell" was not supported; the NBER Reporter 2011:3 (https://www.nber.org/reporter/2011number3/finance-and-macroeconomics-role-household-leverage) says low-leverage counties escaped the durable-consumption drop until 2008Q4.
+
+**Changed (zh + en)**
+- ch6 take: auto-sales sentence re-attributed to the 2011 WP and "负债低的县几乎没跌" replaced by "耐用品消费直到 2008 年第四季度才开始下降".
+- Must-links added (all live, anchors checked in site-registry.json): intro note → how-an-economy-is-measured#ch6 (Okun, `labour-u3-u6-beveridge-okun`); ch3 → ode-phase-portraits#step2; ch5 → what-makes-prices-rise#ch4 (`inflation-expectations-anchoring`); ch6 → what-makes-prices-rise#ch7 (`deflation-debt-deflation`), why-banks-run#ch2 (`leverage-balance-sheet`), how-a-crisis-spreads#ch3 (`fire-sales-liquidity-spiral`) and #ch8 (`credit-cycle-minsky`). The earlier draft mentions (what-makes-prices-rise#ch2, why-banks-run#ch6, can-a-country-go-bankrupt#ch8, what-the-yield-curve-says#ch9) were already [[refs]].
+- No model numbers changed.
+
+**Still unverified**
+- Rudebusch 2016 numbers (read via search summary only); Blinder–Maccini, Granger 1966, Kondratiev spectral surveys, arXiv bullwhip preprint (not reopened); An–Jalles–Loungani full PDF (404).
+
+**Checks**
+- `build-pages <dir>`: `built economics/macro/why-recessions-happen: 339 keys/lang, 10 chapters, 28 refs, 1 backlinking pages, 10 related`
+- `--check`: `OK economics/macro/why-recessions-happen: outputs match the sources` (a first --check showed DRIFT, likely from concurrent edits to other pages' backlinks; rebuild cleared it — the lead's `--all --check` is authoritative)
+- `tests/models.cjs`: `all 82 checks passed`

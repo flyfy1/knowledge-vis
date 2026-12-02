@@ -38,6 +38,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.p1",
+   "to": "what-makes-prices-rise",
+   "anchor": null
+  },
+  {
    "from": "ch3.p3",
    "to": "where-a-mortgage-payment-goes",
    "anchor": "ch8"

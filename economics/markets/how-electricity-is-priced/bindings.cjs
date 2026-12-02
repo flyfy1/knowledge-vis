@@ -1,10 +1,14 @@
 // Prose numbers computed from models.js at build time ({=name} in content.*.md).
-// Language-neutral; tests/models.cjs pins every value.
+// Language-neutral, except hourly bills and rents, which are per-language { zh, en } (scripts/lib/template.cjs):
+// zh in 万元 as the model counts them, en in million yuan, both from the same rounded figure.
+// tests/models.cjs pins every value.
+const NF = require('../../../scripts/lib/num-format.cjs');
 module.exports = M => {
   const b = {};
   const f = (x, d) => M.fmt(x, d, 'en');
   const P = id => M.PLANTS.find(p => p.id === id);
   const wan = x => M.wanPerHour(x);
+  const money = x => { const w = Math.round(wan(x)); return { zh: f(w, 0), en: NF.million(w * 1e4) }; };   // zh 3,614 (wan yuan), en 36.14 (million yuan)
 
   /* ch2 merit order */
   b['ch2.mcHydro'] = f(M.mcOf(P('hydro')), 0); b['ch2.mcNuc'] = f(M.mcOf(P('nuclear')), 0);
@@ -17,7 +21,7 @@ module.exports = M => {
   b['ch2.swB'] = f(M.fuelSwitch('coalB'), 0); b['ch2.swA'] = f(M.fuelSwitch('coalA'), 0);
 
   /* ch3 uniform vs pay-as-bid */
-  b['ch3.uni'] = f(wan(mo.uniform), 0); b['ch3.cost'] = f(wan(mo.atCost), 0); b['ch3.pab'] = f(wan(mo.learned), 0);
+  b['ch3.uni'] = money(mo.uniform); b['ch3.cost'] = money(mo.atCost); b['ch3.pab'] = money(mo.learned);
   b['ch3.save'] = f((1 - mo.learned / mo.uniform) * 100, 1);
 
   /* ch4 scarcity */
@@ -49,7 +53,7 @@ module.exports = M => {
 
   /* ch9 two nodes */
   const nw = M.twoNode({}), nwW = M.twoNode({ W: 30 }), nwT = M.twoNode({ T: 30 });
-  b['ch9.pN'] = f(nw.pN, 0); b['ch9.pS'] = f(nw.pS, 0); b['ch9.rent'] = f(wan(nw.rent), 0); b['ch9.redis'] = f(wan(nw.redispatch), 0);
+  b['ch9.pN'] = f(nw.pN, 0); b['ch9.pS'] = f(nw.pS, 0); b['ch9.rent'] = money(nw.rent); b['ch9.redis'] = money(nw.redispatch);
   b['ch9.curtW30'] = f(nwW.curtail, 0); b['ch9.pNW30'] = f(nwW.pN, 0); b['ch9.pT30'] = f(nwT.pS, 0);
 
   /* ch10 LCOE and capture */

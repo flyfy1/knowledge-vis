@@ -14,6 +14,11 @@
   },
   {
    "from": "hero.note",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch6"
   },
@@ -38,6 +43,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.p2",
+   "to": "ode-phase-portraits",
+   "anchor": "step2"
+  },
+  {
    "from": "ch5.p1",
    "to": "what-makes-prices-rise",
    "anchor": "ch2"
@@ -48,6 +58,21 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch5.p2",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-banks-run",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch6.limit",
    "to": "why-banks-run",
    "anchor": "ch6"
@@ -56,6 +81,16 @@
    "from": "ch6.limit",
    "to": "where-money-comes-from",
    "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch8"
   },
   {
    "from": "ch7.p1",
@@ -108,7 +143,21 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "scarcity-moves",
   "laplace",

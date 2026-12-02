@@ -256,6 +256,26 @@ failsWith('partial claims a generator page.json does not declare', r => { const 
   const rb = run('build-pages.cjs', '--print-bindings', pageDir(bad), '--root', bad);
   ok(rb.code === 1 && /ERROR .*unbound number \{=ch2\.seeek\}/.test(rb.out), '--print-bindings exits 1 when the page has build errors (review 2026-11-16):\n' + rb.out);
 }
+// per-language bindings (2026-12-02): a value may be { zh, en }, so each language uses its own scale (zh 万 / 亿,
+// en million / billion) with the unit words in the prose
+const perLang = v => r => edit(r, 'bindings.cjs', "'ch2.iops': M.fmt(M.iops)", `'ch2.iops': ${v}`);
+{
+  const root = freshSite();
+  perLang("{ zh: M.fmt(M.iops), en: '0.079 thousand' }")(root);
+  const r = build(root);
+  ok(r.code === 0, '{ zh, en } binding builds:\n' + r.out);
+  const d = pageDir(root);
+  ok(fs.readFileSync(path.join(d, 'index.html'), 'utf8').includes('每秒约 79 次'), '{ zh, en } binding: zh output uses the zh value');
+  const en = fs.readFileSync(path.join(d, 'copy.en.js'), 'utf8');
+  ok(en.includes('about 0.079 thousand operations per second') && !en.includes('about 79 operations'), '{ zh, en } binding: en output uses the en value');
+  const p = run('build-pages.cjs', '--print-bindings', d, '--root', root);
+  ok(p.code === 0 && /\{=ch2\.iops\} = zh "79" \/ en "0\.079 thousand"  <- ch2\.p1/.test(p.out), '--print-bindings shows both values of a { zh, en } binding:\n' + p.out);
+  ok(build(root, '--check').code === 0, '{ zh, en } binding: --check passes after the build');
+}
+failsWith('per-language binding with Chinese in its en value', perLang("{ zh: '79', en: '79 次' }"), /en: 1 string\(s\) still hold Chinese text .*ch2\.p1/);
+failsWith('per-language binding without an en value', perLang("{ zh: '79' }"), [/binding ch2\.iops must be a string or number, or \{ zh, en \}/, /binding ch2\.iops has no en value/]);
+failsWith('per-language binding with an unknown language', perLang("{ zh: '79', en: '79', fr: '79' }"), /binding ch2\.iops must be a string or number, or \{ zh, en \}/);
+failsWith('per-language binding never used', r => { perLang("{ zh: '79', en: '79' }")(r); for (const l of ['zh', 'en']) edit(r, `content.${l}.md`, '{=ch2.iops}', '79'); }, /binding ch2\.iops is never used/);
 // REGISTRY.json / pages.config.js title and desc equal the content
 const registry = (title, desc) => r => fs.writeFileSync(path.join(pageDir(r), 'REGISTRY.json'), JSON.stringify({ slug: 'fixture-essay', title, desc }));
 failsWith('REGISTRY desc disagrees with the front matter', registry({ zh: '样例长文', en: 'A Sample Essay' }, { zh: '测试模板构建用的夹具。', en: 'A fixture, ten times larger.' }), /REGISTRY\.json desc\.en differs from the front-matter desc of content\.en\.md/);

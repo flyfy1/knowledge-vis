@@ -116,6 +116,11 @@
    "from": "ch9.p5",
    "to": "numbers-lie",
    "anchor": "c9"
+  },
+  {
+   "from": "ch10.e3",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [

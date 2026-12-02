@@ -98,7 +98,8 @@ const STRINGS = {
     "site.crumb.sub": "认知",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch10\">该文第 10 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”",
@@ -195,7 +196,8 @@ const STRINGS = {
     "site.crumb.sub": "Cognition",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch10\">its chapter 10</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

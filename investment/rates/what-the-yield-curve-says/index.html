@@ -237,7 +237,7 @@
   <div class="wrap">
     <p data-i18n-html="ch2.p4">默认是 2026 年 11 月 23 日：2 年期零息利率 4.58%，5 年期 4.70%，从第 2 年到第 5 年的远期利率是 4.78%。做法是：每买 1 元面值的 5 年期零息，卖空 0.8664 元面值的 2 年期零息。这是锁定“借出”的做法。如果有人愿意按 5.5% 向你借这段钱，就反过来做：按 5.5% 借给他，同时买入 2 年期、卖空 5 年期零息，用 4.78% 把同一笔钱借进来，你在第 5 年每 100 元稳赚 2.52 元。这类机会一出现，交易员就会把报价压回去，所以远期利率基本就钉在曲线给的位置上；利率互换和期货市场上的远期报价，背后都是这道算术。</p>
     <p data-i18n-html="ch2.p5">同一天，第 9 到第 10 年的一年期远期利率是 5.35%，比 10 年期零息利率 4.95% 高，因为曲线向上走。换到 2023 年 6 月底，1 年期利率是 5.33%，第 4 年的一年期远期却只有 3.44%：曲线倒挂时，远期利率在近端往下掉得比即期利率还快。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型的边界：无套利要求能自由买卖和卖空零息债券、没有交易成本。现实中有买卖价差和融资成本，所以远期报价只是在曲线给的位置附近一个很窄的带子里。这一章只说远期利率<strong>能锁定</strong>，没说它是不是对未来的<strong>预测</strong>，那是下面两章的问题。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型的边界：无套利要求能自由买卖和卖空零息债券、没有交易成本。现实中有买卖价差和融资成本，所以远期报价只是在曲线给的位置附近一个很窄的带子里。这一章只说远期利率<strong>能锁定</strong>，没说它是不是对未来的<strong>预测</strong>，那是下面两章的问题。同一个“复制加无套利”的论证也给股票远期和期权定价，见<a href="../../derivatives/a-fair-price-for-a-bet/#ch1">《对未来的一个赌注，怎么可能有“公道价”》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -317,7 +317,7 @@
     <div class="num">05</div>
     <h2 data-i18n="ch5.title">期限溢价：看不见，只能估</h2>
     <p class="law" data-i18n-html="ch5.law">期限溢价是长期债券为承担利率风险收的价。它可以很高，也可以是负的；它看不见，只能由模型估计，两个官方模型的估计可以差两个多百分点。</p>
-    <p data-i18n-html="ch5.p1">为什么会有人愿意倒贴期限溢价？想想一个担心股市大跌的人。如果经济变差时，利率往往下降、长期债券反而涨价，那么长期债券就像一份保险：股票亏的时候它赚。保险是要付钱的，所以这种世界里，长期债券的期限溢价可以是负的。2000 年代到 2020 年，股票和国债大多数时候反着走，就是这个样子。反过来，如果大家最怕的是通胀失控，那么坏年份里股票和长期债券会一起跌，长期债券不再是保险，期限溢价就要变高。1970–80 年代和 2022 年更接近这种情形。此外，谁来买、要买多少也会推动它：央行买走长期债券（量化宽松）会把它压低，政府发得多会把它抬高，见<a href="../../../economics/money/why-one-rate-moves-everything/#ch10">《央行调一个利率》第 10 章</a>。</p>
+    <p data-i18n-html="ch5.p1">为什么会有人愿意倒贴期限溢价？想想一个担心股市大跌的人。如果经济变差时，利率往往下降、长期债券反而涨价，那么长期债券就像一份保险：股票亏的时候它赚。保险是要付钱的，所以这种世界里，长期债券的期限溢价可以是负的。2000 年代到 2020 年，股票和国债大多数时候反着走，就是这个样子。反过来，如果大家最怕的是通胀失控，那么坏年份里股票和长期债券会一起跌，长期债券不再是保险，期限溢价就要变高。1970–80 年代和 2022 年更接近这种情形。此外，谁来买、要买多少也会推动它：央行买走长期债券（量化宽松）会把它压低，政府发得多会把它抬高，见<a href="../../../economics/money/why-one-rate-moves-everything/#ch10">《央行调一个利率》第 10 章</a>。股票那边对应的是股权风险溢价，见<a href="../../basics/what-a-stock-is-worth/#ch6">《一只股票值多少钱》第 6 章</a>。</p>
     <p data-i18n-html="ch5.p2">纽约联储的 ACM 模型和美联储理事会的 Kim–Wright 模型，是最常被引用的两个估计。两者都把收益率拆成“预期的短期利率平均”和“期限溢价”，但对短期利率怎样变动的假设不同（Kim–Wright 还用了调查里的利率预测）。下图把 ACM 的拆分和 Kim–Wright 的期限溢价放在一起。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab5">
@@ -339,7 +339,7 @@
     <div class="num">06</div>
     <h2 data-i18n="ch6.title">久期：一个数概括利率风险</h2>
     <p class="law" data-i18n-html="ch6.law">一张债券对利率的敏感度可以用一个数概括：久期。它是各笔现金流等待时间的加权平均，权重是每笔钱的现值；利率每升 1 个百分点，价格约跌“修正久期”个百分点。</p>
-    <p data-i18n-html="ch6.p1">久期和凸性的概念本身，<a href="../../../economics/money/why-one-rate-moves-everything/#ch2">《央行调一个利率》第 2 章</a>已经讲过；这一章补的是 DV01 和“近似到底错多少”。利率升了，旧债券为什么非跌不可，<a href="../interest-rates-bonds/#step3">《利率与债券》第 3 步</a>讲过直觉；长期债券为什么跌得更多，见它的第 4 步。这里要的是一个能算的数。把每笔现金流的现值想成跷跷板上的一块砖，砖放在它到账的年份上；跷跷板平衡的支点，就是<strong>麦考利久期</strong>。</p>
+    <p data-i18n-html="ch6.p1">久期和凸性的概念本身，<a href="../../../economics/money/why-one-rate-moves-everything/#ch2">《央行调一个利率》第 2 章</a>已经讲过；这一章补的是 DV01 和“近似到底错多少”。利率升了，旧债券为什么非跌不可，<a href="../interest-rates-bonds/#step3">《利率与债券》第 3 步</a>讲过直觉；长期债券为什么跌得更多，见它的第 4 步。一家银行拿存款买了长债、利率一升就亏掉资本的 2023 年案例，在<a href="../../../economics/money/why-banks-run/#ch5">《银行为什么会挤兑》第 5 章</a>。这里要的是一个能算的数。把每笔现金流的现值想成跷跷板上的一块砖，砖放在它到账的年份上；跷跷板平衡的支点，就是<strong>麦考利久期</strong>。</p>
     <figure class="dia" id="dg-seesaw">
   <svg viewBox="0 0 360 284" role="img" data-i18n-aria="dg.seesaw.aria" aria-label="示意图：时间轴上十块代表现金流现值的砖，最后一块最大，支点位于约八点四年处"><defs><marker id="ahseesaw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab8"/></marker></defs>
 <line x1="26" y1="170" x2="345.3" y2="170" stroke="#a3aab8" stroke-width="3"/><rect x="47" y="163.2" width="20" height="4.8" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="57" y="192" font-size="14" text-anchor="middle" class="mono m">1</text><rect x="78" y="163.4" width="20" height="4.6" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="88" y="192" font-size="14" text-anchor="middle" class="mono m">2</text><rect x="109" y="163.6" width="20" height="4.4" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="119" y="192" font-size="14" text-anchor="middle" class="mono m">3</text><rect x="140" y="163.7" width="20" height="4.3" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="150" y="192" font-size="14" text-anchor="middle" class="mono m">4</text><rect x="171" y="163.9" width="20" height="4.1" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="181" y="192" font-size="14" text-anchor="middle" class="mono m">5</text><rect x="202" y="164" width="20" height="4" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="212" y="192" font-size="14" text-anchor="middle" class="mono m">6</text><rect x="233" y="164.2" width="20" height="3.8" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="243" y="192" font-size="14" text-anchor="middle" class="mono m">7</text><rect x="264" y="164.3" width="20" height="3.7" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="274" y="192" font-size="14" text-anchor="middle" class="mono m">8</text><rect x="295" y="164.5" width="20" height="3.5" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="305" y="192" font-size="14" text-anchor="middle" class="mono m">9</text><rect x="326" y="80.2" width="20" height="87.8" rx="2" fill="#e9b949" fill-opacity="0.85"/><text x="336" y="192" font-size="14" text-anchor="middle" class="mono m">10</text><line x1="287.5" y1="172" x2="287.5" y2="200" stroke="#63c7e6" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M287.5,200 L273.5,228 L301.5,228 z" fill="#63c7e6"/><text data-i18n="dg.seesaw.pivot" x="267.5" y="250" font-size="14" text-anchor="middle" class="c">支点：8.44 年</text><text data-i18n="dg.seesaw.bar" x="8" y="22" font-size="14" class="g">砖的大小 = 这一年那笔钱的现值</text><text data-i18n="dg.seesaw.x" x="350" y="274" font-size="14" text-anchor="end" class="m">第几年</text>
@@ -409,7 +409,7 @@
     <p data-i18n-html="ch8.p3">市场上有一套和这三个形状对应的说法。<strong>牛市变陡</strong>：短端利率降得比长端多（价格涨，所以叫“牛”），常见于央行开始降息时。<strong>熊市变陡</strong>：长端利率涨得比短端多，常见于市场开始要求更高的期限溢价时。<strong>牛市变平</strong>、<strong>熊市变平</strong>以此类推。2024 年 9 月美联储开始降息后，曲线一边牛市变陡（短端降），一边又熊市变陡（长端涨），第 12 章有数字。</p>
     <p data-i18n-html="ch8.p4">形状可以写成函数。Nelson 与 Siegel（1987）用三个参数描述一整条曲线，美联储公布的零息曲线（Gürkaynak、Sack、Wright 2007）用的就是它的扩展版：</p>
     <p class="formula" data-i18n-html="ch8.eq">y(τ) = β₀ + β₁·(1 − e<sup>−τ/λ</sup>)/(τ/λ) + β₂·[(1 − e<sup>−τ/λ</sup>)/(τ/λ) − e<sup>−τ/λ</sup>]</p>
-    <p data-i18n-html="ch8.p5">β₀ 是很远期限上的水平，−β₁ 大约是长端减短端的斜率，β₂ 管中间的鼓包；λ 决定鼓包在哪，这里固定为 1.37 年（Diebold 与 Li 2006 的取值）。</p>
+    <p data-i18n-html="ch8.p5">β₀ 是很远期限上的水平，−β₁ 大约是长端减短端的斜率，β₂ 管中间的鼓包；λ 决定鼓包在哪，这里固定为 1.37 年（Diebold 与 Li 2006 的写法是每月 λ = 0.0609，换成这里的写法是 1/(0.0609×12) ≈ 1.37 年；他们选它，是让鼓包落在 30 个月左右）。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab8">
     <h3 data-i18n="ch8.model.title">三个数拟合一整条曲线（Nelson–Siegel）</h3>
@@ -521,7 +521,7 @@
       <li data-i18n-html="ch12.e2"><span class="tag h">已确立</span>政策利率的路径（FRED 的目标区间上限 DFEDTARU）：2023 年 7 月 27 日升到 5.50%；2024 年 9 月 18 日开始降息，一次降 0.5 个百分点（9 月 19 日变为 5.00%）；此后分几次降到 2025 年 12 月 11 日的 3.75%；2026 年 9 月 17 日又升到 4.00%。这次重新加息和背后的能源冲击、通胀回升，见<a href="../../../economics/money/why-one-rate-moves-everything/#ch12">《央行调一个利率》第 12 章</a>。</li>
       <li data-i18n-html="ch12.e2b"><span class="tag h">已确立</span>2024 年 9 月 17 日到 2026 年 11 月 23 日，财政部 3 个月期收益率从 4.95% 降到 4.37%，2 年期从 3.59% 升到 4.63%，10 年期从 3.65% 升到 4.92%，30 年期从 3.96% 升到 5.29%：短端随降息回落（牛市变陡的一面），长端大幅上升（熊市变陡的一面）。2020 年 8 月 4 日 10 年期的低点是 0.52%。</li>
       <li data-i18n-html="ch12.e3"><span class="tag m">已演示</span>按 ACM 模型，2024 年 9 月 17 日到 2026 年 11 月 23 日，10 年期拟合收益率从 3.62% 升到 4.95%（+1.33 个百分点），其中预期部分 +0.38，期限溢价 +0.94。Kim–Wright 的期限溢价同期从 +0.06 升到 +0.89（截至 2026 年 11 月 20 日，+0.83）。两个模型都把大部分上升归给期限溢价。（第 5 章）</li>
-      <li data-i18n-html="ch12.e3b"><span class="tag h">已确立</span>名义收益率 = 实际收益率 + 盈亏平衡通胀率。10 年期通胀保值国债（TIPS，本金按 CPI 调整，CPI 怎么编见<a href="../../../economics/macro/how-an-economy-is-measured/#ch3">《经济是怎样被计量的》第 3 章</a>）的实际收益率（FRED DFII10），2024 年 9 月 17 日 1.53%，2026 年 11 月 23 日 2.79%；同期 10 年期盈亏平衡通胀率（T10YIE = DGS10 − DFII10）从 2.12% 到 2.13%，几乎没动。也就是说，这段时间 10 年期名义收益率 1.27 个百分点的上升，几乎全部在实际收益率上。盈亏平衡通胀率不是通胀预测：它是预期通胀加上通胀风险溢价、再减去 TIPS 的流动性溢价，三者分不开。</li>
+      <li data-i18n-html="ch12.e3b"><span class="tag h">已确立</span>名义收益率 = 实际收益率 + 盈亏平衡通胀率。10 年期通胀保值国债（TIPS，本金按 CPI 调整，CPI 怎么编见<a href="../../../economics/macro/how-an-economy-is-measured/#ch3">《经济是怎样被计量的》第 3 章</a>）的实际收益率（FRED DFII10），2024 年 9 月 17 日 1.53%，2026 年 11 月 23 日 2.79%；同期 10 年期盈亏平衡通胀率（T10YIE = DGS10 − DFII10）从 2.12% 到 2.13%，几乎没动。也就是说，这段时间 10 年期名义收益率 1.27 个百分点的上升，几乎全部在实际收益率上。盈亏平衡通胀率不是通胀预测：它是预期通胀加上通胀风险溢价、再减去 TIPS 的流动性溢价，三者分不开。通胀预期本身怎样形成、怎样“锚定”，见<a href="../../../economics/macro/what-makes-prices-rise/#ch4">《物价为什么会涨，又为什么会跌》第 4 章</a>。</li>
       <li data-i18n-html="ch12.e4"><span class="tag m">已演示</span>2020 年 8 月 4 日，ACM 的 10 年期期限溢价是 −1.41 个百分点；它在 1961 年以来日度数据里的最低值是 2020 年 3 月 9 日的 −1.66。</li>
     </ul>
     <h3 class="sub3" data-i18n="ch12.h.why">为什么国债收益率在涨：三种常见解释</h3>
@@ -529,7 +529,7 @@
     <ul>
       <li data-i18n-html="ch12.e5"><span class="tag h">已确立</span>美联储从 2025 年 12 月 1 日起停止缩表（量化紧缩），之后买入短期国库券以维持充足准备金（美联储 2025 年 10 月 29 日声明；详见<a href="../../../economics/money/why-one-rate-moves-everything/#ch10">《央行调一个利率》第 10 章</a>）。</li>
       <li data-i18n-html="ch12.e6"><span class="tag h">已确立</span>美国财政部 2026 年 11 月 4 日的季度再融资声明：本次发行 1,250 亿美元证券，偿还约 970 亿美元到期，净新增约 280 亿美元；预计“未来几个季度”维持名义附息债和浮息债的拍卖规模。</li>
-      <li data-i18n-html="ch12.e7"><span class="tag l">常见解释</span>供给论：政府赤字大、发债多，私人投资者要吸收的久期越来越多，要价（期限溢价）就高（机制的代表研究：Greenwood 与 Vayanos 2014，国债供给与超额回报）。背景数字：CBO 2026 年 2 月预测公众持有的联邦债务从 2026 财年约占 GDP 的 101% 升到 2036 年的 120%（数字和出处见<a href="../../../economics/money/why-one-rate-moves-everything/#ch11">《央行调一个利率》第 11 章</a>）。反方向的事实：财政部上面那份声明说短期国库券的需求很强，附息债拍卖规模暂不增加，长端供给并没有跟着赤字同比扩大。</li>
+      <li data-i18n-html="ch12.e7"><span class="tag l">常见解释</span>供给论：政府赤字大、发债多，私人投资者要吸收的久期越来越多，要价（期限溢价）就高（机制的代表研究：Greenwood 与 Vayanos 2014，国债供给与超额回报）。背景数字：CBO 2026 年 2 月预测公众持有的联邦债务从 2026 财年约占 GDP 的 101% 升到 2036 年的 120%（数字和出处见<a href="../../../economics/money/why-one-rate-moves-everything/#ch11">《央行调一个利率》第 11 章</a>；这样的债务路径能不能持续，取决于利率和增长率之差，见<a href="../../../economics/public-finance/can-a-country-go-bankrupt/#ch3">《国家会破产吗》第 3 章</a>）。反方向的事实：财政部上面那份声明说短期国库券的需求很强，附息债拍卖规模暂不增加，长端供给并没有跟着赤字同比扩大。</li>
       <li data-i18n-html="ch12.e8"><span class="tag l">常见解释</span>通胀风险论：2021 年以来通胀反复，股票和国债又常常一起涨跌，长期国债不再像 2010 年代那样是“保险”（第 5 章），期限溢价因此回到正值。机制的代表研究：Campbell、Sunderam 与 Viceira（2017）关于股债相关性和名义债券风险。反方向的事实：上面那条显示同期盈亏平衡通胀率几乎没变，如果通胀风险溢价大涨，它通常会跟着上升。</li>
       <li data-i18n-html="ch12.e9"><span class="tag l">常见解释</span>中性利率论：也可能不是期限溢价变高了，而是市场认为将来的“正常”短期利率（r*，见<a href="../../../economics/money/why-one-rate-moves-everything/#ch6">《央行调一个利率》第 6 章</a>）比模型假设的高。第 3 章说明了为什么这两种说法只看曲线分不开：ACM 和 Kim–Wright 都对短期利率的长期水平做了假设，假设一换，“期限溢价上升”的一部分就会变成“预期上升”。</li>
     </ul>
@@ -575,6 +575,8 @@
       <li data-i18n-html="site.bl.4"><a href="../../../economics/money/what-makes-a-stablecoin-stable/">稳定币、数字人民币和“新钱”</a>：<a href="../../../economics/money/what-makes-a-stablecoin-stable/#ch10">该文第 10 章</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../../economics/money/why-banks-run/">银行为什么会挤兑</a>：<a href="../../../economics/money/why-banks-run/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../basics/what-a-stock-is-worth/">一只股票值多少钱</a>：<a href="../../basics/what-a-stock-is-worth/#ch5">该文第 5 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../../derivatives/a-fair-price-for-a-bet/#ch1">该文第 1 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：→ <a href="#ch5">本页第 5 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -586,11 +588,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>数据与出处。</strong>美国国债平价收益率（DGS3MO 至 DGS30）、10 年减 3 个月（T10Y3M）、10 年减 2 年（T10Y2Y）、Kim–Wright 期限溢价（THREEFYTP10）和 ICE 美银期权调整利差（BAMLH0A0HYM2、BAMLC0A0CM、BAMLC0A4CBBB、BAMLH0A1HYBB、BAMLH0A2HYB、BAMLH0A3HYC）来自美联储经济数据库 FRED，2026 年 11 月 25 日下载。ACM 零息收益率与期限溢价来自纽约联储（Adrian, Crump & Moench, “Pricing the Term Structure with Linear Regressions”, <em>Journal of Financial Economics</em>, 2013），同日下载。违约率来自 S&P Global Ratings, <em>Default, Transition, and Recovery: 2024 Annual Global Corporate Default And Rating Transition Study</em>（2025 年 3 月 27 日），表 1 与表 24。财政部再融资声明（2026 年 11 月 4 日）来自 home.treasury.gov。每一项的网址和核对范围见本页目录下的 BRIEF.md。</p><p><strong>模型。</strong>零息定价、远期利率与持有期回报是标准的无套利算术；预期假说与期限溢价的拆分见 Campbell 与 Shiller（1991）；久期与凸性是麦考利（1938）以来的教科书公式；因子形状最早见 Litterman 与 Scheinkman（1991，对国债回报的因子分析）；Nelson 与 Siegel（1987）、Diebold 与 Li（2006）；信用利差之谜见 Huang 与 Huang（2012）；违约相关性用 Vasicek 单因子模型。所有模型都缩小了规模，参数中凡是为看清机制而设的，在各章末尾说明。</p><p><strong>关于这一页。</strong>本文由 AI 写成，只解释机制，不构成投资建议，也不预测利率或违约。</p></div></footer>
 
-<script src="data.js?v=20261202b"></script>
-<script src="models.js?v=20261202b"></script>
-<script src="copy.zh.js?v=20261202b"></script>
-<script src="copy.en.js?v=20261202b" onerror="void 0"></script>
-<script src="app.js?v=20261202b"></script>
+<script src="data.js?v=20261202r3"></script>
+<script src="models.js?v=20261202r3"></script>
+<script src="copy.zh.js?v=20261202r3"></script>
+<script src="copy.en.js?v=20261202r3" onerror="void 0"></script>
+<script src="app.js?v=20261202r3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

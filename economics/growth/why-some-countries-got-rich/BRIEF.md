@@ -145,3 +145,40 @@ by key and spot reads; structural checks. Not checked: PWT period rows (generato
   ch8 p4) and "Why a Few Firms Take the Whole Market" (economics/markets/why-a-few-firms-win #ch8, ch7 p2; its directory does exist).
   Convert both to [[...]] at registration.
 - **Open:** registration; Humlum 3% vs 2.8%; Aghion–Bunel and Goldman figures not re-opened; canvas overlap sweep not run.
+
+## Round 3 fact-check (2026-12-02)
+Verified-By: Claude Code (claude-opus-5-5), round-3 fact-check fork. Scope: the secondary / not-opened rows of the facts table, plus §4.E must-links.
+
+**Must-links.** Both former draft mentions were already `[[...]]` refs (can-a-country-go-bankrupt#ch6, why-a-few-firms-win#ch8). The one
+§4.E must-link still missing was `retirement-age-levers` (can-a-country-go-bankrupt #ch7); ch8 now links #ch6 (pay-as-you-go, dependency
+ratio) and #ch7 (retirement-age lever) separately, zh + en. Every other §4.E must-link was already present: how-an-economy-is-measured
+#ch1/#ch5/#ch8, scarcity-moves #c7/#c10/#c11/#c13, compound-interest, exp-log, ode-phase-portraits, die-yield-cost,
+regression-correlation, survivorship-bias.
+
+**Verified against primary pages (WebFetch):**
+- NBS 2025 communiqué: 1,401,879 亿元, +5.0%, quarters 5.4/5.2/4.8/4.5, per capita 99,665 元, population −339 万. https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html (US$13,953 is from Xinhua, not the communiqué page.)
+- NBS 2026-10-19: Q3 +4.5%, first three quarters +4.6%. https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965618.html
+- WDR 2024 press release (2024-08-01): 34 escaped since 1990, more than a third via EU/oil, 108 middle-income at end-2023, 3i. https://www.worldbank.org/en/news/press-release/2024/07/22/middle-income-trap-hinders-progress-in-108-developing-countries ; "since 1970 … never risen above 10 percent of the US level": https://www.worldbank.org/en/publication/wdr2024/brief/world-development-report-2024-main-messages
+- BNEF 2025-12-09: $108/kWh (−8%), stationary $70, China $84. https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/
+- METR 2025-07-10: 16 devs, 19% slower, expected 24%, believed 20%. https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ (the page now points to a Feb 2026 update; not added).
+- Bick, Blandin & Deming (2025-02-27): 5.4% / 1.4% / 1.1%. https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity
+- FRED blog Aug 2026: 1.6% → 2.2% (about Q3 2024 → Q2 2026). https://fred.stlouisfed.org/blog/2026/08/does-generative-ai-save-time-at-work/
+- Brynjolfsson, Rock & Syverson, AEJ:Macro 13(1) abstract: TFP 15.9% higher by end-2017. https://econpapers.repec.org/RePEc:aea:aejmac:v:13:y:2021:i:1:p:333-72
+- Humlum & Vestergaard NBER w33777 abstract: precise nulls on earnings and recorded hours, effects >2% ruled out two years on, Denmark. https://www.nber.org/papers/w33777
+
+**Search summaries only (consistent, not opened):** Humlum 3% time savings and 25,000 workers / 2023–24 (early BFI WP version; the
+NBER abstract has no %); Aghion & Bunel 0.07–1.24 / median 0.68 / 0.8–1.3 (FRBSF PDF fetched but not text-extractable); Goldman
+Sachs +1.5 pp US labour productivity / +7% global GDP (GS pages 403; Bloomberg/Reuters coverage); Noy & Zhang 40% / 18% (MIT News,
+Science 403); Nobel 2025 split and citations (nobelprize.org summary via search).
+
+**Changed (zh + en):** (1) ch10 Humlum: the 3% is attributed to the early working-paper version, and the null is stated as the NBER
+abstract has it (precise zero, >2% ruled out). (2) #c1: "an MIT summary says 0.71%" replaced. 0.71% is the April 2024 draft of Acemoglu's
+paper and later versions give 0.66% (search: shapingwork.mit.edu April-2024 PDF, The Register). (3) ch8 pension link split into #ch6 + #ch7.
+No numbers or models changed.
+
+**Still unverified:** Goldman Sachs figures (primary blocked), Aghion–Bunel PDF text, Noy–Zhang journal abstract, IMF Article IV 38.8%,
+Humlum 3% in the paper text, classic citations from memory (AJR 2001, Albouy 2012, Gallup–Sachs–Mellinger 1999, Glaeser et al. 2004,
+Wright 1936, Hulten 1978, Jones 1995, MRW 1992).
+
+**Checks:** build "412 keys/lang, 12 chapters, 22 refs, 3 backlinking pages, 5 related, 126 bound numbers"; `--check` "OK … outputs
+match the sources"; tests/models.cjs "328/328 checks passed".

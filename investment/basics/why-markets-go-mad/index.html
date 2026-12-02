@@ -237,7 +237,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch3.p4">默认情况下，如果撑到收敛，基金赚本钱的 50%；可它有一半的机会先出局。两种结果平均下来，这笔“稳赚”的交易其实并不赚钱，原因很简单：在这个模型里，差距在收敛之前没有任何往回走的倾向。把“收敛的力量”调到每年 0.5（比如一笔并购预计会在两年左右完成），出局概率降到 32.4%，两倍杠杆时只有 7.1%。<strong>套利者赚的，其实是“某个事件会强迫价格收敛”的那部分把握；没有这样的事件，单靠“价格总会回到价值”是不够的。</strong></p>
-    <p data-i18n-html="ch3.p5">真实的例子不少，证据最硬的是“同一样东西两个价格”。2000 年 3 月 2 日，3Com 把子公司 Palm 的一小部分股票上市，并宣布会把手里其余的 Palm 股票分给自己的股东。按当天收盘价，3Com 持有的 Palm 股票值约 500 亿美元，3Com 自己的市值却只有约 280 亿美元：等于市场说 3Com 其余的业务值负 220 亿美元（Lamont 与 Thaler，2003；这几个数字取自二手引用，对这个例子的反驳见第 11 章）。套利没有把差距马上抹平；按他们的分析，原因正是做空 Palm 很难、很贵。另一个例子是 1998 年的长期资本管理公司（LTCM）：它押的多是“差距会收敛”，结果差距在俄罗斯违约后集体扩大，基金几乎亏光；9 月 23 日，纽约联储召集 14 家机构共出资 36.25 亿美元接手了它 90% 的股份，美联储自己没有出钱。</p>
+    <p data-i18n-html="ch3.p5">真实的例子不少，证据最硬的是“同一样东西两个价格”。2000 年 3 月 2 日，3Com 把子公司 Palm 的一小部分股票上市，并宣布会把手里其余的 Palm 股票分给自己的股东。每股 3Com 预计能换到约 1.5 股 Palm（准确的比例是 1.525）。当天 Palm 收于 95.06 美元，按这个比例，一股 3Com 至少应值约 145 美元，它却从前一天的 104.13 美元跌到了 81.81 美元：等于市场说 3Com 除 Palm 以外的业务每股值负 63 美元，合计约负 220 亿美元（Lamont 与 Thaler，2003；对这个例子的反驳见第 11 章）。这个错价在报纸上被广泛报道，却持续了几个月；按他们的分析，原因正是做空 Palm 很难、很贵。另一个例子是 1998 年的长期资本管理公司（LTCM）：它押的多是“差距会收敛”，结果差距在俄罗斯违约后集体扩大，基金几乎亏光；9 月 23 日，纽约联储召集 14 家机构共出资 36.25 亿美元接手了它 90% 的股份，美联储自己没有出钱。</p>
     <p class="take" data-i18n-html="ch3.limit">模型的边界：差距是一个没有方向的随机游走，赎回是机械的比例，基金不会中途减仓。真实的基金会在亏损时减仓（这又把价格推得更远，见<a href="../../../economics/money/how-a-crisis-spreads/#ch3">《一家出事，为什么全市场一起缺钱》第 3 章</a>的甩卖螺旋），也会提前少加杠杆。下多少杠杆才合适，是另一个问题，见<a href="../../portfolio/how-much-risk-is-worth-taking/#ch9">《多少风险值得冒》第 9 章的凯利公式</a>。</p>
   </div>
 </section>
@@ -290,7 +290,7 @@
     <p class="say" id="csSay" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch5.p4">模型最让人不安的地方在最后一个读数。准确率 60% 时，每条街走错的概率是 30.8%；可如果把这 20 个人各自的私人信号拿出来投票，多数票对的概率是 81.4%。信息明明都在，只是被“跟着走”的理性选择浪费掉了。瀑布同时也很脆弱：它建立在前两三个人的信息上，一条公开的新消息（一份财报、一次降级）就能让整串人一起掉头。这为“没什么新消息，价格却突然大跌”提供了一种解释。</p>
+    <p data-i18n-html="ch5.p4">模型最让人不安的地方在最后一个读数。准确率 60% 时，每条街走错的概率是 30.8%；可如果把这 20 个人各自的私人信号拿出来投票，多数票对的概率是 81.4%。信息明明都在，只是被“跟着走”的理性选择浪费掉了。瀑布开始以后，没有人再去试另一家，这和<a href="../../../probability/stochastic/bandit-arms/#step1">《多臂老虎机》第 1 步</a>里只“利用”、不“探索”的贪心策略一样：开头运气不好，就可能一直锁在较差的那家。瀑布同时也很脆弱：它建立在前两三个人的信息上，一条公开的新消息（一份财报、一次降级）就能让整串人一起掉头。这为“没什么新消息，价格却突然大跌”提供了一种解释。</p>
     <p class="take" data-i18n-html="ch5.limit">在实验室里，Anderson 和 Holt（1997）让被试按这个规则一个接一个地猜，瀑布在大多数可能出现的场合都出现了，其中也有错误的瀑布。金融市场里的羊群更复杂：价格本身会随买卖变化，后来的人看到的不只是“别人买了”，还有“价格已经涨了”，这会削弱瀑布。基金经理还有自己的理由去跟随同行：和大家一起错，比独自一人错更容易保住工作。产品和平台的普及里也有类似的“早期几个人定下方向”，见<a href="../../../economics/markets/why-a-few-firms-win/#ch5">《为什么总是少数几家公司拿走整个市场》第 5 章的网络效应</a>。</p>
   </div>
 </section>
@@ -367,7 +367,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch8.p4">默认的 70% 动量交易者，价格在第 7 期涨到 3.37 元，而那时的价值只有 2.16 元；平均偏离（每期价格与价值之差的绝对值的平均，除以价值的平均，叫 RAD）是 42%。第二场降到 18%，第三场降到 14%。</p>
-    <p data-i18n-html="ch8.p5">实验的价值在于它排除了一个借口：这里价值写在说明书上，人人拿到的信息都一样，可泡沫照样出现。经济学家后来的解释集中在两点：一是人们不确定<strong>别人</strong>是否理性（就算我知道价值是多少，我也可以指望卖给一个不知道的人，这是第 2 章的转售期权）；二是实验里现金相对资产越多，泡沫越大（Caginalp、Porter 与 Smith，2001）。Dufwenberg、Lindqvist 和 Moore（2005）发现，只要市场里有一部分有经验的交易者，泡沫就明显变小。</p>
+    <p data-i18n-html="ch8.p5">实验的价值在于它排除了一个借口：这里价值写在说明书上，人人拿到的信息都一样，可泡沫照样出现。经济学家后来的解释集中在两点：一是人们不确定<strong>别人</strong>是否理性（就算我知道价值是多少，我也可以指望卖给一个不知道的人，这是第 2 章的转售期权）；二是实验里现金相对资产越多，价格就越高，泡沫越大（Caginalp、Porter 与 Smith，1998、2001）。Dufwenberg、Lindqvist 和 Moore（2005）发现，只要市场里有一部分有经验的交易者，泡沫就明显变小。</p>
     <p class="take" data-i18n-html="ch8.limit">模型的边界：两种交易者的比例是固定的，没有人在场内学习；真实的实验里，有经验的被试改变的是对别人行为的预期，而不只是自己的类型。</p>
   </div>
 </section>
@@ -404,10 +404,10 @@
       <li data-i18n-html="ch10.e2"><span class="tag m">证据中等</span> <strong>日本，1989 年。</strong> 日经 225 指数 1989 年 12 月 29 日收于 38,915.87 点，这个纪录直到 2024 年 2 月 22 日才被打破（当天收于 39,098.68 点），用了三十四年。价格数据完整；争论在于当时的价格里有多少是对低利率和经济前景的合理反应，有多少是泡沫，这一点至今没有一致的答案。</li>
       <li data-i18n-html="ch10.e3"><span class="tag m">证据中等</span> <strong>互联网，2000 年。</strong> 价格数据完整（纳斯达克从 2000 年 3 月的高点跌了将近八成，见<a href="../what-a-stock-is-worth/#ch10">《一只股票值多少钱》第 10 章</a>），可是“当时的价格是否有理”至今仍有争论：一部分公司后来确实长成了巨头。</li>
       <li data-i18n-html="ch10.e4"><span class="tag m">证据中等</span> <strong>南海公司，1720 年。</strong> 南海公司的股价 1720 年年初约 128 英镑，夏天约 1,000 英镑，到年底又跌回 200 英镑以下（不同来源的数字有出入，7 月前后有一段时间过户登记关闭，价格不太可靠）。Frehen、Goetzmann 和 Rouwenhorst（2013）用当时的股价数据发现，这一年的上涨集中在和新事物（大西洋贸易、保险）有关的公司上，不只是一场凭空的狂热。牛顿的故事也经得起查：Odlyzko（2019）拿出大量新证据，认为流传的“早早获利了结、后来又被卷回去、亏了一大笔”的说法几乎可以肯定是对的，甚至还低估了他的失算。</li>
-      <li data-i18n-html="ch10.e5"><span class="tag l">证据弱</span> <strong>荷兰郁金香，1637 年。</strong> 通俗故事（来自麦凯 1841 年的书）说，一个球茎能换一栋房子，崩盘让荷兰经济陷入萧条。经济史学家的研究很不一样：加伯（1989）认为稀有品种的高价和后来的下跌，大部分可以用这类新品种的正常价格规律解释；历史学家戈德加（2007）翻查档案，没有找到因此破产的人，认为它更多是一场社会和文化上的风波。价格确实在 1637 年 2 月急跌，但“全国陷入疯狂、经济崩溃”的说法，<strong>远远超出了证据</strong>。</li>
+      <li data-i18n-html="ch10.e5"><span class="tag l">证据弱</span> <strong>荷兰郁金香，1637 年。</strong> 通俗故事（来自麦凯 1841 年的书）说，一个球茎能换一栋房子，崩盘让荷兰经济陷入萧条。经济史学家的研究很不一样：加伯（1989）认为稀有品种的高价和后来的下跌，大部分可以用这类新品种的正常价格规律解释，只有最后一个月普通球茎的暴涨暴跌仍可能算泡沫；历史学家戈德加（2007）翻查档案，几乎找不到因此破产的人，认为它更多是一场社会和文化上的风波。价格确实在 1637 年 2 月急跌，但“全国陷入疯狂、经济崩溃”的说法，<strong>远远超出了证据</strong>。</li>
     </ul>
     <p data-i18n-html="ch10.p2">有没有办法在泡沫还没破的时候看出来？Greenwood、Shleifer 和 You（2019）用美国几十年的行业数据给了一个统计上的回答：一个行业两年里比大盘多涨 50% 以上，之后两年里出现 40% 以上下跌的概率约为 20%；多涨 100% 以上，这个概率升到 53%；多涨 150% 以上（美国只有 15 次），升到 80%。波动加剧、新股发行增多、新公司比老公司涨得更猛、上涨加速，都会让崩盘的概率更高。</p>
-    <p class="take" data-i18n-html="ch10.limit">这不等于能“认出泡沫”：多涨 100% 的行业里，仍有将近一半在之后两年没有崩。只记住崩了的那些，是<a href="../../../probability/everyday/numbers-lie/#c3">幸存者偏差</a>的一种；忘了大涨的行业本来就少，是<a href="../../../probability/everyday/numbers-lie/#c6">忽略基础比率</a>；大涨之后的回落，也有一部分只是<a href="../../../probability/everyday/numbers-lie/#c1">向均值回归</a>。这个研究给的是概率，不是判决。</p>
+    <p class="take" data-i18n-html="ch10.limit">这不等于能“认出泡沫”：多涨 100% 的行业里，仍有将近一半在之后两年没有崩。只记住崩了的那些，是<a href="../../../probability/everyday/numbers-lie/#c3">幸存者偏差</a>的一种；忘了大涨的行业本来就少，是<a href="../../../probability/everyday/numbers-lie/#c6">忽略基础比率</a>；大涨之后的回落，也有一部分只是<a href="../../../probability/everyday/numbers-lie/#c1">向均值回归</a>。把“多涨多少”当作喊泡沫的门槛，就是在选一条判据：门槛放低，漏掉的崩盘少，虚报的多；放高则反过来。门槛放在哪，取决于两种错误各有多贵（见<a href="../../../psychology/cognition/signal-detection/#step5">《信号检测论》第 5 步</a>）。这个研究给的是概率，不是判决。</p>
   </div>
 </section>
 <section class="ch" id="ch11">
@@ -429,9 +429,9 @@
     </ul>
     <h3 class="sub3" data-i18n="ch11.h.claim">研究与各方说法</h3>
     <ul>
-      <li data-i18n-html="ch11.c1"><span class="tag l">争论</span> <strong>损失厌恶到底有多大。</strong> Walasek、Mullett 与 Stewart（2024，《经济心理学杂志》）只看有风险的选择，用随机效应元分析得到 1.31（95% 区间 1.10 到 1.53）；Yechiam 与 Zeif（2025，同一刊物）做了一次“再元分析”，认为在得失对称、不按顺序呈现的设计里，损失厌恶系数约 1.07，和 1 没有显著差别，而在亏损金额小于收益的设计里，强的损失厌恶能够复现；Gal 与 Rucker（2018）更早就认为，现有证据不支持“损失普遍比收益更有分量”。另一方认为，这些差别大多来自实验设计和测量方式，而不是说明损失厌恶不存在。前两篇的数字核对过摘要，Gal 与 Rucker 只读到了二手的介绍，三篇都没有读全文。</li>
+      <li data-i18n-html="ch11.c1"><span class="tag l">争论</span> <strong>损失厌恶到底有多大。</strong> Walasek、Mullett 与 Stewart（2024，《经济心理学杂志》）只看有风险的选择，用随机效应元分析得到 1.31（95% 区间 1.10 到 1.53）；Yechiam 与 Zeif（2025，同一刊物）做了一次“再元分析”，认为在得失对称、不按顺序呈现的设计里，损失厌恶系数约 1.07，和 1 没有显著差别，而在亏损金额小于收益的设计里，强的损失厌恶能够复现；Gal 与 Rucker（2018）更早就认为，现有证据不支持“损失普遍比收益更有分量”。另一方认为，这些差别大多来自实验设计和测量方式，而不是说明损失厌恶不存在。三篇都核对过摘要，都没有读全文。</li>
       <li data-i18n-html="ch11.c2"><span class="tag l">研究</span> <strong>人工智能交易者会不会吹泡沫。</strong> Henning、Ojha、Spoon、Han 与 Camerer 的工作论文（arXiv，2025 年 2 月首发，10 月修订）把大语言模型放进 SSW 式的实验市场，发现它们大体按基本面定价，只有“轻微的”泡沫倾向，并据此提醒不要用模型代替人类被试。Ouyang 与 Sui 的工作论文（arXiv，2026 年 4 月 20 日）则报告，人工智能交易者表现出处置效应和外推式预期，改变提示词能放大或抑制泡沫。两篇都是未经同行评审的工作论文，结论相互不一致，这里只读了摘要。</li>
-      <li data-i18n-html="ch11.c3"><span class="tag l">争论</span> <strong>3Com 与 Palm 是不是真的“负价值”。</strong> Lamont 与 Thaler（2003）把它作为价格出错的经典证据；Cherkes、Jones 与 Spatt（《Critical Finance Review》15(3)，2026）认为，借券费和“分拆会不会如期完成”的不确定性是理解两只股票相对价格的关键；用期权算出的 Palm 分拆后远期价格来估 3Com，这些“谜题”大多可以有理性的解释，而且 2000 年 5 月 8 日不确定性消除后，两者的价格关系明显变了。第 3 章的 280 亿、500 亿和负 220 亿美元来自引用 Lamont 与 Thaler 的二手材料，没有读到原文核对；Cherkes 等人的论点核对过摘要。</li>
+      <li data-i18n-html="ch11.c3"><span class="tag l">争论</span> <strong>3Com 与 Palm 是不是真的“负价值”。</strong> Lamont 与 Thaler（2003）把它作为价格出错的经典证据；Cherkes、Jones 与 Spatt（《Critical Finance Review》15(3)，2026）认为，借券费和“分拆会不会如期完成”的不确定性是理解两只股票相对价格的关键；用期权算出的 Palm 分拆后远期价格来估 3Com，这些“谜题”大多可以有理性的解释，而且 2000 年 5 月 8 日不确定性消除后，两者的价格关系明显变了。第 3 章的股价、1.525 的比例、每股负 63 美元和合计负 220 亿美元，核对过 Lamont 与 Thaler 的工作论文原文（NBER w8302）；Cherkes 等人的论点核对过摘要。</li>
     </ul>
     <p class="take" data-i18n-html="ch11.limit">本章的数字都是 2026 年 12 月 2 日能查到的最近一期，出处列在页尾；“已演示”只是把读数放进本文的玩具模型，不是预测，也不对任何资产做判断。</p>
   </div>
@@ -456,28 +456,28 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../what-a-stock-is-worth/">一只股票值多少钱</a>：<a href="../what-a-stock-is-worth/#ch10">该文第 10 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch6">该文第 6 章</a> → <a href="#ch3">本页第 3 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../society/civics/same-votes-different-winner/">同一批选票，不同的赢家 · 投票规则与公平</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../society/civics/same-votes-different-winner/">同一批选票，不同的赢家 · 投票规则与公平</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
     </ul>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>理论：Blanchard 与 Watson，NBER 工作论文 945（1982）；Harrison 与 Kreps（1978），Quarterly Journal of Economics 92(2)；Scheinkman 与 Xiong（2003），Journal of Political Economy 111(6)；Shleifer 与 Vishny（1997），Journal of Finance 52(1)；Bikhchandani、Hirshleifer 与 Welch（1992），Journal of Political Economy 100(5)；Kahneman 与 Tversky（1979），Econometrica 47(2)；Tversky 与 Kahneman（1992），Journal of Risk and Uncertainty 5(4)；Barberis 与 Xiong（2009），Journal of Finance 64(2)；Stein（1996），Journal of Business 69(4)。实验：Smith、Suchanek 与 Williams（1988），Econometrica 56(5)；Anderson 与 Holt（1997），American Economic Review 87(5)；Dufwenberg、Lindqvist 与 Moore（2005），American Economic Review 95(5)；Caginalp、Porter 与 Smith（2001），Journal of Psychology and Financial Markets 2(2)。账户数据：Odean（1998），Journal of Finance 53(5)；Barber 与 Odean（2000），Journal of Finance 55(2)。事件与历史：Lamont 与 Thaler（2003），Journal of Political Economy 111(2)；美联储历史网站《Near Failure of Long-Term Capital Management》；保时捷 2008 年 10 月 26 日公告（经路透、彭博等报道）；美国证券交易委员会《Staff Report on Equity and Options Market Structure Conditions in Early 2021》（2021 年 10 月 14 日）；Garber（1989），Journal of Political Economy 97(3)；Goldgar，《Tulipmania》（芝加哥大学出版社，2007）；Frehen、Goetzmann 与 Rouwenhorst（2013），Journal of Financial Economics 108(3)；Odlyzko（2019），Notes and Records 73(1)；日经指数收盘数据（美联社、彭博报道）；Greenwood、Shleifer 与 You（2019），Journal of Financial Economics 131(1)。前沿：Brown、Imai、Vieider 与 Camerer（2024 年 6 月），Journal of Economic Literature 62(2)；Walasek、Mullett 与 Stewart（2024），Journal of Economic Psychology 103；Yechiam 与 Zeif（2025），Journal of Economic Psychology 107；Gal 与 Rucker（2018），Journal of Consumer Psychology 28(3)；Henning 等，arXiv:2502.15800（2025）；Ouyang 与 Sui，arXiv:2604.18373（2026 年 4 月 20 日）；Cherkes、Jones 与 Spatt，Critical Finance Review 15(3)（2026）。逐条出处和没有核实的地方见 BRIEF.md。</p><p><strong>模型。</strong>第 1 章是布兰查德–沃森理性泡沫（与<a href="../what-a-stock-is-worth/#ch10">《一只股票值多少钱》第 10 章</a>的设定相同）；第 2 章是哈里森–克雷普斯的两状态例子（折现因子 0.75，与 QuantEcon 讲义的参数相同）；第 3 章是没有漂移的布朗运动在两条边界之间的首达概率，加上按比例的赎回和一个可选的收敛事件；第 4 章是线性的逼空反馈回路；第 5 章是信息瀑布，信息相抵时按自己的信号选；第 6、7 章用特沃斯基–卡尼曼 1992 年的参数；第 8 章是一个基本面交易者加动量交易者的简化模型，不是 SSW 论文的模型；第 9 章是按市价增发的算术。全部在 models.js 里，页面上的每个数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写，不构成投资建议。</p></div></footer>
+<footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>理论：Blanchard 与 Watson，NBER 工作论文 945（1982）；Harrison 与 Kreps（1978），Quarterly Journal of Economics 92(2)；Scheinkman 与 Xiong（2003），Journal of Political Economy 111(6)；Shleifer 与 Vishny（1997），Journal of Finance 52(1)；Bikhchandani、Hirshleifer 与 Welch（1992），Journal of Political Economy 100(5)；Kahneman 与 Tversky（1979），Econometrica 47(2)；Tversky 与 Kahneman（1992），Journal of Risk and Uncertainty 5(4)；Barberis 与 Xiong（2009），Journal of Finance 64(2)；Stein（1996），Journal of Business 69(4)。实验：Smith、Suchanek 与 Williams（1988），Econometrica 56(5)；Anderson 与 Holt（1997），American Economic Review 87(5)；Dufwenberg、Lindqvist 与 Moore（2005），American Economic Review 95(5)；Caginalp、Porter 与 Smith（1998），PNAS 95(2)；（2001），Journal of Psychology and Financial Markets 2(2)。账户数据：Odean（1998），Journal of Finance 53(5)；Barber 与 Odean（2000），Journal of Finance 55(2)。事件与历史：Lamont 与 Thaler（2003），Journal of Political Economy 111(2)；美联储历史网站《Near Failure of Long-Term Capital Management》；保时捷 2008 年 10 月 26 日公告（经路透、彭博等报道）；美国证券交易委员会《Staff Report on Equity and Options Market Structure Conditions in Early 2021》（2021 年 10 月 14 日）；Garber（1989），Journal of Political Economy 97(3)；Goldgar，《Tulipmania》（芝加哥大学出版社，2007）；Frehen、Goetzmann 与 Rouwenhorst（2013），Journal of Financial Economics 108(3)；Odlyzko（2019），Notes and Records 73(1)；日经指数收盘数据（美联社、彭博报道）；Greenwood、Shleifer 与 You（2019），Journal of Financial Economics 131(1)。前沿：Brown、Imai、Vieider 与 Camerer（2024 年 6 月），Journal of Economic Literature 62(2)；Walasek、Mullett 与 Stewart（2024），Journal of Economic Psychology 103；Yechiam 与 Zeif（2025），Journal of Economic Psychology 107；Gal 与 Rucker（2018），Journal of Consumer Psychology 28(3)；Henning 等，arXiv:2502.15800（2025）；Ouyang 与 Sui，arXiv:2604.18373（2026 年 4 月 20 日）；Cherkes、Jones 与 Spatt，Critical Finance Review 15(3)（2026）。逐条出处和没有核实的地方见 BRIEF.md。</p><p><strong>模型。</strong>第 1 章是布兰查德–沃森理性泡沫（与<a href="../what-a-stock-is-worth/#ch10">《一只股票值多少钱》第 10 章</a>的设定相同）；第 2 章是哈里森–克雷普斯的两状态例子（折现因子 0.75，与 QuantEcon 讲义的参数相同）；第 3 章是没有漂移的布朗运动在两条边界之间的首达概率，加上按比例的赎回和一个可选的收敛事件；第 4 章是线性的逼空反馈回路；第 5 章是信息瀑布，信息相抵时按自己的信号选；第 6、7 章用特沃斯基–卡尼曼 1992 年的参数；第 8 章是一个基本面交易者加动量交易者的简化模型，不是 SSW 论文的模型；第 9 章是按市价增发的算术。全部在 models.js 里，页面上的每个数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写，不构成投资建议。</p></div></footer>
 
-<script src="models.js?v=20261202b"></script>
-<script src="copy.zh.js?v=20261202b"></script>
-<script src="copy.en.js?v=20261202b" onerror="void 0"></script>
-<script src="app.js?v=20261202b"></script>
+<script src="models.js?v=20261202r3"></script>
+<script src="copy.zh.js?v=20261202r3"></script>
+<script src="copy.en.js?v=20261202r3" onerror="void 0"></script>
+<script src="app.js?v=20261202r3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -93,6 +93,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch8.p2",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.p6",
    "to": "numbers-lie",
    "anchor": null
@@ -210,8 +215,21 @@
    ]
   },
   {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-much-risk-is-worth-taking",
    "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    },
     {
      "from": null,
      "to": null
@@ -223,6 +241,19 @@
     {
      "from": "ch5",
      "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-the-yield-curve-says",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
     }
    ]
   },

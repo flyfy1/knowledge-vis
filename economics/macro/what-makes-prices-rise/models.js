@@ -192,7 +192,7 @@
   const FACTS = {
     china2610: { cpi: 0.7, core: 0.8, ppi: 5.7, mining: 27.9, raw: 11.6, processing: 3.5, consumer: -0.1, ppiYtd: 2.7, cpiYtd: 0.9 },   // NBS, 2026-11-09/11
     china: { cpi23: 0.2, cpi24: 0.2, cpi25: 0.0, ppi23: -3.0, ppi24: -2.2, ppi25: -2.6, negMonths: 41, turn: 0.5 },                      // NBS annual releases; PPI y/y < 0 Oct 2022–Feb 2026
-    us2610: { cpi: 4.08, core: 2.87 },                        // BLS via FRED, as on how-an-economy-is-measured
+    us2609: { cpi: 3.7, core: 2.6 },                          // BLS CPI release for Sep 2026 (FRED CPIAUCSL/CPILFESL: 3.72 / 2.57). Oct 2026 12-month change not published (no Oct 2025 index after the shutdown)
     us2206: { cpi: 9.1 },
     brentPeak: 126,                                            // intraday 2026-04-30
     shapiro: { gap: 4.8, coreGap: 3.3 },

@@ -49,6 +49,6 @@ module.exports = M => {
     'c.mining': f(F.china2610.mining, 1), 'c.raw': f(F.china2610.raw, 1), 'c.proc': f(F.china2610.processing, 1), 'c.cons': f(F.china2610.consumer, 1),
     'c.cpi': f(F.china2610.cpi, 1), 'c.core': f(F.china2610.core, 1),
     'ch10.gap': f(F.shapiro.gap, 1), 'ch10.coreGap': f(F.shapiro.coreGap, 1), 'ch10.fedGoods': f(F.fedTariff.coreGoods, 1), 'ch10.fedCore': f(F.fedTariff.corePce, 1),
-    'ch10.us': f(F.us2610.cpi, 2), 'ch10.usCore': f(F.us2610.core, 2), 'ch10.e10': f(F.exp10Nov26, 2)
+    'ch10.us': f(F.us2609.cpi, 1), 'ch10.usCore': f(F.us2609.core, 1), 'ch10.e10': f(F.exp10Nov26, 2)
   };
 };

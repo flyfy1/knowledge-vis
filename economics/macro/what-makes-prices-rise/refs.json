@@ -145,6 +145,14 @@
     {
      "from": "ch5",
      "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch6",
+     "to": "ch7"
     }
    ]
   },
@@ -156,13 +164,43 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    },
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-the-yield-curve-says",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [
   "where-money-comes-from",
   "why-one-rate-moves-everything",
   "how-an-economy-is-measured",
-  "what-the-yield-curve-says",
   "where-a-mortgage-payment-goes",
   "who-pays-a-tariff"
  ],

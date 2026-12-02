@@ -58,6 +58,11 @@
    "anchor": "c8"
   },
   {
+   "from": "ch4.p4",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p6",
    "to": "risk-return",
    "anchor": null
@@ -86,6 +91,11 @@
    "from": "ch6.p1",
    "to": "risk-pooling",
    "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-markets-go-mad",
+   "anchor": "ch3"
   },
   {
    "from": "ch6.p2",
@@ -120,6 +130,10 @@
     {
      "from": "ch8",
      "to": "ch2"
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
     }
    ]
   },
@@ -176,6 +190,10 @@
     {
      "from": "ch7",
      "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
     }
    ]
   }

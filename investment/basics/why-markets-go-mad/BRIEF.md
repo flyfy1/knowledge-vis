@@ -233,3 +233,72 @@ only.
 - tests/browser.cjs (PORT 18945): `browser smoke OK`; en smoke: `en smoke OK`
 - tests/google-analytics.cjs: `GA privacy, host/frame guards, deduplication and publication coverage passed.`
 - page.json valid, no "status"; REGISTRY.json valid; no CJK in copy.en.js / content.en.md.
+
+## Round 3 fact-check (2026-12-02)
+- Verified-By: fc-equity (claude-opus-5-5). Scratch, extracted texts and downloaded PDFs are in .agent/graph-r3/factcheck-r3/fc-equity/.
+- Correction to the writer's notes: the Lamont–Thaler working paper is NBER w8302, not w8987.
+
+### Verified against primary sources (opened 2026-12-02)
+- **Lamont & Thaler**, NBER w8302 (https://www.nber.org/system/files/working_papers/w8302/w8302.pdf), full text, p. 5:
+  - 3Com closed at $104.13 the day before.
+  - Palm closed at $95.06. The ratio was 1.525, so 3Com "should have jumped to at least $145".
+  - 3Com instead fell to $81.81.
+  - The stub was −$63 a share, or "minus 22 billion dollars".
+  - The mispricing "persisted for months" despite WSJ and NYT coverage.
+  - The $50bn and $28bn figures are **not** in the paper. JPE 111(2) 227–268 is confirmed via Crossref.
+- **Odean 1998**, author's PDF (https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf):
+  - Table I, entire year: PGR 0.148, PLR 0.098 ✓.
+  - Winners sold "continue in subsequent months to outperform the losers they keep"; the following-year excess is 3.4% ✓.
+- **Caginalp, Porter & Smith**:
+  - 2001 abstract (OpenAlex, DOI 10.1207/s15327760jpfm0202_03): a large bubble arises with high liquidity (cash per share); median maximum deviation $7.30 vs $0.22 ✓.
+  - PNAS 1998 95(2) 756–761 abstract (Crossref): more cash gives higher mean prices ✓.
+- **Garber 1989**, JPE 97(3) 535–560 (JSTOR copy at ms.mcmaster.ca/~grasselli/Garber89.pdf), abstract: rare-bulb pricing is a "typical pattern"; "Only the last month…common bulb prices…remains as a potential bubble" ✓.
+- **Frehen, Goetzmann & Rouwenhorst**: NBER w15332 abstract. They find little support for widespread irrational enthusiasm, link the bubble to overseas commerce and insurance, and the paper is JFE 108(3) 585–607 (Crossref) ✓.
+- **Federal Reserve History LTCM essay** (https://www.federalreservehistory.org/essays/ltcm-near-failure): 23 Sep 1998, fourteen firms, $3.625bn, 90%, "did not put its own funds at risk" ✓.
+- **Porsche SE press release**, 26 Oct 2008 (porsche-se.com "porsche-heads-for-domination-agreement-1"): 42.6% + 31.5% cash-settled options = 74.1% ✓.
+- **Nikkei closes**: 38,915.87 (1989-12-29) and 39,098.68 (2024-02-22), via Bloomberg and wire reports in search results ✓. Not an exchange page.
+- **Crossref abstracts**:
+  - Dufwenberg–Lindqvist–Moore 2005, AER 95(5): a minority of experienced traders substantially abates bubbles ✓.
+  - Gal & Rucker 2018, JCP 28(3) ✓.
+  - Barberis & Xiong 2009, JF 64(2) 751–784: the annual model often fails to predict the effect; the realized-utility model does ✓.
+  - Stein 1996, J Business 69(4) 429 ✓.
+  - TK 1992, JRU 5(4) 297–323 ✓.
+
+### Partly verified
+- **TK 1992 medians**: α = β = 0.88, λ = 2.25 and the 25 graduate students are confirmed via secondary academic sources (EUR loss-aversion papers). γ 0.61 and δ 0.69 are confirmed only via a Manchester teaching text. The original paper could not be fetched (Fullerton copy 404, Springer paywall).
+- **Goldgar 2007**:
+  - History.com (D. Roos) summarises her as finding not "a single case of an individual who went bankrupt".
+  - Reviews in History (2008) says "very few bankruptcies".
+  - The prose is softened to 几乎找不到 / "almost no one".
+
+### Changed (zh and en)
+- **ch3 Palm**: now uses the paper's per-share figures, the ratio, −$63 a share and −$22bn. "Persisted for months" is restored (now sourced), and the "secondary citations" caveat is dropped.
+- **ch11 #c3**: the caveat now says the figures were checked against w8302.
+- **ch8**: Caginalp et al. is now cited as 1998 and 2001 ("higher prices, larger bubble"). The footer adds PNAS 95(2).
+- **ch10 #e5**:
+  - Adds Garber's own caveat about the last month of common bulbs.
+  - Goldgar is softened.
+- **ch11 #c1**: Gal & Rucker is now "checked against abstract".
+- **Models and tests**:
+  - models.js FACTS.palm is now {ratio 1.525, palm 95.06, com3 81.81, com3Prev 104.13, stubPerShare −63, stub −22}. It is used only by the tests.
+  - tests: pins for the new literals plus the arithmetic checks 1.525 × 95.06 ≈ 145 and 81.81 − 1.525 × 95.06 ≈ −63. Pins for the zh and en Palm prose (and the absence of $50bn/500 亿), the links, and the Garber/Goldgar/Caginalp wording.
+- page.json version 20261202r3.
+
+### Links added
+- ch5 take: one sentence with `[[bandit-arms#step1|…]]`. Once a cascade starts nobody explores, like the greedy strategy.
+- ch10 take: one sentence with `[[signal-detection#step5|…]]`. A run-up threshold for calling a bubble is a criterion choice between misses and false alarms.
+- Slugs are `bandit-arms` and `signal-detection`; `signal-detection-theory` is the concept id.
+- `memory-attention` (concept working-memory-attention) is **not linked**. No sentence supports it without adding a new, unsourced claim about attention-driven trading.
+- random-walks (#ch2, #ch6), what-a-stock-is-worth (#ch8 and others) and a-fair-price-for-a-bet were already linked.
+
+### Still unverified
+- TK 1992 γ/δ in the original.
+- South Sea prices (already hedged in the text).
+- SSW design details.
+- Anderson–Holt 1997 wording.
+- Henning/Ouyang are unchanged (already abstract-checked).
+
+### Checks
+- build: `built investment/basics/why-markets-go-mad: 323 keys/lang, 12 chapters, 30 refs, 2 backlinking pages, 7 related, 58 bound numbers`
+- `--check`: `OK investment/basics/why-markets-go-mad: outputs match the sources`
+- tests/models.cjs: `355/355 checks passed`

@@ -35,8 +35,9 @@ check('data.js shapes and US 2026 latest snapshot', () => {
   assert(D.okun.length > 250);
   assert(D.sahm.u.length > 750 && D.sahm.rec.length === D.sahm.u.length);
   assert(D.solow.length >= 60);
-  near(D.usLatest.cpiYY, 4.08, 0.01, 'CPI YoY 2026-10');
-  near(D.usLatest.coreCpiYY, 2.87, 0.01, 'Core CPI YoY 2026-10');
+  near(D.usLatest.cpiYY, 3.72, 0.01, 'CPI YoY 2026-09 (Oct 2026 12-month change not published)');
+  near(D.usLatest.coreCpiYY, 2.57, 0.01, 'Core CPI YoY 2026-09');
+  assert.strictEqual(D.usLatest.cpiDate, '2026-09');
   near(D.usLatest.pceYY, 3.65, 0.01, 'PCE YoY 2026-09');
   near(D.usLatest.corePceYoY || D.usLatest.corePceYY, 3.12, 0.01, 'Core PCE YoY 2026-09');
   near(D.usLatest.u3, 4.1, 0.05, 'UNRATE 2026-10');

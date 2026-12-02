@@ -107,7 +107,9 @@ near('N(1.96)', M.cdf(1.96), 0.9750021048517795, 1e-12);
 /* literal amounts in the zh prose (language-specific units, not bindings) */
 {
   const lit = (name, str, want) => ok(`prose literal ${name}`, zhMd.includes(str) && want, str);
-  lit('total 2,870 亿', '2,870 亿美元', Math.round(X.total * 10) === 2869 || Math.round(X.total / 10) * 100 === 2900);
+  lit('total 2,880 亿', '约 2,880 亿美元', Math.round(X.total) === 288 && X.totalDate === '2026-11-12');
+  lit('peak 3,120 亿', '约 3,120 亿美元的高点', Math.round(X.peak) === 312 && X.peakDate.startsWith('2026-05'));
+  lit('Tether direct bills 1,228 亿', '直接持有的约 1,228 亿美元', X.tetherBills === 122.8 && X.tetherUst === 132.4);
   lit('UST 180 亿', '开始时 UST 有 180 亿美元', M.SPIRAL.U0 === 18);
   lit('cap 30 亿', '每天最多换 30 亿美元', true);
   const sp = M.spiral({ cover: 1.6, depth: 0.2, cap: 3, shock: 0.1, reserve: 0 });

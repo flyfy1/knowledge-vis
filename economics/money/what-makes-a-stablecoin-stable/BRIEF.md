@@ -158,3 +158,38 @@ reviewer zh+en load on port 18937: 0 console errors, 0 unfilled templates (the o
 essay is being written. Not linked: why-a-few-firms-win (draft).
 **Unchecked:** DefiLlama 2026-11-12 supply and the May 2026 peak (secondary snapshots); e-CNY usage numbers; ECB cap simulation wording;
 BIS AER 2026 three-tests claim; World Bank 6.49%.
+
+## Round 3 fact-check (2026-12-02)
+Verified-By: fc-money (claude-opus-5-5).
+**Verified (opened 2026-12-02):**
+- DefiLlama API https://stablecoins.llama.fi/stablecoincharts/all (totalCirculatingUSD.peggedUSD): 2026-11-12 = $287.78bn (page had 286.9);
+  2026 max $312.26bn on 2026-05-17 (≈312.2 on 05-12); 2026-10-07 $304.4bn; 2026-12-02 $280.6bn. Per coin (?stablecoin=1 / =2) on 2026-11-12:
+  USDT $175.66bn ✓, USDC $69.90bn (page 69.88). The two "3,097 / 3,155 亿" peak reports were replaced by the DefiLlama series; the old
+  "此后半年在缩小" was wrong (the total was back above $300bn in Aug–Oct).
+- Tether press release 2026-10-30 (tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/):
+  total assets $191,451,091,374, liabilities $183,496,460,904, excess $7,954,630,470, Q3 profit $1.5bn, BDO, "direct and indirect holdings of
+  U.S. Treasury bills total $132.4 billion" ✓. The page had called 132.4 "国债" and 122.8 "短期国债"; per stablecoininsider's table summary
+  122.84 is the direct T-bill line (132.4 ≈ bills + overnight repo). Fixed wording. Gold 19.08 / BTC 8.37 still from that summary.
+- UST/LUNA: Glassnode Week On-chain 20/2022 (research.glassnode.com/the-week-onchain-week-20-2022): LUNA supply 343m → >6.53tn in a week, peg
+  broke 9 May ✓. Liu–Makarov–Schoar summary (corpgov.law.harvard.edu/2023/05/22/anatomy-of-a-run-the-terra-luna-crash/): Anchor 19.5% ✓, first
+  run signs 7 May 2022 ✓, LUNA $80 → ~0 ✓. Anchor share: ForkLog late Apr 2022 = 72%; GSR/VanEck/CoinDesk ≈75% (~$14bn of ~$18bn, 6 May)
+  (search results; PDFs unreadable) → text now "七成到四分之三". NBER WP 31160 added to the sources paragraph.
+- e-CNY: Xinhua 2026-01-13 (news.cn/fortune/20260113/f867b0a0fc02424b84916c998910aef2/c.html): "截至2025年11月末…累计处理交易34.8亿笔，
+  累计交易金额16.7万亿元…个人钱包2.3亿个". **The page's "end-2025 ¥19.5tn / 3.57bn tx" could not be found anywhere and was replaced.**
+  Jiangsu: Jiemian via eastmoney 2026-11-02 citing Xinhua: H1 2026 8,132万 stock, 1,231万 MAU, ~15% ✓ (date and source now in the text).
+- ECB closing report on the preparation phase (ecb.europa.eu/euro/digital_euro/progress/html/ecb.deprp202510.en.html, Oct 2025): €500–€3,000,
+  2,025 banks (fn 46), business-as-usual and flight-to-safety, "no significant impact on financial stability", technical response only, not
+  the ECB's position; first issuance "during 2029" if the Regulation passes in 2026 ✓. Wording made precise.
+- HK: Davis Polk client update (fully backed, par redemption, no interest; HKMA guideline) and HKMA guideline citing Schedule 2 §5(5)
+  (search excerpt). No source found that literally says algorithmic stablecoins are banned (one Davis Polk snippet only); table cell now
+  says "1 比 1 十足储备…没有储备的算法币拿不到牌照" (follows from the full-backing rule).
+- World Bank RPW Q1 2025 6.49% (report issue 53, search excerpt) ✓.
+**Links added:** [[why-a-few-firms-win#ch5]] and [[why-a-few-firms-win#ch7]] in the ch7 take (network effects; interest-sharing as a
+two-sided-platform subsidy), zh and en. Existing [[what-sets-an-exchange-rate#ch8]] (currency board) and #ch11 confirmed; the FX page links
+back to #ch4. why-banks-run links are already [[...]].
+**Model/tests:** FRONTIER total 286.9 → 287.8, usdc 69.88 → 69.90, peakA/peakB → peak 312.3 (2026-05-17). Bindings: USDT share 61.2% → 61.0%.
+tests/models.cjs: total literal pinned to 2,880 亿 and the date; new pins for the 3,120 亿 peak and the Tether 1,228 / 1,324 split (117/117).
+page.json version 20261202r3.
+**Still unverified:** Tether gold/BTC breakdown (media summary of BDO table); BIS AER 2026 three-tests and ">99% USD" (2025 AER is the
+classic source); HK interest rule's instrument; FRBSF EL 2026-26, Standard Chartered, Circle Q3 figures (search summaries, unchanged);
+USDC/SVB $3.3bn and 0.87 (not reopened).

@@ -214,7 +214,7 @@ say.drift: {T} 后：对数漂移 {drift} 已经超过噪声的标准差 {noise}
 say.neg: 波动率太大：μ − σ²/2 = {m} 不是正数，中位数路径向下走。平均值 {mean} 仍高于起点，靠的是少数涨得很多的路径；终点低于起点的概率是 <em>{loss}</em>。
 :::
 
-默认 μ = 7%、σ = 20%，对数漂移每年 5%。一年之后终点低于起点的概率是 {=ch4.loss1}，十年之后是 {=ch4.loss10}。漂移 0.05T 追上噪声 0.2√T 要 {=ch4.tStar} 年，那时亏损的概率是 {=ch4.lossStar}（正态分布一个标准差以外的一侧）。十年后中位数是 {=ch4.med10} 元，平均值是 {=ch4.mean10} 元：平均值被少数大涨的路径拉高了。把 σ 拖到 40%，中位数十年后是 {=ch4.med10s40} 元，比起点低，平均值却不变。乘法式的随机游走里中位数比平均值长得慢，这和[[concept:mean-vs-median-long-tail]]是同一件事。
+默认 μ = 7%、σ = 20%，对数漂移每年 5%。一年之后终点低于起点的概率是 {=ch4.loss1}，十年之后是 {=ch4.loss10}。漂移 0.05T 追上噪声 0.2√T 要 {=ch4.tStar} 年，那时亏损的概率是 {=ch4.lossStar}（正态分布一个标准差以外的一侧）。十年后中位数是 {=ch4.med10} 元，平均值是 {=ch4.mean10} 元：平均值被少数大涨的路径拉高了。把 σ 拖到 40%，中位数十年后是 {=ch4.med10s40} 元，比起点低，平均值却不变。乘法式的随机游走里中位数比平均值长得慢，这和[[concept:mean-vs-median-long-tail]]是同一件事；对一个人的长期财富意味着什么，见[[how-much-risk-is-worth-taking#ch7|《多少风险值得冒》第 7 章的波动拖累]]。
 
 **年化波动率**就是 σ：一年对数回报的标准差。从日数据换算到一年，按第 2 章的规则乘以 √(一年的交易日数)。纳斯达克综合指数 1971 年以来日对数回报的标准差是 {=ch4.daily}，每年大约 {=ch4.perYear} 个交易日，换算成年化是 {=ch4.ann}。这一步换算**假设了日回报互不相关**，也就是假设了随机游走。下一章检查这个假设。
 
@@ -308,7 +308,7 @@ toc: 赌徒破产
 
 公平的随机游走迟早会碰到任何一堵墙；夹在两堵各相距 d 的墙中间，平均要 d² 步才碰到其中一堵。只要每一步对你稍微不利，下注次数越多，输光的机会越大。 {.law}
 
-赌徒带着 50 元进赌场，每局押 1 元，目标是赢到 100 元就走，输光就停。他的本金就是一个随机游走，两端各有一堵墙。这种“第一次碰到某条线”的问题叫**首次到达**。期权里的“敲出”、公司的违约、保险公司的准备金被赔穿（见[[risk-pooling]]）都是同一类问题。
+赌徒带着 50 元进赌场，每局押 1 元，目标是赢到 100 元就走，输光就停。他的本金就是一个随机游走，两端各有一堵墙。这种“第一次碰到某条线”的问题叫**首次到达**。期权里的“敲出”、公司的违约、保险公司的准备金被赔穿（见[[risk-pooling]]）、套利基金在错误定价回归之前先被亏损逼出场（见[[why-markets-go-mad#ch3|《价格可以离谱多久》第 3 章]]）都是同一类问题。
 
 [[markov-chains#step5|「马尔可夫链」第 5 步]]用转移矩阵算过赌徒破产的公式。这里换一个角度：把同一场赌局分别用“每局押 1 元”和“孤注一掷”（每次押到恰好能达到目标，或者押上全部本金）来玩，比较成功的机会和要玩的局数。
 
@@ -423,7 +423,7 @@ toc: 前沿在哪
 - **玩多少局？** 每一步都稍微不利的过程里，次数越多，结果越确定地坏；每一步都稍微有利时正好相反。 {#u3}
 
 ::: footer
-**来源与数据。**纳斯达克综合指数日收盘价：圣路易斯联储 FRED 序列 NASDAQCOM（<a href="https://fred.stlouisfed.org/series/NASDAQCOM">fred.stlouisfed.org/series/NASDAQCOM</a>，2026-11-25 取得，截至 2026-11-16）；页面只带汇总统计量。Einstein, A. (1905), Annalen der Physik 17: 549–560。Perrin, J. (1909), Annales de Chimie et de Physique 18: 5–114；诺贝尔奖 1926 年颁奖词见 nobelprize.org。Bachelier, L. (1900), Théorie de la spéculation。Mandelbrot, B. (1963), Journal of Business 36(4): 394–419。Gopikrishnan, P. 等 (1998), European Physical Journal B 3: 139–140，arXiv:cond-mat/9803374。Fama, E. (1970), Journal of Finance 25(2): 383–417。Lo, A. 和 MacKinlay, A. C. (1988), Review of Financial Studies 1(1): 41–66。Jegadeesh, N. 和 Titman, S. (1993), Journal of Finance 48(1): 65–91。Fama, E. 和 French, K. (1988), Journal of Political Economy 96(2): 246–273；Poterba, J. 和 Summers, L. (1988), Journal of Financial Economics 22: 27–59。Cont, R. (2001), Quantitative Finance 1: 223–236。McLean, R. D. 和 Pontiff, J. (2016), Journal of Finance 71(1): 5–32。Dubins, L. 和 Savage, L. (1965), How to Gamble If You Must。Black, F. 和 Scholes, M. (1973), Journal of Political Economy 81(3): 637–654。Sohl-Dickstein, J. 等 (2015), ICML，arXiv:1503.03585。Ho, J.、Jain, A. 和 Abbeel, P. (2020), NeurIPS，arXiv:2006.11239。Song, Y. 等 (2021), ICLR，arXiv:2011.13456。Li, T.、Kheifets, S.、Medellin, D. 和 Raizen, M. (2010), Science 328: 1673。Gatheral, J.、Jaisson, T. 和 Rosenbaum, M. (2018), Quantitative Finance 18(6): 933–949，arXiv:1410.3394。Cont, R. 和 Das, P. (2024), Sankhyā B 86: 191–223，arXiv:2203.13820。 {#sources}
+**来源与数据。**纳斯达克综合指数日收盘价：圣路易斯联储 FRED 序列 NASDAQCOM（<a href="https://fred.stlouisfed.org/series/NASDAQCOM">fred.stlouisfed.org/series/NASDAQCOM</a>，2026-11-25 取得，截至 2026-11-16）；页面只带汇总统计量。Brown, R. (1828), Philosophical Magazine (2nd series) 4: 161–173。Einstein, A. (1905), Annalen der Physik 17: 549–560。Perrin, J. (1909), Annales de Chimie et de Physique 18: 5–114；诺贝尔奖 1926 年颁奖词见 nobelprize.org。Bachelier, L. (1900), Théorie de la spéculation。Mandelbrot, B. (1963), Journal of Business 36(4): 394–419。Gopikrishnan, P. 等 (1998), European Physical Journal B 3: 139–140，arXiv:cond-mat/9803374。Fama, E. (1970), Journal of Finance 25(2): 383–417。Lo, A. 和 MacKinlay, A. C. (1988), Review of Financial Studies 1(1): 41–66。Jegadeesh, N. 和 Titman, S. (1993), Journal of Finance 48(1): 65–91。Fama, E. 和 French, K. (1988), Journal of Political Economy 96(2): 246–273；Poterba, J. 和 Summers, L. (1988), Journal of Financial Economics 22: 27–59。Cont, R. (2001), Quantitative Finance 1: 223–236。McLean, R. D. 和 Pontiff, J. (2016), Journal of Finance 71(1): 5–32。Dubins, L. 和 Savage, L. (1965), How to Gamble If You Must。Black, F. 和 Scholes, M. (1973), Journal of Political Economy 81(3): 637–654。Sohl-Dickstein, J. 等 (2015), ICML，arXiv:1503.03585。Ho, J.、Jain, A. 和 Abbeel, P. (2020), NeurIPS，arXiv:2006.11239。Song, Y. 等 (2021), ICLR，arXiv:2011.13456。Li, T.、Kheifets, S.、Medellin, D. 和 Raizen, M. (2010), Science 328: 1673。Gatheral, J.、Jaisson, T. 和 Rosenbaum, M. (2018), Quantitative Finance 18(6): 933–949，arXiv:1410.3394。Cont, R. 和 Das, P. (2024), Sankhyā B 86: 191–223，arXiv:2203.13820。 {#sources}
 
 **模型。**所有模型都在浏览器里运行，随机数带固定种子，可以重复。水的黏度用 Vogel 公式近似；斯托克斯–爱因斯坦关系对小分子只是数量级。方差比的“打乱范围”是预先用固定种子打乱 {=ch5.shuffles} 次算好的。赌徒破产的两种玩法都用线性方程组精确求解。扩散模型只模拟了前向加噪。这不是投资建议，也不是赌博建议。 {#models}
 :::

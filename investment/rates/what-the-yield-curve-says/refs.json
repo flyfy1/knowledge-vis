@@ -38,6 +38,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.limit",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -48,6 +53,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch5.p1",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch6.p1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch2"
@@ -56,6 +66,11 @@
    "from": "ch6.p1",
    "to": "interest-rates-bonds",
    "anchor": "step3"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-banks-run",
+   "anchor": "ch5"
   },
   {
    "from": "ch6.limit",
@@ -103,6 +118,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch12.e3b",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch12.e5",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch10"
@@ -111,6 +131,11 @@
    "from": "ch12.e7",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch11"
+  },
+  {
+   "from": "ch12.e7",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch3"
   },
   {
    "from": "ch12.e9",
@@ -169,6 +194,24 @@
    "links": [
     {
      "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": null,
      "to": "ch5"
     }
    ]

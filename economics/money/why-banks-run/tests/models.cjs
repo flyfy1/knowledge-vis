@@ -26,32 +26,34 @@ const slider = id => { const m = html.match(new RegExp(`id="${id}" min="([^"]+)"
 /* ── facts block: the numbers as read from the sources ── */
 {
   const S = M.FACTS.svb;
-  check('SVB HTM loss', f(S.htmCost - S.htmFair, 1), '15.2'); says('ch5.p4', '低了 15.2 十亿美元'); says('dg.svb.cap', '低 15.2');
-  check('SVB equity', f(S.equity, 1), '16.0'); says('dg.svb.cap', '股本 16.0');
+  check('SVB HTM loss', f(S.htmCost - S.htmFair, 1), '15.2'); says('ch5.p4', '低了 152 亿美元'); says('dg.svb.cap', '低 152 亿美元'); saysEn('ch5.p4', '$15.2 billion below cost');
+  check('SVB equity', f(S.equity, 1), '16.0'); says('dg.svb.cap', '股本 160 亿美元');
   check('SVB securities share of assets ≈ Fed table', Math.round((S.afs + S.htmCost) / S.assets * 100), M.FACTS.svbSecuritiesPct);
   says('ch5.p2', '证券占总资产的 55%'); says('ch5.p2', '平均只有 25%'); says('ch5.p2', '占 94%'); says('ch5.p2', '平均是 41%'); says('ch5.p2', '久期是 6.2 年');
   check('Lehman lev = assets / equity', f(M.FACTS.lehman.assets / M.FACTS.lehman.equity, 1), '30.7');
-  // amounts use units with the same digits in zh and en (十亿美元 = $… billion, 元 = RMB …), never 亿 / 万 bindings
+  // amounts are per-language bindings: US$ bn is zh 亿美元 (×10) and en "$… billion"; yuan is zh 万元 (÷10,000) and en "RMB …"
   const L = M.FACTS.lehman; check('Lehman assets, US$ bn', f(L.assets, 1), '691.1'); check('Lehman equity, US$ bn', f(L.equity, 1), '22.5');
-  says('ch2.p4', `总资产 ${f(L.assets, 1)} 十亿美元`); says('ch2.p4', `股东权益 ${f(L.equity, 1)} 十亿美元`);
+  says('ch2.p4', '总资产 6,911 亿美元'); says('ch2.p4', '股东权益 225 亿美元');
   saysEn('ch2.p4', `total assets of $${f(L.assets, 1)} billion`); saysEn('ch2.p4', `equity of $${f(L.equity, 1)} billion`); says('ch2.p4', '30.7 倍'); says('ch2.p4', '跌大约 3.3%');
   says('ch5.p3', '从 1.52% 升到 3.88%'); says('ch5.p3', '从 0.73% 升到 4.41%');
-  says('ch5.p5', '超过 40 十亿美元'); says('ch5.p5', '超过 100 十亿'); says('ch5.p5', '约为存款的 85%'); says('ch5.p5', '16 天流出 19 十亿美元');
-  says('ch5.p5', '21 十亿美元可供出售债券'); says('ch5.p5', '税后亏损 1.8 十亿'); says('ch5.p5', '募资 2.25 十亿');
-  check('cn limit in yuan', f(M.FACTS.cnLimit * 1e4, 0), '500,000'); says('ch7.p2', '最高偿付 500,000 元'); saysEn('ch7.p2', 'maximum payout of RMB 500,000'); says('ch7.p2', '2,912 家投保机构'); says('ch7.p2', '250,000 美元');
+  says('ch5.p5', '超过 400 亿美元'); says('ch5.p5', '超过 1,000 亿'); says('ch5.p5', '约为存款的 85%'); says('ch5.p5', '16 天流出 190 亿美元');
+  says('ch5.p5', '210 亿美元可供出售债券'); says('ch5.p5', '税后亏损 18 亿'); says('ch5.p5', '募资 22.5 亿');
+  saysEn('ch5.p5', '$21 billion of available-for-sale'); saysEn('ch5.p5', '$2.25 billion');
+  check('cn limit in yuan', f(M.FACTS.cnLimit * 1e4, 0), '500,000'); says('ch7.p2', '最高偿付 50 万元'); saysEn('ch7.p2', 'maximum payout of RMB 500,000'); says('ch7.p2', '2,912 家投保机构'); says('ch7.p2', '25 万美元'); saysEn('ch7.p2', '$250,000');
   says('ch7.p5', '低于风险加权资产的 4.5%'); says('ch7.p5', '2.5% 的资本留存缓冲'); says('ch7.p5', '不得低于 3%'); says('ch7.p5', 'LCR ≥ 100%');
   says('ch7.p5', '稳定零售存款 5%'); says('ch7.p5', '至少 10%'); says('ch7.p5', '经营性存款 25%'); says('ch7.p5', '其他存款 40%');
   check('leverage ratio 3% ≈ 33x', Math.round(100 / M.FACTS.basel.lev), 33); says('ch7.p5', '约 33 倍');
   says('ch7.p6', '大约差 9%');
-  says('ch8.e1', '约 16 十亿瑞郎'); check('FDIC 2026 failures', M.FACTS.fdic2026, 7); says('ch8.e2', `有 ${M.FACTS.fdic2026} 家`); says('ch8.e2', '是 2 家');
+  says('ch8.e1', '约 160 亿瑞郎'); check('FDIC 2026 failures', M.FACTS.fdic2026, 7); says('ch8.e2', `有 ${M.FACTS.fdic2026} 家`); says('ch8.e2', '是 2 家');
   const big = M.FACTS.largest2026Assets / 1000; check('largest 2026 failure, US$ bn', f(big, 1), '5.9'); check('largest 2026 failure, % of SVB', f(big / S.assets * 100, 0), '3');
-  says('ch8.e2', 'United Fidelity Bank'); says('ch8.e2', `约 ${f(big, 1)} 十亿美元`); says('ch8.e2', `约为硅谷银行的 ${f(big / S.assets * 100, 0)}%`);
+  says('ch8.e2', 'United Fidelity Bank'); says('ch8.e2', `约 ${f(big * 10, 0)} 亿美元`); says('ch8.e2', `约为硅谷银行的 ${f(big / S.assets * 100, 0)}%`);
   saysEn('ch8.e2', `about $${f(big, 1)} billion`); saysEn('ch8.e2', `about ${f(big / S.assets * 100, 0)}% of Silicon Valley Bank`);
   says('ch8.e3', '合计 28.2 万亿美元'); says('ch8.e3', 'GDP 的 87%'); says('ch8.e3', '未保险存款 8.0 万亿美元'); says('ch8.e3', '回购 6.8 万亿'); says('ch8.e3', '货币市场基金 7.9 万亿'); says('ch8.e3', '要求的 120%');
   says('ch8.e4', '2.6 万亿美元以上'); says('ch8.e4', '约 3,500 亿美元'); check('FSR 2012 private credit', M.FACTS.fsr.pc2012, 350); says('ch8.e4', '约 1.5 万亿美元'); says('ch8.e4', '企业债务的 6%');
-  check('stablecoins, US$ bn', f(M.FACTS.fsr.stable, 0), '310'); says('ch8.e5', '310 十亿美元'); saysEn('ch8.e5', 'about $310 billion');
-  { const bad = Object.keys(E).filter(k => /hundred million|ten thousand/i.test(E[k])); ok('en has no "hundred million" / "ten thousand" (' + bad.join(', ') + ')', bad.length === 0); } says('ch8.d2', '3.3 十亿美元'); says('ch8.d2', '约 0.87 美元');
-  says('ch8.d1', '超过 40 十亿美元'); says('ch8.d1', '16 天流出 19 十亿');
+  check('stablecoins, US$ bn', f(M.FACTS.fsr.stable, 0), '310'); says('ch8.e5', '3,100 亿美元'); saysEn('ch8.e5', 'about $310 billion');
+  { const bad = Object.keys(E).filter(k => /hundred million|ten thousand/i.test(E[k])); ok('en has no "hundred million" / "ten thousand" (' + bad.join(', ') + ')', bad.length === 0); } says('ch8.d2', '33 亿美元'); says('ch8.d2', '约 0.87 美元');
+  says('ch8.d1', '超过 400 亿美元'); says('ch8.d1', '16 天流出 190 亿');
+  { const bad = Object.keys(Z).filter(k => /\d 十亿/.test(Z[k])); ok('zh states US$ bn as 亿, not 十亿 (' + bad.join(', ') + ')', bad.length === 0); }
 }
 
 /* ── ch2 leverage ── */
@@ -120,12 +122,12 @@ const slider = id => { const m = html.match(new RegExp(`id="${id}" min="([^"]+)"
   says('ch5.p4', '利率上升 2.5 个百分点'); says('ch5.p4', '久期 6.2 年'); says('ch5.p3', '按 1.5% 买入'); check('ch5 y0', M.SVB_DEFAULT.y0, 1.5); says('ch5.p1', '1.5%');
   const v = M.svb({});
   check('ch5 loss%', f(v.lossPct, 1), '14.0'); says('ch5.p4', '跌 14.0%');
-  check('ch5 mtm loss', f(v.mtmLoss, 1), '16.3'); says('ch5.p4', '未实现亏损 16.3 十亿美元');
-  check('ch5 mtm equity', f(v.mtmEq, 1), '−0.3'); says('ch5.p4', '已经是 −0.3 十亿');
+  check('ch5 mtm loss', f(v.mtmLoss, 1), '16.3'); says('ch5.p4', '未实现亏损 163 亿美元');
+  check('ch5 mtm equity', f(v.mtmEq, 1), '−0.3'); says('ch5.p4', '已经是 −3 亿'); saysEn('ch5.p4', '$−0.3 billion');
   check('ch5 dy*', f(v.dyStar, 2), '2.45'); says('ch5.p4', '加息 2.45 个百分点');
   ok('ch5 dy* between the 2022 10y and 2y rises', v.dyStar > M.FACTS.y10_2022 - M.FACTS.y10_2021 && v.dyStar < M.FACTS.y2_2022 - M.FACTS.y2_2021);
   ok('ch5 mtm equity at dy* is zero', Math.abs(M.svb({ dy: v.dyStar }).mtmEq) < 1e-6);
-  const v25 = M.svb({ bondPct: 25 }); check('ch5 25% mtm', f(v25.mtmEq, 1), '8.6'); says('ch5.p4', '还有 8.6 十亿'); check('ch5 25% dy*', f(v25.dyStar, 1), '6.1'); says('ch5.p4', '约 6.1 个百分点'); says('ch5.p4', '25%');
+  const v25 = M.svb({ bondPct: 25 }); check('ch5 25% mtm', f(v25.mtmEq, 1), '8.6'); says('ch5.p4', '还有 86 亿'); check('ch5 25% dy*', f(v25.dyStar, 1), '6.1'); says('ch5.p4', '约 6.1 个百分点'); says('ch5.p4', '25%');
   // D·Δy·A approximation stated in ch5.p1 is close to the exact repricing for 1 pp
   const exact1 = 1 - M.priceFactor(6.2, 1.5, 1), approx1 = 6.2 / 1.015 * 0.01; ok('ch5 D·Δy approximation within 10% at 1 pp', Math.abs(exact1 - approx1) / exact1 < 0.1);
   says('ch5.p1', 'D × Δy × A');
@@ -138,7 +140,7 @@ const slider = id => { const m = html.match(new RegExp(`id="${id}" min="([^"]+)"
 {
   const c = M.covered([60, 20], 50); check('ch7 covered', c.cov, 70); check('ch7 uncovered', c.unc, 10);
   const y = x => f(x * 1e4, 0);   // 万元 -> yuan, as bindings.cjs states them
-  says('ch7.p2', `存 ${y(60)} 元`); says('ch7.p2', `存 ${y(20)} 元`); says('ch7.p2', `拿回 ${y(c.cov)} 元`); says('ch7.p2', `超出的 ${y(c.unc)} 元`);
+  says('ch7.p2', `存 ${f(60, 0)} 万元`); says('ch7.p2', `存 ${f(20, 0)} 万元`); says('ch7.p2', `拿回 ${f(c.cov, 0)} 万元`); says('ch7.p2', `超出的 ${f(c.unc, 0)} 万元`);
   saysEn('ch7.p2', `RMB ${y(60)} at Bank A`); saysEn('ch7.p2', `back RMB ${y(c.cov)} in full`); saysEn('ch7.p2', `RMB ${y(c.unc)} above the limit`);
   const D = M.LCR_DEFAULT;
   check('ch7 slider ins', slider('lcIns').value, D.insured); check('ch7 slider corp', slider('lcCorp').value, D.corp); check('ch7 slider h', slider('lcH').value, D.hqla); check('ch7 slider speed', slider('lcSpeed').value, D.speed);

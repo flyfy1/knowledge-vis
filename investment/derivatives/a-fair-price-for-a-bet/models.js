@@ -447,7 +447,7 @@
   const FRONTIER = {
     asOf: '2026-11',
     bisOtc: { date: '2025-06', notionalTn: 846, gmvTn: 21.8, yoyNotionalPct: 16, irdSharePct: 79, fxTn: 155, published: '2025-12-08', src: 'BIS, OTC derivatives statistics at end-June 2025' },
-    bisOtcDec: { date: '2025-12', notionalTn: 844.6, gmvTn: 22.8, src: 'ISDA summary (2026-07-09) of BIS data; BIS page not opened' },
+    bisOtcDec: { date: '2025-12', notionalTn: 844.6, gmvTn: 22.8, src: 'BIS data portal WS_OTC_DERIV2, 2025-S2 (844,577,771 / 22,802,350 USD mn), queried 2026-12-02' },
     triennial: { date: '2025-04', irdDailyTn: 7.9, fxDailyTn: 9.6, published: '2025-09-30', src: 'BIS Triennial Central Bank Survey 2025' },
     fia2025: { totalBn: 119.29, futuresBn: 30.64, optionsBn: 88.65, totalChgPct: -42.2, optionsChgPct: -50.3, futuresChgPct: 8.6, equityChgPct: -48.8, published: '2026-01-12', src: 'FIA, ETD volume December 2025' },
     usOptions: { date: '2026-Q2', advMn: 72.8, yoyPct: 19, zeroDteMn: 20, zeroDteYtdPct: 46.2, published: '2026-07-21', src: 'Cboe, State of the Options Industry Q2 2026' },
@@ -459,7 +459,7 @@
     crash87: { djiaPct: 22.6, djiaPts: 508, src: 'Federal Reserve History, Stock Market Crash of 1987' },
     ltcm: { leverage: 30, augLossPct: 44, rescueBn: 3.6, firms: 14, date: '1998-09-23', src: 'Federal Reserve History, Near Failure of Long-Term Capital Management' },
     aig: { loanBn: 85, date: '2008-09-16', src: 'Federal Reserve Board, AIG, Maiden Lane II and III' },
-    perpClaim: { year: 2025, volumeTn: 61.8, src: 'CryptoQuant figure as quoted in secondary coverage; exchange-reported volume, not verified' },
+    perpClaim: { year: 2025, volumeTn: 61.7, src: 'CryptoQuant FY2025 review as quoted by ForkLog 2026-01-13 ("perpetuals surged to $61.7T"); some coverage says 61.8; exchange-reported volume, not verified' },
     sofr: { date: '2026-11-16', pct: 3.93, src: 'FRED series SOFR (Federal Reserve Bank of New York)' }
   };
 

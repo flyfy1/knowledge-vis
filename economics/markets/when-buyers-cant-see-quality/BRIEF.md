@@ -79,3 +79,29 @@ this, and says SW conclude rationing *may* occur, not that it must.
 
 - The "大数据杀熟" discussion links to the sibling draft essay (why-a-few-firms-win) only in plain text; turn it into a
   `[[…]]` link after that page is registered.
+
+## Round 3 fact-check (2026-12-02)
+
+**Verified (primary or official text opened):**
+- FICO: "generally range from 300 to 850"; FICO Industry Scores 250–900; weights ~35/30/15/10/10 — FICO's own FAQ,
+  https://www.ficoscore.com/faqs-about-fico-scores-us (myfico.com pages returned empty to the fetcher). Prose correct, unchanged.
+- PIPL art. 24 (no unreasonable differential treatment in price etc. via automated decisions) and art. 74 in force 2021-11-01 —
+  https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm. Unchanged.
+- GINA covers health insurance and employment, not life/disability/LTC — https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination. Unchanged.
+- 2024 bulletin: 132,662.08 万 enrolled, ~95 %; employee 37,948.34 万, so residents ≈ 94,713.7 万 (consistent) — full bulletin text
+  reprinted by chinanews https://www.chinanews.com/gn/2025/07-14/10447486.shtml (nhsa.gov.cn URL 404).
+- Resident enrolment series: 2023 96,294 万 (2023 bulletin via People's Daily https://paper.people.com.cn/rmrb/html/2024-07/26/nw.D110000renmrb_20240726_1-07.htm);
+  2022 98,349 万 = 2022 total 134,592 − 2022 employee 36,243 (37,095 − 852), consistent. 2021 figure not rechecked.
+- EU AI omnibus: Regulation (EU) 2026/1744, OJ 2026-07-24, in force 2026-07-27, Annex III high-risk moved to 2027-12-02 —
+  consistent across White & Case, Cuatrecasas, CMS, Orrick summaries and EUR-Lex ELI listing https://eur-lex.europa.eu/eli/reg/2026/1744
+  (EUR-Lex text did not render for the fetcher). Prose already attributes to law-firm summaries; unchanged.
+
+**Changed (zh + en):**
+- #e3: plain-text mention of the platforms essay → `[[why-a-few-firms-win#ch1|…第 1 章]]` (ch1 covers price discrimination / 大数据杀熟).
+- ch2 take: Akerlof source renamed from "2001 Nobel essay" to his essay "Writing 'The Market for Lemons'" on the Nobel Prize
+  website; the JPE referee line ("if it were right nothing could be traded") is now marked as a common retelling — AER/REStud
+  "trivial" confirmed via search excerpts of the essay, but the JPE wording varies across secondary accounts.
+
+**Still unverified:** Akerlof essay itself (nobelprize.org 403); Council approval date 29 June 2026; RAND HIE and KFF items
+(opened round 1, not reopened); 2021 resident enrolment 100,866 万; classic-paper citations in the footer.
+No model numbers changed; build and `--check` pass.

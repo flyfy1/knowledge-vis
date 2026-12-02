@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "expected-value",
    "links": [
     {

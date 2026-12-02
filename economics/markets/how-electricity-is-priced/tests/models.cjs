@@ -17,6 +17,11 @@ let n = 0, fails = 0;
 function check(name, got, want) { n++; if (got !== want) { fails++; console.error(`FAIL ${name}: got ${got}, expected ${want}`); } }
 function ok(name, cond) { n++; if (!cond) { fails++; console.error('FAIL ' + name); } }
 function says(key, phrase) { n++; if (!Z[key] || !Z[key].includes(phrase)) { fails++; console.error(`FAIL prose ${key} should contain "${phrase}"`); } }
+const ctxE = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(dir, 'copy.en.js'), 'utf8'), ctxE);
+const E = ctxE.window.ESSAY_COPY.en;
+function saysEn(key, phrase) { n++; if (!E[key] || !E[key].includes(phrase)) { fails++; console.error(`FAIL en prose ${key} should contain "${phrase}"`); } }
+// money bindings are per-language { zh, en }: zh 万元, en million yuan (same rounded figure)
+const pin = (name, got, zh, en) => check(name, JSON.stringify(got), JSON.stringify({ zh, en }));
 const f = (x, d) => M.fmt(x, d, 'en');
 const slider = id => { const m = html.match(new RegExp(`id="${id}" min="([^"]+)" max="([^"]+)" step="([^"]+)" value="([^"]+)"`)); if (!m) throw new Error('no slider ' + id); return { min: +m[1], max: +m[2], step: +m[3], value: +m[4] }; };
 const near = (a, b, tol) => Math.abs(a - b) <= (tol || 1e-9);
@@ -54,11 +59,13 @@ const P = id => M.PLANTS.find(p => p.id === id);
 /* ── ch3 uniform vs pay-as-bid ── */
 {
   check('ch3 default D', slider('rnD').value, 65); check('ch3 default margin', slider('rnM').value, M.MO_DEFAULT.margin); says('ch3.model.how', '默认余量 30 元/兆瓦时');
-  check('ch3 uniform', B['ch3.uni'], '3,614'); check('ch3 at cost', B['ch3.cost'], '1,822'); says('ch3.p2', '一共付 3,614 万元'); says('ch3.p2', '只有 1,822 万元');
+  pin('ch3 uniform', B['ch3.uni'], '3,614', '36.14'); pin('ch3 at cost', B['ch3.cost'], '1,822', '18.22'); says('ch3.p2', '一共付 3,614 万元'); says('ch3.p2', '只有 1,822 万元');
+  saysEn('ch3.p2', 'pay 36.14 million yuan in total'); saysEn('ch3.p2', 'only 18.22 million yuan');
+  { const bad = Object.keys(E).filter(k => /ten thousand/i.test(E[k])); ok('en has no "ten thousand" (' + bad.join(', ') + ')', bad.length === 0); }
   const mo = M.meritOrder({});
   ok('ch3 "一半左右是租金": rent share 40–60%', mo.rentTotal / mo.uniform > 0.4 && mo.rentTotal / mo.uniform < 0.6);
   ok('ch3 uniform = cost + rent', near(mo.uniform, mo.atCost + mo.rentTotal, 1e-6));
-  check('ch3 pay-as-bid learned', B['ch3.pab'], '3,424'); check('ch3 saving', B['ch3.save'], '5.3'); says('ch3.p4', '3,424 万元'); says('ch3.p4', '只少 5.3%');
+  pin('ch3 pay-as-bid learned', B['ch3.pab'], '3,424', '34.24'); saysEn('ch3.p4', 'bill is 34.24 million yuan'); check('ch3 saving', B['ch3.save'], '5.3'); says('ch3.p4', '3,424 万元'); says('ch3.p4', '只少 5.3%');
   ok('ch3 atCost ≤ learned ≤ uniform', mo.atCost <= mo.learned + 1e-9 && mo.learned <= mo.uniform + 1e-9);
   ok('ch3 margin → 0 gives the uniform bill', near(M.meritOrder({ margin: 0 }).learned, mo.uniform, 1e-6));
   ok('ch3 smaller margin, closer to uniform', M.meritOrder({ margin: 10 }).learned > M.meritOrder({ margin: 100 }).learned);
@@ -148,7 +155,8 @@ const P = id => M.PLANTS.find(p => p.id === id);
 {
   check('ch9 defaults', [slider('nwT').value, slider('nwW').value].join(), [M.NET_DEFAULT.T, M.NET_DEFAULT.W].join());
   says('ch9.model.how', '北方用电 10 吉瓦，有风电和 20 吉瓦煤电（成本 340）'); says('ch9.model.how', '南方用电 40 吉瓦，只有燃气（成本 560）');
-  check('ch9 pN', B['ch9.pN'], '340'); check('ch9 pS', B['ch9.pS'], '560'); check('ch9 rent', B['ch9.rent'], '220'); check('ch9 redispatch', B['ch9.redis'], '330');
+  check('ch9 pN', B['ch9.pN'], '340'); check('ch9 pS', B['ch9.pS'], '560'); pin('ch9 rent', B['ch9.rent'], '220', '2.2'); pin('ch9 redispatch', B['ch9.redis'], '330', '3.3');
+  saysEn('ch9.p2', 'congestion rent of 2.2 million yuan per hour'); saysEn('ch9.p2', 'spends 3.3 million yuan more an hour');
   says('ch9.p2', '煤电的 340 元'); says('ch9.p2', '燃气的 560 元'); says('ch9.p2', '220 万元的阻塞租金'); says('ch9.p2', '多花 330 万元');
   check('ch9 curt W30', B['ch9.curtW30'], '10'); check('ch9 pN W30', B['ch9.pNW30'], '0'); check('ch9 T30', B['ch9.pT30'], '560');
   says('ch9.p2', '弃掉 10 吉瓦，北方电价跌到 0'); says('ch9.p2', '两边都是 560 元');
@@ -203,7 +211,7 @@ const figs = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith(
 ok(`at least 6 diagrams (${figs.length})`, figs.length >= 6);
 const pj = JSON.parse(fs.readFileSync(path.join(dir, 'page.json'), 'utf8'));
 ok('page.json status live', pj.status === 'live');
-for (const k of Object.keys(B)) { n++; const used = Object.values(Z).some(v => typeof v === 'string' && v.includes(B[k])); if (!used) { fails++; console.error('FAIL binding value not found in prose ' + k); } }
+for (const k of Object.keys(B)) { n++; const zv = typeof B[k] === 'object' ? B[k].zh : B[k]; const used = Object.values(Z).some(v => typeof v === 'string' && v.includes(zv)); if (!used) { fails++; console.error('FAIL binding value not found in prose ' + k); } }
 
 console.log(`${n - fails}/${n} checks passed`);
 process.exit(fails ? 1 : 0);
