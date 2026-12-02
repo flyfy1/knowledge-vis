@@ -1,0 +1,30 @@
+{
+  "slug": "how-weather-is-forecast",
+  "kind": "essay",
+  "tags": [
+    { "zh": "天气", "en": "Weather" },
+    { "zh": "数值预报", "en": "Numerical Prediction" },
+    { "zh": "混沌与可预报性", "en": "Chaos & Predictability" },
+    { "zh": "概率预报", "en": "Probabilistic Forecasting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "university",
+  "path": "earth/climate/how-weather-is-forecast/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202b",
+  "dynamicKeys": {
+    "ch3.state": ["ok", "grow", "blown"]
+  },
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住；英文稿由 Claude Code（claude-haiku-5-5）翻译。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests. The English translation was made by Claude Code (claude-haiku-5-5)."
+  }
+}

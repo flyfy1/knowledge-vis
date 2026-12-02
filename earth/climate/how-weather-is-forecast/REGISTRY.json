@@ -1,0 +1,176 @@
+{
+  "slug": "how-weather-is-forecast",
+  "path": "earth/climate/how-weather-is-forecast/",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "university",
+  "title": { "zh": "天气预报是怎么算出来的", "en": "How Weather Is Forecast" },
+  "desc": {
+    "zh": "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。",
+    "en": "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones."
+  },
+  "tags": [
+    { "zh": "天气", "en": "Weather" },
+    { "zh": "数值预报", "en": "Numerical Prediction" },
+    { "zh": "混沌与可预报性", "en": "Chaos & Predictability" },
+    { "zh": "概率预报", "en": "Probabilistic Forecasting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "coriolis-geostrophic-wind",
+      "title": { "zh": "地转偏向力与地转风：风为什么绕着低压转", "en": "The Coriolis force and geostrophic wind: why wind circles a low" },
+      "desc": {
+        "zh": "在转动的地球上，运动的空气受到 f·v 的偏向力（f = 2Ω sin φ），大尺度的风最后让偏向力和气压梯度力平衡，沿等压线吹、低压在左手边；从静止出发会先做惯性振荡；近地面摩擦让风斜穿等压线吹进低压；罗斯贝数判断转动是否要紧。",
+        "en": "On the rotating Earth moving air feels a deflecting force f·v (f = 2Ω sin φ); large-scale wind settles where it balances the pressure-gradient force, blowing along the isobars with low pressure on the left; air starting from rest first makes inertial oscillations; surface friction turns the wind across the isobars into the low; the Rossby number says when rotation matters."
+      },
+      "aliases": {
+        "zh": ["科里奥利力", "地转偏向力", "科氏力", "地转风", "地转平衡", "惯性振荡", "罗斯贝数", "风为什么绕着低压转", "下水口漩涡方向"],
+        "en": ["Coriolis force", "Coriolis effect", "geostrophic wind", "geostrophic balance", "inertial oscillation", "Rossby number", "why wind blows along isobars"]
+      },
+      "anchor": "#ch1",
+      "relatedPages": ["pressure", "newton-laws", "day-night-rotation", "latitude-longitude", "atmospheric-circulation"]
+    },
+    {
+      "id": "fronts-midlatitude-cyclones",
+      "title": { "zh": "热成风、斜压不稳定与锋面：温带气旋怎样长出来", "en": "Thermal wind, baroclinic instability and fronts: how mid-latitude cyclones grow" },
+      "desc": {
+        "zh": "南北温差让西风随高度增加（热成风 Λ = g/(fT)·ΔT/Δy），形成急流；这种切变斜压不稳定，伊迪模型给出最快增长的波长约几千千米、约一天放大 e 倍；旋涡卷起冷暖空气形成冷锋和暖锋。",
+        "en": "A north–south temperature contrast makes the westerlies grow with height (thermal wind Λ = g/(fT)·ΔT/Δy), giving the jet stream; the shear is baroclinically unstable, and the Eady model gives a fastest-growing wavelength of a few thousand kilometres that grows e-fold in about a day; the eddies wind up warm and cold air into cold and warm fronts."
+      },
+      "aliases": {
+        "zh": ["冷锋 暖锋", "冷锋", "暖锋", "锋面", "温带气旋", "热成风", "急流", "斜压不稳定", "伊迪模型"],
+        "en": ["weather front", "cold front", "warm front", "mid-latitude cyclone", "extratropical cyclone", "thermal wind", "jet stream", "baroclinic instability", "Eady model"]
+      },
+      "anchor": "#ch2",
+      "relatedPages": ["kinetic-theory", "seasons-orbit", "buoyancy-archimedes"]
+    },
+    {
+      "id": "numerical-weather-prediction",
+      "title": { "zh": "数值天气预报：把大气切成格子往前算", "en": "Numerical weather prediction: stepping a gridded atmosphere forward" },
+      "desc": {
+        "zh": "把大气切成几亿个格点，用动量、质量、热力学和水汽的方程一步步积分；格子以下的过程靠参数化；显式格式的时间步受 CFL 条件限制（风一步不能走过一格以上），业务模型用半隐式、半拉格朗日格式放宽它。",
+        "en": "The atmosphere is cut into hundreds of millions of grid points and the equations of momentum, mass, heat and moisture are integrated step by step; processes smaller than a cell are parameterised; an explicit scheme's time step is capped by the CFL condition (wind may not cross more than a cell per step), which operational models relax with semi-implicit, semi-Lagrangian schemes."
+      },
+      "aliases": {
+        "zh": ["数值天气预报", "天气预报怎么做的", "天气预报模型", "CFL 条件", "库朗数", "参数化", "半拉格朗日", "理查森 天气预报"],
+        "en": ["numerical weather prediction", "NWP", "weather model", "CFL condition", "Courant number", "parameterisation", "semi-Lagrangian scheme", "how weather forecasts are made"]
+      },
+      "anchor": "#ch3",
+      "relatedPages": ["ode-phase-portraits", "thermodynamics", "sampling"]
+    },
+    {
+      "id": "data-assimilation",
+      "title": { "zh": "资料同化：把观测揉进模型得到“现在”", "en": "Data assimilation: blending observations into the model to find 'now'" },
+      "desc": {
+        "zh": "把上一次的短期预报（背景）和新观测按误差加权合成分析场，是卡尔曼更新在上亿维上的近似；背景误差协方差把一个观测的信息传给邻居和其他变量；变分法用模型化的固定协方差，集合卡尔曼滤波用集合估计随天气变化的协方差。",
+        "en": "Blending the last short forecast (the background) with new observations, weighted by their errors, gives the analysis: an approximation of the Kalman update in hundreds of millions of dimensions; the background-error covariance spreads an observation's information to neighbours and other variables; variational methods use a modelled, fixed covariance, ensemble Kalman filters estimate a flow-dependent one from an ensemble."
+      },
+      "aliases": {
+        "zh": ["资料同化", "数据同化", "分析场", "集合卡尔曼滤波", "四维变分", "3D-Var", "4D-Var", "背景误差协方差"],
+        "en": ["data assimilation", "analysis field", "ensemble Kalman filter", "EnKF", "4D-Var", "3D-Var", "background error covariance"]
+      },
+      "anchor": "#ch4",
+      "relatedPages": ["kalman", "bayes-updating", "doppler-effect"]
+    },
+    {
+      "id": "predictability-limit-lorenz",
+      "title": { "zh": "可预报的期限：误差两天翻一倍，推不过两周", "en": "The limit of predictability: errors double in two days, forecasts stop near two weeks" },
+      "desc": {
+        "zh": "大气的初始误差约两天翻一倍，在纬圈上一处的误差会传遍各处；初始误差每缩小十倍只多换几天，而小尺度误差更快饱和并向大尺度传递（Lorenz 1969），确定性预报的期限约两周；天气取决于初始状态，气候取决于外部强迫。",
+        "en": "Initial errors in the atmosphere double in about two days, and an error in one place spreads around the latitude circle; each tenfold reduction in initial error buys only a few days, and because small-scale errors saturate faster and cascade upscale (Lorenz 1969) deterministic forecasts stop near two weeks; weather depends on the initial state, climate on external forcing."
+      },
+      "aliases": {
+        "zh": ["蝴蝶效应 天气", "可预报性", "天气预报能报多少天", "为什么天气预报不准", "误差倍增时间", "第一类可预报性", "Lorenz-96"],
+        "en": ["predictability limit", "butterfly effect weather", "how far ahead can weather be forecast", "error doubling time", "Lorenz 96 model"]
+      },
+      "anchor": "#ch5",
+      "relatedPages": ["chaos-threebody", "why-the-planet-warms"]
+    },
+    {
+      "id": "ensemble-probability-forecast",
+      "title": { "zh": "集合预报与概率预报：“降水概率 70%”是什么意思", "en": "Ensemble and probability forecasts: what '70% chance of rain' means" },
+      "desc": {
+        "zh": "从一组扰动的初始状态各算一遍，成员中发生的比例就是概率；可靠的概率预报在所有报 70% 的情形里约七成应验，可靠性图检验这一点；布赖尔评分要和总报气候概率相比；成员离散太小就是过分自信。",
+        "en": "Running the model from a set of perturbed starting states, the share of members with an event is its probability; a reliable forecast verifies about seven times in ten when it says 70%, which the reliability diagram checks; the Brier score must be compared with always forecasting the climatological rate; too little spread among members means an over-confident forecast."
+      },
+      "aliases": {
+        "zh": ["集合预报", "降水概率是什么意思", "降水概率", "概率预报", "可靠性图", "布赖尔评分", "天气预报的概率"],
+        "en": ["ensemble forecast", "probability of precipitation", "chance of rain", "probabilistic forecast", "reliability diagram", "Brier score"]
+      },
+      "anchor": "#ch6",
+      "relatedPages": ["monte-carlo", "probability-frequency", "numbers-lie", "signal-detection", "bayes-diagnostics", "why-recessions-happen"]
+    },
+    {
+      "id": "tropical-cyclone-heat-engine",
+      "title": { "zh": "台风是一台热机：潜在强度", "en": "A tropical cyclone is a heat engine: potential intensity" },
+      "desc": {
+        "zh": "台风从温暖海面吸进潜热，在约 −70 °C 的高空放热，伊曼纽尔把它看作卡诺热机；海面能给出的焓乘效率等于摩擦耗散，给出最大风速的上限（潜在强度），海面每暖 1 °C 上限增加几 m/s；生成还需要偏向力、弱切变和足够厚的暖水。",
+        "en": "A tropical cyclone takes in latent heat from a warm sea and gives off heat aloft near −70 °C; Emanuel treated it as a Carnot engine, so the enthalpy the sea supplies times the efficiency balances frictional dissipation, setting an upper bound on wind speed (potential intensity) that rises a few m/s per degree of sea warming; forming one also needs rotation, weak shear and a deep warm layer."
+      },
+      "aliases": {
+        "zh": ["台风怎么形成", "台风的能量从哪来", "飓风怎么形成", "潜在强度", "台风热机", "飓风等级"],
+        "en": ["how hurricanes form", "how typhoons form", "potential intensity", "hurricane heat engine", "Saffir-Simpson scale"]
+      },
+      "anchor": "#ch7",
+      "relatedPages": ["carnot-cycle", "thermodynamics", "water-cycle"]
+    },
+    {
+      "id": "weather-forecast-frontier",
+      "title": { "zh": "天气预报的前沿（2026）：机器学习模型和物理模型", "en": "The weather-forecasting frontier (2026): machine-learning and physics models" },
+      "desc": {
+        "zh": "GraphCast、Pangu-Weather、GenCast 等在再分析上训练的模型在多数检验目标上追平或超过欧洲中期天气预报中心的业务系统；AIFS 于 2025 年投入业务；它们仍依赖同化做出的分析场，Aardvark 试图端到端；极端事件和变化后的气候仍待检验。",
+        "en": "Models trained on reanalysis, such as GraphCast, Pangu-Weather and GenCast, match or beat ECMWF's operational systems on most verification targets; ECMWF's AIFS went operational in 2025; they still rely on analyses from data assimilation, which Aardvark tries to replace end to end; extremes and a changed climate remain to be tested."
+      },
+      "aliases": {
+        "zh": ["AI 天气预报", "机器学习天气预报", "GraphCast", "盘古气象", "AIFS"],
+        "en": ["AI weather forecasting", "machine learning weather model", "GraphCast", "Pangu-Weather", "GenCast", "AIFS"]
+      },
+      "anchor": "#ch8",
+      "relatedPages": ["attention-mechanism", "how-a-gpu-computes", "what-a-frontier-model-takes"]
+    }
+  ],
+  "proposedEdges": [
+    "pressure>coriolis-geostrophic-wind:foundation",
+    "newton-laws>coriolis-geostrophic-wind:foundation",
+    "earth-rotation-day-night>coriolis-geostrophic-wind:foundation",
+    "latitude-longitude>coriolis-geostrophic-wind:connection",
+    "atmospheric-circulation>coriolis-geostrophic-wind:foundation",
+    "coriolis-geostrophic-wind>fronts-midlatitude-cyclones:foundation",
+    "kinetic-theory>fronts-midlatitude-cyclones:connection",
+    "seasons-orbit>fronts-midlatitude-cyclones:connection",
+    "buoyancy-archimedes>fronts-midlatitude-cyclones:connection",
+    "coriolis-geostrophic-wind>numerical-weather-prediction:foundation",
+    "ode-phase-portraits>numerical-weather-prediction:foundation",
+    "first-law-thermodynamics>numerical-weather-prediction:foundation",
+    "sampling>numerical-weather-prediction:connection",
+    "numerical-weather-prediction>data-assimilation:foundation",
+    "kalman>data-assimilation:foundation",
+    "bayes>data-assimilation:foundation",
+    "doppler-effect>data-assimilation:application",
+    "chaos-threebody>predictability-limit-lorenz:foundation",
+    "fronts-midlatitude-cyclones>predictability-limit-lorenz:connection",
+    "data-assimilation>predictability-limit-lorenz:connection",
+    "predictability-limit-lorenz>sensitivity-uncertainty:connection",
+    "predictability-limit-lorenz>ocean-lag:connection",
+    "predictability-limit-lorenz>ensemble-probability-forecast:foundation",
+    "data-assimilation>ensemble-probability-forecast:connection",
+    "montecarlo>ensemble-probability-forecast:foundation",
+    "probability-vs-frequency>ensemble-probability-forecast:foundation",
+    "base-rate-neglect>ensemble-probability-forecast:application",
+    "signal-detection-theory>ensemble-probability-forecast:application",
+    "positive-predictive-value>ensemble-probability-forecast:connection",
+    "leading-indicators-forecasting-record>ensemble-probability-forecast:connection",
+    "carnot-cycle>tropical-cyclone-heat-engine:foundation",
+    "first-law-thermodynamics>tropical-cyclone-heat-engine:foundation",
+    "water-cycle>tropical-cyclone-heat-engine:foundation",
+    "buoyancy-archimedes>tropical-cyclone-heat-engine:connection",
+    "coriolis-geostrophic-wind>tropical-cyclone-heat-engine:connection",
+    "numerical-weather-prediction>weather-forecast-frontier:application",
+    "data-assimilation>weather-forecast-frontier:application",
+    "ensemble-probability-forecast>weather-forecast-frontier:application",
+    "attention-mechanism>weather-forecast-frontier:application",
+    "scaling-laws-chinchilla>weather-forecast-frontier:connection",
+    "gpu-latency-hiding>weather-forecast-frontier:connection"
+  ]
+}

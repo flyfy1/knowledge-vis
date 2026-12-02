@@ -1,0 +1,257 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-weather-is-forecast",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "pressure",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "newton-laws",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "day-night-rotation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "latitude-longitude",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "atmospheric-circulation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "kinetic-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "seasons-orbit",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "buoyancy-archimedes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "ode-phase-portraits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "kalman",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "doppler-effect",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "kalman",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "chaos-threebody",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "chaos-threebody",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-the-planet-warms",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-the-planet-warms",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-the-planet-warms",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "monte-carlo",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "probability-frequency",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "why-recessions-happen",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "water-cycle",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "buoyancy-archimedes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "attention-mechanism",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-a-gpu-computes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "pressure",
+  "newton-laws",
+  "day-night-rotation",
+  "latitude-longitude",
+  "atmospheric-circulation",
+  "kinetic-theory",
+  "seasons-orbit",
+  "buoyancy-archimedes",
+  "ode-phase-portraits",
+  "thermodynamics",
+  "sampling",
+  "kalman",
+  "bayes-updating",
+  "doppler-effect",
+  "chaos-threebody",
+  "why-the-planet-warms",
+  "monte-carlo",
+  "probability-frequency",
+  "numbers-lie",
+  "signal-detection",
+  "bayes-diagnostics",
+  "why-recessions-happen",
+  "carnot-cycle",
+  "water-cycle",
+  "attention-mechanism",
+  "how-a-gpu-computes",
+  "what-a-frontier-model-takes"
+ ],
+ "bindings": [
+  "ch1.f",
+  "ch1.vg",
+  "ch1.per",
+  "ch1.rad",
+  "ch1.xSea",
+  "ch1.xLand",
+  "ch1.roTub",
+  "ch1.roSea",
+  "ch1.roCyc",
+  "ch1.vg10",
+  "ch2.dU",
+  "ch2.wl",
+  "ch2.ef",
+  "ch2.dbl",
+  "ch2.cut",
+  "ch2.efS",
+  "ch2.efW",
+  "ch3.cols",
+  "ch3.pts",
+  "ch3.keep",
+  "ch3.blow",
+  "ch3.dt100",
+  "ch3.dt300",
+  "ch3.n10",
+  "ch3.sl",
+  "ch4.dim",
+  "ch4.n2",
+  "ch4.none",
+  "ch4.var",
+  "ch4.enkf",
+  "ch4.varAll",
+  "ch4.enkfAll",
+  "ch4.varQ",
+  "ch4.enkfQ",
+  "ch5.dbl",
+  "ch5.h05",
+  "ch5.h01",
+  "ch5.h001",
+  "ch5.gain",
+  "ch5.half",
+  "ch6.base",
+  "ch6.n70",
+  "ch6.f70",
+  "ch6.f70lo",
+  "ch6.f70hi",
+  "ch6.bss4",
+  "ch6.bss8",
+  "ch7.eff",
+  "ch7.dk",
+  "ch7.V",
+  "ch7.kmh",
+  "ch7.dV",
+  "ch7.V86",
+  "ch7.V26"
+ ]
+}
