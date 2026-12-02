@@ -2978,7 +2978,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
@@ -2992,7 +2992,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
@@ -3076,7 +3076,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-vaccines-work-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：初次与二次免疫应答、防感染与防重症、疫苗效力、病例里的接种者比例、群体免疫所需接种率、保护消退与加强针",
@@ -3998,7 +3998,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-who-pays-a-tariff-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
@@ -4298,7 +4298,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "70b690a88e027fb5819d69a0770e2896ad3e7328",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "70b690a88e027fb5819d69a0770e2896ad3e7328",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
@@ -4313,7 +4313,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-is-in-a-table-20261202",
       "kind": "original",
-      "sourceRevision": "3e5626c0ae6880ef4fed19e000a5ad02783d73e3",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "3e5626c0ae6880ef4fed19e000a5ad02783d73e3",
       "scope": {
         "zh": "整篇长文从零编写：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸：最好的低秩近似；数据的主方向；方程比未知数多的时候；给一张填不满的表补空；噪声自己也有奇异值；前沿在哪：2026 年 12 月",
@@ -4328,7 +4328,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-reactor-stays-critical-20261202",
       "kind": "original",
-      "sourceRevision": "2dae9c901a5b1497d63b94a0d6f867762366f614",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "2dae9c901a5b1497d63b94a0d6f867762366f614",
       "scope": {
         "zh": "整篇长文从零编写：不稳定的原子核：衰变与半衰期；一个中子换两三个：链式反应和 k；中子要先慢下来：慢化与截面；不到百分之一的缓发中子，是全部的操作余地；温度升高，反应自己变弱；停堆之后还在发热；乏燃料和废料的时间尺度；前沿在哪（2026 年 12 月）：小型堆、第四代堆、建设成本；收尾：看到核电新闻，问三件事",
@@ -4343,7 +4343,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-solar-cell-works-20261202",
       "kind": "original",
-      "sourceRevision": "a7ac6abae7523c09e82babb8341d59efe8de2ff7",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "a7ac6abae7523c09e82babb8341d59efe8de2ff7",
       "scope": {
         "zh": "整篇长文从零编写：光子把电子踢过带隙；结把电子和空穴分开：电流、电压和 I–V 曲线；带隙选大选小都亏：肖克利–奎伊瑟极限；从电池到组件到电站：损失一层层扣；一年发多少电：日照、倾角和容量因子；叠起来越过极限；前沿在哪（2026 年 12 月）：效率纪录、钙钛矿寿命、产业；收尾：看到光伏新闻，问三件事",
@@ -4358,7 +4358,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-housing-costs-so-much-20261202",
       "kind": "original",
-      "sourceRevision": "3ed45c6799f57f82fdf5e4ec1680ca30812c272c",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "3ed45c6799f57f82fdf5e4ec1680ca30812c272c",
       "scope": {
         "zh": "整篇长文从零编写：房价是地价加造价；供给能不能跟上；买和租怎么比：使用成本与租售比；利率和信贷怎样推房价；人口与结构：需求从哪来；房子同时是住处和资产；前沿在哪（2026 年 12 月）；读一条房价新闻时问的五件事",
@@ -4373,7 +4373,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
+      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "previousSourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
