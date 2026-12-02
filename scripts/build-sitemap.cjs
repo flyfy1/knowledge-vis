@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /* Write sitemap.xml into a disposable publication package (run by deploy-pi.py after GA injection).
-   Lists the same public pages the GA injector tags; skips redirects and noindex pages. */
+   Lists the public pages the GA injector tags, minus redirects, noindex pages, page templates
+   (layout.html) and the variants/ alternate editions (duplicates of the canonical lessons). */
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://visual.integ.life';
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots', 'pagefind']);
+const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots', 'pagefind', 'variants']);
 function build(root) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
@@ -15,8 +16,9 @@ function build(root) {
       if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
-      if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === '404.html') continue;
+      if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === '404.html' || entry.name === 'layout.html') continue;
       const html = fs.readFileSync(file, 'utf8');
+      if (html.includes('{{title}}')) continue; // page templates, not pages
       if (!/<head\b/i.test(html) || /<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) continue;
       if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
       const relative = path.relative(root, file).split(path.sep).join('/');
