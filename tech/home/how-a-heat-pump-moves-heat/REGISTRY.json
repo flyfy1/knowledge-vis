@@ -1,0 +1,125 @@
+{
+  "slug": "how-a-heat-pump-moves-heat",
+  "path": "tech/home/how-a-heat-pump-moves-heat/",
+  "category": "tech",
+  "subtopic": "home",
+  "stage": "senior",
+  "title": {
+    "zh": "冰箱和空调是怎么把热「搬」走的",
+    "en": "How a Heat Pump Moves Heat"
+  },
+  "desc": {
+    "zh": "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。",
+    "en": "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery."
+  },
+  "tags": [
+    { "zh": "热泵", "en": "Heat Pumps" },
+    { "zh": "制冷", "en": "Refrigeration" },
+    { "zh": "热力学", "en": "Thermodynamics" },
+    { "zh": "建筑节能", "en": "Building Energy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "latent-heat-refrigerant",
+      "anchor": "#ch1",
+      "title": { "zh": "蒸发吸热、凝结放热：制冷剂与沸点", "en": "Evaporation absorbs heat, condensation releases it: refrigerants and boiling point" },
+      "desc": { "zh": "液体变成气体要吸收一大笔潜热（水是加热一度的约 540 倍），沸点随压力变；丙烷在 4.7 bar 下 0 °C 沸腾、13.7 bar 下 40 °C 沸腾，热泵靠控制压力让它在冷处沸腾、在热处凝结。", "en": "Turning a liquid into vapour takes a large latent heat (for water about 540 times the heat to warm it one degree), and the boiling point moves with pressure; propane boils at 0 °C at 4.7 bar and at 40 °C at 13.7 bar, so a heat pump sets the pressure to make it boil on the cold side and condense on the hot side." },
+      "aliases": {
+        "zh": ["制冷剂", "冷媒", "沸点与压力", "汽化热", "蒸发吸热"],
+        "en": ["refrigerant", "boiling point and pressure", "heat of vaporisation", "evaporative cooling"]
+      },
+      "relatedPages": ["frozen-bubble", "why-atoms-stick-together", "particles-states", "pressure", "kinetic-theory"]
+    },
+    {
+      "id": "vapour-compression-cycle",
+      "anchor": "#ch2",
+      "title": { "zh": "蒸气压缩循环：压缩、冷凝、节流、蒸发", "en": "The vapour-compression cycle: compress, condense, throttle, evaporate" },
+      "desc": { "zh": "压缩机把低压蒸气压成高压热气，冷凝器放热，膨胀阀让液体降压闪蒸，蒸发器吸热；在压力–焓图上，吸热、功和放热都是横轴上的一段长度，放热等于前两者之和。", "en": "The compressor raises low-pressure vapour to hot high-pressure gas, the condenser releases heat, the expansion valve flashes the liquid to low pressure and the evaporator absorbs heat; on a pressure–enthalpy chart heat absorbed, work and heat released are lengths on the horizontal axis, the last the sum of the first two." },
+      "aliases": {
+        "zh": ["蒸气压缩循环", "蒸汽压缩制冷", "空调原理", "冰箱原理", "压焓图", "p–h 图", "膨胀阀", "压缩机"],
+        "en": ["vapour-compression cycle", "vapor-compression refrigeration", "how an air conditioner works", "how a fridge works", "pressure–enthalpy diagram", "expansion valve"]
+      },
+      "relatedPages": ["thermodynamics", "carnot-cycle"]
+    },
+    {
+      "id": "cop-carnot-limit",
+      "anchor": "#ch3",
+      "title": { "zh": "能效比 COP 和它的卡诺上限", "en": "The coefficient of performance and its Carnot ceiling" },
+      "desc": { "zh": "热泵送出的热等于它吃的电加上从冷处搬来的热；熵的账给出上限 COP ≤ Tₕ/(Tₕ − T꜀)。室外 7 °C 供地暖时上限约 11，真实机器约 4，供水温度越低越省。", "en": "A heat pump delivers its electricity plus the heat it moves from the cold side; the entropy ledger caps COP at Tₕ/(Tₕ − T꜀). At 7 °C outside with underfloor heating the ceiling is about 11 and real machines about 4; a lower flow temperature saves the most." },
+      "aliases": {
+        "zh": ["热泵", "能效比", "COP", "性能系数", "制热能效比", "热泵原理", "热泵为什么省电"],
+        "en": ["heat pump", "coefficient of performance", "COP", "how does a heat pump work", "heat pump efficiency"]
+      },
+      "relatedPages": ["carnot-cycle", "which-way-reactions-go", "how-power-reaches-the-cpu"]
+    },
+    {
+      "id": "heat-pump-cold-climate",
+      "anchor": "#ch4",
+      "title": { "zh": "低温下的热泵：平衡点、辅助加热和除霜", "en": "Heat pumps in the cold: balance point, backup heat and defrost" },
+      "desc": { "zh": "室外越冷，房子要的热越多，热泵给的热和 COP 却越少；两线交点是平衡点，再冷就要辅助加热。低温机型把平衡点往下推；变频压缩机慢转更省，结霜要倒转循环来化。", "en": "The colder it is, the more heat a house needs and the less heat and COP a heat pump gives; where the lines cross is the balance point, below it backup heat fills in. Cold-climate units push the balance point down; inverter compressors save by running slowly; frost is melted by reversing the cycle." },
+      "aliases": {
+        "zh": ["低温热泵", "平衡点温度", "除霜", "变频空调", "喷气增焓", "空气源热泵冬天"],
+        "en": ["cold-climate heat pump", "balance point temperature", "defrost cycle", "inverter compressor", "heat pumps in cold weather"]
+      },
+      "relatedPages": ["pid-control", "inside-a-phone"]
+    },
+    {
+      "id": "building-heat-loss",
+      "anchor": "#ch5",
+      "title": { "zh": "房子漏多少热：UA、度日数和采暖费", "en": "How much heat a house loses: UA, degree days and the heating bill" },
+      "desc": { "zh": "传热系数乘面积再加漏风得到 UA；年耗热约为 UA × 采暖度日数 × 24。热泵和燃气锅炉谁便宜，只看电价是气价热值的几倍，打平点是全年 COP 除以锅炉效率。", "en": "Thermal transmittance times area plus air leakage gives UA; annual heat is about UA × heating degree days × 24. Whether a heat pump or a gas boiler is cheaper depends only on the ratio of electricity to gas price per kWh; the break-even is the seasonal COP over the boiler efficiency." },
+      "aliases": {
+        "zh": ["建筑热损失", "传热系数", "U 值", "采暖度日数", "被动房", "热泵和燃气锅炉哪个省钱", "采暖费怎么算"],
+        "en": ["building heat loss", "U-value", "heating degree days", "passive house", "heat pump vs gas boiler cost"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "refrigerant-gwp",
+      "anchor": "#ch6",
+      "title": { "zh": "制冷剂的账：臭氧层和全球变暖潜能值", "en": "The refrigerant bill: ozone and global warming potential" },
+      "desc": { "zh": "CFC 伤臭氧层被禁，HFC 不伤臭氧却在大气窗口里强烈吸收红外，R-410A 的 GWP 约 2,088；泄漏可以吃掉热泵减排的一大块，丙烷、二氧化碳几乎为零。《基加利修正案》逐步削减 HFC。", "en": "CFCs were banned for depleting ozone; HFCs spare the ozone but absorb strongly in the infrared window, R-410A with a GWP of about 2,088; leaks can eat much of a heat pump's saving, while propane and CO2 add almost nothing. The Kigali Amendment phases HFCs down." },
+      "aliases": {
+        "zh": ["全球变暖潜能值", "GWP", "基加利修正案", "R-410A", "R-32", "R290", "氢氟碳化物", "氟利昂"],
+        "en": ["global warming potential", "GWP", "Kigali Amendment", "R-410A", "R-32", "R-290", "HFC", "hydrofluorocarbon", "freon"]
+      },
+      "relatedPages": ["why-the-planet-warms"]
+    },
+    {
+      "id": "heat-pump-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "热泵的前沿：房子当电池、严寒实测、工业高温热泵", "en": "The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps" },
+      "desc": { "zh": "保温好的房子关掉热泵能撑几个小时，可以把用电挪出傍晚高峰；英国实测季节 COP 中位数 2.8；工业热泵开始产 150 °C 以上的蒸汽，丹麦有 70 兆瓦的海水热泵供暖。", "en": "A well-insulated house can coast for hours with the heat pump off, moving demand out of the evening peak; UK field trials found a median seasonal COP of 2.8; industrial heat pumps are starting to make steam above 150 °C, and a 70 MW seawater heat pump heats a Danish town." },
+      "aliases": {
+        "zh": ["热泵柔性负荷", "工业热泵", "高温热泵", "热泵实测"],
+        "en": ["heat pump flexibility", "industrial heat pump", "high-temperature heat pump", "heat pump field trial"]
+      },
+      "relatedPages": ["how-electricity-is-priced"]
+    }
+  ],
+  "edges": [
+    "first-law-thermodynamics>vapour-compression-cycle:foundation",
+    "particles-states>latent-heat-refrigerant:foundation",
+    "intermolecular-forces>latent-heat-refrigerant:foundation",
+    "pressure>latent-heat-refrigerant:foundation",
+    "frozen-bubble>latent-heat-refrigerant:connection",
+    "latent-heat-refrigerant>vapour-compression-cycle:foundation",
+    "vapour-compression-cycle>cop-carnot-limit:foundation",
+    "carnot-cycle>cop-carnot-limit:foundation",
+    "spontaneity-total-entropy>cop-carnot-limit:foundation",
+    "cop-carnot-limit>heat-pump-cold-climate:foundation",
+    "cop-carnot-limit>power-limits-thermal:connection",
+    "pid-controller>heat-pump-cold-climate:application",
+    "handover-hysteresis>heat-pump-cold-climate:connection",
+    "dvfs-race-to-idle>heat-pump-cold-climate:connection",
+    "heat-pump-cold-climate>building-heat-loss:connection",
+    "cop-carnot-limit>building-heat-loss:application",
+    "co2-saturation-log-forcing>refrigerant-gwp:foundation",
+    "greenhouse-one-layer>refrigerant-gwp:foundation",
+    "building-heat-loss>refrigerant-gwp:connection",
+    "building-heat-loss>heat-pump-frontier:application",
+    "storage-arbitrage>heat-pump-frontier:connection",
+    "negative-prices-renewables>heat-pump-frontier:connection"
+  ]
+}

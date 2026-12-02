@@ -1,0 +1,207 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-heat-pump-moves-heat",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "frozen-bubble",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "particles-states",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "pressure",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "kinetic-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "power-converters",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "which-way-reactions-go",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "which-way-reactions-go",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "carnot-cycle",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "inside-a-phone",
+   "anchor": "handover"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-the-planet-warms",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-the-planet-warms",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "frozen-bubble",
+  "why-atoms-stick-together",
+  "particles-states",
+  "pressure",
+  "kinetic-theory",
+  "thermodynamics",
+  "carnot-cycle",
+  "which-way-reactions-go",
+  "how-power-reaches-the-cpu",
+  "pid-control",
+  "inside-a-phone",
+  "why-the-planet-warms",
+  "how-electricity-is-priced"
+ ],
+ "bindings": [
+  "ch1.ratio",
+  "ch1.atm",
+  "ch1.p0",
+  "ch1.p40",
+  "ch1.L0",
+  "ch1.K0",
+  "ch1.w05",
+  "ch2.pe",
+  "ch2.pc",
+  "ch2.ratio",
+  "ch2.qe",
+  "ch2.w",
+  "ch2.qc",
+  "ch2.cop",
+  "ch2.copC",
+  "ch2.x4",
+  "ch2.wIs",
+  "ch2.copIs",
+  "ch2.t2s",
+  "ch2.t2",
+  "ch2.ratio2",
+  "ch2.cop2",
+  "ch3.c735",
+  "ch3.y735",
+  "ch3.r735",
+  "ch3.r755",
+  "ch3.rm755",
+  "ch3.save",
+  "ch4.balS",
+  "ch4.balC",
+  "ch4.d15",
+  "ch4.capS15",
+  "ch4.effS15",
+  "ch4.capC15",
+  "ch4.effC15",
+  "ch4.effS20",
+  "ch4.effC20",
+  "ch5.ua",
+  "ch5.design",
+  "ch5.annual",
+  "ch5.perM2",
+  "ch5.old",
+  "ch5.oldM2",
+  "ch5.passive",
+  "ch5.passiveM2",
+  "ch5.airShare",
+  "ch5.winShare",
+  "ch5.gasM3",
+  "ch5.gasCost",
+  "ch5.hpKwh",
+  "ch5.hpCost",
+  "ch5.beRatio",
+  "ch5.ratio",
+  "ch5.elecBE",
+  "ch6.lost",
+  "ch6.life",
+  "ch6.perYear",
+  "ch6.avoided",
+  "ch6.share",
+  "ch6.shareR32",
+  "ch6.perYearR290",
+  "ch6.gridBE",
+  "ch6.avoided03",
+  "ch7.tau",
+  "ch7.hours",
+  "ch7.banked",
+  "ch7.elec",
+  "ch7.heavy",
+  "ch7.old",
+  "ch7.passiveHeavy",
+  "ch7.ukRatio",
+  "ch7.ukScop",
+  "ch7.ukScop27"
+ ]
+}

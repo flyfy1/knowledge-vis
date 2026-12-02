@@ -1,0 +1,39 @@
+{
+  "slug": "how-a-heat-pump-moves-heat",
+  "kind": "essay",
+  "created": "2026-12-02",
+  "tags": [
+    { "zh": "热泵", "en": "Heat Pumps" },
+    { "zh": "制冷", "en": "Refrigeration" },
+    { "zh": "热力学", "en": "Thermodynamics" },
+    { "zh": "建筑节能", "en": "Building Energy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "tech",
+  "subtopic": "home",
+  "stage": "senior",
+  "path": "tech/home/how-a-heat-pump-moves-heat/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["low", "mid", "high"],
+    "ch2.say": ["ok", "hard", "bad"],
+    "ch3.say": ["ok", "out"],
+    "ch4.say": ["ok", "backup", "off"],
+    "ch5.say": ["hp", "gas"],
+    "ch5.cv": ["wall", "roof", "floor", "win", "air", "gas", "hp"],
+    "ch6.say": ["small", "big", "none"],
+    "ch6.cv": ["gas", "hp"],
+    "ch7.say": ["short", "long"]
+  }
+}
