@@ -623,6 +623,48 @@
   ],
   "edges": [
     {
+      "from": "real-number-line",
+      "to": "ieee754-bit-layout",
+      "type": "connection",
+      "label": {
+        "zh": "浮点数是数轴上的有限个点",
+        "en": "Floats are finitely many points on the number line"
+      },
+      "reason": {
+        "zh": "数轴上的实数无穷多；第 1 章说位数固定，浮点数只能存有限个值，其余每个数都要换成离它近的一个。",
+        "en": "The number line holds infinitely many reals; Chapter 1 says a float has a fixed number of bits, so only finitely many values can be stored and every other number is replaced by a nearby one."
+      },
+      "source": "../computing/systems/how-a-cpu-does-math/#ch1"
+    },
+    {
+      "from": "low-precision-formats",
+      "to": "cpu-math-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "AI 的窄格式进了 CPU",
+        "en": "AI’s narrow formats reach the CPU"
+      },
+      "reason": {
+        "zh": "第 13 章的前沿第一条趋势就是把第 7 章的低精度格式搬进 CPU 指令：OCP 的 FP8、AVX10.2 的 FP8 转换和 BF16 运算、Armv9 的 6 位浮点。",
+        "en": "The first trend in Chapter 13 is Chapter 7’s low-precision formats moving into CPU instructions: OCP FP8, AVX10.2’s FP8 conversions and BF16 arithmetic, and Arm’s 6-bit floats."
+      },
+      "source": "../computing/systems/how-a-cpu-does-math/#ch13"
+    },
+    {
+      "from": "sve-sme-amx",
+      "to": "cpu-math-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "矩阵单元的出货情况",
+        "en": "Matrix units as shipped"
+      },
+      "reason": {
+        "zh": "第 13 章列出第 12 章那几种扩展的现状：Intel AMX 每核每周期的 BF16 与 INT8 运算数、Apple M4 首个支持 SME、RVA23 把向量扩展定为必选。",
+        "en": "Chapter 13 reports where Chapter 12’s extensions stand: Intel AMX’s BF16 and INT8 operations per core per cycle, Apple M4 as the first chip with SME, and RVA23 making the vector extension mandatory."
+      },
+      "source": "../computing/systems/how-a-cpu-does-math/#ch13"
+    },
+    {
       "from": "ieee754-bit-layout",
       "to": "ulp-spacing",
       "type": "foundation",

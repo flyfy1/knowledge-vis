@@ -505,6 +505,20 @@
   ],
   "edges": [
     {
+      "from": "cache-levels-why",
+      "to": "cache-frontier",
+      "type": "application",
+      "label": {
+        "zh": "SRAM 不缩了，缓存改成堆叠",
+        "en": "SRAM stopped shrinking, so caches stack"
+      },
+      "reason": {
+        "zh": "第 11 章说 SRAM 几乎不再缩小，厂商把缓存叠一层、放到单独小芯片或做成全片共享的大末级缓存；结论仍是第 1 章那句：多一级能挡住一部分本要去内存的访问，就值这个成本。",
+        "en": "Chapter 11 says SRAM has nearly stopped shrinking, so vendors stack a cache layer, move it to a chiplet or build a large shared last level; the conclusion is still Chapter 1’s: an extra level that catches accesses bound for memory is worth its cost."
+      },
+      "source": "../computing/systems/how-cpu-caches-work/#ch11"
+    },
+    {
       "from": "cache-address-split",
       "to": "cache-associativity-3c",
       "type": "foundation",

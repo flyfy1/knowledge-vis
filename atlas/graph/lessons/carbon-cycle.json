@@ -15,6 +15,34 @@
  "source": "../earth/climate/carbon-cycle/#step2",
  "edges": [
   {
+   "from": "combustion-triangle",
+   "to": "carbon-cycle",
+   "type": "application",
+   "label": {
+    "zh": "燃烧是碳回到大气的快路",
+    "en": "Burning is carbon’s fast route back to the air"
+   },
+   "reason": {
+    "zh": "化石燃料燃烧把地下封存的碳变成二氧化碳，今天约每年 10 GtC；本页把它当作一条自然界原本为零的箭头，看大气 CO₂ 怎样累积。",
+    "en": "Burning fossil fuel turns buried carbon into CO₂, about 10 GtC a year today; the page treats it as an arrow that is naturally zero and follows how atmospheric CO₂ accumulates."
+   },
+   "source": "../earth/climate/carbon-cycle/#step2"
+  },
+  {
+   "from": "food-web",
+   "to": "carbon-cycle",
+   "type": "connection",
+   "label": {
+    "zh": "食物链是碳的生物通道",
+    "en": "The food chain is carbon’s biological path"
+   },
+   "reason": {
+    "zh": "本页的陆地库靠光合作用吸碳、靠呼吸放碳，并指向能量金字塔一课说明碳和能量沿食物链传递；谁吃谁，决定碳在生物之间走哪条路。",
+    "en": "The page’s land reservoir takes in carbon by photosynthesis and returns it by respiration, and points to the energy-pyramid lesson for carbon and energy moving along the food chain; who eats whom is the path carbon takes between organisms."
+   },
+   "source": "../earth/climate/carbon-cycle/#step1"
+  },
+  {
    "from": "photosynthesis",
    "to": "carbon-cycle",
    "type": "application",

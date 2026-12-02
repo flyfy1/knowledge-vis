@@ -427,6 +427,62 @@
   ],
   "edges": [
     {
+      "from": "dissolution-saturation",
+      "to": "salt-water-activity",
+      "type": "foundation",
+      "label": {
+        "zh": "溶解的盐拴住了水",
+        "en": "Dissolved salt ties up water"
+      },
+      "reason": {
+        "zh": "盐溶得越多，离子抓住的水分子越多，水分活度越低；到 26.4% 盐水饱和后再也溶不进，aw 就停在那里。本章为溶解的物理指向溶解与饱和一课。",
+        "en": "The more salt dissolves, the more water its ions hold and the lower the water activity; brine saturates at 26.4%, after which no more dissolves and aw stops falling. The chapter points to the dissolution lesson for the physics."
+      },
+      "source": "../food/flavor/why-fermented-tofu-tastes-good/#ch4"
+    },
+    {
+      "from": "enzymes",
+      "to": "endo-exo-peptidase",
+      "type": "foundation",
+      "label": {
+        "zh": "两类蛋白酶",
+        "en": "Two kinds of protease"
+      },
+      "reason": {
+        "zh": "内切酶从链中间随处切断，外切酶只能从两端一个个剪下氨基酸；两者合作远快于各自单干。酶怎样加速反应，本章指向酶那一课。",
+        "en": "Endopeptidases cut anywhere along a chain and exopeptidases snip amino acids off the ends one at a time; together they free far more than apart. For how enzymes speed reactions the chapter points to the enzymes lesson."
+      },
+      "source": "../food/flavor/why-fermented-tofu-tastes-good/#ch2"
+    },
+    {
+      "from": "membrane-transport",
+      "to": "salt-water-activity",
+      "type": "foundation",
+      "label": {
+        "zh": "渗透让低水分活度挡住细菌",
+        "en": "Osmosis is why low water activity stops growth"
+      },
+      "reason": {
+        "zh": "水会往溶质浓的一侧移动；盐水的水分活度低，细菌细胞里的水被拉出去、自己却吸不到可用的水，所以长不了。本章为此指向膜运输一课。",
+        "en": "Water moves toward the more concentrated side; in low-water-activity brine a bacterium loses water and cannot take up usable water, so it cannot grow. The chapter points to the membrane-transport lesson for this."
+      },
+      "source": "../food/flavor/why-fermented-tofu-tastes-good/#ch4"
+    },
+    {
+      "from": "salt-water-activity",
+      "to": "fermented-tofu-safety",
+      "type": "foundation",
+      "label": {
+        "zh": "挡菌的盐也是要留意的钠",
+        "en": "The salt that keeps it safe is the sodium to watch"
+      },
+      "reason": {
+        "zh": "第 4 章里压低水分活度、挡住杂菌的主要是盐；第 9 章的第一项提醒就是钠：81 种腐乳的钠中位数为每 100 克 3500 毫克，正是这道防线的代价。",
+        "en": "In Chapter 4 salt is what lowers water activity and keeps spoilage out; Chapter 9’s first caution is sodium, a median of 3500 mg per 100 g across 81 products, which is the price of that barrier."
+      },
+      "source": "../food/flavor/why-fermented-tofu-tastes-good/#ch9"
+    },
+    {
       "from": "protein-hydrolysis-taste",
       "to": "endo-exo-peptidase",
       "type": "foundation",

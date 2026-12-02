@@ -67,6 +67,7 @@ node scripts/build-search-index.cjs --check       # 独立搜索分片漂移 + �
 node atlas/tests/data-quality.cjs
 node tests/concept-search.cjs                     # 匹配规则 + 十个日常词的落点
 node atlas/tests/registry-import.cjs              # 文章 REGISTRY.json → 图谱片段 + 搜索分片
+node atlas/tests/index-format.cjs                 # 首屏索引 + 详情分片（含懒加载问题列表）== data.js + questions.js
 HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-concept-search.cjs   # 浏览器
 # 站点模板（改了 scripts/build-pages.cjs、scripts/lib/template.cjs、scripts/convert-essay.cjs、templates/ 或任何带 "layout" 的 page.json 的页面时跑）
 node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物与源文件一致 + 双语对齐 + [[引用]] + 数字绑定

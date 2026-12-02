@@ -18,6 +18,8 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   const firstLoad=await p.evaluate(()=>({chunks:Object.keys(ATLAS.chunks).length,scripts:[...document.scripts].map(s=>s.src)}));
   ok(firstLoad.scripts.filter(s=>s.includes('/details/')).length<firstLoad.chunks,'details load on demand, not all up front');
   ok(!firstLoad.scripts.some(s=>/\/atlas\/(data|questions)\.js/.test(s)),'full graph files are not loaded by the atlas page');
+  // 2026-12-02: question titles are details/question-list.js, requested by the first render (not in the index).
+  await p.waitForSelector('#questions [data-question]');ok(!(await p.locator('#questions [data-details-wait]').count()),'question list arrives after first paint');
   const data=await p.evaluate(async()=>{await ATLAS.loadDetails();return JSON.parse(JSON.stringify(ATLAS));});
   assert.ok(data.nodes.length>=39);assert.ok(data.edges.length>=51);
   assert.equal(new Set(data.nodes.map(n=>n.id)).size,data.nodes.length);

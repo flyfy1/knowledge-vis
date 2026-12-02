@@ -55,6 +55,20 @@
  ],
  "edges": [
   {
+   "from": "electrochemistry",
+   "to": "resting-potential",
+   "type": "connection",
+   "label": {
+    "zh": "膜两侧的电化学平衡",
+    "en": "An electrochemical balance across a membrane"
+   },
+   "reason": {
+    "zh": "静息电位是离子梯度的账：K⁺ 顺浓度差漏出、留下负电荷，膜内变负，Na⁺ 漏入把电位拉高。化学上的驱动力在一道隔层两侧变成电压，原电池一课讲的是同一种把化学驱动力换成电势差的电化学。",
+    "en": "The resting potential is a ledger of ion gradients: K⁺ leaking out down its concentration difference leaves the inside negative, and Na⁺ leaking in pulls it up. A chemical drive becomes a voltage across a barrier, the same electrochemistry that turns a reaction’s drive into a cell voltage in the galvanic-cell lesson."
+   },
+   "source": "../biology/body/neuroscience-basics/#step0"
+  },
+  {
    "from": "electric-fields",
    "to": "resting-potential",
    "type": "foundation",

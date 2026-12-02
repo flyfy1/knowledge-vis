@@ -558,6 +558,34 @@
   ],
   "edges": [
     {
+      "from": "training-cost",
+      "to": "ai-stack-antitrust",
+      "type": "application",
+      "label": {
+        "zh": "训练成本是 AI 栈的规模经济",
+        "en": "Training cost is the AI stack’s scale economy"
+      },
+      "reason": {
+        "zh": "第 12 章把大模型训练的巨额固定成本当作模型层的护城河，并指出若训练成本增长放缓或小模型追上，这道固定成本护城河就会变窄；训练要花多少钱，在前沿模型那篇。",
+        "en": "Chapter 12 treats the huge fixed cost of training as the model layer’s moat and notes that if training-cost growth slows or small models catch up, the moat shrinks; how much training costs is in the frontier-model essay."
+      },
+      "source": "../economics/markets/why-a-few-firms-win/#ch12"
+    },
+    {
+      "from": "logistic-growth",
+      "to": "network-effects-critical-mass",
+      "type": "connection",
+      "label": {
+        "zh": "驼峰需求与 S 形增长",
+        "en": "Hump-shaped demand and S-shaped growth"
+      },
+      "reason": {
+        "zh": "第 5 章的网络需求呈驼峰形，形如 n(1 − n)，与逻辑斯谛增长的增速项同形；越过临界规模后用户数自我增长、趋于稳定高位，走出一条 S 形曲线。",
+        "en": "Chapter 5’s network demand is hump-shaped, like n(1 − n), the same form as logistic growth’s rate term; past critical mass the user share grows on its own toward a stable high level along an S-shaped path."
+      },
+      "source": "../economics/markets/why-a-few-firms-win/#ch5"
+    },
+    {
       "from": "marginal-thinking",
       "to": "monopoly-pricing-lerner",
       "type": "foundation",

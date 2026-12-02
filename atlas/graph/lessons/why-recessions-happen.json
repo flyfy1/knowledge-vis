@@ -337,6 +337,34 @@
   ],
   "edges": [
     {
+      "from": "predator-prey",
+      "to": "multiplier-accelerator-cycle",
+      "type": "connection",
+      "label": {
+        "zh": "延迟反馈造成振荡",
+        "en": "Oscillation from delayed feedback"
+      },
+      "reason": {
+        "zh": "乘数—加速数模型里今天的产出取决于前两期，是二阶差分方程，特征根为复数时产出振荡；捕食者—猎物数量的振荡同样来自两个量之间延迟的相互反馈。",
+        "en": "In the multiplier–accelerator model output depends on the previous two periods, a second-order difference equation that oscillates when its roots are complex; predator and prey numbers oscillate for the same reason, delayed feedback between two quantities."
+      },
+      "source": "../economics/macro/why-recessions-happen/#ch3"
+    },
+    {
+      "from": "signal-detection-theory",
+      "to": "leading-indicators-forecasting-record",
+      "type": "connection",
+      "label": {
+        "zh": "命中与虚报一起看",
+        "en": "Hits against false alarms"
+      },
+      "reason": {
+        "zh": "第 8 章把百年记录分成命中、虚报、漏报和平静年份，并指出衰退罕见，信号亮起时真衰退的概率可能远低于直觉；这正是信号检测论的命中率、虚报率与基础概率。",
+        "en": "Chapter 8 sorts a hundred years into hits, false alarms, misses and quiet years and shows that because recessions are rare a lit signal may mean far less than it seems; these are signal detection theory’s hit rate, false-alarm rate and base rate."
+      },
+      "source": "../economics/macro/why-recessions-happen/#ch8"
+    },
+    {
       "from": "spending-is-income",
       "to": "paradox-of-thrift",
       "type": "foundation",

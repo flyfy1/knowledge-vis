@@ -351,6 +351,20 @@
   ],
   "edges": [
     {
+      "from": "sunk-cost",
+      "to": "disposition-effect-overtrading",
+      "type": "connection",
+      "label": {
+        "zh": "拿着亏损股，像在为沉没成本赌一把",
+        "en": "Holding losers is sunk-cost thinking with a price chart"
+      },
+      "reason": {
+        "zh": "第 7 章里买入价 100 是参考点：价格跌深后她宁愿继续持有赌回本，也不卖出锁定亏损。买入价已是沉没成本，本不该影响现在的决定，却决定了卖不卖。",
+        "en": "In Chapter 7 the purchase price of 100 is the reference point: after a deep fall she holds to gamble on getting back to even rather than lock in the loss. The purchase price is a sunk cost that should not matter now, yet it decides whether she sells."
+      },
+      "source": "../investment/basics/why-markets-go-mad/#ch7"
+    },
+    {
       "from": "dcf-valuation",
       "to": "bubbles-limits-to-arbitrage",
       "type": "foundation",

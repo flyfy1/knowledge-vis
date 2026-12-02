@@ -510,6 +510,90 @@
   ],
   "edges": [
     {
+      "from": "two-bit-counter",
+      "to": "btb-ras",
+      "type": "foundation",
+      "label": {
+        "zh": "先猜跳不跳，再猜跳到哪",
+        "en": "First whether it jumps, then where"
+      },
+      "reason": {
+        "zh": "第 2 章的计数器只回答分支跳不跳；第 5 章指出取指那一拍还得知道跳到哪里，于是用分支目标缓冲记下上次的去向、用返回地址栈处理函数返回。",
+        "en": "Chapter 2’s counters only say whether a branch is taken; Chapter 5 adds that fetch must also know where it goes in the same cycle, so the branch target buffer records the last destination and the return address stack handles returns."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch5"
+    },
+    {
+      "from": "control-hazard",
+      "to": "btb-ras",
+      "type": "foundation",
+      "label": {
+        "zh": "取指时就要知道目标",
+        "en": "The target is needed at fetch"
+      },
+      "reason": {
+        "zh": "《CPU 怎么跑程序》第 8 章里分支到执行级才知道去向，身后已取的两条只能冲掉；第 5 章的分支目标缓冲让取指那一拍就按地址查出“这里有分支、去哪里”，免掉这个气泡。",
+        "en": "In Chapter 8 of “How a CPU Runs a Program” a branch learns its outcome only in EX and the two instructions behind it are flushed; Chapter 5’s branch target buffer is looked up by fetch address in the fetch cycle itself, so the bubble is avoided."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch5"
+    },
+    {
+      "from": "btb-ras",
+      "to": "spectre",
+      "type": "connection",
+      "label": {
+        "zh": "Spectre 第二种变体训练的就是它",
+        "en": "Spectre variant 2 trains it"
+      },
+      "reason": {
+        "zh": "第 10 章的 Spectre 变体 2 往分支目标缓冲和间接跳转预测器里注入目标，对策 retpoline 正是把间接跳转换成交给返回地址栈预测的返回。",
+        "en": "Chapter 10’s Spectre variant 2 injects targets into the branch target buffer and the indirect-jump predictor, and its retpoline defence replaces the indirect jump with a return predicted by the return stack."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch10"
+    },
+    {
+      "from": "cisc-risc-micro-ops",
+      "to": "superscalar-ilp",
+      "type": "connection",
+      "label": {
+        "zh": "宽核心发射的是微操作",
+        "en": "A wide core issues micro-ops"
+      },
+      "reason": {
+        "zh": "《CPU 怎么跑程序》第 10 章说 x86 指令在译码时拆成类 RISC 的小操作，流水线后面只跑这些；第 6 章每拍发射几条、能否并行，数的就是这些小操作（第 11 章 Zen 5 的数字也以宏操作计）。",
+        "en": "Chapter 10 of “How a CPU Runs a Program” says x86 instructions are split at decode into RISC-like small operations that the rest of the pipeline runs; Chapter 6’s several-per-cycle issue counts those operations (Chapter 11 gives Zen 5’s figures in macro-ops)."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch6"
+    },
+    {
+      "from": "tage",
+      "to": "frontier",
+      "type": "application",
+      "label": {
+        "zh": "二十年后 TAGE 仍是标尺",
+        "en": "TAGE is still the yardstick"
+      },
+      "reason": {
+        "zh": "第 11 章记录 2025 年第六届分支预测锦标赛给参赛者的基线仍是 2016 年冠军 TAGE-SC-L：第 4 章的 TAGE 家族二十年后还是衡量新预测器的标尺。",
+        "en": "Chapter 11 records that the 2025 Branch Prediction Championship still gave entrants the 2016 winner, TAGE-SC-L, as its baseline: Chapter 4’s TAGE family remains the yardstick twenty years on."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch11"
+    },
+    {
+      "from": "spectre",
+      "to": "frontier",
+      "type": "application",
+      "label": {
+        "zh": "新的推测执行漏洞",
+        "en": "New speculation attacks"
+      },
+      "reason": {
+        "zh": "第 11 章列出第 10 章之后的新案例：分支特权注入（2025）和分支目标复用（2026）都利用可被训练、会被复用的预测器状态，以及厂商的修补代价和回应。",
+        "en": "Chapter 11 lists cases after Chapter 10: Branch Privilege Injection (2025) and Branch Target Reuse (2026) both exploit predictor state that can be trained and reused, with the vendors’ fix costs and responses."
+      },
+      "source": "../computing/systems/how-a-cpu-guesses-ahead/#ch11"
+    },
+    {
       "from": "mispredict-cost-wide-core",
       "to": "two-bit-counter",
       "type": "foundation",

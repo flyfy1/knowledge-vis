@@ -491,6 +491,76 @@
   ],
   "edges": [
     {
+      "from": "dram-refresh",
+      "to": "ddr5-ecc",
+      "type": "foundation",
+      "label": {
+        "zh": "更小更易错的单元靠片上 ECC",
+        "en": "Smaller, error-prone cells need on-die ECC"
+      },
+      "reason": {
+        "zh": "第 1 章的比特是一只会漏电的电容；第 8 章说 DDR5 的片上 ECC 存在，就是为了让更小、更容易出错的单元也能卖出去。",
+        "en": "Chapter 1’s bit is a leaking capacitor; Chapter 8 says DDR5’s on-die ECC exists so that smaller, more error-prone cells can still be sold."
+      },
+      "source": "../computing/systems/how-memory-talks/#ch8"
+    },
+    {
+      "from": "hamming-code",
+      "to": "ddr5-ecc",
+      "type": "foundation",
+      "label": {
+        "zh": "内存 ECC 就是汉明码",
+        "en": "Memory ECC is a Hamming code"
+      },
+      "reason": {
+        "zh": "第 8 章的模型用的就是教科书汉明码：(136,128) 纠一位，与 DDR5 片上 ECC 同尺寸；(72,64) 纠一检二，是 DDR4 旁路 ECC 的经典形状，并演示用校验子定位翻转的位。",
+        "en": "Chapter 8’s model uses textbook Hamming codes: (136,128) corrects one bit and matches DDR5 on-die ECC in size, (72,64) corrects one and detects two as classic side-band ECC, and the syndrome locates the flipped bit."
+      },
+      "source": "../computing/systems/how-memory-talks/#ch8"
+    },
+    {
+      "from": "capacitor",
+      "to": "dram-refresh",
+      "type": "foundation",
+      "label": {
+        "zh": "DRAM 的一位是一只电容",
+        "en": "A DRAM bit is a capacitor"
+      },
+      "reason": {
+        "zh": "第 1 章的 1T1C 单元用一个晶体管当开关、一只电容存电荷：有电是 1，没电是 0；电荷会慢慢漏掉、读一次就放空，所以必须定期刷新。",
+        "en": "Chapter 1’s 1T1C cell uses a transistor as a switch and a capacitor to hold charge, charged for 1 and empty for 0; the charge leaks and a read drains it, so rows must be refreshed regularly."
+      },
+      "source": "../computing/systems/how-memory-talks/#ch1"
+    },
+    {
+      "from": "lpddr-gddr-mrdimm",
+      "to": "memory-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "新模组类型的进展",
+        "en": "Where the new module types stand"
+      },
+      "reason": {
+        "zh": "第 11 章列出第 9 章那几种内存的最新标准与产品：LPDDR6 标准、GDDR7 的 PAM3、CAMM2，以及第二代 MRDIMM 的目标速率。",
+        "en": "Chapter 11 gives the latest standards and products for Chapter 9’s memory types: the LPDDR6 standard, GDDR7’s PAM3, CAMM2 and the second-generation MRDIMM target rate."
+      },
+      "source": "../computing/systems/how-memory-talks/#ch11"
+    },
+    {
+      "from": "rowhammer",
+      "to": "memory-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "标准里加了逐行计数",
+        "en": "Per-row counting in the standard"
+      },
+      "reason": {
+        "zh": "第 11 章记录 JEDEC 2024 年的 DDR5 标准修订加入逐行激活计数（PRAC），这是第 10 章行锤防护里最新的一种进了标准。",
+        "en": "Chapter 11 records that JEDEC’s 2024 DDR5 revision adds per-row activation counting (PRAC), the newest of Chapter 10’s row-hammer defences written into the standard."
+      },
+      "source": "../computing/systems/how-memory-talks/#ch11"
+    },
+    {
       "from": "dram-address-mapping",
       "to": "dram-commands-timing",
       "type": "foundation",

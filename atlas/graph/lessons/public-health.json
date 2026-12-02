@@ -61,6 +61,20 @@
  ],
  "edges": [
   {
+   "from": "logistic-growth",
+   "to": "epidemic-r0",
+   "type": "connection",
+   "label": {
+    "zh": "先指数上升，再因“资源”耗尽转头",
+    "en": "Exponential at first, then turned by depletion"
+   },
+   "reason": {
+    "zh": "传播曲线开头按有效 R 指数上升，易感者降到总人口的 1/Rₑ 时到达峰值；和逻辑斯谛增长一样，增长被自身消耗的“资源”压住，只是这里的资源是易感者。",
+    "en": "The epidemic curve rises exponentially at first and peaks when susceptibles fall to 1/Rₑ of the population; as in logistic growth, growth is checked by the resource it uses up, here the susceptibles."
+   },
+   "source": "../biology/body/public-health/#step0"
+  },
+  {
    "from": "exp-log",
    "to": "epidemic-r0",
    "type": "foundation",

@@ -14,6 +14,20 @@
  "source": "../chemistry/solutions/titration-curves/#step2",
  "edges": [
   {
+   "from": "equation-balancing",
+   "to": "titration-curves",
+   "type": "foundation",
+   "label": {
+    "zh": "等当点就是按方程式的比例刚好反应完",
+    "en": "The equivalence point is stoichiometry"
+   },
+   "reason": {
+    "zh": "滴定的等当点是加入的碱和酸按配平方程式的系数比恰好完全反应的那一刻；一元酸和氢氧化钠按 1 : 1 反应，所以等当点在两者物质的量相等处，用它就能反算未知浓度。",
+    "en": "The equivalence point of a titration is where the added base has reacted exactly with the acid in the ratio of the balanced equation; a monoprotic acid and sodium hydroxide react 1 : 1, so it falls where their amounts in moles are equal, and from it an unknown concentration can be worked out."
+   },
+   "source": "../chemistry/solutions/titration-curves/#step0"
+  },
+  {
    "from": "derivative",
    "to": "titration-curves",
    "type": "application",

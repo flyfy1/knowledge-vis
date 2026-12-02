@@ -463,6 +463,104 @@
   ],
   "edges": [
     {
+      "from": "usb-storage-layers",
+      "to": "usb-host-scheduling-microframe",
+      "type": "foundation",
+      "label": {
+        "zh": "存储协议下面那一层",
+        "en": "The layer below the storage protocols"
+      },
+      "reason": {
+        "zh": "第 1 章说电脑把移动硬盘看成一个讲 SCSI 的 USB 设备；第 2 章往下一层，看 USB 本身怎么由主机按 125 微秒的微帧排班，所有存储命令都要在这张时间表里过。",
+        "en": "Chapter 1 shows the computer seeing a portable drive as a USB device that speaks SCSI; Chapter 2 goes one layer down to how the host schedules USB itself in 125-microsecond microframes, the timetable every storage command must pass through."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch2"
+    },
+    {
+      "from": "usb-host-scheduling-microframe",
+      "to": "usb-bulk-only-transport",
+      "type": "foundation",
+      "label": {
+        "zh": "批量传输只能用排班剩下的",
+        "en": "Bulk transfers get what the schedule leaves"
+      },
+      "reason": {
+        "zh": "第 2 章算出一个微帧能装几次批量传输、USB 2.0 批量传输的上限是多少；第 4 章的 Bulk-Only 协议就跑在这些批量端点上，每条命令的 CBW、数据、CSW 都要等主机排到。",
+        "en": "Chapter 2 counts how many bulk transfers fit in a microframe and derives the USB 2.0 bulk ceiling; Chapter 4’s Bulk-Only protocol runs on those bulk endpoints, so every CBW, data phase and CSW waits for the host’s schedule."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch4"
+    },
+    {
+      "from": "shared-bus-pci",
+      "to": "usb-host-scheduling-microframe",
+      "type": "connection",
+      "label": {
+        "zh": "谁来决定下一个说话",
+        "en": "Who decides who talks next"
+      },
+      "reason": {
+        "zh": "PCI 共享总线靠仲裁决定哪个设备说话；USB 干脆让主机做唯一的调度者，设备不能主动开口，只能等主机按微帧来问。两者都是多个设备分一条线的办法。",
+        "en": "The shared PCI bus uses arbitration to decide which device talks; USB makes the host the only scheduler, and a device may speak only when the host polls it in a microframe. Both are ways to share one set of wires among many devices."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch2"
+    },
+    {
+      "from": "usb-bridge-translation-bottleneck",
+      "to": "external-ssd-thermal-throttling",
+      "type": "connection",
+      "label": {
+        "zh": "移动硬盘跑不满标称的两个原因",
+        "en": "Two reasons an enclosure underperforms its label"
+      },
+      "reason": {
+        "zh": "第 6 章的原因是桥接芯片：翻译命令、通往硬盘的通道可能比上游窄；第 7 章的原因是热：小盒子散不掉热，拷几分钟后硬盘自己降速。读测速数字时两件事都要问。",
+        "en": "Chapter 6’s reason is the bridge chip, which translates commands and may open a narrower link to the drive than to the host; Chapter 7’s is heat, as a small box cannot shed it and the drive slows itself after a few minutes. A speed figure needs both questions."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch7"
+    },
+    {
+      "from": "power-limits-thermal",
+      "to": "external-ssd-thermal-throttling",
+      "type": "connection",
+      "label": {
+        "zh": "和 CPU 一样到温度就降速",
+        "en": "The same throttle-at-a-temperature as a CPU"
+      },
+      "reason": {
+        "zh": "CPU 的温度墙和移动固态的降速是同一个集总热容模型：热量经热阻散出，温度按指数趋向平衡点，平衡点高过保护温度，芯片就被迫降速。",
+        "en": "A CPU’s temperature wall and an external SSD’s slowdown follow the same lumped thermal model: heat leaves through a thermal resistance, temperature climbs exponentially towards equilibrium, and if that is above the protection limit the chip must slow down."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch7"
+    },
+    {
+      "from": "thunderbolt-usb4-pcie-tunnel",
+      "to": "usb-storage-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "要看 PCIe 隧道开没开",
+        "en": "Whether the PCIe tunnel is open"
+      },
+      "reason": {
+        "zh": "第 8 章讲雷电和 USB4 的 PCIe 隧道让硬盘不经翻译直通；第 10 章的前沿指出，USB4 主机的 PCIe 隧道是可选项，雷电 4、5 才要求 32、64 Gb/s，外置存储快不快先看两端开没开隧道。",
+        "en": "Chapter 8 shows the Thunderbolt and USB4 PCIe tunnel carrying the drive without translation; Chapter 10 notes that the tunnel is optional on a USB4 host and required only by Thunderbolt 4 and 5 (32 and 64 Gb/s), so external speed first depends on whether both ends open it."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch10"
+    },
+    {
+      "from": "usb-naming-line-rates",
+      "to": "usb-storage-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "新线速和新名字",
+        "en": "New line rates and their names"
+      },
+      "reason": {
+        "zh": "第 3 章说 USB 的名字只告诉线速、不告诉扣掉编码和协议后还剩多少；第 10 章记录 80 Gb/s 已进规范，2024 年的命名指南只推荐 USB 5、10、20、40、80Gbps 五个名字。",
+        "en": "Chapter 3 shows that a USB name gives the line rate, not what is left after encoding and protocol; Chapter 10 records that 80 Gb/s is now in the specification and that the 2024 naming guide recommends just five names, USB 5 to 80Gbps."
+      },
+      "source": "../computing/systems/how-usb-drives-talk/#ch10"
+    },
+    {
       "from": "usb-bulk-only-transport",
       "to": "uasp-command-queuing",
       "type": "foundation",

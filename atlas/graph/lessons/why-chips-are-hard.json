@@ -465,6 +465,244 @@
   ],
   "edges": [
     {
+      "from": "semiconductor-doping",
+      "to": "pn-junction",
+      "type": "foundation",
+      "label": {
+        "zh": "p 型接 n 型就是结",
+        "en": "A junction is p-doped meeting n-doped"
+      },
+      "reason": {
+        "zh": "第 2 章把第 1 章掺杂得到的 p 型硅和 n 型硅接在一起：电子和空穴互相扩散、在交界处中和，留下只有固定杂质离子的耗尽区和一道电压墙。",
+        "en": "Chapter 2 joins the p-type and n-type silicon that Chapter 1 makes by doping: electrons and holes diffuse across and cancel at the boundary, leaving a depletion region of fixed dopant ions and a voltage barrier."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch2"
+    },
+    {
+      "from": "electric-fields",
+      "to": "pn-junction",
+      "type": "foundation",
+      "label": {
+        "zh": "耗尽区里有内建电场",
+        "en": "The depletion region holds a built-in field"
+      },
+      "reason": {
+        "zh": "耗尽区里固定的带电杂质离子产生电场，把后来的载流子推回去，直到扩散和电场平衡；第 2 章正是借电场与电势那一课来想象这个场。",
+        "en": "The fixed charged dopant ions of the depletion region set up an electric field that pushes later carriers back until diffusion and field balance; Chapter 2 points to the electric-fields lesson to picture it."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch2"
+    },
+    {
+      "from": "pn-junction",
+      "to": "mosfet-subthreshold-swing",
+      "type": "foundation",
+      "label": {
+        "zh": "60 毫伏回到晶体管",
+        "en": "The 60 mV returns in the transistor"
+      },
+      "reason": {
+        "zh": "第 2 章得出正向电流每增十倍要多加 ln10·kT/q ≈ 60 毫伏，并预告它在下一章以“亚阈值摆幅”的名字回来：MOSFET 的源和漏各是一个结，栅极压低的仍是同一道势垒。",
+        "en": "Chapter 2 finds that the forward current needs ln10·kT/q ≈ 60 mV more for each tenfold rise and says the number returns next chapter as the subthreshold swing: a MOSFET’s source and drain are junctions, and the gate lowers the same kind of barrier."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch3"
+    },
+    {
+      "from": "pn-junction",
+      "to": "switch-diode",
+      "type": "foundation",
+      "label": {
+        "zh": "二极管为什么单向导电",
+        "en": "Why the converter’s diode conducts one way"
+      },
+      "reason": {
+        "zh": "变换器那一课把二极管当成只许电流单向通过的开关；第 2 章给出原因：正偏压降低结的势垒，电流按 e^(qV/kT) 增长，反偏压抬高势垒，几乎没有电流。",
+        "en": "The converter lesson treats the diode as a switch that passes current one way; Chapter 2 gives the reason: forward bias lowers the junction barrier and current grows as e^(qV/kT), while reverse bias raises it and almost no current flows."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch2"
+    },
+    {
+      "from": "interference",
+      "to": "optical-lithography-resolution",
+      "type": "foundation",
+      "label": {
+        "zh": "分辨极限来自衍射与干涉",
+        "en": "The resolution limit comes from diffraction and interference"
+      },
+      "reason": {
+        "zh": "等间距线条把光衍射成满足 sinθ = mλ/P 的各级光束；镜头至少要收进一束一级光，与零级光干涉出明暗条纹，图形才印得出来，这就是 CD = k₁·λ/NA 的来源。",
+        "en": "A grating of lines diffracts light into orders with sinθ = mλ/P; the lens must collect at least one first-order beam to interfere with the zeroth and form fringes, or nothing prints. That is where CD = k₁·λ/NA comes from."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch5"
+    },
+    {
+      "from": "convex-lens",
+      "to": "optical-lithography-resolution",
+      "type": "foundation",
+      "label": {
+        "zh": "光刻机是一台投影镜头",
+        "en": "A scanner is a projection lens"
+      },
+      "reason": {
+        "zh": "光穿过掩模，经镜头缩小四倍投到涂了光刻胶的硅片上；数值孔径 NA 是镜头能收进的最大 sinθ，决定能收进哪几级衍射光。",
+        "en": "Light passes through the mask and a lens projects it, reduced fourfold, onto resist-coated silicon; the numerical aperture NA is the largest sinθ the lens accepts, which decides which diffraction orders get through."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch5"
+    },
+    {
+      "from": "optical-lithography-resolution",
+      "to": "euv-lithography",
+      "type": "foundation",
+      "label": {
+        "zh": "EUV 改的是公式里的波长",
+        "en": "EUV changes the wavelength term"
+      },
+      "reason": {
+        "zh": "第 5 章的分辨率 k₁·λ/NA 里 k₁ 有物理下限 0.25，要更细只能缩短波长、加大 NA 或多重曝光；EUV 把波长从 193 纳米降到 13.5 纳米。",
+        "en": "In Chapter 5’s resolution k₁·λ/NA, k₁ cannot go below 0.25, so finer lines need a shorter wavelength, a larger NA or multiple exposures; EUV cuts the wavelength from 193 nm to 13.5 nm."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch6"
+    },
+    {
+      "from": "optical-lithography-resolution",
+      "to": "process-node-density",
+      "type": "foundation",
+      "label": {
+        "zh": "能印多细，决定能排多密",
+        "en": "Printable pitch bounds density"
+      },
+      "reason": {
+        "zh": "晶体管密度由栅极间距、金属间距和单元高度相乘决定；这些间距能小到多少，先受第 5 章光刻分辨率和多重曝光的限制。",
+        "en": "Density is set by gate pitch, metal pitch and cell height multiplied together; how small those pitches can go is first limited by Chapter 5’s lithographic resolution and multiple patterning."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch7"
+    },
+    {
+      "from": "dennard-scaling",
+      "to": "process-node-density",
+      "type": "connection",
+      "label": {
+        "zh": "Dennard 停了，节点名还在缩",
+        "en": "Node names kept shrinking after Dennard stopped"
+      },
+      "reason": {
+        "zh": "第 4 章讲电压停止下降后“同比例缩小”的免费午餐结束；第 7 章说明此后节点名不再对应任何单一尺寸，密度靠间距和单元高度一点点挤出来。",
+        "en": "Chapter 4 ends the free lunch of scaling once voltage stops falling; Chapter 7 shows that afterwards node names match no single dimension, and density is squeezed out of pitches and cell height."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch7"
+    },
+    {
+      "from": "process-node-density",
+      "to": "finfet-gaa",
+      "type": "foundation",
+      "label": {
+        "zh": "密度要靠新的晶体管形状",
+        "en": "New transistor shapes keep density rising"
+      },
+      "reason": {
+        "zh": "第 7 章指出栅极间距这些年几乎缩不动，并说下一章解释原因；第 8 章的鳍式和环栅结构让短沟道仍受栅极控制，密度才能继续上升。",
+        "en": "Chapter 7 notes that gate pitch has barely shrunk and says the next chapter explains why; Chapter 8’s fin and gate-all-around shapes keep a short channel under gate control so density can keep rising."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch8"
+    },
+    {
+      "from": "mosfet-subthreshold-swing",
+      "to": "finfet-gaa",
+      "type": "foundation",
+      "label": {
+        "zh": "鳍和纳米片改善的是栅控",
+        "en": "Fins and nanosheets improve gate control"
+      },
+      "reason": {
+        "zh": "第 3 章的亚阈值摆幅在短沟道里变差；第 8 章用自然长度 λ 说明栅极从一面、三面到四面包住沟道，摆幅和漏电怎样回到接近长沟道的水平。",
+        "en": "Chapter 3’s subthreshold swing degrades in short channels; Chapter 8 uses the natural length λ to show how wrapping the gate around one, three or four sides brings swing and leakage back toward long-channel values."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch8"
+    },
+    {
+      "from": "process-node-density",
+      "to": "die-yield-cost",
+      "type": "foundation",
+      "label": {
+        "zh": "每个晶体管的成本要看密度和良率",
+        "en": "Cost per transistor needs density and yield"
+      },
+      "reason": {
+        "zh": "第 10 章算每颗合格芯片的成本：一片晶圆能切多少芯片、其中多少没有缺陷；同样的电路要占多大面积，由第 7 章的密度决定。",
+        "en": "Chapter 10 prices each good die from how many dies fit on a wafer and how many escape defects; how much area a given circuit needs is set by Chapter 7’s density."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch10"
+    },
+    {
+      "from": "capacitor",
+      "to": "interconnect-rc-delay",
+      "type": "foundation",
+      "label": {
+        "zh": "RC 里的 C",
+        "en": "The C in RC"
+      },
+      "reason": {
+        "zh": "导线的延迟约为 0.38·r·c·L²，其中 c 是每微米导线的电容（约 0.2 fF/μm），信号要把这段电容充上电。",
+        "en": "A wire’s delay is about 0.38·r·c·L², where c is the wire’s capacitance per micrometre (about 0.2 fF/μm) that the signal has to charge."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch9"
+    },
+    {
+      "from": "ohms-law",
+      "to": "interconnect-rc-delay",
+      "type": "foundation",
+      "label": {
+        "zh": "RC 里的 R",
+        "en": "The R in RC"
+      },
+      "reason": {
+        "zh": "导线电阻 R = ρL/(宽×高)：截面缩小，电阻按缩小倍数的平方上升，细线的电阻率还会因表面和晶界散射变大，所以细导线越缩越慢。",
+        "en": "A wire’s resistance is R = ρL/(width × height): shrink the cross-section and resistance rises as the square of the shrink, and scattering raises the resistivity of thin lines too, so fine wires get slower."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch9"
+    },
+    {
+      "from": "poisson-process",
+      "to": "die-yield-cost",
+      "type": "foundation",
+      "label": {
+        "zh": "良率模型是泊松缺陷计数",
+        "en": "The yield model is a Poisson defect count"
+      },
+      "reason": {
+        "zh": "缺陷随机落在晶圆上，平均密度为 D₀；按泊松分布，面积为 A 的芯片一个缺陷都没碰上的概率是 e^(−D₀A)，所以良率随面积指数下降。",
+        "en": "Defects land at random with mean density D₀; by the Poisson distribution, a die of area A escapes all of them with probability e^(−D₀A), so yield falls exponentially with area."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch10"
+    },
+    {
+      "from": "euv-lithography",
+      "to": "semiconductor-frontier",
+      "type": "application",
+      "label": {
+        "zh": "高 NA EUV 在前沿清单上",
+        "en": "High-NA EUV is on the frontier list"
+      },
+      "reason": {
+        "zh": "前沿一章逐条列出已量产、已演示和公司声称的进展，其中包括 NA 0.55 的高 NA EUV 光刻机；它把第 6 章的 EUV 再往 NA 方向推。",
+        "en": "The frontier chapter lists items in production, demonstrated or claimed, including high-NA EUV scanners with NA 0.55, which push Chapter 6’s EUV along the NA term."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch11"
+    },
+    {
+      "from": "finfet-gaa",
+      "to": "semiconductor-frontier",
+      "type": "application",
+      "label": {
+        "zh": "环栅量产与 CFET 演示",
+        "en": "Gate-all-around in production, CFET demonstrated"
+      },
+      "reason": {
+        "zh": "前沿一章记录三星 2022 年起量产环栅晶体管、台积电 N2 首代纳米片 2025 年量产，以及 CFET 在 IEDM 上的演示，都是第 8 章结构的下一步。",
+        "en": "The frontier chapter records Samsung’s gate-all-around production from 2022, TSMC N2’s first nanosheet generation in 2025 and CFET demonstrations at IEDM, each a next step for Chapter 8’s structures."
+      },
+      "source": "../tech/semiconductors/why-chips-are-hard/#ch11"
+    },
+    {
       "from": "energy-bands-band-gap",
       "to": "semiconductor-doping",
       "type": "foundation",

@@ -390,6 +390,20 @@
   ],
   "edges": [
     {
+      "from": "waning-immunity-boosters",
+      "to": "drug-half-life-plateau",
+      "type": "connection",
+      "label": {
+        "zh": "同一个半衰期，同一种补剂",
+        "en": "One half-life, one top-up"
+      },
+      "reason": {
+        "zh": "药物按半衰期清除、定时补一剂，体内量停在平台上；疫苗篇第 7 章让保护力按固定半衰期衰减、隔一段时间打加强针拉回来，是同一个衰减加定期补充的模型。",
+        "en": "A drug cleared with a half-life and redosed on schedule settles on a plateau; Chapter 7 of the vaccine essay lets protection decay with a fixed half-life and pulls it back with boosters, the same decay-plus-top-up model."
+      },
+      "source": "../biology/body/body-in-balance/#ch2"
+    },
+    {
       "from": "steady-state-set-point",
       "to": "drug-half-life-plateau",
       "type": "foundation",

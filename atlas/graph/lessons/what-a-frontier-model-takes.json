@@ -761,6 +761,412 @@
   ],
   "edges": [
     {
+      "from": "generation-loop-scale",
+      "to": "kv-cache",
+      "type": "foundation",
+      "label": {
+        "zh": "一次写一个 token，所以要缓存键和值",
+        "en": "One token at a time is why keys and values are cached"
+      },
+      "reason": {
+        "zh": "第 8 章从“一次写一个 token、接上再写下一个”出发：朴素做法每写一个都把前文重算一遍，而前文的键和值不受后文影响，存起来复用就是 KV 缓存。",
+        "en": "Chapter 8 starts from writing one token at a time and appending it: the naive way recomputes all earlier text for every token, but earlier keys and values do not depend on what comes later, so storing and reusing them is the KV cache."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch8"
+    },
+    {
+      "from": "generation-loop-scale",
+      "to": "parameters-flops",
+      "type": "foundation",
+      "label": {
+        "zh": "把规模算清楚：参数与运算量",
+        "en": "Scale counted: parameters and FLOPs"
+      },
+      "reason": {
+        "zh": "上一篇第 8 章用表格比较本页小模型与 GPT-3、Llama 3 的参数量和训练数据；第 3 章从一层的形状把参数量和每读一个 token 的运算量算到与公布数字一致。",
+        "en": "The previous essay’s Chapter 8 compares its small model with GPT-3 and Llama 3 in a table of parameters and training data; Chapter 3 counts parameters and operations per token from one layer’s shapes and matches the published figures."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch3"
+    },
+    {
+      "from": "transformer-block",
+      "to": "residual-layernorm",
+      "type": "foundation",
+      "label": {
+        "zh": "让深层堆叠能训练的两样东西",
+        "en": "The two pieces that make a deep stack trainable"
+      },
+      "reason": {
+        "zh": "第 2 章解释第 1 章公式里的两处安排：x ← x + 子层输出的残差连接，和每个子层前的层归一化；没有它们，信号和梯度在几十层后不是爆炸就是消失。",
+        "en": "Chapter 2 explains two features of Chapter 1’s formula: the residual connection x ← x + sublayer output, and the layer normalisation in front of each sublayer; without them signals and gradients explode or vanish after dozens of layers."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch2"
+    },
+    {
+      "from": "attention-head",
+      "to": "induction-head",
+      "type": "foundation",
+      "label": {
+        "zh": "归纳头是两个注意力头组成的回路",
+        "en": "An induction head is a circuit of two attention heads"
+      },
+      "reason": {
+        "zh": "第 1 章接着上一篇手设查询和键的注意力头，用一个训练出来的小模型复读字母串；要猜对第二遍，就得找到当前字母上次出现处、看它后面跟着谁并照抄，这个由注意力头组成的回路叫归纳头。",
+        "en": "Chapter 1 follows the previous essay’s hand-set attention head with a trained small model on repeating letter strings; guessing the second pass needs a circuit of attention heads that finds the last place the current letter appeared and copies the letter after it, the induction head."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch1"
+    },
+    {
+      "from": "transformer-block",
+      "to": "parameters-flops",
+      "type": "foundation",
+      "label": {
+        "zh": "数参数要用到一层的形状",
+        "en": "Counting needs the block’s shapes"
+      },
+      "reason": {
+        "zh": "第 3 章说第 1 章的图足够用来数：每层注意力有四个 d×d 矩阵，MLP 有两个 d×4d 矩阵，合计约 12d²，再乘层数、加上词表，就是参数量。",
+        "en": "Chapter 3 says Chapter 1’s picture is enough to count: each layer’s attention has four d×d matrices and its MLP two d×4d matrices, about 12d² in all, times the number of layers plus the vocabulary."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch3"
+    },
+    {
+      "from": "training-cross-entropy",
+      "to": "training-loss-curve",
+      "type": "foundation",
+      "label": {
+        "zh": "训练曲线就是这个损失随步数下降",
+        "en": "The curve is that loss over training steps"
+      },
+      "reason": {
+        "zh": "第 4 章开头说交叉熵和“把正确答案的概率推高一点”已在上一篇第 7 章讲过，这里加上小批量、AdamW 和学习率预热退火，并画出这个损失随步数下降的真实记录。",
+        "en": "Chapter 4 opens by noting that cross-entropy and pushing up the correct answer’s probability were covered in the previous essay’s Chapter 7, adds mini-batches, AdamW and a warm-up and cosine schedule, and plots the real record of that loss over training steps."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch4"
+    },
+    {
+      "from": "parameters-flops",
+      "to": "scaling-laws-chinchilla",
+      "type": "foundation",
+      "label": {
+        "zh": "算力预算 C ≈ 6ND",
+        "en": "The compute budget C ≈ 6ND"
+      },
+      "reason": {
+        "zh": "第 5 章用第 3 章“训练一个 token 约 6N 次运算”得到总算力 C ≈ 6ND，再问固定 C 时模型大小 N 和数据量 D 怎么分损失最低。",
+        "en": "Chapter 5 takes Chapter 3’s 6N operations per training token to get total compute C ≈ 6ND, then asks how to split a fixed C between model size N and data D for the lowest loss."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch5"
+    },
+    {
+      "from": "training-loss-curve",
+      "to": "scaling-laws-chinchilla",
+      "type": "foundation",
+      "label": {
+        "zh": "规模定律拟合的是许多次训练的终点损失",
+        "en": "A scaling law fits the end losses of many runs"
+      },
+      "reason": {
+        "zh": "第 5 章的 L(N, D) = E + A/N^α + B/D^β 拟合的是许多次训练跑出的损失，其中 E 就是第 4 章训练曲线下那条“数据本身的不确定性”绿线。",
+        "en": "Chapter 5’s L(N, D) = E + A/N^α + B/D^β is fitted to the losses of many training runs, and its E is the green line of inherent data uncertainty under Chapter 4’s training curve."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch5"
+    },
+    {
+      "from": "exp-log",
+      "to": "scaling-laws-chinchilla",
+      "type": "foundation",
+      "label": {
+        "zh": "规模定律是幂律",
+        "en": "Scaling laws are power laws"
+      },
+      "reason": {
+        "zh": "第 5 章的损失随参数量和数据量按幂律 A/N^α、B/D^β 下降，最优 N 按 C 的 β/(α+β) 次方增长；读这些指数要用指数与对数。",
+        "en": "In Chapter 5 loss falls as the power laws A/N^α and B/D^β, and the optimal N grows as C to the power β/(α+β); reading these exponents needs exponents and logarithms."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch5"
+    },
+    {
+      "from": "scaling-laws-chinchilla",
+      "to": "training-cost",
+      "type": "foundation",
+      "label": {
+        "zh": "最优分配定下要算多少",
+        "en": "The optimal split sets how much to compute"
+      },
+      "reason": {
+        "zh": "第 6 章的账单可以直接选“第 5 章的最优点”：先由规模定律定下参数量和读多少 token，再算 6ND 次运算、GPU 小时、电和钱。",
+        "en": "Chapter 6’s bill can take “the optimum of Chapter 5” directly: the scaling law fixes parameters and tokens, and the bill then follows as 6ND operations, GPU-hours, electricity and money."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch6"
+    },
+    {
+      "from": "parameters-flops",
+      "to": "training-cost",
+      "type": "foundation",
+      "label": {
+        "zh": "运算量除以实际算力就是 GPU 小时",
+        "en": "Operations over real throughput give GPU-hours"
+      },
+      "reason": {
+        "zh": "第 6 章从第 3 章的 6 × 参数量 × token 数得到总运算量，再除以每块 GPU 的峰值乘利用率（MFU），得到 GPU 小时，乘功率和单价就是电和钱。",
+        "en": "Chapter 6 takes Chapter 3’s 6 × parameters × tokens as total operations and divides by each GPU’s peak times its utilisation (MFU) to get GPU-hours; power and price per hour give electricity and money."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch6"
+    },
+    {
+      "from": "training-cross-entropy",
+      "to": "lora-finetuning",
+      "type": "foundation",
+      "label": {
+        "zh": "微调是在新数据上接着训练",
+        "en": "Fine-tuning continues the same training on new data"
+      },
+      "reason": {
+        "zh": "第 7 章的指令微调在几万到几十万条“指令→好答案”上继续做同样的训练；全参数微调要为每个参数存梯度和优化器状态，LoRA 只训练旁边加的小矩阵。",
+        "en": "Chapter 7’s instruction tuning keeps training the same way on tens of thousands of instruction-and-answer examples; full fine-tuning stores gradients and optimiser state for every parameter, while LoRA trains only small added matrices."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch7"
+    },
+    {
+      "from": "matrix-transform",
+      "to": "lora-finetuning",
+      "type": "connection",
+      "label": {
+        "zh": "LoRA 是给权重矩阵加一个低秩修正",
+        "en": "LoRA is a low-rank update to a weight matrix"
+      },
+      "reason": {
+        "zh": "第 7 章的 LoRA 冻结原矩阵 W，在旁边加一个 d×r 乘 r×d 的小矩阵 B·A，r 很小，所以这个修正把输入只经过 r 个方向，可训练参数从 d² 降到 2dr。",
+        "en": "Chapter 7’s LoRA freezes the matrix W and adds a small product B·A of a d×r and an r×d matrix with tiny r, so the update passes the input through only r directions and the trainable parameters fall from d² to 2dr."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch7"
+    },
+    {
+      "from": "small-sample-variability",
+      "to": "benchmark-noise",
+      "type": "foundation",
+      "label": {
+        "zh": "考卷是有限的题目样本",
+        "en": "A benchmark is a finite sample of questions"
+      },
+      "reason": {
+        "zh": "第 7 章把基准测试看作有限的考卷：500 道题时一个分数有约 ±3.5 分的误差，真实差 2 分的两个模型有约 22% 的机会排反，题少时分数摆得更厉害。",
+        "en": "Chapter 7 treats a benchmark as a finite exam: with 500 questions one score carries about ±3.5 points of error, and two models 2 points apart are ranked the wrong way about 22% of the time; fewer questions swing more."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch7"
+    },
+    {
+      "from": "confidence-interval",
+      "to": "benchmark-noise",
+      "type": "foundation",
+      "label": {
+        "zh": "分差是否可信是标准误问题",
+        "en": "Whether two scores differ is a standard-error question"
+      },
+      "reason": {
+        "zh": "第 7 章用 95% 误差范围判断“高一分”是否可信，并在第 12 章用排行榜的 ±1.94 等误差棒说明几个模型的分数靠得比误差还近、无法排序。",
+        "en": "Chapter 7 uses a 95% margin of error to judge whether a one-point lead is believable, and Chapter 12 uses leaderboard error bars such as ±1.94 to show that some models sit closer than their errors and cannot be ranked."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch7"
+    },
+    {
+      "from": "goodharts-law",
+      "to": "benchmark-noise",
+      "type": "connection",
+      "label": {
+        "zh": "分数成了目标，就会饱和与污染",
+        "en": "Once a score is the target: saturation and contamination"
+      },
+      "reason": {
+        "zh": "第 7 章说考题会漏进训练数据（污染）、高分段不再区分模型（饱和），于是不断出新考卷；这正是古德哈特定律：分数一旦成了要追的目标，就不再可靠地代表能力。",
+        "en": "Chapter 7 describes questions leaking into training data (contamination) and top scores that no longer separate models (saturation), so new exams keep appearing; this is Goodhart’s law: once a score is the target, it stops reliably measuring ability."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch7"
+    },
+    {
+      "from": "kv-cache",
+      "to": "inference-roofline",
+      "type": "foundation",
+      "label": {
+        "zh": "解码每一步都要读整个缓存",
+        "en": "Each decode step reads the whole cache"
+      },
+      "reason": {
+        "zh": "第 9 章的每步时间里，读的字节是权重加上批内每个请求的 KV 缓存；批量大到缓存超过权重后，再加批量也摊不薄，只能缩短上下文或压缩缓存。",
+        "en": "In Chapter 9 the bytes read per step are the weights plus every request’s KV cache; once a batch’s cache exceeds the weights, a larger batch cannot spread the cost, and only a shorter context or a compressed cache helps."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "roofline-model",
+      "to": "inference-roofline",
+      "type": "foundation",
+      "label": {
+        "zh": "推理屋顶线是通用模型用在解码上",
+        "en": "The inference roofline is the general model applied to decoding"
+      },
+      "reason": {
+        "zh": "第 9 章明说这是屋顶线模型（Williams 等 2009）：每步时间取“读字节 ÷ 带宽”和“运算 ÷ 算力”中较慢的一项，单人解码每读一字节只算约 1 次，远低于 H100 要的约 300 次。",
+        "en": "Chapter 9 names it the roofline model (Williams et al. 2009): step time is the slower of bytes read over bandwidth and operations over compute, and single-user decoding does about 1 operation per byte read, far below the roughly 300 an H100 needs."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "llm-inference-memory-bound",
+      "to": "inference-roofline",
+      "type": "connection",
+      "label": {
+        "zh": "两篇从两头得出同一结论",
+        "en": "Two essays reach the same conclusion from each side"
+      },
+      "reason": {
+        "zh": "第 9 章说解码受内存带宽限制是计算机体系结构的老问题，并指向长文《为什么计算一直在等内存》；那篇从硬件讲大模型推理为什么卡在内存，这一章从模型的权重和缓存账讲同一件事。",
+        "en": "Chapter 9 calls bandwidth-bound decoding an old computer-architecture problem and points to the essay “Why Compute Waits for Memory”; that essay reaches LLM inference from the hardware side, this chapter from the model’s weight and cache accounts."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "low-precision-formats",
+      "to": "quantization",
+      "type": "foundation",
+      "label": {
+        "zh": "量化从 16 位格式往下压",
+        "en": "Quantisation squeezes down from 16-bit formats"
+      },
+      "reason": {
+        "zh": "第 9 章的权重默认是每个 2 字节的 BF16，量化把它压到 8、4、2 位；这些格式的位怎么分、精度丢在哪里，是 FP16、BF16 和 8 位浮点那一章讲的。",
+        "en": "Chapter 9’s weights default to 2-byte BF16 and quantisation squeezes them to 8, 4 and 2 bits; how those formats split their bits and where they lose precision is the subject of the FP16, BF16 and 8-bit float chapter."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "inference-roofline",
+      "to": "quantization",
+      "type": "foundation",
+      "label": {
+        "zh": "每个权重字节少了，受带宽限制的上限就高了",
+        "en": "Fewer bytes per weight raise a bandwidth-bound roof"
+      },
+      "reason": {
+        "zh": "第 9 章指出解码每步读一遍权重，4 位权重意味着每步少读四分之三，速度几乎按比例上升；在屋顶线上把 16 位改成 4 位，单用户速度从 59 升到 111 token/秒。",
+        "en": "Chapter 9 notes that decoding reads the weights once per step, so 4-bit weights mean reading three-quarters less and speed rises almost in proportion; on the roofline, switching 16 bits to 4 lifts one user’s speed from 59 to 111 tokens per second."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "block-scaled-formats",
+      "to": "quantization",
+      "type": "connection",
+      "label": {
+        "zh": "分组缩放是硬件里的一种量化",
+        "en": "Block scaling is a quantisation scheme in hardware"
+      },
+      "reason": {
+        "zh": "第 9 章说 4 位量化要靠每一小组权重一个缩放因子等办法保住质量；MX 和 NVFP4 这类块缩放格式就是把这种分组缩放做进了硬件的数据格式。",
+        "en": "Chapter 9 says 4-bit quantisation keeps its quality with tricks such as one scale factor per small group of weights; block-scaled formats such as MX and NVFP4 build that per-group scaling into hardware number formats."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch9"
+    },
+    {
+      "from": "transformer-block",
+      "to": "mixture-of-experts",
+      "type": "foundation",
+      "label": {
+        "zh": "MoE 把一层的 MLP 换成多位专家",
+        "en": "MoE replaces the block’s MLP with routed experts"
+      },
+      "reason": {
+        "zh": "第 10 章的专家混合把每层的 MLP 换成很多并排的小 MLP，再加一个路由器把每个 token 只送给得分最高的几个专家；被丢弃的 token 经残差连接跳过这一层。",
+        "en": "Chapter 10’s mixture of experts replaces each layer’s MLP with many small MLPs side by side plus a router that sends each token only to its top-scoring experts; dropped tokens skip the layer through the residual connection."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch10"
+    },
+    {
+      "from": "parameters-flops",
+      "to": "mixture-of-experts",
+      "type": "foundation",
+      "label": {
+        "zh": "总参数与激活参数之分",
+        "en": "Total against active parameters"
+      },
+      "reason": {
+        "zh": "第 10 章从第 3 章“每读一个 token 约 2 × 参数量次运算”出发：MoE 总参数大、每个 token 激活的少，所以知识多而运算便宜，例如 DeepSeek-V3 共 6710 亿、每 token 用 370 亿。",
+        "en": "Chapter 10 starts from Chapter 3’s two operations per parameter per token: an MoE has many total parameters but activates few per token, so it holds more while computing cheaply, as DeepSeek-V3 does with 671 billion in total and 37 billion per token."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch10"
+    },
+    {
+      "from": "inference-roofline",
+      "to": "speculative-decoding",
+      "type": "foundation",
+      "label": {
+        "zh": "投机解码利用闲着的算力",
+        "en": "Speculation uses compute idle under a bandwidth roof"
+      },
+      "reason": {
+        "zh": "第 10 章说大模型解码大部分时间在读权重（第 9 章），若一次前向能检查草稿模型猜的几个 token，读一遍权重就能产出几个 token。",
+        "en": "Chapter 10 says a large model spends most of each decode step reading weights (Chapter 9), so if one forward pass checks several tokens guessed by a draft model, one read of the weights yields several tokens."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch10"
+    },
+    {
+      "from": "residual-layernorm",
+      "to": "interpretability-ablation",
+      "type": "foundation",
+      "label": {
+        "zh": "消融读写的是残差流",
+        "en": "The residual stream is what ablations read and write"
+      },
+      "reason": {
+        "zh": "第 11 章拆掉一个头就是把它写进残差流的输出置零；结果显示头 0.1 把“我前面是谁”写进残差流，头 1.1 再从残差流里读出来比对。",
+        "en": "Chapter 11 ablates a head by zeroing what it writes into the residual stream; the result shows head 0.1 writing “who is before me” into the stream and head 1.1 reading it back to compare."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch11"
+    },
+    {
+      "from": "induction-head",
+      "to": "interpretability-ablation",
+      "type": "foundation",
+      "label": {
+        "zh": "用消融找出归纳头回路",
+        "en": "The circuit that ablation finds"
+      },
+      "reason": {
+        "zh": "第 11 章检验第 1、4 章的猜测：去掉头 1.1，第二遍正确率从 100% 掉到 0.6%，去掉头 0.1 掉到 16.6%，另外两个头去掉无妨，证明复读靠的是两层的归纳头回路。",
+        "en": "Chapter 11 tests the guess from Chapters 1 and 4: removing head 1.1 drops second-pass accuracy from 100% to 0.6%, removing head 0.1 to 16.6%, and the other two heads do no harm, showing the copying is a two-layer induction circuit."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch11"
+    },
+    {
+      "from": "scaling-laws-chinchilla",
+      "to": "frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "前沿的算力用规模定律来读",
+        "en": "Frontier compute read through scaling laws"
+      },
+      "reason": {
+        "zh": "第 12 章的第一个悬而未决的问题是规模还能不能继续买来能力：第 5 章的幂律在测过的范围内成立，但每多十倍算力换来的损失下降越来越小。",
+        "en": "Chapter 12’s first open question is whether scale can keep buying capability: Chapter 5’s power laws hold over the measured range, but each further tenfold of compute buys a smaller drop in loss."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch12"
+    },
+    {
+      "from": "training-cost",
+      "to": "frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "2026 年的训练账与价格",
+        "en": "Training bills and prices in 2026"
+      },
+      "reason": {
+        "zh": "第 12 章把第 6 章的总运算量 C 用到真实训练上，按年份画出最大的训练算力，并列出 10²⁵、10²⁶ FLOP 的两条法规门槛和各家 2026 年 11 月的价格。",
+        "en": "Chapter 12 applies Chapter 6’s total operations C to real training runs, plotting the largest training compute by year, alongside the 10²⁵ and 10²⁶ FLOP thresholds of two laws and providers’ prices in November 2026."
+      },
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch12"
+    },
+    {
       "from": "attention-head",
       "to": "transformer-block",
       "type": "foundation",

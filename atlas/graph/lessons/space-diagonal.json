@@ -48,6 +48,20 @@
  ],
  "edges": [
   {
+   "from": "space-diagonal",
+   "to": "vectors",
+   "type": "foundation",
+   "label": {
+    "zh": "对角线就是三维向量的长度",
+    "en": "The diagonal is the length of a 3-D vector"
+   },
+   "reason": {
+    "zh": "长方体的空间对角线 d = √(a² + b² + c²)，用两次勾股定理得到；写成向量就是 (a, b, c) 的长度，到线性代数里成为向量的范数。",
+    "en": "A box’s space diagonal d = √(a² + b² + c²) comes from Pythagoras twice; written as a vector it is the length of (a, b, c), which linear algebra calls the vector’s norm."
+   },
+   "source": "../math/geometry/space-diagonal/#step1"
+  },
+  {
    "from": "pythagorean-theorem",
    "to": "space-diagonal",
    "type": "application",

@@ -54,6 +54,20 @@
  ],
  "edges": [
   {
+   "from": "brownian-motion-diffusion",
+   "to": "membrane-transport",
+   "type": "foundation",
+   "label": {
+    "zh": "被动运输就是扩散",
+    "en": "Passive transport is diffusion"
+   },
+   "reason": {
+    "zh": "粒子在膜两侧随机向两个方向穿越，浓的一侧过来的更多，于是出现顺浓度差的净流动；这种随机运动正是布朗运动与扩散一章的内容。",
+    "en": "Particles cross the membrane at random in both directions, more from the crowded side, giving a net flow down the concentration difference; that random motion is the subject of the Brownian motion and diffusion chapter."
+   },
+   "source": "../biology/cells/membrane-transport/"
+  },
+  {
    "from": "cell-structure",
    "to": "membrane-transport",
    "type": "foundation",

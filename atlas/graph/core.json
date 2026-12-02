@@ -845,6 +845,81 @@
  ],
  "edges": [
   {
+   "id": "velocity-vt:derivative",
+   "from": "velocity-vt",
+   "to": "derivative",
+   "type": "foundation",
+   "label": {
+    "zh": "图线的斜率就是导数",
+    "en": "The slope of the graph is the derivative"
+   },
+   "reason": {
+    "zh": "导数一课从平均速度出发：平均速度只回答一段时间，把区间缩成一点，位移—时间图割线的斜率就逼近切线斜率，即瞬时速度。",
+    "en": "The derivative lesson starts from average velocity: it answers only for an interval, and squeezing the interval to a point turns the secant slope of the position–time graph into the tangent slope, the instantaneous velocity."
+   },
+   "source": "../math/calculus/derivative/#step0"
+  },
+  {
+   "id": "velocity-vt:integral",
+   "from": "velocity-vt",
+   "to": "integral",
+   "type": "foundation",
+   "label": {
+    "zh": "图线下的面积就是积分",
+    "en": "The area under the graph is the integral"
+   },
+   "reason": {
+    "zh": "速度—时间图下的面积是位移；定积分一课第 2 步用同一台黎曼和机器重讲这个 v–t 故事：把时间切细、把小面积加起来就是累积量。",
+    "en": "The area under a velocity–time graph is the displacement; step 2 of the integral lesson retells this v–t story with the same Riemann-sum machine: slice time thin and add the strips to get the accumulated amount."
+   },
+   "source": "../math/calculus/integral/#step2"
+  },
+  {
+   "id": "eigen:freqresp",
+   "from": "eigen",
+   "to": "freqresp",
+   "type": "connection",
+   "label": {
+    "zh": "正弦是线性时不变系统的特征函数",
+    "en": "Sinusoids are eigenfunctions of LTI systems"
+   },
+   "reason": {
+    "zh": "正弦进、正弦出，只改变幅度和相位：正弦对线性时不变系统就像特征向量对矩阵，系统只把它乘上一个（复）数，这个数就是频率响应。",
+    "en": "Sine in, sine out, with only amplitude and phase changed: a sinusoid is to a linear time-invariant system what an eigenvector is to a matrix, multiplied by a single (complex) number, and that number is the frequency response."
+   },
+   "source": "../signal/systems/frequency-response/#step1"
+  },
+  {
+   "id": "complex:poles",
+   "from": "complex",
+   "to": "poles",
+   "type": "foundation",
+   "label": {
+    "zh": "极点住在复平面上",
+    "en": "Poles live in the complex plane"
+   },
+   "reason": {
+    "zh": "拉普拉斯变换给每个频率加一个寿命坐标 s = σ + jω；系统的性格写在极点位置上，左半平面衰减、右半平面增长、离虚轴越近振荡越久。",
+    "en": "The Laplace transform gives each frequency a lifetime coordinate, s = σ + jω; a system’s character is written in its pole positions: left half-plane decays, right half-plane grows, and poles near the imaginary axis ring longer."
+   },
+   "source": "../signal/transforms/laplace/#step4"
+  },
+  {
+   "id": "derivative:gradient-descent",
+   "from": "derivative",
+   "to": "gradient-descent",
+   "type": "foundation",
+   "label": {
+    "zh": "梯度是多变量的导数",
+    "en": "The gradient is the derivative in many variables"
+   },
+   "reason": {
+    "zh": "梯度把每个方向上的偏导数排成一个向量，指向上升最快的方向、垂直于等高线；梯度下降每步沿它的反方向走一小步。",
+    "en": "The gradient collects the partial derivatives in every direction into a vector that points uphill fastest and is perpendicular to the contours; gradient descent steps a little against it each time."
+   },
+   "source": "../computing/ml/gradient-descent/#step1"
+  },
+  {
    "id": "sine:interference",
    "from": "sine",
    "to": "interference",

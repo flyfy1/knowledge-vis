@@ -485,7 +485,260 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "relativity",
+      "to": "binding-energy-fusion-yield",
+      "type": "foundation",
+      "label": {
+        "zh": "质量亏损按 E = mc² 变成能量",
+        "en": "Mass defect becomes energy by E = mc²"
+      },
+      "reason": {
+        "zh": "第 1 章：原子核的质量小于组成它的质子和中子分别称重之和，差额乘以 c² 就是结合能；两个轻核聚变成结合更紧的核，少掉的质量按狭义相对论的质能关系释放出来。",
+        "en": "Chapter 1: a nucleus weighs less than its protons and neutrons weighed separately, and the difference times c² is the binding energy; when two light nuclei fuse into a more tightly bound one, the missing mass is released according to special relativity’s mass–energy relation."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch1"
+    },
+    {
+      "from": "atomic-structure",
+      "to": "binding-energy-fusion-yield",
+      "type": "foundation",
+      "label": {
+        "zh": "被束缚的是原子核里的质子和中子",
+        "en": "Protons and neutrons in a nucleus are what is bound"
+      },
+      "reason": {
+        "zh": "原子结构课讲原子核由质子和中子组成；第 1 章计算的是每个核子平均被束缚得多紧，这条曲线在铁、镍附近最高，氢同位素到氦-4 的跃升就是聚变能量的来源。",
+        "en": "The atomic-structure lesson shows a nucleus is made of protons and neutrons; Chapter 1 computes how tightly each nucleon is bound on average, a curve that peaks near iron and nickel, and the jump from the hydrogen isotopes to helium-4 is where fusion energy comes from."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch1"
+    },
+    {
+      "from": "binding-energy-fusion-yield",
+      "to": "coulomb-barrier",
+      "type": "foundation",
+      "label": {
+        "zh": "收益是奖品，势垒是门票",
+        "en": "The yield is the prize; the barrier is the price of admission"
+      },
+      "reason": {
+        "zh": "第 1 章算出聚变每千克放出的能量远超裂变和煤，但结尾指出原子核都带正电、互相排斥；第 2 章算出这堵墙有多高，氘氚之间约几百 keV。",
+        "en": "Chapter 1 shows fusion releases far more energy per kilogram than fission or coal, then ends by noting that nuclei are all positive and repel; Chapter 2 works out how high that wall is, a few hundred keV for deuterium and tritium."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch2"
+    },
+    {
+      "from": "electric-fields",
+      "to": "coulomb-barrier",
+      "type": "foundation",
+      "label": {
+        "zh": "势垒就是两个原子核之间的库仑势",
+        "en": "The barrier is the Coulomb potential between two nuclei"
+      },
+      "reason": {
+        "zh": "第 2 章用 V = 1.44·Z₁Z₂/r（MeV，r 以飞米计）计算两个原子核之间的电势能，并引用电场页；两核刚接触时的 r 代入就得到库仑势垒的高度。",
+        "en": "Chapter 2 computes the potential energy between two nuclei as V = 1.44·Z₁Z₂/r (MeV, r in femtometres), citing the electric-fields page; putting in the separation at which they just touch gives the height of the Coulomb barrier."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch2"
+    },
+    {
+      "from": "kinetic-theory",
+      "to": "coulomb-barrier",
+      "type": "foundation",
+      "label": {
+        "zh": "热运动能量 kT 对比势垒高度",
+        "en": "Thermal energy kT against barrier height"
+      },
+      "reason": {
+        "zh": "第 2 章说温度衡量粒子的平均动能，粒子能量服从麦克斯韦—玻尔兹曼分布（引用气体动理论页）；问题是气体要多热，分布尾巴上才有足够的粒子能越过势垒。",
+        "en": "Chapter 2 says temperature measures the mean kinetic energy of the particles, whose energies follow the Maxwell–Boltzmann distribution (citing the kinetic-theory page); the question is how hot the gas must be for enough particles in the tail to clear the barrier."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch2"
+    },
+    {
+      "from": "coulomb-barrier",
+      "to": "gamow-peak-reactivity",
+      "type": "foundation",
+      "label": {
+        "zh": "原子核是穿过势垒，不是翻过去",
+        "en": "Nuclei tunnel through the barrier rather than climb it"
+      },
+      "reason": {
+        "zh": "第 2 章发现按经典物理太阳核心几乎没有质子能越过势垒，太阳却在发光；第 3 章的答案是量子隧穿：粒子能以 exp(−√(E_G/E)) 的概率穿过势垒。",
+        "en": "Chapter 2 finds that classically almost no protons in the Sun’s core could clear the barrier, yet the Sun shines; Chapter 3’s answer is quantum tunnelling: a particle passes through the barrier with probability about exp(−√(E_G/E))."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch3"
+    },
+    {
+      "from": "quantum-tunneling",
+      "to": "gamow-peak-reactivity",
+      "type": "foundation",
+      "label": {
+        "zh": "伽莫夫因子就是隧穿概率",
+        "en": "The Gamow factor is a tunnelling probability"
+      },
+      "reason": {
+        "zh": "第 3 章的伽莫夫因子 exp(−√(E_G/E)) 是粒子穿过库仑势垒的隧穿概率；它和麦克斯韦尾巴相乘，在两者之间形成一个窄峰，即伽莫夫峰，反应主要在这里发生。",
+        "en": "Chapter 3’s Gamow factor exp(−√(E_G/E)) is the probability of tunnelling through the Coulomb barrier; multiplied by the Maxwell tail it forms a narrow peak in between, the Gamow peak, where most reactions happen."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch3"
+    },
+    {
+      "from": "gamow-peak-reactivity",
+      "to": "lawson-triple-product",
+      "type": "foundation",
+      "label": {
+        "zh": "反应率对比损失得出劳森判据",
+        "en": "Reactivity against losses gives the Lawson condition"
+      },
+      "reason": {
+        "zh": "第 3 章算出反应率 ⟨σv⟩ 随温度的变化；第 4 章用它计算聚变功率，与传导和轫致辐射的热损失对账，平衡条件只依赖 n·T·τ_E 这个三重积。",
+        "en": "Chapter 3 gives the reactivity ⟨σv⟩ as a function of temperature; Chapter 4 uses it for the fusion power and balances that against conduction and bremsstrahlung losses, and the balance depends only on the triple product n·T·τ_E."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch4"
+    },
+    {
+      "from": "lawson-triple-product",
+      "to": "magnetic-confinement-drift",
+      "type": "foundation",
+      "label": {
+        "zh": "约束时间是三重积的一个因子",
+        "en": "Confinement time is one factor of the triple product"
+      },
+      "reason": {
+        "zh": "第 4 章说明要达到点火，三重积里的能量约束时间 τ_E 必须足够长；第 5 章讲磁约束怎样把高温等离子体关住：带电粒子绕磁力线回旋，但弯曲的磁场会让它们漂移出去。",
+        "en": "Chapter 4 shows that reaching ignition needs a long enough energy confinement time τ_E in the triple product; Chapter 5 shows how magnetic confinement holds the hot plasma: charged particles gyrate round field lines, but a bent field lets them drift out."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch5"
+    },
+    {
+      "from": "magnetic-force",
+      "to": "magnetic-confinement-drift",
+      "type": "foundation",
+      "label": {
+        "zh": "带电粒子绕磁力线回旋：洛伦兹力",
+        "en": "Charged particles spiral round field lines: the Lorentz force"
+      },
+      "reason": {
+        "zh": "第 5 章开头引用磁力页：洛伦兹力使带电粒子绕磁力线回旋，回旋半径（拉莫尔半径）随磁场增强而变小，所以磁场能挡住横向运动。",
+        "en": "Chapter 5 opens by citing the magnetic-force page: the Lorentz force makes charged particles gyrate round field lines, with a gyration (Larmor) radius that shrinks as the field grows, so a magnetic field can block sideways motion."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch5"
+    },
+    {
+      "from": "magnetic-confinement-drift",
+      "to": "tokamak-scaling-hts",
+      "type": "foundation",
+      "label": {
+        "zh": "定标律描述扭曲磁场约束得有多好",
+        "en": "Scaling laws describe how well the twisted field confines"
+      },
+      "reason": {
+        "zh": "第 5 章用扭曲的磁力线抵消漂移，但湍流造成的热泄漏无法从第一原理算出；第 6 章用多台托卡马克数据拟合的 ITER98 定标律给出约束时间，并说明强磁场为何关键。",
+        "en": "Chapter 5 twists the field lines to cancel drifts, but heat leaking through turbulence cannot be computed from first principles; Chapter 6 takes the confinement time from the ITER98 scaling law fitted to many tokamaks and shows why a strong field matters."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch6"
+    },
+    {
+      "from": "lawson-triple-product",
+      "to": "inertial-confinement",
+      "type": "foundation",
+      "label": {
+        "zh": "同一个三重积的另一条路：极高密度、极短时间",
+        "en": "The other route to the same product: huge density, tiny time"
+      },
+      "reason": {
+        "zh": "惯性约束不试图长时间关住等离子体，而是把燃料压到比铅还密，在它飞散前烧掉一部分；“约束时间”就是燃料靠惯性飞散所需的时间，用面密度 ρR 衡量。",
+        "en": "Inertial confinement does not try to hold the plasma for long; it compresses the fuel to far denser than lead and burns part of it before it flies apart, with the “confinement time” being the time to fly apart, measured by the areal density ρR."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch7"
+    },
+    {
+      "from": "lawson-triple-product",
+      "to": "fusion-gain-definitions",
+      "type": "foundation",
+      "label": {
+        "zh": "Q 是机器越过劳森线多远",
+        "en": "Q is how far past Lawson a machine gets"
+      },
+      "reason": {
+        "zh": "第 4 章的劳森图上画着 Q = 1、Q = 10 和点火三条曲线，分别对应不同的三重积门槛；第 8 章把 Q_sci 定义为聚变功率与加热功率之比，并区分它和 Q_eng。",
+        "en": "Chapter 4’s Lawson diagram draws curves for Q = 1, Q = 10 and ignition, each a different triple-product threshold; Chapter 8 defines Q_sci as fusion power over heating power and separates it from Q_eng."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch8"
+    },
+    {
+      "from": "inertial-confinement",
+      "to": "fusion-gain-definitions",
+      "type": "connection",
+      "label": {
+        "zh": "靶增益是惯性约束版的 Q",
+        "en": "Target gain is the inertial-confinement Q"
+      },
+      "reason": {
+        "zh": "第 8 章把增益分开：靶增益是聚变产额除以打到靶上的激光能量，是第 7 章惯性约束的说法；按激光系统耗电计算，NIF 的纪录远小于 1。",
+        "en": "Chapter 8 separates the gains: target gain is fusion yield over the laser energy delivered to the target, the inertial-confinement measure of Chapter 7; counted against the laser system’s electricity, NIF’s record is far below 1."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch8"
+    },
+    {
+      "from": "fusion-gain-definitions",
+      "to": "fusion-engineering-tritium-neutrons",
+      "type": "foundation",
+      "label": {
+        "zh": "Q_eng 之后是工程难关",
+        "en": "After Q_eng come the engineering hurdles"
+      },
+      "reason": {
+        "zh": "第 8 章说明聚变功率的约八成由中子带进包层变成热，Q_eng 明显大于 1 才有电可卖；第 9 章讲这个包层和第一壁还必须自己增殖氚、承受中子轰击，并通过偏滤器排出废热。",
+        "en": "Chapter 8 shows that about four-fifths of fusion power is carried by neutrons into the blanket as heat, and a plant has power to sell only when Q_eng is clearly above 1; Chapter 9 adds that this blanket and first wall must also breed tritium, survive neutron damage and exhaust heat through the divertor."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch9"
+    },
+    {
+      "from": "tokamak-scaling-hts",
+      "to": "fusion-thirty-years",
+      "type": "application",
+      "label": {
+        "zh": "物理比 1976 年估计的更难",
+        "en": "The physics turned out harder than planned"
+      },
+      "reason": {
+        "zh": "第 11 章分析“永远还差三十年”时，一个解释是物理比预想的难：1976 年的计划假设约束好于当时的定标律，而第 6 章的定标律显示加热功率越大约束越差，高约束模式到 1982 年才发现。",
+        "en": "Chapter 11, explaining “always thirty years away”, gives harder-than-expected physics as one cause: the 1976 plan assumed better confinement than the scaling of the day, while Chapter 6’s scaling law shows confinement worsening with heating power, and high-confinement mode was found only in 1982."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch11"
+    },
+    {
+      "from": "tokamak-scaling-hts",
+      "to": "fusion-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "前沿章报告磁约束纪录和新装置",
+        "en": "The frontier reports where confinement stands"
+      },
+      "reason": {
+        "zh": "第 10 章报告磁约束三重积纪录仍停在多年前，下一步等待新一代装置；SPARC 等基于高温超导强磁场的装置正是第 6 章定标律给出的“更强磁场”路线，它们的日期仍是公司计划。",
+        "en": "Chapter 10 reports that the magnetic-confinement triple-product record still stands from years ago and the next step awaits new machines; SPARC and other high-field superconducting designs are Chapter 6’s “stronger field” route, and their dates are still company plans."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch10"
+    },
+    {
+      "from": "inertial-confinement",
+      "to": "fusion-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "点火打靶是前沿的惯性约束一侧",
+        "en": "Ignition shots are the inertial side of the frontier"
+      },
+      "reason": {
+        "zh": "第 10 章确认惯性约束已经达到大于 1 的靶增益，并把 NIF 的激光能量和聚变产额画成逐年曲线；第 7 章说明了要变成电站还需要驱动器效率乘靶增益足够大、每秒打多发。",
+        "en": "Chapter 10 confirms that inertial confinement has reached a target gain above 1 and plots NIF’s laser energy and fusion yield year by year; Chapter 7 explains that a power plant still needs driver efficiency times target gain to be large and several shots per second."
+      },
+      "source": "../physics/modern/why-fusion-is-hard/#ch10"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "binding-energy-fusion-yield": [

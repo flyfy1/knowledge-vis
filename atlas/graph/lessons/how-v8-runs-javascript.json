@@ -431,6 +431,34 @@
   ],
   "edges": [
     {
+      "from": "mispredict-cost-wide-core",
+      "to": "v8-deoptimization-osr",
+      "type": "connection",
+      "label": {
+        "zh": "都是先猜后验，猜错回滚",
+        "en": "Both speculate and pay to roll back"
+      },
+      "reason": {
+        "zh": "CPU 的分支预测先按猜测执行，猜错要清空流水线；V8 的优化编译器也按收集到的类型反馈先假设，插入 CheckMaps 等检查，假设一旦失败就去优化，退回 Ignition 字节码重建现场，两者都靠“猜对的时候多”取胜。",
+        "en": "A CPU’s branch predictor runs ahead on a guess and flushes the pipeline when wrong; V8’s optimising compiler likewise assumes what its type feedback says, guards it with checks such as CheckMaps, and deoptimises back to Ignition bytecode when an assumption fails: both win by guessing right most of the time."
+      },
+      "source": "../computing/software/how-v8-runs-javascript/#ch6"
+    },
+    {
+      "from": "ieee754-bit-layout",
+      "to": "v8-pointer-tagging-compression",
+      "type": "connection",
+      "label": {
+        "zh": "Smi 与装箱的 double：数字的两种存法",
+        "en": "Smi against boxed double is a choice of number layout"
+      },
+      "reason": {
+        "zh": "V8 用最低位区分小整数 Smi 和指针；0.5 这样的小数或超出 Smi 范围的整数必须单独分配一个 HeapNumber，里面装的是 64 位 IEEE-754 双精度数，所以数字用哪种格式直接决定内存和速度。",
+        "en": "V8 uses the lowest bit to tell a small integer (Smi) from a pointer; a fraction like 0.5 or an integer past the Smi range must be boxed in a separate HeapNumber holding a 64-bit IEEE-754 double, so the number format directly decides memory and speed."
+      },
+      "source": "../computing/software/how-v8-runs-javascript/#ch2"
+    },
+    {
       "from": "v8-tiered-pipeline",
       "to": "v8-pointer-tagging-compression",
       "type": "foundation",

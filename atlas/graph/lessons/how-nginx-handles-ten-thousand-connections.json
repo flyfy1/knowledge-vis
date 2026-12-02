@@ -412,6 +412,62 @@
   ],
   "edges": [
     {
+      "from": "epoll-io-uring",
+      "to": "nginx-epoll-reuseport",
+      "type": "foundation",
+      "label": {
+        "zh": "事件循环建立在 epoll 之上",
+        "en": "The event loop is built on epoll"
+      },
+      "reason": {
+        "zh": "每个 Nginx worker 的循环是：算出最近的定时器、睡在 epoll_wait 里、被就绪的套接字唤醒；epoll 只返回活跃的描述符，代价是 O(活跃数) 而不是 O(连接数)。",
+        "en": "Each Nginx worker loops: compute the nearest timer, sleep in epoll_wait, and wake on ready sockets; epoll returns only active descriptors, so the cost is O(active), not O(connections)."
+      },
+      "source": "../computing/software/how-nginx-handles-ten-thousand-connections/#ch3"
+    },
+    {
+      "from": "rss",
+      "to": "nginx-epoll-reuseport",
+      "type": "connection",
+      "label": {
+        "zh": "SO_REUSEPORT 像 RSS 一样分散连接",
+        "en": "SO_REUSEPORT spreads connections the way RSS spreads packets"
+      },
+      "reason": {
+        "zh": "网卡的 RSS 按连接四元组的哈希把数据包分到多个接收队列和 CPU；SO_REUSEPORT 在内核里用同样的哈希思路，把新连接分到每个 worker 自己的监听队列，避免惊群。",
+        "en": "A NIC’s RSS hashes each connection’s four-tuple to spread packets across receive queues and CPUs; SO_REUSEPORT applies the same hashing idea in the kernel, giving each worker its own accept queue and avoiding the thundering herd."
+      },
+      "source": "../computing/software/how-nginx-handles-ten-thousand-connections/#ch3"
+    },
+    {
+      "from": "copy-or-share",
+      "to": "nginx-sendfile-proxy-buffering",
+      "type": "connection",
+      "label": {
+        "zh": "sendfile 是零拷贝",
+        "en": "sendfile is zero-copy"
+      },
+      "reason": {
+        "zh": "普通的 read 加 write 要把文件数据从内核拷到用户态再拷回内核；sendfile 让数据直接从页缓存送到套接字，省掉两次拷贝，这是“拷贝还是共享”的一个典型取舍。",
+        "en": "Plain read plus write copies file data from the kernel to user space and back again; sendfile sends it straight from the page cache to the socket, saving both copies, a textbook case of choosing to share rather than copy."
+      },
+      "source": "../computing/software/how-nginx-handles-ten-thousand-connections/#ch9"
+    },
+    {
+      "from": "redis-event-loop",
+      "to": "nginx-epoll-reuseport",
+      "type": "connection",
+      "label": {
+        "zh": "两个基于 epoll 的单线程事件循环",
+        "en": "Two single-threaded event loops on epoll"
+      },
+      "reason": {
+        "zh": "Redis 的主线程和每个 Nginx worker 都是单线程事件循环：在 epoll 上等待就绪的套接字，逐个处理且不阻塞；Redis 用一个线程避免锁，Nginx 则开多个 worker 来用满多核。",
+        "en": "Redis’s main thread and each Nginx worker are both single-threaded event loops that wait on epoll for ready sockets and handle them one by one without blocking; Redis uses one thread to avoid locks, while Nginx runs several workers to use all cores."
+      },
+      "source": "../computing/software/how-nginx-handles-ten-thousand-connections/#ch3"
+    },
+    {
       "from": "nginx-c10k-architecture",
       "to": "nginx-master-worker-reload",
       "type": "foundation",

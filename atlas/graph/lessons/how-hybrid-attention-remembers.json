@@ -353,6 +353,62 @@
   ],
   "edges": [
     {
+      "from": "attention-head",
+      "to": "linear-attention-associativity",
+      "type": "foundation",
+      "label": {
+        "zh": "线性注意力重排的是同一串乘法",
+        "en": "Linear attention regroups the same products"
+      },
+      "reason": {
+        "zh": "第 2 章从标准注意力 softmax(QKᵀ)V 出发：去掉 softmax 后，同样的查询、键、值乘积可以改成先把 kᵀv 累进一个 d×d 矩阵，再用查询去读。",
+        "en": "Chapter 2 starts from standard attention, softmax(QKᵀ)V: with the softmax removed, the same query, key and value products can be regrouped to fold each kᵀv into one d×d matrix that the query then reads."
+      },
+      "source": "../computing/ml/how-hybrid-attention-remembers/#ch2"
+    },
+    {
+      "from": "matrix-transform",
+      "to": "linear-attention-associativity",
+      "type": "foundation",
+      "label": {
+        "zh": "诀窍是矩阵乘法的结合律",
+        "en": "The trick is associativity of matrix multiplication"
+      },
+      "reason": {
+        "zh": "第 2 章用 (AB)C = A(BC) 把 (QKᵀ)V 改写成 Q(KᵀV)：不再造 L×L 的配对表，运算量从 O(L²d) 降到 O(Ld²)，结果在浮点舍入内完全相同。",
+        "en": "Chapter 2 uses (AB)C = A(BC) to rewrite (QKᵀ)V as Q(KᵀV): no L×L table of pairs is built, compute falls from O(L²d) to O(Ld²), and the result matches to floating-point rounding."
+      },
+      "source": "../computing/ml/how-hybrid-attention-remembers/#ch2"
+    },
+    {
+      "from": "roofline-model",
+      "to": "hybrid-decode-roofline",
+      "type": "foundation",
+      "label": {
+        "zh": "吐字速度是屋顶线的算术",
+        "en": "Decode speed is a roofline argument"
+      },
+      "reason": {
+        "zh": "第 8 章说逐 token 生成受内存带宽限制，速度约等于带宽除以每步要读的权重、KV 缓存和状态字节数，这是屋顶线模型里带宽那条斜线的读法。",
+        "en": "Chapter 8 says token-by-token generation is bandwidth-bound, with speed about bandwidth divided by the bytes of weights, KV cache and state read per step, which is the bandwidth slope of the roofline model."
+      },
+      "source": "../computing/ml/how-hybrid-attention-remembers/#ch8"
+    },
+    {
+      "from": "gradient-descent",
+      "to": "delta-rule-memory-update",
+      "type": "connection",
+      "label": {
+        "zh": "Delta 规则是对回忆误差走一步梯度",
+        "en": "The delta rule is one gradient step on recall error"
+      },
+      "reason": {
+        "zh": "第 4 章的 Widrow–Hoff 更新先读出 S 对键 k 的预测、算出与新值 v 的残差再只写入修正，这正是对平方回忆误差 ½‖Sk − v‖² 以步长 β 做一步梯度下降；章末 β 过大误差爆炸，也是步长过大的同一现象。",
+        "en": "Chapter 4’s Widrow–Hoff update reads S’s prediction for key k, takes the residual against the new value v and writes only the correction, which is one gradient-descent step of size β on the squared recall error ½‖Sk − v‖²; the blow-up for large β is the same overshoot as too large a step."
+      },
+      "source": "../computing/ml/how-hybrid-attention-remembers/#ch4"
+    },
+    {
       "from": "kv-cache-vs-fixed-state",
       "to": "linear-attention-associativity",
       "type": "foundation",

@@ -424,6 +424,146 @@
   ],
   "edges": [
     {
+      "from": "gravity-orbits",
+      "to": "spaghettification",
+      "type": "foundation",
+      "label": {
+        "zh": "潮汐是引力的差",
+        "en": "Tides are the difference in gravity"
+      },
+      "reason": {
+        "zh": "撕开人的不是引力本身，而是头脚之间的引力差，约 2GM·L/r³；它来自平方反比引力随距离的变化，距离减半差值变 8 倍。",
+        "en": "What tears you apart is not gravity but the head-to-foot difference, about 2GM·L/r³; it comes from how inverse-square gravity changes with distance, so halving the distance makes it 8 times larger."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch5"
+    },
+    {
+      "from": "schwarzschild-radius",
+      "to": "spaghettification",
+      "type": "foundation",
+      "label": {
+        "zh": "在视界处算潮汐",
+        "en": "The tide evaluated at the horizon"
+      },
+      "reason": {
+        "zh": "把 r = rₛ 代入潮汐公式，再用第 1 章的 rₛ ∝ M，得到视界处的潮汐力与质量平方成反比。",
+        "en": "Putting r = rₛ into the tidal formula and using Chapter 1’s rₛ ∝ M gives a tidal force at the horizon that falls as the square of the mass."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch5"
+    },
+    {
+      "from": "black-hole-size-density",
+      "to": "spaghettification",
+      "type": "connection",
+      "label": {
+        "zh": "越大的黑洞视界处越温和",
+        "en": "Bigger holes have gentler horizons"
+      },
+      "reason": {
+        "zh": "第 2 章说明黑洞越大“平均密度”越低；第 5 章从另一面得出同样的趋势：视界处的潮汐力与质量平方成反比，超大质量黑洞的视界处几乎感觉不到撕扯。",
+        "en": "Chapter 2 shows bigger black holes have lower “density”; Chapter 5 reaches the same trend from tides: the stretch at the horizon falls as the square of the mass, so at a supermassive hole’s horizon it is barely felt."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch5"
+    },
+    {
+      "from": "kepler-orbits",
+      "to": "sgr-a-star-s2",
+      "type": "foundation",
+      "label": {
+        "zh": "用开普勒第三定律称质量",
+        "en": "Kepler’s third law weighs the centre"
+      },
+      "reason": {
+        "zh": "S2 绕银心一圈 16.0 年、半长轴约 1031 天文单位，代入开普勒第三定律得到中心质量约 426 万个太阳质量。",
+        "en": "S2 takes 16.0 years per orbit with a semi-major axis of about 1031 AU; Kepler’s third law turns these into a central mass of about 4.26 million Suns."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch8"
+    },
+    {
+      "from": "gravity-orbits",
+      "to": "sgr-a-star-s2",
+      "type": "foundation",
+      "label": {
+        "zh": "从轨道称出中心质量",
+        "en": "Weighing a central mass from an orbit"
+      },
+      "reason": {
+        "zh": "平方反比引力下，绕行天体的周期和轨道大小只取决于中心质量；第 8 章用 S2 的轨道称出银心质量，再看它挤在多小的空间里。",
+        "en": "Under inverse-square gravity an orbit’s period and size depend only on the central mass; Chapter 8 weighs the galactic centre from S2’s orbit and then asks how small a space that mass fits in."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch8"
+    },
+    {
+      "from": "sgr-a-star-s2",
+      "to": "black-hole-shadow",
+      "type": "connection",
+      "label": {
+        "zh": "同一个天体的两种测量",
+        "en": "Two independent measurements of one object"
+      },
+      "reason": {
+        "zh": "第 7 章代入恒星轨道测得的质量和距离，模型预言人马座 A* 的阴影约 53 微角秒，与 EHT 2022 年照片推得的 48.7 ± 7.0 微角秒一致。",
+        "en": "Chapter 7 puts in the mass from stellar orbits and the distance, and the model predicts a shadow of about 53 microarcseconds for Sgr A*, consistent with the 48.7 ± 7.0 inferred from the 2022 EHT image."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch7"
+    },
+    {
+      "from": "blackbody-radiation",
+      "to": "hawking-radiation-limits",
+      "type": "foundation",
+      "label": {
+        "zh": "霍金辐射是有温度的热辐射",
+        "en": "Hawking radiation is thermal, with a temperature"
+      },
+      "reason": {
+        "zh": "量子理论预言黑洞有温度 T = ħc³/(8πGMk_B)，像黑体一样向外辐射；一个太阳质量的黑洞只有 6.2 × 10⁻⁸ K，远低于 2.7 K 的微波背景，所以吸收多于辐射。",
+        "en": "Quantum theory gives a black hole a temperature T = ħc³/(8πGMk_B) and a blackbody-like glow; a one-solar-mass hole is only 6.2 × 10⁻⁸ K, far below the 2.7 K microwave background, so it absorbs more than it emits."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch10"
+    },
+    {
+      "from": "schwarzschild-radius",
+      "to": "hawking-radiation-limits",
+      "type": "foundation",
+      "label": {
+        "zh": "温度由视界大小决定",
+        "en": "The temperature is set by the horizon size"
+      },
+      "reason": {
+        "zh": "霍金温度与质量成反比，也就与施瓦西半径 rₛ = 2GM/c² 成反比：视界越大越冷，只有比地球质量的 0.75% 还轻的黑洞才比微波背景热。",
+        "en": "The Hawking temperature falls as 1/M, and so as 1/rₛ with rₛ = 2GM/c²: the bigger the horizon the colder, and only holes lighter than 0.75% of Earth’s mass are hotter than the microwave background."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch10"
+    },
+    {
+      "from": "wavelets",
+      "to": "gravitational-wave-chirp",
+      "type": "connection",
+      "label": {
+        "zh": "啁啾是频率随时间上升的信号",
+        "en": "A chirp is a frequency that rises in time"
+      },
+      "reason": {
+        "zh": "第 9 章同时画出并合前的波形和频率随时间的上升：从 35 Hz 扫到最内稳定圆轨道。这类频率随时间变化的信号，正是小波与时频分析那一课要读的对象。",
+        "en": "Chapter 9 draws the waveform and its frequency rising over time, sweeping from 35 Hz to the innermost stable orbit; a signal whose frequency changes in time is exactly what the wavelet and time-frequency lesson reads."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch9"
+    },
+    {
+      "from": "gravity-orbits",
+      "to": "schwarzschild-radius",
+      "type": "foundation",
+      "label": {
+        "zh": "逃逸速度等于光速",
+        "en": "Escape speed set equal to c"
+      },
+      "reason": {
+        "zh": "第 1 章从地面 11.2 km/s 的逃逸速度出发：质量不变把星体压小，逃逸速度上升，压到 rₛ = 2GM/c² 时正好等于光速。",
+        "en": "Chapter 1 starts from Earth’s 11.2 km/s escape speed: squeeze the same mass smaller and the escape speed rises until, at rₛ = 2GM/c², it equals the speed of light."
+      },
+      "source": "../earth/astronomy/what-is-a-black-hole/#ch1"
+    },
+    {
       "from": "schwarzschild-radius",
       "to": "black-hole-size-density",
       "type": "foundation",

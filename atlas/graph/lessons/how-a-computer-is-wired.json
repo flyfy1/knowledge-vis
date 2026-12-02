@@ -465,6 +465,20 @@
   ],
   "edges": [
     {
+      "from": "interconnect-rc-delay",
+      "to": "bus-loading-reflected-wave",
+      "type": "connection",
+      "label": {
+        "zh": "导线限速：片上和板上",
+        "en": "Wires set the speed limit, on chip and on the board"
+      },
+      "reason": {
+        "zh": "《芯片为什么越来越难造》第 9 章讲片上导线的 RC 延迟随长度平方增长；本页第 2 章讲电路板上的并行总线：挂的设备越多、走线越长，信号来回一趟越慢，快时钟下装不进一个周期。两处都是导线本身给速度设上限。",
+        "en": "Chapter 9 of “Why Chips Are Getting Harder to Make” shows on-chip RC delay growing with the square of wire length; Chapter 2 here shows a board-level parallel bus whose signal round trip slows as devices and trace length are added until it no longer fits in a fast clock cycle. In both, the wire itself caps the speed."
+      },
+      "source": "../computing/systems/how-a-computer-is-wired/#ch2"
+    },
+    {
       "from": "shared-bus-pci",
       "to": "bus-loading-reflected-wave",
       "type": "foundation",

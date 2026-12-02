@@ -510,6 +510,34 @@
   ],
   "edges": [
     {
+      "from": "capacitor",
+      "to": "capacitive-touch-interpolation",
+      "type": "foundation",
+      "label": {
+        "zh": "手指改变的是电容",
+        "en": "A finger changes a capacitance"
+      },
+      "reason": {
+        "zh": "触摸屏下横竖两层电极的每个交叉点都是一个小电容；手指是导体，靠近时引走一部分电场，附近交叉点的电容略降，屏幕读的就是这个变化。",
+        "en": "Each crossing of the two electrode layers under the glass is a small capacitor; a finger is a conductor that draws away part of the field, so the capacitance at nearby crossings drops slightly, and that change is what the screen reads."
+      },
+      "source": "../tech/devices/inside-a-phone/#touch"
+    },
+    {
+      "from": "random-walk-sqrt-t",
+      "to": "dead-reckoning-drift",
+      "type": "connection",
+      "label": {
+        "zh": "噪声积分后是随机游走",
+        "en": "Integrated noise is a random walk"
+      },
+      "reason": {
+        "zh": "本页的漂移模型除了恒定零偏还有随机噪声：白噪声加速度积一次，速度误差就是随机游走，按 √t 散开；零偏那一项按 t² 增长，所以时间一长由零偏主导。",
+        "en": "Besides the constant offset, the page’s drift model has random noise: integrating white-noise acceleration once makes the velocity error a random walk that spreads as √t, while the offset term grows as t² and dominates over longer times."
+      },
+      "source": "../tech/devices/inside-a-phone/#accel"
+    },
+    {
       "from": "gps-pseudorange-clock-bias",
       "to": "dead-reckoning-drift",
       "type": "connection",

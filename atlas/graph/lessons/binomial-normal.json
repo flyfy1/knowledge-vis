@@ -15,6 +15,20 @@
  "source": "../probability/basics/binomial-normal/#step3",
  "edges": [
   {
+   "from": "counting-permutations",
+   "to": "binomial-normal",
+   "type": "foundation",
+   "label": {
+    "zh": "二项式系数就是组合数",
+    "en": "Binomial coefficients are combinations"
+   },
+   "reason": {
+    "zh": "钉板上落到第 k 格的路径数是 C(n,k)，n 行共有 2ⁿ 条等可能路径，所以概率是 C(n,k)/2ⁿ；这个计数就是排列组合里的组合数。",
+    "en": "The number of paths to bin k on the pegboard is C(n,k), and n rows have 2ⁿ equally likely paths, so the chance is C(n,k)/2ⁿ; that count is the combination from counting."
+   },
+   "source": "../probability/basics/binomial-normal/#step0"
+  },
+  {
    "from": "probability",
    "to": "binomial-normal",
    "type": "foundation",

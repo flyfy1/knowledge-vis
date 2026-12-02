@@ -13,6 +13,20 @@
  "source": "../chemistry/matter/particles-states/#step1",
  "edges": [
   {
+   "from": "density",
+   "to": "particles-states",
+   "type": "connection",
+   "label": {
+    "zh": "粒子间距决定密度",
+    "en": "Particle spacing sets the density"
+   },
+   "reason": {
+    "zh": "同一群粒子从固态变成气态，粒子数和质量都没变，变的是排列和间距；间距一拉大，同样质量占的体积变大，密度就小了，这是气体密度远小于液体和固体的原因。",
+    "en": "When the same crowd of particles goes from solid to gas, neither their number nor their mass changes, only their arrangement and spacing; wider spacing spreads the same mass over more volume, which is why a gas is far less dense than a liquid or solid."
+   },
+   "source": "../chemistry/matter/particles-states/#step4"
+  },
+  {
    "from": "particles-states",
    "to": "kinetic-theory",
    "type": "foundation",

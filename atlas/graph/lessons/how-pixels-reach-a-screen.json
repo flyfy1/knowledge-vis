@@ -664,6 +664,48 @@
   ],
   "edges": [
     {
+      "from": "panel-rows",
+      "to": "motion-blur",
+      "type": "foundation",
+      "label": {
+        "zh": "逐行刷新决定每帧亮多久",
+        "en": "Row driving sets how long a frame is held"
+      },
+      "reason": {
+        "zh": "第 8 章说屏幕一行一行充电、每帧画面要保持到下一帧；第 9 章的拖影宽度就是物体速度乘以每帧点亮的时间，再加上像素自身变化的时间。",
+        "en": "Chapter 8 shows the panel charging row by row and each frame staying until the next; Chapter 9’s smear width is the object’s speed times how long each frame stays lit, plus the pixel’s own response time."
+      },
+      "source": "../computing/systems/how-pixels-reach-a-screen/#ch9"
+    },
+    {
+      "from": "motion-blur",
+      "to": "display-frontier",
+      "type": "application",
+      "label": {
+        "zh": "720 Hz 屏上的拖影",
+        "en": "Blur on a 720 Hz panel"
+      },
+      "reason": {
+        "zh": "第 12 章用第 9 章的模型读 2026 年量产的 720 Hz OLED：物体每帧只跳几个像素，拖影随之变窄；更快的像素响应也被列为更高刷新率的未解问题。",
+        "en": "Chapter 12 reads the 720 Hz OLED panel in mass production in 2026 with Chapter 9’s model: an object jumps only a few pixels per frame, so the smear narrows; faster pixel response is listed among the open problems of higher refresh rates."
+      },
+      "source": "../computing/systems/how-pixels-reach-a-screen/#ch12"
+    },
+    {
+      "from": "variable-refresh",
+      "to": "display-frontier",
+      "type": "application",
+      "label": {
+        "zh": "可变刷新的认证与省电",
+        "en": "Variable refresh: certification and power saving"
+      },
+      "reason": {
+        "zh": "第 12 章记录 VESA 的 AdaptiveSync 认证（测刷新范围、闪烁和掉帧）和 eDP 1.5 允许可变刷新与自刷新同时使用，都是第 4 章机制的落地。",
+        "en": "Chapter 12 records VESA’s AdaptiveSync certification, which tests refresh range, flicker and dropped frames, and eDP 1.5 allowing variable refresh together with self-refresh, both built on Chapter 4’s mechanism."
+      },
+      "source": "../computing/systems/how-pixels-reach-a-screen/#ch12"
+    },
+    {
       "from": "framebuffer",
       "to": "pixel-clock",
       "type": "foundation",

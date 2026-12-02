@@ -512,7 +512,288 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "quantum-amplitude",
+      "to": "qubit-born-rule",
+      "type": "foundation",
+      "label": {
+        "zh": "量子比特就是那两个振幅",
+        "en": "A qubit is that pair of amplitudes"
+      },
+      "reason": {
+        "zh": "物理课讲的量子态是一组振幅、测量概率等于振幅模长的平方；第 1 章把它落到一个量子比特上：α|0⟩ + β|1⟩，测一次只得一个比特，概率是 |α|² 和 |β|²。",
+        "en": "The physics lesson describes a quantum state as amplitudes whose squared moduli give measurement probabilities; Chapter 1 applies this to one qubit, α|0⟩ + β|1⟩, where a measurement yields one bit with probabilities |α|² and |β|²."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch1"
+    },
+    {
+      "from": "complex",
+      "to": "qubit-born-rule",
+      "type": "foundation",
+      "label": {
+        "zh": "振幅是复数",
+        "en": "Amplitudes are complex numbers"
+      },
+      "reason": {
+        "zh": "第 1 章说一个量子比特的状态是两个复数 α、β（复数就是平面上的一个点），相对相位 φ 正是复数的辐角，所以态可以写成 cos(θ/2)|0⟩ + e^{iφ}sin(θ/2)|1⟩。",
+        "en": "Chapter 1 says a qubit’s state is two complex numbers α and β (a complex number is a point on the plane), and the relative phase φ is a complex argument, which is why the state can be written cos(θ/2)|0⟩ + e^{iφ}sin(θ/2)|1⟩."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch1"
+    },
+    {
+      "from": "vectors",
+      "to": "qubit-born-rule",
+      "type": "foundation",
+      "label": {
+        "zh": "态是长度为 1 的向量",
+        "en": "A state is a unit vector"
+      },
+      "reason": {
+        "zh": "第 1 章的 (α, β) 是一个满足 |α|² + |β|² = 1 的二维向量；后面每个量子门都是作用在这对振幅上的 2×2 线性变换，不改变向量长度。",
+        "en": "Chapter 1’s (α, β) is a two-component vector with |α|² + |β|² = 1; every later gate is a 2×2 linear map on that pair of amplitudes that leaves its length unchanged."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch1"
+    },
+    {
+      "from": "qubit-born-rule",
+      "to": "mach-zehnder-interference",
+      "type": "foundation",
+      "label": {
+        "zh": "先加振幅，再取平方",
+        "en": "Add amplitudes first, square afterwards"
+      },
+      "reason": {
+        "zh": "第 2 章的干涉仪里，两条路各给探测器送去一个复振幅，先相加再按第 1 章的规则取模平方得到概率，所以一个探测器可以一个光子也收不到。",
+        "en": "In Chapter 2’s interferometer each path sends a complex amplitude to a detector; the amplitudes are added first and only then squared by Chapter 1’s rule, which is how one detector can receive no photons at all."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch2"
+    },
+    {
+      "from": "double-slit",
+      "to": "mach-zehnder-interference",
+      "type": "foundation",
+      "label": {
+        "zh": "同一种两路干涉",
+        "en": "The same two-path interference"
+      },
+      "reason": {
+        "zh": "双缝实验里单个粒子也能攒出条纹；第 2 章的马赫–曾德尔干涉仪是同一种两路干涉，只是装置更干净，可以写成 H、相位门、H 三个量子门。",
+        "en": "In the double-slit experiment single particles still build fringes; Chapter 2’s Mach–Zehnder interferometer is the same two-path interference in a cleaner apparatus that can be written as three gates: H, a phase gate, H."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch2"
+    },
+    {
+      "from": "qubit-born-rule",
+      "to": "entanglement-chsh",
+      "type": "foundation",
+      "label": {
+        "zh": "两个量子比特的联合态",
+        "en": "The joint state of two qubits"
+      },
+      "reason": {
+        "zh": "第 3 章把第 1 章的单比特态推到两个比特，贝尔态 (|00⟩ + |11⟩)/√2 无法拆成两个单比特态的乘积，各自沿不同角度测量，赢 CHSH 游戏的概率超过经典的 75%。",
+        "en": "Chapter 3 extends Chapter 1’s one-qubit state to two: the Bell state (|00⟩ + |11⟩)/√2 cannot be split into a product of single-qubit states, and measuring each half at chosen angles wins the CHSH game more than the classical 75%."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch3"
+    },
+    {
+      "from": "entanglement-chsh",
+      "to": "exponential-amplitudes-holevo",
+      "type": "foundation",
+      "label": {
+        "zh": "拆不开，所以要 2ⁿ 个数",
+        "en": "It does not factor, so 2ⁿ numbers are needed"
+      },
+      "reason": {
+        "zh": "第 3 章末尾指出贝尔态拆不成两个单比特态的乘积；第 4 章接着数：一般的 n 比特态要给每种组合一个振幅，共 2ⁿ 个，但测量只能取回 n 个比特（霍列沃界）。",
+        "en": "Chapter 3 ends by noting that a Bell state cannot be split into two single-qubit states; Chapter 4 counts the consequence: a general n-qubit state needs one amplitude per combination, 2ⁿ in all, yet measurement returns only n bits (the Holevo bound)."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch4"
+    },
+    {
+      "from": "mach-zehnder-interference",
+      "to": "deutsch-jozsa",
+      "type": "foundation",
+      "label": {
+        "zh": "把函数放进干涉仪",
+        "en": "An interferometer over the function’s inputs"
+      },
+      "reason": {
+        "zh": "第 5 章的线路是第 2 章的 H、相位、H 推广到多个比特：先把所有输入叠加，黑盒按 f 的值给振幅加正负号，再做一次 H 让振幅相互抵消或加强，常数函数和平衡函数测出不同结果。",
+        "en": "Chapter 5’s circuit generalises Chapter 2’s H, phase, H to many qubits: superpose all inputs, let the black box flip amplitude signs by f, then apply H again so the amplitudes cancel or reinforce and constant and balanced functions give different measurements."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch5"
+    },
+    {
+      "from": "exponential-amplitudes-holevo",
+      "to": "deutsch-jozsa",
+      "type": "foundation",
+      "label": {
+        "zh": "用上全部振幅，只读回一个答案",
+        "en": "All the amplitudes used, one answer read"
+      },
+      "reason": {
+        "zh": "第 4 章说 2ⁿ 个振幅本身不带来加速，因为只能读回 n 个比特；第 5 章示范出路：一次查询作用在全部输入的叠加上，再用干涉把“整体性质”压成一次测量的结果。",
+        "en": "Chapter 4 says 2ⁿ amplitudes give no speedup by themselves because only n bits can be read; Chapter 5 shows the way out: one query acts on the superposition of all inputs, and interference compresses a global property into one measurement."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch5"
+    },
+    {
+      "from": "deutsch-jozsa",
+      "to": "grover-search",
+      "type": "foundation",
+      "label": {
+        "zh": "同一个打负号的黑盒",
+        "en": "The same sign-flipping oracle"
+      },
+      "reason": {
+        "zh": "第 6 章格罗弗搜索的每一轮先让黑盒给目标的振幅打上负号（就是第 5 章的做法），再把所有振幅关于平均值反射一次，目标振幅就一轮轮长大。",
+        "en": "Each round of Chapter 6’s Grover search first lets the oracle put a minus sign on the target’s amplitude, exactly as in Chapter 5, then reflects all amplitudes about their average so the target’s amplitude grows round by round."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch6"
+    },
+    {
+      "from": "big-o-notation",
+      "to": "grover-search",
+      "type": "connection",
+      "label": {
+        "zh": "√N 对 N：增长速度之比",
+        "en": "√N against N: a comparison of growth rates"
+      },
+      "reason": {
+        "zh": "第 6 章比较的是增长形状：无结构搜索经典要查 N/2 次，格罗弗约 (π/4)√N 轮；这只是平方级的差距，不是指数级。",
+        "en": "Chapter 6 compares growth shapes: an unstructured classical search takes N/2 checks on average, Grover about (π/4)√N rounds; that is a quadratic gap, not an exponential one."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch6"
+    },
+    {
+      "from": "deutsch-jozsa",
+      "to": "shor-factoring",
+      "type": "foundation",
+      "label": {
+        "zh": "用干涉找周期",
+        "en": "Interference used to find a period"
+      },
+      "reason": {
+        "zh": "第 7 章的量子步骤沿用第 5 章的套路：把所有 x 叠加、一次算出全部 aˣ mod N，再用干涉让测量结果集中在与周期对应的尖峰上。",
+        "en": "Chapter 7’s quantum step follows Chapter 5’s pattern: superpose all x, compute every aˣ mod N at once, then let interference concentrate the measurement on peaks set by the period."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch7"
+    },
+    {
+      "from": "fourier",
+      "to": "shor-factoring",
+      "type": "foundation",
+      "label": {
+        "zh": "周期由傅里叶变换读出",
+        "en": "The period is read off by a Fourier transform"
+      },
+      "reason": {
+        "zh": "第 7 章的第二步对叠加态做量子傅里叶变换，把序列 aˣ mod N 的周期变成测量结果里的尖锐峰值，正文直接指向傅里叶变换一页。",
+        "en": "The second step of Chapter 7 applies a quantum Fourier transform to the superposition, turning the period of aˣ mod N into sharp peaks in the measurement results; the text links to the Fourier transform page for this."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch7"
+    },
+    {
+      "from": "grover-search",
+      "to": "quantum-speedup-limits",
+      "type": "foundation",
+      "label": {
+        "zh": "平方加速的那一类",
+        "en": "The quadratic case"
+      },
+      "reason": {
+        "zh": "第 8 章把第 6 章的格罗弗搜索列为已证明的平方加速、不可能更好，并算出它要跑多久才能追平更快的经典硬件：打平时间与两边速度比的平方成正比。",
+        "en": "Chapter 8 lists Chapter 6’s Grover search as a proven quadratic speedup that cannot be beaten and works out how long it must run to catch faster classical hardware: the break-even time grows with the square of the speed ratio."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch8"
+    },
+    {
+      "from": "shor-factoring",
+      "to": "quantum-speedup-limits",
+      "type": "foundation",
+      "label": {
+        "zh": "指数加速的那一类",
+        "en": "The exponential case"
+      },
+      "reason": {
+        "zh": "第 8 章的清单里，第 7 章的因数分解和离散对数是少数有指数加速的问题，靠的是周期这种特殊结构；一般的难题没有这种结构。",
+        "en": "In Chapter 8’s list, Chapter 7’s factoring and discrete logarithms are among the few problems with an exponential speedup, which rests on special structure (a period) that general hard problems lack."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch8"
+    },
+    {
+      "from": "qubit-born-rule",
+      "to": "decoherence-noise",
+      "type": "foundation",
+      "label": {
+        "zh": "环境在偷看量子比特",
+        "en": "The environment peeks at the qubit"
+      },
+      "reason": {
+        "zh": "第 9 章的 T1 是 |1⟩ 自己掉回 |0⟩ 的时间，T2 是第 1 章那个相对相位 φ 被打乱的时间；环境不断“测量”量子比特，干涉就被洗掉。",
+        "en": "Chapter 9’s T1 is the time for |1⟩ to fall back to |0⟩ and T2 the time for Chapter 1’s relative phase φ to be scrambled; the environment keeps measuring the qubit and washes interference out."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch9"
+    },
+    {
+      "from": "decoherence-noise",
+      "to": "quantum-error-correction",
+      "type": "foundation",
+      "label": {
+        "zh": "纠错是对噪声的回答",
+        "en": "Error correction answers the noise"
+      },
+      "reason": {
+        "zh": "第 9 章说整条线路的错误数约等于步数乘错误率，接近 1 就算不出东西；第 10 章用多个物理比特编码一个逻辑比特，只要物理错误率低于阈值，逻辑错误率随码距指数下降。",
+        "en": "Chapter 9 shows that the errors in a circuit are about steps times error rate, and computation fails as that nears 1; Chapter 10 encodes one logical qubit in many physical ones so that, below a threshold, the logical error rate falls exponentially with code distance."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch10"
+    },
+    {
+      "from": "hamming-code",
+      "to": "quantum-error-correction",
+      "type": "foundation",
+      "label": {
+        "zh": "奇偶校验和症状",
+        "en": "Parity checks and the syndrome"
+      },
+      "reason": {
+        "zh": "汉明码用几个校验位各管一组比特、由哪几位不对指出出错的位置；第 10 章的量子码沿用同一招，只测“第 1、2 位是否相同”这类奇偶，得到的症状指出错误在哪，又不碰 α 和 β。",
+        "en": "The Hamming code lets each check bit cover a group of bits and locates an error from which checks fail; Chapter 10’s quantum code uses the same move, measuring only parities such as “are qubits 1 and 2 the same?”, so the syndrome locates the error without touching α and β."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch10"
+    },
+    {
+      "from": "quantum-error-correction",
+      "to": "quantum-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "低于阈值的逻辑比特",
+        "en": "Logical qubits below threshold"
+      },
+      "reason": {
+        "zh": "第 11 章以 Willow 芯片实测的 Λ = 2.14 为起点：码距每加 2 逻辑错误率除以 Λ，用第 10 章的表面码标度外推达到目标错误率需要的码距和物理比特数。",
+        "en": "Chapter 11 starts from the Λ = 2.14 measured on the Willow chip, where each increase of code distance by 2 divides the logical error rate by Λ, and extrapolates with Chapter 10’s surface-code scaling to the distance and qubit count a target needs."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch11"
+    },
+    {
+      "from": "quantum-speedup-limits",
+      "to": "quantum-frontier-2026",
+      "type": "application",
+      "label": {
+        "zh": "拿已知界限检验“量子优势”",
+        "en": "Advantage claims checked against the known limits"
+      },
+      "reason": {
+        "zh": "第 11 章的“量子优势”之争里，随机线路采样等主张屡被经典模拟追上，资源估计也只看因数分解和化学模拟，这正是第 8 章划出的有加速与没加速的界线。",
+        "en": "In Chapter 11’s quantum-advantage dispute, random-circuit-sampling claims have repeatedly been caught by classical simulation and the resource estimates cover only factoring and chemistry, the line Chapter 8 draws between problems that speed up and those that do not."
+      },
+      "source": "../computing/quantum/what-quantum-computers-do/#ch11"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "qubit-born-rule": [

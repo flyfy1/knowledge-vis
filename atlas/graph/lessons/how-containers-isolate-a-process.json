@@ -438,6 +438,48 @@
   ],
   "edges": [
     {
+      "from": "privilege-levels",
+      "to": "container-process-not-vm",
+      "type": "foundation",
+      "label": {
+        "zh": "容器共用宿主机内核",
+        "en": "A container shares the host kernel"
+      },
+      "reason": {
+        "zh": "内核里没有“容器”这种对象：容器里的进程就是宿主机上的普通进程，和其他进程一样通过系统调用进入同一个内核的特权态，只是被命名空间和 cgroups 限制住。",
+        "en": "The kernel has no “container” object: a container’s process is an ordinary host process that enters the same kernel’s privileged mode through system calls like any other, only fenced in by namespaces and cgroups."
+      },
+      "source": "../computing/software/how-containers-isolate-a-process/#ch1"
+    },
+    {
+      "from": "nested-paging",
+      "to": "container-process-not-vm",
+      "type": "connection",
+      "label": {
+        "zh": "虚拟机要付的代价，容器不用付",
+        "en": "What a VM pays for and a container does not"
+      },
+      "reason": {
+        "zh": "第 1 章把容器和硬件虚拟机划清界限：虚拟机靠 CPU 硬件虚拟化（虚拟内存一文第 11 章的嵌套分页）启动独立的客户机内核，TLB 未命中时要多走一层页表；容器直接用宿主机的页表和内核。",
+        "en": "Chapter 1 draws the line between containers and hardware VMs: a VM relies on CPU virtualisation (nested paging, chapter 11 of the virtual-memory essay) to boot its own guest kernel and pays for a two-level page-table walk on every TLB miss, while a container uses the host’s page tables and kernel directly."
+      },
+      "source": "../computing/software/how-containers-isolate-a-process/#ch1"
+    },
+    {
+      "from": "fork-copy-on-write",
+      "to": "container-overlayfs-copyup",
+      "type": "connection",
+      "label": {
+        "zh": "内存页和文件都是写时复制",
+        "en": "Copy-on-write for pages and for files"
+      },
+      "reason": {
+        "zh": "fork 后父子进程共享内存页，谁先写谁复制一份；OverlayFS 对文件做同样的事：只读层被所有容器共享，某个容器第一次修改一个文件时才把整个文件复制到自己的 upperdir。",
+        "en": "After fork, parent and child share memory pages and whoever writes first gets a copy; OverlayFS does the same for files: read-only layers are shared by every container, and a container’s first write to a file copies the whole file up into its own upperdir."
+      },
+      "source": "../computing/software/how-containers-isolate-a-process/#ch3"
+    },
+    {
       "from": "container-process-not-vm",
       "to": "container-oci-layer-chainid",
       "type": "foundation",

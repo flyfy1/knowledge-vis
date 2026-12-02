@@ -52,6 +52,20 @@
  ],
  "edges": [
   {
+   "from": "inverse-proportion",
+   "to": "lever-pulley",
+   "type": "application",
+   "label": {
+    "zh": "力 × 力臂不变：力臂越长越省力",
+    "en": "Force times arm is constant: longer arm, less force"
+   },
+   "reason": {
+    "zh": "杠杆平衡时动力 × 动力臂 = 阻力 × 阻力臂，阻力和阻力臂一定，需要的力就和动力臂成反比；把支点移近石头，动力臂变长，手上的力按反比例变小。",
+    "en": "At balance, effort × effort arm = load × load arm, so with the load and its arm fixed the effort is inversely proportional to the effort arm; slide the fulcrum toward the stone, the arm lengthens and the force in your hand falls in inverse proportion."
+   },
+   "source": "../physics/mechanics/lever-pulley/#step1"
+  },
+  {
    "from": "work-energy",
    "to": "lever-pulley",
    "type": "foundation",

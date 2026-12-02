@@ -434,6 +434,20 @@
   ],
   "edges": [
     {
+      "from": "cisc-risc-micro-ops",
+      "to": "llvm-instruction-selection",
+      "type": "connection",
+      "label": {
+        "zh": "编译器挑指令，处理器再拆成微操作",
+        "en": "The compiler picks instructions; the core re-splits them"
+      },
+      "reason": {
+        "zh": "指令选择把同一段 IR 映射到不同指令集：a*b+c 在 AArch64 上是一条 madd，在 x86-64 上是乘法加 lea；指令到了 CPU 内部还会被解码成微操作，所以指令条数不等于执行代价。",
+        "en": "Instruction selection maps the same IR to different instruction sets: a*b+c is one madd on AArch64 and a multiply plus lea on x86-64; inside the CPU those instructions are decoded again into micro-ops, so the instruction count is not the execution cost."
+      },
+      "source": "../computing/software/how-llvm-compiles-your-code/#ch7"
+    },
+    {
       "from": "llvm-three-phase-ir",
       "to": "llvm-o0-alloca-stack",
       "type": "foundation",

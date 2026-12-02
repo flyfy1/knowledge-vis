@@ -497,6 +497,20 @@
   ],
   "edges": [
     {
+      "from": "interconnect-rc-delay",
+      "to": "dynamic-power",
+      "type": "connection",
+      "label": {
+        "zh": "导线电容也在 C 里",
+        "en": "Wire capacitance is part of C"
+      },
+      "reason": {
+        "zh": "第 2 章的动态功耗 P = α·C·V²·f 里，被反复充放电的是芯片上导线和晶体管栅极的电容；《芯片为什么越来越难造》第 9 章给出导线电容约每微米 0.2 fF、几乎不随尺寸变。",
+        "en": "In Chapter 2’s dynamic power P = α·C·V²·f, the capacitance charged and discharged is that of the chip’s wires and transistor gates; Chapter 9 of “Why Chips Are Getting Harder to Make” puts wire capacitance at about 0.2 fF per micrometre, nearly independent of size."
+      },
+      "source": "../computing/systems/how-power-reaches-the-cpu/#ch2"
+    },
+    {
       "from": "power-delivery-chain",
       "to": "psu-efficiency",
       "type": "foundation",
