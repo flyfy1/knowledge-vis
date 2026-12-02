@@ -1,0 +1,244 @@
+{
+  "slug": "where-wages-come-from",
+  "path": "economics/labour/where-wages-come-from/",
+  "category": "economics",
+  "subtopic": "labour",
+  "stage": "university",
+  "title": {
+    "zh": "工资是怎么定出来的，AI 会改什么",
+    "en": "Where Wages Come From, and What AI Changes"
+  },
+  "desc": {
+    "zh": "同样干八小时，为什么不同的活工资差几十倍？最低工资会不会导致失业？AI 会让人失业吗？这篇从“多雇一个人多出多少”讲起：边际产出、买方垄断、最低工资的两种结果、教育和技术的赛跑、任务模型里的替代效应和新任务、瓶颈、鲍莫尔成本病和劳动份额，九个可以动手的模型，最后是到 2026 年 11 月为止 AI 与就业的证据。",
+    "en": "Eight hours of work, yet some jobs pay dozens of times more than others. Does the minimum wage cost jobs? Will AI put people out of work? Starting from what one more worker adds: marginal product, monopsony, the minimum wage in two kinds of market, the race between education and technology, displacement and new tasks in the task model, bottlenecks, Baumol's cost disease and the labour share, with nine hands-on models, ending with the evidence on AI and jobs up to November 2026."
+  },
+  "tags": [
+    {
+      "zh": "劳动经济学",
+      "en": "Labour Economics"
+    },
+    {
+      "zh": "最低工资",
+      "en": "Minimum Wage"
+    },
+    {
+      "zh": "AI 与就业",
+      "en": "AI and Jobs"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "wage-marginal-product",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "工资与边际产出",
+        "en": "Wages and marginal product"
+      },
+      "desc": {
+        "zh": "竞争市场里工资等于多雇一个人多出的产出；工资差几十倍，首先因为资本、技术和稀缺程度不同，其次是补偿性工资差异。",
+        "en": "In a competitive market the wage equals what one more worker adds; pay differs many times over mainly because capital, technology and scarcity differ, and partly as compensation for unpleasant work."
+      },
+      "aliases": {
+        "zh": [
+          "工资是由什么决定的",
+          "工资是怎么定的",
+          "边际产出",
+          "劳动的边际产品",
+          "为什么不同工作工资差那么多",
+          "同样八小时工资差几十倍",
+          "补偿性工资差异",
+          "为什么工资涨得慢"
+        ],
+        "en": [
+          "what determines wages",
+          "marginal product of labor",
+          "wage equals marginal product",
+          "why do some jobs pay more",
+          "compensating differentials",
+          "why wages grow slowly"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves",
+        "supply-demand",
+        "how-an-economy-is-measured"
+      ]
+    },
+    {
+      "id": "monopsony-minimum-wage",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "买方垄断与最低工资",
+        "en": "Monopsony and the minimum wage"
+      },
+      "desc": {
+        "zh": "雇主面对向上倾斜的劳动供给时，会少雇人并把工资压到边际产出以下；同一条最低工资在竞争市场和买方垄断市场里效果相反。",
+        "en": "An employer facing an upward-sloping labour supply hires fewer people and pays below marginal product; the same minimum wage has opposite effects in competitive and monopsony markets."
+      },
+      "aliases": {
+        "zh": [
+          "买方垄断",
+          "雇主垄断",
+          "最低工资会导致失业吗",
+          "最低工资",
+          "提高最低工资的影响",
+          "工资压价",
+          "劳动供给弹性",
+          "卡德克鲁格"
+        ],
+        "en": [
+          "monopsony",
+          "does the minimum wage cause unemployment",
+          "minimum wage effects",
+          "wage markdown",
+          "labor supply elasticity to the firm",
+          "Card Krueger"
+        ]
+      },
+      "relatedPages": [
+        "supply-demand",
+        "regression-correlation",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "id": "skill-premium-education-race",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "技能溢价：教育与技术的赛跑",
+        "en": "The skill premium: the race between education and technology"
+      },
+      "desc": {
+        "zh": "大学溢价由技能偏向的技术（需求）和教育扩张（供给）赛跑决定，每年的变化等于两者增速之差除以替代弹性（卡茨—墨菲）。",
+        "en": "The college premium is set by a race between skill-biased technology (demand) and education (supply); each year it changes by the gap between their growth rates divided by the elasticity of substitution (Katz–Murphy)."
+      },
+      "aliases": {
+        "zh": [
+          "学历溢价",
+          "技能溢价",
+          "大学文凭值多少钱",
+          "上大学划算吗",
+          "教育与技术的赛跑",
+          "大学生越来越多工资会降吗",
+          "技能偏向型技术进步"
+        ],
+        "en": [
+          "skill premium",
+          "college wage premium",
+          "race between education and technology",
+          "skill-biased technical change",
+          "Katz Murphy",
+          "is college worth it"
+        ]
+      },
+      "relatedPages": [
+        "when-buyers-cant-see-quality"
+      ]
+    },
+    {
+      "id": "task-displacement-reinstatement",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "任务模型：替代效应、生产率效应与新任务",
+        "en": "The task model: displacement, productivity and new tasks"
+      },
+      "desc": {
+        "zh": "自动化把人挤出部分任务（替代），又提高产出（生产率）；新任务把人补回来（恢复）。σ = 1 时劳动份额等于 N − I；马马虎虎的自动化挤掉人却几乎不增产。",
+        "en": "Automation pushes labour out of tasks (displacement) and raises output (productivity); new tasks bring labour back (reinstatement). With σ = 1 the labour share equals N − I; so-so automation displaces without much productivity."
+      },
+      "aliases": {
+        "zh": [
+          "AI 会让人失业吗",
+          "机器换人",
+          "自动化会减少就业吗",
+          "替代效应",
+          "生产率效应",
+          "新任务",
+          "马马虎虎的自动化",
+          "阿西莫格鲁 雷斯特雷波"
+        ],
+        "en": [
+          "will automation cause unemployment",
+          "task model",
+          "displacement effect",
+          "reinstatement effect",
+          "so-so automation",
+          "Acemoglu Restrepo",
+          "robots and jobs"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves"
+      ]
+    },
+    {
+      "id": "baumol-cost-disease",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "鲍莫尔成本病",
+        "en": "Baumol's cost disease"
+      },
+      "desc": {
+        "zh": "生产率不涨的行业要付和其他行业一样的工资，相对价格每年涨 g；需求缺乏弹性时，它的开支和就业份额上升，拖慢整体增速。",
+        "en": "A sector with flat productivity must pay the economy-wide wage, so its relative price rises at g; with inelastic demand its spending and employment shares rise and aggregate growth slows."
+      },
+      "aliases": {
+        "zh": [
+          "鲍莫尔病",
+          "为什么医疗教育越来越贵",
+          "为什么理发越来越贵",
+          "服务业为什么越来越贵",
+          "电视越来越便宜医疗越来越贵"
+        ],
+        "en": [
+          "Baumol effect",
+          "why are healthcare and education so expensive",
+          "why services get more expensive",
+          "unbalanced growth"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves",
+        "how-an-economy-is-measured"
+      ]
+    },
+    {
+      "id": "ai-labour-evidence-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "AI 与就业的证据",
+        "en": "Evidence on AI and jobs"
+      },
+      "desc": {
+        "zh": "到 2026 年 11 月：任务暴露度高，单项任务试验提速明显，全国就业数据里的影响仍小，最早的信号在年轻人的入门岗位；分清测量、试验和预测。",
+        "en": "As of November 2026: task exposure is high, single-task trials show sizeable speed-ups, effects in national data are still small, and the first signals are in entry-level jobs for the young; measurement, trials and forecasts kept apart."
+      },
+      "aliases": {
+        "zh": [
+          "AI 会取代哪些工作",
+          "哪些工作最容易被 AI 取代",
+          "AI 对就业的影响",
+          "AI 失业",
+          "年轻人找工作难 AI",
+          "AI 暴露度"
+        ],
+        "en": [
+          "which jobs are most exposed to AI",
+          "AI and employment evidence",
+          "AI unemployment",
+          "AI entry-level jobs",
+          "canaries in the coal mine",
+          "AI exposure"
+        ]
+      },
+      "relatedPages": [
+        "hypothesis-testing",
+        "regression-correlation"
+      ]
+    }
+  ]
+}

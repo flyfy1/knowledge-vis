@@ -1,0 +1,85 @@
+{
+  "slug": "where-wages-come-from",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "category": "economics",
+  "subtopic": "labour",
+  "stage": "university",
+  "path": "economics/labour/where-wages-come-from/",
+  "tags": [
+    {
+      "zh": "劳动经济学",
+      "en": "Labour Economics"
+    },
+    {
+      "zh": "最低工资",
+      "en": "Minimum Wage"
+    },
+    {
+      "zh": "AI 与就业",
+      "en": "AI and Jobs"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "dynamicKeys": {
+    "ch1.say": [
+      "base",
+      "moreL",
+      "moreK"
+    ],
+    "ch2.say": [
+      "mono",
+      "near"
+    ],
+    "ch3.say": [
+      "none",
+      "up",
+      "down"
+    ],
+    "ch4.say": [
+      "fall",
+      "rise",
+      "flat",
+      "other"
+    ],
+    "ch5.say": [
+      "up",
+      "down",
+      "gone",
+      "flat"
+    ],
+    "ch6.say": [
+      "up",
+      "down",
+      "bal"
+    ],
+    "ch7.say": [
+      "neck",
+      "sub"
+    ],
+    "ch8.say": [
+      "up",
+      "flat",
+      "down"
+    ],
+    "ch9.say": [
+      "fall",
+      "rise",
+      "flat"
+    ]
+  },
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写中文版；模型数字由页面代码算出并有测试钉住；英文版由 Claude（claude-haiku-5-5）于 2026-12-02 据中文稿翻译；同日由另一个 Claude Code 实例（claude-opus-5-5）做独立内容评审：复算模型，核对了部分来源。",
+    "en": "Written from scratch in Chinese with Claude Code (claude-opus-5-5); every model number comes from the page's own code and is pinned by tests; English translated from the Chinese on 2026-12-02 by Claude (claude-haiku-5-5); independently reviewed for content the same day by another Claude Code instance (claude-opus-5-5): models recomputed, some sources checked."
+  }
+}

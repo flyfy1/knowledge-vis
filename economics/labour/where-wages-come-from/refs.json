@@ -1,0 +1,180 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "where-wages-come-from",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "scarcity-moves",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "supply-demand",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "hypothesis-testing",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "scarcity-moves",
+   "anchor": "c12"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "supply-demand",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "scarcity-moves",
+   "anchor": "c11"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "scarcity-moves",
+   "anchor": "c11"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "scarcity-moves",
+   "anchor": "c13"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.e3",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.e4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.e4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.c2",
+   "to": "scarcity-moves",
+   "anchor": "c14"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "scarcity-moves",
+  "supply-demand",
+  "how-an-economy-is-measured",
+  "regression-correlation",
+  "hypothesis-testing",
+  "when-buyers-cant-see-quality"
+ ],
+ "bindings": [
+  "ch1.y",
+  "ch1.w",
+  "ch1.add",
+  "ch1.w2L",
+  "ch1.w2K",
+  "ch1.share",
+  "ch2.cL",
+  "ch2.cw",
+  "ch2.L",
+  "ch2.w",
+  "ch2.mrp",
+  "ch2.md",
+  "ch2.md14",
+  "ch2.L14",
+  "ch3.E18",
+  "ch3.E19",
+  "ch3.E20",
+  "ch3.E22",
+  "ch3.s22",
+  "ch3.E24",
+  "ch3.s24",
+  "ch4.p0",
+  "ch4.p20",
+  "ch4.p45",
+  "ch4.s3mid",
+  "ch4.s3end",
+  "ch5.pc",
+  "ch5.pa",
+  "ch5.peak",
+  "ch5.full",
+  "ch5.Eh",
+  "ch6.cheap",
+  "ch6.prod",
+  "ch6.disp",
+  "ch6.y",
+  "ch6.w",
+  "ch6.peak",
+  "ch6.Is",
+  "ch6.yIs",
+  "ch6.sIs",
+  "ch6.wIs",
+  "ch6.soIs",
+  "ch6.soY",
+  "ch6.soW",
+  "ch6.rein",
+  "ch6.prodN",
+  "ch6.sBal",
+  "ch6.bal",
+  "ch7.y10",
+  "ch7.y1000",
+  "ch7.cap",
+  "ch7.sh",
+  "ch7.w",
+  "ch7.y15",
+  "ch7.sh15",
+  "ch8.p",
+  "ch8.g0",
+  "ch8.s50",
+  "ch8.g50",
+  "ch8.s100",
+  "ch8.g100",
+  "ch8.g1",
+  "ch8.s15",
+  "ch9.s125",
+  "ch9.w125",
+  "ch9.s06",
+  "ch9.w06",
+  "ch9.w1"
+ ]
+}
