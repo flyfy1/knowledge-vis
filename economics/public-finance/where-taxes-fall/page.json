@@ -1,0 +1,83 @@
+{
+  "slug": "where-taxes-fall",
+  "kind": "essay",
+  "category": "economics",
+  "subtopic": "public-finance",
+  "stage": "university",
+  "path": "economics/public-finance/where-taxes-fall/",
+  "created": "2026-12-02",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写中文版；模型数字由页面代码算出并有测试钉住；英文版由 Claude Code（claude-haiku-5-5）译出；2026 年 12 月 2 日经 Claude Code（claude-opus-5-5）独立评审：复算模型、抽查来源、对照中英文。",
+    "en": "This essay was written from scratch in Chinese with Claude Code (claude-opus-5-5); every number comes from the page's own models and is pinned by tests; the English translation was made from the Chinese text by Claude Code (claude-haiku-5-5); independently reviewed on 2 December 2026 by Claude Code (claude-opus-5-5): models recomputed, sources spot-checked, English checked against the Chinese."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "tax",
+      "sub",
+      "zero"
+    ],
+    "ch2.pay": [
+      "seller",
+      "buyer"
+    ],
+    "ch3.say": [
+      "best",
+      "off",
+      "dirMore",
+      "dirLess"
+    ],
+    "ch4.say": [
+      "low",
+      "high",
+      "cross"
+    ],
+    "ch4.lf.say": [
+      "below",
+      "above"
+    ],
+    "ch5.say": [
+      "ok",
+      "cliff"
+    ],
+    "ch5.say2": [
+      "ok",
+      "dead"
+    ],
+    "ch6.say": [
+      "vat",
+      "retail",
+      "turnover",
+      "exMid",
+      "exLast"
+    ],
+    "ch7.say": [
+      "sell",
+      "buy"
+    ],
+    "ch8.say": [
+      "short",
+      "none"
+    ],
+    "ch6.cv": [
+      "farm",
+      "mill",
+      "bake"
+    ]
+  }
+}

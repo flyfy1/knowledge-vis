@@ -1,0 +1,254 @@
+{
+  "slug": "where-taxes-fall",
+  "path": "economics/public-finance/where-taxes-fall/",
+  "category": "economics",
+  "subtopic": "public-finance",
+  "stage": "university",
+  "title": {
+    "zh": "税和限价：写在谁头上，落在谁头上",
+    "en": "Where Taxes and Price Caps Really Fall"
+  },
+  "desc": {
+    "zh": "一笔税写在卖家头上，为什么最后可能是买家付？把价格压住，东西为什么反而买不到？这篇从供需曲线之间的那道楔子讲起：税负怎么按弹性分、损失为什么随税率平方增长、税收的驼峰与拉弗曲线、个税的边际与平均税率和年终奖断崖、增值税的抵扣链、补贴、限价与房租管制的短期和长期、土地税与资本化、工资税与企业所得税最后落在谁身上，十个可以动手的模型，最后是 2026 年的证据。",
+    "en": "A tax written on the seller can end up paid by the buyer; hold a price down and the goods can vanish. Starting from the wedge between supply and demand: how elasticities split a tax, why the loss grows with the square of the rate, the revenue hump and the Laffer curve, marginal against average income-tax rates and the bonus cliff, the VAT credit chain, subsidies, price caps and rent control in the short and long run, land taxes and capitalisation, and who really bears payroll and corporate taxes, with ten hands-on models and the evidence as of 2026."
+  },
+  "tags": [
+    {
+      "zh": "公共财政",
+      "en": "Public Finance"
+    },
+    {
+      "zh": "税收",
+      "en": "Taxation"
+    },
+    {
+      "zh": "价格管制",
+      "en": "Price Controls"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tax-incidence-elasticity-shares",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "税负怎么分：只看弹性",
+        "en": "How a tax is shared: only elasticities matter"
+      },
+      "desc": {
+        "zh": "买家承担的比例 = 供给弹性 ÷（供给弹性 + 需求弹性）；法律写谁交税只改变价签，不改变谁出钱；工资税同理。",
+        "en": "The buyers' share is supply elasticity over the sum of both; the legal payer changes only the price tag, not who pays, and payroll taxes work the same way."
+      },
+      "aliases": {
+        "zh": [
+          "消费税到底谁出",
+          "税写在卖家头上为什么买家付",
+          "法定纳税人和实际负担",
+          "社保单位缴和个人缴谁出",
+          "工资税谁承担"
+        ],
+        "en": [
+          "statutory vs economic incidence",
+          "legal payer does not matter",
+          "who bears a payroll tax",
+          "employer vs employee social security contributions",
+          "sales tax split between buyers and sellers"
+        ]
+      },
+      "relatedPages": [
+        "supply-demand"
+      ]
+    },
+    {
+      "id": "deadweight-loss-revenue-hump",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "损失的平方律、税收驼峰与拉弗曲线",
+        "en": "The square law, the revenue hump and the Laffer curve"
+      },
+      "desc": {
+        "zh": "无谓损失随税率平方增长；税收先升后降，峰顶由弹性决定；所得税的峰顶税率 = 1/(1 + a·e)。拉姆齐法则：按弹性反比征税。",
+        "en": "Deadweight loss grows with the square of the rate; revenue rises then falls, with the peak set by elasticity; for income tax the peak rate is 1/(1 + a·e). Ramsey: tax in inverse proportion to elasticity."
+      },
+      "aliases": {
+        "zh": [
+          "拉弗曲线",
+          "税率越高税收越多吗",
+          "收入最大化税率",
+          "应税收入弹性",
+          "哈伯格三角形",
+          "拉姆齐法则",
+          "边际超额负担"
+        ],
+        "en": [
+          "Laffer curve",
+          "elasticity of taxable income",
+          "revenue-maximising tax rate",
+          "Harberger triangle",
+          "Ramsey rule",
+          "marginal excess burden",
+          "does cutting taxes raise revenue"
+        ]
+      },
+      "relatedPages": [
+        "derivative"
+      ]
+    },
+    {
+      "id": "marginal-average-tax-rate",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "边际税率、平均税率与断崖",
+        "en": "Marginal and average tax rates, and notches"
+      },
+      "desc": {
+        "zh": "超额累进下平均税率永远低于边际税率，累进本身不会多赚少拿；整段跳变（年终奖单独计税）和一刀切的补助才会制造断崖。",
+        "en": "Under bracket progressivity the average rate stays below the marginal rate and earning more never leaves you worse off; whole-amount jumps such as the separate bonus rule and benefit cliffs do."
+      },
+      "aliases": {
+        "zh": [
+          "个税累进怎么算",
+          "边际税率和平均税率",
+          "涨工资到手变少",
+          "年终奖临界点",
+          "速算扣除数",
+          "福利断崖"
+        ],
+        "en": [
+          "marginal vs average tax rate",
+          "tax brackets explained",
+          "tax notch",
+          "benefit cliff",
+          "does a raise put me in a higher bracket"
+        ]
+      },
+      "relatedPages": [
+        "integral"
+      ]
+    },
+    {
+      "id": "vat-value-added-chain",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "增值税：按增加值一路抵扣",
+        "en": "VAT: tax on value added, credited down the chain"
+      },
+      "desc": {
+        "zh": "每个环节交销项税减进项税，合计等于最终售价 × 税率；营业税层层叠加，链条中间免税反而加税。",
+        "en": "Each stage pays output tax minus input tax, so the total equals the final price times the rate; a turnover tax cascades, and an exemption in mid-chain raises the total."
+      },
+      "aliases": {
+        "zh": [
+          "增值税是怎么回事",
+          "进项抵扣",
+          "销项税",
+          "营业税为什么重复征税",
+          "营改增",
+          "免税为什么反而多交税"
+        ],
+        "en": [
+          "how does VAT work",
+          "input tax credit",
+          "VAT vs sales tax",
+          "turnover tax cascade",
+          "VAT exemption in the middle of the chain"
+        ]
+      },
+      "relatedPages": [
+        "how-an-economy-is-measured"
+      ]
+    },
+    {
+      "id": "price-controls-shortage",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "限价、短缺与排队",
+        "en": "Price controls and shortages"
+      },
+      "desc": {
+        "zh": "价格上限低于均衡价造成短缺，影子价格往往高于原价；同一条上限长期供给减少、短缺扩大（房租管制）。",
+        "en": "A ceiling below equilibrium creates a shortage whose shadow price can exceed the old price; over time supply falls and the shortage grows (rent control)."
+      },
+      "aliases": {
+        "zh": [
+          "为什么限价会缺货",
+          "房租管制有用吗",
+          "价格上限",
+          "影子价格",
+          "租金管制长期效果"
+        ],
+        "en": [
+          "price ceiling",
+          "does rent control work",
+          "why do price caps cause shortages",
+          "shadow price",
+          "rent control long run"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves"
+      ]
+    },
+    {
+      "id": "land-tax-inelastic-base",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "对走不了的东西征税：土地税与资本化",
+        "en": "Taxing what cannot move: land taxes and capitalisation"
+      },
+      "desc": {
+        "zh": "供给固定时税全由所有者承担且没有损失；未来税款的现值在宣布时从地价扣掉。企业所得税按资本能否流动在资本、工人和土地间分担。",
+        "en": "With fixed supply the owner bears the whole tax and nothing is lost; the present value of future tax comes off the price at announcement. Corporate tax splits between capital, workers and land by how mobile capital is."
+      },
+      "aliases": {
+        "zh": [
+          "房产税会让房价跌吗",
+          "土地税",
+          "税收资本化",
+          "亨利·乔治",
+          "企业所得税谁承担"
+        ],
+        "en": [
+          "land value tax",
+          "tax capitalisation",
+          "Henry George",
+          "who bears the corporate tax",
+          "do corporate taxes lower wages"
+        ]
+      },
+      "relatedPages": [
+        "why-one-rate-moves-everything"
+      ]
+    },
+    {
+      "id": "tax-frontier-2026",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "税与限价的证据（2026 年 12 月）",
+        "en": "Evidence on taxes and price caps (December 2026)"
+      },
+      "desc": {
+        "zh": "增值税转嫁不对称、德国 2020 年降税的转嫁、旧金山房租管制、应税收入弹性、企业税与工资税的归宿、增值税法、全球最低税、房地产税试点的授权与现状。",
+        "en": "Asymmetric VAT pass-through, Germany's 2020 cut, San Francisco rent control, taxable-income elasticity, corporate and payroll tax incidence, China's VAT law, the global minimum tax and the status of the property-tax pilot authorisation."
+      },
+      "aliases": {
+        "zh": [
+          "增值税降了价格降没降",
+          "全球最低税",
+          "房地产税试点进展",
+          "增值税法"
+        ],
+        "en": [
+          "VAT pass-through evidence",
+          "global minimum tax status",
+          "Pillar Two side-by-side",
+          "China VAT law 2026"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}
