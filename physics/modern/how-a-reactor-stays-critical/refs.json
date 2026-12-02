@@ -1,0 +1,199 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-reactor-stays-critical",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "atomic-structure",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "quantum-tunneling",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "public-health",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "relativity",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "momentum-collision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "laplace",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "step-response",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.c4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "atomic-structure",
+  "exponents-logarithms",
+  "quantum-tunneling",
+  "body-in-balance",
+  "poisson-process",
+  "why-fusion-is-hard",
+  "relativity",
+  "public-health",
+  "logistic-growth",
+  "carnot-cycle",
+  "thermodynamics",
+  "momentum-collision",
+  "inverted-pendulum",
+  "laplace",
+  "step-response",
+  "why-batteries-hold-so-little",
+  "how-electricity-is-priced",
+  "why-some-countries-got-rich"
+ ],
+ "bindings": [
+  "ch1.n10",
+  "ch1.p10",
+  "ch1.peak",
+  "ch1.eq",
+  "ch1.u238",
+  "ch1.u235",
+  "ch1.i131",
+  "ch1.cs137",
+  "ch2.mwd",
+  "ch2.coal",
+  "ch2.q105",
+  "ch2.q110",
+  "ch2.g1001",
+  "ch2.carnot",
+  "ch3.nH",
+  "ch3.nD",
+  "ch3.nC",
+  "ch3.nU",
+  "ch3.maxC",
+  "ch4.gen",
+  "ch4.slow",
+  "ch4.T100",
+  "ch4.Tp100",
+  "ch4.e10",
+  "ch4.pj100",
+  "ch4.n10",
+  "ch4.T500",
+  "ch4.T800",
+  "ch5.dth",
+  "ch5.n",
+  "ch5.crit1",
+  "ch5.p1",
+  "ch5.p2",
+  "ch6.f1s",
+  "ch6.mw1s",
+  "ch6.f1h",
+  "ch6.mw1h",
+  "ch6.f1d",
+  "ch6.f1w",
+  "ch6.boil1h",
+  "ch6.boil1d",
+  "ch7.l100",
+  "ch7.l1e4",
+  "ch7.cs1000",
+  "ch7.pu1000",
+  "ch7.mwd",
+  "ch7.t",
+  "ch7.fis",
+  "ch7.share",
+  "ch8.l6",
+  "ch8.cap",
+  "ch8.idc",
+  "ch8.l12",
+  "ch8.r3",
+  "ch8.r10"
+ ]
+}

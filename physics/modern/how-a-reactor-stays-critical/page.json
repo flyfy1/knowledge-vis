@@ -1,0 +1,38 @@
+{
+  "slug": "how-a-reactor-stays-critical",
+  "kind": "essay",
+  "tags": [
+    { "zh": "核裂变", "en": "Nuclear Fission" },
+    { "zh": "核反应堆", "en": "Nuclear Reactors" },
+    { "zh": "放射性衰变", "en": "Radioactive Decay" },
+    { "zh": "核电", "en": "Nuclear Power" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "university",
+  "path": "physics/modern/how-a-reactor-stays-critical/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["eq", "noeq"],
+    "ch2.say": ["sub", "crit", "super"],
+    "ch3.say": ["H", "D", "C", "U"],
+    "ch3.m": ["H", "D", "C", "U"],
+    "ch4.say": ["slow", "fast", "prompt", "off"],
+    "ch5.say": ["neg", "zero", "pos", "none"],
+    "ch6.say": ["early", "hours", "days", "long"],
+    "ch6.cv.tick": ["s", "m", "h", "d", "w", "mo", "y"],
+    "ch7.nuc": ["sr90", "cs137", "am241", "pu240", "pu239", "tc99", "np237", "i129"]
+  }
+}
