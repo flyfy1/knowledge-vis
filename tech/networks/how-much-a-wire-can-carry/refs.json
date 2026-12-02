@@ -1,0 +1,219 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-much-a-wire-can-carry",
+ "refs": [
+  {
+   "from": "ch1.eq",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.eq",
+   "to": "exponents-logarithms",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "entropy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "inside-a-phone",
+   "anchor": "compress"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-git-stores-history",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "central-limit-theorem",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "inside-a-phone",
+   "anchor": "camera"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "inside-a-phone",
+   "anchor": "radio"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "inside-a-phone",
+   "anchor": "ecc"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-memory-talks",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-sas-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "a-secret-in-public",
+   "anchor": "mod"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "storage-over-a-network",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-sas-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-pcie-works",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "what-a-drive-is-made-of",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "monte-carlo",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p1",
+   "to": "modulation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.p1",
+   "to": "complex-numbers",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-pcie-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-thunderbolt-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch12.eq",
+   "to": "eigenvectors",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch14.links",
+   "to": "entropy",
+   "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "how-a-chatbot-writes",
+   "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "inside-a-phone",
+   "anchor": "radio"
+  },
+  {
+   "from": "ch14.links",
+   "to": "modulation",
+   "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "eigenvectors",
+   "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "monte-carlo",
+   "anchor": null
+  },
+  {
+   "from": "ch14.links",
+   "to": "how-pcie-works",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "entropy",
+  "binary-search",
+  "llm-sampling",
+  "probability-distribution",
+  "signal-detection",
+  "exponents-logarithms",
+  "sampling",
+  "fourier",
+  "binomial-normal",
+  "monte-carlo",
+  "rsa-encryption",
+  "complex-numbers",
+  "graph-algorithms",
+  "bayes-updating",
+  "probability-frequency",
+  "modulation",
+  "inside-a-phone",
+  "eigenvectors",
+  "linear-transform"
+ ],
+ "bindings": []
+}

@@ -4,7 +4,9 @@
 'use strict';
 const M = window.WireModels;
 const CORPUS = window.WIRE_CORPUS;
-const COPY = window.ESSAY_COPY || {};
+const COPY = Object.assign({}, window.ESSAY_COPY || {});
+// While page.json has "languages": {"en": "stub"} the build writes data-lang-en="stub": treat English as absent.
+if (document.documentElement.dataset.langEn === 'stub') delete COPY.en;
 const $ = s => document.querySelector(s);
 const C = { bg: '#0f1219', line: '#2b3242', grid: '#1f2533', ink: '#ebe8e0', mute: '#a3aab8', dim: '#6f7789', gold: '#e9b949', cyan: '#63c7e6', red: '#f07a6d', green: '#7ad6a0', violet: '#b39dfb', dimfill: '#3a4254' };
 const FONT = '12px -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif';
@@ -972,20 +974,8 @@ const BER = M.berPlan;
   }
   sim.text = text;
   shared.listeners.push(() => { sim.dirty = true; text(); });
-  function facts() {
-    const data = (COPY[lang] && COPY[lang].frontier) || COPY.zh.frontier;
-    const lists = { std: $('#frStd'), fibre: $('#frFibre'), next: $('#frNext'), comp: $('#frComp') };
-    Object.values(lists).forEach(l => { l.textContent = ''; });
-    for (const f of data) {
-      const li = document.createElement('li'), tag = document.createElement('span'), when = document.createElement('span');
-      tag.className = 'tag ' + f.tag; tag.textContent = t('ch13.tag.' + f.tag);
-      when.className = 'when'; when.textContent = f.when;
-      li.appendChild(tag); li.appendChild(document.createTextNode(f.text)); li.appendChild(when);
-      lists[f.group].appendChild(li);
-    }
-  }
-  textFns.push(facts);
-  facts(); text();
+  // the dated fact lists are static list items in the content files (ch13.fr.*), filled by applyLang like any key
+  text();
 })();
 
 /* ═════════ 14 spec-sheet checker ═════════ */

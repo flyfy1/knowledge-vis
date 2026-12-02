@@ -1,0 +1,22 @@
+<figure class="lab">
+    <h3 data-i18n="ch14.model.title"></h3>
+    <p class="how" data-i18n-html="ch14.model.how"></p>
+    <div class="ctl">
+      <button type="button" class="b" id="scWifi" data-i18n="ch14.preset.wifi"></button>
+      <button type="button" class="b" id="sc5g" data-i18n="ch14.preset.nr"></button>
+      <button type="button" class="b" id="scAd" data-i18n="ch14.preset.ad"></button>
+    </div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch14.ctl.b"></span><input type="range" id="scB" min="0" max="14" step="1" value="10"><output id="scBo"></output></label>
+      <label class="rng"><span data-i18n="ch14.ctl.n"></span><input type="range" id="scN" min="1" max="16" step="1" value="16"><output id="scNo"></output></label>
+      <label class="rng"><span data-i18n="ch14.ctl.snr"></span><input type="range" id="scS" min="-10" max="50" step="1" value="38"><output id="scSo"></output></label>
+      <label class="rng"><span data-i18n="ch14.ctl.claim"></span><input type="range" id="scC" min="-2" max="2" step="0.01" value="1.664"><output id="scCo"></output></label>
+    </div>
+    <div class="read">
+      <div><b class="g" id="scBound"></b><span data-i18n="ch14.read.bound"></span></div>
+      <div><b id="scClaim"></b><span data-i18n="ch14.read.claim"></span></div>
+      <div><b class="c" id="scNeed"></b><span data-i18n="ch14.read.need"></span></div>
+      <div><b class="r" id="scShare"></b><span data-i18n="ch14.read.share"></span></div>
+    </div>
+    <p class="say" id="scSay" aria-live="polite"></p>
+  </figure>

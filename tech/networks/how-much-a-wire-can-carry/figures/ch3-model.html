@@ -1,0 +1,21 @@
+<figure class="lab">
+    <h3 data-i18n="ch3.model.title"></h3>
+    <p class="how" data-i18n-html="ch3.model.how"></p>
+    <canvas class="cv" id="pcCv" role="img" data-i18n-aria="ch3.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch3.leg.cold"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch3.leg.warm"></span></span><span style="color:var(--mute)"><i class="dash"></i><span data-i18n="ch3.leg.flat"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch3.ctl.src">
+        <span class="lbl" data-i18n="ch3.ctl.src"></span>
+        <label><input type="radio" name="pcSrc" value="alice" checked><span data-i18n="ch3.src.alice"></span></label>
+        <label><input type="radio" name="pcSrc" value="random"><span data-i18n="ch3.src.random"></span></label>
+      </div>
+      <label class="rng"><span data-i18n="ch3.ctl.order"></span><input type="range" id="pcK" min="0" max="5" step="1" value="3"><output id="pcKo"></output></label>
+    </div>
+    <div class="read">
+      <div><b class="g" id="pcCold"></b><span data-i18n="ch3.read.cold"></span></div>
+      <div><b class="c" id="pcWarm"></b><span data-i18n="ch3.read.warm"></span></div>
+      <div><b id="pcBytes"></b><span data-i18n="ch3.read.bytes"></span></div>
+      <div><b class="n" id="pcOk"></b><span data-i18n="ch3.read.ok"></span></div>
+    </div>
+    <p class="say" id="pcSay" aria-live="polite"></p>
+  </figure>

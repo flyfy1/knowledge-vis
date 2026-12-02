@@ -1,0 +1,16 @@
+<figure class="lab">
+    <h3 data-i18n="ch1.ng.title"></h3>
+    <p class="how" data-i18n-html="ch1.ng.how"></p>
+    <canvas class="cv" id="ngCv" role="img" data-i18n-aria="ch1.ng.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch1.ng.leg.held"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch1.ng.leg.in"></span></span><span style="color:var(--mute)"><i class="dash"></i><span data-i18n="ch1.ng.leg.flat"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch1.ng.ctl.size"></span><input type="range" id="ngSize" min="1" max="100" step="1" value="100"><output id="ngSizeo"></output></label>
+    </div>
+    <div class="read">
+      <div><b class="g" id="ngBest"></b><span data-i18n="ch1.ng.read.best"></span></div>
+      <div><b id="ngOrder"></b><span data-i18n="ch1.ng.read.order"></span></div>
+      <div><b class="c" id="ngIn"></b><span data-i18n="ch1.ng.read.in"></span></div>
+      <div><b class="r" id="ngSave"></b><span data-i18n="ch1.ng.read.save"></span></div>
+    </div>
+    <p class="say" id="ngSay" aria-live="polite"></p>
+  </figure>

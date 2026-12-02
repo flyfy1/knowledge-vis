@@ -1,0 +1,19 @@
+<figure class="lab">
+    <h3 data-i18n="ch11.am.title"></h3>
+    <p class="how" data-i18n-html="ch11.am.how"></p>
+    <canvas class="cv tall" id="amCv" role="img" data-i18n-aria="ch11.am.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch11.am.leg.snr"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch11.am.leg.req"></span></span><span><i class="dot" style="background:var(--red)"></i><span data-i18n="ch11.am.leg.fail"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch11.am.ctl.snr"></span><input type="range" id="amS" min="0" max="30" step="1" value="20"><output id="amSo"></output></label>
+      <label class="rng"><span data-i18n="ch11.am.ctl.v"></span><input type="range" id="amV" min="0" max="120" step="3" value="3"><output id="amVo"></output></label>
+      <label class="rng"><span data-i18n="ch11.am.ctl.d"></span><input type="range" id="amD" min="0" max="10" step="1" value="4"><output id="amDo"></output></label>
+      <label class="chk"><input type="checkbox" id="amO" checked><span data-i18n="ch11.am.ctl.olla"></span></label>
+    </div>
+    <div class="read">
+      <div><b class="g" id="amT"></b><span data-i18n="ch11.am.read.t"></span></div>
+      <div><b class="c" id="amSh"></b><span data-i18n="ch11.am.read.sh"></span></div>
+      <div><b class="r" id="amBl"></b><span data-i18n="ch11.am.read.bl"></span></div>
+      <div><b id="amTop"></b><span data-i18n="ch11.am.read.top"></span></div>
+    </div>
+    <p class="say" id="amSay" aria-live="polite"></p>
+  </figure>

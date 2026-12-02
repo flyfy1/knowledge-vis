@@ -1,0 +1,24 @@
+<figure class="lab">
+    <h3 data-i18n="ch11.model.title"></h3>
+    <p class="how" data-i18n-html="ch11.model.how"></p>
+    <canvas class="cv tall" id="qmCv" role="img" data-i18n-aria="ch11.model.aria"></canvas>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch11.ctl.m">
+        <span class="lbl" data-i18n="ch11.ctl.m"></span>
+        <label><input type="radio" name="qmM" value="4"><span>4</span></label>
+        <label><input type="radio" name="qmM" value="16"><span>16</span></label>
+        <label><input type="radio" name="qmM" value="64" checked><span>64</span></label>
+        <label><input type="radio" name="qmM" value="256"><span>256</span></label>
+        <label><input type="radio" name="qmM" value="1024"><span>1024</span></label>
+        <label><input type="radio" name="qmM" value="4096"><span>4096</span></label>
+      </div>
+      <label class="rng"><span data-i18n="ch11.ctl.snr"></span><input type="range" id="qmS" min="0" max="50" step="1" value="20"><output id="qmSo"></output></label>
+    </div>
+    <div class="read">
+      <div><b id="qmBits"></b><span data-i18n="ch11.read.bits"></span></div>
+      <div><b class="r" id="qmSer"></b><span data-i18n="ch11.read.ser"></span></div>
+      <div><b class="c" id="qmExact"></b><span data-i18n="ch11.read.exact"></span></div>
+      <div><b class="g" id="qmNeed"></b><span data-i18n="ch11.read.need"></span></div>
+    </div>
+    <p class="say" id="qmSay" aria-live="polite"></p>
+  </figure>

@@ -1,0 +1,21 @@
+<figure class="lab">
+    <h3 data-i18n="ch9.bp.title"></h3>
+    <p class="how" data-i18n-html="ch9.bp.how"></p>
+    <canvas class="cv short" id="tgCv" role="img" data-i18n-aria="ch9.bp.aria"></canvas>
+    <div class="legend"><span><i class="dot" style="background:var(--green)"></i><span data-i18n="ch9.bp.leg.right"></span></span><span><i class="dot" style="background:var(--red)"></i><span data-i18n="ch9.bp.leg.wrong"></span></span><span><i style="background:var(--gold);width:10px;height:10px;vertical-align:0"></i><span data-i18n="ch9.bp.leg.check"></span></span></div>
+    <canvas class="cv mini" id="bpCv" role="img" data-i18n-aria="ch9.bp.aria2"></canvas>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch9.bp.ctl.eb"></span><input type="range" id="bpE" min="0" max="4" step="0.25" value="2"><output id="bpEo"></output></label>
+    </div>
+    <div class="ctl">
+      <button type="button" class="b" id="bpStep" data-i18n="ch9.bp.btn.step"></button>
+      <button type="button" class="b" id="bpNew" data-i18n="ch9.bp.btn.new"></button>
+    </div>
+    <div class="read">
+      <div><b id="bpIt"></b><span data-i18n="ch9.bp.read.it"></span></div>
+      <div><b class="r" id="bpWrong"></b><span data-i18n="ch9.bp.read.wrong"></span></div>
+      <div><b class="g" id="bpUnsat"></b><span data-i18n="ch9.bp.read.unsat"></span></div>
+      <div><b class="v" id="bpBig"></b><span data-i18n="ch9.bp.read.big"></span></div>
+    </div>
+    <p class="say" id="bpSay" aria-live="polite"></p>
+  </figure>

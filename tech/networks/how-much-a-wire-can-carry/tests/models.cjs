@@ -8,6 +8,9 @@ const D = path.join(__dirname, '..');
 const M = require(path.join(D, 'models.js')), CORPUS = require(path.join(D, 'corpus.js'));
 const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(D, 'copy.zh.js'), 'utf8'), ctx);
 const Z = ctx.window.ESSAY_COPY.zh;
+// ch13's dated facts are list items ch13.fr.<group><n> since the template conversion (2026-12-02); 'frontier' is their join
+const FR = Object.keys(Z).filter(k => /^ch13\.fr\./.test(k));
+Z.frontier = FR.map(k => Z[k]).join('\n');
 
 let n = 0, fails = 0;
 function check(name, got, want) { n++; if (got !== want) { fails++; console.error(`FAIL ${name}: model gives ${got}, expected ${want}`); } }
@@ -221,7 +224,7 @@ const { train, test } = M.corpusSplit(CORPUS);
   { const i = P.PTS.ldpc.indexOf(3), run = P.makeRun('ldpc', i, code, 5); while (!run.done) M.ber.stepRun(run, 8); check('5 iterations: 3 dB still above 1e-4', M.ber.result(run).ber > 1e-4, true); }
   says('ch9.p3', '攒够 40 个出错的帧，或者跑满 100 万个比特'); check('plan', P.MAXFE + ':' + P.MAXBITS, '40:1000000');
   // literature numbers used in ch9 and ch13
-  check('Turbo gap', f(0.7 - lim, 1), '0.5'); says('ch9.p5', '离这条极限约 0.5 dB'); says('ch9.p5', '0.0045 dB'); says('ch9.p5', '0.04 dB');
+  check('Turbo gap', f(0.7 - lim, 1), '0.5'); says('ch9.p5', '离这条二元输入的极限（0.19 dB）约 0.5 dB'); check('BI-AWGN limit, 2 places', f(lim, 2), '0.19'); says('ch9.p5', '香农极限（码率 1/2 时为 0 dB）约 0.7 dB'); check('rate-1/2 unconstrained limit', f(10 * Math.log10(2 ** 1 - 1), 1), '0.0'); says('ch9.p5', '0.0045 dB'); says('ch9.p5', '0.04 dB');
   globalThis.__ber = { lx, cx: P.cross(conv) };
 }
 
@@ -273,10 +276,37 @@ const { train, test } = M.corpusSplit(CORPUS);
   check('η=9 needs', f(M.frontier.minSnrDb(9), 1), '27.1'); check('η=12 needs', f(M.frontier.minSnrDb(12), 1), '36.1'); says('ch14.q2', 'η = 9 要 27.1 dB，η = 12 要 36.1 dB');
   // the frontier block: every item has a known group and tag and a date/source line
   const G = new Set(['std', 'fibre', 'next', 'comp']), TG = new Set(['est', 'demo', 'claim', 'open']);
-  check('frontier items well-formed', Z.frontier.every(x => G.has(x.group) && TG.has(x.tag) && x.text && x.when), true);
-  check('every tag has a label', [...TG].every(x => Z['ch13.tag.' + x]), true);
+  const FRE = /^<span class="tag (\w+)">([^<]+)<\/span>[\s\S]+<span class="when">[^<]+<\/span>$/, label = {};
+  check('frontier item count', FR.length, 19);
+  // each item: a known group in its key, a known tag, one label per tag across items, a date/source line
+  check('frontier items well-formed', FR.every(k => { const m = FRE.exec(Z[k]), g = /^ch13\.fr\.([a-z]+)\d+$/.exec(k); if (!m || !g || !G.has(g[1]) || !TG.has(m[1])) return false; if (label[m[1]] && label[m[1]] !== m[2]) return false; label[m[1]] = m[2]; return true; }), true);
   // the page's ch9 results quoted in the ch13 bar chart come from the same runs
   check('ch13 page gap = ch9 gap', f(globalThis.__ber.lx - M.biawgnLimitDb(0.5), 2), '2.30');
+}
+
+/* ── static diagrams (added 2026-12-02): every number drawn or captioned comes from the models ── */
+{
+  const w = [0.5, 0.25, 0.125, 0.125], hf = M.huffman(w);
+  check('dg-huff codes', hf.codes.join(), '0,10,110,111');
+  const fig = n => fs.readFileSync(path.join(D, 'figures', n + '.html'), 'utf8');
+  { // the gold code labels are the last four 0/1 texts in the partial (the edge labels come first)
+    const drawn = [...fig('dg-huff').matchAll(/<text x="\d+" y="\d+">([01]+)<\/text>/g)].map(m => m[1]);
+    check('dg-huff drawn codes', drawn.slice(-4).join(), hf.codes.join()); }
+  // dg-ham: the filled cells are exactly H as the model's syndrome defines it (rows top to bottom = 4, 2, 1)
+  { const cells = new Set([...fig('dg-ham').matchAll(/<rect x="(\d+)" y="(\d+)" width="20" height="20"\/>/g)].map(m => `${(+m[1] - 50) / 36 + 1}:${(+m[2] - 40) / 32}`));
+    const want = new Set(); for (let j = 1; j <= 7; j++) { const e = [0, 0, 0, 0, 0, 0, 0]; e[j - 1] = 1; const s = M.hamming.syndrome(e); check('syndrome of a flip at ' + j, s, j); [4, 2, 1].forEach((b, row) => { if (s & b) want.add(`${j}:${row}`); }); }
+    check('dg-ham drawn matrix = model H', [...cells].sort().join(' '), [...want].sort().join(' '));
+    const e5 = [0, 0, 0, 0, 1, 0, 0]; check('dg-ham syndrome string', M.hamming.syndrome(e5).toString(2).padStart(3, '0'), '101'); says('dg.ham.syn', '101 → 第 5 位'); }
+  const avg = w.reduce((a, p, i) => a + p * hf.lengths[i], 0), Hw = -w.reduce((a, p) => a + p * Math.log2(p), 0);
+  check('dg-huff average', f(avg, 2), '1.75'); check('dg-huff entropy', f(Hw, 2), '1.75'); says('dg.huff.avg', '平均码长 1.75 位 = 熵 1.75 比特');
+  const H01 = -(0.1 * Math.log2(0.1) + 0.9 * Math.log2(0.9));
+  check('dg-bsc capacity', f(1 - H01, 3), '0.531'); says('dg.bsc.cap1', 'C = 1 − H(0.1) = 0.531');
+  check('dg-rs budget', 2 * 2 + 2 <= 15 - 9, true); says('dg.rs.ok', '2e + s = 6 ≤ 15 − 9');
+  const z1 = M.polarBEC(0.5, 1);
+  check('dg-polar worse', f(z1[0], 2), '0.75'); check('dg-polar better', f(z1[1], 2), '0.25');
+  says('dg.pol.bad', '擦除 0.75'); says('dg.pol.good', '擦除 0.25'); says('dg.pol.cap', '2ε − ε² = 0.75'); says('dg.pol.cap', 'ε² = 0.25');
+  const code = M.ldpcBuild(512);
+  check('dg-tanner default LDPC', `${code.n}/${code.m}`, '1024/512'); says('dg.tg.cap', '码长 1024 位，有 512 个校验');
 }
 
 /* ── no placeholders left in the prose ── */

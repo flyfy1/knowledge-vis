@@ -1,0 +1,23 @@
+<figure class="lab">
+    <h3 data-i18n="ch9.model.title"></h3>
+    <p class="how" data-i18n-html="ch9.model.how"></p>
+    <canvas class="cv tall" id="brCv" role="img" data-i18n-aria="ch9.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--mute)"></i><span data-i18n="ch9.leg.unc"></span></span><span><i class="dot" style="background:var(--cyan)"></i><span data-i18n="ch9.leg.conv"></span></span><span><i class="dot" style="background:var(--gold)"></i><span data-i18n="ch9.leg.ldpc"></span></span><span style="color:var(--red)"><i class="dash"></i><span data-i18n="ch9.leg.lim"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch9.ctl.n">
+        <span class="lbl" data-i18n="ch9.ctl.n"></span>
+        <label><input type="radio" name="brN" value="128"><span>256</span></label>
+        <label><input type="radio" name="brN" value="512" checked><span>1024</span></label>
+        <label><input type="radio" name="brN" value="2048"><span>4096</span></label>
+      </div>
+      <label class="rng"><span data-i18n="ch9.ctl.it"></span><input type="range" id="brIt" min="1" max="50" step="1" value="50"><output id="brIto"></output></label>
+    </div>
+    <div class="ctl"><button type="button" class="b" id="brRun" aria-pressed="true" data-i18n="ch9.btn.pause"></button></div>
+    <div class="read">
+      <div><b class="g" id="brL"></b><span data-i18n="ch9.read.ldpc"></span></div>
+      <div><b class="c" id="brCv4"></b><span data-i18n="ch9.read.conv"></span></div>
+      <div><b id="brU"></b><span data-i18n="ch9.read.unc"></span></div>
+      <div><b class="r" id="brGap"></b><span data-i18n="ch9.read.gap"></span></div>
+    </div>
+    <p class="say" id="brSay" aria-live="polite"></p>
+  </figure>

@@ -2,8 +2,8 @@
 // Browser test for "How much a wire can carry".
 // Usage: ESSAY_BASE_URL=http://127.0.0.1:18988 NODE_PATH=~/Documents/integ-life/integ-games/node_modules node tech/networks/how-much-a-wire-can-carry/tests/browser.cjs
 // At 1280/390/320 in Chinese: no console/page errors, no horizontal overflow, nothing outside the viewport, no text
-// clipped in its own box, every control at least 48×48, the toggle reads 中 | EN. Then: the toggle works without
-// copy.en.js; reduced motion; keyboard play of the guessing game; simulations only run on screen; and every live
+// clipped in its own box, every control at least 48×48, the toggle reads 中 | EN. Then: the toggle switches to the
+// English (title, html lang, no visible Chinese, no raw keys) and back; English at 390 on load; reduced motion; keyboard play of the guessing game; simulations only run on screen; and every live
 // sentence (.say) branch reached by driving the controls to their extremes.
 const { chromium } = require('playwright');
 const base = (process.env.ESSAY_BASE_URL || 'http://127.0.0.1:18988').replace(/\/$/, '');
@@ -15,7 +15,7 @@ async function open(browser, width, opts = {}) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: opts.reduce ? 'reduce' : 'no-preference' });
   const errors = [];
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  page.on('response', r => { if (r.status() >= 400 && !/copy\.en\.js$/.test(r.url())) errors.push(r.status() + ' ' + r.url()); });
+  page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
   page.on('pageerror', e => errors.push('page error: ' + e.message));
   await page.addInitScript(l => { try { localStorage.setItem('knowledge-lang', l); } catch (e) {} }, opts.lang || 'zh');
   await page.goto(url);
@@ -64,23 +64,68 @@ const until = (page, fn, arg, ms = 60000) => page.waitForFunction(fn, arg, { tim
     const wide = await page.evaluate(() => [...document.querySelectorAll('main *')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > innerWidth + 1 || r.left < -1) && !e.closest('.eq'); }).slice(0, 5).map(e => e.tagName + '#' + e.id + ' ' + (e.className || '')));
     ok(!wide.length, `${tag}: elements outside the viewport: ${wide.join(', ')}`);
     ok(await page.$$eval('.say', es => es.every(e => e.getAttribute('aria-live') === 'polite')), `${tag}: every live sentence is aria-live`);
+    // static diagrams (STANDARD §4a): present, labels non-empty, inside the SVG, not overlapping, >= 11 px
+    const dia = await page.evaluate(() => [...document.querySelectorAll('figure.dia')].map(f => {
+      const svg = f.querySelector('svg'), sr = svg.getBoundingClientRect(), ts = [...svg.querySelectorAll('text')];
+      const boxes = ts.map(t => ({ s: t.textContent.trim(), r: t.getBoundingClientRect(), px: parseFloat(getComputedStyle(t).fontSize) * sr.width / svg.viewBox.baseVal.width }));
+      const bad = [];
+      for (const b of boxes) {
+        if (!b.s) bad.push('empty label');
+        if (b.r.left < sr.left - 1 || b.r.right > sr.right + 1 || b.r.top < sr.top - 1 || b.r.bottom > sr.bottom + 1) bad.push('outside: ' + b.s);
+        if (b.px < 10.95) bad.push(`small ${b.px.toFixed(1)}px: ${b.s}`);
+      }
+      for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) { const a = boxes[i].r, c = boxes[j].r; if (a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom - 1 && c.top < a.bottom - 1) bad.push(`overlap: ${boxes[i].s} / ${boxes[j].s}`); }
+      if (!f.querySelector('figcaption').textContent.trim() || !svg.getAttribute('aria-label')) bad.push('no caption or aria-label');
+      return [f.id, bad];
+    }));
+    ok(dia.length >= 8, `${tag}: expected 8 diagrams, found ${dia.length}`);
+    for (const [id, bad] of dia) ok(!bad.length, `${tag}: ${id}: ${bad.slice(0, 4).join('; ')}`);
     ok(!page.__errors().length, `${tag}: errors: ${page.__errors().join(' | ')}`);
     await page.close();
   }
 
-  /* language toggle without copy.en.js; reduced motion */
+  /* language toggle to the real English (translated 2026-12-02; the stub flag is gone); reduced motion */
   {
     const page = await open(browser, 1280);
-    ok(!(await page.evaluate(() => !!(window.ESSAY_COPY && window.ESSAY_COPY.en))), 'copy.en.js is absent (this essay ships Chinese only)');
+    ok(await page.evaluate(() => document.documentElement.dataset.langEn !== 'stub' && !!(window.ESSAY_COPY && window.ESSAY_COPY.en)), 'English copy is present and not marked a stub');
     const h1 = await text(page, 'h1');
     await page.click('#langToggle [data-lang=en]');
+    await page.waitForTimeout(300);
     ok(await page.$eval('#langToggle [data-lang=en]', e => e.getAttribute('aria-pressed')) === 'true', 'EN button pressed');
     ok(await page.evaluate(() => localStorage.getItem('knowledge-lang')) === 'en', 'EN stored');
-    ok(await text(page, 'h1') === h1 && await page.evaluate(() => document.documentElement.lang) === 'zh-CN', 'without copy.en.js the page keeps the Chinese text and says so in <html lang>');
+    ok(await page.evaluate(() => document.documentElement.lang) === 'en', 'EN: <html lang> is en');
+    const enH1 = await text(page, 'h1');
+    ok(enH1 !== h1 && enH1 === (await page.evaluate(() => window.ESSAY_COPY.en['hero.title'])).replace(/<[^>]+>/g, '').trim(), `EN: h1 is the English title, got "${enH1}"`);
+    ok(!/[一-鿿]/.test(await page.evaluate(() => document.title)), 'EN: English <title>');
+    // no Chinese anywhere a reader sees, except the 中 toggle button itself; narration that ran in zh must be redrawn
+    const cjk = await page.evaluate(() => {
+      const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n; (n = w.nextNode());) {
+        const el = n.parentElement; if (!el || el.closest('#langToggle, script, style, [hidden]') || !/[一-鿿]/.test(n.textContent)) continue;
+        if (!el.getClientRects().length) continue;
+        out.push((el.id || el.className || el.tagName) + ': ' + n.textContent.trim().slice(0, 30));
+      }
+      return out;
+    });
+    ok(!cjk.length, `EN: Chinese text visible (${cjk.length}): ${cjk.slice(0, 5).join(' | ')}`);
     ok(!(await page.evaluate(() => [...document.querySelectorAll('[data-i18n],[data-i18n-html]')].some(e => /^\w+(\.\w+)+$/.test(e.textContent.trim())))), 'no raw keys after switching');
     await page.click('#langToggle [data-lang=zh]');
+    await page.waitForTimeout(300);
     ok(await page.$eval('#langToggle [data-lang=zh]', e => e.getAttribute('aria-pressed')) === 'true', 'ZH pressed again');
+    ok(await text(page, 'h1') === h1 && await page.evaluate(() => document.documentElement.lang) === 'zh-CN', 'ZH: Chinese title and <html lang> restored');
     ok(!page.__errors().length, 'toggle: errors: ' + page.__errors().join(' | '));
+    await page.close();
+  }
+  /* English loaded from the start at a phone width: no overflow, no clipped text, no errors */
+  {
+    const page = await open(browser, 390, { lang: 'en' });
+    ok(await page.evaluate(() => document.documentElement.lang) === 'en', 'EN 390: <html lang> is en on load');
+    for (const fig of await page.$$('figure')) { await fig.evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'instant' })); await page.waitForTimeout(150); }
+    const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    ok(over <= 0, `EN 390: horizontal overflow ${over}px`);
+    const raw = await page.evaluate(() => [...document.querySelectorAll('.say, [data-i18n], [data-i18n-html]')].filter(e => e.getClientRects().length && (/[一-鿿]/.test(e.textContent) || /\{\w+\}/.test(e.textContent))).slice(0, 5).map(e => (e.id || e.className) + ': ' + e.textContent.trim().slice(0, 40)));
+    ok(!raw.length, `EN 390: Chinese or unfilled placeholders: ${raw.join(' | ')}`);
+    ok(!page.__errors().length, 'EN 390: errors: ' + page.__errors().join(' | '));
     await page.close();
   }
   {
@@ -274,7 +319,9 @@ const until = (page, fn, arg, ms = 60000) => page.waitForFunction(fn, arg, { tim
   await page.click('#mmNew');
 
   // ch13 facts render
-  ok(await page.$$eval('#frStd li, #frFibre li, #frNext li, #frComp li', ls => ls.length) === await page.evaluate(() => window.ESSAY_COPY.zh.frontier.length), 'ch13 every fact rendered');
+  // the facts are static list items (ch13.fr.*) since the template conversion
+  ok(await page.$$eval('#ch13 .facts li', ls => ls.length) === await page.evaluate(() => Object.keys(window.ESSAY_COPY.zh).filter(k => /^ch13\.fr\./.test(k)).length), 'ch13 every fact rendered');
+  ok(await page.$$eval('#ch13 .facts li', ls => ls.every(l => l.querySelector('.when') && l.querySelector('.when').textContent.trim())), 'ch13 every fact dated');
   ok(await page.$$eval('.facts .tag', ts => ts.every(t => t.textContent.trim().length > 0)), 'ch13 every fact tagged');
 
   // ch14

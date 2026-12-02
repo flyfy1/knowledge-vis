@@ -1,0 +1,18 @@
+<figure class="lab">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n-html="ch4.model.how"></p>
+    <canvas class="cv tall" id="bsCv" role="img" data-i18n-aria="ch4.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch4.leg.i"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch4.leg.c"></span></span><span><i class="dot" style="background:var(--red)"></i><span data-i18n="ch4.leg.flip"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch4.ctl.p"></span><input type="range" id="bsP" min="0" max="0.5" step="0.01" value="0.1"><output id="bsPo"></output></label>
+      <label class="rng"><span data-i18n="ch4.ctl.q"></span><input type="range" id="bsQ" min="0" max="1" step="0.01" value="0.5"><output id="bsQo"></output></label>
+    </div>
+    <div class="ctl"><button type="button" class="b" id="bsSend" data-i18n="ch4.btn.send"></button></div>
+    <div class="read">
+      <div><b id="bsHY"></b><span data-i18n="ch4.read.hy"></span></div>
+      <div><b class="r" id="bsHp"></b><span data-i18n="ch4.read.hp"></span></div>
+      <div><b class="c" id="bsI"></b><span data-i18n="ch4.read.i"></span></div>
+      <div><b class="g" id="bsC"></b><span data-i18n="ch4.read.c"></span></div>
+    </div>
+    <p class="say" id="bsSay" aria-live="polite"></p>
+  </figure>

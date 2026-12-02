@@ -1,0 +1,19 @@
+<figure class="lab">
+    <h3 data-i18n="ch12.model.title"></h3>
+    <p class="how" data-i18n-html="ch12.model.how"></p>
+    <canvas class="cv tall" id="mmCv" role="img" data-i18n-aria="ch12.model.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch12.leg.now"></span></span><span><i style="background:var(--mute)"></i><span data-i18n="ch12.leg.siso"></span></span><span><i style="background:var(--cyan);height:10px;vertical-align:0"></i><span data-i18n="ch12.leg.gains"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch12.ctl.nt"></span><input type="range" id="mmT" min="1" max="8" step="1" value="4"><output id="mmTo"></output></label>
+      <label class="rng"><span data-i18n="ch12.ctl.nr"></span><input type="range" id="mmR" min="1" max="8" step="1" value="4"><output id="mmRo"></output></label>
+      <label class="rng"><span data-i18n="ch12.ctl.snr"></span><input type="range" id="mmS" min="0" max="30" step="1" value="20"><output id="mmSo"></output></label>
+    </div>
+    <div class="ctl"><button type="button" class="b" id="mmNew" data-i18n="ch12.btn.new"></button></div>
+    <div class="read">
+      <div><b class="g" id="mmC"></b><span data-i18n="ch12.read.c"></span></div>
+      <div><b id="mmSiso"></b><span data-i18n="ch12.read.siso"></span></div>
+      <div><b class="c" id="mmX"></b><span data-i18n="ch12.read.x"></span></div>
+      <div><b class="v" id="mmSlope"></b><span data-i18n="ch12.read.slope"></span></div>
+    </div>
+    <p class="say" id="mmSay" aria-live="polite"></p>
+  </figure>

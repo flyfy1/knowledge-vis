@@ -1,0 +1,19 @@
+{
+  "slug": "how-much-a-wire-can-carry",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "corpus.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": null,
+  "legacyLayout": {
+    "_note": "Whitespace of the hand-written HTML this page was converted from, so the conversion could be checked byte for byte. Safe to delete: only whitespace between block elements changes.",
+    "gaps": {
+      "betweenSections": "\n"
+    }
+  }
+}

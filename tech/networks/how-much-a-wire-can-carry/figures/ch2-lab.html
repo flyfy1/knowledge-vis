@@ -1,0 +1,17 @@
+<figure class="lab">
+    <h3 data-i18n="ch2.coin.title"></h3>
+    <p class="how" data-i18n-html="ch2.coin.how"></p>
+    <canvas class="cv" id="cnCv" role="img" data-i18n-aria="ch2.coin.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch2.coin.leg.h"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch2.coin.leg.huff"></span></span><span><i class="dot" style="background:var(--green)"></i><span data-i18n="ch2.coin.leg.arith"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch2.coin.ctl.p"></span><input type="range" id="cnP" min="0.01" max="0.5" step="0.01" value="0.1"><output id="cnPo"></output></label>
+      <label class="rng"><span data-i18n="ch2.coin.ctl.b"></span><input type="range" id="cnB" min="1" max="10" step="1" value="1"><output id="cnBo"></output></label>
+    </div>
+    <div class="read">
+      <div><b class="c" id="cnH"></b><span data-i18n="ch2.coin.read.h"></span></div>
+      <div><b class="g" id="cnHf"></b><span data-i18n="ch2.coin.read.huff"></span></div>
+      <div><b class="n" id="cnAr"></b><span data-i18n="ch2.coin.read.arith"></span></div>
+      <div><b id="cnOk"></b><span data-i18n="ch2.coin.read.ok"></span></div>
+    </div>
+    <p class="say" id="cnSay" aria-live="polite"></p>
+  </figure>
