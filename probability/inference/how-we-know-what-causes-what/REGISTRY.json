@@ -1,0 +1,100 @@
+{
+  "slug": "how-we-know-what-causes-what",
+  "path": "probability/inference/how-we-know-what-causes-what/",
+  "category": "probability",
+  "subtopic": "inference",
+  "stage": "university",
+  "title": {
+    "zh": "怎么知道是 A 导致了 B",
+    "en": "How Do We Know What Causes What?"
+  },
+  "desc": {
+    "zh": "吃早饭的孩子成绩好，是早饭的功劳吗？两件事总是一起出现，怎么判断是一个引起了另一个？这篇从因果图讲起：混杂、反向因果和选择，随机对照试验，双重差分，工具变量，断点回归，统计功效和可重复性危机，六个可以动手的模型，最后是合成控制、因果森林和 2026 年大规模重复研究的前沿。",
+    "en": "Do children who eat breakfast do better at school because of the breakfast? When two things always appear together, how can we tell that one causes the other? Starting from causal diagrams: confounding, reverse causation and selection, randomised trials, difference in differences, instrumental variables, regression discontinuity, statistical power and the replication crisis, with six hands-on models, ending at the frontier of synthetic control, causal forests and the large replication projects of 2026."
+  },
+  "tags": [
+    { "zh": "因果推断", "en": "Causal Inference" },
+    { "zh": "计量经济学", "en": "Econometrics" },
+    { "zh": "实验设计", "en": "Experimental Design" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "confounding-causal-diagram",
+      "anchor": "#ch1",
+      "title": { "zh": "混杂与因果图：相关从哪里来", "en": "Confounding and causal diagrams: where correlation comes from" },
+      "desc": { "zh": "相关可能来自因果、反向因果、共同原因或选择；该控制共同原因，不能控制中间环节和共同结果。", "en": "A correlation can come from causation, reverse causation, a common cause or selection; control for common causes, never for mediators or common effects." },
+      "aliases": {
+        "zh": ["因果推断", "因果图", "有向无环图", "后门准则", "反向因果", "对撞偏差", "伯克森悖论", "该控制哪些变量", "控制变量越多越好吗"],
+        "en": ["causal inference", "causal diagram", "causal DAG", "backdoor criterion", "reverse causation", "collider bias", "Berkson's paradox", "which variables to control for"]
+      },
+      "relatedPages": ["numbers-lie", "regression-correlation"]
+    },
+    {
+      "id": "randomised-controlled-trial",
+      "anchor": "#ch2",
+      "title": { "zh": "随机对照试验：为什么抛硬币分组管用", "en": "Randomised controlled trials: why a coin toss works" },
+      "desc": { "zh": "随机分组让测到和测不到的差别都在两组间平均分开，偏差消失，只剩随人数按平方根缩小的运气。", "en": "Random assignment spreads measured and unmeasured differences evenly between groups, removing bias and leaving only chance, which shrinks with the square root of the sample size." },
+      "aliases": {
+        "zh": ["随机分组", "随机化", "为什么要随机分组", "双盲试验", "意向性分析", "安慰剂对照", "自己选的分组为什么不行"],
+        "en": ["randomization", "why randomize", "double-blind trial", "intention to treat", "placebo-controlled trial", "selection into treatment"]
+      },
+      "relatedPages": ["how-vaccines-work", "statistical-inference", "bandit-arms"]
+    },
+    {
+      "id": "difference-in-differences",
+      "anchor": "#ch3",
+      "title": { "zh": "双重差分：前后对比加对照组", "en": "Difference in differences: before and after, against a control group" },
+      "desc": { "zh": "用对照组的前后变化扣掉政策组的前后变化，同时去掉共同趋势和两组的原有差别；前提是平行趋势。", "en": "Subtract the control group's change from the treated group's change to remove both the common trend and the groups' baseline gap; it rests on parallel trends." },
+      "aliases": {
+        "zh": ["平行趋势", "事件研究图", "前后对比加对照组", "卡德和克鲁格", "新泽西最低工资研究", "自然实验"],
+        "en": ["DiD estimator", "parallel trends", "event study", "natural experiment", "Card and Krueger", "New Jersey minimum wage study"]
+      },
+      "relatedPages": ["where-wages-come-from", "who-pays-a-tariff"]
+    },
+    {
+      "id": "instrumental-variables",
+      "anchor": "#ch4",
+      "title": { "zh": "工具变量：借一个只影响原因的变量", "en": "Instrumental variables: borrowing something that moves only the cause" },
+      "desc": { "zh": "用只通过原因影响结果、又与混杂无关的变量来估计因果效应；工具越弱，估计越散，并偏回普通回归。", "en": "Estimate a causal effect with a variable that affects the outcome only through the cause and is unrelated to confounders; the weaker it is, the noisier the estimate and the closer it drifts to plain regression." },
+      "aliases": {
+        "zh": ["工具变量", "弱工具变量", "排他性约束", "局部平均处理效应", "两阶段最小二乘", "出生季度与教育回报"],
+        "en": ["instrumental variable", "instrumental variables", "weak instruments", "exclusion restriction", "local average treatment effect", "two-stage least squares"]
+      },
+      "relatedPages": ["why-some-countries-got-rich", "what-makes-prices-rise"]
+    },
+    {
+      "id": "regression-discontinuity",
+      "anchor": "#ch5",
+      "title": { "zh": "断点回归：门槛两边的人", "en": "Regression discontinuity: people on either side of a cut-off" },
+      "desc": { "zh": "规则在某个分数一刀切时，比较门槛两边紧挨着的人；窗口宽了有偏、窄了太吵，人能挪分数时就失效。", "en": "When a rule cuts at a score, compare people just either side; a wide window is biased, a narrow one noisy, and it fails when people can move their score." },
+      "aliases": {
+        "zh": ["断点回归", "分数线附近的人", "带宽怎么选", "迈蒙尼德规则", "门槛处扎堆"],
+        "en": ["regression discontinuity", "regression discontinuity design", "bandwidth choice", "Maimonides' rule", "manipulation of the running variable"]
+      },
+      "relatedPages": ["where-taxes-fall"]
+    },
+    {
+      "id": "statistical-power-replication",
+      "anchor": "#ch6",
+      "title": { "zh": "统计功效与可重复性危机", "en": "Statistical power and the replication crisis" },
+      "desc": { "zh": "研究人少则功效低：真效果多半测不出，测出的又被夸大，显著结果里真的比例取决于功效和基础比率。", "en": "Small studies have low power: real effects are mostly missed, the ones found are exaggerated, and the share of significant results that are true depends on power and the base rate." },
+      "aliases": {
+        "zh": ["统计功效", "可重复性危机", "样本量怎么定", "为什么研究结论经常被推翻", "发表偏差", "效果被夸大"],
+        "en": ["statistical power", "replication crisis", "power analysis", "sample size calculation", "publication bias", "type M error"]
+      },
+      "relatedPages": ["numbers-lie", "bayes-diagnostics", "hypothesis-testing"]
+    },
+    {
+      "id": "causal-inference-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "因果推断的前沿（2026）", "en": "The frontier of causal inference (2026)" },
+      "desc": { "zh": "交错实施的双重差分、合成控制、因果森林与双重机器学习，以及预注册和大规模重复研究给出的可靠性数字。", "en": "Staggered difference in differences, synthetic control, causal forests and double machine learning, and the reliability figures from preregistration and large replication projects." },
+      "aliases": {
+        "zh": ["合成控制", "因果森林", "双重机器学习", "预注册", "注册报告", "交错双重差分"],
+        "en": ["synthetic control", "causal forest", "double machine learning", "preregistration", "registered reports", "staggered difference in differences"]
+      },
+      "relatedPages": ["where-wages-come-from", "where-taxes-fall"]
+    }
+  ]
+}

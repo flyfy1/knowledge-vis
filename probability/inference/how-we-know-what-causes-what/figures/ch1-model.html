@@ -1,0 +1,12 @@
+<figure class="lab" id="lab1">
+    <h3 data-i18n="ch1.model.title"></h3>
+    <p class="how" data-i18n="ch1.model.how"></p>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch1.ctl.xy"><span class="lbl" data-i18n="ch1.ctl.xy"></span><label><input type="radio" name="c1xy" value="none" checked><span data-i18n="ch1.opt.none"></span></label><label><input type="radio" name="c1xy" value="xy"><span>X → Y</span></label><label><input type="radio" name="c1xy" value="yx"><span>Y → X</span></label></div>
+      <div class="seg" role="radiogroup" data-i18n-aria="ch1.ctl.z"><span class="lbl" data-i18n="ch1.ctl.z"></span><label><input type="radio" name="c1z" value="none"><span data-i18n="ch1.opt.none"></span></label><label><input type="radio" name="c1z" value="conf" checked><span data-i18n="ch1.opt.conf"></span></label><label><input type="radio" name="c1z" value="med"><span data-i18n="ch1.opt.med"></span></label><label><input type="radio" name="c1z" value="coll"><span data-i18n="ch1.opt.coll"></span></label></div>
+    </div>
+    <div class="ctl"><label class="rng"><span data-i18n="ch1.ctl.c"></span><input type="range" id="c1C" min="0" max="1" step="0.1" value="0.5"><output id="c1Co" for="c1C"></output></label><label class="rng"><span data-i18n="ch1.ctl.s"></span><input type="range" id="c1S" min="0" max="2" step="0.1" value="1"><output id="c1So" for="c1S"></output></label><label class="chk"><input type="checkbox" id="c1Adj"><span data-i18n="ch1.ctl.adj"></span></label></div>
+    <div class="cvs"><canvas class="cv" id="c1Dag" role="img" data-i18n-aria="ch1.dag.aria"></canvas><canvas class="cv" id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas></div>
+    <div class="read"><div><span data-i18n="ch1.read.naive"></span><b id="c1Naive" class=""></b></div><div><span data-i18n="ch1.read.adj"></span><b id="c1AdjR" class="g"></b></div><div><span data-i18n="ch1.read.truth"></span><b id="c1Truth" class="n"></b></div><div><span data-i18n="ch1.read.r"></span><b id="c1R" class="c"></b></div></div>
+    <p class="say" id="c1Say" aria-live="polite"></p>
+  </figure>

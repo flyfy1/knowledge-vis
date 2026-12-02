@@ -1,0 +1,227 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-we-know-what-causes-what",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "statistical-inference",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "numbers-lie",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "numbers-lie",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "statistical-inference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "how-vaccines-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "bandit-arms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "where-wages-come-from",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "where-taxes-fall",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.c2",
+   "to": "where-wages-come-from",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.c3",
+   "to": "where-wages-come-from",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.c3",
+   "to": "where-taxes-fall",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "regression-correlation",
+  "how-vaccines-work",
+  "statistical-inference",
+  "bandit-arms",
+  "where-wages-come-from",
+  "who-pays-a-tariff",
+  "why-some-countries-got-rich",
+  "what-makes-prices-rise",
+  "where-taxes-fall",
+  "bayes-diagnostics",
+  "hypothesis-testing"
+ ],
+ "bindings": [
+  "ch1.naive",
+  "ch1.r",
+  "ch1.adj",
+  "ch1.naiveXY",
+  "ch1.adjXY",
+  "ch1.rev",
+  "ch1.med",
+  "ch1.medAdj",
+  "ch1.coll",
+  "ch1.collAdj",
+  "ch2.gap",
+  "ch2.bias",
+  "ch2.selfEst",
+  "ch2.gap20",
+  "ch2.gap2000",
+  "ch2.se20",
+  "ch2.se2000",
+  "ch2.lo20",
+  "ch2.hi20",
+  "ch3.bef",
+  "ch3.cross",
+  "ch3.did",
+  "ch3.did5",
+  "ch3.pre5",
+  "ch3.ck",
+  "ch3.ck1",
+  "dg.ck.pa0",
+  "dg.ck.pa1",
+  "dg.ck.nj0",
+  "dg.ck.nj1",
+  "dg.ck.cf",
+  "ch4.F5",
+  "ch4.med5",
+  "ch4.ols5",
+  "ch4.F1",
+  "ch4.med1",
+  "ch4.q05_1",
+  "ch4.q95_1",
+  "ch4.far1",
+  "ch4.F2",
+  "ch4.q05_2",
+  "ch4.q95_2",
+  "ch4.med02",
+  "ch4.ols02",
+  "ch5.bias10",
+  "ch5.sd10",
+  "ch5.bias40",
+  "ch5.cf40",
+  "ch5.sd40",
+  "ch5.sd3",
+  "ch5.biasM",
+  "ch6.pow",
+  "ch6.ppv",
+  "ch6.exag",
+  "ch6.rep",
+  "ch6.pow300",
+  "ch6.ppv300",
+  "ch6.rep300",
+  "ch6.exag300",
+  "ch6.pow005",
+  "ch6.ppv005",
+  "ch6.n80",
+  "dg.fun.t8",
+  "dg.fun.f",
+  "dg.fun.ppv8",
+  "dg.fun.t2",
+  "dg.fun.ppv2",
+  "dg.fun.s8",
+  "dg.fun.s2"
+ ]
+}

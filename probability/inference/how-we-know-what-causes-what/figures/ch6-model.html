@@ -1,0 +1,12 @@
+<figure class="lab" id="lab6">
+    <h3 data-i18n="ch6.model.title"></h3>
+    <p class="how" data-i18n="ch6.model.how"></p>
+    <div class="ctl"><label class="rng"><span data-i18n="ch6.ctl.d"></span><input type="range" id="c6D" min="0.1" max="0.8" step="0.05" value="0.3"><output id="c6Do" for="c6D"></output></label><label class="rng"><span data-i18n="ch6.ctl.n"></span><input type="range" id="c6N" min="0" max="10" step="1" value="3"><output id="c6No" for="c6N"></output></label><label class="rng"><span data-i18n="ch6.ctl.p"></span><input type="range" id="c6P" min="0.05" max="0.9" step="0.05" value="0.2"><output id="c6Po" for="c6P"></output></label>
+      <div class="seg" role="radiogroup" data-i18n-aria="ch6.ctl.alpha"><span class="lbl" data-i18n="ch6.ctl.alpha"></span><label><input type="radio" name="c6a" value="0.05" checked><span>0.05</span></label><label><input type="radio" name="c6a" value="0.005"><span>0.005</span></label></div>
+    </div>
+    <div class="btns"><button type="button" class="btn" id="c6Run" data-i18n="ch6.btn.run"></button></div>
+    <canvas class="cv" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas>
+    <div class="legend"><span><i class="sq" style="background:var(--green)"></i><span data-i18n="ch6.lg.tp"></span></span><span><i class="sq" style="background:var(--red)"></i><span data-i18n="ch6.lg.fp"></span></span><span><i class="sq" style="background:var(--violet)"></i><span data-i18n="ch6.lg.miss"></span></span><span><i class="sq" style="background:var(--dimfill)"></i><span data-i18n="ch6.lg.null"></span></span></div>
+    <div class="read"><div><span data-i18n="ch6.read.power"></span><b id="c6Pow" class="v"></b></div><div><span data-i18n="ch6.read.ppv"></span><b id="c6Ppv" class="n"></b></div><div><span data-i18n="ch6.read.exag"></span><b id="c6Ex" class="r"></b></div><div><span data-i18n="ch6.read.rep"></span><b id="c6Rep" class="g"></b></div></div>
+    <p class="say" id="c6Say" aria-live="polite"></p>
+  </figure>
