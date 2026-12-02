@@ -1,0 +1,125 @@
+{
+  "slug": "why-housing-costs-so-much",
+  "path": "economics/markets/why-housing-costs-so-much/",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "university",
+  "title": { "zh": "房价为什么这么贵", "en": "Why Housing Costs So Much" },
+  "desc": {
+    "zh": "盖一套房的成本在哪儿都差不多，为什么有的城市房价是收入的四倍，有的是二十倍？从“房价是地价加造价”讲起：单中心城市里离市中心越近地越贵，供给弹性决定同样的需求冲击变成房子还是变成价格，使用成本把房价和房租连起来，利率与首付给买家能出的价封顶，人口与城镇化决定每年要盖多少，房子作为抵押品让价格和信贷互相推，六个可以动手的模型，最后是放松管制、租金管制的新证据和 2020 年以来各国房价的走势。",
+    "en": "Building a home costs about the same everywhere, so why do homes cost four times income in some cities and twenty times in others? Starting from \"house price = land + construction\": in a monocentric city, land is dearer the closer it is to the centre; supply elasticity decides whether the same demand shock becomes more homes or higher prices; the user cost of housing ties prices to rents; interest rates and down payments cap what buyers can bid; population and urbanisation decide how much must be built each year; and housing as collateral lets prices and credit push each other. Six hands-on models, ending with the new evidence on zoning, rent control and house-price paths since 2020."
+  },
+  "tags": [
+    { "zh": "住房经济学", "en": "Housing Economics" },
+    { "zh": "城市经济学", "en": "Urban Economics" },
+    { "zh": "房贷与信贷", "en": "Mortgages & Credit" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "land-value-location-rent",
+      "anchor": "#ch1",
+      "title": { "zh": "房价是地价加造价：区位与竞租曲线", "en": "House price = land + construction: location and the bid-rent curve" },
+      "desc": { "zh": "造价各地差不多，房价差在地价；单中心城市里，地价等于省下的通勤成本，城市越大、通勤越贵、密度越低，市中心的地越贵；城市土地出让收入就是土地财政。", "en": "Construction costs differ little; prices differ in land. In a monocentric city land value equals the commuting cost saved, rising with city size, commuting cost and lower density; land-sale revenue is China's land finance." },
+      "aliases": {
+        "zh": ["房价为什么这么贵", "房价为什么贵", "地价", "房价收入比", "竞租曲线", "单中心城市模型", "区位租金", "土地财政", "地价占房价多少", "大城市房价为什么高"],
+        "en": ["why are houses so expensive", "why is housing so expensive", "land value", "price-to-income ratio", "bid-rent curve", "monocentric city model", "location rent", "land finance", "why are big-city homes expensive"]
+      },
+      "relatedPages": ["where-taxes-fall", "scarcity-moves"]
+    },
+    {
+      "id": "housing-supply-elasticity",
+      "anchor": "#ch2",
+      "title": { "zh": "住房供给弹性与规划管制", "en": "Housing supply elasticity and zoning" },
+      "desc": { "zh": "同样的需求上涨，供给弹性高的城市多盖房、价格涨得少，弹性低的城市价格涨得多；住房耐用，需求下跌时各地都是价格跌；地理和规划管制决定弹性。", "en": "The same rise in demand becomes homes where supply is elastic and price where it is not; housing is durable, so a fall in demand lowers prices everywhere; geography and zoning set the elasticity." },
+      "aliases": {
+        "zh": ["住房供给弹性", "供给弹性（住房）", "规划管制", "分区管制（住房）", "限高限密度", "为什么有的城市房价不涨", "管制税"],
+        "en": ["housing supply elasticity", "zoning", "land-use regulation", "regulatory tax housing", "Saiz elasticity", "upzoning", "why some cities stay cheap"]
+      },
+      "relatedPages": ["supply-demand", "where-taxes-fall", "externalities"]
+    },
+    {
+      "id": "user-cost-price-to-rent",
+      "anchor": "#ch3",
+      "title": { "zh": "住房使用成本与租售比", "en": "The user cost of housing and the price-to-rent ratio" },
+      "desc": { "zh": "住自己的房子每年也有成本：利息、税、维修折旧、风险减去预期涨价；均衡的房价租金比是它的倒数，看到的比例可以反推出隐含的涨价预期。", "en": "Owning has a yearly cost: interest, tax, upkeep and risk minus expected appreciation; the equilibrium price-to-rent ratio is its inverse, and an observed ratio implies an expected appreciation." },
+      "aliases": {
+        "zh": ["租售比", "房价租金比", "使用成本", "住房使用成本", "租金回报率", "买房和租房怎么比", "房子的市盈率"],
+        "en": ["price-to-rent ratio", "user cost of housing", "rental yield", "rent vs buy math", "Poterba user cost", "house price to rent"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "why-one-rate-moves-everything", "how-an-economy-is-measured"]
+    },
+    {
+      "id": "mortgage-credit-house-prices",
+      "anchor": "#ch4",
+      "title": { "zh": "月供上限、首付与信贷推房价", "en": "Payment caps, down payments and credit-driven prices" },
+      "desc": { "zh": "买家能出的价被两条线封顶：月供占收入的上限和积蓄够不够首付；利率低时首付先卡住，放松贷款成数才抬高上限；在盖不出来的地方，放松信贷多半变成房价。", "en": "Two lines cap what buyers can bid: the payment-to-income limit and whether savings cover the down payment; at low rates the down payment binds and only a higher loan-to-value lifts the cap; where supply is tight, looser credit mostly becomes price." },
+      "aliases": {
+        "zh": ["首付比例", "贷款成数", "月供收入比", "降首付对房价的影响", "信贷与房价", "宏观审慎贷款成数"],
+        "en": ["down payment and house prices", "loan-to-value limit", "LTV cap", "debt-to-income limit", "credit supply and house prices", "mortgage affordability constraint"]
+      },
+      "relatedPages": ["where-a-mortgage-payment-goes", "why-one-rate-moves-everything", "when-buyers-cant-see-quality"]
+    },
+    {
+      "id": "housing-demand-demographics",
+      "anchor": "#ch5",
+      "title": { "zh": "人口、城镇化与住房建设量", "en": "Population, urbanisation and how much gets built" },
+      "desc": { "zh": "需要的住房面积 = 人口 × 城镇化率 × 人均面积，每年的建设量是它的增量加旧房更替；追赶走完后建设量大幅下降；价格跟着想住在哪里的人走。", "en": "Housing needed = population × urban share × floor area per person; building each year is its increase plus replacement; once catch-up ends building falls sharply, while prices follow where people want to live." },
+      "aliases": {
+        "zh": ["人口与房价", "城镇化与住房", "住房建设量见顶", "人均住房面积", "每年要盖多少房"],
+        "en": ["demographics and house prices", "urbanisation and housing", "housing construction peak", "floor area per person", "Mankiw Weil"]
+      },
+      "relatedPages": ["why-some-countries-got-rich"]
+    },
+    {
+      "id": "housing-wealth-collateral",
+      "anchor": "#ch6",
+      "title": { "zh": "房子作为资产与抵押品：价格与信贷的回路", "en": "Housing as asset and collateral: the price–credit loop" },
+      "desc": { "zh": "房价涨，抵押品值钱，能借的多，买房的钱多，房价再涨；回路强度约为贷款成数乘以借款用于买房的比例，放大倍数 1/(1−m)；高成数时在高点买入的人可能变成负资产。", "en": "Higher prices make collateral worth more, so more can be borrowed and spent on housing, and prices rise again; the loop's strength is about the loan-to-value times the share of new borrowing spent on housing, amplifying by 1/(1−m); at high LTV, buyers at the peak can end in negative equity." },
+      "aliases": {
+        "zh": ["抵押品回路", "房价与信贷", "负资产", "房地产与金融稳定", "房贷繁荣"],
+        "en": ["collateral loop", "house prices and credit", "negative equity", "housing wealth effect", "mortgage boom"]
+      },
+      "relatedPages": ["why-banks-run", "why-recessions-happen", "how-a-crisis-spreads"]
+    },
+    {
+      "id": "housing-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "住房前沿（2026 年 12 月）", "en": "The housing frontier (December 2026)" },
+      "desc": { "zh": "中国房地产投资与土地出让收入的下降、BIS 全球房价走平、美国房价与房贷利率、2024 年 9 月中国的降首付降存量利率、旧金山租金管制的证据、柏林租金上限被推翻、加州 SB 79 放开公交站周边密度。", "en": "China's falling property investment and land-sale revenue, BIS global prices flattening, US prices and mortgage rates, China's September 2024 down-payment and mortgage-rate cuts, the San Francisco rent-control evidence, Berlin's struck-down rent cap and California's SB 79 transit upzoning." },
+      "aliases": {
+        "zh": ["中国房地产调整", "土地出让收入下降", "全球房价走势", "放松规划管制的证据", "柏林租金上限"],
+        "en": ["China property downturn", "global house prices 2026", "upzoning evidence", "Berlin rent cap", "California SB 79"]
+      },
+      "relatedPages": ["where-taxes-fall"]
+    }
+  ],
+  "proposedEdges": [
+    "supply-demand>housing-supply-elasticity:foundation",
+    "present-value-discounting>land-value-location-rent:foundation",
+    "present-value-discounting>user-cost-price-to-rent:foundation",
+    "income-to-the-scarce>land-value-location-rent:connection",
+    "land-value-location-rent>land-tax-inelastic-base:connection",
+    "land-value-location-rent>housing-supply-elasticity:foundation",
+    "tax-incidence-elasticity-shares>housing-supply-elasticity:connection",
+    "externalities>housing-supply-elasticity:connection",
+    "housing-supply-elasticity>price-controls-shortage:connection",
+    "dcf-valuation>user-cost-price-to-rent:foundation",
+    "valuation-multiples-pe>user-cost-price-to-rent:connection",
+    "user-cost-price-to-rent>bubbles-limits-to-arbitrage:connection",
+    "user-cost-price-to-rent>cpi-oer-hedonic-core:connection",
+    "equity-duration-house-affordability>mortgage-credit-house-prices:foundation",
+    "annuity-payment-formula>mortgage-credit-house-prices:foundation",
+    "credit-rationing>mortgage-credit-house-prices:connection",
+    "monetary-transmission>mortgage-credit-house-prices:connection",
+    "housing-supply-elasticity>mortgage-credit-house-prices:connection",
+    "demographics-dependency-growth>housing-demand-demographics:connection",
+    "leverage-balance-sheet>housing-wealth-collateral:foundation",
+    "mortgage-credit-house-prices>housing-wealth-collateral:foundation",
+    "housing-wealth-collateral>balance-sheet-recession:application",
+    "housing-wealth-collateral>credit-cycle-minsky:connection",
+    "housing-wealth-collateral>housing-frontier:application",
+    "housing-supply-elasticity>housing-frontier:application",
+    "housing-demand-demographics>housing-frontier:application"
+  ]
+}

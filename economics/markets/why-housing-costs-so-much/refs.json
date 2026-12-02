@@ -1,0 +1,234 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-housing-costs-so-much",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "scarcity-moves",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "where-taxes-fall",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "where-taxes-fall",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "supply-demand",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "why-markets-go-mad",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "where-money-comes-from",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-banks-run",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "why-recessions-happen",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.e6",
+   "to": "where-taxes-fall",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.e6",
+   "to": "where-taxes-fall",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "where-taxes-fall",
+  "scarcity-moves",
+  "supply-demand",
+  "externalities",
+  "what-a-stock-is-worth",
+  "why-one-rate-moves-everything",
+  "how-an-economy-is-measured",
+  "where-a-mortgage-payment-goes",
+  "when-buyers-cant-see-quality",
+  "why-some-countries-got-rich",
+  "why-banks-run",
+  "why-recessions-happen",
+  "how-a-crisis-spreads"
+ ],
+ "bindings": [
+  "ch1.edge",
+  "ch1.rent",
+  "ch1.pc",
+  "ch1.pa",
+  "ch1.rc",
+  "ch1.ra",
+  "ch1.shc",
+  "ch1.edge50",
+  "ch1.rc50",
+  "ch1.pc1000",
+  "ch1.rc1000",
+  "ch1.edge5k",
+  "ch1.rc5k",
+  "ch1.N",
+  "ch1.N50",
+  "ch1.N1000",
+  "ch1.D",
+  "ch1.rc20",
+  "ch1.ra20",
+  "ch1.C",
+  "ch1.A",
+  "ch1.y",
+  "ch3.rent",
+  "ch3.price",
+  "ch6.price",
+  "ch6.debt",
+  "ch6.eq0",
+  "ch6.eq1",
+  "ch6.lost",
+  "ch2.lp",
+  "ch2.lq",
+  "ch2.lb",
+  "ch2.tp",
+  "ch2.tq",
+  "ch2.tb",
+  "ch2.down",
+  "ch3.u",
+  "ch3.pr",
+  "ch3.y",
+  "ch3.gneed",
+  "ch3.l1",
+  "ch3.l1low",
+  "ch4.pay4",
+  "ch4.down4",
+  "ch4.pay7",
+  "ch4.pay2",
+  "ch4.ltv85",
+  "ch4.share",
+  "ch4.dy",
+  "ch4.share7",
+  "ch5.r20",
+  "ch5.r40",
+  "ch5.repl20",
+  "ch5.r20n",
+  "ch6.m",
+  "ch6.mult",
+  "ch6.peak",
+  "ch6.keep",
+  "ch6.m90",
+  "ch6.mult90",
+  "ch6.peak90",
+  "ch7.u0",
+  "ch7.u1",
+  "ch7.pr0",
+  "ch7.pr1",
+  "ch7.prd",
+  "ch7.s1a",
+  "ch7.s1b",
+  "ch7.s2",
+  "ch7.cs",
+  "ch7.land",
+  "ch7.inv25",
+  "ch7.area25",
+  "ch7.val25",
+  "ch7.inv26",
+  "ch7.area26",
+  "ch7.land21",
+  "ch7.land24",
+  "ch7.land25",
+  "ch7.hh"
+ ]
+}

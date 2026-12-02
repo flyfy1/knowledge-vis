@@ -1,0 +1,34 @@
+{
+  "slug": "why-housing-costs-so-much",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "university",
+  "path": "economics/markets/why-housing-costs-so-much/",
+  "created": "2026-12-02",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "tags": [
+    { "zh": "住房经济学", "en": "Housing Economics" },
+    { "zh": "城市经济学", "en": "Urban Economics" },
+    { "zh": "房贷与信贷", "en": "Mortgages & Credit" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "dynamicKeys": {
+    "ch2.say": ["up", "down", "zero"],
+    "ch3.say": ["ok", "inf"],
+    "ch4.say": ["pay", "down"],
+    "ch4.bind": ["pay", "down"],
+    "ch6.say": ["keep", "under"]
+  }
+}
