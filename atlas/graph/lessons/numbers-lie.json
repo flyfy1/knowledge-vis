@@ -441,6 +441,20 @@
   ],
   "edges": [
     {
+      "from": "incentives",
+      "to": "goodharts-law",
+      "type": "connection",
+      "label": {
+        "zh": "数字一成为目标，就被激励扭曲",
+        "en": "A number that becomes a target gets bent by incentives"
+      },
+      "reason": {
+        "zh": "《稀缺会搬家》第 5 条的例子（按代码行数发奖金、按论文篇数评职称）结论就是“一个数字一旦成为目标，它就不再是好的度量”；《数字没有说谎，结论却错了》第 9 章专讲这条古德哈特定律。",
+        "en": "Scarcity Moves Lesson 5’s examples (bonuses per line of code, promotion by paper count) end in “once a number becomes a target it stops being a good measure”; Every Number Was True, and the Conclusion Was Still Wrong, Chapter 9, is devoted to this Goodhart’s law."
+      },
+      "source": "../demos/scarcity-moves/#c5"
+    },
+    {
       "from": "regression-to-the-mean",
       "to": "small-sample-variability",
       "type": "foundation",

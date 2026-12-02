@@ -460,6 +460,34 @@
   ],
   "edges": [
     {
+      "from": "growth-from-ideas",
+      "to": "solow-growth-accounting-tfp",
+      "type": "connection",
+      "label": {
+        "zh": "“思想”在增长核算里是剩下的那块",
+        "en": "In growth accounting, “ideas” are the residual"
+      },
+      "reason": {
+        "zh": "《稀缺会搬家》第 7 条说长期增长来自不会递减的思想；第 8 章的索洛增长核算把增长拆成资本、劳动和 TFP，思想和技术进步只能作为扣掉要素贡献后的余数被测到，而且对 α 和开工率很敏感。",
+        "en": "Scarcity Moves Lesson 7 says long-run growth comes from ideas, which do not diminish; Chapter 8’s Solow accounting splits growth into capital, labour and TFP, and ideas show up only as the residual after factor contributions, sensitive to α and utilisation."
+      },
+      "source": "../economics/macro/how-an-economy-is-measured/#ch8"
+    },
+    {
+      "from": "spending-is-income",
+      "to": "gdp-three-ways",
+      "type": "foundation",
+      "label": {
+        "zh": "支出法等于收入法",
+        "en": "Expenditure equals income"
+      },
+      "reason": {
+        "zh": "《稀缺会搬家》第 8 条说你的支出是别人的收入；第 1 章把它写成国民核算的恒等式：去掉中间品后，生产法、支出法和收入法算出同一个 GDP。",
+        "en": "Scarcity Moves Lesson 8 says your spending is someone else’s income; Chapter 1 makes it a national-accounts identity: net of intermediate goods, the production, expenditure and income approaches give the same GDP."
+      },
+      "source": "../economics/macro/how-an-economy-is-measured/#ch1"
+    },
+    {
       "from": "gdp-three-ways",
       "to": "price-indexes-chain-fisher",
       "type": "foundation",

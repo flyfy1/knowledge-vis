@@ -544,7 +544,372 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "present-value-discounting",
+      "to": "bond-duration-convexity",
+      "type": "foundation",
+      "label": {
+        "zh": "债券价格就是上一章的折现",
+        "en": "A bond price is the previous chapter’s discounting"
+      },
+      "reason": {
+        "zh": "第 2 章把第 1 章的现值公式用到一串利息加本金上，折现率换成市场报出的到期收益率；第 1 章的“按现值加权的平均等待时间”就是麦考利久期。",
+        "en": "Chapter 2 applies Chapter 1’s present-value sum to a stream of coupons plus principal, with the market yield as the discount rate; Chapter 1’s present-value-weighted average wait is the Macaulay duration."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch2"
+    },
+    {
+      "from": "bond-duration-convexity",
+      "to": "yield-curve-bootstrapping",
+      "type": "foundation",
+      "label": {
+        "zh": "从一个收益率到每年各自的折现率",
+        "en": "From one yield to a discount rate for every year"
+      },
+      "reason": {
+        "zh": "第 2 章用一个到期收益率给整张附息债定价；第 3 章指出它只是平均，从 1 年期起逐年自举，得到每个年份自己的折现因子、即期利率和远期利率。",
+        "en": "Chapter 2 prices a coupon bond with a single yield to maturity; Chapter 3 shows that yield is an average and bootstraps year by year to each year’s own discount factor, spot rate and forward rate."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch3"
+    },
+    {
+      "from": "yield-curve-bootstrapping",
+      "to": "term-premium-curve-inversion",
+      "type": "foundation",
+      "label": {
+        "zh": "远期利率为什么是这个数",
+        "en": "Why the forward rates are what they are"
+      },
+      "reason": {
+        "zh": "第 3 章读出远期利率后问“它为什么是这个数”；第 4 章的回答是预期的未来短期利率加上期限溢价，倒挂就出现在远期利率低于今天的短期利率时。",
+        "en": "Chapter 3 reads off forward rates and asks why they take those values; Chapter 4 answers with expected future short rates plus a term premium, and inversion appears when forwards sit below today’s short rate."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch4"
+    },
+    {
+      "from": "reserves-floor-system",
+      "to": "taylor-rule-neutral-rate",
+      "type": "connection",
+      "label": {
+        "zh": "能钉住隔夜利率，再问钉在哪里",
+        "en": "Once the overnight rate can be pinned, where to pin it"
+      },
+      "reason": {
+        "zh": "第 5 章讲央行用准备金数量和两端利率把隔夜利率钉住（只讲价格怎么定）；第 6 章的泰勒规则回答这个利率应该定在多高。",
+        "en": "Chapter 5 shows how a central bank pins the overnight rate with reserve quantities and the two administered rates; Chapter 6’s Taylor rule asks how high that rate should be."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch6"
+    },
+    {
+      "from": "taylor-rule-neutral-rate",
+      "to": "new-keynesian-model",
+      "type": "foundation",
+      "label": {
+        "zh": "泰勒规则是模型的第三个方程",
+        "en": "The Taylor rule is the model’s third equation"
+      },
+      "reason": {
+        "zh": "第 7 章三方程模型的第三个方程就是第 6 章的泰勒规则；第 6 章提出的泰勒原则（通胀系数大于 1）在第 7 章表现为模型有没有唯一稳定解。",
+        "en": "The third equation of Chapter 7’s three-equation model is Chapter 6’s Taylor rule; the Taylor principle from Chapter 6 (inflation coefficient above 1) becomes, in Chapter 7, whether the model has a unique stable solution."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch7"
+    },
+    {
+      "from": "taylor-rule-neutral-rate",
+      "to": "zero-lower-bound-qe",
+      "type": "foundation",
+      "label": {
+        "zh": "规则要负利率，零下限挡住了",
+        "en": "The rule asks for negative rates; the floor says no"
+      },
+      "reason": {
+        "zh": "第 10 章开头指出，第 6 章的泰勒规则在 2009 年和 2020 年要求明显的负利率，名义利率却停在零附近；前瞻指引和量化宽松就是用来补这个缺口的。",
+        "en": "Chapter 10 opens with Chapter 6’s Taylor rule calling for clearly negative rates in 2009 and 2020 while the nominal rate stuck near zero; forward guidance and QE are the tools for that gap."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch10"
+    },
+    {
+      "from": "term-premium-curve-inversion",
+      "to": "zero-lower-bound-qe",
+      "type": "connection",
+      "label": {
+        "zh": "量化宽松压的是期限溢价",
+        "en": "QE works on the term premium"
+      },
+      "reason": {
+        "zh": "第 10 章的两样工具都通过第 4 章的分解起作用：长期利率 ≈ 预期短期利率的平均 + 期限溢价；前瞻指引改预期，量化宽松买走久期、压低期限溢价，模型直接复用第 4 章的曲线。",
+        "en": "Both Chapter 10 tools act through Chapter 4’s decomposition, long rate ≈ average expected short rate + term premium: guidance moves expectations, QE removes duration and lowers the term premium, and the model reuses Chapter 4’s curve."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch10"
+    },
+    {
+      "from": "present-value-discounting",
+      "to": "equity-duration-house-affordability",
+      "type": "application",
+      "label": {
+        "zh": "股票是一串很长的未来分红",
+        "en": "A share is a very long stream of dividends"
+      },
+      "reason": {
+        "zh": "第 8 章把第 1 章无穷长的折现式收成 Gordon 增长模型，用同样的“按现值加权的等待时间”算出股票久期约 21–26 年，解释成长股为什么更怕加息。",
+        "en": "Chapter 8 collapses Chapter 1’s infinite discounting sum into the Gordon growth model and uses the same present-value-weighted wait to get equity durations of about 21–26 years, explaining why growth stocks fear rate rises more."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch8"
+    },
+    {
+      "from": "yield-curve-bootstrapping",
+      "to": "interest-parity-carry-trade",
+      "type": "connection",
+      "label": {
+        "zh": "今天锁定将来的价格：远期利率与远期汇率",
+        "en": "Locking in a future price today: forward rates and forward FX"
+      },
+      "reason": {
+        "zh": "第 3 章的远期利率是今天就能锁定的将来一年的借款利率；第 9 章的远期汇率同样由“两条无风险的路回报必须相同”定出来（抛补利率平价）。两者都是算术，都不等于对将来的预测。",
+        "en": "Chapter 3’s forward rate is a future one-year borrowing rate locked in today; Chapter 9’s forward exchange rate is fixed the same way, by requiring two riskless routes to pay the same (covered interest parity). Both are arithmetic, neither is a forecast."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch9"
+    },
+    {
+      "from": "taylor-rule-neutral-rate",
+      "to": "central-banks-2026",
+      "type": "application",
+      "label": {
+        "zh": "用 r* 读 2026 年的政策利率",
+        "en": "Reading 2026 policy rates against r*"
+      },
+      "reason": {
+        "zh": "第 12 章把 2026 年的实际政策利率（约 0.8%）和第 6 章的 r* 估计区间（1.0%–1.65%）对比，并提醒第 6 章已经看到 r* 有多不确定。",
+        "en": "Chapter 12 compares the 2026 real policy rate (about 0.8%) with Chapter 6’s r* estimates (1.0%–1.65%) and recalls how uncertain r* is."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch12"
+    },
+    {
+      "from": "zero-lower-bound-qe",
+      "to": "central-banks-2026",
+      "type": "application",
+      "label": {
+        "zh": "缩表停在哪里：资产负债表之争",
+        "en": "Where shrinking stops: the balance-sheet debate"
+      },
+      "reason": {
+        "zh": "第 10 章讲量化宽松和量化紧缩；第 12 章记录美联储 2025 年 12 月停止缩表、欧洲央行仍不续买，以及“资产负债表该多大”仍是争论焦点。",
+        "en": "Chapter 10 covers QE and QT; Chapter 12 records the Fed ending balance-sheet runoff in December 2025, the ECB still not reinvesting, and the open question of how large a balance sheet should be."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch12"
+    },
+    {
+      "from": "bond-duration-convexity",
+      "to": "debt-dynamics-r-minus-g",
+      "type": "connection",
+      "label": {
+        "zh": "政府利息账单也有久期",
+        "en": "The government’s interest bill has a duration too"
+      },
+      "reason": {
+        "zh": "第 11 章说政府债务每年只有一部分到期按新利率续借，平均利率要几年才跟上政策利率，“这就是第 2 章的久期，只是站在借钱的一方”。",
+        "en": "Chapter 11 notes that only part of government debt rolls over each year at new rates, so the average rate lags policy for years: “Chapter 2’s duration, seen from the borrower’s side.”"
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch11"
+    },
+    {
+      "from": "compound-interest",
+      "to": "present-value-discounting",
+      "type": "foundation",
+      "label": {
+        "zh": "把复利倒过来算就是折现",
+        "en": "Discounting is compounding run backwards"
+      },
+      "reason": {
+        "zh": "复利与贴现一课的 PV = FV/(1+r)ᵗ 是第 1 章的起点；长文把它推广到一整串未来的钱，并问这串钱的现值对折现率有多敏感。",
+        "en": "The compound-interest lesson’s PV = FV/(1+r)ᵗ is Chapter 1’s starting point; the essay extends it to a whole stream of future cash and asks how sensitive its value is to the rate."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch1"
+    },
+    {
+      "from": "interest-price-of-time",
+      "to": "present-value-discounting",
+      "type": "foundation",
+      "label": {
+        "zh": "利率是时间的价格，于是有现值",
+        "en": "If interest is the price of time, money has a present value"
+      },
+      "reason": {
+        "zh": "《钱是从哪里来的》第 6 章把利率读成今天的钱换明天的钱的价格，并用它算出十年后的 100 元今天值多少；第 1 章从同一句话出发，把一次折现推广成一串现金流的折现与敏感度。",
+        "en": "Where Money Comes From, Chapter 6, reads the interest rate as the price of today’s money in tomorrow’s and computes what 100 in ten years is worth now; Chapter 1 starts from the same sentence and generalises one discount to a whole cash-flow stream and its sensitivity."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch1"
+    },
+    {
+      "from": "interest-rates-bonds",
+      "to": "bond-duration-convexity",
+      "type": "foundation",
+      "label": {
+        "zh": "利率升债价跌，跌多少看久期",
+        "en": "Rates up, bond prices down; by how much is duration"
+      },
+      "reason": {
+        "zh": "利率与债券一课讲清“利率升、债价跌”的方向；第 2 章给出幅度：价格变化约等于修正久期乘收益率变动，再用凸性修正，并用 2022 年的银行亏损检验。",
+        "en": "The interest-rates-and-bonds lesson shows the direction, rates up and prices down; Chapter 2 gives the size, modified duration times the yield change, corrected by convexity, and tests it on the 2022 bank losses."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch2"
+    },
+    {
+      "from": "loans-create-deposits",
+      "to": "reserves-floor-system",
+      "type": "foundation",
+      "label": {
+        "zh": "准备金跟着贷款走，央行管的是价格",
+        "en": "Reserves follow loans; the central bank sets their price"
+      },
+      "reason": {
+        "zh": "第 5 章明说准备金和贷款谁跟着谁、货币乘数为什么不灵在《钱是从哪里来的》第 2 章讲过，这里只看准备金的价格怎么定：走廊、地板和 Poole 模型。",
+        "en": "Chapter 5 says outright that which follows which, reserves or loans, and why the money multiplier fails is covered in Where Money Comes From, Chapter 2; here it only asks how the price of reserves is set: corridor, floor and the Poole model."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch5"
+    },
+    {
+      "from": "monetary-transmission",
+      "to": "new-keynesian-model",
+      "type": "connection",
+      "label": {
+        "zh": "模型没有时滞，传导链有",
+        "en": "The model has no lags; the transmission chain does"
+      },
+      "reason": {
+        "zh": "第 7 章列出新凯恩斯模型的弱点之一是没有滞后，利率一变产出和通胀当季就反应，并指向《钱是从哪里来的》第 8 章那条要走一到三年的传导链。",
+        "en": "Chapter 7 lists as a weakness that the New Keynesian model has no lags, so output and inflation react within the quarter, and points to the one-to-three-year transmission chain in Where Money Comes From, Chapter 8."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch7"
+    },
+    {
+      "from": "purchasing-power-parity",
+      "to": "interest-parity-carry-trade",
+      "type": "connection",
+      "label": {
+        "zh": "长期看物价，短期看利差",
+        "en": "Prices in the long run, interest differentials in the short"
+      },
+      "reason": {
+        "zh": "《钱是从哪里来的》第 9 章说汇率长期向购买力平价靠拢、短期由资金流动决定；第 9 章把短期那一半写成抛补与非抛补利率平价，并用远期升水之谜说明利差也预测不了汇率。",
+        "en": "Where Money Comes From, Chapter 9, says exchange rates drift towards purchasing-power parity in the long run while capital flows rule the short run; this Chapter 9 formalises the short-run half as covered and uncovered interest parity, with the forward-premium puzzle showing differentials do not forecast either."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch9"
+    },
+    {
+      "from": "business-cycle-sahm-potential",
+      "to": "taylor-rule-neutral-rate",
+      "type": "foundation",
+      "label": {
+        "zh": "产出缺口是泰勒规则的输入",
+        "en": "The output gap is an input to the Taylor rule"
+      },
+      "reason": {
+        "zh": "泰勒规则的一项是产出缺口，即实际产出相对潜在产出的偏离；《经济是怎样被计量的》第 7 章说明潜在产出看不见、会被整条改写，第 6 章因此提醒不能用事后数据给当时的决策打分。",
+        "en": "One term of the Taylor rule is the output gap against potential output; How an Economy Is Measured, Chapter 7, shows potential output is unobservable and gets rewritten, which is why Chapter 6 warns against grading past decisions with revised data."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch6"
+    },
+    {
+      "from": "cpi-oer-hedonic-core",
+      "to": "taylor-rule-neutral-rate",
+      "type": "foundation",
+      "label": {
+        "zh": "规则里的通胀用哪一个数",
+        "en": "Which inflation number goes into the rule"
+      },
+      "reason": {
+        "zh": "泰勒规则的另一项是通胀率；用总体还是核心、CPI 还是 PCE，规则利率就不同。《经济是怎样被计量的》第 3 章讲了这些口径和央行为什么盯核心通胀。",
+        "en": "The other Taylor-rule term is inflation, and headline or core, CPI or PCE, gives a different rule rate; How an Economy Is Measured, Chapter 3, explains these measures and why central banks watch core inflation."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch6"
+    },
+    {
+      "from": "labour-u3-u6-beveridge-okun",
+      "to": "new-keynesian-model",
+      "type": "connection",
+      "label": {
+        "zh": "劳动力市场有多紧，菲利普斯曲线就有多陡",
+        "en": "How tight the labour market is shapes the Phillips curve"
+      },
+      "reason": {
+        "zh": "第 7 章的争论点是菲利普斯曲线的斜率，其中一种看法是劳动力市场紧到一定程度后曲线突然变陡；衡量“紧”要用《经济是怎样被计量的》第 6 章的失业率口径、贝弗里奇曲线和奥肯定律。",
+        "en": "Chapter 7’s debate is about the Phillips-curve slope, one view being that it steepens once the labour market is tight enough; measuring tightness needs How an Economy Is Measured, Chapter 6: unemployment measures, the Beveridge curve and Okun’s law."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch7"
+    },
+    {
+      "from": "stocks-bonds",
+      "to": "equity-duration-house-affordability",
+      "type": "foundation",
+      "label": {
+        "zh": "股票是对未来分红的所有权",
+        "en": "A share is a claim on future dividends"
+      },
+      "reason": {
+        "zh": "股票与债券一课讲股票是公司的一小份所有权、回报来自分红和价格上涨；第 8 章把这串分红折现，算出股票的久期和它对利率的敏感度。",
+        "en": "The stocks-and-bonds lesson explains a share as a small piece of ownership that pays through dividends and price gains; Chapter 8 discounts that dividend stream to get equity duration and rate sensitivity."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch8"
+    },
+    {
+      "from": "annuity-payment-formula",
+      "to": "equity-duration-house-affordability",
+      "type": "connection",
+      "label": {
+        "zh": "月供公式倒过来：同样的月供能借多少",
+        "en": "The payment formula run backwards: how much a fixed payment borrows"
+      },
+      "reason": {
+        "zh": "第 8 章用月供公式反算同样的月供能借多少，房贷利率从 2.65% 升到 7.79% 时能借的钱少了约 44%，这就是房价的“月供”渠道；月供公式本身在《每个月的房贷，钱到底还到哪儿去了》第 2 章。",
+        "en": "Chapter 8 inverts the payment formula to ask how much a fixed monthly payment can borrow: from 2.65% to 7.79% it falls by about 44%, the payment channel for house prices; the formula itself is in Where Does Your Mortgage Payment Actually Go?, Chapter 2."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch8"
+    },
+    {
+      "from": "risk-return",
+      "to": "term-premium-curve-inversion",
+      "type": "connection",
+      "label": {
+        "zh": "期限溢价是一种风险溢价",
+        "en": "The term premium is a risk premium"
+      },
+      "reason": {
+        "zh": "风险与回报一课讲多担风险要多拿补偿；第 4 章的期限溢价正是锁定十年、承担利率和通胀意外的补偿，只是看不见，要用 Kim–Wright 或 ACM 模型估计。",
+        "en": "The risk-and-return lesson says bearing more risk earns compensation; Chapter 4’s term premium is exactly that compensation for locking in ten years of rate and inflation surprises, unobservable and estimated with Kim–Wright or ACM."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch4"
+    },
+    {
+      "from": "compound-interest",
+      "to": "debt-dynamics-r-minus-g",
+      "type": "foundation",
+      "label": {
+        "zh": "债务比例按 (1+r)/(1+g) 复利滚动",
+        "en": "The debt ratio compounds at (1+r)/(1+g)"
+      },
+      "reason": {
+        "zh": "第 11 章的演化式“下一年比例 = 今年比例 × (1+r)/(1+g) − 基本盈余”就是复利：债务按利率滚，分母 GDP 按增长率滚，r 与 g 谁大决定比例往哪走。",
+        "en": "Chapter 11’s law of motion, next ratio = this ratio × (1+r)/(1+g) − primary surplus, is compounding: debt grows at the interest rate, GDP at the growth rate, and which is larger decides the direction."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch11"
+    },
+    {
+      "from": "gdp-three-ways",
+      "to": "debt-dynamics-r-minus-g",
+      "type": "foundation",
+      "label": {
+        "zh": "分母是名义 GDP",
+        "en": "The denominator is nominal GDP"
+      },
+      "reason": {
+        "zh": "第 11 章的债务比例以名义 GDP 为分母，g 是名义 GDP 增长率（2026 年约 6.3%，相当一部分是通胀）；GDP 怎么算、名义与实际怎么分，在《经济是怎样被计量的》第 1–2 章。",
+        "en": "Chapter 11’s debt ratio divides by nominal GDP and g is nominal GDP growth (about 6.3% in 2026, much of it inflation); how GDP is counted and nominal split from real is in How an Economy Is Measured, Chapters 1–2."
+      },
+      "source": "../economics/money/why-one-rate-moves-everything/#ch11"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "present-value-discounting": [

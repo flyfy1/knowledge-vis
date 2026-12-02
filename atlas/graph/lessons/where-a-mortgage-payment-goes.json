@@ -399,6 +399,48 @@
   ],
   "edges": [
     {
+      "from": "exp-log",
+      "to": "nominal-vs-effective-rate",
+      "type": "foundation",
+      "label": {
+        "zh": "按月滚一年：(1 + r/12)¹² 与上限 eʳ",
+        "en": "Rolling monthly for a year: (1 + r/12)¹² and the ceiling eʳ"
+      },
+      "reason": {
+        "zh": "第 1 章的实际年利率是 (1 + 年利率/12)¹² − 1，4% 变成约 4.07%；改成按天计息只到 4.08%，“算得再勤，差别也有上限”，这个上限就是 eʳ − 1。",
+        "en": "Chapter 1’s effective annual rate is (1 + rate/12)¹² − 1, turning 4% into about 4.07%; daily compounding only reaches 4.08% because there is a ceiling, eʳ − 1."
+      },
+      "source": "../economics/money/where-a-mortgage-payment-goes/#ch1"
+    },
+    {
+      "from": "fees-compounding",
+      "to": "apr-irr-flat-fee",
+      "type": "connection",
+      "label": {
+        "zh": "看上去很小的费率，折成年利率就不小",
+        "en": "A fee that looks small is not small as an annual rate"
+      },
+      "reason": {
+        "zh": "费率与复利一课看 1% 的年费在几十年里吃掉多少；第 7 章看“每期手续费 0.6%”按最初本金收，用内部收益率折成年利率约 13%，是表面 7.2% 的约 1.8 倍。两处都是把费用按时间折算后才看清它的分量。",
+        "en": "The fees lesson shows how much a 1% annual fee eats over decades; Chapter 7 shows a “0.6% per instalment” fee charged on the original principal is about 13% a year by IRR, roughly 1.8 times the apparent 7.2%. Both reveal a fee’s size only once it is measured against time."
+      },
+      "source": "../economics/money/where-a-mortgage-payment-goes/#ch7"
+    },
+    {
+      "from": "amortisation-schedule",
+      "to": "floating-rate-reset",
+      "type": "connection",
+      "label": {
+        "zh": "利率变时还欠多少，由还款表决定",
+        "en": "What is still owed when the rate changes comes from the schedule"
+      },
+      "reason": {
+        "zh": "第 6 章在第 3 年末重定利率时，先从第 3 章的还款表读出还欠约 94.5 万元，再按剩下 27 年重算月供或延长年限；新利率下一个月的利息若超过月供，还款表就变成负摊还。",
+        "en": "When Chapter 6 resets the rate at the end of year 3, it first reads the remaining balance (about 945,000) off Chapter 3’s schedule, then recomputes the payment over the remaining 27 years or extends the term; if a month’s interest at the new rate exceeds the payment, the schedule turns into negative amortisation."
+      },
+      "source": "../economics/money/where-a-mortgage-payment-goes/#ch6"
+    },
+    {
       "from": "nominal-vs-effective-rate",
       "to": "annuity-payment-formula",
       "type": "foundation",

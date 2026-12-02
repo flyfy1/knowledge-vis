@@ -50,6 +50,20 @@
  ],
  "edges": [
   {
+   "from": "risk-return",
+   "to": "diversification",
+   "type": "foundation",
+   "label": {
+    "zh": "风险有回报，但有一部分风险可以白白去掉",
+    "en": "Risk is paid, but some risk can be shed for free"
+   },
+   "reason": {
+    "zh": "风险与回报一课讲多担风险才有风险溢价；分散投资一课接着说明，把相关性不高的资产放在一起，组合的波动小于各自波动的加权平均，这部分风险不需要承担。",
+    "en": "The risk-and-return lesson says a risk premium comes with bearing risk; the diversification lesson then shows that combining assets with low correlation gives a portfolio less volatile than the weighted average, risk that need not be borne."
+   },
+   "source": "../investment/basics/diversification/#step1"
+  },
+  {
    "from": "variance",
    "to": "diversification",
    "type": "foundation",

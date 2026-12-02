@@ -637,7 +637,176 @@
       }
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "opportunity-cost",
+      "to": "marginal-thinking",
+      "type": "foundation",
+      "label": {
+        "zh": "下一小时值不值，比较的是放弃的东西",
+        "en": "Whether the next hour is worth it is a comparison with what it gives up"
+      },
+      "reason": {
+        "zh": "第 2 条回到第 1 条的学习与打工模型：该学到第几小时，看“再学一小时得到的”是否抵得上“为它放弃的”，也就是边际上的机会成本。",
+        "en": "Lesson 2 returns to Lesson 1’s study-or-work model: stop studying where one more hour gains less than it gives up, the opportunity cost at the margin."
+      },
+      "source": "../demos/scarcity-moves/#c2"
+    },
+    {
+      "from": "marginal-thinking",
+      "to": "sunk-cost",
+      "type": "connection",
+      "label": {
+        "zh": "只看下一步，已经花掉的不算",
+        "en": "Look only at the next step; what is spent is spent"
+      },
+      "reason": {
+        "zh": "第 2 条说边际思维的另一面是沉没成本：电影票钱无论如何回不来，不该进入“剩下九十分钟做什么”的决定。",
+        "en": "Lesson 2 calls sunk cost the other side of marginal thinking: the ticket money is gone either way and should not enter the choice of what to do with the next ninety minutes."
+      },
+      "source": "../demos/scarcity-moves/#c2"
+    },
+    {
+      "from": "opportunity-cost",
+      "to": "comparative-advantage",
+      "type": "foundation",
+      "label": {
+        "zh": "分工看谁放弃得更少",
+        "en": "Specialise by who gives up less"
+      },
+      "reason": {
+        "zh": "第 3 条明说比较优势的原因在第 1 条里：强者的时间也有限，每做一件就放弃另一件；模型里谁做题放弃的 PPT 更少，谁就该多写题。",
+        "en": "Lesson 3 says comparative advantage comes from Lesson 1: even the stronger person’s time is limited, so each task gives up another; in the model whoever gives up fewer slides per problem should write the problems."
+      },
+      "source": "../demos/scarcity-moves/#c3"
+    },
+    {
+      "from": "opportunity-cost",
+      "to": "price-signal",
+      "type": "foundation",
+      "label": {
+        "zh": "价格告诉你东西现在有多缺",
+        "en": "A price says how scarce something is now"
+      },
+      "reason": {
+        "zh": "第 4 条把第 1 条的稀缺变成一个数字：霜冻毁了咖啡园，咖啡变贵，你不必知道原因也会少喝一点；压住价格不消灭稀缺，只换成排队和黑市。",
+        "en": "Lesson 4 turns Lesson 1’s scarcity into one number: a frost kills coffee trees, coffee costs more, and you drink less without knowing why; capping the price removes no scarcity, it only swaps in queues and black markets."
+      },
+      "source": "../demos/scarcity-moves/#c4"
+    },
+    {
+      "from": "price-signal",
+      "to": "supply-demand",
+      "type": "representation",
+      "label": {
+        "zh": "把“价格是信息”画成两条曲线",
+        "en": "Drawing “price as information” as two curves"
+      },
+      "reason": {
+        "zh": "第 4 条的模型把 80 个买家按出价、80 个卖家按成本排成两条线，价格自己找到交点；供需均衡一课用需求曲线、供给曲线和交点把同一件事写成可以计算的模型。",
+        "en": "Lesson 4’s model lines up 80 buyers by bid and 80 sellers by cost and lets the price find the crossing; the supply-and-demand lesson writes the same idea as demand and supply curves you can compute with."
+      },
+      "source": "../demos/scarcity-moves/#c4"
+    },
+    {
+      "from": "marginal-thinking",
+      "to": "supply-demand",
+      "type": "foundation",
+      "label": {
+        "zh": "曲线上的每一点都是一个边际买家或卖家",
+        "en": "Each point on the curves is a marginal buyer or seller"
+      },
+      "reason": {
+        "zh": "需求曲线按愿付价从高到低排，供给曲线按最低愿售价从低到高排；供需均衡一课第 3 步的剩余就是每个边际单位的愿付价减去价格，水和钻石之谜也是这个“最后一单位”的道理。",
+        "en": "The demand curve ranks willingness to pay from high to low and supply ranks minimum acceptable prices from low to high; the surplus in Step 3 of the supply-and-demand lesson is each marginal unit’s willingness to pay minus the price, the same last-unit logic as the water–diamond paradox."
+      },
+      "source": "../math/applied/supply-demand/#step3"
+    },
+    {
+      "from": "price-signal",
+      "to": "incentives",
+      "type": "connection",
+      "label": {
+        "zh": "价格本身就是一种激励",
+        "en": "A price is itself an incentive"
+      },
+      "reason": {
+        "zh": "第 4 条里咖啡贵了，喝的人少喝、别处的农民多种，人是在对价格做反应；第 5 条把这推广成“规则奖励什么，你就得到更多什么”，包括租金管制这种压价格的规则。",
+        "en": "In Lesson 4, dearer coffee makes drinkers cut back and farmers plant more, people responding to a price; Lesson 5 generalises to “you get more of whatever the rules reward”, including rules that hold prices down such as rent control."
+      },
+      "source": "../demos/scarcity-moves/#c5"
+    },
+    {
+      "from": "incentives",
+      "to": "market-failure",
+      "type": "foundation",
+      "label": {
+        "zh": "每个人都合理，结果却错了",
+        "en": "Everyone acts sensibly and the outcome is still wrong"
+      },
+      "reason": {
+        "zh": "第 6 条的公地模型里每个渔民都在做对自己合理的事，鱼还是被捕光：成本甩给了别人，激励和整体利益错开；第 6 条也提醒官员同样对激励做反应，政府也会失灵。",
+        "en": "In Lesson 6’s commons model every fisher does what is sensible for them and the lake is still emptied: costs land on others, so incentives part from the common good; the lesson adds that officials respond to incentives too, so governments fail as well."
+      },
+      "source": "../demos/scarcity-moves/#c6"
+    },
+    {
+      "from": "opportunity-cost",
+      "to": "income-to-the-scarce",
+      "type": "foundation",
+      "label": {
+        "zh": "分配是对稀缺的定价",
+        "en": "Distribution prices scarcity"
+      },
+      "reason": {
+        "zh": "第 9 条把第 1 条的稀缺用到收入上：歌手难替代、检票员容易换人，土地不会变多，所以收入流向稀缺、难以替代的一方。",
+        "en": "Lesson 9 applies Lesson 1’s scarcity to income: the singer is hard to replace, the usher easy, land does not grow, so income flows to whatever is scarce and hard to substitute."
+      },
+      "source": "../demos/scarcity-moves/#c9"
+    },
+    {
+      "from": "income-to-the-scarce",
+      "to": "ai-tasks-wages",
+      "type": "foundation",
+      "label": {
+        "zh": "工资取决于你做的事里还有多少稀缺",
+        "en": "Your wage depends on how much of your work is still scarce"
+      },
+      "reason": {
+        "zh": "第 12 章的定律“你的工资取决于你做的事里还有多少是稀缺的”是第 9 条的应用：AI 拿走 A 类任务后，人做的 B 类成了瓶颈，工资上涨；算力多到连 B 类也能替代时，工资封顶。",
+        "en": "Chapter 12’s rule, your wage depends on how much of what you do is still scarce, applies Lesson 9: once AI takes the A tasks, human B tasks become the bottleneck and wages rise; when compute can do B as well, wages are capped."
+      },
+      "source": "../demos/scarcity-moves/#c12"
+    },
+    {
+      "from": "ai-cheap-thinking",
+      "to": "relative-prices-after-ai",
+      "type": "foundation",
+      "label": {
+        "zh": "思考变便宜之后，什么变贵",
+        "en": "Once thinking is cheap, what gets dear"
+      },
+      "reason": {
+        "zh": "第 11 章说一样东西变得极便宜后，互补品变贵、瓶颈搬家；第 13 章把它落到具体清单：注意力、不能数字化的服务、电和芯片、担责的人、零和的地位。",
+        "en": "Chapter 11 says when something becomes very cheap its complements get dear and the bottleneck moves; Chapter 13 makes the list concrete: attention, services that cannot be digitised, power and chips, people who sign off, and zero-sum status."
+      },
+      "source": "../demos/scarcity-moves/#c13"
+    },
+    {
+      "from": "ai-tasks-wages",
+      "to": "ai-forecast",
+      "type": "application",
+      "label": {
+        "zh": "工资模型的三段，用到未来的时间表上",
+        "en": "The wage model’s three phases, put on a timeline"
+      },
+      "reason": {
+        "zh": "第 12 章把模型外的三点（人有选票、能拥有资本、是需求的来源）留给第 14 章；第 14 章的预言直接引用“上一章模型里的第二段在很多行业走完，进入第三段”，以及劳动份额下降。",
+        "en": "Chapter 12 leaves three things outside its model (people vote, can own capital and are the source of demand) to Chapter 14; Chapter 14’s forecast cites the previous model directly: many industries finish phase two and enter phase three, and the labour share falls."
+      },
+      "source": "../demos/scarcity-moves/#c14"
+    }
+  ],
   "questions": [],
   "seeAlso": {
     "marginal-thinking": [

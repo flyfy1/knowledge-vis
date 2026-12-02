@@ -15,6 +15,20 @@
  "source": "../math/applied/externalities/#step3",
  "edges": [
   {
+   "from": "market-failure",
+   "to": "externalities",
+   "type": "application",
+   "label": {
+    "zh": "市场失灵的第一种：成本甩给别人",
+    "en": "The first market failure: costs pushed onto others"
+   },
+   "reason": {
+    "zh": "《稀缺会搬家》第 6 条列出的第一种市场失灵就是外部性（工厂排污、下游承担），并用公地模型演示；外部性一课把它画成社会成本线高于供给线，均衡偏离社会最优。",
+    "en": "The first market failure in Scarcity Moves Lesson 6 is the externality (a factory pollutes, people downstream pay), shown with a commons model; the externalities lesson draws it as a social-cost line above supply that moves equilibrium away from the social optimum."
+   },
+   "source": "../demos/scarcity-moves/#c6"
+  },
+  {
    "from": "supply-demand",
    "to": "externalities",
    "type": "application",

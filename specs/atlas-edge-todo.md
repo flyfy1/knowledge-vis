@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-925 linked page pairs · 459 covered by an atlas edge · 14 with no concept on one side · **452 to do**.
+925 linked page pairs · 469 covered by an atlas edge · 14 with no concept on one side · **442 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -24,13 +24,6 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
-
-## 钱是从哪里来的 / Where Money Comes From → 稀缺会搬家 / Scarcity Moves
-
-- `where-money-comes-from` → `scarcity-moves#c3`: ? → comparative-advantage
-- `where-money-comes-from` → `scarcity-moves#c8`: ? → spending-is-income
-- `where-money-comes-from` → `scarcity-moves#c4`: ? → price-signal
-- `where-money-comes-from` → `scarcity-moves`
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -75,10 +68,6 @@ anchor; a link to the page top has no anchor).
 ## 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go? → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
 
 - `where-a-mortgage-payment-goes#ch9` → `interest-rates-bonds`: reading-a-loan-contract → ?
-
-## 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
-
-- `where-a-mortgage-payment-goes#ch9` → `exponents-logarithms`: reading-a-loan-contract → ?
 
 ## 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
 
@@ -404,11 +393,6 @@ anchor; a link to the page top has no anchor).
 ## 网卡是怎么搬运数据包的 / How a Network Card Moves Packets → GPU 是怎么算的 / How a GPU Computes
 
 - `how-a-nic-moves-packets#ch14` → `how-a-gpu-computes`: nic-checklist → ?
-
-## 经济是怎样被计量的 / How an Economy Is Measured → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
-
-- `how-an-economy-is-measured#ch7` → `why-one-rate-moves-everything#ch6`: business-cycle-sahm-potential → taylor-rule-neutral-rate
-- `how-an-economy-is-measured#ch11` → `why-one-rate-moves-everything`
 
 ## 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
@@ -1209,10 +1193,6 @@ anchor; a link to the page top has no anchor).
 
 - `cnn-feature-maps#step5` → `backpropagation#step0`
 
-## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
-
-- `compound-interest#step5` → `exponents-logarithms#step0`
-
 ## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
 
 - `compound-interest#step5` → `logistic-growth#step0`
@@ -1823,38 +1803,6 @@ anchor; a link to the page top has no anchor).
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
 
 - `when-buyers-cant-see-quality#ch8` → `why-one-rate-moves-everything`: credit-rationing → ?
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
-
-- `why-one-rate-moves-everything#ch1` → `compound-interest#step3`: present-value-discounting → ?
-- `why-one-rate-moves-everything#ch13` → `compound-interest`
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 钱是从哪里来的 / Where Money Comes From
-
-- `why-one-rate-moves-everything#ch2` → `where-money-comes-from#ch3`: bond-duration-convexity → bank-run
-- `why-one-rate-moves-everything#ch5` → `where-money-comes-from#ch2`: reserves-floor-system → loans-create-deposits
-- `why-one-rate-moves-everything#ch7` → `where-money-comes-from#ch8`: new-keynesian-model → monetary-transmission
-- `why-one-rate-moves-everything#ch8` → `where-money-comes-from#ch7`: equity-duration-house-affordability → loan-amortisation
-- `why-one-rate-moves-everything#ch9` → `where-money-comes-from#ch9`: interest-parity-carry-trade → purchasing-power-parity
-- `why-one-rate-moves-everything#ch10` → `where-money-comes-from#ch2`: zero-lower-bound-qe → loans-create-deposits
-- `why-one-rate-moves-everything#ch13` → `where-money-comes-from`
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
-
-- `why-one-rate-moves-everything#ch2` → `interest-rates-bonds#step4`: bond-duration-convexity → ?
-- `why-one-rate-moves-everything#ch13` → `interest-rates-bonds`
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
-
-- `why-one-rate-moves-everything#ch8` → `where-a-mortgage-payment-goes`: equity-duration-house-affordability → ?
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
-
-- `why-one-rate-moves-everything#ch13` → `stocks-bonds`
-
-## 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
-
-- `why-one-rate-moves-everything#ch13` → `risk-return`
 
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
