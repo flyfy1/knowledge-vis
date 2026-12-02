@@ -1,6 +1,6 @@
 # HANDOFF.md — 开工前先读
 
-最后更新：2026-11-25，经济/投资知识图谱一轮收尾（team lead，claude-opus-5-5），见第二部分第一节。之前 2026-11-20，软件原理系列 W1（Three.js 长文）由登记者（Claude Code，claude-opus-5-5）在 `main` 上登记，team lead 已推送并部署到 `f38ea31b`（总览「已完成」里一条）。之前 2026-11-19，默认版本开关（Claude Code 平行版作为默认版本，未推送、未部署；总览「已完成」里一条）。之前 2026-11-18 登记者（Claude Code，claude-opus-5-5）登记了 9 篇已评审长文（未推送、未部署），更新了「总览」「2026-11-18 这一轮」「未上线」和「等 Yangyu 决定」；未解决的问题汇总在 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。之前 team lead 加了「2026-11-18 这一轮」和「总览」两节。之前的逐条更新记录见 git log HANDOFF.md。
+最后更新：2026-12-02，经济/投资知识图谱第二轮：15 篇草稿全部上线，加上 57 条边（team lead，claude-opus-5-5）。详见第二部分第一节。之前 2026-11-25，经济/投资知识图谱第一轮收尾。之前 2026-11-20，软件原理系列 W1（Three.js 长文）由登记者（Claude Code，claude-opus-5-5）在 `main` 上登记，team lead 已推送并部署到 `f38ea31b`（总览「已完成」里一条）。之前 2026-11-19，默认版本开关（Claude Code 平行版作为默认版本，未推送、未部署；总览「已完成」里一条）。之前 2026-11-18 登记者（Claude Code，claude-opus-5-5）登记了 9 篇已评审长文（未推送、未部署），更新了「总览」「2026-11-18 这一轮」「未上线」和「等 Yangyu 决定」；未解决的问题汇总在 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。之前 team lead 加了「2026-11-18 这一轮」和「总览」两节。之前的逐条更新记录见 git log HANDOFF.md。
 
 这份文件有两部分：
 
@@ -66,7 +66,61 @@
 
 ## 第二部分：现状
 
-### 2026-11-25 这一轮：经济/投资知识图谱（接手先读这一节，再读下面的总览）
+### 2026-12-02 第二轮：经济/投资知识图谱（接手先读这一节）
+
+第一轮交接（[specs/handover-econ-graph-20261125.md](specs/handover-econ-graph-20261125.md)）里「下一轮从哪开始」的前三项本轮做完了：
+
+- **15 篇草稿全部走完流水线并上线**：Haiku 翻译 → 另一个 Opus 评审 → 登记 → 部署。
+  - 每篇的评审记录在页内 BRIEF.md 的「Status 2026-12-02 (reviewer)」一节。
+  - 每篇评审都抓到了真错误，例如：随机游走把均方根写成平均距离；关税第 6 章的等式只在弹性为 1 时成立；汇率把北向债券通写成流出渠道；工资页的 Neumark–Shirley 用了预印本数字。
+- **§5.1 的 57 条边**（80e63213）：其中 4 条读过两页原文后改了方向或端点，原因写在提交说明里。
+- **补完 4 篇没写完的**：风险组合、工资、税负、危机传染（N4 从零写）。
+- 线上部署到 `25cd80ca`。
+- 图谱：1,033 个概念、1,420 条边；首屏 `atlas-index.js` 133,205 字节，上限 160,000。
+
+**登记分三批：**
+
+| 批次 | 登记提交 | 标签重指 | 页面 |
+|---|---|---|---|
+| 1 | 683b855b | 3a71ff89 | random-walks、can-a-country-go-bankrupt、what-sets-an-exchange-rate；新子主题 public-finance |
+| 2 | 6ecd0567 | 5b597d42 | stock、growth、prices、tariff、risk、crisis；新子主题 trade、growth、portfolio |
+| 3 | 07a21b1b | 25cd80ca | taxes、wages、banks、recessions、stablecoin，以及 why-a-few-firms-win 转模板后重新登记；新子主题 labour |
+
+**why-a-few-firms-win** 的转模板提交是 07e86f37，作者归属记为 authored。
+- 那里写了 Built-By: Antigravity，但没写 Derived-From：Antigravity 的英文所在的 ed19a837 不是 main 的祖先，而且这次提交还夹带了收尾和评审时改的内容，不满足 AUTHORSHIP §4 的条件。
+- 它的标签指向 07e86f37。原因：标签 sourceRevision 指向的提交，必须真的改动过该页目录。
+
+**别名归属**：按 Fable 的裁定 `.agent/econ-graph-r2/alias-rulings.md` 执行，5 条都已落实：
+- 节俭悖论 / 衰退 → 衰退那篇第 1 章；
+- SVB → 挤兑那篇第 5 章；
+- 税负归宿 → 税负那篇第 2 章；
+- 影子银行 → 危机传染那篇第 9 章；
+- 随机游走 / 布朗运动 / 肥尾 → random-walks。
+
+market-failure 的柠檬别名已在 `demos/scarcity-moves/REGISTRY.json` 源头删掉，重新导入 scarcity-moves 不会再把它们带回来。`.agent/` 不进 git。
+
+**这一轮学到的：**
+- `/tmp/agent-tasks` 一周内被系统清空。规矩文件、登记笔记和裁定都要放在仓库内的 `.agent/econ-graph-r2/`（gitignored）。
+- 规矩文件：COMMON.md、REVIEWER.md、TRANSLATOR.md、WRITER-NEW.md。
+- 部署：用 `/tmp/agent-tasks/econ-r2/deploy-clone`，一个完整克隆。
+  - 必须抓所有分支，否则 page-provenance-core 找不到旧标签的提交。
+  - 更新方法：`git -C <clone> fetch` 后 `merge --ff-only origin/main`，然后在克隆里跑 `python3 scripts/deploy-pi.py`。
+  - 克隆不能放在仓库里面，否则 page-provenance-core 会扫到里面的页面标签而失败。
+- 登记流程固定为三步：
+  1. 文章提交，Built-By 必须以 Claude 开头；provenance 测试要求 sourceRevision 提交匹配 `/Built-By: Claude/`。
+  2. 登记提交。
+  3. 把 previousSourceRevision == sourceRevision 的标签重指到登记提交（模板页重新构建；手写页替换 index.html 里的哈希），然后 `build-atlas-data --bump-versions`、`build-pagefind-index`，跑全部 11 项检查。
+- build-pages 对未登记页面的 `[[...]]` 会报错：草稿之间先写普通链接，登记时再转。
+- zsh 里别用 `path` 当变量名（会覆盖 PATH），`$c` 不会按空格拆开（要写 `${=c}`）。
+
+**待办 / 已知问题：**
+- **中文金额显示**：挤兑、税负两页为了英文显示「$691.1 billion」，改成两种语言共用的单位，中文因此显示成「500,000 元」而不是「50 万元」。要恢复万/亿，需要在 `scripts/lib/template.cjs` 加按语言的绑定格式。关税页英文仍显示「US$51000 million」，原因相同。
+- **未转成链接**：§4 要求的必链里，关税、国家破产两页还有一部分没加，见各页 BRIEF。
+- **未核实**：各页 BRIEF 都列了评审没核实的来源。
+- **要手动清掉的文件**：who-pays-a-tariff/page.css.tmp，以及 why-banks-run/figures/ch6-model.html、ch8-model.html（未跟踪）。
+- **新文章**：N6 养老钱能用多久、N7 市场为什么会疯、N8 电价怎么定，2026-12-02 已开写。
+
+### 2026-11-25 这一轮：经济/投资知识图谱（第一轮，背景）
 
 完整交接文档：[specs/handover-econ-graph-20261125.md](specs/handover-econ-graph-20261125.md)。
 
