@@ -1,0 +1,29 @@
+<figure class="lab">
+    <h3 data-i18n="ch5.model.title"></h3>
+    <p class="how" data-i18n-html="ch5.model.how"></p>
+    <div class="pair">
+      <canvas class="cv" id="smCv" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+      <canvas class="cv" id="smCv2" role="img" data-i18n-aria="ch5.model.aria2"></canvas>
+    </div>
+    <div class="legend"><span><i style="background:var(--red)"></i><span data-i18n="ch5.leg.ddpm"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch5.leg.ddim"></span></span><span style="color:var(--gold)"><i class="dash"></i><span data-i18n="ch5.leg.floor"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.sampler">
+        <label><input type="radio" name="smKind" value="1"><span data-i18n="ch5.kind.ddpm"></span></label>
+        <label><input type="radio" name="smKind" value="0" checked><span data-i18n="ch5.kind.ddim"></span></label>
+      </div>
+      <div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.model">
+        <label><input type="radio" name="smModel" value="net" checked><span data-i18n="ch5.model.net"></span></label>
+        <label><input type="radio" name="smModel" value="exact"><span data-i18n="ch5.model.exact"></span></label>
+      </div>
+    </div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch5.ctl.steps"></span><input type="range" id="smS" min="0" max="8" step="1" value="3"><output id="smSo"></output></label>
+    </div>
+    <div class="read">
+      <div><b id="smNfe"></b><span data-i18n="ch5.read.nfe"></span></div>
+      <div><b class="c" id="smDist"></b><span data-i18n="ch5.read.dist"></span></div>
+      <div><b class="g" id="smFloor"></b><span data-i18n="ch5.read.floor"></span></div>
+      <div><b class="r" id="smOther"></b><span data-i18n="ch5.read.other"></span></div>
+    </div>
+    <p class="say" id="smSay" aria-live="polite"></p>
+  </figure>

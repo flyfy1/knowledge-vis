@@ -78,3 +78,93 @@ Not checked: the step counts / FIDs in ch10 are authors' own reports (labelled s
 ## Prerequisites the site lacks
 
 Multivariate Gaussian; gradients and vector fields in 2-D; SDEs / Brownian motion; autoencoders / VAEs; Transformers (beyond the attention page); U-Net / convolutional nets; FID and generative-model evaluation.
+
+## Round 3 finish (2026-12-02)
+
+Finisher: Claude Code (claude-opus-5-5), following `.agent/graph-r3/FINISHER.md` and TASK-graph-r3.md §3.B7. zh only; the English is a stub. Scratch: `.agent/graph-r3/b7-noise/`. This section supersedes, above: "Format: one long interactive essay (no lesson-shell…)", the "Files" line, "`frontier` and `records` data blocks", "579 checks", and "browser test at 1280/390/320" as the current state.
+
+**Converted to the site template** (as B5 did):
+- `scripts/convert-essay.cjs` ran through a scratch wrapper (`b7-noise/convert-draft.cjs` + `normalize.cjs`, copied from `b5-finish/`). Normalisation, only in scratch: HTML comments removed; TOC → `toc.chN`; provenance/site-nav lines added; **hero `<canvas id="heroCv">` removed** (the template hero has no slot; `app.js` now creates it at runtime, CSS unchanged in `page.css`); **the `frontier`/`records` arrays flattened** into string keys `ch10.arch.N.{tier,when,text,who}`, `ch10.open.N.{…}`, `ch10.rec.N.{what,nfe,fid,when}` (template copy is strings only; `app.js` `data()` rebuilds the lists; adding an item = adding the next N); **`hero.title` set to the registry title** 「AI 是怎么把一团噪声变成一张图的」 (the template requires equality; the old h1 was 「把一团噪声变成一张图」).
+- Round trip: index.html byte-identical, copy tables equal. New sources: `content.zh.md`, `content.en.md`, `page.json` (`"languages": {"en": "stub"}`, no `status`, version 20261202), `page.css`, `figures/*.html`; build also writes `copy.en.js`, `refs.json`.
+- `content.en.md` = the zh text with the English title, desc and hero heading; regenerate it with `node .agent/graph-r3/b7-noise/mk-en.cjs` until the translator replaces it.
+- `app.js`: drops `COPY.en` while `data-lang-en="stub"`. `tests/models.cjs` reads index.html through `unprefill` and the flattened ch10 keys; `tests/browser.cjs` counts English only when the page is not a stub.
+- **Translator note:** do not translate `ch10.*.N.tier` (e/d/c/x) or the numbers in `ch10.rec.N.nfe` / `.fid`. Diagram labels must stay short (viewBox is 320 wide; rerun `b7-noise/smoke.cjs`).
+
+**Training re-run once:** `node tests/models.cjs --retrain` (8 min 34 s, Node on this Mac): the six nets retrained (final EMA losses eps 0.3721, fm 1.9536, reflow 0.0019, memo16 0.3240, memo128 0.3722, memo1024 0.3818) and the output is **byte-identical to the shipped weights.js**; all 580 checks passed, so every number the page states from the weights (ch4 0.378, steps-needed 100/50/20/20/1, ch5 0.092/0.137/0.027, ch6 gaps, ch7, ch8) is confirmed. The scratch output `$TMPDIR/noise-into-pictures-retrain-weights.js` can be deleted.
+
+**Fact check** (research sub-agent, primary sources opened 2026-12-02). Corrected:
+- Getty v Stability (ch10 open.4): the line "上诉结果…未查到" was stale. The Court of Appeal heard the appeal on 11–12 Nov 2026 (infringing-copy point only); no judgment as of 2026-12-02; commentators expect spring/summer 2027 (IPKat guest post Nov 2026; BCLP 17 Nov 2026). Also: the trade-mark finding covered iStock as well as Getty watermarks, from early versions only, and the court called it "extremely limited". Date range now 2025-11 → 2026-11.
+- Andersen v. Stability AI: still pending; summary-judgment / class-certification hearing set for 17 Feb 2027 (ailawsuittracker, may move; the trial date is reported inconsistently and is not stated). US Copyright Office Part 3 is still pre-publication (copyright.gov/ai).
+- RAE record (1.13 / 1.51, arXiv 2510.11690) kept but marked: a 2026-05 follow-up (arXiv 2605.18324) reports 1.06 with guidance.
+- ch6 "2024 年以后的大模型多数用流匹配" → "公开了训练方法的大模型" (closed systems do not disclose).
+- ch10.p1 and the footer now say re-checked 2026-12-02. The ch10 title and `doc.desc` keep 「截至 2026 年 11 月」 on purpose: the chapter was written then; individual entries carry their own later dates.
+- New sources (opened 2026-12-02): IPKat guest post on the Getty appeal hearing, https://ipkitten.blogspot.com/2026/11/guest-post-getty-images-v-stability-ai.html ; BCLP, 17 Nov 2026, https://www.bclplaw.com/en-US/events-insights-news/key-ai-appeal-court-hearing-getty-v-stability-ai-flags-ai-model-training-and-use-conflicts-and-uk-v-eu-v-us-differences.html ; judgments https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863 and /2025/3343 ; Andersen docket summary https://ailawsuittracker.com/cases/andersen-v-stability-ai-ltd-3-23-cv-00201/ (reviewed 26 Nov 2026) ; US Copyright Office https://www.copyright.gov/ai/ ; RAE https://arxiv.org/abs/2510.11690 and follow-up https://arxiv.org/abs/2605.18324 ; Priming https://arxiv.org/abs/2610.20331 ; Veo 3.1 Lite https://cloud.google.com/blog/products/ai-machine-learning/veo-3-1-lite-and-a-new-veo-upscaling-capability-on-vertex-ai ; Gemini Omni Flash https://www.businesstoday.in/technology/artificial-intelligence/story/google-io-2026-google-unveils-gemini-omni-ai-video-editing-model-532350-2026-05-19 .
+Confirmed against the primary text: DDPM eq. 4/14/Alg. 2/schedule; Song & Ermon mixture (1/5, 4/5 at ∓5) and §3.2.1; DDIM eq. 12/16 and Table 1 (13.36/41.07, 4.04/4.73, σ̂ 3.17); CFG eq. 6, p_uncond 0.1–0.5, Table 1 (1.8 → 1.55 at w = 0.1 → 26.22 at w = 4; IS 53.71 → 260.2; p_uncond = 0.1 column); reflow Theorem 3.5 (all convex costs); Carlini 94 / 109 of 175M; SD v1 f = 8, c = 4; DiT 2.27; SD3; Movie Gen (30B, 73K tokens, 16 s at 16 fps, 8×8×8, flow matching, 50 steps); Wan (1.3B/14B, 4×8×8, ~50 steps, open); Seedream 4.0 1.8 s (abstract); Qwen-Image-2.0 (arXiv 2605.10730 exists, Qwen3-VL, ~1K tokens); Stable Audio Open (1057M DiT, 47 s, 44.1 kHz, DPM-Solver++ 100 steps, CFG 7, CC data); F5-TTS RTF 0.15; consistency models 3.55 / 6.20; ADD; FLUX.1 [schnell] 12B, Apache-2.0, 1–4 steps; sCM 1.88 within 10%; MeanFlow 3.43; Priming 1.19 (arXiv 2610.20331, v2 2026-11-04); Sora report 15 Feb 2024; Veo 3.1 Lite Cloud blog dated 2026-04-04 (other Google posts 31 Mar); Gemini Omni Flash 2026-05-19; Getty [2025] EWHC 2863 / 3343.
+**Still unverified:** CMMD's CVPR 2024 venue (arXiv page silent, CVF 403); Efron 2011 JASA page range (search snippet only); the TNW article text (403); Priming's "state of the art" claim (a footnote and a follow-up, arXiv 2611.29547, reportedly beat it; not opened, the page already tags the row author-reported). Note for the reviewer: this BRIEF's chapter-3 summary says "the score is ~0 between modes"; that is loose. The page itself says the right thing (each arrow points to the nearer mode, so the weights are lost), and the new dg-score diagram draws the exact directions.
+
+**Models re-derived independently.** `b7-noise/rederive.py` is pure Python written from the papers' formulas and the page's stated data, with no models.js import; `python3 -I rederive.py | node b7-noise/cmp.cjs` compares it with models.js: **54/54 match**.
+- Independent: the β schedule and ᾱ at t = 100/250/500/1000 (0.90, √ᾱ 0.72 and 0.28, 4.0×10⁻⁵; 1/√ᾱ₁₀₀₀ = 157.4, the "约 157 倍" of ch5/ch6); the posterior mean on the spiral by Gaussian conditioning at three t, equal to Tweedie (both sides); the flow-matching optimal velocity E[x₁ − z | x_t] at three t; one generalised-sampler step (DDIM eq. 12, σ from eq. 16) at η = 0 and 1 with the noise term zeroed; the noised-mixture score used by the dg-score arrows (= `M.scoreSigma`, so the gen-dia.cjs noise convention is right); the ch4 loss floor by fresh Monte Carlo (40,000 draws, another RNG): 0.3718 vs the page's 0.371; ch7 true fidelity by fresh MC: 89.3% vs the page's 88.6% (the page's figure is its own 1,000 true samples, so the gap is sampling error and the sentence stays true as written). By hand: ch1 blob acceptance 0.0982 at d = 2, ×0.313 per dimension, 10^−395.1 at 784; ch3 basin boundary x + y = ln(0.2/0.8)/10 = −0.139, so uniform starts on [−8, 8]² split 49.1% / 50.9% before noise (page: 48% after Langevin); the CFG identity; ch9 latent arithmetic (786,432 / 16,384 = 48; 1,024 tokens).
+- Not independent: the trained-network numbers (ch4 0.378, the steps-needed table, ch5–ch8 distances) rest on models.js's sampler and metric plus the retrain above; the sliced-Wasserstein metric itself was not re-implemented.
+- No model bug found.
+
+**Must-links added** (live pages only; the 15 raw `<a href>` became `[[…]]`): `random-walks#ch2/#ch3/#ch7`, `central-limit-theorem#step2/#step3` (gaussian, variance), `binomial-normal#step3`, `probability-distribution#step0`, `bayes-updating#step1`, `monte-carlo#step3`, `markov-chains#step3`, `derivative#step2`, `gradient-descent#step0`, `backpropagation#step2`, `how-a-chatbot-writes#ch5/#ch6/#ch7` (attention-head, temperature-top-p, training-cross-entropy), `overfitting#step1`, `ode-phase-portraits#step2`, `attention-mechanism#step2`, `embeddings#step1`, `cnn-feature-maps#step0`, `a-fair-price-for-a-bet#ch5` (GBM), `why-atoms-stick-together#ch7` (Langevin as a thermostat in MD), `what-a-frontier-model-takes#ch3/#ch9` (parameters, quantization), `llm-sampling#step1`. 30 refs in the build.
+
+**Static diagrams: 0 before, 7 now** (inline SVG, `::: diagram` blocks, viewBox 320 wide, labels 13 units):
+
+| Diagram | Chapter | What it shows | Numbers |
+|---|---|---|---|
+| dg-chain | ch2 | fixed noising chain vs learned denoising chain | T = 1000 pinned |
+| dg-score | ch3 | exact score directions of the 20/80 mixture at σ = 0 (basin boundary) and σ = 20 | computed from the mixture; σ = LANGEVIN.sigMax pinned |
+| dg-net | ch4 | 10 (x, y + 8 time features) → 48 → 48 → 2 | M.NET pinned |
+| dg-steps | ch5 | DDIM vs DDPM over the same 10 of 1000 steps | T, 10 steps pinned; else 示意 |
+| dg-paths | ch6 | curved non-crossing ODE paths / crossing FM training pairs / straight reflow | 示意 |
+| dg-cfg | ch7 | ε̃ = ε_c + w(ε_c − ε_u) for w = 1, 3 | arrow geometry obeys the identity (pinned) |
+| dg-memo | ch8 | perfect denoiser lands on its training points (any N) vs a smooth net with enough points (≥ 128 in the lab) between them; the caption says that at 16 points the net also hugs them | 示意 |
+
+Measured: no label outside its SVG, no overlaps, min label 11.7 px at 320 (14.5 at 390, 20.3 at 1280). Previews: `b7-noise/dg-*-{1280,320}.png`. The checks run in `b7-noise/smoke.cjs`, not in `tests/browser.cjs`.
+
+**Live narration read against the code** (app.js selectors vs sentences): ch1 low/mid/high, ch2 zero/early/mid/gauss/seq/seqdone, ch3 running/plain/anneal/annealoff, ch4 sure/few/blur and idle/run/paused/done, ch5 one/good/goodnet/better/worse/similar, ch6 sde/ode/fm/reflow/done, ch7 zero/low/high, ch8 exact/netcopy/netgen, ch9 pixel/latent: all match their branches. One soft spot: `ch4.say.blur` opens 「噪声太大」 whenever the posterior spreads over ≥ 3 blobs, which at small t can only happen for a point dropped between arms; rare, left as is.
+
+**Checks (2026-12-02):** `build-pages.cjs <dir>` built (505 keys/lang, 11 chapters, 30 refs; only the draft and en-stub warnings) and `--check` OK; `tests/models.cjs` 693/693 (580/580 with `--retrain`, before the diagram checks were added); `tests/browser.cjs` PASS (zh, via `b7-noise/smoke.cjs FULL=1` on port 18975, self-stopping); smoke: 0 console errors at 1280/390/320, hero canvas present and sized, h1 no overflow, ch10 lists 10 / 5 / 5 rows; `tests/google-analytics.cjs` passed; page.json and REGISTRY.json valid, no `status`.
+
+**Final concepts (10, REGISTRY.json, ids as ruled):** `generation-as-sampling` #ch1, `forward-diffusion-process` #ch2, `score-and-langevin` #ch3, `denoising-objective-tweedie` #ch4, `ddpm-vs-ddim` #ch5, `probability-flow-and-flow-matching` #ch6, `classifier-free-guidance` #ch7, `diffusion-memorisation` #ch8, `latent-diffusion-cross-attention` #ch9, `generative-model-frontier-2026` #ch10.
+Aliases changed: dropped bare 分数 and bare "score" (score-and-langevin keeps 分数函数 / score function); diffusion-memorisation: 记忆 → 扩散模型的记忆, memorization/memorisation → diffusion memorization/memorisation, and dropped 过拟合/overfitting, 泛化/generalization (the `overfitting` page owns them; it is linked); generation-as-sampling: dropped 「AI 画图的原理」 (near-duplicate of the live 「AI 画图原理」 on diffusion-models-forward-process). Exact-collision check after squash (`b7-noise/collide.cjs`: site-registry concepts, atlas/data.js, atlas/graph/aliases.json, every other REGISTRY.json; ids too): only **DDPM** collides, as ruled.
+
+**For the registrar (outside this directory, not edited):**
+- Move the alias DDPM (zh and en) off `diffusion-models-forward-process` (site-registry / aliases source, and `probability/stochastic/random-walks/REGISTRY.json`) to `ddpm-vs-ddim`.
+- Edges, as ruled (`+` = this page's concepts):
+
+```
+probability-distribution>+generation-as-sampling:foundation
+diffusion-models-forward-process>+forward-diffusion-process:foundation
+brownian-motion-diffusion>+forward-diffusion-process:foundation
++forward-diffusion-process>+score-and-langevin:foundation
+gradient-descent>+score-and-langevin:connection
++score-and-langevin>+denoising-objective-tweedie:foundation
+bayes>+denoising-objective-tweedie:foundation
++denoising-objective-tweedie>+ddpm-vs-ddim:foundation
++ddpm-vs-ddim>+probability-flow-and-flow-matching:foundation
+ode-phase-portraits>+probability-flow-and-flow-matching:foundation
++denoising-objective-tweedie>+classifier-free-guidance:foundation
+overfitting>+diffusion-memorisation:connection
+attention-head>+latent-diffusion-cross-attention:foundation
++ddpm-vs-ddim>+latent-diffusion-cross-attention:foundation
++latent-diffusion-cross-attention>+generative-model-frontier-2026:application
+```
+- Plain-text mentions of unregistered drafts: none.
+
+**Files to delete at commit (left in place):** `$TMPDIR/noise-into-pictures-retrain-weights.js`; scratch `.agent/graph-r3/b7-noise/` (`out-1…4`, `index.html`, `copy.*.js`, `REGISTRY.rt.json`, `preview.html`, `dia.out`, png).
+
+**Process deviations from the hard rules:** three small Python rewrites inside the page dir (en stub front matter, page.json version, the first `tests/models.cjs` adaptation); `mkdir figures` and `cp -n` of the converter's outputs from scratch; `content.en.md` is rewritten by the scratch script `mk-en.cjs`. Everything else in the page dir went through Edit/Write.
+
+**Open issues:** English translation (then remove `languages` from page.json and rerun `tests/browser.cjs` for en); independent review; the hero h1 is now the long registry title (the reviewer may prefer a shorter registry title instead); the "1.5× floor" and other tuned thresholds remain page choices, as the footer says.
+
+## Status 2026-12-02 (reviewer)
+
+Verified-By: Claude Code reviewer (claude-opus-5-5). Scope: maths of ch1–ch9 re-derived, 9 sources opened, full en vs zh read, page.json en flag removed, rebuild and checks. No retrain (finisher's retrain was byte-identical).
+
+- **Maths re-derived (Python, independent):** forward step and q(x_t|x_0) (DDPM eq. 4); ᾱ at t = 100/250/500/1000 = 0.897 / √0.724 / √0.280 / 4.04×10⁻⁵, 1/√ᾱ₁₀₀₀ = 157.4; blob acceptance (√(2π)·0.25/2)^d: 0.0982 at d = 2, 10^−395.1 at 784, 10^−396,362 at 786,432; score and Langevin update; Tweedie and ε* = −√(1−ᾱ)∇log p_t; DDIM eq. 12 and σ(η) eq. 16 (η = 1 = DDPM ancestral); probability-flow ODE (½g² vs g² for the reverse SDE); flow-matching target and v* = E[x₁ − z | x_t], E[x₁] − z at t = 0; CFG (1+w)ε_c − wε_u ⇔ ∇log p(x|c) + w∇log p(c|x); ch9 arithmetic. All correct.
+- **Fixed:** ch9 said the attention saving is "on the order of 48²"; tokens depend only on the spatial grid, so the ratio is f² = 64 and pairs 64² = 4,096 (both langs). ch10.p1 「本页目录里的 BRIEF.md」 (ambiguous: 目录 = TOC) → 「本页文件夹里的」; en had mistranslated it as "listed on this page's contents". en: loss-floor error "around a thousandth" → "a few thousandths" (zh 千分之几); ch3 say.plain "stay" → "mostly stay" (zh 基本); dg-net label "Time t" → "t features".
+- **Sources opened:** Getty appeal hearing 11–12 Nov 2026, infringing-copy point only (IPKat 17 Nov 2026); judgment expected spring/summer 2027 (BCLP 17 Nov 2026); [2025] EWHC 3343 dated 16/12/2025, para 9 "not an issue that has previously been considered by any court"; Andersen: no merits ruling, SJ/class-cert hearing 17 Feb 2027, may move (ailawsuittracker, reviewed 26 Nov 2026); USCO Part 3 still pre-publication (9 May 2025, copyright.gov/ai); Carlini: 350,000 prompts × 500 = 175M, 94 (ℓ2, 0.15)-extracted, 109 incl. manual (ar5iv full text); CFG Table 1 p_uncond 0.1 (1.8/53.71, 1.55, 26.22/260.2; p_uncond 0.1/0.2/0.5); CMMD arXiv v1 30 Nov 2023 ("2023-11 起" correct); Movie Gen 30B / 73K tokens / 16 s at 16 fps (abstract). Flow-matching adoption claim, as qualified ("公开了训练方法的大模型多数"), is consistent with SD3, Movie Gen, Wan, F5-TTS on the page.
+- **page.json:** `languages` removed. Build 505 keys/lang, 30 refs; `--check` OK; `tests/models.cjs` 693/693; `tests/browser.cjs` PASS with "copy.en.js present: true" (zh + en at 1280/390/320), via `.agent/graph-r3/b7-review/run-browser.cjs` on port 18999, self-stopping; `tests/google-analytics.cjs` passed; no CJK in content.en.md.
+- **Unchecked:** CMMD CVPR venue, Efron page range, Priming SOTA claim (as the finisher listed).

@@ -22,20 +22,25 @@ const log = (...a) => console.log('  ', ...a);
 
 /* ── structure: keys, placeholders, no Chinese outside copy ── */
 {
-  const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(DIR, 'app.js'), 'utf8');
+  // index.html is built from the template with the zh copy pre-filled; unprefill removes exactly those values.
+  const { unprefill } = require(path.join(DIR, '../../../scripts/lib/prefill.cjs'));
+  const html = unprefill(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'), ZH), app = fs.readFileSync(path.join(DIR, 'app.js'), 'utf8');
   const keys = new Set();
   for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) keys.add(m[1]);
   for (const m of app.matchAll(/\bt\('([\w.]+)'/g)) keys.add(m[1]);
   for (const m of app.matchAll(/'(ch\d+\.(?:say|kind|unit|btn|cv|tier|pub)\.[\w]+)'/g)) keys.add(m[1]);
-  for (const it of ZH.frontier || []) keys.add('ch10.tier.' + it.tier);
+  // ch10 lists are numbered keys since the template conversion (2026-12-02): ch10.arch.N.*, ch10.open.N.*, ch10.rec.N.*
+  const list = g => { const a = []; for (let i = 1; ZH[`ch10.${g}.${i}.when`] != null || ZH[`ch10.${g}.${i}.what`] != null; i++) a.push(i); return a; };
+  const FR = ['arch', 'open'].flatMap(g => list(g).map(i => ({ group: g, tier: ZH[`ch10.${g}.${i}.tier`], when: ZH[`ch10.${g}.${i}.when`], text: ZH[`ch10.${g}.${i}.text`] })));
+  for (const it of FR) keys.add('ch10.tier.' + it.tier);
   for (const k of keys) if (!k.endsWith('.')) ok(ZH[k] != null, `copy.zh.js lacks key ${k}`);
   // dynamic say keys: ch6.say.<kind>
   for (const k of ['sde', 'ode', 'fm', 'reflow']) ok(ZH['ch6.say.' + k] != null, 'copy lacks ch6.say.' + k);
   // every {placeholder} in a template is a name app.js supplies somewhere as an object key
   const supplied = new Set([...app.matchAll(/[{,]\s*(\w+)\s*:/g)].map(m => m[1]));
   for (const [k, v] of Object.entries(ZH)) if (typeof v === 'string') for (const m of v.matchAll(/\{(\w+)\}/g)) ok(supplied.has(m[1]), `${k}: placeholder {${m[1]}} is never supplied`);
-  ok(Array.isArray(ZH.frontier) && ZH.frontier.length >= 10 && ZH.frontier.every(i => i.group && i.tier && i.when && i.text), 'frontier data block well formed');
-  ok(Array.isArray(ZH.records) && ZH.records.length >= 4, 'records table present');
+  ok(FR.length >= 10 && FR.every(i => i.group && /^[edcx]$/.test(i.tier) && i.when && i.text), 'frontier data block well formed');
+  ok(list('rec').length >= 4 && list('rec').every(i => ['what', 'nfe', 'fid', 'when'].every(f => ZH[`ch10.rec.${i}.${f}`] != null)), 'records table present');
   const CJK = /[　-〿㐀-鿿＀-￯]/;
   for (const f of ['app.js', 'models.js', 'train.cjs', 'weights.js']) ok(!CJK.test(fs.readFileSync(path.join(DIR, f), 'utf8')), `${f} contains Chinese`);
   const htmlRest = html.replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/>中<\/button>/, '></button>');
@@ -192,6 +197,39 @@ const need = (list, f) => { for (const n of list) if (f(n) <= 1.5 * FLOOR) retur
   const q = M.latentCost(512, 8, 4, 2);
   says('ch9.p3', fmt(q.pixels), 'pixels'); says('ch9.p3', fmt(q.latent) + ' 个', 'latent'); says('ch9.p3', `少了 ${fmt(q.ratio)} 倍`, 'ratio');
   says('ch9.p3', fmt(q.tokens) + ' 个记号', 'tokens'); says('ch9.p3', fmt(q.pixelTokens) + ' 个记号', 'pixel tokens'); says('ch9.p3', fmt(q.pixelPairs / q.pairs) + ' 倍', 'pair ratio');
+}
+
+/* ── static diagrams (STANDARD §4a, added 2026-12-02): drawn numbers equal the model's; the rest is labelled 示意 ── */
+{
+  const fig = n => fs.readFileSync(path.join(DIR, 'figures', n + '.html'), 'utf8');
+  const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
+  const DG = ['dg-chain', 'dg-score', 'dg-net', 'dg-steps', 'dg-paths', 'dg-cfg', 'dg-memo'];
+  for (const n of DG) {
+    ok(html.includes(`id="${n}"`), n + ' is in index.html');
+    const keys = [...fig(n).matchAll(/data-i18n(?:-aria)?="([^"]+)"/g)].map(m => m[1]);
+    ok(keys.length >= 3 && keys.every(k => ZH[k] != null && ZH[k] !== ''), n + ': every label key has zh copy');
+    ok(/viewBox="0 0 320 /.test(fig(n)) && ![...fig(n).matchAll(/font-size="(\d+)"/g)].some(m => +m[1] < 13 && !/tspan/.test(fig(n).slice(m.index - 30, m.index))), n + ': 320-wide viewBox, labels >= 13 units');
+    const cap = ZH['dg.' + n.slice(3) + '.cap'];
+    ok(/示意|models\.js|按公式算出/.test(cap || ''), n + ': caption says schematic or where the numbers come from');
+  }
+  // dg-chain / dg-steps: T and the 10-step schedule
+  ok(fig('dg-chain').includes(`font-size="10">${M.T}</tspan>`), 'dg-chain draws x_T with T = ' + M.T);
+  ok(fig('dg-steps').includes(`>t = ${M.T}<`), 'dg-steps axis starts at T');
+  ok((fig('dg-steps').match(/y1="34" x2="\d+" y2="46"/g) || []).length === 11, 'dg-steps: 11 ticks = 10 steps');
+  says('dg.steps.skip', `${M.T} 个时刻里只取 10 个，每步跨 ${M.T / 10}`, 'dg-steps label');
+  // dg-score: the 20/80 mixture of ch3 and the first annealing level
+  ok(M.SE.w[0] === 0.2 && M.SE.w[1] === 0.8 && M.SE.mu[0] === -5 && M.SE.mu[2] === 5, 'dg-score: SE is 0.2·N(−5) + 0.8·N(5)');
+  ok(fig('dg-score').includes(`σ = ${M.LANGEVIN.sigMax}<`), 'dg-score: right panel at σ = sigMax = ' + M.LANGEVIN.sigMax);
+  says('dg.score.cap', `σ = ${M.LANGEVIN.sigMax}`, 'dg-score caption'); says('dg.score.cap', '左下占 20%，右上占 80%', 'dg-score weights');
+  // dg-net: 10 → 48 → 48 → 2, of which 8 time features
+  const nf = fig('dg-net');
+  ok(nf.includes(`>${M.NET.inp - 2}</text>`) && (nf.match(new RegExp(`>${M.NET.hid}</text>`, 'g')) || []).length === 2 && nf.includes(`>${M.NET.out}</text>`), 'dg-net draws ' + JSON.stringify(M.NET));
+  says('dg.net.cap', `${M.NET.inp - 2} 个正弦、余弦特征，共 ${M.NET.inp} 个数；中间两层各 ${M.NET.hid} 个神经元；输出 ${M.NET.out} 个数`, 'dg-net caption');
+  // dg-cfg: w labels are ones the ch7 prose discusses; the guided point is ε_c + w(ε_c − ε_u) exactly
+  for (const w of [1, 3]) ok(M.GUIDE.ws.includes(w) && fig('dg-cfg').includes(`>w = ${w}<`), 'dg-cfg w = ' + w);
+  const ln = [...fig('dg-cfg').matchAll(/<line x1="30" y1="176" x2="([\d.]+)" y2="([\d.]+)"/g)].map(m => [+m[1] - 30, +m[2] - 176]);
+  const [eu, ec, w1, w3] = ln, lin = (w) => [ec[0] + w * (ec[0] - eu[0]), ec[1] + w * (ec[1] - eu[1])];
+  ok(ln.length === 4 && [[w1, 1], [w3, 3]].every(([v, w]) => Math.abs(v[0] - lin(w)[0]) < 0.01 && Math.abs(v[1] - lin(w)[1]) < 0.01), 'dg-cfg arrows obey ε̃ = ε_c + w(ε_c − ε_u)');
 }
 
 /* ── optional: retrain and compare byte for byte ── */

@@ -29,7 +29,7 @@
         "en": "Making an image means drawing from the distribution of images; plain rejection sampling keeps 3.4% in two dimensions and about 10⁻³⁹⁵ in 784."
       },
       "aliases": {
-        "zh": ["生成模型", "生成就是抽样", "拒绝抽样", "维数灾难", "AI 画图的原理", "生成式 AI 是什么", "为什么不能随机生成图片"],
+        "zh": ["生成模型", "生成就是抽样", "拒绝抽样", "维数灾难", "生成式 AI 是什么", "为什么不能随机生成图片"],
         "en": ["generative model", "generation as sampling", "rejection sampling", "curse of dimensionality", "how does AI image generation work", "what is generative AI", "why can't you just generate random pixels"]
       },
       "anchor": "#ch1",
@@ -57,8 +57,8 @@
         "en": "The score is the gradient of log-density, an arrow towards the data; following it with added noise samples the distribution, but the proportions come out right only when annealed from blurry to sharp."
       },
       "aliases": {
-        "zh": ["分数", "分数函数", "得分函数", "朗之万动力学", "退火朗之万", "score matching", "分数匹配是什么"],
-        "en": ["score function", "score", "Langevin dynamics", "annealed Langevin", "score matching", "NCSN", "what is the score in diffusion models"]
+        "zh": ["分数函数", "得分函数", "朗之万动力学", "退火朗之万", "score matching", "分数匹配是什么"],
+        "en": ["score function", "Langevin dynamics", "annealed Langevin", "score matching", "NCSN", "what is the score in diffusion models"]
       },
       "anchor": "#ch3",
       "relatedPages": ["gradient-descent", "derivative"]
@@ -127,8 +127,8 @@
         "en": "On a finite training set the exact optimum of the denoising objective reproduces training points; networks generate new samples because they do not reach that optimum."
       },
       "aliases": {
-        "zh": ["记忆", "扩散模型会抄袭吗", "训练数据复制", "过拟合", "AI 画图会复制原图吗", "泛化"],
-        "en": ["memorization", "memorisation", "do diffusion models copy training data", "training data extraction", "overfitting", "generalization"]
+        "zh": ["扩散模型的记忆", "扩散模型会抄袭吗", "训练数据复制", "AI 画图会复制原图吗"],
+        "en": ["diffusion memorization", "diffusion memorisation", "do diffusion models copy training data", "training data extraction"]
       },
       "anchor": "#ch8",
       "relatedPages": ["overfitting"]

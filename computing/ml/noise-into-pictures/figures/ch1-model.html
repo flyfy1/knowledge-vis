@@ -1,0 +1,17 @@
+<figure class="lab">
+    <h3 data-i18n="ch1.model.title"></h3>
+    <p class="how" data-i18n-html="ch1.model.how"></p>
+    <canvas class="cv" id="rjCv" role="img" data-i18n-aria="ch1.model.aria"></canvas>
+    <div class="legend"><span><i class="dot" style="background:var(--cyan)"></i><span data-i18n="ch1.leg.kept"></span></span><span><i class="dot" style="background:#4a5266"></i><span data-i18n="ch1.leg.lost"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch1.ctl.dim"></span><input type="range" id="rjD" min="0" max="9" step="1" value="5"><output id="rjDo"></output></label>
+      <button type="button" class="b" id="rjAgain" data-i18n="ch1.btn.again"></button>
+    </div>
+    <div class="read">
+      <div><b class="c" id="rjMeas"></b><span data-i18n="ch1.read.meas"></span></div>
+      <div><b id="rjExact"></b><span data-i18n="ch1.read.exact"></span></div>
+      <div><b class="r" id="rjHigh"></b><span data-i18n="ch1.read.high"></span></div>
+      <div><b class="g" id="rjTries"></b><span data-i18n="ch1.read.tries"></span></div>
+    </div>
+    <p class="say" id="rjSay" aria-live="polite"></p>
+  </figure>

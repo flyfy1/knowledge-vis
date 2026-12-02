@@ -1,0 +1,20 @@
+<figure class="lab">
+    <h3 data-i18n="ch4.train.title"></h3>
+    <p class="how" data-i18n-html="ch4.train.how"></p>
+    <div class="pair">
+      <canvas class="cv" id="trCv" role="img" data-i18n-aria="ch4.train.aria"></canvas>
+      <canvas class="cv" id="trCv2" role="img" data-i18n-aria="ch4.train.aria2"></canvas>
+    </div>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch4.leg.loss"></span></span><span style="color:var(--gold)"><i class="dash"></i><span data-i18n="ch4.leg.floor"></span></span></div>
+    <div class="ctl">
+      <button type="button" class="b" id="trGo" data-i18n="ch4.btn.train"></button>
+      <button type="button" class="b" id="trReset" data-i18n="ch4.btn.reset"></button>
+    </div>
+    <div class="read">
+      <div><b id="trStep"></b><span data-i18n="ch4.read.steps"></span></div>
+      <div><b class="c" id="trLoss"></b><span data-i18n="ch4.read.loss"></span></div>
+      <div><b class="g" id="trFloor"></b><span data-i18n="ch4.read.floor"></span></div>
+      <div><b class="n" id="trDist"></b><span data-i18n="ch4.read.dist"></span></div>
+    </div>
+    <p class="say" id="trSay" aria-live="polite"></p>
+  </figure>

@@ -1,0 +1,20 @@
+<figure class="lab">
+    <h3 data-i18n="ch3.model.title"></h3>
+    <p class="how" data-i18n-html="ch3.model.how"></p>
+    <canvas class="cv tall" id="lgCv" role="img" data-i18n-aria="ch3.model.aria"></canvas>
+    <div class="legend"><span><i class="dot" style="background:var(--cyan)"></i><span data-i18n="ch3.leg.p"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch3.leg.arrow"></span></span><span><i class="ring" style="border-color:var(--mute)"></i><span data-i18n="ch3.leg.modes"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch3.ctl.mode">
+        <label><input type="radio" name="lgMode" value="plain"><span data-i18n="ch3.mode.plain"></span></label>
+        <label><input type="radio" name="lgMode" value="anneal" checked><span data-i18n="ch3.mode.anneal"></span></label>
+      </div>
+      <button type="button" class="b" id="lgAgain" data-i18n="common.replay"></button>
+    </div>
+    <div class="read">
+      <div><b class="g" id="lgSig"></b><span data-i18n="ch3.read.sigma"></span></div>
+      <div><b id="lgStep"></b><span data-i18n="ch3.read.step"></span></div>
+      <div><b class="c" id="lgShare"></b><span data-i18n="ch3.read.share"></span></div>
+      <div><b class="n" id="lgTrue"></b><span data-i18n="ch3.read.true"></span></div>
+    </div>
+    <p class="say" id="lgSay" aria-live="polite"></p>
+  </figure>

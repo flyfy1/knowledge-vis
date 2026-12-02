@@ -1,0 +1,20 @@
+<figure class="lab">
+    <h3 data-i18n="ch6.model.title"></h3>
+    <p class="how" data-i18n-html="ch6.model.how"></p>
+    <canvas class="cv tall" id="pathCv" role="img" data-i18n-aria="ch6.model.aria"></canvas>
+    <div class="legend"><span><i class="dot" style="background:var(--violet)"></i><span data-i18n="ch6.leg.start"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch6.leg.path"></span></span><span><i class="dot" style="background:var(--gold)"></i><span data-i18n="ch6.leg.one"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch6.ctl.kind">
+        <label><input type="radio" name="pathKind" value="sde"><span data-i18n="ch6.kind.sde"></span></label>
+        <label><input type="radio" name="pathKind" value="ode"><span data-i18n="ch6.kind.ode"></span></label>
+        <label><input type="radio" name="pathKind" value="fm" checked><span data-i18n="ch6.kind.fm"></span></label>
+        <label><input type="radio" name="pathKind" value="reflow"><span data-i18n="ch6.kind.reflow"></span></label>
+      </div>
+    </div>
+    <div class="read">
+      <div><b class="g" id="pathOne"></b><span data-i18n="ch6.read.one"></span></div>
+      <div><b class="c" id="pathOneDist"></b><span data-i18n="ch6.read.onedist"></span></div>
+      <div><b id="pathTen"></b><span data-i18n="ch6.read.ten"></span></div>
+    </div>
+    <p class="say" id="pathSay" aria-live="polite"></p>
+  </figure>

@@ -4,6 +4,8 @@
 const M = window.NoiseModels;
 const W8 = window.NOISE_WEIGHTS || {};
 const COPY = window.ESSAY_COPY || {};
+// While page.json has "languages": {"en": "stub"} the build writes data-lang-en="stub": treat English as absent.
+if (document.documentElement.dataset.langEn === 'stub') delete COPY.en;
 const $ = s => document.querySelector(s);
 const C = { bg: '#0f1219', line: '#2b3242', grid: '#1f2533', ink: '#ebe8e0', mute: '#a3aab8', gold: '#e9b949', cyan: '#63c7e6', red: '#f07a6d', green: '#7ad6a0', violet: '#b39dfb', dim: '#4a5266' };
 const FONT = '12px -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif';
@@ -23,7 +25,13 @@ function t(key, vars) {
   if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => vars[k] != null ? vars[k] : m);
   return s;
 }
-const data = key => (COPY[lang] && COPY[lang][key]) || (COPY.zh && COPY.zh[key]) || [];
+// ch10 lists live in numbered copy keys (template copy is strings only): ch10.arch.N.*, ch10.open.N.*, ch10.rec.N.*
+const has = k => (COPY[lang] && COPY[lang][k] != null) || (COPY.zh && COPY.zh[k] != null);
+function data(group, fields) {
+  const out = [];
+  for (let i = 1; has(`ch10.${group}.${i}.${fields[0]}`); i++) out.push(Object.fromEntries(fields.map(f => [f, has(`ch10.${group}.${i}.${f}`) ? t(`ch10.${group}.${i}.${f}`) : ''])));
+  return out;
+}
 function fmt(x, d = 0) {
   if (!isFinite(x)) return '—';
   const v = Math.abs(x) < 0.5 * Math.pow(10, -d) ? 0 : x;
@@ -131,7 +139,10 @@ const FLOOR = M.swFloor(S);
 
 /* ───────── hero: points flowing from noise onto the spiral (decoration) ───────── */
 (() => {
-  const cv = $('#heroCv'), N = 260, STEPS = 60;
+  // the template hero has no slot for a decorative canvas, so it is created here (CSS: .hero / #heroCv in page.css)
+  let cv = $('#heroCv');
+  if (!cv) { cv = document.createElement('canvas'); cv.id = 'heroCv'; cv.setAttribute('aria-hidden', 'true'); $('.hero').prepend(cv); }
+  const N = 260, STEPS = 60;
   const job = M.sample(M.vp.epsFn(S), N, STEPS, 0, 31, { trace: N });
   let ph = reduce ? 1 : 0, hold = 0;
   reg(cv, {
@@ -606,11 +617,11 @@ sims.push({ cvs: [], vis: false, dirty: false, text: ldText });
 function renderFrontier() {
   const tierName = k => t('ch10.tier.' + k);
   const li = it => `<li><span class="when">${it.when}</span><span class="tag ${it.tier}">${tierName(it.tier)}</span>${it.text} <span class="who">${it.who || ''}</span></li>`;
-  const items = data('frontier');
+  const F = ['tier', 'when', 'text', 'who'];
   const arch = $('#frArch'), open = $('#frOpen'), recs = $('#frRecs tbody');
-  if (arch) arch.innerHTML = items.filter(i => i.group === 'arch').map(li).join('');
-  if (open) open.innerHTML = items.filter(i => i.group === 'open').map(li).join('');
-  if (recs) recs.innerHTML = data('records').map(r => `<tr><td>${r.what}</td><td class="n">${r.nfe}</td><td class="n">${r.fid}</td><td>${r.when}</td></tr>`).join('');
+  if (arch) arch.innerHTML = data('arch', F).map(li).join('');
+  if (open) open.innerHTML = data('open', F).map(li).join('');
+  if (recs) recs.innerHTML = data('rec', ['what', 'nfe', 'fid', 'when']).map(r => `<tr><td>${r.what}</td><td class="n">${r.nfe}</td><td class="n">${r.fid}</td><td>${r.when}</td></tr>`).join('');
 }
 
 /* ───────── loop ───────── */

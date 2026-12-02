@@ -33,7 +33,10 @@ const waitText = (page, sel, re, ms) => page.waitForFunction(([s, r]) => new Reg
 
 (async () => {
   const browser = await chromium.launch();
-  const probe = await browser.newPage(); const enExists = (await probe.goto(url + 'copy.en.js')).status() === 200; await probe.close();
+  // English counts only when copy.en.js exists and the built page is not marked data-lang-en="stub" (page.json languages.en)
+  const probe = await browser.newPage(); const enFile = (await probe.goto(url + 'copy.en.js')).status() === 200;
+  await probe.goto(url); const stub = await probe.evaluate(() => document.documentElement.dataset.langEn === 'stub'); await probe.close();
+  const enExists = enFile && !stub;
   console.log('copy.en.js present:', enExists);
   const CJK = /[　-〿㐀-鿿＀-￯]/;
 

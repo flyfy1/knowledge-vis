@@ -1,0 +1,20 @@
+<figure class="lab">
+    <h3 data-i18n="ch2.model.title"></h3>
+    <p class="how" data-i18n-html="ch2.model.how"></p>
+    <div class="pair">
+      <canvas class="cv" id="fwCv" role="img" data-i18n-aria="ch2.model.aria"></canvas>
+      <canvas class="cv" id="fwCv2" role="img" data-i18n-aria="ch2.model.aria2"></canvas>
+    </div>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch2.leg.signal"></span></span><span><i style="background:var(--violet)"></i><span data-i18n="ch2.leg.noise"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch2.ctl.t"></span><input type="range" id="fwT" min="0" max="1000" step="10" value="250"><output id="fwTo"></output></label>
+      <button type="button" class="b" id="fwPlay" data-i18n="ch2.btn.play"></button>
+    </div>
+    <div class="read">
+      <div><b class="g" id="fwSig"></b><span data-i18n="ch2.read.signal"></span></div>
+      <div><b class="v" id="fwNoise"></b><span data-i18n="ch2.read.noise"></span></div>
+      <div><b class="c" id="fwVar"></b><span data-i18n="ch2.read.var"></span></div>
+      <div><b id="fwDist"></b><span data-i18n="ch2.read.dist"></span></div>
+    </div>
+    <p class="say" id="fwSay" aria-live="polite"></p>
+  </figure>

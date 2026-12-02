@@ -1,0 +1,25 @@
+<figure class="lab">
+    <h3 data-i18n="ch8.model.title"></h3>
+    <p class="how" data-i18n-html="ch8.model.how"></p>
+    <canvas class="cv tall" id="mmCv" role="img" data-i18n-aria="ch8.model.aria"></canvas>
+    <div class="legend"><span><i class="ring"></i><span data-i18n="ch8.leg.train"></span></span><span><i class="dot" style="background:var(--cyan)"></i><span data-i18n="ch8.leg.gen"></span></span></div>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch8.ctl.n">
+        <span class="lbl" data-i18n="ch8.ctl.n"></span>
+        <label><input type="radio" name="mmN" value="16" checked><span>16</span></label>
+        <label><input type="radio" name="mmN" value="128"><span>128</span></label>
+        <label><input type="radio" name="mmN" value="1024"><span>1024</span></label>
+      </div>
+      <div class="seg" role="radiogroup" data-i18n-aria="ch8.ctl.model">
+        <label><input type="radio" name="mmModel" value="exact" checked><span data-i18n="ch8.model.exact"></span></label>
+        <label><input type="radio" name="mmModel" value="net"><span data-i18n="ch8.model.net"></span></label>
+      </div>
+    </div>
+    <div class="read">
+      <div><b class="r" id="mmCopy"></b><span data-i18n="ch8.read.copy"></span></div>
+      <div><b id="mmBase"></b><span data-i18n="ch8.read.base"></span></div>
+      <div><b class="g" id="mmMed"></b><span data-i18n="ch8.read.med"></span></div>
+      <div><b class="c" id="mmDist"></b><span data-i18n="ch8.read.dist"></span></div>
+    </div>
+    <p class="say" id="mmSay" aria-live="polite"></p>
+  </figure>

@@ -1,0 +1,17 @@
+<figure class="lab">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n-html="ch4.model.how"></p>
+    <canvas class="cv tall" id="twCv" role="img" tabindex="0" data-i18n-aria="ch4.model.aria"></canvas>
+    <div class="legend"><span><i class="dot" style="background:var(--red)"></i><span data-i18n="ch4.leg.x"></span></span><span><i class="ring"></i><span data-i18n="ch4.leg.post"></span></span><span><i class="dot" style="background:var(--gold)"></i><span data-i18n="ch4.leg.mean"></span></span><span><i style="background:var(--cyan)"></i><span data-i18n="ch4.leg.arrow"></span></span></div>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch4.ctl.t"></span><input type="range" id="twT" min="10" max="1000" step="10" value="300"><output id="twTo"></output></label>
+      <button type="button" class="b" id="twNew" data-i18n="ch4.btn.new"></button>
+    </div>
+    <div class="read">
+      <div><b class="g" id="twMean"></b><span data-i18n="ch4.read.mean"></span></div>
+      <div><b class="c" id="twTw"></b><span data-i18n="ch4.read.tweedie"></span></div>
+      <div><b id="twTop"></b><span data-i18n="ch4.read.top"></span></div>
+      <div><b class="v" id="twSpread"></b><span data-i18n="ch4.read.spread"></span></div>
+    </div>
+    <p class="say" id="twSay" aria-live="polite"></p>
+  </figure>

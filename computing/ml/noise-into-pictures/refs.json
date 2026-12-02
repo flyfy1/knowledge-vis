@@ -1,0 +1,171 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "noise-into-pictures",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "probability-distribution",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "monte-carlo",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "central-limit-theorem",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "random-walks",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.eq1",
+   "to": "derivative",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.eq2",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.eq2",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.eq1",
+   "to": "backpropagation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "cnn-feature-maps",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.eq1",
+   "to": "ode-phase-portraits",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.d.kv",
+   "to": "attention-mechanism",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "embeddings",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.arch.6.text",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.links",
+   "to": "llm-sampling",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.links",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch11.links",
+   "to": "backpropagation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.links",
+   "to": "attention-mechanism",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.links",
+   "to": "markov-chains",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "probability-distribution",
+  "monte-carlo",
+  "binomial-normal",
+  "markov-chains",
+  "gradient-descent",
+  "derivative",
+  "backpropagation",
+  "ode-phase-portraits",
+  "llm-sampling",
+  "overfitting",
+  "attention-mechanism"
+ ],
+ "bindings": []
+}
