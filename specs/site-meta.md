@@ -35,8 +35,9 @@ Everything goes inside `<!-- site-meta -->` … `<!-- /site-meta -->` before `</
   Not on the index, demos or tools (atlas, LeetCode index): those are full-screen apps where a trailing footer
   overlaps the app. Both languages are in the markup; CSS shows the one matching `<html lang>`, which each page's
   language toggle already updates. Links are plain: the site's GA script has no event helper, and the GA setup
-  (specs/google-analytics.md) is unchanged. A 390 px sweep of all footer pages checks that the footer is the last
-  thing on the page and that its links are not covered.
+  (specs/google-analytics.md) is unchanged. The footer has 84 px bottom padding so the floating
+  chapter and search buttons (site-nav.js) never cover a link. A 390 px sweep of all footer pages checks that the
+  footer is the last thing on the page and that none of its four links is covered.
 
 ## Assets
 

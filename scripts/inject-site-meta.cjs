@@ -20,7 +20,7 @@ const SISTERS = [
   {url: 'https://games.integ.life/', en: 'Games & tiny toys', zh: '小游戏和解压玩具'},
 ];
 const FOOTER = FOOT_START + '\n<footer class="integ-sisters" aria-label="Integ Life">' +
-  '<style>.integ-sisters{box-sizing:border-box;max-width:960px;margin:48px auto 0;padding:14px 16px 28px;border-top:1px solid rgba(128,128,128,.3);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;text-align:center;opacity:.85;clear:both}' +
+  '<style>.integ-sisters{box-sizing:border-box;max-width:960px;margin:48px auto 0;padding:14px 16px calc(84px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(128,128,128,.3);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;text-align:center;opacity:.85;clear:both}' +
   '.integ-sisters p{margin:0 0 4px;font-size:13px;opacity:.8}.integ-sisters ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 8px}' +
   '.integ-sisters a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:inherit;text-decoration:underline;text-underline-offset:3px}' +
   'html[lang^="zh"] .integ-sisters [lang="en"],html:not([lang^="zh"]) .integ-sisters [lang="zh-CN"]{display:none}</style>' +
