@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1143 linked page pairs · 636 covered by an atlas edge · 14 with no concept on one side · **493 to do**.
+1167 linked page pairs · 642 covered by an atlas edge · 14 with no concept on one side · **511 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1812,13 +1812,25 @@ anchor; a link to the page top has no anchor).
 - `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch6`: deflation-debt-deflation → floating-rate-reset
 - `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch8`: deflation-debt-deflation → inflation-opportunity-cost-loan
 
+## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 微分方程相图 · 捕食者与猎物的回路 / ODE Phase Portraits · Predators and Prey in a Loop
+
+- `why-recessions-happen#ch3` → `ode-phase-portraits#step2`: multiplier-accelerator-cycle → ode-phase-portraits
+
 ## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
 
 - `why-recessions-happen#ch5` → `what-makes-prices-rise#ch2`: ? → aggregate-demand-supply-shocks
+- `why-recessions-happen#ch5` → `what-makes-prices-rise#ch4`: ? → inflation-expectations-anchoring
+- `why-recessions-happen#ch6` → `what-makes-prices-rise#ch7`: balance-sheet-recession → deflation-debt-deflation
 
 ## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 银行为什么会挤兑 / Why Banks Run
 
+- `why-recessions-happen#ch6` → `why-banks-run#ch2`: balance-sheet-recession → leverage-balance-sheet
 - `why-recessions-happen#ch6` → `why-banks-run#ch6`: balance-sheet-recession → ?
+
+## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `why-recessions-happen#ch6` → `how-a-crisis-spreads#ch3`: balance-sheet-recession → fire-sales-liquidity-spiral
+- `why-recessions-happen#ch6` → `how-a-crisis-spreads#ch8`: balance-sheet-recession → credit-cycle-minsky
 
 ## 电价是怎么定出来的 / How Electricity Is Priced → 电磁感应 · 磁通量一变，电压就来 / Electromagnetic Induction · Change the Flux, Get a Voltage
 
@@ -1890,6 +1902,11 @@ anchor; a link to the page top has no anchor).
 
 - `what-makes-a-stablecoin-stable#ch3` → `rsa-encryption`: bitcoin-unit-of-account → ?
 
+## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
+
+- `what-makes-a-stablecoin-stable#ch7` → `why-a-few-firms-win#ch5`: ? → network-effects-critical-mass
+- `what-makes-a-stablecoin-stable#ch7` → `why-a-few-firms-win#ch7`: ? → two-sided-platforms
+
 ## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 收益率曲线在说什么 / What the Yield Curve Says
 
 - `what-makes-a-stablecoin-stable#ch10` → `what-the-yield-curve-says`: stablecoin-frontier-2026 → ?
@@ -1914,6 +1931,23 @@ anchor; a link to the page top has no anchor).
 ## 银行为什么会挤兑 / Why Banks Run → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `why-banks-run#ch6` → `diversification`
+
+## 国家会破产吗 / Can a Country Go Bankrupt? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `can-a-country-go-bankrupt#ch3` → `compound-interest`
+
+## 国家会破产吗 / Can a Country Go Bankrupt? → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `can-a-country-go-bankrupt#ch4` → `how-a-crisis-spreads#ch6`: public-debt-holders-currency → ?
+
+## 国家会破产吗 / Can a Country Go Bankrupt? → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
+
+- `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch6`: public-debt-holders-currency → ?
+- `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch9`: public-debt-holders-currency → hyperinflation-seigniorage
+
+## 国家会破产吗 / Can a Country Go Bankrupt? → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
+
+- `can-a-country-go-bankrupt#ch10` → `same-votes-different-winner#ch3`: ? → median-voter
 
 ## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be
 
@@ -1955,16 +1989,32 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-stock-is-worth#ch12` → `expected-value`
 
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+
+- `why-markets-go-mad#ch5` → `bandit-arms#step1`: information-cascade-herding → ?
+
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
 - `why-markets-go-mad#ch10` → `numbers-lie#c3`: ? → survivorship-bias
 - `why-markets-go-mad#ch10` → `numbers-lie#c6`: ? → base-rate-neglect
 - `why-markets-go-mad#ch10` → `numbers-lie#c1`: ? → regression-to-the-mean
 
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `why-markets-go-mad#ch10` → `signal-detection#step5`
+
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
 - `a-fair-price-for-a-bet` → `compound-interest`
 - `a-fair-price-for-a-bet#ch12` → `compound-interest`
+
+## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `a-fair-price-for-a-bet#ch1` → `what-the-yield-curve-says#ch4`: forward-price-cost-of-carry → holding-period-return-rolldown
+
+## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `a-fair-price-for-a-bet#ch11` → `how-a-crisis-spreads#ch6`: derivatives-frontier-2026 → ?
 
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
 
@@ -1974,10 +2024,19 @@ anchor; a link to the page top has no anchor).
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
 
+## 存的钱够花多少年 / How Long Will the Money Last? → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
+
+- `how-long-will-the-money-last#ch3` → `what-makes-prices-rise`
+
+## 多少风险值得冒 / How Much Risk Is Worth Taking → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `how-much-risk-is-worth-taking` → `what-the-yield-curve-says#ch5`: ? → term-premium-acm-kim-wright
+
 ## 多少风险值得冒 / How Much Risk Is Worth Taking → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `how-much-risk-is-worth-taking` → `random-walks`
 - `how-much-risk-is-worth-taking#ch7` → `random-walks#ch4`: volatility-drag-geometric-return → ?
+- `how-much-risk-is-worth-taking#ch9` → `random-walks#ch6`: kelly-criterion → gamblers-ruin-first-passage
 
 ## 多少风险值得冒 / How Much Risk Is Worth Taking → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
@@ -2007,6 +2066,22 @@ anchor; a link to the page top has no anchor).
 ## 收益率曲线在说什么 / What the Yield Curve Says → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
 - `what-the-yield-curve-says` → `compound-interest`
+
+## 收益率曲线在说什么 / What the Yield Curve Says → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `what-the-yield-curve-says#ch2` → `a-fair-price-for-a-bet#ch1`: ? → forward-price-cost-of-carry
+
+## 收益率曲线在说什么 / What the Yield Curve Says → 一只股票值多少钱 / What a Stock Is Worth
+
+- `what-the-yield-curve-says#ch5` → `what-a-stock-is-worth#ch6`: term-premium-acm-kim-wright → equity-risk-premium
+
+## 收益率曲线在说什么 / What the Yield Curve Says → 银行为什么会挤兑 / Why Banks Run
+
+- `what-the-yield-curve-says#ch6` → `why-banks-run#ch5`: ? → interest-rate-risk-banking-book
+
+## 收益率曲线在说什么 / What the Yield Curve Says → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
 
@@ -2074,6 +2149,10 @@ anchor; a link to the page top has no anchor).
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `random-walks#ch4` → `exponents-logarithms#step2`: ? → exp-log
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 多少风险值得冒 / How Much Risk Is Worth Taking
+
+- `random-walks#ch4` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
 
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
 

@@ -3190,7 +3190,7 @@
       "developer": "Antigravity",
       "edition": "antigravity-how-an-economy-is-measured-20261113",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：GDP 三面等价、链式费雪与物价指数、CPI 权重与质量调整、增长率陷阱与 ALFRED 修订档案、PPP 与基尼系数、劳动力市场与奥肯定律、萨姆规则与潜在产出、索洛增长核算、GDP 边界以及 2025 SNA 前沿",
         "en": "Whole essay written from scratch: three-sided GDP identity, chained Fisher and price indexes, CPI weights and hedonics, growth-rate traps and ALFRED vintages, PPP and Gini, labour markets and Okun's law, Sahm rule and potential output, Solow growth accounting, beyond-GDP boundaries, and 2025 SNA frontiers"
@@ -3198,7 +3198,7 @@
       "originalAuthorship": "written from scratch in zh and en by Antigravity (gemini-4-hydrogen), 2026-11-13; independently reviewed by Antigravity (gemini-4-hydrogen) with models.cjs, FRED/ALFRED/IMF/UN/BEA spot-checks, browser.cjs, and canvas-text-overlap --sweep, see BRIEF.md",
       "path": "economics/macro/how-an-economy-is-measured/index.html",
       "originalSourceRevision": "9fc23bf445c9523f4f1dede0f244a0e30f8f3e5b",
-      "previousSourceRevision": "9fc23bf445c9523f4f1dede0f244a0e30f8f3e5b",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
     },
     "why-nvme-is-fast": {
@@ -3863,8 +3863,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-a-fair-price-for-a-bet-20261125",
       "kind": "original",
-      "sourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
-      "previousSourceRevision": "162af1f5e825874aaab87e733d27830095d5ccd6",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
       "scope": {
         "zh": "整篇长文从零编写：远期价格与持有成本、期权收益与看涨–看跌平价、一步二叉树的复制与风险中性概率、CRR 二叉树与美式期权、几何布朗运动、布莱克–斯科尔斯公式与方程、希腊字母与 Delta 对冲、隐含波动率微笑与肥尾、赫斯顿随机波动率、保证金与中央清算、套期保值与基差风险、2026 年 11 月的衍生品市场前沿、读到衍生品时问的四件事",
         "en": "Whole essay written from scratch: forward prices and cost of carry, option payoffs and put–call parity, one-step replication and risk-neutral probability, the CRR tree and American options, geometric Brownian motion, the Black–Scholes formula and equation, the Greeks and delta hedging, the implied-volatility smile and fat tails, Heston stochastic volatility, margin and central clearing, hedging and basis risk, the derivatives frontier in November 2026, four questions to ask about a derivative"
@@ -3878,8 +3878,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-the-yield-curve-says-20261125",
       "kind": "original",
-      "sourceRevision": "95e7704fa15817e65be0ea443230224d9090d9a9",
-      "previousSourceRevision": "99352324b0621338107d712b1b1f10b7a0f38ec3",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "95e7704fa15817e65be0ea443230224d9090d9a9",
       "scope": {
         "zh": "整篇长文从零编写：零息债券、远期利率、用预期和期限溢价搭曲线、持有期回报与骑乘、ACM 与 Kim–Wright 期限溢价、久期与 DV01、凸性与免疫、水平斜率曲率、倒挂分解、信用利差、评级与违约扎堆、2022–2026 年的曲线前沿、读一条曲线的五个问题",
         "en": "Whole essay written from scratch: zero-coupon bonds, forward rates, building a curve from expectations and a term premium, holding-period return and roll-down, ACM and Kim–Wright term premia, duration and DV01, convexity and immunisation, level, slope and curvature, decomposing an inversion, credit spreads, ratings and default clustering, the curve frontier 2022–2026, five questions for reading a curve"
@@ -3893,8 +3893,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "b75aefb3e0bde33c3b777d526817360367f97a23",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3908,8 +3908,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
-      "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3923,8 +3923,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
-      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
-      "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
         "en": "Whole essay written from scratch: a household's books and a state's books, deficits and debt, the r − g debt equation and the debt-stabilising primary balance, domestic- and foreign-currency debt, the defaults and restructurings of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and the dependency ratio, raising the retirement age, fiscal multipliers, US, Japanese and Chinese debt readings in November 2026, five questions to ask when a country is said to be going bankrupt"
@@ -3938,8 +3938,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "6ecd056784fc4df486154b989fcbb98292f0c0bd",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
         "en": "Whole essay written from scratch: the exchange rate as a price and the balance of payments, the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and balance-sheet effects, the renminbi fixing and managed float, why the dollar is the world's currency, the de-dollarisation evidence at the end of 2026, reading an exchange-rate headline"
@@ -3953,8 +3953,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-stock-is-worth-20261202",
       "kind": "original",
-      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
-      "previousSourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "scope": {
         "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
         "en": "Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation"
@@ -3968,8 +3968,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "452b2f211744bf59fc734f906eeecee3b113009e",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
         "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
@@ -3983,7 +3983,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-prices-rise-20261202",
       "kind": "original",
-      "sourceRevision": "25bdda4c42788c1f84a65c4b00f330a8336f627c",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
         "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
@@ -3991,13 +3991,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template, models and figures finished on 2026-12-02 by a separate Claude Code session (claude-opus-5-5); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
       "path": "economics/macro/what-makes-prices-rise/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking unavailable"
+      "thinking": "thinking unavailable",
+      "previousSourceRevision": "25bdda4c42788c1f84a65c4b00f330a8336f627c"
     },
     "who-pays-a-tariff": {
       "developer": "Claude Code",
       "edition": "claude-code-who-pays-a-tariff-20261202",
       "kind": "original",
-      "sourceRevision": "c9b10aab3e6c94d215556fd2d6e3a709d54eb85c",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
         "en": "Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news"
@@ -4005,14 +4006,15 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5), see the page BRIEF.md",
       "path": "economics/trade/who-pays-a-tariff/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c9b10aab3e6c94d215556fd2d6e3a709d54eb85c"
     },
     "how-much-risk-is-worth-taking": {
       "developer": "Claude Code",
       "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
       "kind": "original",
-      "sourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
-      "previousSourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
       "scope": {
         "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
         "en": "Whole essay written from scratch: the risk floor from two assets to N, the mean–variance efficient frontier, the risk-free asset and the capital market line, the estimation error of Sharpe ratios and multiple comparisons, CAPM, why estimation error makes optimal portfolios unstable, volatility drag and geometric returns, the diversification return from rebalancing, the Kelly criterion, the frontier in November 2026, five questions to ask about a high-Sharpe strategy"
@@ -4026,8 +4028,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-crisis-spreads-20261202",
       "kind": "original",
-      "sourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
-      "previousSourceRevision": "767a0406fbd5781e4ef9244981809bad4e4e8cbb",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
       "scope": {
         "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
         "en": "Whole essay written from scratch: banks without deposits, repo and haircuts, the run on repo and the haircut spiral, leverage targets and procyclicality, common holdings and fire-sale contagion, the 2022 UK pensions crisis, the Eisenberg–Noe debt network, Minsky and the credit cycle, securitisation and shadow banking, the March 2020 Treasury sell-off, the non-bank frontier in December 2026, five questions to ask when told the risk is under control"
@@ -4041,7 +4043,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-taxes-fall-20261202",
       "kind": "original",
-      "sourceRevision": "a536a42e264922342bd5863a43e6e502c8a68ad1",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：楔子：税插在买家和卖家之间；谁写在税单上不重要；损失随税率的平方增长；税收的驼峰；边际税率、平均税率与断崖；增值税：同一道楔子放在不同位置；补贴是反方向的楔子；限价：短缺、排队、质量；十年以后；对走不了的东西征税：土地；前沿在哪（2026 年 12 月）；读到税和限价的新闻时，问四件事",
         "en": "Whole essay written from scratch: The wedge: a tax sits between buyer and seller; Who is named on the tax bill does not matter; Loss grows with the square of the rate; The revenue hump; Marginal and average tax rates, and the cliff; VAT: the same wedge in different places; A subsidy is a wedge in reverse; Price caps: shortages, queues, quality; Ten years later; Taxing what cannot move: land; Where the frontier is (December 2026); Four questions for any story about tax or price caps"
@@ -4049,13 +4051,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary-source checks, English against Chinese), see the page BRIEF.md",
       "path": "economics/public-finance/where-taxes-fall/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "a536a42e264922342bd5863a43e6e502c8a68ad1"
     },
     "where-wages-come-from": {
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "f57a214e436bcac89c528b8fbccfc5bcb2ef6583",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -4063,13 +4066,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts spot-checked, English against Chinese), see the page BRIEF.md",
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "f57a214e436bcac89c528b8fbccfc5bcb2ef6583"
     },
     "why-banks-run": {
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "a1d66b5161ea7424bccd9536b6291dc7331e26dc",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -4077,13 +4081,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts spot-checked, English against Chinese), see the page BRIEF.md",
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "a1d66b5161ea7424bccd9536b6291dc7331e26dc"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
       "edition": "claude-code-why-recessions-happen-20261202",
       "kind": "original",
-      "sourceRevision": "5676c53edf56fe33a092c035ab793e017e07a57f",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：一个人省钱是美德，所有人一起省是衰退；加速数：投资跟着销售的变化走；两样合起来，经济会自己摆；库存：零售少卖一成，工厂为什么少产三成；冲击从哪里来；信贷：好的时候借得多，坏的时候一起还；谁在踩刹车，踩得准不准；周期能预测吗；前沿在哪：2020 年以来该来没来、来了很短；听到“衰退风险上升”时问的五件事",
         "en": "Whole essay written from scratch: Saving is a virtue for one person; if everyone does it, it is a recession; The accelerator: investment follows changes in sales; Two together: the economy oscillates on its own; Inventories: why a 10% drop in retail sales can cut factory output 30%; Where shocks come from; Credit: borrow a lot in good times, repay together in bad; Who is on the brakes, and how well they time it; Can cycles be predicted?; Where the frontier is: since 2020, recessions that were due but did not come, and one that came and went quickly; Five questions to ask when you hear \"recession risk is rising\""
@@ -4091,14 +4096,15 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sources spot-checked, English against Chinese), see the page BRIEF.md",
       "path": "economics/macro/why-recessions-happen/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "5676c53edf56fe33a092c035ab793e017e07a57f"
     },
     "why-a-few-firms-win": {
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "07e86f37c2368ac834f9e7381a771947d06b548b",
-      "previousSourceRevision": "f14cd7a39a1f310e2cae744fe248c5de9999b144",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "07e86f37c2368ac834f9e7381a771947d06b548b",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -4112,7 +4118,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-a-stablecoin-stable-20261202",
       "kind": "original",
-      "sourceRevision": "e9cae1a72f81c5c808b081fd943d7f459f7fe4d7",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：什么东西算钱；一笔付款怎样结清，跨境为什么又慢又贵；比特币是货币吗；稳定币：一家只做一件事的窄银行；挤兑：锚为什么会断；没有储备的“稳定币”：UST 的死亡螺旋；发行人靠什么赚钱；央行数字货币：数字人民币和支付宝有什么不同；规则：GENIUS 法案、MiCA 和香港《稳定币条例》；前沿在哪：2026 年 11 月；收尾：遇到一种“新钱”，问五件事",
         "en": "Whole essay written from scratch: What counts as money; How a payment settles, and why cross-border payments are slow and costly; Is bitcoin money?; Stablecoins: a narrow bank that does one thing; Runs: why the anchor can break; Stablecoins with no reserves: the UST death spiral; How issuers make money; Central bank digital currencies: how the e-CNY differs from Alipay; Rules: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance; The frontier: where things stand in November 2026; Closing: five questions for any \"new money\""
@@ -4120,13 +4126,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary-source checks, English against Chinese), see the page BRIEF.md",
       "path": "economics/money/what-makes-a-stablecoin-stable/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "e9cae1a72f81c5c808b081fd943d7f459f7fe4d7"
     },
     "how-long-will-the-money-last": {
       "developer": "Claude Code",
       "edition": "claude-code-how-long-will-the-money-last-20261202",
       "kind": "original",
-      "sourceRevision": "427903f1de0203d31078bb69798c20a30db27e75",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：一生只有一本账；储蓄率比收益率更要紧；通胀：所有数都要按实际值算；取钱的问题：什么时候取完；同样的回报，换个顺序；你不知道自己能活多久；年金：把长寿风险凑在一起；养老金、替代率和三支柱；应急金：自己给自己上的保险；定投到底做了什么；前沿在哪（2026 年 12 月）；看一份退休规划时问的五件事",
         "en": "Whole essay written from scratch: One ledger for a lifetime; The saving rate matters more than the return; Inflation: every number has to be in real terms; The withdrawal problem: when the money runs out; The same returns, in a different order; You do not know how long you will live; Annuities: sharing longevity risk; Pensions, replacement rates and the three pillars; Emergency funds: insurance you give yourself; What regular investing actually does; Where the frontier is (December 2026); Five questions to ask of a retirement plan"
@@ -4134,13 +4141,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts checked, English against Chinese), see the page BRIEF.md",
       "path": "investment/planning/how-long-will-the-money-last/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "427903f1de0203d31078bb69798c20a30db27e75"
     },
     "why-markets-go-mad": {
       "developer": "Claude Code",
       "edition": "claude-code-why-markets-go-mad-20261202",
       "kind": "original",
-      "sourceRevision": "4acff67411321cfb84770ccccd6b98c2d807e11e",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：价格 = 价值 + 一个差距；理性的人也会买贵：转售的期权；套利的极限：对的人先被清出场；做空与逼空：亏损没有上限；羊群：跟着别人走可以是理性的；怎样掂量得失：前景理论；处置效应与过度交易：账户里的证据；实验室里的泡沫：人人都知道价值；价格反过来改变价值：反身性；历史上的泡沫，按证据强弱排；前沿在哪（2026 年 12 月）；听到“这次不一样”时问的五件事",
         "en": "Whole essay written from scratch: Price = value + a gap; Rational people also pay too much: the resale option; The limits of arbitrage: the right people get forced out first; Short selling and squeezes: losses have no ceiling; Herding: following others can be rational; How to weigh gains and losses: prospect theory; The disposition effect and overtrading: the evidence in accounts; Bubbles in the laboratory: everyone knows the value; Prices change value in turn: reflexivity; History's bubbles, sorted by strength of evidence; Where the frontier is (December 2026); Five questions to ask when you hear \"this time is different\""
@@ -4148,13 +4156,14 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts checked, English against Chinese), see the page BRIEF.md",
       "path": "investment/basics/why-markets-go-mad/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "4acff67411321cfb84770ccccd6b98c2d807e11e"
     },
     "how-electricity-is-priced": {
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-is-priced-20261202",
       "kind": "original",
-      "sourceRevision": "de81f6ad009f29f8d5d9d125dfbfac7919cad5fe",
+      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：每一秒都要平衡；优先顺序：机组按边际成本排队；最后一台定价，所有人都按这个价拿钱；需求几乎不动，小缺口就是大价格；风和太阳：零边际成本把中午压塌；负电价：谁愿意倒贴钱发电；储能：低买高卖，再把自己的价差压平；缺失的钱：谁为一年只开五十小时的电站买单；电线：位置、阻塞与节点电价；度电成本：为什么 LCOE 不是一座电站的价值；前沿在哪（2026 年 12 月）；听到“电价要涨”或“电价要跌”时问的五件事",
         "en": "Whole essay written from scratch: Balance Every Second; The Merit Order: Plants Queue by Marginal Cost; The Last Plant Sets the Price, and Everyone Is Paid It; Demand Barely Moves, So a Small Gap Is a Big Price; Wind and Sun: Zero Marginal Cost Flattens the Noon Price; Negative Prices: Who Will Pay to Keep Generating; Storage: Buy Low, Sell High, and Flatten Your Own Spread; The Missing Money: Who Pays for a Plant That Runs Fifty Hours a Year; Wires: Location, Congestion and Nodal Prices; LCOE: Why Cost per Kilowatt-Hour Is Not a Plant's Value; Where the Frontier Is (December 2026); Five Questions to Ask When Someone Says Power Prices Will Rise or Fall"
@@ -4162,7 +4171,8 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary sources checked, English against Chinese), see the page BRIEF.md",
       "path": "economics/markets/how-electricity-is-priced/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "de81f6ad009f29f8d5d9d125dfbfac7919cad5fe"
     }
   },
   "exceptions": {
