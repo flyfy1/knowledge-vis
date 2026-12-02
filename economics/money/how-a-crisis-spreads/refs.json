@@ -1,0 +1,138 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-crisis-spreads",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "where-money-comes-from",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "supply-demand",
+   "anchor": null
+  },
+  {
+   "from": "ch4.limit",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "diversification",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "graph-algorithms",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p2",
+   "to": "what-the-yield-curve-says",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.c3",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "a-fair-price-for-a-bet",
+  "inverted-pendulum",
+  "supply-demand",
+  "diversification",
+  "graph-algorithms",
+  "when-buyers-cant-see-quality",
+  "why-one-rate-moves-everything"
+ ],
+ "bindings": [
+  "ch2.cash2",
+  "ch2.own2",
+  "ch2.lev2",
+  "ch2.lev4",
+  "ch2.lev50",
+  "ch3.naive",
+  "ch3.sold",
+  "ch3.mult",
+  "ch3.drop",
+  "ch3.eq",
+  "ch3.soldMu",
+  "ch3.hEndMu",
+  "ch3.crit",
+  "ch4.vup",
+  "ch4.vfall",
+  "ch4.up",
+  "ch4.fall",
+  "ch4.rup",
+  "ch4.rfall",
+  "ch4.g",
+  "ch4.amp",
+  "ch5.e0iso",
+  "ch5.salesIso",
+  "ch5.e0half",
+  "ch5.byHalf",
+  "ch5.eByHalf",
+  "ch5.salesHalf",
+  "ch5.salesRatio",
+  "ch6.tot",
+  "ch6.amp",
+  "ch6.g",
+  "ch6.totRho",
+  "ch6.totCb",
+  "ch6.bpLoss",
+  "ch6.bpCap",
+  "ch6.Lneed",
+  "ch7.sSmall",
+  "ch7.sBig",
+  "ch7.cSmall",
+  "ch7.rSmall",
+  "ch7.kSmall",
+  "ch7.cBig",
+  "ch7.rBig",
+  "ch7.kBig",
+  "ch7.cThr",
+  "ch7.kThr",
+  "ch8.h",
+  "ch8.s",
+  "ch8.p",
+  "ch8.h6",
+  "ch8.p6",
+  "ch8.pRatio",
+  "ch8.h0",
+  "ch8.h5",
+  "ch8.l5",
+  "ch8.h20",
+  "ch8.l20",
+  "ch9.mean",
+  "ch9.eq10",
+  "ch9.mz10",
+  "ch9.sn10",
+  "ch9.eq30",
+  "ch9.mz30",
+  "ch9.sn30",
+  "ch9.snRatio"
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "slug": "how-a-crisis-spreads",
+ "path": "economics/money/how-a-crisis-spreads/",
+ "category": "economics",
+ "subtopic": "money",
+ "stage": "university",
+ "title": {
+  "zh": "一家出事，为什么全市场一起缺钱",
+  "en": "Why the Whole Market Runs Short of Cash When One Firm Fails"
+ },
+ "desc": {
+  "zh": "没有储户排队，挤兑怎么发生？回购和折扣率是什么？为什么大家会同时抛售，连美国国债也卖？从交易商的资产负债表出发，经过折扣率螺旋、杠杆目标、共同持仓、2022 年英国养老金的追保螺旋、Eisenberg–Noe 清算网络、明斯基的信贷周期和证券化的分层，走到 2020 年 3 月的“抢现金”和 2026 年的非银行金融。八个可以拖动的模型，八张示意图。",
+  "en": "No depositors queue, yet a run still happens. What are repo and haircuts? Why does everyone sell at once, even US Treasuries? Starting from a dealer's balance sheet, through the haircut spiral, leverage targets, common holdings, the 2022 UK pension margin spiral, the Eisenberg–Noe clearing network, Minsky's credit cycle and securitisation tranches, to the March 2020 dash for cash and non-bank finance in 2026. Eight models you can drag, eight diagrams."
+ },
+ "tags": [
+  {
+   "zh": "金融危机",
+   "en": "Financial Crises"
+  },
+  {
+   "zh": "系统性风险",
+   "en": "Systemic Risk"
+  },
+  {
+   "zh": "影子银行",
+   "en": "Shadow Banking"
+  },
+  {
+   "zh": "金融监管",
+   "en": "Financial Regulation"
+  },
+  {
+   "zh": "长文",
+   "en": "Long-form Essay"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "collateral-haircut-repo",
+   "anchor": "#ch2",
+   "title": {
+    "zh": "抵押品、折扣率与回购",
+    "en": "Collateral, haircuts and repo"
+   },
+   "desc": {
+    "zh": "回购是押着债券借现金；折扣率 h 决定能借多少，也决定杠杆上限 1/h。",
+    "en": "Repo is borrowing cash against bonds; the haircut h sets how much can be borrowed and caps leverage at 1/h."
+   },
+   "aliases": {
+    "zh": [
+     "回购",
+     "回购是什么",
+     "回购市场",
+     "折扣率",
+     "抵押率",
+     "质押式回购",
+     "隔夜回购",
+     "haircut是什么"
+    ],
+    "en": [
+     "repo",
+     "what is the repo market",
+     "repurchase agreement",
+     "repo haircut",
+     "collateral haircut",
+     "overnight repo"
+    ]
+   },
+   "relatedPages": [
+    "why-banks-run",
+    "a-fair-price-for-a-bet"
+   ]
+  },
+  {
+   "id": "fire-sales-liquidity-spiral",
+   "anchor": "#ch3",
+   "title": {
+    "zh": "甩卖与流动性螺旋",
+    "en": "Fire sales and liquidity spirals"
+   },
+   "desc": {
+    "zh": "折扣率上升迫使机构卖资产，卖出压低价格、侵蚀股本，又要再卖：亏损螺旋与保证金螺旋。",
+    "en": "A rise in haircuts forces sales that depress prices and erode equity, forcing more sales: the loss spiral and the margin spiral."
+   },
+   "aliases": {
+    "zh": [
+     "甩卖",
+     "流动性螺旋",
+     "保证金螺旋",
+     "亏损螺旋",
+     "回购挤兑",
+     "流动性危机是什么意思",
+     "为什么大家同时抛售",
+     "钱荒是怎么回事"
+    ],
+    "en": [
+     "fire sale",
+     "what is a fire sale",
+     "liquidity spiral",
+     "margin spiral",
+     "loss spiral",
+     "run on repo",
+     "what is a liquidity crisis"
+    ]
+   },
+   "relatedPages": [
+    "why-banks-run",
+    "inverted-pendulum"
+   ]
+  },
+  {
+   "id": "procyclical-leverage",
+   "anchor": "#ch4",
+   "title": {
+    "zh": "杠杆目标与顺周期",
+    "en": "Leverage targeting and procyclicality"
+   },
+   "desc": {
+    "zh": "维持固定杠杆的机构涨了买、跌了卖，需求曲线向上倾斜，把价格波动放大 1/(1−g) 倍。",
+    "en": "An intermediary that targets leverage buys after rises and sells after falls; its demand slopes upward and amplifies price swings by 1/(1−g)."
+   },
+   "aliases": {
+    "zh": [
+     "杠杆目标",
+     "顺周期",
+     "追涨杀跌",
+     "杠杆顺周期",
+     "Adrian Shin",
+     "回路增益"
+    ],
+    "en": [
+     "leverage targeting",
+     "procyclical leverage",
+     "procyclicality",
+     "upward sloping demand",
+     "Adrian Shin"
+    ]
+   },
+   "relatedPages": [
+    "supply-demand"
+   ]
+  },
+  {
+   "id": "common-holdings-contagion",
+   "anchor": "#ch5",
+   "title": {
+    "zh": "共同持仓与甩卖传染",
+    "en": "Common holdings and fire-sale contagion"
+   },
+   "desc": {
+    "zh": "没有借贷关系的机构，只要持有相同资产，一家的甩卖就会变成另一家的亏损。",
+    "en": "Institutions with no loans between them still infect each other when they hold the same assets."
+   },
+   "aliases": {
+    "zh": [
+     "共同持仓",
+     "持仓重合",
+     "拥挤交易",
+     "甩卖传染",
+     "分散投资的坏处"
+    ],
+    "en": [
+     "common holdings",
+     "overlapping portfolios",
+     "crowded trades",
+     "fire sale spillover",
+     "Greenwood Landier Thesmar"
+    ]
+   },
+   "relatedPages": [
+    "diversification"
+   ]
+  },
+  {
+   "id": "contagion-financial-network",
+   "anchor": "#ch7",
+   "title": {
+    "zh": "传染：一家倒下怎么带倒别家",
+    "en": "Contagion: how one failure topples others"
+   },
+   "desc": {
+    "zh": "Eisenberg–Noe 清算向量；网络连接把小冲击分摊掉，却把大冲击传遍所有人（稳健但脆弱）。",
+    "en": "The Eisenberg–Noe clearing vector; connections absorb small shocks but spread large ones to everyone (robust yet fragile)."
+   },
+   "aliases": {
+    "zh": [
+     "金融传染",
+     "系统性风险是怎么传开的",
+     "雷曼倒闭为什么影响全世界",
+     "金融网络",
+     "Eisenberg-Noe",
+     "稳健但脆弱",
+     "连锁违约"
+    ],
+    "en": [
+     "financial contagion",
+     "what is systemic risk",
+     "Eisenberg-Noe clearing",
+     "financial network",
+     "robust yet fragile",
+     "default cascade",
+     "why did Lehman affect the whole world"
+    ]
+   },
+   "relatedPages": [
+    "graph-algorithms"
+   ]
+  },
+  {
+   "id": "credit-cycle-minsky",
+   "anchor": "#ch8",
+   "title": {
+    "zh": "信贷周期与明斯基时刻",
+    "en": "The credit cycle and the Minsky moment"
+   },
+   "desc": {
+    "zh": "平静让借款人从对冲型滑向投机型和庞氏型，低波动让同样的规则允许更高杠杆；一次加息就能翻转。",
+    "en": "Calm moves borrowers from hedge to speculative and Ponzi finance, and low volatility lets the same rules allow more leverage; one rate rise can tip it."
+   },
+   "aliases": {
+    "zh": [
+     "明斯基时刻",
+     "明斯基",
+     "金融不稳定假说",
+     "庞氏融资",
+     "信贷周期",
+     "杠杆周期"
+    ],
+    "en": [
+     "Minsky moment",
+     "what is a Minsky moment",
+     "financial instability hypothesis",
+     "Ponzi finance",
+     "credit cycle",
+     "leverage cycle"
+    ]
+   },
+   "relatedPages": [
+    "why-banks-run"
+   ]
+  },
+  {
+   "id": "securitisation-shadow-banking",
+   "anchor": "#ch9",
+   "title": {
+    "zh": "证券化与影子银行",
+    "en": "Securitisation and shadow banking"
+   },
+   "desc": {
+    "zh": "贷款池按损失顺序分层；违约相关性一变，优先级的风险可以放大几百倍；这些证券又成了回购的抵押品。",
+    "en": "A loan pool is cut into tranches by order of loss; a change in default correlation can multiply the senior tranche's risk hundreds of times, and the securities fed the repo market."
+   },
+   "aliases": {
+    "zh": [
+     "证券化",
+     "影子银行",
+     "什么是影子银行",
+     "分层",
+     "CDO",
+     "次级贷款证券",
+     "优先级劣后级",
+     "违约相关性"
+    ],
+    "en": [
+     "securitisation",
+     "securitization",
+     "shadow banking",
+     "what is shadow banking",
+     "tranches",
+     "CDO",
+     "default correlation",
+     "senior tranche"
+    ]
+   },
+   "relatedPages": [
+    "when-buyers-cant-see-quality",
+    "diversification"
+   ]
+  },
+  {
+   "id": "dash-for-cash-2020",
+   "anchor": "#ch10",
+   "title": {
+    "zh": "2020 年 3 月的“抢现金”",
+    "en": "The March 2020 dash for cash"
+   },
+   "desc": {
+    "zh": "疫情冲击下人人要现金，美国国债和股票一起跌；杠杆去化与交易商资产负债表受限，美联储成为最后买家。",
+    "en": "Everyone wanted cash; Treasuries fell with stocks as leveraged trades unwound and dealer balance sheets filled, until the Fed became the buyer of last resort."
+   },
+   "aliases": {
+    "zh": [
+     "2020 年 3 月美债为什么也跌",
+     "抢现金",
+     "美债暴跌 2020",
+     "疫情金融市场",
+     "基差交易平仓"
+    ],
+    "en": [
+     "why did Treasuries sell off in March 2020",
+     "dash for cash",
+     "March 2020 Treasury market",
+     "basis trade unwind",
+     "Treasury market turmoil 2020"
+    ]
+   },
+   "relatedPages": [
+    "why-one-rate-moves-everything"
+   ]
+  },
+  {
+   "id": "non-bank-intermediation-leverage",
+   "anchor": "#ch11",
+   "title": {
+    "zh": "非银行金融与杠杆（2026）",
+    "en": "Non-bank finance and leverage (2026)"
+   },
+   "desc": {
+    "zh": "非银行金融资产占全球一半以上；对冲基金持有的美债创纪录，国债集中清算推进；已确立、已演示与某方声称分开。",
+    "en": "Non-bank finance holds over half of global financial assets; hedge funds' Treasury holdings are at a record and Treasury clearing is coming; facts, model readings and claims kept apart."
+   },
+   "aliases": {
+    "zh": [
+     "非银行金融",
+     "非银行金融中介",
+     "对冲基金杠杆",
+     "国债基差交易",
+     "美债集中清算",
+     "NBFI"
+    ],
+    "en": [
+     "non-bank financial intermediation",
+     "NBFI",
+     "hedge fund leverage",
+     "Treasury basis trade",
+     "Treasury central clearing"
+    ]
+   },
+   "relatedPages": []
+  }
+ ]
+}

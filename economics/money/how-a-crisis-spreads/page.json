@@ -1,0 +1,31 @@
+{
+  "slug": "how-a-crisis-spreads",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "category": "economics",
+  "subtopic": "money",
+  "stage": "university",
+  "path": "economics/money/how-a-crisis-spreads/",
+  "created": "2026-12-02",
+  "tags": [
+    { "zh": "金融危机", "en": "Financial Crises" },
+    { "zh": "系统性风险", "en": "Systemic Risk" },
+    { "zh": "影子银行", "en": "Shadow Banking" },
+    { "zh": "金融监管", "en": "Financial Regulation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "dynamicKeys": {
+    "ch3.say": ["ok", "fail"],
+    "ch4.say": ["ok", "dead"],
+    "ch5.say": ["iso", "spread", "fail"],
+    "ch6.say": ["ok", "cb", "fail"],
+    "ch7.net": ["ring", "complete", "clusters"]
+  }
+}
