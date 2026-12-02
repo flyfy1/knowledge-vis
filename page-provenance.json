@@ -3020,7 +3020,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-money-comes-from-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
       "scope": {
         "zh": "整篇长文从零编写：钱作为借据、贷款创造存款、挤兑、货币数量论与通胀、利率传导、房贷摊还与购买力平价",
         "en": "Whole essay written from scratch: money as an IOU, loans creating deposits, bank runs, the quantity theory and inflation, interest-rate transmission, loan amortisation and purchasing-power parity"
@@ -3863,7 +3863,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-a-fair-price-for-a-bet-20261125",
       "kind": "original",
-      "sourceRevision": "162af1f5e825874aaab87e733d27830095d5ccd6",
+      "sourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
       "previousSourceRevision": "162af1f5e825874aaab87e733d27830095d5ccd6",
       "scope": {
         "zh": "整篇长文从零编写：远期价格与持有成本、期权收益与看涨–看跌平价、一步二叉树的复制与风险中性概率、CRR 二叉树与美式期权、几何布朗运动、布莱克–斯科尔斯公式与方程、希腊字母与 Delta 对冲、隐含波动率微笑与肥尾、赫斯顿随机波动率、保证金与中央清算、套期保值与基差风险、2026 年 11 月的衍生品市场前沿、读到衍生品时问的四件事",
