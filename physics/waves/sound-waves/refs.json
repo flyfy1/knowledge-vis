@@ -13,7 +13,34 @@
    "anchor": "step0"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

@@ -300,8 +300,8 @@
     "en": ["latitude", "longitude"]
   },
   "musical-intervals": {
-    "zh": ["音阶", "音阶是怎么来的", "为什么有些音放在一起好听", "协和音程"],
-    "en": ["musical scale", "musical scales", "scales", "why do some notes sound good together", "consonance"]
+    "zh": ["音阶", "音阶是怎么来的", "协和音程"],
+    "en": ["musical scale", "musical scales", "scales"]
   },
   "standing-wave": {
     "zh": ["吉他弦怎么发出不同的音", "弦振动", "琴弦"],

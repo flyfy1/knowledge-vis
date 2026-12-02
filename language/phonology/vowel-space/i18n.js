@@ -68,7 +68,9 @@ const STRINGS = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "语言与语言学",
-    "site.crumb.sub": "语音与音系"
+    "site.crumb.sub": "语音与音系",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Vowel Space · Placing Vowels by Two Formants",
@@ -135,7 +137,9 @@ const STRINGS = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Language & Linguistics",
-    "site.crumb.sub": "Phonetics & Phonology"
+    "site.crumb.sub": "Phonetics & Phonology",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

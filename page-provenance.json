@@ -3610,14 +3610,14 @@
       "edition": "claude-code-why-chips-are-hard-20261118",
       "kind": "original",
       "sourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
       "scope": {
         "zh": "整篇长文从零编写：硅什么时候导电、pn 结、晶体管与亚阈值摆幅、登纳德缩放的终结、光刻分辨率、EUV、“3 纳米”的含义、FinFET 与全环绕栅、导线与 RC 延迟、良率与成本、截至 2026 年 11 月的前沿、怎么读芯片新闻",
         "en": "Whole essay written from scratch: when silicon conducts, the pn junction, the transistor and subthreshold swing, the end of Dennard scaling, lithographic resolution, EUV, what “3 nm” means, FinFET and gate-all-around, wires and RC delay, yield and cost, the frontier as of November 2026, how to read chip news"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished by Claude Code (claude-fable-5-2); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2), with the review completed and its fixes applied by a third session on 2026-11-19. See the page BRIEF.md and specs/reviews/why-chips-are-hard-review-20261118.md.",
       "path": "tech/semiconductors/why-chips-are-hard/index.html",
-      "originalSourceRevision": "9a934eaefcb1f9d5227b2ce2847a8137916854d5",
-      "previousSourceRevision": "9a934eaefcb1f9d5227b2ce2847a8137916854d5"
+      "originalSourceRevision": "9a934eaefcb1f9d5227b2ce2847a8137916854d5"
     },
     "why-fusion-is-hard": {
       "developer": "Claude Code",
@@ -4173,6 +4173,51 @@
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
       "previousSourceRevision": "de81f6ad009f29f8d5d9d125dfbfac7919cad5fe"
+    },
+    "what-travels-through-empty-space": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-travels-through-empty-space-20261202",
+      "kind": "original",
+      "sourceRevision": "3b0dea87b302141b5713988d492269c5ef66168c",
+      "previousSourceRevision": "3b0dea87b302141b5713988d492269c5ef66168c",
+      "scope": {
+        "zh": "整篇长文从零编写：真空里有东西：场；四条定律，和麦克斯韦补上的一项；波自己掉了出来；进了介质：慢下来，弹回去一部分；波是怎么被甩出来的：加速的电荷；波带着什么：能量、动量和方向；一条频谱，从无线电到伽马射线；大气只开了几扇窗；把信息放上去，再算它能传多远；把光关在玻璃丝里；口径决定清晰度：衍射和天线阵；前沿在哪（2026 年 11 月）；收尾：看任何一条无线或光链路，先问四件事",
+        "en": "Whole essay written from scratch: Something Is in the Vacuum: Fields; Four Laws, and the Term Maxwell Added; The Wave Falls Out by Itself; Into a Material: Slower, and Partly Bounced Back; How a Wave Is Shaken Off: Accelerating Charges; What a Wave Carries: Energy, Momentum and Direction; One Spectrum, from Radio to Gamma Rays; The Atmosphere Opens Only a Few Windows; Putting Information On, and Working Out How Far It Goes; Holding Light Inside a Glass Thread; Aperture Decides Sharpness: Diffraction and Antenna Arrays; Where the Frontier Is (November 2026); Wrap-up: Four Questions to Ask First"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-fable-5-2) directly in the Markdown site template on 2026-11-18; English copy translated by Claude Code (claude-haiku-5-5); finished on 2026-12-02 by Claude Code (claude-opus-5-5), both languages edited in step; independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, frontier sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "physics/electromagnetism/what-travels-through-empty-space/index.html",
+      "model": "claude-fable-5-2 (finish: claude-opus-5-5; English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "what-magnitude-means": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-magnitude-means-20261202",
+      "kind": "original",
+      "sourceRevision": "290a25c1caa00cd969ff204b8cf52b7523c7d2dc",
+      "previousSourceRevision": "290a25c1caa00cd969ff204b8cf52b7523c7d2dc",
+      "scope": {
+        "zh": "整篇长文从零编写：慢慢攒，一下子放；“7 级”量的是断层；震级不是震感；先到的波报信；一整片木块；小震多，大震少；余震越来越少；猜猜下一次；看懂一条地震新闻",
+        "en": "Whole essay written from scratch: Slow Build-Up, Sudden Release; “Magnitude 7” Measures the Fault; Magnitude Is Not Shaking; The Early Wave Brings the News; A Whole Field of Blocks; Small Quakes Are Many, Large Ones Few; Aftershocks Thin Out; Guess the Next One; Reading an Earthquake Story"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-18 and finished by Claude Code (claude-opus-5-5) on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "earth/geo/what-magnitude-means/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-notes-sound-good-together": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-notes-sound-good-together-20261202",
+      "kind": "original",
+      "sourceRevision": "a645fe093e9021228777ec2d6477cea950ad7f88",
+      "previousSourceRevision": "a645fe093e9021228777ec2d6477cea950ad7f88",
+      "scope": {
+        "zh": "整篇长文从零编写：一个音，其实是一叠音；简单的比，共用的泛音；拍和粗糙；把粗糙加起来；换一种音色，低谷就搬家；一个五度接一个五度；为什么偏偏是十二；平均律：每个调都一样地有点不准；这套解释能走多远；自己去听",
+        "en": "Whole essay written from scratch: A Note Is Really a Stack of Notes; Simple Ratios, Shared Partials; Beats and Roughness; Adding Up the Roughness; Change the Timbre and the Valleys Move; One Fifth After Another; Why Twelve, of All Numbers; Equal Temperament: Every Key a Little Out of Tune; How Far This Explanation Goes; Go Listen for Yourself"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) on 2026-11-18 and finished by Claude Code (claude-opus-5-5) on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "arts/music/why-notes-sound-good-together/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

@@ -4,6 +4,23 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step5"
+    },
+    {
+     "from": "ch3",
+     "to": "step2"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "atlas",
    "links": [
     {
@@ -70,6 +87,15 @@
    "links": [
     {
      "from": "step3",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
      "to": "step5"
     }
    ]

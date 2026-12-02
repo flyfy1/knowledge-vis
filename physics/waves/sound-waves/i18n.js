@@ -113,7 +113,10 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "物理与电路",
-    "site.crumb.sub": "波与声"
+    "site.crumb.sub": "波与声",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
+    "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -227,7 +230,10 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Physics & Circuits",
-    "site.crumb.sub": "Waves & Sound"
+    "site.crumb.sub": "Waves & Sound",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
+    "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

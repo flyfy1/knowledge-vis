@@ -69,8 +69,9 @@ const STR={
     "site.bl.3": "<a href=\"../../../chemistry/reactions/electrochemistry/\">电化学 · 电子沿导线跑，还是被电推着跑</a>：<a href=\"../../../chemistry/reactions/electrochemistry/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../circuits/ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../../circuits/ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../magnetic-force/\">磁场与洛伦兹力 · 力总是垂直于速度</a>：<a href=\"../magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">该文第 2 章</a>"
+    "site.bl.6": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">该文第 2 章</a>"
   },
   en: {
     pageTitle: "Electric Fields · Drawing an Invisible Force",
@@ -141,8 +142,9 @@ const STR={
     "site.bl.3": "<a href=\"../../../chemistry/reactions/electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../../../chemistry/reactions/electrochemistry/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../circuits/ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../../circuits/ohms-law/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../magnetic-force/\">Magnetic Force · The Force Is Always Sideways to the Velocity</a>: <a href=\"../magnetic-force/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">its chapter 2</a>"
+    "site.bl.6": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch2\">its chapter 2</a>"
   }
 };
 

@@ -102,7 +102,7 @@
       "desc": { "zh": "平均律让每个调都一样，代价是大三度偏高 13.69 音分，在中音区每秒拍约 10 次；纯律一换调就出狼五度。", "en": "Equal temperament makes every key alike at the cost of thirds 13.69 cents wide, beating about ten times a second in the middle register; just intonation hits wolf fifths when you change key." },
       "aliases": {
         "zh": ["十二平均律", "平均律", "纯律", "狼五度", "朱载堉", "为什么钢琴不是完全准的", "调音为什么有误差", "转调"],
-        "en": ["equal temperament", "12-TET", "just intonation", "wolf fifth", "Zhu Zaiyu", "why is a piano slightly out of tune", "tuning compromise", "changing key"]
+        "en": ["equal temperament", "twelve-tone equal temperament", "12-TET", "just intonation", "wolf fifth", "Zhu Zaiyu", "why is a piano slightly out of tune", "tuning compromise", "changing key"]
       },
       "anchor": "#ch8",
       "relatedPages": ["music-theory", "signal-detection"]

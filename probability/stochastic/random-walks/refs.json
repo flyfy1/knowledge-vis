@@ -125,6 +125,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

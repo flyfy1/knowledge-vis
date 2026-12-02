@@ -574,6 +574,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.11": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch11\">该文第 11 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.12": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>：<a href=\"../what-a-drive-is-made-of/#ch7\">该文第 7 章</a>",
   "site.bl.13": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>：<a href=\"../why-nvme-is-fast/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.14": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-sata-works/\">SATA 为什么用了二十多年</a>",
   "site.rel.2": "<a href=\"../storage-over-a-network/\">隔着网线的硬盘</a>",

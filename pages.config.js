@@ -36,6 +36,7 @@ window.KNOWLEDGE_CATEGORIES = [
   { id: "psychology",  name: { zh: "心理与认知", en: "Psychology & Cognition" } },
   { id: "society",     name: { zh: "社会与公共选择", en: "Society & Collective Choice" } },
   { id: "language",    name: { zh: "语言与语言学", en: "Language & Linguistics" } },
+  { id: "arts",        name: { zh: "艺术", en: "Arts" } },
   { id: "earth",       name: { zh: "地球与太空", en: "Earth & Space" } },
   { id: "leetcode",    name: { zh: "LeetCode 专区", en: "LeetCode" } },
   { id: "economics",   name: { zh: "经济与金钱", en: "Economics & Money" } },
@@ -147,6 +148,9 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } }
+  ],
+  "arts": [
+    { id: "music", name: { zh: "音乐", en: "Music" } }
   ]
 };
 
@@ -236,6 +240,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-long-will-the-money-last",
   "why-markets-go-mad",
   "how-electricity-is-priced",
+  "what-travels-through-empty-space",
+  "what-magnitude-means",
+  "why-notes-sound-good-together",
   "scarcity-moves"
 ];
 
@@ -2211,6 +2218,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "why-notes-sound-good-together",
+    title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
+    desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
+    tags: [{ zh: "泛音", en: "Harmonics" }, { zh: "协和与不协和", en: "Consonance & Dissonance" }, { zh: "律制", en: "Tuning Systems" }, { zh: "十二平均律", en: "Equal Temperament" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-notes-sound-good-together/", created: "2026-11-18"
+  },
+  {
     slug: "why-atoms-stick-together",
     title: { zh: "原子为什么会粘在一起", en: "Why Atoms Stick Together" },
     desc: { zh: "钻石硬、石墨滑、盐一敲就碎、铜能拉成丝、水到 100 °C 才开，原因都在同一件事里：电子在几个原子核之间怎么待着。这篇从盒子里的一个电子讲起，用真实的方程算出 H₂⁺ 的键、苯的能级、食盐的晶格能、能带和带隙、分子间力和一个会熔化会沸腾的小模拟，再到蛋白质折叠和 2026 年的前沿。", en: "Diamond is hard, graphite is slippery, salt shatters, copper draws into wire and water boils only at 100 °C, all for one reason: how electrons sit between atomic nuclei. This essay starts from one electron in a box and uses the real equations to compute the bond in H₂⁺, the levels of benzene, the lattice energy of table salt, bands and band gaps, the forces between molecules and a small simulation that melts and boils, then goes on to protein folding and the frontier as of 2026." },
@@ -2328,6 +2342,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
     tags: [{ zh: "逆向工程", en: "Reverse Engineering" }, { zh: "密码学", en: "Cryptography" }, { zh: "ARM64", en: "ARM64" }, { zh: "系统与安全", en: "Systems & Security" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/"
+  },
+  {
+    slug: "what-magnitude-means",
+    title: { zh: "“7 级”到底是什么意思", en: "What “Magnitude 7” Really Means" },
+    desc: { zh: "新闻里的“7 级”量的是断层滑了多大一块、滑了多远；你家晃得多厉害要看距离、深度和地基；地震可以算概率，却报不出日子。八个可以拖动的模型：弹簧木块、矩震级、烈度衰减、预警秒数、木块网格、古登堡—里克特定律、余震概率和一场预测游戏。", en: "The “7” in the news measures how much fault slipped and how far; how hard your home shakes depends on distance, depth and ground; earthquakes have probabilities but no dates. Eight models you can push: a spring and block, moment magnitude, intensity fall-off, warning seconds, a sheet of blocks, the Gutenberg–Richter law, aftershock odds and a prediction game." },
+    tags: [{ zh: "地震", en: "Earthquakes" }, { zh: "震级", en: "Magnitude" }, { zh: "地震预测", en: "Earthquake Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/what-magnitude-means/", created: "2026-11-18"
   },
   {
     slug: "why-some-countries-got-rich",
@@ -2475,6 +2496,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "把同一个借款人一年、两年……十年的利率连成一条线，新闻说它“倒挂了”“陡峭了”“预示衰退”。这篇从零息债券讲起，一步步拆出远期利率、预期和期限溢价，再讲久期、凸性、曲线的三种动法和倒挂的成因，接着走到公司债：违约概率、回收率、信用利差和垃圾债的违约为什么扎堆，最后是 2022–2026 年这条曲线的真实经历。十二个可以动手的模型，只讲机制，不是投资建议。", en: "Line up one borrower's one-, two- … ten-year interest rates and you get a curve the news calls “inverted”, “steepening” or “a recession signal”. Starting from zero-coupon bonds, this essay separates forward rates, expectations and the term premium, then covers duration, convexity, the three ways a curve moves and why it inverts, and moves on to corporate bonds: default probability, recovery, credit spreads and why junk-bond defaults cluster, ending with what the curve actually did in 2022–2026. Twelve hands-on models; mechanisms only, not investment advice." },
     tags: [{ zh: "收益率曲线", en: "Yield Curve" }, { zh: "债券", en: "Bonds" }, { zh: "信用利差", en: "Credit Spreads" }, { zh: "利率", en: "Interest Rates" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
+  },
+  {
+    slug: "what-travels-through-empty-space",
+    title: { zh: "信号穿过真空的时候，到底是什么在传", en: "What Is Actually Travelling When a Signal Crosses Empty Space" },
+    desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
+    tags: [{ zh: "电磁波", en: "Electromagnetic Waves" }, { zh: "麦克斯韦方程组", en: "Maxwell's Equations" }, { zh: "电磁波谱", en: "Electromagnetic Spectrum" }, { zh: "无线通信", en: "Wireless Communication" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "physics", subtopic: "electromagnetism", stage: "university", status: "live", path: "physics/electromagnetism/what-travels-through-empty-space/", created: "2026-11-18"
   },
   {
     slug: "why-fusion-is-hard",

@@ -104,7 +104,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "地球与太空",
-    "site.crumb.sub": "地理与地质"
+    "site.crumb.sub": "地理与地质",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -209,7 +211,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Earth & Space",
-    "site.crumb.sub": "Geography & Geology"
+    "site.crumb.sub": "Geography & Geology",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';

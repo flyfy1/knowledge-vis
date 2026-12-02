@@ -164,12 +164,13 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../algebra/equation-scale/\">方程天平 · 两边同做一件事</a>：<a href=\"../../algebra/equation-scale/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../algebra/equation-scale/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../area-model/\">乘法是面积 · 点阵铺成一块地</a>：<a href=\"../area-model/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../geometry/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>：<a href=\"../../geometry/perimeter-area/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../geometry/pythagoras/\">勾股定理 · 一步一交互</a>：<a href=\"../../geometry/pythagoras/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../algebra/equation-scale/\">方程天平 · 两边同做一件事</a>：<a href=\"../../algebra/equation-scale/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../algebra/equation-scale/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../area-model/\">乘法是面积 · 点阵铺成一块地</a>：<a href=\"../area-model/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.5": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>：<a href=\"../../geometry/perimeter-area/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">勾股定理 · 一步一交互</a>：<a href=\"../../geometry/pythagoras/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>"
   },
   en: {
     docTitle: "Fractions · Cutting the Whole into Equal Parts — One Interaction at a Time",
@@ -327,12 +328,13 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Numbers & Operations",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../algebra/equation-scale/\">Equations on a Balance · Do the Same to Both Sides</a>: <a href=\"../../algebra/equation-scale/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../algebra/equation-scale/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../area-model/\">Multiplication Is Area · Arrays Become a Tiled Floor</a>: <a href=\"../area-model/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../division-remainder/#step4\">its step 4</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.4": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../geometry/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>: <a href=\"../../geometry/perimeter-area/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../geometry/pythagoras/\">The Pythagorean Theorem · One Interaction at a Time</a>: <a href=\"../../geometry/pythagoras/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../algebra/equation-scale/\">Equations on a Balance · Do the Same to Both Sides</a>: <a href=\"../../algebra/equation-scale/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../algebra/equation-scale/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../area-model/\">Multiplication Is Area · Arrays Become a Tiled Floor</a>: <a href=\"../area-model/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../division-remainder/#step4\">its step 4</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.5": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>: <a href=\"../../geometry/perimeter-area/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">The Pythagorean Theorem · One Interaction at a Time</a>: <a href=\"../../geometry/pythagoras/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>"
   }
 };
 

@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "chaos-threebody",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

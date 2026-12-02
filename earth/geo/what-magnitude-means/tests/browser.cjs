@@ -32,6 +32,7 @@ async function layout(p, tag) {
     const out = { over: document.documentElement.scrollWidth - innerWidth, clipped: [], small: [], sayBad: [] };
     for (const e of document.querySelectorAll('h1,h2,h3,p,li,label,button,figcaption,.read b,.read span,.out,.say,a')) {
       const cs = getComputedStyle(e); if (cs.display === 'none' || e.offsetParent === null) continue;
+      if (e.closest('.site-chapter-rail')) continue; // site-nav's chapter drawer sits off-canvas on phones until opened
       if (e.scrollWidth > e.clientWidth + 1 && cs.overflowX !== 'visible' && cs.overflowX !== '') out.clipped.push(e.id || e.textContent.slice(0, 30));
       const rc = e.getBoundingClientRect(); if (rc.right > innerWidth + 1 || rc.left < -1) out.clipped.push('offscreen:' + (e.id || e.textContent.slice(0, 30)));
     }

@@ -12,8 +12,8 @@
   },
   "tags": [
     { "zh": "地震", "en": "Earthquakes" },
-    { "zh": "对数", "en": "Logarithms" },
-    { "zh": "概率", "en": "Probability" },
+    { "zh": "震级", "en": "Magnitude" },
+    { "zh": "地震预测", "en": "Earthquake Forecasting" },
     { "zh": "长文", "en": "Long-form Essay" }
   ],
   "concepts": [

@@ -923,6 +923,34 @@ for (const [q, href] of [['几何布朗运动', 'investment/derivatives/a-fair-p
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// Graph round 3, wave 1 (2026-12-02): what-travels-through-empty-space, what-magnitude-means, why-notes-sound-good-together
+// (TASK-graph-r3 §3.B1, §3.B8, §3.B9). 瑞利判据 / 数值孔径 moved off optical-lithography-resolution to the empty-space #ch11;
+// 十二平均律 (music-theory.json) and consonance / 为什么有些音放在一起好听 (aliases.json) moved off musical-intervals.
+// Registrar's call: bare 全反射 / total internal reflection stays with snell (its title), not the fibre chapter.
+const EMS = 'physics/electromagnetism/what-travels-through-empty-space/', MAG = 'earth/geo/what-magnitude-means/',
+  MUS = 'arts/music/why-notes-sound-good-together/';
+chapters.push(
+  ['麦克斯韦方程组', "Maxwell's equations", EMS + '#ch2'],
+  ['电磁波谱', 'electromagnetic spectrum', EMS + '#ch7'],
+  ['链路预算', 'link budget', EMS + '#ch9'],
+  ['瑞利判据', 'Rayleigh criterion', EMS + '#ch11'],
+  ['数值孔径', 'numerical aperture', EMS + '#ch11'],
+  ['弹性回跳', 'elastic rebound', MAG + '#ch1'],
+  ['矩震级', 'Richter scale', MAG + '#ch2'],
+  ['烈度', 'magnitude vs intensity', MAG + '#ch3'],
+  ['地震预警', 'earthquake early warning', MAG + '#ch4'],
+  ['余震', 'aftershocks', MAG + '#ch7'],
+  ['地震能预测吗', 'can earthquakes be predicted', MAG + '#ch8'],
+  ['泛音', 'overtones', MUS + '#ch1'],
+  ['拍频', 'beat frequency', MUS + '#ch3'],
+  ['不协和曲线', 'consonance', MUS + '#ch4'],
+  ['五度相生律', 'Pythagorean comma', MUS + '#ch6'],
+  ['十二平均律', 'equal temperament', MUS + '#ch8'],
+);
+for (const [q, href] of [['全反射', 'physics/optics/reflection-refraction/'], ['total internal reflection', 'physics/optics/reflection-refraction/'], ['协和音程', 'math/applied/music-theory/#step0'], ['光刻', 'tech/semiconductors/why-chips-are-hard/#ch5']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
   ok(hit && (hit.href === href || (href.endsWith('/') && hit.href.startsWith(href))), `"${q}" opens ${href} (got ${hit && hit.href})`);

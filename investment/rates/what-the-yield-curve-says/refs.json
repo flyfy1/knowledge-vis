@@ -145,6 +145,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "what-makes-prices-rise",
    "links": [
     {

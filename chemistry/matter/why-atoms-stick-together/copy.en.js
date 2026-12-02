@@ -471,6 +471,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Chemistry",
   "site.crumb.sub": "Structure of Matter",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/quantum-basics/\">Quantum Basics · Possibility Before Outcome</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/atomic-structure/\">Atomic Structure · The Proton Count Decides What It Is</a>",

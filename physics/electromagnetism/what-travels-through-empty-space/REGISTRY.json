@@ -154,8 +154,8 @@
         "en": "A fibre traps light by total internal reflection; Rayleigh scattering falls and infrared absorption rises with wavelength, leaving a minimum near 1550 nm of about 0.18 dB/km."
       },
       "aliases": {
-        "zh": ["光纤原理", "光纤为什么用 1550nm", "全反射", "光纤损耗", "光纤为什么能传这么远", "波分复用", "掺铒光纤放大器"],
-        "en": ["how does optical fiber work", "why 1550 nm", "total internal reflection", "fiber attenuation", "wavelength-division multiplexing", "EDFA"]
+        "zh": ["光纤原理", "光纤为什么用 1550nm", "光纤损耗", "光纤为什么能传这么远", "波分复用", "掺铒光纤放大器"],
+        "en": ["how does optical fiber work", "why 1550 nm", "fiber attenuation", "wavelength-division multiplexing", "EDFA"]
       },
       "anchor": "#ch10",
       "relatedPages": ["reflection-refraction", "why-the-sky-is-blue", "how-pcie-works"]

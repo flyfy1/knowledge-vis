@@ -19,6 +19,15 @@
    ]
   },
   {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

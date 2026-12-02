@@ -11,6 +11,19 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

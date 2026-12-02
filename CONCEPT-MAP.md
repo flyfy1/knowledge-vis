@@ -3823,7 +3823,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-284 个页面拥有 1053 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+287 个页面拥有 1082 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6191,6 +6191,22 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | `investment/rates/interest-rates-bonds/#step3` |
 
+### 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
+
+`arts/music/why-notes-sound-good-together/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 泛音与音色 / Harmonics and timbre | `arts/music/why-notes-sound-good-together/#ch1` |
+| 简单整数比与重合的泛音 / Simple ratios share harmonics | `arts/music/why-notes-sound-good-together/#ch2` |
+| 拍与粗糙度 / Beats and roughness | `arts/music/why-notes-sound-good-together/#ch3` |
+| 不协和曲线 / The dissonance curve | `arts/music/why-notes-sound-good-together/#ch4` |
+| 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | `arts/music/why-notes-sound-good-together/#ch5` |
+| 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | `arts/music/why-notes-sound-good-together/#ch6` |
+| 为什么一个八度是十二个音 / Why twelve notes to the octave | `arts/music/why-notes-sound-good-together/#ch7` |
+| 十二平均律与纯律 / Equal temperament and just intonation | `arts/music/why-notes-sound-good-together/#ch8` |
+| 协和偏好与文化 / Consonance preference and culture | `arts/music/why-notes-sound-good-together/#ch9` |
+
 ### 原子为什么会粘在一起 / Why Atoms Stick Together
 
 `chemistry/matter/why-atoms-stick-together/` · essay
@@ -6498,6 +6514,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | `computing/systems/how-to-crack-an-encrypted-image/#ch6` |
 | ARM64 ADRP 相对寻址与 ASLR / ARM64 ADRP Addressing & ASLR | `computing/systems/how-to-crack-an-encrypted-image/#ch7` |
 | sret 返回指针与 libc++ std::string 布局 / sret Return Pointer & libc++ std::string Layout | `computing/systems/how-to-crack-an-encrypted-image/#ch8` |
+
+### “7 级”到底是什么意思 / What “Magnitude 7” Really Means
+
+`earth/geo/what-magnitude-means/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 粘滑与弹性回跳 / Stick–slip and elastic rebound | `earth/geo/what-magnitude-means/#ch1` |
+| 矩震级 / Moment magnitude | `earth/geo/what-magnitude-means/#ch2` |
+| 烈度与衰减 / Intensity and attenuation | `earth/geo/what-magnitude-means/#ch3` |
+| S−P 定位与地震预警 / S−P location and earthquake early warning | `earth/geo/what-magnitude-means/#ch4` |
+| 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | `earth/geo/what-magnitude-means/#ch5` |
+| 古登堡—里克特定律 / Gutenberg–Richter law | `earth/geo/what-magnitude-means/#ch6` |
+| 大森定律与余震概率 / Omori's law and aftershock probability | `earth/geo/what-magnitude-means/#ch7` |
+| 为什么地震报不准 / Why earthquakes can't be predicted | `earth/geo/what-magnitude-means/#ch8` |
 
 ### 为什么有的国家富 / Why Some Countries Got Rich
 
@@ -6817,6 +6848,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信用利差：违约概率 × 违约损失 / Credit spread: default probability × loss given default | `investment/rates/what-the-yield-curve-says/#ch10` |
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | `investment/rates/what-the-yield-curve-says/#ch11` |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | `investment/rates/what-the-yield-curve-says/#ch12` |
+
+### 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+`physics/electromagnetism/what-travels-through-empty-space/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 场是真实的东西：ε₀ 与 μ₀ / Fields are real: ε₀ and μ₀ | `physics/electromagnetism/what-travels-through-empty-space/#ch1` |
+| 麦克斯韦方程组（积分形式）与位移电流 / Maxwell's equations in integral form, and the displacement current | `physics/electromagnetism/what-travels-through-empty-space/#ch2` |
+| 电磁波的波动方程与光速 / The electromagnetic wave equation and the speed of light | `physics/electromagnetism/what-travels-through-empty-space/#ch3` |
+| 折射率与菲涅耳反射 / Refractive index and Fresnel reflection | `physics/electromagnetism/what-travels-through-empty-space/#ch4` |
+| 加速电荷的辐射与天线：拉莫尔公式、sin²θ、半波偶极子 / Radiation from accelerating charges and antennas: Larmor, sin²θ, the half-wave dipole | `physics/electromagnetism/what-travels-through-empty-space/#ch5` |
+| 坡印廷矢量、平方反比律、辐射压与偏振 / Poynting vector, inverse-square law, radiation pressure and polarisation | `physics/electromagnetism/what-travels-through-empty-space/#ch6` |
+| 电磁波谱与光子能量 / The electromagnetic spectrum and photon energy | `physics/electromagnetism/what-travels-through-empty-space/#ch7` |
+| 大气窗口与毫米波吸收 / Atmospheric windows and millimetre-wave absorption | `physics/electromagnetism/what-travels-through-empty-space/#ch8` |
+| 弗里斯公式与链路预算 / The Friis equation and link budgets | `physics/electromagnetism/what-travels-through-empty-space/#ch9` |
+| 光纤：全反射、损耗与 1550 纳米 / Optical fibre: total internal reflection, loss and 1550 nm | `physics/electromagnetism/what-travels-through-empty-space/#ch10` |
+| 衍射极限、瑞利判据与相控阵 / The diffraction limit, the Rayleigh criterion and phased arrays | `physics/electromagnetism/what-travels-through-empty-space/#ch11` |
+| 电磁波技术的前沿（2026 年 11 月） / The frontier of electromagnetic-wave technology (November 2026) | `physics/electromagnetism/what-travels-through-empty-space/#ch12` |
 
 ### 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 

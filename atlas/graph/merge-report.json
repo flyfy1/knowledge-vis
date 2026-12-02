@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1056,
-    "edges": 1881,
+    "nodes": 1085,
+    "edges": 1929,
     "trails": 14,
     "questions": 124,
-    "fragments": 255
+    "fragments": 258
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4859,6 +4859,84 @@
       ]
     },
     {
+      "concept": "stick-slip-elastic-rebound",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "stick-slip-elastic-rebound",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "moment-magnitude",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "sp-location-early-warning",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "sp-location-early-warning",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "gutenberg-richter",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "omori-aftershocks",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "earthquake-prediction",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "earthquake-prediction",
+      "page": "chaos-threebody",
+      "taughtBy": [
+        "chaos-threebody"
+      ]
+    },
+    {
       "concept": "money-hierarchy-settlement",
       "page": "where-money-comes-from",
       "taughtBy": [
@@ -5545,6 +5623,319 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "em-field-as-real-thing",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "em-field-as-real-thing",
+      "page": "magnets",
+      "taughtBy": [
+        "magnets"
+      ]
+    },
+    {
+      "concept": "em-field-as-real-thing",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "maxwell-equations-integral",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "maxwell-equations-integral",
+      "page": "electric-fields",
+      "taughtBy": [
+        "electric-fields"
+      ]
+    },
+    {
+      "concept": "maxwell-equations-integral",
+      "page": "power-converters",
+      "taughtBy": [
+        "boost",
+        "buck",
+        "capacitor",
+        "inductor",
+        "power",
+        "pwm",
+        "switch-diode"
+      ]
+    },
+    {
+      "concept": "em-wave-equation",
+      "page": "relativity",
+      "taughtBy": [
+        "relativity"
+      ]
+    },
+    {
+      "concept": "em-wave-equation",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "refractive-index-fresnel",
+      "page": "reflection-refraction",
+      "taughtBy": [
+        "snell"
+      ]
+    },
+    {
+      "concept": "refractive-index-fresnel",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "radiation-accelerating-charge",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "radiation-accelerating-charge",
+      "page": "quantum-basics",
+      "taughtBy": [
+        "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "radiation-accelerating-charge",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "poynting-inverse-square-pressure",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "em-spectrum-photon-energy",
+      "page": "photoelectric-effect",
+      "taughtBy": [
+        "photoelectric-effect"
+      ]
+    },
+    {
+      "concept": "em-spectrum-photon-energy",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "em-spectrum-photon-energy",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "atmospheric-windows",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "friis-link-budget",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "friis-link-budget",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "friis-link-budget",
+      "page": "modulation",
+      "taughtBy": [
+        "modulation"
+      ]
+    },
+    {
+      "concept": "optical-fibre-loss-1550",
+      "page": "reflection-refraction",
+      "taughtBy": [
+        "snell"
+      ]
+    },
+    {
+      "concept": "optical-fibre-loss-1550",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "optical-fibre-loss-1550",
+      "page": "how-pcie-works",
+      "taughtBy": [
+        "pcie-topology",
+        "pcie-lanes-generations",
+        "pcie-tlp",
+        "pcie-flow-control",
+        "pcie-ack-nak",
+        "pcie-enumeration",
+        "pcie-dma-msi",
+        "pcie-channel-loss",
+        "pcie-pam4",
+        "pcie-flit",
+        "pcie-frontier",
+        "pcie-summary"
+      ]
+    },
+    {
+      "concept": "diffraction-limit-rayleigh",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "diffraction-limit-rayleigh",
+      "page": "double-slit",
+      "taughtBy": [
+        "double-slit"
+      ]
+    },
+    {
+      "concept": "diffraction-limit-rayleigh",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "diffraction-limit-rayleigh",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "diffraction-limit-rayleigh",
+      "page": "why-chips-are-hard",
+      "taughtBy": [
+        "semiconductor-doping",
+        "pn-junction",
+        "mosfet-subthreshold-swing",
+        "dennard-scaling",
+        "optical-lithography-resolution",
+        "euv-lithography",
+        "process-node-density",
+        "finfet-gaa",
+        "interconnect-rc-delay",
+        "die-yield-cost",
+        "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "em-frontier-2026",
+      "page": "why-chips-are-hard",
+      "taughtBy": [
+        "semiconductor-doping",
+        "pn-junction",
+        "mosfet-subthreshold-swing",
+        "dennard-scaling",
+        "optical-lithography-resolution",
+        "euv-lithography",
+        "process-node-density",
+        "finfet-gaa",
+        "interconnect-rc-delay",
+        "die-yield-cost",
+        "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "em-frontier-2026",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
       ]
     },
     {
@@ -7181,6 +7572,127 @@
       ]
     },
     {
+      "concept": "harmonics-and-timbre",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "harmonics-and-timbre",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "harmonics-and-timbre",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "harmonics-and-timbre",
+      "page": "sound-vibration",
+      "taughtBy": [
+        "sound-vibration"
+      ]
+    },
+    {
+      "concept": "harmonics-and-timbre",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "harmonics-and-timbre",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "simple-ratios-shared-harmonics",
+      "page": "music-theory",
+      "taughtBy": [
+        "harmonic-function",
+        "musical-intervals"
+      ]
+    },
+    {
+      "concept": "beats-and-roughness",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "beats-and-roughness",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "beats-and-roughness",
+      "page": "wavelets",
+      "taughtBy": [
+        "wavelets"
+      ]
+    },
+    {
+      "concept": "timbre-moves-consonance",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "pythagorean-tuning-comma",
+      "page": "fractions",
+      "taughtBy": [
+        "fractions"
+      ]
+    },
+    {
+      "concept": "why-twelve-notes",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "why-twelve-notes",
+      "page": "number-combinatorics",
+      "taughtBy": [
+        "euclidean-algorithm",
+        "prime-factorization",
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "equal-temperament",
+      "page": "music-theory",
+      "taughtBy": [
+        "harmonic-function",
+        "musical-intervals"
+      ]
+    },
+    {
+      "concept": "equal-temperament",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
       "concept": "nvme-pcie-lanes-littles-law",
       "page": "why-compute-waits-for-memory",
       "taughtBy": [
@@ -7655,25 +8167,25 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2284834,
+  "sizeBytes": 2352541,
   "questionsBytes": 173006,
-  "combinedBytes": 2457840,
-  "indexBytes": 122069,
+  "combinedBytes": 2525547,
+  "indexBytes": 125233,
   "chunkBytes": {
-    "math.nodes": 51617,
-    "math.edges": 134880,
+    "math.nodes": 51475,
+    "math.edges": 138936,
     "math.questions": 36438,
-    "waves.nodes": 45855,
-    "waves.edges": 91119,
+    "waves.nodes": 65399,
+    "waves.edges": 118159,
     "waves.questions": 24627,
     "circuits.nodes": 24103,
-    "circuits.edges": 47553,
+    "circuits.edges": 49788,
     "circuits.questions": 12351,
     "systems.nodes": 21522,
     "systems.edges": 71828,
     "systems.questions": 21577,
     "measurement.nodes": 39926,
-    "measurement.edges": 113235,
+    "measurement.edges": 115493,
     "measurement.questions": 30126,
     "matter.nodes": 52717,
     "matter.edges": 67178,
@@ -7681,8 +8193,8 @@
     "life.nodes": 26735,
     "life.edges": 30971,
     "life.questions": 2806,
-    "earth.nodes": 25871,
-    "earth.edges": 32954,
+    "earth.nodes": 31774,
+    "earth.edges": 42875,
     "earth.questions": 6822,
     "computing.nodes": 389826,
     "computing.edges": 384021,
@@ -7690,8 +8202,8 @@
     "society.nodes": 209969,
     "society.edges": 323792,
     "society.questions": 3743,
-    "tech.nodes": 16930,
-    "tech.edges": 33279,
+    "tech.nodes": 16858,
+    "tech.edges": 34984,
     "trails": 16459,
     "question-list": 28915
   }

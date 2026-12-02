@@ -196,16 +196,12 @@
       "aliases": {
         "zh": [
           "光刻",
-          "瑞利判据",
-          "数值孔径",
           "浸没式光刻",
           "多重图形",
           "焦深"
         ],
         "en": [
           "photolithography",
-          "Rayleigh criterion",
-          "numerical aperture",
           "immersion lithography",
           "multi-patterning",
           "depth of focus"

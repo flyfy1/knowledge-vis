@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "logistic-growth",
    "links": [
     {
@@ -58,6 +71,19 @@
     {
      "from": "ch4",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    },
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },
@@ -139,6 +165,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

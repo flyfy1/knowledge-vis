@@ -127,10 +127,11 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波探地心 · 地核是被波“照”出来的</a>：<a href=\"../../../earth/geo/seismic-waves/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">三角函数 · 单位圆</a>：<a href=\"../../../math/geometry/trigonometry/#step1\">该课第 1 步</a> → <a href=\"#snell-bridge\">本页#snell-bridge</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../thermal/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">该文第 4 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">该文第 10 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../thermal/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Reflection & Refraction · How Light Turns at a Surface — One Interaction at a Time",
@@ -258,10 +259,11 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves · The Core Was “Lit Up” by Waves</a>: <a href=\"../../../earth/geo/seismic-waves/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/seismic-waves/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">Trigonometric Functions · The Unit Circle</a>: <a href=\"../../../math/geometry/trigonometry/#step1\">its step 1</a> → <a href=\"#snell-bridge\">this page #snell-bridge</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../thermal/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">its chapter 4</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">its chapter 10</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../thermal/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

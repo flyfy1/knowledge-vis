@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

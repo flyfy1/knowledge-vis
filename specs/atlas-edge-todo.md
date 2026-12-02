@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1167 linked page pairs · 726 covered by an atlas edge · 14 with no concept on one side · **427 to do**.
+1219 linked page pairs · 751 covered by an atlas edge · 14 with no concept on one side · **454 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1274,6 +1274,39 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+
+- `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
+
+- `why-notes-sound-good-together#ch1` → `sound-vibration#step2`: harmonics-and-timbre → sound-vibration
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+
+- `why-notes-sound-good-together#ch1` → `sound-waves#step1`: harmonics-and-timbre → sound-waves
+- `why-notes-sound-good-together#ch10` → `sound-waves`
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `why-notes-sound-good-together#ch1` → `frequency-response#step5`: harmonics-and-timbre → resonance
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 元音空间 · 用两个共振峰给元音定位 / Vowel Space · Placing Vowels by Two Formants
+
+- `why-notes-sound-good-together#ch1` → `vowel-space#step1`: harmonics-and-timbre → vowel-formants
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency
+
+- `why-notes-sound-good-together#ch3` → `wavelets#step2`: beats-and-roughness → wavelets
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `why-notes-sound-good-together#ch8` → `signal-detection#step3`: equal-temperament → signal-detection-theory
+
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `why-notes-sound-good-together#ch10` → `resonance`
+
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
@@ -1455,6 +1488,35 @@ anchor; a link to the page top has no anchor).
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+
+- `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
+- `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `what-magnitude-means#ch4` → `inside-a-phone#gps`: sp-location-early-warning → gps-pseudorange-clock-bias
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `what-magnitude-means#ch8` → `what-the-yield-curve-says#ch11`: earthquake-prediction → junk-bonds-default-clustering
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 混沌与三体 · 初始差一丝，结果天壤 / Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes
+
+- `what-magnitude-means#ch8` → `chaos-threebody#step3`: earthquake-prediction → chaos-threebody
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 贝叶斯诊断 · 阳性结果说明什么？ / Bayes Diagnostics · What Does a Positive Mean?
+
+- `what-magnitude-means#ch8` → `bayes-diagnostics#step3`: earthquake-prediction → positive-predictive-value
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less
+
+- `what-magnitude-means#ch8` → `why-recessions-happen#ch8`: earthquake-prediction → leading-indicators-forecasting-record
+
+## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
+
+- `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
 
 ## 为什么有的国家富 / Why Some Countries Got Rich → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -1746,6 +1808,61 @@ anchor; a link to the page top has no anchor).
 ## 收益率曲线在说什么 / What the Yield Curve Says → 国家会破产吗 / Can a Country Go Bankrupt?
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
+
+- `what-travels-through-empty-space` → `magnets`
+- `what-travels-through-empty-space#ch1` → `magnets`: em-field-as-real-thing → ?
+- `what-travels-through-empty-space#ch13` → `magnets`
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+
+- `what-travels-through-empty-space` → `magnetic-force`
+- `what-travels-through-empty-space#ch1` → `magnetic-force`: em-field-as-real-thing → ?
+- `what-travels-through-empty-space#ch13` → `magnetic-force`
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
+
+- `what-travels-through-empty-space#ch3` → `relativity`: em-wave-equation → ?
+- `what-travels-through-empty-space#ch13` → `relativity`
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `what-travels-through-empty-space#ch5` → `why-atoms-stick-together#ch1`: radiation-accelerating-charge → confinement-kinetic-energy
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 驻波 · 原地起伏的波 / Standing Waves · The Wave That Stays in Place
+
+- `what-travels-through-empty-space#ch5` → `standing-wave`: radiation-accelerating-charge → ?
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+
+- `what-travels-through-empty-space#ch7` → `blackbody-radiation`: em-spectrum-photon-energy → ?
+- `what-travels-through-empty-space#ch13` → `blackbody-radiation`
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `what-travels-through-empty-space#ch9` → `fourier#step5`: friis-link-budget → fourier, spectrum
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+
+- `what-travels-through-empty-space#ch9` → `sampling`: friis-link-budget → ?
+- `what-travels-through-empty-space#ch13` → `sampling`
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `what-travels-through-empty-space#ch9` → `exponents-logarithms`: friis-link-budget → ?
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling
+
+- `what-travels-through-empty-space#ch10` → `how-pcie-works#ch8`: optical-fibre-loss-1550 → pcie-channel-loss
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
+
+- `what-travels-through-empty-space#ch11` → `double-slit`: diffraction-limit-rayleigh → ?
+
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 黑洞到底是什么 / What Is a Black Hole, Really?
+
+- `what-travels-through-empty-space#ch11` → `what-is-a-black-hole`: diffraction-limit-rayleigh → ?
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 

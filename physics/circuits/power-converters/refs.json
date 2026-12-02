@@ -30,6 +30,19 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

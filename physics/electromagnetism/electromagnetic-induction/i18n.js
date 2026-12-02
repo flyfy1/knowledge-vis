@@ -63,7 +63,8 @@ const STR={
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电磁",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch2\">该文第 2 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
   },
   en: {
     pageTitle: "Electromagnetic Induction · Change the Flux, Get a Voltage",
@@ -128,7 +129,8 @@ const STR={
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch2\">its chapter 2</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
   }
 };
 

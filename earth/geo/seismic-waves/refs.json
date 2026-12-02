@@ -8,7 +8,21 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    },
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

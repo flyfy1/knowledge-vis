@@ -353,7 +353,7 @@ const dB = x => 10 * Math.log10(x);
   check('no unresolved {=…} in the copy', Object.keys(Z).filter(k => /\{=/.test(Z[k])).join(), '');
   check('zh and en have the same keys', Object.keys(Z).sort().join() === Object.keys(E).sort().join(), true);
   check('en stub declaration is absent', [(PJ.languages || {}).en, /data-lang-en="stub"/.test(html)].join(), ',false');
-  check('page.json has no status (unregistered draft)', 'status' in PJ, false);
+  check('page.json status live (registered)', PJ.status, 'live');
   ok('no Chinese in app.js', !/[㐀-鿿]/.test(app)); ok('no Chinese in models.js', !/[㐀-鿿]/.test(modelSrc));
   for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok(`figures/${f} has no Chinese`, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
   const dgs = fs.readdirSync(path.join(DIR, 'figures')).filter(f => f.startsWith('dg-'));

@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "equation-scale",
    "links": [
     {

@@ -95,7 +95,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "物理与电路",
-    "site.crumb.sub": "电磁"
+    "site.crumb.sub": "电磁",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -191,7 +193,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Physics & Circuits",
-    "site.crumb.sub": "Electromagnetism"
+    "site.crumb.sub": "Electromagnetism",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
   }
 };
 let currentLang = 'en';

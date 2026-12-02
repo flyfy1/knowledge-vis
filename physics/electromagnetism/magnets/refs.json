@@ -2,7 +2,25 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "magnets",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch13",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

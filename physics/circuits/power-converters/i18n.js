@@ -190,7 +190,8 @@ const STR = {
     "site.crumb.sub": "电路",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>：<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">该文第 4 章</a>；<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">该文第 12 章</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Buck & Boost · Interactive Physics",
@@ -379,7 +380,8 @@ const STR = {
     "site.crumb.sub": "Circuits",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">its chapter 4</a>; <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">its chapter 12</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';
