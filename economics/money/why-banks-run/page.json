@@ -1,0 +1,70 @@
+{
+  "slug": "why-banks-run",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261125a",
+  "category": "economics",
+  "subtopic": "money",
+  "stage": "university",
+  "path": "economics/money/why-banks-run/",
+  "created": "2026-11-25",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Code（Haiku）从中文译出；模型数字由页面代码算出并有测试钉住；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审，重算了四个模型的主要数字，核对了部分来源，并对照中文核对了英文里的金额和模型说明。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English was translated from the Chinese by Claude Code (Haiku); every number comes from the page's own models and is pinned by tests; independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session, which re-derived the main numbers of all four models, checked a sample of the sources, and checked the English amounts and model text against the Chinese."
+  },
+  "tags": [
+    {
+      "zh": "银行",
+      "en": "Banking"
+    },
+    {
+      "zh": "金融危机",
+      "en": "Financial Crises"
+    },
+    {
+      "zh": "存款保险",
+      "en": "Deposit Insurance"
+    },
+    {
+      "zh": "金融监管",
+      "en": "Financial Regulation"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "dynamicKeys": {
+    "ch2.say": [
+      "ok",
+      "dead"
+    ],
+    "ch4.say": [
+      "calm",
+      "run",
+      "fund",
+      "safe"
+    ],
+    "ch4.out": [
+      "ok",
+      "fail",
+      "lolrok"
+    ],
+    "ch5.say": [
+      "ok",
+      "under",
+      "fail"
+    ],
+    "ch7.say": [
+      "pass",
+      "fail",
+      "cover"
+    ]
+  }
+}
