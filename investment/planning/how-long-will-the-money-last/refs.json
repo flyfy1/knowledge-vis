@@ -1,0 +1,215 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-long-will-the-money-last",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "compound-interest",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "compound-interest",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "why-one-rate-moves-everything",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "fees-compounding",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p3",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "random-walks",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "monte-carlo",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "risk-return",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "risk-pooling",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "diversification",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "expected-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "where-a-mortgage-payment-goes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.e2",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "compound-interest",
+  "why-one-rate-moves-everything",
+  "fees-compounding",
+  "where-a-mortgage-payment-goes",
+  "random-walks",
+  "how-much-risk-is-worth-taking",
+  "monte-carlo",
+  "risk-pooling",
+  "when-buyers-cant-see-quality",
+  "can-a-country-go-bankrupt",
+  "expected-value",
+  "risk-return",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch1.s2",
+  "ch1.pot2",
+  "ch1.s0",
+  "ch1.s4",
+  "ch1.sNr35",
+  "ch1.sNw35",
+  "ch2.n20",
+  "ch2.n10",
+  "ch2.n40",
+  "ch2.n50",
+  "ch2.r6",
+  "ch2.r0",
+  "ch3.pp30",
+  "ch3.need30",
+  "ch3.pp2",
+  "ch3.pp20",
+  "ch3.real23",
+  "ch4.d0",
+  "ch4.d2",
+  "ch4.d3",
+  "ch4.rate30",
+  "ch4.rate0",
+  "ch4.trials",
+  "ch4.p30",
+  "ch4.geo",
+  "ch4.p30k20",
+  "ch4.p30k33",
+  "ch5.mean",
+  "ch5.sd",
+  "ch5.geo",
+  "ch5.max",
+  "ch5.min",
+  "ch5.nw",
+  "ch5.endOrig",
+  "ch5.endBest",
+  "ch5.depWorst",
+  "ch5.trials",
+  "ch5.p30",
+  "ch5.p30k25",
+  "ch5.depWorst25",
+  "ch6.med",
+  "ch6.e65",
+  "ch6.s90",
+  "ch6.s95",
+  "ch6.s100",
+  "ch6.dbl",
+  "ch6.a10",
+  "ch7.self",
+  "ch7.ax",
+  "ch7.fair",
+  "ch7.credit",
+  "ch7.sel",
+  "ch7.priced",
+  "ch7.mwr",
+  "ch7.short1000",
+  "ch7.short100",
+  "ch7.short10",
+  "ch7.short1000fair",
+  "ch8.s0",
+  "ch8.s40",
+  "ch8.s60",
+  "ch8.step",
+  "ch9.step",
+  "ch9.p3",
+  "ch9.p6",
+  "ch9.p12",
+  "ch9.bs",
+  "ch9.bsLo",
+  "ch9.bsHi",
+  "ch10.cost",
+  "ch10.avg",
+  "ch10.trials",
+  "ch10.p",
+  "ch10.med",
+  "ch10.lo",
+  "ch10.hi"
+ ]
+}

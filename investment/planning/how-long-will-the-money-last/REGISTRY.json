@@ -1,0 +1,135 @@
+{
+  "slug": "how-long-will-the-money-last",
+  "path": "investment/planning/how-long-will-the-money-last/",
+  "category": "investment",
+  "subtopic": "planning",
+  "stage": "university",
+  "title": {
+    "zh": "存的钱够花多少年",
+    "en": "How Long Will the Money Last?"
+  },
+  "desc": {
+    "zh": "工作四十年，退休三十年，中间那笔账最怕的是什么：收益低、活得长，还是坏年份来得早？这篇从一生只有一本账的现值等式讲起，经过储蓄率和收益率谁更要紧、实际与名义、取钱的耗尽公式、同一组回报换个顺序、生存曲线、年金把长寿风险凑在一起分摊、替代率和三支柱、应急金和定投，走到 2026 年关于安全提取率、寿命表和年金的证据。十个可以拖动的模型，七张示意图。只讲机制，不构成任何理财建议。",
+    "en": "Forty years of work, thirty of retirement: what does the arithmetic in between fear most, low returns, a long life, or bad years arriving early? From the lifetime budget as one present-value identity, through saving rate against return, real against nominal, the depletion formula, the same returns in a different order, survival curves, annuities as pooling, replacement rates and the three pillars, emergency funds and regular investing, to the 2026 evidence on safe withdrawal rates, life tables and annuities. Ten models you can drag, seven diagrams. Mechanisms only; not financial advice."
+  },
+  "tags": [
+    { "zh": "退休规划", "en": "Retirement Planning" },
+    { "zh": "安全提取率", "en": "Safe Withdrawal Rate" },
+    { "zh": "年金", "en": "Annuities" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "lifetime-budget-saving-rate",
+      "anchor": "#ch1",
+      "title": { "zh": "一生的预算与储蓄率", "en": "The lifetime budget and the saving rate" },
+      "desc": {
+        "zh": "一生收入的现值等于一生开支的现值；工作 40 年、退休 30 年、实际收益率 2% 时要存下收入的约 27%，收益率为 0 时要 43%；攒到目标的年数随储蓄率陡降、随收益率缓降。",
+        "en": "The present value of lifetime income equals that of lifetime spending; with 40 working years, 30 retired and a 2% real return you save about 27% of income, 43% at a zero return; years to a target fall steeply with the saving rate and gently with the return."
+      },
+      "aliases": {
+        "zh": ["存多少钱才能退休", "退休需要多少钱", "储蓄率", "该存收入的几成", "生命周期假说", "多少年能财务自由", "提前退休要存多少", "攒够退休金要多久"],
+        "en": ["how much do I need to retire", "how much should I save for retirement", "saving rate", "life-cycle hypothesis", "years to financial independence", "how long to save for retirement"]
+      },
+      "relatedPages": ["compound-interest", "why-one-rate-moves-everything", "fees-compounding"]
+    },
+    {
+      "id": "withdrawal-rate-depletion",
+      "anchor": "#ch4",
+      "title": { "zh": "提取率与耗尽年数", "en": "Withdrawal rate and depletion time" },
+      "desc": {
+        "zh": "每年取固定实际开支，耗尽年数 n = −ln(1 − rW₀/c)/ln(1 + r)；倒过来就是月供公式。收益率一有波动，耗尽年份就成了一个分布，平均回报等于提取率时仍有约五分之一的路径 30 年内取完。",
+        "en": "Withdrawing a fixed real amount, the money lasts n = −ln(1 − rW₀/c)/ln(1 + r) years; run backwards it is the mortgage formula. With volatile returns the depletion year becomes a distribution: even with the mean return equal to the withdrawal rate about a fifth of paths run out within 30 years."
+      },
+      "aliases": {
+        "zh": ["4% 法则", "4%法则是什么", "安全提取率", "退休后每年取多少", "养老钱能用多久", "提取率", "退休金会不会花完", "存款能花多少年"],
+        "en": ["4% rule", "what is the 4% rule", "safe withdrawal rate", "how much can I withdraw in retirement", "how long will my savings last", "withdrawal rate", "will I run out of money in retirement"]
+      },
+      "relatedPages": ["where-a-mortgage-payment-goes", "random-walks", "how-much-risk-is-worth-taking", "monte-carlo"]
+    },
+    {
+      "id": "sequence-of-returns-risk",
+      "anchor": "#ch5",
+      "title": { "zh": "回报顺序风险", "en": "Sequence-of-returns risk" },
+      "desc": {
+        "zh": "只存不取时回报顺序不影响终值；每年取钱时，同一组 30 个回报把坏年份排在前面第 11 年就取完，排在后面 30 年后余额比开头还多。",
+        "en": "Without withdrawals the order of returns does not change the end value; with them, the same 30 returns run out in year 11 with the bad years first and end above the starting balance with them last."
+      },
+      "aliases": {
+        "zh": ["回报顺序风险", "收益顺序风险", "序列风险", "退休时遇到股市大跌", "刚退休就熊市怎么办", "坏年份来得早"],
+        "en": ["sequence of returns risk", "sequence risk", "what is sequence of returns risk", "retiring into a bear market", "order of returns"]
+      },
+      "relatedPages": ["how-much-risk-is-worth-taking"]
+    },
+    {
+      "id": "survival-curve-gompertz",
+      "anchor": "#ch6",
+      "title": { "zh": "生存曲线与冈珀茨定律", "en": "Survival curves and the Gompertz law" },
+      "desc": {
+        "zh": "成年后死亡风险按固定比例上升；65 岁的人有一半活过中位数年龄，规划到平均寿命意味着约一半的机会钱比人先用完。",
+        "en": "Adult mortality rises at a fixed rate a year; half of 65-year-olds outlive the median age, so planning to average life expectancy means about an even chance the money runs out first."
+      },
+      "aliases": {
+        "zh": ["冈珀茨定律", "生存曲线", "活到90岁的概率", "65岁还能活多少年", "平均余命", "规划到多少岁"],
+        "en": ["Gompertz law", "survival curve", "chance of living to 90", "life expectancy at 65", "remaining life expectancy", "how long should I plan to live"]
+      },
+      "relatedPages": ["risk-pooling"]
+    },
+    {
+      "id": "longevity-risk-annuity",
+      "anchor": "#ch7",
+      "title": { "zh": "长寿风险与年金", "en": "Longevity risk and annuities" },
+      "desc": {
+        "zh": "很多人凑成一个池子按月发到去世，早走的人留下的钱养着活得长的人：65 岁、实际利率 2% 时每年可领约 6.4%，自己扛到 100 岁只有 4%。逆向选择和费用让普通人的钱值比低于 1。",
+        "en": "Many people pool their money and are paid until death; those who die early fund those who live long: at 65 and a 2% real rate about 6.4% a year against 4% when self-insuring to 100. Adverse selection and loadings push the money's worth below one."
+      },
+      "aliases": {
+        "zh": ["长寿风险", "年金险划算吗", "年金", "终身年金", "死亡率贷项", "年金之谜", "活得太久钱不够花", "钱值比"],
+        "en": ["longevity risk", "are annuities worth it", "life annuity", "mortality credit", "annuity puzzle", "money's worth ratio", "outliving your money"]
+      },
+      "relatedPages": ["risk-pooling", "when-buyers-cant-see-quality", "can-a-country-go-bankrupt"]
+    },
+    {
+      "id": "emergency-fund-self-insurance",
+      "anchor": "#ch9",
+      "title": { "zh": "应急金：自己给自己的保险", "en": "The emergency fund as self-insurance" },
+      "desc": {
+        "zh": "失业时长按指数分布时，每多留一个月，撑不住的概率乘以同一个系数；持有成本却线性增加。“最优”月数几乎完全取决于缺钱时的代价。",
+        "en": "With exponential spells, each extra month multiplies the chance of running short by the same factor while the cost of holding cash rises linearly; the 'best' number of months depends almost entirely on the cost of a shortfall."
+      },
+      "aliases": {
+        "zh": ["应急金留多少", "应急金", "紧急备用金", "留几个月生活费", "预防性储蓄", "失业了钱够用多久"],
+        "en": ["how big should an emergency fund be", "emergency fund", "rainy day fund", "precautionary saving", "how many months of expenses to keep"]
+      },
+      "relatedPages": ["expected-value", "where-a-mortgage-payment-goes"]
+    },
+    {
+      "id": "regular-investing-lump-sum",
+      "anchor": "#ch10",
+      "title": { "zh": "定投与一次投入", "en": "Regular investing against a lump sum" },
+      "desc": {
+        "zh": "等额定投的平均成本是价格的调和平均，总不高于平均价格；可在价格期望上涨的模型里，一次投入的期望结果往往更好，分批换来的是更小的离散。",
+        "en": "Equal instalments buy at the harmonic mean of prices, never above the average price; yet where prices are expected to rise a lump sum usually ends ahead, and spreading buys a narrower spread of outcomes."
+      },
+      "aliases": {
+        "zh": ["定投", "定投真的能摊低成本吗", "基金定投", "一次性投入还是分批投入", "平均成本法", "摊低成本"],
+        "en": ["dollar cost averaging", "does dollar cost averaging work", "lump sum vs dollar cost averaging", "regular investing", "DCA"]
+      },
+      "relatedPages": ["random-walks", "risk-return"]
+    },
+    {
+      "id": "retirement-income-frontier-2026",
+      "anchor": "#ch11",
+      "title": { "zh": "退休收入研究前沿（2026）", "en": "Retirement income research (2026)" },
+      "desc": {
+        "zh": "4% 法则来自美国一段样本的最坏情形；扩到 17 国和 38 国后，安全提取率的估计普遍更低；寿命表、年金钱值比、目标日期基金的争论，以及中国的延迟退休和个人养老金。",
+        "en": "The 4% rule is the worst case of one US sample; across 17 and 38 countries safe-rate estimates are lower; life tables, annuity money's worth, the target-date debate, and China's retirement-age reform and private pensions."
+      },
+      "aliases": {
+        "zh": ["4%法则过时了吗", "安全提取率国际研究", "目标日期基金", "目标日期基金是什么", "个人养老金", "个人养老金制度"],
+        "en": ["is the 4% rule outdated", "safe withdrawal rate international evidence", "target date fund", "what is a target date fund", "glide path"]
+      },
+      "relatedPages": ["numbers-lie", "can-a-country-go-bankrupt"]
+    }
+  ]
+}
