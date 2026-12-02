@@ -86,9 +86,29 @@
    "from": "ch8.p5",
    "to": "game-theory",
    "anchor": null
+  },
+  {
+   "from": "ch9.p4",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-an-economy-is-measured",
   "why-one-rate-moves-everything",

@@ -288,7 +288,7 @@ toc: 股价怎么走：几何布朗运动
 
 把每一步的涨跌看成一个小的、独立的百分比变化。很多步连乘之后，股价的对数近似服从正态分布，离散的程度随时间的平方根增长，而不是随时间本身。 {.law}
 
-一个醉汉每秒随机向左或向右迈一步。走了 100 步，他离起点大约 10 步远；走了 10,000 步，大约 100 步远，而不是 1,000 步。因为左右会抵消，距离按步数的平方根长。这叫随机游走。
+一个醉汉每秒随机向左或向右迈一步。走了 100 步，他离起点大约 10 步远；走了 10,000 步，大约 100 步远，而不是 1,000 步。因为左右会抵消，距离按步数的平方根长。这叫随机游走；为什么是平方根，见[[random-walks#ch2|《随机游走与布朗运动》第 2 章]]，同一个模型从概率一侧讲的几何布朗运动见[[random-walks#ch4|同一篇第 4 章]]。
 
 树上的股价每步乘以 u 或 d，取对数之后就是每步加上或减去 σ√Δt，正是一个随机游走。N 步之后，对数股价是 N 个独立小随机数的和。[[binomial-normal]]和[[central-limit-theorem]]讲过：这样的和趋向正态分布。所以 N 很大时，ln(S<sub>T</sub>/S<sub>0</sub>) 服从正态分布，标准差是 σ√T。这个极限过程叫**几何布朗运动**：“布朗运动”是随机游走的连续极限，“几何”是说它作用在百分比（对数）上，所以股价不会变成负数。
 
@@ -750,7 +750,7 @@ toc: 收尾：读到衍生品时问四件事
 
 一句话：衍生品的价格是一张配方的成本，不是一个预言。配方写得出来的地方，价格是硬的；写不出来的地方，价格是市场对风险的要价。 {#sum .sum}
 
-相关的页面：[[compound-interest]]（折现），[[expected-value]]（期望），[[binomial-normal]]和[[central-limit-theorem]]（钟形曲线从哪来），[[monte-carlo]]（用随机数求平均），[[risk-return]]和[[diversification]]（风险、回报与相关性），[[interest-rates-bonds]]（利率与债券价格），[[where-a-mortgage-payment-goes]]（一笔贷款里的利息和本金）。这个站还缺的前置页面：随机游走与布朗运动、正态分布本身、热传导方程。 {#links}
+相关的页面：[[compound-interest]]（折现），[[expected-value]]（期望），[[binomial-normal]]和[[central-limit-theorem]]（钟形曲线从哪来），[[monte-carlo]]（用随机数求平均），[[risk-return]]和[[diversification]]（风险、回报与相关性），[[interest-rates-bonds]]（利率与债券价格），[[where-a-mortgage-payment-goes]]（一笔贷款里的利息和本金），[[random-walks]]（随机游走与布朗运动）。这个站还缺的前置页面：正态分布本身、热传导方程。 {#links}
 
 ::: footer
 **来源。**J. C. Hull，Options, Futures, and Other Derivatives（持有成本、平价、二叉树、最小方差对冲；第 1–4、10 章）。F. Black、M. Scholes，The Pricing of Options and Corporate Liabilities，Journal of Political Economy 81(3)，1973；R. C. Merton，Theory of Rational Option Pricing，Bell Journal of Economics 4(1)，1973。J. C. Cox、S. A. Ross、M. Rubinstein，Option Pricing: A Simplified Approach，Journal of Financial Economics 7，1979。P. Wilmott、S. Howison、J. Dewynne，The Mathematics of Financial Derivatives（有限差分）。M. Kamal、E. Derman，When You Cannot Hedge Continuously，1999；R. Ahmad、P. Wilmott，Which Free Lunch Would You Like Today, Sir?，Wilmott，2005。S. L. Heston，A Closed-Form Solution for Options with Stochastic Volatility，Review of Financial Studies 6(2)，1993；R. Lord、R. Koekkoek、D. van Dijk，A comparison of biased simulation schemes for stochastic volatility models，Quantitative Finance 10(2)，2010。

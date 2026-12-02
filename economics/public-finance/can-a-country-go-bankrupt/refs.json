@@ -48,6 +48,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch4.p5",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p6",
    "to": "where-money-comes-from",
    "anchor": "ch5"
@@ -93,7 +98,21 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "why-one-rate-moves-everything",
   "how-an-economy-is-measured",

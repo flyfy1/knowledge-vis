@@ -65,6 +65,7 @@
       },
       "aliases": {
         "zh": [
+          "汇率",
           "汇率由什么决定",
           "汇率是谁定的",
           "国际收支",
@@ -76,6 +77,7 @@
           "人民币升值是数字变大还是变小"
         ],
         "en": [
+          "exchange rate",
           "what sets an exchange rate",
           "who sets the exchange rate",
           "balance of payments",

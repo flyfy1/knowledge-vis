@@ -88,7 +88,7 @@
       "id": "purchasing-power-parity",
       "title": { "zh": "购买力平价与汇率", "en": "Purchasing power parity and exchange rates" },
       "desc": { "zh": "长期看通胀高的货币会贬值；短期里资金流动让汇率偏离平价，偏离减半要好几年。", "en": "Over the long run a high-inflation currency depreciates; in the short run capital flows push the rate away from parity, and the gap takes years to halve." },
-      "aliases": { "zh": ["汇率是怎么决定的", "巨无霸指数", "购买力平价", "为什么同样的东西各国价格不同", "货币贬值", "汇率高估", "汇率"], "en": ["how are exchange rates set", "Big Mac index", "purchasing power parity", "why prices differ between countries", "currency depreciation", "overvalued currency", "exchange rate"] },
+      "aliases": { "zh": ["汇率是怎么决定的", "巨无霸指数", "购买力平价", "为什么同样的东西各国价格不同", "货币贬值", "汇率高估"], "en": ["how are exchange rates set", "Big Mac index", "purchasing power parity", "why prices differ between countries", "currency depreciation", "overvalued currency"] },
       "anchor": "#ch9",
       "relatedPages": ["scarcity-moves"]
     }

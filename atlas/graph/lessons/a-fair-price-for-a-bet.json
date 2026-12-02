@@ -238,23 +238,17 @@
       "aliases": {
         "zh": [
           "几何布朗运动",
-          "布朗运动",
-          "随机游走",
           "股价随机游走",
           "波动率是什么",
           "年化波动率",
           "对数正态分布",
-          "根号时间法则",
           "股价怎么模拟"
         ],
         "en": [
           "geometric Brownian motion",
-          "Brownian motion",
-          "random walk",
           "what is volatility",
           "annualised volatility",
           "lognormal distribution",
-          "square root of time rule",
           "GBM"
         ]
       }
@@ -395,10 +389,6 @@
           "波动率偏斜",
           "VIX 是什么",
           "恐慌指数",
-          "肥尾",
-          "厚尾",
-          "黑天鹅",
-          "波动率聚集",
           "1987 年股灾",
           "长期资本管理公司",
           "LTCM",
@@ -409,9 +399,6 @@
           "volatility smile",
           "volatility skew",
           "what is the VIX",
-          "fat tails",
-          "black swan",
-          "volatility clustering",
           "1987 crash",
           "Black Monday",
           "Long-Term Capital Management",

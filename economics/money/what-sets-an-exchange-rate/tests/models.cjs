@@ -162,7 +162,8 @@ const checked = name => (html.match(new RegExp(`name="${name}" value="([^"]+)" c
   const cjk = /[㐀-鿿]/;
   ok('no CJK in app.js', !cjk.test(appSrc)); ok('no CJK in models.js', !cjk.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
   for (const f of fs.readdirSync(path.join(dir, 'figures'))) ok(`no CJK in figures/${f}`, !cjk.test(fs.readFileSync(path.join(dir, 'figures', f), 'utf8')));
-  const stripped = html.replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/>中</g, '><'); // title/description are the pre-filled doc.title/doc.desc
+  const stripped = html.replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta name="description"[^>]*>/, '').replace(/>中</g, '><') // title/description are the pre-filled doc.title/doc.desc
+    .replace(/<details class="page-provenance"[\s\S]*?<\/details>/, ''); // the bilingual provenance label (added at registration)
   ok('no CJK in index.html outside pre-fill', !cjk.test(stripped.replace(/<script[\s\S]*?<\/script>/g, '')));
 }
 

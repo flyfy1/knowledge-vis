@@ -111,6 +111,19 @@
    ]
   },
   {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "risk-pooling",
    "links": [
     {

@@ -39,6 +39,19 @@
    ]
   },
   {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch5",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "atlas-investment",
    "links": [
     {

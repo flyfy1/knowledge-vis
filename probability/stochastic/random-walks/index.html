@@ -143,6 +143,7 @@
     <p class="sub" data-i18n-html="hero.sub">为什么随机的东西离开起点的距离，<br>按时间的平方根增长？</p>
     <p class="lead" data-i18n-html="hero.lead">一个人每秒抛一次硬币，正面向右一步，反面向左一步。平均来说他哪儿也不去，可是他离起点越来越远：100 步之后大约 10 步远，10,000 步之后大约 100 步远。这条“平方根定律”会在很多地方出现：水里小颗粒的抖动、一滴墨水的散开、股价一年里的波动范围、赌徒输光本金要玩多少局，还有今天的图像生成 AI 怎样把一张图慢慢变成噪声再变回来。</p>
     <p class="note" data-i18n-html="hero.note">这一页一共八章，前七章各有可以拖动的模型，文中的数字都由页面上的模型算出，测试脚本会逐个核对。股票相关的章节只讲数学和历史数据，不是投资建议。本文由 Claude Code（claude-opus-5-5）写成，模型都是简化，第 5 章会用真实数据检查它们在哪里不成立。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-random-walks-20261202" data-source-revision="5b5f0e9cb8200fe3e88292c91e929811b30f3da4" data-model="claude-opus-5-5" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，中英文出自同一会话；指数数据来自圣路易斯联储 FRED，所有数字由页面模型算出并经脚本核对；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（模型重算、来源抽查、中英对照）。</span><span class="provenance-en" lang="en">This essay was written from scratch by Claude Code (claude-opus-5-5), directly in the Markdown site template, zh and en in the same session; index data from the St. Louis Fed's FRED; every number is computed by the page's own models and checked by script; independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (models re-derived, sources spot-checked, English against Chinese).</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026.</span></p><p>claude-code-random-walks-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/5b5f0e9cb8200fe3e88292c91e929811b30f3da4"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 5b5f0e9c</a></p></details>
   </div>
 </header>
 
@@ -628,6 +629,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../investment/derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch5">该文第 5 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch4">本页第 4 章</a>；<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch12">该文第 12 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
@@ -648,11 +653,11 @@
 
 <footer><div class="wrap"><p data-i18n-html="footer.sources"><strong>来源与数据。</strong>纳斯达克综合指数日收盘价：圣路易斯联储 FRED 序列 NASDAQCOM（<a href="https://fred.stlouisfed.org/series/NASDAQCOM">fred.stlouisfed.org/series/NASDAQCOM</a>，2026-11-25 取得，截至 2026-11-16）；页面只带汇总统计量。Einstein, A. (1905), Annalen der Physik 17: 549–560。Perrin, J. (1909), Annales de Chimie et de Physique 18: 5–114；诺贝尔奖 1926 年颁奖词见 nobelprize.org。Bachelier, L. (1900), Théorie de la spéculation。Mandelbrot, B. (1963), Journal of Business 36(4): 394–419。Gopikrishnan, P. 等 (1998), European Physical Journal B 3: 139–140，arXiv:cond-mat/9803374。Fama, E. (1970), Journal of Finance 25(2): 383–417。Lo, A. 和 MacKinlay, A. C. (1988), Review of Financial Studies 1(1): 41–66。Jegadeesh, N. 和 Titman, S. (1993), Journal of Finance 48(1): 65–91。Fama, E. 和 French, K. (1988), Journal of Political Economy 96(2): 246–273；Poterba, J. 和 Summers, L. (1988), Journal of Financial Economics 22: 27–59。Cont, R. (2001), Quantitative Finance 1: 223–236。McLean, R. D. 和 Pontiff, J. (2016), Journal of Finance 71(1): 5–32。Dubins, L. 和 Savage, L. (1965), How to Gamble If You Must。Black, F. 和 Scholes, M. (1973), Journal of Political Economy 81(3): 637–654。Sohl-Dickstein, J. 等 (2015), ICML，arXiv:1503.03585。Ho, J.、Jain, A. 和 Abbeel, P. (2020), NeurIPS，arXiv:2006.11239。Song, Y. 等 (2021), ICLR，arXiv:2011.13456。Li, T.、Kheifets, S.、Medellin, D. 和 Raizen, M. (2010), Science 328: 1673。Gatheral, J.、Jaisson, T. 和 Rosenbaum, M. (2018), Quantitative Finance 18(6): 933–949，arXiv:1410.3394。Cont, R. 和 Das, P. (2024), Sankhyā B 86: 191–223，arXiv:2203.13820。</p><p data-i18n-html="footer.models"><strong>模型。</strong>所有模型都在浏览器里运行，随机数带固定种子，可以重复。水的黏度用 Vogel 公式近似；斯托克斯–爱因斯坦关系对小分子只是数量级。方差比的“打乱范围”是预先用固定种子打乱 400 次算好的。赌徒破产的两种玩法都用线性方程组精确求解。扩散模型只模拟了前向加噪。这不是投资建议，也不是赌博建议。</p></div></footer>
 
-<script src="data.js?v=20261125a"></script>
-<script src="models.js?v=20261125a"></script>
-<script src="copy.zh.js?v=20261125a"></script>
-<script src="copy.en.js?v=20261125a" onerror="void 0"></script>
-<script src="app.js?v=20261125a"></script>
+<script src="data.js?v=20261202a"></script>
+<script src="models.js?v=20261202a"></script>
+<script src="copy.zh.js?v=20261202a"></script>
+<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
+<script src="app.js?v=20261202a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

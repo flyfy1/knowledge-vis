@@ -149,8 +149,9 @@ const STR = {
     "site.bl.9": "<a href=\"../../stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../stochastic/entropy/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.10": "<a href=\"../../stochastic/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>：<a href=\"../../stochastic/monte-carlo/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.11": "<a href=\"../../stochastic/poisson-process/\">泊松过程 · 随机到达的规律</a>：<a href=\"../../stochastic/poisson-process/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.12": "<a href=\"../../stochastic/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../../stochastic/risk-pooling/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../stochastic/risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.12": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.13": "<a href=\"../../stochastic/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>：<a href=\"../../stochastic/risk-pooling/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../stochastic/risk-pooling/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Central Limit Theorem · Averages Always Become Bell-Shaped · Step by Step",
@@ -292,8 +293,9 @@ const STR = {
     "site.bl.9": "<a href=\"../../stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../stochastic/entropy/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.10": "<a href=\"../../stochastic/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>: <a href=\"../../stochastic/monte-carlo/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.11": "<a href=\"../../stochastic/poisson-process/\">The Poisson Process · The Pattern in Random Arrivals</a>: <a href=\"../../stochastic/poisson-process/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.12": "<a href=\"../../stochastic/risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../../stochastic/risk-pooling/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../stochastic/risk-pooling/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.12": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
+    "site.bl.13": "<a href=\"../../stochastic/risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>: <a href=\"../../stochastic/risk-pooling/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../stochastic/risk-pooling/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.14": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

@@ -281,6 +281,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Probability & Statistics",
   "site.crumb.sub": "Stochastic Processes & Information",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",

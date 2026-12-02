@@ -90,8 +90,9 @@ const STR = {
     "site.bl.2": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch5\">该文第 5 章</a>；<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
     "site.bl.3": "<a href=\"../../inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../inference/hypothesis-testing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../stochastic/markov-chains/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.5": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
+    "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -182,8 +183,9 @@ const STR = {
     "site.bl.2": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch5\">its chapter 5</a>; <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
     "site.bl.3": "<a href=\"../../inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../inference/hypothesis-testing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../stochastic/markov-chains/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.5": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
+    "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

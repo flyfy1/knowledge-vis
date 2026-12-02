@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "signal-detection",
    "links": [
     {

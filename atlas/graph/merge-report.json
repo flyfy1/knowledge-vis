@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 921,
-    "edges": 1157,
+    "nodes": 941,
+    "edges": 1198,
     "trails": 14,
     "questions": 124,
-    "fragments": 237
+    "fragments": 240
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -247,6 +247,160 @@
       "taughtBy": [
         "positive-predictive-value",
         "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "deficit-primary-balance",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "deficit-primary-balance",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "public-debt-holders-currency",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "public-debt-holders-currency",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "sovereign-default-restructuring",
+      "page": "interest-rates-bonds",
+      "taughtBy": [
+        "interest-rates-bonds"
+      ]
+    },
+    {
+      "concept": "pension-paygo-dependency",
+      "page": "risk-pooling",
+      "taughtBy": [
+        "risk-pooling"
+      ]
+    },
+    {
+      "concept": "retirement-age-levers",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "fiscal-multiplier",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "fiscal-multiplier",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "public-debt-2026-frontier",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
       ]
     },
     {
@@ -3260,6 +3414,108 @@
       ]
     },
     {
+      "concept": "random-walk-sqrt-t",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "random-walk-sqrt-t",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "gaussian",
+        "variance"
+      ]
+    },
+    {
+      "concept": "random-walk-sqrt-t",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "random-walk-sqrt-t",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "brownian-motion-diffusion",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "brownian-motion-diffusion",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "fat-tails-levy-stable",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "fat-tails-levy-stable",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "gaussian",
+        "variance"
+      ]
+    },
+    {
+      "concept": "gamblers-ruin-first-passage",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "gamblers-ruin-first-passage",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "gamblers-ruin-first-passage",
+      "page": "risk-pooling",
+      "taughtBy": [
+        "risk-pooling"
+      ]
+    },
+    {
+      "concept": "diffusion-models-forward-process",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "diffusion-models-forward-process",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
       "concept": "median-voter",
       "page": "game-theory",
       "taughtBy": [
@@ -3898,6 +4154,151 @@
       "page": "quantum-basics",
       "taughtBy": [
         "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "balance-of-payments",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "exchange-rate-overshooting",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "exchange-rate-overshooting",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "trilemma-exchange-rate-regimes",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "currency-crisis-speculative-attack",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "currency-crisis-speculative-attack",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "foreign-currency-debt-balance-sheet",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "rmb-fixing-managed-float",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "reserve-currency-dollar",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "dollar-rmb-dedollarisation-2026",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
       ]
     },
     {
@@ -5121,13 +5522,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 1622997,
+  "sizeBytes": 1675773,
   "questionsBytes": 173006,
-  "combinedBytes": 1796003,
-  "indexBytes": 119597,
+  "combinedBytes": 1848779,
+  "indexBytes": 121893,
   "chunkBytes": {
     "math.nodes": 51664,
-    "math.edges": 97341,
+    "math.edges": 98055,
     "math.questions": 36438,
     "waves.nodes": 45855,
     "waves.edges": 63594,
@@ -5138,8 +5539,8 @@
     "systems.nodes": 21522,
     "systems.edges": 43981,
     "systems.questions": 21577,
-    "measurement.nodes": 35651,
-    "measurement.edges": 72476,
+    "measurement.nodes": 39926,
+    "measurement.edges": 81718,
     "measurement.questions": 30126,
     "matter.nodes": 52717,
     "matter.edges": 19493,
@@ -5153,8 +5554,8 @@
     "computing.nodes": 389826,
     "computing.edges": 242924,
     "computing.questions": 2766,
-    "society.nodes": 94728,
-    "society.edges": 116727,
+    "society.nodes": 108065,
+    "society.edges": 138966,
     "society.questions": 3743,
     "tech.nodes": 16930,
     "tech.edges": 12509,

@@ -35,6 +35,15 @@
    ]
   },
   {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-chips-are-hard",
    "links": [
     {

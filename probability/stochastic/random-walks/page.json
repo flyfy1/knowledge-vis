@@ -4,7 +4,9 @@
   "category": "probability",
   "subtopic": "stochastic",
   "stage": "university",
+  "status": "live",
   "path": "probability/stochastic/random-walks/",
+  "created": "2026-11-25",
   "tags": [
     { "zh": "概率与统计", "en": "Probability & Statistics" },
     { "zh": "随机过程", "en": "Stochastic Processes" },
@@ -18,10 +20,10 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261125a",
+  "version": "20261202a",
   "provenanceNote": {
-    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；指数数据来自圣路易斯联储 FRED，所有数字由页面模型算出并经脚本核对。",
-    "en": "This essay was written from scratch by Claude Code (claude-opus-5-5), directly in the Markdown site template; index data from the St. Louis Fed's FRED; every number is computed by the page's own models and checked by script."
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，中英文出自同一会话；指数数据来自圣路易斯联储 FRED，所有数字由页面模型算出并经脚本核对；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（模型重算、来源抽查、中英对照）。",
+    "en": "This essay was written from scratch by Claude Code (claude-opus-5-5), directly in the Markdown site template, zh and en in the same session; index data from the St. Louis Fed's FRED; every number is computed by the page's own models and checked by script; independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (models re-derived, sources spot-checked, English against Chinese)."
   },
   "dynamicKeys": {
     "ch4.say": ["noise", "drift", "neg"],

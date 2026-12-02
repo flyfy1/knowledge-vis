@@ -108,7 +108,25 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch12",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "binomial-normal",
   "central-limit-theorem",

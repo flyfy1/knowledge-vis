@@ -8,10 +8,11 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202b",
+  "version": "20261202c",
   "category": "economics",
   "subtopic": "money",
   "stage": "university",
+  "status": "live",
   "path": "economics/money/what-sets-an-exchange-rate/",
   "created": "2026-11-25",
   "provenanceNote": {

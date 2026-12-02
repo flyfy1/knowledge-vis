@@ -478,6 +478,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "货币与银行",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",
   "site.rel.2": "<a href=\"../why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",

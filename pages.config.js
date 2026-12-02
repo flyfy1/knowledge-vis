@@ -117,7 +117,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
     { id: "macro", name: { zh: "宏观经济与国民核算", en: "Macroeconomics & Measurement" } },
-    { id: "markets", name: { zh: "市场", en: "Markets" } }
+    { id: "markets", name: { zh: "市场", en: "Markets" } },
+    { id: "public-finance", name: { zh: "公共财政", en: "Public Finance" } }
   ],
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } }
@@ -212,6 +213,9 @@ window.KNOWLEDGE_ESSAYS = [
   "a-fair-price-for-a-bet",
   "what-the-yield-curve-says",
   "when-buyers-cant-see-quality",
+  "random-walks",
+  "can-a-country-go-bankrupt",
+  "what-sets-an-exchange-rate",
   "scarcity-moves"
 ];
 
@@ -2313,11 +2317,25 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/when-buyers-cant-see-quality/", created: "2026-11-25"
   },
   {
+    slug: "what-sets-an-exchange-rate",
+    title: { zh: "汇率是谁定的", en: "What Sets an Exchange Rate" },
+    desc: { zh: "人民币为什么升值、贬值？美元为什么强？从“汇率是一种价格”出发，经过巨无霸指数和购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易和它的崩盘、不可能三角、用储备守汇率、外币债、人民币中间价，走到美元为什么占主导和 2026 年底“去美元化”的证据。十二个可以拖动的模型，九张示意图，前沿事实都标了日期和出处。", en: "Why does the renminbi rise and fall, and why is the dollar so strong? Starting from \"an exchange rate is a price\", the essay runs through the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, exchange-rate overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and the renminbi's central parity, and reaches why the dollar dominates and the evidence on \"de-dollarisation\" at the end of 2026. Twelve models you can drag, nine static diagrams, and every frontier fact dated and sourced." },
+    tags: [{ zh: "汇率", en: "Exchange Rates" }, { zh: "国际金融", en: "International Finance" }, { zh: "人民币", en: "Renminbi" }, { zh: "美元", en: "US Dollar" }, { zh: "货币危机", en: "Currency Crises" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/what-sets-an-exchange-rate/", created: "2026-11-25"
+  },
+  {
     slug: "why-one-rate-moves-everything",
     title: { zh: "央行调一个利率，为什么所有东西的价格都跟着动", en: "Why One Central-Bank Rate Moves the Price of Everything" },
     desc: { zh: "从“明天的钱今天值多少”出发，一步步走到债券、收益率曲线、央行的准备金、泰勒规则、新凯恩斯模型、股票房价汇率、量化宽松和政府债务，最后是 2026 年底各大央行所处的位置与争论。十三个可以拖动的模型，八张示意图。", en: "Starting from “what tomorrow's money is worth today,” the essay walks through bonds, the yield curve, central-bank reserves, the Taylor rule, the New Keynesian model, stocks, houses, exchange rates, quantitative easing and government debt, and ends with where the major central banks stand at the end of 2026 and the debates still going on. Thirteen models you can drag, eight static diagrams." },
     tags: [{ zh: "货币政策", en: "Monetary Policy" }, { zh: "利率", en: "Interest Rates" }, { zh: "债券", en: "Bonds" }, { zh: "宏观经济", en: "Macroeconomics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/why-one-rate-moves-everything/", created: "2026-11-18"
+  },
+  {
+    slug: "can-a-country-go-bankrupt",
+    title: { zh: "国家会破产吗", en: "Can a Country Go Bankrupt?" },
+    desc: { zh: "美国欠了四十万亿美元，日本的债是 GDP 的两倍，养老金据说要发不出来了。一个国家到底会不会像公司那样破产？从家庭账和国家账的区别出发，经过赤字与债务、r − g 债务方程、本币与外币债、希腊阿根廷斯里兰卡的违约、现收现付养老金与延迟退休、财政乘数，走到 2026 年底美国、日本和中国的债务读数。七个可以拖动的模型，九张示意图。", en: "The United States owes about 40 trillion dollars, Japan's debt is twice its GDP, and pensions are said to be running out of money. Can a country go bankrupt the way a company does? Starting from the difference between a household's books and a state's books, through deficits and debt, the r − g debt equation, domestic-currency and foreign-currency debt, the defaults of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and retirement-age reform, and fiscal multipliers, to the debt readings for the United States, Japan and China at the end of 2026. Seven models you can drag, nine diagrams." },
+    tags: [{ zh: "公共财政", en: "Public Finance" }, { zh: "国债", en: "Government Debt" }, { zh: "养老金", en: "Pensions" }, { zh: "宏观经济", en: "Macroeconomics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/can-a-country-go-bankrupt/", created: "2026-11-25"
   },
   {
     slug: "a-fair-price-for-a-bet",
@@ -2339,6 +2357,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从原子质量、库仑势垒、隧穿和劳森判据，一路走到托卡马克、惯性约束、氚与中子，再到截至 2026 年的实验记录和 1976 年的经费规划：聚变为什么这么难，又为什么总是“还要三十年”。", en: "From atomic masses, the Coulomb barrier, tunnelling and the Lawson criterion, through tokamaks, inertial confinement, tritium and neutrons, to the experimental record as of 2026 and the 1976 funding plans: why fusion is so hard, and why it is always “thirty years away”." },
     tags: [{ zh: "核聚变", en: "Nuclear Fusion" }, { zh: "等离子体", en: "Plasma" }, { zh: "劳森判据", en: "Lawson Criterion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/why-fusion-is-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "random-walks",
+    title: { zh: "随机游走与布朗运动", en: "Random Walks and Brownian Motion" },
+    desc: { zh: "抛硬币走路的人平均哪儿也不去，却离起点越来越远，距离按步数的平方根长。从这一条出发，讲方差为什么相加、爱因斯坦和佩兰怎样用花粉旁的小颗粒数出分子、股价的几何布朗运动和年化波动率 σ√T、真实指数在哪里不像随机游走，再到赌徒破产、期权定价和 AI 扩散模型。八个可以动手的模型，只讲数学和证据，不是投资建议。", en: "A walker who flips a coin for every step goes nowhere on average, yet drifts ever further from the start, by the square root of the number of steps. From that one fact: why variances add, how Einstein and Perrin counted molecules from jiggling grains, geometric Brownian motion and annualised volatility σ√T, where a real index stops looking like a random walk, and on to gambler's ruin, option pricing and AI diffusion models. Eight hands-on models; mathematics and evidence only, not investment advice." },
+    tags: [{ zh: "概率与统计", en: "Probability & Statistics" }, { zh: "随机过程", en: "Stochastic Processes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/random-walks/", created: "2026-11-25"
   },
   {
     slug: "why-chips-are-hard",

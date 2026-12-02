@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "diversification",
    "links": [
     {
@@ -45,6 +54,19 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   },

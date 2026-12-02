@@ -867,6 +867,36 @@ for (const [q, href] of [['three.js', 'demos/fable-flight/'], ['光栅化', 'com
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// Econ graph round 2 (2026-12-02): random-walks, can-a-country-go-bankrupt, what-sets-an-exchange-rate.
+// Alias ruling 5 (.agent/econ-graph-r2/alias-rulings.md): 随机游走 / 布朗运动 / 肥尾 / 黑天鹅 / 波动率聚集 left
+// a-fair-price-for-a-bet #ch5 and #ch8; 几何布朗运动 stays there. 原罪 / 外币债 go to the exchange-rate #ch9 (registrar's
+// call, unruled); bare 汇率 / exchange rate moved from where-money-comes-from #ch9 (PPP) to exchange-rate #ch1.
+const RWK = 'probability/stochastic/random-walks/', BKR = 'economics/public-finance/can-a-country-go-bankrupt/',
+  FXR = 'economics/money/what-sets-an-exchange-rate/';
+chapters.push(
+  ['随机游走', 'random walk', RWK + '#ch2'],
+  ['布朗运动', 'brownian motion', RWK + '#ch3'],
+  ['肥尾', 'black swan', RWK + '#ch5'],
+  ['赌徒破产', "gambler's ruin", RWK + '#ch6'],
+  ['扩散模型', 'DDPM', RWK + '#ch7'],
+  ['财政赤字', 'primary deficit', BKR + '#ch2'],
+  ['国家破产', 'sovereign default', BKR + '#ch5'],
+  ['养老金会不会发完', 'dependency ratio', BKR + '#ch6'],
+  ['延迟退休', 'raising the retirement age', BKR + '#ch7'],
+  ['财政乘数', 'fiscal multiplier', BKR + '#ch8'],
+  ['汇率', 'exchange rate', FXR + '#ch1'],
+  ['汇率超调', 'Dornbusch model', FXR + '#ch5'],
+  ['不可能三角', 'impossible trinity', FXR + '#ch7'],
+  ['货币危机', 'speculative attack', FXR + '#ch8'],
+  ['原罪', 'original sin', FXR + '#ch9'],
+  ['人民币中间价', 'CNY vs CNH', FXR + '#ch10'],
+  ['美元霸权', 'dollar dominance', FXR + '#ch11'],
+  ['去美元化', 'de-dollarisation', FXR + '#ch12'],
+);
+for (const [q, href] of [['几何布朗运动', 'investment/derivatives/a-fair-price-for-a-bet/#ch5'], ['购买力平价', 'economics/money/where-money-comes-from/#ch9'], ['VIX', 'investment/derivatives/a-fair-price-for-a-bet/#ch8']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
   ok(hit && (hit.href === href || (href.endsWith('/') && hit.href.startsWith(href))), `"${q}" opens ${href} (got ${hit && hit.href})`);

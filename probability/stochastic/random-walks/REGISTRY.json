@@ -29,7 +29,7 @@
   "concepts": [
     {
       "id": "random-walk-sqrt-t",
-      "anchor": "ch2",
+      "anchor": "#ch2",
       "title": {
         "zh": "随机游走与 √t 定律",
         "en": "Random Walks and the √t Law"
@@ -46,7 +46,8 @@
           "为什么波动随根号t增长",
           "方差相加",
           "平方根定律",
-          "风险随时间怎么变"
+          "风险随时间怎么变",
+          "根号时间法则"
         ],
         "en": [
           "random walk",
@@ -66,7 +67,7 @@
     },
     {
       "id": "brownian-motion-diffusion",
-      "anchor": "ch3",
+      "anchor": "#ch3",
       "title": {
         "zh": "布朗运动与扩散",
         "en": "Brownian Motion and Diffusion"
@@ -102,7 +103,7 @@
     },
     {
       "id": "fat-tails-levy-stable",
-      "anchor": "ch5",
+      "anchor": "#ch5",
       "title": {
         "zh": "肥尾与稳定分布：方差不够用的时候",
         "en": "Fat Tails and Stable Laws: When Variance Is Not Enough"
@@ -131,7 +132,8 @@
           "power law tails",
           "are stock prices a random walk",
           "volatility clustering",
-          "variance ratio test"
+          "variance ratio test",
+          "black swan"
         ]
       },
       "relatedPages": [
@@ -141,7 +143,7 @@
     },
     {
       "id": "gamblers-ruin-first-passage",
-      "anchor": "ch6",
+      "anchor": "#ch6",
       "title": {
         "zh": "赌徒破产与首次到达",
         "en": "Gambler's Ruin and First Passage"
@@ -162,8 +164,7 @@
           "gambler's ruin",
           "first passage time",
           "hitting time",
-          "bold play",
-          "why the house always wins"
+          "bold play"
         ]
       },
       "relatedPages": [
@@ -174,7 +175,7 @@
     },
     {
       "id": "diffusion-models-forward-process",
-      "anchor": "ch7",
+      "anchor": "#ch7",
       "title": {
         "zh": "AI 扩散模型的加噪过程",
         "en": "The Noising Process of AI Diffusion Models"

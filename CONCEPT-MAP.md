@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-921 个概念 · 1100 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+941 个概念 · 1198 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2926,9 +2926,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 过拟合与偏差-方差 / Overfitting & bias-variance | ../computing/ml/overfitting/#step1 | overfitting#step1 |
 | 泊松过程 / The Poisson Process | ../probability/stochastic/poisson-process/#step2 | poisson-process#step2 |
 | 概率模型 / Probability models | ../probability/inference/bayes-updating/#step0 | bayes-updating#step0 |
+| 随机游走与 √t 定律 / Random Walks and the √t Law | ../probability/stochastic/random-walks/#ch2 | random-walks |
 | 风险池化与保险 / Risk Pooling & Insurance | ../probability/stochastic/risk-pooling/#step1 | risk-pooling#step1 |
 | 信号检测论 · 敏感度 d′ 与判据 / Signal detection theory · sensitivity d′ and criterion | ../psychology/cognition/signal-detection/#step3 | signal-detection#step3 |
 | 方差 / Variance | ../probability/statistics/central-limit-theorem/#step3 | central-limit-theorem#step3 |
+| 布朗运动与扩散 / Brownian Motion and Diffusion | ../probability/stochastic/random-walks/#ch3 | random-walks |
+| 肥尾与稳定分布：方差不够用的时候 / Fat Tails and Stable Laws: When Variance Is Not Enough | ../probability/stochastic/random-walks/#ch5 | random-walks |
+| 赌徒破产与首次到达 / Gambler's Ruin and First Passage | ../probability/stochastic/random-walks/#ch6 | random-walks |
+| AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | ../probability/stochastic/random-walks/#ch7 | random-walks |
 
 ### 06 物质与变化 / Matter & change
 
@@ -3584,8 +3589,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拿到贷款合同时能自己算的事 / What you can work out from a loan contract | ../economics/money/where-a-mortgage-payment-goes/#ch9 | where-a-mortgage-payment-goes |
 | 孔多塞陪审团定理 / Condorcet's jury theorem | ../society/civics/same-votes-different-winner/#ch9 | same-votes-different-winner |
 | 怎样读“这个制度很公平” / How to read a claim that a system is fair | ../society/civics/same-votes-different-winner/#ch10 | same-votes-different-winner |
+| 国际收支与外汇市场的供求 / The balance of payments and the FX market | ../economics/money/what-sets-an-exchange-rate/#ch1 | what-sets-an-exchange-rate |
 | 风险厌恶与确定性等价：为什么买平均亏钱的保险 / Risk aversion and the certainty equivalent: why buy insurance that loses on average | ../economics/markets/when-buyers-cant-see-quality/#ch1 | when-buyers-cant-see-quality |
 | 同一条曲线，两种读法：预期和期限溢价为什么分不开 / One curve, two readings: why expectations and the term premium cannot be told apart | ../investment/rates/what-the-yield-curve-says/#ch3 | what-the-yield-curve-says |
+| 赤字、债务与基本收支 / Deficits, debt and the primary balance | ../economics/public-finance/can-a-country-go-bankrupt/#ch2 | can-a-country-go-bankrupt |
 | 远期价格与持有成本 / Forward price and cost of carry | ../investment/derivatives/a-fair-price-for-a-bet/#ch1 | a-fair-price-for-a-bet |
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
@@ -3594,34 +3601,44 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 明天的钱今天值多少：折现 / What tomorrow's money is worth today | ../economics/money/why-one-rate-moves-everything/#ch1 | why-one-rate-moves-everything |
 | 供需均衡 / Supply & demand equilibrium | ../math/applied/supply-demand/#step0 | supply-demand#step0 |
 | 债券久期与凸性 / Bond duration and convexity | ../economics/money/why-one-rate-moves-everything/#ch2 | why-one-rate-moves-everything |
+| 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | ../economics/money/what-sets-an-exchange-rate/#ch5 | what-sets-an-exchange-rate |
 | 持有期回报、骑乘曲线与远期利率的打平点 / Holding-period return, roll-down and the forward as break-even | ../investment/rates/what-the-yield-curve-says/#ch4 | what-the-yield-curve-says |
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 边际：再多一点值不值 / The margin: is one more step worth it? | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | 期权收益与看涨–看跌平价 / Option payoffs and put–call parity | ../investment/derivatives/a-fair-price-for-a-bet/#ch2 | a-fair-price-for-a-bet |
 | 名义与实际、链式费雪指数与替代偏差 / Nominal vs Real, Chained Fisher & Substitution Bias | ../economics/macro/how-an-economy-is-measured/#ch2 | how-an-economy-is-measured |
+| 本币债与外币债：谁持有国债 / Own-currency vs foreign-currency debt | ../economics/public-finance/can-a-country-go-bankrupt/#ch4 | can-a-country-go-bankrupt |
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
 | CPI 权重、等价租金 OER 与质量调整 / CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment | ../economics/macro/how-an-economy-is-measured/#ch3 | how-an-economy-is-measured |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
+| 主权违约与债务重组 / Sovereign default and restructuring | ../economics/public-finance/can-a-country-go-bankrupt/#ch5 | can-a-country-go-bankrupt |
 | 沉没成本 / Sunk cost | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | ACM 与 Kim–Wright：期限溢价的两种估计 / ACM and Kim–Wright: two estimates of the term premium | ../investment/rates/what-the-yield-curve-says/#ch5 | what-the-yield-curve-says |
+| 不可能三角与汇率制度 / The trilemma and exchange-rate regimes | ../economics/money/what-sets-an-exchange-rate/#ch7 | what-sets-an-exchange-rate |
 | 收益率曲线、即期利率与远期利率 / Yield curve, spot and forward rates | ../economics/money/why-one-rate-moves-everything/#ch3 | why-one-rate-moves-everything |
 | 交换与比较优势 / Trade and comparative advantage | ../demos/scarcity-moves/#c3 | scarcity-moves |
 | CRR 二叉树与美式期权 / The CRR binomial tree and American options | ../investment/derivatives/a-fair-price-for-a-bet/#ch4 | a-fair-price-for-a-bet |
+| 货币危机与投机攻击 / Currency crises and speculative attacks | ../economics/money/what-sets-an-exchange-rate/#ch8 | what-sets-an-exchange-rate |
 | 免赔额菜单与筛选 / Deductible menus and screening | ../economics/markets/when-buyers-cant-see-quality/#ch5 | when-buyers-cant-see-quality |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
+| 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
 | 预期假说、期限溢价与收益率曲线倒挂 / Expectations, term premium and yield-curve inversion | ../economics/money/why-one-rate-moves-everything/#ch4 | why-one-rate-moves-everything |
+| 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | ../economics/money/what-sets-an-exchange-rate/#ch9 | what-sets-an-exchange-rate |
 | 几何布朗运动与波动率 / Geometric Brownian motion and volatility | ../investment/derivatives/a-fair-price-for-a-bet/#ch5 | a-fair-price-for-a-bet |
 | 曲线的三种动法：水平、斜率、曲率 / Level, slope and curvature | ../investment/rates/what-the-yield-curve-says/#ch8 | what-the-yield-curve-says |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
 | 价格是一条信息 / Price is a piece of information | ../demos/scarcity-moves/#c4 | scarcity-moves |
 | 准备金、利率走廊与地板体系 / Reserves, the corridor and the floor system | ../economics/money/why-one-rate-moves-everything/#ch5 | why-one-rate-moves-everything |
+| 延迟退休这根杠杆 / The retirement-age lever | ../economics/public-finance/can-a-country-go-bankrupt/#ch7 | can-a-country-go-bankrupt |
 | 信号：文凭、保修、口碑与花钱证明自己 / Signalling: diplomas, warranties, reputation and costly proof | ../economics/markets/when-buyers-cant-see-quality/#ch6 | when-buyers-cant-see-quality |
 | 布莱克–斯科尔斯公式与方程 / The Black–Scholes formula and equation | ../investment/derivatives/a-fair-price-for-a-bet/#ch6 | a-fair-price-for-a-bet |
+| 财政乘数 / The fiscal multiplier | ../economics/public-finance/can-a-country-go-bankrupt/#ch8 | can-a-country-go-bankrupt |
 | 激励 / Incentives | ../demos/scarcity-moves/#c5 | scarcity-moves |
 | 倒挂是降息预期还是期限溢价太低 / Is an inversion rate-cut expectations or a low term premium? | ../investment/rates/what-the-yield-curve-says/#ch9 | what-the-yield-curve-says |
 | U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律 / U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law | ../economics/macro/how-an-economy-is-measured/#ch6 | how-an-economy-is-measured |
 | 道德风险、自付比例与委托—代理 / Moral hazard, co-payment and principal–agent | ../economics/markets/when-buyers-cant-see-quality/#ch7 | when-buyers-cant-see-quality |
+| 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
 | 经济周期、潜在产出与萨姆规则 / Business Cycles, Potential Output & the Sahm Rule | ../economics/macro/how-an-economy-is-measured/#ch7 | how-an-economy-is-measured |
 | 信贷配给：银行为什么不随便放贷 / Credit rationing: why banks refuse rather than raise rates | ../economics/markets/when-buyers-cant-see-quality/#ch8 | when-buyers-cant-see-quality |
@@ -3629,7 +3646,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 希腊字母与 Delta 对冲 / The Greeks and delta hedging | ../investment/derivatives/a-fair-price-for-a-bet/#ch7 | a-fair-price-for-a-bet |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
+| 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | ../economics/public-finance/can-a-country-go-bankrupt/#ch9 | can-a-country-go-bankrupt |
+| 美元为什么是世界货币 / Why the dollar is the world's currency | ../economics/money/what-sets-an-exchange-rate/#ch11 | what-sets-an-exchange-rate |
 | 信用分是怎么来的 / Where a credit score comes from | ../economics/markets/when-buyers-cant-see-quality/#ch9 | when-buyers-cant-see-quality |
+| 2026 年底的美元、人民币和去美元化证据 / The dollar, the renminbi and de-dollarisation evidence in late 2026 | ../economics/money/what-sets-an-exchange-rate/#ch12 | what-sets-an-exchange-rate |
 | 股票久期与房贷可负担性 / Equity duration and mortgage affordability | ../economics/money/why-one-rate-moves-everything/#ch8 | why-one-rate-moves-everything |
 | 增长来自思想 / Growth comes from ideas | ../demos/scarcity-moves/#c7 | scarcity-moves |
 | 隐含波动率、微笑与肥尾 / Implied volatility, the smile and fat tails | ../investment/derivatives/a-fair-price-for-a-bet/#ch8 | a-fair-price-for-a-bet |
@@ -3688,7 +3708,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-266 个页面拥有 918 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+269 个页面拥有 938 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6380,6 +6400,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信用分是怎么来的 / Where a credit score comes from | `economics/markets/when-buyers-cant-see-quality/#ch9` |
 | 大数据定价、基因信息与参保规则的前沿 / Data-driven pricing, genetic information and enrolment rules: the frontier | `economics/markets/when-buyers-cant-see-quality/#ch10` |
 
+### 汇率是谁定的 / What Sets an Exchange Rate
+
+`economics/money/what-sets-an-exchange-rate/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 国际收支与外汇市场的供求 / The balance of payments and the FX market | `economics/money/what-sets-an-exchange-rate/#ch1` |
+| 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | `economics/money/what-sets-an-exchange-rate/#ch5` |
+| 不可能三角与汇率制度 / The trilemma and exchange-rate regimes | `economics/money/what-sets-an-exchange-rate/#ch7` |
+| 货币危机与投机攻击 / Currency crises and speculative attacks | `economics/money/what-sets-an-exchange-rate/#ch8` |
+| 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | `economics/money/what-sets-an-exchange-rate/#ch9` |
+| 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | `economics/money/what-sets-an-exchange-rate/#ch10` |
+| 美元为什么是世界货币 / Why the dollar is the world's currency | `economics/money/what-sets-an-exchange-rate/#ch11` |
+| 2026 年底的美元、人民币和去美元化证据 / The dollar, the renminbi and de-dollarisation evidence in late 2026 | `economics/money/what-sets-an-exchange-rate/#ch12` |
+
 ### 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
 
 `economics/money/why-one-rate-moves-everything/` · essay
@@ -6398,6 +6433,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 零利率下限、前瞻指引与量化宽松 / Zero lower bound, forward guidance and QE | `economics/money/why-one-rate-moves-everything/#ch10` |
 | 政府债务动态与 r − g / Government debt dynamics and r − g | `economics/money/why-one-rate-moves-everything/#ch11` |
 | 2026 年底的主要央行与仍在争论的问题 / Major central banks in late 2026 and the open debates | `economics/money/why-one-rate-moves-everything/#ch12` |
+
+### 国家会破产吗 / Can a Country Go Bankrupt?
+
+`economics/public-finance/can-a-country-go-bankrupt/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 赤字、债务与基本收支 / Deficits, debt and the primary balance | `economics/public-finance/can-a-country-go-bankrupt/#ch2` |
+| 本币债与外币债：谁持有国债 / Own-currency vs foreign-currency debt | `economics/public-finance/can-a-country-go-bankrupt/#ch4` |
+| 主权违约与债务重组 / Sovereign default and restructuring | `economics/public-finance/can-a-country-go-bankrupt/#ch5` |
+| 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | `economics/public-finance/can-a-country-go-bankrupt/#ch6` |
+| 延迟退休这根杠杆 / The retirement-age lever | `economics/public-finance/can-a-country-go-bankrupt/#ch7` |
+| 财政乘数 / The fiscal multiplier | `economics/public-finance/can-a-country-go-bankrupt/#ch8` |
+| 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | `economics/public-finance/can-a-country-go-bankrupt/#ch9` |
 
 ### 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
@@ -6451,6 +6500,18 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 氚增殖、中子损伤与偏滤器 / Tritium breeding, neutron damage and the divertor | `physics/modern/why-fusion-is-hard/#ch9` |
 | 聚变前沿：纪录与开放问题 / The fusion frontier: records and open problems | `physics/modern/why-fusion-is-hard/#ch10` |
 | “还要三十年”从哪来 / Where “thirty years away” comes from | `physics/modern/why-fusion-is-hard/#ch11` |
+
+### 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+`probability/stochastic/random-walks/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 随机游走与 √t 定律 / Random Walks and the √t Law | `probability/stochastic/random-walks/#ch2` |
+| 布朗运动与扩散 / Brownian Motion and Diffusion | `probability/stochastic/random-walks/#ch3` |
+| 肥尾与稳定分布：方差不够用的时候 / Fat Tails and Stable Laws: When Variance Is Not Enough | `probability/stochastic/random-walks/#ch5` |
+| 赌徒破产与首次到达 / Gambler's Ruin and First Passage | `probability/stochastic/random-walks/#ch6` |
+| AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | `probability/stochastic/random-walks/#ch7` |
 
 ### 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make
 

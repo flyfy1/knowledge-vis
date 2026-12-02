@@ -478,6 +478,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Economics & Money",
   "site.crumb.sub": "Money & Banking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">its chapter 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",
   "site.rel.2": "<a href=\"../why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",

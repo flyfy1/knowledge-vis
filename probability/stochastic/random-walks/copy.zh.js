@@ -281,6 +281,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "概率与统计",
   "site.crumb.sub": "随机过程与信息",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",

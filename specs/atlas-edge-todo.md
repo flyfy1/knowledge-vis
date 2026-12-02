@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-925 linked page pairs · 469 covered by an atlas edge · 14 with no concept on one side · **442 to do**.
+953 linked page pairs · 486 covered by an atlas edge · 14 with no concept on one side · **453 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1804,6 +1804,15 @@ anchor; a link to the page top has no anchor).
 
 - `when-buyers-cant-see-quality#ch8` → `why-one-rate-moves-everything`: credit-rationing → ?
 
+## 汇率是谁定的 / What Sets an Exchange Rate → 经济是怎样被计量的 / How an Economy Is Measured
+
+- `what-sets-an-exchange-rate#ch1` → `how-an-economy-is-measured#ch5`: balance-of-payments → ppp-balassa-samuelson-gini
+- `what-sets-an-exchange-rate#ch2` → `how-an-economy-is-measured#ch5`: ? → ppp-balassa-samuelson-gini
+
+## 汇率是谁定的 / What Sets an Exchange Rate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `what-sets-an-exchange-rate#ch8` → `game-theory`: currency-crisis-speculative-attack → ?
+
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
 - `a-fair-price-for-a-bet` → `compound-interest`
@@ -1863,6 +1872,43 @@ anchor; a link to the page top has no anchor).
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
 
 - `why-fusion-is-hard#ch11` → `atomic-structure`: fusion-thirty-years → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+
+- `random-walks#ch1` → `probability-distribution`
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
+
+- `random-walks#ch2` → `pythagoras`: random-walk-sqrt-t → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `random-walks#ch2` → `monte-carlo`: random-walk-sqrt-t → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
+
+- `random-walks#ch2` → `risk-pooling`: random-walk-sqrt-t → ?
+- `random-walks#ch6` → `risk-pooling`: gamblers-ruin-first-passage → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `random-walks#ch3` → `kinetic-theory`: brownian-motion-diffusion → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
+
+- `random-walks#ch3` → `membrane-transport`: brownian-motion-diffusion → ?
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `random-walks#ch4` → `exponents-logarithms#step2`: ? → exp-log
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
+
+- `random-walks#ch4` → `risk-return`
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
+
+- `random-walks#ch4` → `diversification`
 
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

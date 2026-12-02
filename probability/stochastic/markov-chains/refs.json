@@ -20,6 +20,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
+    }
+   ]
   }
  ],
  "related": [],
