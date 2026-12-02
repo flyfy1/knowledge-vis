@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1096 linked page pairs · 597 covered by an atlas edge · 14 with no concept on one side · **485 to do**.
+1143 linked page pairs · 636 covered by an atlas edge · 14 with no concept on one side · **493 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1820,6 +1820,34 @@ anchor; a link to the page top has no anchor).
 
 - `why-recessions-happen#ch6` → `why-banks-run#ch6`: balance-sheet-recession → ?
 
+## 电价是怎么定出来的 / How Electricity Is Priced → 电磁感应 · 磁通量一变，电压就来 / Electromagnetic Induction · Change the Flux, Get a Voltage
+
+- `how-electricity-is-priced#ch1` → `electromagnetic-induction#step1`: ? → electromagnetic-induction
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
+
+- `how-electricity-is-priced#ch1` → `pid-control#step1`: ? → pid-controller
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy
+
+- `how-electricity-is-priced#ch1` → `power-converters#step0`: ? → power
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `how-electricity-is-priced#ch2` → `carnot-cycle#step4`: merit-order-marginal-pricing → carnot-cycle
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `how-electricity-is-priced#ch5` → `why-the-planet-warms`
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+
+- `how-electricity-is-priced#ch9` → `ohms-law#step0`: ? → ohms-law
+
+## 电价是怎么定出来的 / How Electricity Is Priced → 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round
+
+- `how-electricity-is-priced#ch9` → `simple-circuits#step3`: ? → simple-circuits
+
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
 
 - `when-buyers-cant-see-quality#ch5` → `auction-basics#step2`: deductible-screening → auctions
@@ -1926,6 +1954,12 @@ anchor; a link to the page top has no anchor).
 ## 一只股票值多少钱 / What a Stock Is Worth → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 
 - `what-a-stock-is-worth#ch12` → `expected-value`
+
+## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `why-markets-go-mad#ch10` → `numbers-lie#c3`: ? → survivorship-bias
+- `why-markets-go-mad#ch10` → `numbers-lie#c6`: ? → base-rate-neglect
+- `why-markets-go-mad#ch10` → `numbers-lie#c1`: ? → regression-to-the-mean
 
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 

@@ -211,3 +211,18 @@ without SHOT_DIR wrote into w-n8/shots (its default), overwriting the writer's s
 natural "36.1 million yuan" needs en-specific bindings); theory citations' volume/issue numbers unverified; Europe
 2021–22 gas-marginal and GB BM pay-as-bid checked at search level only; canvas text-overlap sweep not run; the
 how-electricity-reaches-you alias overlap left for the registrar as briefed.
+
+## Registrar (batch 4, 2026-12-02)
+
+Registered live with the 7 concepts above; this page owns the merit-order aliases per TASK §3.11 N8. The draft
+`tech/energy/how-electricity-reaches-you` was not touched. **When that draft registers, it must drop these aliases**
+(exact matches against this page; checked 2026-12-02):
+- from `merit-order-pricing` (#ch7): 优先顺序, 边际电价, 电力市场, 峰谷电价, 出清价格 / merit order, electricity market,
+  clearing price (held by `merit-order-marginal-pricing`, except 峰谷电价 on `negative-prices-renewables`);
+- from `duck-curve-net-load` (#ch8): 负电价 / curtailment (held by `negative-prices-renewables`);
+- from `grid-storage-round-trip` (#ch9): 削峰填谷 / peak shaving (held by `storage-arbitrage`).
+Also drop or rename these near-duplicates, which would split searches with this page: 电价, 为什么晚上电贵 /
+electricity price, marginal price, negative prices, why is power expensive in the evening. The simplest fix is to drop
+the draft's `merit-order-pricing` concept (#ch7) and link [[how-electricity-is-priced#ch2]] instead. It can keep its
+physical aliases: 鸭子曲线, 净负荷, 弃光, 弃风, 储能, 往返效率, 抽水蓄能. When it registers, this page's plain mention of it near
+the top of content.zh.md / content.en.md (《按下开关的那一刻，电是从哪儿来的》) should become a [[...]] link.

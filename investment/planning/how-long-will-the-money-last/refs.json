@@ -118,18 +118,35 @@
    "anchor": "c3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "can-a-country-go-bankrupt",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "compound-interest",
   "why-one-rate-moves-everything",
   "fees-compounding",
   "where-a-mortgage-payment-goes",
   "random-walks",
-  "how-much-risk-is-worth-taking",
   "monte-carlo",
   "risk-pooling",
   "when-buyers-cant-see-quality",
-  "can-a-country-go-bankrupt",
   "expected-value",
   "risk-return",
   "numbers-lie"

@@ -9,7 +9,7 @@
   "path": "investment/basics/what-a-stock-is-worth/",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261202d",
+  "version": "20261202e",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文由 Claude Haiku（claude-haiku-5-5）翻译；2026 年 12 月 2 日由另一个 Claude Code 会话（claude-opus-5-5）做了一次独立的内容评审：重算模型数字、核对来源。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English translation was made by Claude Haiku (claude-haiku-5-5); on 2 December 2026 a separate Claude Code session (claude-opus-5-5) gave it one independent content review, re-deriving the model numbers and checking the sources."

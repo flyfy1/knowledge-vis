@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1033,
-    "edges": 1420,
+    "nodes": 1056,
+    "edges": 1490,
     "trails": 14,
     "questions": 124,
-    "fragments": 252
+    "fragments": 255
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -1839,6 +1839,194 @@
       ]
     },
     {
+      "concept": "merit-order-marginal-pricing",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "merit-order-marginal-pricing",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "merit-order-marginal-pricing",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "merit-order-marginal-pricing",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "merit-order-marginal-pricing",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "scarcity-pricing-inelastic-demand",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "scarcity-pricing-inelastic-demand",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "negative-prices-renewables",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "negative-prices-renewables",
+      "page": "climate-energy",
+      "taughtBy": [
+        "climate-energy"
+      ]
+    },
+    {
+      "concept": "storage-arbitrage",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
+      ]
+    },
+    {
+      "concept": "storage-arbitrage",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "missing-money-capacity-payment",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "lcoe-capture-price",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "lcoe-capture-price",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "electricity-markets-frontier-2026",
+      "page": "how-power-reaches-the-cpu",
+      "taughtBy": [
+        "power-delivery-chain",
+        "dynamic-power",
+        "psu-efficiency",
+        "multiphase-vrm",
+        "load-line-decoupling",
+        "current-into-die",
+        "dvfs-race-to-idle",
+        "c-states",
+        "power-limits-thermal",
+        "datacenter-power",
+        "power-frontier",
+        "throttle-checklist"
+      ]
+    },
+    {
       "concept": "git-repository-regions",
       "page": "how-threejs-draws-a-scene",
       "taughtBy": [
@@ -2060,6 +2248,208 @@
         "spectre",
         "frontier",
         "reading-branchy-code"
+      ]
+    },
+    {
+      "concept": "lifetime-budget-saving-rate",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "lifetime-budget-saving-rate",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "lifetime-budget-saving-rate",
+      "page": "fees-compounding",
+      "taughtBy": [
+        "fees-compounding"
+      ]
+    },
+    {
+      "concept": "withdrawal-rate-depletion",
+      "page": "where-a-mortgage-payment-goes",
+      "taughtBy": [
+        "nominal-vs-effective-rate",
+        "annuity-payment-formula",
+        "amortisation-schedule",
+        "equal-principal-vs-equal-payment",
+        "mortgage-prepayment",
+        "floating-rate-reset",
+        "apr-irr-flat-fee",
+        "inflation-opportunity-cost-loan",
+        "reading-a-loan-contract"
+      ]
+    },
+    {
+      "concept": "withdrawal-rate-depletion",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "withdrawal-rate-depletion",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "withdrawal-rate-depletion",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "sequence-of-returns-risk",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "survival-curve-gompertz",
+      "page": "risk-pooling",
+      "taughtBy": [
+        "risk-pooling"
+      ]
+    },
+    {
+      "concept": "longevity-risk-annuity",
+      "page": "risk-pooling",
+      "taughtBy": [
+        "risk-pooling"
+      ]
+    },
+    {
+      "concept": "longevity-risk-annuity",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "longevity-risk-annuity",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "emergency-fund-self-insurance",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "emergency-fund-self-insurance",
+      "page": "where-a-mortgage-payment-goes",
+      "taughtBy": [
+        "nominal-vs-effective-rate",
+        "annuity-payment-formula",
+        "amortisation-schedule",
+        "equal-principal-vs-equal-payment",
+        "mortgage-prepayment",
+        "floating-rate-reset",
+        "apr-irr-flat-fee",
+        "inflation-opportunity-cost-loan",
+        "reading-a-loan-contract"
+      ]
+    },
+    {
+      "concept": "regular-investing-lump-sum",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "regular-investing-lump-sum",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "retirement-income-frontier-2026",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "retirement-income-frontier-2026",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
       ]
     },
     {
@@ -6614,6 +7004,183 @@
       ]
     },
     {
+      "concept": "bubbles-limits-to-arbitrage",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "limits-to-arbitrage",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "limits-to-arbitrage",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "short-selling-squeeze",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "short-selling-squeeze",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "information-cascade-herding",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "information-cascade-herding",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "prospect-theory-loss-aversion",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "prospect-theory-loss-aversion",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "disposition-effect-overtrading",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "disposition-effect-overtrading",
+      "page": "fees-compounding",
+      "taughtBy": [
+        "fees-compounding"
+      ]
+    },
+    {
+      "concept": "reflexivity-price-feedback",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "behavioural-finance-frontier-2026",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
       "concept": "nvme-pcie-lanes-littles-law",
       "page": "why-compute-waits-for-memory",
       "taughtBy": [
@@ -7088,13 +7655,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 1923161,
+  "sizeBytes": 1995701,
   "questionsBytes": 173006,
-  "combinedBytes": 2096167,
-  "indexBytes": 133205,
+  "combinedBytes": 2168707,
+  "indexBytes": 135788,
   "chunkBytes": {
     "math.nodes": 51617,
-    "math.edges": 102105,
+    "math.edges": 104641,
     "math.questions": 36438,
     "waves.nodes": 45855,
     "waves.edges": 63594,
@@ -7106,22 +7673,22 @@
     "systems.edges": 48247,
     "systems.questions": 21577,
     "measurement.nodes": 39926,
-    "measurement.edges": 92624,
+    "measurement.edges": 97433,
     "measurement.questions": 30126,
     "matter.nodes": 52717,
-    "matter.edges": 19493,
+    "matter.edges": 20675,
     "matter.questions": 7898,
     "life.nodes": 26735,
     "life.edges": 23263,
     "life.questions": 2806,
     "earth.nodes": 25871,
-    "earth.edges": 19025,
+    "earth.edges": 19569,
     "earth.questions": 6822,
     "computing.nodes": 389826,
-    "computing.edges": 245042,
+    "computing.edges": 245687,
     "computing.questions": 2766,
-    "society.nodes": 188337,
-    "society.edges": 274012,
+    "society.nodes": 209969,
+    "society.edges": 316094,
     "society.questions": 3743,
     "tech.nodes": 16930,
     "tech.edges": 13594,

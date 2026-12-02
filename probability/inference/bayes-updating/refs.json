@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "counting-permutations",
    "links": [
     {

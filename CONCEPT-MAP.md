@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1033 个概念 · 1420 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1056 个概念 · 1490 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3591,6 +3591,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 怎样读“这个制度很公平” / How to read a claim that a system is fair | ../society/civics/same-votes-different-winner/#ch10 | same-votes-different-winner |
 | 需求拉动与成本推动：两种通胀 / Demand-pull and cost-push: two kinds of inflation | ../economics/macro/what-makes-prices-rise/#ch2 | what-makes-prices-rise |
 | 国际收支与外汇市场的供求 / The balance of payments and the FX market | ../economics/money/what-sets-an-exchange-rate/#ch1 | what-sets-an-exchange-rate |
+| 泡沫与转售期权 / Bubbles and the resale option | ../investment/basics/why-markets-go-mad/#ch2 | why-markets-go-mad |
 | 风险厌恶与确定性等价：为什么买平均亏钱的保险 / Risk aversion and the certainty equivalent: why buy insurance that loses on average | ../economics/markets/when-buyers-cant-see-quality/#ch1 | when-buyers-cant-see-quality |
 | 抵押品、折扣率与回购 / Collateral, haircuts and repo | ../economics/money/how-a-crisis-spreads/#ch2 | how-a-crisis-spreads |
 | 同一条曲线，两种读法：预期和期限溢价为什么分不开 / One curve, two readings: why expectations and the term premium cannot be told apart | ../investment/rates/what-the-yield-curve-says/#ch3 | what-the-yield-curve-says |
@@ -3599,9 +3600,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 远期价格与持有成本 / Forward price and cost of carry | ../investment/derivatives/a-fair-price-for-a-bet/#ch1 | a-fair-price-for-a-bet |
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
+| 一生的预算与储蓄率 / The lifetime budget and the saving rate | ../investment/planning/how-long-will-the-money-last/#ch1 | how-long-will-the-money-last |
 | 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
 | 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes | ../math/applied/mechanism-design/#s1 | mechanism-design |
+| 优先顺序与边际定价 / The merit order and marginal pricing | ../economics/markets/how-electricity-is-priced/#ch2 | how-electricity-is-priced |
 | 钱的层级：谁欠你的 / The hierarchy of money: whose IOU it is | ../economics/money/what-makes-a-stablecoin-stable/#ch1 | what-makes-a-stablecoin-stable |
 | 垄断定价与勒纳指数 / Monopoly pricing and the Lerner index | ../economics/markets/why-a-few-firms-win/#ch1 | why-a-few-firms-win |
 | 稀缺与机会成本 / Scarcity and opportunity cost | ../demos/scarcity-moves/#c1 | scarcity-moves |
@@ -3621,6 +3624,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 想法的非竞争性与半内生增长 / Non-rival Ideas and Semi-endogenous Growth | ../economics/growth/why-some-countries-got-rich/#ch6 | why-some-countries-got-rich |
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
+| 套利的极限 / The limits to arbitrage | ../investment/basics/why-markets-go-mad/#ch3 | why-markets-go-mad |
 | 边际：再多一点值不值 / The margin: is one more step worth it? | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | ../economics/markets/why-a-few-firms-win/#ch2 | why-a-few-firms-win |
 | 买方垄断与最低工资 / Monopsony and the minimum wage | ../economics/labour/where-wages-come-from/#ch2 | where-wages-come-from |
@@ -3629,9 +3633,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 菲利普斯曲线的斜率：变平、移动和弯曲的证据 / The Phillips curve's slope: evidence that it flattened, shifted and bends | ../economics/macro/what-makes-prices-rise/#ch3 | what-makes-prices-rise |
 | 名义与实际、链式费雪指数与替代偏差 / Nominal vs Real, Chained Fisher & Substitution Bias | ../economics/macro/how-an-economy-is-measured/#ch2 | how-an-economy-is-measured |
 | 本币债与外币债：谁持有国债 / Own-currency vs foreign-currency debt | ../economics/public-finance/can-a-country-go-bankrupt/#ch4 | can-a-country-go-bankrupt |
+| 稀缺电价：需求几乎不动时的价格 / Scarcity pricing with near-vertical demand | ../economics/markets/how-electricity-is-priced/#ch4 | how-electricity-is-priced |
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
 | 市盈率与反向 DCF / The P/E ratio and reverse DCF | ../investment/basics/what-a-stock-is-worth/#ch4 | what-a-stock-is-worth |
+| 提取率与耗尽年数 / Withdrawal rate and depletion time | ../investment/planning/how-long-will-the-money-last/#ch4 | how-long-will-the-money-last |
 | Diamond–Dybvig 挤兑博弈：两个均衡 / The Diamond–Dybvig run game: two equilibria | ../economics/money/why-banks-run/#ch4 | why-banks-run |
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
 | 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
@@ -3643,8 +3649,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
 | 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
 | 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
+| 风光、鸭子曲线与负电价 / Renewables, the duck curve and negative prices | ../economics/markets/how-electricity-is-priced/#ch6 | how-electricity-is-priced |
 | 杠杆目标与顺周期 / Leverage targeting and procyclicality | ../economics/money/how-a-crisis-spreads/#ch4 | how-a-crisis-spreads |
 | S − I = CA：逆差是储蓄减投资 / S − I = CA | ../economics/trade/who-pays-a-tariff/#ch5 | who-pays-a-tariff |
+| 回报顺序风险 / Sequence-of-returns risk | ../investment/planning/how-long-will-the-money-last/#ch5 | how-long-will-the-money-last |
+| 做空与逼空 / Short selling and the short squeeze | ../investment/basics/why-markets-go-mad/#ch4 | why-markets-go-mad |
 | 技能溢价：教育与技术的赛跑 / The skill premium: the race between education and technology | ../economics/labour/where-wages-come-from/#ch4 | where-wages-come-from |
 | 主权违约与债务重组 / Sovereign default and restructuring | ../economics/public-finance/can-a-country-go-bankrupt/#ch5 | can-a-country-go-bankrupt |
 | 沉没成本 / Sunk cost | ../demos/scarcity-moves/#c2 | scarcity-moves |
@@ -3662,10 +3671,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
+| 信息瀑布与羊群效应 / Information cascades and herding | ../investment/basics/why-markets-go-mad/#ch5 | why-markets-go-mad |
 | 银行账簿的利率风险：未实现亏损与未保险存款 / Interest-rate risk in the banking book: unrealised losses and uninsured deposits | ../economics/money/why-banks-run/#ch5 | why-banks-run |
 | 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
 | 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | ../economics/money/what-makes-a-stablecoin-stable/#ch4 | what-makes-a-stablecoin-stable |
+| 储能套利：低买高卖，再压平价差 / Storage arbitrage: buying the trough, selling the peak | ../economics/markets/how-electricity-is-priced/#ch7 | how-electricity-is-priced |
+| 生存曲线与冈珀茨定律 / Survival curves and the Gompertz law | ../investment/planning/how-long-will-the-money-last/#ch6 | how-long-will-the-money-last |
 | 汇率抵消、贸易改道与报复 / Exchange-rate offset, trade diversion and retaliation | ../economics/trade/who-pays-a-tariff/#ch6 | who-pays-a-tariff |
 | 任务模型：替代效应、生产率效应与新任务 / The task model: displacement, productivity and new tasks | ../economics/labour/where-wages-come-from/#ch6 | where-wages-come-from |
 | 预期假说、期限溢价与收益率曲线倒挂 / Expectations, term premium and yield-curve inversion | ../economics/money/why-one-rate-moves-everything/#ch4 | why-one-rate-moves-everything |
@@ -3683,10 +3695,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 几何布朗运动与波动率 / Geometric Brownian motion and volatility | ../investment/derivatives/a-fair-price-for-a-bet/#ch5 | a-fair-price-for-a-bet |
 | 制度、追赶与中等收入陷阱 / Institutions, Catch-up and the Middle-Income Trap | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 曲线的三种动法：水平、斜率、曲率 / Level, slope and curvature | ../investment/rates/what-the-yield-curve-says/#ch8 | what-the-yield-curve-says |
+| 长寿风险与年金 / Longevity risk and annuities | ../investment/planning/how-long-will-the-money-last/#ch7 | how-long-will-the-money-last |
+| 缺失的钱与容量电价 / The missing money and capacity payments | ../economics/markets/how-electricity-is-priced/#ch8 | how-electricity-is-priced |
 | 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
 | 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
 | 价格是一条信息 / Price is a piece of information | ../demos/scarcity-moves/#c4 | scarcity-moves |
+| 前景理论与损失厌恶 / Prospect theory and loss aversion | ../investment/basics/why-markets-go-mad/#ch6 | why-markets-go-mad |
 | 再平衡与分散收益 / Rebalancing and the diversification return | ../investment/portfolio/how-much-risk-is-worth-taking/#ch8 | how-much-risk-is-worth-taking |
 | 准备金、利率走廊与地板体系 / Reserves, the corridor and the floor system | ../economics/money/why-one-rate-moves-everything/#ch5 | why-one-rate-moves-everything |
 | 延迟退休这根杠杆 / The retirement-age lever | ../economics/public-finance/can-a-country-go-bankrupt/#ch7 | can-a-country-go-bankrupt |
@@ -3699,6 +3714,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 布莱克–斯科尔斯公式与方程 / The Black–Scholes formula and equation | ../investment/derivatives/a-fair-price-for-a-bet/#ch6 | a-fair-price-for-a-bet |
 | 央行数字货币的设计：数字人民币和数字欧元 / CBDC design: the e-CNY and the digital euro | ../economics/money/what-makes-a-stablecoin-stable/#ch8 | what-makes-a-stablecoin-stable |
 | 信贷周期与明斯基时刻 / The credit cycle and the Minsky moment | ../economics/money/how-a-crisis-spreads/#ch8 | how-a-crisis-spreads |
+| 处置效应与过度交易 / The disposition effect and overtrading | ../investment/basics/why-markets-go-mad/#ch7 | why-markets-go-mad |
+| 应急金：自己给自己的保险 / The emergency fund as self-insurance | ../investment/planning/how-long-will-the-money-last/#ch9 | how-long-will-the-money-last |
 | 因子模型与 α / Factor models and alpha | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 财政乘数 / The fiscal multiplier | ../economics/public-finance/can-a-country-go-bankrupt/#ch8 | can-a-country-go-bankrupt |
 | 铸币税与恶性通胀 / Seigniorage and hyperinflation | ../economics/macro/what-makes-prices-rise/#ch9 | what-makes-prices-rise |
@@ -3707,6 +3724,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 凯利公式：下多大注 / The Kelly criterion | ../investment/portfolio/how-much-risk-is-worth-taking/#ch9 | how-much-risk-is-worth-taking |
 | U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律 / U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law | ../economics/macro/how-an-economy-is-measured/#ch6 | how-an-economy-is-measured |
 | 对走不了的东西征税：土地税与资本化 / Taxing what cannot move: land taxes and capitalisation | ../economics/public-finance/where-taxes-fall/#ch10 | where-taxes-fall |
+| 度电成本 LCOE 与捕获价格 / LCOE and the capture price | ../economics/markets/how-electricity-is-priced/#ch10 | how-electricity-is-priced |
 | 锁定、路径依赖与转换成本 / Lock-in, path dependence and switching costs | ../economics/markets/why-a-few-firms-win/#ch6 | why-a-few-firms-win |
 | 转嫁率与双重差分 / Measuring pass-through | ../economics/trade/who-pays-a-tariff/#ch8 | who-pays-a-tariff |
 | 道德风险、自付比例与委托—代理 / Moral hazard, co-payment and principal–agent | ../economics/markets/when-buyers-cant-see-quality/#ch7 | when-buyers-cant-see-quality |
@@ -3716,6 +3734,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信贷配给：银行为什么不随便放贷 / Credit rationing: why banks refuse rather than raise rates | ../economics/markets/when-buyers-cant-see-quality/#ch8 | when-buyers-cant-see-quality |
 | 信用利差：违约概率 × 违约损失 / Credit spread: default probability × loss given default | ../investment/rates/what-the-yield-curve-says/#ch10 | what-the-yield-curve-says |
 | 有效市场与过度波动 / Efficient markets and excess volatility | ../investment/basics/what-a-stock-is-worth/#ch8 | what-a-stock-is-worth |
+| 电力市场前沿（2026 年 12 月） / The electricity-market frontier (December 2026) | ../economics/markets/how-electricity-is-priced/#ch11 | how-electricity-is-priced |
 | 希腊字母与 Delta 对冲 / The Greeks and delta hedging | ../investment/derivatives/a-fair-price-for-a-bet/#ch7 | a-fair-price-for-a-bet |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | ../economics/macro/what-makes-prices-rise/#ch10 | what-makes-prices-rise |
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
@@ -3723,6 +3742,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
 | 组合研究的前沿（2026） / Portfolio research frontier (2026) | ../investment/portfolio/how-much-risk-is-worth-taking/#ch10 | how-much-risk-is-worth-taking |
 | 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | ../economics/public-finance/can-a-country-go-bankrupt/#ch9 | can-a-country-go-bankrupt |
+| 反身性：价格反过来改变价值 / Reflexivity: prices that change the fundamentals | ../investment/basics/why-markets-go-mad/#ch9 | why-markets-go-mad |
+| 定投与一次投入 / Regular investing against a lump sum | ../investment/planning/how-long-will-the-money-last/#ch10 | how-long-will-the-money-last |
 | 美元为什么是世界货币 / Why the dollar is the world's currency | ../economics/money/what-sets-an-exchange-rate/#ch11 | what-sets-an-exchange-rate |
 | 证券化与影子银行 / Securitisation and shadow banking | ../economics/money/how-a-crisis-spreads/#ch9 | how-a-crisis-spreads |
 | 稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》 / Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance | ../economics/money/what-makes-a-stablecoin-stable/#ch9 | what-makes-a-stablecoin-stable |
@@ -3730,6 +3751,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 税与限价的证据（2026 年 12 月） / Evidence on taxes and price caps (December 2026) | ../economics/public-finance/where-taxes-fall/#ch11 | where-taxes-fall |
 | 双边平台定价与竞争瓶颈 / Two-sided platform pricing and the competitive bottleneck | ../economics/markets/why-a-few-firms-win/#ch7 | why-a-few-firms-win |
 | 主动管理的算术与指数基金 / The arithmetic of active management and index funds | ../investment/basics/what-a-stock-is-worth/#ch9 | what-a-stock-is-worth |
+| 2026 年的行为金融前沿 / Behavioural finance in 2026 | ../investment/basics/why-markets-go-mad/#ch11 | why-markets-go-mad |
 | 信用分是怎么来的 / Where a credit score comes from | ../economics/markets/when-buyers-cant-see-quality/#ch9 | when-buyers-cant-see-quality |
 | 2020 年 3 月的“抢现金” / The March 2020 dash for cash | ../economics/money/how-a-crisis-spreads/#ch10 | how-a-crisis-spreads |
 | 数据回路与学习曲线 / Data feedback loops and learning curves | ../economics/markets/why-a-few-firms-win/#ch8 | why-a-few-firms-win |
@@ -3739,6 +3761,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 隐含波动率、微笑与肥尾 / Implied volatility, the smile and fat tails | ../investment/derivatives/a-fair-price-for-a-bet/#ch8 | a-fair-price-for-a-bet |
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | ../investment/rates/what-the-yield-curve-says/#ch11 | what-the-yield-curve-says |
 | 2020 年以来的衰退与预测（前沿） / Recessions and recession calls since 2020 (frontier) | ../economics/macro/why-recessions-happen/#ch9 | why-recessions-happen |
+| 退休收入研究前沿（2026） / Retirement income research (2026) | ../investment/planning/how-long-will-the-money-last/#ch11 | how-long-will-the-money-last |
 | 索洛增长核算与全要素生产率（TFP） / Solow Growth Accounting & Total Factor Productivity | ../economics/macro/how-an-economy-is-measured/#ch8 | how-an-economy-is-measured |
 | 稳定币和央行数字货币的现状：2026 年 11 月 / Stablecoins and CBDCs in November 2026 | ../economics/money/what-makes-a-stablecoin-stable/#ch10 | what-makes-a-stablecoin-stable |
 | GDP 之外：家务、折旧、灾难悖论与卫星账户 / Beyond GDP: Home Production, Depreciation & Disaster Paradox | ../economics/macro/how-an-economy-is-measured/#ch9 | how-an-economy-is-measured |
@@ -3800,7 +3823,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-281 个页面拥有 1030 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+284 个页面拥有 1053 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6531,6 +6554,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | `economics/macro/why-recessions-happen/#ch8` |
 | 2020 年以来的衰退与预测（前沿） / Recessions and recession calls since 2020 (frontier) | `economics/macro/why-recessions-happen/#ch9` |
 
+### 电价是怎么定出来的 / How Electricity Is Priced
+
+`economics/markets/how-electricity-is-priced/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 优先顺序与边际定价 / The merit order and marginal pricing | `economics/markets/how-electricity-is-priced/#ch2` |
+| 稀缺电价：需求几乎不动时的价格 / Scarcity pricing with near-vertical demand | `economics/markets/how-electricity-is-priced/#ch4` |
+| 风光、鸭子曲线与负电价 / Renewables, the duck curve and negative prices | `economics/markets/how-electricity-is-priced/#ch6` |
+| 储能套利：低买高卖，再压平价差 / Storage arbitrage: buying the trough, selling the peak | `economics/markets/how-electricity-is-priced/#ch7` |
+| 缺失的钱与容量电价 / The missing money and capacity payments | `economics/markets/how-electricity-is-priced/#ch8` |
+| 度电成本 LCOE 与捕获价格 / LCOE and the capture price | `economics/markets/how-electricity-is-priced/#ch10` |
+| 电力市场前沿（2026 年 12 月） / The electricity-market frontier (December 2026) | `economics/markets/how-electricity-is-priced/#ch11` |
+
 ### 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
 
 `economics/markets/when-buyers-cant-see-quality/` · essay
@@ -6702,6 +6739,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 主动管理的算术与指数基金 / The arithmetic of active management and index funds | `investment/basics/what-a-stock-is-worth/#ch9` |
 | 2026 年的估值、集中度与 AI 投资之争 / Valuations, concentration and the AI-investment debate in 2026 | `investment/basics/what-a-stock-is-worth/#ch11` |
 
+### 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+`investment/basics/why-markets-go-mad/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 泡沫与转售期权 / Bubbles and the resale option | `investment/basics/why-markets-go-mad/#ch2` |
+| 套利的极限 / The limits to arbitrage | `investment/basics/why-markets-go-mad/#ch3` |
+| 做空与逼空 / Short selling and the short squeeze | `investment/basics/why-markets-go-mad/#ch4` |
+| 信息瀑布与羊群效应 / Information cascades and herding | `investment/basics/why-markets-go-mad/#ch5` |
+| 前景理论与损失厌恶 / Prospect theory and loss aversion | `investment/basics/why-markets-go-mad/#ch6` |
+| 处置效应与过度交易 / The disposition effect and overtrading | `investment/basics/why-markets-go-mad/#ch7` |
+| 反身性：价格反过来改变价值 / Reflexivity: prices that change the fundamentals | `investment/basics/why-markets-go-mad/#ch9` |
+| 2026 年的行为金融前沿 / Behavioural finance in 2026 | `investment/basics/why-markets-go-mad/#ch11` |
+
 ### 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
 `investment/derivatives/a-fair-price-for-a-bet/` · essay
@@ -6720,6 +6772,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 保证金、杠杆与中央清算 / Margin, leverage and central clearing | `investment/derivatives/a-fair-price-for-a-bet/#ch9` |
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | `investment/derivatives/a-fair-price-for-a-bet/#ch10` |
 | 衍生品市场的前沿（2026 年 11 月） / The frontier of derivatives markets (November 2026) | `investment/derivatives/a-fair-price-for-a-bet/#ch11` |
+
+### 存的钱够花多少年 / How Long Will the Money Last?
+
+`investment/planning/how-long-will-the-money-last/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 一生的预算与储蓄率 / The lifetime budget and the saving rate | `investment/planning/how-long-will-the-money-last/#ch1` |
+| 提取率与耗尽年数 / Withdrawal rate and depletion time | `investment/planning/how-long-will-the-money-last/#ch4` |
+| 回报顺序风险 / Sequence-of-returns risk | `investment/planning/how-long-will-the-money-last/#ch5` |
+| 生存曲线与冈珀茨定律 / Survival curves and the Gompertz law | `investment/planning/how-long-will-the-money-last/#ch6` |
+| 长寿风险与年金 / Longevity risk and annuities | `investment/planning/how-long-will-the-money-last/#ch7` |
+| 应急金：自己给自己的保险 / The emergency fund as self-insurance | `investment/planning/how-long-will-the-money-last/#ch9` |
+| 定投与一次投入 / Regular investing against a lump sum | `investment/planning/how-long-will-the-money-last/#ch10` |
+| 退休收入研究前沿（2026） / Retirement income research (2026) | `investment/planning/how-long-will-the-money-last/#ch11` |
 
 ### 多少风险值得冒 / How Much Risk Is Worth Taking
 

@@ -73,6 +73,11 @@
    "anchor": null
   },
   {
+   "from": "ch6.p1",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch8.p1",
    "to": "scarcity-moves",
    "anchor": "c8"
@@ -149,6 +154,23 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
     }
    ]
   }

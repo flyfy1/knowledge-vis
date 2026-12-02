@@ -325,6 +325,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../what-makes-a-stablecoin-stable/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../why-banks-run/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../investment/basics/why-markets-go-mad/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../investment/basics/why-markets-go-mad/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",

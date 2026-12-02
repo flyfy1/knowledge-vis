@@ -126,9 +126,37 @@
    "from": "ch9.p1",
    "to": "expected-value",
    "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "diversification",
   "risk-return",

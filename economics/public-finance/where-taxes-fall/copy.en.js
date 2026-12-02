@@ -344,6 +344,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Economics & Money",
   "site.crumb.sub": "Public Finance",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../markets/how-electricity-is-priced/#ch4\">its chapter 4</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../markets/how-electricity-is-priced/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/derivative/\">The Derivative · Squeezing the Average into the Instant</a>",

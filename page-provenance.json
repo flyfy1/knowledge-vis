@@ -3924,6 +3924,7 @@
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
       "sourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
+      "previousSourceRevision": "5b5f0e9cb8200fe3e88292c91e929811b30f3da4",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
         "en": "Whole essay written from scratch: a household's books and a state's books, deficits and debt, the r − g debt equation and the debt-stabilising primary balance, domestic- and foreign-currency debt, the defaults and restructurings of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and the dependency ratio, raising the retirement age, fiscal multipliers, US, Japanese and Chinese debt readings in November 2026, five questions to ask when a country is said to be going bankrupt"
@@ -3953,6 +3954,7 @@
       "edition": "claude-code-what-a-stock-is-worth-20261202",
       "kind": "original",
       "sourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
+      "previousSourceRevision": "2d3d515aefa10e1d0279055e6c37b74060bc4555",
       "scope": {
         "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
         "en": "Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation"
@@ -4010,6 +4012,7 @@
       "edition": "claude-code-how-much-risk-is-worth-taking-20261202",
       "kind": "original",
       "sourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
+      "previousSourceRevision": "eb810cabccd6243acbed41f1fbb9ee53ceb39d8f",
       "scope": {
         "zh": "整篇长文从零编写：从两只到 N 只资产的风险地板、均值–方差有效前沿、无风险资产与资本市场线、夏普比率的估计误差与多重比较、CAPM、估计误差让最优组合不稳、波动拖累与几何回报、再平衡的分散收益、凯利公式、2026 年 11 月的前沿、看到“高夏普策略”时问的五件事",
         "en": "Whole essay written from scratch: the risk floor from two assets to N, the mean–variance efficient frontier, the risk-free asset and the capital market line, the estimation error of Sharpe ratios and multiple comparisons, CAPM, why estimation error makes optimal portfolios unstable, volatility drag and geometric returns, the diversification return from rebalancing, the Kelly criterion, the frontier in November 2026, five questions to ask about a high-Sharpe strategy"
@@ -4116,6 +4119,48 @@
       },
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary-source checks, English against Chinese), see the page BRIEF.md",
       "path": "economics/money/what-makes-a-stablecoin-stable/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-long-will-the-money-last": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-long-will-the-money-last-20261202",
+      "kind": "original",
+      "sourceRevision": "427903f1de0203d31078bb69798c20a30db27e75",
+      "scope": {
+        "zh": "整篇长文从零编写：一生只有一本账；储蓄率比收益率更要紧；通胀：所有数都要按实际值算；取钱的问题：什么时候取完；同样的回报，换个顺序；你不知道自己能活多久；年金：把长寿风险凑在一起；养老金、替代率和三支柱；应急金：自己给自己上的保险；定投到底做了什么；前沿在哪（2026 年 12 月）；看一份退休规划时问的五件事",
+        "en": "Whole essay written from scratch: One ledger for a lifetime; The saving rate matters more than the return; Inflation: every number has to be in real terms; The withdrawal problem: when the money runs out; The same returns, in a different order; You do not know how long you will live; Annuities: sharing longevity risk; Pensions, replacement rates and the three pillars; Emergency funds: insurance you give yourself; What regular investing actually does; Where the frontier is (December 2026); Five questions to ask of a retirement plan"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts checked, English against Chinese), see the page BRIEF.md",
+      "path": "investment/planning/how-long-will-the-money-last/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-markets-go-mad": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-markets-go-mad-20261202",
+      "kind": "original",
+      "sourceRevision": "4acff67411321cfb84770ccccd6b98c2d807e11e",
+      "scope": {
+        "zh": "整篇长文从零编写：价格 = 价值 + 一个差距；理性的人也会买贵：转售的期权；套利的极限：对的人先被清出场；做空与逼空：亏损没有上限；羊群：跟着别人走可以是理性的；怎样掂量得失：前景理论；处置效应与过度交易：账户里的证据；实验室里的泡沫：人人都知道价值；价格反过来改变价值：反身性；历史上的泡沫，按证据强弱排；前沿在哪（2026 年 12 月）；听到“这次不一样”时问的五件事",
+        "en": "Whole essay written from scratch: Price = value + a gap; Rational people also pay too much: the resale option; The limits of arbitrage: the right people get forced out first; Short selling and squeezes: losses have no ceiling; Herding: following others can be rational; How to weigh gains and losses: prospect theory; The disposition effect and overtrading: the evidence in accounts; Bubbles in the laboratory: everyone knows the value; Prices change value in turn: reflexivity; History's bubbles, sorted by strength of evidence; Where the frontier is (December 2026); Five questions to ask when you hear \"this time is different\""
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts checked, English against Chinese), see the page BRIEF.md",
+      "path": "investment/basics/why-markets-go-mad/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-electricity-is-priced": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-electricity-is-priced-20261202",
+      "kind": "original",
+      "sourceRevision": "de81f6ad009f29f8d5d9d125dfbfac7919cad5fe",
+      "scope": {
+        "zh": "整篇长文从零编写：每一秒都要平衡；优先顺序：机组按边际成本排队；最后一台定价，所有人都按这个价拿钱；需求几乎不动，小缺口就是大价格；风和太阳：零边际成本把中午压塌；负电价：谁愿意倒贴钱发电；储能：低买高卖，再把自己的价差压平；缺失的钱：谁为一年只开五十小时的电站买单；电线：位置、阻塞与节点电价；度电成本：为什么 LCOE 不是一座电站的价值；前沿在哪（2026 年 12 月）；听到“电价要涨”或“电价要跌”时问的五件事",
+        "en": "Whole essay written from scratch: Balance Every Second; The Merit Order: Plants Queue by Marginal Cost; The Last Plant Sets the Price, and Everyone Is Paid It; Demand Barely Moves, So a Small Gap Is a Big Price; Wind and Sun: Zero Marginal Cost Flattens the Noon Price; Negative Prices: Who Will Pay to Keep Generating; Storage: Buy Low, Sell High, and Flatten Your Own Spread; The Missing Money: Who Pays for a Plant That Runs Fifty Hours a Year; Wires: Location, Congestion and Nodal Prices; LCOE: Why Cost per Kilowatt-Hour Is Not a Plant's Value; Where the Frontier Is (December 2026); Five Questions to Ask When Someone Says Power Prices Will Rise or Fall"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, primary sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "economics/markets/how-electricity-is-priced/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
     }

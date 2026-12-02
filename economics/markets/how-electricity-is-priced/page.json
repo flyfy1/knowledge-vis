@@ -8,15 +8,16 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202c",
+  "version": "20261202d",
   "category": "economics",
   "subtopic": "markets",
   "stage": "university",
+  "status": "live",
   "path": "economics/markets/how-electricity-is-priced/",
   "created": "2026-12-02",
   "provenanceNote": {
-    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住；英文稿由 Claude Code（claude-haiku-5-5）翻译。",
-    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every number comes from the page's own models and is pinned by tests; the English translation was made by Claude Code (claude-haiku-5-5)."
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住；英文稿由 Claude Code（claude-haiku-5-5）翻译；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（九个模型独立重算、前沿事实抽查、中英对照）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every number comes from the page's own models and is pinned by tests; the English translation was made by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (all nine models re-derived, frontier facts spot-checked, English against Chinese)."
   },
   "tags": [
     { "zh": "电力市场", "en": "Electricity Markets" },

@@ -96,7 +96,8 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "热学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch8\">该文第 8 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch8\">该文第 8 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -193,7 +194,8 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Heat",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch8\">its chapter 8</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch8\">its chapter 8</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

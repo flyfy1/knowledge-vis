@@ -124,6 +124,19 @@
    ]
   },
   {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -137,6 +150,19 @@
     {
      "from": "ch12",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    },
+    {
+     "from": "ch10",
+     "to": "ch2"
     }
    ]
   },

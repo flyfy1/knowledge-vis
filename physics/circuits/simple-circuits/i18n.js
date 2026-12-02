@@ -118,8 +118,9 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电路",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../ohms-law/#step0\">该课第 0 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../series-parallel/\">串联与并联 · 电流的分与合</a>：<a href=\"../series-parallel/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../ohms-law/\">欧姆定律 · 电流是调出来的</a>：<a href=\"../ohms-law/#step0\">该课第 0 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../ohms-law/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../series-parallel/\">串联与并联 · 电流的分与合</a>：<a href=\"../series-parallel/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -238,8 +239,9 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Circuits",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../ohms-law/#step0\">its step 0</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../ohms-law/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../series-parallel/\">Series & Parallel · Splitting and Merging Current</a>: <a href=\"../series-parallel/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../ohms-law/#step0\">its step 0</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../ohms-law/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../series-parallel/\">Series & Parallel · Splitting and Merging Current</a>: <a href=\"../series-parallel/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

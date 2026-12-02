@@ -164,7 +164,7 @@ A short sale works like this: you borrow the stock from a holder (and pay a borr
 
 {.qs}
 - **Gains are capped, losses are not.** The stock can fall at most to zero, so the short seller makes at most 100%. The stock can rise two-fold or ten-fold, and the short seller loses two or ten times the position. {#q1}
-- **The position grows against you.** A buyer's position shrinks as it loses money. A short seller who loses sees the shares to buy back become more expensive, the position grows as a share of capital, and margin requirements rise with it (for the general logic of margin see [[a-fair-price-for-a-bet#ch9|A Fair Price for a Bet, Chapter 9]]). {#q2}
+- **The position grows against you.** A buyer's position shrinks as it loses money. A short seller who loses sees the shares to buy back become more expensive, the position grows as a share of capital, and margin requirements rise with it (for the general logic of margin see [[a-fair-price-for-a-bet#ch9|How Can a Bet on the Future Have a Fair Price?, Chapter 9]]). {#q2}
 - **The shares can be recalled.** The lender can take them back at any time, and the borrowing fee can suddenly become very expensive. {#q3}
 
 ::: diagram dg-short keys=dg.short
@@ -206,7 +206,7 @@ With the default settings (30% short interest, κ = 1), the loop gain is {=ch4.g
 
 Real squeezes are more complicated than the model. On 26 October 2008, Porsche disclosed that through shares and options it controlled 74.1% of Volkswagen (42.6% held directly plus 31.5% in options), so very few VW shares were left that could freely be bought; two days later, VW's market value briefly exceeded ExxonMobil's, making it the most valuable company in the world. The GameStop episode of January 2021 shows that the "squeeze" story may have been overtold. The US Securities and Exchange Commission staff report (14 October 2021) records that short interest reached 122.97% of the free float at one point in January, and that the 27 January close of $347.51 was more than 1,600% above the 11 January close. But the report concludes that a squeeze "did not appear to be the main driver" of events: short-covering purchases were a small fraction of total buying, and the main drivers were other buyers, including many retail investors who were bullish on the stock.
 
-The model's limits: the breaking points are evenly spread, the price impact is linear, and no new sellers arrive. In a real squeeze, option market-makers' hedging purchases, recalled stock loans, and trading-platform restrictions on buying all change this loop. When prices jump like this, the assumptions behind option-pricing models also stop holding (see [[a-fair-price-for-a-bet#ch8|A Fair Price for a Bet, Chapter 8]]). {.take}
+The model's limits: the breaking points are evenly spread, the price impact is linear, and no new sellers arrive. In a real squeeze, option market-makers' hedging purchases, recalled stock loans, and trading-platform restrictions on buying all change this loop. When prices jump like this, the assumptions behind option-pricing models also stop holding (see [[a-fair-price-for-a-bet#ch8|How Can a Bet on the Future Have a Fair Price?, Chapter 8]]). {.take}
 
 ## Herding: following others can be rational {#ch5}
 
@@ -464,7 +464,7 @@ Below, the findings are separated into three kinds: results already published an
 
 - <span class="tag h">Established</span> **A meta-analysis of loss aversion.** Brown, Imai, Vieider and Camerer, in the June 2024 issue of the *Journal of Economic Literature*, summarised 607 estimates from 150 articles published between 1992 and 2017. The average loss-aversion coefficient is 1.955, with a 95% range of 1.820 to 2.102: a little below the 2.25 of 1992, but clearly still above 1. {#e1}
 - <span class="tag h">Established</span> **The official review of the GameStop episode.** The US Securities and Exchange Commission staff report (14 October 2021) records that short interest once reached 122.97% of the free float, but that a squeeze "did not appear to be the main driver" and that no evidence of a "gamma squeeze" was found (Chapter 4). {#e2}
-- <span class="tag h">Established</span> **Retail investors and short-dated options.** Figures such as the share of same-day-expiry option trading and the loss statistics for retail options trading in India are sourced item by item in [[a-fair-price-for-a-bet#ch10|A Fair Price for a Bet, Chapter 10]] and [[a-fair-price-for-a-bet#ch11|Chapter 11]], and are not repeated here. One point relevant to this essay: buying cheap short-dated options is exactly the "small probability, large payoff" bet that the probability weighting of Chapter 6 favours. {#e3}
+- <span class="tag h">Established</span> **Retail investors and short-dated options.** Figures such as the share of same-day-expiry option trading and the loss statistics for retail options trading in India are sourced item by item in [[a-fair-price-for-a-bet#ch10|How Can a Bet on the Future Have a Fair Price?, Chapter 10]] and [[a-fair-price-for-a-bet#ch11|Chapter 11]], and are not repeated here. One point relevant to this essay: buying cheap short-dated options is exactly the "small probability, large payoff" bet that the probability weighting of Chapter 6 favours. {#e3}
 
 ### Demonstrated: putting the readings into this essay's models {#h.demo .sub3}
 

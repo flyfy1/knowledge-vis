@@ -283,7 +283,7 @@ toc: Pay-as-you-go pensions
 
 A pay-as-you-go pension has no pool that can be "spent down": contributions from today's workers are paid out immediately to today's retirees. To balance the books, only one multiplication is needed: contribution rate = replacement rate × dependency ratio. {.law}
 
-In a household, three working children supporting one elderly parent each need to set aside only a small share of their wages; if one child must support two parents, that child has to set aside a much larger share. The "pay-as-you-go" part of social pension insurance scales this up to the whole country: workers paying in this year fund the retirees paid out this year. It is also longevity insurance: no one knows how long they will live, and a pension paid monthly until death spreads the risk of "living too long for one's savings" across everyone (see [[risk-pooling]]).
+In a household, three working children supporting one elderly parent each need to set aside only a small share of their wages; if one child must support two parents, that child has to set aside a much larger share. The "pay-as-you-go" part of social pension insurance scales this up to the whole country: workers paying in this year fund the retirees paid out this year. It is also longevity insurance: no one knows how long they will live, and a pension paid monthly until death spreads the risk of "living too long for one's savings" across everyone (see [[risk-pooling]]; how an individual pools the same risk with an annuity is in [[how-long-will-the-money-last#ch7|chapter 7 of How Long Will the Money Last?]]).
 
 Written as an equation: contribution rate τ × average wage w × number of contributors = average pension b × number of retirees. Dividing both sides gives
 

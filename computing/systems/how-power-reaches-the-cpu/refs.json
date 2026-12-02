@@ -49,6 +49,15 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch10"
+    }
+   ]
   }
  ],
  "related": [],

@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-much-risk-is-worth-taking",
    "links": [
     {

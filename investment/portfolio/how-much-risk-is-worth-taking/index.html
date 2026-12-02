@@ -424,7 +424,7 @@
   <div class="wrap">
     <p data-i18n-html="ch9.p6">押 20%：每次期望对数增长 2.01%，200 次后中位数玩家是起点的 56 倍。押 40%：期望对数增长变成 −0.24%，200 次后中位数玩家只剩 0.61，25% 的玩家亏掉 99% 以上。押 2 倍凯利，硬币仍然对你有利，长期却是亏的。</p>
     <p data-i18n-html="ch9.p7">这不只是习题。维克托·哈加尼和理查德·杜威 2016 年请 61 位受过量化训练的年轻人玩这个游戏：25 美元起步，60% 正面的硬币，限时半小时。约 30% 的人最后输光了全部 25 美元（他们论文的摘要）。</p>
-    <p class="take" data-i18n-html="ch9.limit">模型的边界：凯利只回答“让长期财富增长最快”，它不是唯一合理的目标：一个人可能更在乎不要在退休前那几年大亏。它假设 μ、σ 已知且不变，回报没有肥尾；肥尾会让最优比例更小。它也假设能连续调整仓位。</p>
+    <p class="take" data-i18n-html="ch9.limit">模型的边界：凯利只回答“让长期财富增长最快”，它不是唯一合理的目标：一个人可能更在乎不要在退休前那几年大亏（开始取钱以后，坏年份来得早晚为什么也要紧，见<a href="../../planning/how-long-will-the-money-last/#ch5">《存的钱够花多少年》第 5 章</a>）。它假设 μ、σ 已知且不变，回报没有肥尾；肥尾会让最优比例更小。它也假设能连续调整仓位。</p>
   </div>
 </section>
 <section class="ch" id="ch10">
@@ -480,6 +480,11 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../basics/why-markets-go-mad/">价格可以离谱多久</a>：<a href="../../basics/why-markets-go-mad/#ch3">该文第 3 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../planning/how-long-will-the-money-last/">存的钱够花多少年</a>：<a href="../../planning/how-long-will-the-money-last/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>、<a href="#ch9">本页第 9 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/diversification/">分散投资 · 为什么不把鸡蛋放一个篮子里</a></li>
@@ -498,10 +503,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>模型与出处。</strong>均值—方差优化与有效前沿：Markowitz, “Portfolio Selection”, <em>Journal of Finance</em> 1952；前沿的闭式解：Merton, “An Analytic Derivation of the Efficient Portfolio Frontier”, <em>JFQA</em> 1972。两基金分离：Tobin, <em>Review of Economic Studies</em> 1958。夏普比率：Sharpe, “Mutual Fund Performance”, <em>Journal of Business</em> 1966；CAPM：Sharpe 1964、Lintner 1965，零 β 版本 Black 1972。夏普比率的标准误差：Lo, “The Statistics of Sharpe Ratios”, <em>Financial Analysts Journal</em> 2002；缩减夏普比率：Bailey & López de Prado, <em>Journal of Portfolio Management</em> 2014。估计误差：Michaud, <em>Financial Analysts Journal</em> 1989；Chopra & Ziemba, <em>Journal of Portfolio Management</em> 1993；DeMiguel, Garlappi & Uppal, “Optimal Versus Naive Diversification”, <em>Review of Financial Studies</em> 2009；Ledoit & Wolf 2004；Black & Litterman 1992。波动拖累与杠杆：几何布朗运动下的标准结果。分散收益：Booth & Fama, <em>Financial Analysts Journal</em> 1992；Fernholz, <em>Stochastic Portfolio Theory</em> 2002。凯利公式：Kelly, <em>Bell System Technical Journal</em> 1956；Merton, <em>Review of Economics and Statistics</em> 1969；Thorp, “The Kelly Criterion in Blackjack, Sports Betting and the Stock Market”, <em>Handbook of Asset and Liability Management</em> 2006。硬币实验：Haghani & Dewey, arXiv:1701.01427（2016）。</p><p><strong>前沿一章的出处。</strong>ICI, <em>2025 Investment Company Fact Book</em> 第 2 章与 <em>2026 Investment Company Fact Book</em> 第 2 章；Hou, Xue & Zhang, “Replicating Anomalies”, <em>RFS</em> 33(5), 2020；Harvey, Liu & Zhu, “… and the Cross-Section of Expected Returns”, <em>RFS</em> 29(1), 2016；Jensen, Kelly & Pedersen, “Is There a Replication Crisis in Finance?”, <em>Journal of Finance</em> 78(5), 2023；Gabaix & Koijen, NBER Working Paper 28967, 2021；Gu, Kelly & Xiu, “Empirical Asset Pricing via Machine Learning”, <em>RFS</em> 33(5), 2020；Kelly, Malamud & Zhou, “The Virtue of Complexity in Return Prediction”, <em>Journal of Finance</em> 79(1), 2024；Nagel, “Seemingly Virtuous Complexity in Return Prediction”, NBER Working Paper 34104, 2025。</p><p><strong>关于这一页。</strong>甲、乙、丙、丁四只资产和硬币游戏的参数都是虚构的，为看清机制而设。本文由 AI 写成，只解释机制，不构成投资建议，不推荐任何配置。</p></div></footer>
 
-<script src="models.js?v=20261202d"></script>
-<script src="copy.zh.js?v=20261202d"></script>
-<script src="copy.en.js?v=20261202d" onerror="void 0"></script>
-<script src="app.js?v=20261202d"></script>
+<script src="models.js?v=20261202e"></script>
+<script src="copy.zh.js?v=20261202e"></script>
+<script src="copy.en.js?v=20261202e" onerror="void 0"></script>
+<script src="app.js?v=20261202e"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

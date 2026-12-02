@@ -325,6 +325,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../what-makes-a-stablecoin-stable/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../why-banks-run/\">Why Banks Run</a>: <a href=\"../why-banks-run/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../../investment/basics/why-markets-go-mad/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../../../investment/basics/why-markets-go-mad/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",

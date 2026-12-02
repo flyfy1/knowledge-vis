@@ -165,6 +165,15 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [

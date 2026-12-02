@@ -8,10 +8,11 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202",
+  "version": "20261202a",
   "category": "investment",
   "subtopic": "planning",
   "stage": "university",
+  "status": "live",
   "path": "investment/planning/how-long-will-the-money-last/",
   "created": "2026-12-02",
   "tags": [
@@ -21,8 +22,8 @@
     { "zh": "长文", "en": "Long-form Essay" }
   ],
   "provenanceNote": {
-    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Haiku 翻译；尚未经独立评审。",
-    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English copy was translated by Claude Haiku; not yet independently reviewed."
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Code（claude-haiku-5-5）翻译；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（十个模型独立重算、来源抽查、中英对照）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (all ten models re-derived, sources spot-checked, English against Chinese)."
   },
   "dynamicKeys": {
     "ch1.say": ["zero", "pos"],

@@ -123,6 +123,15 @@
    ]
   },
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-firms-win",
    "links": [
     {

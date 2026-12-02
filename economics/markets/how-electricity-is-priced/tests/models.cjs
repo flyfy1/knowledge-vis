@@ -202,7 +202,7 @@ ok('no CJK in app.js', !/[一-鿿]/.test(appSrc)); ok('no CJK in models.js', !/[
 const figs = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('dg-'));
 ok(`at least 6 diagrams (${figs.length})`, figs.length >= 6);
 const pj = JSON.parse(fs.readFileSync(path.join(dir, 'page.json'), 'utf8'));
-ok('page.json has no "status"', !('status' in pj));
+ok('page.json status live', pj.status === 'live');
 for (const k of Object.keys(B)) { n++; const used = Object.values(Z).some(v => typeof v === 'string' && v.includes(B[k])); if (!used) { fails++; console.error('FAIL binding value not found in prose ' + k); } }
 
 console.log(`${n - fails}/${n} checks passed`);

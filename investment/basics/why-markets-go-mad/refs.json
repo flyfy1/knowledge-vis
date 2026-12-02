@@ -143,9 +143,18 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-a-stock-is-worth",
   "random-walks",
   "how-a-crisis-spreads",
   "a-fair-price-for-a-bet",

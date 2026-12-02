@@ -61,7 +61,9 @@ const STR={
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "物理与电路",
-    "site.crumb.sub": "电磁"
+    "site.crumb.sub": "电磁",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Electromagnetic Induction · Change the Flux, Get a Voltage",
@@ -124,7 +126,9 @@ const STR={
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Physics & Circuits",
-    "site.crumb.sub": "Electromagnetism"
+    "site.crumb.sub": "Electromagnetism",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

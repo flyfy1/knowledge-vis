@@ -395,6 +395,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../money/how-a-crisis-spreads/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../money/how-a-crisis-spreads/#ch11\">its chapter 11</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.4": "<a href=\"../../money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../money/what-makes-a-stablecoin-stable/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../../money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../money/why-banks-run/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../../money/why-banks-run/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>",

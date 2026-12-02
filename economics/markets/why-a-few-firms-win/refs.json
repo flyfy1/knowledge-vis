@@ -57,6 +57,19 @@
    ]
   },
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {
@@ -71,6 +84,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   }

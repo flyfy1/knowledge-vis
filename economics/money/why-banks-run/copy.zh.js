@@ -304,6 +304,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：→ <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch7\">本页第 7 章</a>；<a href=\"../how-a-crisis-spreads/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch2\">本页第 2 章</a>；<a href=\"../how-a-crisis-spreads/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../how-a-crisis-spreads/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../what-makes-a-stablecoin-stable/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch7\">本页第 7 章</a>；<a href=\"../what-makes-a-stablecoin-stable/#ch11\">该文第 11 章</a>",
   "site.bl.4": "<a href=\"../what-sets-an-exchange-rate/\">汇率是谁定的</a>：<a href=\"../what-sets-an-exchange-rate/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../where-money-comes-from/\">钱是从哪里来的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/stocks-bonds/\">股票与债券 · 买到的到底是什么</a>",

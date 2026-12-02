@@ -156,6 +156,7 @@
     <p class="sub" data-i18n-html="hero.sub">如果很多聪明人都看得出价格不对，<br>它为什么还能不对好几年？</p>
     <p class="lead" data-i18n-html="hero.lead">教科书说，价格偏离价值，聪明人就会低买高卖把它拉回来。可 1999 年的科技股、2005 年的美国房子、2021 年 1 月的一只游戏零售股，都在许多人公开说“太贵了”之后又涨了很久。这篇文章用十二章、八个可以拖动的模型回答一个问题：<strong>价格离开价值以后，是什么让它回不来，又是什么最终让它回来。</strong> 答案分成两半：一半是聪明人想纠正却纠正不了（资金、借贷和做空的限制），另一半是普通人的判断有固定的偏向（跟风、怕亏、舍不得认赔）。两半合在一起，才有泡沫。</p>
     <p class="note" data-i18n-html="hero.note">一只股票“应该”值多少，本站<a href="../what-a-stock-is-worth/">《一只股票值多少钱》</a>已经从折现讲到有效市场，它的<a href="../what-a-stock-is-worth/#ch10">第 10 章</a>把泡沫和叙事留到了这里。本文不再重复估值方法，只从价格离开估值的那一刻讲起。文中的模型都是简化的玩具，只用来看清机制；真实数字都标了日期和出处。<strong>这里没有一个模型能在事前认出泡沫，本文也不说任何一种现存的资产是不是泡沫。</strong>本文不构成投资建议。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-markets-go-mad-20261202" data-source-revision="4acff67411321cfb84770ccccd6b98c2d807e11e" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Haiku 5.5 翻译；2026-12-02 由另一个 Claude Code（claude-opus-5-5）会话独立评审（模型数字独立重算、来源抽查、中英对照）。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English translation was made by Claude Haiku 5.5; independently reviewed on 2026-12-02 by a separate Claude Code (claude-opus-5-5) session (model numbers re-derived independently, sources spot-checked, English against Chinese).</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：价格 = 价值 + 一个差距；理性的人也会买贵：转售的期权；套利的极限：对的人先被清出场；做空与逼空：亏损没有上限；羊群：跟着别人走可以是理性的；怎样掂量得失：前景理论；处置效应与过度交易：账户里的证据；实验室里的泡沫：人人都知道价值；价格反过来改变价值：反身性；历史上的泡沫，按证据强弱排；前沿在哪（2026 年 12 月）；听到“这次不一样”时问的五件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Price = value + a gap; Rational people also pay too much: the resale option; The limits of arbitrage: the right people get forced out first; Short selling and squeezes: losses have no ceiling; Herding: following others can be rational; How to weigh gains and losses: prospect theory; The disposition effect and overtrading: the evidence in accounts; Bubbles in the laboratory: everyone knows the value; Prices change value in turn: reflexivity; History's bubbles, sorted by strength of evidence; Where the frontier is (December 2026); Five questions to ask when you hear "this time is different".</span></p><p>claude-code-why-markets-go-mad-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/4acff67411321cfb84770ccccd6b98c2d807e11e"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 4acff674</a></p></details>
   </div>
 </header>
 
@@ -237,7 +238,7 @@
   <div class="wrap">
     <p data-i18n-html="ch3.p4">默认情况下，如果撑到收敛，基金赚本钱的 50%；可它有一半的机会先出局。两种结果平均下来，这笔“稳赚”的交易其实并不赚钱，原因很简单：在这个模型里，差距在收敛之前没有任何往回走的倾向。把“收敛的力量”调到每年 0.5（比如一笔并购预计会在两年左右完成），出局概率降到 32.4%，两倍杠杆时只有 7.1%。<strong>套利者赚的，其实是“某个事件会强迫价格收敛”的那部分把握；没有这样的事件，单靠“价格总会回到价值”是不够的。</strong></p>
     <p data-i18n-html="ch3.p5">真实的例子不少，证据最硬的是“同一样东西两个价格”。2000 年 3 月 2 日，3Com 把子公司 Palm 的一小部分股票上市，并宣布会把手里其余的 Palm 股票分给自己的股东。按当天收盘价，3Com 持有的 Palm 股票值约 500 亿美元，3Com 自己的市值却只有约 280 亿美元：等于市场说 3Com 其余的业务值负 220 亿美元（Lamont 与 Thaler，2003；这几个数字取自二手引用，对这个例子的反驳见第 11 章）。套利没有把差距马上抹平；按他们的分析，原因正是做空 Palm 很难、很贵。另一个例子是 1998 年的长期资本管理公司（LTCM）：它押的多是“差距会收敛”，结果差距在俄罗斯违约后集体扩大，基金几乎亏光；9 月 23 日，纽约联储召集 14 家机构共出资 36.25 亿美元接手了它 90% 的股份，美联储自己没有出钱。</p>
-    <p class="take" data-i18n-html="ch3.limit">模型的边界：差距是一个没有方向的随机游走，赎回是机械的比例，基金不会中途减仓。真实的基金会在亏损时减仓（这又把价格推得更远，见<a href="../../../economics/money/how-a-crisis-spreads/#ch3">《一家出事，为什么全市场一起缺钱》第 3 章</a>的甩卖螺旋），也会提前少加杠杆。下多少杠杆才合适，是另一个问题，见<a href="../../portfolio/how-much-risk-is-worth-taking/#ch9">《值得冒多大风险》第 9 章的凯利公式</a>。</p>
+    <p class="take" data-i18n-html="ch3.limit">模型的边界：差距是一个没有方向的随机游走，赎回是机械的比例，基金不会中途减仓。真实的基金会在亏损时减仓（这又把价格推得更远，见<a href="../../../economics/money/how-a-crisis-spreads/#ch3">《一家出事，为什么全市场一起缺钱》第 3 章</a>的甩卖螺旋），也会提前少加杠杆。下多少杠杆才合适，是另一个问题，见<a href="../../portfolio/how-much-risk-is-worth-taking/#ch9">《多少风险值得冒》第 9 章的凯利公式</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch4">
@@ -248,7 +249,7 @@
     <p data-i18n-html="ch4.p1">做空的流程是：从持有人那里借来股票（要付借券费），在市场上卖掉，以后再买回来还给出借人。和买入相比，它有三个不对称：</p>
     <ul class="qs">
       <li data-i18n-html="ch4.q1"><strong>收益有上限，亏损没有。</strong> 股价最多跌到零，做空者最多赚 100%；股价可以涨两倍、十倍，做空者就亏两倍、十倍。</li>
-      <li data-i18n-html="ch4.q2"><strong>仓位越亏越大。</strong> 买入的人亏钱时仓位变小；做空的人亏钱时，要买回的股票越来越贵，仓位占本钱的比例越来越大，保证金要求也跟着上升（保证金的一般道理见<a href="../../derivatives/a-fair-price-for-a-bet/#ch9">《一个赌注的公平价格》第 9 章</a>）。</li>
+      <li data-i18n-html="ch4.q2"><strong>仓位越亏越大。</strong> 买入的人亏钱时仓位变小；做空的人亏钱时，要买回的股票越来越贵，仓位占本钱的比例越来越大，保证金要求也跟着上升（保证金的一般道理见<a href="../../derivatives/a-fair-price-for-a-bet/#ch9">《对未来的一个赌注，怎么可能有“公道价”》第 9 章</a>）。</li>
       <li data-i18n-html="ch4.q3"><strong>股票可能被要回去。</strong> 出借人可以随时收回，借券费也可能突然变得很贵。</li>
     </ul>
     <figure class="dia" id="dg-short" data-dg="short"><svg viewBox="0 0 360 240" role="img" data-i18n-aria="dg.short.aria" aria-label="示意图：两条盈亏线，买入的线向右上，做空的线向右下；横轴是价格变化，做空线在价格上涨时一直下降"><line x1="20" y1="120" x2="340" y2="120" stroke="#3a4254" stroke-width="1"/><line x1="110" y1="20" x2="110" y2="224" stroke="#3a4254" stroke-width="1"/><polyline points="20,190 110,120 330,30" fill="none" stroke="#63c7e6" stroke-width="2.5"/><polyline points="20,50 110,120 330,210" fill="none" stroke="#f07a6d" stroke-width="2.5"/><line x1="20" y1="190" x2="110" y2="190" stroke="#63c7e6" stroke-width="1" stroke-dasharray="3 3"/><line x1="20" y1="50" x2="110" y2="50" stroke="#f07a6d" stroke-width="1" stroke-dasharray="3 3"/><text x="300" y="56" font-size="13" text-anchor="end" class="c" data-i18n="dg.short.long">买入</text><text x="300" y="178" font-size="13" text-anchor="end" class="r" data-i18n="dg.short.short">做空</text><text x="24" y="208" font-size="12" class="c" data-i18n="dg.short.cap1">最多亏 100%</text><text x="24" y="40" font-size="12" class="r" data-i18n="dg.short.cap2">最多赚 100%</text><text x="336" y="232" font-size="12" text-anchor="end" class="r" data-i18n="dg.short.open">亏损没有上限</text><text x="336" y="136" font-size="12" text-anchor="end" class="m" data-i18n="dg.short.x">价格变化 →</text><text x="116" y="16" font-size="12" class="m" data-i18n="dg.short.y">盈亏</text></svg><figcaption data-i18n="dg.short.cap">图 4　买入和做空的盈亏（示意）。买入：最多亏 100%，赚的没有上限。做空：最多赚 100%，亏的没有上限。逼空发生在右边：价格越涨，做空者亏得越多，被迫买回的人越多。</figcaption></figure>
@@ -267,7 +268,7 @@
   <div class="wrap">
     <p data-i18n-html="ch4.p4">默认设定下（空头比例 30%，κ = 1），回路增益是 0.6，最初 10% 的涨幅最后变成 25%，放大了 2.5 倍，有一半空头被迫买回。空头比例升到 60%，增益变成 1.2，最后涨了 70%，所有空头都被逼了出来。这就是为什么空头比例高的股票，涨起来会特别猛。</p>
     <p data-i18n-html="ch4.p5">真实的逼空比模型复杂。2008 年 10 月 26 日，保时捷披露它通过股票和期权控制了大众汽车 74.1% 的股份（直接持股 42.6%，加上 31.5% 的期权），市场上能自由买到的大众股票一下子变得极少；两天后，大众的市值短暂超过埃克森美孚，成为全世界市值最高的公司。2021 年 1 月的游戏驿站（GameStop）则说明，“逼空”这个故事可能被讲过了头：美国证券交易委员会的员工报告（2021 年 10 月 14 日）记录，它的空头比例在 1 月一度达到流通股的 122.97%，1 月 27 日收盘价 347.51 美元，比 1 月 11 日的收盘价涨了 1,600% 以上；但报告认为，逼空“似乎不是主要的推动力”，空头买回只占全部买入量的一小部分，推动价格的主要是其他买家，包括大量看好它的散户。</p>
-    <p class="take" data-i18n-html="ch4.limit">模型的边界：承受点均匀分布、价格冲击是线性的、没有新的卖家进来。真实的逼空里，期权做市商的对冲买入、借券被收回、交易平台限制买入，都会改变这条回路；价格这样跳的时候，期权定价模型的假设也不再成立，见<a href="../../derivatives/a-fair-price-for-a-bet/#ch8">《一个赌注的公平价格》第 8 章</a>。</p>
+    <p class="take" data-i18n-html="ch4.limit">模型的边界：承受点均匀分布、价格冲击是线性的、没有新的卖家进来。真实的逼空里，期权做市商的对冲买入、借券被收回、交易平台限制买入，都会改变这条回路；价格这样跳的时候，期权定价模型的假设也不再成立，见<a href="../../derivatives/a-fair-price-for-a-bet/#ch8">《对未来的一个赌注，怎么可能有“公道价”》第 8 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -290,7 +291,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch5.p4">模型最让人不安的地方在最后一个读数。准确率 60% 时，每条街走错的概率是 30.8%；可如果把这 20 个人各自的私人信号拿出来投票，多数票对的概率是 81.4%。信息明明都在，只是被“跟着走”的理性选择浪费掉了。瀑布同时也很脆弱：它建立在前两三个人的信息上，一条公开的新消息（一份财报、一次降级）就能让整串人一起掉头。这为“没什么新消息，价格却突然大跌”提供了一种解释。</p>
-    <p class="take" data-i18n-html="ch5.limit">在实验室里，Anderson 和 Holt（1997）让被试按这个规则一个接一个地猜，瀑布在大多数可能出现的场合都出现了，其中也有错误的瀑布。金融市场里的羊群更复杂：价格本身会随买卖变化，后来的人看到的不只是“别人买了”，还有“价格已经涨了”，这会削弱瀑布。基金经理还有自己的理由去跟随同行：和大家一起错，比独自一人错更容易保住工作。产品和平台的普及里也有类似的“早期几个人定下方向”，见<a href="../../../economics/markets/why-a-few-firms-win/#ch5">《为什么少数几家会赢》第 5 章的网络效应</a>。</p>
+    <p class="take" data-i18n-html="ch5.limit">在实验室里，Anderson 和 Holt（1997）让被试按这个规则一个接一个地猜，瀑布在大多数可能出现的场合都出现了，其中也有错误的瀑布。金融市场里的羊群更复杂：价格本身会随买卖变化，后来的人看到的不只是“别人买了”，还有“价格已经涨了”，这会削弱瀑布。基金经理还有自己的理由去跟随同行：和大家一起错，比独自一人错更容易保住工作。产品和平台的普及里也有类似的“早期几个人定下方向”，见<a href="../../../economics/markets/why-a-few-firms-win/#ch5">《为什么总是少数几家公司拿走整个市场》第 5 章的网络效应</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -419,7 +420,7 @@
     <ul>
       <li data-i18n-html="ch11.e1"><span class="tag h">已确立</span> <strong>损失厌恶的元分析。</strong> Brown、Imai、Vieider 与 Camerer 在《经济文献杂志》2024 年 6 月号上汇总了 1992 到 2017 年间 150 篇文章里的 607 个估计：损失厌恶系数的平均值是 1.955，95% 的可能落在 1.820 到 2.102 之间，比 1992 年的 2.25 略小，但仍然明显大于 1。</li>
       <li data-i18n-html="ch11.e2"><span class="tag h">已确立</span> <strong>游戏驿站事件的官方复盘。</strong> 美国证券交易委员会员工报告（2021 年 10 月 14 日）：空头比例一度达到流通股的 122.97%，但逼空“似乎不是主要的推动力”，也没有发现“伽马挤压”的证据（第 4 章）。</li>
-      <li data-i18n-html="ch11.e3"><span class="tag h">已确立</span> <strong>散户和短期期权。</strong> 当日到期期权的成交占比、印度散户期权交易的亏损统计等数字，本站<a href="../../derivatives/a-fair-price-for-a-bet/#ch10">《一个赌注的公平价格》第 10 章</a>和<a href="../../derivatives/a-fair-price-for-a-bet/#ch11">第 11 章</a>已经逐条注明了出处，这里不再重复。和本文有关的一点是：买入便宜的短期期权，正是第 6 章的概率权重会偏爱的“小概率、大收益”的赌注。</li>
+      <li data-i18n-html="ch11.e3"><span class="tag h">已确立</span> <strong>散户和短期期权。</strong> 当日到期期权的成交占比、印度散户期权交易的亏损统计等数字，本站<a href="../../derivatives/a-fair-price-for-a-bet/#ch10">《对未来的一个赌注，怎么可能有“公道价”》第 10 章</a>和<a href="../../derivatives/a-fair-price-for-a-bet/#ch11">第 11 章</a>已经逐条注明了出处，这里不再重复。和本文有关的一点是：买入便宜的短期期权，正是第 6 章的概率权重会偏爱的“小概率、大收益”的赌注。</li>
     </ul>
     <h3 class="sub3" data-i18n="ch11.h.demo">已演示：把读数放进本文的模型</h3>
     <ul>
@@ -452,17 +453,20 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../what-a-stock-is-worth/">一只股票值多少钱</a>：<a href="../what-a-stock-is-worth/#ch10">该文第 10 章</a> → <a href="#ch3">本页第 3 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../what-a-stock-is-worth/">一只股票值多少钱</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../society/civics/same-votes-different-winner/">同一批选票，不同的赢家 · 投票规则与公平</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../economics/money/how-a-crisis-spreads/">一家出事，为什么全市场一起缺钱</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../society/civics/same-votes-different-winner/">同一批选票，不同的赢家 · 投票规则与公平</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
     </ul>
   </div>
 </section>
@@ -470,10 +474,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>理论：Blanchard 与 Watson，NBER 工作论文 945（1982）；Harrison 与 Kreps（1978），Quarterly Journal of Economics 92(2)；Scheinkman 与 Xiong（2003），Journal of Political Economy 111(6)；Shleifer 与 Vishny（1997），Journal of Finance 52(1)；Bikhchandani、Hirshleifer 与 Welch（1992），Journal of Political Economy 100(5)；Kahneman 与 Tversky（1979），Econometrica 47(2)；Tversky 与 Kahneman（1992），Journal of Risk and Uncertainty 5(4)；Barberis 与 Xiong（2009），Journal of Finance 64(2)；Stein（1996），Journal of Business 69(4)。实验：Smith、Suchanek 与 Williams（1988），Econometrica 56(5)；Anderson 与 Holt（1997），American Economic Review 87(5)；Dufwenberg、Lindqvist 与 Moore（2005），American Economic Review 95(5)；Caginalp、Porter 与 Smith（2001），Journal of Psychology and Financial Markets 2(2)。账户数据：Odean（1998），Journal of Finance 53(5)；Barber 与 Odean（2000），Journal of Finance 55(2)。事件与历史：Lamont 与 Thaler（2003），Journal of Political Economy 111(2)；美联储历史网站《Near Failure of Long-Term Capital Management》；保时捷 2008 年 10 月 26 日公告（经路透、彭博等报道）；美国证券交易委员会《Staff Report on Equity and Options Market Structure Conditions in Early 2021》（2021 年 10 月 14 日）；Garber（1989），Journal of Political Economy 97(3)；Goldgar，《Tulipmania》（芝加哥大学出版社，2007）；Frehen、Goetzmann 与 Rouwenhorst（2013），Journal of Financial Economics 108(3)；Odlyzko（2019），Notes and Records 73(1)；日经指数收盘数据（美联社、彭博报道）；Greenwood、Shleifer 与 You（2019），Journal of Financial Economics 131(1)。前沿：Brown、Imai、Vieider 与 Camerer（2024 年 6 月），Journal of Economic Literature 62(2)；Walasek、Mullett 与 Stewart（2024），Journal of Economic Psychology 103；Yechiam 与 Zeif（2025），Journal of Economic Psychology 107；Gal 与 Rucker（2018），Journal of Consumer Psychology 28(3)；Henning 等，arXiv:2502.15800（2025）；Ouyang 与 Sui，arXiv:2604.18373（2026 年 4 月 20 日）；Cherkes、Jones 与 Spatt，Critical Finance Review 15(3)（2026）。逐条出处和没有核实的地方见 BRIEF.md。</p><p><strong>模型。</strong>第 1 章是布兰查德–沃森理性泡沫（与<a href="../what-a-stock-is-worth/#ch10">《一只股票值多少钱》第 10 章</a>的设定相同）；第 2 章是哈里森–克雷普斯的两状态例子（折现因子 0.75，与 QuantEcon 讲义的参数相同）；第 3 章是没有漂移的布朗运动在两条边界之间的首达概率，加上按比例的赎回和一个可选的收敛事件；第 4 章是线性的逼空反馈回路；第 5 章是信息瀑布，信息相抵时按自己的信号选；第 6、7 章用特沃斯基–卡尼曼 1992 年的参数；第 8 章是一个基本面交易者加动量交易者的简化模型，不是 SSW 论文的模型；第 9 章是按市价增发的算术。全部在 models.js 里，页面上的每个数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写，不构成投资建议。</p></div></footer>
 
-<script src="models.js?v=20261202a"></script>
-<script src="copy.zh.js?v=20261202a"></script>
-<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
-<script src="app.js?v=20261202a"></script>
+<script src="models.js?v=20261202b"></script>
+<script src="copy.zh.js?v=20261202b"></script>
+<script src="copy.en.js?v=20261202b" onerror="void 0"></script>
+<script src="app.js?v=20261202b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

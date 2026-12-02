@@ -189,7 +189,8 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电路",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>：<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">该文第 4 章</a>；<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">该文第 12 章</a>"
+    "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>：<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">该文第 4 章</a>；<a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">该文第 12 章</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Buck & Boost · Interactive Physics",
@@ -377,7 +378,8 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Circuits",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">its chapter 4</a>; <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">its chapter 12</a>"
+    "site.bl.1": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch4\">its chapter 4</a>; <a href=\"../../../computing/systems/how-power-reaches-the-cpu/#ch12\">its chapter 12</a>",
+    "site.bl.2": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

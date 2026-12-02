@@ -483,7 +483,7 @@ Betting 20%: expected log growth of {=ch9.cg} per toss, and after 200 tosses the
 
 This is not just an exercise. In 2016 Victor Haghani and Richard Dewey had 61 young people with quantitative training play this game: they started with $25, the coin was 60% heads, and the session lasted half an hour. About 30% of the participants ended up losing all of their $25 (per the abstract of their paper).
 
-Limits of the model: Kelly answers only the question "what makes long-run wealth grow fastest?" It is not the only reasonable objective: a person may care more about avoiding a large loss in the years just before retirement. It assumes μ and σ are known and constant, and returns have no fat tails; fat tails make the optimal fraction smaller. It also assumes that position sizes can be adjusted continuously. {.take}
+Limits of the model: Kelly answers only the question "what makes long-run wealth grow fastest?" It is not the only reasonable objective: a person may care more about avoiding a large loss in the years just before retirement (why the timing of bad years also matters once withdrawals begin is in [[how-long-will-the-money-last#ch5|chapter 5 of How Long Will the Money Last?]]). It assumes μ and σ are known and constant, and returns have no fat tails; fat tails make the optimal fraction smaller. It also assumes that position sizes can be adjusted continuously. {.take}
 
 ## Where the frontier is: November 2026 {#ch10}
 

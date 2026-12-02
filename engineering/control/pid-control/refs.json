@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "step-response",
    "links": [
     {

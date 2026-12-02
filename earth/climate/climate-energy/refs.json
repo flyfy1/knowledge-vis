@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-the-sky-is-blue",
    "links": [
     {

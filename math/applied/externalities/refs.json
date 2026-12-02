@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

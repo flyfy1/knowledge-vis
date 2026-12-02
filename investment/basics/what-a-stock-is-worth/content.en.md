@@ -525,7 +525,7 @@ The theory of rational bubbles also sets an upper limit: a bubble must grow at r
 
 With this essay's tools, "is it a bubble?" can be rewritten as questions you can test, without giving a verdict: under a reasonable r, how fast and for how long must the cash of today's price grow (chapter 4)? How many companies of similar size in history have done that? Did the price rise because cash expectations rose, or because r fell (chapters 6 and 8)?
 
-Limits of the model: the rational bubble is only one theoretically possible kind; real bubbles often come with leverage, short-selling constraints and investor sentiment, and one can only be sure something was a bubble after it has burst. Eugene Fama has long argued that the word "bubble" cannot be tested: there is no reliable way to recognise one in advance. {.take}
+Limits of the model: the rational bubble is only one theoretically possible kind; real bubbles often come with leverage, short-selling constraints and investor sentiment (why people who can see the price is wrong still cannot correct it is in [[why-markets-go-mad#ch3|chapters 3 and 4 of How Long Can a Price Stay Wrong?]]), and one can only be sure something was a bubble after it has burst. Eugene Fama has long argued that the word "bubble" cannot be tested: there is no reliable way to recognise one in advance. {.take}
 
 ## The frontier: November 2026 {#ch11}
 

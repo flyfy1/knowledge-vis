@@ -93,7 +93,21 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "supply-demand",
   "derivative",

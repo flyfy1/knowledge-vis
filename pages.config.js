@@ -138,7 +138,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "basics", name: { zh: "入门", en: "Basics" } },
     { id: "rates", name: { zh: "利率与成本", en: "Rates & Costs" } },
     { id: "derivatives", name: { zh: "衍生品", en: "Derivatives" } },
-    { id: "portfolio", name: { zh: "组合与定价", en: "Portfolios and Pricing" } }
+    { id: "portfolio", name: { zh: "组合与定价", en: "Portfolios and Pricing" } },
+    { id: "planning", name: { zh: "一生的钱", en: "Money over a Lifetime" } }
   ],
   "psychology": [
     { id: "cognition", name: { zh: "认知", en: "Cognition" } },
@@ -232,6 +233,9 @@ window.KNOWLEDGE_ESSAYS = [
   "what-makes-a-stablecoin-stable",
   "why-recessions-happen",
   "why-a-few-firms-win",
+  "how-long-will-the-money-last",
+  "why-markets-go-mad",
+  "how-electricity-is-priced",
   "scarcity-moves"
 ];
 
@@ -2354,6 +2358,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "macro", stage: "university", status: "live", path: "economics/macro/why-recessions-happen/", created: "2026-11-25"
   },
   {
+    slug: "how-electricity-is-priced",
+    title: { zh: "电价是怎么定出来的", en: "How Electricity Is Priced" },
+    desc: { zh: "同一度电，中午可以是负的，傍晚可以是平时的好几倍。一种存不住的商品，价格怎么每隔几分钟定一次？从“每一秒都要平衡”出发，经过优先顺序与边际定价、统一出清和按报价付费之争、几乎不动的需求与稀缺电价、风光把中午电价压到零以下、储能低买高卖又把自己的利润压平、“缺失的钱”与容量电价、输电阻塞与节点电价，走到度电成本 LCOE 为什么不等于一座电站的价值，以及 2026 年的数据中心负荷与市场改革。九个可以拖动的模型，九张示意图。", en: "The same kilowatt-hour can be worth less than nothing at noon and several times the usual price at dusk. How is a good that cannot be stored priced every few minutes? From a grid that must balance every second, through the merit order and marginal pricing, uniform price against pay-as-bid, near-vertical demand and scarcity prices, wind and sun pushing midday prices below zero, storage that buys low, sells high and flattens its own profit, the missing money and capacity payments, congestion and nodal prices, to why LCOE is not the value of a plant, and the data-centre load and market reforms of 2026. Nine models you can drag, nine diagrams." },
+    tags: [{ zh: "电力市场", en: "Electricity Markets" }, { zh: "边际定价", en: "Marginal Pricing" }, { zh: "储能", en: "Energy Storage" }, { zh: "能源转型", en: "Energy Transition" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/how-electricity-is-priced/", created: "2026-12-02"
+  },
+  {
     slug: "when-buyers-cant-see-quality",
     title: { zh: "看不清质量的时候：柠檬市场与保险", en: "When Buyers Can't See Quality: Lemons and Insurance" },
     desc: { zh: "二手车市场为什么烂车多？保险为什么要免赔额、要体检？医保为什么要大家都参加？银行为什么宁可不借也不涨利率？这篇从期望和风险厌恶讲起：风险池化、柠檬市场、保险的死亡螺旋、免赔额菜单、信号、道德风险、信贷配给和信用分，八个可以动手的模型，最后是大数据定价、基因信息和医保参保规则的前沿。", en: "Why are used-car lots full of lemons? Why does insurance come with deductibles and medical exams? Why should everyone join public health insurance, and why will a bank refuse a loan rather than raise the rate? Starting from expected value and risk aversion: risk pooling, the market for lemons, the insurance death spiral, deductible menus, signalling, moral hazard, credit rationing and credit scores, with eight hands-on models, ending at the frontier of data-driven pricing, genetic information and enrolment rules." },
@@ -2431,11 +2442,25 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/what-a-stock-is-worth/", created: "2026-11-25"
   },
   {
+    slug: "why-markets-go-mad",
+    title: { zh: "价格可以离谱多久", en: "How Long Can a Price Stay Wrong?" },
+    desc: { zh: "如果很多聪明人都看得出价格不对，它为什么还能不对好几年？从“价格 = 价值 + 差距”出发，经过理性的人也会买的泡沫、套利者为什么会先被清出场、做空与逼空、信息瀑布式的羊群、前景理论与损失厌恶、处置效应与过度交易、实验室里人人知道价值却照样出现的泡沫、价格反过来改变基本面，再按证据强弱排一遍历史上的泡沫，走到 2026 年的研究前沿。八个可以拖动的模型，九张示意图；只讲机制和证据，不判断任何资产是不是泡沫，不是投资建议。", en: "If many smart people can see a price is wrong, why can it stay wrong for years? Starting from price = value + gap, through bubbles that rational people buy, why arbitrageurs get forced out first, short selling and squeezes, herding as an information cascade, prospect theory and loss aversion, the disposition effect and overtrading, laboratory bubbles where everyone knows the value, and prices that change the fundamentals, to historical bubbles sorted by the strength of the evidence and the research frontier in 2026. Eight models you can drag, nine diagrams; mechanisms and evidence only, no verdict on whether any asset is a bubble, not investment advice." },
+    tags: [{ zh: "泡沫", en: "Bubbles" }, { zh: "行为金融", en: "Behavioural Finance" }, { zh: "前景理论", en: "Prospect Theory" }, { zh: "做空", en: "Short Selling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/why-markets-go-mad/", created: "2026-12-02"
+  },
+  {
     slug: "a-fair-price-for-a-bet",
     title: { zh: "对未来的一个赌注，怎么可能有“公道价”", en: "How Can a Bet on the Future Have a Fair Price?" },
     desc: { zh: "没人知道一年后的股价，期权却每天有成千上万笔按差不多的价格成交。这篇从“远期价不是预测”讲起，一步步走到二叉树、几何布朗运动、布莱克–斯科尔斯公式和它的偏微分方程、希腊字母与对冲，再看它在哪里失灵：波动率微笑、肥尾、保证金与清算，最后是 2026 年 11 月的市场现状。十三个可以动手的模型，只讲数学和市场结构，不是投资建议。", en: "Nobody knows next year's share price, yet options on it trade thousands of times a day at nearly the same price. This essay starts from \"a forward price is not a forecast\" and climbs through the binomial tree, geometric Brownian motion, the Black–Scholes formula and its partial differential equation, the Greeks and hedging, then shows where it fails: the volatility smile, fat tails, margin and clearing, and the state of the market in November 2026. Thirteen hands-on models. Mathematics and market structure only; not investment advice." },
     tags: [{ zh: "期权定价", en: "Option Pricing" }, { zh: "布莱克–斯科尔斯", en: "Black–Scholes" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/a-fair-price-for-a-bet/", created: "2026-11-18"
+  },
+  {
+    slug: "how-long-will-the-money-last",
+    title: { zh: "存的钱够花多少年", en: "How Long Will the Money Last?" },
+    desc: { zh: "工作四十年，退休三十年，中间那笔账最怕的是什么：收益低、活得长，还是坏年份来得早？这篇从一生只有一本账的现值等式讲起，经过储蓄率和收益率谁更要紧、实际与名义、取钱的耗尽公式、同一组回报换个顺序、生存曲线、年金把长寿风险凑在一起分摊、替代率和三支柱、应急金和定投，走到 2026 年关于安全提取率、寿命表和年金的证据。十个可以拖动的模型，七张示意图。只讲机制，不构成任何理财建议。", en: "Forty years of work, thirty of retirement: what does the arithmetic in between fear most, low returns, a long life, or bad years arriving early? From the lifetime budget as one present-value identity, through saving rate against return, real against nominal, the depletion formula, the same returns in a different order, survival curves, annuities as pooling, replacement rates and the three pillars, emergency funds and regular investing, to the 2026 evidence on safe withdrawal rates, life tables and annuities. Ten models you can drag, seven diagrams. Mechanisms only; not financial advice." },
+    tags: [{ zh: "退休规划", en: "Retirement Planning" }, { zh: "安全提取率", en: "Safe Withdrawal Rate" }, { zh: "年金", en: "Annuities" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "planning", stage: "university", status: "live", path: "investment/planning/how-long-will-the-money-last/", created: "2026-12-02"
   },
   {
     slug: "how-much-risk-is-worth-taking",

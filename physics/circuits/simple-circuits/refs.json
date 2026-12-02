@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-electricity-is-priced",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "ohms-law",
    "links": [
     {

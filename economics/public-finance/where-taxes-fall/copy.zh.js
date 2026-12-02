@@ -344,6 +344,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "公共财政",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../markets/how-electricity-is-priced/#ch4\">该文第 4 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../markets/how-electricity-is-priced/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/derivative/\">导数 · 把平均压成此刻</a>",

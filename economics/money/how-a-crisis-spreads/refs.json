@@ -121,6 +121,23 @@
      "to": "ch9"
     }
    ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    },
+    {
+     "from": "ch4",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [

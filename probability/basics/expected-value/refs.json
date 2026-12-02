@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -31,6 +40,15 @@
     {
      "from": "ch12",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step1"
     }
    ]
   },

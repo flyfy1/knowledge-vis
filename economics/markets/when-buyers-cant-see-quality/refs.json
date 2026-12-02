@@ -171,6 +171,15 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "how-long-will-the-money-last",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [
