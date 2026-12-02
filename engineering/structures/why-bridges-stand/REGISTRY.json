@@ -1,0 +1,170 @@
+{
+  "slug": "why-bridges-stand",
+  "path": "engineering/structures/why-bridges-stand/",
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "title": { "zh": "桥为什么不塌", "en": "Why Bridges Stand" },
+  "desc": {
+    "zh": "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。",
+    "en": "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations."
+  },
+  "tags": [
+    { "zh": "结构力学", "en": "Structural Mechanics" },
+    { "zh": "桥梁", "en": "Bridges" },
+    { "zh": "材料与强度", "en": "Strength of Materials" },
+    { "zh": "工程安全", "en": "Engineering Safety" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "static-equilibrium-truss",
+      "title": { "zh": "节点平衡与桁架：每根杆是拉还是压", "en": "Equilibrium at the joints: which truss members pull and which push" },
+      "desc": {
+        "zh": "静止的结构在每个节点上合力为零；桁架每个节点给出两个方程，静定桁架的方程数正好等于杆力加支反力的个数，解出来就知道每根杆受拉还是受压，以及哪些是零力杆。",
+        "en": "A structure at rest has zero net force at every joint; each truss joint gives two equations, and in a statically determinate truss they exactly match the member forces plus reactions, so solving them shows which members are in tension, which in compression, and which carry nothing."
+      },
+      "aliases": {
+        "zh": ["桁架", "桁架桥", "节点法", "静定结构", "零力杆", "普拉特桁架", "为什么桥是三角形", "杆件受拉还是受压", "力的平衡怎么算"],
+        "en": ["truss", "truss bridge", "method of joints", "statically determinate", "zero-force member", "Pratt truss", "why are bridges made of triangles", "tension and compression in a truss"]
+      },
+      "anchor": "#ch1",
+      "relatedPages": ["newton-laws", "simultaneous-equations", "trigonometry"]
+    },
+    {
+      "id": "bending-moment-section",
+      "title": { "zh": "弯矩、惯性矩与工字梁", "en": "Bending moment, second moment of area and the I-beam" },
+      "desc": {
+        "zh": "梁弯曲时上压下拉，应力从中性轴线性增大，σ = M·y/I；惯性矩按距离的平方累加，所以同样面积的工字梁比方钢抗弯强得多；挠度是弯矩除以 EI 再积分两次。",
+        "en": "A bent beam is squeezed on one face and stretched on the other, with stress growing linearly from the neutral axis, σ = M·y/I; the second moment of area adds up distance squared, so an I-beam of the same area resists bending far better than a square bar; deflection is M/EI integrated twice."
+      },
+      "aliases": {
+        "zh": ["弯矩", "弯矩图", "工字梁", "工字钢为什么是工字形", "惯性矩", "截面惯性矩", "中性轴", "梁的挠度", "简支梁", "抗弯刚度"],
+        "en": ["bending moment", "bending moment diagram", "I-beam", "why are steel beams I-shaped", "second moment of area", "moment of inertia of a beam", "neutral axis", "beam deflection", "simply supported beam", "flexural rigidity"]
+      },
+      "anchor": "#ch2",
+      "relatedPages": ["materials-science", "lever-pulley", "integral", "derivative"]
+    },
+    {
+      "id": "euler-buckling",
+      "title": { "zh": "欧拉屈曲：细长的杆是被压弯的", "en": "Euler buckling: slender struts bend before they crush" },
+      "desc": {
+        "zh": "受压杆的临界力 P = π²EI/(KL)²，与有效长度的平方成反比；长细比决定它是被压坏还是被压弯；初始弯曲按 1/(1 − P/P欧拉) 放大，使实际承载力低于欧拉值。",
+        "en": "The critical load of a strut is P = π²EI/(KL)², falling with the square of its effective length; slenderness decides whether it crushes or buckles; an initial bow grows as 1/(1 − P/P_Euler), so the real capacity falls below Euler's value."
+      },
+      "aliases": {
+        "zh": ["屈曲", "欧拉屈曲", "压杆稳定", "失稳", "长细比", "有效长度", "柱子为什么会弯", "细长杆受压"],
+        "en": ["buckling", "Euler buckling", "column buckling", "slenderness ratio", "effective length", "critical buckling load", "why do columns bend"]
+      },
+      "anchor": "#ch3",
+      "relatedPages": ["materials-science", "eigenvectors"]
+    },
+    {
+      "id": "arch-cable-form",
+      "title": { "zh": "拱、悬索与斜拉：只受压或只受拉的形状", "en": "Arches, cables and cable-stays: shapes in pure compression or pure tension" },
+      "desc": {
+        "zh": "挂着的链子弯成只受拉的悬链线，均匀的桥面荷载让缆弯成抛物线，翻过来就是只受压的拱；水平力 H = wL²/(8f)，垂度越小越大；偏离推力线的拱要靠厚度承受弯矩。",
+        "en": "A hanging chain takes the all-tension catenary, a uniform deck load bends a cable into a parabola, and flipping either gives an all-compression arch; the horizontal force H = wL²/(8f) grows as the sag shrinks; an arch that strays from its thrust line must be thick enough to carry the bending."
+      },
+      "aliases": {
+        "zh": ["拱桥", "悬索桥", "斜拉桥", "悬链线", "推力线", "拱为什么结实", "悬索桥为什么能那么长", "主缆", "锚碇"],
+        "en": ["arch", "arch bridge", "suspension bridge", "cable-stayed bridge", "catenary", "line of thrust", "why are arches strong", "main cable"]
+      },
+      "anchor": "#ch4",
+      "relatedPages": ["parabola", "conic-sections", "why-atoms-stick-together"]
+    },
+    {
+      "id": "square-cube-structural-scaling",
+      "title": { "zh": "自重与跨度极限：平方立方用在桥上", "en": "Self-weight and the limit on span: the square–cube law applied to bridges" },
+      "desc": {
+        "zh": "所有尺寸放大 s 倍，重量变 s³ 倍、截面变 s² 倍，自重应力按 s 增长；实心钢梁只扛自重的极限跨度约两百米，钢缆的断裂长度约 23 千米，这是悬索桥跨度最大的原因。",
+        "en": "Scaling every length by s multiplies weight by s³ and section by s², so self-weight stress grows as s; a solid steel beam can span only about two hundred metres carrying itself, while steel wire's breaking length is about 23 km, which is why suspension bridges span the farthest."
+      },
+      "aliases": {
+        "zh": ["桥的极限跨度", "桥能造多长", "断裂长度", "自重应力", "为什么不能把桥放大", "伽利略骨头"],
+        "en": ["maximum bridge span", "how long can a bridge be", "breaking length", "self-weight stress", "why can't you scale up a bridge"]
+      },
+      "anchor": "#ch5",
+      "relatedPages": ["similarity-scaling", "density", "pressure", "buoyancy-archimedes"]
+    },
+    {
+      "id": "structural-dynamics-damping",
+      "title": { "zh": "桥的振动：阻尼、调谐质量阻尼器与负阻尼", "en": "Bridge vibration: damping, tuned mass dampers and negative damping" },
+      "desc": {
+        "zh": "外力对上固有频率时振幅放大 1/(2ζ)；调谐质量阻尼器把峰值削掉；行人随桥同步（千禧桥）或风随扭转变化（塔科马海峡桥的颤振）相当于负阻尼，超过临界值振动自己长大。",
+        "en": "Forcing at a natural frequency amplifies motion by 1/(2ζ); a tuned mass damper cuts the peak; pedestrians who fall in step with the deck (the Millennium Bridge) or wind that follows the twist (Tacoma Narrows flutter) act as negative damping, and past a threshold the motion grows by itself."
+      },
+      "aliases": {
+        "zh": ["调谐质量阻尼器", "阻尼器", "千禧桥", "千禧桥为什么晃", "塔科马海峡大桥", "颤振", "桥为什么会晃", "士兵过桥为什么要便步走"],
+        "en": ["tuned mass damper", "Millennium Bridge wobble", "Tacoma Narrows Bridge", "flutter", "why do bridges sway", "why soldiers break step on bridges","pedestrian-induced vibration"]
+      },
+      "anchor": "#ch6",
+      "relatedPages": ["resonance", "frequency-response", "standing-wave", "step-response", "inverted-pendulum", "mechanical-energy"]
+    },
+    {
+      "id": "safety-factor-fatigue",
+      "title": { "zh": "安全系数、失效概率与金属疲劳", "en": "Safety factors, probability of failure and metal fatigue" },
+      "desc": {
+        "zh": "强度和荷载都是分布，安全系数拉开它们但不能完全分开，失效概率取决于尾巴的形状；百年一遇在百年内出现的概率约 63%；疲劳寿命按 S–N 曲线随应力幅的三次方下降，迈纳法则把损伤相加。",
+        "en": "Strength and load are both distributions; a safety factor pulls them apart but never fully, and the failure probability depends on the shape of the tails; a 100-year event has about a 63% chance within 100 years; fatigue life falls with the cube of stress range on the S–N curve, and Miner's rule adds the damage."
+      },
+      "aliases": {
+        "zh": ["安全系数", "金属疲劳", "疲劳寿命", "S-N 曲线", "迈纳法则", "可靠指标", "百年一遇是什么意思", "失效概率", "焊缝疲劳"],
+        "en": ["safety factor", "factor of safety", "metal fatigue", "fatigue life", "S-N curve", "Miner's rule", "reliability index", "what does a 100-year flood mean", "probability of failure"]
+      },
+      "anchor": "#ch7",
+      "relatedPages": ["random-walks", "poisson-process", "risk-pooling"]
+    },
+    {
+      "id": "structures-frontier",
+      "title": { "zh": "桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查", "en": "The bridge frontier (December 2026): record spans, health monitoring and collapse investigations" },
+      "desc": {
+        "zh": "恰纳卡莱 1915 大桥主跨 2,023 米、最长斜拉桥主跨 1,208 米；莫兰迪桥、弗恩霍洛桥、基大桥和卡罗拉桥的调查都指向锈蚀、维护、检查和未预料的荷载；结构健康监测能把突然倒塌变成提前封闭。",
+        "en": "The 1915 Çanakkale Bridge spans 2,023 m and the longest cable-stayed span is 1,208 m; the investigations into the Morandi, Fern Hollow, Key and Carola bridges point to corrosion, maintenance, inspection and unforeseen loads; structural health monitoring can turn a sudden collapse into an early closure."
+      },
+      "aliases": {
+        "zh": ["最长的桥", "世界最长悬索桥", "桥梁健康监测", "桥为什么会塌", "莫兰迪桥", "巴尔的摩大桥倒塌", "恰纳卡莱大桥"],
+        "en": ["longest suspension bridge", "longest bridge span", "structural health monitoring", "why do bridges collapse", "Morandi bridge collapse", "Key Bridge collapse", "Canakkale Bridge"]
+      },
+      "anchor": "#ch8",
+      "relatedPages": []
+    }
+  ],
+  "proposedEdges": [
+    "net-force>static-equilibrium-truss:foundation",
+    "vectors>static-equilibrium-truss:foundation",
+    "simultaneous-equations>static-equilibrium-truss:foundation",
+    "pythagorean-theorem>static-equilibrium-truss:application",
+    "sine>static-equilibrium-truss:application",
+    "lever-pulley>bending-moment-section:foundation",
+    "stress-strain>bending-moment-section:foundation",
+    "integral>bending-moment-section:application",
+    "derivative>bending-moment-section:application",
+    "static-equilibrium-truss>bending-moment-section:foundation",
+    "bending-moment-section>euler-buckling:foundation",
+    "stress-strain>euler-buckling:foundation",
+    "static-equilibrium-truss>arch-cable-form:foundation",
+    "parabola>arch-cable-form:application",
+    "conic-sections>arch-cable-form:connection",
+    "structure-determines-properties>arch-cable-form:connection",
+    "similarity-scaling>square-cube-structural-scaling:foundation",
+    "density>square-cube-structural-scaling:foundation",
+    "pressure>square-cube-structural-scaling:connection",
+    "buoyancy-archimedes>square-cube-structural-scaling:connection",
+    "bending-moment-section>square-cube-structural-scaling:foundation",
+    "arch-cable-form>square-cube-structural-scaling:foundation",
+    "oscillation>structural-dynamics-damping:foundation",
+    "resonance>structural-dynamics-damping:foundation",
+    "standing-wave>structural-dynamics-damping:connection",
+    "step-response>structural-dynamics-damping:connection",
+    "feedback>structural-dynamics-damping:connection",
+    "work-energy>structural-dynamics-damping:connection",
+    "stress-strain>safety-factor-fatigue:foundation",
+    "fat-tails-levy-stable>safety-factor-fatigue:connection",
+    "poisson-process>safety-factor-fatigue:application",
+    "risk-pooling>safety-factor-fatigue:connection",
+    "safety-factor-fatigue>structures-frontier:application",
+    "square-cube-structural-scaling>structures-frontier:application",
+    "structural-dynamics-damping>structures-frontier:application"
+  ]
+}

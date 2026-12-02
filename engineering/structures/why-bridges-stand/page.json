@@ -1,0 +1,31 @@
+{
+  "slug": "why-bridges-stand",
+  "kind": "essay",
+  "tags": [
+    { "zh": "结构力学", "en": "Structural Mechanics" },
+    { "zh": "桥梁", "en": "Bridges" },
+    { "zh": "材料与强度", "en": "Strength of Materials" },
+    { "zh": "工程安全", "en": "Engineering Safety" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "path": "engineering/structures/why-bridges-stand/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "dynamicKeys": {
+    "ch1.say": ["tens", "comp", "mixed"],
+    "ch3.say": ["buckle", "crush"]
+  },
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住；英文稿由 Claude Haiku 翻译；2026 年 12 月 2 日由另一个 Claude Code 会话（claude-opus-5-5）做了一次独立的内容评审：重算模型数字、核对来源、中英对照。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests. The English translation was made by Claude Haiku; on 2 December 2026 a separate Claude Code session (claude-opus-5-5) gave it one independent content review, re-deriving the model numbers, checking the sources and comparing the two languages."
+  }
+}
