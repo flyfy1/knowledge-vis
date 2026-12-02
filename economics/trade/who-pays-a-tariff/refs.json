@@ -64,6 +64,15 @@
    ]
   },
   {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "elasticity"
+    }
+   ]
+  },
+  {
    "from": "what-sets-an-exchange-rate",
    "links": [
     {
@@ -81,6 +90,23 @@
     {
      "from": "ch7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "elasticity"
+    },
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch3"
     }
    ]
   }

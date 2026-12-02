@@ -464,8 +464,11 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Rates & Costs",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../economics/macro/what-makes-prices-rise/\">What Makes Prices Rise, and Fall</a>: <a href=\"../../../economics/macro/what-makes-prices-rise/#ch4\">its chapter 4</a> → <a href=\"#ch12\">this page chapter 12</a>",
-  "site.bl.2": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
-  "site.bl.3": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch9\">its chapter 9</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.4": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch10\">its chapter 10</a>",
+  "site.bl.5": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.6": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>"
 };

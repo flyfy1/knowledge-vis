@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.p3",
+   "to": "how-a-crisis-spreads",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p4",
    "to": "diversification",
    "anchor": null
@@ -78,12 +83,90 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch8.d2",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch5"
+  },
+  {
    "from": "footer",
    "to": "why-one-rate-moves-everything",
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": null,
+     "to": "ch4"
+    },
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "where-money-comes-from",
   "stocks-bonds",

@@ -4,8 +4,38 @@
  "refs": [
   {
    "from": "hero.note",
+   "to": "why-banks-run",
+   "anchor": "ch4"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-banks-run",
+   "anchor": "ch7"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-banks-run",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
    "to": "where-money-comes-from",
    "anchor": "ch3"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "why-banks-run",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "why-banks-run",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch5"
   },
   {
    "from": "ch4.p1",
@@ -48,6 +78,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch9.p4",
+   "to": "why-banks-run",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.p3",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch10"
@@ -58,12 +93,36 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch11.e5",
+   "to": "why-banks-run",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch11.c3",
    "to": "when-buyers-cant-see-quality",
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "a-fair-price-for-a-bet",
   "inverted-pendulum",

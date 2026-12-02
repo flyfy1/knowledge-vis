@@ -400,6 +400,48 @@
   ],
   "edges": [
     {
+      "from": "leverage-balance-sheet",
+      "to": "collateral-haircut-repo",
+      "type": "foundation",
+      "label": {
+        "zh": "先复述杠杆的算术",
+        "en": "First, the arithmetic of leverage"
+      },
+      "reason": {
+        "zh": "《一家出事，为什么全市场一起缺钱》第 1 章：先复述《银行为什么会挤兑》的结论，股本只占资产的几个百分点（杠杆的算术链接那一篇的第 2 章），再讲没有存款的银行怎样靠回购借钱。",
+        "en": "Why the Whole Market Runs Short of Cash When One Firm Fails, Chapter 1: it recaps Why Banks Run, where equity is a few percent of assets (the arithmetic of leverage links that essay's Chapter 2), before showing how banks without deposits borrow through repo."
+      },
+      "source": "../economics/money/how-a-crisis-spreads/#ch1"
+    },
+    {
+      "from": "maturity-liquidity-transformation",
+      "to": "securitisation-shadow-banking",
+      "type": "connection",
+      "label": {
+        "zh": "没有存款保险的借短贷长",
+        "en": "Borrowing short without deposit insurance"
+      },
+      "reason": {
+        "zh": "第 9 章：没有存款保险、却在做借短贷长的机构和安排统称影子银行；2008 年的经过链接《银行为什么会挤兑》第 6 章。",
+        "en": "Chapter 9: institutions that borrow short and lend long without deposit insurance are called shadow banking; the 2008 story links Why Banks Run, Chapter 6."
+      },
+      "source": "../economics/money/how-a-crisis-spreads/#ch9"
+    },
+    {
+      "from": "capital-requirements-lender-of-last-resort",
+      "to": "non-bank-intermediation-leverage",
+      "type": "connection",
+      "label": {
+        "zh": "落在防线之外的卖盘",
+        "en": "Selling outside the three lines of defence"
+      },
+      "reason": {
+        "zh": "第 10 章：过去靠银行承接的卖盘越来越多落在没有存款保险、不能直接找央行的机构身上；开头说明存款保险和最后贷款人链接《银行为什么会挤兑》第 7 章。",
+        "en": "Chapter 10: selling once absorbed by banks increasingly lands on institutions without deposit insurance or central-bank access; deposit insurance and the lender of last resort are linked at the top of the essay to Why Banks Run, Chapter 7."
+      },
+      "source": "../economics/money/how-a-crisis-spreads/#ch10"
+    },
+    {
       "from": "collateral-haircut-repo",
       "to": "fire-sales-liquidity-spiral",
       "type": "foundation",

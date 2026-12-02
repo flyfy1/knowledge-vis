@@ -11,6 +11,24 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch13",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

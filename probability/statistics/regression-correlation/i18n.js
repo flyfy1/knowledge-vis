@@ -99,10 +99,11 @@ const STR = {
     "site.crumb.sub": "描述统计",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch6\">该文第 6 章</a>",
-    "site.bl.3": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">该文第 7 章</a>",
-    "site.bl.4": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch5\">该文第 5 章</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../economics/labour/where-wages-come-from/\">工资是怎么定出来的，AI 会改什么</a>：<a href=\"../../../economics/labour/where-wages-come-from/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch6\">该文第 6 章</a>",
+    "site.bl.4": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">该文第 7 章</a>",
+    "site.bl.5": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch5\">该文第 5 章</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -202,10 +203,11 @@ const STR = {
     "site.crumb.sub": "Descriptive Statistics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch6\">its chapter 6</a>",
-    "site.bl.3": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">its chapter 7</a>",
-    "site.bl.4": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch5\">its chapter 5</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step5\">this page step 5</a>, <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../economics/labour/where-wages-come-from/\">Where Wages Come From, and What AI Changes</a>: <a href=\"../../../economics/labour/where-wages-come-from/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch6\">its chapter 6</a>",
+    "site.bl.4": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../../investment/basics/what-a-stock-is-worth/#ch7\">its chapter 7</a>",
+    "site.bl.5": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch5\">its chapter 5</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step5\">this page step 5</a>, <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

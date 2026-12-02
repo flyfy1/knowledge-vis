@@ -79,7 +79,6 @@
           "边际",
           "边际思维",
           "边际成本",
-          "边际收益",
           "收益递减",
           "边际效用递减",
           "钻石与水悖论",
@@ -376,19 +375,12 @@
       ],
       "aliases": {
         "zh": [
-          "节俭悖论",
-          "经济衰退",
-          "衰退",
           "总需求",
-          "为什么会经济危机",
           "合成谬误",
           "大家都不花钱会怎样"
         ],
         "en": [
-          "paradox of thrift",
-          "recession",
           "aggregate demand",
-          "why do recessions happen",
           "what if everyone stops spending"
         ]
       }
@@ -505,14 +497,12 @@
       ],
       "aliases": {
         "zh": [
-          "鲍莫尔成本病",
           "瓶颈",
           "AI 对经济的影响",
           "技术革命",
           "为什么教育医疗越来越贵"
         ],
         "en": [
-          "baumol's cost disease",
           "bottleneck",
           "economic impact of AI",
           "technological revolution",

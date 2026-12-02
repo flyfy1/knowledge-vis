@@ -114,8 +114,18 @@
   },
   {
    "from": "ch8.p5",
+   "to": "why-banks-run",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p5",
    "to": "game-theory",
    "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "what-makes-a-stablecoin-stable",
+   "anchor": "ch4"
   },
   {
    "from": "ch9.p4",
@@ -144,6 +154,19 @@
     {
      "from": "ch10",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch11"
     }
    ]
   },

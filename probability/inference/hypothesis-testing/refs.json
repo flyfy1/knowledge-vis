@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

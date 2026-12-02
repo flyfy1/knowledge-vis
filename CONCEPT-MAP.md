@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-986 个概念 · 1299 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1033 个概念 · 1420 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3599,35 +3599,53 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 远期价格与持有成本 / Forward price and cost of carry | ../investment/derivatives/a-fair-price-for-a-bet/#ch1 | a-fair-price-for-a-bet |
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
+| 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
 | 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes | ../math/applied/mechanism-design/#s1 | mechanism-design |
+| 钱的层级：谁欠你的 / The hierarchy of money: whose IOU it is | ../economics/money/what-makes-a-stablecoin-stable/#ch1 | what-makes-a-stablecoin-stable |
+| 垄断定价与勒纳指数 / Monopoly pricing and the Lerner index | ../economics/markets/why-a-few-firms-win/#ch1 | why-a-few-firms-win |
 | 稀缺与机会成本 / Scarcity and opportunity cost | ../demos/scarcity-moves/#c1 | scarcity-moves |
+| 节约悖论：所有人一起省钱 / The paradox of thrift | ../economics/macro/why-recessions-happen/#ch1 | why-recessions-happen |
 | 明天的钱今天值多少：折现 / What tomorrow's money is worth today | ../economics/money/why-one-rate-moves-everything/#ch1 | why-one-rate-moves-everything |
 | 索洛模型：稳态、收敛与资本的极限 / Solow Model: Steady State, Convergence and the Limits of Capital | ../economics/growth/why-some-countries-got-rich/#ch3 | why-some-countries-got-rich |
 | 供需均衡 / Supply & demand equilibrium | ../math/applied/supply-demand/#step0 | supply-demand#step0 |
 | 关税归宿：楔子怎么分 / Tariff incidence | ../economics/trade/who-pays-a-tariff/#ch2 | who-pays-a-tariff |
+| 税负怎么分：只看弹性 / How a tax is shared: only elasticities matter | ../economics/public-finance/where-taxes-fall/#ch2 | where-taxes-fall |
+| 工资与边际产出 / Wages and marginal product | ../economics/labour/where-wages-come-from/#ch1 | where-wages-come-from |
+| 加速数：投资跟着销售的变化走 / The accelerator principle | ../economics/macro/why-recessions-happen/#ch2 | why-recessions-happen |
 | 债券久期与凸性 / Bond duration and convexity | ../economics/money/why-one-rate-moves-everything/#ch2 | why-one-rate-moves-everything |
+| 损失的平方律、税收驼峰与拉弗曲线 / The square law, the revenue hump and the Laffer curve | ../economics/public-finance/where-taxes-fall/#ch4 | where-taxes-fall |
 | 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | ../economics/money/what-sets-an-exchange-rate/#ch5 | what-sets-an-exchange-rate |
 | 甩卖与流动性螺旋 / Fire sales and liquidity spirals | ../economics/money/how-a-crisis-spreads/#ch3 | how-a-crisis-spreads |
 | 持有期回报、骑乘曲线与远期利率的打平点 / Holding-period return, roll-down and the forward as break-even | ../investment/rates/what-the-yield-curve-says/#ch4 | what-the-yield-curve-says |
 | 想法的非竞争性与半内生增长 / Non-rival Ideas and Semi-endogenous Growth | ../economics/growth/why-some-countries-got-rich/#ch6 | why-some-countries-got-rich |
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
+| 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
 | 边际：再多一点值不值 / The margin: is one more step worth it? | ../demos/scarcity-moves/#c2 | scarcity-moves |
+| 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | ../economics/markets/why-a-few-firms-win/#ch2 | why-a-few-firms-win |
+| 买方垄断与最低工资 / Monopsony and the minimum wage | ../economics/labour/where-wages-come-from/#ch2 | where-wages-come-from |
 | 期权收益与看涨–看跌平价 / Option payoffs and put–call parity | ../investment/derivatives/a-fair-price-for-a-bet/#ch2 | a-fair-price-for-a-bet |
+| 支付清算与结算最终性 / Payment rails and settlement finality | ../economics/money/what-makes-a-stablecoin-stable/#ch2 | what-makes-a-stablecoin-stable |
 | 菲利普斯曲线的斜率：变平、移动和弯曲的证据 / The Phillips curve's slope: evidence that it flattened, shifted and bends | ../economics/macro/what-makes-prices-rise/#ch3 | what-makes-prices-rise |
 | 名义与实际、链式费雪指数与替代偏差 / Nominal vs Real, Chained Fisher & Substitution Bias | ../economics/macro/how-an-economy-is-measured/#ch2 | how-an-economy-is-measured |
 | 本币债与外币债：谁持有国债 / Own-currency vs foreign-currency debt | ../economics/public-finance/can-a-country-go-bankrupt/#ch4 | can-a-country-go-bankrupt |
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
 | 市盈率与反向 DCF / The P/E ratio and reverse DCF | ../investment/basics/what-a-stock-is-worth/#ch4 | what-a-stock-is-worth |
+| Diamond–Dybvig 挤兑博弈：两个均衡 / The Diamond–Dybvig run game: two equilibria | ../economics/money/why-banks-run/#ch4 | why-banks-run |
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
+| 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
 | 席勒市盈率（CAPE） / Shiller's cyclically adjusted P/E (CAPE) | ../investment/basics/what-a-stock-is-worth/#ch5 | what-a-stock-is-worth |
+| 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | ../economics/markets/why-a-few-firms-win/#ch3 | why-a-few-firms-win |
 | CPI 权重、等价租金 OER 与质量调整 / CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment | ../economics/macro/how-an-economy-is-measured/#ch3 | how-an-economy-is-measured |
 | 估计误差：最优组合为什么不稳 / Estimation error: why optimal portfolios are unstable | ../investment/portfolio/how-much-risk-is-worth-taking/#ch6 | how-much-risk-is-worth-taking |
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
+| 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
+| 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
 | 杠杆目标与顺周期 / Leverage targeting and procyclicality | ../economics/money/how-a-crisis-spreads/#ch4 | how-a-crisis-spreads |
 | S − I = CA：逆差是储蓄减投资 / S − I = CA | ../economics/trade/who-pays-a-tariff/#ch5 | who-pays-a-tariff |
+| 技能溢价：教育与技术的赛跑 / The skill premium: the race between education and technology | ../economics/labour/where-wages-come-from/#ch4 | where-wages-come-from |
 | 主权违约与债务重组 / Sovereign default and restructuring | ../economics/public-finance/can-a-country-go-bankrupt/#ch5 | can-a-country-go-bankrupt |
 | 沉没成本 / Sunk cost | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | ACM 与 Kim–Wright：期限溢价的两种估计 / ACM and Kim–Wright: two estimates of the term premium | ../investment/rates/what-the-yield-curve-says/#ch5 | what-the-yield-curve-says |
@@ -3641,13 +3659,22 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 免赔额菜单与筛选 / Deductible menus and screening | ../economics/markets/when-buyers-cant-see-quality/#ch5 | when-buyers-cant-see-quality |
 | 人口与增长：劳动年龄人口见顶以后 / Demographics and Growth: After the Working-Age Peak | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 股权风险溢价 / The equity risk premium | ../investment/basics/what-a-stock-is-worth/#ch6 | what-a-stock-is-worth |
+| 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
+| 银行账簿的利率风险：未实现亏损与未保险存款 / Interest-rate risk in the banking book: unrealised losses and uninsured deposits | ../economics/money/why-banks-run/#ch5 | why-banks-run |
+| 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
+| 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | ../economics/money/what-makes-a-stablecoin-stable/#ch4 | what-makes-a-stablecoin-stable |
 | 汇率抵消、贸易改道与报复 / Exchange-rate offset, trade diversion and retaliation | ../economics/trade/who-pays-a-tariff/#ch6 | who-pays-a-tariff |
+| 任务模型：替代效应、生产率效应与新任务 / The task model: displacement, productivity and new tasks | ../economics/labour/where-wages-come-from/#ch6 | where-wages-come-from |
 | 预期假说、期限溢价与收益率曲线倒挂 / Expectations, term premium and yield-curve inversion | ../economics/money/why-one-rate-moves-everything/#ch4 | why-one-rate-moves-everything |
+| 增值税：按增加值一路抵扣 / VAT: tax on value added, credited down the chain | ../economics/public-finance/where-taxes-fall/#ch6 | where-taxes-fall |
 | 波动拖累：算术平均与几何平均 / Volatility drag: arithmetic and geometric returns | ../investment/portfolio/how-much-risk-is-worth-taking/#ch7 | how-much-risk-is-worth-taking |
 | 工资–物价螺旋与压通胀的代价 / Wage–price spirals and the cost of disinflation | ../economics/macro/what-makes-prices-rise/#ch5 | what-makes-prices-rise |
+| 资产负债表衰退：一起还债 / Balance-sheet recessions | ../economics/macro/why-recessions-happen/#ch6 | why-recessions-happen |
+| 鲍莫尔成本病 / Baumol's cost disease | ../economics/labour/where-wages-come-from/#ch8 | where-wages-come-from |
+| 存款保险、最后贷款人与资本规则 / Deposit insurance, the lender of last resort and capital rules | ../economics/money/why-banks-run/#ch7 | why-banks-run |
 | CAPM 与 β / CAPM and beta | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 传染：一家倒下怎么带倒别家 / Contagion: how one failure topples others | ../economics/money/how-a-crisis-spreads/#ch7 | how-a-crisis-spreads |
 | 通缩与债务通缩：日本与中国 / Deflation and debt deflation: Japan and China | ../economics/macro/what-makes-prices-rise/#ch7 | what-makes-prices-rise |
@@ -3656,14 +3683,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 几何布朗运动与波动率 / Geometric Brownian motion and volatility | ../investment/derivatives/a-fair-price-for-a-bet/#ch5 | a-fair-price-for-a-bet |
 | 制度、追赶与中等收入陷阱 / Institutions, Catch-up and the Middle-Income Trap | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 曲线的三种动法：水平、斜率、曲率 / Level, slope and curvature | ../investment/rates/what-the-yield-curve-says/#ch8 | what-the-yield-curve-says |
+| 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
+| 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
 | 价格是一条信息 / Price is a piece of information | ../demos/scarcity-moves/#c4 | scarcity-moves |
 | 再平衡与分散收益 / Rebalancing and the diversification return | ../investment/portfolio/how-much-risk-is-worth-taking/#ch8 | how-much-risk-is-worth-taking |
 | 准备金、利率走廊与地板体系 / Reserves, the corridor and the floor system | ../economics/money/why-one-rate-moves-everything/#ch5 | why-one-rate-moves-everything |
 | 延迟退休这根杠杆 / The retirement-age lever | ../economics/public-finance/can-a-country-go-bankrupt/#ch7 | can-a-country-go-bankrupt |
 | 信号：文凭、保修、口碑与花钱证明自己 / Signalling: diplomas, warranties, reputation and costly proof | ../economics/markets/when-buyers-cant-see-quality/#ch6 | when-buyers-cant-see-quality |
+| 脱锚与挤兑：储备、流动性和算法螺旋 / Depegs and runs: reserves, liquidity and the algorithmic spiral | ../economics/money/what-makes-a-stablecoin-stable/#ch5 | what-makes-a-stablecoin-stable |
+| AI 与就业的证据 / Evidence on AI and jobs | ../economics/labour/where-wages-come-from/#ch10 | where-wages-come-from |
 | AI 能把生产率提高多少：任务模型、J 曲线与证据 / How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence | ../economics/growth/why-some-countries-got-rich/#ch9 | why-some-countries-got-rich |
+| 自动稳定器与政策时滞 / Automatic stabilisers and policy lags | ../economics/macro/why-recessions-happen/#ch7 | why-recessions-happen |
+| 2026 年底的银行与挤兑风险 / Banks and run risk at the end of 2026 | ../economics/money/why-banks-run/#ch8 | why-banks-run |
 | 布莱克–斯科尔斯公式与方程 / The Black–Scholes formula and equation | ../investment/derivatives/a-fair-price-for-a-bet/#ch6 | a-fair-price-for-a-bet |
+| 央行数字货币的设计：数字人民币和数字欧元 / CBDC design: the e-CNY and the digital euro | ../economics/money/what-makes-a-stablecoin-stable/#ch8 | what-makes-a-stablecoin-stable |
 | 信贷周期与明斯基时刻 / The credit cycle and the Minsky moment | ../economics/money/how-a-crisis-spreads/#ch8 | how-a-crisis-spreads |
 | 因子模型与 α / Factor models and alpha | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 财政乘数 / The fiscal multiplier | ../economics/public-finance/can-a-country-go-bankrupt/#ch8 | can-a-country-go-bankrupt |
@@ -3672,6 +3706,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 倒挂是降息预期还是期限溢价太低 / Is an inversion rate-cut expectations or a low term premium? | ../investment/rates/what-the-yield-curve-says/#ch9 | what-the-yield-curve-says |
 | 凯利公式：下多大注 / The Kelly criterion | ../investment/portfolio/how-much-risk-is-worth-taking/#ch9 | how-much-risk-is-worth-taking |
 | U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律 / U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law | ../economics/macro/how-an-economy-is-measured/#ch6 | how-an-economy-is-measured |
+| 对走不了的东西征税：土地税与资本化 / Taxing what cannot move: land taxes and capitalisation | ../economics/public-finance/where-taxes-fall/#ch10 | where-taxes-fall |
+| 锁定、路径依赖与转换成本 / Lock-in, path dependence and switching costs | ../economics/markets/why-a-few-firms-win/#ch6 | why-a-few-firms-win |
 | 转嫁率与双重差分 / Measuring pass-through | ../economics/trade/who-pays-a-tariff/#ch8 | who-pays-a-tariff |
 | 道德风险、自付比例与委托—代理 / Moral hazard, co-payment and principal–agent | ../economics/markets/when-buyers-cant-see-quality/#ch7 | when-buyers-cant-see-quality |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
@@ -3682,22 +3718,29 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有效市场与过度波动 / Efficient markets and excess volatility | ../investment/basics/what-a-stock-is-worth/#ch8 | what-a-stock-is-worth |
 | 希腊字母与 Delta 对冲 / The Greeks and delta hedging | ../investment/derivatives/a-fair-price-for-a-bet/#ch7 | a-fair-price-for-a-bet |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | ../economics/macro/what-makes-prices-rise/#ch10 | what-makes-prices-rise |
+| 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
 | 组合研究的前沿（2026） / Portfolio research frontier (2026) | ../investment/portfolio/how-much-risk-is-worth-taking/#ch10 | how-much-risk-is-worth-taking |
 | 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | ../economics/public-finance/can-a-country-go-bankrupt/#ch9 | can-a-country-go-bankrupt |
 | 美元为什么是世界货币 / Why the dollar is the world's currency | ../economics/money/what-sets-an-exchange-rate/#ch11 | what-sets-an-exchange-rate |
 | 证券化与影子银行 / Securitisation and shadow banking | ../economics/money/how-a-crisis-spreads/#ch9 | how-a-crisis-spreads |
+| 稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》 / Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance | ../economics/money/what-makes-a-stablecoin-stable/#ch9 | what-makes-a-stablecoin-stable |
 | 关税实证前沿（2026） / Tariff evidence frontier (2026) | ../economics/trade/who-pays-a-tariff/#ch9 | who-pays-a-tariff |
+| 税与限价的证据（2026 年 12 月） / Evidence on taxes and price caps (December 2026) | ../economics/public-finance/where-taxes-fall/#ch11 | where-taxes-fall |
+| 双边平台定价与竞争瓶颈 / Two-sided platform pricing and the competitive bottleneck | ../economics/markets/why-a-few-firms-win/#ch7 | why-a-few-firms-win |
 | 主动管理的算术与指数基金 / The arithmetic of active management and index funds | ../investment/basics/what-a-stock-is-worth/#ch9 | what-a-stock-is-worth |
 | 信用分是怎么来的 / Where a credit score comes from | ../economics/markets/when-buyers-cant-see-quality/#ch9 | when-buyers-cant-see-quality |
 | 2020 年 3 月的“抢现金” / The March 2020 dash for cash | ../economics/money/how-a-crisis-spreads/#ch10 | how-a-crisis-spreads |
+| 数据回路与学习曲线 / Data feedback loops and learning curves | ../economics/markets/why-a-few-firms-win/#ch8 | why-a-few-firms-win |
 | 2026 年底的美元、人民币和去美元化证据 / The dollar, the renminbi and de-dollarisation evidence in late 2026 | ../economics/money/what-sets-an-exchange-rate/#ch12 | what-sets-an-exchange-rate |
 | 股票久期与房贷可负担性 / Equity duration and mortgage affordability | ../economics/money/why-one-rate-moves-everything/#ch8 | why-one-rate-moves-everything |
 | 增长来自思想 / Growth comes from ideas | ../demos/scarcity-moves/#c7 | scarcity-moves |
 | 隐含波动率、微笑与肥尾 / Implied volatility, the smile and fat tails | ../investment/derivatives/a-fair-price-for-a-bet/#ch8 | a-fair-price-for-a-bet |
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | ../investment/rates/what-the-yield-curve-says/#ch11 | what-the-yield-curve-says |
+| 2020 年以来的衰退与预测（前沿） / Recessions and recession calls since 2020 (frontier) | ../economics/macro/why-recessions-happen/#ch9 | why-recessions-happen |
 | 索洛增长核算与全要素生产率（TFP） / Solow Growth Accounting & Total Factor Productivity | ../economics/macro/how-an-economy-is-measured/#ch8 | how-an-economy-is-measured |
+| 稳定币和央行数字货币的现状：2026 年 11 月 / Stablecoins and CBDCs in November 2026 | ../economics/money/what-makes-a-stablecoin-stable/#ch10 | what-makes-a-stablecoin-stable |
 | GDP 之外：家务、折旧、灾难悖论与卫星账户 / Beyond GDP: Home Production, Depreciation & Disaster Paradox | ../economics/macro/how-an-economy-is-measured/#ch9 | how-an-economy-is-measured |
 | 赫斯顿随机波动率模型 / The Heston stochastic volatility model | ../investment/derivatives/a-fair-price-for-a-bet/#ch9 | a-fair-price-for-a-bet |
 | 大数据定价、基因信息与参保规则的前沿 / Data-driven pricing, genetic information and enrolment rules: the frontier | ../economics/markets/when-buyers-cant-see-quality/#ch10 | when-buyers-cant-see-quality |
@@ -3705,15 +3748,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 非银行金融与杠杆（2026） / Non-bank finance and leverage (2026) | ../economics/money/how-a-crisis-spreads/#ch11 | how-a-crisis-spreads |
 | 你的支出是别人的收入 / Your spending is someone else's income | ../demos/scarcity-moves/#c8 | scarcity-moves |
 | 2026 年的估值、集中度与 AI 投资之争 / Valuations, concentration and the AI-investment debate in 2026 | ../investment/basics/what-a-stock-is-worth/#ch11 | what-a-stock-is-worth |
+| 捆绑、自我优待与纵向一体化 / Tying, self-preferencing and vertical integration | ../economics/markets/why-a-few-firms-win/#ch9 | why-a-few-firms-win |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | ../investment/rates/what-the-yield-curve-says/#ch12 | what-the-yield-curve-says |
 | 前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测 / Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting | ../economics/macro/how-an-economy-is-measured/#ch10 | how-an-economy-is-measured |
 | 收入流向稀缺的一方 / Income flows to the scarce | ../demos/scarcity-moves/#c9 | scarcity-moves |
+| 互通、多归属：赢家通吃不是必然 / Interoperability and multi-homing: winner-take-all is not inevitable | ../economics/markets/why-a-few-firms-win/#ch10 | why-a-few-firms-win |
 | 保证金、杠杆与中央清算 / Margin, leverage and central clearing | ../investment/derivatives/a-fair-price-for-a-bet/#ch9 | a-fair-price-for-a-bet |
 | 零利率下限、前瞻指引与量化宽松 / Zero lower bound, forward guidance and QE | ../economics/money/why-one-rate-moves-everything/#ch10 | why-one-rate-moves-everything |
 | 政府债务动态与 r − g / Government debt dynamics and r − g | ../economics/money/why-one-rate-moves-everything/#ch11 | why-one-rate-moves-everything |
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | ../investment/derivatives/a-fair-price-for-a-bet/#ch10 | a-fair-price-for-a-bet |
 | 制度与信任 / Institutions and trust | ../demos/scarcity-moves/#c10 | scarcity-moves |
+| 测量市场势力与反垄断的几派立场 / Measuring market power and the antitrust schools | ../economics/markets/why-a-few-firms-win/#ch11 | why-a-few-firms-win |
 | AI：思考的价格崩塌 / AI: the price of thinking collapses | ../demos/scarcity-moves/#c11 | scarcity-moves |
+| AI 产业链的市场结构与各地反垄断 / Market structure of the AI stack and antitrust worldwide | ../economics/markets/why-a-few-firms-win/#ch12 | why-a-few-firms-win |
 | 2026 年底的主要央行与仍在争论的问题 / Major central banks in late 2026 and the open debates | ../economics/money/why-one-rate-moves-everything/#ch12 | why-one-rate-moves-everything |
 | 衍生品市场的前沿（2026 年 11 月） / The frontier of derivatives markets (November 2026) | ../investment/derivatives/a-fair-price-for-a-bet/#ch11 | a-fair-price-for-a-bet |
 | 工作与工资：AI 替代的是任务 / Work and wages: AI replaces tasks | ../demos/scarcity-moves/#c12 | scarcity-moves |
@@ -3753,7 +3800,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-275 个页面拥有 983 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+281 个页面拥有 1030 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6442,6 +6489,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 制度、追赶与中等收入陷阱 / Institutions, Catch-up and the Middle-Income Trap | `economics/growth/why-some-countries-got-rich/#ch8` |
 | AI 能把生产率提高多少：任务模型、J 曲线与证据 / How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence | `economics/growth/why-some-countries-got-rich/#ch9` |
 
+### 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes
+
+`economics/labour/where-wages-come-from/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 工资与边际产出 / Wages and marginal product | `economics/labour/where-wages-come-from/#ch1` |
+| 买方垄断与最低工资 / Monopsony and the minimum wage | `economics/labour/where-wages-come-from/#ch2` |
+| 技能溢价：教育与技术的赛跑 / The skill premium: the race between education and technology | `economics/labour/where-wages-come-from/#ch4` |
+| 任务模型：替代效应、生产率效应与新任务 / The task model: displacement, productivity and new tasks | `economics/labour/where-wages-come-from/#ch6` |
+| 鲍莫尔成本病 / Baumol's cost disease | `economics/labour/where-wages-come-from/#ch8` |
+| AI 与就业的证据 / Evidence on AI and jobs | `economics/labour/where-wages-come-from/#ch10` |
+
 ### 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
 
 `economics/macro/what-makes-prices-rise/` · essay
@@ -6455,6 +6515,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通缩与债务通缩：日本与中国 / Deflation and debt deflation: Japan and China | `economics/macro/what-makes-prices-rise/#ch7` |
 | 铸币税与恶性通胀 / Seigniorage and hyperinflation | `economics/macro/what-makes-prices-rise/#ch9` |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | `economics/macro/what-makes-prices-rise/#ch10` |
+
+### 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less
+
+`economics/macro/why-recessions-happen/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 节约悖论：所有人一起省钱 / The paradox of thrift | `economics/macro/why-recessions-happen/#ch1` |
+| 加速数：投资跟着销售的变化走 / The accelerator principle | `economics/macro/why-recessions-happen/#ch2` |
+| 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | `economics/macro/why-recessions-happen/#ch3` |
+| 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | `economics/macro/why-recessions-happen/#ch4` |
+| 资产负债表衰退：一起还债 / Balance-sheet recessions | `economics/macro/why-recessions-happen/#ch6` |
+| 自动稳定器与政策时滞 / Automatic stabilisers and policy lags | `economics/macro/why-recessions-happen/#ch7` |
+| 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | `economics/macro/why-recessions-happen/#ch8` |
+| 2020 年以来的衰退与预测（前沿） / Recessions and recession calls since 2020 (frontier) | `economics/macro/why-recessions-happen/#ch9` |
 
 ### 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
 
@@ -6472,6 +6547,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信用分是怎么来的 / Where a credit score comes from | `economics/markets/when-buyers-cant-see-quality/#ch9` |
 | 大数据定价、基因信息与参保规则的前沿 / Data-driven pricing, genetic information and enrolment rules: the frontier | `economics/markets/when-buyers-cant-see-quality/#ch10` |
 
+### 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
+
+`economics/markets/why-a-few-firms-win/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 垄断定价与勒纳指数 / Monopoly pricing and the Lerner index | `economics/markets/why-a-few-firms-win/#ch1` |
+| 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | `economics/markets/why-a-few-firms-win/#ch2` |
+| 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | `economics/markets/why-a-few-firms-win/#ch3` |
+| 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | `economics/markets/why-a-few-firms-win/#ch4` |
+| 网络效应与临界规模 / Network effects and critical mass | `economics/markets/why-a-few-firms-win/#ch5` |
+| 锁定、路径依赖与转换成本 / Lock-in, path dependence and switching costs | `economics/markets/why-a-few-firms-win/#ch6` |
+| 双边平台定价与竞争瓶颈 / Two-sided platform pricing and the competitive bottleneck | `economics/markets/why-a-few-firms-win/#ch7` |
+| 数据回路与学习曲线 / Data feedback loops and learning curves | `economics/markets/why-a-few-firms-win/#ch8` |
+| 捆绑、自我优待与纵向一体化 / Tying, self-preferencing and vertical integration | `economics/markets/why-a-few-firms-win/#ch9` |
+| 互通、多归属：赢家通吃不是必然 / Interoperability and multi-homing: winner-take-all is not inevitable | `economics/markets/why-a-few-firms-win/#ch10` |
+| 测量市场势力与反垄断的几派立场 / Measuring market power and the antitrust schools | `economics/markets/why-a-few-firms-win/#ch11` |
+| AI 产业链的市场结构与各地反垄断 / Market structure of the AI stack and antitrust worldwide | `economics/markets/why-a-few-firms-win/#ch12` |
+
 ### 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
 
 `economics/money/how-a-crisis-spreads/` · essay
@@ -6488,6 +6582,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 2020 年 3 月的“抢现金” / The March 2020 dash for cash | `economics/money/how-a-crisis-spreads/#ch10` |
 | 非银行金融与杠杆（2026） / Non-bank finance and leverage (2026) | `economics/money/how-a-crisis-spreads/#ch11` |
 
+### 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money
+
+`economics/money/what-makes-a-stablecoin-stable/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 钱的层级：谁欠你的 / The hierarchy of money: whose IOU it is | `economics/money/what-makes-a-stablecoin-stable/#ch1` |
+| 支付清算与结算最终性 / Payment rails and settlement finality | `economics/money/what-makes-a-stablecoin-stable/#ch2` |
+| 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | `economics/money/what-makes-a-stablecoin-stable/#ch3` |
+| 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | `economics/money/what-makes-a-stablecoin-stable/#ch4` |
+| 脱锚与挤兑：储备、流动性和算法螺旋 / Depegs and runs: reserves, liquidity and the algorithmic spiral | `economics/money/what-makes-a-stablecoin-stable/#ch5` |
+| 央行数字货币的设计：数字人民币和数字欧元 / CBDC design: the e-CNY and the digital euro | `economics/money/what-makes-a-stablecoin-stable/#ch8` |
+| 稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》 / Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance | `economics/money/what-makes-a-stablecoin-stable/#ch9` |
+| 稳定币和央行数字货币的现状：2026 年 11 月 / Stablecoins and CBDCs in November 2026 | `economics/money/what-makes-a-stablecoin-stable/#ch10` |
+
 ### 汇率是谁定的 / What Sets an Exchange Rate
 
 `economics/money/what-sets-an-exchange-rate/` · essay
@@ -6502,6 +6611,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | `economics/money/what-sets-an-exchange-rate/#ch10` |
 | 美元为什么是世界货币 / Why the dollar is the world's currency | `economics/money/what-sets-an-exchange-rate/#ch11` |
 | 2026 年底的美元、人民币和去美元化证据 / The dollar, the renminbi and de-dollarisation evidence in late 2026 | `economics/money/what-sets-an-exchange-rate/#ch12` |
+
+### 银行为什么会挤兑 / Why Banks Run
+
+`economics/money/why-banks-run/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | `economics/money/why-banks-run/#ch1` |
+| 杠杆与股本垫子 / Leverage and the equity cushion | `economics/money/why-banks-run/#ch2` |
+| Diamond–Dybvig 挤兑博弈：两个均衡 / The Diamond–Dybvig run game: two equilibria | `economics/money/why-banks-run/#ch4` |
+| 银行账簿的利率风险：未实现亏损与未保险存款 / Interest-rate risk in the banking book: unrealised losses and uninsured deposits | `economics/money/why-banks-run/#ch5` |
+| 存款保险、最后贷款人与资本规则 / Deposit insurance, the lender of last resort and capital rules | `economics/money/why-banks-run/#ch7` |
+| 2026 年底的银行与挤兑风险 / Banks and run risk at the end of 2026 | `economics/money/why-banks-run/#ch8` |
 
 ### 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
 
@@ -6535,6 +6657,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 延迟退休这根杠杆 / The retirement-age lever | `economics/public-finance/can-a-country-go-bankrupt/#ch7` |
 | 财政乘数 / The fiscal multiplier | `economics/public-finance/can-a-country-go-bankrupt/#ch8` |
 | 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | `economics/public-finance/can-a-country-go-bankrupt/#ch9` |
+
+### 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall
+
+`economics/public-finance/where-taxes-fall/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 税负怎么分：只看弹性 / How a tax is shared: only elasticities matter | `economics/public-finance/where-taxes-fall/#ch2` |
+| 损失的平方律、税收驼峰与拉弗曲线 / The square law, the revenue hump and the Laffer curve | `economics/public-finance/where-taxes-fall/#ch4` |
+| 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | `economics/public-finance/where-taxes-fall/#ch5` |
+| 增值税：按增加值一路抵扣 / VAT: tax on value added, credited down the chain | `economics/public-finance/where-taxes-fall/#ch6` |
+| 限价、短缺与排队 / Price controls and shortages | `economics/public-finance/where-taxes-fall/#ch8` |
+| 对走不了的东西征税：土地税与资本化 / Taxing what cannot move: land taxes and capitalisation | `economics/public-finance/where-taxes-fall/#ch10` |
+| 税与限价的证据（2026 年 12 月） / Evidence on taxes and price caps (December 2026) | `economics/public-finance/where-taxes-fall/#ch11` |
 
 ### 关税到底谁付 / Who Pays a Tariff
 

@@ -129,11 +129,38 @@
    ]
   },
   {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {
      "from": "ch9",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
     }
    ]
   },

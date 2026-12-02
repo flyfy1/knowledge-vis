@@ -38,9 +38,19 @@
    "anchor": null
   },
   {
+   "from": "ch5.p1",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p2",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-banks-run",
+   "anchor": "ch6"
   },
   {
    "from": "ch6.limit",

@@ -44,6 +44,9 @@
       },
       "aliases": {
         "zh": [
+          "税负归宿",
+          "税负转嫁",
+          "税到底谁出",
           "消费税到底谁出",
           "税写在卖家头上为什么买家付",
           "法定纳税人和实际负担",
@@ -51,6 +54,8 @@
           "工资税谁承担"
         ],
         "en": [
+          "tax incidence",
+          "who pays a sales tax",
           "statutory vs economic incidence",
           "legal payer does not matter",
           "who bears a payroll tax",

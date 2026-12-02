@@ -140,6 +140,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-sets-an-exchange-rate",
    "links": [
     {

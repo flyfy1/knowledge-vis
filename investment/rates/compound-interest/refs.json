@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "where-a-mortgage-payment-goes",
    "links": [
     {

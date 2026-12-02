@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1022 linked page pairs · 539 covered by an atlas edge · 14 with no concept on one side · **469 to do**.
+1096 linked page pairs · 597 covered by an atlas edge · 14 with no concept on one side · **485 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1797,6 +1797,11 @@ anchor; a link to the page top has no anchor).
 - `why-some-countries-got-rich` → `compound-interest`
 - `why-some-countries-got-rich#ch1` → `compound-interest`
 
+## 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `where-wages-come-from#ch10` → `how-a-chatbot-writes#ch1`: ai-labour-evidence-frontier → tokens-bpe
+- `where-wages-come-from#ch10` → `how-a-chatbot-writes#ch8`: ai-labour-evidence-frontier → generation-loop-scale
+
 ## 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall → 国家会破产吗 / Can a Country Go Bankrupt?
 
 - `what-makes-prices-rise#ch6` → `can-a-country-go-bankrupt#ch8`: ? → fiscal-multiplier
@@ -1806,6 +1811,14 @@ anchor; a link to the page top has no anchor).
 
 - `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch6`: deflation-debt-deflation → floating-rate-reset
 - `what-makes-prices-rise#ch7` → `where-a-mortgage-payment-goes#ch8`: deflation-debt-deflation → inflation-opportunity-cost-loan
+
+## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
+
+- `why-recessions-happen#ch5` → `what-makes-prices-rise#ch2`: ? → aggregate-demand-supply-shocks
+
+## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 银行为什么会挤兑 / Why Banks Run
+
+- `why-recessions-happen#ch6` → `why-banks-run#ch6`: balance-sheet-recession → ?
 
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
 
@@ -1819,9 +1832,43 @@ anchor; a link to the page top has no anchor).
 
 - `when-buyers-cant-see-quality#ch8` → `why-one-rate-moves-everything`: credit-rationing → ?
 
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 关税到底谁付 / Who Pays a Tariff
+
+- `why-a-few-firms-win#ch1` → `who-pays-a-tariff#elasticity`: monopoly-pricing-lerner → ?
+
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives
+
+- `why-a-few-firms-win#ch3` → `prisoners-dilemma`: cournot-bertrand-hhi → ?
+- `why-a-few-firms-win#ch13` → `prisoners-dilemma`
+
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+
+- `why-a-few-firms-win#ch13` → `externalities`
+
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+
+- `why-a-few-firms-win#ch13` → `auction-basics`
+
 ## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
 - `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
+
+## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `what-makes-a-stablecoin-stable#ch3` → `a-secret-in-public`: bitcoin-unit-of-account → ?
+- `what-makes-a-stablecoin-stable#ch11` → `a-secret-in-public`
+
+## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
+
+- `what-makes-a-stablecoin-stable#ch3` → `rsa-encryption`: bitcoin-unit-of-account → ?
+
+## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `what-makes-a-stablecoin-stable#ch10` → `what-the-yield-curve-says`: stablecoin-frontier-2026 → ?
+
+## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
+
+- `what-makes-a-stablecoin-stable#ch11` → `compound-interest`
 
 ## 汇率是谁定的 / What Sets an Exchange Rate → 经济是怎样被计量的 / How an Economy Is Measured
 
@@ -1831,6 +1878,26 @@ anchor; a link to the page top has no anchor).
 ## 汇率是谁定的 / What Sets an Exchange Rate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
 - `what-sets-an-exchange-rate#ch8` → `game-theory`: currency-crisis-speculative-attack → ?
+
+## 银行为什么会挤兑 / Why Banks Run → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `why-banks-run#ch5` → `what-the-yield-curve-says#ch6`: interest-rate-risk-banking-book → ?
+
+## 银行为什么会挤兑 / Why Banks Run → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
+
+- `why-banks-run#ch6` → `diversification`
+
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be
+
+- `where-taxes-fall#ch3` → `veil-of-ignorance`
+
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
+
+- `where-taxes-fall#ch3` → `same-votes-different-winner#ch3`: ? → median-voter
+
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+
+- `where-taxes-fall#ch7` → `externalities#step3`: ? → externalities
 
 ## 关税到底谁付 / Who Pays a Tariff → 稀缺会搬家 / Scarcity Moves
 

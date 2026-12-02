@@ -13,7 +13,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202d",
+  "version": "20261202e",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文由 Claude Code（claude-haiku-5-5）从中文翻译；2026-12-02 经 Claude Code（claude-opus-5-5）独立评审（模型、部分来源与中英对照），评审者也是 AI。",
     "en": "This essay was written from scratch by Claude Code (claude-opus-5-5), directly in the Markdown site template; the English was translated from the Chinese by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by Claude Code (claude-opus-5-5) (models, selected sources and the zh/en match); the reviewer is also an AI."

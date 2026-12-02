@@ -30,7 +30,7 @@
       "id": "bond-duration-convexity",
       "title": { "zh": "债券久期与凸性", "en": "Bond duration and convexity" },
       "desc": { "zh": "收益率升 1 个点，债券约跌“修正久期”个百分点；凸性修正弯曲。2022 年的长债下跌和硅谷银行。", "en": "A one-point rise in yield cuts a bond's price by about its modified duration; convexity corrects the curve. The 2022 bond rout and SVB." },
-      "aliases": { "zh": [ "修正久期", "麦考利久期", "凸性", "为什么长期国债跌得多", "硅谷银行为什么倒闭"], "en": [ "modified duration", "macaulay duration", "convexity", "why do bond prices fall when rates rise", "why did silicon valley bank fail", "interest rate risk"] },
+      "aliases": { "zh": [ "修正久期", "麦考利久期", "凸性", "为什么长期国债跌得多", "利率风险"], "en": [ "modified duration", "macaulay duration", "convexity", "why do bond prices fall when rates rise", "interest rate risk"] },
       "anchor": "#ch2",
       "relatedPages": ["interest-rates-bonds"]
     },

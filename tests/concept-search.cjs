@@ -168,7 +168,7 @@ chapters.push(
   ['边际成本', 'marginal cost', 'demos/scarcity-moves/#c2'],
   ['沉没成本', 'sunk cost', 'demos/scarcity-moves/#c2'],
   ['比较优势', 'comparative advantage', 'demos/scarcity-moves/#c3'],
-  ['经济衰退', 'recession', 'demos/scarcity-moves/#c8'],
+  ['经济衰退', 'recession', 'economics/macro/why-recessions-happen/'], // ruling 1 (2026-12-02): recession aliases moved off scarcity-moves #c8
   ['正态分布', 'normal distribution', 'probability/basics/binomial-normal/#step3'],
   ['算法', 'what is an algorithm', 'computing/algorithms/sorting/'],
   ['手机是怎么工作的', 'how do cell phones work', 'tech/devices/inside-a-phone/'],

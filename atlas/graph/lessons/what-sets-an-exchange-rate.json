@@ -388,6 +388,20 @@
   ],
   "edges": [
     {
+      "from": "bank-run-diamond-dybvig",
+      "to": "currency-crisis-speculative-attack",
+      "type": "connection",
+      "label": {
+        "zh": "“大家都去换”本身是一个均衡",
+        "en": "“Everyone converts” is itself an equilibrium"
+      },
+      "reason": {
+        "zh": "《汇率是谁定的》第 8 章：大家都去换、自己晚一步就吃亏，所以“大家都去换”本身就是一个均衡，同一个道理链接《银行为什么会挤兑》第 4 章的戴蒙德—迪布维格模型。",
+        "en": "What Sets an Exchange Rate, Chapter 8: if everyone converts and you are late you lose, so “everyone converts” is itself an equilibrium, the same logic as the Diamond–Dybvig model in Why Banks Run, Chapter 4."
+      },
+      "source": "../economics/money/what-sets-an-exchange-rate/#ch8"
+    },
+    {
       "from": "saving-investment-current-account",
       "to": "balance-of-payments",
       "type": "foundation",

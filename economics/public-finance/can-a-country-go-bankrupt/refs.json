@@ -122,6 +122,15 @@
    ]
   },
   {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "what-sets-an-exchange-rate",
    "links": [
     {
@@ -131,6 +140,15 @@
     {
      "from": "ch9",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
     }
    ]
   }

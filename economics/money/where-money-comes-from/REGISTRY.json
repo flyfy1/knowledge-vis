@@ -40,7 +40,7 @@
       "id": "bank-run",
       "title": { "zh": "银行挤兑与存款保险", "en": "Bank runs and deposit insurance" },
       "desc": { "zh": "银行没亏钱，只要足够多的人同时来取也会倒；存款保险和最后贷款人拆掉了这个临界点。", "en": "A solvent bank can still fail if enough people withdraw at once; deposit insurance and a lender of last resort remove the tipping point." },
-      "aliases": { "zh": ["挤兑", "银行会倒闭吗", "存款保险", "50万", "硅谷银行", "流动性", "最后贷款人", "Diamond-Dybvig"], "en": ["bank run", "can my bank fail", "deposit insurance", "FDIC", "Silicon Valley Bank", "liquidity versus solvency", "lender of last resort", "Diamond-Dybvig"] },
+      "aliases": { "zh": ["挤兑", "银行会倒闭吗", "存款保险", "50万", "流动性", "最后贷款人", "Diamond-Dybvig"], "en": ["bank run", "can my bank fail", "deposit insurance", "FDIC", "liquidity versus solvency", "lender of last resort", "Diamond-Dybvig"] },
       "anchor": "#ch3",
       "relatedPages": []
     },

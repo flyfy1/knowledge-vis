@@ -68,6 +68,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch6.p6",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p6",
    "to": "scarcity-moves",
    "anchor": "c5"
@@ -115,6 +120,24 @@
  ],
  "backlinks": [
   {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {
@@ -123,6 +146,28 @@
     },
     {
      "from": "ch11",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch6",
      "to": "ch7"
     }
    ]

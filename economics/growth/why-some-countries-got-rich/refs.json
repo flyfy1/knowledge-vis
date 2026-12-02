@@ -74,6 +74,11 @@
   },
   {
    "from": "ch7.p1",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p1",
    "to": "why-chips-are-hard",
    "anchor": "ch10"
   },
@@ -103,7 +108,30 @@
    "anchor": "c12"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-an-economy-is-measured",
   "compound-interest",

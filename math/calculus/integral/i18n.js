@@ -89,7 +89,8 @@ const STR = {
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../atlas/\">知识地图 · 概念与联系</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch5\">该文第 5 章</a>",
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "The Definite Integral · Slice Thin, Add Up — One Interaction at a Time",
@@ -179,7 +180,8 @@ const STR = {
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../atlas/\">Knowledge Atlas · Concepts & Connections</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch5\">its chapter 5</a>",
+    "site.bl.3": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

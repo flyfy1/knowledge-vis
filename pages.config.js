@@ -120,7 +120,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "markets", name: { zh: "市场", en: "Markets" } },
     { id: "public-finance", name: { zh: "公共财政", en: "Public Finance" } },
     { id: "trade", name: { zh: "贸易", en: "Trade" } },
-    { id: "growth", name: { zh: "增长", en: "Growth" } }
+    { id: "growth", name: { zh: "增长", en: "Growth" } },
+    { id: "labour", name: { zh: "劳动", en: "Labour" } }
   ],
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } }
@@ -225,6 +226,12 @@ window.KNOWLEDGE_ESSAYS = [
   "who-pays-a-tariff",
   "how-much-risk-is-worth-taking",
   "how-a-crisis-spreads",
+  "where-taxes-fall",
+  "where-wages-come-from",
+  "why-banks-run",
+  "what-makes-a-stablecoin-stable",
+  "why-recessions-happen",
+  "why-a-few-firms-win",
   "scarcity-moves"
 ];
 
@@ -2326,11 +2333,25 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "growth", stage: "university", status: "live", path: "economics/growth/why-some-countries-got-rich/", created: "2026-11-25"
   },
   {
+    slug: "where-wages-come-from",
+    title: { zh: "工资是怎么定出来的，AI 会改什么", en: "Where Wages Come From, and What AI Changes" },
+    desc: { zh: "同样干八小时，为什么不同的活工资差几十倍？最低工资会不会导致失业？AI 会让人失业吗？这篇从“多雇一个人多出多少”讲起：边际产出、买方垄断、最低工资的两种结果、教育和技术的赛跑、任务模型里的替代效应和新任务、瓶颈、鲍莫尔成本病和劳动份额，九个可以动手的模型，最后是到 2026 年 11 月为止 AI 与就业的证据。", en: "Eight hours of work, yet some jobs pay dozens of times more than others. Does the minimum wage cost jobs? Will AI put people out of work? Starting from what one more worker adds: marginal product, monopsony, the minimum wage in two kinds of market, the race between education and technology, displacement and new tasks in the task model, bottlenecks, Baumol's cost disease and the labour share, with nine hands-on models, ending with the evidence on AI and jobs up to November 2026." },
+    tags: [{ zh: "劳动经济学", en: "Labour Economics" }, { zh: "最低工资", en: "Minimum Wage" }, { zh: "AI 与就业", en: "AI and Jobs" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "labour", stage: "university", status: "live", path: "economics/labour/where-wages-come-from/", created: "2026-11-25"
+  },
+  {
     slug: "what-makes-prices-rise",
     title: { zh: "物价为什么会涨，又为什么会跌", en: "What Makes Prices Rise, and Fall" },
     desc: { zh: "通胀和通缩是怎么来的：印钱为什么时灵时不灵，需求拉动和成本推动，菲利普斯曲线和预期，工资物价螺旋，财政与铸币税，债务通缩，日本和中国的低通胀，恶性通胀，以及 2021–2026 年两轮通胀的分解证据。六个可以拖动的模型和三张真实数据图。", en: "Where inflation and deflation come from: why printing money sometimes moves prices and sometimes does not, demand-pull and cost-push, the Phillips curve and expectations, wage–price spirals, deficits and seigniorage, debt deflation, low inflation in Japan and China, hyperinflation, and the evidence that decomposes the 2021–2026 inflations. Six models to drag and three charts of real data." },
     tags: [{ zh: "宏观经济", en: "Macroeconomics" }, { zh: "通胀", en: "Inflation" }, { zh: "通缩", en: "Deflation" }, { zh: "菲利普斯曲线", en: "Phillips Curve" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "macro", stage: "university", status: "live", path: "economics/macro/what-makes-prices-rise/", created: "2026-11-25"
+  },
+  {
+    slug: "why-recessions-happen",
+    title: { zh: "经济为什么会突然少生产一截", en: "Why the Economy Suddenly Produces Less" },
+    desc: { zh: "工厂、工人和技术都还在，订单为什么会一起消失，又为什么过一两年自己回来？从节约悖论出发，经过加速数、乘数–加速数振荡、库存牛鞭效应、四类冲击、资产负债表衰退、自动稳定器与政策时滞、领先指标的命中率，走到 2020 年以来几次“该来没来”和“来了很短”的衰退。七个可以拖动的模型，八张示意图。", en: "Factories, workers and technology are all still there, so why do orders vanish together, and why do they come back on their own a year or two later? Starting from the paradox of thrift, we go through the accelerator, the multiplier–accelerator oscillation, the inventory bullwhip effect, four kinds of shock, balance-sheet recessions, automatic stabilisers and policy lags, and the hit rates of leading indicators, and arrive at the recessions since 2020 that were feared and never came, and the one that came and went very quickly. Seven models you can drag, eight diagrams." },
+    tags: [{ zh: "宏观经济", en: "Macroeconomics" }, { zh: "经济周期", en: "Business Cycle" }, { zh: "衰退", en: "Recessions" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "macro", stage: "university", status: "live", path: "economics/macro/why-recessions-happen/", created: "2026-11-25"
   },
   {
     slug: "when-buyers-cant-see-quality",
@@ -2340,6 +2361,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/when-buyers-cant-see-quality/", created: "2026-11-25"
   },
   {
+    slug: "why-a-few-firms-win",
+    title: { zh: "为什么总是少数几家公司拿走整个市场", en: "Why Do a Few Companies End Up Owning Whole Markets?" },
+    desc: { zh: "从定价权、成本结构、寡头竞争、网络效应、双边平台、数据回路、捆绑与自我优待，到市场势力怎么测量、AI 产业链的市场结构与美国、欧盟、中国的反垄断现状。十二个可以拖动的产业组织模型，前沿事实都标了日期和出处。", en: "Pricing power, cost structure, oligopoly, network effects, two-sided platforms, data loops, tying and self-preferencing, then how market power is measured, the market structure of the AI stack, and antitrust in the US, EU and China. Twelve industrial-organisation models you can drag, with every frontier fact dated and sourced." },
+    tags: [{ zh: "垄断", en: "Monopoly" }, { zh: "反垄断", en: "Antitrust" }, { zh: "产业组织", en: "Industrial Organization" }, { zh: "网络效应", en: "Network Effects" }, { zh: "平台经济", en: "Platform Economics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/why-a-few-firms-win/", created: "2026-11-11"
+  },
+  {
     slug: "how-a-crisis-spreads",
     title: { zh: "一家出事，为什么全市场一起缺钱", en: "Why the Whole Market Runs Short of Cash When One Firm Fails" },
     desc: { zh: "没有储户排队，挤兑怎么发生？回购和折扣率是什么？为什么大家会同时抛售，连美国国债也卖？从交易商的资产负债表出发，经过折扣率螺旋、杠杆目标、共同持仓、2022 年英国养老金的追保螺旋、Eisenberg–Noe 清算网络、明斯基的信贷周期和证券化的分层，走到 2020 年 3 月的“抢现金”和 2026 年的非银行金融。八个可以拖动的模型，八张示意图。", en: "No depositors queue, yet a run still happens. What are repo and haircuts? Why does everyone sell at once, even US Treasuries? Starting from a dealer's balance sheet, through the haircut spiral, leverage targets, common holdings, the 2022 UK pension margin spiral, the Eisenberg–Noe clearing network, Minsky's credit cycle and securitisation tranches, to the March 2020 dash for cash and non-bank finance in 2026. Eight models you can drag, eight diagrams." },
@@ -2347,11 +2375,25 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/how-a-crisis-spreads/", created: "2026-12-02"
   },
   {
+    slug: "what-makes-a-stablecoin-stable",
+    title: { zh: "稳定币、数字人民币和“新钱”", en: "Stablecoins, CBDCs and New Kinds of Money" },
+    desc: { zh: "一枚稳定币凭什么值 1 美元？从“什么东西算钱”和钱的几层讲起，到比特币为什么难当记账单位、储备型稳定币怎样靠套利守住锚、挤兑怎样打断它、UST 的死亡螺旋、发行人怎样靠国债利息赚钱、数字人民币和支付宝有什么不同，再到美国 GENIUS 法案、欧盟 MiCA 和香港《稳定币条例》，最后是 2026 年 11 月的现状。六个可以动手的模型，只讲机制，不是投资建议。", en: "What makes a stablecoin worth exactly one dollar? From what counts as money and its tiers, settlement and cross-border payments, why bitcoin is a poor unit of account, how reserve-backed stablecoins hold their peg through arbitrage, how runs break it, the UST death spiral and how issuers earn from Treasury bills, to how the e-CNY differs from Alipay, the US GENIUS Act, EU MiCA and Hong Kong's Stablecoins Ordinance, and where things stand in November 2026. Six hands-on models; mechanisms only, not investment advice." },
+    tags: [{ zh: "货币", en: "Money" }, { zh: "稳定币", en: "Stablecoins" }, { zh: "央行数字货币", en: "CBDC" }, { zh: "支付与结算", en: "Payments & Settlement" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/what-makes-a-stablecoin-stable/", created: "2026-11-25"
+  },
+  {
     slug: "what-sets-an-exchange-rate",
     title: { zh: "汇率是谁定的", en: "What Sets an Exchange Rate" },
     desc: { zh: "人民币为什么升值、贬值？美元为什么强？从“汇率是一种价格”出发，经过巨无霸指数和购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易和它的崩盘、不可能三角、用储备守汇率、外币债、人民币中间价，走到美元为什么占主导和 2026 年底“去美元化”的证据。十二个可以拖动的模型，九张示意图，前沿事实都标了日期和出处。", en: "Why does the renminbi rise and fall, and why is the dollar so strong? Starting from \"an exchange rate is a price\", the essay runs through the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, exchange-rate overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and the renminbi's central parity, and reaches why the dollar dominates and the evidence on \"de-dollarisation\" at the end of 2026. Twelve models you can drag, nine static diagrams, and every frontier fact dated and sourced." },
     tags: [{ zh: "汇率", en: "Exchange Rates" }, { zh: "国际金融", en: "International Finance" }, { zh: "人民币", en: "Renminbi" }, { zh: "美元", en: "US Dollar" }, { zh: "货币危机", en: "Currency Crises" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/what-sets-an-exchange-rate/", created: "2026-11-25"
+  },
+  {
+    slug: "why-banks-run",
+    title: { zh: "银行为什么会挤兑", en: "Why Banks Run" },
+    desc: { zh: "银行会倒闭吗？存款保险的 50 万是怎么回事？硅谷银行没做坏账，为什么两天就倒了？从银行的资产负债表、短借长贷和杠杆的算术出发，经过“缺现金”与“资不抵债”的区别、Diamond–Dybvig 挤兑博弈、利率上升怎样掏空债券组合、甩卖与传染、影子银行与 2008 年，走到存款保险、最后贷款人和巴塞尔 III，以及 2026 年底的私募信贷与稳定币。四个可以拖动的模型，九张示意图。", en: "Can a bank fail? What does the 500,000-yuan deposit insurance limit mean? Why did Silicon Valley Bank die in two days without making a single bad loan? Starting from a bank's balance sheet, the mismatch between short funding and long lending, and the arithmetic of leverage, the essay separates a shortage of cash from insolvency, works through the Diamond–Dybvig bank-run game, shows how rising rates hollow out a bond portfolio, then covers fire sales, contagion, shadow banks and 2008, and ends with deposit insurance, the lender of last resort and Basel III, plus private credit and stablecoins at the end of 2026. Four draggable models and nine diagrams." },
+    tags: [{ zh: "银行", en: "Banking" }, { zh: "金融危机", en: "Financial Crises" }, { zh: "存款保险", en: "Deposit Insurance" }, { zh: "金融监管", en: "Financial Regulation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "money", stage: "university", status: "live", path: "economics/money/why-banks-run/", created: "2026-11-25"
   },
   {
     slug: "why-one-rate-moves-everything",
@@ -2366,6 +2408,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "美国欠了四十万亿美元，日本的债是 GDP 的两倍，养老金据说要发不出来了。一个国家到底会不会像公司那样破产？从家庭账和国家账的区别出发，经过赤字与债务、r − g 债务方程、本币与外币债、希腊阿根廷斯里兰卡的违约、现收现付养老金与延迟退休、财政乘数，走到 2026 年底美国、日本和中国的债务读数。七个可以拖动的模型，九张示意图。", en: "The United States owes about 40 trillion dollars, Japan's debt is twice its GDP, and pensions are said to be running out of money. Can a country go bankrupt the way a company does? Starting from the difference between a household's books and a state's books, through deficits and debt, the r − g debt equation, domestic-currency and foreign-currency debt, the defaults of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and retirement-age reform, and fiscal multipliers, to the debt readings for the United States, Japan and China at the end of 2026. Seven models you can drag, nine diagrams." },
     tags: [{ zh: "公共财政", en: "Public Finance" }, { zh: "国债", en: "Government Debt" }, { zh: "养老金", en: "Pensions" }, { zh: "宏观经济", en: "Macroeconomics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/can-a-country-go-bankrupt/", created: "2026-11-25"
+  },
+  {
+    slug: "where-taxes-fall",
+    title: { zh: "税和限价：写在谁头上，落在谁头上", en: "Where Taxes and Price Caps Really Fall" },
+    desc: { zh: "一笔税写在卖家头上，为什么最后可能是买家付？把价格压住，东西为什么反而买不到？这篇从供需曲线之间的那道楔子讲起：税负怎么按弹性分、损失为什么随税率平方增长、税收的驼峰与拉弗曲线、个税的边际与平均税率和年终奖断崖、增值税的抵扣链、补贴、限价与房租管制的短期和长期、土地税与资本化、工资税与企业所得税最后落在谁身上，十个可以动手的模型，最后是 2026 年的证据。", en: "A tax written on the seller can end up paid by the buyer; hold a price down and the goods can vanish. Starting from the wedge between supply and demand: how elasticities split a tax, why the loss grows with the square of the rate, the revenue hump and the Laffer curve, marginal against average income-tax rates and the bonus cliff, the VAT credit chain, subsidies, price caps and rent control in the short and long run, land taxes and capitalisation, and who really bears payroll and corporate taxes, with ten hands-on models and the evidence as of 2026." },
+    tags: [{ zh: "公共财政", en: "Public Finance" }, { zh: "税收", en: "Taxation" }, { zh: "价格管制", en: "Price Controls" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/where-taxes-fall/", created: "2026-12-02"
   },
   {
     slug: "who-pays-a-tariff",

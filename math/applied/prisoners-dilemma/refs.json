@@ -19,6 +19,28 @@
    ]
   },
   {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    },
+    {
+     "from": "ch13",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "same-votes-different-winner",
    "links": [
     {

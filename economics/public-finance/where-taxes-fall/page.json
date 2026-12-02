@@ -4,7 +4,26 @@
   "category": "economics",
   "subtopic": "public-finance",
   "stage": "university",
+  "status": "live",
   "path": "economics/public-finance/where-taxes-fall/",
+  "tags": [
+    {
+      "zh": "公共财政",
+      "en": "Public Finance"
+    },
+    {
+      "zh": "税收",
+      "en": "Taxation"
+    },
+    {
+      "zh": "价格管制",
+      "en": "Price Controls"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
   "created": "2026-12-02",
   "layout": "essay",
   "scripts": [
@@ -13,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261202b",
   "generators": [
     {
       "run": "tools/diagrams.cjs",

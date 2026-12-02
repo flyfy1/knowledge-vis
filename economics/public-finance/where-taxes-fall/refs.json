@@ -18,6 +18,26 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.p2",
+   "to": "who-pays-a-tariff",
+   "anchor": "elasticity"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p3",
    "to": "derivative",
    "anchor": null
@@ -61,6 +81,11 @@
    "from": "ch8.p2",
    "to": "scarcity-moves",
    "anchor": "c4"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "where-wages-come-from",
+   "anchor": "ch2"
   },
   {
    "from": "ch10.p2",

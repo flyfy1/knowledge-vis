@@ -88,7 +88,8 @@ const STRINGS = {
     "site.crumb.cat": "工程与控制",
     "site.crumb.sub": "控制工程",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch3\">该文第 3 章</a>",
+    "site.bl.2": "<a href=\"../pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed",
@@ -175,7 +176,8 @@ const STRINGS = {
     "site.crumb.cat": "Engineering & Control",
     "site.crumb.sub": "Control Engineering",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch3\">its chapter 3</a>",
+    "site.bl.2": "<a href=\"../pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

@@ -39,7 +39,7 @@
         "en": "A good decision asks only whether one more step is worth it: price depends on what the last cup of water is worth, which is why water is cheaper than diamonds; each extra hour of study gains less, which is diminishing returns."
       },
       "aliases": {
-        "zh": ["边际", "边际思维", "边际成本", "边际收益", "收益递减", "边际效用递减", "钻石与水悖论", "为什么水比钻石便宜"],
+        "zh": ["边际", "边际思维", "边际成本", "收益递减", "边际效用递减", "钻石与水悖论", "为什么水比钻石便宜"],
         "en": ["marginal thinking", "the margin", "marginal cost", "marginal benefit", "diminishing returns", "diminishing marginal utility", "diamond water paradox", "why is water cheaper than diamonds"]
       },
       "relatedPages": ["supply-demand"]
@@ -109,8 +109,8 @@
         "en": "When one person's choice pushes costs onto others, prices lie: externalities, public goods, asymmetric information. Model: a shared lake where more boats eventually mean a smaller total catch."
       },
       "aliases": {
-        "zh": ["市场失灵", "公共品", "信息不对称", "柠檬市场", "过度捕捞", "为什么需要政府管"],
-        "en": ["market failure", "public goods", "asymmetric information", "market for lemons", "overfishing", "why markets fail"]
+        "zh": ["市场失灵", "公共品", "过度捕捞", "为什么需要政府管"],
+        "en": ["market failure", "public goods", "overfishing", "why markets fail"]
       },
       "relatedPages": ["externalities"]
     },
@@ -137,8 +137,8 @@
         "en": "What holds for one person does not necessarily hold for everyone: if everyone saves at once, shops sell nothing, factories lay off workers and incomes fall, so nobody saves more. This is the paradox of thrift and why recessions feed on themselves."
       },
       "aliases": {
-        "zh": ["节俭悖论", "经济衰退", "衰退", "总需求", "为什么会经济危机", "合成谬误", "大家都不花钱会怎样"],
-        "en": ["paradox of thrift", "recession", "aggregate demand", "why do recessions happen", "what if everyone stops spending"]
+        "zh": ["总需求", "合成谬误", "大家都不花钱会怎样"],
+        "en": ["aggregate demand", "what if everyone stops spending"]
       },
       "relatedPages": ["where-money-comes-from"]
     },
@@ -179,8 +179,8 @@
         "en": "Every technological revolution is something suddenly becoming cheap; this time it is part of thinking. Model: speed up the tasks AI can do a millionfold, and if 40% remain, the whole is only 2.5× faster; this is Baumol's cost disease."
       },
       "aliases": {
-        "zh": ["鲍莫尔成本病", "瓶颈", "AI 对经济的影响", "技术革命", "为什么教育医疗越来越贵"],
-        "en": ["baumol's cost disease", "bottleneck", "economic impact of AI", "technological revolution", "why do education and healthcare get more expensive"]
+        "zh": ["瓶颈", "AI 对经济的影响", "技术革命", "为什么教育医疗越来越贵"],
+        "en": ["bottleneck", "economic impact of AI", "technological revolution", "why do education and healthcare get more expensive"]
       },
       "relatedPages": []
     },

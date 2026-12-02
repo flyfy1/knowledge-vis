@@ -8,10 +8,12 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261202b",
   "category": "economics",
   "subtopic": "labour",
   "stage": "university",
+  "status": "live",
+  "created": "2026-11-25",
   "path": "economics/labour/where-wages-come-from/",
   "tags": [
     {

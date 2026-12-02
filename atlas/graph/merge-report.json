@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 986,
-    "edges": 1299,
+    "nodes": 1033,
+    "edges": 1420,
     "trails": 14,
     "questions": 124,
-    "fragments": 246
+    "fragments": 252
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4469,6 +4469,147 @@
       ]
     },
     {
+      "concept": "money-hierarchy-settlement",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "money-hierarchy-settlement",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "payment-rails-settlement-finality",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "payment-rails-settlement-finality",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "bitcoin-unit-of-account",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bitcoin-unit-of-account",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "bitcoin-unit-of-account",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "stablecoin-peg-reserves",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "stablecoin-peg-reserves",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "stablecoin-run-depeg",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "cbdc-design",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
       "concept": "aggregate-demand-supply-shocks",
       "page": "where-money-comes-from",
       "taughtBy": [
@@ -5443,6 +5584,234 @@
       ]
     },
     {
+      "concept": "tax-incidence-elasticity-shares",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "deadweight-loss-revenue-hump",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "marginal-average-tax-rate",
+      "page": "integral",
+      "taughtBy": [
+        "integral"
+      ]
+    },
+    {
+      "concept": "vat-value-added-chain",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "price-controls-shortage",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "land-tax-inelastic-base",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "wage-marginal-product",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "wage-marginal-product",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "wage-marginal-product",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "monopsony-minimum-wage",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "monopsony-minimum-wage",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "monopsony-minimum-wage",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "skill-premium-education-race",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "task-displacement-reinstatement",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "baumol-cost-disease",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "baumol-cost-disease",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "ai-labour-evidence-frontier",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "ai-labour-evidence-frontier",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
       "concept": "tariff-incidence-pass-through",
       "page": "supply-demand",
       "taughtBy": [
@@ -5495,6 +5864,118 @@
         "interconnect-rc-delay",
         "die-yield-cost",
         "semiconductor-frontier"
+      ]
+    },
+    {
+      "concept": "monopoly-pricing-lerner",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "monopoly-pricing-lerner",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "minimum-efficient-scale-natural-monopoly",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "cournot-bertrand-hhi",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "cournot-bertrand-hhi",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "free-entry-contestability",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "network-effects-critical-mass",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "lock-in-switching-costs",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "two-sided-platforms",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "tying-self-preferencing",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "measuring-market-power",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "ai-stack-antitrust",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
       ]
     },
     {
@@ -5677,6 +6158,122 @@
       "page": "periodic-trends",
       "taughtBy": [
         "periodic-trends"
+      ]
+    },
+    {
+      "concept": "maturity-liquidity-transformation",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "leverage-balance-sheet",
+      "page": "stocks-bonds",
+      "taughtBy": [
+        "stocks-bonds"
+      ]
+    },
+    {
+      "concept": "leverage-balance-sheet",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "bank-run-diamond-dybvig",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "bank-run-diamond-dybvig",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "bank-run-diamond-dybvig",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "interest-rate-risk-banking-book",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "interest-rate-risk-banking-book",
+      "page": "interest-rates-bonds",
+      "taughtBy": [
+        "interest-rates-bonds"
+      ]
+    },
+    {
+      "concept": "capital-requirements-lender-of-last-resort",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "capital-requirements-lender-of-last-resort",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
       ]
     },
     {
@@ -6100,6 +6697,135 @@
       ]
     },
     {
+      "concept": "paradox-of-thrift",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "multiplier-accelerator-cycle",
+      "page": "laplace",
+      "taughtBy": [
+        "laplace",
+        "poles"
+      ]
+    },
+    {
+      "concept": "multiplier-accelerator-cycle",
+      "page": "step-response",
+      "taughtBy": [
+        "step-response"
+      ]
+    },
+    {
+      "concept": "multiplier-accelerator-cycle",
+      "page": "ode-phase-portraits",
+      "taughtBy": [
+        "ode-phase-portraits"
+      ]
+    },
+    {
+      "concept": "balance-sheet-recession",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "automatic-stabilisers-countercyclical-policy",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "automatic-stabilisers-countercyclical-policy",
+      "page": "tcp-congestion",
+      "taughtBy": [
+        "latency-bandwidth",
+        "tcp-congestion-control"
+      ]
+    },
+    {
+      "concept": "leading-indicators-forecasting-record",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "leading-indicators-forecasting-record",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "leading-indicators-forecasting-record",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "recession-calls-2020s",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
       "concept": "solow-steady-state-convergence",
       "page": "how-an-economy-is-measured",
       "taughtBy": [
@@ -6362,13 +7088,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 1792850,
+  "sizeBytes": 1923161,
   "questionsBytes": 173006,
-  "combinedBytes": 1965856,
-  "indexBytes": 127194,
+  "combinedBytes": 2096167,
+  "indexBytes": 133205,
   "chunkBytes": {
     "math.nodes": 51617,
-    "math.edges": 100917,
+    "math.edges": 102105,
     "math.questions": 36438,
     "waves.nodes": 45855,
     "waves.edges": 63594,
@@ -6377,10 +7103,10 @@
     "circuits.edges": 23342,
     "circuits.questions": 12351,
     "systems.nodes": 21522,
-    "systems.edges": 45839,
+    "systems.edges": 48247,
     "systems.questions": 21577,
     "measurement.nodes": 39926,
-    "measurement.edges": 90481,
+    "measurement.edges": 92624,
     "measurement.questions": 30126,
     "matter.nodes": 52717,
     "matter.edges": 19493,
@@ -6392,10 +7118,10 @@
     "earth.edges": 19025,
     "earth.questions": 6822,
     "computing.nodes": 389826,
-    "computing.edges": 243521,
+    "computing.edges": 245042,
     "computing.questions": 2766,
-    "society.nodes": 147485,
-    "society.edges": 201773,
+    "society.nodes": 188337,
+    "society.edges": 274012,
     "society.questions": 3743,
     "tech.nodes": 16930,
     "tech.edges": 13594,

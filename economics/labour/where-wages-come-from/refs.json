@@ -23,6 +23,11 @@
    "anchor": "c9"
   },
   {
+   "from": "ch2.p1",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p1",
    "to": "supply-demand",
    "anchor": "step0"
@@ -58,6 +63,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch7.p1",
    "to": "scarcity-moves",
    "anchor": "c11"
@@ -71,6 +81,11 @@
    "from": "ch8.limit",
    "to": "scarcity-moves",
    "anchor": "c13"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch12"
   },
   {
    "from": "ch9.p4",
@@ -93,12 +108,27 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch10.d5",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch10.c2",
    "to": "scarcity-moves",
    "anchor": "c14"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "scarcity-moves",
   "supply-demand",

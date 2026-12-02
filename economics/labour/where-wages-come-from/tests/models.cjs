@@ -202,16 +202,16 @@ const r1 = (x, d) => Number(x.toFixed(d));
   ok('Katz–Murphy σ quoted', /大约 1\.4/.test(Object.values(Z).join('')));
 }
 
-/* copy, markup and registry hygiene (draft page: no status, English stub) */
+/* copy, markup and registry hygiene (live since 2026-12-02 registration) */
 {
   ok('copy keys zh = en', Object.keys(Z).sort().join() === Object.keys(E).sort().join());
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json has no status while a draft', !('status' in pj));
+  ok('page.json status live', pj.status === 'live');
   ok('page.json layout essay', pj.layout === 'essay');
   const { unprefill } = require(path.join(ROOT, 'scripts', 'lib', 'prefill.cjs'));
   const raw = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   const html = unprefill(raw, Z);
-  const leftover = (html.replace(/<!--[\s\S]*?-->/g, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').match(/[一-鿿]+/g) || []).filter(s => s !== '中');
+  const leftover = (html.replace(/<!--[\s\S]*?-->/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').match(/[一-鿿]+/g) || []).filter(s => s !== '中');
   ok('no hand-typed Chinese in index.html', leftover.length === 0, leftover.slice(0, 5).join(' '));
   for (const f of ['app.js', 'models.js', ...fs.readdirSync(path.join(DIR, 'figures')).map(x => 'figures/' + x)]) {
     const s = fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '');

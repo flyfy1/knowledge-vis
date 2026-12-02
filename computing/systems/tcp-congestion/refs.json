@@ -58,6 +58,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "why-recessions-happen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

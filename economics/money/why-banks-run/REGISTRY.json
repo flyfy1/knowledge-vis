@@ -80,20 +80,17 @@
    },
    "aliases": {
     "zh": [
-     "杠杆",
      "杠杆率",
      "银行杠杆",
      "股本垫子",
      "30倍杠杆",
-     "雷曼兄弟杠杆",
-     "去杠杆"
+     "雷曼兄弟杠杆"
     ],
     "en": [
      "leverage",
      "leverage ratio",
      "bank leverage",
      "equity cushion",
-     "deleveraging",
      "Lehman leverage"
     ]
    },
@@ -152,7 +149,9 @@
    },
    "aliases": {
     "zh": [
-     "利率风险",
+     "银行账簿利率风险",
+     "硅谷银行",
+     "硅谷银行为什么倒闭",
      "未实现亏损",
      "持有至到期",
      "浮亏",
@@ -165,6 +164,8 @@
      "unrealized losses",
      "held to maturity securities",
      "SVB collapse",
+     "Silicon Valley Bank",
+     "why did silicon valley bank fail",
      "uninsured deposits",
      "rate hikes bank losses"
     ]

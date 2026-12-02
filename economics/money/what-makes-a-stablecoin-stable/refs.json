@@ -58,9 +58,24 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch5.p2",
+   "to": "why-banks-run",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-banks-run",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch5.limit",
    "to": "how-a-crisis-spreads",
    "anchor": "ch5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-banks-run",
+   "anchor": "ch7"
   },
   {
    "from": "ch8.p3",
@@ -111,9 +126,42 @@
    "from": "ch11.links",
    "to": "distributed-systems",
    "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "why-banks-run",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-crisis-spreads",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "where-money-comes-from",
   "why-one-rate-moves-everything",
