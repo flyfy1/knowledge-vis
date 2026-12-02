@@ -23,7 +23,7 @@ def main():
     for args in [('scripts/build-pages.cjs', '--all', '--check'),
                  ('scripts/build-registry.cjs', '--check'),
                  ('scripts/build-pagefind-index.cjs', '--check'),
-                 ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',)]:
+                 ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',)]:
         run('node', *args)
     tasks = pathlib.Path('/tmp/agent-tasks')
     tasks.mkdir(exist_ok=True)
@@ -38,6 +38,8 @@ def main():
         if archive.wait() != 0:
             raise SystemExit('Git archive failed; nothing published.')
         run('node', 'scripts/inject-google-analytics.cjs', directory)
+        # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
+        run('node', 'scripts/inject-site-meta.cjs', directory)
         run('node', 'scripts/build-sitemap.cjs', directory)
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
         # Preserve independently managed assets; no deletion or service restart is required.

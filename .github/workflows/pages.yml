@@ -61,6 +61,8 @@ jobs:
 
           # Tag every published HTML page, including generated and parallel editions.
           node scripts/inject-google-analytics.cjs _site
+          # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
+          node scripts/inject-site-meta.cjs _site
 
           # 必备入口文件缺一不可。
           for f in index.html pages.config.js leetcode/problems.config.js lesson-shell.js lesson-shell.css; do
