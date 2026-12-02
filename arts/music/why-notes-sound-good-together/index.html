@@ -130,6 +130,16 @@
     .ctl label.rng { flex-wrap:wrap; gap:0 10px; justify-content:space-between; }
     .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
   }
+
+  /* static diagrams (STANDARD §4a): structure before each model */
+  figure.dia { margin:30px auto 34px; padding:0; }
+  figure.dia svg { display:block; width:100%; max-width:460px; height:auto; margin:0 auto; overflow:visible; }
+  figure.dia text { font:15.5px var(--sans); fill:var(--ink); }
+  figure.dia figcaption { font-size:14px; color:var(--mute); line-height:1.7; margin:12px auto 0; max-width:36em; }
+  .dia .f-cy { fill:var(--cyan); } .dia .f-gold { fill:var(--gold); } .dia .f-red { fill:var(--red); } .dia .f-green { fill:var(--green); } .dia .f-violet { fill:var(--violet); } .dia .f-mute { fill:var(--mute); }
+  .dia .ln { stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+  .dia .s-ink { stroke:var(--ink); } .dia .s-cy { stroke:var(--cyan); } .dia .s-gold { stroke:var(--gold); } .dia .s-red { stroke:var(--red); } .dia .s-green { stroke:var(--green); } .dia .s-violet { stroke:var(--violet); } .dia .s-mute { stroke:var(--mute); } .dia .s-line { stroke:var(--line); }
+  .dia .dash { stroke-dasharray:5 4; } .dia .dot { stroke-dasharray:2 4; }
 </style>
 </head>
 <body>
@@ -180,6 +190,29 @@
     <p data-i18n-html="ch1.p1"></p>
     <p data-i18n-html="ch1.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgModes">
+    <svg viewBox="0 0 360 248" role="img" data-i18n-aria="dg1.aria">
+      <path d="M96 34 L101.1 33 L106.2 31.9 L111.2 30.9 L116.3 29.9 L121.4 28.9 L126.5 27.9 L131.6 26.9 L136.7 26 L141.8 25.1 L146.8 24.3 L151.9 23.5 L157 22.7 L162.1 22 L167.2 21.3 L172.2 20.7 L177.3 20.1 L182.4 19.7 L187.5 19.2 L192.6 18.8 L197.7 18.5 L202.8 18.3 L207.8 18.1 L212.9 18 L218 18 L223.1 18 L228.2 18.1 L233.2 18.3 L238.3 18.5 L243.4 18.8 L248.5 19.2 L253.6 19.7 L258.7 20.1 L263.8 20.7 L268.8 21.3 L273.9 22 L279 22.7 L284.1 23.5 L289.2 24.3 L294.2 25.1 L299.3 26 L304.4 26.9 L309.5 27.9 L314.6 28.9 L319.7 29.9 L324.8 30.9 L329.8 31.9 L334.9 33 L340 34" class="ln s-cy"/>
+      <path d="M96 34 L101.1 35 L106.2 36.1 L111.2 37.1 L116.3 38.1 L121.4 39.1 L126.5 40.1 L131.6 41.1 L136.7 42 L141.8 42.9 L146.8 43.7 L151.9 44.5 L157 45.3 L162.1 46 L167.2 46.7 L172.2 47.3 L177.3 47.9 L182.4 48.3 L187.5 48.8 L192.6 49.2 L197.7 49.5 L202.8 49.7 L207.8 49.9 L212.9 50 L218 50 L223.1 50 L228.2 49.9 L233.2 49.7 L238.3 49.5 L243.4 49.2 L248.5 48.8 L253.6 48.3 L258.7 47.9 L263.8 47.3 L268.8 46.7 L273.9 46 L279 45.3 L284.1 44.5 L289.2 43.7 L294.2 42.9 L299.3 42 L304.4 41.1 L309.5 40.1 L314.6 39.1 L319.7 38.1 L324.8 37.1 L329.8 36.1 L334.9 35 L340 34" class="ln s-cy dot"/>
+      <circle cx="96" cy="34" r="3.6" class="f-mute"/><circle cx="340" cy="34" r="3.6" class="f-mute"/>
+      <text x="8" y="40" class="f-gold" data-i18n="dg1.m1"></text>
+      <path d="M96 88 L101.1 85.9 L106.2 83.9 L111.2 81.9 L116.3 80 L121.4 78.3 L126.5 76.7 L131.6 75.3 L136.7 74.1 L141.8 73.2 L146.8 72.5 L151.9 72.1 L157 72 L162.1 72.1 L167.2 72.5 L172.2 73.2 L177.3 74.1 L182.4 75.3 L187.5 76.7 L192.6 78.3 L197.7 80 L202.8 81.9 L207.8 83.9 L212.9 85.9 L218 88 L223.1 90.1 L228.2 92.1 L233.2 94.1 L238.3 96 L243.4 97.7 L248.5 99.3 L253.6 100.7 L258.7 101.9 L263.8 102.8 L268.8 103.5 L273.9 103.9 L279 104 L284.1 103.9 L289.2 103.5 L294.2 102.8 L299.3 101.9 L304.4 100.7 L309.5 99.3 L314.6 97.7 L319.7 96 L324.8 94.1 L329.8 92.1 L334.9 90.1 L340 88" class="ln s-cy"/>
+      <path d="M96 88 L101.1 90.1 L106.2 92.1 L111.2 94.1 L116.3 96 L121.4 97.7 L126.5 99.3 L131.6 100.7 L136.7 101.9 L141.8 102.8 L146.8 103.5 L151.9 103.9 L157 104 L162.1 103.9 L167.2 103.5 L172.2 102.8 L177.3 101.9 L182.4 100.7 L187.5 99.3 L192.6 97.7 L197.7 96 L202.8 94.1 L207.8 92.1 L212.9 90.1 L218 88 L223.1 85.9 L228.2 83.9 L233.2 81.9 L238.3 80 L243.4 78.3 L248.5 76.7 L253.6 75.3 L258.7 74.1 L263.8 73.2 L268.8 72.5 L273.9 72.1 L279 72 L284.1 72.1 L289.2 72.5 L294.2 73.2 L299.3 74.1 L304.4 75.3 L309.5 76.7 L314.6 78.3 L319.7 80 L324.8 81.9 L329.8 83.9 L334.9 85.9 L340 88" class="ln s-cy dot"/>
+      <circle cx="96" cy="88" r="3.6" class="f-mute"/><circle cx="218" cy="88" r="3.6" class="f-red"/><circle cx="340" cy="88" r="3.6" class="f-mute"/>
+      <text x="8" y="94" class="f-gold" data-i18n="dg1.m2"></text>
+      <path d="M96 142 L101.1 138.9 L106.2 135.9 L111.2 133.1 L116.3 130.7 L121.4 128.7 L126.5 127.2 L131.6 126.3 L136.7 126 L141.8 126.3 L146.8 127.2 L151.9 128.7 L157 130.7 L162.1 133.1 L167.2 135.9 L172.2 138.9 L177.3 142 L182.4 145.1 L187.5 148.1 L192.6 150.9 L197.7 153.3 L202.8 155.3 L207.8 156.8 L212.9 157.7 L218 158 L223.1 157.7 L228.2 156.8 L233.2 155.3 L238.3 153.3 L243.4 150.9 L248.5 148.1 L253.6 145.1 L258.7 142 L263.8 138.9 L268.8 135.9 L273.9 133.1 L279 130.7 L284.1 128.7 L289.2 127.2 L294.2 126.3 L299.3 126 L304.4 126.3 L309.5 127.2 L314.6 128.7 L319.7 130.7 L324.8 133.1 L329.8 135.9 L334.9 138.9 L340 142" class="ln s-cy"/>
+      <path d="M96 142 L101.1 145.1 L106.2 148.1 L111.2 150.9 L116.3 153.3 L121.4 155.3 L126.5 156.8 L131.6 157.7 L136.7 158 L141.8 157.7 L146.8 156.8 L151.9 155.3 L157 153.3 L162.1 150.9 L167.2 148.1 L172.2 145.1 L177.3 142 L182.4 138.9 L187.5 135.9 L192.6 133.1 L197.7 130.7 L202.8 128.7 L207.8 127.2 L212.9 126.3 L218 126 L223.1 126.3 L228.2 127.2 L233.2 128.7 L238.3 130.7 L243.4 133.1 L248.5 135.9 L253.6 138.9 L258.7 142 L263.8 145.1 L268.8 148.1 L273.9 150.9 L279 153.3 L284.1 155.3 L289.2 156.8 L294.2 157.7 L299.3 158 L304.4 157.7 L309.5 156.8 L314.6 155.3 L319.7 153.3 L324.8 150.9 L329.8 148.1 L334.9 145.1 L340 142" class="ln s-cy dot"/>
+      <circle cx="96" cy="142" r="3.6" class="f-mute"/><circle cx="177.3" cy="142" r="3.6" class="f-red"/><circle cx="258.7" cy="142" r="3.6" class="f-red"/><circle cx="340" cy="142" r="3.6" class="f-mute"/>
+      <text x="8" y="148" class="f-gold" data-i18n="dg1.m3"></text>
+      <path d="M96 196 L101.1 191.9 L106.2 188 L111.2 184.7 L116.3 182.1 L121.4 180.5 L126.5 180 L131.6 180.5 L136.7 182.1 L141.8 184.7 L146.8 188 L151.9 191.9 L157 196 L162.1 200.1 L167.2 204 L172.2 207.3 L177.3 209.9 L182.4 211.5 L187.5 212 L192.6 211.5 L197.7 209.9 L202.8 207.3 L207.8 204 L212.9 200.1 L218 196 L223.1 191.9 L228.2 188 L233.2 184.7 L238.3 182.1 L243.4 180.5 L248.5 180 L253.6 180.5 L258.7 182.1 L263.8 184.7 L268.8 188 L273.9 191.9 L279 196 L284.1 200.1 L289.2 204 L294.2 207.3 L299.3 209.9 L304.4 211.5 L309.5 212 L314.6 211.5 L319.7 209.9 L324.8 207.3 L329.8 204 L334.9 200.1 L340 196" class="ln s-cy"/>
+      <path d="M96 196 L101.1 200.1 L106.2 204 L111.2 207.3 L116.3 209.9 L121.4 211.5 L126.5 212 L131.6 211.5 L136.7 209.9 L141.8 207.3 L146.8 204 L151.9 200.1 L157 196 L162.1 191.9 L167.2 188 L172.2 184.7 L177.3 182.1 L182.4 180.5 L187.5 180 L192.6 180.5 L197.7 182.1 L202.8 184.7 L207.8 188 L212.9 191.9 L218 196 L223.1 200.1 L228.2 204 L233.2 207.3 L238.3 209.9 L243.4 211.5 L248.5 212 L253.6 211.5 L258.7 209.9 L263.8 207.3 L268.8 204 L273.9 200.1 L279 196 L284.1 191.9 L289.2 188 L294.2 184.7 L299.3 182.1 L304.4 180.5 L309.5 180 L314.6 180.5 L319.7 182.1 L324.8 184.7 L329.8 188 L334.9 191.9 L340 196" class="ln s-cy dot"/>
+      <circle cx="96" cy="196" r="3.6" class="f-mute"/><circle cx="157" cy="196" r="3.6" class="f-red"/><circle cx="218" cy="196" r="3.6" class="f-red"/><circle cx="279" cy="196" r="3.6" class="f-red"/><circle cx="340" cy="196" r="3.6" class="f-mute"/>
+      <text x="8" y="202" class="f-gold" data-i18n="dg1.m4"></text>
+      <circle cx="104" cy="234" r="3.6" class="f-red"/>
+      <text x="114" y="239" style="font-size:14px" class="f-mute" data-i18n="dg1.node"></text>
+    </svg>
+    <figcaption data-i18n-html="dg1.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig1" data-playing="0">
     <h3 data-i18n="ch1.model.title"></h3>
     <p class="how" data-i18n-html="ch1.model.how"></p>
@@ -217,6 +250,27 @@
     <p data-i18n-html="ch2.p1"></p>
     <p data-i18n-html="ch2.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgCombs">
+    <svg viewBox="0 0 360 212" role="img" data-i18n-aria="dg2.aria">
+      <path d="M30 96 H340" class="ln s-line"/>
+      <rect x="168" y="28" width="12" height="136" rx="3" fill="rgba(233,185,73,.25)"/>
+      <rect x="306" y="28" width="12" height="136" rx="3" fill="rgba(233,185,73,.25)"/>
+      <path d="M82 100 V156" class="ln s-cy" style="stroke-width:3"/><text x="82" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">1</text>
+      <path d="M128 100 V149.3" class="ln s-cy" style="stroke-width:3"/><text x="128" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">2</text>
+      <path d="M174 100 V143.4" class="ln s-cy" style="stroke-width:3"/><text x="174" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">3</text>
+      <path d="M220 100 V138.2" class="ln s-cy" style="stroke-width:3"/><text x="220" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">4</text>
+      <path d="M266 100 V133.6" class="ln s-cy" style="stroke-width:3"/><text x="266" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">5</text>
+      <path d="M312 100 V129.6" class="ln s-cy" style="stroke-width:3"/><text x="312" y="186" text-anchor="middle" style="font-size:14px" class="f-mute">6</text>
+      <path d="M105 92 V36" class="ln s-violet" style="stroke-width:3"/><text x="105" y="28" text-anchor="middle" style="font-size:14px" class="f-violet">1.5</text>
+      <path d="M174 92 V42.7" class="ln s-violet" style="stroke-width:3"/><text x="174" y="35" text-anchor="middle" style="font-size:14px" class="f-violet">3</text>
+      <path d="M243 92 V48.6" class="ln s-violet" style="stroke-width:3"/><text x="243" y="41" text-anchor="middle" style="font-size:14px" class="f-violet">4.5</text>
+      <path d="M312 92 V53.8" class="ln s-violet" style="stroke-width:3"/><text x="312" y="46" text-anchor="middle" style="font-size:14px" class="f-violet">6</text>
+      <text x="340" y="16" text-anchor="end" style="font-size:14px" class="f-violet" data-i18n="dg2.up"></text>
+      <text x="236" y="156" style="font-size:14px" class="f-cy" data-i18n="dg2.lo"></text>
+      <text x="340" y="206" text-anchor="end" style="font-size:14px" class="f-mute" data-i18n="dg2.x"></text>
+    </svg>
+    <figcaption data-i18n-html="dg2.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig2" data-playing="0">
     <h3 data-i18n="ch2.model.title"></h3>
     <p class="how" data-i18n-html="ch2.model.how"></p>
@@ -262,6 +316,22 @@
     <p data-i18n-html="ch3.p1"></p>
     <p data-i18n-html="ch3.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgBeats">
+    <svg viewBox="0 0 360 220" role="img" data-i18n-aria="dg3.aria">
+      <path d="M20 40 L21.5 35 L23.1 30.7 L24.6 27.6 L26.2 26.1 L27.7 26.4 L29.2 28.5 L30.8 32 L32.3 36.6 L33.8 41.7 L35.4 46.5 L36.9 50.5 L38.5 53.1 L40 54 L41.5 53.1 L43.1 50.5 L44.6 46.5 L46.2 41.7 L47.7 36.6 L49.2 32 L50.8 28.5 L52.3 26.4 L53.8 26.1 L55.4 27.6 L56.9 30.7 L58.5 35 L60 40 L61.5 45 L63.1 49.3 L64.6 52.4 L66.2 53.9 L67.7 53.6 L69.2 51.5 L70.8 48 L72.3 43.4 L73.8 38.3 L75.4 33.5 L76.9 29.5 L78.5 26.9 L80 26 L81.5 26.9 L83.1 29.5 L84.6 33.5 L86.2 38.3 L87.7 43.4 L89.2 48 L90.8 51.5 L92.3 53.6 L93.8 53.9 L95.4 52.4 L96.9 49.3 L98.5 45 L100 40 L101.5 35 L103.1 30.7 L104.6 27.6 L106.2 26.1 L107.7 26.4 L109.2 28.5 L110.8 32 L112.3 36.6 L113.8 41.7 L115.4 46.5 L116.9 50.5 L118.5 53.1 L120 54 L121.5 53.1 L123.1 50.5 L124.6 46.5 L126.2 41.7 L127.7 36.6 L129.2 32 L130.8 28.5 L132.3 26.4 L133.8 26.1 L135.4 27.6 L136.9 30.7 L138.5 35 L140 40 L141.5 45 L143.1 49.3 L144.6 52.4 L146.2 53.9 L147.7 53.6 L149.2 51.5 L150.8 48 L152.3 43.4 L153.8 38.3 L155.4 33.5 L156.9 29.5 L158.5 26.9 L160 26 L161.5 26.9 L163.1 29.5 L164.6 33.5 L166.2 38.3 L167.7 43.4 L169.2 48 L170.8 51.5 L172.3 53.6 L173.8 53.9 L175.4 52.4 L176.9 49.3 L178.5 45 L180 40 L181.5 35 L183.1 30.7 L184.6 27.6 L186.2 26.1 L187.7 26.4 L189.2 28.5 L190.8 32 L192.3 36.6 L193.8 41.7 L195.4 46.5 L196.9 50.5 L198.5 53.1 L200 54 L201.5 53.1 L203.1 50.5 L204.6 46.5 L206.2 41.7 L207.7 36.6 L209.2 32 L210.8 28.5 L212.3 26.4 L213.8 26.1 L215.4 27.6 L216.9 30.7 L218.5 35 L220 40 L221.5 45 L223.1 49.3 L224.6 52.4 L226.2 53.9 L227.7 53.6 L229.2 51.5 L230.8 48 L232.3 43.4 L233.8 38.3 L235.4 33.5 L236.9 29.5 L238.5 26.9 L240 26 L241.5 26.9 L243.1 29.5 L244.6 33.5 L246.2 38.3 L247.7 43.4 L249.2 48 L250.8 51.5 L252.3 53.6 L253.8 53.9 L255.4 52.4 L256.9 49.3 L258.5 45 L260 40 L261.5 35 L263.1 30.7 L264.6 27.6 L266.2 26.1 L267.7 26.4 L269.2 28.5 L270.8 32 L272.3 36.6 L273.8 41.7 L275.4 46.5 L276.9 50.5 L278.5 53.1 L280 54 L281.5 53.1 L283.1 50.5 L284.6 46.5 L286.2 41.7 L287.7 36.6 L289.2 32 L290.8 28.5 L292.3 26.4 L293.8 26.1 L295.4 27.6 L296.9 30.7 L298.5 35 L300 40 L301.5 45 L303.1 49.3 L304.6 52.4 L306.2 53.9 L307.7 53.6 L309.2 51.5 L310.8 48 L312.3 43.4 L313.8 38.3 L315.4 33.5 L316.9 29.5 L318.5 26.9 L320 26 L321.5 26.9 L323.1 29.5 L324.6 33.5 L326.2 38.3 L327.7 43.4 L329.2 48 L330.8 51.5 L332.3 53.6 L333.8 53.9 L335.4 52.4 L336.9 49.3 L338.5 45 L340 40" class="ln s-cy" style="stroke-width:1.4"/>
+      <path d="M20 88 L21.5 82.6 L23.1 78.1 L24.6 75.1 L26.2 74 L27.7 75.1 L29.2 78.1 L30.8 82.6 L32.3 88 L33.8 93.4 L35.4 97.9 L36.9 100.9 L38.5 102 L40 100.9 L41.5 97.9 L43.1 93.4 L44.6 88 L46.2 82.6 L47.7 78.1 L49.2 75.1 L50.8 74 L52.3 75.1 L53.8 78.1 L55.4 82.6 L56.9 88 L58.5 93.4 L60 97.9 L61.5 100.9 L63.1 102 L64.6 100.9 L66.2 97.9 L67.7 93.4 L69.2 88 L70.8 82.6 L72.3 78.1 L73.8 75.1 L75.4 74 L76.9 75.1 L78.5 78.1 L80 82.6 L81.5 88 L83.1 93.4 L84.6 97.9 L86.2 100.9 L87.7 102 L89.2 100.9 L90.8 97.9 L92.3 93.4 L93.8 88 L95.4 82.6 L96.9 78.1 L98.5 75.1 L100 74 L101.5 75.1 L103.1 78.1 L104.6 82.6 L106.2 88 L107.7 93.4 L109.2 97.9 L110.8 100.9 L112.3 102 L113.8 100.9 L115.4 97.9 L116.9 93.4 L118.5 88 L120 82.6 L121.5 78.1 L123.1 75.1 L124.6 74 L126.2 75.1 L127.7 78.1 L129.2 82.6 L130.8 88 L132.3 93.4 L133.8 97.9 L135.4 100.9 L136.9 102 L138.5 100.9 L140 97.9 L141.5 93.4 L143.1 88 L144.6 82.6 L146.2 78.1 L147.7 75.1 L149.2 74 L150.8 75.1 L152.3 78.1 L153.8 82.6 L155.4 88 L156.9 93.4 L158.5 97.9 L160 100.9 L161.5 102 L163.1 100.9 L164.6 97.9 L166.2 93.4 L167.7 88 L169.2 82.6 L170.8 78.1 L172.3 75.1 L173.8 74 L175.4 75.1 L176.9 78.1 L178.5 82.6 L180 88 L181.5 93.4 L183.1 97.9 L184.6 100.9 L186.2 102 L187.7 100.9 L189.2 97.9 L190.8 93.4 L192.3 88 L193.8 82.6 L195.4 78.1 L196.9 75.1 L198.5 74 L200 75.1 L201.5 78.1 L203.1 82.6 L204.6 88 L206.2 93.4 L207.7 97.9 L209.2 100.9 L210.8 102 L212.3 100.9 L213.8 97.9 L215.4 93.4 L216.9 88 L218.5 82.6 L220 78.1 L221.5 75.1 L223.1 74 L224.6 75.1 L226.2 78.1 L227.7 82.6 L229.2 88 L230.8 93.4 L232.3 97.9 L233.8 100.9 L235.4 102 L236.9 100.9 L238.5 97.9 L240 93.4 L241.5 88 L243.1 82.6 L244.6 78.1 L246.2 75.1 L247.7 74 L249.2 75.1 L250.8 78.1 L252.3 82.6 L253.8 88 L255.4 93.4 L256.9 97.9 L258.5 100.9 L260 102 L261.5 100.9 L263.1 97.9 L264.6 93.4 L266.2 88 L267.7 82.6 L269.2 78.1 L270.8 75.1 L272.3 74 L273.8 75.1 L275.4 78.1 L276.9 82.6 L278.5 88 L280 93.4 L281.5 97.9 L283.1 100.9 L284.6 102 L286.2 100.9 L287.7 97.9 L289.2 93.4 L290.8 88 L292.3 82.6 L293.8 78.1 L295.4 75.1 L296.9 74 L298.5 75.1 L300 78.1 L301.5 82.6 L303.1 88 L304.6 93.4 L306.2 97.9 L307.7 100.9 L309.2 102 L310.8 100.9 L312.3 97.9 L313.8 93.4 L315.4 88 L316.9 82.6 L318.5 78.1 L320 75.1 L321.5 74 L323.1 75.1 L324.6 78.1 L326.2 82.6 L327.7 88 L329.2 93.4 L330.8 97.9 L332.3 100.9 L333.8 102 L335.4 100.9 L336.9 97.9 L338.5 93.4 L340 88" class="ln s-violet" style="stroke-width:1.4"/>
+      <path d="M20 160 L21.5 149.7 L23.1 140.8 L24.6 134.7 L26.2 132.1 L27.7 133.5 L29.2 138.6 L30.8 146.7 L32.3 156.6 L33.8 167 L35.4 176.4 L36.9 183.4 L38.5 187.1 L40 186.9 L41.5 183 L43.1 175.8 L44.6 166.5 L46.2 156.3 L47.7 146.8 L49.2 139.1 L50.8 134.5 L52.3 133.5 L53.8 136.2 L55.4 142.2 L56.9 150.7 L58.5 160.4 L60 169.9 L61.5 177.9 L63.1 183.3 L64.6 185.3 L66.2 183.8 L67.7 179 L69.2 171.5 L70.8 162.6 L72.3 153.5 L73.8 145.4 L75.4 139.5 L76.9 136.6 L78.5 137 L80 140.6 L81.5 146.9 L83.1 154.9 L84.6 163.4 L86.2 171.2 L87.7 177.4 L89.2 180.9 L90.8 181.4 L92.3 179 L93.8 173.9 L95.4 167 L96.9 159.4 L98.5 152 L100 146 L101.5 142.1 L103.1 140.8 L104.6 142.2 L106.2 146.1 L107.7 151.8 L109.2 158.4 L110.8 165 L112.3 170.6 L113.8 174.6 L115.4 176.4 L116.9 175.8 L118.5 173.1 L120 168.6 L121.5 163.2 L123.1 157.5 L124.6 152.5 L126.2 148.8 L127.7 146.8 L129.2 146.7 L130.8 148.5 L132.3 151.8 L133.8 156 L135.4 160.5 L136.9 164.7 L138.5 168 L140 169.9 L141.5 170.3 L143.1 169.3 L144.6 167 L146.2 164 L147.7 160.7 L149.2 157.5 L150.8 155 L152.3 153.5 L153.8 153 L155.4 153.5 L156.9 154.9 L158.5 156.8 L160 158.9 L161.5 160.9 L163.1 162.5 L164.6 163.4 L166.2 163.7 L167.7 163.4 L169.2 162.6 L170.8 161.6 L172.3 160.7 L173.8 159.9 L175.4 159.5 L176.9 159.4 L178.5 159.6 L180 160 L181.5 160.4 L183.1 160.6 L184.6 160.5 L186.2 160.1 L187.7 159.3 L189.2 158.4 L190.8 157.4 L192.3 156.6 L193.8 156.3 L195.4 156.6 L196.9 157.5 L198.5 159.1 L200 161.1 L201.5 163.2 L203.1 165.1 L204.6 166.5 L206.2 167 L207.7 166.5 L209.2 165 L210.8 162.5 L212.3 159.3 L213.8 156 L215.4 153 L216.9 150.7 L218.5 149.7 L220 150.1 L221.5 152 L223.1 155.3 L224.6 159.5 L226.2 164 L227.7 168.2 L229.2 171.5 L230.8 173.3 L232.3 173.2 L233.8 171.2 L235.4 167.5 L236.9 162.5 L238.5 156.8 L240 151.4 L241.5 146.9 L243.1 144.2 L244.6 143.6 L246.2 145.4 L247.7 149.4 L249.2 155 L250.8 161.6 L252.3 168.2 L253.8 173.9 L255.4 177.8 L256.9 179.2 L258.5 177.9 L260 174 L261.5 168 L263.1 160.6 L264.6 153 L266.2 146.1 L267.7 141 L269.2 138.6 L270.8 139.1 L272.3 142.6 L273.8 148.8 L275.4 156.6 L276.9 165.1 L278.5 173.1 L280 179.4 L281.5 183 L283.1 183.4 L284.6 180.5 L286.2 174.6 L287.7 166.5 L289.2 157.4 L290.8 148.5 L292.3 141 L293.8 136.2 L295.4 134.7 L296.9 136.7 L298.5 142.1 L300 150.1 L301.5 159.6 L303.1 169.3 L304.6 177.8 L306.2 183.8 L307.7 186.5 L309.2 185.5 L310.8 180.9 L312.3 173.2 L313.8 163.7 L315.4 153.5 L316.9 144.2 L318.5 137 L320 133.1 L321.5 132.9 L323.1 136.6 L324.6 143.6 L326.2 153 L327.7 163.4 L329.2 173.3 L330.8 181.4 L332.3 186.5 L333.8 187.9 L335.4 185.3 L336.9 179.2 L338.5 170.3 L340 160" class="ln s-ink" style="stroke-width:1.4"/>
+      <path d="M20 132 L28 132.1 L36 132.3 L44 132.8 L52 133.4 L60 134.1 L68 135.1 L76 136.1 L84 137.3 L92 138.7 L100 140.2 L108 141.8 L116 143.5 L124 145.4 L132 147.3 L140 149.3 L148 151.3 L156 153.5 L164 155.6 L172 157.8 L180 160 L188 157.8 L196 155.6 L204 153.5 L212 151.3 L220 149.3 L228 147.3 L236 145.4 L244 143.5 L252 141.8 L260 140.2 L268 138.7 L276 137.3 L284 136.1 L292 135.1 L300 134.1 L308 133.4 L316 132.8 L324 132.3 L332 132.1 L340 132" class="ln s-gold dash"/>
+      <path d="M20 188 L28 187.9 L36 187.7 L44 187.2 L52 186.6 L60 185.9 L68 184.9 L76 183.9 L84 182.7 L92 181.3 L100 179.8 L108 178.2 L116 176.5 L124 174.6 L132 172.7 L140 170.7 L148 168.7 L156 166.5 L164 164.4 L172 162.2 L180 160 L188 162.2 L196 164.4 L204 166.5 L212 168.7 L220 170.7 L228 172.7 L236 174.6 L244 176.5 L252 178.2 L260 179.8 L268 181.3 L276 182.7 L284 183.9 L292 184.9 L300 185.9 L308 186.6 L316 187.2 L324 187.7 L332 187.9 L340 188" class="ln s-gold dash"/>
+      <text x="20" y="18" style="font-size:14px" class="f-cy" data-i18n="dg3.a"></text>
+      <text x="20" y="66" style="font-size:14px" class="f-violet" data-i18n="dg3.b"></text>
+      <text x="20" y="122" style="font-size:14px" class="f-mute" data-i18n="dg3.sum"></text>
+      <text x="180" y="122" text-anchor="middle" style="font-size:14px" class="f-red" data-i18n="dg3.cancel"></text>
+      <text x="20" y="212" style="font-size:14px" class="f-gold" data-i18n="dg3.loud"></text>
+      <text x="340" y="212" text-anchor="end" style="font-size:14px" class="f-gold" data-i18n="dg3.loud2"></text>
+    </svg>
+    <figcaption data-i18n-html="dg3.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig3" data-playing="0">
     <h3 data-i18n="ch3.model.title"></h3>
     <p class="how" data-i18n-html="ch3.model.how"></p>
@@ -296,6 +366,25 @@
     <p data-i18n-html="ch4.p1"></p>
     <p data-i18n-html="ch4.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgPairs">
+    <svg viewBox="0 0 360 244" role="img" data-i18n-aria="dg4.aria">
+      <path d="M102.5 64 L88 144" class="ln s-red" style="stroke-width:2.6"/>
+      <path d="M102.5 64 L146 144" class="ln s-mute dot" style="stroke-width:1.2"/>
+      <path d="M175 64 L146 144" class="ln s-mute dot" style="stroke-width:1.2"/>
+      <path d="M175 64 L204 144" class="ln s-mute dot" style="stroke-width:1.2"/>
+      <path d="M247.5 64 L204 144" class="ln s-mute dot" style="stroke-width:1.2"/>
+      <path d="M247.5 64 L262 144" class="ln s-red" style="stroke-width:2.6"/>
+      <path d="M320 64 L320 144" class="ln s-gold" style="stroke-width:2.6"/>
+      <circle cx="88" cy="150" r="6" class="f-cy"/><circle cx="146" cy="150" r="6" class="f-cy"/><circle cx="204" cy="150" r="6" class="f-cy"/><circle cx="262" cy="150" r="6" class="f-cy"/><circle cx="320" cy="150" r="6" class="f-cy"/>
+      <circle cx="102.5" cy="58" r="6" class="f-violet"/><circle cx="175" cy="58" r="6" class="f-violet"/><circle cx="247.5" cy="58" r="6" class="f-violet"/><circle cx="320" cy="58" r="6" class="f-violet"/>
+      <text x="10" y="30" style="font-size:14px" class="f-violet" data-i18n="dg4.up"></text>
+      <text x="10" y="184" style="font-size:14px" class="f-cy" data-i18n="dg4.lo"></text>
+      <path d="M20 206 h22" class="ln s-gold" style="stroke-width:2.6"/><text x="48" y="211" style="font-size:14px" class="f-gold" data-i18n="dg4.hit"></text>
+      <path d="M190 206 h22" class="ln s-red" style="stroke-width:2.6"/><text x="218" y="211" style="font-size:14px" class="f-red" data-i18n="dg4.near"></text>
+      <path d="M20 230 h22" class="ln s-mute dot" style="stroke-width:1.2"/><text x="48" y="235" style="font-size:14px" class="f-mute" data-i18n="dg4.far"></text>
+    </svg>
+    <figcaption data-i18n-html="dg4.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig4" data-playing="0">
     <h3 data-i18n="ch4.model.title"></h3>
     <p class="how" data-i18n-html="ch4.model.how"></p>
@@ -334,6 +423,24 @@
     <p data-i18n-html="ch5.p1"></p>
     <p data-i18n-html="ch5.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgSpectra">
+    <svg viewBox="0 0 360 244" role="img" data-i18n-aria="dg5.aria">
+      <path d="M57 30 V196 M90 30 V196 M123 30 V196 M156 30 V196 M189 30 V196 M222 30 V196 M255 30 V196 M288 30 V196 M321 30 V196" class="ln s-line dash" style="stroke-width:1"/>
+      <text x="57" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">1</text><text x="90" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">2</text><text x="123" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">3</text>
+      <text x="156" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">4</text><text x="189" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">5</text><text x="222" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">6</text>
+      <text x="255" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">7</text><text x="288" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">8</text><text x="321" y="214" text-anchor="middle" style="font-size:14px" class="f-mute">9</text>
+      <text x="14" y="40" style="font-size:14px" class="f-cy" data-i18n="dg5.str"></text>
+      <path d="M57 50 V74 M90 50 V74 M123 50 V74 M156 50 V74 M189 50 V74 M222 50 V74 M255 50 V74 M288 50 V74 M321 50 V74" class="ln s-cy" style="stroke-width:3"/>
+      <text x="14" y="96" style="font-size:14px" class="f-gold" data-i18n="dg5.st"></text>
+      <path d="M57 106 V130 M93.3 106 V130 M131 106 V130 M169.5 106 V130 M208.8 106 V130 M248.6 106 V130 M288.9 106 V130 M329.6 106 V130" class="ln s-gold" style="stroke-width:3"/>
+      <text x="97" y="124" style="font-size:14px" class="f-gold">2.1</text>
+      <text x="14" y="152" style="font-size:14px" class="f-violet" data-i18n="dg5.bar"></text>
+      <path d="M57 162 V186 M115 162 V186 M202.3 162 V186 M318.8 162 V186" class="ln s-violet" style="stroke-width:3"/>
+      <text x="119" y="181" style="font-size:14px" class="f-violet">2.76</text><text x="206.3" y="181" style="font-size:14px" class="f-violet">5.40</text><text x="322.8" y="181" style="font-size:14px" class="f-violet">8.93</text>
+      <text x="340" y="236" text-anchor="end" style="font-size:14px" class="f-mute" data-i18n="dg5.x"></text>
+    </svg>
+    <figcaption data-i18n-html="dg5.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig5" data-playing="0">
     <h3 data-i18n="ch5.model.title"></h3>
     <p class="how" data-i18n-html="ch5.model.how"></p>
@@ -379,6 +486,28 @@
     <p data-i18n-html="ch6.p1"></p>
     <p data-i18n-html="ch6.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgCircle">
+    <svg viewBox="0 0 360 300" role="img" data-i18n-aria="dg6.aria">
+      <circle cx="180" cy="158" r="104" fill="none" class="ln s-line"/>
+      <path d="M180 54 L127.1 247.5 L271.1 107.9 L76 154.8 L267.9 213.6 L132.7 65.4 L173.6 261.8 L238.3 71.9 L86 202.5 L283.6 167.6 L95.7 97.1 L221.6 253.3 L192.7 54.8" class="ln s-mute" style="stroke-width:1"/>
+      <path d="M180 44 L181.4 44 L182.8 44 L184.2 44.1 L185.6 44.1 L187 44.2 L188.4 44.3 L189.8 44.4 L191.2 44.5 L192.6 44.7 L194 44.9" class="ln s-red" style="stroke-width:3"/>
+      <circle cx="180" cy="54" r="5" class="f-gold"/><text x="172" y="35" text-anchor="middle" class="f-gold">C</text>
+      <circle cx="127.1" cy="247.5" r="5" class="f-cy"/><text x="115.9" y="271" text-anchor="middle">G</text>
+      <circle cx="271.1" cy="107.9" r="5" class="f-cy"/><text x="290.4" y="102" text-anchor="middle">D</text>
+      <circle cx="76" cy="154.8" r="5" class="f-cy"/><text x="54.1" y="159" text-anchor="middle">A</text>
+      <circle cx="267.9" cy="213.6" r="5" class="f-cy"/><text x="286.4" y="230" text-anchor="middle">E</text>
+      <circle cx="132.7" cy="65.4" r="5" class="f-cy"/><text x="122.7" y="51" text-anchor="middle">B</text>
+      <circle cx="173.6" cy="261.8" r="5" class="f-cy"/><text x="172.3" y="289" text-anchor="middle">F♯</text>
+      <circle cx="238.3" cy="71.9" r="5" class="f-cy"/><text x="250.7" y="59" text-anchor="middle">C♯</text>
+      <circle cx="86" cy="202.5" r="5" class="f-cy"/><text x="66.1" y="217" text-anchor="middle">G♯</text>
+      <circle cx="283.6" cy="167.6" r="5" class="f-cy"/><text x="305.5" y="175" text-anchor="middle">D♯</text>
+      <circle cx="95.7" cy="97.1" r="5" class="f-cy"/><text x="77.9" y="89" text-anchor="middle">A♯</text>
+      <circle cx="221.6" cy="253.3" r="5" class="f-cy"/><text x="230.3" y="279" text-anchor="middle">E♯</text>
+      <circle cx="192.7" cy="54.8" r="4.5" class="f-red"/><text x="205.3" y="35" text-anchor="middle" class="f-red">B♯</text>
+      <text x="222" y="18" style="font-size:14px" class="f-red" data-i18n="dg6.gap"></text>
+    </svg>
+    <figcaption data-i18n-html="dg6.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig6" data-playing="0" data-now="-1">
     <h3 data-i18n="ch6.model.title"></h3>
     <p class="how" data-i18n-html="ch6.model.how"></p>
@@ -450,6 +579,28 @@
     <p data-i18n-html="ch8.p1"></p>
     <p data-i18n-html="ch8.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgEtJust">
+    <svg viewBox="0 0 360 276" role="img" data-i18n-aria="dg7.aria">
+      <text x="10" y="24" style="font-size:14px" class="f-cy" data-i18n="dg7.M3"></text>
+      <path d="M40 46 H330" class="ln s-line"/>
+      <path d="M135.4 34 V58" class="ln s-green" style="stroke-width:3"/><path d="M234.6 34 V58" class="ln s-ink" style="stroke-width:3"/>
+      <path d="M135.4 66 H234.6" class="ln s-cy" style="stroke-width:2"/>
+      <text x="185" y="84" text-anchor="middle" style="font-size:14px" class="f-cy" data-i18n="dg7.M3d"></text>
+      <text x="10" y="104" style="font-size:14px" class="f-cy" data-i18n="dg7.m3"></text>
+      <path d="M40 126 H330" class="ln s-line"/>
+      <path d="M241.7 114 V138" class="ln s-green" style="stroke-width:3"/><path d="M128.3 114 V138" class="ln s-ink" style="stroke-width:3"/>
+      <path d="M241.7 146 H128.3" class="ln s-cy" style="stroke-width:2"/>
+      <text x="185" y="164" text-anchor="middle" style="font-size:14px" class="f-cy" data-i18n="dg7.m3d"></text>
+      <text x="10" y="184" style="font-size:14px" class="f-gold" data-i18n="dg7.p5"></text>
+      <path d="M40 206 H330" class="ln s-line"/>
+      <path d="M192.1 194 V218" class="ln s-green" style="stroke-width:3"/><path d="M177.9 194 V218" class="ln s-ink" style="stroke-width:3"/>
+      <path d="M192.1 226 H177.9" class="ln s-gold" style="stroke-width:2"/>
+      <text x="185" y="244" text-anchor="middle" style="font-size:14px" class="f-gold" data-i18n="dg7.p5d"></text>
+      <path d="M40 256 V270" class="ln s-green" style="stroke-width:3"/><text x="50" y="268" style="font-size:14px" class="f-green" data-i18n="dg7.just"></text>
+      <path d="M190 256 V270" class="ln s-ink" style="stroke-width:3"/><text x="200" y="268" style="font-size:14px" data-i18n="dg7.et"></text>
+    </svg>
+    <figcaption data-i18n-html="dg7.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab" id="fig8" data-playing="0">
     <h3 data-i18n="ch8.model.title"></h3>
     <p class="how" data-i18n-html="ch8.model.how"></p>

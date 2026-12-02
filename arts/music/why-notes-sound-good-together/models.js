@@ -243,15 +243,24 @@
     ch2(exactShared, detune) { return exactShared === 0 ? 'ch2.say.none' : Math.abs(detune) < 0.5 ? 'ch2.say.exact' : 'ch2.say.detuned'; },
     ch3(d, dStar, roughShare) { const x = d / dStar; return d === 0 ? 'ch3.say.zero' : x < 0.5 ? 'ch3.say.slow' : x <= 1.5 ? 'ch3.say.peak' : roughShare >= 0.15 ? 'ch3.say.fading' : 'ch3.say.smooth'; },
     // returns [key, nearest dip]
-    ch4(nPartials, at, dips) {
+    // v = the curve's value at the cursor. Between dips the nearest dip (by cents) can be a shallow one that sits higher
+    // than the cursor (e.g. N = 6 at 926 cents, nearest 967): then "move toward it and roughness drops" is false.
+    ch4(nPartials, at, dips, v) {
       const nd = dips.reduce((b, d) => (!b || Math.abs(d.cents - at) < Math.abs(b.cents - at) ? d : b), null);
       if (nPartials === 1) return ['ch4.say.one', nd];
       if (nd && Math.abs(nd.cents - at) < 3) return [Math.abs(rough.nearestSimple(nd.ratio).d) < 1 ? 'ch4.say.indip' : 'ch4.say.indipraw', nd];
+      if (v != null && nd && v < nd.value) return ['ch4.say.slope', nd];
       return ['ch4.say.between', nd];
     },
     ch5(kind, A) { return kind === 'harmonic' || (kind === 'stretched' && Math.abs(A - 2) < 0.005) ? 'ch5.say.harmonic' : kind === 'stretched' ? 'ch5.say.stretched' : 'ch5.say.bar'; },
     ch6(k, nSizes) { const n = k + 1; return k === 12 ? 'ch6.say.comma' : nSizes === 2 ? (n === 5 ? 'ch6.say.five' : n === 7 ? 'ch6.say.seven' : n === 12 ? 'ch6.say.twelve' : 'ch6.say.two') : 'ch6.say.three'; },
-    ch7(N, records) { return records.includes(N) ? 'ch7.say.record' : 'ch7.say.norecord'; },
+    // a non-record N whose best fifth is exactly as good as the previous record's (N a multiple of it, e.g. 24 vs 12)
+    // gets the tie sentence, not "worse than"
+    ch7(N, records) {
+      if (records.includes(N)) return 'ch7.say.record';
+      const prev = records.filter(x => x < N).pop();
+      return Math.abs(Math.abs(edo.best(N, 1.5).err) - Math.abs(edo.best(prev, 1.5).err)) < 1e-9 ? 'ch7.say.tie' : 'ch7.say.norecord';
+    },
     ch8(sys, thirdErr, fifthErr) {
       const te = Math.abs(thirdErr), fe = Math.abs(fifthErr);
       if (sys === 'et') return 'ch8.say.et';
