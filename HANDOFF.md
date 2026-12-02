@@ -118,7 +118,13 @@ market-failure 的柠檬别名已在 `demos/scarcity-moves/REGISTRY.json` 源头
 - **未转成链接**：§4 要求的必链里，关税、国家破产两页还有一部分没加，见各页 BRIEF。
 - **未核实**：各页 BRIEF 都列了评审没核实的来源。
 - **要手动清掉的文件**：who-pays-a-tariff/page.css.tmp，以及 why-banks-run/figures/ch6-model.html、ch8-model.html（未跟踪）。
-- **新文章**：N6 养老钱能用多久、N7 市场为什么会疯、N8 电价怎么定，2026-12-02 已开写。
+- **新文章 N6–N8 已上线**（2026-12-02）：N6《存的钱够花多少年》、N7《价格可以离谱多久》、N8《电价是怎么定出来的》。三篇都写完、评审、登记。
+  - 文章提交：427903f1、4acff674、de81f6ad。
+  - 登记 8a88cabf，部署 8c7782b3。新子主题 investment/planning。
+  - N8 评审修了储能套利模型的一个 bug。
+  - 未登记草稿 tech/energy/how-electricity-reaches-you 和 N8 有 12 个别名重叠。那篇登记时按 N8 的 BRIEF.md 让出这些别名。
+  - 图谱现在 1,056 个概念、1,490 条边，atlas-index 135,788 字节。
+  - 本轮上线经济/投资长文共 18 篇；TASK §3.11 的 N1–N8 全部完成。
 
 ### 2026-11-25 这一轮：经济/投资知识图谱（第一轮，背景）
 
