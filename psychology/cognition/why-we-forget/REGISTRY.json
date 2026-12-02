@@ -29,7 +29,7 @@
       "id": "mixture-of-exponentials",
       "title": { "zh": "很多条指数的平均是幂函数", "en": "Averaging exponentials gives a power law" },
       "desc": { "zh": "每个记忆按指数衰减、快慢各不同时，平均曲线恰好是 (1 + t/β)^−α，尾巴随差异变平。", "en": "If each memory decays exponentially at its own rate, the average is exactly (1 + t/β)^−α, with a tail that flattens as the rates spread." },
-      "aliases": { "zh": ["指数衰减的平均", "伽马分布", "为什么遗忘曲线尾巴很长", "半衰期"], "en": ["mixture of exponentials", "gamma mixture", "why the forgetting curve has a long tail", "half-life"] },
+      "aliases": { "zh": ["指数衰减的平均", "伽马分布", "为什么遗忘曲线尾巴很长", "记忆半衰期"], "en": ["mixture of exponentials", "gamma mixture", "why the forgetting curve has a long tail", "memory half-life"] },
       "anchor": "#ch2",
       "relatedPages": ["body-in-balance", "exponents-logarithms"]
     },
@@ -76,17 +76,9 @@
     {
       "id": "illusion-of-learning",
       "title": { "zh": "学习错觉：觉得会了不等于记住了", "en": "Feeling of knowing versus what you remember" },
-      "desc": { "zh": "读四遍的组最有信心、一周后记得最少；多数人认为集中学和间隔学一样好，实际间隔更好。", "en": "The group that reread four times was most confident and remembered least; most people judge massed study as good as spaced, though spacing did better." },
+      "desc": { "zh": "四段时间都用来读的组最有信心、一周后记得最少；多数人认为集中学和间隔学一样好，实际间隔更好。", "en": "The group that spent all four study periods rereading was most confident and remembered least; most people judge massed study as good as spaced, though spacing did better." },
       "aliases": { "zh": ["学习错觉", "流畅性错觉", "元记忆", "为什么看懂了却不会做", "觉得会了", "学习判断"], "en": ["illusion of competence", "fluency illusion", "judgments of learning", "metamemory", "why I feel I know it but can't recall it"] },
       "anchor": "#ch8",
-      "relatedPages": []
-    },
-    {
-      "id": "learning-research-robustness",
-      "title": { "zh": "学习研究结论的可靠程度", "en": "How robust the learning findings are" },
-      "desc": { "zh": "逐条列出各结论的证据、效应量范围和把握程度，区分实测和模型输出。", "en": "Each finding with its evidence, effect-size range and confidence, separating measurements from model output." },
-      "aliases": { "zh": ["效应量", "复现危机", "学习方法有没有科学依据", "哪种学习方法最有效"], "en": ["effect size", "replication crisis", "evidence-based study techniques", "which study method works best"] },
-      "anchor": "#ch9",
       "relatedPages": []
     }
   ]

@@ -6,7 +6,8 @@
 // - a stand-in English copy (every Chinese run replaced by Latin filler, placeholders kept) is served as
 //   copy.en.js, to prove that nothing Chinese comes from app.js / index.html in English mode (DOM text,
 //   aria-labels, title, canvas fillText) and that the layout holds with different text;
-// - the real toggle without copy.en.js (falls back to Chinese, remembers the choice, no raw keys);
+// - the real toggle with the real copy.en.js (switches to English: html lang, h1 and document title from
+//   copy.en.js, no visible Chinese; remembers the choice, no raw keys, switches back);
 // - canvases draw only once on screen; keyboard operation and visible focus;
 // - each model responding to its controls with the numbers the prose quotes; reduced motion.
 const { chromium } = require('playwright');
@@ -62,9 +63,32 @@ async function layout(page, tag, width) {
     return out;
   });
   ok(!small.length, `${tag}: targets under 48px: ${small.join(', ')}`);
-  const wide = await page.evaluate(() => [...document.querySelectorAll('main *')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > innerWidth + 1 || r.left < -1); }).slice(0, 5).map(e => e.tagName + '#' + e.id));
+  // diagram labels are SVG text and cannot wrap: Lorem-ipsum filler says nothing about the real English, so the stand-in
+  // run leaves them to diagrams() below, which runs on real copy (zh, and en once copy.en.js exists)
+  const skipDia = tag.startsWith('en*');
+  const wide = await page.evaluate(skipDia => [...document.querySelectorAll('main *')].filter(e => { if (skipDia && e.closest('figure.dia')) return false; const r = e.getBoundingClientRect(); return r.width && (r.right > innerWidth + 1 || r.left < -1); }).slice(0, 5).map(e => e.tagName + '#' + e.id), skipDia);
   ok(!wide.length, `${tag}: elements outside the viewport: ${wide.join(', ')}`);
   ok(!page.__errors().length, `${tag}: errors: ${page.__errors().join(' | ')}`);
+}
+
+// STANDARD §4a: every static diagram present, labels non-empty, inside the SVG, not overlapping, rendered ≥ 11 px
+async function diagrams(page, tag) {
+  const res = await page.$$eval('figure.dia', fs => fs.map(f => {
+    const svg = f.querySelector('svg'), sb = svg.getBoundingClientRect(), k = sb.width / svg.viewBox.baseVal.width;
+    const T = [...svg.querySelectorAll('text')].map(t => ({ s: t.textContent.trim(), b: t.getBoundingClientRect(), px: parseFloat(getComputedStyle(t).fontSize) * k }));
+    const bad = [];
+    for (const t of T) {
+      if (!t.s) bad.push('empty label');
+      if (t.b.left < sb.left - 1 || t.b.right > sb.right + 1 || t.b.top < sb.top - 1 || t.b.bottom > sb.bottom + 1) bad.push('outside: ' + t.s);
+      if (t.px < 11) bad.push(`small (${t.px.toFixed(1)} px): ${t.s}`);
+    }
+    for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const a = T[i].b, b = T[j].b; if (a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1) bad.push('overlap: ' + T[i].s + ' / ' + T[j].s); }
+    if (!f.querySelector('figcaption').textContent.trim()) bad.push('no caption');
+    if (!svg.getAttribute('aria-label')) bad.push('no aria-label');
+    return { id: f.id, bad };
+  }));
+  ok(res.length >= 6, `${tag}: at least six diagrams (${res.length})`);
+  for (const r of res) ok(!r.bad.length, `${tag}: diagram ${r.id}: ${r.bad.slice(0, 4).join('; ')}`);
 }
 
 (async () => {
@@ -75,8 +99,18 @@ async function layout(page, tag, width) {
     const page = await open(browser, width);
     ok(await page.evaluate(() => document.documentElement.lang) === 'zh-CN', `zh ${width}: html lang`);
     await layout(page, `zh ${width}`, width);
+    await diagrams(page, `zh ${width}`);
     ok(await page.$$eval('#robRows tr', r => r.length) === 8, `zh ${width}: robustness table has 8 rows`);
     await page.close();
+  }
+
+  // real English diagrams, once the translation exists
+  if (await (async () => { const p = await browser.newPage(); const r = await p.goto(url + 'copy.en.js').catch(() => null); await p.close(); return r && r.ok(); })()) {
+    for (const width of [1280, 390, 320]) {
+      const page = await open(browser, width, { lang: 'en' });
+      await diagrams(page, `en ${width}`);
+      await page.close();
+    }
   }
 
   // stand-in English: no Chinese from code, layout holds
@@ -104,7 +138,7 @@ async function layout(page, tag, width) {
     await page.close();
   }
 
-  // the real toggle (no copy.en.js), on-screen drawing, keyboard, and every model
+  // the real toggle with the real copy.en.js, on-screen drawing, keyboard, and every model
   {
     const page = await open(browser, 1280);
     const title = await text(page, 'h1');
@@ -113,11 +147,21 @@ async function layout(page, tag, width) {
     await page.click('#langToggle [data-lang=en]');
     ok(await page.$eval('#langToggle [data-lang=en]', e => e.getAttribute('aria-pressed')) === 'true', 'EN button pressed');
     ok(await page.evaluate(() => localStorage.getItem('knowledge-lang')) === 'en', 'EN stored');
-    ok(await page.evaluate(() => document.documentElement.lang) === 'zh-CN', 'without copy.en.js the page stays Chinese and says so');
-    ok(await text(page, 'h1') === title, 'title falls back to Chinese');
-    ok(!(await page.evaluate(() => [...document.querySelectorAll('[data-i18n],[data-i18n-html]')].some(e => /^\w+(\.\w+)+$/.test(e.textContent.trim())))), 'no raw keys shown');
+    // the real copy.en.js: the page switches to English, title and document title from copy.en.js, no Chinese left visible
+    await page.waitForFunction(() => document.documentElement.lang === 'en', null, { timeout: 5000 }).catch(() => {});
+    ok(await page.evaluate(() => document.documentElement.lang) === 'en', 'with copy.en.js the page switches to English (html lang en)');
+    const enTitle = await page.evaluate(() => window.ESSAY_COPY && window.ESSAY_COPY.en && window.ESSAY_COPY.en['hero.title']);
+    ok(enTitle && await text(page, 'h1') === enTitle && enTitle !== title, `title comes from copy.en.js (h1 "${await text(page, 'h1')}")`);
+    ok(await page.evaluate(() => document.title === window.ESSAY_COPY.en['doc.title']), 'document title comes from copy.en.js');
+    const realLeaks = await page.evaluate(re => { const rx = new RegExp(re), out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n; (n = w.nextNode());) { const el = n.parentElement; if (!rx.test(n.textContent) || !el.getClientRects().length) continue; if (el.closest('#langToggle') && n.textContent.trim() === '中') continue; out.push(n.textContent.trim().slice(0, 30)); }
+      return out.slice(0, 5); }, CJK.source);
+    ok(!realLeaks.length, `real English: Chinese visible: ${realLeaks.join(' | ')}`);
+    // a key starts with a letter; numeric labels such as the diagram's "0.10" are not keys
+    ok(!(await page.evaluate(() => [...document.querySelectorAll('[data-i18n],[data-i18n-html]')].some(e => /^[a-z]\w*(\.\w+)+$/i.test(e.textContent.trim())))), 'no raw keys shown');
     await page.click('#langToggle [data-lang=zh]');
     ok(await page.$eval('#langToggle [data-lang=zh]', e => e.getAttribute('aria-pressed')) === 'true', 'ZH pressed again');
+    ok(await text(page, 'h1') === title, 'title back to Chinese after switching to 中');
 
     // keyboard: slider and radio group by arrow keys, focus ring visible
     await show(page, '#fgCv');
@@ -193,5 +237,5 @@ async function layout(page, tag, width) {
 
   await browser.close();
   if (fails.length) { console.error(fails.map(f => 'FAIL ' + f).join('\n')); process.exit(1); }
-  console.log('PASS: browser test (zh and stand-in en at 1280/390/320: overflow, clipped text, 48px targets, no Chinese from code in English mode; toggle without copy.en.js, on-screen drawing, keyboard and focus, all eight figures, reduced motion)');
+  console.log('PASS: browser test (zh and stand-in en at 1280/390/320: overflow, clipped text, 48px targets, no Chinese from code in English mode; real en diagrams; toggle to real English and back, on-screen drawing, keyboard and focus, all eight figures, reduced motion)');
 })().catch(e => { console.error(e); process.exit(1); });

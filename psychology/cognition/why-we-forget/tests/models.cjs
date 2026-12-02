@@ -103,9 +103,26 @@ const use = (k, vars) => { reached.add(k); return fill(k, vars); };
   for (let h = 0.25; h <= 7.0001; h += 0.25) for (let i = 0; i <= 30; i++) {
     const cv = i / 10, m30 = X.mean(30, h, cv), s30 = X.single(30, h);
     ok(m30 >= s30 - 1e-12, 'mixture mean never below the single exponential (Jensen)');
-    const key = cv < 0.05 ? 'ch2.say.none' : cv >= 2.5 ? 'ch2.say.wide' : 'ch2.say.some';
+    const M30 = pct(m30) + '%', S30 = pct(s30) + '%';
+    const key = cv < 0.05 ? 'ch2.say.none' : cv >= 2.5 ? 'ch2.say.wide' : M30 === S30 ? 'ch2.say.same' : 'ch2.say.some';
     if (key === 'ch2.say.none') near(m30, s30, 1e-9, 'CV 0: mean equals the single exponential');
-    use(key, { h: fmt(h, 2), m30: pct(m30) + '%', s30: pct(s30) + '%', alpha: fmt(1 / (cv * cv || 1), 2) });
+    if (key === 'ch2.say.some') ok(M30 !== S30 && m30 > s30, `some (h ${h}, CV ${cv}): the contrast is visible in the printed numbers`);
+    if (key === 'ch2.say.same') ok(m30 < 0.01, `same (h ${h}, CV ${cv}): "almost all forgotten" holds (${m30})`);
+    const alpha = 1 / (cv * cv || 1), beta = alpha * h / M.LN2;
+    // the stated tail: for t ≫ β, a tenfold longer time multiplies the mean by ≈ 10^(−α)
+    // (in logs, because at CV 0.1 the values underflow; where they do not, the log form is checked against X.mean)
+    const lg = t => -alpha * Math.log1p(t / beta) / Math.LN10;
+    if (key === 'ch2.say.some') { const T = beta * 1e4; near(lg(10 * T) - lg(T), -alpha, 0.01 * alpha, `tail slope −α beyond β (h ${h}, CV ${cv})`);
+      if (X.mean(30, h, cv) > 1e-300) near(lg(30), Math.log10(X.mean(30, h, cv)), 1e-9, 'log form = X.mean'); }
+    use(key, { h: fmt(h, 2), m30: M30, s30: S30, alpha: fmt(alpha, 2), beta: fmt(beta, beta < 10 ? 1 : 0) });
+  }
+  // ch2.p5: a gamma mixture of exponential lifetimes is a Lomax distribution with survival (1 + t/β)^(−α); its mean
+  // β/(α − 1) exists only for α > 1, i.e. CV < 1. Check the survival integral numerically on both sides of CV = 1.
+  {
+    const life = (cv, T) => { let s = 0, dt = T / 200000; for (let i = 0; i < 200000; i++) s += X.mean((i + 0.5) * dt, 1, cv) * dt; return s; };
+    const a = 1 / 0.25, b = a / M.LN2; near(life(0.5, 1e5), b / (a - 1), 0.01 * b / (a - 1), 'CV 0.5: mean lifetime = β/(α−1)');
+    ok(life(1.5, 1e6) > 2 * life(1.5, 1e4), 'CV 1.5 (α < 1): the mean-lifetime integral keeps growing with the horizon');
+    has('ch2.p5', '差异系数一旦超过 1（α 小于 1）', 'Lomax');
   }
 }
 
@@ -286,6 +303,48 @@ has('ch9.r3.e', '317 个实验', '839 次比较');
 has('ch9.r3.s', 'd ≈ 0.85', 'd ≈ 1.1');
 has('ch9.r4.s', M.cepeda.SPLINE_PCT[7] + '%', M.cepeda.SPLINE_PCT[350] + '%');
 has('ch9.p2', 'd ≈ 0.47', '0.85', '0.74');
+
+/* ───────── 2026-12-02 finisher: sources opened in full, diagrams ───────── */
+{
+  // Yang et al. 2021 (full text, moderator table): overall, and by control condition and feedback
+  has('ch7.p5', 'g ≈ 0.50', 'g ≈ 0.61', 'g ≈ 0.33', '0.10 左右', 'g ≈ 0.54', '不给时 0.37');
+  has('ch9.r5.s', '0.33');
+  // Karpicke, Butler & Roediger 2009 Table 1; Verkoeijen & Bouwmeester 2014 Results
+  has('ch8.limit', '177 名', '84%', '55%', '11%', '123 人', '0.75', '0.66', 'd = 0.37', '0.41', '71%');
+  // the half-life term on this page is 记忆半衰期; bare 半衰期 only inside the drug page's chapter title
+  for (const [k, v] of Object.entries(Z)) {
+    const bare = strip(v).replace(/记忆半衰期/g, '').replace(/“半衰期和平台”/g, '');
+    ok(!bare.includes('半衰期'), `${k}: uses 记忆半衰期, not bare 半衰期`);
+  }
+  // diagrams: every data-i18n key in index.html exists, and the numbers drawn come from the models / data
+  const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
+  for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(Z[m[1]] != null, `index.html key ${m[1]} exists in copy.zh.js`);
+  const dias = html.match(/<figure class="dia"/g) || [];
+  ok(dias.length >= 6, `at least six static diagrams (${dias.length})`);
+  const A = M.actr, dS = A.schedule(4, DAY).d, dM = A.schedule(4, 30).d;
+  has('dg3.dM', 'd = ' + fmt(dM[3], 2)); has('dg3.dS', 'd = ' + fmt(dS[3], 2));
+  has('dg3.pM', fmt(A.recall(4, 30, 7 * DAY), 2)); has('dg3.pS', fmt(A.recall(4, DAY, 7 * DAY), 2));
+  has('dg3.aria', fmt(dM[3], 2), fmt(dS[3], 2), fmt(A.recall(4, 30, 7 * DAY), 2), fmt(A.recall(4, DAY, 7 * DAY), 2));
+  const w1 = M.rk.exp2.w1.map(v => fmt(v * 100) + '%');
+  has('dg6.a1', w1[0]); has('dg6.a2', w1[1]); has('dg6.a3', w1[2]); has('dg6.aria', w1.join('、'));
+  has('dg4.s1b', '32 条'); has('dg4.gap', '0 到 105 天'); has('dg4.ri', M.cepeda.RI.slice(0, 3).join('、') + ' 或 ' + M.cepeda.RI[3] + ' 天');
+  has('dg4.cap', '1,354 人', '26 种');
+  for (const k of ['dg2.cap', 'dg3.axis', 'dg4.cap', 'dg5.cap', 'dg6.cap', 'dg7.cap']) has(k, '示意');
+  // R&K 2006 Exp. 2 Method: four 5-min periods; Table 1 reads per condition. "读四段" is the shorthand, not "four reads".
+  const reads = M.rk.exp2.reads;
+  has('hero.lead', '四段 5 分钟', '约 ' + Math.round(reads[0]) + ' 遍');
+  has('ch7.p2', '每段 5 分钟', '三遍半');
+  near(reads[0] / 4, 3.5, 0.1, 'SSSS: about three and a half reads per 5-min period');
+  has('dg6.cap', '每格是 5 分钟', '三遍半');
+  for (const [k, v] of Object.entries(Z)) if (/^(hero|ch7|ch8|dg6)\./.test(k)) ok(!/读四遍|读三遍考一次|读一遍考三次/.test(v), `${k}: no "read four times" label for R&K Exp. 2`);
+  // every relative link resolves to a file in the repo, and its #anchor to an id on that page
+  const ROOT = path.join(DIR, '../../..');
+  for (const [k, v] of Object.entries(Z)) for (const m of v.matchAll(/href="([^"]+)"/g)) {
+    const [p, a] = m[1].split('#'), f = path.join(DIR, p, p.endsWith('/') ? 'index.html' : '');
+    ok(f.startsWith(ROOT) && fs.existsSync(f), `${k}: link ${m[1]} resolves`);
+    if (a && fs.existsSync(f)) ok(fs.readFileSync(f, 'utf8').includes(`id="${a}"`), `${k}: anchor #${a} exists on ${p}`);
+  }
+}
 
 /* ───────── every sentence template the page can show was reached ───────── */
 for (const k of Object.keys(Z).filter(k => /\.say\./.test(k))) ok(reached.has(k), `sentence ${k} is reached by a control setting`);

@@ -170,8 +170,11 @@ function hline(c, f, y, col, dash = [5, 4]) { c.strokeStyle = col; c.lineWidth =
     const hl = +sH.value, cvv = +sV.value;
     put('#mxHo', t('ch2.unit.days', { v: fmt(hl, 2) })); put('#mxVo', fmt(cvv, 1));
     put('#mx1', pct(X.mean(1, hl, cvv)) + '%'); put('#mx7', pct(X.mean(7, hl, cvv)) + '%'); put('#mx30', pct(X.mean(30, hl, cvv)) + '%'); put('#mxS', pct(X.single(30, hl)) + '%');
-    const key = cvv < 0.05 ? 'ch2.say.none' : cvv >= 2.5 ? 'ch2.say.wide' : 'ch2.say.some';
-    putHTML('#mxSay', t(key, { h: fmt(hl, 2), m30: pct(X.mean(30, hl, cvv)) + '%', s30: pct(X.single(30, hl)) + '%', alpha: fmt(1 / (cvv * cvv || 1), 2) }));
+    const m30 = pct(X.mean(30, hl, cvv)) + '%', s30 = pct(X.single(30, hl)) + '%';
+    // "same" when the two 30-day values print identically, so the sentence never claims a contrast it does not show
+    const key = cvv < 0.05 ? 'ch2.say.none' : cvv >= 2.5 ? 'ch2.say.wide' : m30 === s30 ? 'ch2.say.same' : 'ch2.say.some';
+    const alpha = 1 / (cvv * cvv || 1), beta = alpha * hl / M.LN2; // gamma rate β in days: the tail is a power law for t ≫ β
+    putHTML('#mxSay', t(key, { h: fmt(hl, 2), m30, s30, alpha: fmt(alpha, 2), beta: fmt(beta, beta < 10 ? 1 : 0) }));
   }
   sim.text = text;
   const redo = () => { sim.dirty = true; text(); };

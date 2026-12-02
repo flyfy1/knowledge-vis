@@ -103,6 +103,18 @@
     .tbl td[data-h]::before { content:attr(data-h); color:var(--mute); font-size:13px; }
   }
 
+  figure.dia { margin:30px auto 34px; padding:0; }
+  figure.dia svg { display:block; width:100%; max-width:460px; height:auto; margin:0 auto; overflow:visible; }
+  figure.dia text { font:15px var(--sans); fill:var(--ink); }
+  figure.dia figcaption { font-size:14px; color:var(--mute); line-height:1.7; margin:12px auto 0; max-width:36em; }
+  .dia .f-cy { fill:var(--cyan); } .dia .f-gold { fill:var(--gold); } .dia .f-red { fill:var(--red); } .dia .f-green { fill:var(--green); } .dia .f-violet { fill:var(--violet); } .dia .f-mute { fill:var(--mute); } .dia .f-bg { fill:var(--bg); }
+  .dia .ln { stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .dia path.ln, .dia line.ln { fill:none; }
+  .dia .s-cy { stroke:var(--cyan); } .dia .s-gold { stroke:var(--gold); } .dia .s-red { stroke:var(--red); } .dia .s-mute { stroke:var(--mute); } .dia .s-line { stroke:var(--line); } .dia .s-ink { stroke:var(--ink); }
+  .dia .dash { stroke-dasharray:5 4; }
+  .dia .box { fill:var(--card2); stroke:var(--line); stroke-width:1.5; }
+  .dia .gone { fill:none; stroke:var(--line); stroke-width:1.5; stroke-dasharray:3 3; }
+
   .sum { margin:50px 0 0; padding:24px 24px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(180deg,rgba(233,185,73,.07),transparent); font:400 clamp(17px,2.2vw,20px)/1.95 var(--serif); }
   .sum em { font-style:normal; color:var(--gold); }
   .qs { counter-reset:q; list-style:none; padding:0 !important; }
@@ -166,6 +178,22 @@
     <h2 data-i18n="ch1.title"></h2>
     <p class="law" data-i18n-html="ch1.law"></p>
     <p data-i18n-html="ch1.p1"></p>
+  </div>
+  <div class="wrap"><figure class="dia" id="dgSave">
+    <svg viewBox="0 0 360 176" role="img" data-i18n-aria="dg1.aria">
+      <text x="10" y="22" data-i18n="dg1.learn"></text>
+      <rect x="10" y="32" width="200" height="22" rx="4" class="f-gold"/>
+      <text x="220" y="48" class="f-gold" data-i18n="dg1.t10"></text>
+      <text x="10" y="88" data-i18n="dg1.relearn"></text>
+      <rect x="10" y="98" width="120" height="22" rx="4" class="f-cy"/>
+      <text x="22" y="114" class="f-bg" data-i18n="dg1.t6"></text>
+      <rect x="130" y="98" width="80" height="22" rx="4" class="ln s-red dash" fill="none"/>
+      <text x="220" y="114" class="f-red" data-i18n="dg1.saved"></text>
+      <text x="10" y="162" data-i18n="dg1.formula"></text>
+    </svg>
+    <figcaption data-i18n-html="dg1.cap"></figcaption>
+  </figure></div>
+  <div class="wrap">
     <p data-i18n-html="ch1.p2"></p>
   </div>
   <div class="wide"><figure class="lab">
@@ -218,6 +246,32 @@
     <p data-i18n-html="ch2.p1"></p>
     <p data-i18n-html="ch2.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgMix">
+    <svg viewBox="0 0 360 212" role="img" data-i18n-aria="dg2.aria">
+      <defs><marker id="awMix" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3aab8"/></marker></defs>
+      <text x="60" y="22" text-anchor="middle" data-i18n="dg2.d0"></text>
+      <text x="180" y="22" text-anchor="middle" data-i18n="dg2.d1"></text>
+      <text x="300" y="22" text-anchor="middle" data-i18n="dg2.d7"></text>
+      <g class="f-red"><circle cx="33" cy="50" r="6"/><circle cx="51" cy="50" r="6"/><circle cx="69" cy="50" r="6"/><circle cx="87" cy="50" r="6"/></g>
+      <g class="f-gold"><circle cx="33" cy="80" r="6"/><circle cx="51" cy="80" r="6"/><circle cx="69" cy="80" r="6"/><circle cx="87" cy="80" r="6"/></g>
+      <g class="f-cy"><circle cx="33" cy="110" r="6"/><circle cx="51" cy="110" r="6"/><circle cx="69" cy="110" r="6"/><circle cx="87" cy="110" r="6"/></g>
+      <circle cx="153" cy="50" r="6" class="f-red"/><circle cx="171" cy="50" r="6" class="gone"/><circle cx="189" cy="50" r="6" class="gone"/><circle cx="207" cy="50" r="6" class="gone"/>
+      <g class="f-gold"><circle cx="153" cy="80" r="6"/><circle cx="171" cy="80" r="6"/><circle cx="189" cy="80" r="6"/></g><circle cx="207" cy="80" r="6" class="gone"/>
+      <g class="f-cy"><circle cx="153" cy="110" r="6"/><circle cx="171" cy="110" r="6"/><circle cx="189" cy="110" r="6"/><circle cx="207" cy="110" r="6"/></g>
+      <circle cx="273" cy="50" r="6" class="gone"/><circle cx="291" cy="50" r="6" class="gone"/><circle cx="309" cy="50" r="6" class="gone"/><circle cx="327" cy="50" r="6" class="gone"/>
+      <circle cx="273" cy="80" r="6" class="f-gold"/><circle cx="291" cy="80" r="6" class="gone"/><circle cx="309" cy="80" r="6" class="gone"/><circle cx="327" cy="80" r="6" class="gone"/>
+      <g class="f-cy"><circle cx="273" cy="110" r="6"/><circle cx="291" cy="110" r="6"/><circle cx="309" cy="110" r="6"/></g><circle cx="327" cy="110" r="6" class="gone"/>
+      <path d="M100 80H138" class="ln s-mute" marker-end="url(#awMix)"/>
+      <path d="M220 80H258" class="ln s-mute" marker-end="url(#awMix)"/>
+      <text x="60" y="146" text-anchor="middle" data-i18n="dg2.n12"></text>
+      <text x="180" y="146" text-anchor="middle" data-i18n="dg2.n8"></text>
+      <text x="300" y="146" text-anchor="middle" data-i18n="dg2.n4"></text>
+      <circle cx="18" cy="188" r="6" class="f-red"/><text x="30" y="193" class="f-mute" data-i18n="dg2.fast"></text>
+      <circle cx="132" cy="188" r="6" class="f-gold"/><text x="144" y="193" class="f-mute" data-i18n="dg2.mid"></text>
+      <circle cx="232" cy="188" r="6" class="f-cy"/><text x="244" y="193" class="f-mute" data-i18n="dg2.slow"></text>
+    </svg>
+    <figcaption data-i18n-html="dg2.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch2.model.title"></h3>
     <p class="how" data-i18n-html="ch2.model.how"></p>
@@ -239,6 +293,8 @@
   <div class="wrap">
     <p data-i18n-html="ch2.p3"></p>
     <p data-i18n-html="ch2.p4"></p>
+    <p data-i18n-html="ch2.p5"></p>
+    <p data-i18n-html="ch2.p6"></p>
     <p class="take" data-i18n-html="ch2.limit"></p>
   </div>
 </section>
@@ -252,6 +308,25 @@
     <p data-i18n-html="ch3.p1"></p>
     <p data-i18n-html="ch3.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgTrace">
+    <svg viewBox="0 0 360 196" role="img" data-i18n-aria="dg3.aria">
+      <text x="10" y="24" class="f-cy" data-i18n="dg3.massed"></text>
+      <text x="350" y="24" text-anchor="end" class="f-mute" data-i18n="dg3.test"></text>
+      <line x1="10" y1="56" x2="300" y2="56" class="ln s-line"/>
+      <g class="f-cy"><circle cx="20" cy="56" r="5"/><circle cx="31" cy="56" r="5"/><circle cx="42" cy="56" r="5"/><circle cx="53" cy="56" r="5"/></g>
+      <text x="68" y="61" class="f-cy" data-i18n="dg3.dM"></text>
+      <line x1="312" y1="40" x2="312" y2="72" class="ln s-mute dash"/>
+      <text x="320" y="61" class="f-cy" data-i18n="dg3.pM"></text>
+      <text x="10" y="104" class="f-gold" data-i18n="dg3.spaced"></text>
+      <line x1="10" y1="136" x2="300" y2="136" class="ln s-line"/>
+      <g class="f-gold"><circle cx="20" cy="136" r="5"/><circle cx="70" cy="136" r="5"/><circle cx="120" cy="136" r="5"/><circle cx="170" cy="136" r="5"/></g>
+      <text x="170" y="162" text-anchor="middle" class="f-gold" data-i18n="dg3.dS"></text>
+      <line x1="312" y1="120" x2="312" y2="152" class="ln s-mute dash"/>
+      <text x="320" y="141" class="f-gold" data-i18n="dg3.pS"></text>
+      <text x="10" y="190" class="f-mute" data-i18n="dg3.axis"></text>
+    </svg>
+    <figcaption data-i18n-html="dg3.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch3.model.title"></h3>
     <p class="how" data-i18n-html="ch3.model.how"></p>
@@ -299,6 +374,24 @@
     <p class="law" data-i18n-html="ch4.law"></p>
     <p data-i18n-html="ch4.p1"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgDesign">
+    <svg viewBox="0 0 360 256" role="img" data-i18n-aria="dg4.aria">
+      <defs><marker id="awDes" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3aab8"/></marker></defs>
+      <rect x="10" y="8" width="340" height="58" rx="8" class="box"/>
+      <text x="24" y="31" class="f-gold" data-i18n="dg4.s1"></text>
+      <text x="24" y="54" data-i18n="dg4.s1b"></text>
+      <path d="M40 68V106" class="ln s-mute" marker-end="url(#awDes)"/>
+      <text x="56" y="92" class="f-cy" data-i18n="dg4.gap"></text>
+      <rect x="10" y="110" width="340" height="58" rx="8" class="box"/>
+      <text x="24" y="133" class="f-gold" data-i18n="dg4.s2"></text>
+      <text x="24" y="156" data-i18n="dg4.s2b"></text>
+      <path d="M40 170V208" class="ln s-mute" marker-end="url(#awDes)"/>
+      <text x="56" y="194" class="f-violet" data-i18n="dg4.ri"></text>
+      <rect x="10" y="212" width="340" height="40" rx="8" class="box"/>
+      <text x="24" y="237" class="f-green" data-i18n="dg4.test"></text>
+    </svg>
+    <figcaption data-i18n-html="dg4.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch4.model.title"></h3>
     <p class="how" data-i18n-html="ch4.model.how"></p>
@@ -339,6 +432,23 @@
     <p data-i18n-html="ch5.p1"></p>
     <p data-i18n-html="ch5.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgLoop">
+    <svg viewBox="0 0 360 236" role="img" data-i18n-aria="dg5.aria">
+      <defs><marker id="awLoop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3aab8"/></marker></defs>
+      <rect x="10" y="8" width="318" height="44" rx="8" class="box"/>
+      <text x="24" y="36" class="f-cy" data-i18n="dg5.b1"></text>
+      <path d="M30 54V96" class="ln s-mute" marker-end="url(#awLoop)"/>
+      <text x="44" y="80" class="f-mute" data-i18n="dg5.decay"></text>
+      <rect x="10" y="100" width="318" height="44" rx="8" class="box"/>
+      <text x="24" y="128" class="f-gold" data-i18n="dg5.b2"></text>
+      <path d="M30 146V164" class="ln s-mute" marker-end="url(#awLoop)"/>
+      <rect x="10" y="168" width="318" height="64" rx="8" class="box"/>
+      <text x="24" y="194" class="f-green" data-i18n="dg5.good"></text>
+      <text x="24" y="219" class="f-red" data-i18n="dg5.again"></text>
+      <path d="M328 200H348V30H332" class="ln s-mute" marker-end="url(#awLoop)"/>
+    </svg>
+    <figcaption data-i18n-html="dg5.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch5.model.title"></h3>
     <p class="how" data-i18n-html="ch5.model.how"></p>
@@ -403,6 +513,26 @@
     <p data-i18n-html="ch7.p1"></p>
     <p data-i18n-html="ch7.p2"></p>
   </div>
+  <div class="wrap"><figure class="dia" id="dgRK">
+    <svg viewBox="0 0 360 206" role="img" data-i18n-aria="dg6.aria">
+      <text x="104" y="20" class="f-mute" data-i18n="dg6.phase"></text>
+      <text x="290" y="20" class="f-mute" data-i18n="dg6.week"></text>
+      <text x="10" y="57" data-i18n="dg6.r1"></text>
+      <rect x="104" y="37" width="36" height="30" rx="5" class="f-cy"/><rect x="146" y="37" width="36" height="30" rx="5" class="f-cy"/><rect x="188" y="37" width="36" height="30" rx="5" class="f-cy"/><rect x="230" y="37" width="36" height="30" rx="5" class="f-cy"/>
+      <text x="122" y="57" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="164" y="57" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="206" y="57" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="248" y="57" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text>
+      <text x="290" y="57" data-i18n="dg6.a1"></text>
+      <text x="10" y="105" data-i18n="dg6.r2"></text>
+      <rect x="104" y="85" width="36" height="30" rx="5" class="f-cy"/><rect x="146" y="85" width="36" height="30" rx="5" class="f-cy"/><rect x="188" y="85" width="36" height="30" rx="5" class="f-cy"/><rect x="230" y="85" width="36" height="30" rx="5" class="f-gold"/>
+      <text x="122" y="105" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="164" y="105" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="206" y="105" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="248" y="105" text-anchor="middle" class="f-bg" data-i18n="dg6.T"></text>
+      <text x="290" y="105" data-i18n="dg6.a2"></text>
+      <text x="10" y="153" data-i18n="dg6.r3"></text>
+      <rect x="104" y="133" width="36" height="30" rx="5" class="f-cy"/><rect x="146" y="133" width="36" height="30" rx="5" class="f-gold"/><rect x="188" y="133" width="36" height="30" rx="5" class="f-gold"/><rect x="230" y="133" width="36" height="30" rx="5" class="f-gold"/>
+      <text x="122" y="153" text-anchor="middle" class="f-bg" data-i18n="dg6.S"></text><text x="164" y="153" text-anchor="middle" class="f-bg" data-i18n="dg6.T"></text><text x="206" y="153" text-anchor="middle" class="f-bg" data-i18n="dg6.T"></text><text x="248" y="153" text-anchor="middle" class="f-bg" data-i18n="dg6.T"></text>
+      <text x="290" y="153" data-i18n="dg6.a3"></text>
+      <text x="10" y="194" class="f-mute" data-i18n="dg6.final"></text>
+    </svg>
+    <figcaption data-i18n-html="dg6.cap"></figcaption>
+  </figure></div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch7.model.title"></h3>
     <p class="how" data-i18n-html="ch7.model.how"></p>
@@ -462,8 +592,26 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch8.p2"></p>
+  </div>
+  <div class="wrap"><figure class="dia" id="dgKB">
+    <svg viewBox="0 0 360 196" role="img" data-i18n-aria="dg7.aria">
+      <text x="10" y="22" data-i18n="dg7.massed"></text>
+      <g class="f-gold"><rect x="10" y="32" width="22" height="22" rx="3"/><rect x="38" y="32" width="22" height="22" rx="3"/><rect x="66" y="32" width="22" height="22" rx="3"/><rect x="94" y="32" width="22" height="22" rx="3"/><rect x="122" y="32" width="22" height="22" rx="3"/><rect x="150" y="32" width="22" height="22" rx="3"/></g>
+      <g class="f-cy"><rect x="178" y="32" width="22" height="22" rx="3"/><rect x="206" y="32" width="22" height="22" rx="3"/><rect x="234" y="32" width="22" height="22" rx="3"/><rect x="262" y="32" width="22" height="22" rx="3"/><rect x="290" y="32" width="22" height="22" rx="3"/><rect x="318" y="32" width="22" height="22" rx="3"/></g>
+      <text x="10" y="88" data-i18n="dg7.spaced"></text>
+      <rect x="10" y="98" width="22" height="22" rx="3" class="f-violet"/><rect x="38" y="98" width="22" height="22" rx="3" class="f-green"/><rect x="66" y="98" width="22" height="22" rx="3" class="f-red"/><rect x="94" y="98" width="22" height="22" rx="3" class="f-violet"/><rect x="122" y="98" width="22" height="22" rx="3" class="f-green"/><rect x="150" y="98" width="22" height="22" rx="3" class="f-red"/>
+      <rect x="178" y="98" width="22" height="22" rx="3" class="f-violet"/><rect x="206" y="98" width="22" height="22" rx="3" class="f-green"/><rect x="234" y="98" width="22" height="22" rx="3" class="f-red"/><rect x="262" y="98" width="22" height="22" rx="3" class="f-violet"/><rect x="290" y="98" width="22" height="22" rx="3" class="f-green"/><rect x="318" y="98" width="22" height="22" rx="3" class="f-red"/>
+      <text x="10" y="154" data-i18n="dg7.test"></text>
+      <rect x="10" y="164" width="22" height="22" rx="3" class="box"/>
+      <text x="21" y="181" text-anchor="middle" data-i18n="dg7.q"></text>
+      <text x="44" y="181" class="f-mute" data-i18n="dg7.guess"></text>
+    </svg>
+    <figcaption data-i18n-html="dg7.cap"></figcaption>
+  </figure></div>
+  <div class="wrap">
     <p data-i18n-html="ch8.p3"></p>
     <p data-i18n-html="ch8.p4"></p>
+    <p data-i18n-html="ch8.p5"></p>
     <p class="take" data-i18n-html="ch8.limit"></p>
   </div>
 </section>
