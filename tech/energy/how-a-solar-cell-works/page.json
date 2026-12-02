@@ -1,0 +1,38 @@
+{
+  "slug": "how-a-solar-cell-works",
+  "kind": "essay",
+  "tags": [
+    { "zh": "太阳能电池", "en": "Solar Cells" },
+    { "zh": "光伏", "en": "Photovoltaics" },
+    { "zh": "半导体", "en": "Semiconductors" },
+    { "zh": "能源", "en": "Energy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "tech",
+  "subtopic": "energy",
+  "stage": "university",
+  "path": "tech/energy/how-a-solar-cell-works/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["low", "mid", "high"],
+    "ch2.say": ["ok", "rs", "rsh", "dim"],
+    "ch3.say": ["low", "near", "high"],
+    "ch4.say": ["clear", "found", "stuck", "nobp"],
+    "ch5.say": ["flat", "near", "steep"],
+    "ch6.say": ["top", "match", "bot"],
+    "ch7.say": ["win", "lose"],
+    "ui": ["si", "gaas", "pvk", "ge"],
+    "ch3.cv": ["below", "therm", "vloss", "ffloss", "eff"]
+  }
+}

@@ -1,0 +1,226 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-solar-cell-works",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "photoelectric-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "blackbody-radiation",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "why-the-planet-warms",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-chips-are-hard",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "ohms-law",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "series-parallel",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "power-converters",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "power-converters",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "power-converters",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "ohms-law",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "power-converters",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "latitude-longitude",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "seasons-orbit",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.e3",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.e3",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.e3",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-atoms-stick-together",
+  "photoelectric-effect",
+  "blackbody-radiation",
+  "why-the-sky-is-blue",
+  "why-the-planet-warms",
+  "why-chips-are-hard",
+  "ohms-law",
+  "carnot-cycle",
+  "series-parallel",
+  "power-converters",
+  "seasons-orbit",
+  "latitude-longitude",
+  "how-electricity-is-priced",
+  "why-some-countries-got-rich",
+  "why-batteries-hold-so-little"
+ ],
+ "bindings": [
+  "ch1.peak",
+  "ch1.peakNm",
+  "ch1.nmSi",
+  "ch1.below",
+  "ch1.therm",
+  "ch1.use",
+  "ch1.useGe",
+  "ch1.belowWide",
+  "ch2.jsc",
+  "ch2.voc",
+  "ch2.ff",
+  "ch2.eff",
+  "ch2.effIdeal",
+  "ch2.rs2",
+  "ch2.voc100",
+  "ch2.g100",
+  "ch3.bestEg",
+  "ch3.best",
+  "ch3.si",
+  "ch3.siVoc",
+  "ch3.vloss",
+  "ch3.ffloss",
+  "ch3.x1000",
+  "ch4.p0",
+  "ch4.p50",
+  "ch4.po50",
+  "ch4.po75",
+  "ch4.heat75",
+  "ch4.heatNo",
+  "ch4.pNo",
+  "ch4.tc",
+  "ch4.temp",
+  "ch4.cell",
+  "ch4.mod",
+  "ch4.ac",
+  "ch4.pr",
+  "ch5.poa",
+  "ch5.kwh",
+  "ch5.cf",
+  "ch5.best",
+  "ch5.flat",
+  "ch5.wall",
+  "ch5.desert",
+  "ch5.cfDesert",
+  "ch5.north",
+  "ch5.cfNorth",
+  "ch6.jt",
+  "ch6.jb",
+  "ch6.e2",
+  "ch6.e4",
+  "ch6.bestEg",
+  "ch6.best",
+  "ch6.e150",
+  "ch7.cross",
+  "ch7.gain",
+  "ch7.be",
+  "ch7.gain1",
+  "ch7.r5",
+  "ch7.t80Si",
+  "ch7.t80T"
+ ]
+}

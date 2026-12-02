@@ -1,0 +1,137 @@
+{
+  "slug": "how-a-solar-cell-works",
+  "path": "tech/energy/how-a-solar-cell-works/",
+  "category": "tech",
+  "subtopic": "energy",
+  "stage": "university",
+  "title": {
+    "zh": "一块硅片怎么把阳光变成电",
+    "en": "How a Solar Cell Turns Light into Current"
+  },
+  "desc": {
+    "zh": "为什么单结硅电池的效率卡在三成上下，光伏电站的装机成本却十几年降了将近九成？这篇从光子把电子踢过带隙讲起：pn 结怎样把电子和空穴分开、I–V 曲线和最大功率点、带隙选大选小都亏的肖克利–奎伊瑟极限、从电池到组件到电站一层层扣掉的损失、一千瓦光伏板一年能发多少电，以及把两块电池叠起来越过极限。七个可以动手的模型，最后是效率纪录、钙钛矿寿命和产业现状的前沿。",
+    "en": "Why is a single-junction silicon cell stuck at around 30 per cent efficiency, while the installed cost of solar plants fell by almost 90 per cent in fourteen years? Starting from photons kicking electrons across the band gap: how a pn junction separates electrons and holes, the I–V curve and the maximum power point, the Shockley–Queisser limit that punishes both small and large gaps, the losses from cell to module to plant, how much a kilowatt of panels makes in a year, and stacking two cells to beat the limit; seven hands-on models, ending at the frontier of efficiency records, perovskite lifetime and the state of the industry."
+  },
+  "tags": [
+    { "zh": "太阳能电池", "en": "Solar Cells" },
+    { "zh": "光伏", "en": "Photovoltaics" },
+    { "zh": "半导体", "en": "Semiconductors" },
+    { "zh": "能源", "en": "Energy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "photovoltaic-effect",
+      "anchor": "#ch1",
+      "title": { "zh": "光伏效应：光子把电子踢过带隙", "en": "The photovoltaic effect: photons lift electrons across the band gap" },
+      "desc": { "zh": "能量高于带隙的光子把一个电子抬进导带，多出的能量变成热，低于带隙的光子穿过去；硅的 1.12 eV 带隙下，阳光只剩约 44% 是可用的上限。", "en": "A photon above the band gap lifts one electron into the conduction band, the excess becomes heat and photons below the gap pass through; at silicon's 1.12 eV only about 44% of sunlight is left as the usable ceiling." },
+      "aliases": {
+        "zh": ["光伏效应", "光生伏特效应", "太阳能电池", "太阳电池", "光伏", "热化损失", "太阳能电池原理", "太阳能板怎么发电"],
+        "en": ["photovoltaic effect", "solar cell", "photovoltaics", "thermalisation loss", "how does a solar panel work", "how do solar cells work"]
+      },
+      "relatedPages": ["why-atoms-stick-together", "photoelectric-effect", "blackbody-radiation", "why-the-sky-is-blue", "why-the-planet-warms", "why-chips-are-hard"]
+    },
+    {
+      "id": "solar-cell-iv-curve",
+      "anchor": "#ch2",
+      "title": { "zh": "太阳能电池的 I–V 曲线与最大功率点", "en": "The solar cell I–V curve and the maximum power point" },
+      "desc": { "zh": "被照亮的电池是电流源并联一个 pn 结二极管：短路电流随光强、开路电压随光强的对数变化，功率在最大功率点最大；串联和并联电阻压低填充因子。", "en": "An illuminated cell is a current source in parallel with a pn-junction diode: short-circuit current follows light, open-circuit voltage its logarithm, power peaks at the maximum power point; series and shunt resistance lower the fill factor." },
+      "aliases": {
+        "zh": ["最大功率点", "填充因子", "短路电流", "太阳能电池 I–V 曲线"],
+        "en": ["maximum power point", "fill factor", "short-circuit current", "solar cell I–V curve"]
+      },
+      "relatedPages": ["ohms-law"]
+    },
+    {
+      "id": "shockley-queisser-limit",
+      "anchor": "#ch3",
+      "title": { "zh": "肖克利–奎伊瑟极限", "en": "The Shockley–Queisser limit" },
+      "desc": { "zh": "能吸收光就必然发光（细致平衡），这定下开路电压的上限；加上带隙以下和带隙以上的光谱损失，单结电池在一个太阳下最多约三成，晶硅算上俄歇复合是 29.4%。", "en": "A cell that absorbs light must also emit it (detailed balance), which caps its voltage; with the spectral losses below and above the gap, a single junction under one sun tops out near 30%, and crystalline silicon with Auger recombination at 29.4%." },
+      "aliases": {
+        "zh": ["肖克利–奎伊瑟极限", "SQ 极限", "细致平衡极限", "光伏效率极限", "太阳能电池效率上限", "硅电池效率极限", "俄歇复合"],
+        "en": ["Shockley–Queisser limit", "SQ limit", "detailed balance limit", "solar cell efficiency limit", "silicon efficiency limit", "Auger recombination"]
+      },
+      "relatedPages": ["carnot-cycle", "blackbody-radiation"]
+    },
+    {
+      "id": "module-system-losses",
+      "anchor": "#ch4",
+      "title": { "zh": "组件、遮挡与光伏系统损失", "en": "Modules, shading and PV system losses" },
+      "desc": { "zh": "电池串联后电流由最弱的一块决定：遮挡造成热斑，旁路二极管把损失限在一段内，却让功率曲线出现多个峰，扰动观察式最大功率点跟踪可能停在错的峰；温度、灰尘、线损、逆变器再把电池效率扣到约八成。", "en": "In a series string the weakest cell sets the current: shading makes hot spots, bypass diodes confine the loss to one section but give the power curve several peaks where perturb-and-observe MPPT can stop on the wrong one; heat, soiling, wiring and the inverter take a further fifth or so." },
+      "aliases": {
+        "zh": ["最大功率点跟踪", "MPPT", "旁路二极管", "热斑", "光伏组件", "光伏板", "性能比", "组件遮挡", "扰动观察法"],
+        "en": ["maximum power point tracking", "MPPT", "bypass diode", "hot spot", "solar panel", "PV module", "performance ratio", "partial shading", "perturb and observe"]
+      },
+      "relatedPages": ["series-parallel", "power-converters", "ohms-law", "why-chips-are-hard"]
+    },
+    {
+      "id": "capacity-factor-insolation",
+      "anchor": "#ch5",
+      "title": { "zh": "日照、倾角与光伏的容量因子", "en": "Insolation, tilt and the capacity factor of solar" },
+      "desc": { "zh": "一千瓦组件一年的发电量等于板面接到的阳光乘以性能比：北纬 35° 晴天比例中等时约 1,300 度，容量因子约 15%；倾角接近纬度最好，沙漠和西北欧相差一倍。", "en": "A kilowatt of panels makes its plane-of-array sunlight times the performance ratio in a year: about 1,300 kWh at 35° north with average skies, a capacity factor near 15%; tilt near the latitude is best, and deserts make twice what north-west Europe does." },
+      "aliases": {
+        "zh": ["容量因子", "光伏年发电量", "等效利用小时", "光伏板倾角", "光伏一年发多少电"],
+        "en": ["capacity factor", "solar yield", "annual yield", "full-load hours", "panel tilt angle", "insolation", "how much electricity does a solar panel make"]
+      },
+      "relatedPages": ["seasons-orbit", "latitude-longitude", "how-electricity-is-priced"]
+    },
+    {
+      "id": "tandem-perovskite",
+      "anchor": "#ch6",
+      "title": { "zh": "叠层电池与钙钛矿", "en": "Tandem cells and perovskites" },
+      "desc": { "zh": "宽带隙上层吃高能光子、窄带隙下层吃剩下的，越过单结极限；两端串联要求电流匹配，硅下层配约 1.7 eV 的上层最好，这正是带隙可调的钙钛矿的位置。", "en": "A wide-gap top cell takes the energetic photons and a narrow-gap bottom cell the rest, beating the single-junction limit; a two-terminal stack must match currents, best with a top gap near 1.7 eV over silicon, exactly where tunable perovskites sit." },
+      "aliases": {
+        "zh": ["叠层电池", "钙钛矿电池", "钙钛矿太阳能电池", "钙钛矿/硅叠层", "多结电池", "电流匹配"],
+        "en": ["tandem cell", "tandem solar cell", "perovskite solar cell", "perovskite-silicon tandem", "multi-junction solar cell", "current matching"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "pv-frontier",
+      "anchor": "#ch7",
+      "title": { "zh": "光伏前沿：效率纪录、钙钛矿寿命与产业（2026）", "en": "The PV frontier: efficiency records, perovskite lifetime and the industry (2026)" },
+      "desc": { "zh": "2026 年单结硅纪录 28.1%、钙钛矿/硅叠层 35% 以上；叠层的效率优势要撑过更快的衰减才合算，钙钛矿的户外长期数据仍然很少。", "en": "In 2026 the single-junction silicon record is 28.1% and perovskite–silicon tandems are above 35%; a tandem's efficiency lead only pays if it survives faster degradation, and long-term outdoor data for perovskites remain scarce." },
+      "aliases": {
+        "zh": ["光伏效率纪录", "钙钛矿寿命", "钙钛矿稳定性", "组件衰减率", "TOPCon", "光伏电池效率纪录"],
+        "en": ["solar cell efficiency record", "perovskite stability", "perovskite lifetime", "module degradation rate", "TOPCon", "T80"]
+      },
+      "relatedPages": ["why-some-countries-got-rich", "why-batteries-hold-so-little", "how-electricity-is-priced"]
+    }
+  ],
+  "proposedEdges": [
+    "energy-bands-band-gap>photovoltaic-effect:foundation",
+    "photoelectric-effect>photovoltaic-effect:connection",
+    "blackbody-radiation>photovoltaic-effect:foundation",
+    "skylight-spectrum-peaks-in-uv>photovoltaic-effect:connection",
+    "planetary-energy-balance>photovoltaic-effect:connection",
+    "semiconductor-doping>solar-cell-iv-curve:foundation",
+    "pn-junction>solar-cell-iv-curve:foundation",
+    "photovoltaic-effect>solar-cell-iv-curve:foundation",
+    "ohms-law>solar-cell-iv-curve:foundation",
+    "power>solar-cell-iv-curve:foundation",
+    "photovoltaic-effect>shockley-queisser-limit:foundation",
+    "solar-cell-iv-curve>shockley-queisser-limit:foundation",
+    "blackbody-radiation>shockley-queisser-limit:foundation",
+    "carnot-cycle>shockley-queisser-limit:connection",
+    "solar-cell-iv-curve>module-system-losses:foundation",
+    "series-parallel>module-system-losses:foundation",
+    "pwm>module-system-losses:connection",
+    "buck>module-system-losses:connection",
+    "boost>module-system-losses:connection",
+    "die-yield-cost>module-system-losses:connection",
+    "seasons-orbit>capacity-factor-insolation:foundation",
+    "latitude-longitude>capacity-factor-insolation:foundation",
+    "module-system-losses>capacity-factor-insolation:foundation",
+    "capacity-factor-insolation>lcoe-capture-price:foundation",
+    "capacity-factor-insolation>negative-prices-renewables:connection",
+    "capacity-factor-insolation>storage-arbitrage:connection",
+    "capacity-factor-insolation>merit-order-marginal-pricing:connection",
+    "shockley-queisser-limit>tandem-perovskite:foundation",
+    "series-parallel>tandem-perovskite:connection",
+    "tandem-perovskite>pv-frontier:application",
+    "shockley-queisser-limit>pv-frontier:application",
+    "wrights-law-cost-curve>pv-frontier:connection",
+    "battery-learning-curve>pv-frontier:connection",
+    "lcoe-capture-price>pv-frontier:connection"
+  ]
+}
