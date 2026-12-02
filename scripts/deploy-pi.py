@@ -38,6 +38,7 @@ def main():
         if archive.wait() != 0:
             raise SystemExit('Git archive failed; nothing published.')
         run('node', 'scripts/inject-google-analytics.cjs', directory)
+        run('node', 'scripts/build-sitemap.cjs', directory)
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
         # Preserve independently managed assets; no deletion or service restart is required.
         run('rsync', '-a', directory + '/', 'songyy-pi:/home/songyy/projects/visual-site/')
