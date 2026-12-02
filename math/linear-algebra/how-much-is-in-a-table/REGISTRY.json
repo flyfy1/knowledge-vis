@@ -1,0 +1,133 @@
+{
+ "slug": "how-much-is-in-a-table",
+ "path": "math/linear-algebra/how-much-is-in-a-table/",
+ "category": "math",
+ "subtopic": "linear-algebra",
+ "stage": "university",
+ "title": {
+  "zh": "一张大表里到底有多少信息",
+  "en": "How Much Is Really in a Big Table?"
+ },
+ "desc": {
+  "zh": "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。",
+  "en": "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa."
+ },
+ "tags": [
+  {
+   "zh": "线性代数",
+   "en": "Linear Algebra"
+  },
+  {
+   "zh": "奇异值分解",
+   "en": "SVD"
+  },
+  {
+   "zh": "主成分分析",
+   "en": "PCA"
+  },
+  {
+   "zh": "长文",
+   "en": "Long-form Essay"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "svd-geometry",
+   "anchor": "#ch1",
+   "title": { "zh": "奇异值分解：旋转、拉伸、再旋转", "en": "The SVD: rotate, stretch, rotate" },
+   "desc": {
+    "zh": "任何矩阵都是 A = UΣVᵀ：两次转动夹一次沿垂直轴的拉伸；奇异值是拉伸倍数，非零的个数是秩，乘积是 |det A|；矩阵是一叠带权重的秩 1 表。",
+    "en": "Every matrix is A = UΣVᵀ: two rotations around a stretch along perpendicular axes; the singular values are the stretches, their count is the rank, their product is |det A|; a matrix is a weighted stack of rank-one tables."
+   },
+   "aliases": {
+    "zh": ["奇异值分解", "SVD", "奇异值", "奇异向量", "SVD 是什么", "奇异值和特征值的区别", "矩阵的秩", "秩是什么意思", "条件数"],
+    "en": ["singular value decomposition", "singular values", "singular vectors", "what is SVD", "rank of a matrix", "condition number", "SVD vs eigendecomposition"]
+   },
+   "relatedPages": ["linear-transform", "eigenvectors"]
+  },
+  {
+   "id": "low-rank-approximation",
+   "anchor": "#ch2",
+   "title": { "zh": "低秩近似与埃卡特–杨定理", "en": "Low-rank approximation and Eckart–Young" },
+   "desc": {
+    "zh": "只留最大的 k 个奇异值就是最好的秩 k 近似，误差平方等于扔掉的奇异值平方和；一张表有多少信息，看奇异值掉得多快。",
+    "en": "Keeping the k largest singular values gives the best rank-k approximation, with squared error equal to the discarded squared singular values; how much a table holds shows in how fast its singular values fall."
+   },
+   "aliases": {
+    "zh": ["低秩近似", "截断 SVD", "埃卡特-杨定理", "用 SVD 压缩图片", "SVD 图像压缩", "有效秩", "一张表有多少信息"],
+    "en": ["low-rank approximation", "truncated SVD", "Eckart-Young theorem", "SVD image compression", "effective rank"]
+   },
+   "relatedPages": ["how-pixels-reach-a-screen", "inside-a-phone"]
+  },
+  {
+   "id": "pca-principal-components",
+   "anchor": "#ch3",
+   "title": { "zh": "主成分分析：数据的主方向", "en": "PCA: the main directions of data" },
+   "desc": {
+    "zh": "减去均值的数据表做 SVD，右奇异向量是主成分，σ²/(n−1) 是方差；结果随单位变化、怕远处的异常点，变量单位不同时先标准化。",
+    "en": "The SVD of mean-centred data gives the principal components as right singular vectors and σ²/(n−1) as variances; the answer depends on units and outliers, so standardise variables with different units first."
+   },
+   "aliases": {
+    "zh": ["主成分分析", "PCA", "降维", "主成分怎么选", "PCA 要不要标准化", "PCA 和 SVD 的关系", "数据降维方法"],
+    "en": ["principal component analysis", "PCA", "dimensionality reduction", "PCA vs SVD", "should I standardise before PCA"]
+   },
+   "relatedPages": ["eigenvectors", "what-the-yield-curve-says", "embeddings"]
+  },
+  {
+   "id": "least-squares-pseudoinverse",
+   "anchor": "#ch4",
+   "title": { "zh": "最小二乘的几何与伪逆", "en": "The geometry of least squares and the pseudoinverse" },
+   "desc": {
+    "zh": "最小二乘是把 b 垂直投影到列空间，残差和每一列垂直；伪逆 A⁺ = VΣ⁺Uᵀ；小奇异值放大噪声，杠杆值和岭回归由此而来。",
+    "en": "Least squares projects b orthogonally onto the column space, leaving a residual perpendicular to every column; the pseudoinverse is A⁺ = VΣ⁺Uᵀ; small singular values amplify noise, which is where leverage and ridge regression come from."
+   },
+   "aliases": {
+    "zh": ["伪逆", "摩尔-彭罗斯伪逆", "法方程", "正交投影", "杠杆值", "多重共线性", "岭回归", "方程比未知数多怎么解"],
+    "en": ["pseudoinverse", "Moore-Penrose inverse", "normal equations", "orthogonal projection", "leverage of a data point","multicollinearity", "ridge regression", "overdetermined system"]
+   },
+   "relatedPages": ["regression-correlation", "pythagoras", "kalman"]
+  },
+  {
+   "id": "matrix-factorisation-completion",
+   "anchor": "#ch5",
+   "title": { "zh": "矩阵分解与补全：推荐系统怎么猜分", "en": "Matrix factorisation and completion: how recommenders guess" },
+   "desc": {
+    "zh": "大部分是空格的评分表近似成“用户 × 口味”乘“口味 × 商品”，只在看得见的格子上用交替最小二乘拟合；看得见的格子要多于自由度。",
+    "en": "A mostly blank ratings table is approximated as users × tastes times tastes × items, fitted by alternating least squares on the observed cells only; there must be more observed cells than degrees of freedom."
+   },
+   "aliases": {
+    "zh": ["矩阵分解", "推荐系统 矩阵分解", "矩阵补全", "协同过滤", "交替最小二乘", "奈飞大奖", "推荐算法原理", "猜你喜欢是怎么算的"],
+    "en": ["matrix factorisation", "matrix factorization", "matrix completion", "collaborative filtering", "alternating least squares", "Netflix Prize", "how recommendations work"]
+   },
+   "relatedPages": []
+  },
+  {
+   "id": "random-matrix-noise-floor",
+   "anchor": "#ch6",
+   "title": { "zh": "噪声的奇异值：马尔琴科–帕斯图尔带", "en": "The singular values of noise: the Marchenko–Pastur band" },
+   "desc": {
+    "zh": "纯噪声的样本协方差特征值铺满 (1 ± √γ)² 之间；信号强度超过 √γ 才露出带子；估出来的协方差矩阵因此误导组合优化，也决定该留几个成分。",
+    "en": "Sample-covariance eigenvalues of pure noise fill the band (1 ± √γ)²; a signal must exceed √γ to stand out; this is why estimated covariance matrices mislead portfolio optimisers and how many components to keep."
+   },
+   "aliases": {
+    "zh": ["随机矩阵", "马尔琴科-帕斯图尔分布", "噪声的奇异值", "协方差矩阵估计误差", "留几个主成分", "BBP 相变", "奇异值硬阈值"],
+    "en": ["random matrix theory", "Marchenko-Pastur distribution", "noise floor singular values", "covariance estimation noise", "how many components to keep", "BBP phase transition", "singular value hard threshold"]
+   },
+   "relatedPages": ["how-much-risk-is-worth-taking", "diversification"]
+  },
+  {
+   "id": "low-rank-frontier",
+   "anchor": "#ch7",
+   "title": { "zh": "低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026）", "en": "The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026)" },
+   "desc": {
+    "zh": "随机投影加幂迭代近似前 k 个奇异值；LoRA 微调需要多大的秩仍有争论；嵌入可以截短到多少维。出处与日期逐条标注。",
+    "en": "Random projections plus power iterations approximate the top k singular values; how large a rank LoRA fine-tuning needs is still debated; how far embeddings can be shortened. Each fact dated and sourced."
+   },
+   "aliases": {
+    "zh": ["随机化 SVD", "随机 SVD", "LoRA 秩怎么选", "内在维数", "嵌入维度截断", "套娃表示学习"],
+    "en": ["randomized SVD", "randomised SVD", "LoRA rank choice", "intrinsic dimension", "embedding dimension truncation", "Matryoshka embeddings"]
+   },
+   "relatedPages": ["what-a-frontier-model-takes", "how-hybrid-attention-remembers"]
+  }
+ ]
+}

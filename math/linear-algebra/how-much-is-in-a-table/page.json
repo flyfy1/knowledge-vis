@@ -1,0 +1,57 @@
+{
+  "slug": "how-much-is-in-a-table",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261202",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，交互模型和示意图同日完成（2026-12-02）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template, with its interactive models and diagrams, on 2026-12-02."
+  },
+  "dynamicKeys": {
+    "ch1.say": [
+      "ok",
+      "refl",
+      "sing"
+    ],
+    "ch2.say": [
+      "ok",
+      "over",
+      "noise"
+    ],
+    "ch3.say": [
+      "raw",
+      "x10",
+      "std"
+    ],
+    "ch4.say": [
+      "far",
+      "mid"
+    ],
+    "ch5.say": [
+      "ok",
+      "weak"
+    ],
+    "ch6.say": [
+      "seen",
+      "hidden"
+    ],
+    "ch7.say": [
+      "ok",
+      "rough"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
