@@ -1,0 +1,31 @@
+{
+  "slug": "what-makes-a-stablecoin-stable",
+  "kind": "essay",
+  "category": "economics",
+  "subtopic": "money",
+  "stage": "university",
+  "path": "economics/money/what-makes-a-stablecoin-stable/",
+  "tags": [
+    { "zh": "货币", "en": "Money" },
+    { "zh": "稳定币", "en": "Stablecoins" },
+    { "zh": "央行数字货币", "en": "CBDC" },
+    { "zh": "支付与结算", "en": "Payments & Settlement" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-11-25",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261202c",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Haiku 5.5 翻译（2026-12-02）；2026-12-02 经另一个 Claude Code（claude-opus-5-5）实例独立评审模型和事实。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English copy was translated by Claude Haiku 5.5 on 2026-12-02; models and facts independently reviewed by a separate Claude Code (claude-opus-5-5) instance on 2026-12-02."
+  },
+  "dynamicKeys": {
+    "ch3.say": ["calm", "some", "often"],
+    "ch4.say": ["held", "shut", "none"],
+    "ch5.say": ["calm", "partial", "all", "default"],
+    "ch6.say": ["safe", "spiral", "saved"],
+    "ch7.say": ["low", "mid", "high", "loss"],
+    "ch8.say": ["ok", "tight", "short", "bank"]
+  }
+}
