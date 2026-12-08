@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 /* Write sitemap.xml into a disposable publication package (run by deploy-pi.py after GA injection).
    Lists the public pages the GA injector tags, minus redirects, noindex pages, page templates
-   (layout.html) and the variants/ alternate editions (duplicates of the canonical lessons). */
+   (layout.html) and the variants/ alternate editions (duplicates of the canonical lessons).
+   Optional dates ({repo path: ISO commit date}, deploy-pi.py --dates): <lastmod> = latest commit of any file
+   directly in the page's directory; omitted when unknown (never the deploy date). */
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://visual.integ.life';
 const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots', 'pagefind', 'variants']);
-function build(root) {
+function build(root, dates) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   const routes = [];
@@ -28,12 +30,20 @@ function build(root) {
   }
   walk(root);
   routes.sort();
-  const body = routes.map(route => '  <url><loc>' + ORIGIN + route + '</loc></url>').join('\n');
+  const {dirDate} = require('./inject-seo.cjs');
+  const lastmod = route => {
+    const date = dates ? dirDate(dates, route.endsWith('/') ? route.slice(1) : route.slice(1, route.lastIndexOf('/') + 1)) : '';
+    return date ? '<lastmod>' + date.slice(0, 10) + '</lastmod>' : '';
+  };
+  const body = routes.map(route => '  <url><loc>' + ORIGIN + route + '</loc>' + lastmod(route) + '</url>').join('\n');
   fs.writeFileSync(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n');
   return {count: routes.length};
 }
 module.exports = {build};
 if (require.main === module) {
-  if (process.argv.length !== 3) throw new Error('Usage: node scripts/build-sitemap.cjs <exported-site-directory>');
-  console.log(JSON.stringify(build(process.argv[2])));
+  const args = process.argv.slice(2);
+  const i = args.indexOf('--dates');
+  const dates = i >= 0 ? JSON.parse(fs.readFileSync(args.splice(i, 2)[1], 'utf8')) : null;
+  if (args.length !== 1) throw new Error('Usage: node scripts/build-sitemap.cjs <exported-site-directory> [--dates <file.json>]');
+  console.log(JSON.stringify(build(args[0], dates)));
 }

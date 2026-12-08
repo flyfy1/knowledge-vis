@@ -44,3 +44,39 @@ Everything goes inside `<!-- site-meta -->` … `<!-- /site-meta -->` before `</
 `favicon.svg` (a wave with a dot, index colours), `favicon.ico`, `apple-touch-icon.png` and `og-image.png` are
 committed at the root. The PNG/ICO files were rendered from `favicon.svg` and an HTML card with headless Chromium;
 re-render them if the mark changes.
+
+## Crawlable content (2026-12-08, SEO/GEO audit P2-4)
+
+The audit (`docs/261208-integ-life-seo-geo-audit.md` in the second-brain repo) found the home HTML had one `<a>`
+(the list is rendered from `pages.config.js`), LeetCode lesson titles like `#329`, about 260 pages whose `<h1>` is
+empty until i18n fills it, no JSON-LD, no `lastmod`, no `llms.txt`, no IndexNow. `scripts/inject-seo.cjs` runs on
+the publication package after GA injection and **before** `inject-site-meta.cjs` (which copies `<title>` into
+`og:title`), in `deploy-pi.py` and the Pages workflow. Test: `node tests/seo.cjs` (also a deploy pre-check).
+
+- **Home**: a collapsed `<details class="static-index">` ("全部页面 · All pages (N)") just before the footer, outside
+  `#grid`, with every live `KNOWLEDGE_PAGES` entry as a real link to its canonical `path` (not the `href` edition),
+  grouped by category, zh title plus en title. It stays collapsed, so the runtime cards are not shown twice, and it is
+  outside `#grid`, so links survive rendering (the default view only renders featured + essays). Only registered
+  entries: drafts with no live `page.json` are never linked. The home `<title>` and `docTitle` carry the brand
+  (`知识索引 · Integ Visual` / `Knowledge Index · Integ Visual`); WebSite JSON-LD.
+- **LeetCode hub**: `#problemList` gets a `<ul class="static-problems">` of all problems; `collection.js`
+  replaces it with the cards (`replaceChildren`).
+- **LeetCode lessons**: static `<title>` = `LeetCode <id> · <name in page lang> · <other-language name>` from
+  `leetcode/problems.config.js` (the runtime `docTitle` from `copy.js` still applies after JS); an empty `<h1>` gets
+  `#<id> · <name>`.
+- **Registered pages** (`site-registry.json`, canonical path only): an `<h1>` that is literally empty gets the
+  registry title in the static `<html lang>`; an `<h1>` with child markup is left alone and reported. Every page
+  keeps exactly one `<h1>`. Essays get Article JSON-LD (headline, description, inLanguage, url, `created` as
+  datePublished, dateModified from git, the site as author — no invented person — Integ Life as publisher).
+  JSON-LD lives in `<!-- seo-ld -->` … `<!-- /seo-ld -->`; reruns replace it.
+- **`llms.txt`**: generated from the registry (essays, lessons by category, tools/demos, LeetCode lessons) with
+  their own titles and descriptions only.
+- **Sitemap `lastmod`**: `deploy-pi.py` writes `{path: last commit date}` from one `git log` and passes
+  `--dates` to `inject-seo.cjs` and `build-sitemap.cjs`. A route's lastmod is the latest commit of any file directly
+  in its directory; omitted when unknown (the Pages workflow has a shallow clone and passes no dates).
+- **IndexNow**: key in `scripts/indexnow.key` (public by design); `inject-seo.cjs` writes `/<key>.txt`. After rsync,
+  `deploy-pi.py` posts to `api.indexnow.org` the sitemap URLs whose directory changed since the live revision
+  (`/analytics-release.json`), or all of them with `--indexnow-all` or when the live revision is unknown. A failed
+  submission is printed and never fails the deploy.
+- **`robots.txt`** (source): `User-agent: *` Allow plus an explicit Allow group naming the search and AI crawlers
+  (same list as lab.integ.life), and the `Sitemap:` line.

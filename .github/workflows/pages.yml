@@ -61,6 +61,8 @@ jobs:
 
           # Tag every published HTML page, including generated and parallel editions.
           node scripts/inject-google-analytics.cjs _site
+          # Static links on the home and LeetCode hub, full titles, filled <h1>, JSON-LD, llms.txt (specs/site-meta.md).
+          node scripts/inject-seo.cjs _site
           # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
           node scripts/inject-site-meta.cjs _site
           # Offline reading / PWA: manifest, service worker loader, offline-pages.json (specs/offline.md).

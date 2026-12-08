@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
-"""Publish a clean, pushed main revision with site-wide GA injection."""
+"""Publish a clean, pushed main revision with site-wide GA injection.
+
+--indexnow-all: after publishing, submit every sitemap URL to IndexNow (default: only pages whose directory
+changed since the live revision; all of them when the live revision is unknown)."""
 import json
 import pathlib
+import re
 import subprocess
+import sys
 import tempfile
+import time
+import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+ORIGIN = 'https://visual.integ.life'
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -13,7 +21,50 @@ def run(*args, **kwargs):
 def output(*args):
     return subprocess.check_output(args, cwd=ROOT, text=True).strip()
 
+def page_dates():
+    """{repo path: ISO date of the latest commit touching it} for sitemap lastmod / Article dateModified."""
+    dates, date = {}, None
+    for line in output('git', 'log', '--format=%x00%cI', '--name-only', '--no-renames', 'HEAD').split('\n'):
+        if line.startswith('\x00'):
+            date = line[1:]
+        elif line and date and line not in dates:
+            dates[line] = date
+    return dates
+
+def live_revision():
+    try:
+        request = urllib.request.Request(ORIGIN + '/analytics-release.json?v=' + str(int(time.time())), headers={'User-Agent': 'visual-deploy'})
+        revision = json.load(urllib.request.urlopen(request, timeout=15)).get('revision', '')
+        if re.fullmatch(r'[0-9a-f]{40}', revision) and subprocess.run(['git', 'merge-base', '--is-ancestor', revision, 'HEAD'], cwd=ROOT).returncode == 0:
+            return revision
+    except Exception as error:  # network or JSON problem: treat as unknown
+        print('IndexNow: live revision unknown (' + str(error) + ')')
+    return None
+
+def indexnow(directory, previous, everything):
+    """Best effort: a failed submission never fails the deploy."""
+    key_file = ROOT / 'scripts' / 'indexnow.key'
+    if not key_file.exists():
+        return
+    key = key_file.read_text().strip()
+    urls = re.findall(r'<loc>([^<]+)</loc>', pathlib.Path(directory, 'sitemap.xml').read_text())
+    if previous and not everything:
+        changed = {('/' + name).rsplit('/', 1)[0] + '/' for name in output('git', 'diff', '--name-only', previous, 'HEAD').split('\n') if name}
+        urls = [url for url in urls if url[len(ORIGIN):].rsplit('/', 1)[0] + '/' in changed]
+    if not urls:
+        print('IndexNow: no changed pages')
+        return
+    body = json.dumps({'host': 'visual.integ.life', 'key': key, 'keyLocation': ORIGIN + '/' + key + '.txt', 'urlList': urls[:10000]}).encode()
+    request = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, method='POST',
+                                     headers={'Content-Type': 'application/json; charset=utf-8', 'User-Agent': 'visual-deploy'})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            print('IndexNow: submitted %d URLs, HTTP %d' % (len(urls), response.status))
+    except Exception as error:
+        print('IndexNow: submission failed (' + str(error) + ')')
+
 def main():
+    everything = '--indexnow-all' in sys.argv[1:]
     if output('git', 'status', '--porcelain', '--untracked-files=no'):
         raise SystemExit('Commit tracked changes before publishing.')
     run('git', 'fetch', 'origin', 'main')
@@ -24,11 +75,13 @@ def main():
                  ('scripts/build-registry.cjs', '--check'),
                  ('scripts/build-pagefind-index.cjs', '--check'),
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
-                 ('tests/offline.cjs',)]:
+                 ('tests/seo.cjs',), ('tests/offline.cjs',)]:
         run('node', *args)
+    previous = live_revision()
     tasks = pathlib.Path('/tmp/agent-tasks')
     tasks.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix='visual-publish-', dir=tasks) as directory:
+    with tempfile.TemporaryDirectory(prefix='visual-publish-', dir=tasks) as directory, \
+         tempfile.TemporaryDirectory(prefix='visual-publish-meta-', dir=tasks) as meta:
         # Export only committed files. Uncommitted drafts never enter the release.
         archive = subprocess.Popen(['git', 'archive', 'HEAD'], cwd=ROOT, stdout=subprocess.PIPE)
         excluded = ['.github', 'node_modules', '.agent', '.runs', 'worklog', 'specs', 'docs', 'tests', 'evidence', 'provenance', 'platform-shots', 'platform-review-shots']
@@ -38,16 +91,21 @@ def main():
             archive.stdout.close()
         if archive.wait() != 0:
             raise SystemExit('Git archive failed; nothing published.')
+        dates = pathlib.Path(meta, 'page-dates.json')
+        dates.write_text(json.dumps(page_dates()))
         run('node', 'scripts/inject-google-analytics.cjs', directory)
+        # Static links on the home and LeetCode hub, full titles, filled <h1>, JSON-LD, llms.txt, IndexNow key (specs/site-meta.md).
+        run('node', 'scripts/inject-seo.cjs', directory, '--dates', str(dates))
         # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
         run('node', 'scripts/inject-site-meta.cjs', directory)
-        run('node', 'scripts/build-sitemap.cjs', directory)
+        run('node', 'scripts/build-sitemap.cjs', directory, '--dates', str(dates))
         # Offline reading / PWA: manifest link + worker loader on every page, sw.mjs stamped, offline-pages.json (specs/offline.md).
         run('node', 'scripts/inject-offline.cjs', directory, revision)
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
         # Preserve independently managed assets; no deletion or service restart is required.
         run('rsync', '-a', directory + '/', 'songyy-pi:/home/songyy/projects/visual-site/')
-    print('Published visual.integ.life at ' + revision)
+        print('Published visual.integ.life at ' + revision)
+        indexnow(directory, previous, everything)
 
 if __name__ == '__main__':
     main()
