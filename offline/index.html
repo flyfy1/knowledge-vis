@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>离线阅读 · Integ Visual</title>
+<meta name="description" content="打开过的页面没网也能看；也可以一次保存全部页面。">
+<style>
+  :root{--bg:#0a0e14;--panel:#111826;--line:#1f2c42;--text:#e6edf6;--dim:#93a5bd;--cyan:#67d7f9;--amber:#f5b04c;--green:#4ade80}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+  .row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .kicker{color:var(--cyan);font-size:13px;letter-spacing:.35em;margin:0 0 10px}
+  h1{font-size:32px;line-height:1.25;margin:0 0 10px}
+  h2{font-size:20px;margin:32px 0 8px}
+  p{margin:0 0 12px}
+  .dim{color:var(--dim)}
+  a{color:var(--cyan)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .missing{border-color:var(--amber)}
+  button{appearance:none;font:inherit;min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--cyan);background:transparent;color:var(--text);cursor:pointer}
+  button.primary{background:var(--cyan);color:#08131a;font-weight:700}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  .lang button{min-width:48px;padding:6px 12px;border-color:var(--line);color:var(--dim)}
+  .lang button.on{background:var(--cyan);color:#08131a;font-weight:700}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  progress{width:100%;height:12px;margin-top:12px;accent-color:var(--cyan)}
+  ul.saved{list-style:none;padding:0;margin:8px 0 0}
+  ul.saved li{border-top:1px solid var(--line)}
+  ul.saved a{display:flex;align-items:center;min-height:44px;padding:4px 2px;text-decoration:none;color:var(--text)}
+  ul.saved a:hover{color:var(--cyan)}
+  .status-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--green)}
+  .offline .status-dot{background:var(--amber)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row">
+    <p class="kicker">INTEG VISUAL</p>
+    <div class="lang" role="group" aria-label="Language / 语言"><button type="button" data-lang="zh">中</button> <button type="button" data-lang="en">EN</button></div>
+  </div>
+  <h1 data-t="h1"></h1>
+  <p id="net" class="dim" role="status" aria-live="polite"></p>
+
+  <div id="missing" class="panel missing" hidden>
+    <p data-t="missing"></p>
+    <p class="dim" id="missingPath"></p>
+  </div>
+
+  <div class="panel">
+    <p data-t="how1"></p>
+    <p data-t="how2" class="dim"></p>
+    <p data-t="how3" class="dim"></p>
+  </div>
+
+  <h2 data-t="allH"></h2>
+  <div class="panel">
+    <p id="allInfo" class="dim"></p>
+    <div class="buttons">
+      <button id="saveAll" class="primary" type="button" disabled></button>
+      <button id="cancelAll" type="button" hidden data-t="cancel"></button>
+    </div>
+    <progress id="allProgress" max="1" value="0" hidden></progress>
+    <p id="allStatus" class="dim" role="status" aria-live="polite"></p>
+  </div>
+
+  <h2 data-t="savedH"></h2>
+  <p id="savedInfo" class="dim"></p>
+  <ul id="saved" class="saved"></ul>
+  <div class="buttons"><button id="clear" type="button" data-t="clear"></button></div>
+  <p class="dim" style="margin-top:28px"><a href="/" data-t="home"></a></p>
+</div>
+<script>
+(function () {
+  'use strict';
+  var STR = {
+    zh: {
+      title: '离线阅读 · Integ Visual', h1: '离线阅读',
+      online: '在线', offline: '现在没有网络：下面这些已保存的页面可以照常打开。',
+      missing: '这一页还没有保存，没网时打不开。联网后打开一次，它就会存下来。',
+      how1: '打开过的页面会自动保存在这个浏览器里，没网也能看（包括页面里的交互）。',
+      how2: '想提前全部存好（坐飞机、地铁前），用下面的「保存全部」。',
+      how3: '手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开。',
+      allH: '保存全部页面', cancel: '停止',
+      allInfo: function (n, mb) { return '全站共 ' + n + ' 页，全部下载约 ' + mb + ' MB。只在你点下面的按钮后才下载；中途可以停，下次接着存。'; },
+      allBtn: function (n, mb) { return '保存全部 ' + n + ' 页（约 ' + mb + ' MB）'; },
+      allLoading: '正在读取页面清单…', allUnavailable: '页面清单要联网才能读取。',
+      needSW: '这个浏览器还没启用离线功能。刷新一次本页再试。',
+      quota: function (mb) { return '浏览器可用空间只剩约 ' + mb + ' MB，可能存不下全部页面。'; },
+      progress: function (done, total, mb) { return '已保存 ' + done + ' / ' + total + ' 页，约 ' + mb + ' MB'; },
+      finished: function (n, failed) { return '完成：' + n + ' 页可以离线阅读。' + (failed ? failed + ' 个文件没下载成功，再点一次会补上。' : ''); },
+      stopped: '已停止。已经存下的页面仍可离线阅读，再点一次会接着存。',
+      savedH: '已保存的页面', savedNone: '还没有保存的页面。',
+      savedCount: function (n, mb) { return n + ' 页' + (mb ? '，本站离线数据约占 ' + mb + ' MB' : '') + '。'; },
+      clear: '清除离线数据', cleared: '已清除。', confirmClear: '清除所有离线保存的页面？',
+      home: '← 回到首页', version: '离线版本'
+    },
+    en: {
+      title: 'Offline reading · Integ Visual', h1: 'Offline reading',
+      online: 'Online', offline: 'You are offline: the saved pages below still open as usual.',
+      missing: 'This page has not been saved yet, so it cannot open offline. Open it once while online and it will be kept.',
+      how1: 'Every page you open is kept in this browser and works without a network, interactive parts included.',
+      how2: 'To save everything in advance (before a flight or the subway), use “Save all” below.',
+      how3: 'On a phone, “Add to Home screen” / “Install app” opens the site like an app.',
+      allH: 'Save every page', cancel: 'Stop',
+      allInfo: function (n, mb) { return 'The site has ' + n + ' pages, about ' + mb + ' MB in total. Nothing downloads until you press the button; you can stop and resume later.'; },
+      allBtn: function (n, mb) { return 'Save all ' + n + ' pages (about ' + mb + ' MB)'; },
+      allLoading: 'Reading the page list…', allUnavailable: 'The page list needs a network connection.',
+      needSW: 'Offline support is not active in this tab yet. Reload this page and try again.',
+      quota: function (mb) { return 'The browser has only about ' + mb + ' MB of storage left; not every page may fit.'; },
+      progress: function (done, total, mb) { return 'Saved ' + done + ' / ' + total + ' pages, about ' + mb + ' MB'; },
+      finished: function (n, failed) { return 'Done: ' + n + ' pages available offline.' + (failed ? ' ' + failed + ' files failed; press again to retry them.' : ''); },
+      stopped: 'Stopped. Pages already saved still work offline; press again to continue.',
+      savedH: 'Saved pages', savedNone: 'No saved pages yet.',
+      savedCount: function (n, mb) { return n + ' pages' + (mb ? ', offline data about ' + mb + ' MB' : '') + '.'; },
+      clear: 'Clear offline data', cleared: 'Cleared.', confirmClear: 'Remove every page saved for offline reading?',
+      home: '← Back to the index', version: 'offline release'
+    }
+  };
+  var lang = 'zh';
+  try { lang = localStorage.getItem('knowledge-lang') || (/^zh/i.test(navigator.language || '') ? 'zh' : 'en'); } catch (e) {}
+  if (!STR[lang]) lang = 'zh';
+  function t(k) { return STR[lang][k]; }
+  function mb(bytes) { return (bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0); }
+  var $ = function (id) { return document.getElementById(id); };
+  var manifest = null, running = false, cancelled = false, release = '';
+
+  function render() {
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.title = t('title');
+    document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
+    document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === lang); });
+    renderNet(); renderAll(); listSaved();
+  }
+  function renderNet() {
+    var on = navigator.onLine;
+    document.body.classList.toggle('offline', !on);
+    $('net').innerHTML = '<span class="status-dot"></span>';
+    $('net').appendChild(document.createTextNode((on ? t('online') : t('offline')) + (release ? ' · ' + t('version') + ' ' + release.slice(0, 12) : '')));
+  }
+  function totals() {
+    var seen = {}, bytes = 0;
+    manifest.pages.forEach(function (pg) { files(pg).forEach(function (f) { if (!seen[f.u]) { seen[f.u] = 1; bytes += f.b; } }); });
+    return bytes;
+  }
+  function files(pg) {
+    return [{u: pg.p, b: pg.b}].concat((pg.f || []).map(function (f) { return {u: f[0].charAt(0) === '/' ? f[0] : pg.p + f[0], b: f[1]}; }));
+  }
+  function renderAll() {
+    var btn = $('saveAll');
+    if (!('caches' in window)) { $('allInfo').textContent = t('needSW'); btn.disabled = true; btn.textContent = t('allH'); return; }
+    if (!manifest) { $('allInfo').textContent = manifest === false ? t('allUnavailable') : t('allLoading'); btn.textContent = t('allH'); btn.disabled = true; return; }
+    var bytes = totals();
+    $('allInfo').textContent = t('allInfo')(manifest.pages.length, mb(bytes));
+    btn.textContent = t('allBtn')(manifest.pages.length, mb(bytes));
+    btn.disabled = running;
+  }
+
+  // The current URL is not /offline/: the worker answered an unsaved page with this fallback.
+  if (!/^\/offline\/(index\.html)?$/.test(location.pathname)) {
+    $('missing').hidden = false;
+    $('missingPath').textContent = decodeURIComponent(location.pathname);
+  }
+
+  function listSaved() {
+    if (!('caches' in window)) return;
+    caches.keys().then(function (names) {
+      var pageCaches = names.filter(function (n) { return n === 'visual-pages-v1' || n.indexOf('visual-shell-') === 0; });
+      return Promise.all(pageCaches.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); }));
+    }).then(function (lists) {
+      var seen = {}, reqs = [];
+      lists.forEach(function (l) { l.forEach(function (r) { var u = new URL(r.url); if (/\/$/.test(u.pathname) && u.pathname !== '/offline/' && !seen[u.pathname]) { seen[u.pathname] = 1; reqs.push(r); } }); });
+      return Promise.all(reqs.map(function (r) {
+        var path = new URL(r.url).pathname, known = manifest && manifest.titles && manifest.titles[path];
+        if (known) return {path: path, title: known};
+        return caches.match(r).then(function (res) { return res ? res.text() : ''; }).then(function (html) {
+          var m = /<title[^>]*>([^<]*)<\/title>/i.exec(html || '');
+          var d = document.createElement('textarea'); d.innerHTML = m ? m[1].trim() : path;
+          return {path: path, title: d.value || path};
+        });
+      }));
+    }).then(function (items) {
+      items.sort(function (a, b) { return a.path === '/' ? -1 : b.path === '/' ? 1 : a.title.localeCompare(b.title, lang === 'zh' ? 'zh' : 'en'); });
+      var ul = $('saved'); ul.textContent = '';
+      items.forEach(function (it) {
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = it.path; a.textContent = it.title; li.appendChild(a); ul.appendChild(li);
+      });
+      if (navigator.storage && navigator.storage.estimate) {
+        navigator.storage.estimate().then(function (e) { $('savedInfo').textContent = items.length ? t('savedCount')(items.length, e.usage ? mb(e.usage) : '') : t('savedNone'); });
+      } else $('savedInfo').textContent = items.length ? t('savedCount')(items.length, '') : t('savedNone');
+    }).catch(function () {});
+  }
+
+  function loadManifest() {
+    return fetch('/offline-pages.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (m) {
+        manifest = m; manifest.titles = {};
+        m.pages.forEach(function (pg) { manifest.titles[pg.p] = pg.t; });
+        render();
+      }).catch(function () { manifest = false; renderAll(); });
+  }
+
+  // Save all: fetch through the controlling worker, which stores what it fetches. Files already in
+  // a cache are skipped, so pressing again resumes. Four requests at a time.
+  function saveAll() {
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller) { $('allStatus').textContent = t('needSW'); return; }
+    running = true; cancelled = false; renderAll();
+    $('cancelAll').hidden = false; $('allProgress').hidden = false;
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+    var total = manifest.pages.length, done = 0, bytes = 0, failed = 0, seen = {}, queue = manifest.pages.slice();
+    var check = navigator.storage && navigator.storage.estimate ? navigator.storage.estimate() : Promise.resolve({});
+    check.then(function (e) {
+      var need = totals();
+      if (e.quota && e.quota - (e.usage || 0) < need) $('allStatus').textContent = t('quota')(mb(e.quota - (e.usage || 0)));
+    });
+    function one(url) {
+      if (seen[url]) return Promise.resolve();
+      seen[url] = 1;
+      return caches.match(url).then(function (hit) {
+        if (hit) return;
+        return fetch(url, {credentials: 'same-origin'}).then(function (r) { if (!r.ok) failed++; return r.arrayBuffer(); }).catch(function () { failed++; });
+      });
+    }
+    function worker() {
+      if (cancelled || !queue.length) return Promise.resolve();
+      var pg = queue.shift(), list = files(pg);
+      return list.reduce(function (p, f) { return p.then(function () { return cancelled ? null : one(f.u); }); }, Promise.resolve()).then(function () {
+        done++; list.forEach(function (f) { bytes += f.b; });
+        $('allProgress').value = done / total;
+        $('allStatus').textContent = t('progress')(done, total, mb(bytes));
+        return worker();
+      });
+    }
+    Promise.all([worker(), worker(), worker(), worker()]).then(function () {
+      running = false; $('cancelAll').hidden = true;
+      $('allStatus').textContent = cancelled ? t('stopped') : t('finished')(done, failed);
+      renderAll(); listSaved();
+    });
+  }
+
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', function () { lang = b.getAttribute('data-lang'); try { localStorage.setItem('knowledge-lang', lang); } catch (e) {} render(); });
+  });
+  $('saveAll').addEventListener('click', saveAll);
+  $('cancelAll').addEventListener('click', function () { cancelled = true; });
+  $('clear').addEventListener('click', function () {
+    if (!window.confirm(t('confirmClear'))) return;
+    caches.keys().then(function (names) {
+      return Promise.all(names.filter(function (n) { return n === 'visual-pages-v1' || n === 'visual-assets-v1'; }).map(function (n) { return caches.delete(n); }));
+    }).then(function () { $('allStatus').textContent = t('cleared'); listSaved(); });
+  });
+  window.addEventListener('online', renderNet);
+  window.addEventListener('offline', renderNet);
+  if (navigator.serviceWorker) {
+    navigator.serviceWorker.ready.then(function (reg) {
+      var ch = new MessageChannel();
+      ch.port1.onmessage = function (e) { release = (e.data && e.data.release) || ''; renderNet(); };
+      (navigator.serviceWorker.controller || reg.active).postMessage({type: 'version'}, [ch.port2]);
+    }).catch(function () {});
+  }
+  render();
+  loadManifest();
+})();
+</script>
+</body>
+</html>

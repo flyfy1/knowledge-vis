@@ -1,0 +1,21 @@
+{
+  "name": "Integ Visual 知识可视化",
+  "short_name": "Integ Visual",
+  "description": "把难懂的知识点做成可以上手玩的交互页。Interactive pages for hard ideas; open once and they work offline.",
+  "id": "/",
+  "start_url": "/?utm_source=pwa&utm_medium=installed",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0e14",
+  "theme_color": "#0a0e14",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "离线阅读 / Offline", "url": "/offline/", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

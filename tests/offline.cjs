@@ -1,0 +1,177 @@
+'use strict';
+/* Offline reading / PWA (specs/offline.md): publication step scripts/inject-offline.cjs, the manifest,
+   and the service worker's routing rules (run in a VM with fake caches). Browser check: tests/offline-browser.cjs. */
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const {inject, references, BLOCK} = require('../scripts/inject-offline.cjs');
+const REPO = path.join(__dirname, '..');
+
+// --- manifest ---
+const manifest = JSON.parse(fs.readFileSync(path.join(REPO, 'manifest.webmanifest'), 'utf8'));
+for (const k of ['name', 'short_name', 'start_url', 'scope', 'display', 'background_color', 'theme_color', 'icons']) assert.ok(manifest[k], 'manifest.' + k);
+assert.equal(manifest.display, 'standalone');
+for (const size of ['192x192', '512x512']) {
+  const icon = manifest.icons.find(i => i.sizes === size && i.type === 'image/png' && /any/.test(i.purpose || 'any'));
+  assert.ok(icon, 'installable icon ' + size);
+  const png = fs.readFileSync(path.join(REPO, icon.src));
+  assert.equal(png.readUInt32BE(16) + 'x' + png.readUInt32BE(20), size, icon.src + ' real size');
+}
+assert.ok(manifest.icons.some(i => i.purpose === 'maskable'));
+for (const i of manifest.icons) assert.ok(fs.existsSync(path.join(REPO, i.src)), i.src);
+
+// --- references ---
+assert.deepEqual(references('<script src="app.js?v=2"></script><link rel="stylesheet" href="../s.css"><link rel="canonical" href="/x/">' +
+  '<img src="https://cdn.example/a.png"><img src="data:,"><script src="//x.com/a.js"></script><a href="other/">', '/a/b/'),
+  ['/a/b/app.js?v=2', '/a/s.css']);
+
+// --- publication step on a fixture package ---
+fs.mkdirSync('/tmp/agent-tasks', {recursive: true});
+const root = fs.mkdtempSync('/tmp/agent-tasks/visual-offline-test-');
+const write = (file, text) => { fs.mkdirSync(path.dirname(path.join(root, file)), {recursive: true}); fs.writeFileSync(path.join(root, file), text); };
+const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+try {
+  for (const f of ['sw.mjs', 'manifest.webmanifest', 'offline/index.html']) write(f, fs.readFileSync(path.join(REPO, f), 'utf8'));
+  for (const f of ['icons/icon-192.png', 'icons/icon-512.png', 'favicon.svg']) write(f, 'png');
+  write('index.html', '<html><head><title>Home</title><script src="pages.config.js?v=7"></script><script defer src="/google-analytics.js?v=1" data-page="/"></script></head><body></body></html>');
+  write('pages.config.js', 'x');
+  write('google-analytics.js', 'ga');
+  write('site-nav.js', 'nav');
+  write('README.md', 'notes');
+  write('pagefind/big.pf', 'x'.repeat(50)); // root-level shared data: not owned by the root page
+  write('physics/a/lesson/index.html', '<html><head><title>课 &amp; 题</title><script src="app.js?v=3"></script><script src="../../../site-nav.js?v=9"></script></head><body>x</body></html>');
+  write('physics/a/lesson/app.js', 'app');
+  write('physics/a/lesson/copy.en.js', 'copy');
+  write('physics/a/lesson/BRIEF.md', 'brief');
+  write('physics/a/lesson/page.json', '{}');
+  write('physics/a/lesson/figures/f1.html', '<div>fig</div>');
+  write('physics/a/lesson/huge.bin', Buffer.alloc(5 * 1024 * 1024 + 1));
+  write('physics/a/lesson/deeper/index.html', '<html><head><title>Deeper</title></head><body>d</body></html>');
+  write('physics/a/lesson/deeper/d.js', 'd');
+  write('physics/a/lesson/layout.html', '<html><head><title>{{title}}</title></head><body></body></html>');
+  write('hidden/index.html', '<html><head><meta name="robots" content="noindex"><title>Hidden</title></head><body>x</body></html>');
+  write('redirect.html', '<head><meta http-equiv="refresh" content="0;url=/"></head>');
+  write('topic/index.html', '<html><head><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../?category=topic"><title>Topic</title></head><body></body></html>');
+  write('topic/loose.js', 'x');
+
+  assert.throws(() => inject(root), /Release id/);
+  inject(root, 'rel-1');
+  const stats = inject(root, 'rel-2'); // second run replaces, never repeats
+  for (const f of ['index.html', 'physics/a/lesson/index.html', 'hidden/index.html', 'offline/index.html']) {
+    assert.equal(read(f).split('<!-- offline -->').length, 2, f + ' has one block');
+    assert.ok(read(f).includes(BLOCK + '</head>'), f);
+  }
+  assert.ok(!read('redirect.html').includes('offline') && !read('topic/index.html').includes('offline'), 'redirect pages untouched');
+  assert.ok(BLOCK.includes("register('/sw.mjs'") && BLOCK.includes('rel="manifest"'));
+
+  const sw = read('sw.mjs');
+  assert.ok(sw.includes('/*release*/"rel-2"/*/release*/'));
+  const shell = JSON.parse(sw.match(/\/\*shell\*\/(.*?)\/\*\/shell\*\//)[1]);
+  assert.ok(shell.includes('/') && shell.includes('/offline/') && shell.includes('/pages.config.js?v=7'));
+  assert.ok(shell.includes('/site-nav.js') && !shell.includes('/site-nav-data.js'), 'shared runtime files that exist');
+  assert.ok(!shell.some(u => /google-analytics/.test(u)), 'GA loader never precached');
+
+  const list = JSON.parse(read('offline-pages.json'));
+  assert.equal(list.release, 'rel-2');
+  const routes = list.pages.map(p => p.p);
+  // No noindex page, offline page or template; redirect index pages are kept (they lead to the cached index).
+  assert.deepEqual(routes, ['/', '/physics/a/lesson/', '/physics/a/lesson/deeper/', '/topic/']);
+  assert.deepEqual(list.pages[3].f, [], 'a redirect page owns no files');
+  const home = list.pages[0];
+  assert.deepEqual(home.f.map(f => f[0]), ['pages.config.js?v=7', 'manifest.webmanifest']); // root: only its references (relative to "/")
+  const lesson = list.pages[1];
+  assert.equal(lesson.t, '课 & 题');
+  const files = lesson.f.map(f => f[0]);
+  assert.ok(files.includes('app.js?v=3') && !files.includes('app.js'), 'versioned reference wins over the bare file');
+  assert.ok(files.includes('/site-nav.js?v=9') && files.includes('copy.en.js') && files.includes('figures/f1.html'));
+  assert.ok(!files.some(f => /BRIEF|page\.json|deeper|layout|huge/.test(f)), files.join());
+  assert.deepEqual(list.skipped, ['/physics/a/lesson/huge.bin']);
+  assert.ok(stats.bytes > 0 && stats.routes === 4);
+} finally {
+  fs.rmSync(root, {recursive: true, force: true});
+}
+
+// --- service worker routing (VM with fake caches/fetch) ---
+function loadWorker(release) {
+  const listeners = {}, stores = new Map(), fetched = [];
+  const store = name => {
+    if (!stores.has(name)) stores.set(name, new Map());
+    const m = stores.get(name);
+    const key = r => (typeof r === 'string' ? r : r.url);
+    return {
+      match: async (r, o) => m.get(key(r)) || (o && o.ignoreSearch ? [...m].find(([k]) => k.split('?')[0] === key(r).split('?')[0])?.[1] : undefined),
+      put: async (r, res) => { m.set(key(r), res); },
+      delete: async (r, o) => { for (const k of [...m.keys()]) if (k === key(r) || (o && o.ignoreSearch && k.split('?')[0] === key(r).split('?')[0])) m.delete(k); },
+      keys: async () => [...m.keys()].map(url => ({url})),
+    };
+  };
+  const caches = {
+    open: async n => store(n), keys: async () => [...stores.keys()], delete: async n => stores.delete(n),
+    match: async (r, o) => { if (o && o.cacheName) return stores.has(o.cacheName) ? store(o.cacheName).match(r, o) : undefined;
+      for (const n of stores.keys()) { const hit = await store(n).match(r, o); if (hit) return hit; } },
+  };
+  const res = body => ({status: 200, type: 'basic', redirected: false, body, clone() { return res(body); }});
+  let online = true;
+  const self = {
+    location: {origin: 'https://visual.integ.life'}, addEventListener: (t, f) => { listeners[t] = f; },
+    skipWaiting: async () => {}, clients: {claim: async () => { self.claimed = true; }},
+  };
+  const fetch = async (r) => { const u = typeof r === 'string' ? r : r.url; fetched.push(u); if (!online) throw new TypeError('offline'); return res('net:' + u); };
+  let code = fs.readFileSync(path.join(REPO, 'sw.mjs'), 'utf8');
+  code = code.replace(/\/\*release\*\/[^\n]*?\/\*\/release\*\//, JSON.stringify(release));
+  vm.runInNewContext(code, {self, caches, fetch, URL, Response: class { constructor(b, i) { this.body = b; this.status = i && i.status; } static error() { return {error: true}; } static redirect(u, s) { return {redirect: u, status: s}; } }, Promise, JSON});
+  async function request(url, mode = 'no-cors') {
+    let responded = null; const waits = [];
+    listeners.fetch({request: {url, method: 'GET', mode, headers: {has: () => false}}, respondWith: p => { responded = p; }, waitUntil: p => waits.push(p)});
+    const out = responded ? await responded : null;
+    await Promise.all(waits);
+    return out;
+  }
+  async function lifecycle(type) { let p; listeners[type]({waitUntil: x => { p = x; }}); await p; }
+  return {stores, fetched, request, lifecycle, setOnline: v => { online = v; }, self};
+}
+(async () => {
+  const w = loadWorker('r1');
+  w.stores.set('visual-shell-r0', new Map()); w.stores.set('other-app', new Map());
+  await w.lifecycle('install');
+  await w.lifecycle('activate');
+  assert.ok(!w.stores.has('visual-shell-r0'), 'old release shell deleted on activate');
+  assert.ok(w.stores.has('visual-shell-r1') && w.stores.has('other-app') && w.self.claimed);
+  // Never intercepted: cross-origin GA / APIs, the same-origin GA loader, Cloudflare beacon, the worker.
+  for (const u of ['https://www.googletagmanager.com/gtag/js?id=G-LPRZ9XLGWX', 'https://www.google-analytics.com/g/collect?v=2',
+    'https://api.integ.life/x', 'https://visual.integ.life/google-analytics.js?v=1', 'https://visual.integ.life/cdn-cgi/rum?', 'https://visual.integ.life/sw.mjs']) {
+    assert.equal(await w.request(u), null, u);
+  }
+  // Pages: keyed by path; a visited page answers offline, with any query.
+  await w.request('https://visual.integ.life/physics/a/?utm_source=x', 'navigate');
+  assert.ok(w.stores.get('visual-pages-v1').has('https://visual.integ.life/physics/a/'));
+  w.setOnline(false);
+  assert.equal((await w.request('https://visual.integ.life/physics/a/?category=y#ch2', 'navigate')).body, 'net:https://visual.integ.life/physics/a/?utm_source=x');
+  assert.deepEqual(await w.request('https://visual.integ.life/physics/a?x=1', 'navigate'), {redirect: '/physics/a/?x=1', status: 301}, 'offline /a → saved /a/');
+  // Unvisited page offline → the precached offline page.
+  assert.equal((await w.request('https://visual.integ.life/never/', 'navigate')).body, 'net:/offline/');
+  // Assets: stale-while-revalidate, ?v= or not (a stale ?v= tag must not freeze a file); offline falls back across ?v=.
+  w.setOnline(true);
+  await w.request('https://visual.integ.life/a/app.js?v=1');
+  const again = await w.request('https://visual.integ.life/a/app.js?v=1');
+  assert.equal(again.body, 'net:https://visual.integ.life/a/app.js?v=1');
+  assert.equal(w.fetched.filter(u => u.endsWith('/a/app.js?v=1')).length, 2, 'versioned asset also revalidated');
+  await w.request('https://visual.integ.life/page.css');
+  await w.request('https://visual.integ.life/page.css');
+  assert.equal(w.fetched.filter(u => u.endsWith('/page.css')).length, 2, 'unversioned asset revalidated');
+  w.setOnline(false);
+  assert.equal((await w.request('https://visual.integ.life/a/app.js?v=2')).body, 'net:https://visual.integ.life/a/app.js?v=1');
+  // One copy per asset path: a new ?v= replaces the old entry (site-nav-data.js changes ?v= hourly).
+  w.setOnline(true);
+  await w.request('https://visual.integ.life/a/app.js?v=3');
+  const kept = [...w.stores.get('visual-assets-v1').keys()].filter(k => k.includes('/a/app.js'));
+  assert.deepEqual(kept, ['https://visual.integ.life/a/app.js?v=3']);
+  w.setOnline(false);
+  // A new release replaces the shell cache but keeps the visited pages.
+  const w2 = loadWorker('r2');
+  for (const [k, v] of w.stores) w2.stores.set(k, v);
+  await w2.lifecycle('install'); await w2.lifecycle('activate');
+  assert.ok(!w2.stores.has('visual-shell-r1') && w2.stores.has('visual-shell-r2') && w2.stores.get('visual-pages-v1').size > 0);
+  console.log('Offline: manifest, publication step (head block, shell, offline-pages.json) and worker routing passed.');
+})().catch(err => { console.error(err); process.exit(1); });

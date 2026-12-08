@@ -81,6 +81,9 @@ EDITION_BASE_URL=http://127.0.0.1:18871/ node tests/default-edition-browser.cjs 
 node scripts/build-site-nav.cjs --check
 node tests/site-nav.cjs
 SITE_NAV_BASE_URL=http://127.0.0.1:18871/ node tests/site-nav-browser.cjs   # 浏览器
+# 离线阅读 / PWA（改了 sw.mjs、manifest.webmanifest、offline/、scripts/inject-offline.cjs 时跑；细则 specs/offline.md）
+node tests/offline.cjs
+OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<发布包目录> node tests/offline-browser.cjs   # 浏览器，要先建发布包
 ```
 
 - **已迁移到站点模板的页面**（目录里的 `page.json` 有 `"layout"`；只有登记字段、没有 `layout` 的 `page.json` 是手写页面的登记行）：改 `content.zh.md` / `content.en.md` / `figures/` / `page.json`，再跑 `node scripts/build-pages.cjs <页面目录>`；不要手改生成的 `index.html`、`copy.*.js`、`refs.json`。细则见 [specs/site-template.md](specs/site-template.md)。
