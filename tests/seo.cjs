@@ -13,12 +13,12 @@ const lds = html => [...html.matchAll(/<script type="application\/ld\+json">([\s
 try {
   write('pages.config.js', 'window.KNOWLEDGE_CATEGORIES = [{id: "physics", name: {zh: "物理", en: "Physics"}}, {id: "demos", name: {zh: "演示", en: "Demos"}}];\n' +
     'window.KNOWLEDGE_PAGES = [' +
-    '{slug: "lesson", title: {zh: "课 <一>", en: "Lesson"}, desc: {zh: "简介", en: "Summary"}, category: "physics", status: "live", path: "physics/a/lesson/"},' +
+    '{slug: "lesson", title: {zh: "课 <一>", en: "Lesson $1"}, desc: {zh: "简介", en: "Summary"}, category: "physics", status: "live", path: "physics/a/lesson/"},' +
     '{slug: "essay", title: {zh: "长文", en: "Essay"}, desc: {zh: "文", en: "An essay"}, category: "demos", status: "live", path: "demos/essay/"},' +
     '{slug: "soon", title: {zh: "筹备", en: "Soon"}, category: "physics", status: "planned"}];');
   write('site-registry.json', JSON.stringify({pages: {
-    lesson: {path: 'physics/a/lesson/', kind: 'lesson', status: 'live', title: {zh: '课 <一>', en: 'Lesson'}, desc: {zh: '简介', en: 'Summary'}},
-    essay: {path: 'demos/essay/', kind: 'essay', status: 'live', created: '2026-11-01', title: {zh: '长文', en: 'Essay'}, desc: {zh: '文', en: 'An essay'}},
+    lesson: {path: 'physics/a/lesson/', kind: 'lesson', status: 'live', title: {zh: '课 <一>', en: 'Lesson $1'}, desc: {zh: '简介', en: 'Summary'}},
+    essay: {path: 'demos/essay/', kind: 'essay', status: 'live', created: '2026-11-01', title: {zh: '长文', en: 'Essay'}, desc: {zh: '文', en: 'An essay: $1 or $& or $10,000'}},
   }}));
   write('leetcode/problems.config.js', 'window.LEETCODE_PROBLEMS = [{"id": 7, "title": {"zh": "题目", "en": "Problem"}, "desc": {"zh": "解", "en": "Solution"}, "path": "7/"}];');
   const home = '<html lang="zh-CN"><head><title>知识索引 · Integ Visual</title></head><body><main id="grid" class="grid"></main>\n  <footer id="footer"></footer></body></html>';
@@ -39,7 +39,7 @@ try {
   assert.equal(stats.articles, 1);
 
   const out = read('index.html');
-  assert.ok(out.includes('<a href="/physics/a/lesson/">课 &lt;一&gt;</a> <span lang="en">· Lesson</span>'), 'escaped static link to the canonical path');
+  assert.ok(out.includes('<a href="/physics/a/lesson/">课 &lt;一&gt;</a> <span lang="en">· Lesson $1</span>'), 'escaped static link to the canonical path');
   assert.ok(out.includes('<a href="/demos/essay/">'));
   assert.ok(!out.includes('unregistered') && !out.includes('筹备'), 'unregistered and planned pages are not linked');
   assert.ok(/<details class="static-index">[\s\S]*<\/details>\n<!-- \/static-index -->\n\s*<footer id="footer">/.test(out), 'collapsed list right before the footer, outside #grid');
@@ -62,6 +62,7 @@ try {
   const [article] = lds(essay);
   assert.equal(article['@type'], 'Article');
   assert.equal(article.headline, 'Essay');
+  assert.equal(article.description, 'An essay: $1 or $& or $10,000', '$ patterns kept literally');
   assert.equal(article.url, 'https://visual.integ.life/demos/essay/');
   assert.equal(article.datePublished, '2026-11-01');
   assert.equal(article.dateModified, '2026-11-25', 'latest commit of a file directly in the page directory');

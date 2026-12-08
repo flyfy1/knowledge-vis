@@ -51,9 +51,10 @@ function dirDate(dates, dir) {
   return byDir.get(dir) || '';
 }
 function setTitle(html, text) {
-  if (!/<title\b[^>]*>[\s\S]*?<\/title>/i.test(html)) return html.replace(/<\/head\s*>/i, '<title>' + esc(text) + '</title>\n</head>');
+  if (!/<title\b[^>]*>[\s\S]*?<\/title>/i.test(html)) return html.replace(/<\/head\s*>/i, () => '<title>' + esc(text) + '</title>\n</head>');
   return html.replace(/(<title\b[^>]*>)[\s\S]*?(<\/title>)/i, (m, a, b) => a + esc(text) + b);
 }
+// Replacements below use functions: registry text may contain $1, $& etc.
 // Fill the first <h1> only when it is literally empty; one with child markup is left alone and reported.
 function fillH1(html, text, stats, route) {
   const m = html.match(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/i);
@@ -63,12 +64,12 @@ function fillH1(html, text, stats, route) {
     return html;
   }
   stats.h1Filled++;
-  return html.replace(m[0], '<h1' + m[1] + '>' + esc(text) + '</h1>');
+  return html.replace(m[0], () => '<h1' + m[1] + '>' + esc(text) + '</h1>');
 }
 function addLd(html, objs) {
   html = stripBlock(html, LD_START, LD_END);
   if (!objs.length) return html;
-  return html.replace(/<\/head\s*>/i, LD_START + '\n' + objs.map(jsonLd).join('\n') + '\n' + LD_END + '\n</head>');
+  return html.replace(/<\/head\s*>/i, () => LD_START + '\n' + objs.map(jsonLd).join('\n') + '\n' + LD_END + '\n</head>');
 }
 
 function inject(root, opts = {}) {
@@ -103,7 +104,7 @@ function inject(root, opts = {}) {
     '.static-index a{color:var(--cyan,#67d7f9);text-underline-offset:3px}</style>\n' + groups + '\n</details>\n' + LIST_END + '\n';
   let home = stripBlock(read('index.html'), LIST_START, LIST_END);
   if (!/<footer id="footer">/.test(home)) throw new Error('index.html: <footer id="footer"> not found');
-  home = home.replace(/(\s*)<footer id="footer">/, '\n' + list + '$1<footer id="footer">');
+  home = home.replace(/(\s*)<footer id="footer">/, (m, space) => '\n' + list + space + '<footer id="footer">');
   home = addLd(home, [{'@context': 'https://schema.org', '@type': 'WebSite', name: SITE, alternateName: '知识索引', url: ORIGIN + '/',
     inLanguage: ['zh-CN', 'en'], publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'}}]);
   write('index.html', home);
