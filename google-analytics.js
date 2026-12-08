@@ -9,7 +9,20 @@
   window.__visualGA = true;
   var id = 'G-LPRZ9XLGWX';
   var rollupId = 'G-S3SWEL5RC8'; // shared integ.life rollup property (all sites, split by hostname)
-  var page = {page_location: 'https://visual.integ.life' + path, page_title: 'Integ Visual', page_referrer: ''};
+  // Traffic source: of the query only the utm tags (fixed order); the external referrer's origin only.
+  var search = new URLSearchParams(window.location.search);
+  var utm = new URLSearchParams();
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (key) {
+    if (search.get(key)) utm.set(key, search.get(key));
+  });
+  var referrer = '';
+  try {
+    var from = document.referrer ? new URL(document.referrer) : null;
+    if (from && from.hostname !== window.location.hostname) referrer = from.origin + '/';
+  } catch (e) {
+    referrer = '';
+  }
+  var page = {page_location: 'https://visual.integ.life' + path + (utm.toString() ? '?' + utm.toString() : ''), page_title: 'Integ Visual', page_referrer: referrer};
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   gtag('consent', 'default', {

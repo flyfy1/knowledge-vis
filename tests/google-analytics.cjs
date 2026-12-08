@@ -5,12 +5,12 @@ const path = require('node:path');
 const vm = require('node:vm');
 const {inject} = require('../scripts/inject-google-analytics.cjs');
 const code = fs.readFileSync(path.join(__dirname, '../google-analytics.js'), 'utf8');
-function browser(host = 'visual.integ.life', route = '/computing/systems/example/', embedded = false) {
+function browser(host = 'visual.integ.life', route = '/computing/systems/example/', embedded = false, search = '?s=PRIVATE', referrer = 'PRIVATE') {
   const scripts = [];
-  const window = {location: {hostname: host, search: '?s=PRIVATE', hash: '#PRIVATE'}, dataLayer: []};
+  const window = {location: {hostname: host, search, hash: '#PRIVATE'}, dataLayer: []};
   window.self = window; window.top = embedded ? {} : window;
-  const document = {currentScript: {getAttribute: () => route}, title: 'PRIVATE', referrer: 'PRIVATE', createElement: () => ({}), head: {appendChild: s => scripts.push(s)}};
-  const ctx = vm.createContext({window, document});
+  const document = {currentScript: {getAttribute: () => route}, title: 'PRIVATE', referrer, createElement: () => ({}), head: {appendChild: s => scripts.push(s)}};
+  const ctx = vm.createContext({window, document, URL, URLSearchParams});
   vm.runInContext(code, ctx); vm.runInContext(code, ctx);
   return {commands: window.dataLayer.map(c => Array.from(c)), scripts};
 }
@@ -49,6 +49,13 @@ assert.ok(!JSON.stringify(production).includes('PRIVATE'));
 for (const host of ['localhost', 'preview.integ.life', 'visual.integ.life.evil.example']) assert.equal(browser(host).scripts.length, 0);
 assert.equal(browser('visual.integ.life', '/', true).scripts.length, 0);
 assert.equal(browser('visual.integ.life', '/?secret=x').scripts.length, 0);
+// Traffic-source attribution (2026-12-08): external referrer origin, utm tags kept, other parameters dropped.
+const sourced = browser('visual.integ.life', '/', false, '?utm_source=sitecheck&utm_medium=test&foo=bar', 'https://www.google.com/search?q=x');
+const sourcedView = sourced.commands.find(c => c[1] === 'page_view')[2];
+assert.equal(sourcedView.page_referrer, 'https://www.google.com/');
+assert.equal(sourcedView.page_location, 'https://visual.integ.life/?utm_source=sitecheck&utm_medium=test');
+assert.ok(!JSON.stringify(sourced.commands).includes('foo'));
+assert.equal(browser('visual.integ.life', '/', false, '', 'https://visual.integ.life/atlas/').commands.find(c => c[1] === 'page_view')[2].page_referrer, '');
 fs.mkdirSync('/tmp/agent-tasks', {recursive: true});
 const root = fs.mkdtempSync('/tmp/agent-tasks/visual-ga-test-');
 try {
