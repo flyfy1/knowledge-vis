@@ -3863,7 +3863,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-a-fair-price-for-a-bet-20261125",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "a3fe1891a744ef6b09ab49933d52f7ee6b227834",
       "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：远期价格与持有成本、期权收益与看涨–看跌平价、一步二叉树的复制与风险中性概率、CRR 二叉树与美式期权、几何布朗运动、布莱克–斯科尔斯公式与方程、希腊字母与 Delta 对冲、隐含波动率微笑与肥尾、赫斯顿随机波动率、保证金与中央清算、套期保值与基差风险、2026 年 11 月的衍生品市场前沿、读到衍生品时问的四件事",
@@ -4523,7 +4523,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-the-wheel-earns-20261209",
       "kind": "original",
-      "sourceRevision": "20bf75654e95f0d598b2788fb89ced9b668114c7",
+      "sourceRevision": "a3fe1891a744ef6b09ab49933d52f7ee6b227834",
       "previousSourceRevision": "20bf75654e95f0d598b2788fb89ced9b668114c7",
       "scope": {
         "zh": "整篇长文从零编写：卖一张看跌期权：先收钱，再兑现承诺；备兑看涨和卖看跌，是同一个赌注；挑哪一张：30 天、Delta 0.30；一轮 Wheel：跟着账本走一遍；收到的权利金，不等于赚到的钱；八年下来：和谁比；换一个起点：六段历史和两种存钱方式；规则和价格假设：差一点，差很多；回测怎么做，才不骗自己；美式期权、提前行权，和回测没回答的事；前沿在哪（2026 年 12 月）；看到“卖期权月入 1%”时，问的五件事",
