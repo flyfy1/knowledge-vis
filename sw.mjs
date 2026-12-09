@@ -13,8 +13,8 @@ const PAGES = PREFIX + 'pages-v1';
 const ASSETS = PREFIX + 'assets-v1';
 const KEEP = [SHELL_CACHE, PAGES, ASSETS];
 const OFFLINE_URL = '/offline/';
-// Same-origin paths that are never cached: the GA loader, Cloudflare's beacon, the worker itself.
-const NEVER = /^\/(?:google-analytics\.js|cdn-cgi\/|sw\.mjs)/;
+// Same-origin paths that are never cached: the GA loader, the family GTM loader, Cloudflare's beacon, the worker itself.
+const NEVER = /^\/(?:google-analytics\.js|integ-gtm\.js|cdn-cgi\/|sw\.mjs)/;
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

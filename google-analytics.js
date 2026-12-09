@@ -2,6 +2,9 @@
 (function () {
   'use strict';
   if (window.location.hostname !== 'visual.integ.life' || window.top !== window.self || window.__visualGA) return;
+  // Internal visits (the owner's own devices): send nothing, load neither gtag.js nor the container.
+  // Same cookie and regex as internalVisit() in /integ-gtm.js (which loads later, so this keeps its own copy).
+  if (internalVisit()) return;
   var source = document.currentScript;
   var path = source && source.getAttribute('data-page');
   // The publisher supplies a public file path; never send search text or URL fragments.
@@ -44,4 +47,29 @@
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
   document.head.appendChild(script);
+  // The integ.life family GTM container and its universal events (/integ-gtm.js, docs: second-brain
+  // docs/261209-gtm-tracking-plan.md). It never sends page_view; it gets the same sanitized page fields.
+  // Same cache key as this file: the injector hashes both files into ?v=.
+  var version = /[?&]v=([\w-]+)/.exec((source && source.getAttribute('src')) || '');
+  var family = document.createElement('script');
+  family.async = true;
+  family.src = '/integ-gtm.js' + (version ? '?v=' + version[1] : '');
+  family.onload = function () {
+    if (window.integGtm) window.integGtm.start(Object.assign({ga_id: id, kind: 'content'}, page));
+  };
+  document.head.appendChild(family);
+
+  function internalVisit() {
+    try {
+      var flag = new URLSearchParams(window.location.search).get('internal');
+      var cookie = function (value, age) {
+        document.cookie = 'integ_internal=' + value + '; Domain=.integ.life; Path=/; Max-Age=' + age + '; SameSite=Lax; Secure';
+      };
+      if (flag === '0') cookie('', 0);
+      else if (flag !== null) cookie('1', 63072000);
+      return /(?:^|;\s*)integ_internal=1(?:;|$)/.test(document.cookie);
+    } catch (e) {
+      return false;
+    }
+  }
 }());

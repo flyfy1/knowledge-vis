@@ -140,7 +140,7 @@ function loadWorker(release) {
   assert.ok(w.stores.has('visual-shell-r1') && w.stores.has('other-app') && w.self.claimed);
   // Never intercepted: cross-origin GA / APIs, the same-origin GA loader, Cloudflare beacon, the worker.
   for (const u of ['https://www.googletagmanager.com/gtag/js?id=G-LPRZ9XLGWX', 'https://www.google-analytics.com/g/collect?v=2',
-    'https://api.integ.life/x', 'https://visual.integ.life/google-analytics.js?v=1', 'https://visual.integ.life/cdn-cgi/rum?', 'https://visual.integ.life/sw.mjs']) {
+    'https://api.integ.life/x', 'https://visual.integ.life/google-analytics.js?v=1', 'https://visual.integ.life/integ-gtm.js?v=1', 'https://visual.integ.life/cdn-cgi/rum?', 'https://visual.integ.life/sw.mjs']) {
     assert.equal(await w.request(u), null, u);
   }
   // Pages: keyed by path; a visited page answers offline, with any query.

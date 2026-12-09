@@ -11,7 +11,10 @@ function inject(root) {
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   const tracker = fs.readFileSync(path.join(root, 'google-analytics.js'));
   if (!/G-[A-Z0-9]{6,}/.test(tracker.toString())) throw new Error('GA measurement ID is not configured.');
-  const version = crypto.createHash('sha256').update(tracker).digest('hex').slice(0, 12);
+  // google-analytics.js loads the family GTM loader /integ-gtm.js with the same ?v=, so both files feed the key.
+  const loaderFile = path.join(root, 'integ-gtm.js');
+  if (!fs.existsSync(loaderFile)) throw new Error('integ-gtm.js (family GTM loader) is missing.');
+  const version = crypto.createHash('sha256').update(tracker).update(fs.readFileSync(loaderFile)).digest('hex').slice(0, 12);
   let count = 0;
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {

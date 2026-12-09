@@ -112,7 +112,7 @@ function inject(root, release) {
     const files = new Map(); // url -> bytes
     const add = url => {
       const p = url.split('?')[0];
-      if (!exists(p) || /^\/(google-analytics\.js|sw\.mjs)$/.test(p)) return;
+      if (!exists(p) || /^\/(google-analytics\.js|integ-gtm\.js|sw\.mjs)$/.test(p)) return;
       const bytes = size(decodeURIComponent(p).replace(/^\//, ''));
       if (bytes > MAX_FILE) { stats.skipped.push(url); return; }
       files.set(url, bytes);
@@ -138,7 +138,7 @@ function inject(root, release) {
   // (ignoreSearch). site-nav-data.js is loaded lazily with an hourly ?v=, so no page lists it.
   for (const f of SHARED) if (exists(f)) shell.add(f);
   for (const route of ['/', '/offline/']) for (const ref of (routes.get(route) || {refs: []}).refs) {
-    if (exists(ref.split('?')[0]) && !/^\/google-analytics\.js/.test(ref)) shell.add(ref);
+    if (exists(ref.split('?')[0]) && !/^\/(google-analytics|integ-gtm)\.js/.test(ref)) shell.add(ref);
   }
   const swFile = path.join(root, 'sw.mjs');
   let sw = fs.readFileSync(swFile, 'utf8');

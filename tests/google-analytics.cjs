@@ -5,17 +5,40 @@ const path = require('node:path');
 const vm = require('node:vm');
 const {inject} = require('../scripts/inject-google-analytics.cjs');
 const code = fs.readFileSync(path.join(__dirname, '../google-analytics.js'), 'utf8');
-function browser(host = 'visual.integ.life', route = '/computing/systems/example/', embedded = false, search = '?s=PRIVATE', referrer = 'PRIVATE') {
+function browser(host = 'visual.integ.life', route = '/computing/systems/example/', embedded = false, search = '?s=PRIVATE', referrer = 'PRIVATE', cookie = '') {
   const scripts = [];
   const window = {location: {hostname: host, search, hash: '#PRIVATE'}, dataLayer: []};
   window.self = window; window.top = embedded ? {} : window;
-  const document = {currentScript: {getAttribute: () => route}, title: 'PRIVATE', referrer, createElement: () => ({}), head: {appendChild: s => scripts.push(s)}};
+  const cookieWrites = [];
+  const document = {currentScript: {getAttribute: k => (k === 'src' ? '/google-analytics.js?v=abc123def456' : route)}, title: 'PRIVATE', referrer, createElement: () => ({}), head: {appendChild: s => scripts.push(s)}};
+  Object.defineProperty(document, 'cookie', {
+    get: () => cookie,
+    set: v => { cookieWrites.push(v); cookie = /^integ_internal=1;/.test(v) ? 'integ_internal=1' : (/^integ_internal=;/.test(v) ? '' : cookie); },
+  });
   const ctx = vm.createContext({window, document, URL, URLSearchParams});
   vm.runInContext(code, ctx); vm.runInContext(code, ctx);
-  return {commands: window.dataLayer.map(c => Array.from(c)), scripts};
+  return {commands: window.dataLayer.map(c => Array.from(c)), scripts, window, cookieWrites, cookie: () => cookie};
 }
 const production = browser();
-assert.equal(production.scripts.length, 1);
+assert.equal(production.scripts.length, 2);
+// Second script: the family GTM loader, same cache key as google-analytics.js; started with the page_view's fields.
+assert.equal(production.scripts[1].src, '/integ-gtm.js?v=abc123def456');
+const started = [];
+production.window.integGtm = {start: s => started.push(s)};
+production.scripts[1].onload();
+const productionView = production.commands.find(c => c[1] === 'page_view')[2];
+assert.deepEqual(JSON.parse(JSON.stringify(started)), [{ga_id: 'G-LPRZ9XLGWX', kind: 'content', page_location: productionView.page_location, page_title: productionView.page_title, page_referrer: productionView.page_referrer}]);
+// Internal visits (?internal=1 sets the family cookie; the cookie alone keeps it silent; ?internal=0 clears it).
+const internalOn = browser('visual.integ.life', '/', false, '?internal=1');
+assert.equal(internalOn.scripts.length, 0);
+assert.equal(internalOn.window.dataLayer.length, 0);
+assert.equal(internalOn.cookieWrites[0], 'integ_internal=1; Domain=.integ.life; Path=/; Max-Age=63072000; SameSite=Lax; Secure');
+const internalCookie = browser('visual.integ.life', '/', false, '', '', 'other=1; integ_internal=1');
+assert.equal(internalCookie.scripts.length, 0);
+assert.equal(internalCookie.window.dataLayer.length, 0);
+const internalOff = browser('visual.integ.life', '/', false, '?internal=0', '', 'integ_internal=1');
+assert.equal(internalOff.cookieWrites[0], 'integ_internal=; Domain=.integ.life; Path=/; Max-Age=0; SameSite=Lax; Secure');
+assert.equal(internalOff.scripts.length, 2);
 assert.deepEqual(production.commands.map(c => c[0]), ['consent', 'set', 'js', 'config', 'config', 'event']);
 // Also reports to the shared integ.life rollup property with the same safe settings.
 assert.deepEqual(production.commands.filter(c => c[0] === 'config').map(c => c[1]), ['G-LPRZ9XLGWX', 'G-S3SWEL5RC8']);
@@ -45,7 +68,7 @@ assert.equal(production.commands.filter(c => c[1] === 'page_view').length, 1);
 assert.equal(production.commands.find(c => c[0] === 'config')[2].send_page_view, false);
 assert.equal(production.commands.find(c => c[0] === 'config')[2].allow_google_signals, false);
 assert.equal(production.commands.find(c => c[1] === 'page_view')[2].page_location, 'https://visual.integ.life/computing/systems/example/');
-assert.ok(!JSON.stringify(production).includes('PRIVATE'));
+assert.ok(!JSON.stringify({commands: production.commands, scripts: production.scripts, started}).includes('PRIVATE'));
 for (const host of ['localhost', 'preview.integ.life', 'visual.integ.life.evil.example']) assert.equal(browser(host).scripts.length, 0);
 assert.equal(browser('visual.integ.life', '/', true).scripts.length, 0);
 assert.equal(browser('visual.integ.life', '/?secret=x').scripts.length, 0);
@@ -60,11 +83,21 @@ fs.mkdirSync('/tmp/agent-tasks', {recursive: true});
 const root = fs.mkdtempSync('/tmp/agent-tasks/visual-ga-test-');
 try {
   fs.writeFileSync(path.join(root, 'google-analytics.js'), code);
+  assert.throws(() => inject(root), /integ-gtm\.js/);
+  fs.writeFileSync(path.join(root, 'integ-gtm.js'), fs.readFileSync(path.join(__dirname, '../integ-gtm.js')));
   const pages = ['index.html', 'lesson/index.html', 'variants/claude-code/lesson/index.html', 'atlas/galaxy.html'];
   for (const file of pages) { fs.mkdirSync(path.dirname(path.join(root, file)), {recursive: true}); fs.writeFileSync(path.join(root, file), '<html><head><title>Test</title></head><body>Same</body></html>'); }
   fs.writeFileSync(path.join(root, 'redirect.html'), '<head><meta http-equiv="refresh" content="0;url=/"></head>');
   fs.mkdirSync(path.join(root, 'tests')); fs.writeFileSync(path.join(root, 'tests/fixture.html'), '<head></head>');
   const first = inject(root); assert.equal(first.count, pages.length);
+  // The cache key covers the family GTM loader too: changing only integ-gtm.js gives a new ?v=.
+  const loaderPath = path.join(root, 'integ-gtm.js');
+  const loaderBytes = fs.readFileSync(loaderPath);
+  fs.writeFileSync(loaderPath, loaderBytes + '\n// changed');
+  const changedKey = inject(root).version;
+  assert.notEqual(changedKey, first.version);
+  fs.writeFileSync(loaderPath, loaderBytes);
+  assert.equal(inject(root).version, first.version);
   const html = fs.readFileSync(path.join(root, 'lesson/index.html'), 'utf8');
   assert.ok(html.includes('data-page="/lesson/"'));
   inject(root); assert.equal(fs.readFileSync(path.join(root, 'lesson/index.html'), 'utf8'), html);
