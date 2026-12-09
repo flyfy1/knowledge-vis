@@ -5,9 +5,11 @@
    1. Home: a collapsed "all pages" list of every live pages.config.js entry as real <a> links (the runtime cards
       are unchanged; the list stays collapsed, so nothing is shown twice). LeetCode hub: its problem list as links
       inside #problemList, which collection.js replaces with the cards.
-   2. LeetCode lessons: <title> with the problem number and both names; empty <h1> filled.
+   2. LeetCode lessons: <title> with the problem number and both names; empty <h1> filled; every empty
+      data-i18n element filled from the lesson's copy.js in the static <html lang> (the runtime writes the same
+      text, so nothing moves when it mounts); LearningResource + BreadcrumbList JSON-LD.
    3. Registered pages (site-registry.json): an empty <h1> (filled at runtime by i18n) gets the registry title;
-      essays get Article JSON-LD, the home WebSite JSON-LD.
+      essays get Article JSON-LD, lessons Article + LearningResource, both a BreadcrumbList; the home WebSite.
    4. llms.txt from the registry, and the IndexNow key file.
    Optional --dates <file>: JSON {repo path: ISO commit date} (deploy-pi.py) for Article dateModified. */
 'use strict';
@@ -72,13 +74,56 @@ function addLd(html, objs) {
   return html.replace(/<\/head\s*>/i, () => LD_START + '\n' + objs.map(jsonLd).join('\n') + '\n' + LD_END + '\n</head>');
 }
 
+// A lesson's copy.js as {zh: {key: text}, en: {key: text}}. Three shapes exist: window.X = {key: [zh, en]},
+// a top-level const X = {key: [zh, en]}, and window.X = {zh: {...}, en: {...}}. Unknown shapes give null.
+function loadCopy(file) {
+  if (!fs.existsSync(file)) return null;
+  const source = fs.readFileSync(file, 'utf8');
+  const names = [...source.matchAll(/^\s*(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*=/gm)].map(m => m[1]);
+  const win = {};
+  const sandbox = {window: win, self: win, __out: {}};
+  try {
+    vm.runInNewContext(source + '\n;' + names.map(n => 'try{__out[' + JSON.stringify(n) + ']=' + n + '}catch(_){}').join(';'), sandbox, {filename: file});
+  } catch (_) { return null; }
+  const isText = v => typeof v === 'string';
+  const flat = o => o && typeof o === 'object' && !Array.isArray(o);
+  for (const o of [...Object.values(win), ...Object.values(sandbox.__out)]) {
+    if (!flat(o)) continue;
+    const values = Object.values(o);
+    if (values.length > 3 && values.every(v => Array.isArray(v) && v.length === 2 && v.every(isText))) {
+      const out = {zh: {}, en: {}};
+      for (const [k, v] of Object.entries(o)) { out.zh[k] = v[0]; out.en[k] = v[1]; }
+      return out;
+    }
+    if (flat(o.zh) && flat(o.en)) {
+      const pick = side => Object.fromEntries(Object.entries(side).filter(([, v]) => isText(v)));
+      return {zh: pick(o.zh), en: pick(o.en)};
+    }
+  }
+  return null;
+}
+// Fill elements that are literally empty and carry data-i18n (text) or data-i18n-html (markup) with the copy the
+// runtime would write. Texts with {placeholders} belong to live readouts and are left to the runtime.
+function prerenderCopy(html, strings) {
+  let filled = 0;
+  html = html.replace(/<([a-z][a-z0-9]*)\b([^<>]*?\bdata-i18n(-html)?="([^"<>]+)"[^<>]*)>\s*<\/\1>/gi, (m, tag, attrs, asHtml, key) => {
+    const text = strings[key];
+    if (typeof text !== 'string' || !text.trim() || /\{\w+\}/.test(text)) return m;
+    filled++;
+    return '<' + tag + attrs + '>' + (asHtml ? text : esc(text)) + '</' + tag + '>';
+  });
+  return {html, filled};
+}
+const crumbs = items => ({'@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({'@type': 'ListItem', position: i + 1, name, item}))});
+
 function inject(root, opts = {}) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   const dates = opts.dates || {};
   const read = rel => fs.readFileSync(path.join(root, rel), 'utf8');
   const write = (rel, text) => fs.writeFileSync(path.join(root, rel), text);
-  const stats = {home: 0, leetcodeHub: 0, leetcodeTitles: 0, h1Filled: 0, articles: 0, noH1: [], h1Markup: [], llms: 0};
+  const stats = {home: 0, leetcodeHub: 0, leetcodeTitles: 0, leetcodeCopy: 0, leetcodeNoCopy: [], h1Filled: 0, articles: 0, lessons: 0, noH1: [], h1Markup: [], llms: 0};
 
   const [categories, pages] = runConfig(path.join(root, 'pages.config.js'), ['KNOWLEDGE_CATEGORIES', 'KNOWLEDGE_PAGES']);
   const live = (pages || []).filter(p => p && p.status === 'live' && p.path);
@@ -129,6 +174,22 @@ function inject(root, opts = {}) {
       const lang = langOf(html), t = two(p.title), alt = lang === 'zh' ? 'en' : 'zh';
       html = setTitle(html, 'LeetCode ' + p.id + ' · ' + t[lang] + (t[alt] !== t[lang] ? ' · ' + t[alt] : ''));
       html = fillH1(html, '#' + p.id + ' · ' + t[lang], stats, '/' + rel.replace(/index\.html$/, ''));
+      const copy = loadCopy(path.join(root, path.dirname(rel), 'copy.js'));
+      if (copy) { const done = prerenderCopy(html, copy[lang]); html = done.html; if (done.filled) stats.leetcodeCopy++; }
+      else stats.leetcodeNoCopy.push(p.id);
+      const url = ORIGIN + '/' + rel.replace(/index\.html$/, ''), d = two(p.desc);
+      const modified = dirDate(dates, path.dirname(rel) + '/').slice(0, 10);
+      html = addLd(html, [{'@context': 'https://schema.org', '@type': ['LearningResource', 'TechArticle'],
+        headline: ('LeetCode ' + p.id + ' · ' + t[lang]).slice(0, 110), name: 'LeetCode ' + p.id + ' · ' + t[lang],
+        alternateName: t[alt] !== t[lang] ? t[alt] : undefined, description: d[lang] || undefined,
+        inLanguage: ['en', 'zh-CN'], url, mainEntityOfPage: url, image: ORIGIN + '/og-image.png',
+        learningResourceType: 'Interactive lesson', isAccessibleForFree: true, dateModified: modified || undefined,
+        about: (p.topics || []).map(x => two(x)[lang]).filter(Boolean),
+        isBasedOn: p.leetcodeUrl || undefined, programmingLanguage: p.language || undefined,
+        author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
+        publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},
+        isPartOf: {'@type': 'WebSite', name: SITE, url: ORIGIN + '/'}},
+        crumbs([[SITE, ORIGIN + '/'], ['LeetCode', ORIGIN + '/leetcode/'], ['#' + p.id + ' · ' + t[lang], url]])]);
       write(rel, html);
       stats.leetcodeTitles++;
     }
@@ -141,18 +202,21 @@ function inject(root, opts = {}) {
     let html = read(rel);
     const lang = langOf(html), title = two(pg.title), desc = two(pg.desc);
     html = fillH1(html, title[lang], stats, '/' + p);
-    if (pg.kind === 'essay') {
+    if (pg.kind === 'essay' || pg.kind === 'lesson') {
       const url = ORIGIN + '/' + p;
+      const cat = cats.find(c => c.id === pg.category);
       const modified = dirDate(dates, p).slice(0, 10);
-      const article = {'@context': 'https://schema.org', '@type': 'Article', headline: title[lang].slice(0, 110),
+      const article = {'@context': 'https://schema.org', '@type': pg.kind === 'essay' ? 'Article' : ['Article', 'LearningResource'], headline: title[lang].slice(0, 110),
         description: desc[lang] || undefined, inLanguage: lang === 'zh' ? 'zh-CN' : 'en', url, mainEntityOfPage: url,
         image: ORIGIN + '/og-image.png', datePublished: pg.created || undefined,
         dateModified: modified && (!pg.created || modified >= pg.created) ? modified : undefined,
         author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
         publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},
         isPartOf: {'@type': 'WebSite', name: SITE, url: ORIGIN + '/'}};
-      html = addLd(html, [article]);
-      stats.articles++;
+      if (pg.kind === 'lesson') { article.learningResourceType = 'Interactive lesson'; article.isAccessibleForFree = true; }
+      html = addLd(html, [article, crumbs([[SITE, ORIGIN + '/'],
+        ...(cat ? [[cat.name[lang], ORIGIN + '/?category=' + encodeURIComponent(cat.id)]] : []), [title[lang], url]])]);
+      if (pg.kind === 'essay') stats.articles++; else stats.lessons++;
     }
     write(rel, html);
   }
@@ -192,5 +256,5 @@ if (require.main === module) {
   const dates = i >= 0 ? JSON.parse(fs.readFileSync(args.splice(i, 2)[1], 'utf8')) : {};
   if (args.length !== 1) throw new Error('Usage: node scripts/inject-seo.cjs <exported-site-directory> [--dates <file.json>]');
   const s = inject(args[0], {dates});
-  console.log(JSON.stringify({home: s.home, leetcodeHub: s.leetcodeHub, leetcodeTitles: s.leetcodeTitles, h1Filled: s.h1Filled, articles: s.articles, noH1: s.noH1, h1Markup: s.h1Markup, llmsBytes: s.llms}));
+  console.log(JSON.stringify({home: s.home, leetcodeHub: s.leetcodeHub, leetcodeTitles: s.leetcodeTitles, leetcodeCopy: s.leetcodeCopy, leetcodeNoCopy: s.leetcodeNoCopy, lessons: s.lessons, h1Filled: s.h1Filled, articles: s.articles, noH1: s.noH1, h1Markup: s.h1Markup, llmsBytes: s.llms}));
 }

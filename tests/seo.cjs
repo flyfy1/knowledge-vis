@@ -17,14 +17,15 @@ try {
     '{slug: "essay", title: {zh: "长文", en: "Essay"}, desc: {zh: "文", en: "An essay"}, category: "demos", status: "live", path: "demos/essay/"},' +
     '{slug: "soon", title: {zh: "筹备", en: "Soon"}, category: "physics", status: "planned"}];');
   write('site-registry.json', JSON.stringify({pages: {
-    lesson: {path: 'physics/a/lesson/', kind: 'lesson', status: 'live', title: {zh: '课 <一>', en: 'Lesson $1'}, desc: {zh: '简介', en: 'Summary'}},
+    lesson: {path: 'physics/a/lesson/', kind: 'lesson', category: 'physics', status: 'live', title: {zh: '课 <一>', en: 'Lesson $1'}, desc: {zh: '简介', en: 'Summary'}},
     essay: {path: 'demos/essay/', kind: 'essay', status: 'live', created: '2026-11-01', title: {zh: '长文', en: 'Essay'}, desc: {zh: '文', en: 'An essay: $1 or $& or $10,000'}},
   }}));
   write('leetcode/problems.config.js', 'window.LEETCODE_PROBLEMS = [{"id": 7, "title": {"zh": "题目", "en": "Problem"}, "desc": {"zh": "解", "en": "Solution"}, "path": "7/"}];');
   const home = '<html lang="zh-CN"><head><title>知识索引 · Integ Visual</title></head><body><main id="grid" class="grid"></main>\n  <footer id="footer"></footer></body></html>';
   write('index.html', home);
   write('leetcode/index.html', '<html lang="zh-CN"><head><title>LeetCode</title></head><body><div class="problem-list" id="problemList"></div></body></html>');
-  write('leetcode/7/index.html', '<html lang="en"><head><title>#7</title></head><body><h1 data-i18n="title"></h1></body></html>');
+  write('leetcode/7/index.html', '<html lang="en"><head><title>#7</title></head><body><h1 data-i18n="title"></h1><p class="tagline" data-i18n="intro"></p><p data-i18n="kept">Own text</p><p id="live" data-i18n="progress"></p><div data-i18n-html="rich"></div></body></html>');
+  write('leetcode/7/copy.js', "'use strict';\nconst COPY={title:['#7 题目','#7 Problem'],intro:['简介 <一>','Intro <one>'],kept:['别的','Other'],progress:['第 {k} 步','Step {k}'],rich:['<b>粗</b>','<b>Bold</b>']};");
   write('physics/a/lesson/index.html', '<html lang="zh-CN"><head><title>课</title></head><body><h1 data-i18n="t">\n</h1></body></html>');
   write('demos/essay/index.html', '<html lang="en"><head><title>Essay</title></head><body><h1 data-i18n="hero.title"><span data-i18n="x"></span></h1></body></html>');
   write('demos/unregistered/index.html', '<html lang="en"><head><title>Draft</title></head><body><h1></h1></body></html>');
@@ -55,6 +56,18 @@ try {
   const lc = read('leetcode/7/index.html');
   assert.ok(lc.includes('<title>LeetCode 7 · Problem · 题目</title>'), 'full problem name in the title');
   assert.ok(lc.includes('<h1 data-i18n="title">#7 · Problem</h1>'));
+  assert.ok(lc.includes('<p class="tagline" data-i18n="intro">Intro &lt;one&gt;</p>'), 'empty data-i18n element filled from copy.js in the static language, escaped');
+  assert.ok(lc.includes('<p data-i18n="kept">Own text</p>'), 'an element with its own text is left alone');
+  assert.ok(lc.includes('<p id="live" data-i18n="progress"></p>'), 'texts with {placeholders} are left to the runtime');
+  assert.ok(lc.includes('<div data-i18n-html="rich"><b>Bold</b></div>'), 'data-i18n-html keeps its markup');
+  const [lcLd, lcCrumbs] = lds(lc);
+  assert.deepEqual(lcLd['@type'], ['LearningResource', 'TechArticle']);
+  assert.equal(lcLd.url, 'https://visual.integ.life/leetcode/7/');
+  assert.equal(lcCrumbs['@type'], 'BreadcrumbList');
+  assert.equal(lcCrumbs.itemListElement.length, 3);
+  const lessonLd = lds(read('physics/a/lesson/index.html'));
+  assert.deepEqual(lessonLd[0]['@type'], ['Article', 'LearningResource'], 'lessons get Article + LearningResource');
+  assert.equal(lessonLd[1].itemListElement[1].item, 'https://visual.integ.life/?category=physics');
   assert.ok(read('physics/a/lesson/index.html').includes('<h1 data-i18n="t">课 &lt;一&gt;</h1>'));
   assert.ok(read('demos/unregistered/index.html').includes('<h1></h1>'), 'unregistered pages untouched');
 

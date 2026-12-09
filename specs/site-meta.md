@@ -63,7 +63,12 @@ the publication package after GA injection and **before** `inject-site-meta.cjs`
   replaces it with the cards (`replaceChildren`).
 - **LeetCode lessons**: static `<title>` = `LeetCode <id> · <name in page lang> · <other-language name>` from
   `leetcode/problems.config.js` (the runtime `docTitle` from `copy.js` still applies after JS); an empty `<h1>` gets
-  `#<id> · <name>`.
+  `#<id> · <name>`. Since 2026-12-09 (Search Console: 206 LeetCode URLs, none crawled; about 400 characters of
+  static text per lesson, all of it code): every literally empty `data-i18n` / `data-i18n-html` element is filled
+  from the lesson's `copy.js` in the static `<html lang>` (the runtime writes the same text, so nothing moves when
+  it mounts; texts with `{placeholders}` stay with the runtime), and the lesson gets LearningResource + TechArticle
+  and BreadcrumbList JSON-LD from `problems.config.js`. Since the same date registered lessons get
+  Article + LearningResource JSON-LD, and essays and lessons a BreadcrumbList (home, category, page).
 - **Registered pages** (`site-registry.json`, canonical path only): an `<h1>` that is literally empty gets the
   registry title in the static `<html lang>`; an `<h1>` with child markup is left alone and reported. Every page
   keeps exactly one `<h1>`. Essays get Article JSON-LD (headline, description, inLanguage, url, `created` as
