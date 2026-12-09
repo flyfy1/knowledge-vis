@@ -26,8 +26,10 @@ const checks=[];
  const ids=async()=>cards().evaluateAll(els=>els.map(el=>Number(el.dataset.problemId)));
  await page.goto(base+'?keep=1#anchor');
  assert.equal(requests.length,0,'registry loads lazily');
- const otherCards=await page.locator('#grid > .card').evaluateAll(els=>els.filter(el=>!el.querySelector('.cat-badge')?.textContent.includes('LeetCode')).map(el=>[el.querySelector('h2').textContent,el.getAttribute('href')]));
- await page.locator('[data-stage="senior"]').click();
+ // 2026-12-09 home redesign (specs/home.md): home shows domain tiles, not page cards, and hides the chip rows.
+ const otherCards=await page.locator('#grid a.domain-tile').evaluateAll(els=>els.map(el=>[el.querySelector('.tile-name').textContent,el.getAttribute('href')]));
+ assert.ok(otherCards.length>0);assert.equal(await page.locator('#stageChips').isVisible(),false);
+ await page.goto(base+'?keep=1&stage=senior#anchor');
  const highCards=await page.locator('#grid > .card').count();
  await cat('leetcode').click();await ready();
  assert.equal(await cards().count(),data.length);assert.equal(await page.locator('#stageChips').isVisible(),false);
@@ -55,10 +57,10 @@ const checks=[];
  await cat('leetcode').click();assert.equal(await input.inputValue(),'#51');await page.reload();await ready();assert.deepEqual(await ids(),[51]);
  await page.locator('.lesson-card:visible .lesson-link').click();await page.goBack();await ready();assert.deepEqual(await ids(),[51]);
  await cat('all').click();await page.locator('[data-stage="all"]').click();await page.locator('[data-lang="en"]').click();
- const nowCards=await page.locator('#grid > .card').evaluateAll(els=>els.filter(el=>!el.querySelector('.cat-badge')?.textContent.includes('LeetCode')).map(el=>[el.querySelector('h2').textContent,el.getAttribute('href')]));
+ const nowCards=await page.locator('#grid a.domain-tile').evaluateAll(els=>els.map(el=>[el.querySelector('.tile-name').textContent,el.getAttribute('href')]));
  assert.deepEqual(nowCards,otherCards);
- // 2026-11-11 homepage redesign: the home view no longer lists a LeetCode category card; the "More entrances" tile is the inline All-view entry.
- await page.locator('#grid a.card.entrance[href*="category=leetcode"]').click();await ready();
+ // The home link row (nav.home-links, specs/home.md) is the inline All-view entry to LeetCode.
+ await page.locator('nav.home-links a[href*="category=leetcode"]').click();await ready();
  assert.equal(await page.locator('[data-cat="leetcode"]').evaluate(el=>el===document.activeElement),true);
  checks.push('Category/history/query/reload/lesson Back, other cards unchanged, All entry inline');
  // Both locales and device widths, including equivalent 200% layout zoom.
@@ -79,7 +81,8 @@ const checks=[];
  mode='delay';await page.locator('#retryLessons').click();await page.waitForFunction(()=>document.querySelector('#resultCount').textContent.includes('读取'));
  assert.equal(await input.evaluate(el=>el===document.activeElement),true);
  await cat('all').click();await page.locator('[data-lang="en"]').click();release();await page.waitForTimeout(100);assert.equal(await cards().count(),0);
- mode='ok';await cat('leetcode').click();await ready();assert.deepEqual(await ids(),[51]);assert.match(await page.locator('#resultCount').textContent(),/1 of/);
+ // Home hides the chip rows (specs/home.md): the link row is the way back into LeetCode.
+ mode='ok';await page.locator('nav.home-links a[href*="category=leetcode"]').click();await ready();assert.deepEqual(await ids(),[51]);assert.match(await page.locator('#resultCount').textContent(),/1 of/);
  checks.push('Error/retry, query retention, delay/category/locale race, stable focus');
  // The generated public registry changes only each explicit ready destination.
  response=registry(data.map(p=>({...p,path:p.id+'-codex/'})));

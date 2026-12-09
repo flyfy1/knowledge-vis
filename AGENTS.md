@@ -33,6 +33,7 @@
 - 登记一个页面：
   1. 在页面目录建 `page.json`（有 `"status": "live"` 才算登记；手写页面不要写 `"layout"`），字段与示例见 [specs/essays.md](specs/essays.md)「Registering an essay」第 4 步；
   2. 跑 `node scripts/build-registry.cjs`，把它改写的 `pages.config.js`、`site-registry.json`、`CONCEPT-MAP.md`、`specs/atlas-edge-todo.md` 和 `page.json` 一起提交。
+  3. 首页的图（2026-12-09，[specs/home.md](specs/home.md)）：跑 `node scripts/capture-thumbs.cjs --slug <slug>`（要 `NODE_PATH`，见下面「测试」），看一眼 `thumbs/zh|en/<slug>.jpg` 是不是真正的图，再跑 `node scripts/build-home.cjs`，把 `thumbs/`、`home-map.svg`、`home-data.js`、`index.html` 一起提交。漏了也不会坏：首页给这页显示占位面板，部署时只打警告。
 - 新分类、新子主题、`KNOWLEDGE_FEATURED`、`KNOWLEDGE_ESSAYS` 的顺序仍在 `pages.config.js` 上半部分手改。
 - 已经手贴了一行？跑 `node scripts/build-registry.cjs --adopt`，它会把这一行搬进对应目录的 `page.json`。
 - 默认版本（2026-11-19）：`pages.config.js` 上半部分的 `KNOWLEDGE_DEFAULT_EDITION = "claude-code"` 让有 `variants/claude-code/<slug>/` 平行版的课，页面级链接默认指向平行版。生成的行里的 `editions` 是脚本检测的，不手写。某页要留在原版地址：在它的 `page.json` 加 `"defaultEdition": "original"`（唯一合法值），再跑 `build-registry`。细则见 [specs/claude-code-editions.md](specs/claude-code-editions.md)「默认版本」。
@@ -69,6 +70,10 @@ node tests/concept-search.cjs                     # 匹配规则 + 十个日常�
 node atlas/tests/registry-import.cjs              # 文章 REGISTRY.json → 图谱片段 + 搜索分片
 node atlas/tests/index-format.cjs                 # 首屏索引 + 详情分片（含懒加载问题列表）== data.js + questions.js
 HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-concept-search.cjs   # 浏览器
+# 首页（改了 index.html、scripts/build-home.cjs、thumbs/ 或登记了页面时跑；规格 specs/home.md）
+node scripts/build-home.cjs --check               # home-map.svg、home-data.js、index.html 里的缓存键是否最新
+node scripts/test_index_pagination.cjs            # 首页源码契约
+HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-redesign.cjs   # 浏览器：验收数字、扩容、占位图、列表视图
 # 站点模板（改了 scripts/build-pages.cjs、scripts/lib/template.cjs、scripts/convert-essay.cjs、templates/ 或任何带 "layout" 的 page.json 的页面时跑）
 node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物与源文件一致 + 双语对齐 + [[引用]] + 数字绑定
 node tests/site-template.cjs                      # 夹具构建、失败模式、转换器 round trip

@@ -79,6 +79,10 @@ def main():
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
                  ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',)]:
         run('node', *args)
+    # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
+    # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.
+    if subprocess.run(['node', 'scripts/build-home.cjs', '--check'], cwd=ROOT).returncode != 0:
+        print('WARNING: home-map.svg / home-data.js are stale (node scripts/build-home.cjs); publishing anyway.')
     previous = live_revision()
     tasks = pathlib.Path('/tmp/agent-tasks')
     tasks.mkdir(exist_ok=True)

@@ -81,6 +81,8 @@ async function home(browser) {
     await page.locator('#crumbs a[data-crumb="all"]').click();
     ok(await page.locator('#crumbs').isHidden(), tag + ' no breadcrumb on the home view');
     eq(new URL(page.url()).search, '', tag + ' root crumb returns home');
+    // The chip rows are hidden on home (specs/home.md): focus moves to the tile of the domain just left.
+    eq(await page.evaluate(() => document.activeElement && document.activeElement.matches('a.domain-tile') && document.activeElement.dataset.cat), 'computing', tag + ' focus lands on the computing tile');
     await page.goto(BASE + '?category=physics&subtopic=nonsense');
     eq(await page.locator('#crumbs li:not([hidden]) a').count(), 2, tag + ' unknown subtopic falls back to the category view');
     await page.goto(BASE + '?category=computing&subtopic=systems');

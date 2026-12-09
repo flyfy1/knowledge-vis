@@ -87,16 +87,30 @@ const required = [
   ['legacy page param dropped on write', "url.searchParams.delete('page')"],
   ['LeetCode query stays LeetCode-only', "if (activeCat === 'leetcode' && query) url.searchParams.set('q', query);"],
   ['LeetCode build rewrite target', 'problems.config.js'],
-  ['atlas entrance', "href: 'atlas/'"],
+  // Home redesign 2026-12-09 (specs/home.md): the hero map links to the atlas; the link row keeps the other entrances.
+  ['atlas entrance (hero map)', '<a class="hero-map" href="atlas/">'],
+  ['hero map picture', '<img src="home-map.svg?v='],
+  ['hero map link has a name (alt="" on the picture)', '<span class="sr-only" data-i18n="mapLabel">'],
+  ['hero map has intrinsic size (no layout shift)', 'width="1600" height="900" alt="" fetchpriority="high"'],
+  ['home data loaded next to the registry', '<script src="home-data.js?v='],
   ['Claude Code editions entrance', "href: 'variants/claude-code/'"],
+  ['offline entrance', "href: 'offline/'"],
   ['LeetCode entrance', "cat: 'leetcode'"],
   ['Demos entrance', "cat: 'demos'"],
-  // Long reads section, between the featured grid and the entrances, same card component.
+  ['featured list view', "{ key: 'starters', list: 'featured'"],
+  ['view param read only without a category', "activeList = activeCat === 'all' && (view === 'featured' || view === 'essays') ? view : null;"],
+  ['view param written', "url.searchParams.set('view', activeList)"],
+  ['domain tiles hook', "node('ul', 'domain-tiles')"],
+  ['latest hook', "node('ul', 'latest')"],
+  ['small-domain line hook', "node('p', 'more-domains')"],
+  ['link row hook', "node('nav', 'home-links')"],
+  // Long reads: a list view (?view=essays) with the same row component as every list.
   ['essay list is read from the registry', 'window.KNOWLEDGE_ESSAYS'],
   ['essay section', "var reads = node('section', 'essays');"],
   ['essay section is labelled', "reads.setAttribute('aria-labelledby', 'essaysTitle');"],
   ['essay cards use the page card', "readsList.appendChild(makeCard(pg, { cat: true, stage: true }));"],
-  ['card creation date pill', "node('time', 'date-badge', pg.created)"],
+  ['row creation date (localised text, ISO datetime)', "node('time', 'date-badge', fmtDate(pg.created))"],
+  ['row date keeps the ISO datetime', "dt.setAttribute('datetime', pg.created);"],
   ['essay sort toggle', "sortBox.id = 'essaySort'"],
   ['Chinese-only badge in English mode', "if (lang === 'en' && pg.languages && pg.languages.indexOf('en') === -1)"],
   ['home chip keeps data-cat=all', "var defs = [{ id: 'all' }];"],
@@ -145,13 +159,22 @@ if (!html.includes("if (activeCat === 'leetcode') searchInput.value = url.search
 if ((html.match(/<a class="card"/g) || []).length) fail('index contains a hard-coded card list');
 // Both lazily loaded files exist and the strings the concept cards use are in both languages.
 for (const f of ['search/concept-search.js', 'search/manifest.js']) if (!fs.existsSync(path.join(root, f))) fail(`missing ${f}`);
-// Order inside renderHome: featured cards, then the long reads, then the entrances.
-const home = html.slice(html.indexOf('function renderHome(frag)'), html.indexOf('function renderCategory('));
+// Order inside renderHome (2026-12-09, specs/home.md): domain tiles, then Latest, then the link row. Featured and
+// Long Reads are list views of their own and never render on home.
+const home = html.slice(html.indexOf('function renderHome(frag)'), html.indexOf('function renderFeatured('));
 const at = (needle) => { const i = home.indexOf(needle); if (i < 0) fail(`renderHome lacks ${needle}`); return i; };
-if (!(at('featured.forEach') < at("node('section', 'essays')") && at("node('section', 'essays')") < at("node('section', 'entrances')"))) {
-  fail('long reads must sit between the featured grid and the entrances');
+if (!(at("node('ul', 'domain-tiles')") < at("node('ul', 'latest')") && at("node('ul', 'latest')") < at("node('nav', 'home-links')"))) {
+  fail('home bands must be domains, then Latest, then the link row');
 }
-for (const key of ['siteSearchBoth', 'conceptBadge', 'conceptIn', 'conceptInAtlas', 'essaysTitle', 'essaysSub', 'essaySortLabel', 'essaySortDefault', 'essaySortNewest', 'onlyZh']) {
+for (const needle of ['featured.forEach', 'makeCard(', "node('section', 'essays')"]) if (home.includes(needle)) fail(`renderHome must not render page cards (${needle})`);
+if (!html.includes('function renderFeatured(frag)') || !html.includes('function renderEssays(frag)')) fail('featured and essays list views are missing');
+if (!/renderFeatured[\s\S]*featured\.filter\(inView\)/.test(html.slice(html.indexOf('function renderFeatured(')))) fail('featured view must list KNOWLEDGE_FEATURED in order');
+// No Chinese in static markup outside the dictionary, except the noscript note (build-lang-pages: /en/ ≤ 40 Han).
+const body = html.slice(html.indexOf('<body>'), html.indexOf('<script'));
+const stray = body.replace(/<noscript>[\s\S]*?<\/noscript>/, '').replace(/<[^>]*\bdata-i18n(?:-html)?="[^"]+"[^>]*>[^<]*</g, '<').replace(/aria-label="[^"]*"/g, '').replace(/<button type="button" data-lang="zh">中</g, '');
+if (/[\u4e00-\u9fff]/.test(stray)) fail('Chinese text in static markup outside data-i18n: ' + (stray.match(/.{0,40}[\u4e00-\u9fff].{0,40}/) || [''])[0]);
+for (const key of ['tagline', 'mapLabel', 'mapOpen', 'mapStats', 'domainsHead', 'totalPages', 'moreDomains', 'latestHead', 'allEssays', 'starters', 'linkLeetcode', 'linkDemos', 'linkEditions', 'offlineLink', 'homeChip',
+                   'siteSearchBoth', 'conceptBadge', 'conceptIn', 'conceptInAtlas', 'essaysTitle', 'essaysSub', 'essaySortLabel', 'essaySortDefault', 'essaySortNewest', 'onlyZh']) {
   if ((html.match(new RegExp(key + ':', 'g')) || []).length < 2) fail(`string ${key} must exist in zh and en`);
 }
 console.log('index homepage contract: ok');

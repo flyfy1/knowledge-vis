@@ -66,6 +66,13 @@
 
 ## 第二部分：现状
 
+### 2026-12-09 首页改版（先读 [specs/home.md](specs/home.md)）
+
+Yangyu：「这个页面有点太乱了… 首先要有图。然后分类可以展示出来，但不用这么多 card，这么多字。」首页改成五带：知识地图做头图（`home-map.svg`，由 `scripts/build-home.cjs` 从 `atlas/data.js` 生成）、12 个领域图块（封面是各页真实图形的缩略图，`thumbs/`，`scripts/capture-thumbs.cjs` 截取，`thumbs/covers.json` 手选封面）、最新 4 篇、一行链接。精选和长文搬到 `?view=featured`、`?view=essays`；所有列表视图改为带缩略图的紧凑行。
+
+- **登记页面多一步**（AGENTS.md「登记页面」第 3 步、specs/essays.md 第 5b 步）：`capture-thumbs.cjs --slug <slug>`，再 `build-home.cjs`，把 `thumbs/`、`home-map.svg`、`home-data.js`、`index.html` 一起提交。漏了不会坏：占位面板 + 部署警告。
+- 首页测试：`tests/home-redesign.cjs`（浏览器），`scripts/test_index_pagination.cjs`（源码契约）。
+
 ### 2026-12-02 第二轮：经济/投资知识图谱（接手先读这一节）
 
 第一轮交接（[specs/handover-econ-graph-20261125.md](specs/handover-econ-graph-20261125.md)）里「下一轮从哪开始」的前三项本轮做完了：

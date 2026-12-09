@@ -1,5 +1,6 @@
 'use strict';
-// Homepage card creation dates & Long Reads sort toggle (specs/index-pagination.md).
+// Row creation dates & Long Reads sort toggle (specs/index-pagination.md). Since the home redesign (2026-12-09,
+// specs/home.md) the long reads are the ?view=essays list view and dates read 12月2日 / Dec 2 (datetime stays ISO).
 //   NODE_PATH=~/fast/integ-life/integ-games/node_modules HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-dates-browser.cjs
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
@@ -14,6 +15,13 @@ vm.runInNewContext(fs.readFileSync(path.join(root, 'pages.config.js'), 'utf8'), 
 const cfg = JSON.parse(JSON.stringify(ctx.window));
 const bySlug = new Map(cfg.KNOWLEDGE_PAGES.map(p => [p.slug, p]));
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
+// The page's own rule: month and day in the page language, the year only when it is not the current year.
+const shown = (iso, lang) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  const opts = { month: lang === 'zh' ? 'long' : 'short', day: 'numeric' };
+  if (y !== new Date().getFullYear()) opts.year = 'numeric';
+  return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-CN' : 'en-US', opts).format(new Date(y, m - 1, d));
+};
 
 let checks = 0;
 const ok = (v, m) => { assert.ok(v, m); checks++; };
@@ -31,14 +39,14 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
         page.on('pageerror', e => errors.push(`${lang}/${width}: ${e.message}`));
         page.on('console', m => { if (m.type() === 'error') errors.push(`${lang}/${width}: ${m.text()}`); });
 
-        await page.goto(base);
+        await page.goto(base + '?view=essays');
         await page.waitForSelector('#essaySort button');
 
         // 1. No horizontal overflow
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
         eq(overflow, 0, `${lang}/${width}: no horizontal overflow`);
 
-        // 2. Every Featured and Long Reads card has a valid <time class="date-badge" datetime="YYYY-MM-DD">
+        // 2. Every Long Reads row has a <time class="date-badge" datetime="YYYY-MM-DD"> showing the localised date
         const homeBadges = await page.evaluate(() => Array.from(document.querySelectorAll('#grid > a.card, .essay-grid > a.card')).map(card => {
           const t = card.querySelector('time.date-badge');
           return {
@@ -48,8 +56,8 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
             dt: t ? t.getAttribute('datetime') : null,
           };
         }));
-        ok(homeBadges.length >= cfg.KNOWLEDGE_FEATURED.length + cfg.KNOWLEDGE_ESSAYS.length, `${lang}/${width}: home cards rendered (${homeBadges.length})`);
-        ok(homeBadges.every(b => dateRe.test(b.text) && b.text === b.dt), `${lang}/${width}: every home card has matching YYYY-MM-DD date-badge`);
+        ok(homeBadges.length >= cfg.KNOWLEDGE_ESSAYS.length, `${lang}/${width}: long-read rows rendered (${homeBadges.length})`);
+        ok(homeBadges.every(b => dateRe.test(b.dt) && b.text === shown(b.dt, lang)), `${lang}/${width}: every row has an ISO datetime and the localised date`);
 
         // 3. Long Reads default order matches KNOWLEDGE_ESSAYS
         const essayTitlesDefault = await page.locator('.essay-grid > a.card h2').allInnerTexts();
@@ -106,14 +114,14 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
         // 6. Category, subtopic & search cards also display date-badge
         if (width === 1280) {
           await page.locator('#catChips button[data-cat="computing"]').click();
-          const catDates = await page.evaluate(() => Array.from(document.querySelectorAll('#grid > a.card')).map(c => c.querySelector('time.date-badge') && c.querySelector('time.date-badge').textContent));
-          ok(catDates.length > 10 && catDates.every(d => dateRe.test(d)), `${lang}: category cards carry YYYY-MM-DD dates`);
+          const catDates = await page.evaluate(() => Array.from(document.querySelectorAll('#grid > a.card')).map(c => { const t = c.querySelector('time.date-badge'); return t && [t.getAttribute('datetime'), t.textContent]; }));
+          ok(catDates.length > 10 && catDates.every(d => d && dateRe.test(d[0]) && d[1] === shown(d[0], lang)), `${lang}: category rows carry dates`);
 
           await page.locator('#catChips button[data-cat="all"]').click();
           await page.locator('#siteSearch').fill(lang === 'zh' ? '傅里叶' : 'Fourier');
           await page.waitForSelector('#grid > a.card[data-concept]');
-          const searchPageDates = await page.evaluate(() => Array.from(document.querySelectorAll('#grid > a.card:not(.concept-card)')).map(c => c.querySelector('time.date-badge') && c.querySelector('time.date-badge').textContent));
-          ok(searchPageDates.length >= 1 && searchPageDates.every(d => dateRe.test(d)), `${lang}: search page cards carry YYYY-MM-DD dates`);
+          const searchPageDates = await page.evaluate(() => Array.from(document.querySelectorAll('#grid > a.card:not(.concept-card)')).map(c => c.querySelector('time.date-badge') && c.querySelector('time.date-badge').getAttribute('datetime')));
+          ok(searchPageDates.length >= 1 && searchPageDates.every(d => dateRe.test(d)), `${lang}: search page rows carry dates`);
         }
 
         await context.close();
