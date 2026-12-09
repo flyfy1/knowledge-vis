@@ -88,6 +88,9 @@ function inject(root, release) {
     const template = /(^|\/)(layout|404)\.html$/.test(relative) || html.includes('{{title}}');
     const noindex = /<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html);
     if (!isIndex || template || noindex) continue;
+    // English URLs (build-lang-pages.cjs: /en/<path>, generated HTML plus symlinks to the same files) get the
+    // loader, so a visited page is kept, but are not in the save-all list: it would download every file twice.
+    if (relative.startsWith('en/')) continue;
     routes.set(route, {title, refs: references(html, route)});
   }
 

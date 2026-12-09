@@ -30,6 +30,10 @@ function stripBlock(html, start, end) {
 }
 const two = v => (v && typeof v === 'object') ? {zh: v.zh || v.en || '', en: v.en || v.zh || ''} : {zh: String(v || ''), en: String(v || '')};
 const langOf = html => /^zh/i.test((html.match(/<html\b[^>]*\blang=["']([^"']+)/i) || [])[1] || 'en') ? 'zh' : 'en';
+// 'zh' / 'en' on a page that build-lang-pages.cjs gave one URL per language, '' on a page that still switches at runtime.
+const urlLang = html => (html.match(/<html\b[^>]*\bdata-lang-url="(zh|en)"/i) || [])[1] || '';
+const TREES = ['', 'en/'];
+const LD_LANG = {zh: 'zh-CN', en: 'en'};
 const jsonLd = obj => '<script type="application/ld+json">' + JSON.stringify(obj).replace(/</g, '\\u003c') + '</script>';
 
 function runConfig(file, names) {
@@ -124,6 +128,13 @@ function inject(root, opts = {}) {
   const read = rel => fs.readFileSync(path.join(root, rel), 'utf8');
   const write = (rel, text) => fs.writeFileSync(path.join(root, rel), text);
   const stats = {home: 0, leetcodeHub: 0, leetcodeTitles: 0, leetcodeCopy: 0, leetcodeNoCopy: [], h1Filled: 0, articles: 0, lessons: 0, noH1: [], h1Markup: [], llms: 0};
+  // The root tree and, after build-lang-pages.cjs, the English tree. Only real files are pages: everything else
+  // under en/ is a symlink into the root tree.
+  const realRoot = fs.realpathSync(root);
+  const isPage = rel => { try { return fs.realpathSync(path.join(realRoot, rel)) === path.join(realRoot, rel); } catch (_) { return false; } };
+  // Site path -> href / URL inside `tree` when that page exists there, else in the root tree.
+  const hrefIn = (tree, p) => '/' + (tree && isPage(tree + p + 'index.html') ? tree : '') + p;
+  const urlIn = (tree, p) => ORIGIN + hrefIn(tree, p);
 
   const [categories, pages] = runConfig(path.join(root, 'pages.config.js'), ['KNOWLEDGE_CATEGORIES', 'KNOWLEDGE_PAGES']);
   const live = (pages || []).filter(p => p && p.status === 'live' && p.path);
@@ -137,73 +148,85 @@ function inject(root, opts = {}) {
   const other = {id: '', name: {zh: '其他', en: 'Other'}, items: []};
   for (const p of live) (cats.find(c => c.id === p.category) || other).items.push(p);
   cats.push(other);
+  // One-URL-per-language pages (build-lang-pages.cjs) carry data-lang-url: their list is in that language only and
+  // links stay in that language's tree. A home page that still switches at runtime keeps both languages.
+  for (const tree of TREES) {
+  if (!isPage(tree + 'index.html')) continue;
+  const only = urlLang(read(tree + 'index.html'));
+  const name = n => only ? esc(n[only]) : esc(n.zh) + (n.en !== n.zh ? ' <span lang="en">· ' + esc(n.en) + '</span>' : '');
   const groups = cats.filter(c => c.items.length).map(c =>
-    '<h2>' + esc(c.name.zh) + ' <span lang="en">· ' + esc(c.name.en) + '</span></h2>\n<ul>\n' +
-    c.items.map(p => { const t = two(p.title); return '<li><a href="/' + esc(p.path) + '">' + esc(t.zh) + '</a>' + (t.en !== t.zh ? ' <span lang="en">· ' + esc(t.en) + '</span>' : '') + '</li>'; }).join('\n') +
+    '<h2>' + name(c.name) + '</h2>\n<ul>\n' +
+    c.items.map(p => { const t = two(p.title); return '<li><a href="' + esc(hrefIn(tree, p.path)) + '">' + esc(t[only || 'zh']) + '</a>' + (!only && t.en !== t.zh ? ' <span lang="en">· ' + esc(t.en) + '</span>' : '') + '</li>'; }).join('\n') +
     '\n</ul>').join('\n');
-  const list = LIST_START + '\n<details class="static-index"><summary>全部页面 · All pages (' + live.length + ')</summary>\n' +
+  const summary = only === 'en' ? 'All pages' : only === 'zh' ? '全部页面' : '全部页面 · All pages';
+  const list = LIST_START + '\n<details class="static-index"><summary>' + summary + ' (' + live.length + ')</summary>\n' +
     '<style>.static-index{margin:36px 0 0;border-top:1px solid var(--line,#1f2c42);padding-top:6px;color:var(--dim,#93a5bd);font-size:14.5px}' +
     '.static-index summary{display:list-item;padding:12px 0;min-height:48px;box-sizing:border-box;cursor:pointer;color:var(--text,#e6edf6);font-weight:700}' +
     '.static-index h2{font-size:16px;line-height:1.4;margin:18px 0 6px;color:var(--text,#e6edf6)}' +
     '.static-index ul{margin:0;padding:0 0 0 18px;columns:2 300px;column-gap:28px}.static-index li{break-inside:avoid;margin:3px 0}' +
     '.static-index a{color:var(--cyan,#67d7f9);text-underline-offset:3px}</style>\n' + groups + '\n</details>\n' + LIST_END + '\n';
-  let home = stripBlock(read('index.html'), LIST_START, LIST_END);
-  if (!/<footer id="footer">/.test(home)) throw new Error('index.html: <footer id="footer"> not found');
+  let home = stripBlock(read(tree + 'index.html'), LIST_START, LIST_END);
+  if (!/<footer id="footer">/.test(home)) throw new Error(tree + 'index.html: <footer id="footer"> not found');
   home = home.replace(/(\s*)<footer id="footer">/, (m, space) => '\n' + list + space + '<footer id="footer">');
-  home = addLd(home, [{'@context': 'https://schema.org', '@type': 'WebSite', name: SITE, alternateName: '知识索引', url: ORIGIN + '/',
-    inLanguage: ['zh-CN', 'en'], publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'}}]);
-  write('index.html', home);
+  home = addLd(home, [{'@context': 'https://schema.org', '@type': 'WebSite', name: SITE, alternateName: only === 'en' ? undefined : '知识索引', url: ORIGIN + '/' + tree,
+    inLanguage: only ? LD_LANG[only] : ['zh-CN', 'en'], publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'}}]);
+  write(tree + 'index.html', home);
   stats.home = live.length;
+  }
 
   // 1b + 2. LeetCode hub and lessons.
   if ((problems || []).length) {
-    let hub = read('leetcode/index.html');
-    const hubLang = langOf(hub);
-    const open = '<div class="problem-list" id="problemList">';
-    const at = hub.indexOf(open);
-    if (at < 0) throw new Error('leetcode/index.html: #problemList not found');
-    const close = hub.indexOf('</div>', at);
-    const items = problems.map(p => { const t = two(p.title); return '<li><a href="' + esc(p.path) + '">#' + p.id + ' · ' + esc(t[hubLang]) + '</a></li>'; }).join('\n');
-    hub = hub.slice(0, at + open.length) + '\n<ul class="static-problems">\n' + items + '\n</ul>\n' + hub.slice(close);
-    write('leetcode/index.html', hub);
-    stats.leetcodeHub = problems.length;
-    for (const p of problems) {
-      const rel = 'leetcode/' + p.path.replace(/^\/+/, '') + 'index.html';
-      if (!fs.existsSync(path.join(root, rel))) continue;
+    for (const tree of TREES) {
+      if (!isPage(tree + 'leetcode/index.html')) continue;
+      let hub = read(tree + 'leetcode/index.html');
+      const hubLang = langOf(hub);
+      const open = '<div class="problem-list" id="problemList">';
+      const at = hub.indexOf(open);
+      if (at < 0) throw new Error('leetcode/index.html: #problemList not found');
+      const close = hub.indexOf('</div>', at);
+      const items = problems.map(p => { const t = two(p.title); return '<li><a href="' + esc(p.path) + '">#' + p.id + ' · ' + esc(t[hubLang]) + '</a></li>'; }).join('\n');
+      hub = hub.slice(0, at + open.length) + '\n<ul class="static-problems">\n' + items + '\n</ul>\n' + hub.slice(close);
+      write(tree + 'leetcode/index.html', hub);
+      stats.leetcodeHub = problems.length;
+    }
+    for (const tree of TREES) for (const p of problems) {
+      const site = 'leetcode/' + p.path.replace(/^\/+/, ''), rel = tree + site + 'index.html';
+      if (!isPage(rel)) continue;
       let html = read(rel);
-      const lang = langOf(html), t = two(p.title), alt = lang === 'zh' ? 'en' : 'zh';
-      html = setTitle(html, 'LeetCode ' + p.id + ' · ' + t[lang] + (t[alt] !== t[lang] ? ' · ' + t[alt] : ''));
+      // `only`: this URL is one language, so the title, name and JSON-LD carry that language alone.
+      const lang = langOf(html), only = urlLang(html), t = two(p.title), alt = lang === 'zh' ? 'en' : 'zh';
+      html = setTitle(html, 'LeetCode ' + p.id + ' · ' + t[lang] + (!only && t[alt] !== t[lang] ? ' · ' + t[alt] : ''));
       html = fillH1(html, '#' + p.id + ' · ' + t[lang], stats, '/' + rel.replace(/index\.html$/, ''));
-      const copy = loadCopy(path.join(root, path.dirname(rel), 'copy.js'));
-      if (copy) { const done = prerenderCopy(html, copy[lang]); html = done.html; if (done.filled) stats.leetcodeCopy++; }
-      else stats.leetcodeNoCopy.push(p.id);
+      const copy = loadCopy(path.join(root, site, 'copy.js'));
+      if (copy) { const done = prerenderCopy(html, copy[lang]); html = done.html; if (done.filled && !tree) stats.leetcodeCopy++; }
+      else if (!tree) stats.leetcodeNoCopy.push(p.id);
       const url = ORIGIN + '/' + rel.replace(/index\.html$/, ''), d = two(p.desc);
-      const modified = dirDate(dates, path.dirname(rel) + '/').slice(0, 10);
+      const modified = dirDate(dates, site).slice(0, 10);
       html = addLd(html, [{'@context': 'https://schema.org', '@type': ['LearningResource', 'TechArticle'],
         headline: ('LeetCode ' + p.id + ' · ' + t[lang]).slice(0, 110), name: 'LeetCode ' + p.id + ' · ' + t[lang],
-        alternateName: t[alt] !== t[lang] ? t[alt] : undefined, description: d[lang] || undefined,
-        inLanguage: ['en', 'zh-CN'], url, mainEntityOfPage: url, image: ORIGIN + '/og-image.png',
+        alternateName: !only && t[alt] !== t[lang] ? t[alt] : undefined, description: d[lang] || undefined,
+        inLanguage: only ? LD_LANG[only] : ['en', 'zh-CN'], url, mainEntityOfPage: url, image: ORIGIN + '/og-image.png',
         learningResourceType: 'Interactive lesson', isAccessibleForFree: true, dateModified: modified || undefined,
         about: (p.topics || []).map(x => two(x)[lang]).filter(Boolean),
         isBasedOn: p.leetcodeUrl || undefined, programmingLanguage: p.language || undefined,
         author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
         publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},
-        isPartOf: {'@type': 'WebSite', name: SITE, url: ORIGIN + '/'}},
-        crumbs([[SITE, ORIGIN + '/'], ['LeetCode', ORIGIN + '/leetcode/'], ['#' + p.id + ' · ' + t[lang], url]])]);
+        isPartOf: {'@type': 'WebSite', name: SITE, url: urlIn(tree, '')}},
+        crumbs([[SITE, urlIn(tree, '')], ['LeetCode', urlIn(tree, 'leetcode/')], ['#' + p.id + ' · ' + t[lang], url]])]);
       write(rel, html);
-      stats.leetcodeTitles++;
+      if (!tree) stats.leetcodeTitles++;
     }
   }
 
   // 3. Registered pages at their canonical path (alternate editions point their canonical here).
-  for (const [p, pg] of byPath) {
-    const rel = p.replace(/^\/+/, '') + 'index.html';
-    if (!fs.existsSync(path.join(root, rel))) continue;
+  for (const tree of TREES) for (const [p0, pg] of byPath) {
+    const p = p0.replace(/^\/+/, ''), rel = tree + p + 'index.html';
+    if (!isPage(rel)) continue;
     let html = read(rel);
     const lang = langOf(html), title = two(pg.title), desc = two(pg.desc);
-    html = fillH1(html, title[lang], stats, '/' + p);
+    html = fillH1(html, title[lang], stats, '/' + tree + p);
     if (pg.kind === 'essay' || pg.kind === 'lesson') {
-      const url = ORIGIN + '/' + p;
+      const url = ORIGIN + '/' + tree + p;
       const cat = cats.find(c => c.id === pg.category);
       const modified = dirDate(dates, p).slice(0, 10);
       const article = {'@context': 'https://schema.org', '@type': pg.kind === 'essay' ? 'Article' : ['Article', 'LearningResource'], headline: title[lang].slice(0, 110),
@@ -212,11 +235,11 @@ function inject(root, opts = {}) {
         dateModified: modified && (!pg.created || modified >= pg.created) ? modified : undefined,
         author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
         publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},
-        isPartOf: {'@type': 'WebSite', name: SITE, url: ORIGIN + '/'}};
+        isPartOf: {'@type': 'WebSite', name: SITE, url: urlIn(tree, '')}};
       if (pg.kind === 'lesson') { article.learningResourceType = 'Interactive lesson'; article.isAccessibleForFree = true; }
-      html = addLd(html, [article, crumbs([[SITE, ORIGIN + '/'],
-        ...(cat ? [[cat.name[lang], ORIGIN + '/?category=' + encodeURIComponent(cat.id)]] : []), [title[lang], url]])]);
-      if (pg.kind === 'essay') stats.articles++; else stats.lessons++;
+      html = addLd(html, [article, crumbs([[SITE, urlIn(tree, '')],
+        ...(cat ? [[cat.name[lang], urlIn(tree, '') + '?category=' + encodeURIComponent(cat.id)]] : []), [title[lang], url]])]);
+      if (tree) { /* counted once, in the root tree */ } else if (pg.kind === 'essay') stats.articles++; else stats.lessons++;
     }
     write(rel, html);
   }
@@ -227,17 +250,20 @@ function inject(root, opts = {}) {
     const pg = byPath.get(p.path) || {};
     (kinds[pg.kind] || kinds.other).push(p);
   }
-  const line = p => { const t = two(p.title), d = two(p.desc); return '- [' + t.en + (t.zh !== t.en ? ' / ' + t.zh : '') + '](' + ORIGIN + '/' + p.path + ')' + (d.en ? ': ' + d.en : ''); };
+  // llms.txt is written in English, so it links the English URL of a page where there is one.
+  const paired = isPage('en/index.html');
+  const line = p => { const t = two(p.title), d = two(p.desc); return '- [' + t.en + (t.zh !== t.en ? ' / ' + t.zh : '') + '](' + urlIn('en/', p.path) + ')' + (d.en ? ': ' + d.en : ''); };
   const lessonsByCat = cats.filter(c => c.items.some(p => kinds.lesson.includes(p)))
     .map(c => '### ' + c.name.en + ' / ' + c.name.zh + '\n\n' + c.items.filter(p => kinds.lesson.includes(p)).map(line).join('\n')).join('\n\n');
   const llms = '# Integ Visual (visual.integ.life)\n\n' +
     '> Turn hard ideas into interactive pages you can try for yourself. One topic per page, one interaction per step. ' +
-    'Static pages with a Chinese / English toggle; ' + live.length + ' registered pages plus ' + (problems || []).length + ' LeetCode lessons.\n\n' +
-    'Home: ' + ORIGIN + '/ · Knowledge map: ' + ORIGIN + '/atlas/ · LeetCode: ' + ORIGIN + '/leetcode/ · Sitemap: ' + ORIGIN + '/sitemap.xml\n\n' +
+    (paired ? 'Static pages in Chinese and English, one URL per language: /<path> is Chinese, /en/<path> is English; ' : 'Static pages with a Chinese / English toggle; ') +
+    live.length + ' registered pages plus ' + (problems || []).length + ' LeetCode lessons.\n\n' +
+    'Home: ' + urlIn('en/', '') + ' · Knowledge map: ' + urlIn('en/', 'atlas/') + ' · LeetCode: ' + urlIn('en/', 'leetcode/') + ' · Sitemap: ' + ORIGIN + '/sitemap.xml\n\n' +
     '## Long reads (essays)\n\n' + kinds.essay.map(line).join('\n') + '\n\n' +
     '## Interactive lessons\n\n' + lessonsByCat + '\n\n' +
     (kinds.other.length ? '## Tools and demos\n\n' + kinds.other.map(line).join('\n') + '\n\n' : '') +
-    '## LeetCode lessons\n\n' + (problems || []).map(p => { const t = two(p.title); return '- [LeetCode ' + p.id + ' · ' + t.en + ' / ' + t.zh + '](' + ORIGIN + '/leetcode/' + p.path + ')'; }).join('\n') + '\n';
+    '## LeetCode lessons\n\n' + (problems || []).map(p => { const t = two(p.title); return '- [LeetCode ' + p.id + ' · ' + t.en + ' / ' + t.zh + '](' + urlIn('en/', 'leetcode/' + p.path.replace(/^\/+/, '')) + ')'; }).join('\n') + '\n';
   write('llms.txt', llms);
   stats.llms = llms.length;
 

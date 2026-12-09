@@ -50,7 +50,9 @@ def indexnow(directory, previous, everything):
     urls = re.findall(r'<loc>([^<]+)</loc>', pathlib.Path(directory, 'sitemap.xml').read_text())
     if previous and not everything:
         changed = {('/' + name).rsplit('/', 1)[0] + '/' for name in output('git', 'diff', '--name-only', previous, 'HEAD').split('\n') if name}
-        urls = [url for url in urls if url[len(ORIGIN):].rsplit('/', 1)[0] + '/' in changed]
+        # /en/<path> is generated from <path>: it changed when that directory did.
+        source = lambda url: re.sub(r'^/en/', '/', url[len(ORIGIN):]).rsplit('/', 1)[0] + '/'
+        urls = [url for url in urls if source(url) in changed]
     if not urls:
         print('IndexNow: no changed pages')
         return
@@ -75,7 +77,7 @@ def main():
                  ('scripts/build-registry.cjs', '--check'),
                  ('scripts/build-pagefind-index.cjs', '--check'),
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
-                 ('tests/seo.cjs',), ('tests/offline.cjs',)]:
+                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',)]:
         run('node', *args)
     previous = live_revision()
     tasks = pathlib.Path('/tmp/agent-tasks')
@@ -94,6 +96,9 @@ def main():
         dates = pathlib.Path(meta, 'page-dates.json')
         dates.write_text(json.dumps(page_dates()))
         run('node', 'scripts/inject-google-analytics.cjs', directory)
+        # One URL per language: Chinese stays at /<path>, English is written to /en/<path>, with hreflang and the
+        # language pinned by the URL (specs/site-meta.md "One URL per language"). The later steps handle both trees.
+        run('node', 'scripts/build-lang-pages.cjs', directory)
         # Static links on the home and LeetCode hub, full titles, filled <h1>, JSON-LD, llms.txt, IndexNow key (specs/site-meta.md).
         run('node', 'scripts/inject-seo.cjs', directory, '--dates', str(dates))
         # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).

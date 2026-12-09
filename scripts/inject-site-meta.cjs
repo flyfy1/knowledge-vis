@@ -27,6 +27,11 @@ const FOOTER = FOOT_START + '\n<footer class="integ-sisters" aria-label="Integ L
   '<p><span lang="en">More from Integ Life</span><span lang="zh-CN">Integ Life 的其他作品</span></p><ul>' +
   SISTERS.map(s => '<li><a href="' + s.url + '"><span lang="en">' + s.en + '</span><span lang="zh-CN">' + s.zh + '</span></a></li>').join('') +
   '</ul></footer>\n' + FOOT_END + '\n';
+// A page with one URL per language (build-lang-pages.cjs, <html data-lang-url>) gets the footer in its language only.
+const footerFor = only => !only ? FOOTER : FOOTER
+  .replace(only === 'en' ? /<span lang="zh-CN">[^<]*<\/span>/g : /<span lang="en">[^<]*<\/span>/g, '')
+  .replace(/html\[lang\^="zh"\] \.integ-sisters \[lang="en"\],html:not\(\[lang\^="zh"\]\) \.integ-sisters \[lang="zh-CN"\]\{display:none\}/, '');
+const EN = '/en/';
 
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 function unesc(s) { return String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); }
@@ -70,6 +75,7 @@ function inject(root) {
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   for (const f of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og-image.png']) if (!fs.existsSync(path.join(root, f))) throw new Error('Missing ' + f);
   const registry = registryRoutes(root);
+  const realRoot = fs.realpathSync(root);
   const leetcode = leetcodeDescriptions(root);
   const stats = {pages: 0, meta: 0, described: 0, undescribed: [], footers: 0};
   function walk(dir) {
@@ -90,20 +96,26 @@ function inject(root) {
       let head = hasIcon ? '' : ICONS;
       const template = entry.name === 'layout.html' || entry.name === '404.html' || html.includes('{{title}}');
       const noindex = /<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html);
-      const reg = registry.get(route);
+      // English tree (build-lang-pages.cjs): /en/<path> is registered as <path>; its canonical stays inside /en/
+      // when the canonical page has an English version of its own.
+      const inEn = route.startsWith(EN), site = inEn ? route.slice(EN.length - 1) : route;
+      const reg = registry.get(site);
+      const isPage = r => { try { const f = path.join(realRoot, r.slice(1) + (r.endsWith('/') ? 'index.html' : '')); return fs.realpathSync(f) === f; } catch (_) { return false; } };
+      const only = (html.match(/<html\b[^>]*\bdata-lang-url="(zh|en)"/i) || [])[1] || '';
       if (!template && !noindex) {
         const lang = ((html.match(/<html\b[^>]*\blang=["']([^"']+)/i) || [])[1] || 'en');
         const title = unesc(((html.match(/<title[^>]*>([^<]*)<\/title>/i) || [])[1] || '').trim()) || 'Integ Visual';
         const descTag = html.match(/<meta\b[^>]*\bname=["']description["'][^>]*>/i);
         let desc = descTag ? unesc(((descTag[0].match(/\bcontent=["']([^"']*)["']/i) || [])[1] || '').trim()) : '';
-        const source = reg ? reg.desc : leetcode.get(route);
+        const source = reg ? reg.desc : leetcode.get(site);
         if (!desc && source) {
           desc = (/^zh/i.test(lang) ? source.zh || source.en : source.en || source.zh) || '';
           if (desc && descTag) html = html.replace(descTag[0], descTag[0].replace(/\bcontent=["'][^"']*["']/i, 'content="' + esc(desc) + '"'));
           else if (desc) head += '<meta name="description" content="' + esc(desc) + '">\n';
         }
         if (desc) stats.described++; else stats.undescribed.push(route);
-        const url = ORIGIN + (reg ? reg.canonical : route);
+        const target = reg ? reg.canonical : site;
+        const url = ORIGIN + (inEn && isPage('/en' + target) ? '/en' + target : target);
         if (!/<link\b[^>]*\brel=["']canonical["']/i.test(html)) head += '<link rel="canonical" href="' + esc(url) + '">\n';
         if (!/<meta\b[^>]*property=["']og:/i.test(html)) {
           const tags = [['og:type', reg ? 'article' : 'website'], ['og:site_name', 'Integ Visual'], ['og:title', title], ['og:url', url]];
@@ -123,7 +135,7 @@ function inject(root) {
       }
       if (reg && reg.footer && !template && !noindex && /<\/body\s*>/i.test(html)) {
         const at = html.search(/<\/body\s*>(?![\s\S]*<\/body\s*>)/i);
-        html = html.slice(0, at) + FOOTER + html.slice(at);
+        html = html.slice(0, at) + footerFor(only) + html.slice(at);
         stats.footers++;
       }
       fs.writeFileSync(file, html);

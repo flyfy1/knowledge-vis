@@ -61,6 +61,9 @@ jobs:
 
           # Tag every published HTML page, including generated and parallel editions.
           node scripts/inject-google-analytics.cjs _site
+          # One URL per language: /<path> Chinese, /en/<path> English (specs/site-meta.md "One URL per language").
+          # /en/ is generated HTML plus symlinks; the Pages artifact dereferences them, so count them in the budget.
+          node scripts/build-lang-pages.cjs _site
           # Static links on the home and LeetCode hub, full titles, filled <h1>, JSON-LD, llms.txt (specs/site-meta.md).
           node scripts/inject-seo.cjs _site
           # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).

@@ -13,6 +13,9 @@ function build(root, dates) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   const routes = [];
+  // route -> its hreflang set ([hreflang, url]…) for pages with one URL per language (build-lang-pages.cjs).
+  // Both versions of a page carry the same set, so the sitemap repeats it under each <loc>.
+  const alternates = new Map();
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
       if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
@@ -25,18 +28,25 @@ function build(root, dates) {
       if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
       const relative = path.relative(root, file).split(path.sep).join('/');
       if (!/^[a-zA-Z0-9/_\.\-]+$/.test(relative)) throw new Error('Unsupported public path: ' + relative);
-      routes.push('/' + relative.replace(/index\.html$/, ''));
+      const route = '/' + relative.replace(/index\.html$/, '');
+      routes.push(route);
+      const links = [...html.matchAll(/<link rel="alternate" hreflang="([A-Za-z-]+)" href="([^"]+)">/g)].map(m => [m[1], m[2]]);
+      if (links.length) alternates.set(route, links);
     }
   }
   walk(root);
   routes.sort();
   const {dirDate} = require('./inject-seo.cjs');
   const lastmod = route => {
-    const date = dates ? dirDate(dates, route.endsWith('/') ? route.slice(1) : route.slice(1, route.lastIndexOf('/') + 1)) : '';
+    // The English page of a lesson is generated from the same directory: it shares the lesson's date.
+    const site = route.startsWith('/en/') && alternates.has(route) ? route.slice(3) : route;
+    const date = dates ? dirDate(dates, site.endsWith('/') ? site.slice(1) : site.slice(1, site.lastIndexOf('/') + 1)) : '';
     return date ? '<lastmod>' + date.slice(0, 10) + '</lastmod>' : '';
   };
-  const body = routes.map(route => '  <url><loc>' + ORIGIN + route + '</loc>' + lastmod(route) + '</url>').join('\n');
-  fs.writeFileSync(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n');
+  const xlinks = route => (alternates.get(route) || []).map(([lang, href]) => '<xhtml:link rel="alternate" hreflang="' + lang + '" href="' + href + '"/>').join('');
+  const body = routes.map(route => '  <url><loc>' + ORIGIN + route + '</loc>' + lastmod(route) + xlinks(route) + '</url>').join('\n');
+  fs.writeFileSync(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"' +
+    (alternates.size ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : '') + '>\n' + body + '\n</urlset>\n');
   return {count: routes.length};
 }
 module.exports = {build};

@@ -85,3 +85,58 @@ the publication package after GA injection and **before** `inject-site-meta.cjs`
   submission is printed and never fails the deploy.
 - **`robots.txt`** (source): `User-agent: *` Allow plus an explicit Allow group naming the search and AI crawlers
   (same list as lab.integ.life), and the `Sitemap:` line.
+
+## One URL per language (2026-12-09, SEO audit P3-4)
+
+Before: one URL per page; the page's own script rewrote it into Chinese or English from
+`localStorage['knowledge-lang']` or `navigator.language`. Static HTML was Chinese on about 240 sitemap pages and
+English on about 280, so a crawler saw one language per page and Googlebot's render saw the other. Search Console
+on 2026-12-09: 518 URLs, none indexed. Design and reasons: second-brain `docs/261209-multilingual-urls.md`.
+
+Now, in the publication package (`scripts/build-lang-pages.cjs`, after `inject-google-analytics.cjs`, before
+`inject-seo.cjs`; nothing in a page directory changes):
+
+| URL | Language | `<html>` |
+|---|---|---|
+| `/<path>` (every existing URL) | Chinese | `lang="zh-CN" data-lang-url="zh"` |
+| `/en/<path>` | English | `lang="en" data-lang-url="en"` |
+
+- **No redirects.** `http.server` on the Pi (and GitHub Pages later) cannot send a 301, so the existing URLs stay
+  200 and are the Chinese version. `hreflang`: `zh-Hans` → `/<path>`, `en` and `x-default` → `/en/<path>`, the same
+  three links on both pages. Each page's canonical is itself.
+- **Static text from the page's own dictionary.** The step reads the dictionary (`i18n.js` `STR`, `copy.zh.js` +
+  `copy.en.js`, LeetCode `copy.js`, a `COPY_ZH` / `COPY_EN` pair, or a `{zh, en}` / `[zh, en]` literal in an inline
+  script or a local script) and writes each language into every `data-i18n` / `data-i18n-html` element,
+  `data-i18n-aria` label, `<title>` and description. Values with `{placeholders}` stay with the runtime.
+- **The URL pins the language.** The first script in `<head>` sets `localStorage['knowledge-lang']` to the URL's
+  language, so the page's own script renders it whatever was stored before or the browser prefers. The 中 | EN
+  buttons navigate to the other URL (capture-phase click handler); a plain `<a hreflang>` link to the other
+  language sits at the end of `<body>` for readers without JS. A reader whose browser prefers the other language
+  and who has not chosen one (`visual-lang-choice`) sees one dismissible link, a fixed overlay near the bottom so
+  showing or closing it shifts nothing (CLS). Never a redirect. A `?lang=` parameter (the atlas reads one) is
+  dropped from the address by the same script, so it cannot override the URL's language.
+- **`/en/` is HTML plus symlinks.** Only the generated `index.html` files are real; every other entry is a relative
+  symlink into the root tree, so relative URLs (`app.js`, `../../../site-nav.js`, links between lessons) work and
+  stay inside `/en/`. `rsync -a` keeps the symlinks and `http.server` follows them. The Pages artifact would
+  dereference them: count that in the size budget when Pages is switched on.
+- **A page that cannot be done stays as it was**: one URL, both languages at runtime, no `hreflang`, no
+  `data-lang-url`, reachable under `/en/` only as a symlink to the same file. Reasons: no dictionary found; no
+  `data-i18n` elements; its scripts never read `knowledge-lang`; more than 2% of its elements lack text in one
+  language; or an output fails the language check (English: more than 40 Han characters and over 2% of the
+  letters; Chinese: under 30% Han). The step prints these pages. On 2026-12-09: 718 of 725 pages paired (516 of
+  the 523 sitemap pages); not paired: `/atlas/galaxy.html`, `/biology/body/why-we-get-sleepy/` and
+  `/tech/networks/how-a-web-page-arrives/` (no `copy.en.js` in the repo), `/biology/cells/membrane-transport/`,
+  `/demos/fable-flight/`, `/investment/atlas/` and its `sources.html`. `noindex` pages (`/offline/`) are skipped.
+  English pages that pass with more than 40 Han characters are printed as `residual`
+  (`/en/signal/transforms/z-transform/`, `/en/signal/systems/lti-systems/`: a Chinese paragraph without `data-i18n`).
+- **Later steps work on both trees.** `inject-seo.cjs`: titles, `<h1>`, JSON-LD (`inLanguage` is the URL's language,
+  breadcrumbs stay in the tree), the home list in one language per tree with links into that tree, `llms.txt`
+  linking the English URLs. `inject-site-meta.cjs`: `/en/<path>` is looked up in the registry as `<path>`, its
+  canonical stays in `/en/` (an alternate edition under `/en/variants/…` points at `/en/<original>`), description
+  and share tags in the page language, the cross-site footer in one language. `build-sitemap.cjs`: both URLs, each
+  with the pair's `xhtml:link` alternates; the English URL shares the lesson's `lastmod`. `inject-offline.cjs`:
+  English pages get the worker loader but are not in the save-all list (it would download every file twice).
+- Not removed on deploy: `rsync` runs without `--delete`, so if a page later stops being paired its old
+  `/en/<path>/index.html` stays on the Pi until removed by hand.
+
+Tests: `node tests/lang-pages.cjs` (fixture package through all four steps; a deploy pre-check).
