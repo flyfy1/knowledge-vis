@@ -4,6 +4,16 @@ The file name is historical. This spec now describes the whole root homepage,
 `index.html`. Its source contract is pinned by `scripts/test_index_pagination.cjs`;
 browser behaviour by `tests/leetcode-home-section.cjs`.
 
+## Change note (2026-12-09): home is a lobby; Featured and Long Reads became list views
+
+The owner found the home page too busy (「首先要有图。然后分类可以展示出来，但不用这么多 card，这么多字。」).
+Measured before: 0 pictures, 120 cards with blurbs, 348 badge pills, 43 phone screens tall in Chinese and 58 in English,
+growing about 310–420 px per new essay. Home now has five bands (header, the knowledge map as hero, ≤ 12 domain tiles
+with real figure thumbnails, the 4 newest pages, one link row); its height no longer depends on the number of pages.
+The 12 featured cards moved to `?view=featured`, the 104 long-read cards and their sort toggle to `?view=essays`.
+The chip rows are hidden on home. Every list view uses compact rows with a thumbnail instead of cards. Contract of the
+home page itself: [home.md](home.md).
+
 ## Change note (2026-11-11): pagination and topic chips removed
 
 The homepage used to render a topic chip row (one chip per tag, about 293 chips)
@@ -25,7 +35,9 @@ Views come from URL state; nothing is stored besides the language.
 
 | URL | View |
 | --- | --- |
-| `/` | Home: **Featured**, then **Long Reads**, then **More entrances** |
+| `/` | Home (specs/home.md): map, domain tiles, Latest, link row. No page cards, no chip rows |
+| `?view=featured` | 入门精选 / Start Here: `KNOWLEDGE_FEATURED` in order (2026-12-09) |
+| `?view=essays` | 全部长文 / Long Reads: `KNOWLEDGE_ESSAYS`, sort toggle (2026-12-09) |
 | `?category=<id>` | All pages of the category on one page, grouped by subtopic |
 | `?category=<id>&subtopic=<id>` | Only that subtopic of the category (2026-11-15, specs/site-navigation.md) |
 | `?stage=<id>` | All pages of the stage, grouped by category (registry order) |
@@ -35,40 +47,33 @@ Views come from URL state; nothing is stored besides the language.
 
 ### Home
 
-1. **Featured**: the pages listed in `window.KNOWLEDGE_FEATURED` (in
-   `pages.config.js`), in that order. It is an array of slugs; a slug that is not
-   registered is skipped silently. The subtitle states how many were picked out of
-   how many live pages. To change the selection, edit only that array.
-2. **Long Reads** (长文 · 一篇讲透一个领域 / Long Reads · One Essay, One Field;
-   added 2026-11-11): the long-form essays listed in `window.KNOWLEDGE_ESSAYS`, in
-   that order by default, with a one-line subtitle, a bilingual sort toggle
-   (`#essaySort`: 默认顺序 / 最新优先 · Default order / Newest first, added
-   2026-11-21) that sorts by `created` descending while preserving registration
-   order on same-date ties and keeping keyboard focus on the pressed button, and
-   the same card component as Featured (category, stage, and date badges).
-   Unregistered slugs are skipped silently. An essay
-   whose entry has `languages: ["zh"]` (none today: `scarcity-moves` lost the
-   flag on 2026-11-11 when its English edition landed in 8c6cff39) shows a
-   "Chinese only" badge in English mode; there is no badge in Chinese mode. The
-   section sits after Featured so the first featured card stays in the first desktop
-   viewport. What counts as an essay and how to add one: specs/essays.md.
-   The test does not pin the list (since 2026-11-15; the pinned copy had gone stale
-   and failed every registration after 2026-11-13). It derives membership: every live
-   page whose directory has a `REGISTRY.json` must be in `KNOWLEDGE_ESSAYS` and every
-   entry must have one whose `slug` and `path` match; no duplicates. It pins order:
-   the batches decided up to 2026-11-13 keep their relative order, the rows of the
-   table in specs/essays.md § The essays appear in table order, and `scarcity-moves`
-   comes last. Registering an essay (append the slug before `scarcity-moves`, add its
-   table row) therefore needs no edit to the test.
-3. **More entrances**: four link tiles: Knowledge Atlas (`atlas/`), LeetCode
-   (`?category=leetcode`), Demos (`?category=demos`) and Claude Code Parallel
-   Editions (`variants/claude-code/`). This is the homepage's link to the editions
-   list required by `specs/claude-code-editions.md`. The LeetCode and Demos tiles
-   switch the view in place on a plain click and move focus to the matching chip;
-   modified clicks open the URL normally.
+Since 2026-12-09 the home view is specified in [home.md](home.md): header, hero (map, tagline, stats, search), domain
+tiles and the "还有 / Also" line, Latest, the link row (入门精选, LeetCode, 演示, Claude Code 平行版本 — the link to the
+editions list required by `specs/claude-code-editions.md` — and 离线阅读). Tiles, the "Also" links and the LeetCode /
+Demos / list links switch the view in place on a plain click and move focus to the pressed chip; modified clicks open
+the URL normally. The chip rows (`#filters`) are hidden on home.
 
-The first category chip ("精选 / Featured") is the home view. It keeps
-`data-cat="all"`.
+### Featured view (`?view=featured`)
+
+The pages listed in `window.KNOWLEDGE_FEATURED` (in `pages.config.js`), in that order. It is an array of slugs; a slug
+that is not registered is skipped silently. The subtitle states how many were picked out of how many live pages. To
+change the selection, edit only that array. A selected stage filters the list.
+
+### Long Reads view (`?view=essays`)
+
+The long-form essays listed in `window.KNOWLEDGE_ESSAYS`, in that order by default, with a one-line subtitle and a
+bilingual sort toggle (`#essaySort`: 默认顺序 / 最新优先 · Default order / Newest first, added 2026-11-21) that sorts by
+`created` descending while preserving registration order on same-date ties and keeping keyboard focus on the pressed
+button. Unregistered slugs are skipped silently. An essay whose entry has `languages: ["zh"]` (none today) shows a
+"Chinese only" note in English mode. What counts as an essay and how to add one: specs/essays.md. The test does not pin
+the list (since 2026-11-15). It derives membership: every live page whose directory has a `REGISTRY.json` must be in
+`KNOWLEDGE_ESSAYS` and every entry must have one whose `slug` and `path` match; no duplicates. It pins order: the
+batches decided up to 2026-11-13 keep their relative order, the rows of the table in specs/essays.md § The essays appear
+in table order, and `scarcity-moves` comes last. Registering an essay (append the slug before `scarcity-moves`, add its
+table row) therefore needs no edit to the test.
+
+The first category chip ("首页 / Home", `data-cat="all"`) returns to the home view from the featured, essays and
+stage views.
 
 ### Category view
 
@@ -86,21 +91,22 @@ In the category view every registered group heading is a link (48 px tall) to it
 「其他 / Other」 group has none. Category and subtopic views show a breadcrumb above the grid:
 `全部 › <category> › <subtopic>` / `All › …` (two levels in a category view), each item a real link with a
 48 × 48 target and `aria-current="page"` on the current level. Plain clicks on a crumb or a heading switch in
-place with `pushState` (focus moves to the subtopic crumb after a heading click, to the Featured chip after
-「全部」); modified clicks open the URL. Pressing the pressed category chip again leaves the subtopic view.
+place with `pushState` (focus moves to the subtopic crumb after a heading click; after 「全部」 to the tile of the
+domain just left on home, or to the Home chip when a stage keeps the view a list); modified clicks open the URL. Pressing the pressed category chip again leaves the subtopic view.
 `/<category>/<subtopic>/` is a generated redirect stub to this view. Contract and tests:
 specs/site-navigation.md, `tests/site-nav.cjs`, `tests/site-nav-browser.cjs`.
 
-### Cards
+### Rows (list views; called cards before 2026-12-09)
 
-A card shows a category badge, a stage badge, a creation-date pill
-(`<time class="date-badge" datetime="YYYY-MM-DD">` from `pg.created`, added
-2026-11-21), the title and the description.
-A badge is left out when the current view already says it: no category badge in a
-category view or under a category heading, no stage badge when a stage is
-selected. A `status: "planned"` entry renders as a dimmed non-link card with the
-"筹备中 / Planned" badge. Cards of the `leetcode` category link to the LeetCode
-view and switch in place like the entrance tile.
+Every list view (category, subtopic, stage, featured, essays, search) shows compact rows, two columns from 900 px. A
+row (`a.card.has-pic`) is a 96 × 60 thumbnail (80 × 50 below 600 px; `thumbs/<lang>/<slug>.jpg`, lazy, or the fallback
+panel), the title (`h2`, 16 px, at most 2 lines), the description (`p`, 13 px, one line, full text in `title`) and one
+plain-text meta line: category (`.cat-badge`), stage (`.stage-badge`), and the creation date
+(`<time class="date-badge" datetime="YYYY-MM-DD">`, shown as 12月2日 / Dec 2, the year only when it is not the current
+year). No pill outlines, no gradient rule. A part is left out when the current view already says it: no category in a
+category view or under a category heading, no stage when a stage is selected. A `status: "planned"` entry renders as a
+dimmed non-link row with the "筹备中 / Planned" badge. Rows of the `leetcode` category link to the LeetCode view and
+switch in place. Concept and full-text search results use the same row without a thumbnail.
 
 Tests for dates and sorting: `scripts/test_index_pagination.cjs` and
 `tests/home-dates-browser.cjs`.
@@ -140,7 +146,7 @@ LeetCode view, which has its own search with `?q=`. A bare `q` outside the LeetC
 view is ignored.
 
 Tests: `node scripts/test_index_pagination.cjs` (source contract, including the
-essay list, the section order Featured < Long Reads < More entrances, and the
+essay list, the home band order domains < Latest < link row, and the
 Chinese-only badge) and
 `tests/home-concept-search.cjs` (browser: lazy load, ranking, deep link, dedupe,
 390 px, fallback).
@@ -148,6 +154,8 @@ Chinese-only badge) and
 ## URL contract
 
 - `category`, `stage`: registered ids; unknown values fall back to the home view.
+- `view` (2026-12-09): `featured` or `essays`, only without `category`; any other value falls back to home. It
+  combines with `stage` and `s`; choosing a category drops it.
 - `subtopic`: a subtopic id registered under the current category; otherwise it is ignored (category view)
   and dropped on the next URL write. Selecting another category drops it.
   Changing a chip uses `history.pushState`, so Back/Forward and reload restore it.
@@ -163,9 +171,9 @@ Chinese-only badge) and
   keyboard focus stays on the chip that was pressed.
 - Every control is at least 48 px tall at 320/390/640/1280 in both languages, with
   a 3 px focus outline. There is no horizontal page overflow.
-- Below 560 px each chip row is one horizontally scrolling line (bleeding to the
-  screen edges), so the chips do not push the content down; the pressed chip is
-  scrolled into view after load, language change and Back/Forward.
+- The domain chips are one horizontally scrolling line at every width (2026-12-09; they wrapped to three rows on
+  desktop before), with the stage filter as one segmented control beside or under it; the pressed chip is scrolled
+  into view after load, language change and Back/Forward. Neither is shown on home.
 - Strings come from the dictionary in `index.html` (UI-I18N-SPEC.md); the language
   is shared through `knowledge-lang` with an in-memory fallback when storage is
   denied.

@@ -9,58 +9,66 @@
   :root{
     --bg:#0a0e14; --panel:#111826; --panel2:#0d1420; --line:#1f2c42;
     --text:#e6edf6; --dim:#93a5bd; --cyan:#67d7f9; --cyan-d:#164e63;
-    --amber:#f5b04c; --green:#4ade80; --on-cyan:#08131a;
+    --amber:#f5b04c; --green:#4ade80; --violet:#b29cff; --on-cyan:#08131a;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{background:var(--bg);color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
     line-height:1.65;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1020px;margin:0 auto;padding:44px 22px 64px}
-  header.head{margin-bottom:30px}
-  .head-row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-  .kicker{color:var(--cyan);font-size:13px;letter-spacing:.35em;margin:0 0 10px}
+  /* Home page redesign 2026-12-09 (specs/home.md): five bands, picture first. Spacing scale 4 8 12 16 24 40 64. */
+  .wrap{max-width:1184px;margin:0 auto;padding:12px 16px 40px}
+  .head-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  h1{font-size:16px;line-height:1.35;margin:0;font-weight:700}
   .lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;
     overflow:hidden;background:var(--panel2);flex:0 0 auto}
   .lang-toggle button{appearance:none;border:0;background:transparent;color:var(--dim);
     font:inherit;font-size:13px;line-height:1.4;padding:5px 14px;cursor:pointer}
   .lang-toggle button + button{border-left:1px solid var(--line)}
   .lang-toggle button.on{background:var(--cyan);color:#08131a;font-weight:700}
-  h1{font-size:40px;line-height:1.2;margin:0 0 10px;font-weight:800}
-  .intro{color:var(--dim);font-size:16.5px;max-width:640px;margin:0}
-  .intro b{color:var(--text)}
-  .offline-link{margin:6px 0 0;font-size:14px}
-  .offline-link a{display:inline-flex;align-items:center;min-height:44px;color:var(--dim);text-underline-offset:3px}
-  .offline-link a:hover{color:var(--cyan)}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-  .site-search{margin-top:22px;max-width:640px}
+
+  /* ---------- band 2: hero (map picture, tagline, stats, search) ---------- */
+  .hero{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"tag" "map" "stats" "search";margin-top:12px}
+  .tagline{grid-area:tag;font-size:20px;line-height:1.35;font-weight:700;margin:0 0 12px;text-wrap:balance}
+  .hero-pic{grid-area:map;position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 50%,rgba(103,215,249,.05),transparent 70%),var(--panel2)}
+  a.hero-map{display:block;width:100%;height:100%}
+  a.hero-map img{display:block;width:100%;height:100%}
+  a.map-label{position:absolute;display:none;transform:translate(-50%,-50%);padding:4px 8px;font-size:12px;line-height:1.35;font-weight:600;
+    color:var(--text);text-decoration:none;white-space:nowrap;text-shadow:0 0 6px var(--bg),0 0 6px var(--bg),0 0 3px var(--bg);border-radius:999px}
+  a.map-label:hover{color:var(--cyan)}
+  a.map-stats{grid-area:stats;display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;min-height:44px;margin-top:4px;
+    font-size:13px;color:var(--dim);text-decoration:none}
+  a.map-stats .map-open{color:var(--cyan)}
+  #mapStats:not(:empty)::after{content:" ·"}
+  a.map-stats:hover .map-open{text-decoration:underline;text-underline-offset:3px}
+  .site-search{grid-area:search;margin-top:8px}
+  .site-search label.sr-only{font-size:13px}
   .search-row{display:flex;flex-wrap:wrap;gap:8px}
   .search-row input{flex:1 1 300px;min-width:0;width:100%;min-height:48px;
-    font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--dim);
-    border-radius:12px;padding:12px}
+    font:inherit;font-size:15px;color:var(--text);background:var(--panel2);border:1px solid var(--dim);
+    border-radius:999px;padding:12px 16px}
   .search-row input::placeholder{color:var(--dim);opacity:1}
   .site-search .search-row input{flex-basis:160px}
-  /* min-height = one row of 48px chips: the rows are filled by script after pages.config.js loads (CLS) */
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;min-height:48px}
-  .chips + .chips{margin-top:10px}
-  .chip{appearance:none;font:inherit;font-size:13.5px;color:var(--dim);cursor:pointer;
-    background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 15px}
+  .site-search .result-status:empty{display:none}
+
+  /* ---------- list views: breadcrumb, one line of domain chips, stage segments ---------- */
+  .filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0 16px}
+  .chips{display:flex;gap:8px;min-height:48px}
+  #catChips{flex:1 1 320px;min-width:0;flex-wrap:nowrap;overflow-x:auto;padding:4px;margin:-4px;
+    scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+  .chip{appearance:none;font:inherit;font-size:13.5px;color:var(--dim);cursor:pointer;flex:0 0 auto;white-space:nowrap;
+    background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 14px}
   .chip:hover{color:var(--text);border-color:var(--cyan-d)}
   .chip.on{background:var(--cyan);border-color:var(--cyan);color:#08131a;font-weight:700}
-  /* min-height: the cards arrive after first paint; keep the all-pages list and footer below the fold so they do not jump (CLS). */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;min-height:100vh;align-content:start}
-  .section-head{grid-column:1/-1;margin:0}
-  .section-title{font-size:22px;line-height:1.3;margin:0;font-weight:800}
-  .section-sub{color:var(--dim);font-size:14.5px;margin:4px 0 0}
-  .group-head{grid-column:1/-1;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;
-    border-bottom:1px solid var(--line);padding-bottom:8px;margin-top:18px}
-  .group-head:first-child{margin-top:0}
-  .group-head h2{font-size:19px;line-height:1.3;margin:0;font-weight:800}
-  .group-count{color:var(--dim);font-size:13.5px}
-  .group-head h2 a{display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:none}
-  .group-head h2 a:hover{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
-  .group-head h2 a::after{content:" ›";color:var(--dim);font-weight:400;white-space:pre}
-  .crumbs{margin:-12px 0 14px}
+  #stageChips{gap:0;flex:0 1 auto;max-width:100%;border:1px solid var(--line);border-radius:999px;overflow-x:auto;background:var(--panel2);
+    scrollbar-width:none}
+  #stageChips .chip{border:0;border-radius:0;background:transparent;padding:5px 10px}
+  #stageChips .chip + .chip{border-left:1px solid var(--line)}
+  #stageChips .chip.on{background:var(--cyan);color:#08131a}
+  #stageChips .chip:focus-visible{outline-offset:-3px}
+  .crumbs{margin:8px 0 0}
   .crumbs ol{display:flex;flex-wrap:wrap;align-items:center;list-style:none;margin:0 0 0 -10px;padding:0;font-size:14.5px}
   .crumbs li{display:flex;align-items:center;min-width:0}
   .crumbs li + li::before{content:"›";color:var(--dim)}
@@ -68,37 +76,93 @@
     color:var(--cyan);text-decoration:none;overflow-wrap:anywhere}
   .crumbs a:hover{text-decoration:underline;text-underline-offset:4px}
   .crumbs a[aria-current="page"]{color:var(--text);font-weight:700}
-  a.card,div.card{display:block;background:linear-gradient(180deg,var(--panel),var(--panel2));
-    border:1px solid var(--line);border-radius:16px;padding:20px 22px;
-    text-decoration:none;color:var(--text);position:relative;overflow:hidden;overflow-wrap:anywhere}
-  a.card{transition:transform .15s ease,border-color .15s ease}
-  a.card:hover{transform:translateY(-3px);border-color:var(--cyan-d)}
-  a.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
-    background:linear-gradient(90deg,var(--cyan),transparent 70%)}
-  .card-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-  .cat-badge,.stage-badge{display:inline-block;font-size:11.5px;color:var(--amber);
-    border:1px solid #713f12;background:rgba(245,176,76,.08);border-radius:999px;padding:1px 10px}
-  .stage-badge{color:var(--cyan);border-color:var(--cyan-d);background:rgba(103,215,249,.08)}
-  .concept-badge,.fulltext-badge{display:inline-block;font-size:11.5px;color:var(--cyan);
-    border:1px solid var(--cyan-d);background:rgba(103,215,249,.08);border-radius:999px;padding:1px 10px}
-  .fulltext-badge{color:var(--green);border-color:#166534;background:rgba(74,222,128,.08)}
-  .card p.concept-in{margin-top:8px;font-size:13px}
-  .card p.fulltext-excerpt{color:var(--dim);font-size:14px;line-height:1.6}
+  body.list .hero{display:block;margin-top:16px}
+  body.list .hero-pic,body.list .tagline,body.list .map-stats{display:none}
+
+  /* min-height: the content arrives after first paint; keep the all-pages list and footer below the fold so they do not jump (CLS). */
+  .grid{display:grid;grid-template-columns:minmax(0,1fr);column-gap:40px;min-height:100vh;align-content:start}
+  body.home .grid{display:block}
+  .section-head{grid-column:1/-1;margin:8px 0 8px}
+  .section-title{font-size:22px;line-height:1.3;margin:0;font-weight:800}
+  .section-sub{color:var(--dim);font-size:14.5px;margin:4px 0 0}
+  .group-head{grid-column:1/-1;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;
+    border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:24px}
+  .group-head:first-child{margin-top:0}
+  .group-head h2{font-size:19px;line-height:1.3;margin:0;font-weight:800}
+  .group-count{color:var(--dim);font-size:13.5px}
+  .group-head h2 a{display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:none}
+  .group-head h2 a:hover{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
+  .group-head h2 a::after{content:" ›";color:var(--dim);font-weight:400;white-space:pre}
+
+  /* ---------- pictures: one fixed-ratio box, real thumbnail or a quiet fallback panel ---------- */
+  .pic{display:block;position:relative;aspect-ratio:16/10;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel2)}
+  .pic img{display:block;width:100%;height:100%;object-fit:cover}
+  .pic-fallback{background:radial-gradient(circle at 50% 58%,var(--fam-a,rgba(147,165,189,.16)),transparent 62%),
+    radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.5px) 0 0/24px 24px,var(--panel2)}
+  .fam-cyan{--fam:var(--cyan);--fam-a:rgba(103,215,249,.18)}
+  .fam-green{--fam:var(--green);--fam-a:rgba(74,222,128,.16)}
+  .fam-violet{--fam:var(--violet);--fam-a:rgba(178,156,255,.18)}
+  .fam-amber{--fam:var(--amber);--fam-a:rgba(245,176,76,.16)}
+  .fam-dim{--fam:var(--dim);--fam-a:rgba(147,165,189,.14)}
+
+  /* ---------- home bands 3–5 ---------- */
+  .band{margin-top:40px}
+  .band-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;min-height:22px}
+  .band-head h2{font-size:16px;line-height:22px;margin:0;font-weight:700}
+  .band-aside{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+  a.band-aside{display:inline-flex;align-items:center;min-height:44px;margin:-11px 0;color:var(--cyan);text-decoration:none}
+  a.band-aside:hover{text-decoration:underline;text-underline-offset:3px}
+  ul.domain-tiles,ul.latest{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+  a.domain-tile,a.latest-item{display:block;color:var(--text);text-decoration:none;border-radius:12px}
+  a.domain-tile:hover .pic,a.latest-item:hover .pic{border-color:var(--cyan-d)}
+  a.domain-tile:hover img,a.latest-item:hover img{filter:brightness(1.06)}
+  a.domain-tile:focus-visible,a.latest-item:focus-visible{outline-width:2px}
+  .tile-label{display:flex;align-items:center;gap:8px;min-height:56px;padding:4px 2px}
+  .tile-dot{flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--fam,var(--dim))}
+  .tile-name{flex:1 1 auto;min-width:0;font-size:15px;line-height:1.3;font-weight:600}
+  .tile-count{flex:0 0 auto;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+  /* inline links that wrap between names, never inside one; 12 px block padding keeps each tap target 44 px tall */
+  p.more-domains{margin:8px 0 0;font-size:14px;color:var(--dim);line-height:28px}
+  p.more-domains > span{margin-right:8px}
+  p.more-domains a{display:inline;padding:12px 0;margin-right:16px;white-space:nowrap;color:var(--dim);text-underline-offset:3px}
+  p.more-domains a:hover{color:var(--text)}
+  .latest-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:8px;
+    font-size:15px;line-height:1.4;font-weight:600}
+  .latest-meta{display:block;margin-top:4px;font-size:12px;line-height:1.4;color:var(--dim)}
+  nav.home-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:40px;padding-top:8px;border-top:1px solid var(--line)}
+  nav.home-links a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--dim);text-decoration:none}
+  nav.home-links a:hover{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+  /* the injected all-pages list (inject-seo.cjs) reads as part of the link row on home */
+  details.static-index > summary,details.static-index a{font-size:14px;font-weight:400}
+  body.home details.static-index{margin-top:8px}
+
+  /* ---------- list views: rows instead of cards ---------- */
+  a.card,div.card{display:block;position:relative;padding:12px 0;border-bottom:1px solid var(--line);
+    text-decoration:none;color:var(--text);overflow-wrap:anywhere}
+  a.card.has-pic,div.card.has-pic{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start}
+  .card > .pic{border-radius:8px}
+  a.card:hover h2{color:var(--cyan)}
+  a.card:hover .pic{border-color:var(--cyan-d)}
+  .card-body{min-width:0}
+  .card h2{font-size:16px;line-height:1.35;margin:0;font-weight:600;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card p{color:var(--dim);font-size:13px;line-height:1.5;margin:2px 0 0}
+  .card p.card-desc{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card-meta{display:block;margin-top:2px;font-size:12px;line-height:1.5;color:var(--dim)}
+  .card-badges{display:flex;flex-wrap:wrap;gap:4px 8px;margin-bottom:2px}
+  .cat-badge,.stage-badge,.date-badge,.lang-badge{display:inline;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .concept-badge,.fulltext-badge{display:inline;font-size:12px;color:var(--cyan)}
+  .fulltext-badge{color:var(--green)}
+  .card p.concept-in{margin-top:4px;font-size:12px}
+  .card p.fulltext-excerpt{color:var(--dim);font-size:13px;line-height:1.6}
   .card p.fulltext-excerpt mark{background:rgba(103,215,249,.2);color:var(--text);border-radius:4px;padding:0 3px}
-  .card h2{font-size:20px;margin:0 0 8px 0;line-height:1.35}
-  .card p{color:var(--dim);font-size:14.5px;margin:0}
-  .badge{position:absolute;top:18px;right:18px;font-size:12px;border-radius:999px;padding:2px 10px}
+  .badge{position:absolute;top:12px;right:0;font-size:12px;border-radius:999px;padding:2px 10px}
   .badge.planned{color:var(--amber);border:1px solid #713f12;background:rgba(245,176,76,.08)}
   div.card.planned{opacity:.62}
   div.card.planned h2{padding-right:84px}
-  .entrances{grid-column:1/-1;margin-top:26px}
-  .essays{grid-column:1/-1;margin-top:26px}
-  .essay-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:12px}
-  .lang-badge{display:inline-block;font-size:11.5px;color:var(--text);border:1px solid var(--line);
-    background:rgba(255,255,255,.04);border-radius:999px;padding:1px 10px}
-  .date-badge{display:inline-block;font-size:11.5px;color:var(--dim);border:1px solid var(--line);
-    background:rgba(255,255,255,.03);border-radius:999px;padding:1px 10px;font-variant-numeric:tabular-nums}
-  .essays-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 16px}
+  .essays{grid-column:1/-1}
+  .essay-grid{display:grid;grid-template-columns:minmax(0,1fr);column-gap:40px;margin-top:8px}
+  .essays-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 16px}
   .essays-head-text{min-width:0;flex:1 1 260px}
   .sort-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;
     overflow:hidden;background:var(--panel2);flex:0 0 auto}
@@ -109,32 +173,28 @@
   .sort-toggle button.on{background:var(--cyan);color:#08131a;font-weight:700}
   .sort-toggle button:focus-visible{outline-offset:-3px}
   .sort-toggle button.on:focus-visible{outline-color:var(--on-cyan)}
-  .entrance-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:12px}
-  a.card.entrance{padding:18px 20px}
-  a.card.entrance h3{font-size:17px;line-height:1.35;margin:0 0 6px;color:var(--cyan)}
-  a.card.entrance p{font-size:14px}
   .tags{display:flex;flex-wrap:wrap;gap:7px}
   .tag{font-size:12px;color:var(--cyan);border:1px solid var(--cyan-d);
     border-radius:999px;padding:2px 10px;background:rgba(103,215,249,.06)}
-  footer{margin-top:48px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
-  footer:empty{display:none} /* filled by script; an empty rule on screen before the cards load is a layout shift */
-  .empty{color:var(--dim);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;grid-column:1/-1;margin:0}
+  footer{margin-top:24px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+  footer:empty{display:none} /* filled by script; an empty rule on screen before the content loads is a layout shift */
+  .empty{color:var(--dim);border:1px dashed var(--line);border-radius:16px;padding:24px;text-align:center;grid-column:1/-1;margin:0}
   [hidden]{display:none!important}
   .chip,.lang-toggle button{min-width:48px;min-height:48px}
   :focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
   .lang-toggle button:focus-visible{outline-offset:-3px}
   .lang-toggle button.on:focus-visible{outline-color:var(--on-cyan)}
-  .leetcode-search{margin-bottom:26px}
+  .leetcode-search{margin-bottom:24px}
   .leetcode-search label{display:block;font-weight:700;margin-bottom:8px}
   .section-button{font:inherit;min-height:48px;min-width:48px;padding:8px 16px;
     color:var(--cyan);background:var(--panel2);border:1px solid var(--dim);
-    border-radius:12px;cursor:pointer}
+    border-radius:999px;cursor:pointer}
   .search-help,.result-status{font-size:.875rem;color:var(--dim);margin:12px 0 0}
   .site-search .result-status{margin-top:8px}
   .section-error{margin-top:16px}
   .section-error p{color:var(--text)}
   article.lesson-card{background:linear-gradient(180deg,var(--panel),var(--panel2));
-    border:1px solid var(--line);border-radius:16px;padding:22px;overflow-wrap:anywhere}
+    border:1px solid var(--line);border-radius:16px;padding:22px;overflow-wrap:anywhere;margin-bottom:16px}
   .lesson-card h2{font-size:1.25rem;line-height:1.35;margin:12px 0;font-weight:700}
   .lesson-card h2 a{display:flex;align-items:center;min-height:48px;color:var(--text);text-decoration:none}
   .lesson-card a:hover{text-decoration:underline}
@@ -143,35 +203,51 @@
   .lesson-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.875rem;color:var(--dim)}
   .lesson-actions{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}
   .lesson-actions a{display:inline-flex;align-items:center;min-height:48px;color:var(--cyan);font-size:.875rem}
-  @media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
-  @media(forced-colors:active){:focus-visible,.lang-toggle button.on:focus-visible,.sort-toggle button.on:focus-visible{outline-color:Highlight}}
-  @media (max-width:560px){
-    .wrap{padding:28px 16px 52px}
-    h1{font-size:31px}
-    .intro{font-size:15.5px}
-    .site-search{margin-top:18px}
-    /* 窄屏：每行 chip 单行横向滚动，免得 20 个 chip 占满首屏；左右出血到屏幕边缘提示可滑动，
-       上下留白避免 3px 焦点框被滚动容器裁掉 */
-    .chips{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:10px -16px 0;padding:5px 16px;min-height:58px;
-      scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-    .chips + .chips{margin-top:2px}
-    .chip{flex:0 0 auto;white-space:nowrap;padding:5px 12px}
-    header.head{margin-bottom:24px}
+  @media (max-width:599px){
+    a.card.has-pic,div.card.has-pic{grid-template-columns:80px minmax(0,1fr)}
   }
+  @media (min-width:600px){
+    ul.domain-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media (min-width:720px){
+    ul.latest{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
+  @media (min-width:900px){
+    .wrap{padding:12px 32px 64px}
+    .hero{grid-template-columns:680px minmax(0,400px);justify-content:space-between;column-gap:40px;margin-top:24px;
+      grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:"map ." "map tag" "map stats" "map search" "map ."}
+    .tagline{font-size:28px;line-height:1.25;margin:0 0 16px}
+    a.map-stats{margin:0 0 24px}
+    .site-search{margin-top:0}
+    a.map-label{display:block}
+    .band{margin-top:64px}
+    ul.domain-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px}
+    ul.latest{gap:24px 16px}
+    .tile-label{min-height:44px}
+    nav.home-links{margin-top:64px}
+    body.list .grid,.essay-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  @media(forced-colors:active){:focus-visible,.lang-toggle button.on:focus-visible,.sort-toggle button.on:focus-visible{outline-color:Highlight}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="head">
     <div class="head-row">
-      <p class="kicker">KNOWLEDGE</p>
+      <h1 data-i18n="h1">知识索引</h1>
       <div class="lang-toggle" id="langToggle" role="group" aria-label="Language / 语言">
         <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
       </div>
     </div>
-    <h1 data-i18n="h1">知识索引</h1>
-    <p class="intro" data-i18n-html="intro">把难懂的知识点，做成<b>可以上手玩的交互页</b>。一页一个主题，一步一个交互。</p>
-    <p class="offline-link"><a href="offline/" data-i18n="offlineLink">离线阅读：打开过的页面没网也能看</a></p>
+  </header>
+
+  <div class="hero">
+    <p class="tagline" data-i18n="tagline">难懂的知识，做成能上手玩的图。</p>
+    <div class="hero-pic" id="heroPic">
+      <a class="hero-map" href="atlas/"><img src="home-map.svg?v=5ca6b2d22e" width="1600" height="900" alt="" fetchpriority="high"></a>
+    </div>
+    <a class="map-stats" href="atlas/"><span id="mapStats"></span><span class="map-open" data-i18n="mapOpen">打开知识地图 →</span></a>
     <div id="siteSearchBox" class="site-search" role="search">
       <label class="sr-only" for="siteSearch" data-i18n="siteSearchLabel">搜索全部页面</label>
       <div class="search-row">
@@ -180,13 +256,15 @@
       </div>
       <p id="siteSearchCount" class="result-status" role="status" aria-live="polite" aria-atomic="true"></p>
     </div>
-    <div class="chips" id="catChips" role="group" aria-label="Category filter / 分类筛选"></div>
-    <div class="chips" id="stageChips" role="group" aria-label="Stage filter / 学段筛选"></div>
-  </header>
+  </div>
 
   <nav id="crumbs" class="crumbs" hidden>
     <ol><li><a data-crumb="all" href="./"></a></li><li><a data-crumb="cat" href="./"></a></li><li><a data-crumb="sub" href="./"></a></li></ol>
   </nav>
+  <div class="filters" id="filters" hidden>
+    <div class="chips" id="catChips" role="group" aria-label="Category filter / 分类筛选"></div>
+    <div class="chips" id="stageChips" role="group" aria-label="Stage filter / 学段筛选"></div>
+  </div>
   <section id="leetcodeSearch" class="leetcode-search" hidden aria-labelledby="searchLabel">
     <label id="searchLabel" for="problemSearch" data-i18n="searchLabel"></label>
     <div class="search-row">
@@ -207,6 +285,7 @@
 </div>
 
 <script src="pages.config.js?v=20261209-w3"></script>
+<script src="home-data.js?v=eaaca791a9"></script>
 <script>
 (function(){
   'use strict';
@@ -214,18 +293,15 @@
   var STR = {
     zh: {
       docTitle: '知识索引 · Integ Visual', h1: '知识索引',
-      intro: '把难懂的知识点，做成<b>可以上手玩的交互页</b>。一页一个主题，一步一个交互。',
-      offlineLink: '离线阅读：打开过的页面没网也能看',
-      featuredChip: '精选', allStage: '全部学段', badgePlanned: '筹备中',
-      featuredTitle: '精选 · 从这里开始', featuredSub: '从 {total} 个页面里挑出的 {n} 个，小学到大学各有入口。',
+      tagline: '难懂的知识，做成能上手玩的图。', mapOpen: '打开知识地图 →', mapStats: '{concepts} 个概念 · {relations} 条联系',
+      domainsHead: '领域', totalPages: '{total} 个交互页', moreDomains: '还有：',
+      latestHead: '最新', allEssays: '全部长文 {n} →', starters: '入门精选 {n}',
+      linkLeetcode: 'LeetCode {n}', linkDemos: '演示', linkEditions: 'Claude Code 平行版本', offlineLink: '离线阅读',
+      homeChip: '首页', allStage: '全部', badgePlanned: '筹备中',
+      featuredTitle: '入门精选 · 从这里开始', featuredSub: '从 {total} 个页面里挑出的 {n} 个，小学到大学各有入口。',
       essaysTitle: '长文 · 一篇讲透一个领域', essaysSub: '每篇取一门学问里最要紧的十来个道理，每个都配一个可以亲手推动的模型。',
       essaySortLabel: '长文排序', essaySortDefault: '默认顺序', essaySortNewest: '最新优先',
       onlyZh: '只有中文',
-      entrancesTitle: '更多入口',
-      entranceAtlasTitle: '知识图谱', entranceAtlasDesc: '沿着概念之间的关系逛，从一个问题走到一串知识点。',
-      entranceLeetcodeTitle: 'LeetCode 专区', entranceLeetcodeDesc: '困难题的解法，一步一步推出来。',
-      entranceDemosTitle: '演示', entranceDemosDesc: '不讲课，只看效果的作品。',
-      entranceEditionsTitle: 'Claude Code 平行版本', entranceEditionsDesc: '同一个主题的另一种讲法，可以和原版对照着看。',
       siteSearchLabel: '搜索全部页面和概念', siteSearchPlaceholder: '搜一个不懂的词，例如：傅里叶、利息、光合作用',
       siteSearchCount: '找到 {n} 个页面', siteSearchEmpty: '没有匹配的页面或概念，换个词试试。', siteSearchClear: '清空',
       siteSearchBoth: '找到 {c} 个概念、{n} 个页面', conceptBadge: '概念 · 直达讲解处', conceptIn: '在「{page}」里', conceptInAtlas: '在知识地图里',
@@ -242,18 +318,15 @@
     },
     en: {
       docTitle: 'Knowledge Index · Integ Visual', h1: 'Knowledge Index',
-      intro: 'Turn hard ideas into <b>interactive pages you can try for yourself</b>. One topic per page, one interaction per step.',
-      offlineLink: 'Offline reading: pages you open keep working without a network',
-      featuredChip: 'Featured', allStage: 'All Stages', badgePlanned: 'Planned',
-      featuredTitle: 'Featured · Start Here', featuredSub: '{n} picks from {total} pages, with entry points from primary school through university.',
+      tagline: 'Hard ideas, made into pictures you can play with.', mapOpen: 'Open the map →', mapStats: '{concepts} concepts · {relations} links',
+      domainsHead: 'Domains', totalPages: '{total} interactive pages', moreDomains: 'Also:',
+      latestHead: 'Latest', allEssays: 'All long reads {n} →', starters: 'Start here {n}',
+      linkLeetcode: 'LeetCode {n}', linkDemos: 'Demos', linkEditions: 'Claude Code editions', offlineLink: 'Offline reading',
+      homeChip: 'Home', allStage: 'All', badgePlanned: 'Planned',
+      featuredTitle: 'Start Here', featuredSub: '{n} picks from {total} pages, with entry points from primary school through university.',
       essaysTitle: 'Long Reads · One Essay, One Field', essaysSub: 'Each takes the ten or so core ideas of a subject and gives every one a model you can push around.',
       essaySortLabel: 'Sort long reads', essaySortDefault: 'Default order', essaySortNewest: 'Newest first',
       onlyZh: 'Chinese only',
-      entrancesTitle: 'More Ways In',
-      entranceAtlasTitle: 'Knowledge Atlas', entranceAtlasDesc: 'Wander along the links between concepts, from one question to a chain of ideas.',
-      entranceLeetcodeTitle: 'LeetCode Corner', entranceLeetcodeDesc: 'Solutions to hard problems, worked out one step at a time.',
-      entranceDemosTitle: 'Demos', entranceDemosDesc: 'Pieces that skip the lecture and just show you what happens.',
-      entranceEditionsTitle: 'Claude Code Parallel Editions', entranceEditionsDesc: 'Another take on the same topic, to read side by side with the original.',
       siteSearchLabel: 'Search all pages and concepts', siteSearchPlaceholder: 'Look up anything, e.g. Fourier, interest, photosynthesis',
       siteSearchCount: '{n} pages found', siteSearchCountOne: '1 page found', siteSearchEmpty: 'No matching pages or concepts. Try different words.', siteSearchClear: 'Clear',
       siteSearchBoth: '{c} concepts and {n} pages found', siteSearchBothOne: '{c} concept and {n} pages found', conceptBadge: 'Concept · jumps to the explanation', conceptIn: 'In: {page}', conceptInAtlas: 'In the Knowledge Atlas',
@@ -295,6 +368,7 @@
   }
 
   var grid = document.getElementById('grid');
+  var filtersBox = document.getElementById('filters');
   var chipsBox = document.getElementById('catChips');
   var stageBox = document.getElementById('stageChips');
   var siteBox = document.getElementById('siteSearchBox');
@@ -318,6 +392,7 @@
   var essaySlugs = {};
   (window.KNOWLEDGE_ESSAYS || []).forEach(function(s){ essaySlugs[s] = true; });
   var liveCount = pages.filter(function(pg){ return pg.status === 'live'; }).length;
+  var activeList = null;   // ?view=featured | essays (home only, specs/home.md); null = home / other views
   var activeCat = 'all';
   var activeSub = 'all';   // 子主题（?subtopic=），只在某个分类下有效
   var activeStage = 'all';
@@ -354,14 +429,18 @@
         b.type = 'button';
         b.className = 'chip';
         b.dataset.cat = d.id;
-        b.addEventListener('click', function(){ selectCategory(d.id); });
+        b.addEventListener('click', function(){
+          // 「首页」chip：从精选/长文/学段视图回到首页（清掉 view 与学段），焦点交给首页上的领域标题
+          if (d.id === 'all' && (activeList || activeStage !== 'all') && activeCat === 'all') { goHome(); return; }
+          selectCategory(d.id);
+        });
         chipsBox.appendChild(b);
       });
     }
     chipsBox.querySelectorAll('button').forEach(function(b){
       var id = b.dataset.cat;
-      // 第一个 chip 代表首页（精选），仍用 data-cat="all"
-      b.textContent = id === 'all' ? t('featuredChip') : catName(id);
+      // 第一个 chip 代表首页，仍用 data-cat="all"；首页不显示 chip 行，所以它只在「全部」范围的列表视图里按下
+      b.textContent = id === 'all' ? t('homeChip') : catName(id);
       b.classList.toggle('on', activeCat === id);
       b.setAttribute('aria-pressed', String(activeCat === id));
     });
@@ -381,6 +460,8 @@
           if (activeStage === d.id) return;
           activeStage = d.id;
           saveView(true); renderStageChips(); renderCards();
+          // 回到首页（学段=全部且无分类、无列表）时 chip 行会隐藏：焦点交给领域标题
+          if (isHome()) focusHome(null);
         });
         stageBox.appendChild(b);
       });
@@ -424,6 +505,69 @@
   // 页面级链接去哪：默认版本开关与解析器都在 pages.config.js（specs/claude-code-editions.md「默认版本」）
   function pageHref(pg) {
     return typeof window.knowledgeEditionPath === 'function' ? window.knowledgeEditionPath(pg, window.KNOWLEDGE_DEFAULT_EDITION) : pg.path;
+  }
+  /* ---------- 首页（specs/home.md）：home-data.js 由 scripts/build-home.cjs 生成；缺了也能用（无图时显示占位面板） ---------- */
+  var HOME = window.KNOWLEDGE_HOME || {};
+  var thumbSet = { zh: {}, en: {} };
+  ['zh', 'en'].forEach(function(l){ ((HOME.thumbs || {})[l] || []).forEach(function(s){ thumbSet[l][s] = true; }); });
+  var NOT_DOMAINS = { leetcode: true, demos: true }, TILE_MIN = 5, TILE_MAX = 12, LATEST_N = 4, EAGER_TILES = 8;
+  var regIndex = {};
+  (window.KNOWLEDGE_PAGES || []).forEach(function(pg, i){ if (!(pg.slug in regIndex)) regIndex[pg.slug] = i; });
+  function isHub(pg) { return pg.category === 'leetcode' || /(^|\/)atlas\/$/.test(pg.path || ''); }
+  function family(cat) { return (HOME.family && HOME.family[cat]) || 'dim'; }
+  // 缩略图：先用当前语言的，没有就用另一种语言的，再没有就是占位面板
+  function thumbSrc(slug) {
+    var other = lang === 'zh' ? 'en' : 'zh';
+    var l = thumbSet[lang][slug] ? lang : (thumbSet[other][slug] ? other : null);
+    return l ? 'thumbs/' + l + '/' + slug + '.jpg' : null;
+  }
+  function picBox(slug, cat, eager) {
+    var src = slug && thumbSrc(slug);
+    if (!src) return node('span', 'pic pic-fallback fam-' + family(cat));
+    var box = node('span', 'pic');
+    var img = document.createElement('img');
+    img.src = src; img.width = 480; img.height = 300; img.alt = '';
+    img.decoding = 'async';
+    if (!eager) img.loading = 'lazy';
+    box.appendChild(img);
+    return box;
+  }
+  function byNewest(list) {
+    return list.slice().sort(function(a, b){
+      return (b.created || '').localeCompare(a.created || '') || (regIndex[b.slug] || 0) - (regIndex[a.slug] || 0);
+    });
+  }
+  // 12月2日 / Dec 2；不是今年才写年份
+  function fmtDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return iso || '';
+    var opts = { month: lang === 'zh' ? 'long' : 'short', day: 'numeric' };
+    if (+m[1] !== new Date().getFullYear()) opts.year = 'numeric';
+    try { return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-CN' : 'en-US', opts).format(new Date(+m[1], +m[2] - 1, +m[3])); }
+    catch (e) { return iso; }
+  }
+  function fmtNum(n) { try { return Number(n).toLocaleString('en-US'); } catch (e) { return String(n); } }
+  function liveByCat() {
+    var n = {};
+    pages.forEach(function(pg){ if (pg.status === 'live') n[pg.category] = (n[pg.category] || 0) + 1; });
+    return n;
+  }
+  // 领域方块：除 leetcode、demos 以外、至少 5 个上线页面的分类，按页面数降序（同数按登记顺序），最多 12 个；其余进「还有」一行
+  function domainSplit() {
+    var n = liveByCat(), order = {};
+    categories.forEach(function(c, i){ order[c.id] = i; });
+    var doms = categories.filter(function(c){ return !NOT_DOMAINS[c.id] && n[c.id]; })
+      .sort(function(a, b){ return n[b.id] - n[a.id] || order[a.id] - order[b.id]; });
+    var tiles = doms.filter(function(c){ return n[c.id] >= TILE_MIN; }).slice(0, TILE_MAX);
+    var rest = doms.filter(function(c){ return tiles.indexOf(c) === -1; });
+    return { tiles: tiles, rest: rest, n: n };
+  }
+  // 领域封面：thumbs/covers.json 选定的页面（build-home 已校验），否则该领域最新的有图页面，否则占位面板
+  function coverOf(cat) {
+    var pick = HOME.covers && HOME.covers[cat];
+    var pg = pick && bySlug[pick];
+    if (pg && pg.status === 'live' && pg.category === cat) return pg;
+    return byNewest(pages.filter(function(p){ return p.status === 'live' && p.category === cat && !isHub(p) && thumbSrc(p.slug); }))[0] || null;
   }
   function loadConcepts() {
     if (conceptState !== 'idle') return;
@@ -615,6 +759,7 @@
     url.searchParams.delete('subtopic');
     if (sub && sub !== 'all') url.searchParams.set('subtopic', sub);
     ['s', 'topic', 'page'].forEach(function(k){ url.searchParams.delete(k); });
+    if (cat !== 'all') url.searchParams.delete('view');
     if (cat === 'leetcode' && searchInput.value) url.searchParams.set('q', searchInput.value);
     else url.searchParams.delete('q');
     return url.href;
@@ -627,6 +772,37 @@
       event.preventDefault(); selectCategory(cat);
       chipsBox.querySelector('[data-cat="' + cat + '"]').focus();
     });
+  }
+  // 精选 / 长文列表的链接（?view=featured|essays）：普通点击就地切换，焦点交给 chip 行里的「首页」
+  function listHref(list) {
+    var url = new URL(location.href);
+    ['category', 'subtopic', 'stage', 's', 'q', 'topic', 'page'].forEach(function(k){ url.searchParams.delete(k); });
+    url.searchParams.set('view', list);
+    return url.href;
+  }
+  function inlineListLink(el, list) {
+    el.href = listHref(list);
+    el.addEventListener('click', function(event) {
+      if (!plainClick(event)) return;
+      event.preventDefault();
+      activeCat = 'all'; activeSub = 'all'; activeStage = 'all'; activeList = list;
+      siteInput.value = ''; siteComposing = false;
+      saveView(true); renderChips(); renderStageChips(); renderCards();
+      chipsBox.querySelector('[data-cat="all"]').focus();
+      window.scrollTo(0, 0);
+    });
+  }
+  function isHome() { return activeCat === 'all' && activeStage === 'all' && !activeList && !siteQuery(); }
+  // 回到首页（清掉学段与列表），焦点交给刚才那个领域的方块或「领域」标题
+  function goHome() {
+    activeCat = 'all'; activeSub = 'all'; activeStage = 'all'; activeList = null;
+    saveView(true); renderChips(); renderStageChips(); renderCards();
+    focusHome(null);
+  }
+  function focusHome(cat) {
+    var tile = cat && grid.querySelector('a.domain-tile[data-cat="' + cat + '"], p.more-domains a[data-cat="' + cat + '"]');
+    var target = tile || document.getElementById('domainsHead');
+    if (target) target.focus();
   }
   // 子主题视图的链接（分组标题、面包屑）：普通点击就地切换，修饰键点击照常开新页
   function plainClick(event) { return !(event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey); }
@@ -646,9 +822,10 @@
     a.addEventListener('click', function(event) {
       if (!plainClick(event)) return;
       event.preventDefault();
-      var k = a.dataset.crumb;
+      var k = a.dataset.crumb, from = activeCat;
       selectView(k === 'all' ? 'all' : activeCat, k === 'sub' ? activeSub : 'all');
-      if (k === 'all') chipsBox.querySelector('[data-cat="all"]').focus();
+      // 回到首页时 chip 行隐藏：焦点交给刚才那个领域的方块；仍在学段视图时交给「首页」chip
+      if (k === 'all') { if (isHome()) focusHome(from); else chipsBox.querySelector('[data-cat="all"]').focus(); }
     });
   });
   function renderCrumbs() {
@@ -667,28 +844,35 @@
     });
   }
 
+  // 列表视图的一行（specs/home.md「One click deeper」）：缩略图 + 标题 + 一行简介 + 纯文字的分类/学段/日期
   function makeCard(pg, opts) {
     var live = pg.status === 'live';
     var el = document.createElement(live ? 'a' : 'div');
-    el.className = 'card' + (live ? '' : ' planned');
+    el.className = 'card has-pic' + (live ? '' : ' planned');
     if (live) {
       if (pg.category === 'leetcode') inlineCategoryLink(el, 'leetcode');
       else el.href = pageHref(pg);
     }
     if (!live) el.appendChild(node('span', 'badge planned', t('badgePlanned')));
-    var badges = node('div', 'card-badges');
-    if (opts.cat && pg.category) badges.appendChild(node('span', 'cat-badge', catName(pg.category)));
-    if (opts.stage) badges.appendChild(node('span', 'stage-badge', stageName(pageStage(pg))));
+    el.appendChild(picBox(isHub(pg) ? null : pg.slug, pg.category, false));
+    var body = node('div', 'card-body');
+    body.appendChild(node('h2', '', pick(pg.title)));
+    var desc = node('p', 'card-desc', pick(pg.desc));
+    desc.title = pick(pg.desc);
+    body.appendChild(desc);
+    var meta = node('span', 'card-meta');
+    function add(child) { if (meta.childNodes.length) meta.appendChild(document.createTextNode(' · ')); meta.appendChild(child); }
+    if (opts.cat && pg.category) add(node('span', 'cat-badge', catName(pg.category)));
+    if (opts.stage) add(node('span', 'stage-badge', stageName(pageStage(pg))));
     // 只有中文的页面（languages: ["zh"]）在英文模式下注明，例如长文 scarcity-moves
-    if (lang === 'en' && pg.languages && pg.languages.indexOf('en') === -1) badges.appendChild(node('span', 'lang-badge', t('onlyZh')));
+    if (lang === 'en' && pg.languages && pg.languages.indexOf('en') === -1) add(node('span', 'lang-badge', t('onlyZh')));
     if (pg.created) {
-      var dt = node('time', 'date-badge', pg.created);
+      var dt = node('time', 'date-badge', fmtDate(pg.created));
       dt.setAttribute('datetime', pg.created);
-      badges.appendChild(dt);
+      add(dt);
     }
-    if (badges.children.length) el.appendChild(badges);
-    el.appendChild(node('h2', '', pick(pg.title)));
-    el.appendChild(node('p', '', pick(pg.desc)));
+    if (meta.childNodes.length) body.appendChild(meta);
+    el.appendChild(body);
     return el;
   }
   function orderedEssays() {
@@ -708,66 +892,159 @@
   }
   function emptyNote(key) { return node('p', 'empty', t(key)); }
 
+  // 首页（specs/home.md）：地图在静态标记里；这里只画第 3–5 带：领域方块、最新 4 篇、一行链接。页面高度与页面数量无关。
   function renderHome(frag) {
+    var split = domainSplit();
+    var doms = node('section', 'band domains');
+    doms.setAttribute('aria-labelledby', 'domainsHead');
+    var head = node('div', 'band-head');
+    var h = node('h2', '', t('domainsHead')); h.id = 'domainsHead'; h.tabIndex = -1;
+    head.appendChild(h);
+    head.appendChild(node('span', 'band-aside', fill(t('totalPages'), { total: liveCount })));
+    doms.appendChild(head);
+    var ul = node('ul', 'domain-tiles');
+    split.tiles.forEach(function(c, i){
+      var li = node('li'), a = node('a', 'domain-tile');
+      a.dataset.cat = c.id;
+      inlineCategoryLink(a, c.id);
+      var cover = coverOf(c.id);
+      a.appendChild(picBox(cover && cover.slug, c.id, i < EAGER_TILES));
+      var label = node('span', 'tile-label fam-' + family(c.id));
+      label.appendChild(node('span', 'tile-dot'));
+      label.appendChild(node('span', 'tile-name', pick(c.name)));
+      label.appendChild(node('span', 'tile-count', String(split.n[c.id])));
+      a.appendChild(label);
+      li.appendChild(a); ul.appendChild(li);
+    });
+    doms.appendChild(ul);
+    if (split.rest.length) {
+      var more = node('p', 'more-domains');
+      more.appendChild(node('span', '', t('moreDomains')));
+      split.rest.forEach(function(c){
+        var a = node('a', '', pick(c.name) + ' ' + split.n[c.id]);
+        a.dataset.cat = c.id;
+        inlineCategoryLink(a, c.id);
+        more.appendChild(document.createTextNode(' '));   // a break opportunity between the nowrap names
+        more.appendChild(a);
+      });
+      doms.appendChild(more);
+    }
+    frag.appendChild(doms);
+
+    // 最新：全部上线页面里 created 最新的 4 个（同日按登记顺序靠后的在前），不含图谱和 LeetCode 入口页
+    var latest = byNewest(pages.filter(function(pg){ return pg.status === 'live' && !isHub(pg); })).slice(0, LATEST_N);
+    if (latest.length) {
+      var band = node('section', 'band latest-band');
+      band.setAttribute('aria-labelledby', 'latestHead');
+      var lh = node('div', 'band-head');
+      var lt = node('h2', '', t('latestHead')); lt.id = 'latestHead';
+      lh.appendChild(lt);
+      if (essays.length) {
+        var all = node('a', 'band-aside', fill(t('allEssays'), { n: essays.length }));
+        inlineListLink(all, 'essays');
+        lh.appendChild(all);
+      }
+      band.appendChild(lh);
+      var lu = node('ul', 'latest');
+      latest.forEach(function(pg){
+        var li = node('li'), a = node('a', 'latest-item');
+        a.href = pageHref(pg);
+        a.appendChild(picBox(pg.slug, pg.category, false));
+        a.appendChild(node('span', 'latest-title', pick(pg.title)));
+        a.appendChild(node('span', 'latest-meta', catName(pg.category) + ' · ' + fmtDate(pg.created)));
+        li.appendChild(a); lu.appendChild(li);
+      });
+      band.appendChild(lu);
+      frag.appendChild(band);
+    }
+
+    // 第 5 带：一行文字链接（入门精选、LeetCode、演示、Claude Code 平行版本、离线阅读）；之后是注入的「全部页面」和页脚
+    var links = node('nav', 'home-links');
+    [
+      { key: 'starters', list: 'featured', n: featured.length },
+      { key: 'linkLeetcode', cat: 'leetcode', n: HOME.leetcode || '' },
+      { key: 'linkDemos', cat: 'demos' },
+      { key: 'linkEditions', href: 'variants/claude-code/' },
+      { key: 'offlineLink', href: 'offline/' }
+    ].forEach(function(d){
+      var a = node('a', '', fill(t(d.key), { n: d.n }).trim());
+      if (d.cat) inlineCategoryLink(a, d.cat);
+      else if (d.list) inlineListLink(a, d.list);
+      else a.href = d.href;
+      links.appendChild(a);
+    });
+    frag.appendChild(links);
+  }
+
+  // 入门精选（?view=featured）：KNOWLEDGE_FEATURED 原顺序
+  function renderFeatured(frag) {
     var head = node('div', 'section-head');
     head.appendChild(node('h2', 'section-title', t('featuredTitle')));
     head.appendChild(node('p', 'section-sub', fill(t('featuredSub'), { n: featured.length, total: liveCount })));
     frag.appendChild(head);
-    featured.forEach(function(pg){ frag.appendChild(makeCard(pg, { cat: true, stage: true })); });
-    if (essays.length) {
-      var reads = node('section', 'essays');
-      reads.setAttribute('aria-labelledby', 'essaysTitle');
-      var readsHead = node('div', 'essays-head');
-      var readsText = node('div', 'essays-head-text');
-      var readsTitle = node('h2', 'section-title', t('essaysTitle')); readsTitle.id = 'essaysTitle';
-      readsText.appendChild(readsTitle); readsText.appendChild(node('p', 'section-sub', t('essaysSub')));
-      var sortBox = node('div', 'sort-toggle'); sortBox.id = 'essaySort';
-      sortBox.setAttribute('role', 'group'); sortBox.setAttribute('aria-label', t('essaySortLabel'));
-      var readsList = node('div', 'essay-grid');
-      function drawEssays() {
-        readsList.innerHTML = '';
-        orderedEssays().forEach(function(pg){ readsList.appendChild(makeCard(pg, { cat: true, stage: true })); });
-      }
-      [{ id: 'default', key: 'essaySortDefault' }, { id: 'newest', key: 'essaySortNewest' }].forEach(function(d){
-        var b = document.createElement('button');
-        b.type = 'button'; b.dataset.sort = d.id; b.textContent = t(d.key);
-        b.classList.toggle('on', activeEssaySort === d.id);
-        b.setAttribute('aria-pressed', String(activeEssaySort === d.id));
-        b.addEventListener('click', function(){
-          if (activeEssaySort === d.id) return;
-          activeEssaySort = d.id;
-          sortBox.querySelectorAll('button').forEach(function(btn){
-            var on = btn.dataset.sort === activeEssaySort;
-            btn.classList.toggle('on', on);
-            btn.setAttribute('aria-pressed', String(on));
-          });
-          drawEssays();
-        });
-        sortBox.appendChild(b);
-      });
-      readsHead.appendChild(readsText); readsHead.appendChild(sortBox);
-      drawEssays();
-      reads.appendChild(readsHead); reads.appendChild(readsList);
-      frag.appendChild(reads);
+    var list = featured.filter(inView);
+    if (!list.length) frag.appendChild(emptyNote('emptyFilter'));
+    list.forEach(function(pg){ frag.appendChild(makeCard(pg, { cat: true, stage: activeStage === 'all' })); });
+  }
+
+  // 全部长文（?view=essays）：KNOWLEDGE_ESSAYS 原顺序，可切换为最新优先
+  function renderEssays(frag) {
+    var reads = node('section', 'essays');
+    reads.setAttribute('aria-labelledby', 'essaysTitle');
+    var readsHead = node('div', 'essays-head');
+    var readsText = node('div', 'essays-head-text');
+    var readsTitle = node('h2', 'section-title', t('essaysTitle')); readsTitle.id = 'essaysTitle';
+    readsText.appendChild(readsTitle); readsText.appendChild(node('p', 'section-sub', t('essaysSub')));
+    var sortBox = node('div', 'sort-toggle'); sortBox.id = 'essaySort';
+    sortBox.setAttribute('role', 'group'); sortBox.setAttribute('aria-label', t('essaySortLabel'));
+    var readsList = node('div', 'essay-grid');
+    function drawEssays() {
+      readsList.innerHTML = '';
+      var list = orderedEssays().filter(inView);
+      if (!list.length) readsList.appendChild(emptyNote('emptyFilter'));
+      list.forEach(function(pg){ readsList.appendChild(makeCard(pg, { cat: true, stage: true })); });
     }
-    var box = node('section', 'entrances');
-    box.setAttribute('aria-labelledby', 'entrancesTitle');
-    var title = node('h2', 'section-title', t('entrancesTitle')); title.id = 'entrancesTitle';
-    var list = node('div', 'entrance-grid');
-    [
-      { key: 'Atlas', href: 'atlas/' },
-      { key: 'Leetcode', cat: 'leetcode' },
-      { key: 'Demos', cat: 'demos' },
-      { key: 'Editions', href: 'variants/claude-code/' }
-    ].forEach(function(d){
-      var a = node('a', 'card entrance');
-      if (d.cat) inlineCategoryLink(a, d.cat); else a.href = d.href;
-      a.appendChild(node('h3', '', t('entrance' + d.key + 'Title')));
-      a.appendChild(node('p', '', t('entrance' + d.key + 'Desc')));
-      list.appendChild(a);
+    [{ id: 'default', key: 'essaySortDefault' }, { id: 'newest', key: 'essaySortNewest' }].forEach(function(d){
+      var b = document.createElement('button');
+      b.type = 'button'; b.dataset.sort = d.id; b.textContent = t(d.key);
+      b.classList.toggle('on', activeEssaySort === d.id);
+      b.setAttribute('aria-pressed', String(activeEssaySort === d.id));
+      b.addEventListener('click', function(){
+        if (activeEssaySort === d.id) return;
+        activeEssaySort = d.id;
+        sortBox.querySelectorAll('button').forEach(function(btn){
+          var on = btn.dataset.sort === activeEssaySort;
+          btn.classList.toggle('on', on);
+          btn.setAttribute('aria-pressed', String(on));
+        });
+        drawEssays();
+      });
+      sortBox.appendChild(b);
     });
-    box.appendChild(title); box.appendChild(list);
-    frag.appendChild(box);
+    readsHead.appendChild(readsText); readsHead.appendChild(sortBox);
+    drawEssays();
+    reads.appendChild(readsHead); reads.appendChild(readsList);
+    frag.appendChild(reads);
+  }
+
+  // 地图上的领域名（桌面宽度才显示，CSS 控制）：与 a.hero-map 同级，不嵌套链接
+  var heroPic = document.getElementById('heroPic');
+  function renderMapLabels() {
+    var labels = (HOME.map && HOME.map.labels) || [];
+    var tiles = {};
+    domainSplit().tiles.forEach(function(c){ tiles[c.id] = true; });
+    heroPic.querySelectorAll('a.map-label').forEach(function(a){ a.parentNode.removeChild(a); });
+    labels.forEach(function(l){
+      if (!tiles[l.id]) return;
+      var a = node('a', 'map-label', catName(l.id));
+      a.dataset.cat = l.id;
+      a.style.left = l.x + '%'; a.style.top = l.y + '%';
+      inlineCategoryLink(a, l.id);
+      heroPic.appendChild(a);
+    });
+    var stats = document.getElementById('mapStats');
+    stats.textContent = HOME.map ? fill(t('mapStats'), { concepts: fmtNum(HOME.map.concepts), relations: fmtNum(HOME.map.relations) }) : '';
+    stats.hidden = !HOME.map;
   }
 
   // 分类视图：按 KNOWLEDGE_SUBTOPICS[分类] 的顺序分组；未登记子主题的条目归入末尾「其他」
@@ -816,6 +1093,10 @@
     renderCrumbs();
     grid.innerHTML = '';
     var isLeetCode = activeCat === 'leetcode';
+    var home = isHome();
+    document.body.classList.toggle('home', home);
+    document.body.classList.toggle('list', !home);
+    filtersBox.hidden = home;
     stageBox.hidden = isLeetCode;
     siteBox.hidden = isLeetCode;
     searchSection.hidden = !isLeetCode;
@@ -858,8 +1139,12 @@
         }
         ftHits.forEach(function(item){ frag.appendChild(makeFulltextCard(item)); });
       }
-    } else if (activeCat === 'all' && activeStage === 'all') {
+    } else if (home) {
       renderHome(frag);
+    } else if (activeList === 'featured') {
+      renderFeatured(frag);
+    } else if (activeList === 'essays') {
+      renderEssays(frag);
     } else if (!scoped.length) {
       frag.appendChild(emptyNote('emptyFilter'));
     } else if (activeCat !== 'all') {
@@ -894,6 +1179,8 @@
     if (activeCat !== 'all' && activeSub !== 'all') url.searchParams.set('subtopic', activeSub);
     if (activeStage === 'all') url.searchParams.delete('stage');
     else url.searchParams.set('stage', activeStage);
+    if (activeList && activeCat === 'all') url.searchParams.set('view', activeList);
+    else url.searchParams.delete('view');
     // 旧版的主题筛选与分页参数已废弃：读取时忽略，下一次写入时去掉
     url.searchParams.delete('topic');
     url.searchParams.delete('page');
@@ -913,6 +1200,9 @@
     activeSub = activeCat !== 'all' && (subtopics[activeCat] || []).some(function(s) { return s.id === sub; }) ? sub : 'all';
     var stage = url.searchParams.get('stage');
     activeStage = stages.some(function(s) { return s.id === stage; }) ? stage : 'all';
+    // ?view=featured|essays：只在没有分类时有效；未知的值退回首页（同未登记的分类）
+    var view = url.searchParams.get('view');
+    activeList = activeCat === 'all' && (view === 'featured' || view === 'essays') ? view : null;
     if (activeCat === 'leetcode') searchInput.value = url.searchParams.get('q') || '';
     else siteInput.value = url.searchParams.get('s') || '';
   }
@@ -921,6 +1211,7 @@
   function selectView(cat, sub) {
     if (activeCat === cat && activeSub === sub) return;
     activeCat = cat; activeSub = cat === 'all' ? 'all' : sub;
+    if (cat !== 'all') activeList = null;
     saveView(true); renderChips(); renderCards();
   }
   function validateLessons(data) {
@@ -1048,6 +1339,7 @@
     });
     renderChips();
     renderStageChips();
+    renderMapLabels();
     renderCards();
     renderFooter();
     revealPressed(chipsBox); revealPressed(stageBox);

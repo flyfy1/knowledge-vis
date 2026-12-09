@@ -16,7 +16,7 @@ let checks = 0;
 const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
 
-const LESSON = { slug: 'fractions', path: 'math/arithmetic/fractions/' };        // featured on the home page, has a variant
+const LESSON = { slug: 'fractions', path: 'math/arithmetic/fractions/' };        // in the featured list (?view=featured), has a variant
 const PINNED = { slug: 'power-converters', path: 'physics/circuits/power-converters/', view: '?category=physics&subtopic=circuits' };
 const DIR = { url: 'math/arithmetic/', cat: 'math', sub: 'arithmetic' };
 const HOST = 'computing/systems/why-compute-waits-for-memory/';                  // a hand-written page that loads site-nav.js
@@ -32,8 +32,8 @@ async function run(browser, override) {
   const errors = []; page.on('pageerror', (e) => errors.push(String(e)));
   const variant = (slug) => 'variants/claude-code/' + slug + '/';
 
-  // Home: the featured lesson card.
-  await page.goto(BASE);
+  // The featured list (?view=featured since the 2026-12-09 home redesign, specs/home.md): the featured lesson row.
+  await page.goto(BASE + '?view=featured');
   eq(await page.evaluate(() => window.KNOWLEDGE_DEFAULT_EDITION), override ? 'original' : 'claude-code', tag + ' switch value seen by the page');
   const card = page.locator(`#grid a.card[href="${override ? LESSON.path : variant(LESSON.slug)}"]`);
   eq(await card.count(), 1, tag + ' the featured lesson card links its ' + (override ? 'canonical page' : 'Claude Code edition'));
@@ -42,7 +42,9 @@ async function run(browser, override) {
   const canon = await page.evaluate(() => window.KNOWLEDGE_PAGES.filter((p) => p.status === 'live').map((p) => p.path));
   if (override) ok(homeCards.every((h) => canon.includes(h)), tag + ' every home card is a canonical path');
   else ok(homeCards.some((h) => h.startsWith('variants/claude-code/')), tag + ' some home cards open Claude Code editions');
-  ok(await page.locator('#grid a.card.entrance[href="variants/claude-code/"]').count() === 1, tag + ' the Editions entrance stays');
+  await page.goto(BASE);
+  ok(await page.locator('nav.home-links a[href="variants/claude-code/"]').count() === 1, tag + ' the Editions entrance stays on home');
+  await page.goto(BASE + '?view=featured');
   await card.click();
   await page.waitForLoadState('load');
   ok(new URL(page.url()).pathname.endsWith('/' + (override ? LESSON.path : variant(LESSON.slug))), tag + ' the card opens ' + page.url());

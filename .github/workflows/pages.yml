@@ -40,6 +40,8 @@ jobs:
       # 站点模板（specs/site-template.md）：已迁移页面的生成物必须与源文件一致，否则不发布。
       - name: Template outputs are current
         run: node scripts/build-pages.cjs --all --check
+      - name: Home page data is current (warning only, specs/home.md)
+        run: node scripts/build-home.cjs --check || echo "::warning::home-map.svg / home-data.js are stale (node scripts/build-home.cjs); publishing anyway"
 
       - name: Assemble _site
         run: |

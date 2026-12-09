@@ -1,0 +1,14 @@
+{
+  "computing": "shortest-path",
+  "math": "pythagoras",
+  "physics": "interference",
+  "probability": "hypothesis-testing",
+  "chemistry": "periodic-trends",
+  "earth": "latitude-longitude",
+  "economics": "where-taxes-fall",
+  "biology": "cell-structure",
+  "investment": "compound-interest",
+  "signal": "fourier",
+  "tech": "why-chips-are-hard",
+  "psychology": "veil-of-ignorance"
+}

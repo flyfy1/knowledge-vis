@@ -137,6 +137,12 @@ types ("为什么要打疫苗", "how does my phone know where I am"), not only t
    and `--check`, followed by `node scripts/build-search-index.cjs` and `--check` (search is sharded
    into `search/chunks/*.js` and no longer constrained by a global 200 KB cap). Details are in
    specs/atlas-search-index.md § Essay pages.
+5b. **Home picture** (2026-12-09, specs/home.md). After the atlas step:
+   `NODE_PATH=~/fast/integ-life/integ-games/node_modules node scripts/capture-thumbs.cjs --slug <slug>`, look at
+   `thumbs/zh/<slug>.jpg` and `thumbs/en/<slug>.jpg` (a real figure, not an empty chart; otherwise add a
+   `thumbs/overrides.json` entry and recapture), then `node scripts/build-home.cjs`. Commit `thumbs/`,
+   `home-map.svg`, `home-data.js` and `index.html` with the registration. Skipping this step is safe: the home page
+   shows a fallback panel for the page and the deploy prints a warning.
 6. **One-click check.** For each chapter, try a few everyday queries in both languages on the homepage
    search and the atlas search. Add aliases until the chapter is the first result. On a tie between an
    essay page and one of its chapters, the homepage puts the chapter first.
