@@ -133,7 +133,17 @@
    "anchor": "c3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "externalities",
   "same-votes-different-winner",

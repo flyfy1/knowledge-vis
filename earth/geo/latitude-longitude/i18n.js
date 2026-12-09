@@ -112,7 +112,8 @@ const STR = {
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -225,7 +226,8 @@ const STR = {
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = null;

@@ -31,6 +31,24 @@
    ]
   },
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-makes-prices-rise",
    "links": [
     {
@@ -63,6 +81,15 @@
     {
      "from": "ch5",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
     }
    ]
   },

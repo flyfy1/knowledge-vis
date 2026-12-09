@@ -145,6 +145,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {

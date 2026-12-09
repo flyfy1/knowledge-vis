@@ -100,6 +100,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {
@@ -140,6 +149,15 @@
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
     }
    ]
   }

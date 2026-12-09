@@ -23,11 +23,29 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "buoyancy-archimedes",
    "links": [
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
     }
    ]
   }

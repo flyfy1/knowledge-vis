@@ -277,6 +277,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "社会与公共选择",
   "site.crumb.sub": "网络与集体行为",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">外部性与公地悲剧 · 账记在谁头上</a>",
   "site.rel.2": "<a href=\"../../civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",

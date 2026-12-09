@@ -15,6 +15,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    },
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-a-computer-is-wired",
    "links": [
     {

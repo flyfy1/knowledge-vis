@@ -73,6 +73,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

@@ -49,6 +49,15 @@
    ]
   },
   {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-much-is-in-a-table",
    "links": [
     {

@@ -145,6 +145,35 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {

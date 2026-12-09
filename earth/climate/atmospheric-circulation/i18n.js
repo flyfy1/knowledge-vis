@@ -118,7 +118,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "地球与太空",
-    "site.crumb.sub": "大气与气候"
+    "site.crumb.sub": "大气与气候",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -237,7 +239,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Earth & Space",
-    "site.crumb.sub": "Atmosphere & Climate"
+    "site.crumb.sub": "Atmosphere & Climate",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

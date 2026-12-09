@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1177,
-    "edges": 2199,
+    "nodes": 1214,
+    "edges": 2363,
     "trails": 14,
     "questions": 124,
-    "fragments": 269
+    "fragments": 274
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -409,6 +409,258 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "hash-chain-tamper-evidence",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "hash-chain-tamper-evidence",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "hash-chain-tamper-evidence",
+      "page": "how-git-stores-history",
+      "taughtBy": [
+        "git-repository-regions",
+        "git-blob-content-addressing",
+        "git-tree-snapshots",
+        "git-commit-dag",
+        "git-index-stat-cache",
+        "git-refs-head-reflog",
+        "git-three-way-merge",
+        "git-packfile-delta",
+        "git-protocol-partial-clone",
+        "git-reftable-sha256-frontier"
+      ]
+    },
+    {
+      "concept": "hash-chain-tamper-evidence",
+      "page": "how-a-computer-boots",
+      "taughtBy": [
+        "power-sequencing",
+        "reset-vector",
+        "spi-flash-firmware",
+        "hardware-root-of-trust",
+        "cache-as-ram-boot-time",
+        "uefi-phases-acpi",
+        "gpt-partition-table",
+        "secure-boot-chain",
+        "secure-boot-revocation",
+        "measured-boot-tpm",
+        "kernel-handoff-smp",
+        "arm-apple-boot",
+        "boot-frontier-2026",
+        "boot-troubleshooting"
+      ]
+    },
+    {
+      "concept": "merkle-proof",
+      "page": "how-git-stores-history",
+      "taughtBy": [
+        "git-repository-regions",
+        "git-blob-content-addressing",
+        "git-tree-snapshots",
+        "git-commit-dag",
+        "git-index-stat-cache",
+        "git-refs-head-reflog",
+        "git-three-way-merge",
+        "git-packfile-delta",
+        "git-protocol-partial-clone",
+        "git-reftable-sha256-frontier"
+      ]
+    },
+    {
+      "concept": "merkle-proof",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "proof-of-work-difficulty",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "double-spend-confirmation",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "double-spend-confirmation",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "double-spend-confirmation",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "double-spend-confirmation",
+      "page": "what-makes-a-stablecoin-stable",
+      "taughtBy": [
+        "money-hierarchy-settlement",
+        "payment-rails-settlement-finality",
+        "bitcoin-unit-of-account",
+        "stablecoin-peg-reserves",
+        "stablecoin-run-depeg",
+        "cbdc-design",
+        "stablecoin-regulation-2025",
+        "stablecoin-frontier-2026"
+      ]
+    },
+    {
+      "concept": "proof-of-stake-bft",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "consensus-incentives-51-attack",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "consensus-incentives-51-attack",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "consensus-incentives-51-attack",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "consensus-incentives-51-attack",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "consensus-incentives-51-attack",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "smart-contract-state-machine",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "blockchain-frontier",
+      "page": "what-makes-a-stablecoin-stable",
+      "taughtBy": [
+        "money-hierarchy-settlement",
+        "payment-rails-settlement-finality",
+        "bitcoin-unit-of-account",
+        "stablecoin-peg-reserves",
+        "stablecoin-run-depeg",
+        "cbdc-design",
+        "stablecoin-regulation-2025",
+        "stablecoin-frontier-2026"
+      ]
+    },
+    {
+      "concept": "blockchain-frontier",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "blockchain-frontier",
+      "page": "what-quantum-computers-do",
+      "taughtBy": [
+        "qubit-born-rule",
+        "mach-zehnder-interference",
+        "entanglement-chsh",
+        "exponential-amplitudes-holevo",
+        "deutsch-jozsa",
+        "grover-search",
+        "shor-factoring",
+        "quantum-speedup-limits",
+        "decoherence-noise",
+        "quantum-error-correction",
+        "quantum-frontier-2026",
+        "reading-quantum-news"
       ]
     },
     {
@@ -1324,6 +1576,162 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "latent-heat-refrigerant",
+      "page": "frozen-bubble",
+      "taughtBy": [
+        "frozen-bubble"
+      ]
+    },
+    {
+      "concept": "latent-heat-refrigerant",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "latent-heat-refrigerant",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "latent-heat-refrigerant",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "latent-heat-refrigerant",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "vapour-compression-cycle",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "vapour-compression-cycle",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "cop-carnot-limit",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "cop-carnot-limit",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "cop-carnot-limit",
+      "page": "how-power-reaches-the-cpu",
+      "taughtBy": [
+        "power-delivery-chain",
+        "dynamic-power",
+        "psu-efficiency",
+        "multiphase-vrm",
+        "load-line-decoupling",
+        "current-into-die",
+        "dvfs-race-to-idle",
+        "c-states",
+        "power-limits-thermal",
+        "datacenter-power",
+        "power-frontier",
+        "throttle-checklist"
+      ]
+    },
+    {
+      "concept": "heat-pump-cold-climate",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "heat-pump-cold-climate",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "refrigerant-gwp",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "heat-pump-frontier",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
       ]
     },
     {
@@ -5225,6 +5633,252 @@
       ]
     },
     {
+      "concept": "coriolis-geostrophic-wind",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "coriolis-geostrophic-wind",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "coriolis-geostrophic-wind",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "coriolis-geostrophic-wind",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "coriolis-geostrophic-wind",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "fronts-midlatitude-cyclones",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "fronts-midlatitude-cyclones",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "fronts-midlatitude-cyclones",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "numerical-weather-prediction",
+      "page": "ode-phase-portraits",
+      "taughtBy": [
+        "ode-phase-portraits"
+      ]
+    },
+    {
+      "concept": "numerical-weather-prediction",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "numerical-weather-prediction",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "data-assimilation",
+      "page": "kalman",
+      "taughtBy": [
+        "kalman"
+      ]
+    },
+    {
+      "concept": "data-assimilation",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "data-assimilation",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "predictability-limit-lorenz",
+      "page": "chaos-threebody",
+      "taughtBy": [
+        "chaos-threebody"
+      ]
+    },
+    {
+      "concept": "predictability-limit-lorenz",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "ensemble-probability-forecast",
+      "page": "why-recessions-happen",
+      "taughtBy": [
+        "paradox-of-thrift",
+        "accelerator-principle",
+        "multiplier-accelerator-cycle",
+        "inventory-bullwhip-cycle",
+        "balance-sheet-recession",
+        "automatic-stabilisers-countercyclical-policy",
+        "leading-indicators-forecasting-record",
+        "recession-calls-2020s"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-heat-engine",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-heat-engine",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "tropical-cyclone-heat-engine",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "weather-forecast-frontier",
+      "page": "attention-mechanism",
+      "taughtBy": [
+        "attention-mechanism"
+      ]
+    },
+    {
+      "concept": "weather-forecast-frontier",
+      "page": "how-a-gpu-computes",
+      "taughtBy": [
+        "gpu-latency-hiding",
+        "cuda-grid-block-warp",
+        "warp-scheduling-occupancy",
+        "warp-divergence",
+        "memory-coalescing",
+        "shared-memory-bank-conflicts",
+        "tiled-matmul-gpu",
+        "mma-number-formats",
+        "pixel-quads",
+        "gpu-memory-hierarchy",
+        "gpu-frontier-2026",
+        "gpu-code-checklist"
+      ]
+    },
+    {
+      "concept": "weather-forecast-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
       "concept": "gps-pseudorange-clock-bias",
       "page": "relativity",
       "taughtBy": [
@@ -6321,6 +6975,321 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "cone-response-trichromacy",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "cone-response-trichromacy",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "cone-response-trichromacy",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "chromaticity-diagram-colour-space",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "chromaticity-diagram-colour-space",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "chromaticity-diagram-colour-space",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "additive-subtractive-mixing",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "additive-subtractive-mixing",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "additive-subtractive-mixing",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "device-gamut-colour-management",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "device-gamut-colour-management",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "device-gamut-colour-management",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "gamma-perceptual-lightness",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "gamma-perceptual-lightness",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "gamma-perceptual-lightness",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "colour-constancy",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "colour-constancy",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "colour-constancy",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "pigment-structural-colour",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "pigment-structural-colour",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "pigment-structural-colour",
+      "page": "frozen-bubble",
+      "taughtBy": [
+        "frozen-bubble"
+      ]
+    },
+    {
+      "concept": "colour-frontier",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "colour-frontier",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "colour-frontier",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
       ]
     },
     {
@@ -8486,6 +9455,253 @@
       ]
     },
     {
+      "concept": "zipf-law",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "zipf-law",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "zipf-law",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "zipf-law",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "zipf-law",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "heaps-law-vocabulary-growth",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "heaps-law-vocabulary-growth",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "word-length-efficient-coding",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "word-length-efficient-coding",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "word-length-efficient-coding",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "language-redundancy-entropy-rate",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "language-redundancy-entropy-rate",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "language-redundancy-entropy-rate",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "language-redundancy-entropy-rate",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "language-redundancy-entropy-rate",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "zipf-explanations",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "zipf-explanations",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "zipf-explanations",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "language-statistics-frontier",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "language-statistics-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
       "concept": "confinement-kinetic-energy",
       "page": "quantum-basics",
       "taughtBy": [
@@ -10181,43 +11397,43 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2648757,
+  "sizeBytes": 2806665,
   "questionsBytes": 173006,
-  "combinedBytes": 2821763,
-  "indexBytes": 136608,
+  "combinedBytes": 2979671,
+  "indexBytes": 142761,
   "chunkBytes": {
     "math.nodes": 58137,
-    "math.edges": 164237,
+    "math.edges": 167671,
     "math.questions": 36438,
-    "waves.nodes": 65353,
-    "waves.edges": 125302,
+    "waves.nodes": 74385,
+    "waves.edges": 151025,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 79605,
+    "circuits.edges": 83251,
     "circuits.questions": 12351,
-    "systems.nodes": 21522,
-    "systems.edges": 79150,
+    "systems.nodes": 21582,
+    "systems.edges": 82499,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 149191,
+    "measurement.edges": 161376,
     "measurement.questions": 30126,
-    "matter.nodes": 61665,
-    "matter.edges": 84465,
+    "matter.nodes": 61642,
+    "matter.edges": 88853,
     "matter.questions": 7898,
     "life.nodes": 32599,
     "life.edges": 46232,
     "life.questions": 2806,
-    "earth.nodes": 31774,
-    "earth.edges": 44674,
+    "earth.nodes": 41408,
+    "earth.edges": 71193,
     "earth.questions": 6822,
-    "computing.nodes": 398224,
-    "computing.edges": 405108,
+    "computing.nodes": 407551,
+    "computing.edges": 435493,
     "computing.questions": 2766,
-    "society.nodes": 223811,
-    "society.edges": 375395,
+    "society.nodes": 230257,
+    "society.edges": 398645,
     "society.questions": 3743,
-    "tech.nodes": 38315,
-    "tech.edges": 86171,
+    "tech.nodes": 45223,
+    "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915
   }

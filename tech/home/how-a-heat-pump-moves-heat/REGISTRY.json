@@ -26,8 +26,8 @@
       "title": { "zh": "蒸发吸热、凝结放热：制冷剂与沸点", "en": "Evaporation absorbs heat, condensation releases it: refrigerants and boiling point" },
       "desc": { "zh": "液体变成气体要吸收一大笔潜热（水是加热一度的约 540 倍），沸点随压力变；丙烷在 4.7 bar 下 0 °C 沸腾、13.7 bar 下 40 °C 沸腾，热泵靠控制压力让它在冷处沸腾、在热处凝结。", "en": "Turning a liquid into vapour takes a large latent heat (for water about 540 times the heat to warm it one degree), and the boiling point moves with pressure; propane boils at 0 °C at 4.7 bar and at 40 °C at 13.7 bar, so a heat pump sets the pressure to make it boil on the cold side and condense on the hot side." },
       "aliases": {
-        "zh": ["制冷剂", "冷媒", "沸点与压力", "汽化热", "蒸发吸热"],
-        "en": ["refrigerant", "boiling point and pressure", "heat of vaporisation", "evaporative cooling"]
+        "zh": ["制冷剂", "冷媒", "沸点与压力", "汽化热", "潜热", "蒸发吸热"],
+        "en": ["refrigerant", "boiling point and pressure", "heat of vaporisation", "latent heat", "evaporative cooling"]
       },
       "relatedPages": ["frozen-bubble", "why-atoms-stick-together", "particles-states", "pressure", "kinetic-theory"]
     },

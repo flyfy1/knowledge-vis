@@ -35,6 +35,15 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-the-planet-warms",
    "links": [
     {

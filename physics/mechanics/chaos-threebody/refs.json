@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    },
+    {
+     "from": "ch5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {

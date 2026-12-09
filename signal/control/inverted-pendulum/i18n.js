@@ -149,7 +149,8 @@ const STR = {
     "site.bl.8": "<a href=\"../kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.10": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Feedback & Control · One Interaction at a Time",
@@ -292,7 +293,8 @@ const STR = {
     "site.bl.8": "<a href=\"../kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.10": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

@@ -4383,6 +4383,81 @@
       "path": "society/networks/how-small-choices-become-big-patterns/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
+    },
+    "how-a-heat-pump-moves-heat": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-heat-pump-moves-heat-20261202",
+      "kind": "original",
+      "sourceRevision": "a26b8054abf52340f14b372ff4ca853a68c1c7d3",
+      "previousSourceRevision": "a26b8054abf52340f14b372ff4ca853a68c1c7d3",
+      "scope": {
+        "zh": "整篇长文从零编写：蒸发吸热，凝结放热；压缩、冷凝、节流、蒸发：一圈下来；搬热比造热省：COP 和它的上限；外面越冷越难搬；房子漏多少热；制冷剂的账：臭氧和温室效应；前沿在哪（2026 年 12 月）：严寒实测、工业高温热泵、把房子当电池；收尾：看到热泵新闻，问三件事",
+        "en": "Whole essay written from scratch: Evaporation absorbs heat, condensation releases it; Compression, condensation, throttling, evaporation: one full turn; Moving heat beats making it: COP and its ceiling; Moving heat gets harder as it gets colder outside; How much heat a house loses; The refrigerant's ledger: ozone and global warming; Where the frontier is (December 2026): cold-climate field data, industrial high-temperature heat pumps, and houses as batteries; Wrap-up: when you see heat pump news, ask three questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (cycle re-derived in CoolProp; EHPA, UK trial, F-gas and IEA sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "tech/home/how-a-heat-pump-moves-heat/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-a-few-words-do-most-of-the-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
+      "kind": "original",
+      "sourceRevision": "4c7421b63b94c3458ca76e2c766b5e3d138ed672",
+      "previousSourceRevision": "4c7421b63b94c3458ca76e2c766b5e3d138ed672",
+      "scope": {
+        "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
+        "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (corpus statistics re-derived in Python, nine sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "language/statistics/why-a-few-words-do-most-of-the-work/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-a-blockchain-agrees": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-blockchain-agrees-20261202",
+      "kind": "original",
+      "sourceRevision": "932b131bc231ddfda50761cbe814c5c7f575aa1c",
+      "previousSourceRevision": "932b131bc231ddfda50761cbe814c5c7f575aa1c",
+      "scope": {
+        "zh": "整篇长文从零编写：把每一页的指纹写进下一页；用一条路径证明一笔交易在账里；花电来投票：工作量证明与难度；等几个确认才算数：追上来的概率；押钱来投票：权益证明与拜占庭容错；矿工为什么守规矩：激励与攻击成本；账本上的程序；前沿在哪（2026 年 12 月）：吞吐量、最终性和能耗",
+        "en": "Whole essay written from scratch: Writing Each Page's Fingerprint Into the Next; Proving a Transaction Is in the Ledger With One Path; Voting With Electricity: Proof of Work and Difficulty; Wait for Confirmations: The Odds of Catching Up; Voting With Staked Money: Proof of Stake and Byzantine Fault Tolerance; Why Miners Follow the Rules: Incentives and the Cost of Attack; Programs on the Ledger; Where the Frontier Is (December 2026): Throughput, Finality and Energy"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (seven models re-derived including the Nakamoto tables, eight sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "computing/systems/how-a-blockchain-agrees/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "how-weather-is-forecast": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-weather-is-forecast-20261202",
+      "kind": "original",
+      "sourceRevision": "b9db69fc76156df509e689cea43011392fc09447",
+      "previousSourceRevision": "b9db69fc76156df509e689cea43011392fc09447",
+      "scope": {
+        "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
+        "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived in numpy; Bauer 2015, Bister-Emanuel 1998 and ECMWF sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "earth/climate/how-weather-is-forecast/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "what-colour-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-colour-is-20261202",
+      "kind": "original",
+      "sourceRevision": "945519da39c4087c6a99fb88d770bcf12386133c",
+      "previousSourceRevision": "945519da39c4087c6a99fb88d770bcf12386133c",
+      "scope": {
+        "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
+        "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived from the raw CVRL tables; Mancuso, Jordan, the dress and Fong sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "arts/colour/what-colour-is/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

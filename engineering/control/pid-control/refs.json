@@ -42,6 +42,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

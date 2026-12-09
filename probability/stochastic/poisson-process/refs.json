@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-sas-works",
    "links": [
     {

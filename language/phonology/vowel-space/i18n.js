@@ -70,7 +70,8 @@ const STRINGS = {
     "site.crumb.cat": "语言与语言学",
     "site.crumb.sub": "语音与音系",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Vowel Space · Placing Vowels by Two Formants",
@@ -139,7 +140,8 @@ const STRINGS = {
     "site.crumb.cat": "Language & Linguistics",
     "site.crumb.sub": "Phonetics & Phonology",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

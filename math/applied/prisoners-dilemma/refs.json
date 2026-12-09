@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

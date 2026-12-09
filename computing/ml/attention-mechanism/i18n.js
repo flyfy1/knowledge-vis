@@ -115,7 +115,8 @@ const STR = {
     "site.bl.4": "<a href=\"../how-hybrid-attention-remembers/\">混合注意力是怎么“记住”长文的</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../llm-sampling/\">大语言模型如何逐词生成</a>：<a href=\"../llm-sampling/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.7": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Attention · Every Word Decides Where to Look",
@@ -232,7 +233,8 @@ const STR = {
     "site.bl.4": "<a href=\"../how-hybrid-attention-remembers/\">How Hybrid Attention Models Remember</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../llm-sampling/\">How an LLM Writes Word by Word</a>: <a href=\"../llm-sampling/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.7": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

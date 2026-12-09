@@ -277,6 +277,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Networks & Collective Behaviour",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch5\">its chapter 5</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">Externalities & the Tragedy of the Commons · Who Pays the Bill</a>",
   "site.rel.2": "<a href=\"../../civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>",

@@ -179,7 +179,7 @@ const sha = s => crypto.createHash('sha256').update(s, 'utf8').digest('hex');
 /* page shape, links, aliases, copy */
 {
   const page = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json has no status (draft)', !('status' in page));
+  ok('page.json registered (status live)', page.status === 'live');
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   ok('REGISTRY desc.zh = front-matter desc', zh.match(/^desc: (.*)$/m)[1] === reg.desc.zh);
   ok('8 concepts, anchors ch1..ch8', reg.concepts.length === 8 && reg.concepts.every((c, i) => c.anchor === '#ch' + (i + 1)));

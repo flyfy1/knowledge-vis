@@ -374,5 +374,13 @@
   "bond-duration-convexity": {
     "zh": ["DV01", "基点价值", "PV01", "一个基点值多少钱"],
     "en": ["DV01", "PV01", "dollar value of a basis point", "price value of a basis point"]
+  },
+  "framebuffer": {
+    "zh": ["sRGB"],
+    "en": ["sRGB"]
+  },
+  "chaos-threebody": {
+    "zh": ["蝴蝶效应"],
+    "en": ["butterfly effect"]
   }
 }

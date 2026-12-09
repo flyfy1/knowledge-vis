@@ -174,7 +174,7 @@ const TE = M.freqTable(M.tokensOf(C, 'en')), TZ = M.freqTable(M.tokensOf(C, 'zh'
   const bits = fs.readFileSync(path.join(DIR, 'figures', 'dg-bits.html'), 'utf8');
   ok('dg-bits literal 4.05 equals the letter-entropy binding', bits.includes('>' + B['ch4.H1'] + '<'));
   const sc = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json has no status (draft)', !('status' in sc));
+  ok('page.json registered (status live)', sc.status === 'live');
 }
 
 console.log(`${n - fails}/${n} checks passed`);

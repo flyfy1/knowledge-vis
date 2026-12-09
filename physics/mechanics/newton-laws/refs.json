@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "vectors",
    "links": [
     {

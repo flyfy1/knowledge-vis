@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "rsa-encryption",
    "links": [
     {
@@ -40,6 +49,15 @@
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
     }
    ]
   }

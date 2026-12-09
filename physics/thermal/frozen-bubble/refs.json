@@ -13,7 +13,26 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

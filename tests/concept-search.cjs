@@ -1038,6 +1038,41 @@ for (const [q, href] of [['麦克斯韦分布', 'physics/thermal/kinetic-theory/
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// Graph round 3, wave 4 (2026-12-09): how-a-heat-pump-moves-heat, why-a-few-words-do-most-of-the-work,
+// how-a-blockchain-agrees, how-weather-is-forecast, what-colour-is (TASK-graph-r3 §4.C12, C14, C15, C17, C18).
+// Moved alias: 潜热 / latent heat off frozen-bubble (C17 ruling). Added so the old owner keeps the bare word:
+// 蝴蝶效应 / butterfly effect on chaos-threebody (C14 must-not-take), sRGB on how-pixels-reach-a-screen #ch1.
+const HEAT = 'tech/home/how-a-heat-pump-moves-heat/', ZIPF = 'language/statistics/why-a-few-words-do-most-of-the-work/',
+  CHAIN = 'computing/systems/how-a-blockchain-agrees/', WX = 'earth/climate/how-weather-is-forecast/',
+  COLOUR = 'arts/colour/what-colour-is/';
+chapters.push(
+  ['潜热', 'latent heat', HEAT + '#ch1'],
+  ['制冷剂', 'refrigerant', HEAT + '#ch1'],
+  ['空调原理', 'how an air conditioner works', HEAT + '#ch2'],
+  ['能效比', 'heat pump', HEAT + '#ch3'],
+  ['齐夫定律', "Zipf's law", ZIPF + '#ch1'],
+  ['希普斯定律', "Heaps' law", ZIPF + '#ch2'],
+  ['区块链', 'blockchain', CHAIN + '#ch1'],
+  ['默克尔证明', 'Merkle proof', CHAIN + '#ch2'],
+  ['工作量证明', 'proof of work', CHAIN + '#ch3'],
+  ['双花', 'double spend', CHAIN + '#ch4'],
+  ['权益证明', 'proof of stake', CHAIN + '#ch5'],
+  ['智能合约', 'smart contract', CHAIN + '#ch7'],
+  ['科里奥利力', 'Coriolis force', WX + '#ch1'],
+  ['数值天气预报', 'numerical weather prediction', WX + '#ch3'],
+  ['资料同化', 'data assimilation', WX + '#ch4'],
+  ['集合预报', 'ensemble forecast', WX + '#ch6'],
+  ['颜色是什么', 'what is colour', COLOUR + '#ch1'],
+  ['色彩空间', 'colour space', COLOUR + '#ch2'],
+  ['减色混合', 'subtractive mixing', COLOUR + '#ch3'],
+  ['伽马校正', 'gamma correction', COLOUR + '#ch5'],
+  ['色彩恒常性', 'colour constancy', COLOUR + '#ch6'],
+  ['结构色', 'structural colour', COLOUR + '#ch7'],
+);
+for (const [q, href] of [['蝴蝶效应', 'physics/mechanics/chaos-threebody/'], ['butterfly effect', 'physics/mechanics/chaos-threebody/'], ['混沌', 'physics/mechanics/chaos-threebody/'], ['季风', 'earth/climate/atmospheric-circulation/'], ['卡诺循环', 'physics/thermal/carnot-cycle/'], ['信息熵', 'probability/stochastic/entropy/'], ['n-gram', 'computing/ml/how-a-chatbot-writes/'], ['色域', 'tech/devices/inside-a-phone/#screen'], ['git merkle tree', 'computing/software/how-git-stores-history/'], ['稳定币', 'economics/money/what-makes-a-stablecoin-stable/'], ['结晶', 'physics/thermal/frozen-bubble/']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
   ok(hit && (hit.href === href || (href.endsWith('/') && hit.href.startsWith(href))), `"${q}" opens ${href} (got ${hit && hit.href})`);

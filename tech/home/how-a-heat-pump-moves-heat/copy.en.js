@@ -321,6 +321,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "How Things Work",
+  "site.crumb.sub": "Machines at Home",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",

@@ -460,5 +460,6 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../how-cores-share-memory/\">How Cores Share Memory</a>: <a href=\"../how-cores-share-memory/#ch12\">its chapter 12</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.6": "<a href=\"../how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../how-pixels-reach-a-screen/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>; <a href=\"../how-pixels-reach-a-screen/#ch13\">its chapter 13</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>: <a href=\"../how-power-reaches-the-cpu/#ch10\">its chapter 10</a> → <a href=\"#ch11\">this page chapter 11</a>; <a href=\"../how-power-reaches-the-cpu/#ch12\">its chapter 12</a>",
-  "site.bl.8": "<a href=\"../why-compute-waits-for-memory/\">Why Compute Waits for Memory</a>: <a href=\"../why-compute-waits-for-memory/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>"
+  "site.bl.8": "<a href=\"../why-compute-waits-for-memory/\">Why Compute Waits for Memory</a>: <a href=\"../why-compute-waits-for-memory/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.9": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>"
 };

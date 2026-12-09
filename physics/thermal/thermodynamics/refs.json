@@ -26,6 +26,19 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "electric-fields",
    "links": [
     {
@@ -58,6 +71,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
     }
    ]
   }

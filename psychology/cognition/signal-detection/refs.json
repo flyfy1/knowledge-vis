@@ -4,10 +4,28 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
      "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch6",
      "to": "step3"
     }
    ]

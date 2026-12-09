@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-the-sky-is-blue",
    "links": [
     {

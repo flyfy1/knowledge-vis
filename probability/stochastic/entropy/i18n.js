@@ -191,9 +191,10 @@ const STR = {
     "site.bl.6": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../../../computing/ml/how-a-chatbot-writes/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.7": "<a href=\"../../../computing/ml/llm-sampling/\">大语言模型如何逐词生成</a>：<a href=\"../../../computing/ml/llm-sampling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
-    "site.bl.9": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">该文第 14 章</a>"
   },
   en: {
     docTitle: "Entropy · The Average Surprise · One Interaction per Step",
@@ -377,9 +378,10 @@ const STR = {
     "site.bl.6": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../../../computing/ml/how-a-chatbot-writes/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.7": "<a href=\"../../../computing/ml/llm-sampling/\">How an LLM Writes Word by Word</a>: <a href=\"../../../computing/ml/llm-sampling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
-    "site.bl.9": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>",
-    "site.bl.11": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
+    "site.bl.10": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.12": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch14\">its chapter 14</a>"
   }
 };
 

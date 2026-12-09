@@ -2,7 +2,21 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "buoyancy-archimedes",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    },
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

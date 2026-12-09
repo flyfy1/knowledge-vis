@@ -122,12 +122,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=tech" data-crumb="cat" data-i18n="site.crumb.cat">技术原理</a></li><li><a href="../../../?category=tech&amp;subtopic=home" data-crumb="sub" data-i18n="site.crumb.sub">家里的机器</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">技术 · 家里的机器 · 一篇可以动手的长文</div>
     <h1 data-i18n="hero.title">冰箱和空调是怎么把热「搬」走的</h1>
     <p class="sub" data-i18n-html="hero.sub">电暖器用一度电，最多给你一度电的热。<br>热泵用一度电，能送出三四度电的热。多出来的那几度是哪儿来的？</p>
     <p class="lead" data-i18n-html="hero.lead">冬天开电暖器，一千瓦的电进去，一千瓦的热出来，一点不多，这是能量守恒。可是挂在墙外的那台空调外机，同样吃一千瓦的电，能往屋里送三千瓦甚至四千瓦的热。冰箱更奇怪：它让里面变冷，背后却是热的，而且吐出的热比它吃的电还多。<strong>一度电怎么能送出三四度电的热，这不违反能量守恒吗？</strong>答案是：热泵不“造”热，它“搬”热，把室外空气里本来就有的热，搬到温度更高的屋里去。第 1 章讲搬热的“搬运工”：一种在零下几十度就会沸腾的液体。第 2 章把压缩、冷凝、节流、蒸发连成一圈。第 3 章算一度电最多能搬多少热，以及真机器离这个上限有多远。第 4 章看外面越冷为什么越难搬。第 5 章算一栋房子一年漏掉多少热，热泵和燃气锅炉哪个便宜。第 6 章算制冷剂自己的温室账。第 7 章是前沿：严寒地区的实测、工业上的高温热泵，以及把房子当成一块“热电池”。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。每个模型都是缩小的玩具：制冷剂的性质用两三条近似公式代替真实的物性表，房子是一个方盒子，价格只是举例，数字由页面上的代码算出；常数和事实的出处写在页尾。每章最后一段写明模型省掉了什么。电价、气价只用来演示怎么算，不是购买建议。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-a-heat-pump-moves-heat-20261202" data-source-revision="a26b8054abf52340f14b372ff4ca853a68c1c7d3" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number comes from the page's own code and is pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：蒸发吸热，凝结放热；压缩、冷凝、节流、蒸发：一圈下来；搬热比造热省：COP 和它的上限；外面越冷越难搬；房子漏多少热；制冷剂的账：臭氧和温室效应；前沿在哪（2026 年 12 月）：严寒实测、工业高温热泵、把房子当电池；收尾：看到热泵新闻，问三件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Evaporation absorbs heat, condensation releases it; Compression, condensation, throttling, evaporation: one full turn; Moving heat beats making it: COP and its ceiling; Moving heat gets harder as it gets colder outside; How much heat a house loses; The refrigerant's ledger: ozone and global warming; Where the frontier is (December 2026): cold-climate field data, industrial high-temperature heat pumps, and houses as batteries; Wrap-up: when you see heat pump news, ask three questions.</span></p><p>claude-code-how-a-heat-pump-moves-heat-20261202 · <a href="https://github.com/flyfy1/knowledge-vis/commit/a26b8054abf52340f14b372ff4ca853a68c1c7d3"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · a26b8054</a></p></details>
   </div>
 </header>
 
@@ -483,10 +484,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>Y. A. Çengel、M. A. Boles，Thermodynamics: An Engineering Approach（第 9 版，McGraw-Hill，2019）：蒸气压缩循环、p–h 图、反向卡诺循环。ASHRAE Handbook—Fundamentals（2021）：传热系数、渗风、度日数法。NIST Chemistry WebBook，Thermophysical Properties of Fluid Systems（丙烷、R-32、水的饱和性质，2026 年 12 月读取）。O. Ruhnau、L. Hirth、A. Praktiknjo，Time series of heat demand and heat pump efficiency for energy system modeling，Scientific Data 6:189（2019）；I. Staffell 等，A review of domestic heat pumps，Energy &amp; Environmental Science 5, 9291（2012）。EN ISO 13790:2008 表 12：建筑内部热容的分级。IPCC 第四次评估报告（2007）的 GWP 值；《蒙特利尔议定书》基加利修正案（2016）及欧洲氟化物生产商协会对其削减时间表的整理。欧盟法规 (EU) 2024/573 及欧盟委员会关于固定式空调和热泵的说明页。IEA，The Future of Heat Pumps（2022 年 11 月）。Ofgem 能源价格上限单价页（2026 年 12 月读取）。Energy Systems Catapult，Electrification of Heat 中期性能报告（2023）。D. Gibb 等，Coming in from the cold: heat pump efficiency at low temperatures，Joule 7(9)，1939–1942（2023）。MAN Energy Solutions 新闻稿（2024 年 11 月 28 日）；Canary Media 关于 AtmosZero、Skyven 的报道。逐条出处和没有核实的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：克劳修斯–克拉珀龙方程，B 取常数（丙烷用 NIST 的 0 °C 和 40 °C 两点定，水用 100 °C 的潜热），丙烷潜热用沃森公式 hfg ∝ (T临界 − T)^0.38。第 2 章：饱和蒸气进压缩机、饱和液体出冷凝器，等熵压缩按 s = s饱和 + cp ln(T/T饱和) 求出口，再除以等熵效率；液体比热 2.68、过热蒸气比热 2.10 kJ/(kg·K)。第 3 章：蒸发器比室外低 6 度、冷凝器比供水高 5 度。第 4 章：需求从 16 °C 起线性增加，−15 °C 时 8 千瓦；两台机器的制热量是直线，供水 45 °C。第 5 章：两层方盒子，窗为建筑面积的两成，空气体积热容 0.34 Wh/(m³·K)。第 6 章：泄漏按每年固定比例加报废损失，天然气燃烧每千瓦时 0.202 千克二氧化碳。第 7 章：单节点房子，时间常数 = 热容 ÷ UA。所有参数都是为模型挑的。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261202a"></script>
-<script src="copy.zh.js?v=20261202a"></script>
-<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
-<script src="app.js?v=20261202a"></script>
+<script src="models.js?v=20261209a"></script>
+<script src="copy.zh.js?v=20261209a"></script>
+<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
+<script src="app.js?v=20261209a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

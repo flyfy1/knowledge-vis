@@ -24,6 +24,15 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-some-countries-got-rich",
    "links": [
     {

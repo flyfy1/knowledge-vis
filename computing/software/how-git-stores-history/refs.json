@@ -50,6 +50,23 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch1",
+     "to": "ch4"
+    },
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-much-a-wire-can-carry",
    "links": [
     {

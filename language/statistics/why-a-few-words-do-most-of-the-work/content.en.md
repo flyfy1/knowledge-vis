@@ -15,8 +15,8 @@ u.chars: {v} characters
 u.letters: {v} letters
 u.bits: {v} bits
 u.rank: rank {v}
-ui.en: English: *Alice's Adventures in Wonderland*
-ui.zh: Chinese: Lu Xun, *Call to Arms*
+ui.en: English: Alice's Adventures in Wonderland
+ui.zh: Chinese: Lu Xun, Call to Arms
 ui.seed: New sample
 :::
 

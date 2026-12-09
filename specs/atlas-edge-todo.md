@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1416 linked page pairs · 891 covered by an atlas edge · 14 with no concept on one side · **511 to do**.
+1508 linked page pairs · 976 covered by an atlas edge · 14 with no concept on one side · **518 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1278,6 +1278,14 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 颜色到底是什么 / What Colour Is → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `what-colour-is#ch1` → `what-travels-through-empty-space#ch7`: cone-response-trichromacy → em-spectrum-photon-energy
+
+## 颜色到底是什么 / What Colour Is → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
+
+- `what-colour-is#ch1` → `why-notes-sound-good-together#ch1`: cone-response-trichromacy → harmonics-and-timbre
+
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
@@ -1592,6 +1600,10 @@ anchor; a link to the page top has no anchor).
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
 - `a-secret-in-public#ch11` → `quantum-basics`
+
+## 没有人管账，账本怎么对得上 / How a Blockchain Agrees → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
+
+- `how-a-blockchain-agrees#ch8` → `what-quantum-computers-do#ch7`: blockchain-frontier → shor-factoring
 
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
@@ -1917,6 +1929,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
+
+- `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
+
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
@@ -2115,6 +2131,18 @@ anchor; a link to the page top has no anchor).
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
 - `how-electricity-reaches-you#ch11` → `carnot-cycle`
+
+## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `how-a-heat-pump-moves-heat#ch1` → `kinetic-theory#step0`: latent-heat-refrigerant → kinetic-theory
+
+## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy
+
+- `how-a-heat-pump-moves-heat#ch3` → `power-converters#step0`: cop-carnot-limit → power
+
+## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-a-heat-pump-moves-heat#ch4` → `inverted-pendulum#step2`: heat-pump-cold-climate → feedback
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
 

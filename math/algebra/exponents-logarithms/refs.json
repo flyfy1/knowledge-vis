@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
@@ -147,6 +156,15 @@
     {
      "from": "step1",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

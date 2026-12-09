@@ -1,6 +1,8 @@
 {
   "slug": "how-weather-is-forecast",
   "kind": "essay",
+  "status": "live",
+  "created": "2026-12-02",
   "tags": [
     { "zh": "天气", "en": "Weather" },
     { "zh": "数值预报", "en": "Numerical Prediction" },
@@ -19,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202b",
+  "version": "20261209a",
   "dynamicKeys": {
     "ch3.state": ["ok", "grow", "blown"]
   },

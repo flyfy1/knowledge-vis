@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {

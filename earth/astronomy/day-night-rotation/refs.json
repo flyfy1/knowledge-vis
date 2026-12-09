@@ -26,6 +26,15 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "latitude-longitude",
    "links": [
     {

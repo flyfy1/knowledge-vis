@@ -115,7 +115,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "devices", name: { zh: "身边的设备", en: "Everyday Devices" } },
     { id: "semiconductors", name: { zh: "半导体", en: "Semiconductors" } },
     { id: "energy", name: { zh: "能源与电网", en: "Energy & the Grid" } },
-    { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } }
+    { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
+    { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -150,10 +151,12 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "ethics", name: { zh: "伦理", en: "Ethics" } }
   ],
   "language": [
-    { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } }
+    { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
+    { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } }
   ],
   "arts": [
-    { id: "music", name: { zh: "音乐", en: "Music" } }
+    { id: "music", name: { zh: "音乐", en: "Music" } },
+    { id: "colour", name: { zh: "色彩", en: "Colour" } }
   ]
 };
 
@@ -257,6 +260,11 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-solar-cell-works",
   "why-housing-costs-so-much",
   "how-small-choices-become-big-patterns",
+  "why-a-few-words-do-most-of-the-work",
+  "how-weather-is-forecast",
+  "how-a-blockchain-agrees",
+  "how-a-heat-pump-moves-heat",
+  "what-colour-is",
   "scarcity-moves"
 ];
 
@@ -2232,6 +2240,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "what-colour-is",
+    title: { zh: "颜色到底是什么", en: "What Colour Is" },
+    desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
+    tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
     slug: "why-notes-sound-good-together",
     title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
@@ -2365,11 +2380,25 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/a-secret-in-public/", created: "2026-11-18"
   },
   {
+    slug: "how-a-blockchain-agrees",
+    title: { zh: "没有人管账，账本怎么对得上", en: "How a Blockchain Agrees" },
+    desc: { zh: "一群互不信任、随时可以加入和退出的机器，怎么对“谁先付的钱”达成一致？这篇从哈希链讲起：改一页账为什么要重做后面的每一页，默克尔证明怎样用几百字节证明一笔交易在块里，工作量证明在算什么、难度怎样自动调整，商家为什么要等几个确认（中本聪的追赶概率就是赌徒破产），权益证明和拜占庭容错为什么要三分之二，矿工为什么守规矩、什么时候不守，以及账本上的程序为什么让“排序”变成权力。八个可以动手的模型，最后是吞吐量、最终性时间和能耗的实测数字。只讲机制，不是投资建议。", en: "How can a crowd of machines that do not trust each other, and that may join or leave at any moment, agree on who paid first? This essay starts from the hash chain: why changing one page of the ledger means redoing every page after it, how a Merkle proof shows in a few hundred bytes that a transaction is in a block, what proof-of-work miners actually compute and how the difficulty adjusts itself, why merchants wait for confirmations (Nakamoto's catch-up probability is gambler's ruin), why proof of stake and Byzantine fault tolerance need two thirds, why miners follow the rules and when they don't, and why programs on the ledger turn ordering into power. Eight hands-on models, ending with measured throughput, finality times and energy use. Mechanisms only, not investment advice." },
+    tags: [{ zh: "区块链", en: "Blockchain" }, { zh: "分布式共识", en: "Distributed Consensus" }, { zh: "密码学哈希", en: "Cryptographic Hashing" }, { zh: "博弈与激励", en: "Games and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-a-blockchain-agrees/", created: "2026-12-02"
+  },
+  {
     slug: "how-to-crack-an-encrypted-image",
     title: { zh: "一张加密图片是怎么被解开的", en: "How an Encrypted Local Image Gets Decoded" },
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
     tags: [{ zh: "逆向工程", en: "Reverse Engineering" }, { zh: "密码学", en: "Cryptography" }, { zh: "ARM64", en: "ARM64" }, { zh: "系统与安全", en: "Systems & Security" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/"
+  },
+  {
+    slug: "how-weather-is-forecast",
+    title: { zh: "天气预报是怎么算出来的", en: "How Weather Is Forecast" },
+    desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
+    tags: [{ zh: "天气", en: "Weather" }, { zh: "数值预报", en: "Numerical Prediction" }, { zh: "混沌与可预报性", en: "Chaos & Predictability" }, { zh: "概率预报", en: "Probabilistic Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "university", status: "live", path: "earth/climate/how-weather-is-forecast/", created: "2026-12-02"
   },
   {
     slug: "what-magnitude-means",
@@ -2533,6 +2562,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
   },
   {
+    slug: "why-a-few-words-do-most-of-the-work",
+    title: { zh: "为什么一百个词就占了一半的话", en: "Why a Few Words Do Most of the Work" },
+    desc: { zh: "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。", en: "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models." },
+    tags: [{ zh: "语言统计", en: "Language Statistics" }, { zh: "信息论", en: "Information Theory" }, { zh: "幂律", en: "Power Laws" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/why-a-few-words-do-most-of-the-work/", created: "2026-12-02"
+  },
+  {
     slug: "how-much-is-in-a-table",
     title: { zh: "一张大表里到底有多少信息", en: "How Much Is Really in a Big Table?" },
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
@@ -2601,6 +2637,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "电线里不存电，每一秒发的电都要等于用的电。九个可以拖动的模型：转动惯量与频率、调速器、当一天调度员、高压输电、变压器、三相电、鸭子曲线、储能和大停电。", en: "Wires store no electricity, so every second the power generated must equal the power used. Nine models you can push: inertia and frequency, governors, a day as grid operator, high-voltage transmission, the transformer, three-phase power, the duck curve, storage and a blackout." },
     tags: [{ zh: "电网", en: "Power Grid" }, { zh: "电网频率", en: "Grid Frequency" }, { zh: "可再生能源", en: "Renewable Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "energy", stage: "senior", status: "live", path: "tech/energy/how-electricity-reaches-you/", created: "2026-11-18"
+  },
+  {
+    slug: "how-a-heat-pump-moves-heat",
+    title: { zh: "冰箱和空调是怎么把热「搬」走的", en: "How a Heat Pump Moves Heat" },
+    desc: { zh: "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。", en: "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery." },
+    tags: [{ zh: "热泵", en: "Heat Pumps" }, { zh: "制冷", en: "Refrigeration" }, { zh: "热力学", en: "Thermodynamics" }, { zh: "建筑节能", en: "Building Energy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-a-heat-pump-moves-heat/", created: "2026-12-02"
   },
   {
     slug: "how-much-a-wire-can-carry",

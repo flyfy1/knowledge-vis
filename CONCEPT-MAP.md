@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1134 个概念 · 2013 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1214 个概念 · 2363 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2765,9 +2765,16 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | PageRank / PageRank | ../computing/algorithms/pagerank/#step2 | pagerank#step2 |
 | RSA 公钥加密 / RSA Public-Key Encryption | ../computing/systems/rsa-encryption/#step3 | rsa-encryption#step3 |
 | 正弦与余弦 / Sine & cosine | ../math/geometry/trigonometry/#step3 | trigonometry#step3 |
+| 奇异值分解：旋转、拉伸、再旋转 / The SVD: rotate, stretch, rotate | ../math/linear-algebra/how-much-is-in-a-table/#ch1 | how-much-is-in-a-table |
 | 泰勒级数 / Taylor Series | ../math/calculus/taylor-series/#step2 | taylor-series#step2 |
 | 单位圆 / Unit circle | ../math/geometry/trigonometry/#step1 | trigonometry#step1 |
 | 向量与线性变换 / Vectors & linear maps | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1, vectors#step1 |
+| 低秩近似与埃卡特–杨定理 / Low-rank approximation and Eckart–Young | ../math/linear-algebra/how-much-is-in-a-table/#ch2 | how-much-is-in-a-table |
+| 主成分分析：数据的主方向 / PCA: the main directions of data | ../math/linear-algebra/how-much-is-in-a-table/#ch3 | how-much-is-in-a-table |
+| 最小二乘的几何与伪逆 / The geometry of least squares and the pseudoinverse | ../math/linear-algebra/how-much-is-in-a-table/#ch4 | how-much-is-in-a-table |
+| 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | ../math/linear-algebra/how-much-is-in-a-table/#ch5 | how-much-is-in-a-table |
+| 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | ../math/linear-algebra/how-much-is-in-a-table/#ch6 | how-much-is-in-a-table |
+| 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | ../math/linear-algebra/how-much-is-in-a-table/#ch7 | how-much-is-in-a-table |
 
 ### 02 运动与波动 / Motion & waves
 
@@ -2785,6 +2792,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Snell关系与全反射 / Snell relation & total internal reflection | ../physics/optics/reflection-refraction/#snell-bridge | reflection-refraction |
 | 声音是波 / Sound Is a Wave | ../physics/waves/sound-waves/#step1 | sound-waves#step1 |
 | 速度–时间图 / Velocity–time graphs | ../physics/mechanics/velocity-vt/#step1 | velocity-vt#step1 |
+| 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | ../arts/colour/what-colour-is/#ch1 | what-colour-is |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
@@ -2796,18 +2804,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 天空光是被空气拐弯的阳光 / Skylight is sunlight scattered by air | ../physics/optics/why-the-sky-is-blue/#ch1 | why-the-sky-is-blue |
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
+| 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
+| 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | ../arts/colour/what-colour-is/#ch3 | what-colour-is |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
+| 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
+| 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
 | 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | ../arts/music/why-notes-sound-good-together/#ch5 | why-notes-sound-good-together |
+| 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
+| 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
+| 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | ../arts/colour/what-colour-is/#ch8 | what-colour-is |
 | 十二平均律与纯律 / Equal temperament and just intonation | ../arts/music/why-notes-sound-good-together/#ch8 | why-notes-sound-good-together |
 | 火星的天空：黄褐的白天、蓝色的日落 / The Martian sky: butterscotch by day, blue at sunset | ../physics/optics/why-the-sky-is-blue/#ch8 | why-the-sky-is-blue |
 | 协和偏好与文化 / Consonance preference and culture | ../arts/music/why-notes-sound-good-together/#ch9 | why-notes-sound-good-together |
@@ -2862,13 +2877,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电感与磁场储能 / Inductor & magnetic energy | ../physics/circuits/power-converters/#step1 | power-converters#step1 |
 | 电压、电流与功率 / Voltage, current & power | ../physics/circuits/power-converters/#step0 | power-converters#step0 |
 | 脉宽调制 PWM / Pulse-width modulation | ../physics/circuits/power-converters/#step3 | power-converters#step3 |
+| 放射性衰变与半衰期 / Radioactive decay and half-life | ../physics/modern/how-a-reactor-stays-critical/#ch1 | how-a-reactor-stays-critical |
 | 开关与二极管 / Switches & diodes | ../physics/circuits/power-converters/#step3 | power-converters#step3 |
 | 库仑势垒与热运动 / The Coulomb barrier and thermal motion | ../physics/modern/why-fusion-is-hard/#ch2 | why-fusion-is-hard |
+| 核裂变与链式反应：增殖系数 k / Fission and the chain reaction: the multiplication factor k | ../physics/modern/how-a-reactor-stays-critical/#ch2 | how-a-reactor-stays-critical |
 | 隧穿、伽莫夫峰与反应率 / Tunnelling, the Gamow peak and reactivity | ../physics/modern/why-fusion-is-hard/#ch3 | why-fusion-is-hard |
+| 中子慢化与截面 / Neutron moderation and cross sections | ../physics/modern/how-a-reactor-stays-critical/#ch3 | how-a-reactor-stays-critical |
+| 缓发中子与反应堆控制 / Delayed neutrons and reactor control | ../physics/modern/how-a-reactor-stays-critical/#ch4 | how-a-reactor-stays-critical |
 | 劳森判据与三重积 / Lawson criterion and the triple product | ../physics/modern/why-fusion-is-hard/#ch4 | why-fusion-is-hard |
 | 磁约束：漂移与扭转磁场 / Magnetic confinement: drifts and twisted fields | ../physics/modern/why-fusion-is-hard/#ch5 | why-fusion-is-hard |
+| 温度系数与反应堆的自稳 / Temperature coefficient and self-stabilising reactors | ../physics/modern/how-a-reactor-stays-critical/#ch5 | how-a-reactor-stays-critical |
+| 衰变热：停堆之后还在发热 / Decay heat: still hot after shutdown | ../physics/modern/how-a-reactor-stays-critical/#ch6 | how-a-reactor-stays-critical |
 | 约束定标律与高温超导 / Confinement scaling and high-temperature superconductors | ../physics/modern/why-fusion-is-hard/#ch6 | why-fusion-is-hard |
 | 惯性约束与靶增益 / Inertial confinement and target gain | ../physics/modern/why-fusion-is-hard/#ch7 | why-fusion-is-hard |
+| 乏燃料与核废料的时间尺度 / Spent fuel and the time scales of nuclear waste | ../physics/modern/how-a-reactor-stays-critical/#ch7 | how-a-reactor-stays-critical |
+| 裂变前沿：小型堆、第四代堆与建设成本（2026） / The fission frontier: small modular reactors, Generation IV and construction cost (2026) | ../physics/modern/how-a-reactor-stays-critical/#ch8 | how-a-reactor-stays-critical |
 | Q_sci、靶增益与 Q_eng / Q_sci, target gain and Q_eng | ../physics/modern/why-fusion-is-hard/#ch8 | why-fusion-is-hard |
 | 氚增殖、中子损伤与偏滤器 / Tritium breeding, neutron damage and the divertor | ../physics/modern/why-fusion-is-hard/#ch9 | why-fusion-is-hard |
 | 聚变前沿：纪录与开放问题 / The fusion frontier: records and open problems | ../physics/modern/why-fusion-is-hard/#ch10 | why-fusion-is-hard |
@@ -2935,6 +2958,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拿到一个结论问的六个问题 / Six questions to ask of a conclusion | ../probability/everyday/numbers-lie/#c10 | numbers-lie |
 | 多臂老虎机与探索-利用 / Multi-armed bandits & explore-exploit | ../probability/stochastic/bandit-arms/#step2 | bandit-arms#step2 |
 | 贝叶斯更新 / Bayesian updating | ../probability/inference/bayes-updating/#step1 | bayes-updating#step1 |
+| 混杂与因果图：相关从哪里来 / Confounding and causal diagrams: where correlation comes from | ../probability/inference/how-we-know-what-causes-what/#ch1 | how-we-know-what-causes-what |
 | 交叉熵与 KL 散度 / Cross-entropy & KL divergence | ../probability/stochastic/entropy/#step5 | entropy#step5 |
 | 决策树与信息增益 / Decision trees & information gain | ../computing/ml/decision-trees/#step1 | decision-trees#step1 |
 | 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step2 | central-limit-theorem#step2 |
@@ -2952,9 +2976,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信号检测论 · 敏感度 d′ 与判据 / Signal detection theory · sensitivity d′ and criterion | ../psychology/cognition/signal-detection/#step3 | signal-detection#step3 |
 | 方差 / Variance | ../probability/statistics/central-limit-theorem/#step3 | central-limit-theorem#step3 |
 | 布朗运动与扩散 / Brownian Motion and Diffusion | ../probability/stochastic/random-walks/#ch3 | random-walks |
+| 随机对照试验：为什么抛硬币分组管用 / Randomised controlled trials: why a coin toss works | ../probability/inference/how-we-know-what-causes-what/#ch2 | how-we-know-what-causes-what |
+| 双重差分：前后对比加对照组 / Difference in differences: before and after, against a control group | ../probability/inference/how-we-know-what-causes-what/#ch3 | how-we-know-what-causes-what |
 | 肥尾与稳定分布：方差不够用的时候 / Fat Tails and Stable Laws: When Variance Is Not Enough | ../probability/stochastic/random-walks/#ch5 | random-walks |
 | 赌徒破产与首次到达 / Gambler's Ruin and First Passage | ../probability/stochastic/random-walks/#ch6 | random-walks |
+| 工具变量：借一个只影响原因的变量 / Instrumental variables: borrowing something that moves only the cause | ../probability/inference/how-we-know-what-causes-what/#ch4 | how-we-know-what-causes-what |
 | AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | ../probability/stochastic/random-walks/#ch7 | random-walks |
+| 断点回归：门槛两边的人 / Regression discontinuity: people on either side of a cut-off | ../probability/inference/how-we-know-what-causes-what/#ch5 | how-we-know-what-causes-what |
+| 统计功效与可重复性危机 / Statistical power and the replication crisis | ../probability/inference/how-we-know-what-causes-what/#ch6 | how-we-know-what-causes-what |
+| 因果推断的前沿（2026） / The frontier of causal inference (2026) | ../probability/inference/how-we-know-what-causes-what/#ch7 | how-we-know-what-causes-what |
 
 ### 06 物质与变化 / Matter & change
 
@@ -3108,8 +3138,16 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 恒星 S2 称出人马座 A* / Weighing Sgr A* with the star S2 | ../earth/astronomy/what-is-a-black-hole/#ch8 | what-is-a-black-hole |
 | 引力波与黑洞合并 / Gravitational waves from merging black holes | ../earth/astronomy/what-is-a-black-hole/#ch9 | what-is-a-black-hole |
 | 黑洞到底是什么：霍金辐射与本页的边界 / What a black hole is: Hawking radiation and the limits | ../earth/astronomy/what-is-a-black-hole/#ch10 | what-is-a-black-hole |
+| 地转偏向力与地转风：风为什么绕着低压转 / The Coriolis force and geostrophic wind: why wind circles a low | ../earth/climate/how-weather-is-forecast/#ch1 | how-weather-is-forecast |
 | 宇宙膨胀 · 哈勃定律 / Cosmic expansion · Hubble’s law | ../earth/astronomy/cosmology-expansion/#step1 | cosmology-expansion#step1 |
 | 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | ../earth/astronomy/kepler-orbits/ | kepler-orbits |
+| 热成风、斜压不稳定与锋面：温带气旋怎样长出来 / Thermal wind, baroclinic instability and fronts: how mid-latitude cyclones grow | ../earth/climate/how-weather-is-forecast/#ch2 | how-weather-is-forecast |
+| 数值天气预报：把大气切成格子往前算 / Numerical weather prediction: stepping a gridded atmosphere forward | ../earth/climate/how-weather-is-forecast/#ch3 | how-weather-is-forecast |
+| 资料同化：把观测揉进模型得到“现在” / Data assimilation: blending observations into the model to find 'now' | ../earth/climate/how-weather-is-forecast/#ch4 | how-weather-is-forecast |
+| 可预报的期限：误差两天翻一倍，推不过两周 / The limit of predictability: errors double in two days, forecasts stop near two weeks | ../earth/climate/how-weather-is-forecast/#ch5 | how-weather-is-forecast |
+| 集合预报与概率预报：“降水概率 70%”是什么意思 / Ensemble and probability forecasts: what '70% chance of rain' means | ../earth/climate/how-weather-is-forecast/#ch6 | how-weather-is-forecast |
+| 台风是一台热机：潜在强度 / A tropical cyclone is a heat engine: potential intensity | ../earth/climate/how-weather-is-forecast/#ch7 | how-weather-is-forecast |
+| 天气预报的前沿（2026）：机器学习模型和物理模型 / The weather-forecasting frontier (2026): machine-learning and physics models | ../earth/climate/how-weather-is-forecast/#ch8 | how-weather-is-forecast |
 
 ### 09 计算与智能 / Computing & AI
 
@@ -3152,6 +3190,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 两种花晶体管的办法：缓存，还是更多线程 / Two ways to spend transistors: caches or more threads | ../computing/systems/how-a-gpu-computes/#ch1 | how-a-gpu-computes |
 | 图算法 / Graph algorithms | ../computing/algorithms/graph-algorithms/#step1 | graph-algorithms#step1 |
 | 图形渲染管线 · 从坐标到像素 / The graphics pipeline · from coordinates to pixels | ../computing/graphics/computer-graphics/#step0 | computer-graphics#step0 |
+| 哈希链：改一页，后面每一页都要重做 / Hash chains: change one page and every later page must be redone | ../computing/systems/how-a-blockchain-agrees/#ch1 | how-a-blockchain-agrees |
 | 哈希 / Hashing | ../computing/algorithms/hashing/#step0 | hashing#step0 |
 | 混合加密容器与 PKCS#7 填充 / Hybrid Encrypted Container & PKCS#7 Padding | ../computing/systems/how-to-crack-an-encrypted-image/#ch1 | how-to-crack-an-encrypted-image |
 | 浮点数的三段位：符号、指数、尾数 / The three fields of a float: sign, exponent, significand | ../computing/systems/how-a-cpu-does-math/#ch1 | how-a-cpu-does-math |
@@ -3204,6 +3243,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | -O0 为什么把变量先放栈上（alloca） / Why -O0 puts local variables on the stack (alloca) | ../computing/software/how-llvm-compiles-your-code/#ch2 | how-llvm-compiles-your-code |
 | 振幅相互抵消：马赫–曾德尔干涉仪 / Amplitudes cancel: the Mach–Zehnder interferometer | ../computing/quantum/what-quantum-computers-do/#ch2 | what-quantum-computers-do |
 | 存储层级与缓存命中 / Memory Latency Hierarchy and Cache Locality | ../computing/systems/why-compute-waits-for-memory/#ch2 | why-compute-waits-for-memory |
+| 默克尔树与默克尔证明 / Merkle trees and Merkle proofs | ../computing/systems/how-a-blockchain-agrees/#ch2 | how-a-blockchain-agrees |
 | 模运算与有限域 / Modular arithmetic and finite fields | ../computing/systems/a-secret-in-public/#mod | a-secret-in-public |
 | NAS 的文件协议：NFS、SMB 与小文件的往返 / NAS file protocols: NFS, SMB and small-file round trips | ../computing/systems/storage-over-a-network/#ch2 | storage-over-a-network |
 | Master–Worker 与零停机热重载 / Master–Worker architecture & zero-downtime reload | ../computing/software/how-nginx-handles-ten-thousand-connections/#ch2 | how-nginx-handles-ten-thousand-connections |
@@ -3248,6 +3288,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 单向函数与离散对数 / One-way functions and the discrete logarithm | ../computing/systems/a-secret-in-public/#ch2 | a-secret-in-public |
 | TLP：PCIe 上的包和包头 / TLPs: the Packets and Headers of PCIe | ../computing/systems/how-pcie-works/#ch3 | how-pcie-works |
 | 8 KiB 分槽页与 HOT 同页更新 / 8 KiB Slotted Pages & HOT Updates | ../computing/software/how-postgresql-runs-a-query/#ch3 | how-postgresql-runs-a-query |
+| 工作量证明、出块间隔与难度调整 / Proof of work, block intervals and difficulty adjustment | ../computing/systems/how-a-blockchain-agrees/#ch3 | how-a-blockchain-agrees |
 | 电源效率与 80 PLUS / PSU efficiency and 80 PLUS | ../computing/systems/how-power-reaches-the-cpu/#ch3 | how-power-reaches-the-cpu |
 | Fiber 链表与双缓冲架构 / Fiber linked list and double buffering | ../computing/software/how-react-updates-the-dom/#ch3 | how-react-updates-the-dom |
 | redisObject、44 字节 embstr 与 listpack / redisObject, 44-byte embstr & listpack | ../computing/software/how-redis-answers-in-microseconds/#ch3 | how-redis-answers-in-microseconds |
@@ -3275,6 +3316,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 去噪目标、后验均值与 Tweedie 公式 / The denoising objective, the posterior mean and Tweedie's formula | ../computing/ml/noise-into-pictures/#ch4 | noise-into-pictures |
 | Diffie–Hellman 密钥交换与中间人攻击 / Diffie–Hellman key exchange and the man in the middle | ../computing/systems/a-secret-in-public/#ch3 | a-secret-in-public |
 | 目录协议：核心多了怎么办 / Directory coherence for many cores | ../computing/systems/how-cores-share-memory/#ch4 | how-cores-share-memory |
+| 双花与确认数：中本聪的追赶概率 / Double spends and confirmations: Nakamoto's catch-up probability | ../computing/systems/how-a-blockchain-agrees/#ch4 | how-a-blockchain-agrees |
 | 双端口与多路径的可用度算术 / Availability Arithmetic of Dual Port and Multipath | ../computing/systems/how-sas-works/#ch4 | how-sas-works |
 | 2ⁿ 个振幅与霍列沃界 / 2ⁿ amplitudes and the Holevo bound | ../computing/quantum/what-quantum-computers-do/#ch4 | what-quantum-computers-do |
 | 光纤通道的缓冲区信用与距离 / Fibre Channel buffer-to-buffer credits and distance | ../computing/systems/storage-over-a-network/#ch4 | storage-over-a-network |
@@ -3336,6 +3378,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 一次 TLB 缺失要付多少 / What a TLB miss costs | ../computing/systems/how-virtual-memory-works/#ch5 | how-virtual-memory-works |
 | ACK/NAK 与重发缓冲 / ACK/NAK and the Replay Buffer | ../computing/systems/how-pcie-works/#ch5 | how-pcie-works |
 | AUTOVACUUM、可见性映射与 32 位 XID 回卷 / VACUUM, Visibility Map & 32-Bit XID Wraparound | ../computing/software/how-postgresql-runs-a-query/#ch5 | how-postgresql-runs-a-query |
+| 权益证明与拜占庭容错：为什么要三分之二 / Proof of stake and Byzantine fault tolerance: why two thirds | ../computing/systems/how-a-blockchain-agrees/#ch5 | how-a-blockchain-agrees |
 | Hook 链表与环形更新队列 / Hooks linked list and circular queue | ../computing/software/how-react-updates-the-dom/#ch5 | how-react-updates-the-dom |
 | ZSET 有序集合与跳跃表（zskiplist） / Sorted sets (ZSET) & the skiplist | ../computing/software/how-redis-answers-in-microseconds/#ch5 | how-redis-answers-in-microseconds |
 | RSA 签名、可塑性与填充 / RSA signatures, malleability and padding | ../computing/systems/a-secret-in-public/#ch4 | a-secret-in-public |
@@ -3352,6 +3395,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 三级各管什么：包含、排他与共享 L3 / What each level does: inclusive, exclusive and the shared L3 | ../computing/systems/how-cpu-caches-work/#ch6 | how-cpu-caches-work |
 | PaintRecord 绘制清单与层爆炸陷阱 / PaintRecord display lists & the layer explosion trap | ../computing/software/how-chromium-renders-a-web-page/#ch6 | how-chromium-renders-a-web-page |
 | 分块并行训练与结构化状态空间对偶 / Chunkwise Training & State Space Duality | ../computing/ml/how-hybrid-attention-remembers/#ch6 | how-hybrid-attention-remembers |
+| 激励、自私挖矿与 51% 攻击的成本 / Incentives, selfish mining and the cost of a 51% attack | ../computing/systems/how-a-blockchain-agrees/#ch6 | how-a-blockchain-agrees |
 | cgroups v2 CPU 带宽节流与毛刺 / cgroups v2 CPU throttling and tail stalls | ../computing/software/how-containers-isolate-a-process/#ch6 | how-containers-isolate-a-process |
 | 几百安怎么进到晶粒里 / How hundreds of amps get into the die | ../computing/systems/how-power-reaches-the-cpu/#ch6 | how-power-reaches-the-cpu |
 | DisplayPort 与 HDMI：一根线放得下什么 / DisplayPort and HDMI: what fits in one cable | ../computing/systems/how-pixels-reach-a-screen/#ch6 | how-pixels-reach-a-screen |
@@ -3420,6 +3464,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 屋顶线模型与算术强度 / The Roofline Model and Arithmetic Intensity | ../computing/systems/why-compute-waits-for-memory/#ch7 | why-compute-waits-for-memory |
 | STP：SAS 口为什么认 SATA 盘 / STP: Why a SAS Port Accepts a SATA Drive | ../computing/systems/how-sas-works/#ch7 | how-sas-works |
 | 肖尔算法与 RSA / Shor's algorithm and RSA | ../computing/quantum/what-quantum-computers-do/#ch7 | what-quantum-computers-do |
+| 智能合约：账本上的状态机 / Smart contracts: a state machine on the ledger | ../computing/systems/how-a-blockchain-agrees/#ch7 | how-a-blockchain-agrees |
 | MeshStandardMaterial 的光照公式 / The lighting formula of MeshStandardMaterial | ../computing/software/how-threejs-draws-a-scene/#ch7 | how-threejs-draws-a-scene |
 | 存储接口分层地图：外形、连接器、链路、传输、命令集 / Storage interface map: form factor, connector, link, transport, command set | ../computing/systems/what-a-drive-is-made-of/#ch7 | what-a-drive-is-made-of |
 | 分块矩阵乘法的两级屋顶 / Tiled matrix multiply: two levels of roofs | ../computing/systems/how-a-gpu-computes/#ch7 | how-a-gpu-computes |
@@ -3428,6 +3473,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 数组 ElementsKind 单向转换格 / Array ElementsKind one-way lattice | ../computing/software/how-v8-runs-javascript/#ch7 | how-v8-runs-javascript |
 | 安全位数与数域筛 / Bits of security and the number field sieve | ../computing/systems/a-secret-in-public/#ch7 | a-secret-in-public |
 | INT8 与块缩放：MX、NVFP4 / INT8 and block scaling: MX and NVFP4 | ../computing/systems/how-a-cpu-does-math/#ch8 | how-a-cpu-does-math |
+| 区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗 / Blockchain frontier (December 2026): throughput, finality and energy | ../computing/systems/how-a-blockchain-agrees/#ch8 | how-a-blockchain-agrees |
 | C-state：空闲时睡多深 / C-states: how deep to sleep when idle | ../computing/systems/how-power-reaches-the-cpu/#ch8 | how-power-reaches-the-cpu |
 | 预取：下一行与步长 / Prefetching: next-line and stride | ../computing/systems/how-cpu-caches-work/#ch8 | how-cpu-caches-work |
 | Viz CompositorFrame、SurfaceAggregator 与跨源聚合 / Viz CompositorFrame & cross-process SurfaceAggregator | ../computing/software/how-chromium-renders-a-web-page/#ch8 | how-chromium-renders-a-web-page |
@@ -3618,26 +3664,39 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
 | 名义年利率、月利率与实际年利率 / Nominal rate, periodic rate and effective annual rate | ../economics/money/where-a-mortgage-payment-goes/#ch1 | where-a-mortgage-payment-goes |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
+| 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
 | 元音空间 · 共振峰 F1 与 F2 / Vowel space · formants F1 and F2 | ../language/phonology/vowel-space/#step1 | vowel-space#step1 |
+| 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
+| 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
+| 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
+| 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
+| 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
+| 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
+| 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
+| 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
+| 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
@@ -3658,6 +3717,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 远期价格与持有成本 / Forward price and cost of carry | ../investment/derivatives/a-fair-price-for-a-bet/#ch1 | a-fair-price-for-a-bet |
 | 博弈论 / Game theory | ../math/applied/game-theory/#step0 | game-theory#step0 |
 | GDP 三面等价与增加值 / GDP Three Ways & Value Added | ../economics/macro/how-an-economy-is-measured/#ch1 | how-an-economy-is-measured |
+| 房价是地价加造价：区位与竞租曲线 / House price = land + construction: location and the bid-rent curve | ../economics/markets/why-housing-costs-so-much/#ch1 | why-housing-costs-so-much |
 | 一生的预算与储蓄率 / The lifetime budget and the saving rate | ../investment/planning/how-long-will-the-money-last/#ch1 | how-long-will-the-money-last |
 | 期限转换、流动性与偿付能力 / Maturity transformation, liquidity and solvency | ../economics/money/why-banks-run/#ch1 | why-banks-run |
 | 均值–方差与有效前沿 / The mean–variance efficient frontier | ../investment/portfolio/how-much-risk-is-worth-taking/#ch2 | how-much-risk-is-worth-taking |
@@ -3679,6 +3739,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | ../economics/money/what-sets-an-exchange-rate/#ch5 | what-sets-an-exchange-rate |
 | 甩卖与流动性螺旋 / Fire sales and liquidity spirals | ../economics/money/how-a-crisis-spreads/#ch3 | how-a-crisis-spreads |
 | 持有期回报、骑乘曲线与远期利率的打平点 / Holding-period return, roll-down and the forward as break-even | ../investment/rates/what-the-yield-curve-says/#ch4 | what-the-yield-curve-says |
+| 住房供给弹性与规划管制 / Housing supply elasticity and zoning | ../economics/markets/why-housing-costs-so-much/#ch2 | why-housing-costs-so-much |
 | 想法的非竞争性与半内生增长 / Non-rival Ideas and Semi-endogenous Growth | ../economics/growth/why-some-countries-got-rich/#ch6 | why-some-countries-got-rich |
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
@@ -3717,6 +3778,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 沉没成本 / Sunk cost | ../demos/scarcity-moves/#c2 | scarcity-moves |
 | ACM 与 Kim–Wright：期限溢价的两种估计 / ACM and Kim–Wright: two estimates of the term premium | ../investment/rates/what-the-yield-curve-says/#ch5 | what-the-yield-curve-says |
 | 不可能三角与汇率制度 / The trilemma and exchange-rate regimes | ../economics/money/what-sets-an-exchange-rate/#ch7 | what-sets-an-exchange-rate |
+| 住房使用成本与租售比 / The user cost of housing and the price-to-rent ratio | ../economics/markets/why-housing-costs-so-much/#ch3 | why-housing-costs-so-much |
 | 赖特定律：累计产量翻倍，成本降一截 / Wright's Law: Each Doubling of Output Cuts Cost | ../economics/growth/why-some-countries-got-rich/#ch7 | why-some-countries-got-rich |
 | 收益率曲线、即期利率与远期利率 / Yield curve, spot and forward rates | ../economics/money/why-one-rate-moves-everything/#ch3 | why-one-rate-moves-everything |
 | 共同持仓与甩卖传染 / Common holdings and fire-sale contagion | ../economics/money/how-a-crisis-spreads/#ch5 | how-a-crisis-spreads |
@@ -3732,6 +3794,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信息瀑布与羊群效应 / Information cascades and herding | ../investment/basics/why-markets-go-mad/#ch5 | why-markets-go-mad |
 | 银行账簿的利率风险：未实现亏损与未保险存款 / Interest-rate risk in the banking book: unrealised losses and uninsured deposits | ../economics/money/why-banks-run/#ch5 | why-banks-run |
 | 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
+| 月供上限、首付与信贷推房价 / Payment caps, down payments and credit-driven prices | ../economics/markets/why-housing-costs-so-much/#ch4 | why-housing-costs-so-much |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
 | 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | ../economics/money/what-makes-a-stablecoin-stable/#ch4 | what-makes-a-stablecoin-stable |
 | 储能套利：低买高卖，再压平价差 / Storage arbitrage: buying the trough, selling the peak | ../economics/markets/how-electricity-is-priced/#ch7 | how-electricity-is-priced |
@@ -3751,6 +3814,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 出口管制与卡脖子点 / Export controls and chokepoints | ../economics/trade/who-pays-a-tariff/#ch7 | who-pays-a-tariff |
 | 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | ../economics/money/what-sets-an-exchange-rate/#ch9 | what-sets-an-exchange-rate |
 | 几何布朗运动与波动率 / Geometric Brownian motion and volatility | ../investment/derivatives/a-fair-price-for-a-bet/#ch5 | a-fair-price-for-a-bet |
+| 人口、城镇化与住房建设量 / Population, urbanisation and how much gets built | ../economics/markets/why-housing-costs-so-much/#ch5 | why-housing-costs-so-much |
 | 制度、追赶与中等收入陷阱 / Institutions, Catch-up and the Middle-Income Trap | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 曲线的三种动法：水平、斜率、曲率 / Level, slope and curvature | ../investment/rates/what-the-yield-curve-says/#ch8 | what-the-yield-curve-says |
 | 长寿风险与年金 / Longevity risk and annuities | ../investment/planning/how-long-will-the-money-last/#ch7 | how-long-will-the-money-last |
@@ -3776,6 +3840,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 应急金：自己给自己的保险 / The emergency fund as self-insurance | ../investment/planning/how-long-will-the-money-last/#ch9 | how-long-will-the-money-last |
 | 因子模型与 α / Factor models and alpha | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 财政乘数 / The fiscal multiplier | ../economics/public-finance/can-a-country-go-bankrupt/#ch8 | can-a-country-go-bankrupt |
+| 房子作为资产与抵押品：价格与信贷的回路 / Housing as asset and collateral: the price–credit loop | ../economics/markets/why-housing-costs-so-much/#ch6 | why-housing-costs-so-much |
 | 铸币税与恶性通胀 / Seigniorage and hyperinflation | ../economics/macro/what-makes-prices-rise/#ch9 | what-makes-prices-rise |
 | 激励 / Incentives | ../demos/scarcity-moves/#c5 | scarcity-moves |
 | 倒挂是降息预期还是期限溢价太低 / Is an inversion rate-cut expectations or a low term premium? | ../investment/rates/what-the-yield-curve-says/#ch9 | what-the-yield-curve-says |
@@ -3794,6 +3859,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有效市场与过度波动 / Efficient markets and excess volatility | ../investment/basics/what-a-stock-is-worth/#ch8 | what-a-stock-is-worth |
 | 电力市场前沿（2026 年 12 月） / The electricity-market frontier (December 2026) | ../economics/markets/how-electricity-is-priced/#ch11 | how-electricity-is-priced |
 | 希腊字母与 Delta 对冲 / The Greeks and delta hedging | ../investment/derivatives/a-fair-price-for-a-bet/#ch7 | a-fair-price-for-a-bet |
+| 住房前沿（2026 年 12 月） / The housing frontier (December 2026) | ../economics/markets/why-housing-costs-so-much/#ch7 | why-housing-costs-so-much |
 | 2021–2026 年通胀的分解证据 / Decomposing the 2021–2026 inflations | ../economics/macro/what-makes-prices-rise/#ch10 | what-makes-prices-rise |
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
@@ -3854,17 +3920,24 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- | --- |
 | GPS 怎样定位：伪距与钟差 / How GPS finds you: pseudoranges and clock bias | ../tech/devices/inside-a-phone/#gps | inside-a-phone |
 | 转动惯量与电网频率 / Inertia and grid frequency | ../tech/energy/how-electricity-reaches-you/#ch1 | how-electricity-reaches-you |
+| 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
 | 加速度计：弹簧上的检测质量 / Accelerometer: a proof mass on a spring | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
+| 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
+| 能效比 COP 和它的卡诺上限 / The coefficient of performance and its Carnot ceiling | ../tech/home/how-a-heat-pump-moves-heat/#ch3 | how-a-heat-pump-moves-heat |
 | 惯性导航为什么会漂 / Why dead reckoning drifts | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
+| 低温下的热泵：平衡点、辅助加热和除霜 / Heat pumps in the cold: balance point, backup heat and defrost | ../tech/home/how-a-heat-pump-moves-heat/#ch4 | how-a-heat-pump-moves-heat |
 | 为什么用高压输电 / Why transmission uses high voltage | ../tech/energy/how-electricity-reaches-you/#ch4 | how-electricity-reaches-you |
+| 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
 | 变压器与交直流之争 / The transformer and AC vs DC | ../tech/energy/how-electricity-reaches-you/#ch5 | how-electricity-reaches-you |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
+| 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
 | 鸭子曲线与净负荷 / The duck curve and net load | ../tech/energy/how-electricity-reaches-you/#ch8 | how-electricity-reaches-you |
+| 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | ../tech/home/how-a-heat-pump-moves-heat/#ch7 | how-a-heat-pump-moves-heat |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
 | 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
 | 路径损耗与香农容量 / Path loss and Shannon capacity | ../tech/devices/inside-a-phone/#radio | inside-a-phone |
@@ -3873,20 +3946,27 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 基站切换与迟滞 / Cell handover and hysteresis | ../tech/devices/inside-a-phone/#handover | inside-a-phone |
 | 电池内阻：电量为什么会跳 / Battery internal resistance: why the percentage jumps | ../tech/devices/inside-a-phone/#battery | inside-a-phone |
 | 看懂任何设备的三个问题 / Three questions for any device | ../tech/devices/inside-a-phone/#method | inside-a-phone |
+| 光伏效应：光子把电子踢过带隙 / The photovoltaic effect: photons lift electrons across the band gap | ../tech/energy/how-a-solar-cell-works/#ch1 | how-a-solar-cell-works |
 | 掺杂与载流子 / Doping and carriers | ../tech/semiconductors/why-chips-are-hard/#ch1 | why-chips-are-hard |
 | 压缩的底：哈夫曼与算术编码 / The floor of compression: Huffman and arithmetic coding | ../tech/networks/how-much-a-wire-can-carry/#ch2 | how-much-a-wire-can-carry |
 | 压缩就是预测 / Compression is prediction | ../tech/networks/how-much-a-wire-can-carry/#ch3 | how-much-a-wire-can-carry |
 | pn 结与二极管 / The pn junction and diode | ../tech/semiconductors/why-chips-are-hard/#ch2 | why-chips-are-hard |
+| 太阳能电池的 I–V 曲线与最大功率点 / The solar cell I–V curve and the maximum power point | ../tech/energy/how-a-solar-cell-works/#ch2 | how-a-solar-cell-works |
 | 噪声信道与容量 / Noisy channels and capacity | ../tech/networks/how-much-a-wire-can-carry/#ch4 | how-much-a-wire-can-carry |
 | MOSFET 与亚阈值摆幅 / MOSFET and subthreshold swing | ../tech/semiconductors/why-chips-are-hard/#ch3 | why-chips-are-hard |
+| 肖克利–奎伊瑟极限 / The Shockley–Queisser limit | ../tech/energy/how-a-solar-cell-works/#ch3 | how-a-solar-cell-works |
 | 登纳德缩放的终结 / The end of Dennard scaling | ../tech/semiconductors/why-chips-are-hard/#ch4 | why-chips-are-hard |
+| 组件、遮挡与光伏系统损失 / Modules, shading and PV system losses | ../tech/energy/how-a-solar-cell-works/#ch4 | how-a-solar-cell-works |
 | 香农–哈特利公式：带宽和信噪比 / Shannon–Hartley: bandwidth and signal-to-noise ratio | ../tech/networks/how-much-a-wire-can-carry/#ch5 | how-much-a-wire-can-carry |
+| 日照、倾角与光伏的容量因子 / Insolation, tilt and the capacity factor of solar | ../tech/energy/how-a-solar-cell-works/#ch5 | how-a-solar-cell-works |
 | 信道编码定理与 −1.59 dB / The noisy-channel coding theorem and −1.59 dB | ../tech/networks/how-much-a-wire-can-carry/#ch6 | how-much-a-wire-can-carry |
 | 光刻分辨率 / Lithographic resolution | ../tech/semiconductors/why-chips-are-hard/#ch5 | why-chips-are-hard |
 | EUV 光刻 / EUV lithography | ../tech/semiconductors/why-chips-are-hard/#ch6 | why-chips-are-hard |
 | 里德–所罗门码 / Reed–Solomon codes | ../tech/networks/how-much-a-wire-can-carry/#ch8 | how-much-a-wire-can-carry |
+| 叠层电池与钙钛矿 / Tandem cells and perovskites | ../tech/energy/how-a-solar-cell-works/#ch6 | how-a-solar-cell-works |
 | LDPC 码与置信传播 / LDPC codes and belief propagation | ../tech/networks/how-much-a-wire-can-carry/#ch9 | how-much-a-wire-can-carry |
 | 工艺节点与晶体管密度 / Process nodes and transistor density | ../tech/semiconductors/why-chips-are-hard/#ch7 | why-chips-are-hard |
+| 光伏前沿：效率纪录、钙钛矿寿命与产业（2026） / The PV frontier: efficiency records, perovskite lifetime and the industry (2026) | ../tech/energy/how-a-solar-cell-works/#ch7 | how-a-solar-cell-works |
 | FinFET、全环绕栅极与 CFET / FinFET, gate-all-around and CFET | ../tech/semiconductors/why-chips-are-hard/#ch8 | why-chips-are-hard |
 | 极化码 / Polar codes | ../tech/networks/how-much-a-wire-can-carry/#ch10 | how-much-a-wire-can-carry |
 | 导线电阻与 RC 延迟 / Wire resistance and RC delay | ../tech/semiconductors/why-chips-are-hard/#ch9 | why-chips-are-hard |
@@ -3901,7 +3981,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-298 个页面拥有 1174 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+303 个页面拥有 1211 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6269,6 +6349,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | `investment/rates/interest-rates-bonds/#step3` |
 
+### 颜色到底是什么 / What Colour Is
+
+`arts/colour/what-colour-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | `arts/colour/what-colour-is/#ch1` |
+| 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | `arts/colour/what-colour-is/#ch2` |
+| 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | `arts/colour/what-colour-is/#ch3` |
+| 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | `arts/colour/what-colour-is/#ch4` |
+| 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | `arts/colour/what-colour-is/#ch5` |
+| 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | `arts/colour/what-colour-is/#ch6` |
+| 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | `arts/colour/what-colour-is/#ch7` |
+| 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | `arts/colour/what-colour-is/#ch8` |
+
 ### 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 `arts/music/why-notes-sound-good-together/` · essay
@@ -6613,6 +6708,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 格、LWE 与 ML-KEM / Lattices, learning with errors and ML-KEM | `computing/systems/a-secret-in-public/#ch9` |
 | 后量子迁移的前沿（2026 年） / The post-quantum frontier (2026) | `computing/systems/a-secret-in-public/#ch10` |
 
+### 没有人管账，账本怎么对得上 / How a Blockchain Agrees
+
+`computing/systems/how-a-blockchain-agrees/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 哈希链：改一页，后面每一页都要重做 / Hash chains: change one page and every later page must be redone | `computing/systems/how-a-blockchain-agrees/#ch1` |
+| 默克尔树与默克尔证明 / Merkle trees and Merkle proofs | `computing/systems/how-a-blockchain-agrees/#ch2` |
+| 工作量证明、出块间隔与难度调整 / Proof of work, block intervals and difficulty adjustment | `computing/systems/how-a-blockchain-agrees/#ch3` |
+| 双花与确认数：中本聪的追赶概率 / Double spends and confirmations: Nakamoto's catch-up probability | `computing/systems/how-a-blockchain-agrees/#ch4` |
+| 权益证明与拜占庭容错：为什么要三分之二 / Proof of stake and Byzantine fault tolerance: why two thirds | `computing/systems/how-a-blockchain-agrees/#ch5` |
+| 激励、自私挖矿与 51% 攻击的成本 / Incentives, selfish mining and the cost of a 51% attack | `computing/systems/how-a-blockchain-agrees/#ch6` |
+| 智能合约：账本上的状态机 / Smart contracts: a state machine on the ledger | `computing/systems/how-a-blockchain-agrees/#ch7` |
+| 区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗 / Blockchain frontier (December 2026): throughput, finality and energy | `computing/systems/how-a-blockchain-agrees/#ch8` |
+
 ### 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded
 
 `computing/systems/how-to-crack-an-encrypted-image/` · essay
@@ -6627,6 +6737,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | `computing/systems/how-to-crack-an-encrypted-image/#ch6` |
 | ARM64 ADRP 相对寻址与 ASLR / ARM64 ADRP Addressing & ASLR | `computing/systems/how-to-crack-an-encrypted-image/#ch7` |
 | sret 返回指针与 libc++ std::string 布局 / sret Return Pointer & libc++ std::string Layout | `computing/systems/how-to-crack-an-encrypted-image/#ch8` |
+
+### 天气预报是怎么算出来的 / How Weather Is Forecast
+
+`earth/climate/how-weather-is-forecast/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 地转偏向力与地转风：风为什么绕着低压转 / The Coriolis force and geostrophic wind: why wind circles a low | `earth/climate/how-weather-is-forecast/#ch1` |
+| 热成风、斜压不稳定与锋面：温带气旋怎样长出来 / Thermal wind, baroclinic instability and fronts: how mid-latitude cyclones grow | `earth/climate/how-weather-is-forecast/#ch2` |
+| 数值天气预报：把大气切成格子往前算 / Numerical weather prediction: stepping a gridded atmosphere forward | `earth/climate/how-weather-is-forecast/#ch3` |
+| 资料同化：把观测揉进模型得到“现在” / Data assimilation: blending observations into the model to find 'now' | `earth/climate/how-weather-is-forecast/#ch4` |
+| 可预报的期限：误差两天翻一倍，推不过两周 / The limit of predictability: errors double in two days, forecasts stop near two weeks | `earth/climate/how-weather-is-forecast/#ch5` |
+| 集合预报与概率预报：“降水概率 70%”是什么意思 / Ensemble and probability forecasts: what '70% chance of rain' means | `earth/climate/how-weather-is-forecast/#ch6` |
+| 台风是一台热机：潜在强度 / A tropical cyclone is a heat engine: potential intensity | `earth/climate/how-weather-is-forecast/#ch7` |
+| 天气预报的前沿（2026）：机器学习模型和物理模型 / The weather-forecasting frontier (2026): machine-learning and physics models | `earth/climate/how-weather-is-forecast/#ch8` |
 
 ### “7 级”到底是什么意思 / What “Magnitude 7” Really Means
 
@@ -6976,6 +7101,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | `investment/rates/what-the-yield-curve-says/#ch11` |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | `investment/rates/what-the-yield-curve-says/#ch12` |
 
+### 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+`language/statistics/why-a-few-words-do-most-of-the-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | `language/statistics/why-a-few-words-do-most-of-the-work/#ch1` |
+| 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | `language/statistics/why-a-few-words-do-most-of-the-work/#ch2` |
+| 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | `language/statistics/why-a-few-words-do-most-of-the-work/#ch3` |
+| 语言的冗余度与熵率 / Redundancy and entropy rate of language | `language/statistics/why-a-few-words-do-most-of-the-work/#ch4` |
+| 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | `language/statistics/why-a-few-words-do-most-of-the-work/#ch5` |
+| 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | `language/statistics/why-a-few-words-do-most-of-the-work/#ch7` |
+
 ### 一张大表里到底有多少信息 / How Much Is Really in a Big Table?
 
 `math/linear-algebra/how-much-is-in-a-table/` · essay
@@ -7126,6 +7264,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 鸭子曲线与净负荷 / The duck curve and net load | `tech/energy/how-electricity-reaches-you/#ch8` |
 | 储能与往返效率 / Grid storage and round-trip efficiency | `tech/energy/how-electricity-reaches-you/#ch9` |
 | 连锁停电与低频减载 / Cascading blackouts and load shedding | `tech/energy/how-electricity-reaches-you/#ch10` |
+
+### 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
+
+`tech/home/how-a-heat-pump-moves-heat/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | `tech/home/how-a-heat-pump-moves-heat/#ch1` |
+| 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | `tech/home/how-a-heat-pump-moves-heat/#ch2` |
+| 能效比 COP 和它的卡诺上限 / The coefficient of performance and its Carnot ceiling | `tech/home/how-a-heat-pump-moves-heat/#ch3` |
+| 低温下的热泵：平衡点、辅助加热和除霜 / Heat pumps in the cold: balance point, backup heat and defrost | `tech/home/how-a-heat-pump-moves-heat/#ch4` |
+| 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | `tech/home/how-a-heat-pump-moves-heat/#ch5` |
+| 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | `tech/home/how-a-heat-pump-moves-heat/#ch6` |
+| 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | `tech/home/how-a-heat-pump-moves-heat/#ch7` |
 
 ### 一根线到底能传多少信息 / How Much a Wire Can Carry
 

@@ -104,7 +104,9 @@ const STR = {
     "site.crumb.sub": "物质与流体",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">血液循环</a>：<a href=\"../../../biology/body/blood-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -209,7 +211,9 @@ const STR = {
     "site.crumb.sub": "Matter & Fluids",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">Blood Circulation</a>: <a href=\"../../../biology/body/blood-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = null;

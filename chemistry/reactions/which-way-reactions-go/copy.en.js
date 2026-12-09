@@ -492,6 +492,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Chemistry",
   "site.crumb.sub": "Reactions",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">its chapter 3</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",

@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-is-priced",
    "links": [
     {
@@ -58,6 +67,19 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step5"
+    },
+    {
+     "from": "ch3",
+     "to": "step4"
     }
    ]
   }

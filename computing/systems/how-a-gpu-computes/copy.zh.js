@@ -460,5 +460,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-cores-share-memory/\">多个核心怎么共用一块内存</a>：<a href=\"../how-cores-share-memory/#ch12\">该文第 12 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.6": "<a href=\"../how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../how-pixels-reach-a-screen/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-pixels-reach-a-screen/#ch13\">该文第 13 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>：<a href=\"../how-power-reaches-the-cpu/#ch10\">该文第 10 章</a> → <a href=\"#ch11\">本页第 11 章</a>；<a href=\"../how-power-reaches-the-cpu/#ch12\">该文第 12 章</a>",
-  "site.bl.8": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>"
+  "site.bl.8": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.9": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>"
 };

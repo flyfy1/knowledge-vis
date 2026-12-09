@@ -16,7 +16,7 @@
     {"id":"computing","label":{"en":"Computing & AI","zh":"计算与智能"},"mark":"09"},
     {"id":"society","label":{"en":"Economy & society","zh":"经济与社会"},"mark":"10"},
     {"id":"tech","label":{"en":"Technology & devices","zh":"技术与设备"},"mark":"11"}];
-  const L = ["area-model","equation-scale","perimeter-area","symmetry-rotation","number-combinatorics","circle-angles","pythagoras","linear-functions","complex-numbers","exponents-logarithms","music-theory","linear-transform","eigenvectors","limits-epsilon","mandelbrot","trigonometry","how-much-is-in-a-table","pinhole-camera","lens","reflection-refraction","why-notes-sound-good-together","why-the-sky-is-blue","what-travels-through-empty-space","quantum-basics","frequency-response","fourier","materials-science","why-fusion-is-hard","power-converters","thermodynamics","how-a-reactor-stays-critical","pid-control","inverted-pendulum","lti-systems","laplace","probability-frequency","statistical-inference","titration-curves","genetics-probability","bayes-diagnostics","public-health","numbers-lie","bayes-updating","how-we-know-what-causes-what","entropy","central-limit-theorem","how-much-a-wire-can-carry","monte-carlo","random-walks","signal-detection","mass-conservation","atomic-structure","buffer-capacity","reaction-rates","chemical-equilibrium","why-fermented-tofu-tastes-good","how-soy-sauce-gets-its-flavor","acid-base-equilibrium","why-batteries-hold-so-little","why-atoms-stick-together","which-way-reactions-go","neuroscience-basics","why-we-forget","population-ecology","how-vaccines-work","body-in-balance","memory-attention","day-night-rotation","why-the-planet-warms","what-is-a-black-hole","what-magnitude-means","cosmology-expansion","switches-that-compute","how-a-chatbot-writes","sorting","what-a-drive-is-made-of","storage-over-a-network","how-cores-share-memory","how-cpu-caches-work","how-chromium-renders-a-web-page","how-containers-isolate-a-process","coherent-interconnects","how-memory-talks","how-pixels-reach-a-screen","noise-into-pictures","how-git-stores-history","how-a-gpu-computes","computer-graphics","how-to-crack-an-encrypted-image","how-a-cpu-does-math","how-a-cpu-runs-a-program","a-secret-in-public","how-hybrid-attention-remembers","tcp-congestion","how-llvm-compiles-your-code","how-a-cpu-guesses-ahead","how-nginx-handles-ten-thousand-connections","how-a-nic-moves-packets","why-nvme-is-fast","how-pcie-works","how-postgresql-runs-a-query","why-compute-waits-for-memory","how-power-reaches-the-cpu","how-a-computer-boots","how-the-os-talks-to-hardware","what-quantum-computers-do","distributed-systems","how-react-updates-the-dom","how-redis-answers-in-microseconds","how-sas-works","how-sata-works","how-a-computer-is-wired","how-threejs-draws-a-scene","what-a-frontier-model-takes","how-thunderbolt-works","how-usb-drives-talk","how-v8-runs-javascript","how-virtual-memory-works","auction-basics","ethics-decisions","where-money-comes-from","where-a-mortgage-payment-goes","how-small-choices-become-big-patterns","same-votes-different-winner","vowel-space","what-makes-prices-rise","what-sets-an-exchange-rate","why-markets-go-mad","when-buyers-cant-see-quality","how-a-crisis-spreads","what-the-yield-curve-says","what-a-stock-is-worth","can-a-country-go-bankrupt","a-fair-price-for-a-bet","how-an-economy-is-measured","why-housing-costs-so-much","how-long-will-the-money-last","why-banks-run","how-much-risk-is-worth-taking","mechanism-design","how-electricity-is-priced","what-makes-a-stablecoin-stable","why-a-few-firms-win","scarcity-moves","why-recessions-happen","why-one-rate-moves-everything","why-some-countries-got-rich","who-pays-a-tariff","where-taxes-fall","where-wages-come-from","inside-a-phone","how-electricity-reaches-you","how-a-solar-cell-works","why-chips-are-hard"];
+  const L = ["area-model","equation-scale","perimeter-area","symmetry-rotation","number-combinatorics","circle-angles","pythagoras","linear-functions","complex-numbers","exponents-logarithms","music-theory","linear-transform","eigenvectors","limits-epsilon","mandelbrot","trigonometry","how-much-is-in-a-table","pinhole-camera","lens","reflection-refraction","what-colour-is","why-notes-sound-good-together","why-the-sky-is-blue","what-travels-through-empty-space","quantum-basics","frequency-response","fourier","materials-science","why-fusion-is-hard","power-converters","thermodynamics","how-a-reactor-stays-critical","pid-control","inverted-pendulum","lti-systems","laplace","probability-frequency","statistical-inference","titration-curves","genetics-probability","bayes-diagnostics","public-health","numbers-lie","bayes-updating","how-we-know-what-causes-what","entropy","central-limit-theorem","how-much-a-wire-can-carry","monte-carlo","random-walks","signal-detection","mass-conservation","atomic-structure","buffer-capacity","reaction-rates","chemical-equilibrium","why-fermented-tofu-tastes-good","how-soy-sauce-gets-its-flavor","acid-base-equilibrium","why-batteries-hold-so-little","why-atoms-stick-together","which-way-reactions-go","neuroscience-basics","why-we-forget","population-ecology","how-vaccines-work","body-in-balance","memory-attention","day-night-rotation","why-the-planet-warms","what-is-a-black-hole","what-magnitude-means","how-weather-is-forecast","cosmology-expansion","switches-that-compute","how-a-chatbot-writes","sorting","what-a-drive-is-made-of","storage-over-a-network","how-cores-share-memory","how-cpu-caches-work","how-chromium-renders-a-web-page","how-containers-isolate-a-process","coherent-interconnects","how-memory-talks","how-pixels-reach-a-screen","noise-into-pictures","how-git-stores-history","how-a-gpu-computes","computer-graphics","how-a-blockchain-agrees","how-to-crack-an-encrypted-image","how-a-cpu-does-math","how-a-cpu-runs-a-program","a-secret-in-public","how-hybrid-attention-remembers","tcp-congestion","how-llvm-compiles-your-code","how-a-cpu-guesses-ahead","how-nginx-handles-ten-thousand-connections","how-a-nic-moves-packets","why-nvme-is-fast","how-pcie-works","how-postgresql-runs-a-query","why-compute-waits-for-memory","how-power-reaches-the-cpu","how-a-computer-boots","how-the-os-talks-to-hardware","what-quantum-computers-do","distributed-systems","how-react-updates-the-dom","how-redis-answers-in-microseconds","how-sas-works","how-sata-works","how-a-computer-is-wired","how-threejs-draws-a-scene","what-a-frontier-model-takes","how-thunderbolt-works","how-usb-drives-talk","how-v8-runs-javascript","how-virtual-memory-works","auction-basics","ethics-decisions","where-money-comes-from","where-a-mortgage-payment-goes","how-small-choices-become-big-patterns","same-votes-different-winner","vowel-space","why-a-few-words-do-most-of-the-work","what-makes-prices-rise","what-sets-an-exchange-rate","why-markets-go-mad","when-buyers-cant-see-quality","how-a-crisis-spreads","what-the-yield-curve-says","what-a-stock-is-worth","can-a-country-go-bankrupt","a-fair-price-for-a-bet","how-an-economy-is-measured","why-housing-costs-so-much","how-long-will-the-money-last","why-banks-run","how-much-risk-is-worth-taking","mechanism-design","how-electricity-is-priced","what-makes-a-stablecoin-stable","why-a-few-firms-win","scarcity-moves","why-recessions-happen","why-one-rate-moves-everything","why-some-countries-got-rich","who-pays-a-tariff","where-taxes-fall","where-wages-come-from","inside-a-phone","how-electricity-reaches-you","how-a-heat-pump-moves-heat","how-a-solar-cell-works","why-chips-are-hard"];
   const N = {
 "math": `0
 area-model-multiplication|乘法的面积模型 · 交换律与分配律|Multiplication as area · commutative and distributive laws|0
@@ -101,61 +101,69 @@ snell|Snell关系与全反射|Snell relation & total internal reflection|j
 sound-waves|声音是波|Sound Is a Wave|=
 velocity-vt|速度–时间图|Velocity–time graphs|=
 2
+cone-response-trichromacy|三种视锥，三个数：三色视觉与色盲|Three cones, three numbers: trichromacy and colour blindness|k
 doppler-effect|多普勒效应|The Doppler effect|=
-harmonics-and-timbre|泛音与音色|Harmonics and timbre|k
+harmonics-and-timbre|泛音与音色|Harmonics and timbre|l
 interference|叠加与干涉|Superposition & interference|=
 net-force|净力与牛顿第二定律|Net force & Newton’s second law
 newton-laws|牛顿运动定律|Newton’s Laws of Motion|=
 oscillation|简谐振动|Harmonic motion
 projectile-circular|抛体与圆周|Projectiles & Circular Motion|=
 seismic-waves|地震波探地心|Seismic Waves Probing the Earth’s Core|=
-skylight-is-scattered-sunlight|天空光是被空气拐弯的阳光|Skylight is sunlight scattered by air|l
+skylight-is-scattered-sunlight|天空光是被空气拐弯的阳光|Skylight is sunlight scattered by air|m
 standing-wave|驻波 · 波节与波腹|Standing waves · nodes and antinodes|=
 work-energy|功与能量变化|Work & energy changes
-rayleigh-inverse-fourth-power|瑞利散射的 1/λ⁴ 定律|Rayleigh's 1/λ⁴ law|l
-simple-ratios-shared-harmonics|简单整数比与重合的泛音|Simple ratios share harmonics|k
-beats-and-roughness|拍与粗糙度|Beats and roughness|k
-skylight-spectrum-peaks-in-uv|天空光的光谱峰在紫外|The skylight spectrum peaks in the ultraviolet|l
-dissonance-curve|不协和曲线|The dissonance curve|k
-why-the-sky-is-not-violet|为什么天不是紫的：眼睛的三种视锥|Why the sky isn't violet: the eye's three cones|l
-sunset-red-air-mass|落日为什么是红的：大气质量|Why sunsets are red: air mass|l
-timbre-moves-consonance|音色决定哪些音程平滑|Timbre decides which intervals are smooth|k
-pythagorean-tuning-comma|五度相生律与毕达哥拉斯音差|Pythagorean tuning and the comma|k
-sky-gradient-horizon-white|头顶最蓝、地平线发白|Deepest blue overhead, white at the horizon|l
-mie-scattering-white-clouds|米氏散射：云为什么是白的|Mie scattering: why clouds are white|l
-why-twelve-notes|为什么一个八度是十二个音|Why twelve notes to the octave|k
-equal-temperament|十二平均律与纯律|Equal temperament and just intonation|k
-mars-sky-dust|火星的天空：黄褐的白天、蓝色的日落|The Martian sky: butterscotch by day, blue at sunset|l
-consonance-culture|协和偏好与文化|Consonance preference and culture|k
-multiple-scattering-ozone|多次散射与臭氧：简单模型漏掉的|Multiple scattering and ozone: what the simple model misses|l
+chromaticity-diagram-colour-space|色度图与颜色空间：品红为什么不在彩虹里|The chromaticity diagram and colour spaces: why magenta is not in the rainbow|k
+rayleigh-inverse-fourth-power|瑞利散射的 1/λ⁴ 定律|Rayleigh's 1/λ⁴ law|m
+simple-ratios-shared-harmonics|简单整数比与重合的泛音|Simple ratios share harmonics|l
+additive-subtractive-mixing|加色混合与减色混合：灯越加越亮，墨越叠越暗|Additive and subtractive mixing: lights add up, inks multiply down|k
+beats-and-roughness|拍与粗糙度|Beats and roughness|l
+skylight-spectrum-peaks-in-uv|天空光的光谱峰在紫外|The skylight spectrum peaks in the ultraviolet|m
+device-gamut-colour-management|设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵|Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix|k
+dissonance-curve|不协和曲线|The dissonance curve|l
+why-the-sky-is-not-violet|为什么天不是紫的：眼睛的三种视锥|Why the sky isn't violet: the eye's three cones|m
+gamma-perceptual-lightness|伽马与感知亮度：为什么一半亮的灰只反射 18%|Gamma and perceived lightness: why mid-grey reflects only 18 percent|k
+sunset-red-air-mass|落日为什么是红的：大气质量|Why sunsets are red: air mass|m
+timbre-moves-consonance|音色决定哪些音程平滑|Timbre decides which intervals are smooth|l
+colour-constancy|色温与色彩恒常：同一条裙子为什么有两种颜色|Colour temperature and colour constancy: why one dress has two colours|k
+pythagorean-tuning-comma|五度相生律与毕达哥拉斯音差|Pythagorean tuning and the comma|l
+sky-gradient-horizon-white|头顶最蓝、地平线发白|Deepest blue overhead, white at the horizon|m
+mie-scattering-white-clouds|米氏散射：云为什么是白的|Mie scattering: why clouds are white|m
+pigment-structural-colour|颜料色与结构色：吸收，还是干涉|Pigment and structural colour: absorption or interference|k
+why-twelve-notes|为什么一个八度是十二个音|Why twelve notes to the octave|l
+colour-frontier|颜色的前沿：量子点、色觉基因治疗与新颜色|The colour frontier: quantum dots, gene therapy for colour vision and a new colour|k
+equal-temperament|十二平均律与纯律|Equal temperament and just intonation|l
+mars-sky-dust|火星的天空：黄褐的白天、蓝色的日落|The Martian sky: butterscotch by day, blue at sunset|m
+consonance-culture|协和偏好与文化|Consonance preference and culture|l
+multiple-scattering-ozone|多次散射与臭氧：简单模型漏掉的|Multiple scattering and ozone: what the simple model misses|m
 3
 double-slit|双缝实验|The double-slit experiment|=
-em-field-as-real-thing|场是真实的东西：ε₀ 与 μ₀|Fields are real: ε₀ and μ₀|m
+em-field-as-real-thing|场是真实的东西：ε₀ 与 μ₀|Fields are real: ε₀ and μ₀|n
 fourier|傅里叶分析|Fourier analysis|=
 gravitational-lensing|引力透镜|Gravitational lensing|=
 kinetic-theory|气体动理论|Kinetic theory of gases|=
 modulation|调制 · 把信号搬上载波|Modulation · carrying a signal on a carrier|=
 photoelectric-effect|光电效应|The photoelectric effect|=
-quantum-amplitude|量子态 · 振幅、测量与干涉|Quantum states · amplitude, measurement and interference|n
+quantum-amplitude|量子态 · 振幅、测量与干涉|Quantum states · amplitude, measurement and interference|o
 quantum-tunneling|量子隧穿|Quantum Tunnelling|=
 relativity|狭义相对论|Special Relativity|=
-resonance|共振|Resonance|o,~=
+resonance|共振|Resonance|p,~=
 sampling|采样与混叠|Sampling & aliasing|=
-spectrum|频谱|Spectrum|p
-stress-strain|应力–应变曲线 · 屈服、韧性与断裂|Stress–strain curves · yield, toughness and fracture|q
-superposition|波的叠加|Superposition|p
+spectrum|频谱|Spectrum|q
+stress-strain|应力–应变曲线 · 屈服、韧性与断裂|Stress–strain curves · yield, toughness and fracture|r
+superposition|波的叠加|Superposition|q
 wavelets|小波与时频分析|Wavelets & time-frequency analysis|=
-maxwell-equations-integral|麦克斯韦方程组（积分形式）与位移电流|Maxwell's equations in integral form, and the displacement current|m
-em-wave-equation|电磁波的波动方程与光速|The electromagnetic wave equation and the speed of light|m
-refractive-index-fresnel|折射率与菲涅耳反射|Refractive index and Fresnel reflection|m
-radiation-accelerating-charge|加速电荷的辐射与天线：拉莫尔公式、sin²θ、半波偶极子|Radiation from accelerating charges and antennas: Larmor, sin²θ, the half-wave dipole|m
-poynting-inverse-square-pressure|坡印廷矢量、平方反比律、辐射压与偏振|Poynting vector, inverse-square law, radiation pressure and polarisation|m
-em-spectrum-photon-energy|电磁波谱与光子能量|The electromagnetic spectrum and photon energy|m
-atmospheric-windows|大气窗口与毫米波吸收|Atmospheric windows and millimetre-wave absorption|m
-friis-link-budget|弗里斯公式与链路预算|The Friis equation and link budgets|m
-optical-fibre-loss-1550|光纤：全反射、损耗与 1550 纳米|Optical fibre: total internal reflection, loss and 1550 nm|m
-diffraction-limit-rayleigh|衍射极限、瑞利判据与相控阵|The diffraction limit, the Rayleigh criterion and phased arrays|m
-em-frontier-2026|电磁波技术的前沿（2026 年 11 月）|The frontier of electromagnetic-wave technology (November 2026)|m`,
+maxwell-equations-integral|麦克斯韦方程组（积分形式）与位移电流|Maxwell's equations in integral form, and the displacement current|n
+em-wave-equation|电磁波的波动方程与光速|The electromagnetic wave equation and the speed of light|n
+refractive-index-fresnel|折射率与菲涅耳反射|Refractive index and Fresnel reflection|n
+radiation-accelerating-charge|加速电荷的辐射与天线：拉莫尔公式、sin²θ、半波偶极子|Radiation from accelerating charges and antennas: Larmor, sin²θ, the half-wave dipole|n
+poynting-inverse-square-pressure|坡印廷矢量、平方反比律、辐射压与偏振|Poynting vector, inverse-square law, radiation pressure and polarisation|n
+em-spectrum-photon-energy|电磁波谱与光子能量|The electromagnetic spectrum and photon energy|n
+atmospheric-windows|大气窗口与毫米波吸收|Atmospheric windows and millimetre-wave absorption|n
+friis-link-budget|弗里斯公式与链路预算|The Friis equation and link budgets|n
+optical-fibre-loss-1550|光纤：全反射、损耗与 1550 纳米|Optical fibre: total internal reflection, loss and 1550 nm|n
+diffraction-limit-rayleigh|衍射极限、瑞利判据与相控阵|The diffraction limit, the Rayleigh criterion and phased arrays|n
+em-frontier-2026|电磁波技术的前沿（2026 年 11 月）|The frontier of electromagnetic-wave technology (November 2026)|n`,
 "circuits": `0
 magnets|磁铁 · 铁屑显出看不见的线|Magnets · Iron Filings Reveal Unseen Lines|=
 simple-circuits|简单电路 · 电流要走一圈|Simple Circuits · Current Must Go Round|=
@@ -169,34 +177,34 @@ electrochemistry|电化学：原电池与电解池|Electrochemistry: galvanic an
 electromagnetic-induction|电磁感应与发电|Electromagnetic induction and generators|=
 magnetic-force|磁场与洛伦兹力|Magnetic force on moving charges|=
 3
-binding-energy-fusion-yield|结合能与聚变放能|Binding energy and fusion yield|r
-boost|Boost 升压电路|Boost converter|s
-buck|Buck 降压电路|Buck converter|s
-capacitor|电容与电场储能|Capacitor & electric energy|s
+binding-energy-fusion-yield|结合能与聚变放能|Binding energy and fusion yield|s
+boost|Boost 升压电路|Boost converter|t
+buck|Buck 降压电路|Buck converter|t
+capacitor|电容与电场储能|Capacitor & electric energy|t
 carnot-cycle|卡诺循环|The Carnot cycle|=
-first-law-thermodynamics|热力学第一定律 · 状态与路径|First law of thermodynamics · state and path|t
-inductor|电感与磁场储能|Inductor & magnetic energy|s
-power|电压、电流与功率|Voltage, current & power|s
-pwm|脉宽调制 PWM|Pulse-width modulation|s
-radioactive-decay-half-life|放射性衰变与半衰期|Radioactive decay and half-life|u
-switch-diode|开关与二极管|Switches & diodes|s
-coulomb-barrier|库仑势垒与热运动|The Coulomb barrier and thermal motion|r
-fission-chain-reaction-k|核裂变与链式反应：增殖系数 k|Fission and the chain reaction: the multiplication factor k|u
-gamow-peak-reactivity|隧穿、伽莫夫峰与反应率|Tunnelling, the Gamow peak and reactivity|r
-neutron-moderation-cross-section|中子慢化与截面|Neutron moderation and cross sections|u
-delayed-neutrons-reactor-control|缓发中子与反应堆控制|Delayed neutrons and reactor control|u
-lawson-triple-product|劳森判据与三重积|Lawson criterion and the triple product|r
-magnetic-confinement-drift|磁约束：漂移与扭转磁场|Magnetic confinement: drifts and twisted fields|r
-negative-temperature-coefficient|温度系数与反应堆的自稳|Temperature coefficient and self-stabilising reactors|u
-decay-heat|衰变热：停堆之后还在发热|Decay heat: still hot after shutdown|u
-tokamak-scaling-hts|约束定标律与高温超导|Confinement scaling and high-temperature superconductors|r
-inertial-confinement|惯性约束与靶增益|Inertial confinement and target gain|r
-spent-fuel-waste|乏燃料与核废料的时间尺度|Spent fuel and the time scales of nuclear waste|u
-fission-frontier|裂变前沿：小型堆、第四代堆与建设成本（2026）|The fission frontier: small modular reactors, Generation IV and construction cost (2026)|u
-fusion-gain-definitions|Q_sci、靶增益与 Q_eng|Q_sci, target gain and Q_eng|r
-fusion-engineering-tritium-neutrons|氚增殖、中子损伤与偏滤器|Tritium breeding, neutron damage and the divertor|r
-fusion-frontier-2026|聚变前沿：纪录与开放问题|The fusion frontier: records and open problems|r
-fusion-thirty-years|“还要三十年”从哪来|Where “thirty years away” comes from|r`,
+first-law-thermodynamics|热力学第一定律 · 状态与路径|First law of thermodynamics · state and path|u
+inductor|电感与磁场储能|Inductor & magnetic energy|t
+power|电压、电流与功率|Voltage, current & power|t
+pwm|脉宽调制 PWM|Pulse-width modulation|t
+radioactive-decay-half-life|放射性衰变与半衰期|Radioactive decay and half-life|v
+switch-diode|开关与二极管|Switches & diodes|t
+coulomb-barrier|库仑势垒与热运动|The Coulomb barrier and thermal motion|s
+fission-chain-reaction-k|核裂变与链式反应：增殖系数 k|Fission and the chain reaction: the multiplication factor k|v
+gamow-peak-reactivity|隧穿、伽莫夫峰与反应率|Tunnelling, the Gamow peak and reactivity|s
+neutron-moderation-cross-section|中子慢化与截面|Neutron moderation and cross sections|v
+delayed-neutrons-reactor-control|缓发中子与反应堆控制|Delayed neutrons and reactor control|v
+lawson-triple-product|劳森判据与三重积|Lawson criterion and the triple product|s
+magnetic-confinement-drift|磁约束：漂移与扭转磁场|Magnetic confinement: drifts and twisted fields|s
+negative-temperature-coefficient|温度系数与反应堆的自稳|Temperature coefficient and self-stabilising reactors|v
+decay-heat|衰变热：停堆之后还在发热|Decay heat: still hot after shutdown|v
+tokamak-scaling-hts|约束定标律与高温超导|Confinement scaling and high-temperature superconductors|s
+inertial-confinement|惯性约束与靶增益|Inertial confinement and target gain|s
+spent-fuel-waste|乏燃料与核废料的时间尺度|Spent fuel and the time scales of nuclear waste|v
+fission-frontier|裂变前沿：小型堆、第四代堆与建设成本（2026）|The fission frontier: small modular reactors, Generation IV and construction cost (2026)|v
+fusion-gain-definitions|Q_sci、靶增益与 Q_eng|Q_sci, target gain and Q_eng|s
+fusion-engineering-tritium-neutrons|氚增殖、中子损伤与偏滤器|Tritium breeding, neutron damage and the divertor|s
+fusion-frontier-2026|聚变前沿：纪录与开放问题|The fusion frontier: records and open problems|s
+fusion-thirty-years|“还要三十年”从哪来|Where “thirty years away” comes from|s`,
 "systems": `0
 water-cycle|水的循环 · 一滴水的旅行|The Water Cycle · One Drop's Journey|=
 1
@@ -207,20 +215,20 @@ activation-energy|活化能与阿伦尼乌斯|Activation energy and the Arrheniu
 dna-replication|DNA 复制、转录与翻译|DNA replication, transcription and translation|=
 enzymes|酶：生物催化剂|Enzymes: biological catalysts|=
 gravity-orbits|万有引力与轨道|Gravity and orbits|=
-pid-controller|PID 控制 · 现在、过去与趋势|PID control · present, past and trend|v
+pid-controller|PID 控制 · 现在、过去与趋势|PID control · present, past and trend|w
 step-response|二阶阶跃响应 · 阻尼比与固有频率|Second-order step response · damping ratio and natural frequency|=
 3
 attention-mechanism|注意力机制|Attention mechanism|=
 backpropagation|反向传播|Backpropagation|=
 chaos-threebody|混沌与三体|Chaos and the three-body problem|=
 convolution|卷积|Convolution|=
-feedback|反馈控制|Feedback control|w
-freqresp|频率响应|Frequency response|o
+feedback|反馈控制|Feedback control|x
+freqresp|频率响应|Frequency response|p
 gradient-descent|梯度下降|Gradient descent|=
-impulse|冲激响应|Impulse response|x
-lti|线性时不变系统|LTI systems|x
+impulse|冲激响应|Impulse response|y
+lti|线性时不变系统|LTI systems|y
 ode-phase-portraits|微分方程相图|ODE Phase Portraits|=
-poles|极点与稳定性|Poles & stability|y
+poles|极点与稳定性|Poles & stability|z
 prisoners-dilemma|囚徒困境与演化博弈|The Prisoner’s Dilemma & Evolutionary Games|=
 recursion-divide|递归与分治|Recursion & divide-and-conquer|=
 shortest-path|最短路（迪杰斯特拉）|Shortest Path (Dijkstra)|=
@@ -232,168 +240,168 @@ clock-angles|时钟与角度 · 两根针的赛跑|Clocks & Angles · A Race Bet
 1
 density|密度|Density|=
 mean-median-mode|平均数、中位数、众数之争 · 三个“平均”三个故事|Mean, Median, Mode · Three “Averages”, Three Stories|=
-probability-vs-frequency|概率与频率 · 大数定律|Probability & frequency · the law of large numbers|z
+probability-vs-frequency|概率与频率 · 大数定律|Probability & frequency · the law of large numbers|10
 2
 binomial-normal|二项分布到正态|Binomial to normal|=
-confidence-interval|置信区间与标准误|Confidence intervals & standard error|10
-estimate|估计与不确定度|Estimation & uncertainty|11
+confidence-interval|置信区间与标准误|Confidence intervals & standard error|11
+estimate|估计与不确定度|Estimation & uncertainty|12
 meiosis|减数分裂与配子多样性|Meiosis and gamete diversity|=
-mendelian-inheritance|孟德尔遗传的概率 · Punnett 方格|Mendelian inheritance as probability · the Punnett square|12
+mendelian-inheritance|孟德尔遗传的概率 · Punnett 方格|Mendelian inheritance as probability · the Punnett square|13
 natural-selection|自然选择与遗传漂变|Natural selection and genetic drift|=
-positive-predictive-value|阳性预测值 · 检测阳性说明什么|Positive predictive value · what a positive test means|13,~14
+positive-predictive-value|阳性预测值 · 检测阳性说明什么|Positive predictive value · what a positive test means|14,~15
 probability-distribution|概率分布 · 随机性也有形状|Probability Distributions · Randomness Has a Shape|=
 regression-correlation|回归与相关|Regression & Correlation|=
-regression-to-the-mean|均值回归|Regression to the mean|15
+regression-to-the-mean|均值回归|Regression to the mean|16
 titration-curves|滴定曲线与指示剂|Titration curves and indicators|=
-small-sample-variability|小样本波动更大|Small samples swing more|15
-survivorship-bias|幸存者偏差|Survivorship bias|15
-multiple-comparisons|多重比较|Many comparisons|15
-simpsons-paradox|辛普森悖论与混杂因素|Simpson's paradox and confounding|15
-base-rate-neglect|忽视基础比率|Base-rate neglect|15
-relative-vs-absolute-risk|相对风险与绝对风险|Relative versus absolute risk|15
-mean-vs-median-long-tail|长尾里的平均数与中位数|Mean versus median in a long tail|15
-goodharts-law|古德哈特定律|Goodhart's law|15
-questions-to-ask-of-a-number|拿到一个结论问的六个问题|Six questions to ask of a conclusion|15
+small-sample-variability|小样本波动更大|Small samples swing more|16
+survivorship-bias|幸存者偏差|Survivorship bias|16
+multiple-comparisons|多重比较|Many comparisons|16
+simpsons-paradox|辛普森悖论与混杂因素|Simpson's paradox and confounding|16
+base-rate-neglect|忽视基础比率|Base-rate neglect|16
+relative-vs-absolute-risk|相对风险与绝对风险|Relative versus absolute risk|16
+mean-vs-median-long-tail|长尾里的平均数与中位数|Mean versus median in a long tail|16
+goodharts-law|古德哈特定律|Goodhart's law|16
+questions-to-ask-of-a-number|拿到一个结论问的六个问题|Six questions to ask of a conclusion|16
 3
 bandit-arms|多臂老虎机与探索-利用|Multi-armed bandits & explore-exploit|=
-bayes|贝叶斯更新|Bayesian updating|16
-confounding-causal-diagram|混杂与因果图：相关从哪里来|Confounding and causal diagrams: where correlation comes from|17
-cross-entropy|交叉熵与 KL 散度|Cross-entropy & KL divergence|18
+bayes|贝叶斯更新|Bayesian updating|17
+confounding-causal-diagram|混杂与因果图：相关从哪里来|Confounding and causal diagrams: where correlation comes from|18
+cross-entropy|交叉熵与 KL 散度|Cross-entropy & KL divergence|19
 decision-trees|决策树与信息增益|Decision trees & information gain|=
-gaussian|正态分布与中心极限定理|Normal distributions & CLT|19
-hypothesis-testing|假设检验与 p 值|Hypothesis testing & p-values|=,~10
-information-entropy|信息熵 · 惊讶的平均值|Information entropy · the average surprise|18,~1a
+gaussian|正态分布与中心极限定理|Normal distributions & CLT|1a
+hypothesis-testing|假设检验与 p 值|Hypothesis testing & p-values|=,~11
+information-entropy|信息熵 · 惊讶的平均值|Information entropy · the average surprise|19,~1b
 kalman|卡尔曼滤波|Kalman filtering|=
 llm-sampling|大语言模型的逐词采样|LLM next-word sampling|=
 markov-chains|马尔可夫链|Markov chains|=
-montecarlo|蒙特卡洛估计|Monte Carlo estimation|1b
+montecarlo|蒙特卡洛估计|Monte Carlo estimation|1c
 overfitting|过拟合与偏差-方差|Overfitting & bias-variance|=
 poisson-process|泊松过程|The Poisson Process|=
-probability|概率模型|Probability models|16
-random-walk-sqrt-t|随机游走与 √t 定律|Random Walks and the √t Law|1c
+probability|概率模型|Probability models|17
+random-walk-sqrt-t|随机游走与 √t 定律|Random Walks and the √t Law|1d
 risk-pooling|风险池化与保险|Risk Pooling & Insurance|=
-signal-detection-theory|信号检测论 · 敏感度 d′ 与判据|Signal detection theory · sensitivity d′ and criterion|1d
-variance|方差|Variance|19
-brownian-motion-diffusion|布朗运动与扩散|Brownian Motion and Diffusion|1c
-randomised-controlled-trial|随机对照试验：为什么抛硬币分组管用|Randomised controlled trials: why a coin toss works|17
-difference-in-differences|双重差分：前后对比加对照组|Difference in differences: before and after, against a control group|17
-fat-tails-levy-stable|肥尾与稳定分布：方差不够用的时候|Fat Tails and Stable Laws: When Variance Is Not Enough|1c
-gamblers-ruin-first-passage|赌徒破产与首次到达|Gambler's Ruin and First Passage|1c
-instrumental-variables|工具变量：借一个只影响原因的变量|Instrumental variables: borrowing something that moves only the cause|17
-diffusion-models-forward-process|AI 扩散模型的加噪过程|The Noising Process of AI Diffusion Models|1c
-regression-discontinuity|断点回归：门槛两边的人|Regression discontinuity: people on either side of a cut-off|17
-statistical-power-replication|统计功效与可重复性危机|Statistical power and the replication crisis|17
-causal-inference-frontier|因果推断的前沿（2026）|The frontier of causal inference (2026)|17`,
+signal-detection-theory|信号检测论 · 敏感度 d′ 与判据|Signal detection theory · sensitivity d′ and criterion|1e
+variance|方差|Variance|1a
+brownian-motion-diffusion|布朗运动与扩散|Brownian Motion and Diffusion|1d
+randomised-controlled-trial|随机对照试验：为什么抛硬币分组管用|Randomised controlled trials: why a coin toss works|18
+difference-in-differences|双重差分：前后对比加对照组|Difference in differences: before and after, against a control group|18
+fat-tails-levy-stable|肥尾与稳定分布：方差不够用的时候|Fat Tails and Stable Laws: When Variance Is Not Enough|1d
+gamblers-ruin-first-passage|赌徒破产与首次到达|Gambler's Ruin and First Passage|1d
+instrumental-variables|工具变量：借一个只影响原因的变量|Instrumental variables: borrowing something that moves only the cause|18
+diffusion-models-forward-process|AI 扩散模型的加噪过程|The Noising Process of AI Diffusion Models|1d
+regression-discontinuity|断点回归：门槛两边的人|Regression discontinuity: people on either side of a cut-off|18
+statistical-power-replication|统计功效与可重复性危机|Statistical power and the replication crisis|18
+causal-inference-frontier|因果推断的前沿（2026）|The frontier of causal inference (2026)|18`,
 "matter": `1
 atomic-structure|原子结构 · 质子数决定元素|Atomic structure · the proton count names the element|=
 combustion-triangle|燃烧三要素|The fire triangle|=
-conservation-of-mass|质量守恒 · 原子一个都不丢|Conservation of mass · not a single atom lost|1e
+conservation-of-mass|质量守恒 · 原子一个都不丢|Conservation of mass · not a single atom lost|1f
 dissolution-saturation|溶解与饱和|Dissolution & saturation|=
-electron-shells|电子层与最外层电子|Electron shells & outer electrons|1f
+electron-shells|电子层与最外层电子|Electron shells & outer electrons|1g
 equation-balancing|化学方程式配平|Balancing chemical equations|=
 frozen-bubble|冰冻肥皂泡 · 薄膜里的结晶|Frozen soap bubbles · ice in a thin film|=
 molecules-atoms|分子与原子|Molecules & atoms|=
 particles-states|粒子与物态 · 热闹程度即温度|Particles & States · Temperature Is How Wildly They Move|=
 ph-scale|pH 标度|The pH scale|=
 2
-buffer-solution|缓冲溶液与缓冲容量|Buffer solutions & buffer capacity|1g
-collision-theory|反应速率与碰撞理论|Reaction rates & collision theory|1h
-dynamic-equilibrium|化学平衡 · 动态平衡与勒夏特列原理|Chemical equilibrium · dynamic balance and Le Chatelier|1i
-protein-hydrolysis-taste|蛋白质切成氨基酸才有味道|Protein has to be cut into amino acids before you taste it|1j
-soy-sauce-process-timeline|酱油的三段：制曲、酱醪、加热|Soy sauce in three stages: koji, moromi, heating|1k
-weak-acid-equilibrium|弱酸电离平衡 · Ka|Weak-acid equilibrium · Ka|1l
-endo-exo-peptidase|内切酶和外切酶的配合|Endopeptidases and exopeptidases working together|1j
-koji-making-heat|制曲：先养一批酶|Koji: growing a batch of enzymes|1k
-soybean-wheat-ratio|为什么酱油要加小麦|Why soy sauce uses wheat|1k
-umami-synergy|鲜味与鲜味相乘|Umami and umami synergy|1j
-moromi-microbial-relay|盐水里的接力：乳酸菌和酵母|The relay in brine: lactic bacteria then yeast|1k
-salt-water-activity|盐、水分活度和谁能活|Salt, water activity and what can grow|1j
-odour-activity-value|气味活度值：闻到的不是最多的|Odour activity value: what you smell is not what is most abundant|1j
-soy-sauce-browning|酱油为什么是黑的|Why soy sauce is brown|1k
-century-egg-alkali|松花蛋：碱渗进蛋里|Century egg: alkali soaking into an egg|1j
-soy-sauce-aroma-sources|酱油的香从哪来|Where soy sauce aroma comes from|1k
-amino-acid-nitrogen-label|氨基酸态氮：瓶子上的数字|Amino-acid nitrogen: the number on the bottle|1k
-fermented-food-family|发酵食物是同一个原理吗|Do fermented foods work by the same principle?|1j
-brewed-vs-hydrolysed-soy-sauce|酿半年和做几天：酿造酱油、低盐固态和酸水解|Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed|1k
-why-stinky-smells|为什么有人觉得臭|Why some people find it stinky|1j
-fermented-tofu-safety|钠、生物胺和铅：机制与标准|Sodium, biogenic amines and lead: mechanisms and standards|1j
-soy-sauce-sodium|酱油为什么那么咸|Why soy sauce is so salty|1k
+buffer-solution|缓冲溶液与缓冲容量|Buffer solutions & buffer capacity|1h
+collision-theory|反应速率与碰撞理论|Reaction rates & collision theory|1i
+dynamic-equilibrium|化学平衡 · 动态平衡与勒夏特列原理|Chemical equilibrium · dynamic balance and Le Chatelier|1j
+protein-hydrolysis-taste|蛋白质切成氨基酸才有味道|Protein has to be cut into amino acids before you taste it|1k
+soy-sauce-process-timeline|酱油的三段：制曲、酱醪、加热|Soy sauce in three stages: koji, moromi, heating|1l
+weak-acid-equilibrium|弱酸电离平衡 · Ka|Weak-acid equilibrium · Ka|1m
+endo-exo-peptidase|内切酶和外切酶的配合|Endopeptidases and exopeptidases working together|1k
+koji-making-heat|制曲：先养一批酶|Koji: growing a batch of enzymes|1l
+soybean-wheat-ratio|为什么酱油要加小麦|Why soy sauce uses wheat|1l
+umami-synergy|鲜味与鲜味相乘|Umami and umami synergy|1k
+moromi-microbial-relay|盐水里的接力：乳酸菌和酵母|The relay in brine: lactic bacteria then yeast|1l
+salt-water-activity|盐、水分活度和谁能活|Salt, water activity and what can grow|1k
+odour-activity-value|气味活度值：闻到的不是最多的|Odour activity value: what you smell is not what is most abundant|1k
+soy-sauce-browning|酱油为什么是黑的|Why soy sauce is brown|1l
+century-egg-alkali|松花蛋：碱渗进蛋里|Century egg: alkali soaking into an egg|1k
+soy-sauce-aroma-sources|酱油的香从哪来|Where soy sauce aroma comes from|1l
+amino-acid-nitrogen-label|氨基酸态氮：瓶子上的数字|Amino-acid nitrogen: the number on the bottle|1l
+fermented-food-family|发酵食物是同一个原理吗|Do fermented foods work by the same principle?|1k
+brewed-vs-hydrolysed-soy-sauce|酿半年和做几天：酿造酱油、低盐固态和酸水解|Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed|1l
+why-stinky-smells|为什么有人觉得臭|Why some people find it stinky|1k
+fermented-tofu-safety|钠、生物胺和铅：机制与标准|Sodium, biogenic amines and lead: mechanisms and standards|1k
+soy-sauce-sodium|酱油为什么那么咸|Why soy sauce is so salty|1l
 3
-cell-voltage-half-reactions|电池电压与半反应|Cell voltage from two half-reactions|1m
-confinement-kinetic-energy|关得越紧动能越高：盒子里的电子|Confinement costs kinetic energy: the particle in a box|1n
-spontaneity-total-entropy|自发性：看总熵，不看放热吸热|Spontaneity: total entropy, not heat released|1o
-entropy-counting-microstates|熵是排法数的对数：S = k ln W|Entropy counts arrangements: S = k ln W|1o
-h2-plus-lcao|H₂⁺ 与原子轨道线性组合|H₂⁺ and the linear combination of atomic orbitals|1n
-specific-capacity-energy-density|比容量与电芯能量密度|Specific capacity and cell energy density|1m
-boltzmann-factor|玻尔兹曼因子 e^(−ε/kT)|The Boltzmann factor e^(−ε/kT)|1o
-bond-order-mo-filling|分子轨道填充与键级|Filling molecular orbitals and bond order|1n
-open-circuit-voltage-curve|电压曲线：固溶体与两相|Voltage curves: solid solution versus two phases|1m
-gibbs-free-energy|吉布斯自由能 ΔG = ΔH − TΔS|Gibbs free energy ΔG = ΔH − TΔS|1o
-huckel-aromaticity|Hückel 模型、离域能与芳香性|The Hückel model, delocalisation energy and aromaticity|1n
-solid-state-diffusion-particle|颗粒里的固相扩散|Solid-state diffusion in an electrode particle|1m
-cc-cv-fast-charging|恒流-恒压充电与快充极限|CC-CV charging and the limits of fast charging|1m
-chemical-potential|化学势与反应进度|Chemical potential and extent of reaction|1o
-polar-to-ionic-bond|从共价键到离子键：电负性与极性|From covalent to ionic: electronegativity and polarity|1n
-madelung-lattice-energy|马德隆常数、晶格能与玻恩–哈伯循环|Madelung constant, lattice energy and the Born–Haber cycle|1n
-reaction-quotient-equilibrium-constant|反应商 Q、平衡常数 K 与范特霍夫方程|Reaction quotient Q, equilibrium constant K and the van ’t Hoff equation|1o
-thermal-runaway|热失控|Thermal runaway|1m
-battery-ageing-sei|电池衰老：SEI 与循环|Battery ageing: SEI growth and cycling|1m
-energy-bands-band-gap|能带与带隙：导体、半导体、绝缘体|Energy bands and the band gap: conductors, semiconductors, insulators|1n
-kinetics-vs-thermodynamics|热力学与动力学：催化剂不改变平衡|Thermodynamics versus kinetics: a catalyst does not move equilibrium|1o
-battery-learning-curve|电池价格的学习曲线|The learning curve of battery prices|1m
-coupled-reactions-ellingham|反应耦合：ATP、ΔG = −nFE 与埃林厄姆图|Coupled reactions: ATP, ΔG = −nFE and the Ellingham diagram|1o
-vsepr-hybridisation|电子对互斥与杂化轨道|Electron-pair repulsion and hybrid orbitals|1n
-battery-frontier-2026|电池前沿（2026）：固态、硅负极、钠离子、快充|The battery frontier (2026): solid-state, silicon, sodium-ion, fast charging|1m
-haber-bosch|合成氨：平衡与速率的折中|Ammonia synthesis: the compromise between equilibrium and rate|1o
-intermolecular-forces|分子间作用力：色散力、偶极力、氢键|Intermolecular forces: dispersion, dipole and hydrogen bonds|1n
-lennard-jones-md|Lennard-Jones 势与分子动力学|The Lennard-Jones potential and molecular dynamics|1n
-phase-separation-regular-solution|相分离：正规溶液与公切线|Phase separation: regular solution and the common tangent|1o
-structure-determines-properties|结构决定性质：金刚石、石墨、金属、陶瓷|Structure decides properties: diamond, graphite, metals, ceramics|1n
-thermodynamic-minimum-frontier|离热力学下限多远：绿氨、电解水、空气捕碳|Distance from the thermodynamic minimum: green ammonia, electrolysis, direct air capture|1o
-polymer-entropic-spring|高分子链与熵弹性|Polymer chains and entropic elasticity|1n
-protein-folding-hp|蛋白质折叠、Levinthal 佯谬与 HP 模型|Protein folding, Levinthal's paradox and the HP model|1n
-electronic-structure-frontier|电子结构计算的前沿：DFT、机器学习势、AlphaFold、材料生成|The frontier of electronic-structure calculation: DFT, ML potentials, AlphaFold, generative materials|1n
-four-questions-for-a-material|看一样材料先问四件事|Four questions to ask of any material|1n`,
+cell-voltage-half-reactions|电池电压与半反应|Cell voltage from two half-reactions|1n
+confinement-kinetic-energy|关得越紧动能越高：盒子里的电子|Confinement costs kinetic energy: the particle in a box|1o
+spontaneity-total-entropy|自发性：看总熵，不看放热吸热|Spontaneity: total entropy, not heat released|1p
+entropy-counting-microstates|熵是排法数的对数：S = k ln W|Entropy counts arrangements: S = k ln W|1p
+h2-plus-lcao|H₂⁺ 与原子轨道线性组合|H₂⁺ and the linear combination of atomic orbitals|1o
+specific-capacity-energy-density|比容量与电芯能量密度|Specific capacity and cell energy density|1n
+boltzmann-factor|玻尔兹曼因子 e^(−ε/kT)|The Boltzmann factor e^(−ε/kT)|1p
+bond-order-mo-filling|分子轨道填充与键级|Filling molecular orbitals and bond order|1o
+open-circuit-voltage-curve|电压曲线：固溶体与两相|Voltage curves: solid solution versus two phases|1n
+gibbs-free-energy|吉布斯自由能 ΔG = ΔH − TΔS|Gibbs free energy ΔG = ΔH − TΔS|1p
+huckel-aromaticity|Hückel 模型、离域能与芳香性|The Hückel model, delocalisation energy and aromaticity|1o
+solid-state-diffusion-particle|颗粒里的固相扩散|Solid-state diffusion in an electrode particle|1n
+cc-cv-fast-charging|恒流-恒压充电与快充极限|CC-CV charging and the limits of fast charging|1n
+chemical-potential|化学势与反应进度|Chemical potential and extent of reaction|1p
+polar-to-ionic-bond|从共价键到离子键：电负性与极性|From covalent to ionic: electronegativity and polarity|1o
+madelung-lattice-energy|马德隆常数、晶格能与玻恩–哈伯循环|Madelung constant, lattice energy and the Born–Haber cycle|1o
+reaction-quotient-equilibrium-constant|反应商 Q、平衡常数 K 与范特霍夫方程|Reaction quotient Q, equilibrium constant K and the van ’t Hoff equation|1p
+thermal-runaway|热失控|Thermal runaway|1n
+battery-ageing-sei|电池衰老：SEI 与循环|Battery ageing: SEI growth and cycling|1n
+energy-bands-band-gap|能带与带隙：导体、半导体、绝缘体|Energy bands and the band gap: conductors, semiconductors, insulators|1o
+kinetics-vs-thermodynamics|热力学与动力学：催化剂不改变平衡|Thermodynamics versus kinetics: a catalyst does not move equilibrium|1p
+battery-learning-curve|电池价格的学习曲线|The learning curve of battery prices|1n
+coupled-reactions-ellingham|反应耦合：ATP、ΔG = −nFE 与埃林厄姆图|Coupled reactions: ATP, ΔG = −nFE and the Ellingham diagram|1p
+vsepr-hybridisation|电子对互斥与杂化轨道|Electron-pair repulsion and hybrid orbitals|1o
+battery-frontier-2026|电池前沿（2026）：固态、硅负极、钠离子、快充|The battery frontier (2026): solid-state, silicon, sodium-ion, fast charging|1n
+haber-bosch|合成氨：平衡与速率的折中|Ammonia synthesis: the compromise between equilibrium and rate|1p
+intermolecular-forces|分子间作用力：色散力、偶极力、氢键|Intermolecular forces: dispersion, dipole and hydrogen bonds|1o
+lennard-jones-md|Lennard-Jones 势与分子动力学|The Lennard-Jones potential and molecular dynamics|1o
+phase-separation-regular-solution|相分离：正规溶液与公切线|Phase separation: regular solution and the common tangent|1p
+structure-determines-properties|结构决定性质：金刚石、石墨、金属、陶瓷|Structure decides properties: diamond, graphite, metals, ceramics|1o
+thermodynamic-minimum-frontier|离热力学下限多远：绿氨、电解水、空气捕碳|Distance from the thermodynamic minimum: green ammonia, electrolysis, direct air capture|1p
+polymer-entropic-spring|高分子链与熵弹性|Polymer chains and entropic elasticity|1o
+protein-folding-hp|蛋白质折叠、Levinthal 佯谬与 HP 模型|Protein folding, Levinthal's paradox and the HP model|1o
+electronic-structure-frontier|电子结构计算的前沿：DFT、机器学习势、AlphaFold、材料生成|The frontier of electronic-structure calculation: DFT, ML potentials, AlphaFold, generative materials|1o
+four-questions-for-a-material|看一样材料先问四件事|Four questions to ask of any material|1o`,
 "life": `1
 blood-circulation|血液循环|Blood circulation|=
 cell-structure|细胞 · 生命的最小单位间|The Cell · Life's Smallest Workshop|=
 food-web|食物网|Food webs|=
 photosynthesis|光合作用|Photosynthesis|=
 2
-action-potential|动作电位 · 全或无的神经脉冲|The action potential · an all-or-none nerve pulse|=,~1p
-epidemic-r0|基本再生数 R₀ · 传播曲线|The basic reproduction number R₀ · epidemic curves|14
-forgetting-curve|遗忘曲线|The forgetting curve|1q
-logistic-growth|逻辑斯蒂增长 · S 形曲线|Logistic growth · the S-shaped curve|=,~1r
+action-potential|动作电位 · 全或无的神经脉冲|The action potential · an all-or-none nerve pulse|=,~1q
+epidemic-r0|基本再生数 R₀ · 传播曲线|The basic reproduction number R₀ · epidemic curves|15
+forgetting-curve|遗忘曲线|The forgetting curve|1r
+logistic-growth|逻辑斯蒂增长 · S 形曲线|Logistic growth · the S-shaped curve|=,~1s
 membrane-transport|膜运输 · 扩散、渗透与泵|Membrane transport · diffusion, osmosis and pumps|=
-predator-prey|捕食者与猎物 · 延迟带来的起伏|Predators & prey · oscillations from delay|1r
-primary-immune-response|初次免疫应答：和病毒赛跑|Primary immune response: the race against the virus|1s
-resting-potential|静息电位 · 离子梯度的账本|The resting potential · an ion-gradient ledger|1p
-steady-state-set-point|进出平衡与设定点|Inflow, outflow and the set point|1t
-working-memory-attention|工作记忆与注意|Working memory & attention|1u
-drug-half-life-plateau|半衰期与给药平台|Half-life and the dosing plateau|1t
-mixture-of-exponentials|很多条指数的平均是幂函数|Averaging exponentials gives a power law|1q
-secondary-response-memory-cells|二次免疫应答与记忆细胞|Secondary response and memory cells|1s
-alcohol-zero-order|酒精的零级消除|Zero-order elimination of alcohol|1t
-infection-vs-severe-disease|防感染与防重症|Protection against infection vs severe disease|1s
-spacing-effect|间隔效应|The spacing effect|1q
-glucose-feedback|血糖的负反馈|Blood glucose as negative feedback|1t
-optimal-review-gap|最优复习间隔|The optimal gap between study sessions|1q
-vaccine-efficacy-relative-risk|疫苗效力：相对风险降低|Vaccine efficacy as relative risk reduction|1s
-fever-set-point|发烧是设定点上调|Fever as a raised set point|1t
-spaced-repetition-schedule|间隔重复与扩展间隔|Spaced repetition and expanding intervals|1q
-vaccinated-share-of-cases|病例里打过疫苗的比例|The vaccinated share of cases|1s
-review-workload|复习工作量与目标保持率|Review workload and target retention|1q
-therapeutic-window|剂量—反应与治疗窗|Dose–response and the therapeutic window|1t
-vaccination-coverage-needed|需要的接种率：阈值 ÷ 效力|Coverage needed: threshold ÷ efficacy|1s
-cardiac-output-budget|心输出量 = 心率 × 每搏量|Cardiac output = heart rate × stroke volume|1t
-testing-effect|测试效应（提取练习）|The testing effect (retrieval practice)|1q
-waning-immunity-boosters|保护消退与加强针|Waning protection and boosters|1s
-antibiotic-selection-window|抗生素与耐药的筛选|Antibiotics and selection for resistance|1t
-illusion-of-learning|学习错觉：觉得会了不等于记住了|Feeling of knowing versus what you remember|1q
-reading-vaccine-numbers|读懂疫苗数字的三个问题|Three questions for any vaccine number|1s
-herd-immunity-threshold|群体免疫阈值|Herd immunity threshold|1t`,
+predator-prey|捕食者与猎物 · 延迟带来的起伏|Predators & prey · oscillations from delay|1s
+primary-immune-response|初次免疫应答：和病毒赛跑|Primary immune response: the race against the virus|1t
+resting-potential|静息电位 · 离子梯度的账本|The resting potential · an ion-gradient ledger|1q
+steady-state-set-point|进出平衡与设定点|Inflow, outflow and the set point|1u
+working-memory-attention|工作记忆与注意|Working memory & attention|1v
+drug-half-life-plateau|半衰期与给药平台|Half-life and the dosing plateau|1u
+mixture-of-exponentials|很多条指数的平均是幂函数|Averaging exponentials gives a power law|1r
+secondary-response-memory-cells|二次免疫应答与记忆细胞|Secondary response and memory cells|1t
+alcohol-zero-order|酒精的零级消除|Zero-order elimination of alcohol|1u
+infection-vs-severe-disease|防感染与防重症|Protection against infection vs severe disease|1t
+spacing-effect|间隔效应|The spacing effect|1r
+glucose-feedback|血糖的负反馈|Blood glucose as negative feedback|1u
+optimal-review-gap|最优复习间隔|The optimal gap between study sessions|1r
+vaccine-efficacy-relative-risk|疫苗效力：相对风险降低|Vaccine efficacy as relative risk reduction|1t
+fever-set-point|发烧是设定点上调|Fever as a raised set point|1u
+spaced-repetition-schedule|间隔重复与扩展间隔|Spaced repetition and expanding intervals|1r
+vaccinated-share-of-cases|病例里打过疫苗的比例|The vaccinated share of cases|1t
+review-workload|复习工作量与目标保持率|Review workload and target retention|1r
+therapeutic-window|剂量—反应与治疗窗|Dose–response and the therapeutic window|1u
+vaccination-coverage-needed|需要的接种率：阈值 ÷ 效力|Coverage needed: threshold ÷ efficacy|1t
+cardiac-output-budget|心输出量 = 心率 × 每搏量|Cardiac output = heart rate × stroke volume|1u
+testing-effect|测试效应（提取练习）|The testing effect (retrieval practice)|1r
+waning-immunity-boosters|保护消退与加强针|Waning protection and boosters|1t
+antibiotic-selection-window|抗生素与耐药的筛选|Antibiotics and selection for resistance|1u
+illusion-of-learning|学习错觉：觉得会了不等于记住了|Feeling of knowing versus what you remember|1r
+reading-vaccine-numbers|读懂疫苗数字的三个问题|Three questions for any vaccine number|1t
+herd-immunity-threshold|群体免疫阈值|Herd immunity threshold|1u`,
 "earth": `0
-earth-rotation-day-night|昼夜交替 · 地球自转|Day and night · the Earth’s rotation|1v
+earth-rotation-day-night|昼夜交替 · 地球自转|Day and night · the Earth’s rotation|1w
 moon-phases|月相 · 从地球看被照亮的那一半|Moon Phases · The Lit Half, Seen from Earth|=
 1
 contour-lines|等高线|Contour lines|=
@@ -404,836 +412,865 @@ atmospheric-circulation|大气环流与季风|Atmospheric circulation & monsoons
 carbon-cycle|碳循环|The carbon cycle|=
 climate-energy|气候能量账本|Climate energy budget|=
 climate-feedback|气候反馈 · 放大或削弱初始升温|Climate feedbacks · amplifying or damping the first warming|=
-planetary-energy-balance|行星能量平衡与有效温度|Planetary energy balance and effective temperature|1w
+planetary-energy-balance|行星能量平衡与有效温度|Planetary energy balance and effective temperature|1x
 plate-tectonics|板块构造 · 三种边界|Plate tectonics · three kinds of boundary|=
-schwarzschild-radius|逃逸速度与史瓦西半径|Escape speed and the Schwarzschild radius|1x
-stick-slip-elastic-rebound|粘滑与弹性回跳|Stick–slip and elastic rebound|1y
-black-hole-size-density|黑洞的大小与“密度”|Black hole size and 'density'|1x
-greenhouse-one-layer|温室效应：一层只挡红外的大气|Greenhouse effect: one infrared-absorbing layer|1w
-moment-magnitude|矩震级|Moment magnitude|1y
-black-holes-dont-suck|黑洞不会“吸”|Black holes don't suck|1x
-emission-height|排放高度：越高越冷，从高处散热|Emission height: cooler air higher up radiates to space|1w
-intensity-attenuation|烈度与衰减|Intensity and attenuation|1y
-co2-saturation-log-forcing|“已经饱和”与对数强迫|"Already saturated" and logarithmic forcing|1w
-isco-photon-sphere|最内稳定圆轨道与光子球|Innermost stable orbit and the photon sphere|1x
-sp-location-early-warning|S−P 定位与地震预警|S−P location and earthquake early warning|1y
-burridge-knopoff-ofc|弹簧木块网格（Burridge–Knopoff / OFC）|Spring-block sheet (Burridge–Knopoff / OFC)|1y
-climate-feedbacks|气候反馈：一度变三度|Climate feedbacks: one degree becomes three|1w
-spaghettification|潮汐力与面条化|Tides and spaghettification|1x
-gravitational-time-dilation|引力时间膨胀与引力红移|Gravitational time dilation and redshift|1x
-gutenberg-richter|古登堡—里克特定律|Gutenberg–Richter law|1y
-sensitivity-uncertainty|为什么敏感度的区间这么宽|Why the climate sensitivity range is so wide|1w
-black-hole-shadow|黑洞的影子|The black hole shadow|1x
-ocean-lag|海洋的拖延与时间常数|Ocean lag and the time constant|1w
-omori-aftershocks|大森定律与余震概率|Omori's law and aftershock probability|1y
-earthquake-prediction|为什么地震报不准|Why earthquakes can't be predicted|1y
-sgr-a-star-s2|恒星 S2 称出人马座 A*|Weighing Sgr A* with the star S2|1x
-gravitational-wave-chirp|引力波与黑洞合并|Gravitational waves from merging black holes|1x
-hawking-radiation-limits|黑洞到底是什么：霍金辐射与本页的边界|What a black hole is: Hawking radiation and the limits|1x
+schwarzschild-radius|逃逸速度与史瓦西半径|Escape speed and the Schwarzschild radius|1y
+stick-slip-elastic-rebound|粘滑与弹性回跳|Stick–slip and elastic rebound|1z
+black-hole-size-density|黑洞的大小与“密度”|Black hole size and 'density'|1y
+greenhouse-one-layer|温室效应：一层只挡红外的大气|Greenhouse effect: one infrared-absorbing layer|1x
+moment-magnitude|矩震级|Moment magnitude|1z
+black-holes-dont-suck|黑洞不会“吸”|Black holes don't suck|1y
+emission-height|排放高度：越高越冷，从高处散热|Emission height: cooler air higher up radiates to space|1x
+intensity-attenuation|烈度与衰减|Intensity and attenuation|1z
+co2-saturation-log-forcing|“已经饱和”与对数强迫|"Already saturated" and logarithmic forcing|1x
+isco-photon-sphere|最内稳定圆轨道与光子球|Innermost stable orbit and the photon sphere|1y
+sp-location-early-warning|S−P 定位与地震预警|S−P location and earthquake early warning|1z
+burridge-knopoff-ofc|弹簧木块网格（Burridge–Knopoff / OFC）|Spring-block sheet (Burridge–Knopoff / OFC)|1z
+climate-feedbacks|气候反馈：一度变三度|Climate feedbacks: one degree becomes three|1x
+spaghettification|潮汐力与面条化|Tides and spaghettification|1y
+gravitational-time-dilation|引力时间膨胀与引力红移|Gravitational time dilation and redshift|1y
+gutenberg-richter|古登堡—里克特定律|Gutenberg–Richter law|1z
+sensitivity-uncertainty|为什么敏感度的区间这么宽|Why the climate sensitivity range is so wide|1x
+black-hole-shadow|黑洞的影子|The black hole shadow|1y
+ocean-lag|海洋的拖延与时间常数|Ocean lag and the time constant|1x
+omori-aftershocks|大森定律与余震概率|Omori's law and aftershock probability|1z
+earthquake-prediction|为什么地震报不准|Why earthquakes can't be predicted|1z
+sgr-a-star-s2|恒星 S2 称出人马座 A*|Weighing Sgr A* with the star S2|1y
+gravitational-wave-chirp|引力波与黑洞合并|Gravitational waves from merging black holes|1y
+hawking-radiation-limits|黑洞到底是什么：霍金辐射与本页的边界|What a black hole is: Hawking radiation and the limits|1y
 3
-cosmic-expansion|宇宙膨胀 · 哈勃定律|Cosmic expansion · Hubble’s law|1z
-kepler-orbits|开普勒轨道 · 椭圆、速度与凌日|Kepler orbits · ellipses, speed and transits|=`,
+coriolis-geostrophic-wind|地转偏向力与地转风：风为什么绕着低压转|The Coriolis force and geostrophic wind: why wind circles a low|20
+cosmic-expansion|宇宙膨胀 · 哈勃定律|Cosmic expansion · Hubble’s law|21
+kepler-orbits|开普勒轨道 · 椭圆、速度与凌日|Kepler orbits · ellipses, speed and transits|=
+fronts-midlatitude-cyclones|热成风、斜压不稳定与锋面：温带气旋怎样长出来|Thermal wind, baroclinic instability and fronts: how mid-latitude cyclones grow|20
+numerical-weather-prediction|数值天气预报：把大气切成格子往前算|Numerical weather prediction: stepping a gridded atmosphere forward|20
+data-assimilation|资料同化：把观测揉进模型得到“现在”|Data assimilation: blending observations into the model to find 'now'|20
+predictability-limit-lorenz|可预报的期限：误差两天翻一倍，推不过两周|The limit of predictability: errors double in two days, forecasts stop near two weeks|20
+ensemble-probability-forecast|集合预报与概率预报：“降水概率 70%”是什么意思|Ensemble and probability forecasts: what '70% chance of rain' means|20
+tropical-cyclone-heat-engine|台风是一台热机：潜在强度|A tropical cyclone is a heat engine: potential intensity|20
+weather-forecast-frontier|天气预报的前沿（2026）：机器学习模型和物理模型|The weather-forecasting frontier (2026): machine-learning and physics models|20`,
 "computing": `2
-relay-logic-gates|开关组成逻辑门|Switches Make Logic Gates|20
-tokens-bpe|token 与 BPE 分词|Tokens and BPE tokenization|21
-nand-universality|与非门的通用性|NAND Is Universal|20
-next-token-bigram|预测下一个 token（二元模型）|Predicting the next token (bigram model)|21
-binary-numbers|二进制计数|Counting in Binary|20
-ngram-sparsity|n 元模型与数据稀疏|n-gram models and data sparsity|21
-ripple-carry-adder|加法器与进位链|Adders and the Carry Chain|20
-word-vectors|词向量：把词变成一串数|Word vectors: words as lists of numbers|21
-attention-head|一个注意力头怎么算|How one attention head computes|21
-twos-complement-overflow|补码与溢出|Two's Complement and Overflow|20
-latch-metastability|锁存器与亚稳态|Latches and Metastability|20
-temperature-top-p|采样温度、top-k 与 top-p|Sampling temperature, top-k and top-p|21
-clock-counter|时钟、触发器与计数器|Clocks, Flip-Flops and Counters|20
-training-cross-entropy|训练：用梯度下降压低交叉熵|Training: gradient descent on cross-entropy|21
-generation-loop-scale|一次一个 token 的生成循环与规模|The token-by-token loop, and scale|21
-mux-alu|多路选择器与 ALU|Multiplexers and the ALU|20
-stored-program-machine|存储程序与取指执行|Stored Programs and Fetch–Execute|20
-using-chatbots-wisely|带着三个问题用聊天 AI|Three questions to bring to a chatbot|21
-floating-point-rounding|浮点数为什么不精确|Why Floating Point Is Inexact|20
-real-processor-scale|真实处理器：规模而非新原理|Real Processors: Scale, Not New Principles|20
+relay-logic-gates|开关组成逻辑门|Switches Make Logic Gates|22
+tokens-bpe|token 与 BPE 分词|Tokens and BPE tokenization|23
+nand-universality|与非门的通用性|NAND Is Universal|22
+next-token-bigram|预测下一个 token（二元模型）|Predicting the next token (bigram model)|23
+binary-numbers|二进制计数|Counting in Binary|22
+ngram-sparsity|n 元模型与数据稀疏|n-gram models and data sparsity|23
+ripple-carry-adder|加法器与进位链|Adders and the Carry Chain|22
+word-vectors|词向量：把词变成一串数|Word vectors: words as lists of numbers|23
+attention-head|一个注意力头怎么算|How one attention head computes|23
+twos-complement-overflow|补码与溢出|Two's Complement and Overflow|22
+latch-metastability|锁存器与亚稳态|Latches and Metastability|22
+temperature-top-p|采样温度、top-k 与 top-p|Sampling temperature, top-k and top-p|23
+clock-counter|时钟、触发器与计数器|Clocks, Flip-Flops and Counters|22
+training-cross-entropy|训练：用梯度下降压低交叉熵|Training: gradient descent on cross-entropy|23
+generation-loop-scale|一次一个 token 的生成循环与规模|The token-by-token loop, and scale|23
+mux-alu|多路选择器与 ALU|Multiplexers and the ALU|22
+stored-program-machine|存储程序与取指执行|Stored Programs and Fetch–Execute|22
+using-chatbots-wisely|带着三个问题用聊天 AI|Three questions to bring to a chatbot|23
+floating-point-rounding|浮点数为什么不精确|Why Floating Point Is Inexact|22
+real-processor-scale|真实处理器：规模而非新原理|Real Processors: Scale, Not New Principles|22
 3
-big-o-notation|大 O 记号 · 增长的形状|Big O notation · the shape of growth|22
+big-o-notation|大 O 记号 · 增长的形状|Big O notation · the shape of growth|24
 binary-search|二分查找|Binary search|=
-block-device-lba-sectors|块设备、扇区与 LBA（512e / 4Kn）|Block devices, sectors and LBA (512e / 4Kn)|23
-block-file-object-storage|块、文件与对象存储：NAS 和 SAN 的分别|Block, file and object storage: how NAS and SAN differ|24
-cache-coherence-problem|缓存一致性问题：两份缓存，一份旧了|The coherence problem: two caches, one stale copy|25
-cache-levels-why|为什么要缓存，为什么不止一级|Why caches, and why more than one level|26
-chromium-renderingng-pipeline|Chromium 多进程渲染地图与 RenderingNG 管线|Chromium multi-process map & RenderingNG pipeline|27
+block-device-lba-sectors|块设备、扇区与 LBA（512e / 4Kn）|Block devices, sectors and LBA (512e / 4Kn)|25
+block-file-object-storage|块、文件与对象存储：NAS 和 SAN 的分别|Block, file and object storage: how NAS and SAN differ|26
+cache-coherence-problem|缓存一致性问题：两份缓存，一份旧了|The coherence problem: two caches, one stale copy|27
+cache-levels-why|为什么要缓存，为什么不止一级|Why caches, and why more than one level|28
+chromium-renderingng-pipeline|Chromium 多进程渲染地图与 RenderingNG 管线|Chromium multi-process map & RenderingNG pipeline|29
 cnn-feature-maps|CNN 特征图|CNN feature maps|=
-container-process-not-vm|容器不是虚拟机：共享内核的受限进程|Containers are constrained host processes, not VMs|28
-copy-or-share|复制还是共享：零拷贝的吸引力|Copy or share: why zero-copy appeals|29
-dram-refresh|一个比特是一只会漏的电容：DRAM 刷新|A bit is a leaking capacitor: DRAM refresh|2a
-framebuffer|帧缓冲：一帧就是一块内存|The framebuffer: a frame is a block of memory|2b
-generation-as-sampling|生成就是抽样：维数灾难|Generation is sampling: the curse of dimension|2c
-git-repository-regions|.git 目录的四个区与 Git 工作流程|The four regions of a Git repository|2d
-gpu-latency-hiding|两种花晶体管的办法：缓存，还是更多线程|Two ways to spend transistors: caches or more threads|2e
+container-process-not-vm|容器不是虚拟机：共享内核的受限进程|Containers are constrained host processes, not VMs|2a
+copy-or-share|复制还是共享：零拷贝的吸引力|Copy or share: why zero-copy appeals|2b
+dram-refresh|一个比特是一只会漏的电容：DRAM 刷新|A bit is a leaking capacitor: DRAM refresh|2c
+framebuffer|帧缓冲：一帧就是一块内存|The framebuffer: a frame is a block of memory|2d
+generation-as-sampling|生成就是抽样：维数灾难|Generation is sampling: the curse of dimension|2e
+git-repository-regions|.git 目录的四个区与 Git 工作流程|The four regions of a Git repository|2f
+gpu-latency-hiding|两种花晶体管的办法：缓存，还是更多线程|Two ways to spend transistors: caches or more threads|2g
 graph-algorithms|图算法|Graph algorithms|=
-graphics-pipeline|图形渲染管线 · 从坐标到像素|The graphics pipeline · from coordinates to pixels|2f
+graphics-pipeline|图形渲染管线 · 从坐标到像素|The graphics pipeline · from coordinates to pixels|2h
+hash-chain-tamper-evidence|哈希链：改一页，后面每一页都要重做|Hash chains: change one page and every later page must be redone|2i
 hashing|哈希|Hashing|=
-hybrid-encrypted-container|混合加密容器与 PKCS#7 填充|Hybrid Encrypted Container & PKCS#7 Padding|2g
-ieee754-bit-layout|浮点数的三段位：符号、指数、尾数|The three fields of a float: sign, exponent, significand|2h
-isa-contract|指令集架构：软件和硬件之间的合同|The ISA: a contract between software and hardware|2i
-key-distribution-problem|密钥分发问题|The key-distribution problem|2j
-kv-cache-vs-fixed-state|KV Cache 与固定大小状态|KV Cache vs Fixed-Size Recurrent State|2k
-latency-bandwidth|延迟与带宽|Latency & bandwidth|2l
-llvm-three-phase-ir|LLVM 三段式架构与不透明指针 IR|LLVM 3-phase architecture & opaque-pointer IR|2m
-mispredict-cost-wide-core|为什么猜错越来越贵|Why a wrong guess costs more on a wide core|2n
-nginx-c10k-architecture|C10K 问题与 Nginx 440 字节连接槽|C10K problem & Nginx 440-byte connection slots|2o
-nic-anatomy|网卡里有什么：物理层、MAC、队列和 DMA|Inside a network card: PHY, MAC, queues and DMA|2p
-nvme-protocol-overhead|NVMe 与存储协议开销转移|NVMe and Shifting Storage Bottlenecks|2q
-pcie-topology|PCIe 的拓扑：根复合体、交换芯片和端点组成的树|PCIe Topology: a Tree of Root Complex, Switches and Endpoints|2r
-pg-query-pipeline|PostgreSQL 查询流水线与火山执行器|PostgreSQL Query Pipeline & Volcano Executor|2s
-pipeline-memory-stall|流水线与访存停顿|Pipeline Stalls from Memory Latency|2t
-power-delivery-chain|供电链：从插座到晶粒一路降压|The power-delivery chain: stepping down from the wall to the die|2u
-power-sequencing|上电时序：PWR_OK 之前 CPU 一直在复位里|Power sequencing: the CPU stays in reset until PWR_OK|2v
-privilege-levels|特权级：CPU 每条指令都查「你现在是谁」|Privilege levels: the CPU checks who you are on every instruction|2w
-qubit-born-rule|一个量子比特：两个复数|One qubit: two complex numbers|2x
-quorum-replication|副本与 quorum · 一致性和可用性的取舍|Replicas & quorums · consistency vs availability|2y
-react-two-phase-render-commit|Render 与 Commit 两阶段更新|Two-phase Render and Commit|2z
-redis-event-loop|Redis 单线程事件循环与锁竞争|Redis single-threaded event loop & lock avoidance|30
+hybrid-encrypted-container|混合加密容器与 PKCS#7 填充|Hybrid Encrypted Container & PKCS#7 Padding|2j
+ieee754-bit-layout|浮点数的三段位：符号、指数、尾数|The three fields of a float: sign, exponent, significand|2k
+isa-contract|指令集架构：软件和硬件之间的合同|The ISA: a contract between software and hardware|2l
+key-distribution-problem|密钥分发问题|The key-distribution problem|2m
+kv-cache-vs-fixed-state|KV Cache 与固定大小状态|KV Cache vs Fixed-Size Recurrent State|2n
+latency-bandwidth|延迟与带宽|Latency & bandwidth|2o
+llvm-three-phase-ir|LLVM 三段式架构与不透明指针 IR|LLVM 3-phase architecture & opaque-pointer IR|2p
+mispredict-cost-wide-core|为什么猜错越来越贵|Why a wrong guess costs more on a wide core|2q
+nginx-c10k-architecture|C10K 问题与 Nginx 440 字节连接槽|C10K problem & Nginx 440-byte connection slots|2r
+nic-anatomy|网卡里有什么：物理层、MAC、队列和 DMA|Inside a network card: PHY, MAC, queues and DMA|2s
+nvme-protocol-overhead|NVMe 与存储协议开销转移|NVMe and Shifting Storage Bottlenecks|2t
+pcie-topology|PCIe 的拓扑：根复合体、交换芯片和端点组成的树|PCIe Topology: a Tree of Root Complex, Switches and Endpoints|2u
+pg-query-pipeline|PostgreSQL 查询流水线与火山执行器|PostgreSQL Query Pipeline & Volcano Executor|2v
+pipeline-memory-stall|流水线与访存停顿|Pipeline Stalls from Memory Latency|2w
+power-delivery-chain|供电链：从插座到晶粒一路降压|The power-delivery chain: stepping down from the wall to the die|2x
+power-sequencing|上电时序：PWR_OK 之前 CPU 一直在复位里|Power sequencing: the CPU stays in reset until PWR_OK|2y
+privilege-levels|特权级：CPU 每条指令都查「你现在是谁」|Privilege levels: the CPU checks who you are on every instruction|2z
+qubit-born-rule|一个量子比特：两个复数|One qubit: two complex numbers|30
+quorum-replication|副本与 quorum · 一致性和可用性的取舍|Replicas & quorums · consistency vs availability|31
+react-two-phase-render-commit|Render 与 Commit 两阶段更新|Two-phase Render and Commit|32
+redis-event-loop|Redis 单线程事件循环与锁竞争|Redis single-threaded event loop & lock avoidance|33
 robot-kinematics|机械臂运动学 · 从关节角到末端|Robot-arm kinematics · from joint angles to the hand|=
-sas-protocol-layers|SAS 的分层：SCSI 命令、SSP/STP/SMP 与物理层|SAS Layers: SCSI Commands, SSP/STP/SMP and the Phy|31
-sata-protocol-layers|SATA、ATA 命令集与 AHCI 的分层|SATA Layers: Wire, ATA Commands and AHCI|32
-shared-bus-pci|共享总线：PCI 的仲裁、复用和时间账|The Shared Bus: PCI Arbitration, Multiplexing and Its Time Budget|33
-sorting-algorithms|排序算法 · 冒泡、归并与快排|Sorting algorithms · bubble, merge and quicksort|22
-tcp-congestion-control|TCP 拥塞控制 · 试探与退让|TCP congestion control · probe and back off|2l
-threejs-render-call|renderer.render() 每一帧做什么|What renderer.render() does each frame|34
-transformer-block|Transformer 的一层|The transformer block|35
-usb-c-pinout-cc|USB-C 的 24 根针和 CC 线|The 24 Pins of USB-C and the CC Line|36
-usb-storage-layers|USB 存储在协议地图上的位置：两段协议和一颗桥接芯片|Where USB Storage Sits: Two Stacks and a Bridge Chip|37
-v8-tiered-pipeline|V8 四级执行管线与懒解析|V8 4-tier execution pipeline & lazy parsing|38
-why-virtual-addresses|为什么要虚拟地址|Why virtual addresses|39
-bus-loading-reflected-wave|为什么并行总线跑不快：负载、反射波和时钟|Why a Parallel Bus Can't Go Fast: Loading, Reflected Waves and the Clock|33
-cache-address-split|一个地址怎么被拆开|How an address is split|26
-chromium-html-parser-blocking|HTML 字节流解析、CSSOM 阻塞与预加载扫描|HTML byte stream parsing, CSSOM blocking & preload scanner|27
-coherence-invariants|一致性的两条规矩：单写多读与数据值|Two invariants: single writer, multiple readers, and data value|25
-coherence-over-a-link|一致性跨过一根线：家代理|Coherence across a link: the home agent|29
-container-oci-layer-chainid|OCI 镜像层与 ChainID 去重|OCI image layers and ChainID deduplication|28
-cuda-grid-block-warp|网格、线程块、线程束：一张图怎么拆给两百万个线程|Grid, block, warp: splitting an image across two million threads|2e
-dram-address-mapping|bank、行、列与地址切分|Banks, rows, columns and address mapping|2a
-dynamic-power|动态功耗：功率随电压平方走|Dynamic power: power goes with voltage squared|2u
-ethernet-frame|一帧以太网，和线速下每个包的时间|One Ethernet frame, and the time per packet at line rate|2p
-forward-diffusion-process|前向加噪过程|The forward (noising) process|2c
-git-blob-content-addressing|Git Blob 对象与内容寻址哈希|Git blob objects and content addressing|2d
-hdd-seek-rotation-latency|机械硬盘：寻道、转动等待与外圈更快|Hard disks: seek, rotational latency and faster outer tracks|23
-induction-head|归纳头|Induction heads|35
-linear-attention-associativity|线性注意力的矩阵结合律|Linear Attention via Matrix Associativity|2k
-llvm-o0-alloca-stack|-O0 为什么把变量先放栈上（alloca）|Why -O0 puts local variables on the stack (alloca)|2m
-mach-zehnder-interference|振幅相互抵消：马赫–曾德尔干涉仪|Amplitudes cancel: the Mach–Zehnder interferometer|2x
-memory-hierarchy-cache-walk|存储层级与缓存命中|Memory Latency Hierarchy and Cache Locality|2t
-modular-arithmetic-finite-fields|模运算与有限域|Modular arithmetic and finite fields|2j
-nas-file-protocols|NAS 的文件协议：NFS、SMB 与小文件的往返|NAS file protocols: NFS, SMB and small-file round trips|24
-nginx-master-worker-reload|Master–Worker 与零停机热重载|Master–Worker architecture & zero-downtime reload|2o
-nvme-pcie-lanes-littles-law|PCIe 多车道与队列深度|PCIe Lanes and Little's Law in Storage|2q
-pages-and-flat-tables|页、偏移和多级页表|Pages, offsets and multi-level page tables|39
-parallel-ata-timing-skew|并行 ATA 为什么跑不快：时序预算与线间偏斜|Why Parallel ATA Topped Out: Timing Budget and Skew|32
-pcie-lanes-generations|PCIe 通道与代：x16、x4 和每代的速率|PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation|2r
-pg-cost-planner|PostgreSQL 代价优化器与扫描路径选择|PostgreSQL Cost-Based Planner & Scan Crossover|2s
-pixel-clock|像素时钟与消隐：按真实时序表算|Pixel clock and blanking, from real timing tables|2b
-react-jsx-element-object|JSX 与 React Element 对象|JSX and React Element objects|2z
-redis-resp-pipelining|RESP 协议与管道（Pipelining）|RESP wire framing & pipelining|30
-reset-vector|复位向量：第一条指令在 0xFFFFFFF0|The reset vector: the first instruction at 0xFFFFFFF0|2v
-riscv-instruction-formats|RISC-V 的寄存器和六种指令格式|RISC-V registers and the six instruction formats|2i
-scene-graph-world-matrix|场景图与世界矩阵|The scene graph and world matrices|34
-scsi-cdb-lun|SCSI 命令块 CDB、LUN 与标签队列|The SCSI CDB, LUNs and Tagged Queuing|31
-system-call|系统调用：程序故意触发的一次异常|The system call: an exception the program raises on purpose|2w
-two-bit-counter|1 位与 2 位饱和计数器、排序数组为什么快|1-bit and 2-bit counters; why the sorted array is faster|2n
-ulp-spacing|ulp：浮点数的格子越往外越稀|ulp: floats get sparser as they grow|2h
-usb-host-scheduling-microframe|USB 由主机调度：微帧与批量传输上限|USB Is Host-Scheduled: Microframes and the Bulk Ceiling|37
-usb4-router-tunnel|USB4 路由器与隧道：4 字节包头|USB4 Routers and Tunnels: the 4-Byte Header|36
-v8-pointer-tagging-compression|指针标签、Smi 与指针压缩|Pointer tagging, Smi & pointer compression|38
-xor-involution|异或自反性与魔数反推|XOR Involution & Trailer Key Recovery|2g
-8b10b-encoding|8b/10b 编码与逗号码|8b/10b Encoding and the Comma|32
-buffer-geometry|几何体：顶点、索引和字节|Geometry: vertices, indices and bytes|34
-cache-associativity-3c|相联度与三种缺失|Associativity and the three kinds of miss|26
-cache-tiling-blocking|矩阵分块与时间局部性|Loop Tiling and Temporal Locality|2t
-chromium-style-invalidation|从右向左选择器匹配、SelectorFilter 与失效集|Right-to-left selector matching, SelectorFilter & InvalidationSet|27
-compile-a-loop|把一个循环翻译成机器码|Hand-compiling a loop to machine code|2i
-container-overlayfs-copyup|OverlayFS 的 Copy-Up 与白化删除|OverlayFS copy-up and whiteout deletion|28
-cxl-protocols|CXL 的三种协议和数据帧|CXL's three protocols and flits|29
-dram-commands-timing|五个命令和时序：行命中、未命中、冲突|Five commands and their timings: row hit, miss and conflict|2a
-ecb-vs-cbc-fingerprint|AES-ECB 与 CBC 的密文指纹|AES-ECB vs CBC Ciphertext Fingerprints|2g
-entanglement-chsh|纠缠与 CHSH 游戏|Entanglement and the CHSH game|2x
-fast-weight-capacity|快权重联想记忆与容量上限|Fast-Weight Memory & Rank Capacity|2k
-git-tree-snapshots|Git Tree 快照与 Merkle 子树共享|Git tree snapshots and Merkle subtree sharing|2d
-gshare|全局历史与 gshare|Global history and gshare|2n
-iscsi|iSCSI：SCSI 命令走 TCP，写要等 R2T|iSCSI: SCSI commands over TCP, writes wait for R2T|24
-llvm-ssa-mem2reg-phi|静态单赋值（SSA）与 mem2reg 的 phi 节点|Static Single Assignment (SSA) & mem2reg phi nodes|2m
-nginx-epoll-reuseport|Nginx epoll 事件循环、惊群与 SO_REUSEPORT|Nginx epoll loop, thundering herd & SO_REUSEPORT|2o
-northbridge-southbridge|北桥与南桥：前端总线、AGP 和汇合点|Northbridge and Southbridge: the Front-Side Bus, AGP and the Meeting Point|33
-nvme-64k-queues|64K 并行队列与无锁扩展|64K Parallel Queues and Lock-Free Scaling|2q
-one-way-function-discrete-log|单向函数与离散对数|One-way functions and the discrete logarithm|2j
-pcie-tlp|TLP：PCIe 上的包和包头|TLPs: the Packets and Headers of PCIe|2r
-pg-slotted-page-hot|8 KiB 分槽页与 HOT 同页更新|8 KiB Slotted Pages & HOT Updates|2s
-psu-efficiency|电源效率与 80 PLUS|PSU efficiency and 80 PLUS|2u
-react-fiber-double-buffer|Fiber 链表与双缓冲架构|Fiber linked list and double buffering|2z
-redis-embstr-listpack-encodings|redisObject、44 字节 embstr 与 listpack|redisObject, 44-byte embstr & listpack|30
-residual-layernorm|残差连接与层归一化|Residual connections and layer normalisation|35
-rounding-modes|舍入模式：落在两格之间怎么选|Rounding modes: choosing between two neighbours|2h
-rx-path|收一个包要走的路：描述符要提前取|The receive path: descriptors fetched ahead|2p
-score-and-langevin|分数与朗之万动力学|The score and Langevin dynamics|2c
-smr-shingled-recording-hamr|叠瓦式记录（SMR）与热辅助记录（HAMR）|Shingled (SMR) and heat-assisted (HAMR) recording|23
-snooping-msi-mesi-moesi|总线窥探：MSI、MESI 与 MOESI|Snooping: MSI, MESI and MOESI|25
-spi-flash-firmware|SPI 闪存：固件放在哪，读一行要多久|SPI flash: where firmware lives and how long a read takes|2v
-ssp-connection-overhead|SSP 的一次读：帧和两次连接|One SSP Read: Frames and Two Connections|31
-syscall-cost|一次进出内核要多少周期|What one kernel crossing costs|2w
-tearing-vsync|撕裂、垂直同步与卡顿|Tearing, vsync and stutter|2b
-usb-naming-line-rates|USB 命名与线速：Gen 1、Gen 2、×2 和编码|USB Names and Line Rates: Gen 1, Gen 2, ×2 and Encoding|37
-usb4-bandwidth-allocation|一条 USB4 链路怎么分带宽|How One USB4 Link Is Shared|36
-v8-hidden-classes-map|隐藏类（Map）、Slack 追踪与字典模式|Hidden classes (Maps), slack tracking & dictionary mode|38
-warp-scheduling-occupancy|线程束调度与占用率|Warp scheduling and occupancy|2e
-x86-64-page-walk|x86-64 四级页表逐位走一遍|An x86-64 four-level page walk, bit by bit|39
-cache-replacement|满了换谁：LRU、伪 LRU 与 RRIP|Replacement: LRU, pseudo-LRU and RRIP|26
-cas-latency-ns|CL 折成纳秒|CAS latency in nanoseconds|2a
-chromium-layoutng-thrashing|LayoutNG 不可变片段与强制同步布局抖动|LayoutNG immutable fragments & forced synchronous layout thrashing|27
-container-linux-namespaces|Linux Namespaces 与 Rootless UID 映射|Linux Namespaces and Rootless UID mapping|28
-cxl-device-types|CXL 的三类设备|The three CXL device types|29
-delta-rule-memory-update|Delta 规则：先擦后写的投影更新|The Delta Rule: Erase Before Writing|2k
-denoising-objective-tweedie|去噪目标、后验均值与 Tweedie 公式|The denoising objective, the posterior mean and Tweedie's formula|2c
-diffie-hellman-key-exchange|Diffie–Hellman 密钥交换与中间人攻击|Diffie–Hellman key exchange and the man in the middle|2j
-directory-coherence|目录协议：核心多了怎么办|Directory coherence for many cores|25
-dual-port-multipath|双端口与多路径的可用度算术|Availability Arithmetic of Dual Port and Multipath|31
-exponential-amplitudes-holevo|2ⁿ 个振幅与霍列沃界|2ⁿ amplitudes and the Holevo bound|2x
-fibre-channel-credits|光纤通道的缓冲区信用与距离|Fibre Channel buffer-to-buffer credits and distance|24
-git-commit-dag|Commit 对象与不可变提交有向无环图|Commit objects and the immutable DAG|2d
-hardware-root-of-trust|硬件信任根：CPU 之前先醒的安全芯片|Hardware root of trust: the security processor that wakes first|2v
-known-plaintext-oracle|已知明文校验与碰撞概率|Known-Plaintext Oracle & Collision Probability|2g
-llvm-pass-pipeline-fixed-point|Pass 管线与不动点迭代化简|Optimization pass pipeline & fixed-point iteration|2m
-memory-wall-littles-law|内存墙与利特尔法则|The Memory Wall and Little's Law|2t
-mmio|设备寄存器：物理地址上的一段「假内存」|Device registers: a stretch of pretend memory|2w
-multiphase-vrm|多相稳压（VRM）|Multiphase voltage regulators (VRM)|2u
-nand-cell-levels-slc-qlc|闪存单元：SLC、MLC、TLC、QLC、PLC 与读裕量|Flash cells: SLC to PLC and the read margin|23
-nginx-http-phases-location|Nginx 请求 11 阶段状态机与 location 优先级|Nginx 11-phase request pipeline & location precedence|2o
-numa-two-socket|内存控制器进了 CPU：NUMA 和远近内存|The Memory Controller Moves into the CPU: NUMA and Near and Far Memory|33
-nvme-ring-doorbell-dma|环形队列、门铃寄存器与 DMA|SQ/CQ Ring Buffers, Doorbells & DMA|2q
-parameters-flops|参数量与每个 token 的运算量|Parameter count and FLOPs per token|35
-pcie-flow-control|PCIe 的信用流控|Credit-Based Flow Control in PCIe|2r
-pcie-per-packet|每个包的 PCIe 开销：400G 小包装不下|PCIe bytes per packet: small packets at 400G do not fit|2p
-pg-mvcc-snapshot|PostgreSQL MVCC 与快照隔离|PostgreSQL MVCC & Snapshot Visibility|2s
-projection-depth-precision|投影、裁剪空间和深度精度|Projection, clip space and depth precision|34
-react-key-reconciliation|O(n) 列表协调与 key 身份识别|O(n) list reconciliation and keys|2z
-redis-incremental-rehash|Redis 字典与渐进式 Rehash|Redis dict & progressive rehashing|30
-sata-fis-frames|FIS 帧：一条读命令在线上的样子|FIS Frames: One Read Command on the Wire|32
-single-cycle-datapath|单周期数据通路和控制信号|The single-cycle datapath and its control signals|2i
-subnormals-nan-inf|次正规数、无穷大和 NaN|Subnormals, infinity and NaN|2h
-tage|TAGE 预测器|The TAGE predictor|2n
-thunderbolt-daisy-chain|雷电菊花链：一台接一台|Daisy-Chaining Thunderbolt Devices|36
-tlb-and-reach|TLB 和它的覆盖范围|The TLB and its reach|39
-usb-bulk-only-transport|Bulk-Only 传输：CBW、数据、CSW，一次一条|Bulk-Only Transport: CBW, Data, CSW, One at a Time|37
-v8-inline-caches|内联缓存（LoadIC）：单态、多态与超态|Inline caches (LoadIC): monomorphic, polymorphic & megamorphic|38
-variable-refresh|可变刷新率与低帧率补偿|Variable refresh rate and low framerate compensation|2b
-warp-divergence|分支发散：一个线程束走了两条路|Warp divergence: one warp, two paths|2e
-amdahl-gustafson-bus-cap|多核扩展、阿姆达尔与总线瓶颈|Multicore Scaling, Amdahl, and Bus Contention|2t
-btb-ras|分支目标缓冲与返回地址栈|Branch target buffer and return address stack|2n
-cache-as-ram-boot-time|用缓存当内存，以及开机时间花在哪|Cache as RAM, and where boot time goes|2v
-cache-write-policy|写回、写直达与写缓冲|Write-back, write-through and the write buffer|26
-cancellation-summation|灾难性抵消与求和算法|Catastrophic cancellation and summation|2h
-chipset-uplink|今天的主板：CPU 直连和芯片组的上行链路|Today's Motherboard: CPU Lanes and the Chipset Uplink|33
-chromium-property-trees|Pre-Paint 与四棵属性树（Transform / Clip / Effect / Scroll）|Pre-Paint & the four Property Trees|27
-clock-set-by-slowest|最慢的那条指令定了时钟|The slowest instruction sets the clock|2i
-container-veth-bridge-nat|容器网络：veth pair、网桥与 VXLAN MTU|Container networking: veth, bridge, NAT, and MTU|28
-cxl-memory-expansion|内存扩展卡与冷热分层|Memory expansion and hot/cold tiering|29
-ddpm-vs-ddim|DDPM 与 DDIM：步数和质量|DDPM vs DDIM: steps against quality|2c
-ddr5-burst-subchannel|64 字节一次突发与 DDR5 子通道|64-byte bursts and DDR5 subchannels|2a
-deutsch-jozsa|德意志–约萨算法|The Deutsch–Jozsa algorithm|2x
-display-engine|显示引擎、合成器与颜色管线|Display engine, compositor and colour pipeline|2b
-ephemeral-memory-window|进程内存扫描与瞬时密钥窗口|Process Memory Scanning & Ephemeral Key Windows|2g
-flash-endurance-ecc-tbw|闪存为什么会坏：擦写次数、纠错码、TBW 与 DWPD|Why flash wears out: P/E cycles, ECC, TBW and DWPD|23
-frustum-culling-render-order|视锥体剔除和渲染顺序|Frustum culling and render order|34
-gated-deltanet-forgetting|Gated DeltaNet 与选择性遗忘门|Gated DeltaNet & Selective Decay|2k
-git-index-stat-cache|Git 暂存区 stat 缓存与 Racy Git|Git index stat cache and Racy Git|2d
-interrupt-handling|中断走过的路：向量、上半部、下半部|The path of an interrupt: vector, top half, bottom half|2w
-llvm-licm-aliasing-vectorize|循环不变量外提（LICM）、别名分析与 SIMD|Loop-invariant code motion (LICM), aliasing & SIMD|2m
-load-line-decoupling|负载线与去耦电容|Load line and decoupling|2u
-lost-update-race|丢失的更新：两个线程各加一百万次|The lost update: two threads each add a million|25
-memory-coalescing|合并访存：32 个地址，几次读|Memory coalescing: 32 addresses, how many reads|2e
-ncq-rotational-scheduling|NCQ：机械盘自己排队|NCQ: Letting a Hard Disk Reorder Its Queue|32
-network-storage-latency|网络存储的延迟账：介质、协议栈、光纤与交换机|The latency budget of network storage|24
-nginx-memory-pool|ngx_pool_t 按请求内存池与缓冲区链|Per-request ngx_pool_t memory pool & buffer chains|2o
-page-walk-cost|一次 TLB 缺失要付多少|What a TLB miss costs|39
-pcie-ack-nak|ACK/NAK 与重发缓冲|ACK/NAK and the Replay Buffer|2r
-pg-vacuum-xid-wraparound|AUTOVACUUM、可见性映射与 32 位 XID 回卷|VACUUM, Visibility Map & 32-Bit XID Wraparound|2s
-react-hooks-linked-list|Hook 链表与环形更新队列|Hooks linked list and circular queue|2z
-redis-zset-skiplist|ZSET 有序集合与跳跃表（zskiplist）|Sorted sets (ZSET) & the skiplist|30
-rsa-signatures-padding|RSA 签名、可塑性与填充|RSA signatures, malleability and padding|2j
-rss|RSS：托普利茨哈希把连接分给队列|RSS: a Toeplitz hash spreads connections over queues|2p
-sas-expander-fanout|SAS 扩展器、地址与分区|SAS Expanders, Addresses and Zoning|31
-ssd-nand-channel-parallelism|SSD 多通道 NAND 并行|Multi-Channel NAND Die Parallelism|2q
-training-loss-curve|训练曲线与能力突然出现|The training curve and sudden abilities|35
-uasp-command-queuing|UASP：四条管道、标签和 USB 3 的流|UASP: Four Pipes, Tags and USB 3 Streams|37
-usb4-pam3-asymmetric|80 Gb/s 怎么来：PAM3 与 3+1 非对称|Where 80 Gb/s Comes From: PAM3 and 3+1|36
-v8-ignition-bytecode|Ignition 累加器字节码与 FeedbackVector|Ignition accumulator bytecode & FeedbackVector|38
-arm64-calling-convention|ARM64 调用约定与断点排查|ARM64 Calling Convention & Breakpoint Triage|2g
-atomic-instructions|原子指令：LOCK、CAS、LL/SC 与 LSE|Atomic instructions: LOCK, CAS, LL/SC and LSE|25
-bank-groups|bank 组与 tCCD_L|Bank groups and tCCD_L|2a
-cache-inclusion|三级各管什么：包含、排他与共享 L3|What each level does: inclusive, exclusive and the shared L3|26
-chromium-paint-layer-explosion|PaintRecord 绘制清单与层爆炸陷阱|PaintRecord display lists & the layer explosion trap|27
-chunkwise-ssd-parallelism|分块并行训练与结构化状态空间对偶|Chunkwise Training & State Space Duality|2k
-container-cgroups-cpu-throttling|cgroups v2 CPU 带宽节流与毛刺|cgroups v2 CPU throttling and tail stalls|28
-current-into-die|几百安怎么进到晶粒里|How hundreds of amps get into the die|2u
-display-link|DisplayPort 与 HDMI：一根线放得下什么|DisplayPort and HDMI: what fits in one cable|2b
-display-over-usb-c|USB-C 接显示器要多少带宽|How Much a Monitor Needs over USB-C|36
-elliptic-curve-cryptography|椭圆曲线密码|Elliptic-curve cryptography|2j
-five-stage-pipeline|五级流水线|The five-stage pipeline|2i
-flash-translation-layer-gc|闪存翻译层（FTL）：不能原地改写与垃圾回收|The flash translation layer: no in-place updates, garbage collection|23
-flow-steering|把包送到对的核心：RFS、aRFS 和亲和性|Steering packets to the right core: RFS, aRFS and affinity|2p
-fused-multiply-add|FMA：乘加只舍入一次|FMA: multiply and add with one rounding|2h
-git-refs-head-reflog|分支、HEAD、标签与 reflog 垃圾回收|Branches, HEAD, tags and reflog GC|2d
-gpu-systolic-array|GPU 并发与脉动阵列|GPU Throughput and Systolic Arrays|2t
-grover-search|格罗弗搜索|Grover search|2x
-huge-pages|大页：2 MiB 和 1 GiB|Huge pages: 2 MiB and 1 GiB|39
-llvm-ub-nsw-poison|未定义行为（nsw / poison）与检查消除|Undefined behavior (nsw / poison) & deleted checks|2m
-memory-pooling-switch|内存池与 CXL 交换机|Memory pools and CXL switches|29
-napi|NAPI：先中断，再一批批轮询|NAPI: interrupt first, then poll in batches|2w
-network-on-chip|芯片里面的路：环形总线和网格|Roads Inside the Chip: Ring Bus and Mesh|33
-nginx-smooth-weighted-round-robin|平滑加权轮询（SWRR）均衡算法|Smooth Weighted Round-Robin (SWRR)|2o
-pcie-enumeration|开机枚举、配置空间与 BAR|Enumeration, Configuration Space and BARs|2r
-pg-shared-buffers-clock|shared_buffers 时钟扫描与双缓冲|shared_buffers Clock Sweep & Double Buffering|2s
-probability-flow-and-flow-matching|概率流、流匹配与再拉直|Probability flow, flow matching and rectified flow|2c
-rdma-roce-lossless|RDMA、RoCE v2 与无损以太网|RDMA, RoCE v2 and lossless Ethernet|24
-react-subtree-flags|beginWork / completeWork 与子树脏标记|beginWork, completeWork, and subtreeFlags|2z
-redis-io-threads|Redis 8 多线程网络 I/O（io-threads）|Redis 8 threaded network I/O (io-threads)|30
-sas-wide-port|宽端口：四条道不能合成一条|Wide Ports: Four Lanes Are Not One Fast Lane|31
-sata-link-power-hotplug|热插拔与链路省电：Partial、Slumber、DevSleep|Hot Plug and Link Power: Partial, Slumber, DevSleep|32
-scaling-laws-chinchilla|规模定律与 Chinchilla 最优|Scaling laws and Chinchilla-optimal training|35
-shader-program-cache|材质怎么变成着色器程序|How a material becomes a shader program|34
-shared-memory-bank-conflicts|共享内存的 bank 冲突|Shared-memory bank conflicts|2e
-ssd-write-amplification-trim|写放大、垃圾回收与 Trim|Write Amplification, Garbage Collection & Trim|2q
-superscalar-ilp|超标量与指令级并行|Superscalar issue and instruction-level parallelism|2n
-uefi-phases-acpi|UEFI 的阶段与 ACPI 表|UEFI phases and the ACPI tables|2v
-usb-bridge-translation-bottleneck|桥接芯片：SCSI 翻译与链条上的瓶颈|The Bridge Chip: SCSI Translation and the Bottleneck|37
-v8-deoptimization-osr|投机优化、OSR 与去优化退回|Speculative optimization, OSR & deoptimization bailout|38
-arm64-adrp-aslr|ARM64 ADRP 相对寻址与 ASLR|ARM64 ADRP Addressing & ASLR|2g
-back-invalidate|背向作废：几台主机共用一行|Back-invalidate: several hosts sharing one line|29
-certificates-chain-of-trust|签名、证书链与 TLS 握手|Signatures, certificate chains and the TLS handshake|2j
-chromium-tiling-checkerboarding|TileManager 分块光栅化、双缓冲树与棋盘格|TileManager tiling, OOP-R raster & checkerboarding|27
-classifier-free-guidance|无分类器引导|Classifier-free guidance|2c
-container-cgroups-memory-oom|cgroups v2 统一内存、页缓存与 OOM Kill|cgroups v2 unified memory, PSI, and OOM kill|28
-contended-cache-line|核心之间搬一行要多久|How long a line takes to move between cores|25
-data-hazard-forwarding|数据冒险与转发路径|Data hazards and the forwarding paths|2i
-descriptor-ring|DMA 与描述符环|DMA and the descriptor ring|2w
-die-to-die-links|芯粒之间的连线：UCIe 和每比特的能耗|Links Between Chiplets: UCIe and Energy per Bit|33
-dimms-per-channel-training|插几根：飞越式布线与训练|DIMMs per channel: fly-by routing and training|2a
-dsc-chroma|DSC 与 4:2:0：压一压画面|DSC and 4:2:0: squeezing the picture|2b
-dvfs-race-to-idle|调频调压与冲刺再睡|DVFS and race to idle|2u
-external-ssd-thermal-throttling|移动固态的发热降速：集总热容模型|External SSD Thermal Throttling: A Lumped Thermal Model|37
-git-three-way-merge|Myers 差分与三方合并冲突|Myers diff and three-way merge|2d
-gpt-partition-table|GUID 分区表：表头、CRC32 与备份|The GUID partition table: header, CRC32 and the backup|2v
-hybrid-ratio-exact-recall|3:1 混合注意力与大海捞针精确回忆|3:1 Hybrid Ratio & Exact Recall Bookmarks|2k
-l1-size-vipt|为什么 L1 这么小|Why L1 is small|26
-llvm-instruction-selection|指令选择：SelectionDAG 与 GlobalISel|Instruction selection: SelectionDAG & GlobalISel|2m
-low-precision-formats|FP16、BF16 和 8 位浮点：为 AI 砍掉的位|FP16, BF16 and 8-bit floats: bits cut for AI|2h
-nginx-limit-req-leaky-bucket|limit_req 共享内存漏桶限流|limit_req shared-memory leaky-bucket rate limiting|2o
-nvme-over-fabrics|NVMe-oF：胶囊、NVMe/TCP 与 NVMe/RDMA|NVMe-oF: capsules, NVMe/TCP and NVMe/RDMA|24
-nvme-polling-vs-interrupts|轮询 vs 中断（io_uring / SPDK）|Polling vs. Interrupts (io_uring / SPDK)|2q
-offloads|交给网卡做：校验、TSO 分段、GRO 和 LRO|Offloads: checksums, TSO, GRO and LRO|2p
-ooo-renaming|乱序执行与寄存器重命名|Out-of-order execution and register renaming|2n
-page-faults|缺页与按需调页|Page faults and demand paging|39
-pcie-dma-msi|DMA 与 MSI：中断也是一次写内存|DMA and MSI: an Interrupt Is a Memory Write|2r
-pg-nbtree-lehman-yao|nbtree High Key 并发分裂与右链遍历|nbtree Lehman & Yao Splits & Right-Links|2s
-port-multiplier-esata-msata|端口倍增器、eSATA、mSATA 与 M.2 SATA|Port Multipliers, eSATA, mSATA and M.2 SATA|32
-react-layout-vs-passive-effect|Commit 三阶段与 useLayoutEffect vs useEffect|Commit phases: useLayoutEffect vs. useEffect|2z
-redis-bgsave-cow-aof|BGSAVE 写时复制与多部分 AOF 持久化|BGSAVE fork Copy-on-Write & multi-part AOF|30
-roofline-model|屋顶线模型与算术强度|The Roofline Model and Arithmetic Intensity|2t
-sata-tunneling-protocol|STP：SAS 口为什么认 SATA 盘|STP: Why a SAS Port Accepts a SATA Drive|31
-shor-factoring|肖尔算法与 RSA|Shor's algorithm and RSA|2x
-standard-material-brdf|MeshStandardMaterial 的光照公式|The lighting formula of MeshStandardMaterial|34
-storage-interface-layer-map|存储接口分层地图：外形、连接器、链路、传输、命令集|Storage interface map: form factor, connector, link, transport, command set|23
-tiled-matmul-gpu|分块矩阵乘法的两级屋顶|Tiled matrix multiply: two levels of roofs|2e
-training-cost|训练一个大模型要多少钱|What training a large model costs|35
-usb-pd-epr|USB PD：谈出来的瓦数与 EPR|USB Power Delivery: Negotiated Watts and EPR|36
-v8-elements-kind|数组 ElementsKind 单向转换格|Array ElementsKind one-way lattice|38
-bits-of-security|安全位数与数域筛|Bits of security and the number field sieve|2j
-block-scaled-formats|INT8 与块缩放：MX、NVFP4|INT8 and block scaling: MX and NVFP4|2h
-c-states|C-state：空闲时睡多深|C-states: how deep to sleep when idle|2u
-cache-prefetch|预取：下一行与步长|Prefetching: next-line and stride|26
-chromium-viz-surface-aggregation|Viz CompositorFrame、SurfaceAggregator 与跨源聚合|Viz CompositorFrame & cross-process SurfaceAggregator|27
-container-seccomp-capabilities|Capabilities 与 seccomp-bpf 安全边界|Capabilities and seccomp-bpf security perimeter|28
-control-hazard|控制冒险：分支的代价|Control hazards: the cost of a branch|2i
-ddio|DDIO：包写进缓存，和漏掉的那部分|DDIO: packets written into the cache, and the leak|2p
-ddr5-ecc|片上 ECC 和旁路 ECC|On-die ECC and side-band ECC|2a
-diffusion-memorisation|完美的去噪器只会抄：记忆与泛化|A perfect denoiser only copies: memorisation and generalisation|2c
-dma-remapping|给设备装一张页表|A page table for devices|2w
-git-packfile-delta|Packfile 增量压缩与 .idx 扇出索引|Packfile delta compression and .idx fanout|2d
-hybrid-decode-roofline|屋顶线下的长上下文吐字加速|Roofline Decode Speedup at Long Context|2k
-i2c-pull-up|到今天还共用的小总线：I²C 和上拉电阻|The Small Buses Still Shared Today: I²C and Pull-up Resistors|33
-libcpp-std-string-sret|sret 返回指针与 libc++ std::string 布局|sret Return Pointer & libc++ std::string Layout|2g
-llm-inference-memory-bound|大模型推理的内存瓶颈|Why LLM Inference Is Memory-Bound|2t
-llvm-register-allocation-spill|活跃度分析、干涉图着色与寄存器溢出|Liveness analysis, graph coloring & register spilling|2m
-lora-finetuning|微调、RLHF 与 LoRA|Fine-tuning, RLHF and LoRA|35
-mma-number-formats|矩阵乘加指令与数字格式|Matrix multiply-accumulate instructions and number formats|2e
-multipath-ana-alua|多路径的分流与切换：ALUA 与 ANA|Splitting and failing over across paths: ALUA and ANA|24
-nginx-rbtree-timers|红黑树定时器与 300 毫秒懒更新|Red-black timer tree & 300 ms lazy updates|2o
-nvlink-nvswitch|NVLink 与 NVSwitch|NVLink and NVSwitch|29
-nvme-pcie6-zns-gpudirect|PCIe 6.0、ZNS 与 GPUDirect Storage|PCIe 6.0, ZNS & GPUDirect Storage|2q
-page-replacement|内存不够时换出谁|Which page to evict|39
-panel-rows|屏里面：时序控制器和一行的充电时间|Inside the panel: the TCON and the time a row gets|2b
-pcie-channel-loss|通道损耗预算与重定时器|Channel Loss Budgets and Retimers|2r
-pg-hash-join-work-mem|PostgreSQL 连接策略与 work_mem 磁盘溢出|Join Algorithms & work_mem Disk Spills|2s
-quantum-speedup-limits|哪些问题有加速：BQP 与平方加速的打平点|Which problems speed up: BQP and the quadratic crossover|2x
-rasterization-depth-test|光栅化、深度测试和透明排序|Rasterisation, the depth test and transparency|34
-react-event-delegation-batching|根容器事件委托与微任务自动合批|Root event delegation and automatic batching|2z
-redis-active-expire|Redis 惰性删除与定期采样过期（activeExpireCycle）|Lazy deletion & bounded activeExpireCycle|30
-rob-precise|重排序缓冲与精确异常|The reorder buffer and precise exceptions|2n
-secure-boot-chain|安全启动：一级验一级的签名链|Secure Boot: a chain of signature checks|2v
-sequential-consistency-store-buffer|顺序一致性与存储缓冲|Sequential consistency and the store buffer|25
-ssd-vs-hdd-latency-bandwidth|固态硬盘为什么比机械硬盘快：延迟与带宽|Why SSDs are faster than hard disks: latency and bandwidth|23
-t10-pi-dif|T10 PI：每个块多 8 字节|T10 PI: Eight More Bytes per Block|31
-thunderbolt-dma-iommu|雷电 DMA 攻击与 IOMMU|Thunderbolt DMA Attacks and the IOMMU|36
-thunderbolt-usb4-pcie-tunnel|雷电与 USB4 的 PCIe 隧道：不翻译的路|PCIe Tunnelling in Thunderbolt and USB4|37
-v8-orinoco-gc|Orinoco 分代与并发垃圾回收|Orinoco generational & concurrent garbage collection|38
-why-sata-stopped-at-6g|为什么 SATA 停在 6 Gb/s|Why SATA Stopped at 6 Gb/s|32
-benchmark-noise|基准测试的误差、饱和与污染|Benchmark noise, saturation and contamination|35
-bql|发包的路和 BQL：发送环里排多少字节|The transmit path and BQL: how many bytes to queue|2p
-chromium-compositor-isolation|主线程卡顿隔离：top/left 对决 transform/opacity|Main-thread jank isolation: left vs. transform|27
-container-pid1-signals-zombies|容器里的 PID 1：信号忽略与僵尸回收|Container PID 1: ignored signals and zombie reaping|28
-data-movement-energy-hbm|数据搬运能耗与 HBM 封装|Data Movement Energy and HBM Packaging|2t
-decoherence-noise|噪声与退相干|Noise and decoherence|2x
-driver-model|驱动模型：比对、probe、绑定|The driver model: match, probe, bind|2w
-false-sharing|MESI 入门与伪共享|A first look at MESI, and false sharing|26
-flash-drive-sd-card-speed|U 盘和存储卡：几颗闪存与总线|Flash Drives and Memory Cards: A Few Dies and a Bus|37
-fork-copy-on-write|fork 与写时复制|fork and copy-on-write|39
-git-protocol-partial-clone|协议 v2、浅克隆与部分克隆|Wire protocol v2, shallow & partial clones|2d
-hybrid-attention-frontier-2026|混合注意力前沿谱系（2026 年 11 月）|Hybrid Attention Landscape (Nov 2026)|2k
-interconnect-frontier-2026|互连的前沿（截至 2026 年 11 月）：UCIe 3.0 与 4.0、3D 堆叠、CXL 4.0|The Interconnect Frontier (as of November 2026): UCIe 3.0 and 4.0, 3D Stacking, CXL 4.0|33
-iron-law-of-performance|性能的铁律|The iron law of performance|2i
-latent-diffusion-cross-attention|潜扩散与交叉注意力|Latent diffusion and cross-attention|2c
-llvm-thinlto-pgo|PGO 与 ThinLTO 链接时跨文件优化|PGO & ThinLTO cross-translation-unit optimization|2m
-lpddr-gddr-mrdimm|LPDDR、GDDR7、CAMM2 与 MRDIMM|LPDDR, GDDR7, CAMM2 and MRDIMM|2a
-mipmap-texture-filtering|纹理过滤、mipmap 和颜色空间|Texture filtering, mipmaps and colour space|34
-motion-blur|液晶、OLED 与运动模糊|LCD, OLED and motion blur|2b
-nginx-sendfile-proxy-buffering|sendfile 零拷贝与 proxy_buffering 解耦|sendfile zero-copy & proxy_buffering decoupling|2o
-pcie-pam4|PAM4 与眼图|PAM4 and Eye Diagrams|2r
-pg-wal-full-page-writes|PostgreSQL WAL、CRC-32C 与全页写防撕裂|WAL, CRC-32C & Full-Page Writes|2s
-pixel-quads|像素按 2×2 着色：小三角形为什么费|Shading in 2×2 quads: why small triangles cost|2e
-power-limits-thermal|功率墙与温度墙：PL1、PL2、Tau|Power and thermal limits: PL1, PL2, Tau|2u
-quantum-threat-shor-grover|量子威胁：Shor、Grover 与先存后解|The quantum threat: Shor, Grover, harvest now decrypt later|2j
-react-lanes-scheduler|31 位 Lanes 优先级与并发抢占|31-bit Lanes and concurrent scheduling|2z
-redis-approx-lru-morris-lfu|近似 LRU 采样池与 8 位 Morris 计数器 LFU|Approximate LRU pool & 8-bit Morris LFU|30
-replication-vs-erasure-coding|三副本与纠删码：空间、持久性与修理代价|Replication vs erasure coding: space, durability and repair|24
-ring-all-reduce|环形全归约|Ring all-reduce|29
-sas4-fec|24G SAS 的 128b/150b 编码与纠错|24G SAS: 128b/150b Coding and FEC|31
-sata-frontier-2026|SATA 的前沿（截至 2026 年 11 月）|Where SATA Stands (as of November 2026)|32
-secure-boot-revocation|撤销签过名的引导程序：dbx、SBAT 与整张证书|Revoking signed boot loaders: dbx, SBAT and whole certificates|2v
-simd-masks|SIMD：一条指令算一排，以及掩码|SIMD: one instruction, many lanes, and masks|2h
-storage-frontier-2026|存储前沿（2026 年 11 月）：HAMR 出货、闪存层数、QLC 与 PLC|Storage frontier (Nov 2026): HAMR shipping, NAND layers, QLC and PLC|23
-thunderbolt-vs-usb4-requirements|雷电 4/5 与 USB4 的必选清单|Thunderbolt 4/5 vs USB4: the Mandatory List|36
-tso-weak-ordering-fences|x86-TSO 与 Arm、RISC-V 的弱模型：栅栏、获取与释放|x86-TSO versus Arm and RISC-V weak ordering: fences, acquire and release|25
-v8-eventloop-microtasks|事件循环与微任务检查点接缝|Event loop & microtask checkpoint seam|38
-window-size|乱序窗口有多大|How big the out-of-order window is|2n
-auto-vectorization|自动向量化与求和顺序|Auto-vectorisation and summation order|2h
-cache-latency-staircase|追指针：看得见的缓存台阶|Pointer chasing: the cache staircase you can measure|26
-chromium-graphite-frontier|Skia Graphite、滚动驱动动画与 Speculation Rules 前沿|Skia Graphite, scroll-driven animations & Speculation Rules|27
-cisc-risc-micro-ops|CISC 与 RISC，x86 的微操作|CISC vs RISC and x86 micro-ops|2i
-container-frontier-microvm-erofs-wasi|前沿沙盒与镜像演化：ID-map、MicroVM、EROFS 与 WASI 0.3|Container frontiers: idmapped mounts, MicroVMs, EROFS, and WASI 0.3|28
-context-switch-tlb|进程切换、PCID 和 KPTI|Context switches, PCID and KPTI|39
-datacenter-power|数据中心供电：48 伏与 800 伏直流|Data-center power: 48 V and 800 V DC|2u
-generative-model-frontier-2026|图像与视频生成的前沿（2026 年 11 月）|The image and video generation frontier (November 2026)|2c
-git-reftable-sha256-frontier|Reftable 引用后端、SHA-256 与稀疏索引前沿|Reftable backend, SHA-256 transition & sparse index|2d
-gpu-memory-hierarchy|GPU 的存储层次，和不做的一致性|The GPU memory hierarchy, and the coherence it skips|2e
-hdr-pq|HDR 与 PQ 曲线|HDR and the PQ curve|2b
-io-stack|一次 read() 穿过的每一层|Every layer one read() crosses|2w
-kv-cache|推理时缓存键和值：以内存换运算|Caching keys and values at inference: memory for compute|35
-lattices-lwe-ml-kem|格、LWE 与 ML-KEM|Lattices, learning with errors and ML-KEM|2j
-llvm-mlir-bolt-frontier-2026|LLVM 前沿：MLIR、BOLT 与 CSSPGO（2026 年 11 月）|LLVM frontier: MLIR, BOLT & CSSPGO (November 2026)|2m
-measured-boot-tpm|度量启动：TPM 的 PCR 扩展|Measured boot: TPM PCR extends|2v
-memory-wall-frontier-2026|HBM4、共封装光学与算力前沿|HBM4, Co-Packaged Optics, and the 2026 Frontier|2t
-network-storage-frontier|网络存储的前沿（截至 2026 年 11 月）|The network storage frontier (as of November 2026)|24
-nginx-http3-pingora-frontier|QUIC 热重载、Pingora 与 Envoy 架构演进|QUIC reloads, Pingora & Envoy architectures|2o
-pcie-flit|FLIT 模式与前向纠错|FLIT Mode and Forward Error Correction|2r
-pg-aio-skipscan-pgvector-frontier|PostgreSQL 18 异步 I/O、19 在线重构与 pgvector HNSW|PostgreSQL 18 AIO, 19 REPACK & pgvector HNSW Frontier|2s
-quantum-error-correction|量子纠错：重复码与表面码|Quantum error correction: repetition and surface codes|2x
-react-compiler-rsc-frontier|React Compiler、RSC、Activity 与 ViewTransition|React Compiler, RSC, Activity, and ViewTransition|2z
-reading-a-drive-spec-sheet|读硬盘规格表时问三件事|Three Questions for a Drive Spec Sheet|32
-reading-a-system|看一台机器的三个问题|Three Questions for Reading a Machine|33
-redis-hash-slots|Redis Cluster 16,384 哈希槽与 {hash-tag}|Redis Cluster 16,384 hash slots & {hash-tag}|30
-rowhammer|行锤与防护：TRR、RFM、PRAC|Row hammer and its defences: TRR, RFM, PRAC|2a
-sas-frontier|SAS 的前沿（截至 2026 年 11 月）|The SAS Frontier (as of November 2026)|31
-scale-up-scale-out|纵向扩展、横向扩展与 UALink|Scale-up, scale-out and UALink|29
-shadow-mapping|阴影贴图、条纹和偏移|Shadow maps, acne and bias|34
-spectre|Spectre：猜测为什么会泄露秘密|Spectre: why guessing leaks secrets|2n
-spinlock-scaling|锁的扩展性：TAS、TTAS、排号锁与 MCS|Lock scaling: TAS, TTAS, ticket and MCS|25
-thunderbolt-frontier|雷电与 USB4 的前沿（2026）|Thunderbolt and USB4 Frontier (2026)|36
-usb-storage-frontier-2026|USB 与雷电存储的前沿（2026 年 11 月）|The USB and Thunderbolt Storage Frontier (November 2026)|37
-v8-turboshaft-sandbox-jspi-frontier|Turboshaft、V8 堆沙箱与 WebAssembly JSPI 前沿|Turboshaft, V8 Heap Sandbox & WebAssembly JSPI frontier|38
-xdp|XDP 与 AF_XDP：在驱动里处理包|XDP and AF_XDP: handling packets in the driver|2p
-cache-frontier|缓存的前沿（2026 年 11 月）|The cache frontier (November 2026)|26
-chromium-jank-troubleshooting|网页卡顿或掉帧时先问的三件事|Three diagnostic questions for web page jank|27
-coherence-frontier-2026|前沿（2026 年 11 月）：几百个核心的一致性域|Frontier (November 2026): coherence domains of hundreds of cores|25
-display-latency|从点鼠标到屏幕变亮|From mouse click to photons|2b
-draw-call-cost|draw call 的开销和实例化|What a draw call costs, and instancing|34
-epoll-io-uring|少走几次门：epoll 与 io_uring|Fewer crossings: epoll and io_uring|2w
-frontier|分支预测与推测执行的前沿（截至 2026 年 11 月）|The frontier of prediction and speculation (as of November 2026)|2n
-gpu-frontier-2026|前沿在哪（2026 年 11 月）|Where the frontier is (November 2026)|2e
-in-package-coherence|封装里的一致性：MI300A 与 Grace Hopper|Coherence in one package: MI300A and Grace Hopper|29
-inference-roofline|推理的屋顶线：为什么受内存带宽限制|The inference roofline: why decoding is memory-bound|35
-isa-frontier-2026|指令集的前沿（2026 年 11 月）|The ISA frontier (November 2026)|2i
-kernel-handoff-smp|交给内核，INIT-SIPI-SIPI 叫醒其余核心|Kernel handoff and waking the other cores with INIT-SIPI-SIPI|2v
-latency-throughput-frequency|乘加的延迟、吞吐和宽向量降频|FMA latency, throughput and wide-vector clocks|2h
-memory-diagnostic-checklist|诊断芯片与程序的四个问题|Four Questions for Any Chip or Slow Program|2t
-memory-frontier-2026|内存的前沿（截至 2026 年 11 月）|The memory frontier (as of November 2026)|2a
-nested-paging|虚拟机里的二维页表|Two-dimensional page walks in virtual machines|39
-network-storage-checklist|看到网络存储时问的三件事|Three questions to ask about network storage|24
-pcie-frontier|PCIe 7.0、8.0 与合规测试的进展|Where PCIe 7.0, 8.0 and Compliance Stand|2r
-pg-diagnostic-checklist|PostgreSQL 慢查询与膨胀诊断三问|Three Questions for Slow or Bloated PostgreSQL Queries|2s
-post-quantum-frontier-2026|后量子迁移的前沿（2026 年）|The post-quantum frontier (2026)|2j
-power-frontier|供电前沿（2026 年 11 月）|Power-delivery frontier (November 2026)|2u
-quantum-frontier-2026|2026 年的前沿：硬件、量子优势与资源估计|The 2026 frontier: hardware, advantage claims and resource estimates|2x
-rdma-nic|网卡里的 RDMA：队列对和单边写|RDMA inside the NIC: queue pairs and one-sided writes|2p
-reading-sas-specs|看到 SAS 时问三件事|Three Questions When You See SAS|31
-reading-usb-speed-labels|看包装时问三件事|Three Questions for a USB Speed Label|37
-redis-scan-reverse-cursor|SCAN 逆二进制游标与扩缩容遍历|Reverse-binary SCAN cursor across resizes|30
-thunderbolt-summary|雷电接口是怎么工作的|How Thunderbolt Works|36
-ai-nic|训练集群里的网卡：ECMP 和包喷洒|NICs in training clusters: ECMP and packet spraying|2p
-arm-apple-boot|Arm 与苹果的开机链|How Arm and Apple machines boot|2v
-display-frontier|显示的前沿（2026 年 11 月）|The display frontier (November 2026)|2b
-gpu-code-checklist|写 GPU 代码前问三件事|Three questions before writing GPU code|2e
-interconnect-frontier|互连的前沿（2026 年 11 月）|Interconnect frontier (November 2026)|29
-kernel-bypass|绕开内核，以及虚拟机里的设备|Kernel bypass and devices in virtual machines|2w
-pcie-summary|PCIe 翻倍的三种办法|Three Ways PCIe Doubled|2r
-quantization|量化：把权重压成更少的位|Quantisation: fewer bits per weight|35
-raycaster-picking|射线拾取|Picking with a raycaster|34
-reading-a-memory-module|看一根内存条时问三件事|Three questions to ask of a memory module|2a
-reading-branchy-code|看一段代码时问三件事|Three questions about a piece of code|2n
-reading-cache-specs|看一颗芯片的缓存时问三件事|Three questions about a chip's caches|26
-reading-code-speed|看代码、比 CPU 时问的三件事|Three questions for code and for CPUs|2i
-reading-quantum-news|读量子新闻的五个问题|Five questions for reading quantum news|2x
-redis-vector-sets-frontier|Redis 8 Vector Sets、kvobj 与无共享架构|Redis 8 Vector Sets, kvobj & shared-nothing engines|30
-shared-data-checklist|写共享数据前问三件事|Three questions before writing shared data|25
-sve-sme-amx|SVE、SME 和 AMX：不定宽的向量与矩阵单元|SVE, SME and AMX: length-agnostic vectors and matrix units|2h
-throttle-checklist|电脑降频时先查哪一段|Which stage limits first when a PC throttles|2u
-vm-frontier|虚拟内存的前沿（2026 年 11 月）|The frontier of virtual memory (November 2026)|39
-boot-frontier-2026|开机的前沿：证书到期、开源固件与 Pluton|The frontier: certificate expiry, open firmware and Pluton|2v
-cpu-math-frontier-2026|CPU 数值计算的前沿（2026 年 11 月）|The frontier of CPU arithmetic (November 2026)|2h
-display-troubleshoot|屏幕不对劲时问的三件事|Three questions when a screen misbehaves|2b
-judge-an-interconnect|看一套互连的三个问题|Three questions to ask of an interconnect|29
-mixture-of-experts|专家混合（MoE）|Mixture of experts (MoE)|35
-nic-frontier|网卡的前沿（2026 年 11 月）|The network-card frontier (November 2026)|2p
-os-hardware-frontier|前沿：io_uring 的安全代价、Rust 驱动、用户态|The frontier: io_uring security, Rust drivers, user space|2w
-quaternion-slerp|四元数和球面插值|Quaternions and slerp|34
-vm-checklist|程序慢的时候问三件事|Three questions when a program is slow|39
-boot-troubleshooting|开不了机时问的三件事|Three questions when a computer will not boot|2v
-io-troubleshooting|程序卡在 I/O 上时问的三件事|Three questions when a program is stuck on I/O|2w
-nic-checklist|看一张网卡时问的三件事|Three questions to ask of a network card|2p
-speculative-decoding|投机解码、蒸馏与推理 token|Speculative decoding, distillation and reasoning tokens|35
-webgpu-frontier|WebGPU 和 three.js 的新渲染器|WebGPU and the new three.js renderer|34
-interpretability-ablation|可解释性：消融、叠加与稀疏自编码器|Interpretability: ablation, superposition and sparse autoencoders|35
-frontier-2026|2026 年的前沿：算力、价格、考卷与法规|The frontier in 2026: compute, prices, tests and law|35
-reading-ai-news|读大模型新闻时问的五个问题|Five questions for the next AI headline|35`,
+sas-protocol-layers|SAS 的分层：SCSI 命令、SSP/STP/SMP 与物理层|SAS Layers: SCSI Commands, SSP/STP/SMP and the Phy|34
+sata-protocol-layers|SATA、ATA 命令集与 AHCI 的分层|SATA Layers: Wire, ATA Commands and AHCI|35
+shared-bus-pci|共享总线：PCI 的仲裁、复用和时间账|The Shared Bus: PCI Arbitration, Multiplexing and Its Time Budget|36
+sorting-algorithms|排序算法 · 冒泡、归并与快排|Sorting algorithms · bubble, merge and quicksort|24
+tcp-congestion-control|TCP 拥塞控制 · 试探与退让|TCP congestion control · probe and back off|2o
+threejs-render-call|renderer.render() 每一帧做什么|What renderer.render() does each frame|37
+transformer-block|Transformer 的一层|The transformer block|38
+usb-c-pinout-cc|USB-C 的 24 根针和 CC 线|The 24 Pins of USB-C and the CC Line|39
+usb-storage-layers|USB 存储在协议地图上的位置：两段协议和一颗桥接芯片|Where USB Storage Sits: Two Stacks and a Bridge Chip|3a
+v8-tiered-pipeline|V8 四级执行管线与懒解析|V8 4-tier execution pipeline & lazy parsing|3b
+why-virtual-addresses|为什么要虚拟地址|Why virtual addresses|3c
+bus-loading-reflected-wave|为什么并行总线跑不快：负载、反射波和时钟|Why a Parallel Bus Can't Go Fast: Loading, Reflected Waves and the Clock|36
+cache-address-split|一个地址怎么被拆开|How an address is split|28
+chromium-html-parser-blocking|HTML 字节流解析、CSSOM 阻塞与预加载扫描|HTML byte stream parsing, CSSOM blocking & preload scanner|29
+coherence-invariants|一致性的两条规矩：单写多读与数据值|Two invariants: single writer, multiple readers, and data value|27
+coherence-over-a-link|一致性跨过一根线：家代理|Coherence across a link: the home agent|2b
+container-oci-layer-chainid|OCI 镜像层与 ChainID 去重|OCI image layers and ChainID deduplication|2a
+cuda-grid-block-warp|网格、线程块、线程束：一张图怎么拆给两百万个线程|Grid, block, warp: splitting an image across two million threads|2g
+dram-address-mapping|bank、行、列与地址切分|Banks, rows, columns and address mapping|2c
+dynamic-power|动态功耗：功率随电压平方走|Dynamic power: power goes with voltage squared|2x
+ethernet-frame|一帧以太网，和线速下每个包的时间|One Ethernet frame, and the time per packet at line rate|2s
+forward-diffusion-process|前向加噪过程|The forward (noising) process|2e
+git-blob-content-addressing|Git Blob 对象与内容寻址哈希|Git blob objects and content addressing|2f
+hdd-seek-rotation-latency|机械硬盘：寻道、转动等待与外圈更快|Hard disks: seek, rotational latency and faster outer tracks|25
+induction-head|归纳头|Induction heads|38
+linear-attention-associativity|线性注意力的矩阵结合律|Linear Attention via Matrix Associativity|2n
+llvm-o0-alloca-stack|-O0 为什么把变量先放栈上（alloca）|Why -O0 puts local variables on the stack (alloca)|2p
+mach-zehnder-interference|振幅相互抵消：马赫–曾德尔干涉仪|Amplitudes cancel: the Mach–Zehnder interferometer|30
+memory-hierarchy-cache-walk|存储层级与缓存命中|Memory Latency Hierarchy and Cache Locality|2w
+merkle-proof|默克尔树与默克尔证明|Merkle trees and Merkle proofs|2i
+modular-arithmetic-finite-fields|模运算与有限域|Modular arithmetic and finite fields|2m
+nas-file-protocols|NAS 的文件协议：NFS、SMB 与小文件的往返|NAS file protocols: NFS, SMB and small-file round trips|26
+nginx-master-worker-reload|Master–Worker 与零停机热重载|Master–Worker architecture & zero-downtime reload|2r
+nvme-pcie-lanes-littles-law|PCIe 多车道与队列深度|PCIe Lanes and Little's Law in Storage|2t
+pages-and-flat-tables|页、偏移和多级页表|Pages, offsets and multi-level page tables|3c
+parallel-ata-timing-skew|并行 ATA 为什么跑不快：时序预算与线间偏斜|Why Parallel ATA Topped Out: Timing Budget and Skew|35
+pcie-lanes-generations|PCIe 通道与代：x16、x4 和每代的速率|PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation|2u
+pg-cost-planner|PostgreSQL 代价优化器与扫描路径选择|PostgreSQL Cost-Based Planner & Scan Crossover|2v
+pixel-clock|像素时钟与消隐：按真实时序表算|Pixel clock and blanking, from real timing tables|2d
+react-jsx-element-object|JSX 与 React Element 对象|JSX and React Element objects|32
+redis-resp-pipelining|RESP 协议与管道（Pipelining）|RESP wire framing & pipelining|33
+reset-vector|复位向量：第一条指令在 0xFFFFFFF0|The reset vector: the first instruction at 0xFFFFFFF0|2y
+riscv-instruction-formats|RISC-V 的寄存器和六种指令格式|RISC-V registers and the six instruction formats|2l
+scene-graph-world-matrix|场景图与世界矩阵|The scene graph and world matrices|37
+scsi-cdb-lun|SCSI 命令块 CDB、LUN 与标签队列|The SCSI CDB, LUNs and Tagged Queuing|34
+system-call|系统调用：程序故意触发的一次异常|The system call: an exception the program raises on purpose|2z
+two-bit-counter|1 位与 2 位饱和计数器、排序数组为什么快|1-bit and 2-bit counters; why the sorted array is faster|2q
+ulp-spacing|ulp：浮点数的格子越往外越稀|ulp: floats get sparser as they grow|2k
+usb-host-scheduling-microframe|USB 由主机调度：微帧与批量传输上限|USB Is Host-Scheduled: Microframes and the Bulk Ceiling|3a
+usb4-router-tunnel|USB4 路由器与隧道：4 字节包头|USB4 Routers and Tunnels: the 4-Byte Header|39
+v8-pointer-tagging-compression|指针标签、Smi 与指针压缩|Pointer tagging, Smi & pointer compression|3b
+xor-involution|异或自反性与魔数反推|XOR Involution & Trailer Key Recovery|2j
+8b10b-encoding|8b/10b 编码与逗号码|8b/10b Encoding and the Comma|35
+buffer-geometry|几何体：顶点、索引和字节|Geometry: vertices, indices and bytes|37
+cache-associativity-3c|相联度与三种缺失|Associativity and the three kinds of miss|28
+cache-tiling-blocking|矩阵分块与时间局部性|Loop Tiling and Temporal Locality|2w
+chromium-style-invalidation|从右向左选择器匹配、SelectorFilter 与失效集|Right-to-left selector matching, SelectorFilter & InvalidationSet|29
+compile-a-loop|把一个循环翻译成机器码|Hand-compiling a loop to machine code|2l
+container-overlayfs-copyup|OverlayFS 的 Copy-Up 与白化删除|OverlayFS copy-up and whiteout deletion|2a
+cxl-protocols|CXL 的三种协议和数据帧|CXL's three protocols and flits|2b
+dram-commands-timing|五个命令和时序：行命中、未命中、冲突|Five commands and their timings: row hit, miss and conflict|2c
+ecb-vs-cbc-fingerprint|AES-ECB 与 CBC 的密文指纹|AES-ECB vs CBC Ciphertext Fingerprints|2j
+entanglement-chsh|纠缠与 CHSH 游戏|Entanglement and the CHSH game|30
+fast-weight-capacity|快权重联想记忆与容量上限|Fast-Weight Memory & Rank Capacity|2n
+git-tree-snapshots|Git Tree 快照与 Merkle 子树共享|Git tree snapshots and Merkle subtree sharing|2f
+gshare|全局历史与 gshare|Global history and gshare|2q
+iscsi|iSCSI：SCSI 命令走 TCP，写要等 R2T|iSCSI: SCSI commands over TCP, writes wait for R2T|26
+llvm-ssa-mem2reg-phi|静态单赋值（SSA）与 mem2reg 的 phi 节点|Static Single Assignment (SSA) & mem2reg phi nodes|2p
+nginx-epoll-reuseport|Nginx epoll 事件循环、惊群与 SO_REUSEPORT|Nginx epoll loop, thundering herd & SO_REUSEPORT|2r
+northbridge-southbridge|北桥与南桥：前端总线、AGP 和汇合点|Northbridge and Southbridge: the Front-Side Bus, AGP and the Meeting Point|36
+nvme-64k-queues|64K 并行队列与无锁扩展|64K Parallel Queues and Lock-Free Scaling|2t
+one-way-function-discrete-log|单向函数与离散对数|One-way functions and the discrete logarithm|2m
+pcie-tlp|TLP：PCIe 上的包和包头|TLPs: the Packets and Headers of PCIe|2u
+pg-slotted-page-hot|8 KiB 分槽页与 HOT 同页更新|8 KiB Slotted Pages & HOT Updates|2v
+proof-of-work-difficulty|工作量证明、出块间隔与难度调整|Proof of work, block intervals and difficulty adjustment|2i
+psu-efficiency|电源效率与 80 PLUS|PSU efficiency and 80 PLUS|2x
+react-fiber-double-buffer|Fiber 链表与双缓冲架构|Fiber linked list and double buffering|32
+redis-embstr-listpack-encodings|redisObject、44 字节 embstr 与 listpack|redisObject, 44-byte embstr & listpack|33
+residual-layernorm|残差连接与层归一化|Residual connections and layer normalisation|38
+rounding-modes|舍入模式：落在两格之间怎么选|Rounding modes: choosing between two neighbours|2k
+rx-path|收一个包要走的路：描述符要提前取|The receive path: descriptors fetched ahead|2s
+score-and-langevin|分数与朗之万动力学|The score and Langevin dynamics|2e
+smr-shingled-recording-hamr|叠瓦式记录（SMR）与热辅助记录（HAMR）|Shingled (SMR) and heat-assisted (HAMR) recording|25
+snooping-msi-mesi-moesi|总线窥探：MSI、MESI 与 MOESI|Snooping: MSI, MESI and MOESI|27
+spi-flash-firmware|SPI 闪存：固件放在哪，读一行要多久|SPI flash: where firmware lives and how long a read takes|2y
+ssp-connection-overhead|SSP 的一次读：帧和两次连接|One SSP Read: Frames and Two Connections|34
+syscall-cost|一次进出内核要多少周期|What one kernel crossing costs|2z
+tearing-vsync|撕裂、垂直同步与卡顿|Tearing, vsync and stutter|2d
+usb-naming-line-rates|USB 命名与线速：Gen 1、Gen 2、×2 和编码|USB Names and Line Rates: Gen 1, Gen 2, ×2 and Encoding|3a
+usb4-bandwidth-allocation|一条 USB4 链路怎么分带宽|How One USB4 Link Is Shared|39
+v8-hidden-classes-map|隐藏类（Map）、Slack 追踪与字典模式|Hidden classes (Maps), slack tracking & dictionary mode|3b
+warp-scheduling-occupancy|线程束调度与占用率|Warp scheduling and occupancy|2g
+x86-64-page-walk|x86-64 四级页表逐位走一遍|An x86-64 four-level page walk, bit by bit|3c
+cache-replacement|满了换谁：LRU、伪 LRU 与 RRIP|Replacement: LRU, pseudo-LRU and RRIP|28
+cas-latency-ns|CL 折成纳秒|CAS latency in nanoseconds|2c
+chromium-layoutng-thrashing|LayoutNG 不可变片段与强制同步布局抖动|LayoutNG immutable fragments & forced synchronous layout thrashing|29
+container-linux-namespaces|Linux Namespaces 与 Rootless UID 映射|Linux Namespaces and Rootless UID mapping|2a
+cxl-device-types|CXL 的三类设备|The three CXL device types|2b
+delta-rule-memory-update|Delta 规则：先擦后写的投影更新|The Delta Rule: Erase Before Writing|2n
+denoising-objective-tweedie|去噪目标、后验均值与 Tweedie 公式|The denoising objective, the posterior mean and Tweedie's formula|2e
+diffie-hellman-key-exchange|Diffie–Hellman 密钥交换与中间人攻击|Diffie–Hellman key exchange and the man in the middle|2m
+directory-coherence|目录协议：核心多了怎么办|Directory coherence for many cores|27
+double-spend-confirmation|双花与确认数：中本聪的追赶概率|Double spends and confirmations: Nakamoto's catch-up probability|2i
+dual-port-multipath|双端口与多路径的可用度算术|Availability Arithmetic of Dual Port and Multipath|34
+exponential-amplitudes-holevo|2ⁿ 个振幅与霍列沃界|2ⁿ amplitudes and the Holevo bound|30
+fibre-channel-credits|光纤通道的缓冲区信用与距离|Fibre Channel buffer-to-buffer credits and distance|26
+git-commit-dag|Commit 对象与不可变提交有向无环图|Commit objects and the immutable DAG|2f
+hardware-root-of-trust|硬件信任根：CPU 之前先醒的安全芯片|Hardware root of trust: the security processor that wakes first|2y
+known-plaintext-oracle|已知明文校验与碰撞概率|Known-Plaintext Oracle & Collision Probability|2j
+llvm-pass-pipeline-fixed-point|Pass 管线与不动点迭代化简|Optimization pass pipeline & fixed-point iteration|2p
+memory-wall-littles-law|内存墙与利特尔法则|The Memory Wall and Little's Law|2w
+mmio|设备寄存器：物理地址上的一段「假内存」|Device registers: a stretch of pretend memory|2z
+multiphase-vrm|多相稳压（VRM）|Multiphase voltage regulators (VRM)|2x
+nand-cell-levels-slc-qlc|闪存单元：SLC、MLC、TLC、QLC、PLC 与读裕量|Flash cells: SLC to PLC and the read margin|25
+nginx-http-phases-location|Nginx 请求 11 阶段状态机与 location 优先级|Nginx 11-phase request pipeline & location precedence|2r
+numa-two-socket|内存控制器进了 CPU：NUMA 和远近内存|The Memory Controller Moves into the CPU: NUMA and Near and Far Memory|36
+nvme-ring-doorbell-dma|环形队列、门铃寄存器与 DMA|SQ/CQ Ring Buffers, Doorbells & DMA|2t
+parameters-flops|参数量与每个 token 的运算量|Parameter count and FLOPs per token|38
+pcie-flow-control|PCIe 的信用流控|Credit-Based Flow Control in PCIe|2u
+pcie-per-packet|每个包的 PCIe 开销：400G 小包装不下|PCIe bytes per packet: small packets at 400G do not fit|2s
+pg-mvcc-snapshot|PostgreSQL MVCC 与快照隔离|PostgreSQL MVCC & Snapshot Visibility|2v
+projection-depth-precision|投影、裁剪空间和深度精度|Projection, clip space and depth precision|37
+react-key-reconciliation|O(n) 列表协调与 key 身份识别|O(n) list reconciliation and keys|32
+redis-incremental-rehash|Redis 字典与渐进式 Rehash|Redis dict & progressive rehashing|33
+sata-fis-frames|FIS 帧：一条读命令在线上的样子|FIS Frames: One Read Command on the Wire|35
+single-cycle-datapath|单周期数据通路和控制信号|The single-cycle datapath and its control signals|2l
+subnormals-nan-inf|次正规数、无穷大和 NaN|Subnormals, infinity and NaN|2k
+tage|TAGE 预测器|The TAGE predictor|2q
+thunderbolt-daisy-chain|雷电菊花链：一台接一台|Daisy-Chaining Thunderbolt Devices|39
+tlb-and-reach|TLB 和它的覆盖范围|The TLB and its reach|3c
+usb-bulk-only-transport|Bulk-Only 传输：CBW、数据、CSW，一次一条|Bulk-Only Transport: CBW, Data, CSW, One at a Time|3a
+v8-inline-caches|内联缓存（LoadIC）：单态、多态与超态|Inline caches (LoadIC): monomorphic, polymorphic & megamorphic|3b
+variable-refresh|可变刷新率与低帧率补偿|Variable refresh rate and low framerate compensation|2d
+warp-divergence|分支发散：一个线程束走了两条路|Warp divergence: one warp, two paths|2g
+amdahl-gustafson-bus-cap|多核扩展、阿姆达尔与总线瓶颈|Multicore Scaling, Amdahl, and Bus Contention|2w
+btb-ras|分支目标缓冲与返回地址栈|Branch target buffer and return address stack|2q
+cache-as-ram-boot-time|用缓存当内存，以及开机时间花在哪|Cache as RAM, and where boot time goes|2y
+cache-write-policy|写回、写直达与写缓冲|Write-back, write-through and the write buffer|28
+cancellation-summation|灾难性抵消与求和算法|Catastrophic cancellation and summation|2k
+chipset-uplink|今天的主板：CPU 直连和芯片组的上行链路|Today's Motherboard: CPU Lanes and the Chipset Uplink|36
+chromium-property-trees|Pre-Paint 与四棵属性树（Transform / Clip / Effect / Scroll）|Pre-Paint & the four Property Trees|29
+clock-set-by-slowest|最慢的那条指令定了时钟|The slowest instruction sets the clock|2l
+container-veth-bridge-nat|容器网络：veth pair、网桥与 VXLAN MTU|Container networking: veth, bridge, NAT, and MTU|2a
+cxl-memory-expansion|内存扩展卡与冷热分层|Memory expansion and hot/cold tiering|2b
+ddpm-vs-ddim|DDPM 与 DDIM：步数和质量|DDPM vs DDIM: steps against quality|2e
+ddr5-burst-subchannel|64 字节一次突发与 DDR5 子通道|64-byte bursts and DDR5 subchannels|2c
+deutsch-jozsa|德意志–约萨算法|The Deutsch–Jozsa algorithm|30
+display-engine|显示引擎、合成器与颜色管线|Display engine, compositor and colour pipeline|2d
+ephemeral-memory-window|进程内存扫描与瞬时密钥窗口|Process Memory Scanning & Ephemeral Key Windows|2j
+flash-endurance-ecc-tbw|闪存为什么会坏：擦写次数、纠错码、TBW 与 DWPD|Why flash wears out: P/E cycles, ECC, TBW and DWPD|25
+frustum-culling-render-order|视锥体剔除和渲染顺序|Frustum culling and render order|37
+gated-deltanet-forgetting|Gated DeltaNet 与选择性遗忘门|Gated DeltaNet & Selective Decay|2n
+git-index-stat-cache|Git 暂存区 stat 缓存与 Racy Git|Git index stat cache and Racy Git|2f
+interrupt-handling|中断走过的路：向量、上半部、下半部|The path of an interrupt: vector, top half, bottom half|2z
+llvm-licm-aliasing-vectorize|循环不变量外提（LICM）、别名分析与 SIMD|Loop-invariant code motion (LICM), aliasing & SIMD|2p
+load-line-decoupling|负载线与去耦电容|Load line and decoupling|2x
+lost-update-race|丢失的更新：两个线程各加一百万次|The lost update: two threads each add a million|27
+memory-coalescing|合并访存：32 个地址，几次读|Memory coalescing: 32 addresses, how many reads|2g
+ncq-rotational-scheduling|NCQ：机械盘自己排队|NCQ: Letting a Hard Disk Reorder Its Queue|35
+network-storage-latency|网络存储的延迟账：介质、协议栈、光纤与交换机|The latency budget of network storage|26
+nginx-memory-pool|ngx_pool_t 按请求内存池与缓冲区链|Per-request ngx_pool_t memory pool & buffer chains|2r
+page-walk-cost|一次 TLB 缺失要付多少|What a TLB miss costs|3c
+pcie-ack-nak|ACK/NAK 与重发缓冲|ACK/NAK and the Replay Buffer|2u
+pg-vacuum-xid-wraparound|AUTOVACUUM、可见性映射与 32 位 XID 回卷|VACUUM, Visibility Map & 32-Bit XID Wraparound|2v
+proof-of-stake-bft|权益证明与拜占庭容错：为什么要三分之二|Proof of stake and Byzantine fault tolerance: why two thirds|2i
+react-hooks-linked-list|Hook 链表与环形更新队列|Hooks linked list and circular queue|32
+redis-zset-skiplist|ZSET 有序集合与跳跃表（zskiplist）|Sorted sets (ZSET) & the skiplist|33
+rsa-signatures-padding|RSA 签名、可塑性与填充|RSA signatures, malleability and padding|2m
+rss|RSS：托普利茨哈希把连接分给队列|RSS: a Toeplitz hash spreads connections over queues|2s
+sas-expander-fanout|SAS 扩展器、地址与分区|SAS Expanders, Addresses and Zoning|34
+ssd-nand-channel-parallelism|SSD 多通道 NAND 并行|Multi-Channel NAND Die Parallelism|2t
+training-loss-curve|训练曲线与能力突然出现|The training curve and sudden abilities|38
+uasp-command-queuing|UASP：四条管道、标签和 USB 3 的流|UASP: Four Pipes, Tags and USB 3 Streams|3a
+usb4-pam3-asymmetric|80 Gb/s 怎么来：PAM3 与 3+1 非对称|Where 80 Gb/s Comes From: PAM3 and 3+1|39
+v8-ignition-bytecode|Ignition 累加器字节码与 FeedbackVector|Ignition accumulator bytecode & FeedbackVector|3b
+arm64-calling-convention|ARM64 调用约定与断点排查|ARM64 Calling Convention & Breakpoint Triage|2j
+atomic-instructions|原子指令：LOCK、CAS、LL/SC 与 LSE|Atomic instructions: LOCK, CAS, LL/SC and LSE|27
+bank-groups|bank 组与 tCCD_L|Bank groups and tCCD_L|2c
+cache-inclusion|三级各管什么：包含、排他与共享 L3|What each level does: inclusive, exclusive and the shared L3|28
+chromium-paint-layer-explosion|PaintRecord 绘制清单与层爆炸陷阱|PaintRecord display lists & the layer explosion trap|29
+chunkwise-ssd-parallelism|分块并行训练与结构化状态空间对偶|Chunkwise Training & State Space Duality|2n
+consensus-incentives-51-attack|激励、自私挖矿与 51% 攻击的成本|Incentives, selfish mining and the cost of a 51% attack|2i
+container-cgroups-cpu-throttling|cgroups v2 CPU 带宽节流与毛刺|cgroups v2 CPU throttling and tail stalls|2a
+current-into-die|几百安怎么进到晶粒里|How hundreds of amps get into the die|2x
+display-link|DisplayPort 与 HDMI：一根线放得下什么|DisplayPort and HDMI: what fits in one cable|2d
+display-over-usb-c|USB-C 接显示器要多少带宽|How Much a Monitor Needs over USB-C|39
+elliptic-curve-cryptography|椭圆曲线密码|Elliptic-curve cryptography|2m
+five-stage-pipeline|五级流水线|The five-stage pipeline|2l
+flash-translation-layer-gc|闪存翻译层（FTL）：不能原地改写与垃圾回收|The flash translation layer: no in-place updates, garbage collection|25
+flow-steering|把包送到对的核心：RFS、aRFS 和亲和性|Steering packets to the right core: RFS, aRFS and affinity|2s
+fused-multiply-add|FMA：乘加只舍入一次|FMA: multiply and add with one rounding|2k
+git-refs-head-reflog|分支、HEAD、标签与 reflog 垃圾回收|Branches, HEAD, tags and reflog GC|2f
+gpu-systolic-array|GPU 并发与脉动阵列|GPU Throughput and Systolic Arrays|2w
+grover-search|格罗弗搜索|Grover search|30
+huge-pages|大页：2 MiB 和 1 GiB|Huge pages: 2 MiB and 1 GiB|3c
+llvm-ub-nsw-poison|未定义行为（nsw / poison）与检查消除|Undefined behavior (nsw / poison) & deleted checks|2p
+memory-pooling-switch|内存池与 CXL 交换机|Memory pools and CXL switches|2b
+napi|NAPI：先中断，再一批批轮询|NAPI: interrupt first, then poll in batches|2z
+network-on-chip|芯片里面的路：环形总线和网格|Roads Inside the Chip: Ring Bus and Mesh|36
+nginx-smooth-weighted-round-robin|平滑加权轮询（SWRR）均衡算法|Smooth Weighted Round-Robin (SWRR)|2r
+pcie-enumeration|开机枚举、配置空间与 BAR|Enumeration, Configuration Space and BARs|2u
+pg-shared-buffers-clock|shared_buffers 时钟扫描与双缓冲|shared_buffers Clock Sweep & Double Buffering|2v
+probability-flow-and-flow-matching|概率流、流匹配与再拉直|Probability flow, flow matching and rectified flow|2e
+rdma-roce-lossless|RDMA、RoCE v2 与无损以太网|RDMA, RoCE v2 and lossless Ethernet|26
+react-subtree-flags|beginWork / completeWork 与子树脏标记|beginWork, completeWork, and subtreeFlags|32
+redis-io-threads|Redis 8 多线程网络 I/O（io-threads）|Redis 8 threaded network I/O (io-threads)|33
+sas-wide-port|宽端口：四条道不能合成一条|Wide Ports: Four Lanes Are Not One Fast Lane|34
+sata-link-power-hotplug|热插拔与链路省电：Partial、Slumber、DevSleep|Hot Plug and Link Power: Partial, Slumber, DevSleep|35
+scaling-laws-chinchilla|规模定律与 Chinchilla 最优|Scaling laws and Chinchilla-optimal training|38
+shader-program-cache|材质怎么变成着色器程序|How a material becomes a shader program|37
+shared-memory-bank-conflicts|共享内存的 bank 冲突|Shared-memory bank conflicts|2g
+ssd-write-amplification-trim|写放大、垃圾回收与 Trim|Write Amplification, Garbage Collection & Trim|2t
+superscalar-ilp|超标量与指令级并行|Superscalar issue and instruction-level parallelism|2q
+uefi-phases-acpi|UEFI 的阶段与 ACPI 表|UEFI phases and the ACPI tables|2y
+usb-bridge-translation-bottleneck|桥接芯片：SCSI 翻译与链条上的瓶颈|The Bridge Chip: SCSI Translation and the Bottleneck|3a
+v8-deoptimization-osr|投机优化、OSR 与去优化退回|Speculative optimization, OSR & deoptimization bailout|3b
+arm64-adrp-aslr|ARM64 ADRP 相对寻址与 ASLR|ARM64 ADRP Addressing & ASLR|2j
+back-invalidate|背向作废：几台主机共用一行|Back-invalidate: several hosts sharing one line|2b
+certificates-chain-of-trust|签名、证书链与 TLS 握手|Signatures, certificate chains and the TLS handshake|2m
+chromium-tiling-checkerboarding|TileManager 分块光栅化、双缓冲树与棋盘格|TileManager tiling, OOP-R raster & checkerboarding|29
+classifier-free-guidance|无分类器引导|Classifier-free guidance|2e
+container-cgroups-memory-oom|cgroups v2 统一内存、页缓存与 OOM Kill|cgroups v2 unified memory, PSI, and OOM kill|2a
+contended-cache-line|核心之间搬一行要多久|How long a line takes to move between cores|27
+data-hazard-forwarding|数据冒险与转发路径|Data hazards and the forwarding paths|2l
+descriptor-ring|DMA 与描述符环|DMA and the descriptor ring|2z
+die-to-die-links|芯粒之间的连线：UCIe 和每比特的能耗|Links Between Chiplets: UCIe and Energy per Bit|36
+dimms-per-channel-training|插几根：飞越式布线与训练|DIMMs per channel: fly-by routing and training|2c
+dsc-chroma|DSC 与 4:2:0：压一压画面|DSC and 4:2:0: squeezing the picture|2d
+dvfs-race-to-idle|调频调压与冲刺再睡|DVFS and race to idle|2x
+external-ssd-thermal-throttling|移动固态的发热降速：集总热容模型|External SSD Thermal Throttling: A Lumped Thermal Model|3a
+git-three-way-merge|Myers 差分与三方合并冲突|Myers diff and three-way merge|2f
+gpt-partition-table|GUID 分区表：表头、CRC32 与备份|The GUID partition table: header, CRC32 and the backup|2y
+hybrid-ratio-exact-recall|3:1 混合注意力与大海捞针精确回忆|3:1 Hybrid Ratio & Exact Recall Bookmarks|2n
+l1-size-vipt|为什么 L1 这么小|Why L1 is small|28
+llvm-instruction-selection|指令选择：SelectionDAG 与 GlobalISel|Instruction selection: SelectionDAG & GlobalISel|2p
+low-precision-formats|FP16、BF16 和 8 位浮点：为 AI 砍掉的位|FP16, BF16 and 8-bit floats: bits cut for AI|2k
+nginx-limit-req-leaky-bucket|limit_req 共享内存漏桶限流|limit_req shared-memory leaky-bucket rate limiting|2r
+nvme-over-fabrics|NVMe-oF：胶囊、NVMe/TCP 与 NVMe/RDMA|NVMe-oF: capsules, NVMe/TCP and NVMe/RDMA|26
+nvme-polling-vs-interrupts|轮询 vs 中断（io_uring / SPDK）|Polling vs. Interrupts (io_uring / SPDK)|2t
+offloads|交给网卡做：校验、TSO 分段、GRO 和 LRO|Offloads: checksums, TSO, GRO and LRO|2s
+ooo-renaming|乱序执行与寄存器重命名|Out-of-order execution and register renaming|2q
+page-faults|缺页与按需调页|Page faults and demand paging|3c
+pcie-dma-msi|DMA 与 MSI：中断也是一次写内存|DMA and MSI: an Interrupt Is a Memory Write|2u
+pg-nbtree-lehman-yao|nbtree High Key 并发分裂与右链遍历|nbtree Lehman & Yao Splits & Right-Links|2v
+port-multiplier-esata-msata|端口倍增器、eSATA、mSATA 与 M.2 SATA|Port Multipliers, eSATA, mSATA and M.2 SATA|35
+react-layout-vs-passive-effect|Commit 三阶段与 useLayoutEffect vs useEffect|Commit phases: useLayoutEffect vs. useEffect|32
+redis-bgsave-cow-aof|BGSAVE 写时复制与多部分 AOF 持久化|BGSAVE fork Copy-on-Write & multi-part AOF|33
+roofline-model|屋顶线模型与算术强度|The Roofline Model and Arithmetic Intensity|2w
+sata-tunneling-protocol|STP：SAS 口为什么认 SATA 盘|STP: Why a SAS Port Accepts a SATA Drive|34
+shor-factoring|肖尔算法与 RSA|Shor's algorithm and RSA|30
+smart-contract-state-machine|智能合约：账本上的状态机|Smart contracts: a state machine on the ledger|2i
+standard-material-brdf|MeshStandardMaterial 的光照公式|The lighting formula of MeshStandardMaterial|37
+storage-interface-layer-map|存储接口分层地图：外形、连接器、链路、传输、命令集|Storage interface map: form factor, connector, link, transport, command set|25
+tiled-matmul-gpu|分块矩阵乘法的两级屋顶|Tiled matrix multiply: two levels of roofs|2g
+training-cost|训练一个大模型要多少钱|What training a large model costs|38
+usb-pd-epr|USB PD：谈出来的瓦数与 EPR|USB Power Delivery: Negotiated Watts and EPR|39
+v8-elements-kind|数组 ElementsKind 单向转换格|Array ElementsKind one-way lattice|3b
+bits-of-security|安全位数与数域筛|Bits of security and the number field sieve|2m
+block-scaled-formats|INT8 与块缩放：MX、NVFP4|INT8 and block scaling: MX and NVFP4|2k
+blockchain-frontier|区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗|Blockchain frontier (December 2026): throughput, finality and energy|2i
+c-states|C-state：空闲时睡多深|C-states: how deep to sleep when idle|2x
+cache-prefetch|预取：下一行与步长|Prefetching: next-line and stride|28
+chromium-viz-surface-aggregation|Viz CompositorFrame、SurfaceAggregator 与跨源聚合|Viz CompositorFrame & cross-process SurfaceAggregator|29
+container-seccomp-capabilities|Capabilities 与 seccomp-bpf 安全边界|Capabilities and seccomp-bpf security perimeter|2a
+control-hazard|控制冒险：分支的代价|Control hazards: the cost of a branch|2l
+ddio|DDIO：包写进缓存，和漏掉的那部分|DDIO: packets written into the cache, and the leak|2s
+ddr5-ecc|片上 ECC 和旁路 ECC|On-die ECC and side-band ECC|2c
+diffusion-memorisation|完美的去噪器只会抄：记忆与泛化|A perfect denoiser only copies: memorisation and generalisation|2e
+dma-remapping|给设备装一张页表|A page table for devices|2z
+git-packfile-delta|Packfile 增量压缩与 .idx 扇出索引|Packfile delta compression and .idx fanout|2f
+hybrid-decode-roofline|屋顶线下的长上下文吐字加速|Roofline Decode Speedup at Long Context|2n
+i2c-pull-up|到今天还共用的小总线：I²C 和上拉电阻|The Small Buses Still Shared Today: I²C and Pull-up Resistors|36
+libcpp-std-string-sret|sret 返回指针与 libc++ std::string 布局|sret Return Pointer & libc++ std::string Layout|2j
+llm-inference-memory-bound|大模型推理的内存瓶颈|Why LLM Inference Is Memory-Bound|2w
+llvm-register-allocation-spill|活跃度分析、干涉图着色与寄存器溢出|Liveness analysis, graph coloring & register spilling|2p
+lora-finetuning|微调、RLHF 与 LoRA|Fine-tuning, RLHF and LoRA|38
+mma-number-formats|矩阵乘加指令与数字格式|Matrix multiply-accumulate instructions and number formats|2g
+multipath-ana-alua|多路径的分流与切换：ALUA 与 ANA|Splitting and failing over across paths: ALUA and ANA|26
+nginx-rbtree-timers|红黑树定时器与 300 毫秒懒更新|Red-black timer tree & 300 ms lazy updates|2r
+nvlink-nvswitch|NVLink 与 NVSwitch|NVLink and NVSwitch|2b
+nvme-pcie6-zns-gpudirect|PCIe 6.0、ZNS 与 GPUDirect Storage|PCIe 6.0, ZNS & GPUDirect Storage|2t
+page-replacement|内存不够时换出谁|Which page to evict|3c
+panel-rows|屏里面：时序控制器和一行的充电时间|Inside the panel: the TCON and the time a row gets|2d
+pcie-channel-loss|通道损耗预算与重定时器|Channel Loss Budgets and Retimers|2u
+pg-hash-join-work-mem|PostgreSQL 连接策略与 work_mem 磁盘溢出|Join Algorithms & work_mem Disk Spills|2v
+quantum-speedup-limits|哪些问题有加速：BQP 与平方加速的打平点|Which problems speed up: BQP and the quadratic crossover|30
+rasterization-depth-test|光栅化、深度测试和透明排序|Rasterisation, the depth test and transparency|37
+react-event-delegation-batching|根容器事件委托与微任务自动合批|Root event delegation and automatic batching|32
+redis-active-expire|Redis 惰性删除与定期采样过期（activeExpireCycle）|Lazy deletion & bounded activeExpireCycle|33
+rob-precise|重排序缓冲与精确异常|The reorder buffer and precise exceptions|2q
+secure-boot-chain|安全启动：一级验一级的签名链|Secure Boot: a chain of signature checks|2y
+sequential-consistency-store-buffer|顺序一致性与存储缓冲|Sequential consistency and the store buffer|27
+ssd-vs-hdd-latency-bandwidth|固态硬盘为什么比机械硬盘快：延迟与带宽|Why SSDs are faster than hard disks: latency and bandwidth|25
+t10-pi-dif|T10 PI：每个块多 8 字节|T10 PI: Eight More Bytes per Block|34
+thunderbolt-dma-iommu|雷电 DMA 攻击与 IOMMU|Thunderbolt DMA Attacks and the IOMMU|39
+thunderbolt-usb4-pcie-tunnel|雷电与 USB4 的 PCIe 隧道：不翻译的路|PCIe Tunnelling in Thunderbolt and USB4|3a
+v8-orinoco-gc|Orinoco 分代与并发垃圾回收|Orinoco generational & concurrent garbage collection|3b
+why-sata-stopped-at-6g|为什么 SATA 停在 6 Gb/s|Why SATA Stopped at 6 Gb/s|35
+benchmark-noise|基准测试的误差、饱和与污染|Benchmark noise, saturation and contamination|38
+bql|发包的路和 BQL：发送环里排多少字节|The transmit path and BQL: how many bytes to queue|2s
+chromium-compositor-isolation|主线程卡顿隔离：top/left 对决 transform/opacity|Main-thread jank isolation: left vs. transform|29
+container-pid1-signals-zombies|容器里的 PID 1：信号忽略与僵尸回收|Container PID 1: ignored signals and zombie reaping|2a
+data-movement-energy-hbm|数据搬运能耗与 HBM 封装|Data Movement Energy and HBM Packaging|2w
+decoherence-noise|噪声与退相干|Noise and decoherence|30
+driver-model|驱动模型：比对、probe、绑定|The driver model: match, probe, bind|2z
+false-sharing|MESI 入门与伪共享|A first look at MESI, and false sharing|28
+flash-drive-sd-card-speed|U 盘和存储卡：几颗闪存与总线|Flash Drives and Memory Cards: A Few Dies and a Bus|3a
+fork-copy-on-write|fork 与写时复制|fork and copy-on-write|3c
+git-protocol-partial-clone|协议 v2、浅克隆与部分克隆|Wire protocol v2, shallow & partial clones|2f
+hybrid-attention-frontier-2026|混合注意力前沿谱系（2026 年 11 月）|Hybrid Attention Landscape (Nov 2026)|2n
+interconnect-frontier-2026|互连的前沿（截至 2026 年 11 月）：UCIe 3.0 与 4.0、3D 堆叠、CXL 4.0|The Interconnect Frontier (as of November 2026): UCIe 3.0 and 4.0, 3D Stacking, CXL 4.0|36
+iron-law-of-performance|性能的铁律|The iron law of performance|2l
+latent-diffusion-cross-attention|潜扩散与交叉注意力|Latent diffusion and cross-attention|2e
+llvm-thinlto-pgo|PGO 与 ThinLTO 链接时跨文件优化|PGO & ThinLTO cross-translation-unit optimization|2p
+lpddr-gddr-mrdimm|LPDDR、GDDR7、CAMM2 与 MRDIMM|LPDDR, GDDR7, CAMM2 and MRDIMM|2c
+mipmap-texture-filtering|纹理过滤、mipmap 和颜色空间|Texture filtering, mipmaps and colour space|37
+motion-blur|液晶、OLED 与运动模糊|LCD, OLED and motion blur|2d
+nginx-sendfile-proxy-buffering|sendfile 零拷贝与 proxy_buffering 解耦|sendfile zero-copy & proxy_buffering decoupling|2r
+pcie-pam4|PAM4 与眼图|PAM4 and Eye Diagrams|2u
+pg-wal-full-page-writes|PostgreSQL WAL、CRC-32C 与全页写防撕裂|WAL, CRC-32C & Full-Page Writes|2v
+pixel-quads|像素按 2×2 着色：小三角形为什么费|Shading in 2×2 quads: why small triangles cost|2g
+power-limits-thermal|功率墙与温度墙：PL1、PL2、Tau|Power and thermal limits: PL1, PL2, Tau|2x
+quantum-threat-shor-grover|量子威胁：Shor、Grover 与先存后解|The quantum threat: Shor, Grover, harvest now decrypt later|2m
+react-lanes-scheduler|31 位 Lanes 优先级与并发抢占|31-bit Lanes and concurrent scheduling|32
+redis-approx-lru-morris-lfu|近似 LRU 采样池与 8 位 Morris 计数器 LFU|Approximate LRU pool & 8-bit Morris LFU|33
+replication-vs-erasure-coding|三副本与纠删码：空间、持久性与修理代价|Replication vs erasure coding: space, durability and repair|26
+ring-all-reduce|环形全归约|Ring all-reduce|2b
+sas4-fec|24G SAS 的 128b/150b 编码与纠错|24G SAS: 128b/150b Coding and FEC|34
+sata-frontier-2026|SATA 的前沿（截至 2026 年 11 月）|Where SATA Stands (as of November 2026)|35
+secure-boot-revocation|撤销签过名的引导程序：dbx、SBAT 与整张证书|Revoking signed boot loaders: dbx, SBAT and whole certificates|2y
+simd-masks|SIMD：一条指令算一排，以及掩码|SIMD: one instruction, many lanes, and masks|2k
+storage-frontier-2026|存储前沿（2026 年 11 月）：HAMR 出货、闪存层数、QLC 与 PLC|Storage frontier (Nov 2026): HAMR shipping, NAND layers, QLC and PLC|25
+thunderbolt-vs-usb4-requirements|雷电 4/5 与 USB4 的必选清单|Thunderbolt 4/5 vs USB4: the Mandatory List|39
+tso-weak-ordering-fences|x86-TSO 与 Arm、RISC-V 的弱模型：栅栏、获取与释放|x86-TSO versus Arm and RISC-V weak ordering: fences, acquire and release|27
+v8-eventloop-microtasks|事件循环与微任务检查点接缝|Event loop & microtask checkpoint seam|3b
+window-size|乱序窗口有多大|How big the out-of-order window is|2q
+auto-vectorization|自动向量化与求和顺序|Auto-vectorisation and summation order|2k
+cache-latency-staircase|追指针：看得见的缓存台阶|Pointer chasing: the cache staircase you can measure|28
+chromium-graphite-frontier|Skia Graphite、滚动驱动动画与 Speculation Rules 前沿|Skia Graphite, scroll-driven animations & Speculation Rules|29
+cisc-risc-micro-ops|CISC 与 RISC，x86 的微操作|CISC vs RISC and x86 micro-ops|2l
+container-frontier-microvm-erofs-wasi|前沿沙盒与镜像演化：ID-map、MicroVM、EROFS 与 WASI 0.3|Container frontiers: idmapped mounts, MicroVMs, EROFS, and WASI 0.3|2a
+context-switch-tlb|进程切换、PCID 和 KPTI|Context switches, PCID and KPTI|3c
+datacenter-power|数据中心供电：48 伏与 800 伏直流|Data-center power: 48 V and 800 V DC|2x
+generative-model-frontier-2026|图像与视频生成的前沿（2026 年 11 月）|The image and video generation frontier (November 2026)|2e
+git-reftable-sha256-frontier|Reftable 引用后端、SHA-256 与稀疏索引前沿|Reftable backend, SHA-256 transition & sparse index|2f
+gpu-memory-hierarchy|GPU 的存储层次，和不做的一致性|The GPU memory hierarchy, and the coherence it skips|2g
+hdr-pq|HDR 与 PQ 曲线|HDR and the PQ curve|2d
+io-stack|一次 read() 穿过的每一层|Every layer one read() crosses|2z
+kv-cache|推理时缓存键和值：以内存换运算|Caching keys and values at inference: memory for compute|38
+lattices-lwe-ml-kem|格、LWE 与 ML-KEM|Lattices, learning with errors and ML-KEM|2m
+llvm-mlir-bolt-frontier-2026|LLVM 前沿：MLIR、BOLT 与 CSSPGO（2026 年 11 月）|LLVM frontier: MLIR, BOLT & CSSPGO (November 2026)|2p
+measured-boot-tpm|度量启动：TPM 的 PCR 扩展|Measured boot: TPM PCR extends|2y
+memory-wall-frontier-2026|HBM4、共封装光学与算力前沿|HBM4, Co-Packaged Optics, and the 2026 Frontier|2w
+network-storage-frontier|网络存储的前沿（截至 2026 年 11 月）|The network storage frontier (as of November 2026)|26
+nginx-http3-pingora-frontier|QUIC 热重载、Pingora 与 Envoy 架构演进|QUIC reloads, Pingora & Envoy architectures|2r
+pcie-flit|FLIT 模式与前向纠错|FLIT Mode and Forward Error Correction|2u
+pg-aio-skipscan-pgvector-frontier|PostgreSQL 18 异步 I/O、19 在线重构与 pgvector HNSW|PostgreSQL 18 AIO, 19 REPACK & pgvector HNSW Frontier|2v
+quantum-error-correction|量子纠错：重复码与表面码|Quantum error correction: repetition and surface codes|30
+react-compiler-rsc-frontier|React Compiler、RSC、Activity 与 ViewTransition|React Compiler, RSC, Activity, and ViewTransition|32
+reading-a-drive-spec-sheet|读硬盘规格表时问三件事|Three Questions for a Drive Spec Sheet|35
+reading-a-system|看一台机器的三个问题|Three Questions for Reading a Machine|36
+redis-hash-slots|Redis Cluster 16,384 哈希槽与 {hash-tag}|Redis Cluster 16,384 hash slots & {hash-tag}|33
+rowhammer|行锤与防护：TRR、RFM、PRAC|Row hammer and its defences: TRR, RFM, PRAC|2c
+sas-frontier|SAS 的前沿（截至 2026 年 11 月）|The SAS Frontier (as of November 2026)|34
+scale-up-scale-out|纵向扩展、横向扩展与 UALink|Scale-up, scale-out and UALink|2b
+shadow-mapping|阴影贴图、条纹和偏移|Shadow maps, acne and bias|37
+spectre|Spectre：猜测为什么会泄露秘密|Spectre: why guessing leaks secrets|2q
+spinlock-scaling|锁的扩展性：TAS、TTAS、排号锁与 MCS|Lock scaling: TAS, TTAS, ticket and MCS|27
+thunderbolt-frontier|雷电与 USB4 的前沿（2026）|Thunderbolt and USB4 Frontier (2026)|39
+usb-storage-frontier-2026|USB 与雷电存储的前沿（2026 年 11 月）|The USB and Thunderbolt Storage Frontier (November 2026)|3a
+v8-turboshaft-sandbox-jspi-frontier|Turboshaft、V8 堆沙箱与 WebAssembly JSPI 前沿|Turboshaft, V8 Heap Sandbox & WebAssembly JSPI frontier|3b
+xdp|XDP 与 AF_XDP：在驱动里处理包|XDP and AF_XDP: handling packets in the driver|2s
+cache-frontier|缓存的前沿（2026 年 11 月）|The cache frontier (November 2026)|28
+chromium-jank-troubleshooting|网页卡顿或掉帧时先问的三件事|Three diagnostic questions for web page jank|29
+coherence-frontier-2026|前沿（2026 年 11 月）：几百个核心的一致性域|Frontier (November 2026): coherence domains of hundreds of cores|27
+display-latency|从点鼠标到屏幕变亮|From mouse click to photons|2d
+draw-call-cost|draw call 的开销和实例化|What a draw call costs, and instancing|37
+epoll-io-uring|少走几次门：epoll 与 io_uring|Fewer crossings: epoll and io_uring|2z
+frontier|分支预测与推测执行的前沿（截至 2026 年 11 月）|The frontier of prediction and speculation (as of November 2026)|2q
+gpu-frontier-2026|前沿在哪（2026 年 11 月）|Where the frontier is (November 2026)|2g
+in-package-coherence|封装里的一致性：MI300A 与 Grace Hopper|Coherence in one package: MI300A and Grace Hopper|2b
+inference-roofline|推理的屋顶线：为什么受内存带宽限制|The inference roofline: why decoding is memory-bound|38
+isa-frontier-2026|指令集的前沿（2026 年 11 月）|The ISA frontier (November 2026)|2l
+kernel-handoff-smp|交给内核，INIT-SIPI-SIPI 叫醒其余核心|Kernel handoff and waking the other cores with INIT-SIPI-SIPI|2y
+latency-throughput-frequency|乘加的延迟、吞吐和宽向量降频|FMA latency, throughput and wide-vector clocks|2k
+memory-diagnostic-checklist|诊断芯片与程序的四个问题|Four Questions for Any Chip or Slow Program|2w
+memory-frontier-2026|内存的前沿（截至 2026 年 11 月）|The memory frontier (as of November 2026)|2c
+nested-paging|虚拟机里的二维页表|Two-dimensional page walks in virtual machines|3c
+network-storage-checklist|看到网络存储时问的三件事|Three questions to ask about network storage|26
+pcie-frontier|PCIe 7.0、8.0 与合规测试的进展|Where PCIe 7.0, 8.0 and Compliance Stand|2u
+pg-diagnostic-checklist|PostgreSQL 慢查询与膨胀诊断三问|Three Questions for Slow or Bloated PostgreSQL Queries|2v
+post-quantum-frontier-2026|后量子迁移的前沿（2026 年）|The post-quantum frontier (2026)|2m
+power-frontier|供电前沿（2026 年 11 月）|Power-delivery frontier (November 2026)|2x
+quantum-frontier-2026|2026 年的前沿：硬件、量子优势与资源估计|The 2026 frontier: hardware, advantage claims and resource estimates|30
+rdma-nic|网卡里的 RDMA：队列对和单边写|RDMA inside the NIC: queue pairs and one-sided writes|2s
+reading-sas-specs|看到 SAS 时问三件事|Three Questions When You See SAS|34
+reading-usb-speed-labels|看包装时问三件事|Three Questions for a USB Speed Label|3a
+redis-scan-reverse-cursor|SCAN 逆二进制游标与扩缩容遍历|Reverse-binary SCAN cursor across resizes|33
+thunderbolt-summary|雷电接口是怎么工作的|How Thunderbolt Works|39
+ai-nic|训练集群里的网卡：ECMP 和包喷洒|NICs in training clusters: ECMP and packet spraying|2s
+arm-apple-boot|Arm 与苹果的开机链|How Arm and Apple machines boot|2y
+display-frontier|显示的前沿（2026 年 11 月）|The display frontier (November 2026)|2d
+gpu-code-checklist|写 GPU 代码前问三件事|Three questions before writing GPU code|2g
+interconnect-frontier|互连的前沿（2026 年 11 月）|Interconnect frontier (November 2026)|2b
+kernel-bypass|绕开内核，以及虚拟机里的设备|Kernel bypass and devices in virtual machines|2z
+pcie-summary|PCIe 翻倍的三种办法|Three Ways PCIe Doubled|2u
+quantization|量化：把权重压成更少的位|Quantisation: fewer bits per weight|38
+raycaster-picking|射线拾取|Picking with a raycaster|37
+reading-a-memory-module|看一根内存条时问三件事|Three questions to ask of a memory module|2c
+reading-branchy-code|看一段代码时问三件事|Three questions about a piece of code|2q
+reading-cache-specs|看一颗芯片的缓存时问三件事|Three questions about a chip's caches|28
+reading-code-speed|看代码、比 CPU 时问的三件事|Three questions for code and for CPUs|2l
+reading-quantum-news|读量子新闻的五个问题|Five questions for reading quantum news|30
+redis-vector-sets-frontier|Redis 8 Vector Sets、kvobj 与无共享架构|Redis 8 Vector Sets, kvobj & shared-nothing engines|33
+shared-data-checklist|写共享数据前问三件事|Three questions before writing shared data|27
+sve-sme-amx|SVE、SME 和 AMX：不定宽的向量与矩阵单元|SVE, SME and AMX: length-agnostic vectors and matrix units|2k
+throttle-checklist|电脑降频时先查哪一段|Which stage limits first when a PC throttles|2x
+vm-frontier|虚拟内存的前沿（2026 年 11 月）|The frontier of virtual memory (November 2026)|3c
+boot-frontier-2026|开机的前沿：证书到期、开源固件与 Pluton|The frontier: certificate expiry, open firmware and Pluton|2y
+cpu-math-frontier-2026|CPU 数值计算的前沿（2026 年 11 月）|The frontier of CPU arithmetic (November 2026)|2k
+display-troubleshoot|屏幕不对劲时问的三件事|Three questions when a screen misbehaves|2d
+judge-an-interconnect|看一套互连的三个问题|Three questions to ask of an interconnect|2b
+mixture-of-experts|专家混合（MoE）|Mixture of experts (MoE)|38
+nic-frontier|网卡的前沿（2026 年 11 月）|The network-card frontier (November 2026)|2s
+os-hardware-frontier|前沿：io_uring 的安全代价、Rust 驱动、用户态|The frontier: io_uring security, Rust drivers, user space|2z
+quaternion-slerp|四元数和球面插值|Quaternions and slerp|37
+vm-checklist|程序慢的时候问三件事|Three questions when a program is slow|3c
+boot-troubleshooting|开不了机时问的三件事|Three questions when a computer will not boot|2y
+io-troubleshooting|程序卡在 I/O 上时问的三件事|Three questions when a program is stuck on I/O|2z
+nic-checklist|看一张网卡时问的三件事|Three questions to ask of a network card|2s
+speculative-decoding|投机解码、蒸馏与推理 token|Speculative decoding, distillation and reasoning tokens|38
+webgpu-frontier|WebGPU 和 three.js 的新渲染器|WebGPU and the new three.js renderer|37
+interpretability-ablation|可解释性：消融、叠加与稀疏自编码器|Interpretability: ablation, superposition and sparse autoencoders|38
+frontier-2026|2026 年的前沿：算力、价格、考卷与法规|The frontier in 2026: compute, prices, tests and law|38
+reading-ai-news|读大模型新闻时问的五个问题|Five questions for the next AI headline|38`,
 "society": `1
 diversification|分散投资 · 相关性决定波动|Diversification · correlation sets the wobble|=
 risk-return|风险与回报 · 风险溢价|Risk & return · the risk premium|=
 stocks-bonds|股票与债券 · 所有权与债权|Stocks & bonds · ownership vs lending|=
 2
-auctions|拍卖：报价与真话|Auctions: bidding and telling the truth|3a
-ethical-frameworks|伦理框架 · 后果、权利、公平与同意|Ethical frameworks · consequences, rights, fairness and consent|3b
+auctions|拍卖：报价与真话|Auctions: bidding and telling the truth|3d
+ethical-frameworks|伦理框架 · 后果、权利、公平与同意|Ethical frameworks · consequences, rights, fairness and consent|3e
 fees-compounding|费率与复利 · 1% 吃掉多少|Fees & compounding · what 1% really costs|=
 interest-rates-bonds|利率与债券价格 · 利率升，债价跌|Interest rates & bond prices · rates up, prices down|=
-money-as-iou|钱是一张人人都收的欠条|Money as an IOU everyone accepts|3c
-nominal-vs-effective-rate|名义年利率、月利率与实际年利率|Nominal rate, periodic rate and effective annual rate|3d
+money-as-iou|钱是一张人人都收的欠条|Money as an IOU everyone accepts|3f
+nominal-vs-effective-rate|名义年利率、月利率与实际年利率|Nominal rate, periodic rate and effective annual rate|3g
 phonemes|音位与最小对立|Phonemes & minimal pairs|=
-schelling-segregation|谢林隔离模型：温和偏好推出强烈格局|Schelling's segregation model: mild preferences, strong patterns|3e
+schelling-segregation|谢林隔离模型：温和偏好推出强烈格局|Schelling's segregation model: mild preferences, strong patterns|3h
 veil-of-ignorance|无知之幕 · 平均原则与最大最小原则|The veil of ignorance · average rule vs maximin|=
-voting-rules-disagree|五种计票规则|Five counting rules|3f
-vowel-formants|元音空间 · 共振峰 F1 与 F2|Vowel space · formants F1 and F2|3g
-annuity-payment-formula|月供公式（等额本息）|The level-payment (annuity) formula|3d
-loans-create-deposits|贷款创造存款|Loans create deposits|3c
-spoiler-effect|搅局者与无关选项独立|The spoiler effect and independence of irrelevant alternatives|3f
-threshold-cascade|阈值模型：多少人先动我才跟|Threshold models: how many must go first|3e
-amortisation-schedule|还款表：为什么前几年主要还利息|The amortisation schedule: why early payments are mostly interest|3d
-bank-run|银行挤兑与存款保险|Bank runs and deposit insurance|3c
-duverger-tendency|迪韦尔热倾向|Duverger's tendency|3f
-small-world-network|小世界网络与六度分隔|Small-world networks and six degrees|3e
-equal-principal-vs-equal-payment|等额本金与等额本息|Equal-principal versus equal-payment repayment|3d
-median-voter|中位选民定理|The median voter theorem|3f
-preferential-attachment-hubs|优先连接与枢纽：无标度网络|Preferential attachment and hubs: scale-free networks|3e
-quantity-theory-inflation|货币数量与通胀|Money growth and inflation|3c
-condorcet-paradox|孔多塞悖论（多数循环）|The Condorcet paradox (majority cycles)|3f
-friendship-paradox|友谊悖论：你的朋友比你朋友多|The friendship paradox: your friends have more friends|3e
-inflation-winners-losers|通胀的赢家和输家|Who wins and loses from inflation|3c
-mortgage-prepayment|提前还款：缩短年限还是减少月供|Prepaying: shorten the term or lower the payment|3d
-floating-rate-reset|浮动利率：利率变了月供怎么变|Floating rates: what a rate change does to the payment|3d
-interest-price-of-time|利息是时间的价格|Interest as the price of time|3c
-network-contagion-threshold|网络上的传播：门槛、枢纽和复杂传染|Spreading on networks: thresholds, hubs and complex contagion|3e
-strategic-voting|策略投票与吉巴德–萨特斯韦特定理|Strategic voting and the Gibbard–Satterthwaite theorem|3f
-apr-irr-flat-fee|真实年利率：内部收益率与分期手续费|The true annual rate: IRR and flat-fee instalments|3d
-arrow-impossibility|阿罗不可能定理|Arrow's impossibility theorem|3f
-collective-behaviour-frontier|前沿：真实社交网络上的大规模实验|Frontier: large-scale experiments on real social networks|3e
-loan-amortisation|等额本息与提前还款|Loan amortisation and extra payments|3c
-apportionment-alabama-paradox|席位分配与阿拉巴马悖论|Apportionment and the Alabama paradox|3f
-inflation-opportunity-cost-loan|通胀、实际利率与提前还贷的机会成本|Inflation, the real rate and the opportunity cost of prepaying|3d
-monetary-transmission|利率传导与时滞|Monetary transmission and its lags|3c
-gerrymandering|选区划分与效率差距|Gerrymandering and the efficiency gap|3f
-purchasing-power-parity|购买力平价与汇率|Purchasing power parity and exchange rates|3c
-reading-a-loan-contract|拿到贷款合同时能自己算的事|What you can work out from a loan contract|3d
-condorcet-jury-theorem|孔多塞陪审团定理|Condorcet's jury theorem|3f
-reading-fairness-claims|怎样读“这个制度很公平”|How to read a claim that a system is fair|3f
+voting-rules-disagree|五种计票规则|Five counting rules|3i
+vowel-formants|元音空间 · 共振峰 F1 与 F2|Vowel space · formants F1 and F2|3j
+zipf-law|齐夫定律：第二名是第一名的一半|Zipf's law: the second is half the first|3k
+annuity-payment-formula|月供公式（等额本息）|The level-payment (annuity) formula|3g
+heaps-law-vocabulary-growth|希普斯定律：读得越多，新词来得越慢|Heaps' law: the more you read, the slower new words come|3k
+loans-create-deposits|贷款创造存款|Loans create deposits|3f
+spoiler-effect|搅局者与无关选项独立|The spoiler effect and independence of irrelevant alternatives|3i
+threshold-cascade|阈值模型：多少人先动我才跟|Threshold models: how many must go first|3h
+amortisation-schedule|还款表：为什么前几年主要还利息|The amortisation schedule: why early payments are mostly interest|3g
+bank-run|银行挤兑与存款保险|Bank runs and deposit insurance|3f
+duverger-tendency|迪韦尔热倾向|Duverger's tendency|3i
+small-world-network|小世界网络与六度分隔|Small-world networks and six degrees|3h
+word-length-efficient-coding|常用词为什么短：齐夫简略律与高效编码|Why common words are short: Zipf's law of abbreviation and efficient coding|3k
+equal-principal-vs-equal-payment|等额本金与等额本息|Equal-principal versus equal-payment repayment|3g
+language-redundancy-entropy-rate|语言的冗余度与熵率|Redundancy and entropy rate of language|3k
+median-voter|中位选民定理|The median voter theorem|3i
+preferential-attachment-hubs|优先连接与枢纽：无标度网络|Preferential attachment and hubs: scale-free networks|3h
+quantity-theory-inflation|货币数量与通胀|Money growth and inflation|3f
+condorcet-paradox|孔多塞悖论（多数循环）|The Condorcet paradox (majority cycles)|3i
+friendship-paradox|友谊悖论：你的朋友比你朋友多|The friendship paradox: your friends have more friends|3h
+inflation-winners-losers|通胀的赢家和输家|Who wins and loses from inflation|3f
+mortgage-prepayment|提前还款：缩短年限还是减少月供|Prepaying: shorten the term or lower the payment|3g
+zipf-explanations|猴子打字也有齐夫律：什么解释才算解释|Monkeys typing obey Zipf too: what counts as an explanation|3k
+floating-rate-reset|浮动利率：利率变了月供怎么变|Floating rates: what a rate change does to the payment|3g
+interest-price-of-time|利息是时间的价格|Interest as the price of time|3f
+language-statistics-frontier|前沿：每秒多少比特，每字多少比特|Frontier: bits per second, bits per character|3k
+network-contagion-threshold|网络上的传播：门槛、枢纽和复杂传染|Spreading on networks: thresholds, hubs and complex contagion|3h
+strategic-voting|策略投票与吉巴德–萨特斯韦特定理|Strategic voting and the Gibbard–Satterthwaite theorem|3i
+apr-irr-flat-fee|真实年利率：内部收益率与分期手续费|The true annual rate: IRR and flat-fee instalments|3g
+arrow-impossibility|阿罗不可能定理|Arrow's impossibility theorem|3i
+collective-behaviour-frontier|前沿：真实社交网络上的大规模实验|Frontier: large-scale experiments on real social networks|3h
+loan-amortisation|等额本息与提前还款|Loan amortisation and extra payments|3f
+apportionment-alabama-paradox|席位分配与阿拉巴马悖论|Apportionment and the Alabama paradox|3i
+inflation-opportunity-cost-loan|通胀、实际利率与提前还贷的机会成本|Inflation, the real rate and the opportunity cost of prepaying|3g
+monetary-transmission|利率传导与时滞|Monetary transmission and its lags|3f
+gerrymandering|选区划分与效率差距|Gerrymandering and the efficiency gap|3i
+purchasing-power-parity|购买力平价与汇率|Purchasing power parity and exchange rates|3f
+reading-a-loan-contract|拿到贷款合同时能自己算的事|What you can work out from a loan contract|3g
+condorcet-jury-theorem|孔多塞陪审团定理|Condorcet's jury theorem|3i
+reading-fairness-claims|怎样读“这个制度很公平”|How to read a claim that a system is fair|3i
 3
-aggregate-demand-supply-shocks|需求拉动与成本推动：两种通胀|Demand-pull and cost-push: two kinds of inflation|3h
-balance-of-payments|国际收支与外汇市场的供求|The balance of payments and the FX market|3i
-bubbles-limits-to-arbitrage|泡沫与转售期权|Bubbles and the resale option|3j
-certainty-equivalent-insurance|风险厌恶与确定性等价：为什么买平均亏钱的保险|Risk aversion and the certainty equivalent: why buy insurance that loses on average|3k
-collateral-haircut-repo|抵押品、折扣率与回购|Collateral, haircuts and repo|3l
-curve-builder-observational-equivalence|同一条曲线，两种读法：预期和期限溢价为什么分不开|One curve, two readings: why expectations and the term premium cannot be told apart|3m
-dcf-valuation|现金流折现与戈登增长模型|Discounted cash flow and the Gordon growth model|3n
-deficit-primary-balance|赤字、债务与基本收支|Deficits, debt and the primary balance|3o
-forward-price-cost-of-carry|远期价格与持有成本|Forward price and cost of carry|3p
+aggregate-demand-supply-shocks|需求拉动与成本推动：两种通胀|Demand-pull and cost-push: two kinds of inflation|3l
+balance-of-payments|国际收支与外汇市场的供求|The balance of payments and the FX market|3m
+bubbles-limits-to-arbitrage|泡沫与转售期权|Bubbles and the resale option|3n
+certainty-equivalent-insurance|风险厌恶与确定性等价：为什么买平均亏钱的保险|Risk aversion and the certainty equivalent: why buy insurance that loses on average|3o
+collateral-haircut-repo|抵押品、折扣率与回购|Collateral, haircuts and repo|3p
+curve-builder-observational-equivalence|同一条曲线，两种读法：预期和期限溢价为什么分不开|One curve, two readings: why expectations and the term premium cannot be told apart|3q
+dcf-valuation|现金流折现与戈登增长模型|Discounted cash flow and the Gordon growth model|3r
+deficit-primary-balance|赤字、债务与基本收支|Deficits, debt and the primary balance|3s
+forward-price-cost-of-carry|远期价格与持有成本|Forward price and cost of carry|3t
 game-theory|博弈论|Game theory|=
-gdp-three-ways|GDP 三面等价与增加值|GDP Three Ways & Value Added|3q
-land-value-location-rent|房价是地价加造价：区位与竞租曲线|House price = land + construction: location and the bid-rent curve|3r
-lifetime-budget-saving-rate|一生的预算与储蓄率|The lifetime budget and the saving rate|3s
-maturity-liquidity-transformation|期限转换、流动性与偿付能力|Maturity transformation, liquidity and solvency|3t
-mean-variance-efficient-frontier|均值–方差与有效前沿|The mean–variance efficient frontier|3u
-mechanism-auction|机制设计与拍卖 · 报价如何改变结果|Mechanism Design & Auctions · How Bids Change Outcomes|3v
-merit-order-marginal-pricing|优先顺序与边际定价|The merit order and marginal pricing|3w
-money-hierarchy-settlement|钱的层级：谁欠你的|The hierarchy of money: whose IOU it is|3x
-monopoly-pricing-lerner|垄断定价与勒纳指数|Monopoly pricing and the Lerner index|3y
-opportunity-cost|稀缺与机会成本|Scarcity and opportunity cost|3z
-paradox-of-thrift|节约悖论：所有人一起省钱|The paradox of thrift|40
-present-value-discounting|明天的钱今天值多少：折现|What tomorrow's money is worth today|41
-solow-steady-state-convergence|索洛模型：稳态、收敛与资本的极限|Solow Model: Steady State, Convergence and the Limits of Capital|42
+gdp-three-ways|GDP 三面等价与增加值|GDP Three Ways & Value Added|3u
+land-value-location-rent|房价是地价加造价：区位与竞租曲线|House price = land + construction: location and the bid-rent curve|3v
+lifetime-budget-saving-rate|一生的预算与储蓄率|The lifetime budget and the saving rate|3w
+maturity-liquidity-transformation|期限转换、流动性与偿付能力|Maturity transformation, liquidity and solvency|3x
+mean-variance-efficient-frontier|均值–方差与有效前沿|The mean–variance efficient frontier|3y
+mechanism-auction|机制设计与拍卖 · 报价如何改变结果|Mechanism Design & Auctions · How Bids Change Outcomes|3z
+merit-order-marginal-pricing|优先顺序与边际定价|The merit order and marginal pricing|40
+money-hierarchy-settlement|钱的层级：谁欠你的|The hierarchy of money: whose IOU it is|41
+monopoly-pricing-lerner|垄断定价与勒纳指数|Monopoly pricing and the Lerner index|42
+opportunity-cost|稀缺与机会成本|Scarcity and opportunity cost|43
+paradox-of-thrift|节约悖论：所有人一起省钱|The paradox of thrift|44
+present-value-discounting|明天的钱今天值多少：折现|What tomorrow's money is worth today|45
+solow-steady-state-convergence|索洛模型：稳态、收敛与资本的极限|Solow Model: Steady State, Convergence and the Limits of Capital|46
 supply-demand|供需均衡|Supply & demand equilibrium|=
-tariff-incidence-pass-through|关税归宿：楔子怎么分|Tariff incidence|43
-tax-incidence-elasticity-shares|税负怎么分：只看弹性|How a tax is shared: only elasticities matter|44
-wage-marginal-product|工资与边际产出|Wages and marginal product|45
-accelerator-principle|加速数：投资跟着销售的变化走|The accelerator principle|40
-bond-duration-convexity|债券久期与凸性|Bond duration and convexity|41
-deadweight-loss-revenue-hump|损失的平方律、税收驼峰与拉弗曲线|The square law, the revenue hump and the Laffer curve|44
-exchange-rate-overshooting|汇率超调（多恩布什模型）|Exchange-rate overshooting (Dornbusch)|3i
-fire-sales-liquidity-spiral|甩卖与流动性螺旋|Fire sales and liquidity spirals|3l
-holding-period-return-rolldown|持有期回报、骑乘曲线与远期利率的打平点|Holding-period return, roll-down and the forward as break-even|3m
-housing-supply-elasticity|住房供给弹性与规划管制|Housing supply elasticity and zoning|3r
-ideas-nonrival-increasing-returns|想法的非竞争性与半内生增长|Non-rival Ideas and Semi-endogenous Growth|42
-lemons-market|柠檬市场与逆向选择|The market for lemons and adverse selection|3k
-leverage-balance-sheet|杠杆与股本垫子|Leverage and the equity cushion|3t
-limits-to-arbitrage|套利的极限|The limits to arbitrage|3j
-marginal-thinking|边际：再多一点值不值|The margin: is one more step worth it?|3z
-minimum-efficient-scale-natural-monopoly|最小有效规模与自然垄断|Minimum efficient scale and natural monopoly|3y
-monopsony-minimum-wage|买方垄断与最低工资|Monopsony and the minimum wage|45
-option-payoffs-put-call-parity|期权收益与看涨–看跌平价|Option payoffs and put–call parity|3p
-payment-rails-settlement-finality|支付清算与结算最终性|Payment rails and settlement finality|3x
-phillips-curve-slope-evidence|菲利普斯曲线的斜率：变平、移动和弯曲的证据|The Phillips curve's slope: evidence that it flattened, shifted and bends|3h
-price-indexes-chain-fisher|名义与实际、链式费雪指数与替代偏差|Nominal vs Real, Chained Fisher & Substitution Bias|3q
-public-debt-holders-currency|本币债与外币债：谁持有国债|Own-currency vs foreign-currency debt|3o
-scarcity-pricing-inelastic-demand|稀缺电价：需求几乎不动时的价格|Scarcity pricing with near-vertical demand|3w
-sharpe-ratio-capital-market-line|夏普比率与资本市场线|Sharpe ratio and the capital market line|3u
-tariff-welfare-accounting|关税福利账本与最优关税|Tariff welfare and the optimal tariff|43
-valuation-multiples-pe|市盈率与反向 DCF|The P/E ratio and reverse DCF|3n
-withdrawal-rate-depletion|提取率与耗尽年数|Withdrawal rate and depletion time|3s
-bank-run-diamond-dybvig|Diamond–Dybvig 挤兑博弈：两个均衡|The Diamond–Dybvig run game: two equilibria|3t
-binomial-replication-risk-neutral|一步二叉树：复制与风险中性概率|One-step binomial: replication and risk-neutral probability|3p
-bitcoin-unit-of-account|比特币是货币吗：记账单位的检验|Is bitcoin money? The unit-of-account test|3x
-cape-shiller-pe|席勒市盈率（CAPE）|Shiller's cyclically adjusted P/E (CAPE)|3n
-cournot-bertrand-hhi|寡头竞争：古诺、伯特兰与 HHI|Oligopoly: Cournot, Bertrand and the HHI|3y
-cpi-oer-hedonic-core|CPI 权重、等价租金 OER 与质量调整|CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment|3q
-estimation-error-portfolio|估计误差：最优组合为什么不稳|Estimation error: why optimal portfolios are unstable|3u
-inflation-expectations-anchoring|通胀预期：锚住与松动|Inflation expectations: anchored and de-anchored|3h
-insurance-death-spiral|死亡螺旋、强制参保与核保|Death spirals, mandates and underwriting|3k
-marginal-average-tax-rate|边际税率、平均税率与断崖|Marginal and average tax rates, and notches|44
-multiplier-accelerator-cycle|乘数–加速数：周期为什么会自己摆|Why cycles oscillate: multiplier–accelerator|40
-negative-prices-renewables|风光、鸭子曲线与负电价|Renewables, the duck curve and negative prices|3w
-procyclical-leverage|杠杆目标与顺周期|Leverage targeting and procyclicality|3l
-saving-investment-current-account|S − I = CA：逆差是储蓄减投资|S − I = CA|43
-sequence-of-returns-risk|回报顺序风险|Sequence-of-returns risk|3s
-short-selling-squeeze|做空与逼空|Short selling and the short squeeze|3j
-skill-premium-education-race|技能溢价：教育与技术的赛跑|The skill premium: the race between education and technology|45
-sovereign-default-restructuring|主权违约与债务重组|Sovereign default and restructuring|3o
-sunk-cost|沉没成本|Sunk cost|3z
-term-premium-acm-kim-wright|ACM 与 Kim–Wright：期限溢价的两种估计|ACM and Kim–Wright: two estimates of the term premium|3m
-trilemma-exchange-rate-regimes|不可能三角与汇率制度|The trilemma and exchange-rate regimes|3i
-user-cost-price-to-rent|住房使用成本与租售比|The user cost of housing and the price-to-rent ratio|3r
-wrights-law-cost-curve|赖特定律：累计产量翻倍，成本降一截|Wright's Law: Each Doubling of Output Cuts Cost|42
-yield-curve-bootstrapping|收益率曲线、即期利率与远期利率|Yield curve, spot and forward rates|41
-common-holdings-contagion|共同持仓与甩卖传染|Common holdings and fire-sale contagion|3l
-comparative-advantage|交换与比较优势|Trade and comparative advantage|3z
-crr-binomial-tree|CRR 二叉树与美式期权|The CRR binomial tree and American options|3p
-currency-crisis-speculative-attack|货币危机与投机攻击|Currency crises and speculative attacks|3i
-deductible-screening|免赔额菜单与筛选|Deductible menus and screening|3k
-demographics-dependency-growth|人口与增长：劳动年龄人口见顶以后|Demographics and Growth: After the Working-Age Peak|42
-equity-risk-premium|股权风险溢价|The equity risk premium|3n
-free-entry-contestability|自由进入、沉没成本与可竞争市场|Free entry, sunk costs and contestable markets|3y
-growth-traps-saar-revisions|折年率、基数效应、季节调整与数据修订|Annualised Rates, Base Effects, Seasonal Adjustment & Revisions|3q
-immunisation-barbell-bullet|凸性、免疫与哑铃型组合|Convexity, immunisation and the barbell|3m
-information-cascade-herding|信息瀑布与羊群效应|Information cascades and herding|3j
-interest-rate-risk-banking-book|银行账簿的利率风险：未实现亏损与未保险存款|Interest-rate risk in the banking book: unrealised losses and uninsured deposits|3t
-inventory-bullwhip-cycle|库存周期与牛鞭效应|Inventory cycles and the bullwhip effect|40
-mortgage-credit-house-prices|月供上限、首付与信贷推房价|Payment caps, down payments and credit-driven prices|3r
-pension-paygo-dependency|现收现付养老金与抚养比|Pay-as-you-go pensions and the dependency ratio|3o
-stablecoin-peg-reserves|稳定币怎样保持 1 美元：储备、赎回与套利|How a stablecoin keeps its peg: reserves, redemption and arbitrage|3x
-storage-arbitrage|储能套利：低买高卖，再压平价差|Storage arbitrage: buying the trough, selling the peak|3w
-survival-curve-gompertz|生存曲线与冈珀茨定律|Survival curves and the Gompertz law|3s
-tariff-offsets-currency-retaliation-diversion|汇率抵消、贸易改道与报复|Exchange-rate offset, trade diversion and retaliation|43
-task-displacement-reinstatement|任务模型：替代效应、生产率效应与新任务|The task model: displacement, productivity and new tasks|45
-term-premium-curve-inversion|预期假说、期限溢价与收益率曲线倒挂|Expectations, term premium and yield-curve inversion|41
-vat-value-added-chain|增值税：按增加值一路抵扣|VAT: tax on value added, credited down the chain|44
-volatility-drag-geometric-return|波动拖累：算术平均与几何平均|Volatility drag: arithmetic and geometric returns|3u
-wage-price-spiral-disinflation|工资–物价螺旋与压通胀的代价|Wage–price spirals and the cost of disinflation|3h
-balance-sheet-recession|资产负债表衰退：一起还债|Balance-sheet recessions|40
-baumol-cost-disease|鲍莫尔成本病|Baumol's cost disease|45
-capital-requirements-lender-of-last-resort|存款保险、最后贷款人与资本规则|Deposit insurance, the lender of last resort and capital rules|3t
-capm-beta|CAPM 与 β|CAPM and beta|3n
-contagion-financial-network|传染：一家倒下怎么带倒别家|Contagion: how one failure topples others|3l
-deflation-debt-deflation|通缩与债务通缩：日本与中国|Deflation and debt deflation: Japan and China|3h
-export-controls-chokepoints|出口管制与卡脖子点|Export controls and chokepoints|43
-foreign-currency-debt-balance-sheet|外币债与资产负债表效应|Foreign-currency debt and balance-sheet effects|3i
-geometric-brownian-motion|几何布朗运动与波动率|Geometric Brownian motion and volatility|3p
-housing-demand-demographics|人口、城镇化与住房建设量|Population, urbanisation and how much gets built|3r
-institutions-growth-evidence|制度、追赶与中等收入陷阱|Institutions, Catch-up and the Middle-Income Trap|42
-level-slope-curvature|曲线的三种动法：水平、斜率、曲率|Level, slope and curvature|3m
-longevity-risk-annuity|长寿风险与年金|Longevity risk and annuities|3s
-missing-money-capacity-payment|缺失的钱与容量电价|The missing money and capacity payments|3w
-network-effects-critical-mass|网络效应与临界规模|Network effects and critical mass|3y
-ppp-balassa-samuelson-gini|购买力平价 PPP、均值与中位数及基尼系数|Purchasing Power Parity, Mean vs Median & Gini Coefficient|3q
-price-controls-shortage|限价、短缺与排队|Price controls and shortages|44
-price-signal|价格是一条信息|Price is a piece of information|3z
-prospect-theory-loss-aversion|前景理论与损失厌恶|Prospect theory and loss aversion|3j
-rebalancing-diversification-return|再平衡与分散收益|Rebalancing and the diversification return|3u
-reserves-floor-system|准备金、利率走廊与地板体系|Reserves, the corridor and the floor system|41
-retirement-age-levers|延迟退休这根杠杆|The retirement-age lever|3o
-signaling|信号：文凭、保修、口碑与花钱证明自己|Signalling: diplomas, warranties, reputation and costly proof|3k
-stablecoin-run-depeg|脱锚与挤兑：储备、流动性和算法螺旋|Depegs and runs: reserves, liquidity and the algorithmic spiral|3x
-ai-labour-evidence-frontier|AI 与就业的证据|Evidence on AI and jobs|45
-ai-productivity-frontier|AI 能把生产率提高多少：任务模型、J 曲线与证据|How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence|42
-automatic-stabilisers-countercyclical-policy|自动稳定器与政策时滞|Automatic stabilisers and policy lags|40
-bank-runs-frontier-2026|2026 年底的银行与挤兑风险|Banks and run risk at the end of 2026|3t
-black-scholes-formula-pde|布莱克–斯科尔斯公式与方程|The Black–Scholes formula and equation|3p
-cbdc-design|央行数字货币的设计：数字人民币和数字欧元|CBDC design: the e-CNY and the digital euro|3x
-credit-cycle-minsky|信贷周期与明斯基时刻|The credit cycle and the Minsky moment|3l
-disposition-effect-overtrading|处置效应与过度交易|The disposition effect and overtrading|3j
-emergency-fund-self-insurance|应急金：自己给自己的保险|The emergency fund as self-insurance|3s
-factor-models-alpha|因子模型与 α|Factor models and alpha|3n
-fiscal-multiplier|财政乘数|The fiscal multiplier|3o
-housing-wealth-collateral|房子作为资产与抵押品：价格与信贷的回路|Housing as asset and collateral: the price–credit loop|3r
-hyperinflation-seigniorage|铸币税与恶性通胀|Seigniorage and hyperinflation|3h
-incentives|激励|Incentives|3z
-inversion-decomposition|倒挂是降息预期还是期限溢价太低|Is an inversion rate-cut expectations or a low term premium?|3m
-kelly-criterion|凯利公式：下多大注|The Kelly criterion|3u
-labour-u3-u6-beveridge-okun|U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律|U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law|3q
-land-tax-inelastic-base|对走不了的东西征税：土地税与资本化|Taxing what cannot move: land taxes and capitalisation|44
-lcoe-capture-price|度电成本 LCOE 与捕获价格|LCOE and the capture price|3w
-lock-in-switching-costs|锁定、路径依赖与转换成本|Lock-in, path dependence and switching costs|3y
-measuring-tariff-pass-through|转嫁率与双重差分|Measuring pass-through|43
-moral-hazard|道德风险、自付比例与委托—代理|Moral hazard, co-payment and principal–agent|3k
-rmb-fixing-managed-float|人民币中间价与有管理的浮动|The renminbi fixing and the managed float|3i
-taylor-rule-neutral-rate|泰勒规则与自然利率 r*|The Taylor rule and the neutral rate r*|41
-business-cycle-sahm-potential|经济周期、潜在产出与萨姆规则|Business Cycles, Potential Output & the Sahm Rule|3q
-credit-rationing|信贷配给：银行为什么不随便放贷|Credit rationing: why banks refuse rather than raise rates|3k
-credit-spread-triangle|信用利差：违约概率 × 违约损失|Credit spread: default probability × loss given default|3m
-efficient-markets-random-walk|有效市场与过度波动|Efficient markets and excess volatility|3n
-electricity-markets-frontier-2026|电力市场前沿（2026 年 12 月）|The electricity-market frontier (December 2026)|3w
-greeks-delta-hedging|希腊字母与 Delta 对冲|The Greeks and delta hedging|3p
-housing-frontier|住房前沿（2026 年 12 月）|The housing frontier (December 2026)|3r
-inflation-decomposition-2021-2026|2021–2026 年通胀的分解证据|Decomposing the 2021–2026 inflations|3h
-leading-indicators-forecasting-record|领先指标与衰退预测的记录|Leading indicators and the forecasting record|40
-market-failure|市场会失灵|Markets can fail|3z
-new-keynesian-model|新凯恩斯模型与菲利普斯曲线|The New Keynesian model and the Phillips curve|41
-portfolio-frontier-2026|组合研究的前沿（2026）|Portfolio research frontier (2026)|3u
-public-debt-2026-frontier|2026 年的国债读数：美国、日本、中国|Public debt in 2026: US, Japan, China|3o
-reflexivity-price-feedback|反身性：价格反过来改变价值|Reflexivity: prices that change the fundamentals|3j
-regular-investing-lump-sum|定投与一次投入|Regular investing against a lump sum|3s
-reserve-currency-dollar|美元为什么是世界货币|Why the dollar is the world's currency|3i
-securitisation-shadow-banking|证券化与影子银行|Securitisation and shadow banking|3l
-stablecoin-regulation-2025|稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》|Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance|3x
-tariff-evidence-frontier-2026|关税实证前沿（2026）|Tariff evidence frontier (2026)|43
-tax-frontier-2026|税与限价的证据（2026 年 12 月）|Evidence on taxes and price caps (December 2026)|44
-two-sided-platforms|双边平台定价与竞争瓶颈|Two-sided platform pricing and the competitive bottleneck|3y
-active-management-arithmetic|主动管理的算术与指数基金|The arithmetic of active management and index funds|3n
-behavioural-finance-frontier-2026|2026 年的行为金融前沿|Behavioural finance in 2026|3j
-credit-score|信用分是怎么来的|Where a credit score comes from|3k
-dash-for-cash-2020|2020 年 3 月的“抢现金”|The March 2020 dash for cash|3l
-data-feedback-loops|数据回路与学习曲线|Data feedback loops and learning curves|3y
-dollar-rmb-dedollarisation-2026|2026 年底的美元、人民币和去美元化证据|The dollar, the renminbi and de-dollarisation evidence in late 2026|3i
-equity-duration-house-affordability|股票久期与房贷可负担性|Equity duration and mortgage affordability|41
-growth-from-ideas|增长来自思想|Growth comes from ideas|3z
-implied-volatility-smile-fat-tails|隐含波动率、微笑与肥尾|Implied volatility, the smile and fat tails|3p
-junk-bonds-default-clustering|评级、垃圾债与违约扎堆|Ratings, junk bonds and clustered defaults|3m
-recession-calls-2020s|2020 年以来的衰退与预测（前沿）|Recessions and recession calls since 2020 (frontier)|40
-retirement-income-frontier-2026|退休收入研究前沿（2026）|Retirement income research (2026)|3s
-solow-growth-accounting-tfp|索洛增长核算与全要素生产率（TFP）|Solow Growth Accounting & Total Factor Productivity|3q
-stablecoin-frontier-2026|稳定币和央行数字货币的现状：2026 年 11 月|Stablecoins and CBDCs in November 2026|3x
-beyond-gdp-boundaries|GDP 之外：家务、折旧、灾难悖论与卫星账户|Beyond GDP: Home Production, Depreciation & Disaster Paradox|3q
-heston-stochastic-volatility|赫斯顿随机波动率模型|The Heston stochastic volatility model|3p
-information-pricing-frontier|大数据定价、基因信息与参保规则的前沿|Data-driven pricing, genetic information and enrolment rules: the frontier|3k
-interest-parity-carry-trade|利率平价与套利交易|Interest parity and the carry trade|41
-non-bank-intermediation-leverage|非银行金融与杠杆（2026）|Non-bank finance and leverage (2026)|3l
-spending-is-income|你的支出是别人的收入|Your spending is someone else's income|3z
-stock-market-frontier-2026|2026 年的估值、集中度与 AI 投资之争|Valuations, concentration and the AI-investment debate in 2026|3n
-tying-self-preferencing|捆绑、自我优待与纵向一体化|Tying, self-preferencing and vertical integration|3y
-yield-curve-2022-2026|2022–2026 年：倒挂、解除倒挂与美债收益率上涨|2022–2026: inversion, un-inversion and rising Treasury yields|3m
-frontier-gdpb-2025sna-nowcasting|前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测|Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting|3q
-income-to-the-scarce|收入流向稀缺的一方|Income flows to the scarce|3z
-interoperability-multihoming|互通、多归属：赢家通吃不是必然|Interoperability and multi-homing: winner-take-all is not inevitable|3y
-margin-leverage-central-clearing|保证金、杠杆与中央清算|Margin, leverage and central clearing|3p
-zero-lower-bound-qe|零利率下限、前瞻指引与量化宽松|Zero lower bound, forward guidance and QE|41
-debt-dynamics-r-minus-g|政府债务动态与 r − g|Government debt dynamics and r − g|41
-hedging-basis-risk-notional|套期保值、基差风险与名义本金|Hedging, basis risk and notional amounts|3p
-institutions-trust|制度与信任|Institutions and trust|3z
-measuring-market-power|测量市场势力与反垄断的几派立场|Measuring market power and the antitrust schools|3y
-ai-cheap-thinking|AI：思考的价格崩塌|AI: the price of thinking collapses|3z
-ai-stack-antitrust|AI 产业链的市场结构与各地反垄断|Market structure of the AI stack and antitrust worldwide|3y
-central-banks-2026|2026 年底的主要央行与仍在争论的问题|Major central banks in late 2026 and the open debates|41
-derivatives-frontier-2026|衍生品市场的前沿（2026 年 11 月）|The frontier of derivatives markets (November 2026)|3p
-ai-tasks-wages|工作与工资：AI 替代的是任务|Work and wages: AI replaces tasks|3z
-relative-prices-after-ai|什么变便宜，什么变贵|What gets cheaper, what gets dearer|3z
-ai-forecast|AI 之后的整体预言|A forecast for after AI|3z`,
+tariff-incidence-pass-through|关税归宿：楔子怎么分|Tariff incidence|47
+tax-incidence-elasticity-shares|税负怎么分：只看弹性|How a tax is shared: only elasticities matter|48
+wage-marginal-product|工资与边际产出|Wages and marginal product|49
+accelerator-principle|加速数：投资跟着销售的变化走|The accelerator principle|44
+bond-duration-convexity|债券久期与凸性|Bond duration and convexity|45
+deadweight-loss-revenue-hump|损失的平方律、税收驼峰与拉弗曲线|The square law, the revenue hump and the Laffer curve|48
+exchange-rate-overshooting|汇率超调（多恩布什模型）|Exchange-rate overshooting (Dornbusch)|3m
+fire-sales-liquidity-spiral|甩卖与流动性螺旋|Fire sales and liquidity spirals|3p
+holding-period-return-rolldown|持有期回报、骑乘曲线与远期利率的打平点|Holding-period return, roll-down and the forward as break-even|3q
+housing-supply-elasticity|住房供给弹性与规划管制|Housing supply elasticity and zoning|3v
+ideas-nonrival-increasing-returns|想法的非竞争性与半内生增长|Non-rival Ideas and Semi-endogenous Growth|46
+lemons-market|柠檬市场与逆向选择|The market for lemons and adverse selection|3o
+leverage-balance-sheet|杠杆与股本垫子|Leverage and the equity cushion|3x
+limits-to-arbitrage|套利的极限|The limits to arbitrage|3n
+marginal-thinking|边际：再多一点值不值|The margin: is one more step worth it?|43
+minimum-efficient-scale-natural-monopoly|最小有效规模与自然垄断|Minimum efficient scale and natural monopoly|42
+monopsony-minimum-wage|买方垄断与最低工资|Monopsony and the minimum wage|49
+option-payoffs-put-call-parity|期权收益与看涨–看跌平价|Option payoffs and put–call parity|3t
+payment-rails-settlement-finality|支付清算与结算最终性|Payment rails and settlement finality|41
+phillips-curve-slope-evidence|菲利普斯曲线的斜率：变平、移动和弯曲的证据|The Phillips curve's slope: evidence that it flattened, shifted and bends|3l
+price-indexes-chain-fisher|名义与实际、链式费雪指数与替代偏差|Nominal vs Real, Chained Fisher & Substitution Bias|3u
+public-debt-holders-currency|本币债与外币债：谁持有国债|Own-currency vs foreign-currency debt|3s
+scarcity-pricing-inelastic-demand|稀缺电价：需求几乎不动时的价格|Scarcity pricing with near-vertical demand|40
+sharpe-ratio-capital-market-line|夏普比率与资本市场线|Sharpe ratio and the capital market line|3y
+tariff-welfare-accounting|关税福利账本与最优关税|Tariff welfare and the optimal tariff|47
+valuation-multiples-pe|市盈率与反向 DCF|The P/E ratio and reverse DCF|3r
+withdrawal-rate-depletion|提取率与耗尽年数|Withdrawal rate and depletion time|3w
+bank-run-diamond-dybvig|Diamond–Dybvig 挤兑博弈：两个均衡|The Diamond–Dybvig run game: two equilibria|3x
+binomial-replication-risk-neutral|一步二叉树：复制与风险中性概率|One-step binomial: replication and risk-neutral probability|3t
+bitcoin-unit-of-account|比特币是货币吗：记账单位的检验|Is bitcoin money? The unit-of-account test|41
+cape-shiller-pe|席勒市盈率（CAPE）|Shiller's cyclically adjusted P/E (CAPE)|3r
+cournot-bertrand-hhi|寡头竞争：古诺、伯特兰与 HHI|Oligopoly: Cournot, Bertrand and the HHI|42
+cpi-oer-hedonic-core|CPI 权重、等价租金 OER 与质量调整|CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment|3u
+estimation-error-portfolio|估计误差：最优组合为什么不稳|Estimation error: why optimal portfolios are unstable|3y
+inflation-expectations-anchoring|通胀预期：锚住与松动|Inflation expectations: anchored and de-anchored|3l
+insurance-death-spiral|死亡螺旋、强制参保与核保|Death spirals, mandates and underwriting|3o
+marginal-average-tax-rate|边际税率、平均税率与断崖|Marginal and average tax rates, and notches|48
+multiplier-accelerator-cycle|乘数–加速数：周期为什么会自己摆|Why cycles oscillate: multiplier–accelerator|44
+negative-prices-renewables|风光、鸭子曲线与负电价|Renewables, the duck curve and negative prices|40
+procyclical-leverage|杠杆目标与顺周期|Leverage targeting and procyclicality|3p
+saving-investment-current-account|S − I = CA：逆差是储蓄减投资|S − I = CA|47
+sequence-of-returns-risk|回报顺序风险|Sequence-of-returns risk|3w
+short-selling-squeeze|做空与逼空|Short selling and the short squeeze|3n
+skill-premium-education-race|技能溢价：教育与技术的赛跑|The skill premium: the race between education and technology|49
+sovereign-default-restructuring|主权违约与债务重组|Sovereign default and restructuring|3s
+sunk-cost|沉没成本|Sunk cost|43
+term-premium-acm-kim-wright|ACM 与 Kim–Wright：期限溢价的两种估计|ACM and Kim–Wright: two estimates of the term premium|3q
+trilemma-exchange-rate-regimes|不可能三角与汇率制度|The trilemma and exchange-rate regimes|3m
+user-cost-price-to-rent|住房使用成本与租售比|The user cost of housing and the price-to-rent ratio|3v
+wrights-law-cost-curve|赖特定律：累计产量翻倍，成本降一截|Wright's Law: Each Doubling of Output Cuts Cost|46
+yield-curve-bootstrapping|收益率曲线、即期利率与远期利率|Yield curve, spot and forward rates|45
+common-holdings-contagion|共同持仓与甩卖传染|Common holdings and fire-sale contagion|3p
+comparative-advantage|交换与比较优势|Trade and comparative advantage|43
+crr-binomial-tree|CRR 二叉树与美式期权|The CRR binomial tree and American options|3t
+currency-crisis-speculative-attack|货币危机与投机攻击|Currency crises and speculative attacks|3m
+deductible-screening|免赔额菜单与筛选|Deductible menus and screening|3o
+demographics-dependency-growth|人口与增长：劳动年龄人口见顶以后|Demographics and Growth: After the Working-Age Peak|46
+equity-risk-premium|股权风险溢价|The equity risk premium|3r
+free-entry-contestability|自由进入、沉没成本与可竞争市场|Free entry, sunk costs and contestable markets|42
+growth-traps-saar-revisions|折年率、基数效应、季节调整与数据修订|Annualised Rates, Base Effects, Seasonal Adjustment & Revisions|3u
+immunisation-barbell-bullet|凸性、免疫与哑铃型组合|Convexity, immunisation and the barbell|3q
+information-cascade-herding|信息瀑布与羊群效应|Information cascades and herding|3n
+interest-rate-risk-banking-book|银行账簿的利率风险：未实现亏损与未保险存款|Interest-rate risk in the banking book: unrealised losses and uninsured deposits|3x
+inventory-bullwhip-cycle|库存周期与牛鞭效应|Inventory cycles and the bullwhip effect|44
+mortgage-credit-house-prices|月供上限、首付与信贷推房价|Payment caps, down payments and credit-driven prices|3v
+pension-paygo-dependency|现收现付养老金与抚养比|Pay-as-you-go pensions and the dependency ratio|3s
+stablecoin-peg-reserves|稳定币怎样保持 1 美元：储备、赎回与套利|How a stablecoin keeps its peg: reserves, redemption and arbitrage|41
+storage-arbitrage|储能套利：低买高卖，再压平价差|Storage arbitrage: buying the trough, selling the peak|40
+survival-curve-gompertz|生存曲线与冈珀茨定律|Survival curves and the Gompertz law|3w
+tariff-offsets-currency-retaliation-diversion|汇率抵消、贸易改道与报复|Exchange-rate offset, trade diversion and retaliation|47
+task-displacement-reinstatement|任务模型：替代效应、生产率效应与新任务|The task model: displacement, productivity and new tasks|49
+term-premium-curve-inversion|预期假说、期限溢价与收益率曲线倒挂|Expectations, term premium and yield-curve inversion|45
+vat-value-added-chain|增值税：按增加值一路抵扣|VAT: tax on value added, credited down the chain|48
+volatility-drag-geometric-return|波动拖累：算术平均与几何平均|Volatility drag: arithmetic and geometric returns|3y
+wage-price-spiral-disinflation|工资–物价螺旋与压通胀的代价|Wage–price spirals and the cost of disinflation|3l
+balance-sheet-recession|资产负债表衰退：一起还债|Balance-sheet recessions|44
+baumol-cost-disease|鲍莫尔成本病|Baumol's cost disease|49
+capital-requirements-lender-of-last-resort|存款保险、最后贷款人与资本规则|Deposit insurance, the lender of last resort and capital rules|3x
+capm-beta|CAPM 与 β|CAPM and beta|3r
+contagion-financial-network|传染：一家倒下怎么带倒别家|Contagion: how one failure topples others|3p
+deflation-debt-deflation|通缩与债务通缩：日本与中国|Deflation and debt deflation: Japan and China|3l
+export-controls-chokepoints|出口管制与卡脖子点|Export controls and chokepoints|47
+foreign-currency-debt-balance-sheet|外币债与资产负债表效应|Foreign-currency debt and balance-sheet effects|3m
+geometric-brownian-motion|几何布朗运动与波动率|Geometric Brownian motion and volatility|3t
+housing-demand-demographics|人口、城镇化与住房建设量|Population, urbanisation and how much gets built|3v
+institutions-growth-evidence|制度、追赶与中等收入陷阱|Institutions, Catch-up and the Middle-Income Trap|46
+level-slope-curvature|曲线的三种动法：水平、斜率、曲率|Level, slope and curvature|3q
+longevity-risk-annuity|长寿风险与年金|Longevity risk and annuities|3w
+missing-money-capacity-payment|缺失的钱与容量电价|The missing money and capacity payments|40
+network-effects-critical-mass|网络效应与临界规模|Network effects and critical mass|42
+ppp-balassa-samuelson-gini|购买力平价 PPP、均值与中位数及基尼系数|Purchasing Power Parity, Mean vs Median & Gini Coefficient|3u
+price-controls-shortage|限价、短缺与排队|Price controls and shortages|48
+price-signal|价格是一条信息|Price is a piece of information|43
+prospect-theory-loss-aversion|前景理论与损失厌恶|Prospect theory and loss aversion|3n
+rebalancing-diversification-return|再平衡与分散收益|Rebalancing and the diversification return|3y
+reserves-floor-system|准备金、利率走廊与地板体系|Reserves, the corridor and the floor system|45
+retirement-age-levers|延迟退休这根杠杆|The retirement-age lever|3s
+signaling|信号：文凭、保修、口碑与花钱证明自己|Signalling: diplomas, warranties, reputation and costly proof|3o
+stablecoin-run-depeg|脱锚与挤兑：储备、流动性和算法螺旋|Depegs and runs: reserves, liquidity and the algorithmic spiral|41
+ai-labour-evidence-frontier|AI 与就业的证据|Evidence on AI and jobs|49
+ai-productivity-frontier|AI 能把生产率提高多少：任务模型、J 曲线与证据|How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence|46
+automatic-stabilisers-countercyclical-policy|自动稳定器与政策时滞|Automatic stabilisers and policy lags|44
+bank-runs-frontier-2026|2026 年底的银行与挤兑风险|Banks and run risk at the end of 2026|3x
+black-scholes-formula-pde|布莱克–斯科尔斯公式与方程|The Black–Scholes formula and equation|3t
+cbdc-design|央行数字货币的设计：数字人民币和数字欧元|CBDC design: the e-CNY and the digital euro|41
+credit-cycle-minsky|信贷周期与明斯基时刻|The credit cycle and the Minsky moment|3p
+disposition-effect-overtrading|处置效应与过度交易|The disposition effect and overtrading|3n
+emergency-fund-self-insurance|应急金：自己给自己的保险|The emergency fund as self-insurance|3w
+factor-models-alpha|因子模型与 α|Factor models and alpha|3r
+fiscal-multiplier|财政乘数|The fiscal multiplier|3s
+housing-wealth-collateral|房子作为资产与抵押品：价格与信贷的回路|Housing as asset and collateral: the price–credit loop|3v
+hyperinflation-seigniorage|铸币税与恶性通胀|Seigniorage and hyperinflation|3l
+incentives|激励|Incentives|43
+inversion-decomposition|倒挂是降息预期还是期限溢价太低|Is an inversion rate-cut expectations or a low term premium?|3q
+kelly-criterion|凯利公式：下多大注|The Kelly criterion|3y
+labour-u3-u6-beveridge-okun|U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律|U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law|3u
+land-tax-inelastic-base|对走不了的东西征税：土地税与资本化|Taxing what cannot move: land taxes and capitalisation|48
+lcoe-capture-price|度电成本 LCOE 与捕获价格|LCOE and the capture price|40
+lock-in-switching-costs|锁定、路径依赖与转换成本|Lock-in, path dependence and switching costs|42
+measuring-tariff-pass-through|转嫁率与双重差分|Measuring pass-through|47
+moral-hazard|道德风险、自付比例与委托—代理|Moral hazard, co-payment and principal–agent|3o
+rmb-fixing-managed-float|人民币中间价与有管理的浮动|The renminbi fixing and the managed float|3m
+taylor-rule-neutral-rate|泰勒规则与自然利率 r*|The Taylor rule and the neutral rate r*|45
+business-cycle-sahm-potential|经济周期、潜在产出与萨姆规则|Business Cycles, Potential Output & the Sahm Rule|3u
+credit-rationing|信贷配给：银行为什么不随便放贷|Credit rationing: why banks refuse rather than raise rates|3o
+credit-spread-triangle|信用利差：违约概率 × 违约损失|Credit spread: default probability × loss given default|3q
+efficient-markets-random-walk|有效市场与过度波动|Efficient markets and excess volatility|3r
+electricity-markets-frontier-2026|电力市场前沿（2026 年 12 月）|The electricity-market frontier (December 2026)|40
+greeks-delta-hedging|希腊字母与 Delta 对冲|The Greeks and delta hedging|3t
+housing-frontier|住房前沿（2026 年 12 月）|The housing frontier (December 2026)|3v
+inflation-decomposition-2021-2026|2021–2026 年通胀的分解证据|Decomposing the 2021–2026 inflations|3l
+leading-indicators-forecasting-record|领先指标与衰退预测的记录|Leading indicators and the forecasting record|44
+market-failure|市场会失灵|Markets can fail|43
+new-keynesian-model|新凯恩斯模型与菲利普斯曲线|The New Keynesian model and the Phillips curve|45
+portfolio-frontier-2026|组合研究的前沿（2026）|Portfolio research frontier (2026)|3y
+public-debt-2026-frontier|2026 年的国债读数：美国、日本、中国|Public debt in 2026: US, Japan, China|3s
+reflexivity-price-feedback|反身性：价格反过来改变价值|Reflexivity: prices that change the fundamentals|3n
+regular-investing-lump-sum|定投与一次投入|Regular investing against a lump sum|3w
+reserve-currency-dollar|美元为什么是世界货币|Why the dollar is the world's currency|3m
+securitisation-shadow-banking|证券化与影子银行|Securitisation and shadow banking|3p
+stablecoin-regulation-2025|稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》|Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance|41
+tariff-evidence-frontier-2026|关税实证前沿（2026）|Tariff evidence frontier (2026)|47
+tax-frontier-2026|税与限价的证据（2026 年 12 月）|Evidence on taxes and price caps (December 2026)|48
+two-sided-platforms|双边平台定价与竞争瓶颈|Two-sided platform pricing and the competitive bottleneck|42
+active-management-arithmetic|主动管理的算术与指数基金|The arithmetic of active management and index funds|3r
+behavioural-finance-frontier-2026|2026 年的行为金融前沿|Behavioural finance in 2026|3n
+credit-score|信用分是怎么来的|Where a credit score comes from|3o
+dash-for-cash-2020|2020 年 3 月的“抢现金”|The March 2020 dash for cash|3p
+data-feedback-loops|数据回路与学习曲线|Data feedback loops and learning curves|42
+dollar-rmb-dedollarisation-2026|2026 年底的美元、人民币和去美元化证据|The dollar, the renminbi and de-dollarisation evidence in late 2026|3m
+equity-duration-house-affordability|股票久期与房贷可负担性|Equity duration and mortgage affordability|45
+growth-from-ideas|增长来自思想|Growth comes from ideas|43
+implied-volatility-smile-fat-tails|隐含波动率、微笑与肥尾|Implied volatility, the smile and fat tails|3t
+junk-bonds-default-clustering|评级、垃圾债与违约扎堆|Ratings, junk bonds and clustered defaults|3q
+recession-calls-2020s|2020 年以来的衰退与预测（前沿）|Recessions and recession calls since 2020 (frontier)|44
+retirement-income-frontier-2026|退休收入研究前沿（2026）|Retirement income research (2026)|3w
+solow-growth-accounting-tfp|索洛增长核算与全要素生产率（TFP）|Solow Growth Accounting & Total Factor Productivity|3u
+stablecoin-frontier-2026|稳定币和央行数字货币的现状：2026 年 11 月|Stablecoins and CBDCs in November 2026|41
+beyond-gdp-boundaries|GDP 之外：家务、折旧、灾难悖论与卫星账户|Beyond GDP: Home Production, Depreciation & Disaster Paradox|3u
+heston-stochastic-volatility|赫斯顿随机波动率模型|The Heston stochastic volatility model|3t
+information-pricing-frontier|大数据定价、基因信息与参保规则的前沿|Data-driven pricing, genetic information and enrolment rules: the frontier|3o
+interest-parity-carry-trade|利率平价与套利交易|Interest parity and the carry trade|45
+non-bank-intermediation-leverage|非银行金融与杠杆（2026）|Non-bank finance and leverage (2026)|3p
+spending-is-income|你的支出是别人的收入|Your spending is someone else's income|43
+stock-market-frontier-2026|2026 年的估值、集中度与 AI 投资之争|Valuations, concentration and the AI-investment debate in 2026|3r
+tying-self-preferencing|捆绑、自我优待与纵向一体化|Tying, self-preferencing and vertical integration|42
+yield-curve-2022-2026|2022–2026 年：倒挂、解除倒挂与美债收益率上涨|2022–2026: inversion, un-inversion and rising Treasury yields|3q
+frontier-gdpb-2025sna-nowcasting|前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测|Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting|3u
+income-to-the-scarce|收入流向稀缺的一方|Income flows to the scarce|43
+interoperability-multihoming|互通、多归属：赢家通吃不是必然|Interoperability and multi-homing: winner-take-all is not inevitable|42
+margin-leverage-central-clearing|保证金、杠杆与中央清算|Margin, leverage and central clearing|3t
+zero-lower-bound-qe|零利率下限、前瞻指引与量化宽松|Zero lower bound, forward guidance and QE|45
+debt-dynamics-r-minus-g|政府债务动态与 r − g|Government debt dynamics and r − g|45
+hedging-basis-risk-notional|套期保值、基差风险与名义本金|Hedging, basis risk and notional amounts|3t
+institutions-trust|制度与信任|Institutions and trust|43
+measuring-market-power|测量市场势力与反垄断的几派立场|Measuring market power and the antitrust schools|42
+ai-cheap-thinking|AI：思考的价格崩塌|AI: the price of thinking collapses|43
+ai-stack-antitrust|AI 产业链的市场结构与各地反垄断|Market structure of the AI stack and antitrust worldwide|42
+central-banks-2026|2026 年底的主要央行与仍在争论的问题|Major central banks in late 2026 and the open debates|45
+derivatives-frontier-2026|衍生品市场的前沿（2026 年 11 月）|The frontier of derivatives markets (November 2026)|3t
+ai-tasks-wages|工作与工资：AI 替代的是任务|Work and wages: AI replaces tasks|43
+relative-prices-after-ai|什么变便宜，什么变贵|What gets cheaper, what gets dearer|43
+ai-forecast|AI 之后的整体预言|A forecast for after AI|43`,
 "tech": `2
-gps-pseudorange-clock-bias|GPS 怎样定位：伪距与钟差|How GPS finds you: pseudoranges and clock bias|46
-grid-inertia-swing-equation|转动惯量与电网频率|Inertia and grid frequency|47
-accelerometer-proof-mass|加速度计：弹簧上的检测质量|Accelerometer: a proof mass on a spring|46
-governor-droop-agc|调速器下垂与自动发电控制|Governor droop and automatic generation control|47
-dead-reckoning-drift|惯性导航为什么会漂|Why dead reckoning drifts|46
-load-following-dispatch|跟着负荷曲线调度|Following the load curve|47
-capacitive-touch-interpolation|电容触摸屏与插值定位|Capacitive touch and interpolation|46
-high-voltage-line-loss|为什么用高压输电|Why transmission uses high voltage|47
-shot-noise-frame-stacking|散粒噪声与多帧叠加|Shot noise and frame stacking|46
-transformer-ac-dc|变压器与交直流之争|The transformer and AC vs DC|47
-metamerism-rgb-subpixels|同色异谱：屏幕怎样骗过眼睛|Metamerism: how a screen fools the eye|46
-three-phase-power|三相电|Three-phase power|47
-duck-curve-net-load|鸭子曲线与净负荷|The duck curve and net load|47
-predictive-compression-entropy|压缩：只存猜不中的部分|Compression: store only the surprise|46
-grid-storage-round-trip|储能与往返效率|Grid storage and round-trip efficiency|47
-path-loss-shannon-capacity|路径损耗与香农容量|Path loss and Shannon capacity|46
-cascading-blackout-ufls|连锁停电与低频减载|Cascading blackouts and load shedding|47
-hamming-code|汉明码：多发三个比特改正一个错|Hamming code: three extra bits fix one error|46,~1a
-handover-hysteresis|基站切换与迟滞|Cell handover and hysteresis|46
-battery-internal-resistance|电池内阻：电量为什么会跳|Battery internal resistance: why the percentage jumps|46
-measurement-signal-noise-method|看懂任何设备的三个问题|Three questions for any device|46
+gps-pseudorange-clock-bias|GPS 怎样定位：伪距与钟差|How GPS finds you: pseudoranges and clock bias|4a
+grid-inertia-swing-equation|转动惯量与电网频率|Inertia and grid frequency|4b
+latent-heat-refrigerant|蒸发吸热、凝结放热：制冷剂与沸点|Evaporation absorbs heat, condensation releases it: refrigerants and boiling point|4c
+accelerometer-proof-mass|加速度计：弹簧上的检测质量|Accelerometer: a proof mass on a spring|4a
+governor-droop-agc|调速器下垂与自动发电控制|Governor droop and automatic generation control|4b
+vapour-compression-cycle|蒸气压缩循环：压缩、冷凝、节流、蒸发|The vapour-compression cycle: compress, condense, throttle, evaporate|4c
+cop-carnot-limit|能效比 COP 和它的卡诺上限|The coefficient of performance and its Carnot ceiling|4c
+dead-reckoning-drift|惯性导航为什么会漂|Why dead reckoning drifts|4a
+load-following-dispatch|跟着负荷曲线调度|Following the load curve|4b
+capacitive-touch-interpolation|电容触摸屏与插值定位|Capacitive touch and interpolation|4a
+heat-pump-cold-climate|低温下的热泵：平衡点、辅助加热和除霜|Heat pumps in the cold: balance point, backup heat and defrost|4c
+high-voltage-line-loss|为什么用高压输电|Why transmission uses high voltage|4b
+building-heat-loss|房子漏多少热：UA、度日数和采暖费|How much heat a house loses: UA, degree days and the heating bill|4c
+shot-noise-frame-stacking|散粒噪声与多帧叠加|Shot noise and frame stacking|4a
+transformer-ac-dc|变压器与交直流之争|The transformer and AC vs DC|4b
+metamerism-rgb-subpixels|同色异谱：屏幕怎样骗过眼睛|Metamerism: how a screen fools the eye|4a
+refrigerant-gwp|制冷剂的账：臭氧层和全球变暖潜能值|The refrigerant bill: ozone and global warming potential|4c
+three-phase-power|三相电|Three-phase power|4b
+duck-curve-net-load|鸭子曲线与净负荷|The duck curve and net load|4b
+heat-pump-frontier|热泵的前沿：房子当电池、严寒实测、工业高温热泵|The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps|4c
+predictive-compression-entropy|压缩：只存猜不中的部分|Compression: store only the surprise|4a
+grid-storage-round-trip|储能与往返效率|Grid storage and round-trip efficiency|4b
+path-loss-shannon-capacity|路径损耗与香农容量|Path loss and Shannon capacity|4a
+cascading-blackout-ufls|连锁停电与低频减载|Cascading blackouts and load shedding|4b
+hamming-code|汉明码：多发三个比特改正一个错|Hamming code: three extra bits fix one error|4a,~1b
+handover-hysteresis|基站切换与迟滞|Cell handover and hysteresis|4a
+battery-internal-resistance|电池内阻：电量为什么会跳|Battery internal resistance: why the percentage jumps|4a
+measurement-signal-noise-method|看懂任何设备的三个问题|Three questions for any device|4a
 3
-photovoltaic-effect|光伏效应：光子把电子踢过带隙|The photovoltaic effect: photons lift electrons across the band gap|48
-semiconductor-doping|掺杂与载流子|Doping and carriers|49
-source-coding-huffman-arithmetic|压缩的底：哈夫曼与算术编码|The floor of compression: Huffman and arithmetic coding|1a
-compression-is-prediction|压缩就是预测|Compression is prediction|1a
-pn-junction|pn 结与二极管|The pn junction and diode|49
-solar-cell-iv-curve|太阳能电池的 I–V 曲线与最大功率点|The solar cell I–V curve and the maximum power point|48
-binary-symmetric-channel-capacity|噪声信道与容量|Noisy channels and capacity|1a
-mosfet-subthreshold-swing|MOSFET 与亚阈值摆幅|MOSFET and subthreshold swing|49
-shockley-queisser-limit|肖克利–奎伊瑟极限|The Shockley–Queisser limit|48
-dennard-scaling|登纳德缩放的终结|The end of Dennard scaling|49
-module-system-losses|组件、遮挡与光伏系统损失|Modules, shading and PV system losses|48
-shannon-hartley|香农–哈特利公式：带宽和信噪比|Shannon–Hartley: bandwidth and signal-to-noise ratio|1a
-capacity-factor-insolation|日照、倾角与光伏的容量因子|Insolation, tilt and the capacity factor of solar|48
-noisy-channel-coding-theorem|信道编码定理与 −1.59 dB|The noisy-channel coding theorem and −1.59 dB|1a
-optical-lithography-resolution|光刻分辨率|Lithographic resolution|49
-euv-lithography|EUV 光刻|EUV lithography|49
-reed-solomon|里德–所罗门码|Reed–Solomon codes|1a
-tandem-perovskite|叠层电池与钙钛矿|Tandem cells and perovskites|48
-ldpc-belief-propagation|LDPC 码与置信传播|LDPC codes and belief propagation|1a
-process-node-density|工艺节点与晶体管密度|Process nodes and transistor density|49
-pv-frontier|光伏前沿：效率纪录、钙钛矿寿命与产业（2026）|The PV frontier: efficiency records, perovskite lifetime and the industry (2026)|48
-finfet-gaa|FinFET、全环绕栅极与 CFET|FinFET, gate-all-around and CFET|49
-polar-codes|极化码|Polar codes|1a
-interconnect-rc-delay|导线电阻与 RC 延迟|Wire resistance and RC delay|49
-qam-adaptive-modulation|QAM 调制与自适应编码|QAM and adaptive modulation|1a
-die-yield-cost|良率与晶圆成本|Yield and wafer cost|49
-mimo-capacity|多天线 MIMO 的容量|MIMO capacity|1a
-capacity-frontier|离极限还有多远：光纤、5G、6G|How close to the limit: fibre, 5G and 6G|1a
-semiconductor-frontier|半导体前沿（2026）|Semiconductor frontier (2026)|49`
+photovoltaic-effect|光伏效应：光子把电子踢过带隙|The photovoltaic effect: photons lift electrons across the band gap|4d
+semiconductor-doping|掺杂与载流子|Doping and carriers|4e
+source-coding-huffman-arithmetic|压缩的底：哈夫曼与算术编码|The floor of compression: Huffman and arithmetic coding|1b
+compression-is-prediction|压缩就是预测|Compression is prediction|1b
+pn-junction|pn 结与二极管|The pn junction and diode|4e
+solar-cell-iv-curve|太阳能电池的 I–V 曲线与最大功率点|The solar cell I–V curve and the maximum power point|4d
+binary-symmetric-channel-capacity|噪声信道与容量|Noisy channels and capacity|1b
+mosfet-subthreshold-swing|MOSFET 与亚阈值摆幅|MOSFET and subthreshold swing|4e
+shockley-queisser-limit|肖克利–奎伊瑟极限|The Shockley–Queisser limit|4d
+dennard-scaling|登纳德缩放的终结|The end of Dennard scaling|4e
+module-system-losses|组件、遮挡与光伏系统损失|Modules, shading and PV system losses|4d
+shannon-hartley|香农–哈特利公式：带宽和信噪比|Shannon–Hartley: bandwidth and signal-to-noise ratio|1b
+capacity-factor-insolation|日照、倾角与光伏的容量因子|Insolation, tilt and the capacity factor of solar|4d
+noisy-channel-coding-theorem|信道编码定理与 −1.59 dB|The noisy-channel coding theorem and −1.59 dB|1b
+optical-lithography-resolution|光刻分辨率|Lithographic resolution|4e
+euv-lithography|EUV 光刻|EUV lithography|4e
+reed-solomon|里德–所罗门码|Reed–Solomon codes|1b
+tandem-perovskite|叠层电池与钙钛矿|Tandem cells and perovskites|4d
+ldpc-belief-propagation|LDPC 码与置信传播|LDPC codes and belief propagation|1b
+process-node-density|工艺节点与晶体管密度|Process nodes and transistor density|4e
+pv-frontier|光伏前沿：效率纪录、钙钛矿寿命与产业（2026）|The PV frontier: efficiency records, perovskite lifetime and the industry (2026)|4d
+finfet-gaa|FinFET、全环绕栅极与 CFET|FinFET, gate-all-around and CFET|4e
+polar-codes|极化码|Polar codes|1b
+interconnect-rc-delay|导线电阻与 RC 延迟|Wire resistance and RC delay|4e
+qam-adaptive-modulation|QAM 调制与自适应编码|QAM and adaptive modulation|1b
+die-yield-cost|良率与晶圆成本|Yield and wafer cost|4e
+mimo-capacity|多天线 MIMO 的容量|MIMO capacity|1b
+capacity-frontier|离极限还有多远：光纤、5G、6G|How close to the limit: fibre, 5G and 6G|1b
+semiconductor-frontier|半导体前沿（2026）|Semiconductor frontier (2026)|4e`
   };
-  const E = "7n7U7n7X7nB-7n8t7n8KEpFlEpFL4z2q2g4e2g4S2g422g2i2g2q2g4g2g3a2g4D2g4dH0GQEOGoHWGKHWFyHWHbHcGJD6DUGKGJHaHcHaFs5A5G917H4G4IDyE0DyE8DyE7DuDyDuH6DuFmDuFA00030009D76u9fAH9fB7EDEG1z5h9gAN9gCc3s2B3s3u3s3w3s2K6A6G6A7M6ABl6A7N6A742m3YDjEXDjEdDjEeDjEBC79L2_302_0Y2_332n2s2n6FFBFzFBFcFBEbFBGIDzFxDzFBDzFcDzEtDzGeDzF5DzGI303d3KH23K5y3KGX3KGp3K3q3K5I4eFpHw4Y4hIG4hFp3Q3P3Q3K3Q8V3Q3V3QFI3QFj3Q3X3QIE3QGp3Q393Q3B3QGH1P1RHEHN6MAv6M9w666K6668667m6N666N0X6NAiI2I9I2I72B2M2B2N35EM35Fb353U353e353hFCFbAvBv5g5rGNGmGNH8265_261j26Hy265c26I4261Q6OAW6OCI6OBs6P7_6P7SAwB8AwDD4v5M4S1hEqDzEqHSEqFiEqFkEqFY4T4W4T4a2C2q2CI63i3o3i7J3iG33i513i4X92CbEQEzEQGu2DI62D8h7oCl403F135Y5p5t79AR796pGhEOGhGXGhGpGhHAGhGgAxA87AC77A7p7ABe7AAY93Ax93AE7pC87p8P7pB06Q7CC89S6RCh6R9i6RC86R7v6R6a6R7l8PAy8PBG7qC87q9v7qAr946Q95C72E2C2E2D2EHj2E6W2EIJ2E1tI8HpI8GbI8EeI8FMI8FpFzGMFzHIFzGIF-GS5Z5a5Z5b5Z5w2F2N2FI42F1M8QDF3rGJ4Y4k4w2h4w514w3z4w4y4M4U4M4RHYGO4E4HERFJAJ7K4Z4c0104010N010O7B7r8R978RAk9jAK97BZ979j6S7B6SCi6S6x7r8RAKAzAzC9Az6X020F020uCACrCAAZCAAD5a5Y5a5b5aFM5a5c5b5q5q5u310u311B6E986E7H989q6T0W7C8F7D7uESGPESEtEEE1412g4142412i3t2g3t5Z3t4dFZF_FZH3FZGI7s9f7s6k0S1f0S0m0S2w0SDW0S6v0THS0TDl0TE90TDm0TEa0TEF0T3a0TDo0TEj0T3h0TFvH_HqE4ED36BX363V363j4N4Q3R3k3R3n3R3j3R3p0U610U1F3u3x9lAMAMBa8SA-8S997E7t6U9l6U8S6U7EA-CBAN7DCC8I5V275V2sA_92A_BkA_6lA_7h141514IA2p6T2p0W2p2r2p3U2p1s0C5W0C0O6V7D6VBq2M2O0V3Q0V350V4P0V390V3d4i4MFFHXFFFgFFHVFGGgFGHMGPGuGiH2GiFmGjH9GjGx3S2s3S6FFbGNFbG37F9O7FBt7F907F8NFcH3FcG2FcFo9mC_ETEuETGX8T9A9A9z7u8T7uBj7uCyH3HIH4FXAO6rBbAQBbCNBbBECDGlEUEQEUFfEUFWEUF99BBl9BA39C919C9h9C7uB19GErEVErG-HSEVHSGTHSGt2U2Y2U2X3T37BcCSFdHXFdGeEVFnEVF52Q2T8U9IFeG4I591I5IF8VAL8V9B3210323-0W2n0W2E0W5V0WEr0W290W2i0W2s0WGm0W0c0W1G0W0o0W1H0W2k0W0t0W3FHZH1APB3AP8C0g0h0g6z0g0N0g0s9D9w9DAoAQANAQCpILAQILCNILI6ILFX3k3r3kGd3kF08WAJ8W9p20IA3o7JAR93AR9AARBn8XAI8XCj8XCG9ECk9nAS9o9n9oAS9o7Z3v4m3v4B1R1b1R1UDgF-DgFZDgH8DgG7DgEcDg3f03EG030D0305037R2h382h3d2h4s1C601C1f1C1p1d7P1d1r7G7v7v9h7v8Q6WB16WCXBdCI575P574_575K8YBC8YAnHpHrHpFMD-EJATAx423v424c42457HAT7HCt7HBu5T5W5T5U5T5X7w8dGkEQ0h0U0h2r0h4W0hG60h3Z0h0p0h0x0h3d0h0s0h3h272E272M27282729271e274b272A270c270e27I02754271M28Hw284M2829283d2854292H291t291H29Hm3w4Q3w0e9pAv1y1z1u1y1u1w1u1v0i2m0iDK0i695k5m4f4t4fHy4fHz2e2q2e0a7x8Z4P4S4P3W4P4r2i5A2i462i2q2i474-2N4-5S4-EA4-5LCm81CmDVCm6y1Z0Z040E040N3x3t3x3FH6EUH6FmFfF-FHGYFHGs7IAe7I8oDkDr0D7R0D0q0D1YIBG1IBIO0X6M0X5m0X0T0X4-0X1Z0X4_0XEW0X3W0XGY0X500X5i0X0d0XDo0X840X3_0X2K0X0q0XA90XDt0XFX0YFC0YER0YGj0YGR0YDk0Y3m0YGY0Y3a0YGD0Y3f0YDh0Y3g0Y3h0YDr8Z9D0jEv0jEx0jEe0jDqBeANBe8F7y8U7yAX3l5t3lH83lE22qGL2q2o2q5b2q5q2qG02q2Q2qHg2q2k2qFN2q722q4dDlH0DlECDlEa4H448aA4IHIOEtEzEtFN2G2F2G2N2G4OGTGL2N2Q2N2Z2N2P9qA_9qAO9qAD9GBS9rBs9rAC1013101F6K6f4x5Z4x2e4x524_584_5C4_5NBg7tBgAl7J8DEWHQEWF1EWFp1f2p1f1D1fAo1f1p1f1s051V050L6XCH6X7ZFgHVE55SE5EA1-21HNHA9HCl9HBL9tCt2Z2a3mEz3mFAEXDzEXFBEXFFEX0jEXE1EXDq2O2R9I9k3U363UG33U1h3U3d3U0-3U3e3U3f3U3gEYHEEYHSEYEVEYGTEYF4EYFOEYFu6GCJ6G8mG3GNG3GkG3Fv4V4Z4V4i4V4o4V4s4V4q7KB47K7z8b9u8bAVB4Bh9uCF6Z7K7z8b7z9J5D5M5D5G3NBX3NH23NGZ3N3qHgHiHdHhCoCD6a8N9vBB9vAm9v8N2s8U2s8D2s6F6bF_6b8b6b0p6b2z6bD_6c7o6c6X1g5v1g1M2j5j2jHd2j612j5e2j5z2j5rGmHT5h5kHeHtHeHgHrFp9wBKH7EwH7HC7-8w5t5x4Q4THuB1Hu9GHuCQHuCSHuICHuByHuB-1D1O6dFD6dAJ6d7K6dBJ6d8s6d9Y7L6O7L9P7L7Y7L8E7LBRHTFp5S2N5S5LHkHmG4GnEvGnEvFmEvGBGUFxGUGPGUGn4W4f6e7w6e7mAXBi3VF03V3I3V3qB68GEwGK6fAa6f8v6f7i6f7lFiG6H8HFH8FQ2t2p2t2rGW3NGWFKGWGqGWGeHOHaHOEZHOHCHOEo7MDd2H2C2H2D2H2E0E0O2W2b2W2ZCqDDCqDbFIGVFIFwEHFEE6G0E6EHE6E9E6EFE6F5FjDx3WI23W3S3W3T3WHq3WH-0F0KHUG5HUDn3nG53nF3FJHG0aHh0a2G0a2H0aFK0a1H0a2k0a1q0a1MIJ79IJ7HHHEPHHEsHHFVE9GiE9EIE9EjFkGMFkFzDmEqDmH8DmE9DmFkDmFS1E1P1E201E1d1E3y1E1X1EIA1E1L1E1r4m4n4m4s4m4p9K9-06080G1h0G160G0OGXHACICmBk6l6gCA6gCr6g7d5n5v5n5-7_Ac0b2g0b0c3XHh3X2qGYEzGYFA615zDBDVDBCgCsBdCs7g6h8W6h0q1h2g1h261h3i1h2M1h2G1h4n1h184g4l8d9F474A6iB56i7NCJCqGZGJGZGhGZGrGZF3EZEvEZGa0k1f0k2w0k2-6C6E6j8f6j7S6j72BlCE5WI85W5XCKC-2R2Z2R2W2R2SGb2YGbIGIEIIGpHA0y3X0y0zExGiExFdExFJExG7ExGxExGHG6HMEyFzEyESEyGUEyFkEyEz0l0W0l0fEzFQ7N7yB8B5B8CqB8CJ3Y6DAZCLAZB99L9y7O808eAZ8e9LB9Bm808e6k7OHiHpHiEe9M9mEFDyDvDzDvEbDvEIDvEfDvE3DvGFGcHP502o504-502N50G9505250DxG7HB9N9gAaAwAaDQAaBBAaDD0wAS0w7y0wBA0w0_0w0z0wHq0wDD0w0-Bn6XBnCGBnCv2u2t2u1r7P9D2S2V2A292A2S2A1H2229222A220v0m2oHQHTHQFQFKG-E-EeE-EgE-FTE-ElE-EoGq0jGqEx3Z3m3ZH93Z653Z0p0n0g0n6c0n7N0nBA0n7e0n0sEbFkEbGxEbGI1t1u333M33GA333hEcFHEcF73M3l3ME23MFvHVHXGdGz2f2G2f2j2f172f1FEdFdEdEXEdEeEd2xE1ED3839514v5154514B9OAB7Q7A7Q6R7Q7q7QBb7Q6W7Q8f7Q8y9zAICNDA8f918f6R8f8Q8f6V8f6a8f9v8f8k8fC6Ee2YEeG8EeFMEeF6Hn9EE_Fg6l7h6lAGG8GlG82Y583lBBDM8gAP7R847RIC7R0q7R6B1i1-1iHs1iBr1iIK1i1oI6I80c4m0c4j3z3u3z3x5i5l172t172P171MEIEOEIE8EIFmEIGrDnDvDnEbEfGOEfF2EfHDEgHXEgFFEgHVEgE_EgF0EgF6EgEn3aDj3a3P3a2h3aFH3aHF3a1h3a383aFA5U0uGeFzGeGiGeHIGeGy4A4I4A4FFmGUE7GRE7EHI37HI3IHI362BpD88h9M3IGS3IF73I3qFLGL0d0Z0d1O6H6I8i9G8iC264689-DB9-8C3A5P3A2q9P839PAj070C070E070L076BFMGlFMGbFMFp2T4dCw6UCwB3CwBT1F131F2j1F161F171F1I1F1m1F0v1F1MEAEEEAFZEAF_EA5LG9H4G9FjG9GcG9DxG9G_9_AQ9_8X9QAc9QA42P2TGrFIGrF31GHf1G171G1F1G1I0o6N65H_6567656D6m816m7T818j81CP81BD8jAb8j9R8jA09RBq67696n7I6n8CI9HuI9IEDoDu8296828k8k7D8kAN8k9s8k9_BECoBECpBEBz838lAcCO7UBF7UBU7U9c7U8zAdCmAd9-6o9Q6o838lAP8lAc8lBT2v0W2v0h2v2w2v522vA32vEk2v2l4C4J24Hw24Hk24IJ242524I1241M5x5y84Av848WAfBO4U4YEhFaEhHOEhE9EhE-EhGCIAIBIAIF5E5HF1FC1H2o1HHe1H1F1H1n1H2l3b3T3bB2AgBGAgBOBGA29S9x0p0_7VAH7V8OBHBp0H0U0H1IEiFx7W7n7W797WAR7W6p8mDT8mA98mAs3-3s3-413-3y3-1h3-4n3-513-3z3-2dHs1-HsHuHsHvHsI7080O0x0i0xGS0xG60x0-9TCQBI9nBIBrAh6VAh9KAhCwAh8lA1BdA18gA1AECQ7uCQ8o7X967X7U7X857X8LBrBnBrCQ857u859T858n858o6pA16pBUFnFeFnG7FnGG090M0e3U0e0c0e4a7YBJ7YAi7Y868p9U6q7Y6qCzA2CRA2Bs868p86A23_2i3_45F3FIDpDt1j1y1j1E1jHy1j1k1j1p4y5Z4y2eHyI4HyI12k5D2k2l11141115118q6r7Q7Z9n7ZBH7Z8JBt6XBtBoBtBL0A000A660A085c5h5cHy5d5fI0I3I0I1I02L3cIL3c3a3c5x3c2K3c9Z3cHl4a4m4a4b2w2r2wFL2w2T2w2l2w2-0I0F0I0u4r4s3B3K3BH23B3g3B3q6sCD6s8h6s87BuAUBuDN6t8h6t876t7c2I2E2IHk2I2H2II11x1-GAFy522q52FLHqB4E2E5E20pEjEqEjEUEjH6EjEWEjGaEjEZEjGbEjEaEjFW185Y184v1813181q181MGBG8GBF0GBF6GBG-F4FGF4FhF4GAF4HCGCGWGCGBGCF6GCEl53590J0D0J0q0J9X2xFB2xEX2x3A2xGH2xDx6u6U6u7g3C3U3C6Y3C3h3436343a343d341k343G3d2g3d2m3d3Q3d353d3T3d0Y3d3V3d3W3d0b3d1h3d3Y3d3Z3d383d393d3a3d3A3dEA3d0p3d3c3d3C3d3hIFILIFIHFNFZFNH3FNFQ1I2j8q9H8qBL8qDE8qCaGDH1GDGQ4s4t4s2i434G43464349F5G2F5FSEKEPEKEsEKHHEKGA2J2C2J2D2JI60K0C0K0y0K0L0K0Q0K0u1V1YIKBrE3EOE3GVE3E6E3EIE3F4E3EK1k4N1k1d1k6vCSD0BKD0BvCK1l2O1l1E1l8i1l2K1l1o6vBc6v7x6v7P6wFD6wBy1w1x1w1N2K2U2K2Q2K572K2N2K2X0-FH0-0_0-Ec3e3i3eFb3eHh3eGk3e3l3e3m3eEz3e4r3eGv3j3P3j5FBL6XBLBoBLDE1N1X1N1QD1D6D1DUA4DBA4COA4D1A4CZ889V888r88Bw88A59VBM7aCT7a88A5Ak6x7aCUAF0L6f0L0u6L6R2y6N2y0X2y71BNBxAlBN898s89DK6y816yA66y7bCWD48sAl8sD48s9W7b89ICByGuDx1v1_3DF-3D3R3DDg3DGZ3D0y3DF03D3E3D3J3D0O3DEk3pG-3EH03E3k3E3I3E3G3E3HHbGKHbFy3L5F1m2B1m2N1mHd1m5s1m1p6264GwH5GwHDGFFzGFF2GFGgGFFV7c8G8ADd1n2r1n2l1nDt544zBzD6BzCZ686E686H686L686B7d9f7dCA7d7s7d8u3fHT3fFJ3fEx3fG73fFnDhERDhDgDhFfDhF7DhFtDhFABOBQBOCbBOC6AmB5AmCqAmCtAmB8AmCuAmBBAmAr8B958B9tCXCv0q6d0qBP9XBP9YD69Y9s9Y819Y838CBY8CB08CAe8C8o8CCg4B4K4B4A4B4L1oBo1o2-9ZA76-9c8tAj8t8H8tBW6_A86_AnFOEPFOFrCZD6A9DeA9AsF6G87e8q7eDWDqEJDqDx5e5g5e5_5e5r8D8V7f7_7f8H7fAF5X5Y5XI8595BBPCMBPC0C0DP1J5d1J5o1J1rHzI0HzI10f0T0f0a0f2y0f0tBQC425I625ID5z5vAAClAAApAADcI7INI7IMI7IK70797096707jABArF7F-F7GsI4IGI4IDAoBKAoBvFQH12z0p2zD_HlHq3gH23gHv3g3V3g5Q3gGpGHFkGHFRC1C7C1CtC1DM0M110M8q2324232I23251O1R3J3R0N3x0N0O0r1f0r1E0r1i0r1H0r6z0r5X0rHo8u981W1a1K1c1QHy1Q1S0O6M0O5V0O600O320O6c0O6j0O110O0f0O1q3GH03GBX3GEu3G3j3GF7D_EED_EAD_E28EC219141915191g191v191J19Ap8F7D8F8X8FCG8FCcI1I6I1I40P0a4X4e4X4YEkFeEkEwEkHC716M71BJ121H12Dp1A1f1A0d1A1JH-H_4D4F4447484A484D0Q0P0Q0v5H5J5C5E4R4kCbCCCbCn1p1i1pBI1p1o1pI71pDt1p1sHJGTHJEYHJEiHJE32X2Y8G8cCc83DwEDDwD-DwE14O4V9aBfBR6oBRAgACBFACAF8H9ZFoHDFoGyFoGIGIHDGIGy1L1D1L1n3qBX3q3r555A5557555S2lFL2l2T2l5w5f5p5f5iHKH1DiEUDiH6DiDmDiEyDiF1DiDhFpGlAq6PAq6-Aq6_AqAnAq766I6g6I6r1q5f4p1qFTGQFTFg1T1W1r1C1r271r1f1r1A1r1LADAfElEOEl0jElEXElEvElEeElEgElFNElDiElEmElEnElEoFqG73HH03HEE3H3R3HE53HHB3HEk0s0y0s7N0s0w0s0xDMDQ2L2C2L2D0B0C0B0H8ICm8IDB7gA-7gCI7g8IBSD28wCnIDIGGzGoEmGdEmFrEmF8FrFVF8ErFsGJFsGKEnErEnEvEnGaEnEmEnG-EnFuGgHYGgEIGgGrGgHMGgHR0t1f0t0o72GL72Bq8JCk8JAk8J8_6D6GFUGXFtETFtGXFtFUFtHR5N5Q0RCa0R0P0R0v737o736SDxFBDxEEDxD-DxGcDxEABTB3BU9nBU8xBUCeBU8LC3CdC3BUArBB3F378yCC8y9x8yAY8y9S2V2b2V2c6365AsHXAsDe6FBA6F9b9bA9Hm6s74DT748m748AFVEOFVFcFVGwFVGfC4CjC4AP7h927h7-7hC17hCbG_HL6B6I6B8vAEBdAEAWAECsAEBP7i8B494H0u0S0u5W0u0r0u19AFAUAFBU8zBf8z9c75At7j8z8KC38KAF8KCeAt8776AF767j8L9o9dBn9dCd9dC39d8L7k8x7kBU7k8LFWEQFWFGAGAuAGCfC5BM8M8-9eAG8-9e7l8M7lBV77C5777l5L5O5F5IF9FEF9HKF9FW8_D83hDg3h3U3h3X3hEc3h3a3h3A3h3b3h0x3h3e3h3D3h3f3hDh3hHlFuG-0v2m0v0h0v270v0i0v6c0vCK0v2A0v0n0vEc0v0c0v6v0v6z0v0sDrERDrFJDrEN1B0W1B0a1B1G1B1IDO9AFvGYFvGEFvFADsEGDsEDDsEJDsEB4j4pEoF05O572d5Y2d2q1s5-4540454cBWCYBWB_1Y1Z789F787VC66aFAHBFAFP696A690_1M2F1M2e1M2j1MHe1M1h1M161M2f1M1j564_563gFX2YFXFMFXIG8OCs8OCw8O6u8O8y7m8dHMFIFYGjFYEuFYHHFYG6FYFt2-0fHRHYHRH3HRG0HREiHRF5HRHM";
-  const H = {"math.nodes":"6a9b1f3719","math.edges":"2b5adbfc47","math.questions":"45d6b4219d","waves.nodes":"b04ff823d5","waves.edges":"43b154e2ee","waves.questions":"2c8eefed10","circuits.nodes":"7457ef76de","circuits.edges":"28b2737e09","circuits.questions":"f49c21c00e","systems.nodes":"25c2aa8cdd","systems.edges":"eb526e9732","systems.questions":"bd10c759fb","measurement.nodes":"3f5d213f2c","measurement.edges":"0e9756af28","measurement.questions":"d613f677a0","matter.nodes":"d1f8e74afa","matter.edges":"377752477f","matter.questions":"c2ff191d9e","life.nodes":"52932caf8b","life.edges":"c769983394","life.questions":"ca4a3c5b64","earth.nodes":"86b39320af","earth.edges":"96bad9ae91","earth.questions":"99b4186b88","computing.nodes":"d0933ea98d","computing.edges":"3c543012ec","computing.questions":"34b588ec95","society.nodes":"f28b3d690d","society.edges":"8a7a5d4da7","society.questions":"7a49ca20c7","tech.nodes":"fcaf9074d4","tech.edges":"d07cc880a0","trails":"496fe49aba","question-list":"52eff19f6e"};
+  const E = "837m837p83CM839B838dFHGDFHFp552y2o4m2o4a2o4A2o2q2o2y2o4o2o3i2o4L2o4lHUGu1R1UEsHGH-GoH-GQH-I3I4GnDUDsGoGnI2I4I2GK5I5O9L7Y4O4QEMEREMEbEMEZEHEMEHHaEHGEEHFe00030009DV799-Ad9-BVEhEk5g68255p9_Aj9_C-3-2J3-403-423-2S6Q6W6Q7d6QC76Q7e6Q7L2u3g2u6HE5E_E5F5E5F6E5EfCV9f3738370Y373B2v2-2v6VFfGRFfG4FfF3FfGmENGPENFfENG4ENFLENH6ENFZENGm383l3SHW3S643S6F3SG_3SHH3S3y3S5Q4mGHIV4g4pIr4pGH3Y3X3Y3S3Y6D3Y8o3Y3d3YFm3YGB3Y3f3YIp3YHH3Y3H3Y3J3YGl1S1VHiHr6cBG6cAG6M6a6M6O6M826d6M6d0X6dB2IdIkIdIi2J2U2J2V3DEq3DG33D3c3D3m3D3pFgG3BG6tBGCH5o5zGrHEGrHc2E1a2E672E1r2EIX2E5k2EIf2E1T6eAs6eCg6eCE6f8H6f7kBHBWBHDbBIFhBIGsBIF7BIGG515U4a1pFIENFIHwFIGAFIGCFIG04b4e4b4i2K2y2KIh3q3w3q7a3qGX3q593q4f9MCzEuFREuHM2LIh2L8_84D7483NIHIOIHIL135g136B136G5x5_7QAn7Q74H9EsH9G_H9HHH9HeH9H8BJAU7RCV7R857RC07RAu9NBJ9NAa85CW858i85BO6g7TCW9m6hD36hA16hCW6h8B6h6q6h818iBK8iBe86CW86AF86BC9O6g9PCV2M2K2M2L2MIE2M6m2MIu2M1_IjINIjH3IjF6IjFqIjGHGRGqGRHmGRGmGSGw5h5i5h5j5h622NIB2N2V2NIf2N6G2N1N8jDd3zGn4g4s522p5259524552544U4c4U4ZI0Gs4M4PEvFnAf7bAf6t2w6E4h4k0104010N010O1O1R1O1U1O1e7S878k9R8kB4A2Ag9RBx9RA26i7S6iD46i7C878kAgBLBLCXBL6n020F020uCYDDCYAvCYAZ5i5g5i5j5iFq5i5k5j5y5y60390u391B6U9S6U7Y9SAA6j0W5uIL7T8Y7U8AEwGtEwFLEiET492o494A492q3_2o3_5h3_4lG1GTG1HXG1Gm889-886_0S1n0S0m0S320SDu0S7A0THw0TE70TEc0TE80TF20TEj0T3i0TEA0TFB0T3p0TGNIaIPEWEh1C1O1C1a1C1g3EBv3E3d3E3r4V4Y3Z3s3Z3v3Z3r3Z3x0U6A0U1G4043A5AiAiBy8lBM8l9T7V896kA56k8l6k7VBMCZAj7UCa8b5d2F5d2-BN9MBNC6BN70BN7z141514Il2x6j2x0W2x2z2x3c2x1-0C5e0C0OIBIHIBIFIBCG6l7U6lCC686B686C686G2U2W0V3Y0V3D0V4X0V3H0V3l4q4UFjH_FjG8FjHzFkH8FkHqGtHMHAHWHAGEHBHdHBHP3a2-3aES3a6VG3GrG3GX7W9i7WCF7W9K7W8gG4HXG4GWG4GGA6DNExFMExG_8m9U9UAJ8A8m8AC58ADKHXHm6D6F6D6E6D6HHYF_Ak76BzAmBzClBzBcCbHDEyEuEyG7EyF-EyFd9VC79VAP9W9L9WA09W8ABP9aFJEzFJHSHwEzHwGxHwHL2c2g2c2f3b3FB-CqG5H_G5H6EzGFEzFZ2Y2b8n9cG6GYIg9LIgIq8oAh8o9V3A103A460W2v0W2M0W5d0WFJ0W2H0W2q0W2-0WHE0W0c0W1H0W0o0W1I0W2s0W0t0W3NI1HVAlBRAl8V0g0h0g7E0g0N0g0s9XAG9XB81U1g1U9Y1UAoAmAjAmDBIwAmIwClIwIhIwF_3s3z3sH53sFU8pAf8pA928Il3w7aAn9NAn9UAnC98qAe8qD58qCe9YD6A7AoA71XA8A7A8AoA87r414u414J1V1j1V1ZE2GSE2G1E2HcE2GbE2F4E23n03Ek030D0305037j2p3G2p3l2p4-1D691D6D1D1n1D1x1l7g1l1z8rA48rFW8r9p7X8B8BA08B8j6mBP6mCvB_Cg5F5X5F575F5S8sBa8sB7INIQINFqEOEnApBJApIF4A414A4k4A4D7YAp7YDF7YCG5b685b5e5b5c5b5f8C8xHCEu0h0U0h2z0h4e0hGa0h3h0h0p0h0x0h3l0h0s0h3p2F2M2F2U2F2G2F2H2F1m2F4j2F2I2F0c2F0e2FIb2F5C2F1N2GIV2G4U2G2H2G3l2G5C2H2P2H1_2H1I2HIJ424Y420eA9BGA96t24252024202220210i2u0iDi0i6P5s5u4n4_4nIX4nIY2m2y2m0a6F6H8D8t4X4a4X3e4X4z2q5I2q4E2q2y2q4F562V565a56Ee565TD88JD8DtD87D1h0Z040E040N433_433NHaEyHaGEG7GSFlH0FlHK7ZA-7Z96E6ED0D7j0D0q0D1fImGVImIz0X1R0X6c0X5u0X0T0X560X1h0X570XE-0X3e0XH00X580X5q0X0d0XEA0X8M0X470X2S0X0q0XAV0XEF0XF_0XEG0YFg0YEv0YHB0YGv0YE60Y3u0YH00Y3i0YGh0Y3n0YE30Y3o0Y3p0YED8t9X0jA40jFN0jFP0jF60jEC151CC0AjC08Y8E8n8EAt3t5_3tHc3tEU3tEG2yGp2y2w2y5j2y5y2yGU2y2Y2yI92y2s2yFr2y7J2y4lE7HUE7EgE7F24P4C8uAQIsIzFLFRFLFr2O2N2O2V2O6C2O4W2O6G2OIAGxGp2V2Y2V2h2V2XAABNAAAkAAAZ9aBqABCEABAY1013101G6a6w535h532m535A575G575K575VC289C2B57a8WE-HuE-FVE-GH1n2x1n1E1nB81n1x1n1-051b050L6nCf6n7rG8HzEX5aEXEe2629HrHe6B6E44I7441e9bD79bBjADDF2h2i3u8r3uFR3uFeE_ENE_FfE_A4E_FjE_0jE_ETE_EC1X6n1XCf1XCA2W2Z9cA33c3E3cGX3c1p3c3l3c0-3c3m3c3n3c3oF0HiF0HwF0EzF0GxF0FYF0FsF0GM6WCh6W94GXGrGXHCGXGN4d4h4d4q4d4w4d4-4d4y7bBS7b8F7b6t8vAE8vAr8v6tBSC3AECd6p7b8F8v8F9d8F7i5L5U5L5O3VBv3VHW3VH13V3yI9IDI5ICDACb6q8g6q6HAFBZAFB6AF8g2-8n2-8W2-6V6rGT6r8v6r0p6r356rEP6s846s6n1o611o1N2r5r2rI52r6A2r5m2r652r5zHEHx5p5s5pILI6ISI6I9IQGHAGBiHbFOHbHg8G9E5_634Y4bITBPIT9aITCoITCqITInITCKITCMIUIF1E1Q6t7i6t8P6tB96uFh6uAf6u7b6u6t6uEI6uBh6u9A6u9t7c6e7c9j7c7q7c8X7cBpEI6NEI6JIFIHHxGH5a2V5a5TIGIJGYHFFNHFFNGEFNGfGyGPGyGtGyHF4e4n4e1e6v8C6v82AtC43dFU3d3Q3d3yBU8ZFOGo6wAw6w9D6w7-6w81GAGaHcHjHcFu2_2x2_2zG-A4G-3VG-FoG-HIG-H6HsI2HsF1HsHgHsFG7dD_2P2K2P2L2P2M0E0O2e2j2e2hDCDbDCDzFmGzFmGOElFiEYGUEYElEYEcEYEjEYFZGBEL3eId3e3a3e3b3eES3eIP3eIZ0F0KHyGZHyE93vGZ3vFXFnHk0a1C0aIC0a2O0a2P0aFo0a1I0a2s0a1y0a1NIu7QIu7YHlEtHlFKHlFzEcHAEcEmEcFBGCGqGCGRE8FIE8HcE8EcE8GCE8Fw1F1S1F281F1l1F441F1d1FIl1F1e1F1M1F1z4uI74u4v4u4-4u4x9eAK06080G1p0G160G0OG_HeCgD8C6706xCY6xDD6x7v5v615v668HAy0b2o0b0c3f6D3fIC3f2yH0FRH0Fe6A65DZDtDZD2DEB_DE7y6y8p6y0q1p2o1p2E1p3q1p2U1p2O1p6B1p4v1p184o4t8x9Z4F4I6zBT6z7eChDCH1GnH1H9H1HJH1FXF1FNF1H2ESIaESEdESIP0k1n0k320k366S6U6-8z6-7k6-7JC7CcI7IA5eIj5e685e5fCiDM2Z2h2Z2e2Z2aH32gH3IrIpItHH6FHHHe0y3f0y0zFPHAFPG5FPFnFPGbFPHPFPGlGaHqFQGRFQEwFQGyFQGCFQFR0l0W0l0fFRFu7e8EBWBTBWDCBWCh3g6TAvCjAvBX9fAI7f8I8yAv8y9fBXC88I8y6_7fIDINIDF69gA6EjEMEJENEJF3EJEmEJF7EJEVEJGjH4Ht582w5856582V58Gd585A58ELGbHf9h9_AwBHAwDoAwBZAwDb0wAo0w8E0wBY0w0_0w0z0wIP0wDb0w0-C96nC9CeC9DH302_301z7g9X2a2d2I2H2I2a2I1I2A2H2A2I2A0v0m2wHuHxHuFuFoHSFSF6FSF8FSFxFSFDFSFGHI0jHIFP3h3u3hHd3hES3h6L3h0p0n1O0n0g0n6s0n7e0nBY0n7w0n0sF3GCF3HPF3Gm1_203B3U3BGe3B3pF4FlF4Fb3U3t3UEU3UGN3UEGCk6tHzH_H5HR2n2O2n2r2n172n1GF5A4F5G5F5E_F5F6F533ETEh3G3H5951595C594J9iAX7h7R7h6h7h867hBz7h6m7h8z7h9GAJAeClDY8z9L8z6h8z8j8z6l8z6q8zAF8z928zCU3H1CF62gF6GcF6FqF6FaIK1CIK1UIK9Y1d1OFTG8707z70AcGcHDGc2g5G3tBZDk8-Al7j8M7jIn7j0q7j6R1q261qIR1qCD1qIv1q1wIhIj0c4u0c4r454045435q5t172_172X171NEmEsEmEbEmGEEmHJE9EJE9F3F7GsF7FWF7HhF8H_F8FjF8HzF8FTF8FUF8FaF8FF3iE53i3X3i2p3i6F3iFl3iHj3i1p3i3G3iFe5c0uH6GRH6HAH6HmH6HQ4I4Q4I4NGEGyEZGvEZElIe7YIeIsIe6ICBDW8_9g3QGw3QFb3Q3yFpGp0d0Z0d1Q6X6Y909a90CQ6K6OAKDZAK8V3I5X3I2y9j8L9jB3070C070E070L076RFqHDFqIOFqH3FqGH2b4lDI6kDIBRDIBr1G131G2r1G161G171G1J1G1u1G0v1G1NEeEiEeG1EeGTEe5TGdHYGdGBGdH4GdELGdHTALAmAL8q9kAy9kAQ2X2bHJFmHJFX1HI81H681H171H1G1H1J0o6d6LIa6LES6L6N6L6T718J717l8J918JCn8JBb91Ax919l91AM9lCC6N6P727Z728VIkITIkIpEAEH8K9Q8K92927U92Aj92AC92AL6C6D6C6HBcDABcDBBcCL8L93AyCm7mBd7mBs7m9x7m9HAzD8AzAK739k738L93Al93Ay93Br310W310h316C3132315A31AP31FC312t4K4R2CIV2CIG2CIu2C2D2CIc2C1N63648MBG8M8pA_Bm4c4gF9G2F9HsF9EcF9FSF9GgIlImIlIq5M5PFVFg1I2w1II61I1G1I1v1I2t3j3b3jBQB0BeB0BmBeAO9mAH0p0_7nAd7n8hBfCB0H0U0H1JFAGP7o837o7Q7oAn7o7494Dr94AV94BD463-46494644461p46I7464v46594645462lIR26IRITIRIUIRIi080O0x0i0xGw0xGa0x0-9nCoBgA7BgCDB16lB19eB1DIB193ANB_AN8-ANAaCo8ACo967p9Q7p7m7p8N7p8eCDC9CDCo8N8A8N9n8N958N9674AN74BsGFG6GFGbGFGk090M0e3c0e0c0e4i7qBh7qB27q8O979o757q75DLAOCpAOCE8O978OAO472q474DFXFmEBEFEBEQ1r241r1F1rIX1r1s1r1x545h542mIXIfIXIc2s5L2sIF2s2t111411151198767h7rA77rBf7r8cCF6nCFCACFBj0A000A6M0A085k5p5kIX5l5nIbIeIbIcIb2T3kIw3k3i3k633k8P3k2S3k9u3kII4i4u4i4j322z32Fp322b322t32360I0F0I0u4z4-3J3S3JHW3J6F3J3o3J3y77Cb778_778QCGAqCGDl788_788Q787u2Q2M2QIG2Q2P2QIc2326GeGQ5A2y5AFp6E5y6E6F6E626E60IPBSEUEXEU0pEUEaFBFIFBEyFBHaFBE-FBH2FBF1FBH3FBF2FBF-185g18511813186818I7181y181NGfGcGfFUGfFaGfHSFYFkFYG9FYGeFYHgGgG-GgGfGgFaGgFD5B5H0J0D0J0q0J9s33Ff33A433E_333I33Gl33EL796k797y3K3c3K6o3K3p3C3E3C6F3C3i3C3l3C1s3C3O3l2o3l2u3l3Y3l3D3l3b3l8r3l0Y3l3d3l3e3l0b3l1p3l3g3l3h3l3G3l3H3l3i3l3I3lEe3l0p3l3k3l3K3l3p3lEGIqIwIqIsFrG1FrHXFrFu1J2r989b98Bj98Dc98Cy9pBI8PBI8PA48P8rGhHVGhGu4-4_4-2q4B4O4B4E4B4HFZGWFZFwEoEtEoFKEoHlEoGe2R2K2R2L2RIh0K0C0K0y0K0L0K0Q0K0u1b1fIvCDEVEsEVGzEVEYEVEmEVFYEVEo1s4V1s1l1s7ACqDOBiDOCHBICHCi1t2W1t1F1t901t2S1t1w7AB-7A8D7A7g7BFh7B9p7BCK2223221P2S2c2S2Y2S5F2S2V2S2f0-Fl0-0_0-F43m3q3mG33mIC3m8r3mHC3m3t3m3u3mFR3m4z3mHN3r3X3r5NBj6nBjCABjDc1P1a1P1d1P1TDPDUDPDsAQDZAQCmAQDPAQCx8R9q8R998RCI8RAR9qBk7sCr7s8RARB47C7sCsAb0L6w0L0u6b6h346d340X347IBlCJB5Bl8S9A8SDi7D8J7DAS7D7tCuDS9AB59ADS9A9r7t8SInCKHMEL21273LGS3L3Z3LE23LH13L0y3LFU3L3M3L3R3L0O3LFC3LEa3LEG3xHS3MHU3M3s3M3Q3M3O3M3PI3GoI3GQ3T5N1u2J1u2V1uI51u5-1u1x6I6KHOHZHOHhGjGRGjFWGjH8GjFz7u8Z8TD_1v2z1v2t1vEF5C55CLDUCLCx6O6U6O6X6O6b6O6R7v9-7vCY7v887v9C3nHx3nFn3nFP3nGb3nGFE3EvE3E2E3G7E3FbE3GLE3FeBmBoBmCzBmCUB6BTB6DCB6DFB6BWB6DGB6BZB6BC8U9P8UADCvDH0q6u0qBn9s6t9sBn9tDU9tAC9t8J9t8L8VBw8VBO8VA-8V968VD24J4S4J4I4J4T1wCA1w6C1w369uAT7F9x9BB39B8a9BBu7GAU7GB7FsEtFsGJCxDUAVE0AVBDAV6HFaGc7w987wDuECEnECEL5m5o5m675m5z8W8o7x8H7x8a7xAb5f5g5fIj5f6B5H5JBn6tBnCkBnCOCODn1K5l1K5w1K1zIYIbIYIc0f0T0f0a0f340f0tBoCS2DIh2DIo6561AWD7AWBAAWD-IiIyIiIxIiIv7H7Q7H9Q7H7_AXBCFbGSFbHKIfIrIfIoB8BiB8CHFuHV350p35EPIIIP3oHW3o6F3o1X3oIU3o3d3o5Y3oHHGlGCGlFvCPCVCPDFCPDk0M110M982B2C2B2Q2B2D1Q1V3R3Z0N430N0O0r1n0r1F0r1q0r1I0r7E0r5f0rIM9C9S1c1i1L1k1T1a1TIX1T1W0O6c0O5d0O690O3A0O6s0O6-0O110O0f0O1y3OHU3OBv3OFM3O3r3OFbEPEiEPEeEPEUB9BI8XCQ19141915191o1921191K19BA8Y7U8Y8q8YCe8YC-IcIhIcIf0P0a4f4m4f4gFCG6FCFOFCHg7I6c7IBh121I12EB1A1n1A0d1A1KIZIaIZEQ4L1R4L4N4C4F4G4I4G4L0Q0P0Q0v5P5R5K5M4Z4sCzCaCzD91x1C1x1q1xBg1x1w1xIi1xEF1x1-HnGxHnF0HnFAHnEV2f2g8Z8wC-8LEKEhEKEOEKET4WIB4W4d9vC1Bp73BpB0AYBdAYAb8a9uGGHhGGHQGGGmGmHhGmHQBA1a1M1E1M1v3yBv3y3z5D5I5D5F5D5a2tFp2t2b2t625n5x5n5qHoHVE4EyE4HaE4E8E4FQE4FVE4E3GHHDGHIOBB6fBB7FBB7GBBB7BB7N6Y6x6Y766YB91y5n4x1yFxGuFxG81Y1c1z1D1z2F1z1n1z1A1z1MAZA_FDEsFD0jFDE_FDFNFDF6FDF8FDFrFDE4FDFEFDFFFDFGGIGb3PHU3PEi3P3Z3PEX3PHf3PFC3PEa0s0y0s7e0s0w0s0xDkDo2T2K2T2L0B0C0B0H8bD88bDZ7yBM7yCg7y8bBqDQ9ED9IoIrHRHGFEH5FEGJFEFcGJFzFcFJGKGnGKGoFFFJFFFNFFH2FFFEFFHSFFGMH8I0H8EmH8HJH8HqH8Hv0t1n0t0o7JGp7JCC8cD68cB48c9J6T6WFyG_GLExGLG_GLFyGLHv5V5Y0RCy0R0P0R0v7K847K6iELFfELEiELEOELH4ELEeBrBRBsA7Bs9FBsD0Bs8eCRC_CRBsBCBZ3N3F9GCa9GAH9GAu9G9m2d2j2d2k6JEd6J6LBDH_BDE06VBY6V9w9wAVIJ777LDr7L947L8TFzEsFzG4FzHOFzH7CSD5CSAl7z9M7z8G7zCP7zCzHTHp6R6Y6R9DAaB_AaAsAaDEAaBn7-8U4H4P0u0S0u5e0u0r0u19AbAqAbBs9HC19H9x7MBE7_9H8dCR8dAb8dD0BE8Q7NAb7N7_8eA89yC99yC_9yCR9y8e809F80Bs808eF-EuF-FkAcBFAcD1CTBk8f9I9zAc9I9z818f81Bt7OCT7O815T5W5N5QFdFiFdHoFdF-IAIB9JDW3pE23p3c3p3f3pF43p3i3p3I3p3j3p0x3p3m3p3L3p3n3pE33pIIGMHS0v2u0v1O0v0h0v2F0v0i0v6s0vCi0v2I0v0n0vF40v0c0v7A0v7E0v0sEDEvEDFnEDEr1B0W1B0a1B1H1B1JDm9UGNH0GNGiGNFeEEEkEEEhEEEnEEEfEFEQ4r4xFGFU5W5F2l5g2l2y2l6G1-664D484D4kBuCwBuCN1W1O1f1h7P9Z7P7nCU6qFeHfFeFtEQESEQEd6P6Q6P0_1N2N1N2m1N2r1NI61N1p1N161N2n1N1r5E575E3oF_2gF_FqF_Ir8hDE8hDI8h798h9G828xHqFmG0HBG0FMG0HlG0GaG0GL360fHvI0HvHXHvGUHvFAHvFZHvHqEG5_EGEIEG6JEGEQEGEa";
+  const H = {"math.nodes":"6a9b1f3719","math.edges":"8daf332cda","math.questions":"45d6b4219d","waves.nodes":"c9ad5884be","waves.edges":"bc4c99c4c2","waves.questions":"2c8eefed10","circuits.nodes":"7457ef76de","circuits.edges":"2eaa2006f8","circuits.questions":"f49c21c00e","systems.nodes":"86f7bdb144","systems.edges":"a614af90d7","systems.questions":"bd10c759fb","measurement.nodes":"3f5d213f2c","measurement.edges":"1e6c0c28ea","measurement.questions":"d613f677a0","matter.nodes":"808799d064","matter.edges":"0b37bc1ca8","matter.questions":"c2ff191d9e","life.nodes":"52932caf8b","life.edges":"c769983394","life.questions":"ca4a3c5b64","earth.nodes":"6bdb9ee329","earth.edges":"b93cd833f8","earth.questions":"99b4186b88","computing.nodes":"3236cd740e","computing.edges":"61d3aaa6b3","computing.questions":"34b588ec95","society.nodes":"913d0b913e","society.edges":"1d5988fd2c","society.questions":"7a49ca20c7","tech.nodes":"7eb9720983","tech.edges":"94e497cc1d","trails":"496fe49aba","question-list":"52eff19f6e"};
   const ix = (s, i) => K.indexOf(s[i]) * 64 + K.indexOf(s[i + 1]);
   const pairs = s => { const a = []; for (let i = 0; i < s.length; i += 2) a.push(ix(s, i)); return a; };
   const nodes = [];

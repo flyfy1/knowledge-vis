@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-is-priced",
    "links": [
     {

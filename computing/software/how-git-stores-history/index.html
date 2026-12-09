@@ -566,7 +566,8 @@ $ git commit -m &quot;init&quot;</pre>
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch3">该文第 3 章</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../systems/how-a-blockchain-agrees/">没有人管账，账本怎么对得上</a>：<a href="../../systems/how-a-blockchain-agrees/#ch1">该文第 1 章</a> → <a href="#ch2">本页第 2 章</a>、<a href="#ch4">本页第 4 章</a>；<a href="../../systems/how-a-blockchain-agrees/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch3">该文第 3 章</a> → <a href="#ch8">本页第 8 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -581,10 +582,10 @@ $ git commit -m &quot;init&quot;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong> 本文全部底层格式与版本说明均对照本机实测的 <strong>Git 2.56.0</strong>（`/opt/homebrew/bin/git`，2026 年 9 月 28 日发布）及其随附官方文档：`gitformat-loose(5)`、`gitformat-index(5)`、`gitformat-pack(5)`、`gitformat-signature(5)`、`gitprotocol-v2(5)`、`gitrepository-layout(5)`、`git-refs(1)`、`BreakingChanges.adoc`、`RelNotes/2.45.0.adoc`–`2.56.0.adoc`，以及 `technical/` 目录下的 `racy-git.adoc`、`pack-heuristics.adoc`、`reftable.adoc`、`hash-function-transition.adoc`、`partial-clone.adoc`、`sparse-checkout.adoc`、`sparse-index.adoc` 与 `scalar.adoc`。差分与基础引用：Eugene W. Myers, <em>An O(ND) Difference Algorithm and Its Variations</em>, Algorithmica 1(2), 1986；RFC 1950 (zlib) 与 RFC 1951 (DEFLATE)；RFC 3174 (SHA-1) 与 NIST FIPS 180-4 (SHA-256)。所有文件行号和实测输出记录在本页目录的 `BRIEF.md`。</p><p><strong>模型。</strong> 页面不依赖外部库，也不在浏览器里运行原生二进制。`models.js` 从零实现了纯 JS 版 SHA-1、SHA-256、CRC32、Adler-32 + DEFLATE/zlib 压缩、松散对象封装、树排序与结构共享、commit/tag 编码、`DIRC` v2 索引与 `stat` 缓存检查、Myers 差分与三方合并、`PACK` v2 变长整数与 `OFS_DELTA` / `COPY` / `INSERT` 编解码、`.idx` v2 扇出二分查找以及克隆/引用/稀疏索引规模模型。`tools/crosscheck.cjs` 直接在临时目录里调用本机 `/opt/homebrew/bin/git`（2.56.0）对比了 58 项真实输出（BLOB、嵌套树、提交、标签、索引校验、Racy Git 行为、五组三方合并、真实 `.pack` 解压与 delta 重建、`reftable` 文件头），58/58 全部一致。本文由 Antigravity 协助撰写。</p></div></footer>
 
-<script src="models.js?v=20261202a"></script>
-<script src="copy.zh.js?v=20261202a"></script>
-<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
-<script src="app.js?v=20261202a"></script>
+<script src="models.js?v=20261209a"></script>
+<script src="copy.zh.js?v=20261209a"></script>
+<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
+<script src="app.js?v=20261209a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

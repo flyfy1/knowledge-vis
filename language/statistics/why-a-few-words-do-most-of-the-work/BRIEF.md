@@ -130,3 +130,9 @@ Verified-By: Claude Code reviewer (claude-opus-5-5). Scope: corpus numbers, the 
 - **Sources checked online:** Zipf 1935/1949, Estoup 1916, Condon 1928 (Science 67), Miller 1957 (AJP 70), Simon 1955 (Biometrika 42), Clauset et al. 2009 (SIAM Rev 51, 24 data sets, MLE + KS + LR), Piantadosi 2014 (PBR 21(5); split-half; "no prior account explains all"), Shannon 1951 (0.6–1.3 bits), Hilberg 1990 (Frequenz 44; the zero-rate reading comes from later authors, and the essay says "推测").
 - **Page weight.** The corpora are 342 KB raw and about 135 KB gzip. They are synchronous scripts at the end of `<body>` and the text is prefilled, so they delay the labs, not the first paint. Lazy loading would need app.js changes, so it is not done.
 - **Checks:** build `--check` OK; models 85/85; browser 26/26 (port 19044, own server); GA passed.
+
+## Registration (2026-12-09, wave 4)
+
+- Registered with how-a-heat-pump-moves-heat, how-a-blockchain-agrees, how-weather-is-forecast and what-colour-is: 6 concepts, 29 edges (`phonemes>language-statistics-frontier` dropped, ch7 counts syllables, not phonemes; `cross-entropy>language-redundancy-entropy-rate` retyped to connection).
+- **Fix at registration:** the two corpus buttons in ch1 (`ui.en`, `ui.zh` in content.en.md) showed raw `<em>…</em>` in English, because button labels are set as text, not HTML. The book titles in those two keys are now plain text. Keep markup out of `ui.*` keys.
+- Known, not changed: at 390 px the ch1 log-log plot's top-word labels (and, to, a, she) sit close together.

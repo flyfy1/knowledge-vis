@@ -183,7 +183,7 @@ const f = M.fmt;
   const missing = lit.filter(k => !(k in Z));
   ok('app.js: every literal key exists', missing.length === 0, missing.join(', '));
   const page = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json: no status (draft)', !('status' in page));
+  ok('page.json: registered (status live)', page.status === 'live');
   for (const [pre, vals] of Object.entries(page.dynamicKeys || {})) for (const v of vals) ok(`dynamic key ${pre}.${v} exists`, (pre + '.' + v) in Z);
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   ok('registry: 8 concepts, one per chapter, anchors exist', reg.concepts.length === 8 && reg.concepts.every((c, i) => c.anchor === '#ch' + (i + 1) && new RegExp(`\\{#ch${i + 1}\\}`).test(zh)));

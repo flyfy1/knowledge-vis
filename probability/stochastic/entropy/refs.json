@@ -84,6 +84,19 @@
    ]
   },
   {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "carnot-cycle",
    "links": [
     {

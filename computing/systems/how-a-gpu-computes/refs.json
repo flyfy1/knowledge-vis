@@ -114,6 +114,15 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [],

@@ -142,6 +142,19 @@
    ]
   },
   {
+   "from": "how-a-blockchain-agrees",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {
@@ -220,6 +233,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
     }
    ]
   },

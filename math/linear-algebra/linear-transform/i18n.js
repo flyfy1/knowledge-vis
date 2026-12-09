@@ -74,13 +74,14 @@ const STR={
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "线性代数",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../computing/ml/attention-mechanism/\">注意力机制 · 每个词决定看谁</a>：<a href=\"../../../computing/ml/attention-mechanism/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../computing/ml/embeddings/\">词向量 · 把词摆成地图</a>：<a href=\"../../../computing/ml/embeddings/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">该文第 2 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
-    "site.bl.4": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">该文第 14 章</a>",
-    "site.bl.5": "<a href=\"../../algebra/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../../algebra/simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-much-is-in-a-table/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../../computing/ml/attention-mechanism/\">注意力机制 · 每个词决定看谁</a>：<a href=\"../../../computing/ml/attention-mechanism/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../computing/ml/embeddings/\">词向量 · 把词摆成地图</a>：<a href=\"../../../computing/ml/embeddings/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">该文第 2 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
+    "site.bl.5": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">该文第 14 章</a>",
+    "site.bl.6": "<a href=\"../../algebra/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../../algebra/simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-much-is-in-a-table/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../vectors/\">向量 · 有方向的量</a>：<a href=\"../vectors/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "2D Linear Maps · One Interaction at a Time",
@@ -155,13 +156,14 @@ const STR={
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Linear Algebra",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../computing/ml/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>: <a href=\"../../../computing/ml/attention-mechanism/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../computing/ml/embeddings/\">Word Embeddings · Words as a Map</a>: <a href=\"../../../computing/ml/embeddings/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">its chapter 2</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
-    "site.bl.4": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">its chapter 14</a>",
-    "site.bl.5": "<a href=\"../../algebra/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>: <a href=\"../../algebra/simultaneous-equations/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../how-much-is-in-a-table/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../../computing/ml/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>: <a href=\"../../../computing/ml/attention-mechanism/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../computing/ml/embeddings/\">Word Embeddings · Words as a Map</a>: <a href=\"../../../computing/ml/embeddings/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">its chapter 2</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
+    "site.bl.5": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch14\">its chapter 14</a>",
+    "site.bl.6": "<a href=\"../../algebra/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>: <a href=\"../../algebra/simultaneous-equations/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../how-much-is-in-a-table/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../vectors/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let lang=(typeof localStorage!=='undefined'&&localStorage.getItem('knowledge-lang'))||((navigator.language||'zh').toLowerCase().startsWith('zh')?'zh':'en');

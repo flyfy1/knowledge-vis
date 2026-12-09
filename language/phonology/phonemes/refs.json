@@ -15,6 +15,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

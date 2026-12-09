@@ -314,6 +314,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
+  "site.crumb.sub": "色彩",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",

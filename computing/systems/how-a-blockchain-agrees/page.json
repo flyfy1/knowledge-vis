@@ -1,6 +1,8 @@
 {
   "slug": "how-a-blockchain-agrees",
   "kind": "essay",
+  "status": "live",
+  "created": "2026-12-02",
   "tags": [
     { "zh": "区块链", "en": "Blockchain" },
     { "zh": "分布式共识", "en": "Distributed Consensus" },
@@ -19,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261209a",
   "dynamicKeys": {
     "ch1.say": ["ok", "bad", "last", "mined"],
     "ch3.say": ["up", "down", "same"],

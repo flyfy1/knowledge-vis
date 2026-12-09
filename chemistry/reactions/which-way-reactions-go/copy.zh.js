@@ -492,6 +492,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "化学",
   "site.crumb.sub": "化学反应",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
