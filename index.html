@@ -30,7 +30,7 @@
 
   /* ---------- band 2: hero (map picture, tagline, stats, search) ---------- */
   .hero{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"tag" "map" "stats" "search";margin-top:12px}
-  .tagline{grid-area:tag;font-size:20px;line-height:1.35;font-weight:700;margin:0 0 12px;text-wrap:balance;word-break:keep-all}
+  .tagline{grid-area:tag;font-size:20px;line-height:1.35;font-weight:700;margin:0 0 12px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
   .hero-pic{grid-area:map;position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;overflow:hidden;
     background:radial-gradient(ellipse at 50% 50%,rgba(103,215,249,.05),transparent 70%),var(--panel2)}
   a.hero-map{display:block;width:100%;height:100%}
@@ -214,12 +214,11 @@
   }
   @media (min-width:900px){
     .wrap{padding:12px 32px 64px}
-    .hero{grid-template-columns:680px minmax(0,400px);justify-content:space-between;column-gap:40px;margin-top:24px;
+    .hero{grid-template-columns:minmax(0,680px) minmax(280px,1fr);justify-content:space-between;column-gap:40px;margin-top:24px;
       grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:"map ." "map tag" "map stats" "map search" "map ."}
     .tagline{font-size:28px;line-height:1.25;margin:0 0 16px}
     a.map-stats{margin:0 0 24px}
     .site-search{margin-top:0}
-    a.map-label{display:block}
     .band{margin-top:64px}
     ul.domain-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px}
     ul.latest{gap:24px 16px}
@@ -227,6 +226,8 @@
     nav.home-links{margin-top:64px}
     body.list .grid,.essay-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
+  /* Domain names on the map only where it is drawn at full size (label positions are tuned for 680px). */
+  @media (min-width:1064px){a.map-label{display:block}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important}}
   @media(forced-colors:active){:focus-visible,.lang-toggle button.on:focus-visible,.sort-toggle button.on:focus-visible{outline-color:Highlight}}
 </style>
