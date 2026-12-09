@@ -1,0 +1,177 @@
+{
+  "slug": "what-the-wheel-earns",
+  "path": "investment/derivatives/what-the-wheel-earns/",
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "title": {
+    "zh": "卖期权收租：The Wheel 到底赚了多少",
+    "en": "Renting Out a Stock: What the Wheel Really Earns"
+  },
+  "desc": {
+    "zh": "先卖看跌期权收一笔钱，被行权就接下股票，再卖看涨期权，股票被买走就回到现金：这个循环叫 The Wheel，常被说成“把股票租出去收租”。这篇用一份 2018–2025 年 SPY 的模型回测，从一张看跌期权的到期收益讲起，经过备兑看涨与看跌的平价、按 Delta 挑行权价、一轮循环的账本、净值和权利金的差别、和持股的公平比较、六段历史与定投、规则和波动率假设、回测方法与交易成本、美式期权的提前行权，走到关于卖权指数和波动率风险溢价的研究。十个可以动手的模型，九张示意图。期权价格是模型价，不是真实报价；只讲机制，不构成投资建议。",
+    "en": "Sell a put and collect the money; if it is exercised, take the shares; sell calls on them; when the shares are called away, you are back in cash. This loop is called the Wheel and is often sold as renting out a stock. Using a model backtest on SPY from 2018 to 2025, this essay starts from what one put pays at expiry and goes through the parity between covered calls and puts, picking strikes by delta, the ledger of one cycle, equity against premium, a fair comparison with holding the stock, six historical windows and regular investing, rules and volatility assumptions, backtest method and trading costs, and early exercise of American options, to the research on put-writing indices and the volatility risk premium. Ten models you can work, nine diagrams. Option prices are model prices, not market quotes; mechanisms only, not investment advice."
+  },
+  "tags": [
+    { "zh": "期权策略", "en": "Option Strategies" },
+    { "zh": "回测", "en": "Backtesting" },
+    { "zh": "衍生品", "en": "Derivatives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "wheel-options-strategy",
+      "anchor": "#ch1",
+      "title": { "zh": "The Wheel（卖看跌、接货、卖看涨的循环）", "en": "The Wheel (sell puts, take assignment, sell calls)" },
+      "desc": {
+        "zh": "留足现金卖出看跌期权，被行权就接下 100 股，再卖出备兑看涨期权，股票被买走就回到现金。赚的部分以权利金为上限，被行权后和持股一样亏；在 2018–2025 年 SPY 的模型回测里，八年收权利金 38,352 美元、净赚 29,117 美元，年化 3.25%。",
+        "en": "Sell cash-secured puts; if assigned, take the 100 shares and sell covered calls; when called away, return to cash. Gains are capped near the premium and, once assigned, losses run like the stock's; in a 2018–2025 model backtest on SPY it collected $38,352 of premium, netted $29,117 and compounded at 3.25% a year."
+      },
+      "aliases": {
+        "zh": ["The Wheel", "Wheel 策略", "轮子策略", "车轮策略", "期权轮动策略", "卖期权收租", "期权收租", "把股票租出去", "卖 put 接股票再卖 call", "wheel 策略赚钱吗"],
+        "en": ["wheel strategy", "the wheel options strategy", "options wheel", "wheel trade", "renting out a stock", "selling puts for income", "does the wheel strategy work"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet", "risk-return"]
+    },
+    {
+      "id": "cash-secured-put",
+      "anchor": "#ch1",
+      "title": { "zh": "现金担保的看跌期权", "en": "Cash-secured put" },
+      "desc": {
+        "zh": "卖出看跌期权并留足行权价 × 100 的现金：今天收权利金，到期股价低于行权价就按行权价买下 100 股。最大收益是权利金，跌破盈亏平衡价后和持股同速亏损。",
+        "en": "Selling a put while holding strike × 100 in cash: collect the premium today and buy 100 shares at the strike if the stock ends below it. The most it can make is the premium; below break-even it loses as fast as the stock."
+      },
+      "aliases": {
+        "zh": ["现金担保看跌", "现金担保卖出看跌", "现金担保认沽", "卖 put", "卖出认沽期权", "卖看跌期权收权利金", "卖 put 被行权怎么办"],
+        "en": ["cash secured put", "cash-secured put", "selling a put", "sell put options for income", "what happens when a short put is assigned"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "covered-call-equals-short-put",
+      "anchor": "#ch2",
+      "title": { "zh": "备兑看涨与卖出看跌的等价", "en": "Covered call and short put: the same payoff" },
+      "desc": {
+        "zh": "由看涨–看跌平价，持股并卖出看涨期权和持有行权价现值的现金并卖出同一行权价的看跌期权，今天的成本和到期收益都相同；Wheel 两种状态的暴露形状一样。",
+        "en": "By put–call parity, owning the stock and selling a call costs the same and pays the same at expiry as holding the strike's present value in cash and selling the put at that strike; the Wheel's two states carry the same shape of exposure."
+      },
+      "aliases": {
+        "zh": ["备兑看涨和卖看跌一样吗", "备兑开仓等于卖认沽", "covered call 和 cash secured put 的区别", "卖看涨和卖看跌哪个好"],
+        "en": ["covered call vs cash secured put", "covered call equals short put", "is a covered call the same as selling a put"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "delta-strike-selection",
+      "anchor": "#ch3",
+      "title": { "zh": "按 Delta 挑行权价", "en": "Choosing a strike by delta" },
+      "desc": {
+        "zh": "取 25–40 天里最接近 30 天的到期日，再挑 |Delta| 最接近 0.30 的价外合约；|Delta| 接近到期价内的风险中性概率。SPY 500 美元、30 天时，波动率 10%、20%、38% 分别挑到行权价 494、487、476 美元。",
+        "en": "Take the expiry nearest 30 days within 25–40, then the out-of-the-money strike whose |delta| is nearest 0.30; |delta| is close to the risk-neutral chance of finishing in the money. With SPY at 500 and 30 days, volatilities of 10%, 20% and 38% pick strikes 494, 487 and 476."
+      },
+      "aliases": {
+        "zh": ["0.30 delta", "30 delta 期权", "怎么选期权行权价", "卖期权选多少 delta", "delta 和行权概率"],
+        "en": ["30 delta put", "how to choose a strike price", "what delta to sell options", "delta as probability of expiring in the money"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "premium-is-not-profit",
+      "anchor": "#ch5",
+      "title": { "zh": "权利金不等于利润：净值 = 现金 + 股票 − 期权负债", "en": "Premium is not profit: equity = cash + stock − option liability" },
+      "desc": {
+        "zh": "卖出的期权在到期前是一笔负债，接货的股票按市价记账；八年回测收到权利金 38,352 美元，净利润 29,117 美元，2020 年 3 月 23 日只数权利金会把账户多报约 9,068 美元。",
+        "en": "A sold option is a liability until it expires and assigned shares are marked to market; the eight-year backtest collected $38,352 of premium for $29,117 of profit, and counting premium alone would have overstated the account by about $9,068 on 2020-03-23."
+      },
+      "aliases": {
+        "zh": ["权利金是利润吗", "卖期权的收入怎么算", "期权负债", "卖期权账面亏损", "权利金收入和净值"],
+        "en": ["is option premium profit", "short option liability", "option premium income vs profit", "mark to market short options"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "exposure-matched-benchmark",
+      "anchor": "#ch6",
+      "title": { "zh": "对齐仓位再比较：一张合约与满仓持有", "en": "Matching exposure before comparing: one contract against all-in" },
+      "desc": {
+        "zh": "一张合约的 Wheel 平均只有约 9.5% 的净值在股票上；八年 29.1% 对 100 股加现金 46.3%、满仓 172.1%。闲置现金按 2% 生息时 Wheel 升到 46.5%，同样生息的 100 股加现金是 59.2%。",
+        "en": "A one-contract Wheel kept about 9.5% of equity in stock on average; over eight years it made 29.1% against 46.3% for 100 shares plus cash and 172.1% all-in. With idle cash at 2% the Wheel reaches 46.5%, and 100 shares plus cash at the same rate 59.2%."
+      },
+      "aliases": {
+        "zh": ["卖期权和持股比哪个好", "wheel 跑赢大盘吗", "卖期权跑输指数", "回测基准怎么选", "闲置现金的利息"],
+        "en": ["wheel strategy vs buy and hold", "does selling options beat the index", "backtest benchmark exposure", "idle cash drag"]
+      },
+      "relatedPages": ["how-much-risk-is-worth-taking"]
+    },
+    {
+      "id": "returns-with-deposits",
+      "anchor": "#ch7",
+      "title": { "zh": "有存入时的收益和回撤", "en": "Returns and drawdowns with deposits" },
+      "desc": {
+        "zh": "每天的收益按（净值 − 当天存入）÷ 前一天净值 − 1 连乘；最多一张合约时，追加的钱不改变 Wheel 的盈亏，只摊薄时间加权收益（八年 29.1% 降到 19.5%）。事后挑出、互相重叠的窗口不能相加，也不是检验。",
+        "en": "Each day's return is (equity − that day's deposit) / previous equity − 1, chained; with at most one contract, deposits leave the Wheel's profit unchanged and only dilute the time-weighted return (29.1% to 19.5% over eight years). Hand-picked, overlapping windows cannot be added and are not a test."
+      },
+      "aliases": {
+        "zh": ["定投的收益率怎么算", "追加资金后收益率", "剔除入金的回撤", "回测窗口怎么挑"],
+        "en": ["return with monthly contributions", "drawdown excluding deposits", "cherry-picked backtest windows"]
+      },
+      "relatedPages": ["how-long-will-the-money-last", "numbers-lie"]
+    },
+    {
+      "id": "model-priced-backtest",
+      "anchor": "#ch8",
+      "title": { "zh": "模型定价的期权回测", "en": "Option backtests on model prices" },
+      "desc": {
+        "zh": "用 VIX 和布莱克–斯科尔斯算出的期权价格做回测：模型波动率乘以 0.8 或 1.2，同一规则八年收益在 16.9% 到 41.5% 之间；接货价下限规则八年 41.2%，但在 2020 年窗口少赚、在 2022 年窗口回撤更深。",
+        "en": "Backtesting on option prices from VIX and Black–Scholes: scaling model volatility by 0.8 or 1.2 moves the same rule's eight-year return between 16.9% and 41.5%; a cost-basis floor on call strikes made 41.2% over eight years but earned less in the 2020 window and drew down deeper in 2022."
+      },
+      "aliases": {
+        "zh": ["期权回测用什么数据", "没有历史期权报价怎么回测", "接货价下限", "卖 call 不低于成本价", "期权回测可信吗"],
+        "en": ["option backtest without historical quotes", "backtesting options with black scholes", "never sell calls below cost basis"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "honest-option-backtest",
+      "anchor": "#ch9",
+      "title": { "zh": "不偷看未来的回测：信号、成交和成本", "en": "A backtest that does not peek: signals, fills and costs" },
+      "desc": {
+        "zh": "收盘出信号、次日按买价减滑点成交、按卖价记负债、费用逐笔扣除；八年 84 笔卖出，去掉全部价差和费用收益从 29.1% 变成 31.3%，半价差放宽到 10% 是 27.1%。",
+        "en": "Signal at the close, fill next day at bid minus slippage, carry open options at the ask, deduct every fee; across 84 sales in eight years, removing all spread and fees lifts the return from 29.1% to 31.3%, and a 10% half-spread lowers it to 27.1%."
+      },
+      "aliases": {
+        "zh": ["回测怎么避免未来函数", "前视偏差", "期权交易成本", "买卖价差对回测的影响", "滑点"],
+        "en": ["look-ahead bias in backtests", "option trading costs backtest", "bid ask spread impact", "slippage in option backtests"]
+      },
+      "relatedPages": ["fees-compounding"]
+    },
+    {
+      "id": "early-exercise-before-dividend",
+      "anchor": "#ch10",
+      "title": { "zh": "除息前的提前行权", "en": "Early exercise before an ex-dividend date" },
+      "desc": {
+        "zh": "美式看涨期权的持有人在除息前行权可以拿到股息；当股息大于期权剩下的时间价值时，卖方的股票会被提前买走。这份回测假设持有到期，9 次和 16 次除息时卖出的看涨期权都在价外。",
+        "en": "The holder of an American call who exercises before the ex-date gets the dividend; when the dividend exceeds the call's remaining time value, the writer's shares are called early. The backtest holds every option to expiry; on its 9 and 16 ex-dividend days with a short call, every call was out of the money."
+      },
+      "aliases": {
+        "zh": ["除息前提前行权", "提前指派", "备兑看涨被提前行权", "除息日前期权行权", "美式期权提前行权"],
+        "en": ["early assignment covered call", "early exercise before dividend", "dividend risk short call", "american option early exercise"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "put-write-index-evidence",
+      "anchor": "#ch11",
+      "title": { "zh": "卖权指数与波动率风险溢价", "en": "Put-writing indices and the volatility risk premium" },
+      "desc": {
+        "zh": "Cboe 的 PUT 指数每月卖平值的标普 500 看跌期权、以短期国债作担保，BXM 持股并卖平值看涨期权；2007 年以来 PUT 年化 7.1%、波动率 10.7%（截至 2026 年 10 月）。卖方的补偿来自隐含波动率平均高于实现波动率，代价是偶尔的大亏。",
+        "en": "Cboe's PUT index sells at-the-money S&P 500 puts monthly against Treasury bills and BXM holds the index while selling at-the-money calls; since 2007 PUT has returned 7.1% a year with 10.7% volatility (to October 2026). Sellers are paid because implied volatility has on average exceeded realised volatility, at the cost of occasional large losses."
+      },
+      "aliases": {
+        "zh": ["PUT 指数", "卖权指数", "Cboe PutWrite", "BXM 指数", "备兑看涨指数", "卖期权长期赚钱吗"],
+        "en": ["PUT index", "Cboe S&P 500 PutWrite index", "BXM index", "buy-write index", "put writing strategy returns", "does selling options make money long term"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "what-the-wheel-earns",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261209a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Code（claude-haiku-5-5）翻译。回测数据来自 integ.life 早先的期权研究快照（2026 年 9 月 8 日，期权价格为模型价，不是真实报价），由本页代码重新计算并与原快照核对。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English text was translated by Claude Code (claude-haiku-5-5). The backtest data come from an earlier integ.life options research snapshot (2026-09-08; option prices are model prices, not market quotes), recomputed by this page's code and checked against the snapshot."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["otm", "itm"],
+    "ch3.say": ["p", "c"],
+    "ch4.ev": ["P", "p", "C", "c", "x", "d"],
+    "ch4.say": ["step", "end"],
+    "ch7.win": ["long_run", "choppy_2018", "crash_2020", "bear_2022", "rally_2023", "swing_2025"],
+    "ch8.run": ["base", "floor", "iv080", "iv120"],
+    "ch10.say": ["yes", "no"],
+    "ch10.dec": ["yes", "no"]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

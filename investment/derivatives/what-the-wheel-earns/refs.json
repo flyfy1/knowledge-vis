@@ -1,0 +1,187 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-the-wheel-earns",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "risk-return",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "random-walks",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "fees-compounding",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "a-fair-price-for-a-bet",
+  "risk-return",
+  "how-much-risk-is-worth-taking",
+  "how-long-will-the-money-last",
+  "numbers-lie",
+  "fees-compounding"
+ ],
+ "bindings": [
+  "bt.tot",
+  "bt.cagr",
+  "bt.mdd",
+  "bt.prem",
+  "bt.real",
+  "bt.div",
+  "bt.liab",
+  "bt.pnl",
+  "bt.days",
+  "bt.sales",
+  "bt.puts",
+  "bt.calls",
+  "bt.assign",
+  "h.tot",
+  "h.cagr",
+  "h.mdd",
+  "f.tot",
+  "f.cagr",
+  "f.mdd",
+  "expo.w",
+  "expo.h",
+  "expo.f",
+  "ch1.K",
+  "ch1.dist",
+  "ch1.prem",
+  "ch1.premC",
+  "ch1.coll",
+  "ch1.yield",
+  "ch1.ann",
+  "ch1.be",
+  "ch1.pitm",
+  "ch1.pl480",
+  "ch1.st480",
+  "ch2.C",
+  "ch2.P",
+  "ch2.cp",
+  "ch2.pv",
+  "ch3.K10",
+  "ch3.p10",
+  "ch3.a10",
+  "ch3.K38",
+  "ch3.p38",
+  "ch3.a38",
+  "ch3.t1S",
+  "ch3.t1mid",
+  "ch3.t1iv",
+  "ch3.t2S",
+  "ch3.t2mid",
+  "ch3.t2iv",
+  "ch4.c1put",
+  "ch4.c1calls",
+  "ch4.c1div",
+  "ch4.c1stock",
+  "ch4.c1cash",
+  "ch4.pos",
+  "ch4.neg",
+  "ch4.wCall",
+  "ch4.wStock",
+  "ch4.wCash",
+  "ch5.gap",
+  "ch5.premC",
+  "ch5.spotC",
+  "ch5.unrealC",
+  "ch5.pnlC",
+  "ch5.overC",
+  "ch6.y22w",
+  "ch6.y22h",
+  "ch6.y22f",
+  "ch6.w2",
+  "ch6.h2",
+  "ch7.lrRes",
+  "ch7.lrMon",
+  "ch7.lrDcaExpo",
+  "ch7.crWorst",
+  "ch7.crW",
+  "ch7.crF",
+  "ch7.crD",
+  "ch7.beW",
+  "ch7.beWdd",
+  "ch7.beF",
+  "ch7.beFdd",
+  "ch7.beFexpo",
+  "ch7.beWexpo",
+  "ch7.raW",
+  "ch7.raD",
+  "fl.tot",
+  "fl.prem",
+  "fl.real",
+  "iv.lo",
+  "iv.hi",
+  "ch9.zero",
+  "ch9.h10",
+  "ch10.nB",
+  "ch10.nF",
+  "ch10.tv"
+ ]
+}
