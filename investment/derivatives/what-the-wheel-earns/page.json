@@ -1,6 +1,18 @@
 {
   "slug": "what-the-wheel-earns",
   "kind": "essay",
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/derivatives/what-the-wheel-earns/",
+  "created": "2026-12-09",
+  "tags": [
+    { "zh": "期权策略", "en": "Option Strategies" },
+    { "zh": "回测", "en": "Backtesting" },
+    { "zh": "衍生品", "en": "Derivatives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "data.js",
@@ -9,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261209a",
+  "version": "20261209b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Code（claude-haiku-5-5）翻译。回测数据来自 integ.life 早先的期权研究快照（2026 年 9 月 8 日，期权价格为模型价，不是真实报价），由本页代码重新计算并与原快照核对。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English text was translated by Claude Code (claude-haiku-5-5). The backtest data come from an earlier integ.life options research snapshot (2026-09-08; option prices are model prices, not market quotes), recomputed by this page's code and checked against the snapshot."

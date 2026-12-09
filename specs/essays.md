@@ -1058,3 +1058,11 @@ Nine bilingual native Markdown-template essays under `computing/software/`, auth
 The first essay: ten economic ideas, then applied to AI. It is Chinese only (`languages: ["zh"]`), so in
 English mode its card shows a "Chinese only" badge. It stays in the `demos` category. Its REGISTRY.json was written on 2026-11-11 for search (gap audit) and
 imported with `--region society` (category `demos` has no region); c15, advice to a student, is not a concept.
+
+### what-the-wheel-earns: 卖期权收租：The Wheel 到底赚了多少
+
+Template essay in `investment/derivatives`, zh + en. It moves the retired integ.life/investment Wheel research
+(SPY 2018–2025, MODEL-ONLY: option prices are Black–Scholes on VIX, not market quotes) into 12 chapters, 10 labs and
+9 diagrams. Essay commit 20bf7565 (writer opus, translator haiku, reviewer opus: PASS WITH FIXES). Registered on
+2026-12-09 with 11 concepts and 24 edges. It owns the wheel / 卖 put 收租 / cash-secured put queries; option basics stay with
+a-fair-price-for-a-bet, whose ch2 now links here. Spec: [what-the-wheel-earns.md](what-the-wheel-earns.md).

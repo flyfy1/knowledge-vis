@@ -28,8 +28,8 @@
         "en": "Sell cash-secured puts; if assigned, take the 100 shares and sell covered calls; when called away, return to cash. Gains are capped near the premium and, once assigned, losses run like the stock's; in a 2018–2025 model backtest on SPY it collected $38,352 of premium, netted $29,117 and compounded at 3.25% a year."
       },
       "aliases": {
-        "zh": ["The Wheel", "Wheel 策略", "轮子策略", "车轮策略", "期权轮动策略", "卖期权收租", "期权收租", "把股票租出去", "卖 put 接股票再卖 call", "wheel 策略赚钱吗"],
-        "en": ["wheel strategy", "the wheel options strategy", "options wheel", "wheel trade", "renting out a stock", "selling puts for income", "does the wheel strategy work"]
+        "zh": ["The Wheel", "Wheel 策略", "轮子策略", "车轮策略", "期权轮动策略", "卖期权收租", "期权收租", "把股票租出去", "卖 put 收租", "备兑收租", "卖 put 接股票再卖 call", "wheel 策略赚钱吗"],
+        "en": ["wheel strategy", "the wheel options strategy", "options wheel", "wheel trade", "renting out a stock", "selling puts for income", "covered call strategy", "covered call income", "selling covered calls for income", "does the wheel strategy work"]
       },
       "relatedPages": ["a-fair-price-for-a-bet", "risk-return"]
     },
@@ -154,8 +154,8 @@
         "en": "The holder of an American call who exercises before the ex-date gets the dividend; when the dividend exceeds the call's remaining time value, the writer's shares are called early. The backtest holds every option to expiry; on its 9 and 16 ex-dividend days with a short call, every call was out of the money."
       },
       "aliases": {
-        "zh": ["除息前提前行权", "提前指派", "备兑看涨被提前行权", "除息日前期权行权", "美式期权提前行权"],
-        "en": ["early assignment covered call", "early exercise before dividend", "dividend risk short call", "american option early exercise"]
+        "zh": ["除息前提前行权", "提前指派", "备兑看涨被提前行权", "除息日前期权行权"],
+        "en": ["early assignment covered call", "early exercise before dividend", "dividend risk short call"]
       },
       "relatedPages": ["a-fair-price-for-a-bet"]
     },

@@ -413,11 +413,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Investment",
   "site.crumb.sub": "Derivatives",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../a-fair-price-for-a-bet/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>",
-  "site.rel.3": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>",
-  "site.rel.4": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
-  "site.rel.5": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>",
+  "site.rel.2": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>",
+  "site.rel.3": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
+  "site.rel.5": "<a href=\"../../../variants/claude-code/fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>"
 };

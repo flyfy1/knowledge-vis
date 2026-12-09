@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1596 linked page pairs · 1058 covered by an atlas edge · 14 with no concept on one side · **524 to do**.
+1605 linked page pairs · 1066 covered by an atlas edge · 14 with no concept on one side · **525 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1885,6 +1885,10 @@ anchor; a link to the page top has no anchor).
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
+
+## 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `what-the-wheel-earns#ch3` → `random-walks#ch4`: delta-strike-selection → ?
 
 ## 存的钱够花多少年 / How Long Will the Money Last? → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
 

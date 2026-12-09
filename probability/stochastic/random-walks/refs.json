@@ -225,6 +225,15 @@
    ]
   },
   {
+   "from": "what-the-wheel-earns",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-long-will-the-money-last",
    "links": [
     {

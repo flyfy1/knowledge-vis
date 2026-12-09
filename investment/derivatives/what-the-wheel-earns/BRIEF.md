@@ -195,3 +195,13 @@ clone has no `en/` tree for live pages either, so it appears to be produced at d
 `specs/what-the-wheel-earns.md` exists (AGENTS.md "每次修复都要同步更新对应的 spec"); left for the registrar.
 
 Verdict: PASS WITH FIXES.
+
+## Status 2026-12-09 (registrar)
+
+- **Registration.** status live, created 2026-12-09, tags from REGISTRY.json, version 20261209b; appended to
+  KNOWLEDGE_ESSAYS. Provenance entry added (kind original, label repointed after the registration commit).
+- **Atlas.** 11 concepts in region society, 24 hand-written edges. Aliases added: 卖 put 收租, 备兑收租, covered call
+  strategy, covered call income, selling covered calls for income. Removed: 美式期权提前行权 and american option early
+  exercise, so American early exercise stays with a-fair-price-for-a-bet #ch4.
+- **Link back.** a-fair-price-for-a-bet ch2 links back here (one sentence, zh + en).
+- **Spec.** specs/what-the-wheel-earns.md.

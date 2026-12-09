@@ -28,6 +28,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch2.p4",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p1",
    "to": "random-walks",
    "anchor": "ch2"
@@ -201,6 +206,43 @@
     {
      "from": "ch11",
      "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "what-the-wheel-earns",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
     }
    ]
   },

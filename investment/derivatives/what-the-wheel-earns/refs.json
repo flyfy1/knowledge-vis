@@ -78,9 +78,18 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "a-fair-price-for-a-bet",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
-  "a-fair-price-for-a-bet",
   "risk-return",
   "how-much-risk-is-worth-taking",
   "how-long-will-the-money-last",

@@ -271,6 +271,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-blockchain-agrees",
   "how-a-heat-pump-moves-heat",
   "what-colour-is",
+  "what-the-wheel-earns",
   "scarcity-moves"
 ];
 
@@ -2559,6 +2560,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没人知道一年后的股价，期权却每天有成千上万笔按差不多的价格成交。这篇从“远期价不是预测”讲起，一步步走到二叉树、几何布朗运动、布莱克–斯科尔斯公式和它的偏微分方程、希腊字母与对冲，再看它在哪里失灵：波动率微笑、肥尾、保证金与清算，最后是 2026 年 11 月的市场现状。十三个可以动手的模型，只讲数学和市场结构，不是投资建议。", en: "Nobody knows next year's share price, yet options on it trade thousands of times a day at nearly the same price. This essay starts from \"a forward price is not a forecast\" and climbs through the binomial tree, geometric Brownian motion, the Black–Scholes formula and its partial differential equation, the Greeks and hedging, then shows where it fails: the volatility smile, fat tails, margin and clearing, and the state of the market in November 2026. Thirteen hands-on models. Mathematics and market structure only; not investment advice." },
     tags: [{ zh: "期权定价", en: "Option Pricing" }, { zh: "布莱克–斯科尔斯", en: "Black–Scholes" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/a-fair-price-for-a-bet/", created: "2026-11-18"
+  },
+  {
+    slug: "what-the-wheel-earns",
+    title: { zh: "卖期权收租：The Wheel 到底赚了多少", en: "Renting Out a Stock: What the Wheel Really Earns" },
+    desc: { zh: "先卖看跌期权收一笔钱，被行权就接下股票，再卖看涨期权，股票被买走就回到现金：这个循环叫 The Wheel，常被说成“把股票租出去收租”。这篇用一份 2018–2025 年 SPY 的模型回测，从一张看跌期权的到期收益讲起，经过备兑看涨与看跌的平价、按 Delta 挑行权价、一轮循环的账本、净值和权利金的差别、和持股的公平比较、六段历史与定投、规则和波动率假设、回测方法与交易成本、美式期权的提前行权，走到关于卖权指数和波动率风险溢价的研究。十个可以动手的模型，九张示意图。期权价格是模型价，不是真实报价；只讲机制，不构成投资建议。", en: "Sell a put and collect the money; if it is exercised, take the shares; sell calls on them; when the shares are called away, you are back in cash. This loop is called the Wheel and is often sold as renting out a stock. Using a model backtest on SPY from 2018 to 2025, this essay starts from what one put pays at expiry and goes through the parity between covered calls and puts, picking strikes by delta, the ledger of one cycle, equity against premium, a fair comparison with holding the stock, six historical windows and regular investing, rules and volatility assumptions, backtest method and trading costs, and early exercise of American options, to the research on put-writing indices and the volatility risk premium. Ten models you can work, nine diagrams. Option prices are model prices, not market quotes; mechanisms only, not investment advice." },
+    tags: [{ zh: "期权策略", en: "Option Strategies" }, { zh: "回测", en: "Backtesting" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/what-the-wheel-earns/", created: "2026-12-09"
   },
   {
     slug: "how-long-will-the-money-last",

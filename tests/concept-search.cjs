@@ -1114,6 +1114,28 @@ for (const [q, href] of [['蝴蝶效应', 'physics/mechanics/chaos-threebody/'],
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-the-wheel-earns (2026-12-09, investment/derivatives; the retired integ.life/investment Wheel research). It owns
+// wheel / 车轮策略 / 卖 put 收租 / cash-secured put / covered calls as an income strategy; option basics (bare covered call,
+// 备兑开仓, 看跌期权, parity, Greeks, implied volatility, American early exercise) stay with a-fair-price-for-a-bet.
+const WHEEL = 'investment/derivatives/what-the-wheel-earns/', FAIR = 'investment/derivatives/a-fair-price-for-a-bet/';
+chapters.push(
+  ['车轮策略', 'wheel strategy', WHEEL + '#ch1'],
+  ['卖 put 收租', 'covered call income', WHEEL + '#ch1'],
+  ['现金担保看跌', 'cash-secured put', WHEEL + '#ch1'],
+  ['备兑开仓等于卖认沽', 'covered call vs cash secured put', WHEEL + '#ch2'],
+  ['怎么选期权行权价', '30 delta put', WHEEL + '#ch3'],
+  ['权利金是利润吗', 'short option liability', WHEEL + '#ch5'],
+  ['卖期权和持股比哪个好', 'wheel strategy vs buy and hold', WHEEL + '#ch6'],
+  ['剔除入金的回撤', 'drawdown excluding deposits', WHEEL + '#ch7'],
+  ['期权回测用什么数据', 'option backtest without historical quotes', WHEEL + '#ch8'],
+  ['前视偏差', 'look-ahead bias in backtests', WHEEL + '#ch9'],
+  ['除息前提前行权', 'early assignment covered call', WHEEL + '#ch10'],
+  ['卖权指数', 'PUT index', WHEEL + '#ch11'],
+);
+for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR + '#ch2'], ['看跌期权', FAIR + '#ch2'], ['put-call parity', FAIR + '#ch2'], ['提前行权', FAIR + '#ch4'], ['american option early exercise', FAIR + '#ch4'], ['Delta 是什么', FAIR + '#ch7'], ['隐含波动率', FAIR + '#ch8'], ['定投', 'investment/planning/how-long-will-the-money-last/#ch10'], ['幸存者偏差', 'probability/everyday/numbers-lie/#c3']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
   ok(hit && (hit.href === href || (href.endsWith('/') && hit.href.startsWith(href))), `"${q}" opens ${href} (got ${hit && hit.href})`);

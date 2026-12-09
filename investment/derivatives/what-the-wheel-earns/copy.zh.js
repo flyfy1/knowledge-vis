@@ -413,11 +413,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "投资",
   "site.crumb.sub": "衍生品",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../a-fair-price-for-a-bet/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>",
-  "site.rel.3": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>",
-  "site.rel.4": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
-  "site.rel.5": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>",
+  "site.rel.2": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>",
+  "site.rel.3": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
+  "site.rel.5": "<a href=\"../../../variants/claude-code/fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>"
 };

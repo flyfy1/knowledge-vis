@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1245,
-    "edges": 2507,
+    "nodes": 1256,
+    "edges": 2531,
     "trails": 14,
     "questions": 124,
-    "fragments": 278
+    "fragments": 279
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -8500,6 +8500,189 @@
       ]
     },
     {
+      "concept": "wheel-options-strategy",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "wheel-options-strategy",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "cash-secured-put",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "covered-call-equals-short-put",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "delta-strike-selection",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "exposure-matched-benchmark",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "returns-with-deposits",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "returns-with-deposits",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "model-priced-backtest",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "honest-option-backtest",
+      "page": "fees-compounding",
+      "taughtBy": [
+        "fees-compounding"
+      ]
+    },
+    {
+      "concept": "early-exercise-before-dividend",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "put-write-index-evidence",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
       "concept": "curve-builder-observational-equivalence",
       "page": "why-one-rate-moves-everything",
       "taughtBy": [
@@ -12269,10 +12452,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2943806,
+  "sizeBytes": 2972495,
   "questionsBytes": 173006,
-  "combinedBytes": 3116812,
-  "indexBytes": 147611,
+  "combinedBytes": 3145501,
+  "indexBytes": 148953,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 198868,
@@ -12287,7 +12470,7 @@
     "systems.edges": 106559,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 171146,
+    "measurement.edges": 171607,
     "measurement.questions": 30126,
     "matter.nodes": 61642,
     "matter.edges": 89624,
@@ -12301,8 +12484,8 @@
     "computing.nodes": 407551,
     "computing.edges": 438061,
     "computing.questions": 2766,
-    "society.nodes": 237695,
-    "society.edges": 439723,
+    "society.nodes": 249402,
+    "society.edges": 453036,
     "society.questions": 3743,
     "tech.nodes": 45223,
     "tech.edges": 103872,

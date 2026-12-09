@@ -173,6 +173,15 @@
    ]
   },
   {
+   "from": "what-the-wheel-earns",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

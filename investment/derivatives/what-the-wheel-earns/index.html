@@ -175,6 +175,7 @@
     <p class="sub" data-i18n-html="hero.sub">先卖一张看跌期权收钱，被行权就接下 100 股，再卖看涨期权收钱，股票被买走就回到现金。<br>转了八年，这个轮子到底赚了多少？</p>
     <p class="lead" data-i18n-html="hero.lead">网上常把一种期权玩法叫“收租”：手里留着现金，每个月卖出一张看跌期权，先收一笔钱；股价跌下去被行权，就按约定的价格接下 100 股；有了股票，再每个月卖出看涨期权，继续收钱；股价涨上去，股票被买走，又回到现金。这个循环叫 <strong>The Wheel</strong>（轮子）。这篇文章只问一个问题：<strong>这样转下去，钱到底是怎么赚的，又赚了多少？</strong>第 1–3 章讲轮子的零件：卖一张看跌期权意味着什么，为什么卖看涨和卖看跌是同一种赌注，回测按什么规则挑合约。第 4–5 章跟着账本走一轮，看收到的权利金和真正赚到的钱差在哪里。第 6–8 章拿一份 2018–2025 年的 SPY 回测，和持股比、换起点和存钱方式、换规则和价格假设。第 9–10 章讲这份回测的方法、成本和它回答不了的问题，第 11 章是研究前沿，第 12 章是看到“卖期权月入 1%”这类说法时可以问的五件事。</p>
     <p class="note" data-i18n-html="hero.note"><strong>这是一份“只用模型”的回测：标的 SPY 的价格和分红是真实历史，期权价格却是按布莱克–斯科尔斯公式、拿 VIX 指数当波动率算出来的模型价，不是当年真实的期权报价。</strong>数据来自 integ.life 早先的一份研究快照（2026 年 9 月 8 日），初始资金是假设的 10 万美元，任何时候最多一张合约；第 7 章的六段历史是事后挑出来讲机制的教学窗口，不是样本外的检验。前置知识：期权和看涨–看跌平价见<a href="../a-fair-price-for-a-bet/#ch2">《对未来的一个赌注》第 2 章</a>，布莱克–斯科尔斯公式见同文<a href="../a-fair-price-for-a-bet/#ch6">第 6 章</a>。<strong>本文仅用于研究和教育，不构成投资建议；模型回测不代表未来表现，投资可能亏损。</strong>文章由 AI 写成；文中关于回测和模型的数字都由本页的代码从数据重新算出，并经测试核对；第 11 章的数字来自所注的出处。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-what-the-wheel-earns-20261209" data-source-revision="20bf75654e95f0d598b2788fb89ced9b668114c7" data-model="claude-opus-5-5 (English: claude-haiku-5-5)" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；英文稿由 Claude Code（claude-haiku-5-5）翻译。回测数据来自 integ.life 早先的期权研究快照（2026 年 9 月 8 日，期权价格为模型价，不是真实报价），由本页代码重新计算并与原快照核对。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the English text was translated by Claude Code (claude-haiku-5-5). The backtest data come from an earlier integ.life options research snapshot (2026-09-08; option prices are model prices, not market quotes), recomputed by this page's code and checked against the snapshot.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 (English: claude-haiku-5-5) · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 (English: claude-haiku-5-5) · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：卖一张看跌期权：先收钱，再兑现承诺；备兑看涨和卖看跌，是同一个赌注；挑哪一张：30 天、Delta 0.30；一轮 Wheel：跟着账本走一遍；收到的权利金，不等于赚到的钱；八年下来：和谁比；换一个起点：六段历史和两种存钱方式；规则和价格假设：差一点，差很多；回测怎么做，才不骗自己；美式期权、提前行权，和回测没回答的事；前沿在哪（2026 年 12 月）；看到“卖期权月入 1%”时，问的五件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Selling a put: take the cash now, honour the promise later; A covered call and a short put are the same bet; Which contract to pick: 30 days, delta 0.30; One turn of The Wheel: following the ledger; Premium received is not profit earned; Eight years on: compared with what; A different starting point: six windows and two ways of saving; Rules and price assumptions: a small change, a big difference; How to backtest without fooling yourself; American options, early exercise, and what the backtest does not answer; The research frontier (December 2026); Five questions to ask when you hear "selling options earns 1% a month".</span></p><p>claude-code-what-the-wheel-earns-20261209 · <a href="https://github.com/flyfy1/knowledge-vis/commit/20bf75654e95f0d598b2788fb89ced9b668114c7"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 20bf7565</a></p></details>
   </div>
 </header>
 
@@ -549,14 +550,17 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../a-fair-price-for-a-bet/#ch2">该文第 2 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/risk-return/">风险与回报 · 为什么风险大承诺回报高</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../planning/how-long-will-the-money-last/">存的钱够花多少年</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/risk-return/">风险与回报 · 为什么风险大承诺回报高</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../planning/how-long-will-the-money-last/">存的钱够花多少年</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/fees-compounding/">费率与复利 · 1% 的费率怎么吃掉回报</a></li>
     </ul>
   </div>
 </section>
@@ -564,11 +568,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>期权与定价：F. Black、M. Scholes，The Pricing of Options and Corporate Liabilities，Journal of Political Economy 81(3)，1973；R. C. Merton，Theory of Rational Option Pricing，Bell Journal of Economics 4(1)，1973。指数：Cboe，Cboe S&P 500 PutWrite Indices Methodology 与 PUT 指数概况（截至 2026 年 10 月 31 日）；Cboe，BXM 指数编制方法；Cboe，Cboe Volatility Index Methodology（2026 年 2 月 26 日修订版）；Cboe，SPX 期权合约说明。研究：G. Bakshi、N. Kapadia，Delta-Hedged Gains and the Negative Market Volatility Risk Premium，Review of Financial Studies 16(2)，2003；J. D. Coval、T. Shumway，Expected Option Returns，Journal of Finance 56(3)，2001；P. Carr、L. Wu，Variance Risk Premiums，Review of Financial Studies 22(3)，2009；R. Israelov、L. N. Nielsen，Covered Calls Uncovered，Financial Analysts Journal 71(6)，2015；O. Bondarenko，Historical Performance of Put-Writing Strategies（据 Cboe 2019 年 5 月的摘要）；Callan Associates，An Historical Evaluation of the CBOE S&P 500 BuyWrite Index Strategy（2006 年 10 月）；Quantpedia 对 R. Israelov《PutWrite versus BuyWrite》的摘要（2017 年 1 月 20 日）。规则：美国期权业协会（OIC）关于期权行权的问答；期权清算公司（OCC），Characteristics and Risks of Standardized Options。网址和打开日期见本页目录下的 BRIEF.md。</p><p><strong>数据。</strong>回测数据来自 integ.life 早先的一份研究快照（2026 年 9 月 8 日，MODEL-ONLY）：SPY 的日收盘价和分红来自雅虎财经（经 yfinance 下载），波动率输入是 Cboe 的 VIX 历史；期权价格由原研究的引擎按布莱克–斯科尔斯近似算出（以内在价值为下限，利率固定 3%，没有波动率微笑，不是完整的美式定价），现金收益固定为 0。原引擎不在本页；本页带的是它导出的成交、到期、交割记录和每日期权负债，现金、持股、净值、对照组、定投、存入、收益、回撤和循环都由 models.js 重新算出，并与原快照的统计逐项核对。</p><p><strong>模型。</strong>第 1–3 章是布莱克–斯科尔斯的看跌、看涨价格和 Delta，以及“价外、|Delta| 最接近目标”的挑选规则；第 4–8 章是从回测记录重建的账本、对照组和统计；第 6 章的利息叠加和第 9 章的成本重放是在同一组交易上换现金和成本假设；第 10 章是除息前提前行权的近似判断。本文由 AI（Claude）撰写，仅用于研究和教育，不构成投资建议；模型回测不代表未来表现，投资可能亏损。</p></div></footer>
 
-<script src="data.js?v=20261209a"></script>
-<script src="models.js?v=20261209a"></script>
-<script src="copy.zh.js?v=20261209a"></script>
-<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
-<script src="app.js?v=20261209a"></script>
+<script src="data.js?v=20261209b"></script>
+<script src="models.js?v=20261209b"></script>
+<script src="copy.zh.js?v=20261209b"></script>
+<script src="copy.en.js?v=20261209b" onerror="void 0"></script>
+<script src="app.js?v=20261209b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

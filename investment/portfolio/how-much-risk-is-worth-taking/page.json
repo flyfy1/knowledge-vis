@@ -32,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261209a",
+  "version": "20261209b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；交互模型和示意图于 2026-12-02 接线（claude-opus-5-5）；英文稿于 2026-12-02 由 Claude Haiku 5.5（claude-haiku-5-5）译出；2026-12-02 经 Claude Code 评审代理（claude-opus-5-5）独立复核模型和第 10 章出处。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; the interactive models and diagrams were wired on 2026-12-02 (claude-opus-5-5); the English copy was translated on 2026-12-02 by Claude Haiku 5.5 (claude-haiku-5-5); the models and the chapter 10 sources were independently reviewed on 2026-12-02 by a Claude Code reviewer agent (claude-opus-5-5)."

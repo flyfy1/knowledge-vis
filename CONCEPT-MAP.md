@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1245 个概念 · 2507 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1256 个概念 · 2531 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3758,9 +3758,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 关税归宿：楔子怎么分 / Tariff incidence | ../economics/trade/who-pays-a-tariff/#ch2 | who-pays-a-tariff |
 | 税负怎么分：只看弹性 / How a tax is shared: only elasticities matter | ../economics/public-finance/where-taxes-fall/#ch2 | where-taxes-fall |
 | 工资与边际产出 / Wages and marginal product | ../economics/labour/where-wages-come-from/#ch1 | where-wages-come-from |
+| The Wheel（卖看跌、接货、卖看涨的循环） / The Wheel (sell puts, take assignment, sell calls) | ../investment/derivatives/what-the-wheel-earns/#ch1 | what-the-wheel-earns |
 | 加速数：投资跟着销售的变化走 / The accelerator principle | ../economics/macro/why-recessions-happen/#ch2 | why-recessions-happen |
 | 债券久期与凸性 / Bond duration and convexity | ../economics/money/why-one-rate-moves-everything/#ch2 | why-one-rate-moves-everything |
 | 碳税还是总量交易：价格与数量 / Carbon tax or cap and trade: prices against quantities | ../economics/public-finance/what-carbon-should-cost/#ch2 | what-carbon-should-cost |
+| 现金担保的看跌期权 / Cash-secured put | ../investment/derivatives/what-the-wheel-earns/#ch1 | what-the-wheel-earns |
 | 损失的平方律、税收驼峰与拉弗曲线 / The square law, the revenue hump and the Laffer curve | ../economics/public-finance/where-taxes-fall/#ch4 | where-taxes-fall |
 | 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | ../economics/money/what-sets-an-exchange-rate/#ch5 | what-sets-an-exchange-rate |
 | 甩卖与流动性螺旋 / Fire sales and liquidity spirals | ../economics/money/how-a-crisis-spreads/#ch3 | how-a-crisis-spreads |
@@ -3788,6 +3790,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
 | 席勒市盈率（CAPE） / Shiller's cyclically adjusted P/E (CAPE) | ../investment/basics/what-a-stock-is-worth/#ch5 | what-a-stock-is-worth |
 | 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | ../economics/markets/why-a-few-firms-win/#ch3 | why-a-few-firms-win |
+| 备兑看涨与卖出看跌的等价 / Covered call and short put: the same payoff | ../investment/derivatives/what-the-wheel-earns/#ch2 | what-the-wheel-earns |
 | CPI 权重、等价租金 OER 与质量调整 / CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment | ../economics/macro/how-an-economy-is-measured/#ch3 | how-an-economy-is-measured |
 | 估计误差：最优组合为什么不稳 / Estimation error: why optimal portfolios are unstable | ../investment/portfolio/how-much-risk-is-worth-taking/#ch6 | how-much-risk-is-worth-taking |
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
@@ -3813,6 +3816,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | CRR 二叉树与美式期权 / The CRR binomial tree and American options | ../investment/derivatives/a-fair-price-for-a-bet/#ch4 | a-fair-price-for-a-bet |
 | 货币危机与投机攻击 / Currency crises and speculative attacks | ../economics/money/what-sets-an-exchange-rate/#ch8 | what-sets-an-exchange-rate |
 | 免赔额菜单与筛选 / Deductible menus and screening | ../economics/markets/when-buyers-cant-see-quality/#ch5 | when-buyers-cant-see-quality |
+| 按 Delta 挑行权价 / Choosing a strike by delta | ../investment/derivatives/what-the-wheel-earns/#ch3 | what-the-wheel-earns |
 | 人口与增长：劳动年龄人口见顶以后 / Demographics and Growth: After the Working-Age Peak | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 股权风险溢价 / The equity risk premium | ../investment/basics/what-a-stock-is-worth/#ch6 | what-a-stock-is-worth |
 | 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
@@ -3850,6 +3854,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 缺失的钱与容量电价 / The missing money and capacity payments | ../economics/markets/how-electricity-is-priced/#ch8 | how-electricity-is-priced |
 | 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
+| 权利金不等于利润：净值 = 现金 + 股票 − 期权负债 / Premium is not profit: equity = cash + stock − option liability | ../investment/derivatives/what-the-wheel-earns/#ch5 | what-the-wheel-earns |
 | 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
 | 价格是一条信息 / Price is a piece of information | ../demos/scarcity-moves/#c4 | scarcity-moves |
 | 前景理论与损失厌恶 / Prospect theory and loss aversion | ../investment/basics/why-markets-go-mad/#ch6 | why-markets-go-mad |
@@ -3868,6 +3873,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信贷周期与明斯基时刻 / The credit cycle and the Minsky moment | ../economics/money/how-a-crisis-spreads/#ch8 | how-a-crisis-spreads |
 | 处置效应与过度交易 / The disposition effect and overtrading | ../investment/basics/why-markets-go-mad/#ch7 | why-markets-go-mad |
 | 应急金：自己给自己的保险 / The emergency fund as self-insurance | ../investment/planning/how-long-will-the-money-last/#ch9 | how-long-will-the-money-last |
+| 对齐仓位再比较：一张合约与满仓持有 / Matching exposure before comparing: one contract against all-in | ../investment/derivatives/what-the-wheel-earns/#ch6 | what-the-wheel-earns |
 | 因子模型与 α / Factor models and alpha | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
 | 财政乘数 / The fiscal multiplier | ../economics/public-finance/can-a-country-go-bankrupt/#ch8 | can-a-country-go-bankrupt |
 | 房子作为资产与抵押品：价格与信贷的回路 / Housing as asset and collateral: the price–credit loop | ../economics/markets/why-housing-costs-so-much/#ch6 | why-housing-costs-so-much |
@@ -3900,6 +3906,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 反身性：价格反过来改变价值 / Reflexivity: prices that change the fundamentals | ../investment/basics/why-markets-go-mad/#ch9 | why-markets-go-mad |
 | 定投与一次投入 / Regular investing against a lump sum | ../investment/planning/how-long-will-the-money-last/#ch10 | how-long-will-the-money-last |
 | 美元为什么是世界货币 / Why the dollar is the world's currency | ../economics/money/what-sets-an-exchange-rate/#ch11 | what-sets-an-exchange-rate |
+| 有存入时的收益和回撤 / Returns and drawdowns with deposits | ../investment/derivatives/what-the-wheel-earns/#ch7 | what-the-wheel-earns |
 | 证券化与影子银行 / Securitisation and shadow banking | ../economics/money/how-a-crisis-spreads/#ch9 | how-a-crisis-spreads |
 | 稳定币的法律：GENIUS 法案、MiCA 和香港《稳定币条例》 / Stablecoin law: the GENIUS Act, MiCA and Hong Kong's Stablecoins Ordinance | ../economics/money/what-makes-a-stablecoin-stable/#ch9 | what-makes-a-stablecoin-stable |
 | 关税实证前沿（2026） / Tariff evidence frontier (2026) | ../economics/trade/who-pays-a-tariff/#ch9 | who-pays-a-tariff |
@@ -3915,12 +3922,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 增长来自思想 / Growth comes from ideas | ../demos/scarcity-moves/#c7 | scarcity-moves |
 | 隐含波动率、微笑与肥尾 / Implied volatility, the smile and fat tails | ../investment/derivatives/a-fair-price-for-a-bet/#ch8 | a-fair-price-for-a-bet |
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | ../investment/rates/what-the-yield-curve-says/#ch11 | what-the-yield-curve-says |
+| 模型定价的期权回测 / Option backtests on model prices | ../investment/derivatives/what-the-wheel-earns/#ch8 | what-the-wheel-earns |
 | 2020 年以来的衰退与预测（前沿） / Recessions and recession calls since 2020 (frontier) | ../economics/macro/why-recessions-happen/#ch9 | why-recessions-happen |
 | 退休收入研究前沿（2026） / Retirement income research (2026) | ../investment/planning/how-long-will-the-money-last/#ch11 | how-long-will-the-money-last |
 | 索洛增长核算与全要素生产率（TFP） / Solow Growth Accounting & Total Factor Productivity | ../economics/macro/how-an-economy-is-measured/#ch8 | how-an-economy-is-measured |
 | 稳定币和央行数字货币的现状：2026 年 11 月 / Stablecoins and CBDCs in November 2026 | ../economics/money/what-makes-a-stablecoin-stable/#ch10 | what-makes-a-stablecoin-stable |
 | GDP 之外：家务、折旧、灾难悖论与卫星账户 / Beyond GDP: Home Production, Depreciation & Disaster Paradox | ../economics/macro/how-an-economy-is-measured/#ch9 | how-an-economy-is-measured |
 | 赫斯顿随机波动率模型 / The Heston stochastic volatility model | ../investment/derivatives/a-fair-price-for-a-bet/#ch9 | a-fair-price-for-a-bet |
+| 不偷看未来的回测：信号、成交和成本 / A backtest that does not peek: signals, fills and costs | ../investment/derivatives/what-the-wheel-earns/#ch9 | what-the-wheel-earns |
 | 大数据定价、基因信息与参保规则的前沿 / Data-driven pricing, genetic information and enrolment rules: the frontier | ../economics/markets/when-buyers-cant-see-quality/#ch10 | when-buyers-cant-see-quality |
 | 利率平价与套利交易 / Interest parity and the carry trade | ../economics/money/why-one-rate-moves-everything/#ch9 | why-one-rate-moves-everything |
 | 非银行金融与杠杆（2026） / Non-bank finance and leverage (2026) | ../economics/money/how-a-crisis-spreads/#ch11 | how-a-crisis-spreads |
@@ -3928,6 +3937,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 2026 年的估值、集中度与 AI 投资之争 / Valuations, concentration and the AI-investment debate in 2026 | ../investment/basics/what-a-stock-is-worth/#ch11 | what-a-stock-is-worth |
 | 捆绑、自我优待与纵向一体化 / Tying, self-preferencing and vertical integration | ../economics/markets/why-a-few-firms-win/#ch9 | why-a-few-firms-win |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | ../investment/rates/what-the-yield-curve-says/#ch12 | what-the-yield-curve-says |
+| 除息前的提前行权 / Early exercise before an ex-dividend date | ../investment/derivatives/what-the-wheel-earns/#ch10 | what-the-wheel-earns |
 | 前沿测量：免费数字品、GDP-B、2025 SNA 与实时预测 / Measurement Frontier: Free Digital Goods, GDP-B, 2025 SNA & Nowcasting | ../economics/macro/how-an-economy-is-measured/#ch10 | how-an-economy-is-measured |
 | 收入流向稀缺的一方 / Income flows to the scarce | ../demos/scarcity-moves/#c9 | scarcity-moves |
 | 互通、多归属：赢家通吃不是必然 / Interoperability and multi-homing: winner-take-all is not inevitable | ../economics/markets/why-a-few-firms-win/#ch10 | why-a-few-firms-win |
@@ -3937,6 +3947,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | ../investment/derivatives/a-fair-price-for-a-bet/#ch10 | a-fair-price-for-a-bet |
 | 制度与信任 / Institutions and trust | ../demos/scarcity-moves/#c10 | scarcity-moves |
 | 测量市场势力与反垄断的几派立场 / Measuring market power and the antitrust schools | ../economics/markets/why-a-few-firms-win/#ch11 | why-a-few-firms-win |
+| 卖权指数与波动率风险溢价 / Put-writing indices and the volatility risk premium | ../investment/derivatives/what-the-wheel-earns/#ch11 | what-the-wheel-earns |
 | AI：思考的价格崩塌 / AI: the price of thinking collapses | ../demos/scarcity-moves/#c11 | scarcity-moves |
 | AI 产业链的市场结构与各地反垄断 / Market structure of the AI stack and antitrust worldwide | ../economics/markets/why-a-few-firms-win/#ch12 | why-a-few-firms-win |
 | 2026 年底的主要央行与仍在争论的问题 / Major central banks in late 2026 and the open debates | ../economics/money/why-one-rate-moves-everything/#ch12 | why-one-rate-moves-everything |
@@ -4012,7 +4023,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-307 个页面拥有 1242 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+308 个页面拥有 1253 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7115,6 +7126,24 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 保证金、杠杆与中央清算 / Margin, leverage and central clearing | `investment/derivatives/a-fair-price-for-a-bet/#ch9` |
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | `investment/derivatives/a-fair-price-for-a-bet/#ch10` |
 | 衍生品市场的前沿（2026 年 11 月） / The frontier of derivatives markets (November 2026) | `investment/derivatives/a-fair-price-for-a-bet/#ch11` |
+
+### 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
+
+`investment/derivatives/what-the-wheel-earns/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| The Wheel（卖看跌、接货、卖看涨的循环） / The Wheel (sell puts, take assignment, sell calls) | `investment/derivatives/what-the-wheel-earns/#ch1` |
+| 现金担保的看跌期权 / Cash-secured put | `investment/derivatives/what-the-wheel-earns/#ch1` |
+| 备兑看涨与卖出看跌的等价 / Covered call and short put: the same payoff | `investment/derivatives/what-the-wheel-earns/#ch2` |
+| 按 Delta 挑行权价 / Choosing a strike by delta | `investment/derivatives/what-the-wheel-earns/#ch3` |
+| 权利金不等于利润：净值 = 现金 + 股票 − 期权负债 / Premium is not profit: equity = cash + stock − option liability | `investment/derivatives/what-the-wheel-earns/#ch5` |
+| 对齐仓位再比较：一张合约与满仓持有 / Matching exposure before comparing: one contract against all-in | `investment/derivatives/what-the-wheel-earns/#ch6` |
+| 有存入时的收益和回撤 / Returns and drawdowns with deposits | `investment/derivatives/what-the-wheel-earns/#ch7` |
+| 模型定价的期权回测 / Option backtests on model prices | `investment/derivatives/what-the-wheel-earns/#ch8` |
+| 不偷看未来的回测：信号、成交和成本 / A backtest that does not peek: signals, fills and costs | `investment/derivatives/what-the-wheel-earns/#ch9` |
+| 除息前的提前行权 / Early exercise before an ex-dividend date | `investment/derivatives/what-the-wheel-earns/#ch10` |
+| 卖权指数与波动率风险溢价 / Put-writing indices and the volatility risk premium | `investment/derivatives/what-the-wheel-earns/#ch11` |
 
 ### 存的钱够花多少年 / How Long Will the Money Last?
 

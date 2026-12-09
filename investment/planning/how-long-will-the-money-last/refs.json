@@ -134,6 +134,15 @@
    ]
   },
   {
+   "from": "what-the-wheel-earns",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "how-much-risk-is-worth-taking",
    "links": [
     {

@@ -3864,7 +3864,7 @@
       "edition": "claude-code-a-fair-price-for-a-bet-20261125",
       "kind": "original",
       "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "683b855b8c758421074da3586e88e1f0baa0c509",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：远期价格与持有成本、期权收益与看涨–看跌平价、一步二叉树的复制与风险中性概率、CRR 二叉树与美式期权、几何布朗运动、布莱克–斯科尔斯公式与方程、希腊字母与 Delta 对冲、隐含波动率微笑与肥尾、赫斯顿随机波动率、保证金与中央清算、套期保值与基差风险、2026 年 11 月的衍生品市场前沿、读到衍生品时问的四件事",
         "en": "Whole essay written from scratch: forward prices and cost of carry, option payoffs and put–call parity, one-step replication and risk-neutral probability, the CRR tree and American options, geometric Brownian motion, the Black–Scholes formula and equation, the Greeks and delta hedging, the implied-volatility smile and fat tails, Heston stochastic volatility, margin and central clearing, hedging and basis risk, the derivatives frontier in November 2026, four questions to ask about a derivative"
@@ -4516,6 +4516,21 @@
       },
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (ten models re-derived, NTSB, Xinhua and Quebec commission sources checked, English against Chinese), see the page BRIEF.md",
       "path": "engineering/structures/why-bridges-stand/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "what-the-wheel-earns": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-the-wheel-earns-20261209",
+      "kind": "original",
+      "sourceRevision": "20bf75654e95f0d598b2788fb89ced9b668114c7",
+      "previousSourceRevision": "20bf75654e95f0d598b2788fb89ced9b668114c7",
+      "scope": {
+        "zh": "整篇长文从零编写：卖一张看跌期权：先收钱，再兑现承诺；备兑看涨和卖看跌，是同一个赌注；挑哪一张：30 天、Delta 0.30；一轮 Wheel：跟着账本走一遍；收到的权利金，不等于赚到的钱；八年下来：和谁比；换一个起点：六段历史和两种存钱方式；规则和价格假设：差一点，差很多；回测怎么做，才不骗自己；美式期权、提前行权，和回测没回答的事；前沿在哪（2026 年 12 月）；看到“卖期权月入 1%”时，问的五件事",
+        "en": "Whole essay written from scratch: Selling a put: take the cash now, honour the promise later; A covered call and a short put are the same bet; Which contract to pick: 30 days, delta 0.30; One turn of The Wheel: following the ledger; Premium received is not profit earned; Eight years on: compared with what; A different starting point: six windows and two ways of saving; Rules and price assumptions: a small change, a big difference; How to backtest without fooling yourself; American options, early exercise, and what the backtest does not answer; The research frontier (December 2026); Five questions to ask when you hear \"selling options earns 1% a month\""
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-09, from the model-only Wheel research snapshot of the retired integ.life/investment page (2026-09-08); English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-09 by a separate Claude Code session (claude-opus-5-5) (backtest statistics recomputed from the snapshot, Black-Scholes and parity checked, five sources opened, English against Chinese), see the page BRIEF.md",
+      "path": "investment/derivatives/what-the-wheel-earns/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
     }
