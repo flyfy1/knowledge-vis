@@ -380,6 +380,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "软件原理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>",
   "site.rel.2": "<a href=\"../../systems/how-cores-share-memory/\">多个核心怎么共用一块内存</a>",

@@ -110,7 +110,7 @@ async function diagrams(page, tag) {
       }
       await drive(page, tag);
       await layout(page, tag + ' after driving', w);
-      if (lang === 'en') { const cjk = await page.evaluate(() => ([...document.body.querySelectorAll('*')].filter(e => !e.closest('#langToggle') && !e.children.length).map(e => e.textContent).join(' ').match(/[㐀-鿿　-〿＀-￯]+/g) || []).slice(0, 5)); ok(cjk.length === 0, `${tag}: CJK visible in English: ${cjk.join(' ')}`); }
+      if (lang === 'en') { const cjk = await page.evaluate(() => ([...document.body.querySelectorAll('*')].filter(e => !e.closest('#langToggle') && !e.closest('[lang="zh-CN"]') && !e.children.length).map(e => e.textContent).join(' ').match(/[㐀-鿿　-〿＀-￯]+/g) || []).slice(0, 5)); ok(cjk.length === 0, `${tag}: CJK visible in English: ${cjk.join(' ')}`); }
       ok(page.__errors.length === 0, `${tag}: errors: ${page.__errors.slice(0, 3).join(' | ')}`);
       await page.close();
     }

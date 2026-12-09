@@ -70,6 +70,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-the-yield-curve-says",
    "links": [
     {
@@ -93,6 +102,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
     }
    ]
   },

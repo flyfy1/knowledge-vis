@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "complex-numbers",
    "links": [
     {

@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {

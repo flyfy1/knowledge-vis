@@ -26,6 +26,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

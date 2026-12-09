@@ -187,6 +187,19 @@
    ]
   },
   {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "kalman",
    "links": [
     {

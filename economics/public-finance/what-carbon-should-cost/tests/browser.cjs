@@ -109,7 +109,7 @@ async function diagrams(page, tag) {
       await scrollAll(page);
       await layout(page, tag, w);
       if (w === 320 || (lang === 'en' && w === 390)) await diagrams(page, tag);
-      if (lang === 'en') ok(!/[㐀-鿿]/.test(await page.evaluate(() => { const c = document.body.cloneNode(true); c.querySelector('#langToggle')?.remove(); return c.textContent; })), `${tag}: Chinese visible in English mode`);
+      if (lang === 'en') ok(!/[㐀-鿿]/.test(await page.evaluate(() => { const c = document.body.cloneNode(true); c.querySelector('#langToggle')?.remove(); c.querySelectorAll('[lang="zh-CN"]').forEach(e => e.remove()); return c.textContent; })), `${tag}: Chinese visible in English mode`);
       if (SHOT && w !== 320) {
         for (const id of ['ch1', 'ch2', 'ch3', 'ch4', 'ch5', 'ch6']) { await page.evaluate(id => document.querySelector('#' + id + ' figure.lab').scrollIntoView({ block: 'center' }), id); await page.waitForTimeout(250); await page.screenshot({ path: path.join(SHOT, `${tag}-${id}.png`) }); }
         for (const id of ['dg-wedge', 'dg-pq', 'dg-equi', 'dg-chain', 'dg-ramsey', 'dg-tail', 'dg-leak']) { await page.evaluate(id => document.getElementById(id).scrollIntoView({ block: 'center' }), id); await page.waitForTimeout(120); await page.screenshot({ path: path.join(SHOT, `${tag}-${id}.png`) }); }

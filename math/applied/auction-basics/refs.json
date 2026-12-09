@@ -31,6 +31,24 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "same-votes-different-winner",
    "links": [
     {

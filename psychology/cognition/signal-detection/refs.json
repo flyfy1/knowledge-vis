@@ -62,6 +62,15 @@
    ]
   },
   {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

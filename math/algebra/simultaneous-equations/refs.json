@@ -2,7 +2,30 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "simultaneous-equations",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": null,
+     "to": "step4"
+    },
+    {
+     "from": "ch4",
+     "to": "step4"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

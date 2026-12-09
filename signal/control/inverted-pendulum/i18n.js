@@ -143,14 +143,15 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>：<a href=\"../../../economics/money/how-a-crisis-spreads/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../engineering/control/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../../../engineering/control/pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../physics/circuits/power-converters/\">升压与降压 · 能量去哪了？</a>：<a href=\"../../../physics/circuits/power-converters/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../physics/circuits/power-converters/\">升压与降压 · 能量去哪了？</a>：<a href=\"../../../physics/circuits/power-converters/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Feedback & Control · One Interaction at a Time",
@@ -287,14 +288,15 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">Why the Whole Market Runs Short of Cash When One Firm Fails</a>: <a href=\"../../../economics/money/how-a-crisis-spreads/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../engineering/control/pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../../../engineering/control/pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../physics/circuits/power-converters/\">Buck & Boost · Follow the Energy</a>: <a href=\"../../../physics/circuits/power-converters/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.11": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../physics/circuits/power-converters/\">Buck & Boost · Follow the Energy</a>: <a href=\"../../../physics/circuits/power-converters/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

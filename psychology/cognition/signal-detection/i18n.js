@@ -103,7 +103,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch10\">该文第 10 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.6": "<a href=\"../why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../why-we-forget/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.7": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”",
@@ -205,7 +206,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch10\">its chapter 10</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.6": "<a href=\"../why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../why-we-forget/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.7": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

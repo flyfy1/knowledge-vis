@@ -339,6 +339,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../where-taxes-fall/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：→ <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">收益率曲线在说什么</a>：<a href=\"../../../investment/rates/what-the-yield-curve-says/#ch12\">该文第 12 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.8": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",

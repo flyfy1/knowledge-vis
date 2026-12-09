@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "resonance",
    "links": [
     {

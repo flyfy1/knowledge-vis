@@ -54,6 +54,11 @@
   },
   {
    "from": "ch3.p4",
+   "to": "how-a-solar-cell-works",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p4",
    "to": "why-some-countries-got-rich",
    "anchor": "ch7"
   },
@@ -146,6 +151,11 @@
    "from": "ch6.p4",
    "to": "who-pays-a-tariff",
    "anchor": "ch3"
+  },
+  {
+   "from": "ch7.d3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [],

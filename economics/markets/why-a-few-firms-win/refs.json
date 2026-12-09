@@ -114,6 +114,15 @@
    ]
   },
   {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

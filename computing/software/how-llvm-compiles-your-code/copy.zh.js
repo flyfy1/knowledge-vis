@@ -367,6 +367,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "软件原理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">CPU 是怎么运行一个程序的</a>",
   "site.rel.2": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",

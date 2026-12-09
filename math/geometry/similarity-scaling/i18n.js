@@ -76,7 +76,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "几何"
+    "site.crumb.sub": "几何",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -153,7 +155,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Geometry"
+    "site.crumb.sub": "Geometry",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

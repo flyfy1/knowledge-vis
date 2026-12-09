@@ -213,7 +213,7 @@ const MUST = ['gradient-descent#step0', 'gradient-descent#step4', 'gradient-desc
   'simultaneous-equations#step4', 'eigenvectors#step1', 'regression-correlation#step1'];
 for (const m of MUST) ok('must-link ' + m, md.includes('[[' + m));
 ok('no Bellman / dynamic programming (C16 owns them)', !/贝尔曼|动态规划|Bellman|dynamic programming/i.test(md));
-ok('C2 only in plain text', !md.includes('[[how-much-is-in-a-table') && md.includes('《一张大表里到底有多少信息》'));
+ok('C2 linked at its ch4 (live since w2)', md.includes('[[how-much-is-in-a-table#ch4|') && !md.replace(/\[\[[^\]]*\]\]/g, '').includes('一张大表里到底有多少信息'));
 ok('REGISTRY relatedPages avoid C2', !JSON.stringify(JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')).concepts.map(c => c.relatedPages)).includes('how-much-is-in-a-table'));
 const used = new Set((md.match(/\{=([\w.]+)\}/g) || []).map(s => s.slice(2, -1)));
 for (const u of used) ok('binding exists ' + u, B[u] != null); for (const k of Object.keys(B)) ok('binding used ' + k, used.has(k));

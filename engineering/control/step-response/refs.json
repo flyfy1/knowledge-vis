@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-a-reactor-stays-critical",
    "links": [
     {

@@ -367,6 +367,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch4\">its chapter 4</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">How a CPU Runs a Program</a>",
   "site.rel.2": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",

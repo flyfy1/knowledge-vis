@@ -187,11 +187,33 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-long-will-the-money-last",
    "links": [
     {
      "from": "ch7",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch9"
     }
    ]
   }

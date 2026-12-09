@@ -102,6 +102,39 @@
    ]
   },
   {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch1",
+     "to": "step0"
+    },
+    {
+     "from": "ch1",
+     "to": "step5"
+    },
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
+    },
+    {
+     "from": "ch6",
+     "to": "step2"
+    },
+    {
+     "from": "ch6",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "eigenvectors",
    "links": [
     {

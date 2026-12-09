@@ -50,6 +50,15 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "same-votes-different-winner",
    "links": [
     {

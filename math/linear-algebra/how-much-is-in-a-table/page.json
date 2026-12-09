@@ -20,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261209a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成，交互模型和示意图同日完成（2026-12-02）。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template, with its interactive models and diagrams, on 2026-12-02."

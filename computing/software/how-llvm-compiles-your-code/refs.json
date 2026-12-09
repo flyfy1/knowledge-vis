@@ -58,7 +58,21 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-a-cpu-runs-a-program",
   "switches-that-compute",

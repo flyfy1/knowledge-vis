@@ -49,6 +49,15 @@
    ]
   },
   {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -115,6 +124,15 @@
     {
      "from": "step5",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
     }
    ]
   },

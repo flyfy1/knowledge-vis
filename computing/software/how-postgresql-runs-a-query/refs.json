@@ -48,7 +48,21 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-the-os-talks-to-hardware",
   "how-cores-share-memory",

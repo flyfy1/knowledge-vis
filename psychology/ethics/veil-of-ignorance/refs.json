@@ -13,11 +13,29 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "where-taxes-fall",
    "links": [
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step0"
     }
    ]
   },

@@ -1,9 +1,21 @@
 {
   "slug": "why-we-choose-badly",
   "kind": "essay",
+  "category": "psychology",
+  "subtopic": "decision",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/decision/why-we-choose-badly/",
+  "created": "2026-12-02",
+  "tags": [
+    { "zh": "行为经济学", "en": "Behavioural Economics" },
+    { "zh": "判断与决策", "en": "Judgement and Decision-Making" },
+    { "zh": "认知偏差", "en": "Cognitive Biases" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261202",
+  "version": "20261209a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。英文稿由 Claude Code（claude-haiku-5-5）翻译。模型数字、部分出处和中英文意思由另一个 Claude Code 代理（claude-opus-5-5）独立评审。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); every number comes from the page's own models and is pinned by tests. The English text was translated with Claude Code (claude-haiku-5-5). The model numbers, a sample of the sources and the English-Chinese meaning were reviewed independently by a separate Claude Code agent (claude-opus-5-5)."

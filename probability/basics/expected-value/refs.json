@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {
@@ -67,6 +76,15 @@
     {
      "from": "ch6",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
     }
    ]
   },

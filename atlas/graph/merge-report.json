@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1214,
-    "edges": 2363,
+    "nodes": 1245,
+    "edges": 2507,
     "trails": 14,
     "questions": 124,
-    "fragments": 274
+    "fragments": 278
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6557,6 +6557,242 @@
       ]
     },
     {
+      "concept": "convexity-local-global",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "convexity-local-global",
+      "page": "taylor-series",
+      "taughtBy": [
+        "taylor-series"
+      ]
+    },
+    {
+      "concept": "lagrange-multiplier-shadow-price",
+      "page": "contour-lines",
+      "taughtBy": [
+        "contour-lines"
+      ]
+    },
+    {
+      "concept": "lagrange-multiplier-shadow-price",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "lagrange-multiplier-shadow-price",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "kkt-active-constraints",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "kkt-active-constraints",
+      "page": "inequalities",
+      "taughtBy": [
+        "inequalities"
+      ]
+    },
+    {
+      "concept": "linear-programming-vertices",
+      "page": "simultaneous-equations",
+      "taughtBy": [
+        "simultaneous-equations"
+      ]
+    },
+    {
+      "concept": "linear-programming-vertices",
+      "page": "linear-functions",
+      "taughtBy": [
+        "slope"
+      ]
+    },
+    {
+      "concept": "linear-programming-vertices",
+      "page": "shortest-path",
+      "taughtBy": [
+        "shortest-path"
+      ]
+    },
+    {
+      "concept": "linear-programming-vertices",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "lp-duality",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "lp-duality",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "lp-duality",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "lp-duality",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "stochastic-gradient-noise",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "stochastic-gradient-noise",
+      "page": "backpropagation",
+      "taughtBy": [
+        "backpropagation"
+      ]
+    },
+    {
+      "concept": "stochastic-gradient-noise",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "stochastic-gradient-noise",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "integer-programming-hardness",
+      "page": "sorting",
+      "taughtBy": [
+        "big-o-notation",
+        "sorting-algorithms"
+      ]
+    },
+    {
+      "concept": "integer-programming-hardness",
+      "page": "how-llvm-compiles-your-code",
+      "taughtBy": [
+        "llvm-three-phase-ir",
+        "llvm-o0-alloca-stack",
+        "llvm-ssa-mem2reg-phi",
+        "llvm-pass-pipeline-fixed-point",
+        "llvm-licm-aliasing-vectorize",
+        "llvm-ub-nsw-poison",
+        "llvm-instruction-selection",
+        "llvm-register-allocation-spill",
+        "llvm-thinlto-pgo",
+        "llvm-mlir-bolt-frontier-2026"
+      ]
+    },
+    {
+      "concept": "integer-programming-hardness",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "optimisation-frontier",
+      "page": "newton-method",
+      "taughtBy": [
+        "newton-method"
+      ]
+    },
+    {
       "concept": "hdd-seek-rotation-latency",
       "page": "why-nvme-is-fast",
       "taughtBy": [
@@ -6975,6 +7211,226 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "pigouvian-carbon-tax",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "pigouvian-carbon-tax",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "pigouvian-carbon-tax",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "pigouvian-carbon-tax",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "cap-and-trade-prices-vs-quantities",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "cap-and-trade-prices-vs-quantities",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "marginal-abatement-cost",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "marginal-abatement-cost",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "social-cost-of-carbon-discounting",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "social-cost-of-carbon-discounting",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "social-cost-of-carbon-discounting",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "social-cost-of-carbon-discounting",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "social-cost-of-carbon-discounting",
+      "page": "veil-of-ignorance",
+      "taughtBy": [
+        "veil-of-ignorance"
+      ]
+    },
+    {
+      "concept": "climate-tail-risk-pricing",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "climate-tail-risk-pricing",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "climate-tail-risk-pricing",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "climate-tail-risk-pricing",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "carbon-leakage-border-adjustment",
+      "page": "who-pays-a-tariff",
+      "taughtBy": [
+        "tariff-incidence-pass-through",
+        "tariff-welfare-accounting",
+        "saving-investment-current-account",
+        "tariff-offsets-currency-retaliation-diversion",
+        "export-controls-chokepoints",
+        "measuring-tariff-pass-through",
+        "tariff-evidence-frontier-2026"
+      ]
+    },
+    {
+      "concept": "carbon-leakage-border-adjustment",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "carbon-leakage-border-adjustment",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
       ]
     },
     {
@@ -10102,6 +10558,202 @@
       ]
     },
     {
+      "concept": "static-equilibrium-truss",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "static-equilibrium-truss",
+      "page": "simultaneous-equations",
+      "taughtBy": [
+        "simultaneous-equations"
+      ]
+    },
+    {
+      "concept": "static-equilibrium-truss",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
+      "concept": "bending-moment-section",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "bending-moment-section",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "bending-moment-section",
+      "page": "integral",
+      "taughtBy": [
+        "integral"
+      ]
+    },
+    {
+      "concept": "bending-moment-section",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "euler-buckling",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "euler-buckling",
+      "page": "eigenvectors",
+      "taughtBy": [
+        "eigen",
+        "vectors"
+      ]
+    },
+    {
+      "concept": "arch-cable-form",
+      "page": "parabola",
+      "taughtBy": [
+        "parabola"
+      ]
+    },
+    {
+      "concept": "arch-cable-form",
+      "page": "conic-sections",
+      "taughtBy": [
+        "conic-sections"
+      ]
+    },
+    {
+      "concept": "arch-cable-form",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "square-cube-structural-scaling",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "square-cube-structural-scaling",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "square-cube-structural-scaling",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "square-cube-structural-scaling",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "step-response",
+      "taughtBy": [
+        "step-response"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "structural-dynamics-damping",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "safety-factor-fatigue",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "safety-factor-fatigue",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "safety-factor-fatigue",
+      "page": "risk-pooling",
+      "taughtBy": [
+        "risk-pooling"
+      ]
+    },
+    {
       "concept": "semiconductor-doping",
       "page": "quantum-basics",
       "taughtBy": [
@@ -11332,6 +11984,226 @@
       ]
     },
     {
+      "concept": "anchoring-adjustment",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "anchoring-adjustment",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "present-bias-hyperbolic-discounting",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "present-bias-hyperbolic-discounting",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "default-effect-choice-architecture",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "default-effect-choice-architecture",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "default-effect-choice-architecture",
+      "page": "veil-of-ignorance",
+      "taughtBy": [
+        "veil-of-ignorance"
+      ]
+    },
+    {
+      "concept": "mental-accounting",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "mental-accounting",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "mental-accounting",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "overconfidence-calibration",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "overconfidence-calibration",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "availability-representativeness",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "availability-representativeness",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "behavioural-replication-record",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "behavioural-replication-record",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "behavioural-frontier",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
       "concept": "forgetting-curve",
       "page": "memory-attention",
       "taughtBy": [
@@ -11397,40 +12269,40 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2806665,
+  "sizeBytes": 2943806,
   "questionsBytes": 173006,
-  "combinedBytes": 2979671,
-  "indexBytes": 142761,
+  "combinedBytes": 3116812,
+  "indexBytes": 147611,
   "chunkBytes": {
-    "math.nodes": 58137,
-    "math.edges": 167671,
+    "math.nodes": 67019,
+    "math.edges": 198868,
     "math.questions": 36438,
     "waves.nodes": 74385,
-    "waves.edges": 151025,
+    "waves.edges": 157457,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 83251,
     "circuits.questions": 12351,
-    "systems.nodes": 21582,
-    "systems.edges": 82499,
+    "systems.nodes": 30292,
+    "systems.edges": 106559,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 161376,
+    "measurement.edges": 171146,
     "measurement.questions": 30126,
     "matter.nodes": 61642,
-    "matter.edges": 88853,
+    "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 32599,
-    "life.edges": 46232,
+    "life.nodes": 39858,
+    "life.edges": 65487,
     "life.questions": 2806,
     "earth.nodes": 41408,
-    "earth.edges": 71193,
+    "earth.edges": 75386,
     "earth.questions": 6822,
     "computing.nodes": 407551,
-    "computing.edges": 435493,
+    "computing.edges": 438061,
     "computing.questions": 2766,
-    "society.nodes": 230257,
-    "society.edges": 398645,
+    "society.nodes": 237695,
+    "society.edges": 439723,
     "society.questions": 3743,
     "tech.nodes": 45223,
     "tech.edges": 103872,

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1508 linked page pairs · 976 covered by an atlas edge · 14 with no concept on one side · **518 to do**.
+1596 linked page pairs · 1058 covered by an atlas edge · 14 with no concept on one side · **524 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1795,6 +1795,14 @@ anchor; a link to the page top has no anchor).
 
 - `can-a-country-go-bankrupt#ch10` → `same-votes-different-winner#ch3`: ? → median-voter
 
+## 排一吨碳该付多少钱 / What a Tonne of Carbon Should Cost → 一块硅片怎么把阳光变成电 / How a Solar Cell Turns Light into Current
+
+- `what-carbon-should-cost#ch3` → `how-a-solar-cell-works#ch7`: marginal-abatement-cost → pv-frontier
+
+## 排一吨碳该付多少钱 / What a Tonne of Carbon Should Cost → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-carbon-should-cost#ch7` → `how-we-know-what-causes-what#ch7`: carbon-pricing-frontier → causal-inference-frontier
+
 ## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be
 
 - `where-taxes-fall#ch3` → `veil-of-ignorance`
@@ -1812,6 +1820,14 @@ anchor; a link to the page top has no anchor).
 - `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 桥为什么不塌 / Why Bridges Stand → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+
+- `why-bridges-stand#ch1` → `newton-laws#step2`: static-equilibrium-truss → newton-laws
+
+## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
 
 ## 一只股票值多少钱 / What a Stock Is Worth → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -1932,6 +1948,10 @@ anchor; a link to the page top has no anchor).
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
+
+## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
+
+- `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
 
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
@@ -2076,6 +2096,10 @@ anchor; a link to the page top has no anchor).
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-we-forget#ch10` → `bandit-arms#step2`: ? → bandit-arms
+
+## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `why-we-choose-badly` → `expected-value#step1`: ? → expected-value
 
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
 

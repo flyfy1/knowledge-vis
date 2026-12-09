@@ -140,6 +140,36 @@
  ],
  "backlinks": [
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-a-reactor-stays-critical",
    "links": [
     {

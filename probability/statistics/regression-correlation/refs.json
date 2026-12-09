@@ -58,6 +58,15 @@
    ]
   },
   {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-much-is-in-a-table",
    "links": [
     {

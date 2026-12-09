@@ -35,7 +35,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261121",
+  "version": "20261209a",
   "provenanceNote": {
     "zh": "本文由 Antigravity 从零编写，对照宿主机 Apple Clang 21.0.0（基于 LLVM 21，arm64-apple-darwin27.2.0）实测 IR、Pass 结构与汇编输出；中英文同步完成并已运行模型、交叉验证与版式检查（独立评审待做）。",
     "en": "This essay was written from scratch with Antigravity against host Apple Clang 21.0.0 (LLVM 21, arm64-apple-darwin27.2.0) live IR, pass-structure, and assembly outputs; both Chinese and English were authored together and checked with model, crosscheck, and layout tests (independent review pending)."

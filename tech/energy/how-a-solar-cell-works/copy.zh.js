@@ -300,6 +300,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "技术原理",
   "site.crumb.sub": "能源与电网",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/photoelectric-effect/\">光电效应 · 光是一份一份的</a>",

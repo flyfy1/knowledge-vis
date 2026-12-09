@@ -158,6 +158,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch7.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch7.p3",
    "to": "why-markets-go-mad",
    "anchor": "ch6"
@@ -176,6 +181,21 @@
    "from": "ch7.p6",
    "to": "numbers-lie",
    "anchor": "c3"
+  },
+  {
+   "from": "ch7.p9",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.d2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.d2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [],

@@ -1,6 +1,8 @@
 {
   "slug": "why-bridges-stand",
   "kind": "essay",
+  "status": "live",
+  "created": "2026-12-02",
   "tags": [
     { "zh": "结构力学", "en": "Structural Mechanics" },
     { "zh": "桥梁", "en": "Bridges" },
@@ -19,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202a",
+  "version": "20261209a",
   "dynamicKeys": {
     "ch1.say": ["tens", "comp", "mixed"],
     "ch3.say": ["buckle", "crush"]

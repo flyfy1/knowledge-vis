@@ -347,6 +347,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "结构工程",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>",

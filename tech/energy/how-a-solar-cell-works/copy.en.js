@@ -300,6 +300,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "How Things Work",
   "site.crumb.sub": "Energy & the Grid",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>",

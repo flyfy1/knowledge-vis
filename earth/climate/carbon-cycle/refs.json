@@ -33,6 +33,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

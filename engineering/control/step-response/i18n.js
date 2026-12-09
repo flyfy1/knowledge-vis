@@ -90,8 +90,9 @@ const STRINGS = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>：<a href=\"../../../economics/macro/why-recessions-happen/#ch3\">该文第 3 章</a>",
     "site.bl.2": "<a href=\"../pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>：<a href=\"../pid-control/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed",
@@ -180,8 +181,9 @@ const STRINGS = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>: <a href=\"../../../economics/macro/why-recessions-happen/#ch3\">its chapter 3</a>",
     "site.bl.2": "<a href=\"../pid-control/\">Feedback Control · See the Error, Then Act</a>: <a href=\"../pid-control/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

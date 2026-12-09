@@ -591,6 +591,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch4">该文第 4 章</a> → <a href="#ch8">本页第 8 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch7">该文第 7 章</a> → <a href="#ch8">本页第 8 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../systems/how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a></li>
@@ -604,10 +608,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源与工具。</strong>本页所有中端 IR 样本、Pass 结构顺序、ARM64 与 x86_64 汇编片段、以及 ThinLTO 实测均在宿主机 `/usr/bin/clang`（`Apple clang version 21.0.0 (clang-2100.4.1.1)`，目标 `arm64-apple-darwin27.2.0`，LLVM 21 底座）上通过 `-S -emit-llvm`、`-S`、`-mllvm -debug-pass=Structure`、`-mllvm -print-after=...`、`-Rpass=licm`、`-fwrapv` 与 `-flto=thin` 实测生成；`tools/crosscheck.cjs` 每次运行共核验 29 项指标全部通过。理论与前沿参考：Cytron 等，<em>Efficiently Computing Static Single Assignment Form and the Control Dependence Graph</em>，ACM TOPLAS 1991；Chaitin 等，<em>Register Allocation via Coloring</em>，1981；Briggs 等，<em>Improvements to Graph Coloring Register Allocation</em>，ACM TOPLAS 1994；Poletto &amp; Sarkar，<em>Linear Scan Register Allocation</em>，ACM TOPLAS 1999；Lattner &amp; Adve，<em>LLVM: A Compilation Framework for Lifelong Program Analysis &amp; Transformation</em>，CGO 2004；Johnson 等，<em>ThinLTO: Scalable and Incremental LTO</em>，CGO 2017；Panchenko 等，<em>BOLT: A Practical Binary Optimizer for Data Centers and Beyond</em>，CGO 2019；LLVM Project 官方发布说明（LLVM 21.1.0、22.1.0、23.1.x）、Opaque Pointers 文档、GlobalISel 文档及 Meta 生产性能报告。</p><p><strong>模型说明。</strong>页面不内嵌完整 Clang/LLVM 二进制。所有交互实验室中的 3 段式组件计数、`-O0`/`-O2` 访存模型、支配树与迭代支配边界 `phi` 引擎、固定点 Pass 步进器、别名与向量通道计算、`nsw` 有符号回绕验证器、SelectionDAG 贴片计数、Chaitin-Briggs / 线性扫描寄存器分配器与 ThinLTO 摘要模型均由 `models.js` 直接用纯算法实现，并在 `tests/models.cjs` 与 `tools/crosscheck.cjs` 中锁定数值。本文由 Antigravity AI 撰写，模型省略了复杂异常处理、全量 AliasSet 指针分析及真实硬件乱序端口调度细节。</p></div></footer>
 
-<script src="models.js?v=20261121"></script>
-<script src="copy.zh.js?v=20261121"></script>
-<script src="copy.en.js?v=20261121" onerror="void 0"></script>
-<script src="app.js?v=20261121"></script>
+<script src="models.js?v=20261209a"></script>
+<script src="copy.zh.js?v=20261209a"></script>
+<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
+<script src="app.js?v=20261209a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

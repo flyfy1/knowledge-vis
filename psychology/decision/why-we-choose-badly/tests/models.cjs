@@ -173,8 +173,8 @@ const has = (name, s) => ok(name, ZMD.includes(s), s);
     const clash = all.filter(a => taken.has(a) && a !== '过度自信' && taken.get(a) !== undefined && !reg.concepts.some(c => c.id === taken.get(a)));
     ok('no alias collides with a live page or C1 (except the ruled 过度自信 move)', clash.length === 0, clash.map(a => a + '←' + taken.get(a)).join());
   }
-  ok('page.json has no status while a draft', !('status' in PJ));
-  ok('C1 is named in plain text only (not registered yet)', !/\[\[how-we-know-what-causes-what/.test(ZMD) && ZMD.includes('《怎么知道是 A 导致了 B》'));
+  ok('page.json status live (registered in w3)', PJ.status === 'live');
+  ok('C1 linked at ch6 and ch7, no plain-text mention left', /\[\[how-we-know-what-causes-what#ch6\|/.test(ZMD) && /\[\[how-we-know-what-causes-what#ch7\|/.test(ZMD) && !/(?<!\|)《怎么知道是 A 导致了 B》/.test(ZMD.replace(/\[\[[^\]]*\]\]/g, '')));
 }
 
 console.log(`${n - fails}/${n} checks passed`);

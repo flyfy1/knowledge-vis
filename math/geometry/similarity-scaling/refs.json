@@ -2,7 +2,17 @@
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "similarity-scaling",
  "refs": [],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

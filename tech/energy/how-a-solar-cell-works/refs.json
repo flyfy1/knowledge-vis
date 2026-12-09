@@ -148,7 +148,17 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "why-atoms-stick-together",
   "photoelectric-effect",

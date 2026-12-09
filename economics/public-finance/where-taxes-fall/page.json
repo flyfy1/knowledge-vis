@@ -32,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261202d",
+  "version": "20261209a",
   "generators": [
     {
       "run": "tools/diagrams.cjs",

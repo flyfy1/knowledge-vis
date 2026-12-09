@@ -177,7 +177,7 @@ function gauss(R) { const u = Math.max(1e-12, R()), v = R(); return Math.sqrt(-2
   const kz = Object.keys(Z).sort(), ke = Object.keys(E).sort();
   ok('copy keys zh = en', kz.join() === ke.join());
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json is a draft (no status)', !('status' in pj));
+  ok('page.json status live (registered in w3)', pj.status === 'live');
   if (!(pj.languages && pj.languages.en === 'stub')) {
     const cjk = /[㐀-鿿＀-￯]/; const bad = ke.filter(k => cjk.test(E[k]));
     ok('no CJK in English copy', bad.length === 0, bad.slice(0, 5).join());

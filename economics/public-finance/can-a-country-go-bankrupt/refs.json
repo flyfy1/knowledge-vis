@@ -246,6 +246,15 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
   }
  ],
  "related": [

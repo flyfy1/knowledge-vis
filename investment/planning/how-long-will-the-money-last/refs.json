@@ -141,6 +141,27 @@
      "to": "ch5"
     }
    ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    },
+    {
+     "from": "ch3",
+     "to": "ch10"
+    },
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
   }
  ],
  "related": [

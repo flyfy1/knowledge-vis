@@ -339,6 +339,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../where-taxes-fall/#ch4\">its chapter 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: → <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>, <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.7": "<a href=\"../../../investment/rates/what-the-yield-curve-says/\">What the Yield Curve Says</a>: <a href=\"../../../investment/rates/what-the-yield-curve-says/#ch12\">its chapter 12</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.8": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",

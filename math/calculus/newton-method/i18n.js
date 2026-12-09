@@ -92,7 +92,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "微积分与分析"
+    "site.crumb.sub": "微积分与分析",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -185,7 +187,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Calculus & Analysis"
+    "site.crumb.sub": "Calculus & Analysis",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

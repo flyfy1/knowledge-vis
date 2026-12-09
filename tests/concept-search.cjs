@@ -1038,6 +1038,47 @@ for (const [q, href] of [['麦克斯韦分布', 'physics/thermal/kinetic-theory/
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// Graph round 3, wave 3 (2026-12-02): the-best-under-constraints, why-we-choose-badly, what-carbon-should-cost,
+// why-bridges-stand (TASK-graph-r3 §4.C3, C6, C10, C13). Moved alias: the bare 过度自信 off disposition-effect-overtrading
+// (过度交易 / overconfidence in trading stay there).
+const OPTIM = 'math/calculus/the-best-under-constraints/', CHOOSE = 'psychology/decision/why-we-choose-badly/',
+  CARBON = 'economics/public-finance/what-carbon-should-cost/', BRIDGE = 'engineering/structures/why-bridges-stand/';
+chapters.push(
+  ['最优化', 'convex optimisation', OPTIM + '#ch1'],
+  ['拉格朗日乘数', 'Lagrange multiplier', OPTIM + '#ch2'],
+  ['互补松弛', 'KKT conditions', OPTIM + '#ch3'],
+  ['线性规划', 'linear programming', OPTIM + '#ch4'],
+  ['对偶', 'duality', OPTIM + '#ch5'],
+  ['临界批量', 'critical batch size', OPTIM + '#ch6'],
+  ['整数规划', 'integer programming', OPTIM + '#ch7'],
+  ['内点法', 'interior point method', OPTIM + '#ch8'],
+  ['锚定效应', 'anchoring', CHOOSE + '#ch1'],
+  ['现时偏好', 'present bias', CHOOSE + '#ch2'],
+  ['助推', 'nudge', CHOOSE + '#ch3'],
+  ['心理账户', 'mental accounting', CHOOSE + '#ch4'],
+  ['过度自信', 'overconfidence', CHOOSE + '#ch5'],
+  ['琳达问题', 'availability heuristic', CHOOSE + '#ch6'],
+  ['自我损耗', 'ego depletion', CHOOSE + '#ch7'],
+  ['碳税', 'carbon tax', CARBON + '#ch1'],
+  ['碳交易', 'cap and trade', CARBON + '#ch2'],
+  ['边际减排成本', 'marginal abatement cost', CARBON + '#ch3'],
+  ['碳的社会成本', 'social cost of carbon', CARBON + '#ch4'],
+  ['沮丧定理', 'dismal theorem', CARBON + '#ch5'],
+  ['碳泄漏', 'CBAM', CARBON + '#ch6'],
+  ['欧盟碳市场', 'EU ETS', CARBON + '#ch7'],
+  ['桁架', 'truss', BRIDGE + '#ch1'],
+  ['弯矩', 'bending moment', BRIDGE + '#ch2'],
+  ['屈曲', 'buckling', BRIDGE + '#ch3'],
+  ['悬索桥', 'suspension bridge', BRIDGE + '#ch4'],
+  ['断裂长度', 'breaking length', BRIDGE + '#ch5'],
+  ['调谐质量阻尼器', 'tuned mass damper', BRIDGE + '#ch6'],
+  ['金属疲劳', 'metal fatigue', BRIDGE + '#ch7'],
+  ['桥梁健康监测', 'structural health monitoring', BRIDGE + '#ch8'],
+);
+for (const [q, href] of [['过度交易', 'investment/basics/why-markets-go-mad/#ch7'], ['overconfidence in trading', 'investment/basics/why-markets-go-mad/#ch7'], ['损失厌恶', 'investment/basics/why-markets-go-mad/#ch6'], ['影子价格', 'economics/public-finance/where-taxes-fall/#ch8'], ['SGD', 'computing/ml/gradient-descent/'], ['外部性', 'math/applied/externalities/'], ['庇古税', 'math/applied/externalities/'], ['共振', 'physics/waves/resonance/'], ['应力应变', 'physics/matter/materials-science/'], ['阻尼比', 'engineering/control/step-response/']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 // Graph round 3, wave 4 (2026-12-09): how-a-heat-pump-moves-heat, why-a-few-words-do-most-of-the-work,
 // how-a-blockchain-agrees, how-weather-is-forecast, what-colour-is (TASK-graph-r3 §4.C12, C14, C15, C17, C18).
 // Moved alias: 潜热 / latent heat off frozen-bubble (C17 ruling). Added so the old owner keeps the bare word:

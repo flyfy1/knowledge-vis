@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1214 个概念 · 2363 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1245 个概念 · 2507 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2753,6 +2753,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | ../math/calculus/the-best-under-constraints/#ch1 | the-best-under-constraints |
 | 行列式 · 有符号的面积倍率 / The determinant · a signed area scale factor | ../math/linear-algebra/linear-transform/#step2 | linear-transform#step2 |
 | 特征向量 / Eigenvectors | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1 |
 | 词向量 / Word embeddings | ../computing/ml/embeddings/#step1 | embeddings#step1 |
@@ -2769,12 +2770,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 泰勒级数 / Taylor Series | ../math/calculus/taylor-series/#step2 | taylor-series#step2 |
 | 单位圆 / Unit circle | ../math/geometry/trigonometry/#step1 | trigonometry#step1 |
 | 向量与线性变换 / Vectors & linear maps | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1, vectors#step1 |
+| 拉格朗日乘数：约束值多少 / Lagrange multipliers: what a constraint is worth | ../math/calculus/the-best-under-constraints/#ch2 | the-best-under-constraints |
 | 低秩近似与埃卡特–杨定理 / Low-rank approximation and Eckart–Young | ../math/linear-algebra/how-much-is-in-a-table/#ch2 | how-much-is-in-a-table |
+| KKT 条件：哪条约束在起作用 / KKT conditions: which constraints bind | ../math/calculus/the-best-under-constraints/#ch3 | the-best-under-constraints |
 | 主成分分析：数据的主方向 / PCA: the main directions of data | ../math/linear-algebra/how-much-is-in-a-table/#ch3 | how-much-is-in-a-table |
 | 最小二乘的几何与伪逆 / The geometry of least squares and the pseudoinverse | ../math/linear-algebra/how-much-is-in-a-table/#ch4 | how-much-is-in-a-table |
+| 线性规划与单纯形法：答案在角上 / Linear programming and the simplex method: the answer is at a corner | ../math/calculus/the-best-under-constraints/#ch4 | the-best-under-constraints |
+| 对偶：每个问题都有一个影子问题 / Duality: every problem has a shadow problem | ../math/calculus/the-best-under-constraints/#ch5 | the-best-under-constraints |
 | 矩阵分解与补全：推荐系统怎么猜分 / Matrix factorisation and completion: how recommenders guess | ../math/linear-algebra/how-much-is-in-a-table/#ch5 | how-much-is-in-a-table |
 | 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | ../math/linear-algebra/how-much-is-in-a-table/#ch6 | how-much-is-in-a-table |
+| 随机梯度的噪声与临界批量 / Stochastic gradient noise and the critical batch size | ../math/calculus/the-best-under-constraints/#ch6 | the-best-under-constraints |
+| 整数规划与分支定界：为什么整数难 / Integer programming and branch and bound: why whole numbers are hard | ../math/calculus/the-best-under-constraints/#ch7 | the-best-under-constraints |
 | 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | ../math/linear-algebra/how-much-is-in-a-table/#ch7 | how-much-is-in-a-table |
+| 最优化的前沿：内点法、一阶求解器、学出来的启发式（2026） / The optimisation frontier: interior points, first-order solvers, learned heuristics (2026) | ../math/calculus/the-best-under-constraints/#ch8 | the-best-under-constraints |
 
 ### 02 运动与波动 / Motion & waves
 
@@ -2909,7 +2917,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 酶：生物催化剂 / Enzymes: biological catalysts | ../biology/cells/enzymes/#step1 | enzymes#step1 |
 | 万有引力与轨道 / Gravity and orbits | ../earth/astronomy/gravity-orbits/#step4 | gravity-orbits#step4 |
 | PID 控制 · 现在、过去与趋势 / PID control · present, past and trend | ../engineering/control/pid-control/#step1 | pid-control#step1 |
+| 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | ../engineering/structures/why-bridges-stand/#ch1 | why-bridges-stand |
 | 二阶阶跃响应 · 阻尼比与固有频率 / Second-order step response · damping ratio and natural frequency | ../engineering/control/step-response/#step2 | step-response#step2 |
+| 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | ../engineering/structures/why-bridges-stand/#ch2 | why-bridges-stand |
+| 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | ../engineering/structures/why-bridges-stand/#ch3 | why-bridges-stand |
+| 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | ../engineering/structures/why-bridges-stand/#ch4 | why-bridges-stand |
+| 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | ../engineering/structures/why-bridges-stand/#ch5 | why-bridges-stand |
+| 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | ../engineering/structures/why-bridges-stand/#ch6 | why-bridges-stand |
+| 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | ../engineering/structures/why-bridges-stand/#ch7 | why-bridges-stand |
+| 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | ../engineering/structures/why-bridges-stand/#ch8 | why-bridges-stand |
 | 注意力机制 / Attention mechanism | ../computing/ml/attention-mechanism/#step2 | attention-mechanism#step2 |
 | 反向传播 / Backpropagation | ../computing/ml/backpropagation/#step2 | backpropagation#step2 |
 | 混沌与三体 / Chaos and the three-body problem | ../physics/mechanics/chaos-threebody/#step3 | chaos-threebody#step3 |
@@ -3067,6 +3083,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 食物网 / Food webs | ../biology/ecology/food-web/#step1 | food-web#step1 |
 | 光合作用 / Photosynthesis | ../biology/cells/photosynthesis/#step1 | photosynthesis#step1 |
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | ../biology/body/action-potential/#step1 | action-potential#step1, neuroscience-basics#step1 |
+| 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
@@ -3078,23 +3095,30 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
+| 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
+| 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
+| 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | ../psychology/decision/why-we-choose-badly/#ch5 | why-we-choose-badly |
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
+| 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
+| 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
 | 抗生素与耐药的筛选 / Antibiotics and selection for resistance | ../biology/body/body-in-balance/#ch8 | body-in-balance |
+| 行为经济学的前沿（2026） / The frontier of behavioural economics (2026) | ../psychology/decision/why-we-choose-badly/#ch8 | why-we-choose-badly |
 | 学习错觉：觉得会了不等于记住了 / Feeling of knowing versus what you remember | ../psychology/cognition/why-we-forget/#ch8 | why-we-forget |
 | 读懂疫苗数字的三个问题 / Three questions for any vaccine number | ../biology/body/how-vaccines-work/#ch8 | how-vaccines-work |
 | 群体免疫阈值 / Herd immunity threshold | ../biology/body/body-in-balance/#ch9 | body-in-balance |
@@ -3727,6 +3751,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 垄断定价与勒纳指数 / Monopoly pricing and the Lerner index | ../economics/markets/why-a-few-firms-win/#ch1 | why-a-few-firms-win |
 | 稀缺与机会成本 / Scarcity and opportunity cost | ../demos/scarcity-moves/#c1 | scarcity-moves |
 | 节约悖论：所有人一起省钱 / The paradox of thrift | ../economics/macro/why-recessions-happen/#ch1 | why-recessions-happen |
+| 碳税：把外部成本放回价格里 / A carbon tax: putting the external cost back in the price | ../economics/public-finance/what-carbon-should-cost/#ch1 | what-carbon-should-cost |
 | 明天的钱今天值多少：折现 / What tomorrow's money is worth today | ../economics/money/why-one-rate-moves-everything/#ch1 | why-one-rate-moves-everything |
 | 索洛模型：稳态、收敛与资本的极限 / Solow Model: Steady State, Convergence and the Limits of Capital | ../economics/growth/why-some-countries-got-rich/#ch3 | why-some-countries-got-rich |
 | 供需均衡 / Supply & demand equilibrium | ../math/applied/supply-demand/#step0 | supply-demand#step0 |
@@ -3735,6 +3760,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工资与边际产出 / Wages and marginal product | ../economics/labour/where-wages-come-from/#ch1 | where-wages-come-from |
 | 加速数：投资跟着销售的变化走 / The accelerator principle | ../economics/macro/why-recessions-happen/#ch2 | why-recessions-happen |
 | 债券久期与凸性 / Bond duration and convexity | ../economics/money/why-one-rate-moves-everything/#ch2 | why-one-rate-moves-everything |
+| 碳税还是总量交易：价格与数量 / Carbon tax or cap and trade: prices against quantities | ../economics/public-finance/what-carbon-should-cost/#ch2 | what-carbon-should-cost |
 | 损失的平方律、税收驼峰与拉弗曲线 / The square law, the revenue hump and the Laffer curve | ../economics/public-finance/where-taxes-fall/#ch4 | where-taxes-fall |
 | 汇率超调（多恩布什模型） / Exchange-rate overshooting (Dornbusch) | ../economics/money/what-sets-an-exchange-rate/#ch5 | what-sets-an-exchange-rate |
 | 甩卖与流动性螺旋 / Fire sales and liquidity spirals | ../economics/money/how-a-crisis-spreads/#ch3 | how-a-crisis-spreads |
@@ -3766,6 +3792,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 估计误差：最优组合为什么不稳 / Estimation error: why optimal portfolios are unstable | ../investment/portfolio/how-much-risk-is-worth-taking/#ch6 | how-much-risk-is-worth-taking |
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
+| 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | ../economics/public-finance/what-carbon-should-cost/#ch3 | what-carbon-should-cost |
 | 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
 | 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
 | 风光、鸭子曲线与负电价 / Renewables, the duck curve and negative prices | ../economics/markets/how-electricity-is-priced/#ch6 | how-electricity-is-priced |
@@ -3796,6 +3823,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
 | 月供上限、首付与信贷推房价 / Payment caps, down payments and credit-driven prices | ../economics/markets/why-housing-costs-so-much/#ch4 | why-housing-costs-so-much |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
+| 碳的社会成本与折现率之争 / The social cost of carbon and the discount-rate dispute | ../economics/public-finance/what-carbon-should-cost/#ch4 | what-carbon-should-cost |
 | 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | ../economics/money/what-makes-a-stablecoin-stable/#ch4 | what-makes-a-stablecoin-stable |
 | 储能套利：低买高卖，再压平价差 / Storage arbitrage: buying the trough, selling the peak | ../economics/markets/how-electricity-is-priced/#ch7 | how-electricity-is-priced |
 | 生存曲线与冈珀茨定律 / Survival curves and the Gompertz law | ../investment/planning/how-long-will-the-money-last/#ch6 | how-long-will-the-money-last |
@@ -3809,6 +3837,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 鲍莫尔成本病 / Baumol's cost disease | ../economics/labour/where-wages-come-from/#ch8 | where-wages-come-from |
 | 存款保险、最后贷款人与资本规则 / Deposit insurance, the lender of last resort and capital rules | ../economics/money/why-banks-run/#ch7 | why-banks-run |
 | CAPM 与 β / CAPM and beta | ../investment/basics/what-a-stock-is-worth/#ch7 | what-a-stock-is-worth |
+| 气候的尾部风险怎么计价 / Pricing climate tail risk | ../economics/public-finance/what-carbon-should-cost/#ch5 | what-carbon-should-cost |
 | 传染：一家倒下怎么带倒别家 / Contagion: how one failure topples others | ../economics/money/how-a-crisis-spreads/#ch7 | how-a-crisis-spreads |
 | 通缩与债务通缩：日本与中国 / Deflation and debt deflation: Japan and China | ../economics/macro/what-makes-prices-rise/#ch7 | what-makes-prices-rise |
 | 出口管制与卡脖子点 / Export controls and chokepoints | ../economics/trade/who-pays-a-tariff/#ch7 | who-pays-a-tariff |
@@ -3834,6 +3863,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 自动稳定器与政策时滞 / Automatic stabilisers and policy lags | ../economics/macro/why-recessions-happen/#ch7 | why-recessions-happen |
 | 2026 年底的银行与挤兑风险 / Banks and run risk at the end of 2026 | ../economics/money/why-banks-run/#ch8 | why-banks-run |
 | 布莱克–斯科尔斯公式与方程 / The Black–Scholes formula and equation | ../investment/derivatives/a-fair-price-for-a-bet/#ch6 | a-fair-price-for-a-bet |
+| 碳泄漏与碳边境调节 / Carbon leakage and border carbon adjustment | ../economics/public-finance/what-carbon-should-cost/#ch6 | what-carbon-should-cost |
 | 央行数字货币的设计：数字人民币和数字欧元 / CBDC design: the e-CNY and the digital euro | ../economics/money/what-makes-a-stablecoin-stable/#ch8 | what-makes-a-stablecoin-stable |
 | 信贷周期与明斯基时刻 / The credit cycle and the Minsky moment | ../economics/money/how-a-crisis-spreads/#ch8 | how-a-crisis-spreads |
 | 处置效应与过度交易 / The disposition effect and overtrading | ../investment/basics/why-markets-go-mad/#ch7 | why-markets-go-mad |
@@ -3854,6 +3884,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
 | 经济周期、潜在产出与萨姆规则 / Business Cycles, Potential Output & the Sahm Rule | ../economics/macro/how-an-economy-is-measured/#ch7 | how-an-economy-is-measured |
+| 碳定价的前沿：覆盖、价格与实测效果 / The carbon-pricing frontier: coverage, prices and measured effects | ../economics/public-finance/what-carbon-should-cost/#ch7 | what-carbon-should-cost |
 | 信贷配给：银行为什么不随便放贷 / Credit rationing: why banks refuse rather than raise rates | ../economics/markets/when-buyers-cant-see-quality/#ch8 | when-buyers-cant-see-quality |
 | 信用利差：违约概率 × 违约损失 / Credit spread: default probability × loss given default | ../investment/rates/what-the-yield-curve-says/#ch10 | what-the-yield-curve-says |
 | 有效市场与过度波动 / Efficient markets and excess volatility | ../investment/basics/what-a-stock-is-worth/#ch8 | what-a-stock-is-worth |
@@ -3981,7 +4012,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-303 个页面拥有 1211 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+307 个页面拥有 1242 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6978,6 +7009,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 财政乘数 / The fiscal multiplier | `economics/public-finance/can-a-country-go-bankrupt/#ch8` |
 | 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | `economics/public-finance/can-a-country-go-bankrupt/#ch9` |
 
+### 排一吨碳该付多少钱 / What a Tonne of Carbon Should Cost
+
+`economics/public-finance/what-carbon-should-cost/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 碳税：把外部成本放回价格里 / A carbon tax: putting the external cost back in the price | `economics/public-finance/what-carbon-should-cost/#ch1` |
+| 碳税还是总量交易：价格与数量 / Carbon tax or cap and trade: prices against quantities | `economics/public-finance/what-carbon-should-cost/#ch2` |
+| 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | `economics/public-finance/what-carbon-should-cost/#ch3` |
+| 碳的社会成本与折现率之争 / The social cost of carbon and the discount-rate dispute | `economics/public-finance/what-carbon-should-cost/#ch4` |
+| 气候的尾部风险怎么计价 / Pricing climate tail risk | `economics/public-finance/what-carbon-should-cost/#ch5` |
+| 碳泄漏与碳边境调节 / Carbon leakage and border carbon adjustment | `economics/public-finance/what-carbon-should-cost/#ch6` |
+| 碳定价的前沿：覆盖、价格与实测效果 / The carbon-pricing frontier: coverage, prices and measured effects | `economics/public-finance/what-carbon-should-cost/#ch7` |
+
 ### 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall
 
 `economics/public-finance/where-taxes-fall/` · essay
@@ -7005,6 +7050,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 出口管制与卡脖子点 / Export controls and chokepoints | `economics/trade/who-pays-a-tariff/#ch7` |
 | 转嫁率与双重差分 / Measuring pass-through | `economics/trade/who-pays-a-tariff/#ch8` |
 | 关税实证前沿（2026） / Tariff evidence frontier (2026) | `economics/trade/who-pays-a-tariff/#ch9` |
+
+### 桥为什么不塌 / Why Bridges Stand
+
+`engineering/structures/why-bridges-stand/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 节点平衡与桁架：每根杆是拉还是压 / Equilibrium at the joints: which truss members pull and which push | `engineering/structures/why-bridges-stand/#ch1` |
+| 弯矩、惯性矩与工字梁 / Bending moment, second moment of area and the I-beam | `engineering/structures/why-bridges-stand/#ch2` |
+| 欧拉屈曲：细长的杆是被压弯的 / Euler buckling: slender struts bend before they crush | `engineering/structures/why-bridges-stand/#ch3` |
+| 拱、悬索与斜拉：只受压或只受拉的形状 / Arches, cables and cable-stays: shapes in pure compression or pure tension | `engineering/structures/why-bridges-stand/#ch4` |
+| 自重与跨度极限：平方立方用在桥上 / Self-weight and the limit on span: the square–cube law applied to bridges | `engineering/structures/why-bridges-stand/#ch5` |
+| 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | `engineering/structures/why-bridges-stand/#ch6` |
+| 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
+| 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
 
 ### 一只股票值多少钱 / What a Stock Is Worth
 
@@ -7114,6 +7174,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | `language/statistics/why-a-few-words-do-most-of-the-work/#ch5` |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | `language/statistics/why-a-few-words-do-most-of-the-work/#ch7` |
 
+### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
+
+`math/calculus/the-best-under-constraints/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | `math/calculus/the-best-under-constraints/#ch1` |
+| 拉格朗日乘数：约束值多少 / Lagrange multipliers: what a constraint is worth | `math/calculus/the-best-under-constraints/#ch2` |
+| KKT 条件：哪条约束在起作用 / KKT conditions: which constraints bind | `math/calculus/the-best-under-constraints/#ch3` |
+| 线性规划与单纯形法：答案在角上 / Linear programming and the simplex method: the answer is at a corner | `math/calculus/the-best-under-constraints/#ch4` |
+| 对偶：每个问题都有一个影子问题 / Duality: every problem has a shadow problem | `math/calculus/the-best-under-constraints/#ch5` |
+| 随机梯度的噪声与临界批量 / Stochastic gradient noise and the critical batch size | `math/calculus/the-best-under-constraints/#ch6` |
+| 整数规划与分支定界：为什么整数难 / Integer programming and branch and bound: why whole numbers are hard | `math/calculus/the-best-under-constraints/#ch7` |
+| 最优化的前沿：内点法、一阶求解器、学出来的启发式（2026） / The optimisation frontier: interior points, first-order solvers, learned heuristics (2026) | `math/calculus/the-best-under-constraints/#ch8` |
+
 ### 一张大表里到底有多少信息 / How Much Is Really in a Big Table?
 
 `math/linear-algebra/how-much-is-in-a-table/` · essay
@@ -7220,6 +7295,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复习工作量与目标保持率 / Review workload and target retention | `psychology/cognition/why-we-forget/#ch6` |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | `psychology/cognition/why-we-forget/#ch7` |
 | 学习错觉：觉得会了不等于记住了 / Feeling of knowing versus what you remember | `psychology/cognition/why-we-forget/#ch8` |
+
+### 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+`psychology/decision/why-we-choose-badly/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | `psychology/decision/why-we-choose-badly/#ch1` |
+| 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | `psychology/decision/why-we-choose-badly/#ch2` |
+| 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | `psychology/decision/why-we-choose-badly/#ch3` |
+| 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | `psychology/decision/why-we-choose-badly/#ch4` |
+| 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | `psychology/decision/why-we-choose-badly/#ch5` |
+| 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | `psychology/decision/why-we-choose-badly/#ch6` |
+| 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | `psychology/decision/why-we-choose-badly/#ch7` |
+| 行为经济学的前沿（2026） / The frontier of behavioural economics (2026) | `psychology/decision/why-we-choose-badly/#ch8` |
 
 ### 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 

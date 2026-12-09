@@ -143,7 +143,17 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "linear-transform",
   "eigenvectors",

@@ -84,7 +84,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "control", name: { zh: "控制与估计", en: "Control & Estimation" } }
   ],
   "engineering": [
-    { id: "control", name: { zh: "控制工程", en: "Control Engineering" } }
+    { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
+    { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } }
   ],
   "probability": [
     { id: "basics", name: { zh: "概率基础", en: "Probability Basics" } },
@@ -148,7 +149,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "psychology": [
     { id: "cognition", name: { zh: "认知", en: "Cognition" } },
-    { id: "ethics", name: { zh: "伦理", en: "Ethics" } }
+    { id: "ethics", name: { zh: "伦理", en: "Ethics" } },
+    { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } }
   ],
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
@@ -260,6 +262,10 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-solar-cell-works",
   "why-housing-costs-so-much",
   "how-small-choices-become-big-patterns",
+  "the-best-under-constraints",
+  "why-we-choose-badly",
+  "what-carbon-should-cost",
+  "why-bridges-stand",
   "why-a-few-words-do-most-of-the-work",
   "how-weather-is-forecast",
   "how-a-blockchain-agrees",
@@ -2391,7 +2397,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "一张加密图片是怎么被解开的", en: "How an Encrypted Local Image Gets Decoded" },
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
     tags: [{ zh: "逆向工程", en: "Reverse Engineering" }, { zh: "密码学", en: "Cryptography" }, { zh: "ARM64", en: "ARM64" }, { zh: "系统与安全", en: "Systems & Security" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/"
+    category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/", created: "2026-11-19"
   },
   {
     slug: "how-weather-is-forecast",
@@ -2506,6 +2512,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/can-a-country-go-bankrupt/", created: "2026-11-25"
   },
   {
+    slug: "what-carbon-should-cost",
+    title: { zh: "排一吨碳该付多少钱", en: "What a Tonne of Carbon Should Cost" },
+    desc: { zh: "排放的代价落在别人身上、落在几十年后，怎么算成今天的一个价格？这篇从外部成本讲起：碳税和总量交易、边际减排成本曲线、碳的社会成本和决定一切的折现率、气候敏感度的肥尾、碳泄漏与边境调节，六个可以动手的模型，最后是各国碳市场的价格、覆盖率和实测减排效果。", en: "The harm from emissions falls on other people and on decades to come, so how does it become one price today? Starting from external cost: carbon taxes against cap and trade, the marginal abatement cost curve, the social cost of carbon and the discount rate that decides it, the fat tail of climate sensitivity, carbon leakage and border adjustment; six hands-on models, ending at the frontier of carbon prices, coverage and measured emission cuts around the world." },
+    tags: [{ zh: "碳定价", en: "Carbon Pricing" }, { zh: "气候经济学", en: "Climate Economics" }, { zh: "公共财政", en: "Public Finance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "public-finance", stage: "university", status: "live", path: "economics/public-finance/what-carbon-should-cost/", created: "2026-12-02"
+  },
+  {
     slug: "where-taxes-fall",
     title: { zh: "税和限价：写在谁头上，落在谁头上", en: "Where Taxes and Price Caps Really Fall" },
     desc: { zh: "一笔税写在卖家头上，为什么最后可能是买家付？把价格压住，东西为什么反而买不到？这篇从供需曲线之间的那道楔子讲起：税负怎么按弹性分、损失为什么随税率平方增长、税收的驼峰与拉弗曲线、个税的边际与平均税率和年终奖断崖、增值税的抵扣链、补贴、限价与房租管制的短期和长期、土地税与资本化、工资税与企业所得税最后落在谁身上，十个可以动手的模型，最后是 2026 年的证据。", en: "A tax written on the seller can end up paid by the buyer; hold a price down and the goods can vanish. Starting from the wedge between supply and demand: how elasticities split a tax, why the loss grows with the square of the rate, the revenue hump and the Laffer curve, marginal against average income-tax rates and the bonus cliff, the VAT credit chain, subsidies, price caps and rent control in the short and long run, land taxes and capitalisation, and who really bears payroll and corporate taxes, with ten hands-on models and the evidence as of 2026." },
@@ -2518,6 +2531,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
     tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "why-bridges-stand",
+    title: { zh: "桥为什么不塌", en: "Why Bridges Stand" },
+    desc: { zh: "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。", en: "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations." },
+    tags: [{ zh: "结构力学", en: "Structural Mechanics" }, { zh: "桥梁", en: "Bridges" }, { zh: "材料与强度", en: "Strength of Materials" }, { zh: "工程安全", en: "Engineering Safety" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
     slug: "what-a-stock-is-worth",
@@ -2569,6 +2589,13 @@ window.KNOWLEDGE_PAGES = [
     category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/why-a-few-words-do-most-of-the-work/", created: "2026-12-02"
   },
   {
+    slug: "the-best-under-constraints",
+    title: { zh: "有限制的时候，怎么找到最好的", en: "The Best You Can Do Under Constraints" },
+    desc: { zh: "预算、产能、时间都有上限，「最好」在哪里，放宽一点上限又值多少？这篇从碗和山地讲起：凸的问题只有一个谷底，所以好解；约束和等高线相切的地方就是最优，拉格朗日乘数是多一块钱能换来多少；不等式约束只有贴住的那几条才算数；线性规划的答案总在角上，每个问题都有一个给资源定价的影子问题，电力市场的出清价就是它的解；只看一小批数据也能下山，批量大到一定程度就不再省步数；整数一进来，问题就难得多。最后是求解器的规模、内点法和学习出来的启发式。八个可以动手的模型，其中一个是四台机组的电网。", en: "Budgets, capacity and time all have limits. Where is the best point, and what is it worth to loosen a limit a little? Starting from bowls and hills: convex problems have a single valley, which is why they are easy; the optimum sits where a constraint touches a contour, and the Lagrange multiplier says what one more yuan buys; with inequality constraints only the ones you press against count; a linear program's answer is always at a corner, and every such problem has a shadow problem that prices the resources, whose solution is the clearing price of an electricity market; a small batch of data is enough to walk downhill, until a larger batch stops saving steps; and once answers must be whole numbers, the problem gets much harder. Then the frontier: solver scale, interior-point methods and learned heuristics. Eight hands-on models, one of them a four-plant power grid." },
+    tags: [{ zh: "微积分", en: "Calculus" }, { zh: "最优化", en: "Optimisation" }, { zh: "线性规划", en: "Linear Programming" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/the-best-under-constraints/", created: "2026-12-02"
+  },
+  {
     slug: "how-much-is-in-a-table",
     title: { zh: "一张大表里到底有多少信息", en: "How Much Is Really in a Big Table?" },
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
@@ -2616,6 +2643,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。", en: "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up." },
     tags: [{ zh: "记忆", en: "Memory" }, { zh: "学习方法", en: "Learning" }, { zh: "间隔重复", en: "Spaced Repetition" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-forget/", created: "2026-11-18"
+  },
+  {
+    slug: "why-we-choose-badly",
+    title: { zh: "明知道不划算，为什么还是这么选", en: "Why We Choose Badly, Predictably" },
+    desc: { zh: "先看到的数字会拖住估计，今天的耐心和下个月的耐心不一样，不选也是一种选，钱在心里分了账户，自以为有九成把握时常常对不到一半，容易想起的就觉得常见。这篇从锚定、现时偏好、默认选项、心理账户、过度自信和可得性讲起，七个可以动手的模型，再看大规模重复实验之后哪些结论站住了，最后是助推真实效果有多大的前沿。", en: "The first number you see drags your estimate, your patience today differs from your patience next month, not choosing is a choice, money gets split into mental accounts, \"90% sure\" is often right less than half the time, and what comes to mind easily seems common. Anchoring, present bias, defaults, mental accounting, overconfidence and availability, with seven hands-on models; then which findings survived large replications, and the frontier: how big the effect of a nudge really is." },
+    tags: [{ zh: "行为经济学", en: "Behavioural Economics" }, { zh: "判断与决策", en: "Judgement and Decision-Making" }, { zh: "认知偏差", en: "Cognitive Biases" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "decision", stage: "senior", status: "live", path: "psychology/decision/why-we-choose-badly/", created: "2026-12-02"
   },
   {
     slug: "how-small-choices-become-big-patterns",

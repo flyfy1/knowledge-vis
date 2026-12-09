@@ -28,6 +28,7 @@
   "stage": "university",
   "status": "live",
   "path": "computing/systems/how-to-crack-an-encrypted-image/",
+  "created": "2026-11-19",
   "layout": "essay",
   "scripts": [
     "models.js",

@@ -285,6 +285,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Mathematical Foundations",
   "site.crumb.sub": "Linear Algebra",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>",

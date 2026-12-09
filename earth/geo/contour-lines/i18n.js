@@ -100,7 +100,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "地球与太空",
-    "site.crumb.sub": "地理与地质"
+    "site.crumb.sub": "地理与地质",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -201,7 +203,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Earth & Space",
-    "site.crumb.sub": "Geography & Geology"
+    "site.crumb.sub": "Geography & Geology",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = null;

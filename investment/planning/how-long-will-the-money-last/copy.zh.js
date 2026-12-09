@@ -365,6 +365,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",

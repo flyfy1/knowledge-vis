@@ -105,13 +105,15 @@ const STR = {
     "site.crumb.sub": "概率基础",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../../investment/basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
-    "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch6\">该文第 6 章</a>",
-    "site.bl.4": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
-    "site.bl.5": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a>",
-    "site.bl.7": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.8": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../../investment/basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
+    "site.bl.4": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch6\">该文第 6 章</a>",
+    "site.bl.5": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>：<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">该文第 12 章</a>",
+    "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a>",
+    "site.bl.8": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
+    "site.bl.9": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -217,13 +219,15 @@ const STR = {
     "site.crumb.sub": "Probability Basics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../../investment/basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
-    "site.bl.3": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch6\">its chapter 6</a>",
-    "site.bl.4": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
-    "site.bl.5": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">its chapter 9</a>",
-    "site.bl.7": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.8": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../investment/basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../../investment/basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
+    "site.bl.4": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch6\">its chapter 6</a>",
+    "site.bl.5": "<a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../../../investment/derivatives/a-fair-price-for-a-bet/#ch12\">its chapter 12</a>",
+    "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch9\">its chapter 9</a>",
+    "site.bl.8": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
+    "site.bl.9": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

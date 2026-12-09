@@ -182,6 +182,43 @@
    ]
   },
   {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch6"
+    },
+    {
+     "from": "ch3",
+     "to": "ch6"
+    },
+    {
+     "from": "ch5",
+     "to": null
+    },
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

@@ -108,12 +108,13 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>、<a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch6\">该文第 6 章</a>",
-    "site.bl.4": "<a href=\"../../../investment/basics/diversification/\">分散投资 · 为什么不把鸡蛋放一个篮子里</a>：<a href=\"../../../investment/basics/diversification/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../investment/basics/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>：<a href=\"../../../investment/basics/risk-return/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
-    "site.bl.8": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>；<a href=\"../random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.9": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../investment/basics/diversification/\">分散投资 · 为什么不把鸡蛋放一个篮子里</a>：<a href=\"../../../investment/basics/diversification/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../../investment/basics/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>：<a href=\"../../../investment/basics/risk-return/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../../investment/planning/how-long-will-the-money-last/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
+    "site.bl.9": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>；<a href=\"../random-walks/#ch6\">该文第 6 章</a>",
+    "site.bl.10": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -222,12 +223,13 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>, <a href=\"#step4\">this page step 4</a>; <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch6\">its chapter 6</a>",
-    "site.bl.4": "<a href=\"../../../investment/basics/diversification/\">Diversification · Why Not Put All Eggs in One Basket</a>: <a href=\"../../../investment/basics/diversification/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../investment/basics/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>: <a href=\"../../../investment/basics/risk-return/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
-    "site.bl.8": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>; <a href=\"../random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.9": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../investment/basics/diversification/\">Diversification · Why Not Put All Eggs in One Basket</a>: <a href=\"../../../investment/basics/diversification/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../../investment/basics/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>: <a href=\"../../../investment/basics/risk-return/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../../investment/planning/how-long-will-the-money-last/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
+    "site.bl.9": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>; <a href=\"../random-walks/#ch6\">its chapter 6</a>",
+    "site.bl.10": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

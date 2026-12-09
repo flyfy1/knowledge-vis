@@ -4149,6 +4149,7 @@
       "edition": "claude-code-why-markets-go-mad-20261202",
       "kind": "original",
       "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：价格 = 价值 + 一个差距；理性的人也会买贵：转售的期权；套利的极限：对的人先被清出场；做空与逼空：亏损没有上限；羊群：跟着别人走可以是理性的；怎样掂量得失：前景理论；处置效应与过度交易：账户里的证据；实验室里的泡沫：人人都知道价值；价格反过来改变价值：反身性；历史上的泡沫，按证据强弱排；前沿在哪（2026 年 12 月）；听到“这次不一样”时问的五件事",
         "en": "Whole essay written from scratch: Price = value + a gap; Rational people also pay too much: the resale option; The limits of arbitrage: the right people get forced out first; Short selling and squeezes: losses have no ceiling; Herding: following others can be rational; How to weigh gains and losses: prospect theory; The disposition effect and overtrading: the evidence in accounts; Bubbles in the laboratory: everyone knows the value; Prices change value in turn: reflexivity; History's bubbles, sorted by strength of evidence; Where the frontier is (December 2026); Five questions to ask when you hear \"this time is different\""
@@ -4156,8 +4157,7 @@
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived, sourced facts checked, English against Chinese), see the page BRIEF.md",
       "path": "investment/basics/why-markets-go-mad/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
-      "thinking": "thinking default",
-      "previousSourceRevision": "4acff67411321cfb84770ccccd6b98c2d807e11e"
+      "thinking": "thinking default"
     },
     "how-electricity-is-priced": {
       "developer": "Claude Code",
@@ -4456,6 +4456,66 @@
       },
       "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived from the raw CVRL tables; Mancuso, Jordan, the dress and Fong sources checked, English against Chinese), see the page BRIEF.md",
       "path": "arts/colour/what-colour-is/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "the-best-under-constraints": {
+      "developer": "Claude Code",
+      "edition": "claude-code-the-best-under-constraints-20261202",
+      "kind": "original",
+      "sourceRevision": "323181ae6f69c7fc504e102364b1deeb5b8b87d4",
+      "previousSourceRevision": "323181ae6f69c7fc504e102364b1deeb5b8b87d4",
+      "scope": {
+        "zh": "整篇长文从零编写：碗和山地：为什么凸的问题好解；等高线和约束相切；不等式约束：哪条在起作用；线性规划：答案在角上；每个问题都有一个影子问题；只看一小批数据也能下山；整数一进来就难了；前沿在哪：求解器的规模、内点法、学习出来的启发式（2026）",
+        "en": "Whole essay written from scratch: Bowls and hills: why convex problems are easy; Contours and tangent constraints; Inequality constraints: which ones bind; Linear programming: the answer is at a corner; Every problem has a shadow problem; Walking downhill with a small batch of data; Once the answers must be integers, it gets hard; The frontier: solver scale, interior-point methods, learned heuristics (2026)"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (models re-derived including a brute force over 2^20, eleven sources opened, English against Chinese), see the page BRIEF.md",
+      "path": "math/calculus/the-best-under-constraints/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-we-choose-badly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-choose-badly-20261202",
+      "kind": "original",
+      "sourceRevision": "974417e30d4d36a0c8f621125c54641cf46a0b30",
+      "previousSourceRevision": "974417e30d4d36a0c8f621125c54641cf46a0b30",
+      "scope": {
+        "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
+        "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (seven models re-derived including a 400,000-study funnel simulation, nine sources spot-checked, English against Chinese), see the page BRIEF.md",
+      "path": "psychology/decision/why-we-choose-badly/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "what-carbon-should-cost": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-carbon-should-cost-20261202",
+      "kind": "original",
+      "sourceRevision": "6921b996fa531ed523292b5ac80518aeadf4dd79",
+      "previousSourceRevision": "6921b996fa531ed523292b5ac80518aeadf4dd79",
+      "scope": {
+        "zh": "整篇长文从零编写：把外部成本放回价格里；定价格还是定数量；减排从便宜的做起；一吨碳的社会成本，以及折现率为什么决定一切；小概率的大灾难怎么计价；只有一些国家定价：泄漏与边境调节；前沿在哪（2026 年 12 月）：碳价的覆盖、水平和效果；收尾：看到一个碳价数字，先问三件事",
+        "en": "Whole essay written from scratch: Putting the external cost back into the price; Fix the price or fix the quantity; Cut the cheapest first; The social cost of carbon, and why the discount rate decides it; How to price the small-probability catastrophe; When only some countries price: leakage and border adjustment; The frontier (December 2026): carbon prices, coverage and effects; Closing: three questions to ask of any carbon price"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (six models re-derived, World Bank and DICE-2023 sources opened, English against Chinese), see the page BRIEF.md",
+      "path": "economics/public-finance/what-carbon-should-cost/index.html",
+      "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
+      "thinking": "thinking default"
+    },
+    "why-bridges-stand": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-bridges-stand-20261202",
+      "kind": "original",
+      "sourceRevision": "60aaeea08c266863f4313bcaa67377ac65f49940",
+      "previousSourceRevision": "60aaeea08c266863f4313bcaa67377ac65f49940",
+      "scope": {
+        "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
+        "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
+      },
+      "originalAuthorship": "written from scratch in zh by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-02; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-12-02 by a separate Claude Code session (claude-opus-5-5) (ten models re-derived, NTSB, Xinhua and Quebec commission sources checked, English against Chinese), see the page BRIEF.md",
+      "path": "engineering/structures/why-bridges-stand/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
     }

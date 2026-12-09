@@ -138,7 +138,34 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "numbers-lie",
   "regression-correlation",

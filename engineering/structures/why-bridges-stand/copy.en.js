@@ -347,6 +347,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
+  "site.crumb.sub": "Structural Engineering",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>",

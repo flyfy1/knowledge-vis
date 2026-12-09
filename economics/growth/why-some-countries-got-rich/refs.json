@@ -155,6 +155,15 @@
    ]
   },
   {
+   "from": "what-carbon-should-cost",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-a-reactor-stays-critical",
    "links": [
     {

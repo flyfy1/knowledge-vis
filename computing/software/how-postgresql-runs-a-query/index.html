@@ -529,6 +529,10 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch4">该文第 4 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch7">该文第 7 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../systems/how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a></li>
@@ -542,10 +546,10 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源与版本说明。</strong>本文内部数据结构、位域宽度与默认常数对照 <strong>PostgreSQL 17.6</strong>（2025-08-14 发布）与 <strong>PostgreSQL 18.0</strong>（2025-09-25 发布）源码头文件及实现文件：`src/include/pg_config_manual.h`（`BLCKSZ = 8192`）、`src/include/storage/bufpage.h`（24 B `PageHeaderData`）、`src/include/storage/itemid.h`（4 B `ItemIdData`）、`src/include/access/htup_details.h`（23 B 固定头与 `t_hoff` 8 B 对齐）、`src/backend/optimizer/path/costsize.c`（`seq_page_cost = 1.0`、`random_page_cost = 4.0`、`cpu_tuple_cost = 0.01`、`cpu_index_tuple_cost = 0.005`、`cpu_operator_cost = 0.0025` 与 `index_pages_fetched` Mackert–Lohman 估算）、`src/backend/storage/ipc/procarray.c` 与 `heapam_visibility.c`（`SnapshotData` 与 `HeapTupleSatisfiesMVCC`）、`src/backend/access/transam/varsup.c` / `transam.c`（32 位 XID 模 2³² 比较、`autovacuum_freeze_max_age = 200M`）、`src/backend/storage/buffer/freelist.c`（`usage_count` 0..5 时钟扫描与 `BAS_BULKREAD` 256 KiB 环形缓冲区）、`src/backend/access/nbtree/`（Lehman &amp; Yao 16 B `BTPageOpaqueData`、`P_HIKEY` 与最右分裂）、`src/backend/executor/nodeHash.c`（Grace 多批哈希落盘）、`src/backend/access/transam/xlog.c` 与 `src/port/pg_crc32c_sb8.c`（16 MiB WAL 段、FPW 全页写与反射多项式 `0x82F63B78` Castagnoli CRC-32C）。前沿章节发布时间按 PostgreSQL 官方发布公告（17.6、18.0–18.3、19.0 于 2026-11-19）及 pgvector 官方变更日志（v0.8.0 于 2024-10-30、v0.8.1 于 2025-09-04）核实。逐项源码映射与限制记于本页目录 `BRIEF.md`。</p><p><strong>模型与核对声明。</strong>本机未安装 `postgres` 或 `psql` 二进制，页面也不加载外部数据库；`models.js` 按上述源码定义重写全部八个模型，目录内 `tools/crosscheck.cjs` 已独立验证 8,192 字节页头与 `ItemIdData` 位域打包、Castagnoli CRC-32C 测试向量（`"123456789"` → `0xE3069283`）、MVCC 快照真值矩阵、32 位模运算回卷边界、`costsize.c` 代价公式、时钟扫描与多批哈希连接算法。本文由 Antigravity AI 从零编写。</p></div></footer>
 
-<script src="models.js?v=20261121"></script>
-<script src="copy.zh.js?v=20261121"></script>
-<script src="copy.en.js?v=20261121" onerror="void 0"></script>
-<script src="app.js?v=20261121"></script>
+<script src="models.js?v=20261209a"></script>
+<script src="copy.zh.js?v=20261209a"></script>
+<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
+<script src="app.js?v=20261209a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

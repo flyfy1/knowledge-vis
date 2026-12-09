@@ -49,6 +49,11 @@
   },
   {
    "from": "ch1.p6",
+   "to": "how-much-is-in-a-table",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch1.p6",
    "to": "how-much-risk-is-worth-taking",
    "anchor": "ch2"
   },
