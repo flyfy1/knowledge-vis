@@ -292,6 +292,8 @@ function finish(html, lang, route, canonicalPair) {
     tag = /\blang=/.test(tag) ? tag.replace(/\blang=(["'])[^"']*\1/, 'lang="' + HTML_LANG[lang] + '"') : tag.replace(/^<html/i, '<html lang="' + HTML_LANG[lang] + '"');
     return tag.replace(/>$/, ' data-lang-url="' + lang + '">');
   });
+  // The GA tag was injected before this step with the page's root path: the English page reports its own URL.
+  if (lang === 'en') html = html.replace(/(<script\b[^>]*\bsrc="\/google-analytics\.js[^"]*"[^>]*\bdata-page=")(\/[^"]*")/g, (m, a, b) => a + '/' + EN_DIR + b);
   const head = html.match(/<head\b[^>]*>/i);
   if (!head) throw new Error('No <head>: ' + route);
   html = html.replace(head[0], () => head[0] + '\n' + headBlock(lang, route, canonicalPair));

@@ -37,7 +37,7 @@ try {
   write('bio/blood/i18n.js', "'use strict';\nconst STR = {zh: {docTitle: '血液循环 · 双环路线', pageTitle: '血液循环', s0e: '" + zhText + "<strong>两个环</strong>', nav: '步骤导航', live: '心率 {v} 次'},\n" +
     " en: {docTitle: 'Blood Circulation · Two Loops', pageTitle: 'Blood Circulation', s0e: '" + enText + "<strong>two loops</strong>', nav: 'Step navigation', live: 'Heart rate {v}'}};\n" +
     "function getLang(){ try { return localStorage.getItem('knowledge-lang'); } catch (e) {} return (navigator.language || 'en').startsWith('zh') ? 'zh' : 'en'; }\ngetLang();\nif (typeof module !== 'undefined') module.exports = {STR};\n");
-  const lesson = '<!doctype html>\n<html lang="zh-CN" data-template="lesson"><head><meta charset="utf-8"><title>血液循环 · 双环路线</title><script src="i18n.js"></script></head><body>' +
+  const lesson = '<!doctype html>\n<html lang="zh-CN" data-template="lesson"><head><meta charset="utf-8"><title>血液循环 · 双环路线</title><script src="i18n.js"></script><script defer src="/google-analytics.js?v=1" data-page="/bio/blood/"></script></head><body>' +
     '<nav data-i18n-aria="nav" aria-label="步骤导航"><a href="../../">home</a></nav><h1 data-i18n="pageTitle">血液循环</h1>' +
     '<div class="explain" data-i18n-html="s0e">' + zhText + '<strong>两个环</strong></div><p id="ro" data-i18n="live"></p><script src="app.js"></script></body></html>';
   write('bio/blood/index.html', lesson);
@@ -74,6 +74,7 @@ try {
   assert.match(zh, /<html lang="zh-CN" data-template="lesson" data-lang-url="zh">/);
   assert.match(en, /<html lang="en" data-template="lesson" data-lang-url="en">/);
   assert.match(en, /<title>Blood Circulation · Two Loops<\/title>/);
+  assert.ok(en.includes('src="/google-analytics.js?v=1" data-page="/en/bio/blood/"') && zh.includes('data-page="/bio/blood/"'), 'each URL reports its own path to GA');
   assert.match(en, /<h1 data-i18n="pageTitle">Blood Circulation<\/h1>/);
   assert.ok(en.includes(enText + '<strong>two loops</strong></div>') && !en.includes('两个环'), 'data-i18n-html content replaced, markup kept');
   assert.match(en, /data-i18n-aria="nav" aria-label="Step navigation"/);

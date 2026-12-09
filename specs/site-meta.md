@@ -115,6 +115,9 @@ Now, in the publication package (`scripts/build-lang-pages.cjs`, after `inject-g
   and who has not chosen one (`visual-lang-choice`) sees one dismissible link, a fixed overlay near the bottom so
   showing or closing it shifts nothing (CLS). Never a redirect. A `?lang=` parameter (the atlas reads one) is
   dropped from the address by the same script, so it cannot override the URL's language.
+- **GA path.** The GA tag is injected before this step with `data-page="/<path>"`; the English page's tag is
+  rewritten to `data-page="/en/<path>"`, so each URL reports its own path (and the family container derives
+  `page_lang` from it).
 - **`/en/` is HTML plus symlinks.** Only the generated `index.html` files are real; every other entry is a relative
   symlink into the root tree, so relative URLs (`app.js`, `../../../site-nav.js`, links between lessons) work and
   stay inside `/en/`. `rsync -a` keeps the symlinks and `http.server` follows them. The Pages artifact would
