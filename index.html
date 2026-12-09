@@ -44,7 +44,7 @@
   #mapStats:not(:empty)::after{content:" ·"}
   a.map-stats:hover .map-open{text-decoration:underline;text-underline-offset:3px}
   .site-search{grid-area:search;margin-top:8px}
-  .site-search label.sr-only{font-size:13px}
+  .site-search label.sr-only,.hero-map .sr-only{font-size:13px}
   .search-row{display:flex;flex-wrap:wrap;gap:8px}
   .search-row input{flex:1 1 300px;min-width:0;width:100%;min-height:48px;
     font:inherit;font-size:15px;color:var(--text);background:var(--panel2);border:1px solid var(--dim);
@@ -245,7 +245,7 @@
   <div class="hero">
     <p class="tagline" data-i18n="tagline">难懂的知识，做成能上手玩的图。</p>
     <div class="hero-pic" id="heroPic">
-      <a class="hero-map" href="atlas/"><img src="home-map.svg?v=5ca6b2d22e" width="1600" height="900" alt="" fetchpriority="high"></a>
+      <a class="hero-map" href="atlas/"><span class="sr-only" data-i18n="mapLabel">知识地图</span><img src="home-map.svg?v=5ca6b2d22e" width="1600" height="900" alt="" fetchpriority="high"></a>
     </div>
     <a class="map-stats" href="atlas/"><span id="mapStats"></span><span class="map-open" data-i18n="mapOpen">打开知识地图 →</span></a>
     <div id="siteSearchBox" class="site-search" role="search">
@@ -293,7 +293,9 @@
   var STR = {
     zh: {
       docTitle: '知识索引 · Integ Visual', h1: '知识索引',
-      tagline: '难懂的知识，做成能上手玩的图。', mapOpen: '打开知识地图 →', mapStats: '{concepts} 个概念 · {relations} 条联系',
+      // meta.desc: read only by scripts/build-lang-pages.cjs for the <meta name="description"> of each language URL
+      'meta.desc': '把难懂的知识点，做成可以上手玩的交互页：数学、计算机、经济、生物、化学等主题的可视化讲解、演示和长文，中英双语，免费在线阅读。',
+      tagline: '难懂的知识，做成能上手玩的图。', mapLabel: '知识地图', mapOpen: '打开知识地图 →', mapStats: '{concepts} 个概念 · {relations} 条联系',
       domainsHead: '领域', totalPages: '{total} 个交互页', moreDomains: '还有：',
       latestHead: '最新', allEssays: '全部长文 {n} →', starters: '入门精选 {n}',
       linkLeetcode: 'LeetCode {n}', linkDemos: '演示', linkEditions: 'Claude Code 平行版本', offlineLink: '离线阅读',
@@ -318,7 +320,8 @@
     },
     en: {
       docTitle: 'Knowledge Index · Integ Visual', h1: 'Knowledge Index',
-      tagline: 'Hard ideas, made into pictures you can play with.', mapOpen: 'Open the map →', mapStats: '{concepts} concepts · {relations} links',
+      'meta.desc': 'Turn hard ideas into interactive pages you can try for yourself. One topic per page, one interaction per step.',
+      tagline: 'Hard ideas, made into pictures you can play with.', mapLabel: 'Knowledge map', mapOpen: 'Open the map →', mapStats: '{concepts} concepts · {relations} links',
       domainsHead: 'Domains', totalPages: '{total} interactive pages', moreDomains: 'Also:',
       latestHead: 'Latest', allEssays: 'All long reads {n} →', starters: 'Start here {n}',
       linkLeetcode: 'LeetCode {n}', linkDemos: 'Demos', linkEditions: 'Claude Code editions', offlineLink: 'Offline reading',

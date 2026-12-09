@@ -88,7 +88,9 @@ const required = [
   ['LeetCode query stays LeetCode-only', "if (activeCat === 'leetcode' && query) url.searchParams.set('q', query);"],
   ['LeetCode build rewrite target', 'problems.config.js'],
   // Home redesign 2026-12-09 (specs/home.md): the hero map links to the atlas; the link row keeps the other entrances.
-  ['atlas entrance (hero map)', '<a class="hero-map" href="atlas/"><img src="home-map.svg?v='],
+  ['atlas entrance (hero map)', '<a class="hero-map" href="atlas/">'],
+  ['hero map picture', '<img src="home-map.svg?v='],
+  ['hero map link has a name (alt="" on the picture)', '<span class="sr-only" data-i18n="mapLabel">'],
   ['hero map has intrinsic size (no layout shift)', 'width="1600" height="900" alt="" fetchpriority="high"'],
   ['home data loaded next to the registry', '<script src="home-data.js?v='],
   ['Claude Code editions entrance', "href: 'variants/claude-code/'"],
@@ -171,7 +173,7 @@ if (!/renderFeatured[\s\S]*featured\.filter\(inView\)/.test(html.slice(html.inde
 const body = html.slice(html.indexOf('<body>'), html.indexOf('<script'));
 const stray = body.replace(/<noscript>[\s\S]*?<\/noscript>/, '').replace(/<[^>]*\bdata-i18n(?:-html)?="[^"]+"[^>]*>[^<]*</g, '<').replace(/aria-label="[^"]*"/g, '').replace(/<button type="button" data-lang="zh">中</g, '');
 if (/[\u4e00-\u9fff]/.test(stray)) fail('Chinese text in static markup outside data-i18n: ' + (stray.match(/.{0,40}[\u4e00-\u9fff].{0,40}/) || [''])[0]);
-for (const key of ['tagline', 'mapOpen', 'mapStats', 'domainsHead', 'totalPages', 'moreDomains', 'latestHead', 'allEssays', 'starters', 'linkLeetcode', 'linkDemos', 'linkEditions', 'offlineLink', 'homeChip',
+for (const key of ['tagline', 'mapLabel', 'mapOpen', 'mapStats', 'domainsHead', 'totalPages', 'moreDomains', 'latestHead', 'allEssays', 'starters', 'linkLeetcode', 'linkDemos', 'linkEditions', 'offlineLink', 'homeChip',
                    'siteSearchBoth', 'conceptBadge', 'conceptIn', 'conceptInAtlas', 'essaysTitle', 'essaysSub', 'essaySortLabel', 'essaySortDefault', 'essaySortNewest', 'onlyZh']) {
   if ((html.match(new RegExp(key + ':', 'g')) || []).length < 2) fail(`string ${key} must exist in zh and en`);
 }
