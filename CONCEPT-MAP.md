@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1256 个概念 · 2531 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1277 个概念 · 2573 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3087,34 +3087,55 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
+| 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
 | 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/ | membrane-transport |
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
+| 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
 | 进出平衡与设定点 / Inflow, outflow and the set point | ../biology/body/body-in-balance/#ch1 | body-in-balance |
+| 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | ../childhood/mind/why-children-melt-down/#ch1 | why-children-melt-down |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
+| 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
+| 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | ../childhood/learning/how-children-learn-to-talk/#ch2 | how-children-learn-to-talk |
 | 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
+| 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
+| 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
+| 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
+| 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
+| 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
+| 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
+| 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
 | 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | ../psychology/decision/why-we-choose-badly/#ch5 | why-we-choose-badly |
+| 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | ../childhood/parenting/discipline-that-works/#ch6 | discipline-that-works |
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
+| 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | ../childhood/mind/why-children-melt-down/#ch6 | why-children-melt-down |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
+| 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
+| 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
+| 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
+| 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
+| 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
 | 抗生素与耐药的筛选 / Antibiotics and selection for resistance | ../biology/body/body-in-balance/#ch8 | body-in-balance |
@@ -4023,7 +4044,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-308 个页面拥有 1253 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+311 个页面拥有 1274 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6477,6 +6498,48 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 电池衰老：SEI 与循环 / Battery ageing: SEI growth and cycling | `chemistry/reactions/why-batteries-hold-so-little/#ch7` |
 | 电池价格的学习曲线 / The learning curve of battery prices | `chemistry/reactions/why-batteries-hold-so-little/#ch8` |
 | 电池前沿（2026）：固态、硅负极、钠离子、快充 / The battery frontier (2026): solid-state, silicon, sodium-ion, fast charging | `chemistry/reactions/why-batteries-hold-so-little/#ch9` |
+
+### 孩子是怎么学会说话的 / How Children Learn to Talk
+
+`childhood/learning/how-children-learn-to-talk/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | `childhood/learning/how-children-learn-to-talk/#ch1` |
+| 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | `childhood/learning/how-children-learn-to-talk/#ch2` |
+| 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | `childhood/learning/how-children-learn-to-talk/#ch3` |
+| 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | `childhood/learning/how-children-learn-to-talk/#ch4` |
+| 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | `childhood/learning/how-children-learn-to-talk/#ch5` |
+| 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | `childhood/learning/how-children-learn-to-talk/#ch6` |
+| 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | `childhood/learning/how-children-learn-to-talk/#ch10` |
+
+### 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+`childhood/mind/why-children-melt-down/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | `childhood/mind/why-children-melt-down/#ch1` |
+| 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | `childhood/mind/why-children-melt-down/#ch2` |
+| 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | `childhood/mind/why-children-melt-down/#ch3` |
+| 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | `childhood/mind/why-children-melt-down/#ch4` |
+| 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | `childhood/mind/why-children-melt-down/#ch6` |
+| 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | `childhood/mind/why-children-melt-down/#ch7` |
+| 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | `childhood/mind/why-children-melt-down/#ch10` |
+
+### 管教：什么真的管用 / Discipline: What Actually Works
+
+`childhood/parenting/discipline-that-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | `childhood/parenting/discipline-that-works/#ch2` |
+| 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | `childhood/parenting/discipline-that-works/#ch3` |
+| 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | `childhood/parenting/discipline-that-works/#ch4` |
+| 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | `childhood/parenting/discipline-that-works/#ch5` |
+| 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | `childhood/parenting/discipline-that-works/#ch6` |
+| 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | `childhood/parenting/discipline-that-works/#ch7` |
+| 管教研究的前沿（2026） / The frontier of discipline research (2026) | `childhood/parenting/discipline-that-works/#ch10` |
 
 ### 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 

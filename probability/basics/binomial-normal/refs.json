@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {

@@ -1,10 +1,25 @@
 {
   "slug": "discipline-that-works",
   "kind": "essay",
+  "category": "childhood",
+  "subtopic": "parenting",
+  "stage": "senior",
+  "status": "live",
+  "path": "childhood/parenting/discipline-that-works/",
+  "tags": [
+    { "zh": "儿童成长", "en": "Child Development" },
+    { "zh": "养育与管教", "en": "Parenting and Discipline" },
+    { "zh": "行为与学习", "en": "Behaviour and Learning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-10",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "version": "20261210b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。另一个 Claude Code 会话（claude-fable-5-2）凭已有知识通读并修改了全文，没有重新打开出处。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests. A separate Claude Code session (claude-fable-5-2) read and revised the whole text from its own knowledge, without re-opening the sources."
+  },
   "dynamicKeys": {
     "ch2.say": ["up", "down", "flat"],
     "ch3.say": ["co", "calm", "hold"],

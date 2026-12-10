@@ -157,7 +157,7 @@ const r1 = x => (Math.round(x * 10) / 10).toFixed(1), r2 = x => (Math.round(x * 
   const cjk = /[㐀-鿿＀-￯]/;
   const bad = ke.filter(k => cjk.test(E[k]));
   ok('no CJK in English copy', bad.length === 0, bad.slice(0, 5).join());
-  ok('page.json has no status (draft)', PJ.status == null);
+  ok('page.json status live (registered 2026-12-10)', PJ.status === 'live');
   const { unprefill } = require(path.join(ROOT, 'scripts', 'lib', 'prefill.cjs'));
   const html = unprefill(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'), Z);
   const leftover = (html.replace(/<!--[\s\S]*?-->/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').match(/[一-鿿]+/g) || []).filter(s => s !== '中');

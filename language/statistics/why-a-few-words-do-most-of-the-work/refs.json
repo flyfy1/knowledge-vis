@@ -123,7 +123,25 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "ch1"
+    },
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "exponents-logarithms",
   "regression-correlation",

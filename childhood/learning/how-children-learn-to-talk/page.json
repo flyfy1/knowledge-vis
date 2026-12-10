@@ -1,6 +1,7 @@
 {
   "slug": "how-children-learn-to-talk",
   "kind": "essay",
+  "status": "live",
   "category": "childhood",
   "subtopic": "learning",
   "stage": "senior",
@@ -13,7 +14,7 @@
     { "zh": "长文", "en": "Long-form Essay" }
   ],
   "layout": "essay",  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写中文和英文两版；模型数字由页面代码算出并有测试钉住。出处由作者和辅助核对的会话打开核对，另一个 Claude Code 会话（claude-fable-5-2）凭已有知识通读并修改了全文，没有重新打开出处。",
     "en": "Both editions of this essay were written from scratch with Claude Code (claude-opus-5-5); every model number comes from the page's own code and is pinned by tests. Sources were opened by the writer and by helper sessions; a separate Claude Code session (claude-fable-5-2) read and revised the whole text from its own knowledge, without re-opening the sources."

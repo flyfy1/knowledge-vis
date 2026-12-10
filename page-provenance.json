@@ -4533,6 +4533,51 @@
       "path": "investment/derivatives/what-the-wheel-earns/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default"
+    },
+    "why-children-melt-down": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-children-melt-down-20261210",
+      "kind": "original",
+      "sourceRevision": "7d588411c4d0e1fd20f95e0edcda4eb1746d9e1a",
+      "previousSourceRevision": "7d588411c4d0e1fd20f95e0edcda4eb1746d9e1a",
+      "scope": {
+        "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
+        "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10, from the series design by Claude Code (claude-fable-5-2); sources opened by the writer and by research sub-agents (Sonnet); reviewed on 2026-12-10 by a separate Claude Code session (claude-fable-5-2) as a cold read of both editions from its own knowledge, without re-opening sources (prose fixes in both editions), see the page BRIEF.md",
+      "path": "childhood/mind/why-children-melt-down/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "discipline-that-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-discipline-that-works-20261210",
+      "kind": "original",
+      "sourceRevision": "0aff6291bbc4911f652c0a6960691af93af4dfc7",
+      "previousSourceRevision": "0aff6291bbc4911f652c0a6960691af93af4dfc7",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
+        "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10, from the series design by Claude Code (claude-fable-5-2); sources opened by the writer and by source-checking sub-agents (Sonnet); reviewed on 2026-12-10 by a separate Claude Code session (claude-fable-5-2) as a cold read of both editions from its own knowledge, without re-opening sources (prose fixes in both editions), see the page BRIEF.md",
+      "path": "childhood/parenting/discipline-that-works/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-children-learn-to-talk": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-children-learn-to-talk-20261210",
+      "kind": "original",
+      "sourceRevision": "3aaba62aa002f4872b5ac082776340657b42bf47",
+      "previousSourceRevision": "3aaba62aa002f4872b5ac082776340657b42bf47",
+      "scope": {
+        "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
+        "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10, from the series design by Claude Code (claude-fable-5-2); sources opened by the writer and by five checker sessions (Sonnet); reviewed on 2026-12-10 by a separate Claude Code session (claude-fable-5-2) as a cold read of both editions from its own knowledge, without re-opening sources (prose fixes in both editions), see the page BRIEF.md",
+      "path": "childhood/learning/how-children-learn-to-talk/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

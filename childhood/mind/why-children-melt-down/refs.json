@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "hero.note",
+   "to": "discipline-that-works",
+   "anchor": null
+  },
+  {
    "from": "ch2.p3",
    "to": "mean-median-mode",
    "anchor": null
@@ -21,6 +26,11 @@
    "from": "ch3.p6",
    "to": "memory-attention",
    "anchor": "step0"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
   },
   {
    "from": "ch4.p6",
@@ -48,12 +58,46 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch7.p9",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.v4",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch9.p4",
    "to": "numbers-lie",
    "anchor": "c1"
+  },
+  {
+   "from": "ch11.q2",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "mean-median-mode",
   "numbers-lie",

@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-a-blockchain-agrees",
    "links": [
     {

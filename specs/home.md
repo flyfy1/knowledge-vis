@@ -35,7 +35,8 @@ In list views the hero keeps only the search field.
   without a thumbnail never changes the layout. At most 8 tile pictures load eagerly; the rest are `loading="lazy"`.
 - **Colour** means one thing: the family of a domain (map dots and tile dots). Maths & signals `--cyan` (math,
   probability, signal); Nature `--green` (physics, chemistry, earth, biology, food); Machines `--violet` (computing,
-  tech, engineering, leetcode); People `--amber` (economics, investment, society, psychology, language, arts);
+  tech, engineering, leetcode); People `--amber` (economics, investment, society, psychology, language, arts,
+  childhood — added 2026-12-10 with the child development series);
   any other category `--dim`. The table is `FAMILY` in `scripts/build-home.cjs`, exported to `home-data.js`.
 - **Words**: a tile is a name and a number; no blurb, pill, date or gradient rule anywhere on home.
 - **Strings**: every string is a key of the page dictionary in both languages. Strings with `{…}` placeholders are

@@ -167,7 +167,7 @@ for (const s of ['1,435 项', '7,836', '50 位', '428 项', '444 个', '45.0%', 
   const cjk = /[㐀-鿿＀-￯　-〿]/;
   const bad = ke.filter(k => !/^site\./.test(k) && cjk.test(E[k]));
   ok('no CJK in English copy', bad.length === 0, bad.slice(0, 5).join(','));
-  ok('page.json has no status', !('status' in PJ));
+  ok('page.json status live (registered 2026-12-10)', PJ.status === 'live');
   ok('page.json layout essay', PJ.layout === 'essay');
   ok('at most 6 concepts + frontier', REG.concepts.length <= 7);
   const reserved = ['发脾气', '崩溃大哭', '情绪调节', '表扬', '奖励', '贴纸', '强化', 'reinforcement', '依恋', '自控力', '表扬了就变差', '批评了就变好', '激励', 'tantrum', 'praise', 'rewards'];

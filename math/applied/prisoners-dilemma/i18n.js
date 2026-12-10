@@ -119,13 +119,14 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "数学应用",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">该文第 3 章</a>；<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
-    "site.bl.4": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a>",
-    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
-    "site.bl.7": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">该文第 3 章</a>；<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
+    "site.bl.5": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a>",
+    "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
+    "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -245,13 +246,14 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Applied Mathematics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">its chapter 3</a>; <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
-    "site.bl.4": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a>",
-    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
-    "site.bl.7": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch3\">its chapter 3</a>; <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
+    "site.bl.5": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a>",
+    "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
+    "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

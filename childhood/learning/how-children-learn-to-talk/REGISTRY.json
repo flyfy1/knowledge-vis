@@ -58,7 +58,7 @@
       "title": { "zh": "词汇量的分布与说话晚", "en": "Vocabulary norms, variability and late talkers" },
       "desc": { "zh": "同月龄孩子会说的词能差十倍以上；Wordbank 百分位曲线取决于样本和量表；24 个月不到 50 个词且不组词称“语言出现迟缓”，多数后来追上，但两岁词数预测个人误差很大。", "en": "Children of the same age differ more than tenfold in words they say; Wordbank percentile curves depend on sample and form; fewer than 50 words and no word combinations at 24 months is late language emergence, most catch up, and the count at two predicts an individual poorly." },
       "aliases": {
-        "zh": ["说话晚", "语言发育", "语言发育迟缓", "语言出现迟缓", "两岁会说多少词", "词汇量百分位", "说话晚的孩子更聪明吗"],
+        "zh": ["说话晚", "语言发育", "语言发育迟缓", "语言出现迟缓", "两岁会说多少词", "词汇量百分位", "说话晚的孩子更聪明吗", "孩子说话晚", "宝宝说话晚", "说话晚怎么办", "两岁不说话"],
         "en": ["late talker", "late talkers", "late language emergence", "vocabulary norms", "Wordbank", "how many words at two", "Einstein syndrome"]
       },
       "relatedPages": ["numbers-lie"]

@@ -104,9 +104,10 @@ const STR = {
     "site.crumb.cat": "概率与统计",
     "site.crumb.sub": "描述统计",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">该文第 5 章</a>",
-    "site.bl.2": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../childhood/mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../childhood/mind/why-children-melt-down/#ch2\">该文第 2 章</a>",
+    "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">该文第 5 章</a>",
+    "site.bl.3": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -211,9 +212,10 @@ const STR = {
     "site.crumb.cat": "Probability & Statistics",
     "site.crumb.sub": "Descriptive Statistics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">its chapter 5</a>",
-    "site.bl.2": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../regression-correlation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../childhood/mind/why-children-melt-down/\">Why Small Children Melt Down, and What an Adult Can Do</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../childhood/mind/why-children-melt-down/#ch2\">its chapter 2</a>",
+    "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">its chapter 5</a>",
+    "site.bl.3": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../regression-correlation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

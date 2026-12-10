@@ -1132,6 +1132,33 @@ chapters.push(
   ['除息前提前行权', 'early assignment covered call', WHEEL + '#ch10'],
   ['卖权指数', 'PUT index', WHEEL + '#ch11'],
 );
+// Child development series wave 1 (2026-12-10, new category childhood; specs/child-development-series.md §3.13 rulings).
+// Bare 强化学习, 表扬了就变差 and 激励 stay with their older owners.
+const MELT = 'childhood/mind/why-children-melt-down/', DISC = 'childhood/parenting/discipline-that-works/', TALK = 'childhood/learning/how-children-learn-to-talk/';
+chapters.push(
+  ['发脾气怎么办', 'tantrum', MELT + '#ch1'],
+  ['崩溃大哭', 'meltdown', MELT + '#ch1'],
+  ['情绪调节', 'emotion regulation', MELT + '#ch3'],
+  ['静止脸实验', 'still-face', MELT + '#ch4'],
+  ['高需求宝宝', 'temperament', MELT + '#ch6'],
+  ['情绪引导', 'emotion coaching', MELT + '#ch7'],
+  ['匹配律', 'positive reinforcement', DISC + '#ch2'],
+  ['强制循环', 'coercion cycle', DISC + '#ch3'],
+  ['消退爆发', 'extinction burst', DISC + '#ch4'],
+  ['效应量', 'effect size', DISC + '#ch5'],
+  ['该不该打孩子', 'spanking', DISC + '#ch6'],
+  ['权威型教养', 'authoritative parenting', DISC + '#ch7'],
+  ['切词', 'word segmentation', TALK + '#ch1'],
+  ['知觉窄化', 'perceptual narrowing', TALK + '#ch2'],
+  ['词汇爆发', 'vocabulary spurt', TALK + '#ch3'],
+  ['孩子说话晚', 'late talker', TALK + '#ch4'],
+  ['三千万词差距', 'word gap', TALK + '#ch5'],
+  ['双语', 'bilingual', TALK + '#ch6'],
+);
+for (const [q, href] of [['强化学习', 'probability/stochastic/bandit-arms/'], ['表扬了就变差', 'probability/everyday/numbers-lie/#c1'], ['激励', 'demos/scarcity-moves/']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR + '#ch2'], ['看跌期权', FAIR + '#ch2'], ['put-call parity', FAIR + '#ch2'], ['提前行权', FAIR + '#ch4'], ['american option early exercise', FAIR + '#ch4'], ['Delta 是什么', FAIR + '#ch7'], ['隐含波动率', FAIR + '#ch8'], ['定投', 'investment/planning/how-long-will-the-money-last/#ch10'], ['幸存者偏差', 'probability/everyday/numbers-lie/#c3']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);

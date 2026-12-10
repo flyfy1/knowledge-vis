@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1605 linked page pairs · 1066 covered by an atlas edge · 14 with no concept on one side · **525 to do**.
+1632 linked page pairs · 1091 covered by an atlas edge · 14 with no concept on one side · **527 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1399,6 +1399,14 @@ anchor; a link to the page top has no anchor).
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `why-batteries-hold-so-little#ch10` → `exponents-logarithms`
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `how-children-learn-to-talk` → `why-children-melt-down`
+
+## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+
+- `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
 
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 

@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261209a",
+  "version": "20261210a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。英文稿由 Claude（Haiku 5.5）译出；另一个 Claude Code 实例（claude-opus-5-5）于 2026-12-02 做了独立评审并修订了中英文。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); every number comes from the page's own models and is pinned by tests. The English text was translated by Claude (Haiku 5.5); another Claude Code instance (claude-opus-5-5) reviewed it independently on 2026-12-02 and revised both languages."

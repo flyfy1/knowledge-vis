@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1256,
-    "edges": 2531,
+    "nodes": 1277,
+    "edges": 2573,
     "trails": 14,
     "questions": 124,
-    "fragments": 279
+    "fragments": 282
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -409,6 +409,85 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "matching-law-behaviour",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "coercion-cycle",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "coercion-cycle",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "effect-size-overlap",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "effect-size-overlap",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "physical-punishment-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "physical-punishment-evidence",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
       ]
     },
     {
@@ -2380,6 +2459,97 @@
         "loan-amortisation",
         "monetary-transmission",
         "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "statistical-word-segmentation",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "statistical-word-segmentation",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "perceptual-narrowing-speech",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "perceptual-narrowing-speech",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "vocabulary-explosion-model",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "vocabulary-explosion-model",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "vocabulary-norms-variability",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "language-input-quantity-quality",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "bilingual-first-language-acquisition",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -10937,6 +11107,105 @@
       ]
     },
     {
+      "concept": "tantrum-anger-distress",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "tantrum-duration-distribution",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "tantrum-duration-distribution",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "emotion-regulation-development",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "co-regulation-mismatch-repair",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "co-regulation-mismatch-repair",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "temperament-goodness-of-fit",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "emotion-coaching-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "emotion-development-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "semiconductor-doping",
       "page": "quantum-basics",
       "taughtBy": [
@@ -12452,10 +12721,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 2972495,
+  "sizeBytes": 3024186,
   "questionsBytes": 173006,
-  "combinedBytes": 3145501,
-  "indexBytes": 52078,
+  "combinedBytes": 3197192,
+  "indexBytes": 52975,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 198868,
@@ -12467,16 +12736,16 @@
     "circuits.edges": 83251,
     "circuits.questions": 12351,
     "systems.nodes": 30292,
-    "systems.edges": 106559,
+    "systems.edges": 107626,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 171607,
+    "measurement.edges": 181178,
     "measurement.questions": 30126,
     "matter.nodes": 61642,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 39858,
-    "life.edges": 65487,
+    "life.nodes": 59198,
+    "life.edges": 90646,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -12485,18 +12754,18 @@
     "computing.edges": 438061,
     "computing.questions": 2766,
     "society.nodes": 249402,
-    "society.edges": 453036,
+    "society.edges": 455856,
     "society.questions": 3743,
     "tech.nodes": 45223,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 45231,
-    "titles.en": 52806
+    "titles.zh": 46257,
+    "titles.en": 54081
   },
   "titleBytes": {
-    "zh": 45231,
-    "en": 52806
+    "zh": 46257,
+    "en": 54081
   },
-  "upfrontBytes": 104884
+  "upfrontBytes": 107056
 }

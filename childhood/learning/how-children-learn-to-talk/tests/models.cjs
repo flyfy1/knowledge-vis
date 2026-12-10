@@ -167,7 +167,7 @@ const has = (name, s) => ok(name, ZMD.includes(s), s);
   const missing = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key app.js uses exists', missing.length === 0, missing.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys || {})) for (const k of keys) ok(`dynamic key ${pre}.${k} exists`, Z[pre + '.' + k] != null);
-  ok('page.json has no status (draft until the lead registers it)', PJ.status == null);
+  ok('page.json status live (registered 2026-12-10)', PJ.status === 'live');
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   const idx = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   ok('every registry anchor is a chapter', reg.concepts.every(c => /^#ch\d+$/.test(c.anchor) && idx.includes(`id="${c.anchor.slice(1)}"`)));
@@ -178,7 +178,8 @@ const has = (name, s) => ok(name, ZMD.includes(s), s);
   ok('no duplicate alias', new Set(all).size === all.length, all.filter((a, i) => all.indexOf(a) !== i).join());
   {
     const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), taken = new Map();
-    for (const [id, c] of Object.entries(SR.concepts)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
+    const own = new Set(reg.concepts.map(c => c.id));
+    for (const [id, c] of Object.entries(SR.concepts)) if (!own.has(id)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
     for (const sib of ['childhood/mind/why-children-melt-down', 'childhood/parenting/discipline-that-works']) {
       const f = path.join(ROOT, sib, 'REGISTRY.json');
       if (fs.existsSync(f)) for (const c of JSON.parse(fs.readFileSync(f, 'utf8')).concepts) for (const a of [...c.aliases.zh, ...c.aliases.en]) taken.set(a.toLowerCase(), sib + ':' + c.id);

@@ -346,34 +346,55 @@ Anchoring and adjustment: the first number drags the estimate
 The basic reproduction number R₀ · epidemic curves
 The forgetting curve
 Logistic growth · the S-shaped curve
+Reinforcement, punishment and the matching law: behaviour follows its consequences
 Membrane transport · diffusion, osmosis and pumps
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
+Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
+The two parts of a tantrum: anger peaks first, distress lasts
 Working memory & attention
+The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Averaging exponentials gives a power law
+Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
 Secondary response and memory cells
+How long and how often tantrums usually are
 Zero-order elimination of alcohol
 Defaults and choice architecture: not choosing is a choice
+How emotion regulation develops: from the adult to the child
 Protection against infection vs severe disease
+Partial reinforcement, extinction and the extinction burst
 The spacing effect
+The vocabulary spurt: acceleration without a switch
+Co-regulation: the still face, mismatch and repair
+Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
 Vaccine efficacy as relative risk reduction
+Vocabulary norms, variability and late talkers
 Fever as a raised set point
+Language input: child-directed speech, conversational turns and the word gap
 Overconfidence and calibration: 90% intervals that are too narrow
+The evidence on spanking: a small, consistent link, a disputed cause
 Spaced repetition and expanding intervals
+Temperament and goodness of fit: inborn differences
 The vaccinated share of cases
+Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
+Bilingual children: each language follows its share of input, total vocabulary keeps pace
+How adults respond to children's emotions: the evidence on emotion coaching
 Review workload and target retention
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The replication record of behavioural science: what held up
 Cardiac output = heart rate × stroke volume
+The frontier of discipline research (2026)
+The frontier of research on young children's emotions (2026)
+The frontier of child language research (2026)
 The testing effect (retrieval practice)
 Waning protection and boosters
 Antibiotics and selection for resistance

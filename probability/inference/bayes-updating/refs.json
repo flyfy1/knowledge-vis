@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "decision-trees",
    "links": [
     {

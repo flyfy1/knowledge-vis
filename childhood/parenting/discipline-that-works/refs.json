@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "hero.note",
+   "to": "why-children-melt-down",
+   "anchor": null
+  },
+  {
    "from": "ch1.p2",
    "to": "numbers-lie",
    "anchor": "c1"
@@ -73,7 +78,46 @@
    "anchor": "c1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "numbers-lie",
   "game-theory",

@@ -421,6 +421,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../childhood/learning/how-children-learn-to-talk/">孩子是怎么学会说话的</a>：<a href="../../../childhood/learning/how-children-learn-to-talk/#ch3">该文第 3 章</a> → <a href="#ch1">本页第 1 章</a>、<a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/exponents-logarithms/">指数与对数 · 翻倍与逆问</a></li>
@@ -444,12 +448,12 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>G. K. Zipf，The Psycho-Biology of Language，1935；Human Behavior and the Principle of Least Effort，1949。J.-B. Estoup，Gammes sténographiques，1916。E. U. Condon，Statistics of vocabulary，Science 67，1928。G. Herdan，Type-Token Mathematics，1960。H. S. Heaps，Information Retrieval: Computational and Theoretical Aspects，1978。C. E. Shannon，Prediction and Entropy of Printed English，Bell System Technical Journal 30，1951。G. A. Miller，Some effects of intermittent silence，American Journal of Psychology 70，1957。B. Mandelbrot，An informational theory of the statistical structure of language，1953。H. A. Simon，On a class of skew distribution functions，Biometrika 42，1955。R. Ferrer-i-Cancho、R. V. Solé，Least effort and the origins of scaling in human language，PNAS 100，2003。S. T. Piantadosi，Zipf's word frequency law in natural language: A critical review and future directions，Psychonomic Bulletin & Review 21，2014。S. T. Piantadosi、H. Tily、E. Gibson，Word lengths are optimized for efficient communication，PNAS 108(9)，2011。T. Pimentel 等，Revisiting the Optimality of Word Lengths，EMNLP 2023。M. Aylett、A. Turk，The smooth signal redundancy hypothesis，Language and Speech 47(1)，2004。A. Clauset、C. R. Shalizi、M. E. J. Newman，Power-law distributions in empirical data，SIAM Review 51(4)，2009。C. Bentz、R. Ferrer-i-Cancho，Zipf's law of abbreviation as a language universal，Leiden Workshop on Capturing Phylogenetic Algorithms for Linguistics，2016。C. Coupé、Y. M. Oh、D. Dediu、F. Pellegrino，Different languages, similar encoding efficiency，Science Advances 5(9)，eaaw2594，2019。P. F. Brown 等，An Estimate of an Upper Bound for the Entropy of English，Computational Linguistics 18(1)，1992。C. S. K. Valmeekam 等，LLMZip，arXiv:2306.04050，2023。G. Delétang 等，Language Modeling Is Compression，arXiv:2309.10668，2023。J. Kanwal、K. Smith、J. Culbertson、S. Kirby，Zipf's Law of Abbreviation and the Principle of Least Effort，Cognition 165，2017。A. Petrov、E. La Malfa、P. H. S. Torr、A. Bibi，Language Model Tokenizers Introduce Unfairness Between Languages，NeurIPS 2023。R. Sennrich、B. Haddow、A. Birch，Neural Machine Translation of Rare Words with Subword Units，ACL 2016。R. Takahira、K. Tanaka-Ishii、Ł. Dębowski，Entropy Rate Estimates for Natural Language，Entropy 18(10)，364，2016。W. Hilberg，Der bekannte Grenzwert der redundanzfreien Information in Texten，Frequenz 44，1990。</p><p><strong>语料与模型。</strong>英文：Lewis Carroll《爱丽丝漫游奇境》（1865，公有领域，Project Gutenberg 第 11 号电子书），十二章正文，只保留小写字母，撇号连写。中文：鲁迅《呐喊》（1923，公有领域，Project Gutenberg 第 27166 号电子书），去掉编者注释，按 Unihan 的简体对应逐字转成简体。第 1 章：按次数排名，对名次段内每个名次做 log 次数对 log 名次的最小二乘。第 2 章：逐词数不同的词，β 用 n ≥ 1,000 的 40 个对数等距点拟合；齐夫抽样从 100 万个名次里独立抽词。第 3 章：词长按字母数；“随机重分”的期望值就是不加权的平均词长。第 4 章：书的前 85% 训练、后 15% 测试，词（或字）的二元模型与一元模型插值。第 5 章：米勒的随机打字。第 6 章：在按次数加权的整词上做 BPE，词尾加结束记号。随机数用固定种子。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="corpus.en.js?v=20261209a"></script>
-<script src="corpus.zh.js?v=20261209a"></script>
-<script src="models.js?v=20261209a"></script>
-<script src="copy.zh.js?v=20261209a"></script>
-<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
-<script src="app.js?v=20261209a"></script>
+<script src="corpus.en.js?v=20261210a"></script>
+<script src="corpus.zh.js?v=20261210a"></script>
+<script src="models.js?v=20261210a"></script>
+<script src="copy.zh.js?v=20261210a"></script>
+<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
+<script src="app.js?v=20261210a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

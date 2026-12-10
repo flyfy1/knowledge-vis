@@ -34,6 +34,7 @@ window.KNOWLEDGE_CATEGORIES = [
   { id: "chemistry",   name: { zh: "化学", en: "Chemistry" } },
   { id: "biology",     name: { zh: "生物", en: "Biology" } },
   { id: "psychology",  name: { zh: "心理与认知", en: "Psychology & Cognition" } },
+  { id: "childhood",   name: { zh: "儿童成长与养育", en: "Childhood & Parenting" } },
   { id: "society",     name: { zh: "社会与公共选择", en: "Society & Collective Choice" } },
   { id: "language",    name: { zh: "语言与语言学", en: "Language & Linguistics" } },
   { id: "arts",        name: { zh: "艺术", en: "Arts" } },
@@ -151,6 +152,11 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "cognition", name: { zh: "认知", en: "Cognition" } },
     { id: "ethics", name: { zh: "伦理", en: "Ethics" } },
     { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } }
+  ],
+  "childhood": [
+    { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
+    { id: "learning", name: { zh: "语言、画画与玩", en: "Language, Drawing and Play" } },
+    { id: "parenting", name: { zh: "养育与管教", en: "Raising and Teaching" } }
   ],
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
@@ -272,6 +278,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-heat-pump-moves-heat",
   "what-colour-is",
   "what-the-wheel-earns",
+  "why-children-melt-down",
+  "discipline-that-works",
+  "how-children-learn-to-talk",
   "scarcity-moves"
 ];
 
@@ -2280,6 +2289,27 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从半反应、法拉第常数和能斯特方程出发，一路算到电芯的能量密度、快充、热失控、衰老和成本，最后看 2026 年的前沿：每一步都有可以推动的模型。", en: "Starting from half-reactions, the Faraday constant and the Nernst equation, we work all the way through a cell's energy density, fast charging, thermal runaway, aging and cost, and end with the 2026 frontier: every step has a model you can push around." },
     tags: [{ zh: "锂离子电池", en: "Lithium-ion Battery" }, { zh: "电化学", en: "Electrochemistry" }, { zh: "能量密度", en: "Energy Density" }, { zh: "长文", en: "Long-form Essay" }],
     category: "chemistry", subtopic: "reactions", stage: "university", status: "live", path: "chemistry/reactions/why-batteries-hold-so-little/", created: "2026-11-18"
+  },
+  {
+    slug: "how-children-learn-to-talk",
+    title: { zh: "孩子是怎么学会说话的", en: "How Children Learn to Talk" },
+    desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
+    tags: [{ zh: "儿童语言发展", en: "Child Language Development" }, { zh: "双语", en: "Bilingualism" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-talk/", created: "2026-12-10"
+  },
+  {
+    slug: "why-children-melt-down",
+    title: { zh: "孩子为什么会崩溃大哭，大人能做什么", en: "Why Small Children Melt Down, and What an Adult Can Do" },
+    desc: { zh: "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。", en: "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "情绪", en: "Emotion" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-children-melt-down/", created: "2026-12-10"
+  },
+  {
+    slug: "discipline-that-works",
+    title: { zh: "管教：什么真的管用", en: "Discipline: What Actually Works" },
+    desc: { zh: "孩子打人、不听话的时候，罚、讲道理、奖励、冷处理，哪一种有证据，证据有多强？这篇从均值回归、匹配律、强制循环和消退讲起，再读懂“效应量”这把尺子，用它量打屁股和权威型教养的证据，看父母课程里哪些成分起作用，最后是体罚禁令之后发生了什么的前沿。", en: "When a small child hits or won't listen, which works: punishment, reasoning, rewards or ignoring, and how strong is the evidence? This essay starts from regression to the mean, the matching law, the coercion cycle and extinction, builds a ruler for reading effect sizes, uses it to weigh the evidence on spanking and on authoritative parenting, asks which parts of parenting programmes do the work, and ends at the frontier: what happened after countries banned corporal punishment." },
+    tags: [{ zh: "儿童成长", en: "Child Development" }, { zh: "养育与管教", en: "Parenting and Discipline" }, { zh: "行为与学习", en: "Behaviour and Learning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "parenting", stage: "senior", status: "live", path: "childhood/parenting/discipline-that-works/", created: "2026-12-10"
   },
   {
     slug: "how-a-chatbot-writes",

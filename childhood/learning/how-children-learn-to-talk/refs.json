@@ -28,6 +28,16 @@
    "anchor": null
   },
   {
+   "from": "hero.note",
+   "to": "why-children-melt-down",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "discipline-that-works",
+   "anchor": null
+  },
+  {
    "from": "ch1.p3",
    "to": "markov-chains",
    "anchor": "step3"
@@ -81,6 +91,11 @@
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
   }
  ],
  "backlinks": [],

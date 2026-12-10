@@ -140,6 +140,65 @@
  ],
  "backlinks": [
   {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch6"
+    },
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch6",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "what-carbon-should-cost",
    "links": [
     {

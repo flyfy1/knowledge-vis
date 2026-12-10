@@ -22,7 +22,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261209a",
+  "version": "20261210a",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，直接用 Markdown 站点模板写成；模型数字由页面代码在两本公有领域的书上算出，并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), directly in the Markdown site template; every model number is computed by the page's own code on two public-domain books and pinned by tests."
