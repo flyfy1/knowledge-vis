@@ -12455,7 +12455,7 @@
   "sizeBytes": 2972495,
   "questionsBytes": 173006,
   "combinedBytes": 3145501,
-  "indexBytes": 148953,
+  "indexBytes": 52078,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 198868,
@@ -12490,6 +12490,13 @@
     "tech.nodes": 45223,
     "tech.edges": 103872,
     "trails": 16459,
-    "question-list": 28915
-  }
+    "question-list": 28915,
+    "titles.zh": 45231,
+    "titles.en": 52806
+  },
+  "titleBytes": {
+    "zh": 45231,
+    "en": 52806
+  },
+  "upfrontBytes": 104884
 }

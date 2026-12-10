@@ -8,6 +8,15 @@ Start with [WORKFLOW](../WORKFLOW.md), [UI/bilingual policy](../UI-I18N-SPEC.md)
 
 ## Current state
 
+- **Titles by language, index format v4 (Claude Code, 2026-12-10):** concept titles left
+  `atlas-index.js` for `details/titles.zh.js` / `details/titles.en.js`; `atlas/index.html` loads
+  only the reader's language with the index (inline loader, hashes written by the build and
+  checked by `--check`), app.js loads the other on a switch, a search, `loadDetails()` or in
+  idle time. Up front: 148,953 bytes → 104,884 (en) / 97,309 (zh) at 1,256 concepts / 2,531
+  edges; the 160,000 limit now covers index + the larger title file, leaving room for ≈ 650–700
+  more concepts. Test: `node atlas/tests/index-format.cjs`. Contract:
+  [specs/atlas-search-index.md](../specs/atlas-search-index.md) "Index format v4".
+
 - **Lazy question list (Claude Code, 2026-12-02, TASK-graph-r3 §5.1 E0):** the question titles
   (`Q`, 15,194 bytes) left `atlas-index.js` for `details/question-list.js`, which app.js requests
   on first render; the "Questions to start from" panel shows "Loading questions…" until it

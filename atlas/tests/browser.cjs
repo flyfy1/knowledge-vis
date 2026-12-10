@@ -18,6 +18,11 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   const firstLoad=await p.evaluate(()=>({chunks:Object.keys(ATLAS.chunks).length,scripts:[...document.scripts].map(s=>s.src)}));
   ok(firstLoad.scripts.filter(s=>s.includes('/details/')).length<firstLoad.chunks,'details load on demand, not all up front');
   ok(!firstLoad.scripts.some(s=>/\/atlas\/(data|questions)\.js/.test(s)),'full graph files are not loaded by the atlas page');
+  // 2026-12-10 (index format v4): titles are per language; the parser loads only the reader's (en here) with the index.
+  const parserTitles=await p.evaluate(()=>[...document.querySelectorAll('head script[defer][src*="/titles."],head script[defer][src*="details/titles."]')].map(s=>s.getAttribute('src')));
+  ok(parserTitles.length===1&&/^details\/titles\.en\.js\?v=[0-9a-f]{10}$/.test(parserTitles[0]),'only the reader\'s title file loads with the index: '+parserTitles);
+  ok(await p.evaluate(()=>ATLAS.chunks['titles.en']===document.querySelector('head script[src^="details/titles."]').getAttribute('src')),'title loader URL is the hashed chunk URL');
+  ok(await p.evaluate(()=>ATLAS.nodes.every(n=>n.title.en)),'English titles present at first paint');
   // 2026-12-02: question titles are details/question-list.js, requested by the first render (not in the index).
   await p.waitForSelector('#questions [data-question]');ok(!(await p.locator('#questions [data-details-wait]').count()),'question list arrives after first paint');
   const data=await p.evaluate(async()=>{await ATLAS.loadDetails();return JSON.parse(JSON.stringify(ATLAS));});
@@ -28,7 +33,7 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   // Validate actual internal section destinations independently of UI selection.
   for(const href of new Set([...data.nodes,...data.edges].map(x=>x.source).filter(x=>x.startsWith('../')))){
    const u=new URL(href,base+'/atlas/'),response=await p.request.get(u.href.split('#')[0]);ok(response.ok(),'source HTTP '+href);
-   if(u.pathname.includes('/physics/circuits/power-converters/')){const content=await p.request.get(base+'/physics/circuits/power-converters/app.js');ok((await content.text()).includes('section('+u.hash.slice(5)+','),'generated source anchor '+href);}else if(u.hash)ok((await response.text()).includes('id="'+u.hash.slice(1)+'"'),'source anchor '+href);else ok(!/id="(step|ch)\d+"/.test(await response.text()),'anchorless source only for a page without step/chapter anchors '+href);
+   if(u.hash)ok((await response.text()).includes('id="'+u.hash.slice(1)+'"'),'source anchor '+href);else ok(!/id="(step|ch)\d+"/.test(await response.text()),'anchorless source only for a page without step/chapter anchors '+href);
   }
   // Main user loop, actual navigation to evidence, and Back restoration.
   await p.locator('#search').fill('Fourier');await p.locator('[data-result=fourier]').click();
@@ -83,7 +88,7 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   await p.setViewportSize({width:640,height:1000});await p.goto(base+'/atlas/?node=gaussian&view=list');
   await p.evaluate(()=>document.documentElement.style.fontSize='32px');
   ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'200% text zoom no page overflow');
-  await p.evaluate(()=>{ATLAS.nodes.find(n=>n.id==='gaussian').title.en='A'.repeat(120);});await p.locator('[data-lang=en]').click();
+  await p.evaluate(async()=>{await ATLAS.loadDetails('all',[]);ATLAS.nodes.find(n=>n.id==='gaussian').title.en='A'.repeat(120);});await p.locator('[data-lang=en]').click();
   ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'long unbroken title wraps');
   await p.emulateMedia({forcedColors:'active',reducedMotion:'reduce'});await p.locator('#search').focus();
   ok(await p.locator('#search').evaluate(e=>getComputedStyle(e).outlineStyle!=='none'),'forced-color focus retained');

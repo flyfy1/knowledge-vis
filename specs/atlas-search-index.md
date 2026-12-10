@@ -24,7 +24,8 @@ selected concept: the map and list need titles; the question list needs question
 
 | File | Loaded by | Contents | Size now (gzip) |
 | --- | --- | --- | --- |
-| `atlas/atlas-index.js` | atlas page, up front | regions, types, trails, every concept's id/region/stage/title/lesson slugs, edges as index pairs (question titles moved out 2026-12-02) | 55,980 (23,228) then; 120,505 (60,958) on 2026-12-02 |
+| `atlas/atlas-index.js` | atlas page, up front | regions, types, trails, every concept's id/region/stage/lesson slugs, edges as index pairs (question titles moved out 2026-12-02, concept titles 2026-12-10) | 55,980 (23,228) then; 120,505 (60,958) on 2026-12-02; 52,078 on 2026-12-10 |
+| `atlas/details/titles.<zh\|en>.js` | atlas page: the reader's language up front (inline loader in `atlas/index.html`), the other on a language switch, a search, `loadDetails()` or in idle time | one language's concept titles, a line per concept in node order (since 2026-12-10) | 45,231 (zh), 52,806 (en) on 2026-12-10 |
 | `atlas/details/question-list.js` | atlas page, requested by the first render (since 2026-12-02) | every question's id, title (zh/en), stage, chain, region | 28,915 on 2026-12-02 |
 | `atlas/details/<region>.nodes.js` | atlas page, on demand | descriptions, aliases, formula, source, note, help, full lessons | 128,889 in 10 files |
 | `atlas/details/<region>.edges.js` | atlas page, on demand | every relation touching the region (type, label, reason, source, reading) | 189,906 in 10 files |
@@ -43,6 +44,39 @@ exactly one `nodes` + one `edges` file.
 `.lessons[].slug/.primary`, `ATLAS.edges[i].from/.to/.id`; `ATLAS.questions[i]` arrives with
 `details/question-list.js` since 2026-12-02) when it runs, so app.js
 code reads the same shapes as before; details are merged into those objects by `ATLAS.addDetails`.
+
+### Index format v4 (2026-12-10): titles by language
+
+Before the essay waves of December 2026 (about 260 planned concepts plus one-off essays), `atlas-index.js` was
+148,953 bytes of the 160,000 limit, and 95 KB of it were the concept titles in both languages (zh 43.5 KB,
+en 51.1 KB, ids 25 KB, edges 10 KB). Re-encoding saves under 2 KB (ids derivable from the English title: 1.5 KB;
+front-coding ids: 0.2 KB). A reader only ever shows one language's titles (the published site even pins
+the language by URL: `/atlas/` zh, `/en/atlas/` en, and the 中 | EN buttons navigate), so v4 moves the titles
+out of the index into one file per language:
+
+- `atlas-index.js`: as v3 minus titles. `N` rows are `id[|lessons]`; a stage line is `!<n>` (it was a bare
+  digit, which a row without lessons would now look like; the build refuses ids starting with `!`). Nodes start
+  with `title: {zh: '', en: ''}` (key order kept).
+- `details/titles.zh.js`, `details/titles.en.js`: hashed chunks (`H['titles.zh']`, checked by `--check`), one
+  template string, a line per concept in node order. Each file fills `node.title[lang]` itself, adds its
+  language to `ATLAS.titleLangs` and calls `ATLAS.addDetails('titles.<lang>', {})` when app.js is already there,
+  so it works loaded before or after app.js.
+- `atlas/index.html` has an inline loader right after the index tag that picks the language exactly as app.js does
+  (`?lang=`, then `localStorage['knowledge-lang']`, then `navigator.language`) and `document.write`s a
+  `<script defer>` for that file, so it executes after the index and before app.js; first paint is synchronous
+  as before. Its URLs carry the same hashes as `ATLAS.chunks` (one cache entry). The build writes the hashes into
+  the `/*atlas-title-hashes*/{…}` object; `--check` fails when they are stale.
+- app.js: `pick()` falls back to the other language when a text is empty, so a title never renders blank;
+  a language switch waits for that file (and switches anyway if it fails); a search requests both files (it
+  matches titles in both languages); `ATLAS.loadDetails()` always loads both; when nothing else waits, the other
+  language is prefetched after the neighbour regions (so search, the switch and offline copies have it).
+- Readers: only the atlas page and its tests read `atlas-index.js`. `build-home.cjs`, `build-search-index.cjs`,
+  `scripts/lib/template.cjs`, `tests/home-redesign.cjs` and the galaxy read `data.js` (unchanged). The investment
+  atlas has no chunks and is unaffected.
+
+Measured 2026-12-10, Playwright + Chrome, local server (no compression), throttled 150 ms / 1.6 Mbit/s, fresh
+context, time until the detail title and the map titles are rendered, median of 5: zh 2,268 → 2,071 ms, en
+2,267 → 2,109 ms (v3 → v4; the extra request is discovered while the head is parsed and runs in parallel).
 
 ### Index format v3 (2026-11-25)
 
@@ -81,7 +115,13 @@ arrival; `ATLAS.loadDetails()` (all regions) also loads `trails`.
 
 ## Limits (enforced: the build exits 1, also under `--check`)
 
-- `atlas-index.js` ≤ **160,000 bytes** (was 150,000 until 2026-11-18; before that a 450,000-byte warning on
+- **Since 2026-12-10 (format v4) the limit applies to what a first visit loads: `atlas-index.js` + the larger of
+  `details/titles.zh.js` / `titles.en.js` ≤ 160,000 bytes.** At 1,256 concepts / 2,531 edges: 52,078 + 52,806 =
+  104,884 (zh visit 97,309; v3 index was 148,953). Per new concept ≈ 80 bytes on the en path (id + lesson ≈ 25,
+  its edges ≈ 8–12, English title ≈ 41 + newline), so the 55,116 bytes free hold ≈ 650–700 more concepts at
+  today's mix. The two title files are budgeted separately per language because a reader loads only one.
+  History of the single-file limit below.
+- (until 2026-12-10) `atlas-index.js` ≤ **160,000 bytes** (was 150,000 until 2026-11-18; before that a 450,000-byte warning on
   data.js + questions.js). Fixed part (trails, regions, code) ≈ 23 KB; each concept adds ≈ 211 bytes including its
   share of edges and questions. Three times the 156 concepts of 2026-11-13 (468) projected to ≈ 122 KB.
   **2026-11-18, raised to 160,000 as a stop-gap:** importing the nine essays registered that day (how-a-chatbot-writes,

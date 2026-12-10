@@ -11,6 +11,9 @@
 //   atlas/atlas-index.js                up-front index of the atlas page (limit UPFRONT_LIMIT)
 //   atlas/details/<region>.<kind>.js    on-demand details: nodes | edges | questions
 //   atlas/details/question-list.js      question titles/stage/chain (loaded right after first paint)
+//   atlas/details/titles.<zh|en>.js     concept titles, one language each (index format v4, 2026-12-10):
+//                                       the reader's language loads with the index (inline loader in
+//                                       atlas/index.html, whose hashes this script writes and --check checks)
 //   (Concept search index is built independently by scripts/build-search-index.cjs -> search/.)
 // --check: build in memory, compare every output with the committed files, and
 //   fail on drift or on a size limit. --graph builds (e.g. investment) keep the
@@ -414,16 +417,23 @@ if (!graphArg) {
 // atlas page itself loads only atlas-index.js up front (titles, aliases and
 // structure) and fetches details/<region>.js when a concept, route, question
 // or search needs that region's text. See specs/atlas-search-index.md.
-const UPFRONT_LIMIT = 160000;  // atlas-index.js, enforced (exit 1) on build and --check; raised from 150000 on 2026-11-18 (team lead stop-gap, specs/atlas-search-index.md "Limits")
+// UPFRONT_LIMIT: what a first visit loads before first paint, enforced (exit 1) on build and --check:
+// atlas-index.js + the larger of details/titles.zh.js / titles.en.js (format v4, 2026-12-10: a reader
+// loads only their own language's titles up front). Raised from 150000 on 2026-11-18 (stop-gap); see
+// specs/atlas-search-index.md "Limits".
+const UPFRONT_LIMIT = 160000;
+const TITLE_LANGS = ['zh', 'en'];
 const crypto = require('node:crypto');
-let indexJS = null, chunkJS = null;
+let indexJS = null, chunkJS = null, titleHashes = null;
 if (!graphArg) {
   const regionOf = new Map(nodes.map(n => [n.id, n.group]));
   const chunkData = new Map(groups.map(g => [g.id, { nodes: [], edges: [], questions: [] }]));
-  // Compact format v3 (2026-11-25, specs/atlas-search-index.md "Index format"), expanded to the
-  // usual objects when atlas-index.js runs:
-  //   N   per region, one template string, one line per concept "id|title zh|title en[|lessons]";
-  //       a line without "|" sets the stage (STAGES index, -1 = none) for the lines after it.
+  // Compact format v4 (v3 2026-11-25, v4 2026-12-10; specs/atlas-search-index.md "Index format"),
+  // expanded to the usual objects when atlas-index.js runs:
+  //   N   per region, one template string, one line per concept "id[|lessons]";
+  //       a line "!<n>" sets the stage (STAGES index, -1 = none) for the lines after it.
+  //       Titles are not in the index (v4): details/titles.<lang>.js holds one language's titles, a
+  //       line per concept in node order, and fills node.title[lang] (the index starts them as '').
   //       lessons: comma-separated refs, "=" = own id, else base-36 index into L; "~" prefix =
   //       non-primary. L holds only slugs that are not some concept's own id.
   //   E   edges, one string of fixed-width pairs: 2 base-64 chars (alphabet K) per node index.
@@ -448,16 +458,24 @@ if (!graphArg) {
     if (idx === undefined) { idx = slugList.length; slugList.push(s); slugIdx.set(s, idx); }
     return idx;
   };
+  const titleRows = Object.fromEntries(TITLE_LANGS.map(l => [l, []]));
+  const groupOrder = new Map(groups.map((g, i) => [g.id, i]));
+  let lastGroup = -1;
   for (const n of nodes) {
     const { id, group, stage, title, order, ...rest } = n;
     if (!idxNodes.has(group)) { console.error(`ERROR: node ${id} has unknown region ${group}; add it to groups.json.`); process.exit(1); }
+    // The index expands region by region; edges and the title files count nodes in data.js order, so the two must agree.
+    if (groupOrder.get(group) < lastGroup) { console.error(`ERROR: node ${id} (region ${group}) is out of region order in data.js; atlas-index.js needs nodes grouped in groups.json order.`); process.exit(1); }
+    lastGroup = groupOrder.get(group);
+    if (id.startsWith('!')) { console.error(`ERROR: node id ${JSON.stringify(id)} starts with "!", which atlas-index.js uses for stage lines.`); process.exit(1); }
     const s = STAGES.indexOf(stage); // -1: no stage
     const rows = idxNodes.get(group);
-    if (lastStage.get(group) !== s) { rows.push(String(s)); lastStage.set(group, s); }
+    if (lastStage.get(group) !== s) { rows.push('!' + s); lastStage.set(group, s); }
     const ls = (n.lessons || []).map(l => (l.primary ? '' : '~') + (l.slug === id ? '=' : slugId(l.slug).toString(36)));
-    const row = [field(id, `node id ${id}`), field(title.zh, `title of ${id}`), field(title.en, `title of ${id}`)];
+    const row = [field(id, `node id ${id}`)];
     if (ls.length) row.push(ls.join(','));
     rows.push(row.join('|'));
+    for (const l of TITLE_LANGS) titleRows[l].push(field(title[l], `title of ${id}`));
     chunkData.get(group).nodes.push([id, rest]);
   }
   for (const e of edges) {
@@ -507,6 +525,22 @@ if (!graphArg) {
     '/* Question list (titles, stage, chain, region), loaded by atlas/app.js after first paint; prompts and reveals are in <region>.questions.js. */',
     `window.ATLAS.addDetails("question-list",{questionList:[\n${questionList.map(emit).join(',\n')}\n]});`,
   ].join('\n') + '\n');
+  // details/titles.<lang>.js (format v4, 2026-12-10): one language's concept titles, a line per concept in
+  // node order. Runs before or after app.js: it fills node.title[lang] itself, records the language in
+  // ATLAS.titleLangs and tells app.js through addDetails when that exists. atlas/index.html loads the
+  // reader's language with the index; app.js loads the other on a language switch, a search, loadDetails()
+  // and in idle time.
+  for (const l of TITLE_LANGS) {
+    chunkJS.set(`titles.${l}`, [
+      `/* GENERATED by scripts/build-atlas-data.cjs from ${path.relative(root, graphDir)}/ — do not hand-edit. */`,
+      `/* Concept titles (${l}), one line per concept in atlas-index.js node order (specs/atlas-search-index.md "Index format v4"). */`,
+      `(A => { const T = ${tpl(titleRows[l].join('\n'))}.split('\\n');`,
+      `  A.nodes.forEach((n, i) => { n.title.${l} = T[i]; });`,
+      `  A.titleLangs = A.titleLangs || []; if (!A.titleLangs.includes(${emit(l)})) A.titleLangs.push(${emit(l)});`,
+      `  if (A.addDetails) A.addDetails(${emit('titles.' + l)}, {});`,
+      '})(window.ATLAS);',
+    ].join('\n') + '\n');
+  }
   const idxTrails = core.trails.map(t => {
     const out = {};
     for (const [k, v] of Object.entries(t)) if (k !== 'stationTasks') out[k] = v;
@@ -517,7 +551,8 @@ if (!graphArg) {
   for (const [gid, js] of chunkJS) hashes[gid] = crypto.createHash('sha1').update(js).digest('hex').slice(0, 10);
   const ix = [];
   ix.push(`/* GENERATED by scripts/build-atlas-data.cjs from ${path.relative(root, graphDir)}/ — do not hand-edit. */`);
-  ix.push('/* Up-front atlas index (format v3, specs/atlas-search-index.md): structure and titles only.');
+  ix.push('/* Up-front atlas index (format v4, specs/atlas-search-index.md): structure only.');
+  ix.push('   Titles are details/titles.<zh|en>.js (the reader\'s language loads with this file, see atlas/index.html).');
   ix.push('   Descriptions, aliases, relation reasons, the question list and prompts, and route station tasks live in');
   ix.push('   details/*.js (see app.js loadDetails). */');
   ix.push('(() => {');
@@ -534,9 +569,9 @@ if (!graphArg) {
   ix.push('  const pairs = s => { const a = []; for (let i = 0; i < s.length; i += 2) a.push(ix(s, i)); return a; };');
   ix.push('  const nodes = [];');
   ix.push('  for (const g of groups) { let s = -1; for (const line of (N[g.id] || \'\').split(\'\\n\')) {');
-  ix.push("    const [id, zh, en, ls] = line.split('|');");
-  ix.push('    if (zh === undefined) { s = +id; continue; }');
-  ix.push('    const n = { id, group: g.id, title: { zh, en } };');
+  ix.push("    if (line[0] === '!') { s = +line.slice(1); continue; }");
+  ix.push("    const [id, ls] = line.split('|');");
+  ix.push("    const n = { id, group: g.id, title: { zh: '', en: '' } };  // filled by details/titles.<lang>.js");
   ix.push('    if (s >= 0) n.stage = STAGES[s];');
   ix.push("    if (ls) n.lessons = ls.split(',').map(r => { const primary = r[0] !== '~', k = primary ? r : r.slice(1); return { slug: k === '=' ? id : L[parseInt(k, 36)], primary }; });");
   ix.push('    nodes.push(n);');
@@ -556,6 +591,17 @@ if (!graphArg) {
   indexJS = ix.join('\n') + '\n';
   report.indexBytes = Buffer.byteLength(indexJS, 'utf8');
   report.chunkBytes = Object.fromEntries([...chunkJS].map(([k, v]) => [k, Buffer.byteLength(v, 'utf8')]));
+  report.titleBytes = Object.fromEntries(TITLE_LANGS.map(l => [l, report.chunkBytes['titles.' + l]]));
+  report.upfrontBytes = report.indexBytes + Math.max(...Object.values(report.titleBytes));
+  titleHashes = Object.fromEntries(TITLE_LANGS.map(l => [l, hashes['titles.' + l]]));
+}
+// atlas/index.html loads the reader's titles with the index through an inline loader that carries the
+// title files' hashes (same URLs as ATLAS.chunks, so one cache entry each). The build rewrites them;
+// --check fails when they are stale.
+const TITLE_LOADER = /(\/\*atlas-title-hashes\*\/)\{[^}]*\}/;
+function atlasHtmlWithHashes(html) {
+  if (!TITLE_LOADER.test(html)) { console.error('ERROR: atlas/index.html has no /*atlas-title-hashes*/{…} title loader (specs/atlas-search-index.md "Index format v4").'); process.exit(1); }
+  return html.replace(TITLE_LOADER, (m, mark) => mark + emit(titleHashes));
 }
 
 const outDir = outArg ? path.resolve(outArg) : path.dirname(graphDir);
@@ -592,6 +638,7 @@ if (args.has('--check')) {
     for (const [gid, js] of chunkJS) checkFile(path.join(detailsDir, gid + '.js'), js, path.relative(root, path.join(detailsDir, gid + '.js')));
     const stale = staleChunks();
     if (stale.length) { console.log(`DRIFT: stale detail chunks without a region: ${stale.join(', ')}`); process.exit(1); }
+    if (!outArg) { const htmlPath = path.join(root, 'atlas', 'index.html'), html = fs.readFileSync(htmlPath, 'utf8'); checkFile(htmlPath, atlasHtmlWithHashes(html), 'atlas/index.html title loader hashes'); }
   }
   console.log(`CHECK OK: ${report.counts.nodes} nodes, ${report.counts.edges} edges, ${report.counts.questions} questions, ${sizeLine}.`);
 } else {
@@ -602,6 +649,10 @@ if (args.has('--check')) {
     fs.mkdirSync(detailsDir, { recursive: true });
     for (const [gid, js] of chunkJS) fs.writeFileSync(path.join(detailsDir, gid + '.js'), js);
     for (const f of staleChunks()) fs.unlinkSync(path.join(detailsDir, f)); // generated dir only
+    if (!outArg) {
+      const htmlPath = path.join(root, 'atlas', 'index.html'), html = fs.readFileSync(htmlPath, 'utf8'), next = atlasHtmlWithHashes(html);
+      if (next !== html) { fs.writeFileSync(htmlPath, next); console.log(`WROTE atlas/index.html title loader hashes ${emit(titleHashes)}.`); }
+    }
   }
   console.log(`WROTE ${path.relative(root, dataPath)}: ${report.counts.nodes} nodes, ${report.counts.edges} edges, ${report.counts.questions} questions, ${sizeLine}.`);
 }
@@ -609,8 +660,8 @@ let gateFailed = false;
 if (indexJS !== null) {
   const chunkTotal = Object.values(report.chunkBytes).reduce((a, b) => a + b, 0);
   const largest = Object.entries(report.chunkBytes).sort((a, b) => b[1] - a[1])[0];
-  console.log(`RUNTIME: atlas-index.js ${report.indexBytes} bytes up front (limit ${UPFRONT_LIMIT}); details/ ${chunkTotal} bytes in ${chunkJS.size} chunks (largest ${largest[0]} ${largest[1]}).`);
-  if (report.indexBytes > UPFRONT_LIMIT) { console.log(`ERROR: atlas-index.js exceeds the ${UPFRONT_LIMIT}-byte up-front limit (${report.indexBytes} bytes).`); gateFailed = true; }
+  console.log(`RUNTIME: up front ${report.upfrontBytes} bytes (limit ${UPFRONT_LIMIT}) = atlas-index.js ${report.indexBytes} + the larger title file (titles.zh.js ${report.titleBytes.zh}, titles.en.js ${report.titleBytes.en}); details/ ${chunkTotal} bytes in ${chunkJS.size} chunks (largest ${largest[0]} ${largest[1]}).`);
+  if (report.upfrontBytes > UPFRONT_LIMIT) { console.log(`ERROR: atlas-index.js + titles exceed the ${UPFRONT_LIMIT}-byte up-front limit (${report.upfrontBytes} bytes).`); gateFailed = true; }
 }
 if (args.has('--bump-versions') && !graphArg) {
   // SGT date (repo convention) + per-file short sha of the last commit that

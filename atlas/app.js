@@ -11,7 +11,9 @@
   let lang;
   try { lang = localStorage.getItem('knowledge-lang'); } catch (_) {}
   if (!['en','zh'].includes(lang)) lang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
-  const pick = value => value == null ? '' : typeof value === 'string' ? value : value[lang];
+  // An empty or missing text in this language falls back to the other one (a concept title whose
+  // details/titles.<lang>.js has not arrived yet shows the other language's title, never a blank).
+  const pick = value => { if (value == null) return ''; if (typeof value === 'string') return value; const v = value[lang]; return v == null || v === '' ? (value[lang === 'zh' ? 'en' : 'zh'] || '') : v; };
   const t = key => STR[lang][key];
   const formulas={
       'time ↔ frequency':{zh:'时域 ↔ 频域',en:'time ↔ frequency'},'drive → response peak':{zh:'驱动 → 响应峰值',en:'drive → response peak'},
@@ -34,6 +36,12 @@
   // The question list (titles, stage, chain) is itself a chunk since 2026-12-02: details/question-list.js,
   // requested on first render. An index without that chunk (older build, investment atlas) has it inline.
   const QL = 'question-list', questionsLoaded = () => !chunks || !chunks[QL] || loaded.has(QL);
+  // Concept titles, one file per language since 2026-12-10 (index format v4): atlas/index.html loads the
+  // reader's language with the index; a title file that ran before this script is listed in D.titleLangs.
+  const TITLE_LANGS = ['zh','en'], titleChunk = l => 'titles.'+l;
+  const titlesLoaded = l => !chunks || !chunks[titleChunk(l)] || loaded.has(titleChunk(l));
+  if (chunks) for (const l of D.titleLangs||[]) loaded.add(titleChunk(l));
+  let titlesShown = true;  // false while the last render lacked this language's titles
   const pendingQuestionDetails = new Map();  // region prompts that arrive before the list (order-independent merge)
   D.addDetails = (id,payload) => {
     if (payload.questionList) {
@@ -64,7 +72,7 @@
   D.loadDetails = (regions='all',kinds=['nodes','edges','questions']) => {
     const gs = regions==='all' ? D.groups.map(g => g.id) : [].concat(regions);
     const qs = kinds.includes('questions') ? loadChunk(QL).then(() => Promise.all(gs.map(g => loadChunk(part(g,'questions'))))) : Promise.resolve();
-    return Promise.all(gs.flatMap(g => kinds.filter(k => k!=='questions').map(k => loadChunk(part(g,k)))).concat(regions==='all' ? [loadChunk('trails')] : [], [qs]));
+    return Promise.all(gs.flatMap(g => kinds.filter(k => k!=='questions').map(k => loadChunk(part(g,k)))).concat(regions==='all' ? [loadChunk('trails')] : [], TITLE_LANGS.map(l => loadChunk(titleChunk(l))), [qs]));
   };
   // Routes with station tasks list their task nodes as `tasks`; the task text arrives in details/trails.js.
   const tasksPending = r => !!r && !r.stationTasks && !!(r.tasks||[]).length && !!chunks && !!chunks.trails && !loaded.has('trails');
@@ -302,6 +310,7 @@
   }
   let frame;
   function render(){
+    titlesShown=titlesLoaded(lang);
     const previousStartingFocus=startingIdeas.contains(document.activeElement)?document.activeElement:null;
     document.documentElement.lang=lang==='zh'?'zh-CN':'en';
     document.querySelectorAll('[data-i18n]').forEach(e=>{const zh=e.dataset.i18nZh,en=e.dataset.i18nEn;e.textContent=(lang==='zh'&&zh)?zh:(lang==='en'&&en)?en:t(e.dataset.i18n);});
@@ -351,6 +360,8 @@
     const route=D.trails.find(r=>r.id===state.trail);
     if(route){for(const id of route.nodes)node(id,['nodes','edges']);for(const id of route.background||[])node(id,['nodes']);if(tasksPending(route))want.add('trails');}
     if(!questionsLoaded())want.add(QL);  // the question list is on first paint
+    if(!titlesLoaded(lang))want.add(titleChunk(lang));
+    if(state.q.trim())TITLE_LANGS.forEach(l=>want.add(titleChunk(l)));  // search matches titles in both languages
     const q=state.question&&questionById.get(state.question);if(q)want.add(part(q.group,'questions'));
     for(const e of activeEdges())if(e.reading&&e.reading.startNode)node(e.reading.startNode,['nodes']);
     if(state.view==='list')listShown.forEach(id=>node(id,['nodes']));
@@ -363,14 +374,16 @@
   function prefetchChunks(){
     if(!chunks||requested.size)return [];
     const want=new Set();for(const e of activeEdges())for(const id of [e.from,e.to]){const n=byId.get(id);if(n)for(const k of ['nodes','edges'])want.add(part(n.group,k));}
-    return [...want].filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id));
+    const next=[...want].filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id));
+    // Then the other language's titles (a search or a language switch needs them; offline keeps them).
+    return next.length?next:TITLE_LANGS.map(titleChunk).filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id));
   }
   function requestDetails(){
     const need=neededChunks();
     for(const id of need.length?need:prefetchChunks())loadChunk(id).then(afterLoad,afterLoad);
   }
   // Something on screen waits for details: a loading note, list text, a search over descriptions.
-  const waiting=()=>!!document.querySelector('[data-details-wait]')||!!state.q.trim()||(state.view==='list'&&[...listShown].some(id=>!described(id)));
+  const waiting=()=>!titlesShown||!!document.querySelector('[data-details-wait]')||!!state.q.trim()||(state.view==='list'&&[...listShown].some(id=>!described(id)));
   function afterLoad(){
     if(rerenderQueued)return;rerenderQueued=true;
     queueMicrotask(()=>{
@@ -401,7 +414,8 @@
       const g=svg('g',{class:'edge-number',transform:`translate(${mx},${my})`});g.append(svg('circle',{r:10}));const label=svg('text',{});label.textContent=i+1;g.append(label);root.append(g);
     });
   }
-  document.querySelectorAll('[data-lang]').forEach(e=>e.addEventListener('click',()=>{lang=e.dataset.lang;try{localStorage.setItem('knowledge-lang',lang);}catch(_){}if(['zh','en'].includes(new URLSearchParams(location.search).get('lang')))save();render();}));
+  // A switch waits for that language's titles (details/titles.<lang>.js) unless they are here; on a failed load it switches anyway (titles fall back).
+  document.querySelectorAll('[data-lang]').forEach(e=>e.addEventListener('click',()=>{const next=e.dataset.lang;const go=()=>{lang=next;try{localStorage.setItem('knowledge-lang',lang);}catch(_){}if(['zh','en'].includes(new URLSearchParams(location.search).get('lang')))save();render();};if(titlesLoaded(next))go();else loadChunk(titleChunk(next)).then(go,go);}));
   document.querySelectorAll('[data-view]').forEach(e=>e.addEventListener('click',()=>{state.view=e.dataset.view;save();render();}));
   $('search').addEventListener('input',()=>{state.q=$('search').value;state.view='list';save();render();});
   $('group').addEventListener('change',()=>{state.group=$('group').value;state.view='list';save();render();});

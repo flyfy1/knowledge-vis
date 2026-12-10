@@ -4,7 +4,9 @@
 //  - the up-front index holds no question titles (`Q` moved to details/question-list.js on 2026-12-02);
 //  - index + every details chunk, merged the way atlas/app.js does (question list first or last),
 //    equal the complete graph in data.js + questions.js of the same build;
-//  - the index stays under the 160,000-byte up-front limit.
+//  - format v4 (2026-12-10): no concept title is in the index; details/titles.<zh|en>.js hold them, and
+//    the index + the larger title file (what a first visit loads) stay under the 160,000-byte limit;
+//  - a title file works before or after app.js (it fills the titles and lists its language in titleLangs).
 // Nothing in the repository is written.
 const assert = require('node:assert/strict'), fs = require('node:fs'), os = require('node:os'), path = require('node:path'),
   vm = require('node:vm'), { spawnSync } = require('node:child_process');
@@ -25,7 +27,11 @@ try {
 
   const indexJS = fs.readFileSync(path.join(dir, 'atlas-index.js'), 'utf8');
   const bytes = Buffer.byteLength(indexJS, 'utf8');
-  ok(bytes <= 160000, `atlas-index.js ${bytes} bytes within the 160,000-byte limit`);
+  const titleBytes = {};
+  for (const l of ['zh', 'en']) titleBytes[l] = fs.statSync(path.join(dir, 'details', `titles.${l}.js`)).size;
+  const upfront = bytes + Math.max(titleBytes.zh, titleBytes.en);
+  ok(upfront <= 160000, `atlas-index.js ${bytes} + larger title file ${Math.max(titleBytes.zh, titleBytes.en)} = ${upfront} bytes within the 160,000-byte limit`);
+  for (const n of want.nodes) ok(!indexJS.includes('|' + n.title.zh) && !indexJS.includes('|' + n.title.en), `title not in the index: ${n.id}`);
   ok(!/\bconst Q\b/.test(indexJS), 'no Q constant up front');
   for (const q of want.questions) ok(!indexJS.includes(q.question.zh) && !indexJS.includes(q.question.en), `question title not up front: ${q.id}`);
 
@@ -35,6 +41,13 @@ try {
     vm.runInNewContext(indexJS, box);
     const A = box.window.ATLAS;
     ok(A.partial === true && Array.isArray(A.questions) && A.questions.length === 0, 'index starts with an empty question list');
+    for (const l of ['zh', 'en']) ok(/^details\/titles\.(zh|en)\.js\?v=[0-9a-f]{10}$/.test(A.chunks['titles.' + l]), `titles.${l} is a hashed chunk`);
+    ok(A.nodes.every(n => n.title.zh === '' && n.title.en === ''), 'titles start empty');
+    // A title file run before app.js defines addDetails still fills the titles and records its language.
+    if (questionListFirst) {
+      vm.runInNewContext(fs.readFileSync(path.join(dir, A.chunks['titles.zh'].split('?')[0]), 'utf8'), box);
+      ok(A.titleLangs.length === 1 && A.titleLangs[0] === 'zh' && A.nodes.every(n => n.title.zh !== ''), 'zh titles before addDetails');
+    }
     ok(typeof A.chunks['question-list'] === 'string' && /^details\/question-list\.js\?v=[0-9a-f]{10}$/.test(A.chunks['question-list']), 'question list is a hashed chunk');
     const byId = new Map(A.nodes.map(n => [n.id, n])), edgeById = new Map(A.edges.map(e => [e.id, e])), trailById = new Map(A.trails.map(t => [t.id, t]));
     const qById = new Map(), pending = new Map(); let listLoaded = false;
@@ -62,7 +75,7 @@ try {
     assert.deepStrictEqual(got.trails, want.trails.map(t => t.stationTasks ? { ...t, tasks: t.stationTasks.map(x => x.node) } : t)); checks++;
     assert.deepStrictEqual(got.questions, want.questions); checks++;
   }
-  console.log(JSON.stringify({ pass: true, checks, indexBytes: bytes, questions: want.questions.length, scope: 'index format v3 + lazy question list; repository untouched' }));
+  console.log(JSON.stringify({ pass: true, checks, indexBytes: bytes, titleBytes, upfront, questions: want.questions.length, scope: 'index format v4 (titles per language) + lazy question list; repository untouched' }));
 } finally {
   if (!given) fs.rmSync(dir, { recursive: true, force: true });
 }

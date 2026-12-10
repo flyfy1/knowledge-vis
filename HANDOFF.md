@@ -406,7 +406,7 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 ### 等 Yangyu 决定
 
 2026-11-17/18 新增（都不影响线上）：
-- **图谱首屏索引上限**：登记 9 篇长文后 `atlas/atlas-index.js` 约 153 KB，超过 150,000 字节的上限；team lead 临时提到 160,000（`5a55828e`，已报告 Yangyu）。正式的办法是压缩索引（方案 B，例如长文概念不再每行重复 lesson slug），要在下一批长文导入前做完并独立评审；见 specs/atlas-search-index.md「Limits」。
+- **图谱首屏索引上限**：登记 9 篇长文后 `atlas/atlas-index.js` 约 153 KB，超过 150,000 字节的上限；team lead 临时提到 160,000（`5a55828e`，已报告 Yangyu）。正式的办法是压缩索引（方案 B，例如长文概念不再每行重复 lesson slug），要在下一批长文导入前做完并独立评审；见 specs/atlas-search-index.md「Limits」。**2026-12-10 已解决**：格式 v4 把概念标题按语言拆到 `atlas/details/titles.zh.js` / `titles.en.js`，读者只先加载自己语言那份；首屏 148,953 → 104,884（英）/ 97,309（中）字节，上限 160,000 现在算「索引 + 较大的标题文件」，还能放约 650–700 个概念（specs/atlas-search-index.md「Index format v4」）。
 - a-secret-in-public 里 RSA-896 那一句的措辞（评审记录 §4），等 Yangyu 看一眼。
 - `variants/claude-code/` 对照页：换成 Claude Code 版的四课，两栏现在指向同一版本，要不要改。
 - power-converters 的两个图谱 core 测试（`atlas/tests/capacitor-rate-core.cjs`、`volt-second-core.cjs`）钉的提交 `1707df17` 不在本仓库，一直失败；是否改钉 `b5a9d242`。
