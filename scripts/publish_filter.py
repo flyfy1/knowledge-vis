@@ -27,16 +27,29 @@ FILE_GLOBS = ['*.md', '*.cjs', 'REGISTRY.json', '*.bak', '*.tmp', '*.orig', '*.b
               '.env*', '.git*']
 
 
+def _is_any_dir(parts, idx):
+    part = parts[idx]
+    if part not in ANY_DIRS:
+        return False
+    # health/evidence/ and en/health/evidence/ are a real public subtopic, not internal evidence/ notes.
+    if part == 'evidence' and (
+        (idx == 1 and parts[0] == 'health') or
+        (idx == 2 and parts[0] == 'en' and parts[1] == 'health')
+    ):
+        return False
+    return True
+
+
 def is_internal_dir(rel):
     """rel: a directory path relative to the site root, '/'-separated."""
     parts = rel.strip('/').split('/')
-    return parts[-1] in ANY_DIRS or (len(parts) == 1 and parts[0] in TOP_DIRS)
+    return _is_any_dir(parts, len(parts) - 1) or (len(parts) == 1 and parts[0] in TOP_DIRS)
 
 
 def is_internal(rel):
     """rel: a file path relative to the site root, '/'-separated."""
     parts = rel.strip('/').split('/')
-    if any(part in ANY_DIRS for part in parts[:-1]) or (len(parts) > 1 and parts[0] in TOP_DIRS):
+    if any(_is_any_dir(parts, i) for i in range(len(parts) - 1)) or (len(parts) > 1 and parts[0] in TOP_DIRS):
         return True
     if len(parts) == 1 and parts[0] in TOP_FILES:
         return True
