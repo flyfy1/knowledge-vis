@@ -218,15 +218,20 @@ OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<package> NODE_PATH=…
 OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-browser.cjs
 ```
 
-## Numbers (local package of 2026-12-10, `tests/offline-browser.cjs` in Chrome)
+## Numbers (2026-12-10, `tests/offline-browser.cjs` in Chrome; live = knowledge.integ.life at 75811392)
 
-- **Tier 0**: 21 files, 1.19 MB raw, about 0.37 MB gzipped on the wire. The largest are `offline-pages.json`
-  (0.49 MB raw, 0.10 MB gzip) and `pages.config.js` (0.35 MB, already loaded by the home).
-- **Tier 2 after two essays** (neighbours only): 24 pages, 390 requests, 5.6 MB.
-- **Third read** (engaged): search pack + neighbours, 13 items, 519 requests, 14.8 MB (search pack 11.5 MB).
-- **Fourth read** (second in `computing`): category fill capped at 40 items, 628 requests, 8.2 MB; computing went
-  from 11 to 51 of 90 pages stored.
-- Whole site with "Save all": 810 pages + search pack, about 108 MB.
+- **Tier 0**: 21 files, 1.20 MB raw, about 0.37 MB gzipped on the wire (Cloudflare gzips `.json`/`.mjs`). The
+  largest are `offline-pages.json` (0.49 MB raw, 0.10 MB gzip) and `pages.config.js` (0.35 MB, which the home loads
+  anyway). Returning readers download it again after every release.
+- **Tier 2 after two essays** (neighbours only, live): 24 pages, 390 requests, 5.6 MB.
+- **Third read** (engaged, live): search pack + neighbours, 13 items, 519 requests, 14.8 MB (search pack 11.5 MB).
+- **Fourth read** (second in `computing`, live): stopped at the cap, 41 new items, 648 requests, 8.5 MB;
+  computing went from 11 to 52 of 90 pages stored. Storage after the whole flow: 37 MB.
+- **After a release** (local): 120 items checked, 79 already stored and re-stamped, 41 new, 575 requests, 7.3 MB.
+- **Save all** (local server): 811 items, 8,680 files, 111 MB in 11 s. Afterwards an essay view reaches
+  `KGOffline.idle()` in 3.2 s, 3 s of which is the deliberate start delay.
+- **Upgrade from the previous build** (local, persistent Chrome profile): pages and `/en/` pages saved by the old
+  worker open offline after one online navigation, with no failed requests.
 
 ## Limits
 
@@ -238,7 +243,11 @@ OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-
 - **Cloudflare** edge-caches `.js`/`.css` for 4 h: a changed `site-nav.js` (search tolerance) reaches readers within
   4 h unless its `?v=` is bumped. `.mjs` and `.json` are not edge-cached (checked at deploy).
 - Pages deleted from the site stay cached until 「清除离线数据」; stale Pagefind shards are pruned when the search
-  pack is downloaded again.
+  pack is downloaded again. Asset copies the old worker keyed under `/en/` stay until clearing (still used offline).
+- A background tab holding the `kg-offline-auto` lock is throttled by the browser and keeps the visible tab from
+  prefetching until it finishes or closes.
+- `/site-nav.js?v=sn-20261121a` is edge-cached by Cloudflare (`max-age=14400`, HIT): the search-modal change reaches
+  readers within up to 4 h edge + 4 h browser cache unless the `?v=` is bumped site-wide.
 
 ## Not done / later
 

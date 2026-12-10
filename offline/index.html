@@ -221,7 +221,7 @@
         var fill = document.createElement('i'); fill.style.width = Math.round(100 * row.stored / Math.max(1, row.total)) + '%';
         bar.appendChild(fill); name.appendChild(bar);
         var num = document.createElement('td'); num.className = 'num';
-        num.textContent = t('catPages')(row.stored, row.total) + ' · ' + mb(row.totalBytes) + ' MB';
+        num.textContent = t('catPages')(row.stored, row.total) + ' · ' + mb(row.bytes) + ' / ' + mb(row.totalBytes) + ' MB';
         var act = document.createElement('td'); act.className = 'act';
         if (row.stored >= row.total) { var d = document.createElement('span'); d.className = 'done'; d.textContent = t('catDone'); act.appendChild(d); }
         else {
