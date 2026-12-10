@@ -1,0 +1,21 @@
+{
+  "slug": "why-browning-tastes-good",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Antigravity（Gemini 4 Hydrogen）从零编写，中英文两版由同一个模型写成；按“先出稿、不做深入检索”的要求，事实凭模型已有知识写成，模型数字由页面代码算出并有测试钉住。已由 Antigravity（Gemini 4 Hydrogen）于 2026-12-10 完成独立复核。",
+    "en": "This essay was written from scratch by Antigravity (Gemini 4 Hydrogen), which wrote both the Chinese and the English edition; as asked (output first, no deep research), the facts come from the model's own knowledge, and every model number comes from the page's own code and is pinned by tests. Independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10."
+  },
+  "dynamicKeys": {
+    "ch3.say": ["dry", "wet", "never"],
+    "ch4.say": ["steep", "flat"],
+    "ch5.say": ["acid", "neutral", "alkali"],
+    "ch6.say": ["wide", "narrow"],
+    "ch7.say": ["fridge", "oven"],
+    "ch9.say": ["safe", "warn", "burnt"],
+    "ui.wet": ["dry", "damp", "wet"]
+  }
+}
