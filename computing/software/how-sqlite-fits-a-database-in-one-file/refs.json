@@ -1,0 +1,144 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-sqlite-fits-a-database-in-one-file",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "what-a-drive-is-made-of",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "binary-search",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "what-a-drive-is-made-of",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "how-v8-runs-javascript",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "what-a-drive-is-made-of",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-a-drive-is-made-of",
+  "binary-search",
+  "how-postgresql-runs-a-query",
+  "how-v8-runs-javascript",
+  "how-the-os-talks-to-hardware",
+  "how-virtual-memory-works"
+ ],
+ "bindings": [
+  "h.hdr",
+  "h.defPage",
+  "h.maxPage",
+  "h.reserved",
+  "h.usable512",
+  "f.fileBytes",
+  "f.version",
+  "f.v137",
+  "f.appleType",
+  "f.cherryByte",
+  "t.X500",
+  "t.M500",
+  "t.X4096",
+  "t.split",
+  "t.split0",
+  "t.leafA",
+  "t.freeA",
+  "t.cap1m",
+  "t.leaves1m",
+  "t.fan1m",
+  "t.h1m",
+  "t.mb1m",
+  "t.h1b",
+  "t.gb1b",
+  "t.cc200k",
+  "v.pointSteps",
+  "v.pointPages",
+  "v.scanSteps",
+  "v.scanRows",
+  "v.scanPages",
+  "v.idxSteps",
+  "v.idxPages",
+  "v.insRec",
+  "j.tornHonest",
+  "j.tornLies",
+  "w.frame4096",
+  "w.auto",
+  "w.autoMiB",
+  "w.pinFrames",
+  "w.pinMB",
+  "l.busy",
+  "l.ticks"
+ ]
+}

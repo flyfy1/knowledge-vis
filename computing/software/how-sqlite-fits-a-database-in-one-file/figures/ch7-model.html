@@ -1,0 +1,9 @@
+<figure class="lab" id="lab-ch7-model">
+    <h3 data-i18n="ch7.model.title"></h3>
+    <p class="how" data-i18n="ch7.model.how"></p>
+    <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch7.ctl.mode"><span class="lbl" data-i18n="ch7.ctl.mode"></span><label><input type="radio" name="c7Mode" value="wal" checked><span data-i18n="ch7.ctl.m.wal"></span></label><label><input type="radio" name="c7Mode" value="journal"><span data-i18n="ch7.ctl.m.journal"></span></label></div><label class="chk"><input type="checkbox" id="c7Long" checked><span data-i18n="ch7.ctl.long"></span></label></div>
+    <div class="ctl"><label class="rng"><span data-i18n="ch7.ctl.len"></span><input type="range" id="c7Len" min="10" max="180" step="10" value="140"><output id="c7Leno" for="c7Len"></output></label></div>
+    <canvas class="cv" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch7.read.commits"></span><b id="c7Commits" class="n"></b></div><div><span data-i18n="ch7.read.busy"></span><b id="c7Busy" class="r"></b></div><div><span data-i18n="ch7.read.max"></span><b id="c7Max" class="g"></b></div><div><span data-i18n="ch7.read.size"></span><b id="c7Size"></b></div></div>
+    <p class="say" id="c7Say" aria-live="polite"></p>
+  </figure>

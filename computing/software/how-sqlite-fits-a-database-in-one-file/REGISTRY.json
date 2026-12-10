@@ -1,0 +1,122 @@
+{
+  "slug": "how-sqlite-fits-a-database-in-one-file",
+  "path": "computing/software/how-sqlite-fits-a-database-in-one-file/",
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "title": {
+    "zh": "SQLite 怎么把一整个数据库装进一个文件",
+    "en": "How SQLite Fits a Whole Database in One File"
+  },
+  "desc": {
+    "zh": "一条 INSERT 之后，那个 .db 文件里到底改了哪些字节，断电为什么不会坏？这篇按 SQLite 的文件格式文档和本机 sqlite3 3.54.0 的实际输出，把一个数据库文件从第一个字节拆到最后一个：100 字节文件头与页、cell 与 varint 与 serial type、按 rowid 追加时的页分裂、EXPLAIN 打印出来的字节码、回滚日志与两次以上的 fsync、WAL 的帧与校验和与被长读事务卡住的检查点、五级文件锁与唯一的写者，以及它凭什么敢说可靠。五个可动手模型都用页面里重写的同一套格式运行，并逐字节对照真实的 sqlite3 输出。",
+    "en": "After one INSERT, which bytes of the .db file actually change, and why does a power cut not corrupt it? Following SQLite's file-format documents and the real output of a local sqlite3 3.54.0, this essay takes a database file apart from its first byte to its last: the 100-byte header and pages, cells, varints and serial types, the page split on rowid-order appends, the bytecode EXPLAIN prints, the rollback journal and its fsyncs, WAL frames, checksums and the checkpoint a long reader holds back, the five file locks and the single writer, and why SQLite can claim to be reliable. Five hands-on models run the same format in the page and are checked byte for byte against real sqlite3 output."
+  },
+  "tags": [
+    { "zh": "SQLite", "en": "SQLite" },
+    { "zh": "文件格式", "en": "File Format" },
+    { "zh": "日志与崩溃恢复", "en": "Journals & Crash Recovery" },
+    { "zh": "软件原理", "en": "How Software Works" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "sqlite-file-format-pages",
+      "title": { "zh": "SQLite 文件格式：100 字节文件头与页", "en": "SQLite file format: the 100-byte header and pages" },
+      "desc": {
+        "zh": "SQLite 数据库是一个由等大页组成的文件；第 1 页前 100 字节是文件头（魔数、页大小、修改计数、页数、空闲链表、schema cookie），每页内部是页头、按键排序的 cell 指针数组和从页尾往前堆的 cell。",
+        "en": "An SQLite database is one file of equal-sized pages; the first 100 bytes of page 1 are the header (magic string, page size, change counter, page count, freelist, schema cookie), and each page holds a header, a key-ordered cell pointer array and cells packed from the end."
+      },
+      "anchor": "#ch2",
+      "aliases": {
+        "zh": ["SQLite 文件格式", "SQLite 文件头", "SQLite 页大小", "sqlite db 文件结构"],
+        "en": ["sqlite file format", "sqlite database header", "sqlite page size"]
+      },
+      "relatedPages": ["what-a-drive-is-made-of", "binary-search"]
+    },
+    {
+      "id": "sqlite-btree-cells",
+      "title": { "zh": "SQLite B 树页：cell、varint、serial type 与页分裂", "en": "SQLite B-tree pages: cells, varints, serial types and splits" },
+      "desc": {
+        "zh": "SQLite 的表是以 rowid 为键的 B+ 树、索引是 B 树；一行是一个 cell（varint 长度、varint rowid、记录头里的 serial type 和紧凑的记录体），大行溢出到链式溢出页；按 rowid 追加时 balance_quick 让旧叶子保持全满。",
+        "en": "SQLite tables are B+ trees keyed by rowid and indexes are B-trees; a row is a cell (varint length, varint rowid, a record of serial types and packed values), large rows spill to chained overflow pages, and rowid-order appends keep old leaves full via balance_quick."
+      },
+      "anchor": "#ch4",
+      "aliases": {
+        "zh": ["SQLite B 树", "SQLite varint", "SQLite 动态类型", "SQLite 记录格式", "SQLite 页分裂"],
+        "en": ["sqlite b-tree", "sqlite varint", "sqlite record format", "sqlite dynamic typing"]
+      },
+      "relatedPages": ["how-postgresql-runs-a-query"]
+    },
+    {
+      "id": "sqlite-vdbe-bytecode",
+      "title": { "zh": "SQLite 字节码（VDBE）与查询规划器", "en": "SQLite bytecode (VDBE) and the query planner" },
+      "desc": {
+        "zh": "SQLite 把每条 SQL 编译成寄存器式虚拟机的字节码程序，规划器在编译时选索引和遍历顺序；EXPLAIN 打印程序，EXPLAIN QUERY PLAN 打印计划，ANALYZE 写入 sqlite_stat1 供规划器估算。",
+        "en": "SQLite compiles each SQL statement into a bytecode program for a register-based virtual machine, with the planner choosing indexes and loop order at compile time; EXPLAIN prints the program, EXPLAIN QUERY PLAN the plan, and ANALYZE fills sqlite_stat1 for its estimates."
+      },
+      "anchor": "#ch5",
+      "aliases": {
+        "zh": ["SQLite EXPLAIN", "SQLite 字节码", "SQLite 查询规划器", "VDBE"],
+        "en": ["sqlite explain", "sqlite bytecode", "sqlite query planner", "sqlite vdbe"]
+      },
+      "relatedPages": ["how-v8-runs-javascript", "how-postgresql-runs-a-query"]
+    },
+    {
+      "id": "sqlite-rollback-journal-atomic-commit",
+      "title": { "zh": "SQLite 回滚日志与原子提交", "en": "SQLite rollback journal and atomic commit" },
+      "desc": {
+        "zh": "回滚日志模式下 SQLite 先把要改的原始页写进 -journal 并 fsync，再改数据库并 fsync，删除日志即提交；断电后热日志把原始页抄回。前提是 fsync 不说谎。",
+        "en": "In rollback-journal mode SQLite copies the original pages into a -journal file and fsyncs it, then writes and fsyncs the database, and deleting the journal is the commit; after a crash a hot journal copies the originals back. It assumes fsync does not lie."
+      },
+      "anchor": "#ch6",
+      "aliases": {
+        "zh": ["SQLite 回滚日志", "SQLite 原子提交", "SQLite 断电", "SQLite 热日志"],
+        "en": ["sqlite rollback journal", "sqlite atomic commit", "sqlite hot journal"]
+      },
+      "relatedPages": ["how-the-os-talks-to-hardware", "what-a-drive-is-made-of"]
+    },
+    {
+      "id": "sqlite-wal-checkpoint",
+      "title": { "zh": "SQLite WAL 模式与检查点", "en": "SQLite WAL mode and checkpoints" },
+      "desc": {
+        "zh": "WAL 模式把新页追加成带盐和累积校验和的帧，提交是一个有效的提交帧；读者按 wal-index 里的读标记读快照，检查点把帧抄回数据库，长读事务会让 WAL 无法倒带而持续增长。",
+        "en": "WAL mode appends new pages as frames with salts and cumulative checksums, a valid commit frame is the commit, readers see a snapshot through their read mark in the wal-index, and checkpoints copy frames back; a long reader stops the WAL from resetting so it keeps growing."
+      },
+      "anchor": "#ch7",
+      "aliases": {
+        "zh": ["SQLite WAL", "SQLite WAL 模式", "SQLite 检查点", "sqlite -wal -shm 文件", "SQLite WAL 文件变大"],
+        "en": ["sqlite wal", "sqlite wal mode", "sqlite checkpoint", "sqlite wal file growing"]
+      },
+      "relatedPages": ["how-postgresql-runs-a-query", "how-virtual-memory-works"]
+    },
+    {
+      "id": "sqlite-locking-single-writer",
+      "title": { "zh": "SQLite 文件锁与单写者", "en": "SQLite file locks and the single writer" },
+      "desc": {
+        "zh": "回滚日志模式下连接在 UNLOCKED、SHARED、RESERVED、PENDING、EXCLUSIVE 五级锁之间升级，最多一个 RESERVED 即最多一个写者；拿不到锁返回 SQLITE_BUSY。WAL 模式下读写互不阻塞，但写者仍只有一个。",
+        "en": "In rollback mode a connection climbs through UNLOCKED, SHARED, RESERVED, PENDING and EXCLUSIVE, and at most one RESERVED means at most one writer; failing to get a lock returns SQLITE_BUSY. In WAL mode readers and the writer do not block each other, but there is still one writer."
+      },
+      "anchor": "#ch8",
+      "aliases": {
+        "zh": ["SQLite 锁", "SQLITE_BUSY", "database is locked", "SQLite 并发写", "BEGIN IMMEDIATE"],
+        "en": ["sqlite locking", "sqlite_busy", "sqlite database is locked", "sqlite concurrent writes"]
+      },
+      "relatedPages": ["how-the-os-talks-to-hardware"]
+    },
+    {
+      "id": "sqlite-frontier",
+      "title": { "zh": "SQLite 前沿：WASM、并发写分支、复制与重写", "en": "SQLite frontier: WASM, concurrent-write branches, replication and rewrites" },
+      "desc": {
+        "zh": "截至 2026 年 12 月：官方 WASM + OPFS 构建、JSONB 与 STRICT 已确立；begin-concurrent 与 wal2 分支、Litestream / LiteFS 复制、D1 等服务端用法已演示；libSQL 与 Rust 重写的并发写入属厂商声称。",
+        "en": "As of December 2026: the official WASM + OPFS build, JSONB and STRICT tables are established; the begin-concurrent and wal2 branches, Litestream / LiteFS replication and server-side uses such as D1 are demonstrated; libSQL and the Rust rewrite's concurrent writes are vendor claims."
+      },
+      "anchor": "#ch10",
+      "aliases": {
+        "zh": ["SQLite 前沿", "SQLite WASM", "libSQL", "Litestream"],
+        "en": ["sqlite frontier", "sqlite wasm", "libsql", "litestream"]
+      },
+      "relatedPages": ["how-postgresql-runs-a-query"]
+    }
+  ]
+}

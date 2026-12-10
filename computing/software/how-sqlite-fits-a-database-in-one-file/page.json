@@ -1,0 +1,130 @@
+{
+  "slug": "how-sqlite-fits-a-database-in-one-file",
+  "kind": "essay",
+  "tags": [
+    {
+      "zh": "SQLite",
+      "en": "SQLite"
+    },
+    {
+      "zh": "文件格式",
+      "en": "File Format"
+    },
+    {
+      "zh": "日志与崩溃恢复",
+      "en": "Journals & Crash Recovery"
+    },
+    {
+      "zh": "软件原理",
+      "en": "How Software Works"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "path": "computing/software/how-sqlite-fits-a-database-in-one-file/",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude 从零编写，文件格式对照 sqlite.org 文档，所有字节与 EXPLAIN 输出取自本机 sqlite3 3.54.0 并由 tools/crosscheck.cjs 逐字节核对（独立评审待做）。",
+    "en": "Written from scratch by Claude against the sqlite.org format documents; every byte and EXPLAIN listing comes from the local sqlite3 3.54.0 and is checked byte for byte by tools/crosscheck.cjs (independent review pending)."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "leaf",
+      "split",
+      "ov"
+    ],
+    "ch2.ptype": [
+      "schema",
+      "leaf",
+      "root",
+      "ov"
+    ],
+    "ch4.say": [
+      "fit",
+      "spill"
+    ],
+    "ch5.say": [
+      "idle",
+      "run",
+      "done"
+    ],
+    "ch5.note": [
+      "Init",
+      "Transaction",
+      "Goto",
+      "OpenRead",
+      "OpenWrite",
+      "Integer",
+      "String8",
+      "SoftNull",
+      "SeekRowid",
+      "Column",
+      "ResultRow",
+      "Halt",
+      "Rewind",
+      "Next",
+      "Le",
+      "SeekGE",
+      "IdxGT",
+      "DeferredSeek",
+      "NewRowid",
+      "MakeRecord",
+      "Insert"
+    ],
+    "ch6.say": [
+      "before",
+      "after",
+      "torn",
+      "safe"
+    ],
+    "ch6.step": [
+      "jw",
+      "js1",
+      "jh",
+      "js2",
+      "dA",
+      "dB",
+      "ds",
+      "jdel",
+      "fA",
+      "fB",
+      "ws",
+      "cA",
+      "cB",
+      "cs",
+      "wr"
+    ],
+    "ch7.say": [
+      "walIdle",
+      "walPinned",
+      "jrnIdle",
+      "jrnBusy"
+    ],
+    "ch6.cv": [
+      "old",
+      "new",
+      "torn"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
