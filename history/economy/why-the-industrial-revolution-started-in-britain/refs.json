@@ -1,0 +1,131 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-the-industrial-revolution-started-in-britain",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "logistic-growth",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "thermodynamics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "logistic-growth",
+  "why-some-countries-got-rich",
+  "carnot-cycle",
+  "thermodynamics"
+ ],
+ "bindings": [
+  "ch1.beta",
+  "ch1.nmax",
+  "ch1.j",
+  "ch1.peak",
+  "ch1.half",
+  "ch1.end",
+  "ch1.pop",
+  "ch1.popJ",
+  "ch1.thr",
+  "f.uk1820",
+  "f.cn1820",
+  "f.ratio1820",
+  "ch3.rate",
+  "ch3.jEn",
+  "ch3.eEn",
+  "ch3.jFr",
+  "ch3.eFr",
+  "ch3.jCn",
+  "ch3.eCn",
+  "ch3.beEn",
+  "ch7.mj",
+  "ch7.dN",
+  "ch7.dS",
+  "ch7.dW",
+  "ch7.d14",
+  "ch7.d44",
+  "ch7.dB",
+  "ch7.effN",
+  "ch7.lbN",
+  "ch7.tonN",
+  "ch7.effW",
+  "ch7.lbW",
+  "ch7.tonW",
+  "ch7.price",
+  "ch7.saved",
+  "ch7.roy",
+  "ch7.imp14",
+  "ch7.impAll",
+  "ch7.carN",
+  "ch7.car44",
+  "ch7.eff44",
+  "ch8.s",
+  "ch8.gM",
+  "ch8.gT",
+  "ch8.n",
+  "ch8.g0",
+  "ch8.g40",
+  "ch8.g70",
+  "ch8.sh70",
+  "ch8.cross",
+  "ch9.y",
+  "ch9.w",
+  "ch9.yIdx",
+  "ch9.wIdx",
+  "ch9.ratio",
+  "ch9.fall"
+ ]
+}
