@@ -76,7 +76,8 @@ def build_package(directory, revision):
     with tempfile.TemporaryDirectory(prefix='visual-publish-meta-', dir=pathlib.Path(directory).parent) as meta:
         # Export only committed files. Uncommitted drafts never enter the release.
         archive = subprocess.Popen(['git', 'archive', 'HEAD'], cwd=ROOT, stdout=subprocess.PIPE)
-        excluded = ['.github', 'node_modules', '.agent', '.runs', 'worklog', 'specs', 'docs', 'tests', 'evidence', 'provenance', 'platform-shots', 'platform-review-shots']
+        # Note: 'evidence' is handled by publish_filter.prune() below so health/evidence/ is preserved.
+        excluded = ['.github', 'node_modules', '.agent', '.runs', 'worklog', 'specs', 'docs', 'tests', 'provenance', 'platform-shots', 'platform-review-shots']
         try:
             subprocess.run(['tar', '-x', '-C', directory, *['--exclude=' + item for item in excluded]], stdin=archive.stdout, check=True)
         finally:
