@@ -5,6 +5,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const zlib = require('node:zlib');
 const {inject, references, BLOCK} = require('../scripts/inject-offline.cjs');
 const REPO = path.join(__dirname, '..');
 
@@ -32,7 +33,7 @@ const root = fs.mkdtempSync('/tmp/agent-tasks/visual-offline-test-');
 const write = (file, text) => { fs.mkdirSync(path.dirname(path.join(root, file)), {recursive: true}); fs.writeFileSync(path.join(root, file), text); };
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 try {
-  for (const f of ['sw.mjs', 'manifest.webmanifest', 'offline/index.html']) write(f, fs.readFileSync(path.join(REPO, f), 'utf8'));
+  for (const f of ['sw.mjs', 'offline-sync.mjs', 'manifest.webmanifest', 'offline/index.html']) write(f, fs.readFileSync(path.join(REPO, f), 'utf8'));
   for (const f of ['icons/icon-192.png', 'icons/icon-512.png', 'favicon.svg']) write(f, 'png');
   write('index.html', '<html><head><title>Home</title><script src="pages.config.js?v=7"></script><script defer src="/google-analytics.js?v=1" data-page="/"></script></head><body></body></html>');
   write('pages.config.js', 'x');
@@ -54,6 +55,18 @@ try {
   write('redirect.html', '<head><meta http-equiv="refresh" content="0;url=/"></head>');
   write('topic/index.html', '<html><head><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../?category=topic"><title>Topic</title></head><body></body></html>');
   write('topic/loose.js', 'x');
+  // Graph: a second lesson linking to the first from its copy script, a registry edge via a concept id, an edition.
+  write('physics/a/two/index.html', '<html><head><title>Two</title><script src="copy.zh.js"></script></head><body><a href="../../../">home</a></body></html>');
+  write('physics/a/two/copy.zh.js', 'var C = {t: "<a href=\\"../lesson/#ch2\\">see</a> <a href=\\"/en/physics/a/lesson/deeper/\\">en</a> <a href=\\"../../../topic/\\">r</a>"};');
+  write('variants/cc/two/index.html', '<html><head><title>Two (cc)</title></head><body><a href="../../../physics/a/two/">orig</a></body></html>');
+  write('site-registry.json', JSON.stringify({pages: {lesson: {path: 'physics/a/lesson/'}, two: {path: 'physics/a/two/', href: 'variants/cc/two/'}},
+    concepts: {'lesson-idea': {page: 'lesson'}}, edges: [{type: 'seeAlso', from: 'lesson-idea', to: 'two#step1'}], backlinks: {}}));
+  write('site-nav-data.js', 'window.SITE_NAV_DATA = {"cats":{"physics":{"zh":"物理","en":"Physics"}},"pages":[["","physics/a/two/","二","Two","physics","a",["cc"]]]};');
+  write('pagefind/pagefind.js', 'pf'); write('pagefind/pagefind-entry.json', '{}'); write('pagefind/pagefind-ui.js', 'ui');
+  write('pagefind/index/zh_1.pf_index', 'i1'); write('pagefind/filter/zh_1.pf_filter', 'f');
+  fs.mkdirSync(path.join(root, 'pagefind/fragment'), {recursive: true});
+  fs.writeFileSync(path.join(root, 'pagefind/fragment/zh_a.pf_fragment'), zlib.gzipSync('pagefind_dcd{"url":"/physics/a/lesson/","content":"x"}'));
+  fs.writeFileSync(path.join(root, 'pagefind/fragment/en_a.pf_fragment'), zlib.gzipSync('pagefind_dcd{"url":"/en/physics/a/lesson/","content":"x"}'));
 
   assert.throws(() => inject(root), /Release id/);
   inject(root, 'rel-1');
@@ -63,21 +76,36 @@ try {
     assert.ok(read(f).includes(BLOCK + '</head>'), f);
   }
   assert.ok(!read('redirect.html').includes('offline') && !read('topic/index.html').includes('offline'), 'redirect pages untouched');
-  assert.ok(BLOCK.includes("register('/sw.mjs'") && BLOCK.includes('rel="manifest"'));
+  assert.ok(BLOCK.includes("register('/sw.mjs'") && BLOCK.includes('rel="manifest"') && BLOCK.includes("'/offline-sync.mjs'"));
 
   const sw = read('sw.mjs');
   assert.ok(sw.includes('/*release*/"rel-2"/*/release*/'));
   const shell = JSON.parse(sw.match(/\/\*shell\*\/(.*?)\/\*\/shell\*\//)[1]);
   assert.ok(shell.includes('/') && shell.includes('/offline/') && shell.includes('/pages.config.js?v=7'));
-  assert.ok(shell.includes('/site-nav.js') && !shell.includes('/site-nav-data.js'), 'shared runtime files that exist');
+  assert.ok(shell.includes('/offline-pages.json') && shell.includes('/offline-sync.mjs'), 'tier 0 has the manifest and the sync script');
+  assert.ok(stats.shellBytes > 0);
+  assert.ok(shell.includes('/site-nav.js') && shell.includes('/site-nav-data.js') && !shell.includes('/lesson-shell.js'), 'shared runtime files that exist');
   assert.ok(!shell.some(u => /google-analytics/.test(u)), 'GA loader never precached');
 
   const list = JSON.parse(read('offline-pages.json'));
   assert.equal(list.release, 'rel-2');
   const routes = list.pages.map(p => p.p);
   // No noindex page, offline page or template; redirect index pages are kept (they lead to the cached index).
-  assert.deepEqual(routes, ['/', '/physics/a/lesson/', '/physics/a/lesson/deeper/', '/topic/']);
-  assert.deepEqual(list.pages[3].f, [], 'a redirect page owns no files');
+  assert.deepEqual(routes, ['/', '/physics/a/lesson/', '/physics/a/lesson/deeper/', '/physics/a/two/', '/topic/', '/variants/cc/two/']);
+  assert.deepEqual(list.pages[4].f, [], 'a redirect page owns no files');
+  // Schema 2: category, neighbours, fragments, labels, search pack.
+  assert.equal(list.schema, 2);
+  const at = p => list.pages.find(pg => pg.p === p), idx = p => list.pages.findIndex(pg => pg.p === p);
+  assert.equal(at('/physics/a/two/').c, 'physics');
+  assert.equal(at('/variants/cc/two/').c, 'physics', 'an edition takes the category of its page');
+  assert.deepEqual(list.cats.physics, {zh: '物理', en: 'Physics'});
+  assert.deepEqual(at('/physics/a/two/').n.map(i => list.pages[i].p), ['/physics/a/lesson/', '/physics/a/lesson/deeper/'],
+    'links from the page script, /en/ mapped to the root route; home, redirects and other editions are never neighbours');
+  assert.ok(at('/physics/a/lesson/').n.includes(idx('/variants/cc/two/')), 'registry edge: concept id → page, default edition href');
+  assert.deepEqual(at('/variants/cc/two/').n, [idx('/physics/a/lesson/')], 'edition: no link to its own original');
+  assert.deepEqual(at('/physics/a/lesson/').s, ['zh_a.pf_fragment', 'en_a.pf_fragment']);
+  assert.deepEqual(list.search.core.map(f => f[0]), ['/pagefind/pagefind-entry.json', '/pagefind/pagefind.js', '/pagefind/filter/zh_1.pf_filter']);
+  assert.deepEqual(list.search.index, [['/pagefind/index/zh_1.pf_index', 2]]);
   const home = list.pages[0];
   assert.deepEqual(home.f.map(f => f[0]), ['pages.config.js?v=7', 'manifest.webmanifest']); // root: only its references (relative to "/")
   const lesson = list.pages[1];
@@ -87,7 +115,7 @@ try {
   assert.ok(files.includes('/site-nav.js?v=9') && files.includes('copy.en.js') && files.includes('figures/f1.html'));
   assert.ok(!files.some(f => /BRIEF|page\.json|deeper|layout|huge/.test(f)), files.join());
   assert.deepEqual(list.skipped, ['/physics/a/lesson/huge.bin']);
-  assert.ok(stats.bytes > 0 && stats.routes === 4);
+  assert.ok(stats.bytes > 0 && stats.routes === 6);
 } finally {
   fs.rmSync(root, {recursive: true, force: true});
 }
@@ -168,10 +196,63 @@ function loadWorker(release) {
   const kept = [...w.stores.get('visual-assets-v1').keys()].filter(k => k.includes('/a/app.js'));
   assert.deepEqual(kept, ['https://knowledge.integ.life/a/app.js?v=3']);
   w.setOnline(false);
+  // /en/ assets are symlinks to the root tree: stored once under the root path, found from either URL.
+  w.setOnline(true);
+  await w.request('https://knowledge.integ.life/en/x/app.js?v=1');
+  assert.ok(w.stores.get('visual-assets-v1').has('https://knowledge.integ.life/x/app.js?v=1') &&
+    !w.stores.get('visual-assets-v1').has('https://knowledge.integ.life/en/x/app.js?v=1'));
+  w.setOnline(false);
+  assert.equal((await w.request('https://knowledge.integ.life/x/app.js?v=9')).body, 'net:https://knowledge.integ.life/en/x/app.js?v=1');
+  assert.equal((await w.request('https://knowledge.integ.life/en/x/app.js?v=1')).body, 'net:https://knowledge.integ.life/en/x/app.js?v=1');
+  await w.request('https://knowledge.integ.life/en/x/', 'navigate'); // pages keep their /en/ key (offline: fallback, not /x/)
+  assert.ok(!w.stores.get('visual-pages-v1').has('https://knowledge.integ.life/x/'));
+  // The pages manifest is answered from this release's shell, never stored in ASSETS.
+  w.stores.get('visual-shell-r1').set('https://knowledge.integ.life/offline-pages.json', {body: 'shell-manifest'});
+  w.stores.get('visual-assets-v1').set('https://knowledge.integ.life/offline-pages.json', {body: 'stale'});
+  assert.equal((await w.request('https://knowledge.integ.life/offline-pages.json')).body, 'shell-manifest');
   // A new release replaces the shell cache but keeps the visited pages.
   const w2 = loadWorker('r2');
   for (const [k, v] of w.stores) w2.stores.set(k, v);
   await w2.lifecycle('install'); await w2.lifecycle('activate');
   assert.ok(!w2.stores.has('visual-shell-r1') && w2.stores.has('visual-shell-r2') && w2.stores.get('visual-pages-v1').size > 0);
+  assert.ok(!w2.stores.get('visual-assets-v1').has('https://knowledge.integ.life/offline-pages.json'), 'stale manifest copy dropped on activate');
+  w2.setOnline(true);
+  assert.equal((await w2.request('https://knowledge.integ.life/offline-pages.json')).body, 'net:https://knowledge.integ.life/offline-pages.json', 'no shell copy: network');
+
+  // --- offline-sync.mjs pure rules (tier 1/2) ---
+  const win = {caches: {}, fetch: () => {}, localStorage: {getItem: () => null, setItem: () => {}}};
+  vm.runInNewContext(fs.readFileSync(path.join(REPO, 'offline-sync.mjs'), 'utf8'), {window: win, URL, Promise, JSON, Math, Date, setTimeout});
+  // Results cross the VM realm: compare them as plain data.
+  const S = Object.fromEntries(Object.entries(win.KGOffline._).map(([k, f]) => [k, (...args) => {
+    const r = f(...args); return r && typeof r === 'object' ? JSON.parse(JSON.stringify(r)) : r;
+  }]));
+  assert.deepEqual(S.baseRoute('/en/physics/a/'), {route: '/physics/a/', en: true});
+  assert.deepEqual(S.baseRoute('/physics/a/index.html'), {route: '/physics/a/', en: false});
+  assert.deepEqual(S.baseRoute('/en'), {route: '/', en: true});
+  assert.equal(S.pathKey('/en/site-nav.js?v=3'), '/site-nav.js', 'en asset = root asset, query ignored');
+  assert.equal(S.pathKey('/en/x/figures/f.html?a'), '/en/x/figures/f.html', 'HTML keeps its /en/ key');
+  assert.deepEqual(S.fileList({p: '/a/', b: 5, f: [['app.js?v=1', 2], ['/site-nav.js?v=2', 3]], s: ['z.pf_fragment', 'e.pf_fragment']}, true).map(f => f.u),
+    ['/en/a/', '/en/a/app.js?v=1', '/site-nav.js?v=2', '/pagefind/fragment/e.pf_fragment']);
+  assert.equal(S.connectionOk({onLine: true}), true, 'no connection API (iOS, Firefox): online is enough');
+  assert.equal(S.connectionOk({onLine: false}), false);
+  assert.equal(S.connectionOk({onLine: true, connection: {saveData: true}}), false);
+  assert.equal(S.connectionOk({onLine: true, connection: {effectiveType: '2g'}}), false);
+  assert.equal(S.connectionOk({onLine: true, connection: {effectiveType: 'slow-2g'}}), false);
+  assert.equal(S.connectionOk({onLine: true, connection: {type: 'cellular', effectiveType: '4g'}}), false);
+  assert.equal(S.connectionOk({onLine: true, connection: {type: 'wifi', effectiveType: '4g'}}), true);
+  assert.equal(S.budgetBytes(200, 1000 * 1048576), 200 * 1048576);
+  assert.equal(S.budgetBytes(200, 100 * 1048576), 50 * 1048576, 'never above half the quota');
+  assert.equal(S.budgetBytes(0, 1e12), 0);
+  assert.equal(S.indexManifest({schema: 1, pages: []}), null, 'an older/newer schema is ignored');
+  const m = S.indexManifest({schema: 2, release: 'r', autoPageMaxBytes: 100, search: {core: [['/pagefind/pagefind.js', 1]], index: []}, pages: [
+    {p: '/a/', b: 10, c: 'x', n: [1, 3]}, {p: '/b/', b: 10, c: 'x', n: [0]}, {p: '/c/', b: 10, c: 'y', n: [0]},
+    {p: '/atlas/', b: 500, c: 'atlas', n: []}, {p: '/d/', b: 10, c: 'x', n: []}, {p: '/e/', b: 10, c: 'y', n: []}]});
+  const ids = list => list.map(it => it.search ? 'search' : (it.en ? 'en:' : '') + it.pg.p + ':' + it.why);
+  assert.deepEqual(ids(S.plan(m, {reads: [['/a/', 0, 1]]})), ['/a/:read', '/b/:neighbour'],
+    'one read: the page and its neighbours; hubs over the size cap are never automatic; no category fill yet');
+  assert.deepEqual(ids(S.plan(m, {reads: [['/c/', 1, 3], ['/a/', 1, 2], ['/b/', 1, 1]]})),
+    ['en:/c/:read', 'en:/a/:read', 'en:/b/:read', 'search', 'en:/d/:category'],
+    'engaged (3 reads): search pack, then the rest of each category read at least twice (x, not y)');
+  assert.deepEqual(ids(S.plan(m, {reads: [['/atlas/', 0, 1]]})), ['/atlas/:read'], 'a read hub is completed (deferred files) in tier 2');
   console.log('Offline: manifest, publication step (head block, shell, offline-pages.json) and worker routing passed.');
 })().catch(err => { console.error(err); process.exit(1); });

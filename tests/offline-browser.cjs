@@ -1,18 +1,27 @@
 'use strict';
-/* Browser check for offline reading (specs/offline.md). Needs a built publication package (the worker and the
-   head block exist only there) served at OFFLINE_BASE_URL, e.g. https://knowledge.integ.life/ after a deploy, or
-   a local package: python3 -m http.server 18871 --bind 127.0.0.1 --directory <package>.
-   With OFFLINE_PKG_DIR=<that package> it also rewrites the release in sw.mjs and checks that the new worker
-   takes over on the next navigation (the update flow); against production it only reports the live release.
-   Run with NODE_PATH pointing at a Playwright install. */
+/* Browser check for offline reading (specs/offline.md). Needs a built publication package (the worker, the head
+   block and offline-pages.json exist only there) served at OFFLINE_BASE_URL, e.g. https://knowledge.integ.life/
+   after a deploy, or a local package: python3 -m http.server 18871 --bind 127.0.0.1 --directory <package>.
+   Flow: home → two essays (tier 1) → wait for tier 2 (neighbours) → an English essay (third read: engaged →
+   search pack + category fill) → a category download on /offline/ → offline: the essays render, their labs
+   respond, a prefetched neighbour opens, /offline/ shows stats, search finds a stored page, an unsaved page shows
+   the fallback. With OFFLINE_PKG_DIR=<that package> it also checks the update flow (new release takes over).
+   Prints the numbers (tier 0, tier 2 requests and MB). Run with NODE_PATH pointing at a Playwright install;
+   OFFLINE_CHANNEL (default chrome) picks the browser. */
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const {chromium} = require('playwright');
 const BASE = (process.env.OFFLINE_BASE_URL || 'http://127.0.0.1:18871/').replace(/\/?$/, '/');
+const ORIGIN = new URL(BASE).origin;
 const PKG = process.env.OFFLINE_PKG_DIR;
 const ESSAYS = (process.env.OFFLINE_PAGES || 'computing/systems/how-pcie-works/,physics/electromagnetism/what-travels-through-empty-space/').split(',');
-const UNVISITED = process.env.OFFLINE_UNVISITED || 'economics/';
+const EN_ESSAY = process.env.OFFLINE_EN_PAGE || 'en/economics/markets/why-housing-costs-so-much/';
+const FOURTH = process.env.OFFLINE_FOURTH || 'computing/systems/how-a-gpu-computes/';
+const CATEGORY = process.env.OFFLINE_CATEGORY || 'society';
+const SEARCH = process.env.OFFLINE_SEARCH || 'PCIe';
+const UNVISITED = process.env.OFFLINE_UNVISITED || 'leetcode/4/';
+const mb = b => (b / 1048576).toFixed(2) + ' MB';
 
 async function release(page) {
   return page.evaluate(() => navigator.serviceWorker.ready.then(reg => new Promise(resolve => {
@@ -37,58 +46,172 @@ async function cachedPaths(page) {
     return out;
   });
 }
+// Tier 1 + tier 2 of the current page, as offline-sync.mjs reports it.
+async function settle(page, timeout = 240000) {
+  await page.waitForFunction(() => !!window.KGOffline, null, {timeout: 20000});
+  return page.evaluate(t => Promise.race([
+    window.KGOffline.idle().then(a => ({state: a.state, job: a.job ? {total: a.job.total, done: a.job.done, files: a.job.files, fetched: a.job.fetched, bytes: a.job.bytes, failed: a.job.failed, reason: a.job.reason} : null})),
+    new Promise(r => setTimeout(() => r({state: 'timeout'}), t))]), timeout);
+}
+// Operate the page's labs: up to 4 range inputs; something on the page (canvas pixels or text) must change.
+async function labsRespond(page) {
+  return page.evaluate(async () => {
+    const snap = () => [...document.querySelectorAll('canvas')].map(c => { try { return c.toDataURL().length + ':' + c.toDataURL().slice(-64); } catch (e) { return ''; } }).join('|') + document.body.innerText;
+    const ranges = [...document.querySelectorAll('input[type=range]')].slice(0, 4);
+    let changed = 0;
+    for (const r of ranges) {
+      r.scrollIntoView({block: 'center'});
+      await new Promise(res => setTimeout(res, 250));
+      const before = snap();
+      const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+      set.call(r, r.value === r.max ? r.min : r.max);
+      r.dispatchEvent(new Event('input', {bubbles: true}));
+      r.dispatchEvent(new Event('change', {bubbles: true}));
+      await new Promise(res => setTimeout(res, 400));
+      if (snap() !== before) changed++;
+    }
+    window.scrollTo(0, document.body.scrollHeight); // lazy figures at the end
+    await new Promise(res => setTimeout(res, 600));
+    return {ranges: ranges.length, changed};
+  });
+}
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({channel: process.env.OFFLINE_CHANNEL || 'chrome'});
   const context = await browser.newContext();
   // Keep analytics out of the check entirely (fulfilled, never aborted).
   await context.route(/google-analytics\.com|googletagmanager\.com|cloudflareinsights\.com/, r => r.fulfill({status: 204, body: ''}));
   const page = await context.newPage();
-  const errors = [];
+  const errors = [], requests = [];
   page.on('pageerror', e => errors.push(e.message));
+  page.on('request', r => { if (r.url().startsWith(ORIGIN)) requests.push(r.url()); });
+  const numbers = {};
   try {
-    // 1. Online: first visit (uncontrolled) registers the worker; the loader reports the page so it is kept.
+    // 1. Online: first visit (uncontrolled) registers the worker; the shell (tier 0) is precached on install.
     await page.goto(BASE, {waitUntil: 'load'});
     const first = await release(page);
-    console.log('worker active, release', first);
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null, null, {timeout: 15000});
-    await poll(page, async () => !!(await caches.match(new URL('/', location.href).href)));
-    const titles = {};
-    for (const essay of ESSAYS) {
-      await page.goto(BASE + essay, {waitUntil: 'networkidle'});
-      titles[essay] = await page.title();
-    }
-    await page.waitForTimeout(1500); // let the worker finish its cache writes
-    const cached = await cachedPaths(page);
-    for (const essay of ESSAYS) assert.ok(cached.some(c => c.endsWith('/' + essay)), 'cached ' + essay);
+    await poll(page, async () => !!(await caches.match(new URL('/offline-pages.json', location.href).href)));
+    const shell = await page.evaluate(async () => {
+      const name = (await caches.keys()).find(n => n.startsWith('visual-shell-'));
+      let bytes = 0, n = 0;
+      const c = await caches.open(name);
+      for (const r of await c.keys()) { bytes += (await (await c.match(r)).arrayBuffer()).byteLength; n++; }
+      return {name, n, bytes};
+    });
+    numbers.tier0 = shell.n + ' files, ' + mb(shell.bytes) + ' (' + shell.name + ')';
+    console.log('worker active, release', first, '| tier 0:', numbers.tier0);
+    assert.ok(shell.bytes < 2 * 1048576, 'tier 0 under 2 MB');
+    const manifest = await page.evaluate(() => fetch('/offline-pages.json').then(r => r.json()));
+    assert.equal(manifest.schema, 2);
 
-    // 2. Offline: visited pages render with their content, and none of their own-site requests fails
-    //    (only the GA loader and Cloudflare's beacon are expected to); an unvisited page shows the fallback.
+    // 2. Two essays: each is completed (tier 1); tier 2 prefetches their neighbours (not engaged yet: no category fill).
+    const titles = {};
+    let tier2 = {requests: 0, bytes: 0, pages: 0};
+    for (const essay of ESSAYS) {
+      await page.goto(BASE + essay, {waitUntil: 'load'});
+      titles[essay] = await page.title();
+      const before = requests.length;
+      const r = await settle(page);
+      console.log('online', essay, '| tier 2:', JSON.stringify(r));
+      if (r.job) { tier2.requests += r.job.fetched; tier2.bytes += r.job.bytes; tier2.pages += r.job.done; }
+      assert.ok(r.state === 'complete' || r.state === 'stopped:budget', 'tier 2 finished: ' + r.state);
+      requests.length = before;
+    }
+    numbers.tier2Neighbours = tier2.pages + ' pages, ' + tier2.requests + ' requests, ' + mb(tier2.bytes);
+    const state = await page.evaluate(() => window.KGOffline.state());
+    assert.deepEqual(state.reads.map(r => r[0]).slice(0, 2), ESSAYS.map(e => '/' + e).reverse(), 'reads recorded, latest first');
+    const byPath = Object.fromEntries(manifest.pages.map(p => [p.p, p]));
+    const neighbourIdx = byPath['/' + ESSAYS[0]].n.find(j => ![...ESSAYS, FOURTH].includes(manifest.pages[j].p.slice(1)) && manifest.pages[j].b);
+    const neighbour = manifest.pages[neighbourIdx].p.slice(1);
+    let cached = await cachedPaths(page);
+    for (const essay of ESSAYS) assert.ok(cached.some(c => c.endsWith(' /' + essay)), 'cached ' + essay);
+    assert.ok(cached.some(c => c === 'visual-pages-v1 /' + neighbour), 'neighbour prefetched: ' + neighbour);
+    // Tier 1 stores files the first view did not load (the other language's copy script).
+    const enCopy = byPath['/' + ESSAYS[0]].f.find(f => /^copy\.en\.js/.test(f[0]));
+    if (enCopy) assert.ok(cached.some(c => c.endsWith('/' + ESSAYS[0] + enCopy[0].split('?')[0])), 'whole file list stored');
+    const cats = new Set(manifest.pages.filter(p => cached.some(c => c === 'visual-pages-v1 ' + p.p)).map(p => p.c));
+    assert.ok(!cats.has(CATEGORY), 'no category fill before engagement');
+
+    // 3. Third read (English): engaged → search pack + rest of the categories read.
+    await page.goto(BASE + EN_ESSAY, {waitUntil: 'load'});
+    titles[EN_ESSAY] = await page.title();
+    const r3 = await settle(page, 420000);
+    console.log('online', EN_ESSAY, '| tier 2 engaged:', JSON.stringify(r3));
+    numbers.tier2Engaged = r3.job ? r3.job.done + ' items, ' + r3.job.fetched + ' requests, ' + mb(r3.job.bytes) + ' (' + r3.state + ')' : r3.state;
+    cached = await cachedPaths(page);
+    assert.ok(cached.some(c => /\/pagefind\/index\//.test(c)), 'search pack stored after engagement');
+    assert.ok(!cached.some(c => / \/en\/site-nav\.js$/.test(c)) && cached.some(c => / \/site-nav\.js$/.test(c)), '/en/ assets stored once under the root path');
+    const persistAsked = await page.evaluate(() => !!window.KGOffline.state().persistAsked);
+    assert.ok(persistAsked, 'persist() asked after 3 reads');
+    const catOf = p => (byPath['/' + p] || {}).c;
+    const storedIn = c => cached.filter(x => x.startsWith('visual-pages-v1 ') && (byPath[x.slice(16).replace(/^\/en\//, '/')] || {}).c === c).length;
+    const before4 = storedIn(catOf(FOURTH));
+    // 4th read, second in the first essay's category: that category starts to fill (40 pages per view at most).
+    await page.goto(BASE + FOURTH, {waitUntil: 'load'});
+    const r4 = await settle(page, 420000);
+    console.log('online', FOURTH, '| tier 2 category fill:', JSON.stringify(r4));
+    numbers.tier2CategoryFill = r4.job ? r4.job.done + ' items, ' + r4.job.fetched + ' requests, ' + mb(r4.job.bytes) + ' (' + r4.state + ')' : r4.state;
+    cached = await cachedPaths(page);
+    console.log('category', catOf(FOURTH), 'pages stored:', before4, '->', storedIn(catOf(FOURTH)), 'of', manifest.pages.filter(p => p.c === catOf(FOURTH)).length);
+    assert.ok(storedIn(catOf(FOURTH)) > before4 + 10, 'category fill after a second read in it');
+    assert.ok(r4.job && r4.job.total <= 40, 'at most 40 items per page view');
+
+    // 4. /offline/: a category download from its button.
+    await page.goto(BASE + 'offline/', {waitUntil: 'load'});
+    const row = page.locator('tr[data-cat="' + CATEGORY + '"]');
+    await row.waitFor({timeout: 15000});
+    if (await row.locator('button').count()) {
+      await row.locator('button').click();
+      await page.waitForFunction(c => { const r = document.querySelector('tr[data-cat="' + c + '"]'); return r && r.querySelector('.done'); }, CATEGORY, {timeout: 180000});
+    }
+    console.log('category download OK:', CATEGORY, '|', (await row.innerText()).replace(/\s+/g, ' '));
+
+    // 5. Offline.
     await context.setOffline(true);
     const failed = [];
     page.on('requestfailed', r => failed.push(r.url()));
-    for (const url of [BASE, ...ESSAYS.map(e => BASE + e)]) {
+    for (const essay of ['', ...ESSAYS, EN_ESSAY, FOURTH, neighbour]) {
       failed.length = 0; errors.length = 0;
-      await page.goto(url, {waitUntil: 'load'});
+      await page.goto(BASE + essay, {waitUntil: 'load'});
       await page.waitForTimeout(800);
+      const labs = essay ? await labsRespond(page) : {ranges: 0, changed: 0};
       const text = (await page.locator('body').innerText()).trim();
-      assert.ok(text.length > 400, 'offline content for ' + url + ' (' + text.length + ' chars)');
-      assert.ok(!(await page.locator('#missing').count()), 'not the fallback: ' + url);
-      if (titles[url.slice(BASE.length)]) assert.equal(await page.title(), titles[url.slice(BASE.length)]);
-      const own = failed.filter(u => u.startsWith(new URL(BASE).origin) && !/\/google-analytics\.js|\/cdn-cgi\//.test(u));
-      assert.deepEqual(own, [], 'own-site requests failed offline on ' + url);
-      assert.deepEqual(errors, [], 'script errors offline on ' + url);
-      const hasCanvasOrSvg = await page.locator('canvas, svg').count();
-      console.log('offline OK', url, '| title:', await page.title(), '| text chars:', text.length, '| canvas/svg:', hasCanvasOrSvg, '| failed requests:', failed.length, '(GA/beacon only)');
+      assert.ok(text.length > 400, 'offline content for ' + essay + ' (' + text.length + ' chars)');
+      assert.ok(!(await page.locator('#missing').count()), 'not the fallback: ' + essay);
+      if (titles[essay]) assert.equal(await page.title(), titles[essay]);
+      const own = failed.filter(u => u.startsWith(ORIGIN) && !/\/google-analytics\.js|\/cdn-cgi\//.test(u));
+      assert.deepEqual(own, [], 'own-site requests failed offline on ' + essay);
+      assert.deepEqual(errors, [], 'script errors offline on ' + essay);
+      if (essay && essay !== neighbour) assert.ok(labs.changed > 0, 'a lab responds offline on ' + essay + ' ' + JSON.stringify(labs));
+      console.log('offline OK', '/' + essay, '| chars:', text.length, '| labs:', JSON.stringify(labs), essay === neighbour ? '(prefetched neighbour, never opened online)' : '');
     }
+    // Offline search over stored pages (Pagefind runtime + index from the search pack, fragments with each page).
+    const found = await page.evaluate(async q => {
+      const pf = await import('/pagefind/pagefind.js');
+      await pf.options({basePath: '/pagefind/'});
+      await pf.mergeIndex('/./pagefind/', {language: 'en'}).catch(() => {});
+      const res = await pf.search(q);
+      const data = await Promise.all(res.results.slice(0, 10).map(r => r.data().catch(() => null)));
+      return {results: res.results.length, loaded: data.filter(Boolean).map(d => d.url)};
+    }, SEARCH);
+    console.log('offline search', JSON.stringify(SEARCH), '→', found.results, 'results,', found.loaded.length, 'with stored fragments:', found.loaded.slice(0, 4).join(' '));
+    assert.ok(found.loaded.some(u => u.includes(ESSAYS[0])), 'offline search finds a stored essay');
+    // /offline/ shows the stats offline.
+    await page.goto(BASE + 'offline/', {waitUntil: 'load'});
+    await page.waitForFunction(() => /\d+ \/ \d+/.test(document.getElementById('summary').textContent), null, {timeout: 10000});
+    const summary = await page.locator('#summary').innerText();
+    const catRows = await page.locator('#cats tr').count();
+    const storage = await page.locator('#storage').innerText();
+    console.log('offline /offline/:', summary, '|', storage, '| category rows:', catRows);
+    assert.ok(+summary.match(/(\d+)/)[1] >= ESSAYS.length + 2 && catRows > 5);
+    // An unsaved page shows the fallback.
     await page.goto(BASE + UNVISITED, {waitUntil: 'load'});
     await page.waitForSelector('#missing:not([hidden])', {timeout: 5000});
-    const saved = await page.locator('#saved li').count();
-    console.log('offline fallback OK for unvisited', BASE + UNVISITED, '| saved pages listed:', saved);
-    assert.ok(saved >= ESSAYS.length + 1);
+    console.log('offline fallback OK for unvisited', BASE + UNVISITED);
     await context.setOffline(false);
 
-    // 3. Update flow: a new deploy stamps a new release into sw.mjs; the next navigation installs it,
+    // 6. Update flow: a new deploy stamps a new release into sw.mjs; the next navigation installs it,
     //    skipWaiting + clients.claim hand over at once, the old shell cache is deleted, visited pages stay.
     if (PKG) {
       const file = path.join(PKG, 'sw.mjs');
@@ -110,7 +233,9 @@ async function cachedPaths(page) {
     } else {
       console.log('update flow: live release', first, '(rewrite check needs OFFLINE_PKG_DIR)');
     }
-    assert.deepEqual(errors.filter(e => /serviceWorker|sw\.mjs|offline/i.test(e)), []);
+    const usage = await page.evaluate(() => navigator.storage.estimate());
+    numbers.storageAtEnd = mb(usage.usage);
+    console.log('NUMBERS', JSON.stringify(numbers));
     console.log('Offline browser check passed.');
   } finally {
     await browser.close();

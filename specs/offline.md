@@ -1,15 +1,101 @@
 # Offline reading (PWA)
 
 Added 2026-12-08. Yangyu: 「我希望有办法让它可以有 offline access」.
+Progressive download added 2026-12-10. Yangyu: 「我希望它可以渐进式地让用户下载，并且支持一些离线网页，在离线时就能把具体内容存进去。
+最开始存的是比较基本的资源，随着用户使用，如果是在联网状态下，它可以动态地加载那些更加进阶的资源。」
+
+## Tiers (2026-12-10)
+
+| Tier | What | When | Size |
+| --- | --- | --- | --- |
+| 0 | App shell: `/`, `/offline/`, manifest, icons, shared runtime (`site-nav.*`, `lesson-shell.*`, `site-nav-data.js`, …), the home's data (`pages.config.js`, `home-data.js`, `home-map.svg`), `offline-pages.json` (pages manifest + graph) and `offline-sync.mjs` | worker install, every release | measured at publication: `shellBytes` in the step's output (about 1.2 MB raw on 2026-12-10, see "Numbers") |
+| 1 | Every page the reader opens, **with its whole file list** from `offline-pages.json` (scripts, models, figures, other-language copy, images, the page's search fragment), not only what the first view loaded | on every visit, at once (no idle wait); pages over 3 MB in total (the atlas) keep only what the visit loaded and leave the rest to tier 2 | median page 0.1 MB |
+| 2 | Progressive prefetch driven by use: neighbours of read pages in the link graph, the offline search pack, then the rest of the categories the reader reads | idle time, online, not Save-Data, not 2g / cellular, under budget, one tab at a time | budget, default 200 MB and never above 50 % of the quota |
+| manual | `/offline/`: per category, "read + neighbours", or everything | button | the whole site about 100 MB |
+
+Tiers 1 and 2 and the manual downloads all run in `offline-sync.mjs` (page side). The worker keeps its job: route,
+store, revalidate. Everything is fetched **through** the worker, which stores what passes, so there is one storage
+path and one cache layout.
+
+### `offline-pages.json` (schema 2)
+
+Written by `scripts/inject-offline.cjs`, precached in the release shell, served by the worker from the shell
+first (so pages never revalidate 0.5 MB on each view and a page always sees the manifest of its worker's release).
+`offline-sync.mjs` checks `schema === 2` and does nothing otherwise (a stale script meeting a newer manifest).
+
+```
+{schema: 2, release, maxFileBytes, autoPageMaxBytes, skipped,
+ cats: {id: {zh, en}},                       // labels from site-nav-data.js, fallbacks for variants/atlas/new folders
+ search: {core: [[url, bytes]…], index: [[url, bytes]…]},   // Pagefind runtime + every index shard (both languages)
+ pages: [{p, t, b, c, f: [[url, bytes]…], n: [page indexes], s: [zh fragment, en fragment]}]}
+```
+
+- `c` category: the first path segment. `variants/<edition>/<slug>/` takes the category of the page with that slug
+  (the default edition is what the home links to). A new top-level folder (e.g. `childhood/`) is a category of its
+  own with no further work; its label falls back to `site-nav-data.js` or the folder name.
+- `n` neighbours, at most 12, in this order: same-site page links found in the page's HTML and its own scripts
+  (`copy.zh.js` etc. hold the essay text), then `site-registry.json` edges and backlinks (concept ids resolved to
+  their page). Redirect pages and `/` are never neighbours. Built generically from the files, so new pages are in
+  the graph as soon as they link or are linked.
+- `s` the page's Pagefind fragments (`pagefind/fragment/*.pf_fragment`, matched by the `url` inside each gzip).
+
+## Tier 2 rules (automatic prefetch)
+
+- **Only when** the page is controlled by the worker, `navigator.onLine`, `navigator.connection.saveData` is not
+  set, `effectiveType` is not `slow-2g`/`2g`, and `connection.type` is not `cellular` (where the browser tells;
+  iOS Safari and Firefox expose no `connection`, so there only Save-Data-free online state counts).
+- **Budget**: stop when `navigator.storage.estimate().usage` reaches min(limit, 50 % of `quota`). The limit is
+  chosen on `/offline/`: off / 50 / 200 (default) / 500 MB. Checked before each page.
+- **Order** (each step only pages not yet complete; read pages most recent first; at most 60 recent reads):
+  1. files of read pages that were deferred (pages over 3 MB);
+  2. neighbours of read pages;
+  3. after engagement (3 or more pages read): the search pack (Pagefind runtime + index, about 12 MB);
+  4. after engagement: the rest of each category the reader has read **at least twice**, most-read first.
+  Each page view adds at most **40 items** (a page, or the search pack), so the offline set grows with reading
+  instead of jumping by a whole category: with no cap, the third read pulled 216 pages / 46 MB in the first test.
+  Pages over 3 MB in total (`/atlas/`, 11 MB) are never prefetched automatically, only on a visit or a button.
+- **Rate**: 2 requests at a time; each waits for `requestIdleCallback` (2 s timeout); any scroll, key, pointer or
+  touch pauses the queue for 4 s. `navigator.locks` (`kg-offline-auto`) keeps it to one tab.
+- **Language**: a reader on `/en/…` gets `/en/<route>` pages; shared files are the same either way (below).
+- **Persistent storage**: `navigator.storage.persist()` once the reader has read 3 pages, or on any manual download.
+- **Bookkeeping** in `localStorage['kg-offline']`: read pages (route, language, time), completed pages per release,
+  the limit, whether persist was asked. "Clear offline data" clears it with the caches.
+
+## English URLs share files
+
+`/en/` holds only generated HTML; every other file under it is a symlink to the same path in the root tree
+(`build-lang-pages.cjs`). The worker therefore stores non-page assets under `/en/…` with the `/en` removed (and
+looks them up both ways), so `/en/site-nav.js` and `/site-nav.js` are one entry and an English reader's offline
+copies are not stored twice. Pages (HTML, including figure HTML) keep their own `/en/` key.
+
+## "Already stored"
+
+A file counts as stored when any cache has the same path, **ignoring the query**: pages request shared files with
+different `?v=` tags (home `pages.config.js?v=20261209-wheel`, lessons `?v=20261108-…`, 345 KB each), and the worker
+keeps one copy per path anyway. Byte counts are deduplicated by path.
+
+## UI
+
+- `/offline/` (zh + en): online state and release; what is stored (pages, MB, persisted or not) and a row per
+  category (stored / total pages, MB, 「下载这一类 / Download」); 「下载读过的和相邻的 / Download what I've read +
+  neighbours」; 「保存全部 / Save all」; one progress bar with 「暂停 / Pause」 / 「继续 / Resume」; the automatic
+  download limit; the saved-page list (collapsed); 「清除离线数据 / Clear offline data」.
+- Essay pages: a small pill 「已可离线阅读 / Available offline」 bottom-left (72 px up, above the chapter rail button) for 4 s, only when the page has just
+  become complete offline (never again for the same page, nothing when it was already stored).
+- Search: the home and the site-nav search modal drop a result whose Pagefind fragment cannot load instead of
+  dropping the whole list. Offline, with the search pack stored, search works over every stored page.
+- Hooks for tests: `window.KGOffline` (`stats()`, `idle()`, `download()`, `state()`).
 
 ## What a reader gets
 
 - **Open once, works offline.** Every page opened on knowledge.integ.life is kept in that browser (page, scripts,
   styles, figures), so it opens and stays interactive without a network. The very first visit counts too.
-- **Save all.** `/offline/` (linked from the index header: 「离线阅读」) has an explicit button
-  「保存全部 N 页（约 X MB）」 that downloads every page with its files: about 720 pages, about 90 MB on
-  2026-12-08. Nothing downloads before the button is pressed; there is progress, a Stop button, and pressing again
-  resumes (cached files are skipped). It asks for persistent storage and warns if the browser quota is too small.
+- **Grows with reading** (2026-12-10): related pages download in idle time, see "Tiers".
+- **Save all / by category / read + neighbours.** `/offline/` (linked from the index header: 「离线阅读」) has
+  buttons 「保存全部 N 页（约 X MB）」 (810 pages + search pack, about 108 MB on 2026-12-10; 720 pages, 90 MB on
+  2026-12-08), one per category, and one for what was read plus neighbours. There is progress, Pause / Resume, Stop,
+  and pressing again resumes (stored files are skipped). It asks for persistent storage and warns if the browser
+  quota is too small.
 - **Install.** The site has a web app manifest and icons, so Chrome/Edge/Android offer “Install app” and iOS
   “Add to Home Screen”. The installed app starts at `/?utm_source=pwa&utm_medium=installed` (GA sees installs).
 - **Offline fallback.** An unsaved page opened offline shows `/offline/` with 「这一页还没有保存」 and the list
@@ -24,10 +110,11 @@ Added 2026-12-08. Yangyu: 「我希望有办法让它可以有 offline access」
 | `sw.mjs` | The service worker (classic script; `.mjs` only for caching, see below). |
 | `manifest.webmanifest` | Name, colours, `start_url`, icons (192, 512, maskable 512, SVG), `/offline/` shortcut. |
 | `icons/icon-*.png` | Rendered from `favicon.svg` (maskable: logo at 72 % on the `#0a0e14` background). |
-| `offline/index.html` | Offline page and fallback (`noindex`, so not in the sitemap and no site-meta tags). |
+| `offline/index.html` | Offline page and fallback (`noindex`, so not in the sitemap and no site-meta tags); stats, downloads, limit. |
+| `offline-sync.mjs` | Page side: tier 1 and 2, manual downloads, stats, the pill (`window.KGOffline`). Classic script, `.mjs` for the same Cloudflare reason as the worker. |
 | `scripts/inject-offline.cjs` | Publication step, below. |
-| `tests/offline.cjs` | Manifest, publication step, worker routing in a VM with fake caches. Run by `deploy-pi.py`. |
-| `tests/offline-browser.cjs` | Real Chromium: visit, go offline, reload, fallback, update flow. |
+| `tests/offline.cjs` | Manifest, publication step (graph, categories, fragments, search pack), worker routing in a VM with fake caches, `offline-sync.mjs` rules (connection, budget, plan order). Run by `deploy-pi.py`. |
+| `tests/offline-browser.cjs` | Real Chrome: home, two essays, tier 2, a third (English) and fourth read, a category download, then offline: essays and their labs, a prefetched neighbour, `/offline/` stats, offline search, fallback; update flow. Prints the numbers. |
 
 ## Publication step
 
@@ -39,7 +126,7 @@ package, never source pages.
    except meta-refresh redirects. It contains `<link rel="manifest">`, `<meta name="theme-color">`, and an
    inline loader. A second run replaces the block. The loader:
    - runs only on top-level https or localhost pages;
-   - registers `/sw.mjs` (scope `/`) after `load`;
+   - registers `/sw.mjs` (scope `/`) after `load`, then loads `/offline-sync.mjs` (tiers 1 and 2);
    - posts `{type: 'cache-urls', urls}` (this page plus `performance.getEntriesByType('resource')`) to the
      worker. The first visit is not yet controlled by the worker, so without this it would not be kept.
 2. **`sw.mjs` is stamped** between its `/*release*/` and `/*shell*/` markers:
@@ -52,7 +139,7 @@ package, never source pages.
      lazily with an hourly `?v=…-<hour>`, so no page lists it; without the shell copy, saved pages missed it
      offline (found by the save-all sample check).
    The source `sw.mjs` keeps `'dev'` and a minimal shell, so it also works from a local checkout.
-3. **`offline-pages.json`** = `{release, maxFileBytes, skipped, pages: [{p, t, b, f: [[url, bytes]…]}]}`. One
+3. **`offline-pages.json`** (schema 2, fields above; the base is `{release, maxFileBytes, skipped, pages: [{p, t, b, f: [[url, bytes]…]}]}`). One
    entry per `index.html` route except `noindex` pages and templates. Redirect index pages such as `/economics/`
    are included with no files: offline they still lead to the cached index.
    - Files are relative to `p` unless they start with `/`. They are the page's same-origin `<script>`, stylesheet,
@@ -95,6 +182,9 @@ package, never source pages.
 - Only `200`, same-origin (`type: basic`), non-redirected responses are stored.
 - Messages: `{type: 'version'}` replies `{release}` on the port; `{type: 'cache-urls', urls}` (≤ 300) stores
   whatever is not cached yet.
+- **`/offline-pages.json`** is answered from the release shell (network only if missing) and never stored in
+  ASSETS; activate deletes a copy the old `/offline/` page left there.
+- **`/en/` assets** are keyed under the root path (`assetKey`), see "English URLs share files".
 
 ## Updates reach users
 
@@ -124,12 +214,33 @@ OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<package> NODE_PATH=…
 OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-browser.cjs
 ```
 
+## Numbers (local package of 2026-12-10, `tests/offline-browser.cjs` in Chrome)
+
+- **Tier 0**: 21 files, 1.19 MB raw, about 0.37 MB gzipped on the wire. The largest are `offline-pages.json`
+  (0.49 MB raw, 0.10 MB gzip) and `pages.config.js` (0.35 MB, already loaded by the home).
+- **Tier 2 after two essays** (neighbours only): 24 pages, 390 requests, 5.6 MB.
+- **Third read** (engaged): search pack + neighbours, 13 items, 519 requests, 14.8 MB (search pack 11.5 MB).
+- **Fourth read** (second in `computing`): category fill capped at 40 items, 628 requests, 8.2 MB; computing went
+  from 11 to 51 of 90 pages stored.
+- Whole site with "Save all": 810 pages + search pack, about 108 MB.
+
+## Limits
+
+- **iOS / Safari.** No `navigator.connection` (so no Save-Data or cellular check: only "online" counts), no
+  `requestIdleCallback` (a 50 ms timer instead). Safari may evict script-written storage of a site not opened for
+  7 days unless it is installed to the home screen; `persist()` is honoured only for home-screen apps. Quota is
+  about 60 % of the disk in Safari 17+, smaller before.
+- **Firefox** shows a permission prompt for `persist()` (asked once, after the third page read or a download).
+- **Cloudflare** edge-caches `.js`/`.css` for 4 h: a changed `site-nav.js` (search tolerance) reaches readers within
+  4 h unless its `?v=` is bumped. `.mjs` and `.json` are not edge-cached (checked at deploy).
+- Pages deleted from the site stay cached until 「清除离线数据」; stale Pagefind shards are pruned when the search
+  pack is downloaded again.
+
 ## Not done / later
 
-- No size cap on the runtime caches. They hold at most one copy per page and per asset path, so they stay below
-  the site's size (about 90 MB). Pages deleted from the site stay cached until the reader presses
-  「清除离线数据」.
+- Automatic download has a budget; visits and manual downloads do not (they hold at most one copy per page and
+  per asset path, so below the site's size, about 110 MB).
 - The site has no content-hashed asset names. With them, assets could be cache-first; today a stale `?v=` would
   freeze a file.
-- Site search (Pagefind) works offline only for the index shards already fetched, and the concept atlas only
-  for detail shards already opened or saved with “Save all”.
+- Offline search needs the search pack (automatic after 3 reads, or any download button); results are the stored
+  pages. The concept atlas works offline only for detail shards already opened or saved with a download.

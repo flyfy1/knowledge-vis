@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
 <title>离线阅读 · 知识图谱</title>
-<meta name="description" content="打开过的页面没网也能看；也可以一次保存全部页面。">
+<meta name="description" content="打开过的页面没网也能看；联网时会在空闲时渐进下载相关页面，也可以按分类或一次保存全部。">
 <style>
   :root{--bg:#0a0e14;--panel:#111826;--line:#1f2c42;--text:#e6edf6;--dim:#93a5bd;--cyan:#67d7f9;--amber:#f5b04c;--green:#4ade80}
   *{box-sizing:border-box}
@@ -19,16 +19,27 @@
   p{margin:0 0 12px}
   .dim{color:var(--dim)}
   a{color:var(--cyan)}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
   .missing{border-color:var(--amber)}
-  button{appearance:none;font:inherit;min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--cyan);background:transparent;color:var(--text);cursor:pointer}
+  button{appearance:none;font:inherit;min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--cyan);background:transparent;color:var(--text);cursor:pointer}
   button.primary{background:var(--cyan);color:#08131a;font-weight:700}
+  button.small{min-height:36px;padding:4px 12px;font-size:14px;border-radius:10px}
   button:disabled{opacity:.5;cursor:not-allowed}
-  .lang button{min-width:48px;padding:6px 12px;border-color:var(--line);color:var(--dim)}
+  select{font:inherit;min-height:40px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:4px 10px}
+  .lang button{min-width:48px;min-height:40px;padding:6px 12px;border-color:var(--line);color:var(--dim)}
   .lang button.on{background:var(--cyan);color:#08131a;font-weight:700}
   .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
   progress{width:100%;height:12px;margin-top:12px;accent-color:var(--cyan)}
+  .summary{font-size:18px;margin:0 0 4px}
+  table.cats{width:100%;border-collapse:collapse;font-size:15px}
+  table.cats td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:middle}
+  table.cats td.num{text-align:right;white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
+  table.cats td.act{text-align:right;width:1%;white-space:nowrap}
+  .bar{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:4px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--green)}
+  .done{color:var(--green)}
+  details summary{cursor:pointer;color:var(--dim);min-height:40px;display:flex;align-items:center}
   ul.saved{list-style:none;padding:0;margin:8px 0 0}
   ul.saved li{border-top:1px solid var(--line)}
   ul.saved a{display:flex;align-items:center;min-height:44px;padding:4px 2px;text-decoration:none;color:var(--text)}
@@ -57,68 +68,108 @@
     <p data-t="how3" class="dim"></p>
   </div>
 
-  <h2 data-t="allH"></h2>
+  <h2 data-t="storedH"></h2>
+  <div class="panel" id="storedPanel">
+    <p class="summary" id="summary"></p>
+    <p class="dim" id="storage"></p>
+    <table class="cats" id="cats"></table>
+  </div>
+
+  <h2 data-t="dlH"></h2>
   <div class="panel">
-    <p id="allInfo" class="dim"></p>
     <div class="buttons">
-      <button id="saveAll" class="primary" type="button" disabled></button>
+      <button id="dlRead" class="primary" type="button" disabled></button>
+      <button id="saveAll" type="button" disabled></button>
+    </div>
+    <div class="buttons">
+      <button id="pause" type="button" hidden></button>
       <button id="cancelAll" type="button" hidden data-t="cancel"></button>
     </div>
     <progress id="allProgress" max="1" value="0" hidden></progress>
     <p id="allStatus" class="dim" role="status" aria-live="polite"></p>
   </div>
 
-  <h2 data-t="savedH"></h2>
-  <p id="savedInfo" class="dim"></p>
-  <ul id="saved" class="saved"></ul>
-  <div class="buttons"><button id="clear" type="button" data-t="clear"></button></div>
+  <h2 data-t="autoH"></h2>
+  <div class="panel">
+    <p data-t="autoInfo" class="dim"></p>
+    <label><span data-t="autoLabel"></span>
+      <select id="limit">
+        <option value="0"></option><option value="50">50 MB</option><option value="200">200 MB</option><option value="500">500 MB</option>
+      </select>
+    </label>
+    <p id="autoState" class="dim" style="margin-top:8px"></p>
+  </div>
+
+  <details id="savedBox">
+    <summary id="savedSummary"></summary>
+    <ul id="saved" class="saved"></ul>
+  </details>
+  <div class="buttons" style="margin-top:20px"><button id="clear" type="button" data-t="clear"></button></div>
   <p class="dim" style="margin-top:28px"><a href="/" data-t="home"></a></p>
 </div>
+<script>window.KGOfflinePage = true;</script>
+<script src="/offline-sync.mjs"></script>
 <script>
 (function () {
   'use strict';
   var STR = {
     zh: {
       title: '离线阅读 · 知识图谱', h1: '离线阅读',
-      online: '在线', offline: '现在没有网络：下面这些已保存的页面可以照常打开。',
+      online: '在线', offline: '现在没有网络：已保存的页面可以照常打开。',
       missing: '这一页还没有保存，没网时打不开。联网后打开一次，它就会存下来。',
-      how1: '打开过的页面会自动保存在这个浏览器里，没网也能看（包括页面里的交互）。',
-      how2: '想提前全部存好（坐飞机、地铁前），用下面的「保存全部」。',
-      how3: '手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开。',
-      allH: '保存全部页面', cancel: '停止',
-      allInfo: function (n, mb) { return '全站共 ' + n + ' 页，全部下载约 ' + mb + ' MB。只在你点下面的按钮后才下载；中途可以停，下次接着存。'; },
+      how1: '打开过的页面会连同它的图、模型和交互一起保存在这个浏览器里，没网也能看。',
+      how2: '联网、没开省流量时，浏览器会在空闲时慢慢下载和你读过的内容相邻的页面，读得越多，存得越多（不超过下面的上限）。',
+      how3: '想提前存好（坐飞机、地铁前），用下面的按钮。手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开。',
+      storedH: '已经存了什么', dlH: '下载', autoH: '自动下载',
+      summary: function (n, total) { return '已保存 ' + n + ' / ' + total + ' 页'; },
+      storage: function (used, quota, persisted) { return '本站离线数据约 ' + used + ' MB' + (quota ? '，浏览器给的空间约 ' + quota + ' MB' : '') + '。' + (persisted ? '已设为持久保存，浏览器不会自动清掉。' : '浏览器空间紧张时可能清掉它。'); },
+      catPages: function (s, t) { return s + ' / ' + t + ' 页'; },
+      catBtn: '下载这一类', catDone: '已全部存好',
+      dlRead: function (n, mb) { return '下载读过的和相邻的（' + n + ' 页，约 ' + mb + ' MB）'; },
+      dlReadNone: '下载读过的和相邻的（还没读过页面）',
       allBtn: function (n, mb) { return '保存全部 ' + n + ' 页（约 ' + mb + ' MB）'; },
-      allLoading: '正在读取页面清单…', allUnavailable: '页面清单要联网才能读取。',
+      cancel: '停止', pause: '暂停', resume: '继续',
+      loading: '正在读取页面清单…', unavailable: '页面清单要联网才能读取（或离线功能还没启用：刷新一次本页）。',
       needSW: '这个浏览器还没启用离线功能。刷新一次本页再试。',
-      quota: function (mb) { return '浏览器可用空间只剩约 ' + mb + ' MB，可能存不下全部页面。'; },
-      progress: function (done, total, mb) { return '已保存 ' + done + ' / ' + total + ' 页，约 ' + mb + ' MB'; },
-      finished: function (n, failed) { return '完成：' + n + ' 页可以离线阅读。' + (failed ? failed + ' 个文件没下载成功，再点一次会补上。' : ''); },
+      quota: function (mb) { return '浏览器可用空间只剩约 ' + mb + ' MB，可能存不下。'; },
+      progress: function (done, total, mb) { return '已处理 ' + done + ' / ' + total + ' 项，新下载约 ' + mb + ' MB'; },
+      paused: '已暂停。', finished: function (n, failed) { return '完成：' + n + ' 项可以离线阅读。' + (failed ? failed + ' 个文件没下载成功，再点一次会补上。' : ''); },
       stopped: '已停止。已经存下的页面仍可离线阅读，再点一次会接着存。',
-      savedH: '已保存的页面', savedNone: '还没有保存的页面。',
-      savedCount: function (n, mb) { return n + ' 页' + (mb ? '，本站离线数据约占 ' + mb + ' MB' : '') + '。'; },
-      clear: '清除离线数据', cleared: '已清除。', confirmClear: '清除所有离线保存的页面？',
-      home: '← 回到首页', version: '离线版本'
+      autoInfo: '只在联网、没开省流量、不是 2G 或蜂窝网络（浏览器能分辨时）、你没在滚动或点击的空闲时间下载；同一时间只有一个标签页在下载；不会超过浏览器空间的一半。',
+      autoLabel: '自动下载上限：', autoOff: '关闭',
+      autoState: { idle: '', skipped: '这次没有自动下载（离线、省流量、蜂窝网络或已关闭）。', running: '正在空闲时下载…', complete: '相关页面都已存好。', 'stopped:budget': '已到上限，停止自动下载。', 'stopped:connection': '网络条件不合适，暂停自动下载。' },
+      savedH: function (n) { return '已保存的页面（' + n + '）'; },
+      clear: '清除离线数据', cleared: '已清除。', confirmClear: '清除所有离线保存的页面和阅读记录？',
+      home: '← 回到首页', version: '离线版本', other: '其他'
     },
     en: {
       title: 'Offline reading · Knowledge Graph', h1: 'Offline reading',
-      online: 'Online', offline: 'You are offline: the saved pages below still open as usual.',
+      online: 'Online', offline: 'You are offline: saved pages still open as usual.',
       missing: 'This page has not been saved yet, so it cannot open offline. Open it once while online and it will be kept.',
-      how1: 'Every page you open is kept in this browser and works without a network, interactive parts included.',
-      how2: 'To save everything in advance (before a flight or the subway), use “Save all” below.',
-      how3: 'On a phone, “Add to Home screen” / “Install app” opens the site like an app.',
-      allH: 'Save every page', cancel: 'Stop',
-      allInfo: function (n, mb) { return 'The site has ' + n + ' pages, about ' + mb + ' MB in total. Nothing downloads until you press the button; you can stop and resume later.'; },
+      how1: 'Every page you open is kept in this browser with its figures, models and interactive parts, and works without a network.',
+      how2: 'While you are online and not saving data, the browser slowly downloads pages next to what you have read in idle moments: the more you read, the more is kept (up to the limit below).',
+      how3: 'To save ahead (before a flight or the subway), use the buttons below. On a phone, “Add to Home screen” / “Install app” opens the site like an app.',
+      storedH: 'What is stored', dlH: 'Download', autoH: 'Automatic download',
+      summary: function (n, total) { return n + ' of ' + total + ' pages saved'; },
+      storage: function (used, quota, persisted) { return 'Offline data about ' + used + ' MB' + (quota ? ' of about ' + quota + ' MB the browser allows' : '') + '. ' + (persisted ? 'Storage is persistent: the browser will not clear it on its own.' : 'The browser may clear it when space runs low.'); },
+      catPages: function (s, t) { return s + ' / ' + t + ' pages'; },
+      catBtn: 'Download', catDone: 'All saved',
+      dlRead: function (n, mb) { return 'Download what I have read + neighbours (' + n + ' pages, about ' + mb + ' MB)'; },
+      dlReadNone: 'Download what I have read + neighbours (nothing read yet)',
       allBtn: function (n, mb) { return 'Save all ' + n + ' pages (about ' + mb + ' MB)'; },
-      allLoading: 'Reading the page list…', allUnavailable: 'The page list needs a network connection.',
+      cancel: 'Stop', pause: 'Pause', resume: 'Resume',
+      loading: 'Reading the page list…', unavailable: 'The page list needs a network connection (or offline support is not active yet: reload this page).',
       needSW: 'Offline support is not active in this tab yet. Reload this page and try again.',
-      quota: function (mb) { return 'The browser has only about ' + mb + ' MB of storage left; not every page may fit.'; },
-      progress: function (done, total, mb) { return 'Saved ' + done + ' / ' + total + ' pages, about ' + mb + ' MB'; },
-      finished: function (n, failed) { return 'Done: ' + n + ' pages available offline.' + (failed ? ' ' + failed + ' files failed; press again to retry them.' : ''); },
+      quota: function (mb) { return 'The browser has only about ' + mb + ' MB of storage left; it may not all fit.'; },
+      progress: function (done, total, mb) { return done + ' / ' + total + ' items done, about ' + mb + ' MB newly downloaded'; },
+      paused: 'Paused.', finished: function (n, failed) { return 'Done: ' + n + ' items available offline.' + (failed ? ' ' + failed + ' files failed; press again to retry them.' : ''); },
       stopped: 'Stopped. Pages already saved still work offline; press again to continue.',
-      savedH: 'Saved pages', savedNone: 'No saved pages yet.',
-      savedCount: function (n, mb) { return n + ' pages' + (mb ? ', offline data about ' + mb + ' MB' : '') + '.'; },
-      clear: 'Clear offline data', cleared: 'Cleared.', confirmClear: 'Remove every page saved for offline reading?',
-      home: '← Back to the index', version: 'offline release'
+      autoInfo: 'Only while online, without Save-Data, not on 2G or cellular (where the browser can tell), in idle moments when you are not scrolling or tapping; one tab at a time; never more than half of the browser’s storage.',
+      autoLabel: 'Automatic download limit: ', autoOff: 'Off',
+      autoState: { idle: '', skipped: 'No automatic download this time (offline, Save-Data, cellular or switched off).', running: 'Downloading in idle time…', complete: 'Related pages are all saved.', 'stopped:budget': 'Limit reached; automatic download stopped.', 'stopped:connection': 'Network not suitable; automatic download paused.' },
+      savedH: function (n) { return 'Saved pages (' + n + ')'; },
+      clear: 'Clear offline data', cleared: 'Cleared.', confirmClear: 'Remove every page saved for offline reading, and the reading history?',
+      home: '← Back to the index', version: 'offline release', other: 'Other'
     }
   };
   var lang = 'zh';
@@ -127,37 +178,21 @@
   function t(k) { return STR[lang][k]; }
   function mb(bytes) { return (bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0); }
   var $ = function (id) { return document.getElementById(id); };
-  var manifest = null, running = false, cancelled = false, release = '';
+  var K = window.KGOffline, release = '', last = null, job = null;
 
   function render() {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     document.title = t('title');
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === lang); });
-    renderNet(); renderAll(); listSaved();
+    $('limit').options[0].textContent = t('autoOff');
+    renderNet(); refresh();
   }
   function renderNet() {
     var on = navigator.onLine;
     document.body.classList.toggle('offline', !on);
     $('net').innerHTML = '<span class="status-dot"></span>';
     $('net').appendChild(document.createTextNode((on ? t('online') : t('offline')) + (release ? ' · ' + t('version') + ' ' + release.slice(0, 12) : '')));
-  }
-  function totals() {
-    var seen = {}, bytes = 0;
-    manifest.pages.forEach(function (pg) { files(pg).forEach(function (f) { if (!seen[f.u]) { seen[f.u] = 1; bytes += f.b; } }); });
-    return bytes;
-  }
-  function files(pg) {
-    return [{u: pg.p, b: pg.b}].concat((pg.f || []).map(function (f) { return {u: f[0].charAt(0) === '/' ? f[0] : pg.p + f[0], b: f[1]}; }));
-  }
-  function renderAll() {
-    var btn = $('saveAll');
-    if (!('caches' in window)) { $('allInfo').textContent = t('needSW'); btn.disabled = true; btn.textContent = t('allH'); return; }
-    if (!manifest) { $('allInfo').textContent = manifest === false ? t('allUnavailable') : t('allLoading'); btn.textContent = t('allH'); btn.disabled = true; return; }
-    var bytes = totals();
-    $('allInfo').textContent = t('allInfo')(manifest.pages.length, mb(bytes));
-    btn.textContent = t('allBtn')(manifest.pages.length, mb(bytes));
-    btn.disabled = running;
   }
 
   // The current URL is not /offline/: the worker answered an unsaved page with this fallback.
@@ -166,93 +201,110 @@
     $('missingPath').textContent = decodeURIComponent(location.pathname);
   }
 
-  function listSaved() {
-    if (!('caches' in window)) return;
+  function catName(id, cats) { var c = cats && cats[id]; return c ? (c[lang] || c.zh || id) : (id || t('other')); }
+  function refresh() {
+    if (!K || !('caches' in window)) { $('summary').textContent = t('needSW'); return Promise.resolve(); }
+    return K.stats().then(function (s) {
+      last = s;
+      if (!s.release && !s.allPages) { $('summary').textContent = s.pages ? '' : t('unavailable'); }
+      else $('summary').textContent = t('summary')(s.pages, s.allPages);
+      $('storage').textContent = t('storage')(mb(s.usage), s.quota ? mb(s.quota) : '', s.persisted);
+      var table = $('cats'); table.textContent = '';
+      Object.keys(s.byCat).filter(function (c) { return c; }).sort(function (a, b) {
+        return (s.byCat[b].stored - s.byCat[a].stored) || catName(a, s.cats).localeCompare(catName(b, s.cats), lang === 'zh' ? 'zh' : 'en');
+      }).forEach(function (c) {
+        var row = s.byCat[c], tr = document.createElement('tr');
+        tr.setAttribute('data-cat', c);
+        var name = document.createElement('td');
+        name.textContent = catName(c, s.cats);
+        var bar = document.createElement('span'); bar.className = 'bar';
+        var fill = document.createElement('i'); fill.style.width = Math.round(100 * row.stored / Math.max(1, row.total)) + '%';
+        bar.appendChild(fill); name.appendChild(bar);
+        var num = document.createElement('td'); num.className = 'num';
+        num.textContent = t('catPages')(row.stored, row.total) + ' · ' + mb(row.totalBytes) + ' MB';
+        var act = document.createElement('td'); act.className = 'act';
+        if (row.stored >= row.total) { var d = document.createElement('span'); d.className = 'done'; d.textContent = t('catDone'); act.appendChild(d); }
+        else {
+          var b = document.createElement('button'); b.type = 'button'; b.className = 'small'; b.textContent = t('catBtn');
+          b.disabled = !!(job && !job.finished);
+          b.addEventListener('click', function () { start('category', c); });
+          act.appendChild(b);
+        }
+        tr.appendChild(name); tr.appendChild(num); tr.appendChild(act); table.appendChild(tr);
+      });
+      var busy = !!(job && !job.finished);
+      $('dlRead').textContent = s.readSet ? t('dlRead')(s.readSet, mb(s.readSetBytes + s.searchBytes)) : t('dlReadNone');
+      $('dlRead').disabled = busy || !s.readSet;
+      $('saveAll').textContent = s.allPages ? t('allBtn')(s.allPages, mb(s.allBytes)) : t('loading');
+      $('saveAll').disabled = busy || !s.allPages;
+      $('limit').value = String(s.limit);
+      $('autoState').textContent = (t('autoState')[s.auto] || '');
+      listSaved(s);
+    }).catch(function () { $('summary').textContent = t('unavailable'); });
+  }
+
+  function listSaved(s) {
     caches.keys().then(function (names) {
       var pageCaches = names.filter(function (n) { return n === 'visual-pages-v1' || n.indexOf('visual-shell-') === 0; });
       return Promise.all(pageCaches.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); }));
     }).then(function (lists) {
-      var seen = {}, reqs = [];
-      lists.forEach(function (l) { l.forEach(function (r) { var u = new URL(r.url); if (/\/$/.test(u.pathname) && u.pathname !== '/offline/' && !seen[u.pathname]) { seen[u.pathname] = 1; reqs.push(r); } }); });
-      return Promise.all(reqs.map(function (r) {
-        var path = new URL(r.url).pathname, known = manifest && manifest.titles && manifest.titles[path];
-        if (known) return {path: path, title: known};
-        return caches.match(r).then(function (res) { return res ? res.text() : ''; }).then(function (html) {
-          var m = /<title[^>]*>([^<]*)<\/title>/i.exec(html || '');
-          var d = document.createElement('textarea'); d.innerHTML = m ? m[1].trim() : path;
-          return {path: path, title: d.value || path};
+      return K.manifest().then(function (m) {
+        var seen = {}, items = [];
+        lists.forEach(function (l) { l.forEach(function (r) {
+          var p = new URL(r.url).pathname;
+          if (!/\/$/.test(p) || p === '/offline/' || seen[p]) return;
+          seen[p] = 1;
+          var base = p.replace(/^\/en\//, '/'), pg = m && m.byPath[base];
+          items.push({path: p, title: pg ? pg.t : p});
+        }); });
+        items.sort(function (a, b) { return a.path === '/' ? -1 : b.path === '/' ? 1 : a.title.localeCompare(b.title, lang === 'zh' ? 'zh' : 'en'); });
+        var ul = $('saved'); ul.textContent = '';
+        items.forEach(function (it) {
+          var li = document.createElement('li'), a = document.createElement('a');
+          a.href = it.path; a.textContent = it.title; li.appendChild(a); ul.appendChild(li);
         });
-      }));
-    }).then(function (items) {
-      items.sort(function (a, b) { return a.path === '/' ? -1 : b.path === '/' ? 1 : a.title.localeCompare(b.title, lang === 'zh' ? 'zh' : 'en'); });
-      var ul = $('saved'); ul.textContent = '';
-      items.forEach(function (it) {
-        var li = document.createElement('li'), a = document.createElement('a');
-        a.href = it.path; a.textContent = it.title; li.appendChild(a); ul.appendChild(li);
+        $('savedSummary').textContent = t('savedH')(items.length);
       });
-      if (navigator.storage && navigator.storage.estimate) {
-        navigator.storage.estimate().then(function (e) { $('savedInfo').textContent = items.length ? t('savedCount')(items.length, e.usage ? mb(e.usage) : '') : t('savedNone'); });
-      } else $('savedInfo').textContent = items.length ? t('savedCount')(items.length, '') : t('savedNone');
     }).catch(function () {});
   }
 
-  function loadManifest() {
-    return fetch('/offline-pages.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (m) {
-        manifest = m; manifest.titles = {};
-        m.pages.forEach(function (pg) { manifest.titles[pg.p] = pg.t; });
-        render();
-      }).catch(function () { manifest = false; renderAll(); });
-  }
-
-  // Save all: fetch through the controlling worker, which stores what it fetches. Files already in
-  // a cache are skipped, so pressing again resumes. Four requests at a time.
-  function saveAll() {
+  function start(kind, arg) {
     if (!navigator.serviceWorker || !navigator.serviceWorker.controller) { $('allStatus').textContent = t('needSW'); return; }
-    running = true; cancelled = false; renderAll();
-    $('cancelAll').hidden = false; $('allProgress').hidden = false;
-    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
-    var total = manifest.pages.length, done = 0, bytes = 0, failed = 0, seen = {}, queue = manifest.pages.slice();
-    var check = navigator.storage && navigator.storage.estimate ? navigator.storage.estimate() : Promise.resolve({});
-    check.then(function (e) {
-      var need = totals();
-      if (e.quota && e.quota - (e.usage || 0) < need) $('allStatus').textContent = t('quota')(mb(e.quota - (e.usage || 0)));
-    });
-    function one(url) {
-      if (seen[url]) return Promise.resolve();
-      seen[url] = 1;
-      return caches.match(url).then(function (hit) {
-        if (hit) return;
-        return fetch(url, {credentials: 'same-origin'}).then(function (r) { if (!r.ok) failed++; return r.arrayBuffer(); }).catch(function () { failed++; });
-      });
-    }
-    function worker() {
-      if (cancelled || !queue.length) return Promise.resolve();
-      var pg = queue.shift(), list = files(pg);
-      return list.reduce(function (p, f) { return p.then(function () { return cancelled ? null : one(f.u); }); }, Promise.resolve()).then(function () {
-        done++; list.forEach(function (f) { bytes += f.b; });
-        $('allProgress').value = done / total;
-        $('allStatus').textContent = t('progress')(done, total, mb(bytes));
-        return worker();
-      });
-    }
-    Promise.all([worker(), worker(), worker(), worker()]).then(function () {
-      running = false; $('cancelAll').hidden = true;
-      $('allStatus').textContent = cancelled ? t('stopped') : t('finished')(done, failed);
-      renderAll(); listSaved();
-    });
+    var need = kind === 'all' && last ? last.allBytes : kind === 'read' && last ? last.readSetBytes + last.searchBytes : 0;
+    if (last && last.quota && need && last.quota - last.usage < need) $('allStatus').textContent = t('quota')(mb(last.quota - last.usage));
+    K.download(kind, arg, {en: lang === 'en', onProgress: progress}).then(function (j) {
+      job = j;
+      $('pause').hidden = false; $('cancelAll').hidden = false; $('allProgress').hidden = false;
+      $('pause').textContent = t('pause');
+      refresh();
+      return j.promise;
+    }).then(function (j) {
+      $('pause').hidden = true; $('cancelAll').hidden = true;
+      $('allStatus').textContent = j.stopped ? t('stopped') : t('finished')(j.done, j.failed);
+      refresh();
+    }).catch(function () { $('allStatus').textContent = t('unavailable'); });
+  }
+  var lastRefresh = 0;
+  function progress(j) {
+    $('allProgress').value = j.total ? j.done / j.total : 0;
+    $('allStatus').textContent = j.paused ? t('paused') : t('progress')(j.done, j.total, mb(j.bytes));
+    if (Date.now() - lastRefresh > 3000) { lastRefresh = Date.now(); refresh(); }
   }
 
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.addEventListener('click', function () { lang = b.getAttribute('data-lang'); try { localStorage.setItem('knowledge-lang', lang); } catch (e) {} render(); });
   });
-  $('saveAll').addEventListener('click', saveAll);
-  $('cancelAll').addEventListener('click', function () { cancelled = true; });
+  $('dlRead').addEventListener('click', function () { start('read'); });
+  $('saveAll').addEventListener('click', function () { start('all'); });
+  $('pause').addEventListener('click', function () {
+    if (!job) return;
+    if (job.paused) { job.resume(); $('pause').textContent = t('pause'); } else { job.pause(); $('pause').textContent = t('resume'); }
+  });
+  $('cancelAll').addEventListener('click', function () { if (job) job.stop('user'); });
+  $('limit').addEventListener('change', function () { K.setLimit(+$('limit').value); refresh(); });
   $('clear').addEventListener('click', function () {
     if (!window.confirm(t('confirmClear'))) return;
-    caches.keys().then(function (names) {
-      return Promise.all(names.filter(function (n) { return n === 'visual-pages-v1' || n === 'visual-assets-v1'; }).map(function (n) { return caches.delete(n); }));
-    }).then(function () { $('allStatus').textContent = t('cleared'); listSaved(); });
+    K.clear().then(function () { $('allStatus').textContent = t('cleared'); refresh(); });
   });
   window.addEventListener('online', renderNet);
   window.addEventListener('offline', renderNet);
@@ -264,7 +316,6 @@
     }).catch(function () {});
   }
   render();
-  loadManifest();
 })();
 </script>
 </body>

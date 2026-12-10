@@ -707,7 +707,8 @@
       pfInstance.search(q).then(function(res){
         if (token !== pfToken || siteQuery() !== q) return;
         var top = (res && res.results || []).slice(0, 10);
-        return Promise.all(top.map(function(r){ return r.data(); })).then(function(dataList){
+        // A result whose fragment cannot load (offline, page not stored) is dropped, not the whole list (specs/offline.md).
+        return Promise.all(top.map(function(r){ return r.data().catch(function(){ return null; }); })).then(function(dataList){
           if (token !== pfToken || siteQuery() !== q) return;
           var list = [], seenHref = {};
           dataList.forEach(function(d){

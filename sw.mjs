@@ -13,6 +13,9 @@ const PAGES = PREFIX + 'pages-v1';
 const ASSETS = PREFIX + 'assets-v1';
 const KEEP = [SHELL_CACHE, PAGES, ASSETS];
 const OFFLINE_URL = '/offline/';
+// The pages manifest + graph (offline-sync.mjs, tier 2). Served from this release's shell first, never stored in
+// ASSETS: a page sees the manifest of its worker's release, and views do not revalidate 0.5 MB each.
+const MANIFEST = '/offline-pages.json';
 // Same-origin paths that are never cached: the GA loader, the family GTM loader, Cloudflare's beacon, the worker itself.
 const NEVER = /^\/(?:google-analytics\.js|integ-gtm\.js|cdn-cgi\/|sw\.mjs)/;
 
@@ -33,6 +36,8 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     for (const name of await caches.keys()) if (name.startsWith(PREFIX) && !KEEP.includes(name)) await caches.delete(name);
+    // Copies the earlier /offline/ page left in ASSETS would otherwise shadow the shell's (caches.match order).
+    if ((await caches.keys()).includes(ASSETS)) await (await caches.open(ASSETS)).delete(self.location.origin + MANIFEST, {ignoreSearch: true});
     await self.clients.claim();
   })());
 });
@@ -48,6 +53,9 @@ function isPageUrl(url) { return /\/$|\.html$/.test(url.pathname); }
 // Pages are keyed by path only: /?category=x, ?utm_… and #chapters all share one copy.
 function pageKey(url) { return url.origin + url.pathname.replace(/\/index\.html$/, '/'); }
 function cacheable(url) { return url.origin === self.location.origin && !NEVER.test(url.pathname); }
+// Everything but HTML under /en/ is a symlink to the same path in the root tree (build-lang-pages.cjs), so an
+// asset is stored once, under its root path: /en/site-nav.js and /site-nav.js are one entry.
+function assetKey(url) { return url.origin + url.pathname.replace(/^\/en\//, '/') + url.search; }
 
 self.addEventListener('fetch', event => {
   const req = event.request;
@@ -55,7 +63,8 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   // Cross-origin (Google tag, APIs, other integ.life sites): not touched at all.
   if (!cacheable(url)) return;
-  if (req.mode === 'navigate' || isPageUrl(url)) event.respondWith(page(event, url));
+  if (url.pathname === MANIFEST) event.respondWith(manifest(event));
+  else if (req.mode === 'navigate' || isPageUrl(url)) event.respondWith(page(event, url));
   else event.respondWith(asset(event, url));
 });
 
@@ -95,16 +104,22 @@ async function page(event, url) {
   }
 }
 
+async function manifest(event) {
+  const hit = await caches.match(self.location.origin + MANIFEST, {cacheName: SHELL_CACHE, ignoreSearch: true});
+  if (hit) return hit;
+  try { return await fetch(event.request); } catch (err) { return Response.error(); }
+}
+
 // Assets: stale-while-revalidate for all. The site has no content hashes: a ?v= tag is often left unchanged
 // while the file changes (pages.config.js?v=20261125-lemons is regenerated at every registration), so
 // cache-first on ?v= would freeze such files forever. The background fetch usually hits the browser's
 // HTTP cache. Offline, a cached copy of the same file with a different ?v= is better than nothing.
 async function asset(event, url) {
-  const req = event.request;
+  const req = event.request, key = assetKey(url);
   const cache = await caches.open(ASSETS);
-  const cached = (await cache.match(req)) || (await caches.match(req));
+  const cached = (await cache.match(key)) || (await caches.match(key)) || (key !== url.href ? await caches.match(req) : null);
   const update = () => fetch(req).then(res => {
-    if (storable(res)) return putAsset(cache, req, res.clone()).then(() => res);
+    if (storable(res)) return putAsset(cache, key, res.clone()).then(() => res);
     return res;
   });
   if (cached) {
@@ -114,7 +129,7 @@ async function asset(event, url) {
   try {
     return await update();
   } catch (err) {
-    return (await caches.match(req, {ignoreSearch: true})) || Response.error();
+    return (await caches.match(key, {ignoreSearch: true})) || (await caches.match(req, {ignoreSearch: true})) || Response.error();
   }
 }
 
@@ -136,10 +151,11 @@ async function cacheUrls(list) {
     if (!cacheable(url)) continue;
     url.hash = '';
     const asPage = isPageUrl(url);
-    const key = asPage ? pageKey(url) : url.href;
+    if (url.pathname === MANIFEST) continue;
+    const key = asPage ? pageKey(url) : assetKey(url);
     if (await (asPage ? pages : assets).match(key)) continue;
     try {
-      const res = await fetch(key, {credentials: 'same-origin'});
+      const res = await fetch(asPage ? key : url.href, {credentials: 'same-origin'});
       if (storable(res)) await (asPage ? pages.put(key, res) : putAsset(assets, key, res));
     } catch (e) { /* offline or gone: skip */ }
   }
