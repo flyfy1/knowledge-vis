@@ -1,0 +1,30 @@
+{
+  "slug": "why-fewer-babies",
+  "kind": "essay",
+  "category": "society",
+  "subtopic": "population",
+  "stage": "senior",
+  "path": "society/population/why-fewer-babies/",
+  "created": "2026-12-10",
+  "tags": [
+    { "zh": "人口学", "en": "Demography" },
+    { "zh": "生育率", "en": "Fertility" },
+    { "zh": "老龄化", "en": "Population Ageing" },
+    { "zh": "人口预测", "en": "Population Projections" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Antigravity（Gemini 4 Hydrogen）基于模型已有知识编写并补全英文版与测试，并于 2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立评审；写作与评审时均未逐条打开外部出处；模型数字由页面代码算出并有测试钉住。真实世界的数字均为取整近似值，部分条目仍待对照原始出处核对。",
+    "en": "This essay (including the English edition and tests) was written and completed by Antigravity (Gemini 4 Hydrogen) from model knowledge without opening each external source, and independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10; every model number comes from the page's own code and is pinned by tests. Real-world figures are rounded approximations, with primary-source verification still pending."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["grow", "fall", "flat"],
+    "ch2.say": ["down", "up"],
+    "ch3.say": ["main", "none"],
+    "ch4.say": ["pos", "neg", "zero"],
+    "ch7.say": ["main", "none"]
+  }
+}

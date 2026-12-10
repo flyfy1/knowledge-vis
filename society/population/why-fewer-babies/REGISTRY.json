@@ -1,0 +1,259 @@
+{
+  "slug": "why-fewer-babies",
+  "path": "society/population/why-fewer-babies/",
+  "category": "society",
+  "subtopic": "population",
+  "subtopicName": {
+    "zh": "人口",
+    "en": "Population"
+  },
+  "stage": "senior",
+  "title": {
+    "zh": "人口为什么会变少、变老",
+    "en": "Why Populations Shrink and Age"
+  },
+  "desc": {
+    "zh": "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。",
+    "en": "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news."
+  },
+  "tags": [
+    {
+      "zh": "人口学",
+      "en": "Demography"
+    },
+    {
+      "zh": "生育率",
+      "en": "Fertility"
+    },
+    {
+      "zh": "老龄化",
+      "en": "Population Ageing"
+    },
+    {
+      "zh": "人口预测",
+      "en": "Population Projections"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "total-fertility-replacement",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "总和生育率与更替水平 2.1",
+        "en": "Total fertility rate and the replacement level of 2.1"
+      },
+      "desc": {
+        "zh": "总和生育率把今年各年龄女性的生育率加起来，是一个“假想女人”一生生的孩子数；更替水平 =（1 + 出生性别比）÷ 女孩活到生育年龄的概率，死亡率低时约 2.1，死亡率高或性别比失衡时更高；净再生产率小于 1，每一代都比上一代少。",
+        "en": "The total fertility rate adds up this year's age-specific birth rates: the children a hypothetical woman would have over her life. Replacement = (1 + sex ratio at birth) ÷ a girl's chance of reaching childbearing age, about 2.1 at low mortality and higher with high mortality or a skewed sex ratio; a net reproduction rate below 1 means each generation is smaller."
+      },
+      "aliases": {
+        "zh": [
+          "总和生育率",
+          "更替水平",
+          "净再生产率",
+          "为什么是2.1",
+          "出生率和生育率的区别",
+          "更替水平为什么是2.1"
+        ],
+        "en": [
+          "total fertility rate",
+          "TFR",
+          "replacement fertility",
+          "replacement level fertility",
+          "net reproduction rate",
+          "why 2.1 children",
+          "birth rate vs fertility rate"
+        ]
+      },
+      "relatedPages": [
+        "how-long-will-the-money-last"
+      ]
+    },
+    {
+      "id": "fertility-tempo-effect",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "进度效应：推迟生育让时期生育率偏低",
+        "en": "The tempo effect: postponement lowers period fertility"
+      },
+      "desc": {
+        "zh": "大家只是晚几年生，同样多的孩子摊到更长的时间里，那些年的总和生育率就偏低，每个女人一生生的数量却不变；Bongaarts–Feeney 修正为 TFR ÷（1 − r），r 是平均生育年龄每年推迟的年数；推迟停下来，数字回升一部分。",
+        "en": "If births are only postponed, the same children are spread over more years, so period fertility is low while each woman's completed fertility is unchanged; the Bongaarts–Feeney adjustment is TFR ÷ (1 − r), r the yearly rise in the mean age at childbearing; when postponement stops the rate partly recovers."
+      },
+      "aliases": {
+        "zh": [
+          "进度效应",
+          "推迟生育",
+          "生育推迟",
+          "晚育对生育率的影响",
+          "时期生育率和队列生育率",
+          "完成生育数"
+        ],
+        "en": [
+          "tempo effect",
+          "fertility postponement",
+          "delayed childbearing",
+          "period vs cohort fertility",
+          "completed fertility",
+          "tempo-adjusted fertility",
+          "Bongaarts-Feeney adjustment"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "population-momentum",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "人口惯性：已经出生的人决定未来几十年",
+        "en": "Population momentum: the people already born set the next decades"
+      },
+      "desc": {
+        "zh": "生育率降到更替水平以后，年轻的人口还要再涨几十年，长期低生育的人口还要再减几十年；Keyfitz（1971）给出了从稳定人口出发的近似公式；所以人口的变化慢，也很难掉头。",
+        "en": "After fertility reaches replacement, a young population keeps growing for decades and a population with long low fertility keeps shrinking; Keyfitz (1971) gave an approximation from a stable population. That is why population change is slow and hard to reverse."
+      },
+      "aliases": {
+        "zh": [
+          "人口惯性",
+          "人口增长惯性",
+          "负人口惯性",
+          "为什么生育率低了人口还在涨",
+          "人口为什么很难回升"
+        ],
+        "en": [
+          "population momentum",
+          "negative population momentum",
+          "Keyfitz momentum",
+          "why population keeps growing after fertility falls"
+        ]
+      },
+      "relatedPages": [
+        "why-some-countries-got-rich",
+        "can-a-country-go-bankrupt"
+      ]
+    },
+    {
+      "id": "demographic-transition",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "人口转变与生育率为什么下降",
+        "en": "The demographic transition and why fertility falls"
+      },
+      "desc": {
+        "zh": "死亡率先降、人口暴涨，生育率几十年后跟着降；生育率下降的原因有儿童死亡率下降、孩子的数量与质量权衡、女性时间的机会成本、避孕和观念；富裕国家之间女性就业和生育率的关系在 2000 年代变成了正的。",
+        "en": "Mortality falls first and population surges; fertility follows decades later. Fertility falls because child deaths decline, parents trade quantity for quality, women's time becomes dearer, contraception spreads and norms change; across rich countries the link between women's employment and fertility turned positive in the 2000s."
+      },
+      "aliases": {
+        "zh": [
+          "人口转变",
+          "人口转型",
+          "为什么越富越少生",
+          "生育率为什么下降",
+          "孩子的数量与质量",
+          "生育的机会成本",
+          "母职惩罚"
+        ],
+        "en": [
+          "demographic transition",
+          "fertility decline",
+          "why richer countries have fewer children",
+          "quantity-quality tradeoff",
+          "opportunity cost of children",
+          "child penalty"
+        ]
+      },
+      "relatedPages": [
+        "logistic-growth",
+        "population-ecology",
+        "why-some-countries-got-rich"
+      ]
+    },
+    {
+      "id": "pronatal-policy-effects",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "鼓励生育的政策效果有多大",
+        "en": "How much pro-natal policies achieve"
+      },
+      "desc": {
+        "zh": "现金、育儿假和托育都有小的正效果；一次性现金先改变生育的时间，再改变生育的数量，时期总和生育率的高峰会夸大长期效果；一揽子政策长期大约能把总和生育率抬高零点一到零点二，没有低生育国家靠政策回到更替水平。",
+        "en": "Cash, parental leave and childcare all have small positive effects; one-off cash moves the timing of births before it changes their number, so a spike in period fertility overstates the lasting effect; a full package may lift the TFR by about 0.1–0.2 in the long run, and no low-fertility country has returned to replacement through policy."
+      },
+      "aliases": {
+        "zh": [
+          "鼓励生育政策",
+          "生育补贴有用吗",
+          "育儿补贴效果",
+          "匈牙利生育政策",
+          "韩国生育政策",
+          "婴儿红利"
+        ],
+        "en": [
+          "pronatalist policy",
+          "pro-natal policy",
+          "baby bonus",
+          "do cash incentives raise fertility",
+          "family policy and fertility",
+          "Hungary family policy"
+        ]
+      },
+      "relatedPages": [
+        "can-a-country-go-bankrupt"
+      ]
+    },
+    {
+      "id": "population-frontier-2026",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "人口前沿（2026 年 12 月）",
+        "en": "The population frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "韩国总和生育率 2023 年约 0.72、2024 年约 0.75，日本 2024 年出生不到 70 万，中国大陆人口 2022 年起下降，联合国 2024 年版预计世界人口 2080 年代中期约 103 亿见顶，IHME 预测更早更低；生育率会不会回升的争论。",
+        "en": "South Korea's TFR at about 0.72 in 2023 and 0.75 in 2024, Japan's births below 700,000 in 2024, mainland China's population falling since 2022, the UN 2024 revision's peak of about 10.3 billion in the mid-2080s against IHME's earlier, lower peak, and the debate over whether low fertility will recover."
+      },
+      "aliases": {
+        "zh": [
+          "韩国生育率",
+          "日本出生人数",
+          "中国人口下降",
+          "中国出生人口",
+          "世界人口峰值",
+          "联合国人口预测",
+          "IHME人口预测",
+          "极低生育率",
+          "东亚低生育率"
+        ],
+        "en": [
+          "South Korea fertility rate",
+          "China population decline",
+          "world population peak",
+          "UN World Population Prospects",
+          "IHME population forecast",
+          "lowest-low fertility",
+          "East Asia low fertility"
+        ]
+      },
+      "relatedPages": []
+    }
+  ],
+  "proposedEdges": [
+    "survival-curve-gompertz>total-fertility-replacement:foundation",
+    "total-fertility-replacement>fertility-tempo-effect:foundation",
+    "total-fertility-replacement>population-momentum:foundation",
+    "population-momentum>demographics-dependency-growth:connection",
+    "population-momentum>pension-paygo-dependency:application",
+    "population-momentum>retirement-age-levers:application",
+    "population-momentum>housing-demand-demographics:connection",
+    "logistic-growth>demographic-transition:connection",
+    "demographic-transition>demographics-dependency-growth:connection",
+    "fertility-tempo-effect>pronatal-policy-effects:foundation",
+    "demographic-transition>population-frontier-2026:application",
+    "pronatal-policy-effects>population-frontier-2026:application",
+    "population-momentum>population-frontier-2026:application"
+  ]
+}

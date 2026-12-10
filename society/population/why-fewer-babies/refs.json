@@ -1,0 +1,113 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-fewer-babies",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "population-ecology",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-housing-costs-so-much",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-long-will-the-money-last",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.c3",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-long-will-the-money-last",
+  "why-some-countries-got-rich",
+  "can-a-country-go-bankrupt",
+  "logistic-growth",
+  "population-ecology"
+ ],
+ "bindings": [
+  "ch1.med0",
+  "ch1.s014",
+  "ch1.s65",
+  "ch1.tpeak",
+  "ch1.peak",
+  "ch1.y100",
+  "ch1.b1",
+  "ch1.b40",
+  "ch1.med50",
+  "ch1.s65_50",
+  "ch2.r0",
+  "ch2.d1",
+  "ch2.d2",
+  "ch2.rep",
+  "ch2.r0k",
+  "ch2.d2k",
+  "ch2.halfk",
+  "ch2.rep35",
+  "ch2.repsrb",
+  "ch3.cf",
+  "ch3.low",
+  "ch3.bf",
+  "ch3.lostyr",
+  "ch4.u15",
+  "ch4.rep",
+  "ch4.m",
+  "ch4.t90",
+  "ch4.kf",
+  "ch4.mneg",
+  "ch5.rep30",
+  "ch5.g70",
+  "ch5.dbl70",
+  "ch7.hi",
+  "ch7.up",
+  "ch7.plat",
+  "ch7.lo",
+  "ch7.best",
+  "ch7.ratio",
+  "ch8.o0",
+  "ch8.o50",
+  "ch8.w0",
+  "ch8.w50",
+  "ch8.c0",
+  "ch8.c50",
+  "ch8.o67",
+  "ch8.rneed",
+  "ch9.y13",
+  "ch9.y16",
+  "ch9.mig",
+  "ch10.r0k",
+  "ch10.halfk",
+  "ch10.mneg"
+ ]
+}
