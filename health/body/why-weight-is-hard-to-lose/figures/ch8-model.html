@@ -1,0 +1,12 @@
+<figure class="lab" id="lab8">
+    <h3 data-i18n="ch8.model.title"></h3>
+    <p class="how" data-i18n="ch8.model.how"></p>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch8.model.title"><label><input type="radio" name="c8drug" value="sema" checked><span data-i18n="ch8.opt.sema"></span></label><label><input type="radio" name="c8drug" value="tirz"><span data-i18n="ch8.opt.tirz"></span></label></div>
+      <label class="rng"><span data-i18n="ch8.ctl.stop"></span><input type="range" id="c8Stop" min="8" max="104" step="4" value="20"><output id="c8Stopo" for="c8Stop"></output></label>
+      <label class="rng"><span data-i18n="ch8.ctl.keep"></span><input type="range" id="c8Keep" min="0" max="1000" step="25" value="0"><output id="c8Keepo" for="c8Keep"></output></label>
+    </div>
+    <canvas class="cv tall" id="c8Cv" role="img" data-i18n-aria="ch8.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch8.read.D"></span><b id="c8D" class="g"></b></div><div><span data-i18n="ch8.read.k"></span><b id="c8K" class="g"></b></div><div><span data-i18n="ch8.read.off"></span><b id="c8Off" class="r"></b></div><div><span data-i18n="ch8.read.pub"></span><b id="c8Pub" class="r"></b></div><div><span data-i18n="ch8.read.reg"></span><b id="c8Reg" class="c"></b></div><div><span data-i18n="ch8.read.need"></span><b id="c8Need" class="n"></b></div></div>
+    <p class="say" id="c8Say" aria-live="polite"></p>
+  </figure>

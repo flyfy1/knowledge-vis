@@ -1,0 +1,13 @@
+<figure class="lab" id="lab6">
+    <h3 data-i18n="ch6.model.title"></h3>
+    <p class="how" data-i18n="ch6.model.how"></p>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch6.ctl.n"></span><input type="range" id="c6N" min="20" max="400" step="10" value="300"><output id="c6No" for="c6N"></output></label>
+      <label class="rng"><span data-i18n="ch6.ctl.diff"></span><input type="range" id="c6Diff" min="0" max="4" step="0.5" value="0"><output id="c6Diffo" for="c6Diff"></output></label>
+      <label class="rng"><span data-i18n="ch6.ctl.bias"></span><input type="range" id="c6Bias" min="0" max="1" step="0.1" value="0.6"><output id="c6Biaso" for="c6Bias"></output></label>
+      <div class="btns"><button type="button" class="btn" id="c6Run" data-i18n="ch6.btn.run"></button></div>
+    </div>
+    <canvas class="cv" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch6.read.truth"></span><b id="c6Truth" class="g"></b></div><div><span data-i18n="ch6.read.comp"></span><b id="c6Comp" class="r"></b></div><div><span data-i18n="ch6.read.bocf"></span><b id="c6Bocf" class="c"></b></div><div><span data-i18n="ch6.read.diff"></span><b id="c6D" class="n"></b></div><div><span data-i18n="ch6.read.drop"></span><b id="c6Drop" class="v"></b></div></div>
+    <p class="say" id="c6Say" aria-live="polite"></p>
+  </figure>

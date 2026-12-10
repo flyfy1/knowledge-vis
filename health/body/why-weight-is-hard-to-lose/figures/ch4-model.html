@@ -1,0 +1,12 @@
+<figure class="lab" id="lab4">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n="ch4.model.how"></p>
+    <div class="ctl">
+      <label class="rng"><span data-i18n="ch4.ctl.eff"></span><input type="range" id="c4Eff" min="-1200" max="600" step="50" value="-800"><output id="c4Effo" for="c4Eff"></output></label>
+      <label class="rng"><span data-i18n="ch4.ctl.k"></span><input type="range" id="c4K" min="0" max="200" step="10" value="100"><output id="c4Ko" for="c4K"></output></label>
+      <div class="seg" role="radiogroup" data-i18n-aria="ch4.model.title"><label><input type="radio" name="c4mode" value="sym" checked><span data-i18n="ch4.opt.sym"></span></label><label><input type="radio" name="c4mode" value="asym"><span data-i18n="ch4.opt.asym"></span></label><label><input type="radio" name="c4mode" value="none"><span data-i18n="ch4.opt.none"></span></label></div>
+    </div>
+    <canvas class="cv" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch4.read.m6"></span><b id="c4M6" class="g"></b></div><div><span data-i18n="ch4.read.end"></span><b id="c4End" class="g"></b></div><div><span data-i18n="ch4.read.app"></span><b id="c4App" class="r"></b></div><div><span data-i18n="ch4.read.cancel"></span><b id="c4Cancel" class="r"></b></div></div>
+    <p class="say" id="c4Say" aria-live="polite"></p>
+  </figure>
