@@ -502,6 +502,7 @@ PostgreSQL 查询流水线与火山执行器
 流水线与访存停顿
 供电链：从插座到晶粒一路降压
 上电时序：PWR_OK 之前 CPU 一直在复位里
+预训练数据：抓取、过滤、去重与配比
 特权级：CPU 每条指令都查「你现在是谁」
 一个量子比特：两个复数
 副本与 quorum · 一致性和可用性的取舍
@@ -547,6 +548,7 @@ PCIe 多车道与队列深度
 PCIe 通道与代：x16、x4 和每代的速率
 PostgreSQL 代价优化器与扫描路径选择
 像素时钟与消隐：按真实时序表算
+预测即压缩：为什么猜下一个词会学到知识
 JSX 与 React Element 对象
 RESP 协议与管道（Pipelining）
 复位向量：第一条指令在 0xFFFFFFF0
@@ -568,6 +570,7 @@ USB4 路由器与隧道：4 字节包头
 把一个循环翻译成机器码
 OverlayFS 的 Copy-Up 与白化删除
 CXL 的三种协议和数据帧
+把训练铺开：学习率衰减、损失尖峰与三种并行
 五个命令和时序：行命中、未命中、冲突
 AES-ECB 与 CBC 的密文指纹
 纠缠与 CHSH 游戏
@@ -619,6 +622,7 @@ Commit 对象与不可变提交有向无环图
 已知明文校验与碰撞概率
 Pass 管线与不动点迭代化简
 内存墙与利特尔法则
+知识存在哪里：前馈层像键—值记忆
 设备寄存器：物理地址上的一段「假内存」
 多相稳压（VRM）
 闪存单元：SLC、MLC、TLC、QLC、PLC 与读裕量
@@ -664,6 +668,7 @@ Git 暂存区 stat 缓存与 Racy Git
 中断走过的路：向量、上半部、下半部
 循环不变量外提（LICM）、别名分析与 SIMD
 负载线与去耦电容
+冷门知识与知识截止
 丢失的更新：两个线程各加一百万次
 合并访存：32 个地址，几次读
 NCQ：机械盘自己排队
@@ -683,6 +688,7 @@ SSD 多通道 NAND 并行
 UASP：四条管道、标签和 USB 3 的流
 80 Gb/s 怎么来：PAM3 与 3+1 非对称
 Ignition 累加器字节码与 FeedbackVector
+给模型添新知识：继续预训练、微调还是检索
 ARM64 调用约定与断点排查
 原子指令：LOCK、CAS、LL/SC 与 LSE
 bank 组与 tCCD_L
@@ -753,6 +759,7 @@ NVMe-oF：胶囊、NVMe/TCP 与 NVMe/RDMA
 DMA 与 MSI：中断也是一次写内存
 nbtree High Key 并发分裂与右链遍历
 端口倍增器、eSATA、mSATA 与 M.2 SATA
+预训练的前沿（2026 年 12 月）
 Commit 三阶段与 useLayoutEffect vs useEffect
 BGSAVE 写时复制与多部分 AOF 持久化
 屋顶线模型与算术强度

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1277,
-    "edges": 2573,
+    "nodes": 1284,
+    "edges": 2586,
     "trails": 14,
     "questions": 124,
-    "fragments": 282
+    "fragments": 283
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4453,6 +4453,195 @@
       "page": "distributed-systems",
       "taughtBy": [
         "quorum-replication"
+      ]
+    },
+    {
+      "concept": "pretraining-data-pipeline",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "pretraining-data-pipeline",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "prediction-is-compression",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "prediction-is-compression",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "distributed-training-parallelism",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "distributed-training-parallelism",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "mlp-key-value-memory",
+      "page": "attention-mechanism",
+      "taughtBy": [
+        "attention-mechanism"
+      ]
+    },
+    {
+      "concept": "mlp-key-value-memory",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
+      ]
+    },
+    {
+      "concept": "mlp-key-value-memory",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "long-tail-knowledge-cutoff",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "adding-knowledge-to-llm",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "pretraining-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
       ]
     },
     {
@@ -12721,13 +12910,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3024186,
+  "sizeBytes": 3041951,
   "questionsBytes": 173006,
-  "combinedBytes": 3197192,
-  "indexBytes": 52975,
+  "combinedBytes": 3214957,
+  "indexBytes": 53250,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 198868,
+    "math.edges": 199430,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 157457,
@@ -12736,10 +12925,10 @@
     "circuits.edges": 83251,
     "circuits.questions": 12351,
     "systems.nodes": 30292,
-    "systems.edges": 107626,
+    "systems.edges": 108246,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 181178,
+    "measurement.edges": 181797,
     "measurement.questions": 30126,
     "matter.nodes": 61642,
     "matter.edges": 89624,
@@ -12750,8 +12939,8 @@
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 407551,
-    "computing.edges": 438061,
+    "computing.nodes": 414890,
+    "computing.edges": 446138,
     "computing.questions": 2766,
     "society.nodes": 249402,
     "society.edges": 455856,
@@ -12760,12 +12949,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 46257,
-    "titles.en": 54081
+    "titles.zh": 46609,
+    "titles.en": 54531
   },
   "titleBytes": {
-    "zh": 46257,
-    "en": 54081
+    "zh": 46609,
+    "en": 54531
   },
-  "upfrontBytes": 107056
+  "upfrontBytes": 107781
 }

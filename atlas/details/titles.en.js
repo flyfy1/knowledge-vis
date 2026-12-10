@@ -502,6 +502,7 @@ PostgreSQL Query Pipeline & Volcano Executor
 Pipeline Stalls from Memory Latency
 The power-delivery chain: stepping down from the wall to the die
 Power sequencing: the CPU stays in reset until PWR_OK
+Pretraining data: crawling, filtering, deduplication and mixing
 Privilege levels: the CPU checks who you are on every instruction
 One qubit: two complex numbers
 Replicas & quorums · consistency vs availability
@@ -547,6 +548,7 @@ Why Parallel ATA Topped Out: Timing Budget and Skew
 PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation
 PostgreSQL Cost-Based Planner & Scan Crossover
 Pixel clock and blanking, from real timing tables
+Prediction is compression: why next-token prediction learns knowledge
 JSX and React Element objects
 RESP wire framing & pipelining
 The reset vector: the first instruction at 0xFFFFFFF0
@@ -568,6 +570,7 @@ Right-to-left selector matching, SelectorFilter & InvalidationSet
 Hand-compiling a loop to machine code
 OverlayFS copy-up and whiteout deletion
 CXL's three protocols and flits
+Training at scale: learning-rate decay, loss spikes and three kinds of parallelism
 Five commands and their timings: row hit, miss and conflict
 AES-ECB vs CBC Ciphertext Fingerprints
 Entanglement and the CHSH game
@@ -619,6 +622,7 @@ Hardware root of trust: the security processor that wakes first
 Known-Plaintext Oracle & Collision Probability
 Optimization pass pipeline & fixed-point iteration
 The Memory Wall and Little's Law
+Where knowledge lives: feed-forward layers as key–value memories
 Device registers: a stretch of pretend memory
 Multiphase voltage regulators (VRM)
 Flash cells: SLC to PLC and the read margin
@@ -664,6 +668,7 @@ Git index stat cache and Racy Git
 The path of an interrupt: vector, top half, bottom half
 Loop-invariant code motion (LICM), aliasing & SIMD
 Load line and decoupling
+Long-tail knowledge and the knowledge cutoff
 The lost update: two threads each add a million
 Memory coalescing: 32 addresses, how many reads
 NCQ: Letting a Hard Disk Reorder Its Queue
@@ -683,6 +688,7 @@ The training curve and sudden abilities
 UASP: Four Pipes, Tags and USB 3 Streams
 Where 80 Gb/s Comes From: PAM3 and 3+1
 Ignition accumulator bytecode & FeedbackVector
+Adding knowledge to a model: continued pretraining, fine-tuning or retrieval
 ARM64 Calling Convention & Breakpoint Triage
 Atomic instructions: LOCK, CAS, LL/SC and LSE
 Bank groups and tCCD_L
@@ -753,6 +759,7 @@ Page faults and demand paging
 DMA and MSI: an Interrupt Is a Memory Write
 nbtree Lehman & Yao Splits & Right-Links
 Port Multipliers, eSATA, mSATA and M.2 SATA
+The frontier of pretraining (December 2026)
 Commit phases: useLayoutEffect vs. useEffect
 BGSAVE fork Copy-on-Write & multi-part AOF
 The Roofline Model and Arithmetic Intensity

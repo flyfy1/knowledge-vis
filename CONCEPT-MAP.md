@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1277 个概念 · 2573 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1284 个概念 · 2586 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3253,6 +3253,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 流水线与访存停顿 / Pipeline Stalls from Memory Latency | ../computing/systems/why-compute-waits-for-memory/#ch1 | why-compute-waits-for-memory |
 | 供电链：从插座到晶粒一路降压 / The power-delivery chain: stepping down from the wall to the die | ../computing/systems/how-power-reaches-the-cpu/#ch1 | how-power-reaches-the-cpu |
 | 上电时序：PWR_OK 之前 CPU 一直在复位里 / Power sequencing: the CPU stays in reset until PWR_OK | ../computing/systems/how-a-computer-boots/#ch1 | how-a-computer-boots |
+| 预训练数据：抓取、过滤、去重与配比 / Pretraining data: crawling, filtering, deduplication and mixing | ../computing/ml/how-pretraining-works/#ch1 | how-pretraining-works |
 | 特权级：CPU 每条指令都查「你现在是谁」 / Privilege levels: the CPU checks who you are on every instruction | ../computing/systems/how-the-os-talks-to-hardware/#ch1 | how-the-os-talks-to-hardware |
 | 一个量子比特：两个复数 / One qubit: two complex numbers | ../computing/quantum/what-quantum-computers-do/#ch1 | what-quantum-computers-do |
 | 副本与 quorum · 一致性和可用性的取舍 / Replicas & quorums · consistency vs availability | ../computing/systems/distributed-systems/#step0 | distributed-systems#step0 |
@@ -3298,6 +3299,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | PCIe 通道与代：x16、x4 和每代的速率 / PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation | ../computing/systems/how-pcie-works/#ch2 | how-pcie-works |
 | PostgreSQL 代价优化器与扫描路径选择 / PostgreSQL Cost-Based Planner & Scan Crossover | ../computing/software/how-postgresql-runs-a-query/#ch2 | how-postgresql-runs-a-query |
 | 像素时钟与消隐：按真实时序表算 / Pixel clock and blanking, from real timing tables | ../computing/systems/how-pixels-reach-a-screen/#ch2 | how-pixels-reach-a-screen |
+| 预测即压缩：为什么猜下一个词会学到知识 / Prediction is compression: why next-token prediction learns knowledge | ../computing/ml/how-pretraining-works/#ch3 | how-pretraining-works |
 | JSX 与 React Element 对象 / JSX and React Element objects | ../computing/software/how-react-updates-the-dom/#ch2 | how-react-updates-the-dom |
 | RESP 协议与管道（Pipelining） / RESP wire framing & pipelining | ../computing/software/how-redis-answers-in-microseconds/#ch2 | how-redis-answers-in-microseconds |
 | 复位向量：第一条指令在 0xFFFFFFF0 / The reset vector: the first instruction at 0xFFFFFFF0 | ../computing/systems/how-a-computer-boots/#ch2 | how-a-computer-boots |
@@ -3319,6 +3321,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 把一个循环翻译成机器码 / Hand-compiling a loop to machine code | ../computing/systems/how-a-cpu-runs-a-program/#ch3 | how-a-cpu-runs-a-program |
 | OverlayFS 的 Copy-Up 与白化删除 / OverlayFS copy-up and whiteout deletion | ../computing/software/how-containers-isolate-a-process/#ch3 | how-containers-isolate-a-process |
 | CXL 的三种协议和数据帧 / CXL's three protocols and flits | ../computing/systems/coherent-interconnects/#ch3 | coherent-interconnects |
+| 把训练铺开：学习率衰减、损失尖峰与三种并行 / Training at scale: learning-rate decay, loss spikes and three kinds of parallelism | ../computing/ml/how-pretraining-works/#ch4 | how-pretraining-works |
 | 五个命令和时序：行命中、未命中、冲突 / Five commands and their timings: row hit, miss and conflict | ../computing/systems/how-memory-talks/#ch3 | how-memory-talks |
 | AES-ECB 与 CBC 的密文指纹 / AES-ECB vs CBC Ciphertext Fingerprints | ../computing/systems/how-to-crack-an-encrypted-image/#ch3 | how-to-crack-an-encrypted-image |
 | 纠缠与 CHSH 游戏 / Entanglement and the CHSH game | ../computing/quantum/what-quantum-computers-do/#ch3 | what-quantum-computers-do |
@@ -3370,6 +3373,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 已知明文校验与碰撞概率 / Known-Plaintext Oracle & Collision Probability | ../computing/systems/how-to-crack-an-encrypted-image/#ch4 | how-to-crack-an-encrypted-image |
 | Pass 管线与不动点迭代化简 / Optimization pass pipeline & fixed-point iteration | ../computing/software/how-llvm-compiles-your-code/#ch4 | how-llvm-compiles-your-code |
 | 内存墙与利特尔法则 / The Memory Wall and Little's Law | ../computing/systems/why-compute-waits-for-memory/#ch4 | why-compute-waits-for-memory |
+| 知识存在哪里：前馈层像键—值记忆 / Where knowledge lives: feed-forward layers as key–value memories | ../computing/ml/how-pretraining-works/#ch6 | how-pretraining-works |
 | 设备寄存器：物理地址上的一段「假内存」 / Device registers: a stretch of pretend memory | ../computing/systems/how-the-os-talks-to-hardware/#ch4 | how-the-os-talks-to-hardware |
 | 多相稳压（VRM） / Multiphase voltage regulators (VRM) | ../computing/systems/how-power-reaches-the-cpu/#ch4 | how-power-reaches-the-cpu |
 | 闪存单元：SLC、MLC、TLC、QLC、PLC 与读裕量 / Flash cells: SLC to PLC and the read margin | ../computing/systems/what-a-drive-is-made-of/#ch4 | what-a-drive-is-made-of |
@@ -3415,6 +3419,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 中断走过的路：向量、上半部、下半部 / The path of an interrupt: vector, top half, bottom half | ../computing/systems/how-the-os-talks-to-hardware/#ch5 | how-the-os-talks-to-hardware |
 | 循环不变量外提（LICM）、别名分析与 SIMD / Loop-invariant code motion (LICM), aliasing & SIMD | ../computing/software/how-llvm-compiles-your-code/#ch5 | how-llvm-compiles-your-code |
 | 负载线与去耦电容 / Load line and decoupling | ../computing/systems/how-power-reaches-the-cpu/#ch5 | how-power-reaches-the-cpu |
+| 冷门知识与知识截止 / Long-tail knowledge and the knowledge cutoff | ../computing/ml/how-pretraining-works/#ch7 | how-pretraining-works |
 | 丢失的更新：两个线程各加一百万次 / The lost update: two threads each add a million | ../computing/systems/how-cores-share-memory/#ch5 | how-cores-share-memory |
 | 合并访存：32 个地址，几次读 / Memory coalescing: 32 addresses, how many reads | ../computing/systems/how-a-gpu-computes/#ch5 | how-a-gpu-computes |
 | NCQ：机械盘自己排队 / NCQ: Letting a Hard Disk Reorder Its Queue | ../computing/systems/how-sata-works/#ch5 | how-sata-works |
@@ -3434,6 +3439,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | UASP：四条管道、标签和 USB 3 的流 / UASP: Four Pipes, Tags and USB 3 Streams | ../computing/systems/how-usb-drives-talk/#ch5 | how-usb-drives-talk |
 | 80 Gb/s 怎么来：PAM3 与 3+1 非对称 / Where 80 Gb/s Comes From: PAM3 and 3+1 | ../computing/systems/how-thunderbolt-works/#ch5 | how-thunderbolt-works |
 | Ignition 累加器字节码与 FeedbackVector / Ignition accumulator bytecode & FeedbackVector | ../computing/software/how-v8-runs-javascript/#ch5 | how-v8-runs-javascript |
+| 给模型添新知识：继续预训练、微调还是检索 / Adding knowledge to a model: continued pretraining, fine-tuning or retrieval | ../computing/ml/how-pretraining-works/#ch9 | how-pretraining-works |
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | ../computing/systems/how-to-crack-an-encrypted-image/#ch6 | how-to-crack-an-encrypted-image |
 | 原子指令：LOCK、CAS、LL/SC 与 LSE / Atomic instructions: LOCK, CAS, LL/SC and LSE | ../computing/systems/how-cores-share-memory/#ch6 | how-cores-share-memory |
 | bank 组与 tCCD_L / Bank groups and tCCD_L | ../computing/systems/how-memory-talks/#ch6 | how-memory-talks |
@@ -3504,6 +3510,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | DMA 与 MSI：中断也是一次写内存 / DMA and MSI: an Interrupt Is a Memory Write | ../computing/systems/how-pcie-works/#ch7 | how-pcie-works |
 | nbtree High Key 并发分裂与右链遍历 / nbtree Lehman & Yao Splits & Right-Links | ../computing/software/how-postgresql-runs-a-query/#ch7 | how-postgresql-runs-a-query |
 | 端口倍增器、eSATA、mSATA 与 M.2 SATA / Port Multipliers, eSATA, mSATA and M.2 SATA | ../computing/systems/how-sata-works/#ch7 | how-sata-works |
+| 预训练的前沿（2026 年 12 月） / The frontier of pretraining (December 2026) | ../computing/ml/how-pretraining-works/#ch10 | how-pretraining-works |
 | Commit 三阶段与 useLayoutEffect vs useEffect / Commit phases: useLayoutEffect vs. useEffect | ../computing/software/how-react-updates-the-dom/#ch7 | how-react-updates-the-dom |
 | BGSAVE 写时复制与多部分 AOF 持久化 / BGSAVE fork Copy-on-Write & multi-part AOF | ../computing/software/how-redis-answers-in-microseconds/#ch7 | how-redis-answers-in-microseconds |
 | 屋顶线模型与算术强度 / The Roofline Model and Arithmetic Intensity | ../computing/systems/why-compute-waits-for-memory/#ch7 | why-compute-waits-for-memory |
@@ -4044,7 +4051,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-311 个页面拥有 1274 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+312 个页面拥有 1281 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6556,6 +6563,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 训练：用梯度下降压低交叉熵 / Training: gradient descent on cross-entropy | `computing/ml/how-a-chatbot-writes/#ch7` |
 | 一次一个 token 的生成循环与规模 / The token-by-token loop, and scale | `computing/ml/how-a-chatbot-writes/#ch8` |
 | 带着三个问题用聊天 AI / Three questions to bring to a chatbot | `computing/ml/how-a-chatbot-writes/#ch9` |
+
+### 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model
+
+`computing/ml/how-pretraining-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 预训练数据：抓取、过滤、去重与配比 / Pretraining data: crawling, filtering, deduplication and mixing | `computing/ml/how-pretraining-works/#ch1` |
+| 预测即压缩：为什么猜下一个词会学到知识 / Prediction is compression: why next-token prediction learns knowledge | `computing/ml/how-pretraining-works/#ch3` |
+| 把训练铺开：学习率衰减、损失尖峰与三种并行 / Training at scale: learning-rate decay, loss spikes and three kinds of parallelism | `computing/ml/how-pretraining-works/#ch4` |
+| 知识存在哪里：前馈层像键—值记忆 / Where knowledge lives: feed-forward layers as key–value memories | `computing/ml/how-pretraining-works/#ch6` |
+| 冷门知识与知识截止 / Long-tail knowledge and the knowledge cutoff | `computing/ml/how-pretraining-works/#ch7` |
+| 给模型添新知识：继续预训练、微调还是检索 / Adding knowledge to a model: continued pretraining, fine-tuning or retrieval | `computing/ml/how-pretraining-works/#ch9` |
+| 预训练的前沿（2026 年 12 月） / The frontier of pretraining (December 2026) | `computing/ml/how-pretraining-works/#ch10` |
 
 ### AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture
 

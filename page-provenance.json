@@ -4578,6 +4578,21 @@
       "path": "childhood/learning/how-children-learn-to-talk/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default"
+    },
+    "how-pretraining-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-pretraining-works-20261210",
+      "kind": "original",
+      "sourceRevision": "51f6412deecec5f13c9990b1271b135f1a8b0fa3",
+      "previousSourceRevision": "51f6412deecec5f13c9990b1271b135f1a8b0fa3",
+      "scope": {
+        "zh": "整篇长文从零编写：从网页到教材：预训练的数据；唯一的练习：猜下一个 token；预测就是压缩：为什么猜词会逼出知识；把训练铺开：批、优化器、学习率和几万张卡；多大的模型读多少书：规模定律和推理的账；知识住在哪里；冷门的事、编出来的事和截止日期；从续写机到助手：预训练之后还差什么；怎么给模型添新知识：继续预训练、微调还是检索；前沿与没有答案的问题；收尾：用大模型时可以问的三个问题",
+        "en": "Whole essay written from scratch: From web pages to a curriculum: the data; The one exercise: guessing the next token; Prediction is compression: why guessing words forces out knowledge; Spreading the work: batches, optimisers, learning rates and tens of thousands of chips; How big a model for how much text: scaling laws and the cost of use; Where knowledge lives; Rare facts, made-up facts and the cutoff date; From text continuer to assistant: what pretraining still lacks; Adding new knowledge to a model: continued pretraining, fine-tuning or retrieval; The frontier and the open questions; Closing: three questions to ask when using a language model"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 at the owner's request, with sources cited from the writer's own knowledge and not opened; reviewed on 2026-12-10 by a separate Claude Code session (claude-fable-5-2) for reasonableness from its own knowledge, sources not opened (corrections in both editions), see the page BRIEF.md",
+      "path": "computing/ml/how-pretraining-works/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

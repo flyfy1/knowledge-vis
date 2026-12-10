@@ -105,6 +105,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-pretraining-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-llvm-compiles-your-code",
    "links": [
     {

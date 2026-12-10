@@ -281,6 +281,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-children-melt-down",
   "discipline-that-works",
   "how-children-learn-to-talk",
+  "how-pretraining-works",
   "scarcity-moves"
 ];
 
@@ -2317,6 +2318,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一次只写一个 token：切字、数次数、把词变成数、注意力、温度采样和训练。八个在页面里真正运行的小模型，从零训练，不联网。", en: "One token at a time: cutting text, counting pairs, turning words into numbers, attention, temperature sampling, and training. Eight small models run for real on this page, trained from scratch in your browser with no network access." },
     tags: [{ zh: "大语言模型", en: "Large Language Models" }, { zh: "自然语言处理", en: "Natural Language Processing" }, { zh: "生成式 AI", en: "Generative AI" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "ml", stage: "senior", status: "live", path: "computing/ml/how-a-chatbot-writes/", created: "2026-11-18"
+  },
+  {
+    slug: "how-pretraining-works",
+    title: { zh: "大模型的预训练：它到底在学什么，为什么学完就“知道”东西", en: "What Pretraining Teaches a Language Model" },
+    desc: { zh: "预训练只练一件事：猜下一个 token。这篇从数据怎么收集、清洗、去重和配比讲起，讲为什么“猜得准”就等于“压得小”，为什么这个练习会逼出语法、事实和推理的套路；训练怎么铺到几万张卡上，模型该多大、读多少；知识存在网络的哪里，为什么冷门的事记不牢；以及预训练之后还差什么，想给模型添新知识该用哪种办法。五个可以动手的小模型，最后是前沿和没有答案的问题。", en: "Pretraining practises one thing: guessing the next token. This essay starts with how the data is gathered, cleaned, deduplicated and mixed; then why predicting well is the same as compressing well, and why that one exercise forces a model to learn grammar, facts and patterns of reasoning; how training is spread over tens of thousands of chips, and how big a model should be for how much text; where knowledge sits inside the network and why rare facts are learned poorly; and what is still missing after pretraining, and which way to add new knowledge. Five small models you can run, then the frontier and the open questions." },
+    tags: [{ zh: "大语言模型", en: "Large Language Models" }, { zh: "预训练", en: "Pretraining" }, { zh: "机器学习", en: "Machine Learning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/how-pretraining-works/", created: "2026-12-10"
   },
   {
     slug: "noise-into-pictures",

@@ -26,6 +26,19 @@
    ]
   },
   {
+   "from": "how-pretraining-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {

@@ -1,6 +1,17 @@
 {
   "slug": "how-pretraining-works",
   "kind": "essay",
+  "category": "computing",
+  "subtopic": "ml",
+  "stage": "university",
+  "status": "live",
+  "path": "computing/ml/how-pretraining-works/",
+  "tags": [
+    { "zh": "大语言模型", "en": "Large Language Models" },
+    { "zh": "预训练", "en": "Pretraining" },
+    { "zh": "机器学习", "en": "Machine Learning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +19,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "created": "2026-12-10",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。出处凭作者的知识写成，尚未逐条打开核对。2026-12-10 由 Fable（claude-fable-5-2）凭自己的知识评审过内容是否合理，并改正了几处说法；评审时同样没有打开原始出处。",

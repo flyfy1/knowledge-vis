@@ -152,7 +152,7 @@ const log2 = Math.log2;
   const atlas = fs.readFileSync(path.join(ROOT, 'atlas', 'data.js'), 'utf8');
   ok('at most 6 concepts + frontier', REG.concepts.length <= 7);
   for (const c of REG.concepts) {
-    ok('atlas id free: ' + c.id, !atlas.includes(`"id":"${c.id}"`));
+    ok('atlas id registered (live since 2026-12-10): ' + c.id, atlas.includes(`"id":"${c.id}"`));
     for (const l of ['zh', 'en']) for (const a of c.aliases[l].concat(c.title[l])) ok(`alias free: ${a}`, !owned.has(a.toLowerCase()));
   }
   ok('registry title = hero', REG.title.zh === Z['hero.title'] && REG.title.en === E['hero.title']);

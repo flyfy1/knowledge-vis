@@ -1155,6 +1155,20 @@ chapters.push(
   ['三千万词差距', 'word gap', TALK + '#ch5'],
   ['双语', 'bilingual', TALK + '#ch6'],
 );
+// how-pretraining-works (2026-12-10, computing/ml). RAG, 幻觉, 规模定律 stay with the frontier-model and chatbot essays.
+const PRE = 'computing/ml/how-pretraining-works/';
+chapters.push(
+  ['大模型预训练', 'how is an LLM pretrained', PRE + '#ch1'],
+  ['预测就是压缩', 'prediction is compression', PRE + '#ch3'],
+  ['模型并行', 'data parallelism', PRE + '#ch4'],
+  ['大模型的知识存在哪里', 'where does an LLM store facts', PRE + '#ch6'],
+  ['知识截止', 'knowledge cutoff', PRE + '#ch7'],
+  ['怎么给大模型加知识', 'can fine-tuning add knowledge', PRE + '#ch9'],
+);
+for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10'], ['幻觉', 'computing/ml/how-a-chatbot-writes/#ch9'], ['规模定律', 'computing/ml/what-a-frontier-model-takes/#ch5']]) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
 for (const [q, href] of [['强化学习', 'probability/stochastic/bandit-arms/'], ['表扬了就变差', 'probability/everyday/numbers-lie/#c1'], ['激励', 'demos/scarcity-moves/']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);

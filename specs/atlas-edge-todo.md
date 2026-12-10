@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1632 linked page pairs · 1091 covered by an atlas edge · 14 with no concept on one side · **527 to do**.
+1640 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **530 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1416,6 +1416,18 @@ anchor; a link to the page top has no anchor).
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 过拟合 / Overfitting
 
 - `how-a-chatbot-writes#ch7` → `overfitting#step0`: training-cross-entropy → ?
+
+## 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
+
+- `how-pretraining-works#ch4` → `backpropagation`: distributed-training-parallelism → ?
+
+## 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
+
+- `how-pretraining-works#ch4` → `how-a-cpu-does-math#ch7`: distributed-training-parallelism → low-precision-formats
+
+## 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
+
+- `how-pretraining-works#ch6` → `attention-mechanism`: mlp-key-value-memory → ?
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
