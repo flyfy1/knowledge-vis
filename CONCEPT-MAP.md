@@ -7712,7 +7712,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 已实现波动率的估计：收盘价与区间 / Estimating realised volatility: closing prices and the daily range | `investment/derivatives/what-volatility-is/#ch1` |
 | 波动聚集与 GARCH(1,1) / Volatility clustering and GARCH(1,1) | `investment/derivatives/what-volatility-is/#ch3` |
-| VIX 的算法：从一排期权到 30 天的方差 / How the VIX is computed: from a strip of options to 30-day variance | `investment/derivatives/what-volatility-is/#ch4` |
+| 从一排期权到 30 天的方差（VIX 算法） / From a strip of options to 30-day variance (how the VIX is computed) | `investment/derivatives/what-volatility-is/#ch4` |
 | 方差风险溢价：隐含为什么常高于实现 / The variance risk premium: why implied usually exceeds realised | `investment/derivatives/what-volatility-is/#ch5` |
 | 波动率期限结构与 VIX 期货的展期 / The volatility term structure and the roll of VIX futures | `investment/derivatives/what-volatility-is/#ch6` |
 | 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | `investment/derivatives/what-volatility-is/#ch10` |
