@@ -1,0 +1,10 @@
+<figure class="lab" id="lab-ch2-model">
+    <h3 data-i18n="ch2.model.title"></h3>
+    <p class="how" data-i18n="ch2.model.how"></p>
+    <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.mkt"><span class="lbl" data-i18n="ch2.ctl.mkt"></span><label><input type="radio" name="s2Mkt" value="us" checked><span data-i18n="ch2.mkt.us"></span></label><label><input type="radio" name="s2Mkt" value="ashare"><span data-i18n="ch2.mkt.ashare"></span></label></div></div>
+    <div class="ctl"><label class="rng"><span data-i18n="ch2.ctl.p"></span><input type="range" id="s2P" min="10" max="80" step="1" value="50"><output id="s2Po" for="s2P"></output></label><label class="rng"><span data-i18n="ch2.ctl.pro"></span><input type="range" id="s2Pro" min="10" max="60" step="1" value="40"><output id="s2Proo" for="s2Pro"></output></label><label class="rng"><span data-i18n="ch2.ctl.reta"></span><input type="range" id="s2RetA" min="-5" max="0" step="0.1" value="-1.5"><output id="s2RetAo" for="s2RetA"></output></label><label class="rng"><span data-i18n="ch2.ctl.fee"></span><input type="range" id="s2Fee" min="0.2" max="2.5" step="0.1" value="1"><output id="s2Feeo" for="s2Fee"></output></label></div>
+    <canvas class="cv" id="s2Cv" role="img" data-i18n-aria="ch2.cv.aria"></canvas>
+    <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch2.leg.gross"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch2.leg.net"></span></span></div>
+    <div class="read"><div><span data-i18n="ch2.read.proGross"></span><b id="s2ProGross" class="c"></b></div><div><span data-i18n="ch2.read.proNet"></span><b id="s2ProNet" class="g"></b></div><div><span data-i18n="ch2.read.passNet"></span><b id="s2PassNet"></b></div><div><span data-i18n="ch2.read.actNet"></span><b id="s2ActNet" class="r"></b></div></div>
+    <p class="say" id="s2Say" aria-live="polite"></p>
+  </figure>

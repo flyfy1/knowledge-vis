@@ -1,0 +1,117 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "index-or-active",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch9"
+  },
+  {
+   "from": "hero.note",
+   "to": "fees-compounding",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "diversification",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p5",
+   "to": "fees-compounding",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "numbers-lie",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p2",
+   "to": "hypothesis-testing",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p5",
+   "to": "numbers-lie",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p4",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-a-stock-is-worth",
+  "diversification",
+  "fees-compounding",
+  "expected-value",
+  "numbers-lie",
+  "hypothesis-testing",
+  "risk-return"
+ ],
+ "bindings": [
+  "ch2.p",
+  "ch2.pro",
+  "ch2.ret",
+  "ch2.gPro",
+  "ch2.nPro",
+  "ch2.nP",
+  "ch2.nAct",
+  "ch9.gPro",
+  "ch9.nPro",
+  "ch9.nP",
+  "ch9.nAct",
+  "ch3.sp1",
+  "ch3.sp5",
+  "ch3.sp10",
+  "ch3.sp20",
+  "ch3.surv",
+  "ch3.n20",
+  "ch3.sp500",
+  "ch3.ew",
+  "ch3.w0",
+  "ch3.w1",
+  "ch3.lost",
+  "ch3.gainLost",
+  "ch3.qyear",
+  "ch4.idx",
+  "ch4.med",
+  "ch4.below",
+  "ch4.net4",
+  "ch4.under10",
+  "ch4.med10",
+  "ch4.besBelow",
+  "ch4.besTop",
+  "ch5.pBeat",
+  "ch5.st5ex",
+  "ch5.st5",
+  "ch5.rep",
+  "ch5.stay",
+  "ch5.trailAll",
+  "ch5.meanAll",
+  "ch5.alive",
+  "ch5.trailAlive",
+  "ch5.meanAlive",
+  "ch6.need",
+  "ch6.t20",
+  "ch6.pow",
+  "ch6.fp",
+  "ch6.lucky",
+  "ch7.band",
+  "ch7.lo",
+  "ch7.hi",
+  "ch7.mkt",
+  "ch7.excess",
+  "ch10.top10",
+  "ch10.peak2000"
+ ]
+}

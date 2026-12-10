@@ -1,0 +1,125 @@
+{
+  "slug": "index-or-active",
+  "path": "investment/basics/index-or-active/",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "title": {
+    "zh": "指数基金还是主动基金：什么都不挑的基金为什么长期排在前面",
+    "en": "Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers"
+  },
+  "desc": {
+    "zh": "一只什么都不研究、只按市值买进整个市场的指数基金，为什么二十年里能排在超过九成主动基金经理的前面？这篇从指数的编制和自动调样讲起，穿过夏普的算术、费率复利拖累、正偏斜分布与少数赢家、幸存者偏差、区分运气和本事所需的几十年、ETF 申购赎回套利带、格罗斯曼–斯蒂格利茨悖论、低效市场里的三方零和，直到 2026 年 12 月的市场集中度与被动占比之争，最后给出读基金说明书时的五个问题。六个可以动手的模型，七张示意图。只讲机制与证据，不构成投资建议。",
+    "en": "Why does an index fund that researches nothing and simply buys the market by market value rank ahead of more than ninety percent of active fund managers over twenty years? Starting from how an index is built and why market-cap weighting needs almost no trading, this essay walks through Sharpe's arithmetic, fee compounding drag, return skewness and the handful of winners, survivorship bias, how many decades it takes to separate skill from luck, the ETF creation–redemption arbitrage band, the Grossman–Stiglitz paradox, three-party zero-sum games in less-efficient markets, the December 2026 debate on concentration and passive share, and five questions to ask when reading a fund prospectus. Six interactive models, seven diagrams. Mechanisms and evidence only, not investment advice."
+  },
+  "tags": [
+    { "zh": "指数基金", "en": "Index Funds" },
+    { "zh": "主动管理", "en": "Active Management" },
+    { "zh": "ETF", "en": "ETF" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "cap-weighted-index-construction",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "市值加权指数与自动调样",
+        "en": "Market-cap-weighted index construction and turnover"
+      },
+      "desc": {
+        "zh": "市值加权指数按自由流通市值分配权重，成分股涨跌时权重自动随之调整，几乎不需要买卖换手；等权重指数则必须不断卖出赢家、买入输家来维持比例。",
+        "en": "Cap-weighted indexes weight constituents by free-float market value, so weights drift automatically with prices at near-zero turnover; equal-weighted indexes must trade to reset weights."
+      },
+      "aliases": {
+        "zh": ["市值加权", "自由流通市值加权", "等权重指数", "指数怎么编制", "指数调样", "沪深300怎么编的", "标普500权重"],
+        "en": ["market cap weighting", "free float weighting", "equal weighted index", "index reconstitution", "how stock indexes are built"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "diversification", "fees-compounding"]
+    },
+    {
+      "id": "return-skewness-bessembinder",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "股票回报右偏与少数大赢家",
+        "en": "Right-skewed stock returns and the handful of winners"
+      },
+      "desc": {
+        "zh": "股票回报服从接近对数正态的右偏分布：多数个股长期跑输国库券，少数约 4% 的超级赢家拉高了市场平均数；集中持股容易漏掉这些赢家。",
+        "en": "Long-run stock returns are sharply right-skewed: most individual stocks trail Treasury bills, while roughly 4% of mega-winners drive net market wealth; concentrated portfolios risk missing them."
+      },
+      "aliases": {
+        "zh": ["回报偏斜", "贝森宾德", "少数股票贡献全部收益", "为什么选几只股票跑不赢大盘", "对数正态 股票", "集中持股风险"],
+        "en": ["return skewness", "Bessembinder", "few stocks drive market returns", "why stock picking lags index", "concentrated portfolio risk"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "diversification", "expected-value"]
+    },
+    {
+      "id": "luck-vs-skill-persistence",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "幸存者偏差与区分运气和本事",
+        "en": "Survivorship bias, mean reversion, and telling skill from luck"
+      },
+      "desc": {
+        "zh": "大样本下纯靠抛硬币也会出现连续五年冠军，清盘垫底基金则抬高了幸存者平均数；在 6% 跟踪误差下把 2% 的真本事从噪音里认出平均需约 36 年。",
+        "en": "Coin-flipping managers produce five-year streaks in large samples, closures inflate survivor averages, and separating 2% true alpha from 6% tracking error at t≥2 takes roughly 36 years."
+      },
+      "aliases": {
+        "zh": ["幸存者偏差 基金", "冠军基金魔咒", "基金业绩持续性", "运气还是本事", "区分运气和能力", "主动基金能持续跑赢吗", "t统计量 基金"],
+        "en": ["fund survivorship bias", "hot hand mutual funds", "fund performance persistence", "luck vs skill investing", "how many years to prove skill", "chasing past winners"]
+      },
+      "relatedPages": ["numbers-lie", "hypothesis-testing", "what-a-stock-is-worth"]
+    },
+    {
+      "id": "etf-creation-redemption-arbitrage",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "ETF 申购赎回机制与套利带",
+        "en": "ETF creation–redemption and the arbitrage band"
+      },
+      "desc": {
+        "zh": "授权参与人通过一篮子股票与 ETF 份额的实物申购赎回，把二级市场价格压在以买卖价差和篮子摩擦为半宽的无套利带内。",
+        "en": "Authorized participants swap stock baskets for ETF shares via in-kind creation and redemption, pinning secondary-market prices inside a no-arbitrage band set by spreads and basket friction."
+      },
+      "aliases": {
+        "zh": ["ETF套利", "ETF申购赎回", "授权参与人", "ETF折溢价", "IOPV", "为什么ETF价格贴近净值", "实物申赎"],
+        "en": ["ETF arbitrage", "creation and redemption", "authorized participant", "ETF premium and discount", "why ETF tracks NAV", "in-kind redemption"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "fees-compounding"]
+    },
+    {
+      "id": "grossman-stiglitz-passive-equilibrium",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "格罗斯曼–斯蒂格利茨悖论与主动/被动均衡",
+        "en": "The Grossman–Stiglitz paradox and the active–passive equilibrium"
+      },
+      "desc": {
+        "zh": "如果价格完全有效就没有人愿意花成本做研究；因此市场总留有足够覆盖研究成本的定价偏差，而决定价格发现的是日常交易流量而非被动存量。",
+        "en": "If prices were 100% efficient nobody would pay for research; markets therefore leave enough mispricing to cover marginal research costs, and daily trading flow drives price discovery."
+      },
+      "aliases": {
+        "zh": ["格罗斯曼斯蒂格利茨", "大家都买指数会怎样", "被动投资泡沫", "指数基金搭便车", "价格发现", "A股主动基金能跑赢吗"],
+        "en": ["Grossman Stiglitz", "what if everyone indexes", "passive investing bubble", "index fund free riding", "price discovery", "active vs passive emerging markets"]
+      },
+      "relatedPages": ["what-a-stock-is-worth", "risk-return"]
+    },
+    {
+      "id": "index-or-active-frontier-2026",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "指数与主动之争的前沿（2026 年 12 月）",
+        "en": "Index vs. active: the frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "截至 2026 年 12 月：标普 500 前十大权重达 40.7%、SPIVA 二十年大盘跑输率 92.89% 已测得；非弹性市场假说与直接指数化的长期效果仍在研究和争论中。",
+        "en": "As of December 2026: S&P 500 top-10 weight at 40.7% and 20-year SPIVA large-cap underperformance at 92.89% are measured; the inelastic market hypothesis and direct indexing remain debated."
+      },
+      "aliases": {
+        "zh": ["非弹性市场假说", "直接指数化", "标普500集中度", "被动投资占比", "指数化2026"],
+        "en": ["inelastic market hypothesis", "direct indexing", "S&P 500 concentration 2026", "passive share debate"]
+      },
+      "relatedPages": ["what-a-stock-is-worth"]
+    }
+  ]
+}
