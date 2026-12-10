@@ -58,8 +58,8 @@ Codex 改进版本在页头显示“Codex 开发”，展开可见改进范围�
 
 Pi：`~/projects/visual-site/`，systemd `visual-site.service`（python http.server :18513），
 CF Tunnel ingress knowledge.integ.life → localhost:18513（2026-12-10 起；`deploy/cf_tunnel_*.py` 是历史脚本）。
-旧域名 visual.integ.life：CF Tunnel ingress → localhost:18080，由 Pi 的 Caddy（`/etc/caddy/Caddyfile` 里的
-`http://visual.integ.life:18080` 块）对每个路径回 301 到 `https://knowledge.integ.life{路径+参数}`（带 `X-Robots-Tag: noindex`）；
+旧域名 visual.integ.life：CF Tunnel ingress → localhost:18525，由 Pi 的 Caddy（`/etc/caddy/Caddyfile` 里的
+`http://:18525` 块，回滚备份 `Caddyfile.before-visual-redirect-20261210`）对每个路径回 301 到 `https://knowledge.integ.life{路径+参数}`（带 `X-Robots-Tag: noindex`）；
 `/sw.mjs` 例外，返回一个注销自己并清缓存的 Service Worker，让老访客的离线缓存不再挡住跳转。
 
 2026-11 起链接格式改为 `/<分类>/<子主题>/<页面>/`，旧 URL 不再保留跳转（已确认可以失效）。删除旧 URL 时需专门核对并清理生产残留；当前 GA 接入发布为增量同步，不删除其他发布管理的文件。
