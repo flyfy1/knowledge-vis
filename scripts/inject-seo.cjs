@@ -205,7 +205,7 @@ function inject(root, opts = {}) {
       html = addLd(html, [{'@context': 'https://schema.org', '@type': ['LearningResource', 'TechArticle'],
         headline: ('LeetCode ' + p.id + ' · ' + t[lang]).slice(0, 110), name: 'LeetCode ' + p.id + ' · ' + t[lang],
         alternateName: !only && t[alt] !== t[lang] ? t[alt] : undefined, description: d[lang] || undefined,
-        inLanguage: only ? LD_LANG[only] : ['en', 'zh-CN'], url, mainEntityOfPage: url, image: ORIGIN + '/og-image.png',
+        inLanguage: only ? LD_LANG[only] : ['en', 'zh-CN'], url, mainEntityOfPage: url, image: ORIGIN + '/og-image.png?v=kg-261210',
         learningResourceType: 'Interactive lesson', isAccessibleForFree: true, dateModified: modified || undefined,
         about: (p.topics || []).map(x => two(x)[lang]).filter(Boolean),
         isBasedOn: p.leetcodeUrl || undefined, programmingLanguage: p.language || undefined,
@@ -231,7 +231,7 @@ function inject(root, opts = {}) {
       const modified = dirDate(dates, p).slice(0, 10);
       const article = {'@context': 'https://schema.org', '@type': pg.kind === 'essay' ? 'Article' : ['Article', 'LearningResource'], headline: title[lang].slice(0, 110),
         description: desc[lang] || undefined, inLanguage: lang === 'zh' ? 'zh-CN' : 'en', url, mainEntityOfPage: url,
-        image: ORIGIN + '/og-image.png', datePublished: pg.created || undefined,
+        image: ORIGIN + '/og-image.png?v=kg-261210', datePublished: pg.created || undefined,
         dateModified: modified && (!pg.created || modified >= pg.created) ? modified : undefined,
         author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
         publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},

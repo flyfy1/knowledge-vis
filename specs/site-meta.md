@@ -27,7 +27,7 @@ Everything goes inside `<!-- site-meta -->` … `<!-- /site-meta -->` before `</
     No description is invented: pages without data get none (2 of 508 sitemap URLs on 2026-12-02).
   - `og:title` / `twitter:title`: the page's `<title>`. `og:type` is `article` for registered pages, else
     `website`. `og:site_name` is `Knowledge Graph` (`知识图谱 · Knowledge Graph` on Chinese pages; site renamed 2026-12-10).
-  - `og:image` / `twitter:image`: one site-wide card `https://knowledge.integ.life/og-image.png` (1200×630, with
+  - `og:image` / `twitter:image`: one site-wide card `https://knowledge.integ.life/og-image.png?v=kg-261210` (1200×630; bump `?v=` in `inject-site-meta.cjs` and `inject-seo.cjs` whenever the PNG changes, Cloudflare caches it 4 h; with
     `og:image:width/height`), `twitter:card=summary_large_image`. Per-topic images can replace it later.
   - Existing `rel=canonical` or `og:*` tags in a page are left alone (none existed on 2026-12-02).
 - **Cross-site footer** ("More from Integ Life" / "Integ Life 的其他作品"): Lab (`https://lab.integ.life/?from=visual`),

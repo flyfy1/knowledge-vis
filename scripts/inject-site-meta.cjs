@@ -7,7 +7,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://knowledge.integ.life';
 const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
-const OG_IMAGE = {url: ORIGIN + '/og-image.png', width: 1200, height: 630};
+// ?v= busts Cloudflare's 4 h cache of the card and social scrapers' caches; bump it whenever og-image.png changes.
+const OG_IMAGE = {url: ORIGIN + '/og-image.png?v=kg-261210', width: 1200, height: 630};
 const HEAD_START = '<!-- site-meta -->', HEAD_END = '<!-- /site-meta -->';
 const FOOT_START = '<!-- site-sisters -->', FOOT_END = '<!-- /site-sisters -->';
 const ICONS = '<link rel="icon" href="/favicon.ico" sizes="32x32">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n';

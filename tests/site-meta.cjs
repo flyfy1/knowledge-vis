@@ -37,7 +37,7 @@ try {
   assert.equal((home.match(/name="description"/g) || []).length, 1, 'existing description kept, not duplicated');
   assert.ok(home.includes('<meta property="og:type" content="website">'));
   assert.ok(home.includes('<meta name="twitter:card" content="summary_large_image">'));
-  assert.ok(home.includes('<meta property="og:image" content="https://knowledge.integ.life/og-image.png">'));
+  assert.ok(home.includes('<meta property="og:image" content="https://knowledge.integ.life/og-image.png?v=kg-261210">'));
   assert.ok(!home.includes('integ-sisters'), 'no footer on the index');
 
   const lesson = read('physics/a/lesson/index.html');
