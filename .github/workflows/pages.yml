@@ -61,6 +61,8 @@ jobs:
             --exclude='.DS_Store' --exclude='._*' \
             ./ _site/
 
+          # Temporary (2026-12-10): old site name in unswept source pages → Knowledge Graph / 知识图谱.
+          node scripts/publish-site-name.cjs _site
           # Tag every published HTML page, including generated and parallel editions.
           node scripts/inject-google-analytics.cjs _site
           # One URL per language: /<path> Chinese, /en/<path> English (specs/site-meta.md "One URL per language").

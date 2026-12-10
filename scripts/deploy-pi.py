@@ -99,6 +99,8 @@ def main():
             raise SystemExit('Git archive failed; nothing published.')
         dates = pathlib.Path(meta, 'page-dates.json')
         dates.write_text(json.dumps(page_dates()))
+        # Temporary (2026-12-10): old site name in unswept source pages → Knowledge Graph / 知识图谱 (see the script).
+        run('node', 'scripts/publish-site-name.cjs', directory)
         run('node', 'scripts/inject-google-analytics.cjs', directory)
         # One URL per language: Chinese stays at /<path>, English is written to /en/<path>, with hreflang and the
         # language pinned by the URL (specs/site-meta.md "One URL per language"). The later steps handle both trees.
