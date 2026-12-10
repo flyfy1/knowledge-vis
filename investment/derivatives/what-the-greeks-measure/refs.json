@@ -1,0 +1,211 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-the-greeks-measure",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch7"
+  },
+  {
+   "from": "hero.note",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "derivative",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "random-walks",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "binomial-normal",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p4",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "risk-return",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.s2",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.l6",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.l8",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "a-fair-price-for-a-bet",
+  "derivative",
+  "what-the-wheel-earns"
+ ],
+ "bindings": [
+  "ch1.c",
+  "ch1.p",
+  "ch1.cp",
+  "ch1.c520",
+  "ch1.tv520",
+  "ch1.c40",
+  "ch1.rt",
+  "ch2.med",
+  "ch2.mean",
+  "ch2.p550",
+  "ch2.d550",
+  "ch2.gap",
+  "ch2.sd30",
+  "ch2.approx",
+  "hull.c",
+  "hull.p",
+  "hullg.c",
+  "hullg.d",
+  "hullg.g",
+  "hullg.th",
+  "hullg.v",
+  "hullg.rho",
+  "hullg.sh",
+  "hullg.tot",
+  "hullg.edge",
+  "ch3.dC",
+  "ch3.pC",
+  "ch3.dP",
+  "ch3.d520",
+  "ch3.p520",
+  "ch4.g30",
+  "ch4.dd10",
+  "ch4.g1",
+  "ch4.gratio",
+  "ch4.full",
+  "ch4.dl",
+  "ch4.gm",
+  "ch4.th",
+  "ch4.res",
+  "ch5.th90",
+  "ch5.th30",
+  "ch5.th7",
+  "ch5.th1",
+  "ch5.o30",
+  "ch5.o7",
+  "ch5.o1",
+  "ch5.rent30",
+  "ch5.be30",
+  "ch5.bep30",
+  "ch6.v30",
+  "ch6.vrel",
+  "ch6.v90",
+  "ch6.v7",
+  "ch6.ivpre",
+  "ch6.iv30",
+  "ch6.iv60",
+  "ch6.totsd",
+  "ch6.strad",
+  "ch6.imp",
+  "ch6.crush",
+  "ch6.crushp",
+  "ch6.need",
+  "ch6.pnl4",
+  "ch6.pnl8",
+  "ch7.r30",
+  "ch7.rp30",
+  "ch7.rp365",
+  "ch7.rp730",
+  "ch7.c0",
+  "ch7.c5",
+  "ch7.p0",
+  "ch7.p5",
+  "ch7.cq0",
+  "ch7.cq",
+  "ch8.cspD",
+  "ch8.cspT",
+  "ch8.cspV",
+  "ch8.ccD",
+  "ch8.ccT",
+  "ch8.ccV",
+  "ch8.bpD",
+  "ch8.bpT",
+  "ch8.stD",
+  "ch8.stT",
+  "ch8.stV",
+  "ch8.icD",
+  "ch8.icT",
+  "ch8.icV",
+  "ch8.int",
+  "ch9.loss8",
+  "ch9.gest",
+  "ch9.prem7"
+ ]
+}

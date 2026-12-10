@@ -1,0 +1,121 @@
+{
+  "slug": "what-the-greeks-measure",
+  "path": "investment/derivatives/what-the-greeks-measure/",
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "title": {
+    "zh": "期权的希腊字母：一张期权的价格到底对什么敏感",
+    "en": "What the Option Greeks Measure"
+  },
+  "desc": {
+    "zh": "券商软件里每张期权旁边都挂着一排 Delta、Gamma、Theta、Vega、Rho。这篇从“期权价格是五个量的函数”讲起，用布莱克–斯科尔斯模型的直觉（一团对数正态的云）解释每个字母量的是什么：Delta 既是对冲比率又有点像概率，Gamma 是曲率和临近到期的刺痛，Theta 是时间的租金、和 Gamma 是一枚硬币的两面，Vega 和财报后的 IV crush，平时可以忽略的 Rho 和股息；再把备兑看涨、现金担保看跌、The Wheel、价差、跨式和铁鹰的希腊字母加起来读，最后看模型和现实差在哪里。六个可以动手的模型，八张图。只讲机制，不构成投资建议。",
+    "en": "Every option in a broker's app comes with a row of numbers: delta, gamma, theta, vega, rho. This essay starts from the idea that an option's price is a function of five inputs and uses the intuition behind Black–Scholes (a log-normal cloud of future prices) to explain what each letter measures: delta as a hedge ratio that also looks a bit like a probability, gamma as curvature and the sting near expiry, theta as the rent on time and the other side of gamma's coin, vega and the IV crush after earnings, and rho and dividends, which you can usually ignore. It then adds up the Greeks of covered calls, cash-secured puts, the Wheel, spreads, straddles and iron condors, and ends with where the model and reality part ways. Six models you can work, eight diagrams. Mechanisms only, not investment advice."
+  },
+  "tags": [
+    { "zh": "期权希腊字母", "en": "Option Greeks" },
+    { "zh": "期权定价", "en": "Option Pricing" },
+    { "zh": "衍生品", "en": "Derivatives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "option-price-inputs-time-value",
+      "anchor": "#ch1",
+      "title": { "zh": "期权价格的五个输入：内在价值与时间价值", "en": "The five inputs of an option's price: intrinsic and time value" },
+      "desc": {
+        "zh": "期权价格是标的价格、离到期时间、波动率、利率和股息的函数；价格中超出立即行权所得（内在价值）的部分是时间价值，在平值附近最多，大致随到期时间的平方根增长。",
+        "en": "An option's price is a function of the underlying price, time to expiry, volatility, interest rate and dividends; the part above what immediate exercise pays (intrinsic value) is time value, largest near the money and growing roughly with the square root of time."
+      },
+      "aliases": {
+        "zh": ["期权的时间价值", "内在价值和时间价值", "期权价格由什么决定", "期权价格受哪些因素影响", "价外期权为什么也有价格", "期权内在价值"],
+        "en": ["option time value", "intrinsic value vs time value", "what determines an option's price", "factors affecting option prices", "why does an out-of-the-money option have value"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "option-pnl-attribution-gamma",
+      "anchor": "#ch4",
+      "title": { "zh": "期权盈亏归因：Delta、Gamma、Theta、Vega 四项", "en": "Option P&L attribution: delta, gamma, theta and vega terms" },
+      "desc": {
+        "zh": "一张期权一段时间的盈亏可以用泰勒展开拆成 Delta·ΔS、½Gamma·(ΔS)²、Theta·Δt 和 Vega·Δσ 四项；小变动下四项之和很接近完整重新定价，大变动或跳空时二阶近似失灵。",
+        "en": "An option's P&L over a short period splits by Taylor expansion into delta·ΔS, ½gamma·(ΔS)², theta·Δt and vega·Δσ; for small moves the sum is close to full repricing, while large moves and gaps break the second-order approximation."
+      },
+      "aliases": {
+        "zh": ["期权盈亏归因", "期权盈亏分解", "Gamma 凸性", "期权的凸性", "泰勒展开 期权"],
+        "en": ["option P&L attribution", "option P&L explain", "gamma convexity", "Taylor expansion option price", "Greeks P&L decomposition"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet", "derivative"]
+    },
+    {
+      "id": "gamma-theta-tradeoff",
+      "anchor": "#ch5",
+      "title": { "zh": "Gamma 与 Theta 的交换：时间损耗是 Gamma 的租金", "en": "The gamma–theta trade-off: time decay is the rent on gamma" },
+      "desc": {
+        "zh": "由布莱克–斯科尔斯方程，Theta ≈ −½σ²S²Gamma：买入期权并对冲的人每天付 Theta，换来大幅波动时的收益；盈亏平衡的每日波动约为 S·σ/√365。平值期权越近到期 Theta 越大，价外期权的 Theta 在到期前缩到零。",
+        "en": "From the Black–Scholes equation, theta ≈ −½σ²S²·gamma: a hedged option buyer pays theta each day in exchange for gains on large moves; the break-even daily move is about S·σ/√365. At-the-money theta grows toward expiry, while out-of-the-money theta shrinks to zero."
+      },
+      "aliases": {
+        "zh": ["Gamma 和 Theta 的关系", "临近到期的 Gamma 风险", "到期前 Gamma 风险", "Theta 为什么越到期越快", "Gamma scalping", "伽马交易", "盈亏平衡的每日波动"],
+        "en": ["gamma theta tradeoff", "gamma risk near expiration", "why does theta accelerate near expiry", "gamma scalping", "break-even daily move", "theta gamma relationship"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet", "what-the-wheel-earns"]
+    },
+    {
+      "id": "iv-crush-event-volatility",
+      "anchor": "#ch6",
+      "title": { "zh": "IV crush：财报前后的事件波动率", "en": "IV crush: event volatility around earnings" },
+      "desc": {
+        "zh": "把财报日的一次跳动加进总方差，到期越近的期权隐含波动率被抬得越高（σ = √(σB² + e²/T)），财报后回落；买跨式组合赌的是实际跳动大于价格隐含的涨跌幅。Vega 大致随到期时间的平方根增长。",
+        "en": "Adding one earnings-day jump to total variance lifts the implied volatility of near expiries most (σ = √(σB² + e²/T)) and it falls back afterwards; buying a straddle bets that the actual move beats the implied move. Vega grows roughly with the square root of time."
+      },
+      "aliases": {
+        "zh": ["IV crush", "财报后隐含波动率下降", "波动率压缩", "财报前买期权为什么会亏", "期权隐含的涨跌幅", "事件波动率", "期权对波动率的敏感度"],
+        "en": ["IV crush", "implied volatility crush", "earnings implied move", "event volatility", "why do options lose value after earnings", "vega and earnings"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "rho-rates-dividends",
+      "anchor": "#ch7",
+      "title": { "zh": "Rho、利率与股息对期权价格的影响", "en": "Rho: how rates and dividends move option prices" },
+      "desc": {
+        "zh": "利率升高让看涨期权变贵、看跌期权变便宜，影响大致与到期时间成正比：一个月的平值期权可以忽略，一两年的长期期权不能；股息的方向相反，并影响美式看涨期权在除息前是否提前行权。",
+        "en": "Higher rates make calls dearer and puts cheaper, roughly in proportion to time to expiry: negligible for a one-month option, material for one- or two-year options; dividends push the other way and affect early exercise of American calls before the ex-date."
+      },
+      "aliases": {
+        "zh": ["Rho", "期权 Rho", "利率对期权价格的影响", "加息对期权的影响", "股息对期权价格的影响", "LEAPS 长期期权"],
+        "en": ["rho", "option rho", "interest rates and option prices", "rate hikes and options", "dividends and option prices", "LEAPS rho"]
+      },
+      "relatedPages": ["what-the-wheel-earns"]
+    },
+    {
+      "id": "position-greeks",
+      "anchor": "#ch8",
+      "title": { "zh": "组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega", "en": "Position Greeks: reading a strategy as net delta, gamma, theta and vega" },
+      "desc": {
+        "zh": "希腊字母可以按合约数（每张 100 股）相加：卖出期权的策略 Theta 为正、Gamma 和 Vega 为负，买入的相反；同一行权价的备兑看涨和现金担保看跌风险相同，券商显示的 Theta 只差押金的利息。",
+        "en": "Greeks add up by contract (100 shares each): option-selling strategies have positive theta and negative gamma and vega, buying strategies the reverse; a covered call and a cash-secured put at the same strike carry the same risk, and the theta a broker shows differs only by the interest on the cash."
+      },
+      "aliases": {
+        "zh": ["组合希腊字母", "持仓希腊字母", "净 Delta", "净 Theta", "Delta 中性", "铁鹰的希腊字母", "备兑看涨的 Delta"],
+        "en": ["position Greeks", "portfolio Greeks", "net delta", "net theta", "delta neutral", "iron condor Greeks", "covered call delta"]
+      },
+      "relatedPages": ["what-the-wheel-earns", "a-fair-price-for-a-bet"]
+    },
+    {
+      "id": "option-greeks-frontier-2026",
+      "anchor": "#ch10",
+      "title": { "zh": "期权希腊字母的前沿（2026 年 12 月）", "en": "Option Greeks: the frontier (December 2026)" },
+      "desc": {
+        "zh": "截至 2026 年 12 月：波动率风险溢价和 1987 年后的偏斜已确立；SPX 每日到期后短期期权占比大增；做市商 Gamma 敞口是否推动股市波动、粗糙波动率和深度对冲仍在研究和争论中。",
+        "en": "As of December 2026: the volatility risk premium and the post-1987 skew are established; short-dated options grew sharply after daily SPX expiries; whether dealer gamma moves the market, rough volatility and deep hedging are still being researched and debated."
+      },
+      "aliases": {
+        "zh": ["做市商 Gamma 敞口", "Gamma 敞口", "GEX", "粗糙波动率", "Volmageddon", "2018 年 2 月 VIX 暴涨"],
+        "en": ["dealer gamma exposure", "gamma exposure GEX", "rough volatility", "Volmageddon", "February 2018 VIX spike"]
+      },
+      "relatedPages": ["a-fair-price-for-a-bet", "what-the-wheel-earns"]
+    }
+  ]
+}
