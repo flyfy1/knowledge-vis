@@ -1,0 +1,179 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-we-see-inside-the-body",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "photoelectric-effect",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "convolution",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "interference",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "doppler-effect",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "resonance",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "magnetic-force",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-travels-through-empty-space",
+  "photoelectric-effect",
+  "why-the-sky-is-blue",
+  "convolution",
+  "fourier",
+  "sound-waves",
+  "doppler-effect",
+  "sampling",
+  "interference",
+  "resonance",
+  "electromagnetic-induction",
+  "magnetic-force",
+  "how-a-reactor-stays-critical"
+ ],
+ "bindings": [
+  "ch1.soft",
+  "ch1.hvl",
+  "ch1.con",
+  "ch1.con30",
+  "ch1.soft30",
+  "ch1.con100",
+  "ch1.lung",
+  "ch1.mammo",
+  "ch1.fat20",
+  "ch1.fat60",
+  "ch2.bp",
+  "ch2.bp8",
+  "ch2.fbp1",
+  "ch2.fbp4",
+  "ch2.fbp32",
+  "ch2.fbp180",
+  "ch2.cross",
+  "ch2.disc",
+  "ch2.n",
+  "ch2.hu",
+  "ch3.rAir",
+  "ch3.rFat",
+  "ch3.rBone",
+  "ch3.rCyst",
+  "ch3.t10",
+  "ch3.fps",
+  "ch3.lines",
+  "ch3.t1",
+  "ch3.t2",
+  "ch3.err",
+  "ch3.err1",
+  "ch3.lv1",
+  "ch3.lv2",
+  "ch3.att5",
+  "ch3.att3",
+  "ch3.lam",
+  "ch3.lam10",
+  "ch4.fd",
+  "ch4.vny",
+  "ch4.prf",
+  "ch4.fd4",
+  "ch4.alias",
+  "ch4.vny2",
+  "ch4.fd90",
+  "ch5.f15",
+  "ch5.f3",
+  "ch5.f064",
+  "ch5.x15",
+  "ch5.x3",
+  "ch5.pm",
+  "ch5.pe",
+  "ch5.xm",
+  "ch5.xe",
+  "ch5.t1fat",
+  "ch5.t1wm",
+  "ch5.t1gm",
+  "ch5.t1csf",
+  "ch5.t2csf",
+  "ch5.t2gm",
+  "ch5.t2wm",
+  "ch6.df",
+  "ch6.bw",
+  "ch6.px32",
+  "ch6.px128",
+  "ch6.err32",
+  "ch6.err64",
+  "ch6.gibbs",
+  "ch6.skip",
+  "ch6.edge",
+  "ch7.t1",
+  "ch7.t2",
+  "ch7.tse",
+  "ch8.r60",
+  "ch8.r120",
+  "ch8.kev",
+  "ch8.tof500",
+  "ch8.tof200",
+  "ch8.dose",
+  "ch8.day",
+  "ch9.chestDays",
+  "ch9.ctYears",
+  "ch9.ctFlight",
+  "ch9.ctChest",
+  "ch9.nyc",
+  "ch9.nycDays",
+  "ch9.headMonths",
+  "ch9.abdYears",
+  "ch9.petYears",
+  "ch9.risk10",
+  "ch9.dentalH"
+ ]
+}
