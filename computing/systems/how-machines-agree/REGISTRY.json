@@ -1,0 +1,224 @@
+{
+  "slug": "how-machines-agree",
+  "path": "computing/systems/how-machines-agree/",
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "university",
+  "title": {
+    "zh": "几台随时会坏的机器怎么说出同一个答案",
+    "en": "How Machines That Can Fail Agree on One Answer"
+  },
+  "desc": {
+    "zh": "消息会丢会慢，机器会宕，谁也分不清对方是死了还是慢了。这篇讲两将军问题和 FLP 说明了什么做不到，多数派为什么必然相交，Paxos 和 Raft 怎样选主、复制日志、决定什么算“定了”；再讲线性一致与最终一致、CAP 和 PACELC 的准确说法，以及时钟和租约的危险。六个可动手的模型，包括一个可以宕机、断网、丢包的五台 Raft 集群。",
+    "en": "Messages drop or stall, machines crash, and nobody can tell dead from slow. This essay explains what Two Generals and FLP prove impossible, why majorities always intersect, how Paxos and Raft elect leaders, replicate logs and decide when a command is committed; then linearizability vs eventual consistency, what CAP and PACELC actually say, and the hazard of clocks and leases. Six hands-on models, including a five-node Raft cluster you can crash, partition and drop packets on."
+  },
+  "tags": [
+    { "zh": "分布式共识", "en": "Distributed Consensus" },
+    { "zh": "Raft 与 Paxos", "en": "Raft and Paxos" },
+    { "zh": "一致性模型", "en": "Consistency Models" },
+    { "zh": "计算机基础", "en": "Computing Fundamentals" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "two-generals-flp",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "两将军问题与 FLP 不可能性",
+        "en": "Two Generals and FLP Impossibility"
+      },
+      "desc": {
+        "zh": "在不可靠网络上，无限次的确认也无法让两边同时确定；而在消息可以任意延迟的异步网络里，只要有一台机器可能宕机，就没有确定性算法能保证一定终止（1985 年 FLP 定理）。实用协议因此死守安全性，只在网络恢复及时后保证活性。",
+        "en": "On an unreliable network, no finite number of confirmations makes both sides certain; in an asynchronous network with arbitrary delays, if even one machine can crash, no deterministic algorithm can guarantee termination (FLP, 1985). Practical protocols guard safety unconditionally and deliver liveness once the network is timely."
+      },
+      "aliases": {
+        "zh": [
+          "FLP 不可能性",
+          "FLP 定理",
+          "两将军问题",
+          "为什么分布式系统分不清死和慢",
+          "安全性与活性",
+          "部分同步",
+          "复制状态机"
+        ],
+        "en": [
+          "FLP impossibility",
+          "Two Generals problem",
+          "safety vs liveness",
+          "partial synchrony",
+          "dead vs slow in distributed systems",
+          "state machine replication"
+        ]
+      },
+      "relatedPages": ["how-a-blockchain-agrees", "distributed-systems"]
+    },
+    {
+      "id": "quorums-and-paxos",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "多数派交集与 Paxos 两阶段",
+        "en": "Majority Intersection and Paxos"
+      },
+      "desc": {
+        "zh": "任意两个过半数集合至少重叠一台机器，所以后来者一定能问到见过旧决定的节点；偶数台集群不增加容错反增加故障率。Paxos 用准备（阶段一）和接受（阶段二）把这份交集传递下去。",
+        "en": "Any two majorities share at least one member, so later rounds always reach a node that saw earlier decisions; even-sized clusters add failure risk without extra fault tolerance. Paxos passes that safety across rounds via Prepare (Phase 1) and Accept (Phase 2)."
+      },
+      "aliases": {
+        "zh": [
+          "Paxos",
+          "Multi-Paxos",
+          "多数派",
+          "法定人数",
+          "为什么集群是奇数台",
+          "脑裂",
+          "quorum 交集"
+        ],
+        "en": [
+          "Paxos",
+          "Multi-Paxos",
+          "majority quorum",
+          "why clusters have odd numbers of nodes",
+          "split brain",
+          "quorum intersection"
+        ]
+      },
+      "relatedPages": ["distributed-systems"]
+    },
+    {
+      "id": "raft-consensus",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "Raft：任期选主、日志复制与图 8 提交规则",
+        "en": "Raft: Leader Election, Log Replication, and Figure 8"
+      },
+      "desc": {
+        "zh": "Raft 用随机选举超时打破分票，每任期最多一主，且只投给日志不比自己旧的候选者。领头者只按副本数提交自己当前任期的条目，旧任期条目随之间接提交，避免图 8 里的覆盖漏洞。",
+        "en": "Raft breaks split votes with randomized election timeouts, elects at most one leader per term, and votes only for candidates with logs at least as up to date. Leaders commit only current-term entries by replica count, avoiding Figure 8 overwrites."
+      },
+      "aliases": {
+        "zh": [
+          "Raft 算法",
+          "Raft 选主",
+          "为什么选举超时要随机",
+          "分票",
+          "Raft 图 8",
+          "日志匹配",
+          "任期号",
+          "领头者完备性"
+        ],
+        "en": [
+          "Raft consensus",
+          "Raft leader election",
+          "randomized election timeout",
+          "split vote",
+          "Raft Figure 8",
+          "log matching property",
+          "leader completeness"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "linearizability-consistency",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "线性一致性、顺序一致性与 CRDT",
+        "en": "Linearizability, Sequential Consistency, and CRDTs"
+      },
+      "desc": {
+        "zh": "线性一致性要求每个操作在开始与结束之间的某一点原子生效并尊重真实时间；顺序一致性只保全局顺序与单客户端先后；最终一致性用后写者胜或无冲突复制数据类型（CRDT）合并分歧。",
+        "en": "Linearizability requires every operation to take effect atomically between invocation and response in real-time order; sequential consistency drops real-time order; eventual consistency merges divergence via last-writer-wins or conflict-free replicated data types (CRDTs)."
+      },
+      "aliases": {
+        "zh": [
+          "线性一致性",
+          "强一致性",
+          "顺序一致性",
+          "最终一致性",
+          "CRDT",
+          "无冲突复制数据类型",
+          "后写者胜",
+          "读到旧值"
+        ],
+        "en": [
+          "linearizability",
+          "strong consistency",
+          "sequential consistency",
+          "eventual consistency",
+          "CRDT",
+          "conflict-free replicated data type",
+          "last writer wins",
+          "stale read"
+        ]
+      },
+      "relatedPages": ["how-cores-share-memory"]
+    },
+    {
+      "id": "cap-pacelc-leases",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "CAP、PACELC 与时钟租约的边界",
+        "en": "CAP, PACELC, Clocks, and Leases"
+      },
+      "desc": {
+        "zh": "网络分区发生时只能在一致（C）和可用（A）之间二选一；平时则在延迟（L）和一致（C）之间取舍（PACELC）。物理时钟会漂移与跳变，只记因果的逻辑时钟不靠墙钟，而租约读必须把安全性押在时钟漂移和停顿上限上。",
+        "en": "During a partition, choose between consistency (C) and availability (A); otherwise choose between latency (L) and consistency (C) (PACELC). Physical clocks drift and jump, logical clocks track causality only, and lease reads stake safety on bounded drift and pauses."
+      },
+      "aliases": {
+        "zh": [
+          "CAP 定理",
+          "CAP 三选二",
+          "PACELC",
+          "Lamport 时钟",
+          "向量时钟",
+          "租约读",
+          "防护令牌",
+          "TrueTime"
+        ],
+        "en": [
+          "CAP theorem",
+          "PACELC",
+          "Lamport clock",
+          "vector clock",
+          "leader lease",
+          "fencing token",
+          "TrueTime"
+        ]
+      },
+      "relatedPages": ["distributed-systems", "storage-over-a-network"]
+    },
+    {
+      "id": "consensus-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "共识的前沿：EPaxos、灵活法定人数、HLC 与形式化验证",
+        "en": "Consensus Frontier: EPaxos, Flexible Quorums, HLC, and Verified Raft"
+      },
+      "desc": {
+        "zh": "2013 年后的共识演进集中在无领头者提交（EPaxos）、只要求选主与复制法定集合相交的 Flexible Paxos、混合逻辑时钟（HLC）以及 Coq/TLA+ 形式化证明和 Jepsen 故障注入。",
+        "en": "Post-2013 consensus work focuses on leaderless commits (EPaxos), Flexible Paxos intersecting only election and replication quorums, Hybrid Logical Clocks (HLC), and formal verification (Verdi, IronFleet, TLA+) alongside Jepsen fault injection."
+      },
+      "aliases": {
+        "zh": [
+          "EPaxos",
+          "Flexible Paxos",
+          "混合逻辑时钟",
+          "HLC",
+          "Verdi",
+          "Jepsen",
+          "TLA+"
+        ],
+        "en": [
+          "EPaxos",
+          "Flexible Paxos",
+          "Hybrid Logical Clock",
+          "HLC",
+          "Verdi Raft",
+          "Jepsen testing",
+          "TLA+"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "how-machines-agree",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "tags": [
+    { "zh": "分布式共识", "en": "Distributed Consensus" },
+    { "zh": "Raft 与 Paxos", "en": "Raft and Paxos" },
+    { "zh": "一致性模型", "en": "Consistency Models" },
+    { "zh": "计算机基础", "en": "Computing Fundamentals" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "university",
+  "path": "computing/systems/how-machines-agree/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "dynamicKeys": {
+    "ch3.say": ["ok", "even", "split"],
+    "ch4.say": ["none", "low", "ok"],
+    "ch5.say": ["run", "noleader", "part", "minority", "down", "elect"],
+    "ch5.ev": ["cand", "leader", "crash", "restart", "commit", "part", "heal", "write", "violation"],
+    "ch5.v": ["election", "completeness", "overwrite", "statemachine", "ok"],
+    "ch5.f8": ["s1", "s2", "s3", "s4", "s5", "ok", "bad", "safe", "broken", "done"],
+    "ch6.say": ["lin", "seqonly", "none"],
+    "ch6.why": ["stale", "inv", "gen"],
+    "ch7.say": ["cp", "ap", "apwrong"],
+    "ch8.say": ["safe", "stale"]
+  },
+  "provenanceNote": {
+    "zh": "本文中文初稿与模型由 Claude Code 写成，英文版、运行时、绑定、测试与注册表由 Antigravity（Gemini 4 Hydrogen）凭模型知识补全，并于 2026-12-10 完成独立评审；论文、年份和会议列在 BRIEF.md 里待核对，模型数字由页面代码算出并有测试钉住。",
+    "en": "Chinese draft and models were written by Claude Code; English edition, runtime, bindings, tests, and registry were completed from model knowledge by Antigravity (Gemini 4 Hydrogen), and independently reviewed on 2026-12-10. Papers, years, and venues are listed in BRIEF.md as recalled; model numbers come from page code and are pinned by tests."
+  }
+}

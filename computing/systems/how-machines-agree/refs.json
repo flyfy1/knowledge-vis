@@ -1,0 +1,128 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-machines-agree",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-a-blockchain-agrees",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-cores-share-memory",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p8",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-cores-share-memory",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "storage-over-a-network",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "storage-over-a-network",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-a-blockchain-agrees",
+  "distributed-systems",
+  "how-cores-share-memory",
+  "storage-over-a-network"
+ ],
+ "bindings": [
+  "ch3.p",
+  "ch3.d1",
+  "ch3.d3",
+  "ch3.d4",
+  "ch3.d5",
+  "ch3.d7",
+  "ch3.r35",
+  "ch4.trials",
+  "ch4.f150",
+  "ch4.f25",
+  "ch4.f300",
+  "ch4.s150c",
+  "ch4.s150x",
+  "ch4.t150",
+  "ch4.t25",
+  "ch4.t5",
+  "ch4.t300",
+  "ch5.runs",
+  "ch5.viol",
+  "ch5.uviol",
+  "ch5.urand",
+  "ch6.okc",
+  "ch7.aT",
+  "ch7.bR",
+  "ch7.bA",
+  "ch7.tot",
+  "ch7.lww",
+  "ch7.crdt",
+  "ch7.geo",
+  "ch7.geo2",
+  "ch8.l1",
+  "ch8.l3a",
+  "ch8.l3b",
+  "ch8.end",
+  "ch8.nw",
+  "ch8.ans",
+  "ch8.gap",
+  "ch8.safe"
+ ]
+}
