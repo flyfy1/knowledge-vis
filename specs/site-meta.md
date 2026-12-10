@@ -26,7 +26,7 @@ Everything goes inside `<!-- site-meta -->` … `<!-- /site-meta -->` before `</
     lessons use `leetcode/problems.config.js` (`LeetCode <id> <title>: <desc>`). An empty tag is filled in place.
     No description is invented: pages without data get none (2 of 508 sitemap URLs on 2026-12-02).
   - `og:title` / `twitter:title`: the page's `<title>`. `og:type` is `article` for registered pages, else
-    `website`. `og:site_name` is `Integ Visual`.
+    `website`. `og:site_name` is `Knowledge Graph` (`知识图谱 · Knowledge Graph` on Chinese pages; site renamed 2026-12-10).
   - `og:image` / `twitter:image`: one site-wide card `https://knowledge.integ.life/og-image.png` (1200×630, with
     `og:image:width/height`), `twitter:card=summary_large_image`. Per-topic images can replace it later.
   - Existing `rel=canonical` or `og:*` tags in a page are left alone (none existed on 2026-12-02).
@@ -58,7 +58,7 @@ the publication package after GA injection and **before** `inject-site-meta.cjs`
   grouped by category, zh title plus en title. It stays collapsed, so the runtime cards are not shown twice, and it is
   outside `#grid`, so links survive rendering (the default view only renders featured + essays). Only registered
   entries: drafts with no live `page.json` are never linked. The home `<title>` and `docTitle` carry the brand
-  (`知识索引 · Integ Visual` / `Knowledge Index · Integ Visual`); WebSite JSON-LD.
+  (`知识图谱 · 难懂的知识，做成能上手玩的图` / `Knowledge Graph · Hard ideas, made into pictures you can play with`); WebSite JSON-LD.
 - **LeetCode hub**: `#problemList` gets a `<ul class="static-problems">` of all problems; `collection.js`
   replaces it with the cards (`replaceChildren`).
 - **LeetCode lessons**: static `<title>` = `LeetCode <id> · <name in page lang> · <other-language name>` from

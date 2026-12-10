@@ -1,4 +1,4 @@
-# Visual 全站 GA4（2026-11-21）
+# Knowledge Graph（知识图谱，原 Integ Visual）全站 GA4（2026-11-21）
 
 用户要求将 Integ.Life 系列网站统一接入 Google Analytics，获得稳定的网站表现数据。
 Visual 之前没有 Google tag。生产 web stream 为 `G-LPRZ9XLGWX`，增强型衡量在 GA 管理界面关闭。
@@ -7,7 +7,7 @@ Visual 之前没有 Google tag。生产 web stream 为 `G-LPRZ9XLGWX`，增强�
 
 - 只在顶层 `knowledge.integ.life` 启用；本地、预览、嵌入 iframe 不发送。
 - 每个文档只发送一次显式 `page_view`，关闭 config 自动 pageview、Google signals 与广告个性化。
-- 页面位置来自发布时已知的公开文件路径；不发送片段、站内搜索词、文档标题或交互输入。查询只保留 `utm_source/utm_medium/utm_campaign/utm_term/utm_content`（按此顺序，其他参数丢弃）；referrer 只发外站 origin（如 `https://www.google.com/`），同域为空（2026-12-08 起，流量来源归因）。统一标题 `Integ Visual`。Google 的自动 engagement 等仍使用这份已清洗页面配置。
+- 页面位置来自发布时已知的公开文件路径；不发送片段、站内搜索词、文档标题或交互输入。查询只保留 `utm_source/utm_medium/utm_campaign/utm_term/utm_content`（按此顺序，其他参数丢弃）；referrer 只发外站 origin（如 `https://www.google.com/`），同域为空（2026-12-08 起，流量来源归因）。统一标题 `Knowledge Graph`（2026-12-10 前为 `Integ Visual`）。Google 的自动 engagement 等仍使用这份已清洗页面配置。
 - 跳转页不额外计数。章节锚点、语言切换和搜索筛选仍属于同一文档访问，不另发 pageview。
 - 保留页面作者及 provenance：注入只发生在一次性发布包，不修改几百篇手写与模板生成页的源文件。
 

@@ -21,7 +21,7 @@ try {
     essay: {path: 'demos/essay/', kind: 'essay', status: 'live', created: '2026-11-01', title: {zh: '长文', en: 'Essay'}, desc: {zh: '文', en: 'An essay: $1 or $& or $10,000'}},
   }}));
   write('leetcode/problems.config.js', 'window.LEETCODE_PROBLEMS = [{"id": 7, "title": {"zh": "题目", "en": "Problem"}, "desc": {"zh": "解", "en": "Solution"}, "path": "7/"}];');
-  const home = '<html lang="zh-CN"><head><title>知识索引 · Integ Visual</title></head><body><main id="grid" class="grid"></main>\n  <footer id="footer"></footer></body></html>';
+  const home = '<html lang="zh-CN"><head><title>知识图谱 · 难懂的知识，做成能上手玩的图</title></head><body><main id="grid" class="grid"></main>\n  <footer id="footer"></footer></body></html>';
   write('index.html', home);
   write('leetcode/index.html', '<html lang="zh-CN"><head><title>LeetCode</title></head><body><div class="problem-list" id="problemList"></div></body></html>');
   write('leetcode/7/index.html', '<html lang="en"><head><title>#7</title></head><body><h1 data-i18n="title"></h1><p class="tagline" data-i18n="intro"></p><p data-i18n="kept">Own text</p><p id="live" data-i18n="progress"></p><div data-i18n-html="rich"></div></body></html>');
@@ -84,7 +84,7 @@ try {
   assert.ok(!/"author":\{"@type":"Person"/.test(essay), 'no invented person');
 
   const llms = read('llms.txt');
-  assert.ok(llms.startsWith('# Integ Visual (knowledge.integ.life)\n\n> '));
+  assert.ok(llms.startsWith('# Knowledge Graph · 知识图谱 (knowledge.integ.life)\n\n> '));
   assert.ok(llms.includes('- [Essay / 长文](https://knowledge.integ.life/demos/essay/): An essay'));
   assert.ok(llms.includes('- [LeetCode 7 · Problem / 题目](https://knowledge.integ.life/leetcode/7/)'));
   assert.ok(!llms.includes('unregistered') && !llms.includes('Soon'));

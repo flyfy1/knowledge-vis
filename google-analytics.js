@@ -25,7 +25,7 @@
   } catch (e) {
     referrer = '';
   }
-  var page = {page_location: 'https://knowledge.integ.life' + path + (utm.toString() ? '?' + utm.toString() : ''), page_title: 'Integ Visual', page_referrer: referrer};
+  var page = {page_location: 'https://knowledge.integ.life' + path + (utm.toString() ? '?' + utm.toString() : ''), page_title: 'Knowledge Graph', page_referrer: referrer};
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   gtag('consent', 'default', {

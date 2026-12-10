@@ -1,6 +1,6 @@
 {
-  "name": "Integ Visual 知识可视化",
-  "short_name": "Integ Visual",
+  "name": "Knowledge Graph 知识图谱",
+  "short_name": "知识图谱",
   "description": "把难懂的知识点做成可以上手玩的交互页。Interactive pages for hard ideas; open once and they work offline.",
   "id": "/",
   "start_url": "/?utm_source=pwa&utm_medium=installed",

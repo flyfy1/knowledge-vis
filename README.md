@@ -1,4 +1,4 @@
-# knowledge.integ.life — 知识索引站（2026-12-10 起的正式域名；旧域名 visual.integ.life 永久 301 到这里）
+# Knowledge Graph · 知识图谱 — knowledge.integ.life（2026-12-10 起的正式域名和站名；旧名 Integ Visual / 知识索引，旧域名 visual.integ.life 永久 301 到这里）
 
 把难懂的知识点做成可以上手玩的交互页：每页一个主题，由浅入深，一步一交互。
 

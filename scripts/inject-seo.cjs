@@ -17,7 +17,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const ORIGIN = 'https://knowledge.integ.life';
-const SITE = 'Integ Visual';
+const SITE = 'Knowledge Graph', SITE_ZH = '知识图谱';
 const KEY_FILE = path.join(__dirname, 'indexnow.key');
 const LD_START = '<!-- seo-ld -->', LD_END = '<!-- /seo-ld -->';
 const LIST_START = '<!-- static-index -->', LIST_END = '<!-- /static-index -->';
@@ -168,7 +168,7 @@ function inject(root, opts = {}) {
   let home = stripBlock(read(tree + 'index.html'), LIST_START, LIST_END);
   if (!/<footer id="footer">/.test(home)) throw new Error(tree + 'index.html: <footer id="footer"> not found');
   home = home.replace(/(\s*)<footer id="footer">/, (m, space) => '\n' + list + space + '<footer id="footer">');
-  home = addLd(home, [{'@context': 'https://schema.org', '@type': 'WebSite', name: SITE, alternateName: only === 'en' ? undefined : '知识索引', url: ORIGIN + '/' + tree,
+  home = addLd(home, [{'@context': 'https://schema.org', '@type': 'WebSite', name: SITE, alternateName: only === 'en' ? undefined : SITE_ZH, url: ORIGIN + '/' + tree,
     inLanguage: only ? LD_LANG[only] : ['zh-CN', 'en'], publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'}}]);
   write(tree + 'index.html', home);
   stats.home = live.length;
@@ -255,7 +255,7 @@ function inject(root, opts = {}) {
   const line = p => { const t = two(p.title), d = two(p.desc); return '- [' + t.en + (t.zh !== t.en ? ' / ' + t.zh : '') + '](' + urlIn('en/', p.path) + ')' + (d.en ? ': ' + d.en : ''); };
   const lessonsByCat = cats.filter(c => c.items.some(p => kinds.lesson.includes(p)))
     .map(c => '### ' + c.name.en + ' / ' + c.name.zh + '\n\n' + c.items.filter(p => kinds.lesson.includes(p)).map(line).join('\n')).join('\n\n');
-  const llms = '# Integ Visual (knowledge.integ.life)\n\n' +
+  const llms = '# Knowledge Graph · 知识图谱 (knowledge.integ.life)\n\n' +
     '> Turn hard ideas into interactive pages you can try for yourself. One topic per page, one interaction per step. ' +
     (paired ? 'Static pages in Chinese and English, one URL per language: /<path> is Chinese, /en/<path> is English; ' : 'Static pages with a Chinese / English toggle; ') +
     live.length + ' registered pages plus ' + (problems || []).length + ' LeetCode lessons.\n\n' +

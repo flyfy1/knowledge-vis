@@ -104,7 +104,7 @@ function inject(root) {
       const only = (html.match(/<html\b[^>]*\bdata-lang-url="(zh|en)"/i) || [])[1] || '';
       if (!template && !noindex) {
         const lang = ((html.match(/<html\b[^>]*\blang=["']([^"']+)/i) || [])[1] || 'en');
-        const title = unesc(((html.match(/<title[^>]*>([^<]*)<\/title>/i) || [])[1] || '').trim()) || 'Integ Visual';
+        const title = unesc(((html.match(/<title[^>]*>([^<]*)<\/title>/i) || [])[1] || '').trim()) || (/^zh/i.test(lang) ? '知识图谱' : 'Knowledge Graph');
         const descTag = html.match(/<meta\b[^>]*\bname=["']description["'][^>]*>/i);
         let desc = descTag ? unesc(((descTag[0].match(/\bcontent=["']([^"']*)["']/i) || [])[1] || '').trim()) : '';
         const source = reg ? reg.desc : leetcode.get(site);
@@ -118,7 +118,7 @@ function inject(root) {
         const url = ORIGIN + (inEn && isPage('/en' + target) ? '/en' + target : target);
         if (!/<link\b[^>]*\brel=["']canonical["']/i.test(html)) head += '<link rel="canonical" href="' + esc(url) + '">\n';
         if (!/<meta\b[^>]*property=["']og:/i.test(html)) {
-          const tags = [['og:type', reg ? 'article' : 'website'], ['og:site_name', 'Integ Visual'], ['og:title', title], ['og:url', url]];
+          const tags = [['og:type', reg ? 'article' : 'website'], ['og:site_name', /^zh/i.test(lang) ? '知识图谱 · Knowledge Graph' : 'Knowledge Graph'], ['og:title', title], ['og:url', url]];
           if (desc) tags.push(['og:description', desc]);
           tags.push(['og:image', OG_IMAGE.url], ['og:image:width', OG_IMAGE.width], ['og:image:height', OG_IMAGE.height]);
           head += tags.map(([k, v]) => '<meta property="' + k + '" content="' + esc(v) + '">\n').join('');

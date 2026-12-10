@@ -338,7 +338,7 @@ desc: 机械硬盘和固态硬盘里装的东西完全不同……       ← doc
 ---
 
 ::: strings                                        ← page-wide strings, absolute keys
-nav.back: ← 知识索引
+nav.back: ← 知识图谱
 :::
 
 # 硬盘里到底是什么 {#hero}

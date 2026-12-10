@@ -1,5 +1,7 @@
 # AGENTS.md — 给在本仓库干活的 Agent
 
+站名：**Knowledge Graph · 知识图谱**（knowledge.integ.life；2026-12-10 前叫 Integ Visual / 知识索引）。新页面的回链写「← 知识图谱 / ← Knowledge Graph」。
+
 适用于所有 Agent（Codex、Claude Code、Alberto/Muse 及其子 Agent）。本文只是入口和速查，细则以下列文件为准；冲突时 **AUTHORSHIP.md 优先**。
 
 ## 先读

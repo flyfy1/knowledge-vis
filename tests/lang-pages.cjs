@@ -27,11 +27,11 @@ try {
   }}));
   write('leetcode/problems.config.js', 'window.LEETCODE_PROBLEMS = [{"id": 7, "title": {"zh": "整数反转", "en": "Reverse Integer"}, "desc": {"zh": "逐位取出再拼回去", "en": "Peel digits off and rebuild"}, "path": "7/"}];');
   // Home: dictionary as a literal inside an inline script; description only in Chinese.
-  write('index.html', '<!doctype html>\n<html lang="zh-CN"><head><meta charset="utf-8"><title>知识索引 · Integ Visual</title>\n<meta name="description" content="把难懂的知识点做成可以上手玩的交互页，中文简介。">\n</head><body>' +
+  write('index.html', '<!doctype html>\n<html lang="zh-CN"><head><meta charset="utf-8"><title>知识图谱 · 难懂的知识</title>\n<meta name="description" content="把难懂的知识点做成可以上手玩的交互页，中文简介。">\n</head><body>' +
     '<div id="langToggle"><button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button></div>' +
-    '<h1 data-i18n="h1">知识索引</h1><p data-i18n-html="intro"></p><main id="grid" class="grid"></main>\n  <footer id="footer"></footer>' +
-    '<script>(function(){ var STR = { zh: { docTitle: "知识索引 · Integ Visual", h1: "知识索引", intro: "把难懂的知识点，做成<b>可以上手玩的交互页</b>。一页一个主题，一步一个交互，全部免费阅读，适合自学和课堂。", count: "共 {n} 页", a: "一", b: "二" },' +
-    ' en: { docTitle: "Knowledge Index · Integ Visual", h1: "Knowledge Index", intro: "Turn hard ideas into <b>interactive pages you can try for yourself</b>. One topic per page, one interaction per step.", count: "{n} pages", a: "one", b: "two" } };' +
+    '<h1 data-i18n="h1">知识图谱</h1><p data-i18n-html="intro"></p><main id="grid" class="grid"></main>\n  <footer id="footer"></footer>' +
+    '<script>(function(){ var STR = { zh: { docTitle: "知识图谱 · 难懂的知识", h1: "知识图谱", intro: "把难懂的知识点，做成<b>可以上手玩的交互页</b>。一页一个主题，一步一个交互，全部免费阅读，适合自学和课堂。", count: "共 {n} 页", a: "一", b: "二" },' +
+    ' en: { docTitle: "Knowledge Graph · Hard ideas", h1: "Knowledge Graph", intro: "Turn hard ideas into <b>interactive pages you can try for yourself</b>. One topic per page, one interaction per step.", count: "{n} pages", a: "one", b: "two" } };' +
     ' var lang = "zh"; try { lang = localStorage.getItem("knowledge-lang") || lang; } catch (e) {} document.title = STR[lang].docTitle; })();</script></body></html>');
   // Template lesson: i18n.js with STR and a module.exports guard; static text is Chinese, aria-label pre-filled.
   write('bio/blood/i18n.js', "'use strict';\nconst STR = {zh: {docTitle: '血液循环 · 双环路线', pageTitle: '血液循环', s0e: '" + zhText + "<strong>两个环</strong>', nav: '步骤导航', live: '心率 {v} 次'},\n" +
@@ -102,7 +102,7 @@ try {
   // Home: description in each language (the English one from the intro line), dictionary read from the inline script.
   assert.match(read('index.html'), /<meta name="description" content="把难懂的知识点做成可以上手玩的交互页，中文简介。">/);
   assert.match(read('en/index.html'), /<meta name="description" content="Turn hard ideas into interactive pages you can try for yourself\. One topic per page, one interaction per step\.">/);
-  assert.match(read('en/index.html'), /<title>Knowledge Index · Integ Visual<\/title>[\s\S]*<h1 data-i18n="h1">Knowledge Index<\/h1><p data-i18n-html="intro">Turn hard ideas into <b>/);
+  assert.match(read('en/index.html'), /<title>Knowledge Graph · Hard ideas<\/title>[\s\S]*<h1 data-i18n="h1">Knowledge Graph<\/h1><p data-i18n-html="intro">Turn hard ideas into <b>/);
 
   // /en/ holds the generated pages; every other file is a relative symlink; unpaired pages are untouched.
   assert.ok(!isLink('en/bio/blood/index.html') && isLink('en/bio/blood/app.js') && isLink('en/bio/blood/figures') && isLink('en/pages.config.js'));

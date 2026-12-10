@@ -49,7 +49,7 @@ for (const key of ['ad_storage', 'ad_user_data', 'ad_personalization']) assert.e
 assert.equal(production.commands[0][2].analytics_storage, 'granted');
 const defaults = production.commands[1][1];
 for (const key of ['send_page_view', 'allow_google_signals', 'allow_ad_personalization_signals', 'allow_enhanced_conversions']) assert.equal(defaults[key], false);
-assert.equal(defaults.page_title, 'Integ Visual');
+assert.equal(defaults.page_title, 'Knowledge Graph');
 assert.equal(defaults.page_referrer, '');
 assert.deepEqual(defaults, production.commands.find(c => c[0] === 'config')[2]);
 // Simulate remote destination initialization at the js command, before local config.
