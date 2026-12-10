@@ -1,0 +1,109 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-tmux-keeps-sessions-alive",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch11"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-virtual-memory-works",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-containers-isolate-a-process",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-the-os-talks-to-hardware",
+  "how-containers-isolate-a-process",
+  "how-virtual-memory-works"
+ ],
+ "bindings": [
+  "ch1.plainAlive",
+  "ch1.plainUser",
+  "ch1.tmuxAlive",
+  "ch1.tmuxDead",
+  "ch1.tmuxProcs",
+  "ch1.disownSig",
+  "ch2.typoKeys",
+  "ch2.cookedReads",
+  "ch2.cookedBytes",
+  "ch2.rawReads",
+  "ch5.panes",
+  "ch5.winlinks",
+  "ch5.windows",
+  "ch5.closed",
+  "ch5.closedNo",
+  "ch5.leftWin",
+  "ch6.hist",
+  "ch7.lsBytes",
+  "ch7.lsPrinted",
+  "ch7.lsSeq",
+  "ch7.w",
+  "ch7.h",
+  "ch7.scrollLines",
+  "ch7.scrollHist",
+  "ch8.small",
+  "ch8.large",
+  "ch8.smallSplit",
+  "ch8.hidden",
+  "ch8.fill",
+  "ch9.start",
+  "ch9.stop",
+  "ch9.rate",
+  "ch9.bw",
+  "ch9.maxOut",
+  "ch9.maxLag",
+  "ch9.naiveMax",
+  "ch9.naiveLag",
+  "ch9.blockAt",
+  "ch9.lastScreen",
+  "ch9.escape"
+ ]
+}
