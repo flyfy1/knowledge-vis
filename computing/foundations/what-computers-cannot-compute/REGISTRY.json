@@ -1,0 +1,106 @@
+{
+  "slug": "what-computers-cannot-compute",
+  "path": "computing/foundations/what-computers-cannot-compute/",
+  "category": "computing",
+  "subtopic": "foundations",
+  "stage": "senior",
+  "title": {
+    "zh": "什么是“计算”，有什么是永远算不出来的",
+    "en": "What Computing Is, and What Can Never Be Computed"
+  },
+  "desc": {
+    "zh": "前六层造出了一台机器。换一种造法能造出更强的吗？有没有一个问题，不是太慢，而是任何机器永远答不了？这篇从 1936 年图灵的纸带机器讲起：动手写几台图灵机，通用图灵机和“存储程序”，只有一条指令也能计算，丘奇–图灵论题，对角线法，停机问题的完整证明，莱斯定理和“为什么没有完美的杀毒软件”，忙碌海狸和 2024 年确定的 BB(5)，哥德尔，以及考拉兹猜想这样的未解之谜。六个可以动手的模型，每台机器都在页面上真的运行。",
+    "en": "Six rungs down, we have built a machine. Could a different design build a stronger one? Is there a question that is not merely slow but that no machine can ever answer? Starting from Turing's 1936 tape machine, this essay writes a few Turing machines by hand, then covers the universal machine and the stored program, a computer with a single instruction, the Church–Turing thesis, the diagonal argument, a complete proof that the halting problem has no solution, Rice's theorem and why no virus scanner can be perfect, the busy beaver and BB(5), settled in 2024, Gödel, and open puzzles such as the Collatz conjecture. Six hands-on models; every machine really runs on the page."
+  },
+  "tags": [
+    { "zh": "可计算性", "en": "Computability" },
+    { "zh": "计算的基本原理", "en": "Computing from First Principles" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "turing-machine",
+      "anchor": "#ch1",
+      "title": { "zh": "图灵机：纸带、读写头和一张有限的规则表", "en": "The Turing machine: a tape, a head and a finite rule table" },
+      "desc": {
+        "zh": "1936 年图灵对“机械地算”的定义：每一步看一格、写一格、挪一格、换一个状态。规则表有限，纸带无限；加一、加法、检查括号都能写成这样的规则表。",
+        "en": "Turing's 1936 definition of mechanical computation: each step reads one cell, writes one cell, moves one cell and changes state. The rule table is finite, the tape unbounded; adding one, addition and bracket checking all become such tables."
+      },
+      "aliases": {
+        "zh": ["图灵机", "什么是算法", "什么是计算", "判定问题", "图灵 1936", "纸带机器"],
+        "en": ["Turing machine", "what is an algorithm", "what is computation", "Entscheidungsproblem", "On Computable Numbers", "tape machine"]
+      },
+      "relatedPages": ["switches-that-compute"]
+    },
+    {
+      "id": "universal-turing-machine",
+      "anchor": "#ch3",
+      "title": { "zh": "通用图灵机与丘奇–图灵论题", "en": "The universal Turing machine and the Church–Turing thesis" },
+      "desc": {
+        "zh": "规则表能写在纸带上，所以一台固定的机器能模拟任何机器，这是存储程序计算机的原型。图灵机、λ 演算、普通计算机、单指令 SUBLEQ、生命游戏能算的一样多；“机械可算即图灵可算”是论题，不是定理。",
+        "en": "A rule table can be written on the tape, so one fixed machine can simulate any machine: the prototype of the stored-program computer. Turing machines, the λ-calculus, ordinary computers, one-instruction SUBLEQ and the Game of Life compute the same things; 'mechanically computable means Turing computable' is a thesis, not a theorem."
+      },
+      "aliases": {
+        "zh": ["通用图灵机", "图灵完备", "丘奇–图灵论题", "丘奇图灵论题", "可计算性", "λ 演算", "单指令计算机", "SUBLEQ"],
+        "en": ["universal Turing machine", "Turing complete", "Church–Turing thesis", "Church-Turing thesis", "computability", "lambda calculus", "one-instruction computer", "SUBLEQ"]
+      },
+      "relatedPages": ["switches-that-compute"]
+    },
+    {
+      "id": "diagonal-argument",
+      "anchor": "#ch5",
+      "title": { "zh": "对角线法：程序可数，函数不可数", "en": "The diagonal argument: programs are countable, functions are not" },
+      "desc": {
+        "zh": "所有程序能排成一列；“对每个自然数回答是或否”的规则排不成，因为把第 k 行第 k 位翻过来就得到一行不在表里的。所以绝大多数函数没有程序能算。",
+        "en": "All programs can be listed; yes-or-no rules on the natural numbers cannot, because flipping the k-th entry of the k-th row gives a row that is not in the list. So most functions have no program."
+      },
+      "aliases": {
+        "zh": ["对角线法", "康托尔对角线", "不可数", "可数集", "无穷也分大小"],
+        "en": ["diagonalisation", "diagonalization", "Cantor's diagonal argument", "uncountable", "countable set"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "halting-problem",
+      "anchor": "#ch6",
+      "title": { "zh": "停机问题与忙碌海狸", "en": "The halting problem and the busy beaver" },
+      "desc": {
+        "zh": "没有程序能对任意程序和输入判断它停不停：用判定器造出一个“做反面”的程序喂给它自己就矛盾。忙碌海狸 BB(n) 因此不可计算；BB(5) = 47,176,870 在 2024 年被证明。",
+        "en": "No program can decide, for every program and input, whether it halts: build from the decider a program that does the opposite and feed it itself. The busy beaver BB(n) is therefore uncomputable; BB(5) = 47,176,870 was proved in 2024."
+      },
+      "aliases": {
+        "zh": ["停机问题", "不可判定", "忙碌海狸", "BB(5)", "死循环能检测吗", "半可判定"],
+        "en": ["halting problem", "undecidable", "busy beaver", "BB(5)", "can you detect an infinite loop", "semi-decidable"]
+      },
+      "relatedPages": ["recursion-divide"]
+    },
+    {
+      "id": "rice-theorem-undecidability",
+      "anchor": "#ch7",
+      "title": { "zh": "莱斯定理：程序行为的问题都不可判定", "en": "Rice's theorem: questions about program behaviour are undecidable" },
+      "desc": {
+        "zh": "通过归约，“会不会打印 hello”“会不会崩溃”“是不是病毒”“两个程序是否等价”都不可判定。所以没有完美的杀毒软件和查 bug 工具，静态分析只能在总给答案、不漏报、不误报三者中取两个。",
+        "en": "By reduction, 'does it print hello', 'can it crash', 'is it a virus' and 'are these two programs equivalent' are all undecidable. So no virus scanner or bug finder is perfect, and static analysers can have at most two of: always answers, never misses, never false-alarms."
+      },
+      "aliases": {
+        "zh": ["莱斯定理", "静态分析", "为什么没有完美的杀毒软件", "程序等价性", "误报和漏报", "形式化验证"],
+        "en": ["Rice's theorem", "static analysis", "why no perfect antivirus", "program equivalence", "false positives and false negatives", "formal verification"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "computability-frontier-2026",
+      "anchor": "#ch10",
+      "title": { "zh": "可计算性的前沿（2026 年 12 月）", "en": "The computability frontier (December 2026)" },
+      "desc": {
+        "zh": "BB(5) 的 Coq 证明、BB(6) 的巨大下界和 Antihydra、ZFC 定不了的小图灵机、seL4 与 CompCert、Lean 与 AI 写的证明、考拉兹猜想的验证范围。",
+        "en": "The Coq proof of BB(5), the vast lower bound on BB(6) and Antihydra, small Turing machines that ZFC cannot settle, seL4 and CompCert, Lean and AI-written proofs, and how far the Collatz conjecture has been checked."
+      },
+      "aliases": {
+        "zh": ["BB(6)", "bbchallenge", "Antihydra", "考拉兹猜想", "哥德尔不完备定理", "希尔伯特第十问题"],
+        "en": ["BB(6)", "bbchallenge", "Antihydra", "Collatz conjecture", "Gödel's incompleteness theorem", "Hilbert's tenth problem"]
+      },
+      "relatedPages": []
+    }
+  ]
+}

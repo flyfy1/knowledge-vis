@@ -1,0 +1,88 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-computers-cannot-compute",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch8"
+  },
+  {
+   "from": "hero.note",
+   "to": "sorting",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "switches-that-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "switches-that-compute",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-quantum-computers-do",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "switches-that-compute",
+  "recursion-divide"
+ ],
+ "bindings": [
+  "ch2.incSteps",
+  "ch2.incOut",
+  "ch2.addSteps",
+  "ch2.parenSteps",
+  "ch2.bb2Steps",
+  "ch2.bb2Ones",
+  "ch2.bb3Steps",
+  "ch2.bb3Ones",
+  "ch2.bb3sSteps",
+  "ch2.bb3sOnes",
+  "ch2.bb4Steps",
+  "ch2.bb4Ones",
+  "ch4.mulSteps",
+  "ch4.mulOut",
+  "ch5.all6",
+  "ch5.all8",
+  "ch8.cap",
+  "ch8.total2",
+  "ch8.total3",
+  "ch8.safe2",
+  "ch8.safe3",
+  "ch8.n20",
+  "ch8.wrong20",
+  "ch8.unk2",
+  "ch8.unk3",
+  "ch8.s1",
+  "ch8.o1",
+  "ch8.s2",
+  "ch8.o2",
+  "ch8.s3",
+  "ch8.o3",
+  "ch8.s4",
+  "ch8.o4",
+  "ch8.s5",
+  "ch8.o5",
+  "ch9.s27",
+  "ch9.p27",
+  "ch9.recN",
+  "ch9.recS",
+  "ch9.e1k"
+ ]
+}

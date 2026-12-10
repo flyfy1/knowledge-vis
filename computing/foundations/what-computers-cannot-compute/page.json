@@ -1,0 +1,23 @@
+{
+  "slug": "what-computers-cannot-compute",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "created": "2026-12-10",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。真实世界的年份和记录由 Antigravity（Gemini 4 Hydrogen）于 2026-12-10 结合自身知识独立评审并核对中英文一致性（尚未逐条打开网页出处核对，尚未经过人工评审）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every model number comes from the page's own code and is pinned by tests. Real-world dates, theoretical accuracy, and bilingual parity were independently reviewed from model knowledge by Antigravity (Gemini 4 Hydrogen) on 2026-12-10 (not yet checked source by source on the web or reviewed by a person)."
+  },
+  "dynamicKeys": {
+    "ch2.mv": ["L", "R", "N"],
+    "ch2.desc": ["inc", "add", "paren", "loop"],
+    "ch6.m": ["always", "never", "zero", "nonzero", "even", "odd", "three", "bb2", "small"],
+    "ch8.say": ["cycle", "both"]
+  }
+}
