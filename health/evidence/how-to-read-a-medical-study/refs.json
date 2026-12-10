@@ -1,0 +1,123 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-to-read-a-medical-study",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "statistical-inference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "central-limit-theorem",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-we-know-what-causes-what",
+  "numbers-lie",
+  "how-vaccines-work",
+  "body-in-balance",
+  "bayes-diagnostics",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "ch2.riskT",
+  "ch2.riskU",
+  "ch2.crude",
+  "ch2.crudePct",
+  "ch2.adj",
+  "ch2.adjPct",
+  "ch2.sick",
+  "ch3.nnt",
+  "ch3.nnh",
+  "ch3.nntLo",
+  "ch3.nntHi",
+  "ch3.cross",
+  "ch4.base",
+  "ch4.clean",
+  "ch4.offPred",
+  "ch4.offAct",
+  "ch5.s0",
+  "ch5.s1",
+  "ch5.dx1",
+  "ch5.s1o",
+  "ch5.s1k",
+  "ch6.lo",
+  "ch6.hi",
+  "ch6.sigPct",
+  "ch6.nonN",
+  "ch6.wrongN",
+  "ch6.any12",
+  "ch6.any20",
+  "ch7.k",
+  "ch7.pub",
+  "ch7.pubLo",
+  "ch7.pubHi",
+  "ch7.all",
+  "ch7.allLo",
+  "ch7.allHi",
+  "ch7.lr"
+ ]
+}

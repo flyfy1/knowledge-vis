@@ -1,0 +1,39 @@
+{
+  "slug": "how-to-read-a-medical-study",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立审校。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests. Independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "null",
+      "real",
+      "harm"
+    ],
+    "ch3.say": [
+      "good",
+      "bad",
+      "none"
+    ],
+    "ch4.say": [
+      "ok",
+      "over",
+      "worse",
+      "flat"
+    ],
+    "ch5.say": [
+      "none",
+      "some"
+    ]
+  }
+}

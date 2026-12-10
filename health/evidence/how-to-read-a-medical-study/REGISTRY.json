@@ -1,0 +1,89 @@
+{
+  "slug": "how-to-read-a-medical-study",
+  "path": "health/evidence/how-to-read-a-medical-study/",
+  "category": "health",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "title": {
+    "zh": "一条健康新闻该信几分",
+    "en": "How to Read a Medical Study"
+  },
+  "desc": {
+    "zh": "“研究发现 X 降低 30% 风险”，这句话可能来自几个病例、几十万人的随访，或者一项随机试验；可能是从 5% 降到 3.5%，也可能是从千分之一降到千分之零点七；可能测的是死亡，也可能只是一个化验指标。这篇从研究设计讲起，看健康用户和反向因果怎样骗过观察研究，相对风险怎样变成需治人数，替代终点和五年生存率为什么会误导，置信区间、亚组和荟萃分析怎么读，抽屉里没发表的试验和新闻稿怎样放大结论，六个可以动手的模型，再看哪些医学结论被推翻了、前沿在哪，最后是读一条健康新闻时要问的七个问题。",
+    "en": "“Study finds X cuts the risk by 30%” may come from a few case reports, from hundreds of thousands of people followed for years, or from a randomised trial; it may mean a fall from 5% to 3.5% or from one in a thousand to 0.7 in a thousand; it may count deaths or only a lab value. Starting from study designs, this essay shows how healthy users and reverse causation fool observational studies, how a relative risk becomes a number needed to treat, why surrogate endpoints and five-year survival mislead, how to read confidence intervals, subgroups and meta-analyses, and how unpublished trials and press releases inflate a finding, with six hands-on models; then which medical findings were overturned, the frontier, and seven questions to ask of any health story."
+  },
+  "tags": [
+    { "zh": "循证医学", "en": "Evidence-Based Medicine" },
+    { "zh": "流行病学", "en": "Epidemiology" },
+    { "zh": "临床试验", "en": "Clinical Trials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "study-designs-healthy-user",
+      "anchor": "#ch1",
+      "title": { "zh": "研究设计与健康用户效应：观察研究为什么会看错", "en": "Study designs and the healthy-user effect: why observational studies mislead" },
+      "desc": { "zh": "病例报告、病例对照、队列、随机试验和荟萃分析回答不同的问题；主动保养的人本来更健康，调整测得到的因素后仍留下残余混杂，激素替代“护心”就这样被随机试验推翻。", "en": "Case reports, case-control studies, cohorts, randomised trials and meta-analyses answer different questions; people who look after their health are healthier to begin with, adjustment leaves residual confounding, and that is how a randomised trial overturned the idea that hormone therapy protects the heart." },
+      "aliases": {
+        "zh": ["证据等级", "证据金字塔", "研究设计", "病例报告", "病例对照研究", "队列研究", "观察性研究", "健康用户效应", "健康用户偏差", "残余混杂", "吃补充剂的人为什么更长寿", "激素替代疗法护心"],
+        "en": ["evidence hierarchy", "evidence pyramid", "study design", "case report", "case-control study", "cohort study", "observational study", "healthy user effect", "healthy user bias", "healthy adherer effect", "residual confounding", "hormone replacement therapy heart"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "numbers-lie"]
+    },
+    {
+      "id": "number-needed-to-treat",
+      "anchor": "#ch3",
+      "title": { "zh": "需治人数：要治多少人才帮到一个", "en": "Number needed to treat: how many must be treated for one to benefit" },
+      "desc": { "zh": "需治人数是绝对风险降低的倒数，一定带着时间说；同一个相对效果，用在本来风险低的人身上需治人数会大几十倍，可能超过需害人数。", "en": "The number needed to treat is the inverse of the absolute risk reduction and always comes with a time span; the same relative effect gives a number many times larger in people at low baseline risk, possibly larger than the number needed to harm." },
+      "aliases": {
+        "zh": ["需治人数", "需害人数", "绝对风险降低", "NNT", "NNH", "吃药值不值", "降低 30% 是什么意思", "基线风险"],
+        "en": ["NNT", "NNH", "absolute risk reduction", "baseline risk", "is this drug worth taking", "benefit-harm trade-off"]
+      },
+      "relatedPages": ["numbers-lie", "how-vaccines-work"]
+    },
+    {
+      "id": "surrogate-endpoint",
+      "anchor": "#ch4",
+      "title": { "zh": "替代终点：指标好了，人未必好", "en": "Surrogate endpoints: a better number is not a healthier person" },
+      "desc": { "zh": "血压、胆固醇、血糖和肿瘤缩小比死亡来得快；但药让指标变好，只有在指标处于药起作用的路上、药又没有别的作用时，才代表结局变好。压早搏的药和升 HDL 的药都反而增加了死亡。", "en": "Blood pressure, cholesterol, glucose and tumour shrinkage arrive sooner than deaths; but a drug that improves the marker improves the outcome only when the marker lies on the drug's causal path and the drug has no other effect. Drugs that suppressed arrhythmias or raised HDL increased deaths." },
+      "aliases": {
+        "zh": ["替代终点", "替代指标", "中间指标", "硬终点", "加速批准", "指标好了病没好", "心律失常抑制试验", "托塞曲匹"],
+        "en": ["surrogate endpoint", "surrogate marker", "intermediate endpoint", "hard endpoint", "accelerated approval", "CAST trial", "torcetrapib"]
+      },
+      "relatedPages": ["body-in-balance", "numbers-lie"]
+    },
+    {
+      "id": "lead-time-overdiagnosis",
+      "anchor": "#ch5",
+      "title": { "zh": "领先时间与过度诊断：筛查的错觉", "en": "Lead time and overdiagnosis: the illusions of screening" },
+      "desc": { "zh": "更早发现让从诊断算起的生存时间变长，长得慢的肿瘤更容易被查到，还会查出一辈子不致命的癌；于是五年生存率上升，死亡人数可以一个不少。判断筛查要看每十万人的死亡。", "en": "Earlier diagnosis lengthens survival counted from diagnosis, slow tumours are likelier to be caught, and screening finds cancers that would never have harmed; so five-year survival rises while deaths may not fall at all. Screening is judged by deaths per 100,000." },
+      "aliases": {
+        "zh": ["领先时间偏倚", "病程长度偏倚", "过度诊断", "五年生存率", "癌症筛查有没有用", "甲状腺癌筛查", "体检查出癌症"],
+        "en": ["lead-time bias", "length bias", "length-time bias", "overdiagnosis", "five-year survival", "does cancer screening work", "thyroid cancer screening Korea"]
+      },
+      "relatedPages": ["bayes-diagnostics", "numbers-lie"]
+    },
+    {
+      "id": "meta-analysis-forest-plot",
+      "anchor": "#ch7",
+      "title": { "zh": "荟萃分析与森林图：把试验合起来，连同抽屉里的", "en": "Meta-analysis and the forest plot: pooling trials, including the ones in the drawer" },
+      "desc": { "zh": "按方差倒数加权合并同一问题的所有试验，菱形是合并结果；没发表的试验进不了图，合出来的就被抬高：抗抑郁药的期刊文献里 94% 是阳性，监管机构手里的全部试验是 51%。", "en": "Pooling every trial of one question with inverse-variance weights gives the diamond; trials left unpublished never reach the plot and the pooled effect is inflated: 94% of antidepressant trials in journals were positive, against 51% of all the trials the regulator held." },
+      "aliases": {
+        "zh": ["荟萃分析", "元分析", "meta分析", "系统综述", "森林图", "异质性", "选择性发表", "试验注册", "科克伦协作网"],
+        "en": ["meta-analysis", "systematic review", "forest plot", "heterogeneity", "I-squared", "selective publication", "trial registration", "Cochrane"]
+      },
+      "relatedPages": ["why-we-choose-badly", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "medical-evidence-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "医学证据的前沿（2026）", "en": "The frontier of medical evidence (2026)" },
+      "desc": { "zh": "试验注册和报告规范、几个月出结果的平台试验、用观察数据模拟目标试验和孟德尔随机化，以及造假试验混进荟萃分析的争论。", "en": "Trial registration and reporting standards, platform trials that answer in months, target trial emulation and Mendelian randomisation from observational data, and the dispute over fraudulent trials in meta-analyses." },
+      "aliases": {
+        "zh": ["医学证据前沿", "平台试验", "目标试验模拟", "孟德尔随机化", "RECOVERY 试验"],
+        "en": ["platform trial", "target trial emulation", "Mendelian randomization", "RECOVERY trial"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    }
+  ]
+}
