@@ -1,0 +1,114 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-makes-people-happy",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-markets-go-mad",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "scarcity-moves",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "why-markets-go-mad",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-we-choose-badly",
+  "exponents-logarithms",
+  "numbers-lie",
+  "regression-correlation",
+  "why-markets-go-mad",
+  "body-in-balance"
+ ],
+ "bindings": [
+  "ch2.b",
+  "ch2.l25",
+  "ch2.l100",
+  "ch2.g20",
+  "ch2.g100",
+  "ch2.ineq",
+  "ch2.eq",
+  "ch2.ratio",
+  "ch3.b25",
+  "ch3.b50",
+  "ch3.b100",
+  "ch3.b400",
+  "ch3.m",
+  "ch3.m0",
+  "ch4.own",
+  "ch4.all",
+  "ch4.per",
+  "ch4.per1",
+  "ch4.per0",
+  "ch5.y1",
+  "ch5.y2",
+  "ch5.half",
+  "ch5.down",
+  "ch5.end0",
+  "ch5.end",
+  "ch5.r60",
+  "ch6.c",
+  "ch6.i",
+  "ch6.bad",
+  "ch6.x",
+  "ch6.i1",
+  "ch6.sf",
+  "ch8.a0",
+  "ch8.a1",
+  "ch8.pe0",
+  "ch8.pe1",
+  "ch8.up",
+  "ch8.avg0",
+  "ch8.avg1",
+  "dg.lottery.a",
+  "dg.lottery.b",
+  "dg.lottery.c"
+ ]
+}
