@@ -21,6 +21,7 @@ const FOURTH = process.env.OFFLINE_FOURTH || 'computing/systems/how-a-gpu-comput
 const CATEGORY = process.env.OFFLINE_CATEGORY || 'society';
 const SEARCH = process.env.OFFLINE_SEARCH || 'PCIe';
 const UNVISITED = process.env.OFFLINE_UNVISITED || 'leetcode/4/';
+const AFTER_UPDATE = process.env.OFFLINE_AFTER_UPDATE || 'physics/optics/reflection-refraction/';
 const mb = b => (b / 1048576).toFixed(2) + ' MB';
 
 async function release(page) {
@@ -50,7 +51,7 @@ async function cachedPaths(page) {
 async function settle(page, timeout = 240000) {
   await page.waitForFunction(() => !!window.KGOffline, null, {timeout: 20000});
   return page.evaluate(t => Promise.race([
-    window.KGOffline.idle().then(a => ({state: a.state, job: a.job ? {total: a.job.total, done: a.job.done, files: a.job.files, fetched: a.job.fetched, bytes: a.job.bytes, failed: a.job.failed, reason: a.job.reason} : null})),
+    window.KGOffline.idle().then(a => ({state: a.state, job: a.job ? {total: a.job.total, done: a.job.done, files: a.job.files, fetched: a.job.fetched, bytes: a.job.bytes, failed: a.job.failed, newItems: a.job.newItems, reason: a.job.reason} : null})),
     new Promise(r => setTimeout(() => r({state: 'timeout'}), t))]), timeout);
 }
 // Operate the page's labs: up to 4 range inputs; something on the page (canvas pixels or text) must change.
@@ -155,7 +156,7 @@ async function labsRespond(page) {
     cached = await cachedPaths(page);
     console.log('category', catOf(FOURTH), 'pages stored:', before4, '->', storedIn(catOf(FOURTH)), 'of', manifest.pages.filter(p => p.c === catOf(FOURTH)).length);
     assert.ok(storedIn(catOf(FOURTH)) > before4 + 10, 'category fill after a second read in it');
-    assert.ok(r4.job && r4.job.total <= 40, 'at most 40 items per page view');
+    assert.ok(r4.job && r4.job.newItems <= 41, 'at most 40 new items per page view (+1 still in flight: 2 workers)');
 
     // 4. /offline/: a category download from its button.
     await page.goto(BASE + 'offline/', {waitUntil: 'load'});
@@ -197,6 +198,13 @@ async function labsRespond(page) {
     }, SEARCH);
     console.log('offline search', JSON.stringify(SEARCH), '→', found.results, 'results,', found.loaded.length, 'with stored fragments:', found.loaded.slice(0, 4).join(' '));
     assert.ok(found.loaded.some(u => u.includes(ESSAYS[0])), 'offline search finds a stored essay');
+    // The same through the home's search box (index.html: results whose fragment is not stored are dropped).
+    await page.goto(BASE, {waitUntil: 'load'});
+    await page.fill('#siteSearch', SEARCH);
+    await page.waitForSelector('.fulltext-card', {timeout: 20000});
+    const cards = await page.locator('.fulltext-card').evaluateAll(els => els.map(e => e.getAttribute('href')));
+    console.log('offline home search UI:', cards.length, 'full-text cards', cards.slice(0, 3).join(' '));
+    assert.ok(cards.some(h => h.includes(ESSAYS[0].split('/').slice(-2)[0])), 'home search shows the stored essay offline');
     // /offline/ shows the stats offline.
     await page.goto(BASE + 'offline/', {waitUntil: 'load'});
     await page.waitForFunction(() => /\d+ \/ \d+/.test(document.getElementById('summary').textContent), null, {timeout: 10000});
@@ -217,6 +225,8 @@ async function labsRespond(page) {
       const file = path.join(PKG, 'sw.mjs');
       const next = first + '-next';
       fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(/\/\*release\*\/[^\n]*?\/\*\/release\*\//, '/*release*/' + JSON.stringify(next) + '/*/release*/'));
+      const list = path.join(PKG, 'offline-pages.json');
+      fs.writeFileSync(list, fs.readFileSync(list, 'utf8').replace('"release":' + JSON.stringify(first), '"release":' + JSON.stringify(next)));
       await page.goto(BASE, {waitUntil: 'load'});
       await page.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.update()));
       // 'activated', not just reg.active: the old shell is deleted during 'activating'.
@@ -230,6 +240,12 @@ async function labsRespond(page) {
       assert.ok(!names.includes('visual-shell-' + first), 'old shell cache removed: ' + names.join(', '));
       assert.ok((await cachedPaths(page)).some(c => c.endsWith('/' + ESSAYS[0])), 'visited pages kept across deploys');
       console.log('update OK:', first, '->', next, '| caches:', names.join(', '));
+      // After a release every done stamp is stale; re-stamping stored pages must not use up the view's share.
+      await page.goto(BASE + AFTER_UPDATE, {waitUntil: 'load'});
+      const r5 = await settle(page, 420000);
+      console.log('after update', AFTER_UPDATE, '| tier 2:', JSON.stringify(r5));
+      assert.ok(r5.job && r5.job.fetched > 0 && r5.job.newItems > 0, 'new pages still download after a release');
+      numbers.tier2AfterRelease = r5.job.done + ' items checked, ' + r5.job.newItems + ' new, ' + r5.job.fetched + ' requests, ' + mb(r5.job.bytes);
     } else {
       console.log('update flow: live release', first, '(rewrite check needs OFFLINE_PKG_DIR)');
     }

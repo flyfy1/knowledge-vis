@@ -644,7 +644,7 @@
       pfDebounce = setTimeout(function () {
         pfMod.search(q).then(function (res) {
           if (seq !== pfSeq || input.value.trim() !== q) return;
-          var top = (res && res.results || []).slice(0, 10);
+          var top = (res && res.results || []).slice(0, global.navigator && global.navigator.onLine === false ? 40 : 10); // offline: look further for stored pages
           // Offline, a result whose fragment is not stored is dropped, not the whole list (specs/offline.md).
           return Promise.all(top.map(function (r) { return r.data().catch(function () { return null; }); })).then(function (items) {
             if (seq !== pfSeq || input.value.trim() !== q) return;

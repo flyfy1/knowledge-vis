@@ -51,7 +51,8 @@ first (so pages never revalidate 0.5 MB on each view and a page always sees the 
   2. neighbours of read pages;
   3. after engagement (3 or more pages read): the search pack (Pagefind runtime + index, about 12 MB);
   4. after engagement: the rest of each category the reader has read **at least twice**, most-read first.
-  Each page view adds at most **40 items** (a page, or the search pack), so the offline set grows with reading
+  Each page view adds at most **40 new items** (a page, or the search pack; items already stored do not count, so
+  after a release the re-stamping of stored pages does not use up the share), so the offline set grows with reading
   instead of jumping by a whole category: with no cap, the third read pulled 216 pages / 46 MB in the first test.
   Pages over 3 MB in total (`/atlas/`, 11 MB) are never prefetched automatically, only on a visit or a button.
 - **Rate**: 2 requests at a time; each waits for `requestIdleCallback` (2 s timeout); any scroll, key, pointer or
@@ -70,6 +71,9 @@ copies are not stored twice. Pages (HTML, including figure HTML) keep their own 
 
 ## "Already stored"
 
+Each job reads the cache keys once into a set of paths (a per-file `caches.match` with `ignoreSearch` scans the
+whole cache: slow for a reader who saved everything).
+
 A file counts as stored when any cache has the same path, **ignoring the query**: pages request shared files with
 different `?v=` tags (home `pages.config.js?v=20261209-wheel`, lessons `?v=20261108-…`, 345 KB each), and the worker
 keeps one copy per path anyway. Byte counts are deduplicated by path.
@@ -83,7 +87,7 @@ keeps one copy per path anyway. Byte counts are deduplicated by path.
 - Essay pages: a small pill 「已可离线阅读 / Available offline」 bottom-left (72 px up, above the chapter rail button) for 4 s, only when the page has just
   become complete offline (never again for the same page, nothing when it was already stored).
 - Search: the home and the site-nav search modal drop a result whose Pagefind fragment cannot load instead of
-  dropping the whole list. Offline, with the search pack stored, search works over every stored page.
+  dropping the whole list, and offline they try the top 40 results instead of 10 (to find stored pages). Offline, with the search pack stored, search works over every stored page.
 - Hooks for tests: `window.KGOffline` (`stats()`, `idle()`, `download()`, `state()`).
 
 ## What a reader gets

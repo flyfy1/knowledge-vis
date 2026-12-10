@@ -121,12 +121,22 @@
   }
 
   // ---------- storage checks ----------
-  function stored(u) {
-    var abs = new URL(u, loc.origin);
-    var canon = loc.origin + pathKey(abs.pathname);
-    return caches.match(canon, {ignoreSearch: true}).then(function (hit) {
-      return hit || (canon !== abs.origin + abs.pathname ? caches.match(abs.href, {ignoreSearch: true}) : null);
-    }).then(function (hit) { return !!hit; }).catch(function () { return false; });
+  // One keys() pass per job into a set of stored paths (a per-file caches.match with ignoreSearch scans the whole
+  // cache, which is slow once a reader has saved thousands of files).
+  function storedSet() {
+    return caches.keys().then(function (names) {
+      names = names.filter(function (n) { return n === PAGES || n === ASSETS || n.indexOf('visual-shell-') === 0; });
+      return Promise.all(names.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); }));
+    }).then(function (lists) {
+      var set = {};
+      lists.forEach(function (l) { l.forEach(function (r) { set[new URL(r.url).pathname] = 1; }); });
+      return set;
+    }).catch(function () { return {}; });
+  }
+  // Stored under its canonical key, or (pages, and assets stored before /en/ keys were merged) under its own path.
+  function inSet(set, u) {
+    var p = new URL(u, loc.origin).pathname;
+    return !!(set[pathKey(p)] || set[p]);
   }
   function estimate() {
     return nav.storage && nav.storage.estimate ? nav.storage.estimate().catch(function () { return {}; }) : Promise.resolve({});
@@ -166,7 +176,8 @@
     var job = this;
     job.total = items.length; job.done = 0; job.files = 0; job.fetched = 0; job.bytes = 0; job.failed = 0;
     job.stopped = false; job.paused = false; job.reason = ''; job.items = items;
-    var seen = {}, queue = items.slice(), resumeFns = [];
+    var seen = {}, queue = items.slice(), resumeFns = [], have = opts.have || storedSet();
+    job.newItems = 0;
     job.pause = function () { job.paused = true; report(); };
     job.resume = function () { job.paused = false; resumeFns.splice(0).forEach(function (f) { f(); }); report(); };
     job.stop = function (why) { job.stopped = true; job.reason = job.reason || why || 'stopped'; job.resume(); };
@@ -195,14 +206,14 @@
       var k = pathKey(f.u);
       if (seen[k]) return Promise.resolve(true);
       seen[k] = 1; job.files++;
-      return stored(f.u).then(function (hit) {
-        if (hit) return true;
+      return Promise.resolve(have).then(function (set) {
+        if (inSet(set, f.u)) return true;
         return gate().then(function (go) {
           if (!go) return false;
           return fetch(f.u, {credentials: 'same-origin'}).then(function (r) {
             return r.arrayBuffer().then(function (buf) {
               if (!r.ok) { job.failed++; return false; }
-              job.fetched++; job.bytes += buf.byteLength; return true;
+              job.fetched++; job.bytes += buf.byteLength; f.got = 1; return true;
             });
           }).catch(function () { job.failed++; return false; });
         });
@@ -212,6 +223,7 @@
       var list = it.search ? searchFiles(m) : fileList(it.pg, it.en);
       var pre = it.search ? pruneSearch(m) : Promise.resolve();
       var ok = true;
+      list.forEach(function (f) { f.got = 0; });
       return pre.then(function () {
         return list.reduce(function (p, f) {
           return p.then(function () { if (job.stopped) { ok = false; return; } return one(f).then(function (r) { if (!r) ok = false; }); });
@@ -219,6 +231,9 @@
       }).then(function () {
         if (ok && !job.stopped) { var s = readState(); s.done[itemKey(it)] = m.release; writeState(s); }
         if (!job.stopped) job.done++;
+        // The per-view cap counts only items that downloaded something: after a release, already-stored items are
+        // re-stamped for free and do not use up the view's share.
+        if (list.some(function (f) { return f.got; }) && ++job.newItems >= (opts.maxItems || Infinity)) job.stop('cap');
         report();
       });
     }
@@ -232,13 +247,12 @@
     job.promise = Promise.all(workers).then(function () { job.finished = true; report(); return job; });
   }
   // Drop items already complete for this release (one cheap check: the page itself is still stored).
-  function pending(m, items) {
+  function pending(m, items, set) {
     var s = readState();
-    return Promise.all(items.map(function (it) {
-      if (s.done[itemKey(it)] !== m.release) return it;
-      if (it.search) return null;
-      return stored(fileList(it.pg, it.en)[0].u).then(function (hit) { return hit ? null : it; });
-    })).then(function (list) { return list.filter(Boolean); });
+    return items.filter(function (it) {
+      if (s.done[itemKey(it)] !== m.release) return true;
+      return !it.search && !inSet(set, fileList(it.pg, it.en)[0].u);
+    });
   }
 
   // ---------- tier 1: the page being read ----------
@@ -293,12 +307,12 @@
     if (!s.limit || !connectionOk(nav) || !nav.serviceWorker || !nav.serviceWorker.controller) {
       auto.state = 'skipped'; return Promise.resolve(null);
     }
-    return pending(m, plan(m, s)).then(function (items) {
+    return storedSet().then(function (set) {
+      var items = pending(m, plan(m, s), set);
       if (!items.length) { auto.state = 'complete'; return null; }
-      // Grows with use: each page view adds at most ITEMS_PER_VIEW pages (the search pack counts as one).
-      items = items.slice(0, ITEMS_PER_VIEW);
       auto.state = 'running';
-      auto.job = new Job(m, items, {auto: true, conc: AUTO_CONC, budget: s.limit});
+      // Grows with use: each page view adds at most ITEMS_PER_VIEW new pages (the search pack counts as one).
+      auto.job = new Job(m, items, {auto: true, conc: AUTO_CONC, budget: s.limit, maxItems: ITEMS_PER_VIEW, have: set});
       return auto.job.promise.then(function (j) { auto.state = j.stopped ? 'stopped:' + j.reason : 'complete'; return j; });
     });
   }
