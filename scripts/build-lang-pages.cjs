@@ -25,6 +25,7 @@ const vm = require('node:vm');
 const ORIGIN = 'https://knowledge.integ.life';
 const EN_DIR = 'en';
 const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
+const shouldOmit = (relDir, name) => OMIT.has(name) && !(name === 'evidence' && relDir === 'health');
 const HEAD_START = '<!-- lang-url -->', HEAD_END = '<!-- /lang-url -->';
 const LINK_START = '<!-- lang-link -->', LINK_END = '<!-- /lang-link -->';
 const HTML_LANG = {zh: 'zh-CN', en: 'en'};
@@ -328,8 +329,9 @@ function build(root) {
   const outputs = []; // {rel, zh, en}
 
   (function walk(dir) {
+    const relDir = path.relative(root, dir).replace(/\\/g, '/');
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (entry.name.startsWith('.') || shouldOmit(relDir === '.' ? '' : relDir, entry.name)) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === 'layout.html' || entry.name === '404.html') continue;
@@ -388,7 +390,7 @@ function build(root) {
   (function mirror(rel) {
     const from = path.join(root, rel), to = path.join(root, EN_DIR, rel);
     for (const entry of fs.readdirSync(from, {withFileTypes: true})) {
-      if ((rel === '' && entry.name === EN_DIR) || entry.name.startsWith('.') || OMIT.has(entry.name) || /\.(md|cjs|sh)$/.test(entry.name)) continue; // solution.py stays: lessons link to it
+      if ((rel === '' && entry.name === EN_DIR) || entry.name.startsWith('.') || shouldOmit(rel, entry.name) || /\.(md|cjs|sh)$/.test(entry.name)) continue; // solution.py stays: lessons link to it
       const child = rel ? rel + '/' + entry.name : entry.name;
       const target = path.join(to, entry.name);
       if (entry.isDirectory() && realDirs.has(child)) { mirror(child); continue; }
