@@ -1,0 +1,100 @@
+{
+  "slug": "how-children-learn-to-talk",
+  "path": "childhood/learning/how-children-learn-to-talk/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": {
+    "zh": "孩子是怎么学会说话的",
+    "en": "How Children Learn to Talk"
+  },
+  "desc": {
+    "zh": "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。",
+    "en": "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home."
+  },
+  "tags": [
+    { "zh": "儿童语言发展", "en": "Child Language Development" },
+    { "zh": "双语", "en": "Bilingualism" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "statistical-word-segmentation",
+      "anchor": "#ch1",
+      "title": { "zh": "统计学习与切词：在没有空格的语音里找出词", "en": "Statistical learning and word segmentation: finding words in speech without spaces" },
+      "desc": { "zh": "词内音节的转移概率高、词间低，只靠记下“哪个音节后面跟着哪个”就能在下陷处找到词的边界；8 个月的婴儿两分钟就表现出这种区分，效应在重复检验后变小。", "en": "Transitional probabilities between syllables are high inside words and low across them, so tracking which syllable follows which reveals word boundaries at the dips; 8-month-olds show it after two minutes, and the effect shrank on replication." },
+      "aliases": {
+        "zh": ["孩子学说话", "统计学习", "统计切词", "切词", "萨弗兰实验", "婴儿怎么找出词"],
+        "en": ["statistical learning", "word segmentation", "statistical word segmentation", "Saffran experiment", "how babies find words", "language acquisition"]
+      },
+      "relatedPages": ["markov-chains", "entropy"]
+    },
+    {
+      "id": "perceptual-narrowing-speech",
+      "anchor": "#ch2",
+      "title": { "zh": "知觉窄化：耳朵被调成母语的形状", "en": "Perceptual narrowing: ears tuned to the home language" },
+      "desc": { "zh": "6 到 8 个月的婴儿能分辨很多外语的语音对立，一岁左右对母语用不到的对立变得迟钝、对母语要紧的变得更敏锐；真人互动能保留，录像和录音不能（库尔 2003）。", "en": "Babies of 6 to 8 months tell apart many foreign speech contrasts; by about a year they lose the ones their language does not use and sharpen the ones it does; live interaction preserved a contrast where video and audio did not (Kuhl 2003)." },
+      "aliases": {
+        "zh": ["知觉窄化", "感知窄化", "语音知觉重组", "婴儿导向语", "妈妈语", "婴儿听得出所有语言吗"],
+        "en": ["perceptual narrowing", "perceptual reorganisation", "infant-directed speech", "parentese", "motherese", "citizens of the world babies"]
+      },
+      "relatedPages": ["phonemes", "vowel-space"]
+    },
+    {
+      "id": "vocabulary-explosion-model",
+      "anchor": "#ch3",
+      "title": { "zh": "词汇爆发：不需要开关的加速", "en": "The vocabulary spurt: acceleration without a switch" },
+      "desc": { "zh": "很多词并行积累接触、难度呈钟形分布时，学会的词数自然先慢后快；平均分布的难度给出直线，容易词居多则先快后慢（麦克默里 2007）。", "en": "When many words accumulate exposure in parallel and their difficulty is bell-shaped, words known grow slowly then fast; uniform difficulty gives a straight line, and mostly easy words give fast-then-slow (McMurray 2007)." },
+      "aliases": {
+        "zh": ["词汇爆发", "词汇激增", "第一个词", "并行学习", "孩子什么时候开始说话"],
+        "en": ["word spurt", "vocabulary spurt", "vocabulary explosion", "naming explosion", "first words", "parallel learning"]
+      },
+      "relatedPages": ["binomial-normal", "why-a-few-words-do-most-of-the-work"]
+    },
+    {
+      "id": "vocabulary-norms-variability",
+      "anchor": "#ch4",
+      "title": { "zh": "词汇量的分布与说话晚", "en": "Vocabulary norms, variability and late talkers" },
+      "desc": { "zh": "同月龄孩子会说的词能差十倍以上；Wordbank 百分位曲线取决于样本和量表；24 个月不到 50 个词且不组词称“语言出现迟缓”，多数后来追上，但两岁词数预测个人误差很大。", "en": "Children of the same age differ more than tenfold in words they say; Wordbank percentile curves depend on sample and form; fewer than 50 words and no word combinations at 24 months is late language emergence, most catch up, and the count at two predicts an individual poorly." },
+      "aliases": {
+        "zh": ["说话晚", "语言发育", "语言发育迟缓", "语言出现迟缓", "两岁会说多少词", "词汇量百分位", "说话晚的孩子更聪明吗"],
+        "en": ["late talker", "late talkers", "late language emergence", "vocabulary norms", "Wordbank", "how many words at two", "Einstein syndrome"]
+      },
+      "relatedPages": ["numbers-lie"]
+    },
+    {
+      "id": "language-input-quantity-quality",
+      "anchor": "#ch5",
+      "title": { "zh": "语言输入：对孩子说的话、对话轮次与三千万词差距", "en": "Language input: child-directed speech, conversational turns and the word gap" },
+      "desc": { "zh": "对孩子说的话比旁听的话和词汇关系更紧，指导家长增加对话轮次的随机试验让孩子说得更多；“三千万词差距”来自 42 个家庭的外推，重新检验后缩小并取决于数哪些话。", "en": "Speech addressed to the child tracks vocabulary far more than overheard speech, and a randomised trial that coached parents into more conversational turns raised children's talk; the 30-million-word gap was extrapolated from 42 families and shrank, depending on what is counted, when re-examined." },
+      "aliases": {
+        "zh": ["三千万词差距", "对孩子说的话", "对话轮次", "亲子对话", "亲子共读", "对话式阅读", "多跟孩子说话有用吗"],
+        "en": ["word gap", "30 million word gap", "thirty million word gap", "child-directed speech", "conversational turns", "dialogic reading", "shared book reading", "Hart and Risley"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "bilingual-first-language-acquisition",
+      "anchor": "#ch6",
+      "title": { "zh": "双语孩子：每种语言跟着输入份额走，总词汇不少", "en": "Bilingual children: each language follows its share of input, total vocabulary keeps pace" },
+      "desc": { "zh": "从小学两种语言的孩子单看一种语言词少，总词汇与单语孩子相当，概念词汇两岁半时略低；混着说不是糊涂，一人一语不是必需，执行功能上的“双语优势”大样本里接近零。", "en": "Children learning two languages from birth know fewer words in each but as many in total as monolinguals, with conceptual vocabulary a little lower at 30 months; mixing is not confusion, one-parent-one-language is not required, and the executive-function \"bilingual advantage\" is near zero in large samples." },
+      "aliases": {
+        "zh": ["双语", "双语家庭", "双语孩子", "语码转换", "混着说", "一人一语", "双语优势", "双语会让孩子说话晚吗", "家庭语言"],
+        "en": ["bilingual children", "bilingualism", "bilingual first language acquisition", "code-switching", "code-mixing", "one parent one language", "OPOL", "bilingual advantage", "heritage language"]
+      },
+      "relatedPages": ["why-we-choose-badly"]
+    },
+    {
+      "id": "language-acquisition-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "儿童语言研究的前沿（2026）", "en": "The frontier of child language research (2026)" },
+      "desc": { "zh": "全天录音和头戴摄像头记录孩子真正接触的语言，用孩子尺度的数据训练模型，检验一个孩子的经历里能学到什么；学语言窗口的形状仍有争论。", "en": "Day-long recordings and head-mounted cameras measure the language children actually meet, models trained on child-scale data test what one child's experience can teach, and the shape of the window for language is still disputed." },
+      "aliases": {
+        "zh": ["语言敏感期", "学语言的关键期", "儿童语言研究前沿", "孩子和大模型学语言"],
+        "en": ["critical period for language", "sensitive period for language", "child language frontier", "BabyLM", "child-scale language learning"]
+      },
+      "relatedPages": []
+    }
+  ]
+}

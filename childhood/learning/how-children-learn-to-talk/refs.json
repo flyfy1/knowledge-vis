@@ -1,0 +1,152 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-children-learn-to-talk",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "phonemes",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "vowel-space",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "phonemes",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p3",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "why-we-forget",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "markov-chains",
+  "entropy",
+  "phonemes",
+  "vowel-space",
+  "binomial-normal",
+  "why-a-few-words-do-most-of-the-work",
+  "numbers-lie",
+  "how-we-know-what-causes-what",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "dg.stream.ac",
+  "ch1.ac",
+  "ch1.r10",
+  "ch1.r20",
+  "ch1.s45",
+  "ch3.mu",
+  "ch3.sd",
+  "ch3.r16",
+  "ch3.r24",
+  "ch3.x",
+  "ch4.en10",
+  "ch4.en90",
+  "ch4.enx",
+  "ch4.en10a",
+  "ch4.en90a",
+  "ch4.en50",
+  "ch4.u50",
+  "ch4.zh50",
+  "ch4.tw50",
+  "ch4.mulo",
+  "ch4.muhi",
+  "ch4.sexd",
+  "ch4.sexr2",
+  "ch5.y4p",
+  "ch5.y4w",
+  "ch5.y4s",
+  "ch5.gap",
+  "dg.gap.p",
+  "dg.gap.w",
+  "dg.gap.s",
+  "ch5.bd",
+  "ch5.bo",
+  "ch5.r2",
+  "ch5.lo",
+  "ch5.hi",
+  "ch5.neg",
+  "ch5.k5",
+  "ch5.kz",
+  "ch6.pe",
+  "ch6.pt",
+  "ch6.pc",
+  "ch6.pm",
+  "ch6.chance",
+  "ch6.pairs",
+  "ch9.sex",
+  "ch9.sexo",
+  "ch9.sexp",
+  "ch9.noble",
+  "ch9.noblep",
+  "ch9.coach",
+  "ch9.coachp",
+  "dg.scale.oom"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "how-children-learn-to-talk",
+  "kind": "essay",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "path": "childhood/learning/how-children-learn-to-talk/",
+  "created": "2026-12-10",
+  "tags": [
+    { "zh": "儿童语言发展", "en": "Child Language Development" },
+    { "zh": "双语", "en": "Bilingualism" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写中文和英文两版；模型数字由页面代码算出并有测试钉住。出处由作者和辅助核对的会话打开核对，另一个 Claude Code 会话（claude-fable-5-2）凭已有知识通读并修改了全文，没有重新打开出处。",
+    "en": "Both editions of this essay were written from scratch with Claude Code (claude-opus-5-5); every model number comes from the page's own code and is pinned by tests. Sources were opened by the writer and by helper sessions; a separate Claude Code session (claude-fable-5-2) read and revised the whole text from its own knowledge, without re-opening the sources."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "ch1.say": ["few", "most", "all", "two"],
+    "ch3.say": ["normal", "uniform", "easy"],
+    "ch4.say": ["none", "in", "below", "above", "max"]
+  }
+}

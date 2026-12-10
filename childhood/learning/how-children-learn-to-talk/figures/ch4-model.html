@@ -1,0 +1,12 @@
+<figure class="lab" id="lab4">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n="ch4.model.how"></p>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch4.ctl.lang"><span class="lbl" data-i18n="ch4.ctl.lang"></span><label><input type="radio" name="c4lang" value="en" checked><span data-i18n="ch4.opt.en"></span></label><label><input type="radio" name="c4lang" value="zh"><span data-i18n="ch4.opt.zh"></span></label><label><input type="radio" name="c4lang" value="tw"><span data-i18n="ch4.opt.tw"></span></label></div>
+      <label class="rng"><span data-i18n="ch4.ctl.age"></span><input type="range" id="c4Age" min="16" max="30" step="1" value="24"><output id="c4Ageo" for="c4Age"></output></label>
+      <label class="numf"><span data-i18n="ch4.ctl.w"></span><input type="number" id="c4W" min="0" max="800" step="1" inputmode="numeric" value="150"></label>
+    </div>
+    <canvas class="cv tall" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch4.read.pct"></span><b id="c4Pct" class="g"></b></div><div><span data-i18n="ch4.read.p10"></span><b id="c4P10"></b></div><div><span data-i18n="ch4.read.p50"></span><b id="c4P50" class="c"></b></div><div><span data-i18n="ch4.read.p90"></span><b id="c4P90"></b></div></div>
+    <p class="say" id="c4Say" aria-live="polite"></p>
+  </figure>
