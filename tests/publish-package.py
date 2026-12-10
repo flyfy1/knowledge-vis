@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""The publication package never contains internal files (BRIEF.md, REGISTRY.json, *.cjs, tests/, ...), nothing in it
+links to one, and the offline manifest lists only files that are in it. Rules: scripts/publish_filter.py.
+
+    python3 tests/publish-package.py              # builds the package of HEAD (deploy-pi.py --package) in a temp dir
+    python3 tests/publish-package.py DIR          # checks an already built package
+"""
+import json
+import os
+import pathlib
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.parse
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import publish_filter  # noqa: E402
+
+failures = []
+
+
+def check(condition, message):
+    if not condition:
+        failures.append(message)
+
+
+def rules():
+    internal = ['computing/software/how-redis-answers-in-microseconds/BRIEF.md', 'psychology/decision/why-we-choose-badly/BRIEF.md',
+                'en/computing/software/how-redis-answers-in-microseconds/BRIEF.md', 'arts/colour/what-colour-is/REGISTRY.json',
+                'arts/colour/what-colour-is/bindings.cjs', 'leetcode/60/tests/test_solution.py', 'leetcode/1092/provenance/official.json',
+                'AGENTS.md', 'HANDOFF.md', 'WORKFLOW.md', 'CONCEPT-MAP.md', 'AUTHORSHIP.md', 'README.md', 'x/SELF-CHECK.md',
+                'x/content.zh.md', 'x/app.js.bak', 'x/draft.tmp', 'x/index.html.orig', 'scripts/deploy-pi.py', 'templates/layout.html',
+                'authorship/registry.json', 'deploy/cf_tunnel_visual.py', 'docs/a.png', 'specs/a.png', 'worklog/a.txt',
+                '.agent/x/index.html', 'x/.agent/y.js', 'package.json', '.DS_Store', '.github/workflows/pages.yml']
+    public = ['index.html', 'computing/software/how-redis-answers-in-microseconds/index.html', 'x/app.js', 'x/core.js', 'x/models.js',
+              'atlas/galaxy/app.mjs', 'sw.mjs', 'offline-sync.mjs', 'leetcode/60/solution.py', 'x/page.json', 'page-provenance.json',
+              'site-registry.json', 'llms.txt', 'b20b079fde8ad392206a47239243b170.txt', 'vendor/integ-ui-0.8.2/scripts/check-catalog.mjs',
+              'en/x/index.html', 'pagefind/pagefind.js', 'offline/index.html', 'x/package.json']
+    for rel in internal:
+        check(publish_filter.is_internal(rel), 'rule: %s should be internal' % rel)
+    for rel in public:
+        check(not publish_filter.is_internal(rel), 'rule: %s should be published' % rel)
+
+
+LINK = re.compile(r'''(?:href|src|action|data-src|download)\s*=\s*["']([^"'#?]+)|(?:fetch|import)\(\s*["']([^"'#?]+)''', re.I)
+
+
+def package(directory):
+    root = pathlib.Path(directory)
+    left = publish_filter.find_internal(directory)
+    check(not left, 'package contains internal paths: %s' % left[:10])
+    check(not list(root.rglob('BRIEF.md')), 'package contains BRIEF.md')
+    for required in ['index.html', 'atlas/index.html', 'search/concept-search.js', 'pagefind/pagefind.js', 'offline/index.html', 'offline-pages.json', 'sw.mjs',
+                     'computing/software/how-redis-answers-in-microseconds/index.html', 'leetcode/60/solution.py']:
+        check((root / required).is_file(), 'package lacks %s' % required)
+    # Nothing links to an internal file.
+    links = 0
+    for path in root.rglob('*'):
+        if path.suffix not in ('.html', '.js', '.mjs', '.json', '.css') or not path.is_file() or path.is_symlink():
+            continue
+        rel_dir = path.parent.relative_to(root).as_posix()
+        for match in LINK.finditer(path.read_text(errors='replace')):
+            target = urllib.parse.unquote(match.group(1) or match.group(2))
+            if re.match(r'^[a-z]+:|^//', target, re.I):
+                continue
+            rel = os.path.normpath(target.lstrip('/') if target.startswith('/') else os.path.join(rel_dir, target)).replace(os.sep, '/')
+            links += 1
+            if not rel.startswith('..') and publish_filter.is_internal(rel):
+                check(False, '%s links to internal %s' % (path.relative_to(root), target))
+    check(links > 10000, 'link scan found only %d links' % links)
+    # The offline manifest lists only files that are in the package.
+    manifest = json.loads((root / 'offline-pages.json').read_text())
+    listed = [name if name.startswith('/') else page['p'].rstrip('/') + '/' + name
+              for page in manifest['pages'] for name, _ in page.get('f', [])]
+    listed += [name for part in ('core', 'index') for name, _ in (manifest.get('search') or {}).get(part, [])]
+    for name in listed:
+        rel = urllib.parse.unquote(name.split('?')[0]).lstrip('/')
+        check((root / rel).exists(), 'offline-pages.json lists missing %s' % name)
+        check(not publish_filter.is_internal(rel), 'offline-pages.json lists internal %s' % name)
+    check(len(listed) > 1000, 'offline-pages.json lists only %d files' % len(listed))
+
+
+def main():
+    rules()
+    if len(sys.argv) > 1:
+        package(sys.argv[1])
+    else:
+        tasks = pathlib.Path('/tmp/agent-tasks')
+        tasks.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix='publish-package-test-', dir=tasks) as directory:
+            subprocess.run([sys.executable, str(ROOT / 'scripts' / 'deploy-pi.py'), '--package', directory], cwd=ROOT, check=True,
+                           stdout=subprocess.DEVNULL)
+            package(directory)
+    for failure in failures[:40]:
+        print('FAIL ' + failure)
+    if failures:
+        raise SystemExit('%d failures' % len(failures))
+    print('publish-package: ok')
+
+
+if __name__ == '__main__':
+    main()

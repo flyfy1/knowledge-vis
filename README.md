@@ -54,7 +54,7 @@ Codex 改进版本在页头显示“Codex 开发”，展开可见改进范围�
 
 ## 部署
 
-2026-11-21 起，先提交并推送 main，再用 `python3 scripts/deploy-pi.py` 发布。脚本只导出已提交版本，运行检查，为所有发布 HTML 注入 GA4（`G-LPRZ9XLGWX`）后同步 Pi；不要直接 rsync 原始源码，否则会覆盖埋点。GitHub Pages 工作流也使用同一注入器。统计边界与验证见 [GA4 规范](specs/google-analytics.md)。2026-12-10 起站名为 Knowledge Graph · 知识图谱；旧页面源码里的「知识索引 / Knowledge index」（回链等）由发布第一步 `scripts/publish-site-name.cjs` 在发布包里替换（临时步骤，源码清扫后删除）。2026-12-10 起每页顶部有 Integ Life 家族栏（@integ-life/ui 0.8.2，`vendor/integ-ui-0.8.2/`：左边产品切换 + 站名，右边语言），由发布步骤 `scripts/inject-family-bar.cjs` 加进发布包，源页面不改，见 [specs/family-bar.md](specs/family-bar.md)。
+2026-11-21 起，先提交并推送 main，再用 `python3 scripts/deploy-pi.py` 发布。脚本只导出已提交版本，运行检查，为所有发布 HTML 注入 GA4（`G-LPRZ9XLGWX`）后同步 Pi；不要直接 rsync 原始源码，否则会覆盖埋点。GitHub Pages 工作流也使用同一注入器。统计边界与验证见 [GA4 规范](specs/google-analytics.md)。2026-12-10 起站名为 Knowledge Graph · 知识图谱；旧页面源码里的「知识索引 / Knowledge index」（回链等）由发布第一步 `scripts/publish-site-name.cjs` 在发布包里替换（临时步骤，源码清扫后删除）。2026-12-10 起每页顶部有 Integ Life 家族栏（@integ-life/ui 0.8.2，`vendor/integ-ui-0.8.2/`：左边产品切换 + 站名，右边语言），由发布步骤 `scripts/inject-family-bar.cjs` 加进发布包，源页面不改，见 [specs/family-bar.md](specs/family-bar.md)。2026-12-10 起内部文件不发布：发布包最后一步按 `scripts/publish_filter.py` 删掉 BRIEF.md 等全部 `*.md`、REGISTRY.json、`*.cjs`、备份/临时文件、任意层的 tests/ evidence/ provenance/ specs/ worklog/ 以及顶层 scripts/ templates/ deploy/ authorship/ docs/；`tests/publish-package.py` 检查发布包（无内部文件、无指向它们的链接、离线清单完整），同步后再用同一规则清掉 Pi 上的旧副本（rsync 仍不带 `--delete`）。`python3 scripts/deploy-pi.py --package <空目录>` 只生成发布包不部署。
 
 Pi：`~/projects/visual-site/`，systemd `visual-site.service`（python http.server :18513），
 CF Tunnel ingress knowledge.integ.life → localhost:18513（2026-12-10 起；`deploy/cf_tunnel_*.py` 是历史脚本）。

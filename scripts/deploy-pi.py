@@ -12,8 +12,13 @@ import tempfile
 import time
 import urllib.request
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import publish_filter  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = 'https://knowledge.integ.life'
+PI_HOST = 'songyy-pi'
+PI_DIR = '/home/songyy/projects/visual-site'
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -65,29 +70,10 @@ def indexnow(directory, previous, everything):
     except Exception as error:
         print('IndexNow: submission failed (' + str(error) + ')')
 
-def main():
-    everything = '--indexnow-all' in sys.argv[1:]
-    if output('git', 'status', '--porcelain', '--untracked-files=no'):
-        raise SystemExit('Commit tracked changes before publishing.')
-    run('git', 'fetch', 'origin', 'main')
-    revision = output('git', 'rev-parse', 'HEAD')
-    if revision != output('git', 'rev-parse', 'origin/main'):
-        raise SystemExit('Publish only the current pushed origin/main revision.')
-    for args in [('scripts/build-pages.cjs', '--all', '--check'),
-                 ('scripts/build-registry.cjs', '--check'),
-                 ('scripts/build-pagefind-index.cjs', '--check'),
-                 ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
-                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',)]:
-        run('node', *args)
-    # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
-    # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.
-    if subprocess.run(['node', 'scripts/build-home.cjs', '--check'], cwd=ROOT).returncode != 0:
-        print('WARNING: home-map.svg / home-data.js are stale (node scripts/build-home.cjs); publishing anyway.')
-    previous = live_revision()
-    tasks = pathlib.Path('/tmp/agent-tasks')
-    tasks.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix='visual-publish-', dir=tasks) as directory, \
-         tempfile.TemporaryDirectory(prefix='visual-publish-meta-', dir=tasks) as meta:
+def build_package(directory, revision):
+    """Write the publication package of HEAD into directory (empty): committed files minus internal ones, with every
+    publication step applied. `deploy-pi.py --package DIR` stops here (tests/publish-package.py)."""
+    with tempfile.TemporaryDirectory(prefix='visual-publish-meta-', dir=pathlib.Path(directory).parent) as meta:
         # Export only committed files. Uncommitted drafts never enter the release.
         archive = subprocess.Popen(['git', 'archive', 'HEAD'], cwd=ROOT, stdout=subprocess.PIPE)
         excluded = ['.github', 'node_modules', '.agent', '.runs', 'worklog', 'specs', 'docs', 'tests', 'evidence', 'provenance', 'platform-shots', 'platform-review-shots']
@@ -115,8 +101,47 @@ def main():
         # Offline reading / PWA: manifest link + worker loader on every page, sw.mjs stamped, offline-pages.json (specs/offline.md).
         run('node', 'scripts/inject-offline.cjs', directory, revision)
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
-        # Preserve independently managed assets; no deletion or service restart is required.
-        run('rsync', '-a', directory + '/', 'songyy-pi:/home/songyy/projects/visual-site/')
+    # Last step, so no publication step can depend on them: drop internal notes and dev tooling (BRIEF.md, REGISTRY.json,
+    # *.cjs, ...; rules and reasons in scripts/publish_filter.py). The steps above already skip them in the manifests.
+    publish_filter.prune(directory, apply=True)
+    left = publish_filter.find_internal(directory)
+    if left:
+        raise SystemExit('Internal files left in the package: ' + ', '.join(left[:10]))
+
+def main():
+    if sys.argv[1:2] == ['--package']:
+        if len(sys.argv) != 3 or not pathlib.Path(sys.argv[2]).is_dir() or any(pathlib.Path(sys.argv[2]).iterdir()):
+            raise SystemExit('usage: deploy-pi.py --package EMPTY_DIR')
+        return build_package(sys.argv[2], output('git', 'rev-parse', 'HEAD'))
+    everything = '--indexnow-all' in sys.argv[1:]
+    if output('git', 'status', '--porcelain', '--untracked-files=no'):
+        raise SystemExit('Commit tracked changes before publishing.')
+    run('git', 'fetch', 'origin', 'main')
+    revision = output('git', 'rev-parse', 'HEAD')
+    if revision != output('git', 'rev-parse', 'origin/main'):
+        raise SystemExit('Publish only the current pushed origin/main revision.')
+    for args in [('scripts/build-pages.cjs', '--all', '--check'),
+                 ('scripts/build-registry.cjs', '--check'),
+                 ('scripts/build-pagefind-index.cjs', '--check'),
+                 ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
+                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',)]:
+        run('node', *args)
+    # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
+    # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.
+    if subprocess.run(['node', 'scripts/build-home.cjs', '--check'], cwd=ROOT).returncode != 0:
+        print('WARNING: home-map.svg / home-data.js are stale (node scripts/build-home.cjs); publishing anyway.')
+    previous = live_revision()
+    tasks = pathlib.Path('/tmp/agent-tasks')
+    tasks.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='visual-publish-', dir=tasks) as directory:
+        build_package(directory, revision)
+        # No internal files, no links to them, offline manifest complete (tests/publish-package.py).
+        run(sys.executable, 'tests/publish-package.py', directory)
+        # Preserve independently managed assets: no --delete. Old copies of internal files (from before they were
+        # excluded) are removed by the same rules as the package instead (scripts/publish_filter.py).
+        run('rsync', '-a', directory + '/', PI_HOST + ':' + PI_DIR + '/')
+        with open(ROOT / 'scripts' / 'publish_filter.py', 'rb') as rules:
+            run('ssh', PI_HOST, 'python3', '-', PI_DIR, '--apply', stdin=rules, stdout=subprocess.DEVNULL)
         print('Published knowledge.integ.life at ' + revision)
         indexnow(directory, previous, everything)
 
