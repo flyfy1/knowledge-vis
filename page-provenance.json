@@ -4583,7 +4583,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-pretraining-works-20261210",
       "kind": "original",
-      "sourceRevision": "51f6412deecec5f13c9990b1271b135f1a8b0fa3",
+      "sourceRevision": "41044a3c31f6736309a1726743e56597f0e20d79",
       "previousSourceRevision": "51f6412deecec5f13c9990b1271b135f1a8b0fa3",
       "scope": {
         "zh": "整篇长文从零编写：从网页到教材：预训练的数据；唯一的练习：猜下一个 token；预测就是压缩：为什么猜词会逼出知识；把训练铺开：批、优化器、学习率和几万张卡；多大的模型读多少书：规模定律和推理的账；知识住在哪里；冷门的事、编出来的事和截止日期；从续写机到助手：预训练之后还差什么；怎么给模型添新知识：继续预训练、微调还是检索；前沿与没有答案的问题；收尾：用大模型时可以问的三个问题",
