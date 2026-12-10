@@ -393,6 +393,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "软件原理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-kubernetes-keeps-a-cluster-running/\">Kubernetes 怎么让集群自己保持想要的样子</a>：<a href=\"../how-kubernetes-keeps-a-cluster-running/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>",
   "site.rel.2": "<a href=\"../how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>"

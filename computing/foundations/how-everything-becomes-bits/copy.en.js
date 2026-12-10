@@ -355,6 +355,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
+  "site.crumb.sub": "Foundations of Computing",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
   "site.rel.2": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",

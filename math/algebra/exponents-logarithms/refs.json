@@ -124,6 +124,15 @@
    ]
   },
   {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "a-fair-price-for-a-bet",
    "links": [
     {
@@ -240,6 +249,15 @@
     },
     {
      "from": "ch10",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": null,
      "to": "step2"
     }
    ]

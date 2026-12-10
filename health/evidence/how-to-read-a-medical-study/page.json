@@ -9,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立审校。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests. Independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10."
@@ -35,5 +35,28 @@
       "none",
       "some"
     ]
-  }
+  },
+  "category": "health",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/evidence/how-to-read-a-medical-study/",
+  "tags": [
+    {
+      "zh": "循证医学",
+      "en": "Evidence-Based Medicine"
+    },
+    {
+      "zh": "流行病学",
+      "en": "Epidemiology"
+    },
+    {
+      "zh": "临床试验",
+      "en": "Clinical Trials"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

@@ -9,17 +9,36 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版都由同一个模型写成，直接用 Markdown 站点模板写成。文中的期权数字都由本页的布莱克–斯科尔斯代码算出并经测试核对；外部事实按作者的知识写成，出处见 BRIEF.md。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English editions directly in the Markdown site template. Every option number in the text is computed by this page's Black–Scholes code and checked by tests; outside facts were written from the author's knowledge, with sources listed in BRIEF.md."
   },
   "dynamicKeys": {
-    "ch1.say": ["atm", "itm", "neg", "otm"],
-    "ch4.say": ["small", "big"],
-    "ch5.say": ["long", "short", "even"],
-    "ch6.say": ["win", "lose"],
-    "ch8.say": ["short", "long", "flat"]
+    "ch1.say": [
+      "atm",
+      "itm",
+      "neg",
+      "otm"
+    ],
+    "ch4.say": [
+      "small",
+      "big"
+    ],
+    "ch5.say": [
+      "long",
+      "short",
+      "even"
+    ],
+    "ch6.say": [
+      "win",
+      "lose"
+    ],
+    "ch8.say": [
+      "short",
+      "long",
+      "flat"
+    ]
   },
   "generators": [
     {
@@ -27,6 +46,29 @@
       "writes": [
         "figures/dg-*.html"
       ]
+    }
+  ],
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/derivatives/what-the-greeks-measure/",
+  "tags": [
+    {
+      "zh": "期权希腊字母",
+      "en": "Option Greeks"
+    },
+    {
+      "zh": "期权定价",
+      "en": "Option Pricing"
+    },
+    {
+      "zh": "衍生品",
+      "en": "Derivatives"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
     }
   ]
 }

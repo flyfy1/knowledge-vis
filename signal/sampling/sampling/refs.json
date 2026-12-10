@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
@@ -80,6 +93,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
     }
    ]
   },

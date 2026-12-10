@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "how-kubernetes-keeps-a-cluster-running",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-makes-prices-rise",
    "links": [
     {
@@ -53,6 +66,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch11",
      "to": "step2"
     }
    ]

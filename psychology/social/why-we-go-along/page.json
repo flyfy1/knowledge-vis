@@ -3,16 +3,60 @@
   "kind": "essay",
   "created": "2026-12-10",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成，按“先写出来”的要求从已有知识写成，出处未逐条重新查证；模型数字由页面代码算出并有测试钉住。2026-12-10 由 Antigravity（Gemini 4 Hydrogen）独立审校。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition from its own knowledge, without re-checking each source; every number comes from the page's own models and is pinned by tests. Independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10."
   },
   "dynamicKeys": {
-    "ch2.say": ["follow", "stay"],
-    "ch5.say": ["one", "flat", "up", "down"],
-    "ch6.say": ["quiet", "poll", "fail", "tipped"],
-    "ch7.say": ["lean", "flat"]
-  }
+    "ch2.say": [
+      "follow",
+      "stay"
+    ],
+    "ch5.say": [
+      "one",
+      "flat",
+      "up",
+      "down"
+    ],
+    "ch6.say": [
+      "quiet",
+      "poll",
+      "fail",
+      "tipped"
+    ],
+    "ch7.say": [
+      "lean",
+      "flat"
+    ]
+  },
+  "category": "psychology",
+  "subtopic": "social",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/social/why-we-go-along/",
+  "tags": [
+    {
+      "zh": "社会心理学",
+      "en": "Social Psychology"
+    },
+    {
+      "zh": "从众与服从",
+      "en": "Conformity and Obedience"
+    },
+    {
+      "zh": "重复危机",
+      "en": "Replication Crisis"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

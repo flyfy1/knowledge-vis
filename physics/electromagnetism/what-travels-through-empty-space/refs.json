@@ -274,6 +274,24 @@
    ]
   },
   {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-much-a-wire-can-carry",
    "links": [
     {

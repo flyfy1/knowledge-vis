@@ -78,7 +78,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -157,7 +158,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

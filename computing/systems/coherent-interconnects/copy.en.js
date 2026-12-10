@@ -482,11 +482,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Systems & Security",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../how-a-computer-is-wired/\">How the Parts of a Computer Are Wired Together</a>: <a href=\"../how-a-computer-is-wired/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.2": "<a href=\"../how-a-gpu-computes/\">How a GPU Computes</a>: <a href=\"../how-a-gpu-computes/#ch10\">its chapter 10</a> → <a href=\"#ch11\">this page chapter 11</a>; <a href=\"../how-a-gpu-computes/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-a-gpu-computes/#ch12\">its chapter 12</a>",
-  "site.bl.3": "<a href=\"../how-a-nic-moves-packets/\">How a Network Card Moves Packets</a>: <a href=\"../how-a-nic-moves-packets/#ch12\">its chapter 12</a> → <a href=\"#ch9\">this page chapter 9</a>, <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../how-a-nic-moves-packets/#ch14\">its chapter 14</a>",
-  "site.bl.4": "<a href=\"../how-cores-share-memory/\">How Cores Share Memory</a>: <a href=\"../how-cores-share-memory/#ch11\">its chapter 11</a>; <a href=\"../how-cores-share-memory/#ch12\">its chapter 12</a>",
-  "site.bl.5": "<a href=\"../how-memory-talks/\">How Memory Talks to the CPU</a>: <a href=\"../how-memory-talks/#ch11\">its chapter 11</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../how-memory-talks/#ch12\">its chapter 12</a>",
-  "site.bl.6": "<a href=\"../how-pcie-works/\">Why PCIe Keeps Doubling</a>: <a href=\"../how-pcie-works/#ch11\">its chapter 11</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.7": "<a href=\"../how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>: <a href=\"../how-the-os-talks-to-hardware/#ch14\">its chapter 14</a> → <a href=\"#ch3\">this page chapter 3</a>"
+  "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>: <a href=\"../../software/how-kafka-stores-a-stream/#ch4\">its chapter 4</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../how-a-computer-is-wired/\">How the Parts of a Computer Are Wired Together</a>: <a href=\"../how-a-computer-is-wired/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../how-a-gpu-computes/\">How a GPU Computes</a>: <a href=\"../how-a-gpu-computes/#ch10\">its chapter 10</a> → <a href=\"#ch11\">this page chapter 11</a>; <a href=\"../how-a-gpu-computes/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-a-gpu-computes/#ch12\">its chapter 12</a>",
+  "site.bl.4": "<a href=\"../how-a-nic-moves-packets/\">How a Network Card Moves Packets</a>: <a href=\"../how-a-nic-moves-packets/#ch12\">its chapter 12</a> → <a href=\"#ch9\">this page chapter 9</a>, <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../how-a-nic-moves-packets/#ch14\">its chapter 14</a>",
+  "site.bl.5": "<a href=\"../how-cores-share-memory/\">How Cores Share Memory</a>: <a href=\"../how-cores-share-memory/#ch11\">its chapter 11</a>; <a href=\"../how-cores-share-memory/#ch12\">its chapter 12</a>",
+  "site.bl.6": "<a href=\"../how-memory-talks/\">How Memory Talks to the CPU</a>: <a href=\"../how-memory-talks/#ch11\">its chapter 11</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../how-memory-talks/#ch12\">its chapter 12</a>",
+  "site.bl.7": "<a href=\"../how-pcie-works/\">Why PCIe Keeps Doubling</a>: <a href=\"../how-pcie-works/#ch11\">its chapter 11</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.8": "<a href=\"../how-the-os-talks-to-hardware/\">How the OS Talks to Hardware</a>: <a href=\"../how-the-os-talks-to-hardware/#ch14\">its chapter 14</a> → <a href=\"#ch3\">this page chapter 3</a>"
 };

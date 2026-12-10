@@ -3,19 +3,81 @@
   "kind": "essay",
   "created": "2026-12-10",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；按“先出稿、不做深入检索”的要求，事实凭模型已有知识写成，模型数字由页面代码算出并有测试钉住。2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立复核（对照模型代码、双语一致性、历史与科学事实及浏览器测试）。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; as asked (output first, no deep research), the facts come from the model's own knowledge, and every model number comes from the page's own code and is pinned by tests. Independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10 (checked model consistency, bilingual parity, scientific/historical facts, and browser tests)."
   },
   "dynamicKeys": {
-    "ch1.say": ["ok", "grey", "never"],
-    "ch2.say": ["sq", "mid", "lin"],
-    "ch3.say": ["ok", "never"],
-    "ch4.say": ["fast", "slow", "dry"],
-    "ch6.say": ["small", "big"],
-    "ch9.say": ["ok", "long", "low"],
-    "ui.med": ["water", "steam", "fan", "oven", "low", "pan", "bath"]
-  }
+    "ch1.say": [
+      "ok",
+      "grey",
+      "never"
+    ],
+    "ch2.say": [
+      "sq",
+      "mid",
+      "lin"
+    ],
+    "ch3.say": [
+      "ok",
+      "never"
+    ],
+    "ch4.say": [
+      "fast",
+      "slow",
+      "dry"
+    ],
+    "ch6.say": [
+      "small",
+      "big"
+    ],
+    "ch9.say": [
+      "ok",
+      "long",
+      "low"
+    ],
+    "ui.med": [
+      "water",
+      "steam",
+      "fan",
+      "oven",
+      "low",
+      "pan",
+      "bath"
+    ]
+  },
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "status": "live",
+  "path": "food/cooking/why-cooking-times-vary/",
+  "tags": [
+    {
+      "zh": "烹饪",
+      "en": "Cooking"
+    },
+    {
+      "zh": "热传导",
+      "en": "Heat Conduction"
+    },
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "物理",
+      "en": "Physics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

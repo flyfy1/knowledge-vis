@@ -187,6 +187,23 @@
    ]
   },
   {
+   "from": "what-volatility-is",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-long-will-the-money-last",
    "links": [
     {

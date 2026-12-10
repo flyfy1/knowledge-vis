@@ -25,6 +25,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-transistor-becomes-a-gate",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-llvm-compiles-your-code",
    "links": [
     {
@@ -93,6 +102,15 @@
     },
     {
      "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": null,
      "to": null
     }
    ]

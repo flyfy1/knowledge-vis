@@ -482,11 +482,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "系统与安全",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../how-a-computer-is-wired/\">电脑里的零件是怎么连起来的</a>：<a href=\"../how-a-computer-is-wired/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.2": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch10\">该文第 10 章</a> → <a href=\"#ch11\">本页第 11 章</a>；<a href=\"../how-a-gpu-computes/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-a-gpu-computes/#ch12\">该文第 12 章</a>",
-  "site.bl.3": "<a href=\"../how-a-nic-moves-packets/\">网卡是怎么搬运数据包的</a>：<a href=\"../how-a-nic-moves-packets/#ch12\">该文第 12 章</a> → <a href=\"#ch9\">本页第 9 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../how-a-nic-moves-packets/#ch14\">该文第 14 章</a>",
-  "site.bl.4": "<a href=\"../how-cores-share-memory/\">多个核心怎么共用一块内存</a>：<a href=\"../how-cores-share-memory/#ch11\">该文第 11 章</a>；<a href=\"../how-cores-share-memory/#ch12\">该文第 12 章</a>",
-  "site.bl.5": "<a href=\"../how-memory-talks/\">内存是怎么和 CPU 说话的</a>：<a href=\"../how-memory-talks/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../how-memory-talks/#ch12\">该文第 12 章</a>",
-  "site.bl.6": "<a href=\"../how-pcie-works/\">PCIe 为什么能一代一代翻倍</a>：<a href=\"../how-pcie-works/#ch11\">该文第 11 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.7": "<a href=\"../how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../how-the-os-talks-to-hardware/#ch14\">该文第 14 章</a> → <a href=\"#ch3\">本页第 3 章</a>"
+  "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../../software/how-kafka-stores-a-stream/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../how-a-computer-is-wired/\">电脑里的零件是怎么连起来的</a>：<a href=\"../how-a-computer-is-wired/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch10\">该文第 10 章</a> → <a href=\"#ch11\">本页第 11 章</a>；<a href=\"../how-a-gpu-computes/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-a-gpu-computes/#ch12\">该文第 12 章</a>",
+  "site.bl.4": "<a href=\"../how-a-nic-moves-packets/\">网卡是怎么搬运数据包的</a>：<a href=\"../how-a-nic-moves-packets/#ch12\">该文第 12 章</a> → <a href=\"#ch9\">本页第 9 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../how-a-nic-moves-packets/#ch14\">该文第 14 章</a>",
+  "site.bl.5": "<a href=\"../how-cores-share-memory/\">多个核心怎么共用一块内存</a>：<a href=\"../how-cores-share-memory/#ch11\">该文第 11 章</a>；<a href=\"../how-cores-share-memory/#ch12\">该文第 12 章</a>",
+  "site.bl.6": "<a href=\"../how-memory-talks/\">内存是怎么和 CPU 说话的</a>：<a href=\"../how-memory-talks/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../how-memory-talks/#ch12\">该文第 12 章</a>",
+  "site.bl.7": "<a href=\"../how-pcie-works/\">PCIe 为什么能一代一代翻倍</a>：<a href=\"../how-pcie-works/#ch11\">该文第 11 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.8": "<a href=\"../how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../how-the-os-talks-to-hardware/#ch14\">该文第 14 章</a> → <a href=\"#ch3\">本页第 3 章</a>"
 };

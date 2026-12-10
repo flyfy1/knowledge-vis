@@ -405,6 +405,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "语言、画画与玩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",

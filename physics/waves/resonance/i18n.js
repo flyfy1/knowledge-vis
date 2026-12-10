@@ -61,7 +61,8 @@ const STR={
     "site.bl.2": "<a href=\"../../../engineering/control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../../engineering/control/step-response/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/control/step-response/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
     "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">元音空间 · 用两个共振峰给元音定位</a>：<a href=\"../../../language/phonology/vowel-space/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../language/phonology/vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Resonance · Push in Time and a Small Force Goes a Long Way",
@@ -124,7 +125,8 @@ const STR={
     "site.bl.2": "<a href=\"../../../engineering/control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../../engineering/control/step-response/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/control/step-response/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
     "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Space · Placing Vowels by Two Formants</a>: <a href=\"../../../language/phonology/vowel-space/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../language/phonology/vowel-space/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>"
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1284 个概念 · 2586 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1418 个概念 · 2586 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3018,19 +3018,25 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
+| 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
 | 蛋白质切成氨基酸才有味道 / Protein has to be cut into amino acids before you taste it | ../food/flavor/why-fermented-tofu-tastes-good/#ch1 | why-fermented-tofu-tastes-good |
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
+| 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
+| 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
+| 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
+| 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
+| 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
@@ -3084,8 +3090,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光合作用 / Photosynthesis | ../biology/cells/photosynthesis/#step1 | photosynthesis#step1 |
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | ../biology/body/action-potential/#step1 | action-potential#step1, neuroscience-basics#step1 |
 | 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
+| 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | ../psychology/social/why-we-go-along/#ch1 | why-we-go-along |
+| 三条供能路与临界速度 / The three energy systems and critical speed | ../health/body/what-exercise-changes/#ch1 | what-exercise-changes |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
+| 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
+| 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
 | 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/ | membrane-transport |
@@ -3094,33 +3104,54 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
 | 进出平衡与设定点 / Inflow, outflow and the set point | ../biology/body/body-in-balance/#ch1 | body-in-balance |
+| 研究设计与健康用户效应：观察研究为什么会看错 / Study designs and the healthy-user effect: why observational studies mislead | ../health/evidence/how-to-read-a-medical-study/#ch1 | how-to-read-a-medical-study |
 | 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | ../childhood/mind/why-children-melt-down/#ch1 | why-children-melt-down |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
 | 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
+| 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
+| 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
+| 需治人数：要治多少人才帮到一个 / Number needed to treat: how many must be treated for one to benefit | ../health/evidence/how-to-read-a-medical-study/#ch3 | how-to-read-a-medical-study |
 | 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | ../childhood/learning/how-children-learn-to-talk/#ch2 | how-children-learn-to-talk |
 | 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
+| 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
+| 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
+| 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
+| 体能—疲劳模型：训练效果为什么滞后 / The fitness–fatigue model: why training pays off late | ../health/body/what-exercise-changes/#ch3 | what-exercise-changes |
+| 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
+| 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
 | 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
+| 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
+| 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
+| 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
+| 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
+| 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
+| 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
+| 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
+| 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
 | 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | ../psychology/decision/why-we-choose-badly/#ch5 | why-we-choose-badly |
+| 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | ../psychology/emotion/what-makes-people-happy/#ch8 | what-makes-people-happy |
 | 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | ../childhood/parenting/discipline-that-works/#ch6 | discipline-that-works |
+| 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | ../psychology/social/why-we-go-along/#ch6 | why-we-go-along |
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | ../childhood/mind/why-children-melt-down/#ch6 | why-children-melt-down |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
@@ -3128,13 +3159,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
+| 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
+| 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
+| 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
+| 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
+| 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
+| 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
@@ -3198,19 +3235,50 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
+| 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | ../computing/systems/how-a-database-keeps-its-promises/#ch1 | how-a-database-keeps-its-promises |
+| 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | ../computing/foundations/how-everything-becomes-bits/#ch1 | how-everything-becomes-bits |
+| N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
+| 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
+| 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
+| CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch3 | how-a-transistor-becomes-a-gate |
+| 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | ../computing/foundations/how-everything-becomes-bits/#ch2 | how-everything-becomes-bits |
+| 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | ../computing/systems/how-a-database-keeps-its-promises/#ch2 | how-a-database-keeps-its-promises |
 | 与非门的通用性 / NAND Is Universal | ../computing/systems/switches-that-compute/#ch2 | switches-that-compute |
 | 预测下一个 token（二元模型） / Predicting the next token (bigram model) | ../computing/ml/how-a-chatbot-writes/#ch2 | how-a-chatbot-writes |
+| 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
+| 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
+| 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
+| 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
+| 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
+| 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | ../computing/systems/how-an-os-shares-a-cpu/#ch4 | how-an-os-shares-a-cpu |
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
+| 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
+| 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
+| 停机问题与忙碌海狸 / The halting problem and the busy beaver | ../computing/foundations/what-computers-cannot-compute/#ch6 | what-computers-cannot-compute |
+| 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | ../computing/systems/how-an-os-shares-a-cpu/#ch5 | how-an-os-shares-a-cpu |
 | 加法器与进位链 / Adders and the Carry Chain | ../computing/systems/switches-that-compute/#ch4 | switches-that-compute |
+| 多版本、快照隔离与写偏斜 / Multiversioning, snapshot isolation and write skew | ../computing/systems/how-a-database-keeps-its-promises/#ch5 | how-a-database-keeps-its-promises |
+| Unicode 和 UTF-8：码点不是字节 / Unicode and UTF-8: code points are not bytes | ../computing/foundations/how-everything-becomes-bits/#ch5 | how-everything-becomes-bits |
 | 词向量：把词变成一串数 / Word vectors: words as lists of numbers | ../computing/ml/how-a-chatbot-writes/#ch4 | how-a-chatbot-writes |
 | 一个注意力头怎么算 / How one attention head computes | ../computing/ml/how-a-chatbot-writes/#ch5 | how-a-chatbot-writes |
+| 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | ../computing/foundations/how-everything-becomes-bits/#ch6 | how-everything-becomes-bits |
+| 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch6 | how-a-transistor-becomes-a-gate |
+| 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
+| 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
+| 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
+| 同一串位，不同读法：类型、文件头和魔数 / The same bits, read different ways: types, headers and magic numbers | ../computing/foundations/how-everything-becomes-bits/#ch8 | how-everything-becomes-bits |
+| 逻辑晶体管的前沿（2026 年 12 月） / The frontier of logic transistors (December 2026) | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch9 | how-a-transistor-becomes-a-gate |
+| 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
+| 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
+| 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
+| 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
 | 训练：用梯度下降压低交叉熵 / Training: gradient descent on cross-entropy | ../computing/ml/how-a-chatbot-writes/#ch7 | how-a-chatbot-writes |
 | 一次一个 token 的生成循环与规模 / The token-by-token loop, and scale | ../computing/ml/how-a-chatbot-writes/#ch8 | how-a-chatbot-writes |
 | 多路选择器与 ALU / Multiplexers and the ALU | ../computing/systems/switches-that-compute/#ch8 | switches-that-compute |
@@ -3237,9 +3305,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 图形渲染管线 · 从坐标到像素 / The graphics pipeline · from coordinates to pixels | ../computing/graphics/computer-graphics/#step0 | computer-graphics#step0 |
 | 哈希链：改一页，后面每一页都要重做 / Hash chains: change one page and every later page must be redone | ../computing/systems/how-a-blockchain-agrees/#ch1 | how-a-blockchain-agrees |
 | 哈希 / Hashing | ../computing/algorithms/hashing/#step0 | hashing#step0 |
+| Cookie 与会话：无状态 HTTP 上的登录状态 / Cookies and sessions: login state on stateless HTTP | ../computing/software/how-web-login-works/#ch2 | how-web-login-works |
 | 混合加密容器与 PKCS#7 填充 / Hybrid Encrypted Container & PKCS#7 Padding | ../computing/systems/how-to-crack-an-encrypted-image/#ch1 | how-to-crack-an-encrypted-image |
 | 浮点数的三段位：符号、指数、尾数 / The three fields of a float: sign, exponent, significand | ../computing/systems/how-a-cpu-does-math/#ch1 | how-a-cpu-does-math |
 | 指令集架构：软件和硬件之间的合同 / The ISA: a contract between software and hardware | ../computing/systems/how-a-cpu-runs-a-program/#ch1 | how-a-cpu-runs-a-program |
+| Kubernetes 声明式对象：spec、status 与 resourceVersion / Kubernetes declarative objects: spec, status and resourceVersion | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch1 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 分区日志、segment 文件与稀疏索引 / Kafka partition logs, segment files & the sparse index | ../computing/software/how-kafka-stores-a-stream/#ch2 | how-kafka-stores-a-stream |
 | 密钥分发问题 / The key-distribution problem | ../computing/systems/a-secret-in-public/#ch1 | a-secret-in-public |
 | KV Cache 与固定大小状态 / KV Cache vs Fixed-Size Recurrent State | ../computing/ml/how-hybrid-attention-remembers/#ch1 | how-hybrid-attention-remembers |
 | 延迟与带宽 / Latency & bandwidth | ../computing/systems/tcp-congestion/#step1 | tcp-congestion#step1 |
@@ -3255,6 +3326,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 上电时序：PWR_OK 之前 CPU 一直在复位里 / Power sequencing: the CPU stays in reset until PWR_OK | ../computing/systems/how-a-computer-boots/#ch1 | how-a-computer-boots |
 | 预训练数据：抓取、过滤、去重与配比 / Pretraining data: crawling, filtering, deduplication and mixing | ../computing/ml/how-pretraining-works/#ch1 | how-pretraining-works |
 | 特权级：CPU 每条指令都查「你现在是谁」 / Privilege levels: the CPU checks who you are on every instruction | ../computing/systems/how-the-os-talks-to-hardware/#ch1 | how-the-os-talks-to-hardware |
+| 伪终端、行规程与挂断信号 / Pseudo-terminals, the line discipline and the hangup signal | ../computing/software/how-tmux-keeps-sessions-alive/#ch2 | how-tmux-keeps-sessions-alive |
 | 一个量子比特：两个复数 / One qubit: two complex numbers | ../computing/quantum/what-quantum-computers-do/#ch1 | what-quantum-computers-do |
 | 副本与 quorum · 一致性和可用性的取舍 / Replicas & quorums · consistency vs availability | ../computing/systems/distributed-systems/#step0 | distributed-systems#step0 |
 | Render 与 Commit 两阶段更新 / Two-phase Render and Commit | ../computing/software/how-react-updates-the-dom/#ch1 | how-react-updates-the-dom |
@@ -3264,6 +3336,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | SATA、ATA 命令集与 AHCI 的分层 / SATA Layers: Wire, ATA Commands and AHCI | ../computing/systems/how-sata-works/#ch1 | how-sata-works |
 | 共享总线：PCI 的仲裁、复用和时间账 / The Shared Bus: PCI Arbitration, Multiplexing and Its Time Budget | ../computing/systems/how-a-computer-is-wired/#ch1 | how-a-computer-is-wired |
 | 排序算法 · 冒泡、归并与快排 / Sorting algorithms · bubble, merge and quicksort | ../computing/algorithms/sorting/#step2 | sorting#step2 |
+| SQLite 文件格式：100 字节文件头与页 / SQLite file format: the 100-byte header and pages | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch2 | how-sqlite-fits-a-database-in-one-file |
 | TCP 拥塞控制 · 试探与退让 / TCP congestion control · probe and back off | ../computing/systems/tcp-congestion/#step4 | tcp-congestion#step4 |
 | renderer.render() 每一帧做什么 / What renderer.render() does each frame | ../computing/software/how-threejs-draws-a-scene/#ch1 | how-threejs-draws-a-scene |
 | Transformer 的一层 / The transformer block | ../computing/ml/what-a-frontier-model-takes/#ch1 | what-a-frontier-model-takes |
@@ -3285,6 +3358,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Git Blob 对象与内容寻址哈希 / Git blob objects and content addressing | ../computing/software/how-git-stores-history/#ch2 | how-git-stores-history |
 | 机械硬盘：寻道、转动等待与外圈更快 / Hard disks: seek, rotational latency and faster outer tracks | ../computing/systems/what-a-drive-is-made-of/#ch2 | what-a-drive-is-made-of |
 | 归纳头 / Induction heads | ../computing/ml/what-a-frontier-model-takes/#ch1 | what-a-frontier-model-takes |
+| Kubernetes 控制器与调和循环 / Kubernetes controllers and the reconcile loop | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch3 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 生产者攒批与 Record Batch v2 / Kafka producer batching & the v2 record batch | ../computing/software/how-kafka-stores-a-stream/#ch3 | how-kafka-stores-a-stream |
 | 线性注意力的矩阵结合律 / Linear Attention via Matrix Associativity | ../computing/ml/how-hybrid-attention-remembers/#ch2 | how-hybrid-attention-remembers |
 | -O0 为什么把变量先放栈上（alloca） / Why -O0 puts local variables on the stack (alloca) | ../computing/software/how-llvm-compiles-your-code/#ch2 | how-llvm-compiles-your-code |
 | 振幅相互抵消：马赫–曾德尔干涉仪 / Amplitudes cancel: the Mach–Zehnder interferometer | ../computing/quantum/what-quantum-computers-do/#ch2 | what-quantum-computers-do |
@@ -3296,6 +3371,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | PCIe 多车道与队列深度 / PCIe Lanes and Little's Law in Storage | ../computing/systems/why-nvme-is-fast/#ch2 | why-nvme-is-fast |
 | 页、偏移和多级页表 / Pages, offsets and multi-level page tables | ../computing/systems/how-virtual-memory-works/#ch2 | how-virtual-memory-works |
 | 并行 ATA 为什么跑不快：时序预算与线间偏斜 / Why Parallel ATA Topped Out: Timing Budget and Skew | ../computing/systems/how-sata-works/#ch2 | how-sata-works |
+| 密码存储：加盐与慢哈希 / Password storage: salts and slow hashes | ../computing/software/how-web-login-works/#ch3 | how-web-login-works |
 | PCIe 通道与代：x16、x4 和每代的速率 / PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation | ../computing/systems/how-pcie-works/#ch2 | how-pcie-works |
 | PostgreSQL 代价优化器与扫描路径选择 / PostgreSQL Cost-Based Planner & Scan Crossover | ../computing/software/how-postgresql-runs-a-query/#ch2 | how-postgresql-runs-a-query |
 | 像素时钟与消隐：按真实时序表算 / Pixel clock and blanking, from real timing tables | ../computing/systems/how-pixels-reach-a-screen/#ch2 | how-pixels-reach-a-screen |
@@ -3306,7 +3382,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | RISC-V 的寄存器和六种指令格式 / RISC-V registers and the six instruction formats | ../computing/systems/how-a-cpu-runs-a-program/#ch2 | how-a-cpu-runs-a-program |
 | 场景图与世界矩阵 / The scene graph and world matrices | ../computing/software/how-threejs-draws-a-scene/#ch2 | how-threejs-draws-a-scene |
 | SCSI 命令块 CDB、LUN 与标签队列 / The SCSI CDB, LUNs and Tagged Queuing | ../computing/systems/how-sas-works/#ch2 | how-sas-works |
+| SQLite B 树页：cell、varint、serial type 与页分裂 / SQLite B-tree pages: cells, varints, serial types and splits | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch4 | how-sqlite-fits-a-database-in-one-file |
 | 系统调用：程序故意触发的一次异常 / The system call: an exception the program raises on purpose | ../computing/systems/how-the-os-talks-to-hardware/#ch2 | how-the-os-talks-to-hardware |
+| tmux 的服务器与客户端：守护进程、Unix 套接字与终端交接 / tmux server and client: a daemon, a Unix socket and a handed-over terminal | ../computing/software/how-tmux-keeps-sessions-alive/#ch4 | how-tmux-keeps-sessions-alive |
 | 1 位与 2 位饱和计数器、排序数组为什么快 / 1-bit and 2-bit counters; why the sorted array is faster | ../computing/systems/how-a-cpu-guesses-ahead/#ch2 | how-a-cpu-guesses-ahead |
 | ulp：浮点数的格子越往外越稀 / ulp: floats get sparser as they grow | ../computing/systems/how-a-cpu-does-math/#ch2 | how-a-cpu-does-math |
 | USB 由主机调度：微帧与批量传输上限 / USB Is Host-Scheduled: Microframes and the Bulk Ceiling | ../computing/systems/how-usb-drives-talk/#ch2 | how-usb-drives-talk |
@@ -3329,10 +3407,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Git Tree 快照与 Merkle 子树共享 / Git tree snapshots and Merkle subtree sharing | ../computing/software/how-git-stores-history/#ch3 | how-git-stores-history |
 | 全局历史与 gshare / Global history and gshare | ../computing/systems/how-a-cpu-guesses-ahead/#ch3 | how-a-cpu-guesses-ahead |
 | iSCSI：SCSI 命令走 TCP，写要等 R2T / iSCSI: SCSI commands over TCP, writes wait for R2T | ../computing/systems/storage-over-a-network/#ch3 | storage-over-a-network |
+| Kubernetes 调度器：筛选、打分与绑定 / Kubernetes scheduler: filter, score and bind | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch5 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 为什么快：顺序写、页缓存与 sendfile / Why Kafka is fast: sequential writes, the page cache & sendfile | ../computing/software/how-kafka-stores-a-stream/#ch4 | how-kafka-stores-a-stream |
 | 静态单赋值（SSA）与 mem2reg 的 phi 节点 / Static Single Assignment (SSA) & mem2reg phi nodes | ../computing/software/how-llvm-compiles-your-code/#ch3 | how-llvm-compiles-your-code |
 | Nginx epoll 事件循环、惊群与 SO_REUSEPORT / Nginx epoll loop, thundering herd & SO_REUSEPORT | ../computing/software/how-nginx-handles-ten-thousand-connections/#ch3 | how-nginx-handles-ten-thousand-connections |
 | 北桥与南桥：前端总线、AGP 和汇合点 / Northbridge and Southbridge: the Front-Side Bus, AGP and the Meeting Point | ../computing/systems/how-a-computer-is-wired/#ch3 | how-a-computer-is-wired |
 | 64K 并行队列与无锁扩展 / 64K Parallel Queues and Lock-Free Scaling | ../computing/systems/why-nvme-is-fast/#ch3 | why-nvme-is-fast |
+| OAuth 2.0 与 OpenID Connect 授权码流程（state 与 PKCE） / OAuth 2.0 and OpenID Connect authorization-code flow (state and PKCE) | ../computing/software/how-web-login-works/#ch5 | how-web-login-works |
 | 单向函数与离散对数 / One-way functions and the discrete logarithm | ../computing/systems/a-secret-in-public/#ch2 | a-secret-in-public |
 | TLP：PCIe 上的包和包头 / TLPs: the Packets and Headers of PCIe | ../computing/systems/how-pcie-works/#ch3 | how-pcie-works |
 | 8 KiB 分槽页与 HOT 同页更新 / 8 KiB Slotted Pages & HOT Updates | ../computing/software/how-postgresql-runs-a-query/#ch3 | how-postgresql-runs-a-query |
@@ -3347,9 +3428,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 叠瓦式记录（SMR）与热辅助记录（HAMR） / Shingled (SMR) and heat-assisted (HAMR) recording | ../computing/systems/what-a-drive-is-made-of/#ch3 | what-a-drive-is-made-of |
 | 总线窥探：MSI、MESI 与 MOESI / Snooping: MSI, MESI and MOESI | ../computing/systems/how-cores-share-memory/#ch3 | how-cores-share-memory |
 | SPI 闪存：固件放在哪，读一行要多久 / SPI flash: where firmware lives and how long a read takes | ../computing/systems/how-a-computer-boots/#ch3 | how-a-computer-boots |
+| SQLite 字节码（VDBE）与查询规划器 / SQLite bytecode (VDBE) and the query planner | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch5 | how-sqlite-fits-a-database-in-one-file |
 | SSP 的一次读：帧和两次连接 / One SSP Read: Frames and Two Connections | ../computing/systems/how-sas-works/#ch3 | how-sas-works |
 | 一次进出内核要多少周期 / What one kernel crossing costs | ../computing/systems/how-the-os-talks-to-hardware/#ch3 | how-the-os-talks-to-hardware |
 | 撕裂、垂直同步与卡顿 / Tearing, vsync and stutter | ../computing/systems/how-pixels-reach-a-screen/#ch3 | how-pixels-reach-a-screen |
+| tmux 的会话、窗口和窗格 / tmux sessions, windows and panes | ../computing/software/how-tmux-keeps-sessions-alive/#ch5 | how-tmux-keeps-sessions-alive |
 | USB 命名与线速：Gen 1、Gen 2、×2 和编码 / USB Names and Line Rates: Gen 1, Gen 2, ×2 and Encoding | ../computing/systems/how-usb-drives-talk/#ch3 | how-usb-drives-talk |
 | 一条 USB4 链路怎么分带宽 / How One USB4 Link Is Shared | ../computing/systems/how-thunderbolt-works/#ch3 | how-thunderbolt-works |
 | 隐藏类（Map）、Slack 追踪与字典模式 / Hidden classes (Maps), slack tracking & dictionary mode | ../computing/software/how-v8-runs-javascript/#ch3 | how-v8-runs-javascript |
@@ -3370,6 +3453,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光纤通道的缓冲区信用与距离 / Fibre Channel buffer-to-buffer credits and distance | ../computing/systems/storage-over-a-network/#ch4 | storage-over-a-network |
 | Commit 对象与不可变提交有向无环图 / Commit objects and the immutable DAG | ../computing/software/how-git-stores-history/#ch4 | how-git-stores-history |
 | 硬件信任根：CPU 之前先醒的安全芯片 / Hardware root of trust: the security processor that wakes first | ../computing/systems/how-a-computer-boots/#ch4 | how-a-computer-boots |
+| JWT、ID Token 与 JWKS 验签 / JWTs, ID tokens and JWKS verification | ../computing/software/how-web-login-works/#ch6 | how-web-login-works |
+| kubelet 同步循环、探针与 QoS 驱逐 / kubelet sync loop, probes and QoS eviction | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch6 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 副本：ISR、高水位、leader epoch 与 acks / Kafka replication: ISR, high watermark, leader epochs & acks | ../computing/software/how-kafka-stores-a-stream/#ch5 | how-kafka-stores-a-stream |
 | 已知明文校验与碰撞概率 / Known-Plaintext Oracle & Collision Probability | ../computing/systems/how-to-crack-an-encrypted-image/#ch4 | how-to-crack-an-encrypted-image |
 | Pass 管线与不动点迭代化简 / Optimization pass pipeline & fixed-point iteration | ../computing/software/how-llvm-compiles-your-code/#ch4 | how-llvm-compiles-your-code |
 | 内存墙与利特尔法则 / The Memory Wall and Little's Law | ../computing/systems/why-compute-waits-for-memory/#ch4 | why-compute-waits-for-memory |
@@ -3389,10 +3475,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Redis 字典与渐进式 Rehash / Redis dict & progressive rehashing | ../computing/software/how-redis-answers-in-microseconds/#ch4 | how-redis-answers-in-microseconds |
 | FIS 帧：一条读命令在线上的样子 / FIS Frames: One Read Command on the Wire | ../computing/systems/how-sata-works/#ch4 | how-sata-works |
 | 单周期数据通路和控制信号 / The single-cycle datapath and its control signals | ../computing/systems/how-a-cpu-runs-a-program/#ch4 | how-a-cpu-runs-a-program |
+| SQLite 回滚日志与原子提交 / SQLite rollback journal and atomic commit | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch6 | how-sqlite-fits-a-database-in-one-file |
 | 次正规数、无穷大和 NaN / Subnormals, infinity and NaN | ../computing/systems/how-a-cpu-does-math/#ch4 | how-a-cpu-does-math |
 | TAGE 预测器 / The TAGE predictor | ../computing/systems/how-a-cpu-guesses-ahead/#ch4 | how-a-cpu-guesses-ahead |
 | 雷电菊花链：一台接一台 / Daisy-Chaining Thunderbolt Devices | ../computing/systems/how-thunderbolt-works/#ch4 | how-thunderbolt-works |
 | TLB 和它的覆盖范围 / The TLB and its reach | ../computing/systems/how-virtual-memory-works/#ch4 | how-virtual-memory-works |
+| tmux 为什么断线不掉 / Why tmux survives a dropped connection | ../computing/software/how-tmux-keeps-sessions-alive/#ch6 | how-tmux-keeps-sessions-alive |
 | Bulk-Only 传输：CBW、数据、CSW，一次一条 / Bulk-Only Transport: CBW, Data, CSW, One at a Time | ../computing/systems/how-usb-drives-talk/#ch4 | how-usb-drives-talk |
 | 内联缓存（LoadIC）：单态、多态与超态 / Inline caches (LoadIC): monomorphic, polymorphic & megamorphic | ../computing/software/how-v8-runs-javascript/#ch4 | how-v8-runs-javascript |
 | 可变刷新率与低帧率补偿 / Variable refresh rate and low framerate compensation | ../computing/systems/how-pixels-reach-a-screen/#ch4 | how-pixels-reach-a-screen |
@@ -3417,6 +3505,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Gated DeltaNet 与选择性遗忘门 / Gated DeltaNet & Selective Decay | ../computing/ml/how-hybrid-attention-remembers/#ch5 | how-hybrid-attention-remembers |
 | Git 暂存区 stat 缓存与 Racy Git / Git index stat cache and Racy Git | ../computing/software/how-git-stores-history/#ch5 | how-git-stores-history |
 | 中断走过的路：向量、上半部、下半部 / The path of an interrupt: vector, top half, bottom half | ../computing/systems/how-the-os-talks-to-hardware/#ch5 | how-the-os-talks-to-hardware |
+| Kubernetes 滚动更新：maxSurge 与 maxUnavailable / Kubernetes rolling update: maxSurge and maxUnavailable | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch7 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 消费者组、offset 提交与再均衡 / Kafka consumer groups, offset commits & rebalancing | ../computing/software/how-kafka-stores-a-stream/#ch7 | how-kafka-stores-a-stream |
 | 循环不变量外提（LICM）、别名分析与 SIMD / Loop-invariant code motion (LICM), aliasing & SIMD | ../computing/software/how-llvm-compiles-your-code/#ch5 | how-llvm-compiles-your-code |
 | 负载线与去耦电容 / Load line and decoupling | ../computing/systems/how-power-reaches-the-cpu/#ch5 | how-power-reaches-the-cpu |
 | 冷门知识与知识截止 / Long-tail knowledge and the knowledge cutoff | ../computing/ml/how-pretraining-works/#ch7 | how-pretraining-works |
@@ -3434,11 +3524,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | RSA 签名、可塑性与填充 / RSA signatures, malleability and padding | ../computing/systems/a-secret-in-public/#ch4 | a-secret-in-public |
 | RSS：托普利茨哈希把连接分给队列 / RSS: a Toeplitz hash spreads connections over queues | ../computing/systems/how-a-nic-moves-packets/#ch5 | how-a-nic-moves-packets |
 | SAS 扩展器、地址与分区 / SAS Expanders, Addresses and Zoning | ../computing/systems/how-sas-works/#ch5 | how-sas-works |
+| SQLite WAL 模式与检查点 / SQLite WAL mode and checkpoints | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch7 | how-sqlite-fits-a-database-in-one-file |
 | SSD 多通道 NAND 并行 / Multi-Channel NAND Die Parallelism | ../computing/systems/why-nvme-is-fast/#ch5 | why-nvme-is-fast |
+| tmux 的转义序列解析器与格子表 / tmux's escape-sequence parser and grid | ../computing/software/how-tmux-keeps-sessions-alive/#ch7 | how-tmux-keeps-sessions-alive |
 | 训练曲线与能力突然出现 / The training curve and sudden abilities | ../computing/ml/what-a-frontier-model-takes/#ch4 | what-a-frontier-model-takes |
 | UASP：四条管道、标签和 USB 3 的流 / UASP: Four Pipes, Tags and USB 3 Streams | ../computing/systems/how-usb-drives-talk/#ch5 | how-usb-drives-talk |
 | 80 Gb/s 怎么来：PAM3 与 3+1 非对称 / Where 80 Gb/s Comes From: PAM3 and 3+1 | ../computing/systems/how-thunderbolt-works/#ch5 | how-thunderbolt-works |
 | Ignition 累加器字节码与 FeedbackVector / Ignition accumulator bytecode & FeedbackVector | ../computing/software/how-v8-runs-javascript/#ch5 | how-v8-runs-javascript |
+| 单点登录：一个登录中心，多个产品 / Single sign-on: one sign-in service, many products | ../computing/software/how-web-login-works/#ch7 | how-web-login-works |
 | 给模型添新知识：继续预训练、微调还是检索 / Adding knowledge to a model: continued pretraining, fine-tuning or retrieval | ../computing/ml/how-pretraining-works/#ch9 | how-pretraining-works |
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | ../computing/systems/how-to-crack-an-encrypted-image/#ch6 | how-to-crack-an-encrypted-image |
 | 原子指令：LOCK、CAS、LL/SC 与 LSE / Atomic instructions: LOCK, CAS, LL/SC and LSE | ../computing/systems/how-cores-share-memory/#ch6 | how-cores-share-memory |
@@ -3460,11 +3553,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | GPU 并发与脉动阵列 / GPU Throughput and Systolic Arrays | ../computing/systems/why-compute-waits-for-memory/#ch6 | why-compute-waits-for-memory |
 | 格罗弗搜索 / Grover search | ../computing/quantum/what-quantum-computers-do/#ch6 | what-quantum-computers-do |
 | 大页：2 MiB 和 1 GiB / Huge pages: 2 MiB and 1 GiB | ../computing/systems/how-virtual-memory-works/#ch6 | how-virtual-memory-works |
+| Kubernetes Service、EndpointSlice 与 kube-proxy / Kubernetes Service, EndpointSlice and kube-proxy | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch8 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 幂等生产者与事务（exactly-once） / Kafka idempotent producer & transactions (exactly-once) | ../computing/software/how-kafka-stores-a-stream/#ch8 | how-kafka-stores-a-stream |
 | 未定义行为（nsw / poison）与检查消除 / Undefined behavior (nsw / poison) & deleted checks | ../computing/software/how-llvm-compiles-your-code/#ch6 | how-llvm-compiles-your-code |
 | 内存池与 CXL 交换机 / Memory pools and CXL switches | ../computing/systems/coherent-interconnects/#ch6 | coherent-interconnects |
 | NAPI：先中断，再一批批轮询 / NAPI: interrupt first, then poll in batches | ../computing/systems/how-the-os-talks-to-hardware/#ch6 | how-the-os-talks-to-hardware |
 | 芯片里面的路：环形总线和网格 / Roads Inside the Chip: Ring Bus and Mesh | ../computing/systems/how-a-computer-is-wired/#ch6 | how-a-computer-is-wired |
 | 平滑加权轮询（SWRR）均衡算法 / Smooth Weighted Round-Robin (SWRR) | ../computing/software/how-nginx-handles-ten-thousand-connections/#ch6 | how-nginx-handles-ten-thousand-connections |
+| 通行密钥（Passkey）与 WebAuthn / Passkeys and WebAuthn | ../computing/software/how-web-login-works/#ch8 | how-web-login-works |
 | 开机枚举、配置空间与 BAR / Enumeration, Configuration Space and BARs | ../computing/systems/how-pcie-works/#ch6 | how-pcie-works |
 | shared_buffers 时钟扫描与双缓冲 / shared_buffers Clock Sweep & Double Buffering | ../computing/software/how-postgresql-runs-a-query/#ch6 | how-postgresql-runs-a-query |
 | 概率流、流匹配与再拉直 / Probability flow, flow matching and rectified flow | ../computing/ml/noise-into-pictures/#ch6 | noise-into-pictures |
@@ -3476,8 +3572,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 规模定律与 Chinchilla 最优 / Scaling laws and Chinchilla-optimal training | ../computing/ml/what-a-frontier-model-takes/#ch5 | what-a-frontier-model-takes |
 | 材质怎么变成着色器程序 / How a material becomes a shader program | ../computing/software/how-threejs-draws-a-scene/#ch6 | how-threejs-draws-a-scene |
 | 共享内存的 bank 冲突 / Shared-memory bank conflicts | ../computing/systems/how-a-gpu-computes/#ch6 | how-a-gpu-computes |
+| SQLite 文件锁与单写者 / SQLite file locks and the single writer | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch8 | how-sqlite-fits-a-database-in-one-file |
 | 写放大、垃圾回收与 Trim / Write Amplification, Garbage Collection & Trim | ../computing/systems/why-nvme-is-fast/#ch6 | why-nvme-is-fast |
 | 超标量与指令级并行 / Superscalar issue and instruction-level parallelism | ../computing/systems/how-a-cpu-guesses-ahead/#ch6 | how-a-cpu-guesses-ahead |
+| tmux 的重画、窗口大小与 TERM / tmux redraw, window size and TERM | ../computing/software/how-tmux-keeps-sessions-alive/#ch8 | how-tmux-keeps-sessions-alive |
 | UEFI 的阶段与 ACPI 表 / UEFI phases and the ACPI tables | ../computing/systems/how-a-computer-boots/#ch6 | how-a-computer-boots |
 | 桥接芯片：SCSI 翻译与链条上的瓶颈 / The Bridge Chip: SCSI Translation and the Bottleneck | ../computing/systems/how-usb-drives-talk/#ch6 | how-usb-drives-talk |
 | 投机优化、OSR 与去优化退回 / Speculative optimization, OSR & deoptimization bailout | ../computing/software/how-v8-runs-javascript/#ch6 | how-v8-runs-javascript |
@@ -3498,6 +3596,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Myers 差分与三方合并冲突 / Myers diff and three-way merge | ../computing/software/how-git-stores-history/#ch7 | how-git-stores-history |
 | GUID 分区表：表头、CRC32 与备份 / The GUID partition table: header, CRC32 and the backup | ../computing/systems/how-a-computer-boots/#ch7 | how-a-computer-boots |
 | 3:1 混合注意力与大海捞针精确回忆 / 3:1 Hybrid Ratio & Exact Recall Bookmarks | ../computing/ml/how-hybrid-attention-remembers/#ch7 | how-hybrid-attention-remembers |
+| Kubernetes 前沿：sidecar、DRA、Gateway API 与超大集群 / Kubernetes frontier: sidecars, DRA, Gateway API and very large clusters | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch10 | how-kubernetes-keeps-a-cluster-running |
+| Kafka 的前沿：KRaft、分层存储、共享组与无盘设计 / Kafka's frontier: KRaft, tiered storage, share groups & diskless designs | ../computing/software/how-kafka-stores-a-stream/#ch10 | how-kafka-stores-a-stream |
 | 为什么 L1 这么小 / Why L1 is small | ../computing/systems/how-cpu-caches-work/#ch7 | how-cpu-caches-work |
 | 指令选择：SelectionDAG 与 GlobalISel / Instruction selection: SelectionDAG & GlobalISel | ../computing/software/how-llvm-compiles-your-code/#ch7 | how-llvm-compiles-your-code |
 | FP16、BF16 和 8 位浮点：为 AI 砍掉的位 / FP16, BF16 and 8-bit floats: bits cut for AI | ../computing/systems/how-a-cpu-does-math/#ch7 | how-a-cpu-does-math |
@@ -3517,12 +3617,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | STP：SAS 口为什么认 SATA 盘 / STP: Why a SAS Port Accepts a SATA Drive | ../computing/systems/how-sas-works/#ch7 | how-sas-works |
 | 肖尔算法与 RSA / Shor's algorithm and RSA | ../computing/quantum/what-quantum-computers-do/#ch7 | what-quantum-computers-do |
 | 智能合约：账本上的状态机 / Smart contracts: a state machine on the ledger | ../computing/systems/how-a-blockchain-agrees/#ch7 | how-a-blockchain-agrees |
+| SQLite 前沿：WASM、并发写分支、复制与重写 / SQLite frontier: WASM, concurrent-write branches, replication and rewrites | ../computing/software/how-sqlite-fits-a-database-in-one-file/#ch10 | how-sqlite-fits-a-database-in-one-file |
 | MeshStandardMaterial 的光照公式 / The lighting formula of MeshStandardMaterial | ../computing/software/how-threejs-draws-a-scene/#ch7 | how-threejs-draws-a-scene |
 | 存储接口分层地图：外形、连接器、链路、传输、命令集 / Storage interface map: form factor, connector, link, transport, command set | ../computing/systems/what-a-drive-is-made-of/#ch7 | what-a-drive-is-made-of |
 | 分块矩阵乘法的两级屋顶 / Tiled matrix multiply: two levels of roofs | ../computing/systems/how-a-gpu-computes/#ch7 | how-a-gpu-computes |
+| tmux 的边界与前沿（2026 年 12 月） / tmux limits and frontier (December 2026) | ../computing/software/how-tmux-keeps-sessions-alive/#ch10 | how-tmux-keeps-sessions-alive |
 | 训练一个大模型要多少钱 / What training a large model costs | ../computing/ml/what-a-frontier-model-takes/#ch6 | what-a-frontier-model-takes |
 | USB PD：谈出来的瓦数与 EPR / USB Power Delivery: Negotiated Watts and EPR | ../computing/systems/how-thunderbolt-works/#ch7 | how-thunderbolt-works |
 | 数组 ElementsKind 单向转换格 / Array ElementsKind one-way lattice | ../computing/software/how-v8-runs-javascript/#ch7 | how-v8-runs-javascript |
+| 网页登录的前沿（2026 年） / The web sign-in frontier (2026) | ../computing/software/how-web-login-works/#ch10 | how-web-login-works |
 | 安全位数与数域筛 / Bits of security and the number field sieve | ../computing/systems/a-secret-in-public/#ch7 | a-secret-in-public |
 | INT8 与块缩放：MX、NVFP4 / INT8 and block scaling: MX and NVFP4 | ../computing/systems/how-a-cpu-does-math/#ch8 | how-a-cpu-does-math |
 | 区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗 / Blockchain frontier (December 2026): throughput, finality and energy | ../computing/systems/how-a-blockchain-agrees/#ch8 | how-a-blockchain-agrees |
@@ -3713,7 +3816,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
+| 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
+| 汉字是语素音节文字：不是图画，也不是“表意” / Chinese is a morphosyllabic script: neither pictures nor ideographs | ../language/writing/how-chinese-characters-work/#ch1 | how-chinese-characters-work |
 | 名义年利率、月利率与实际年利率 / Nominal rate, periodic rate and effective annual rate | ../economics/money/where-a-mortgage-payment-goes/#ch1 | where-a-mortgage-payment-goes |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
@@ -3723,25 +3828,35 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
+| 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
+| 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
 | 搅局者与无关选项独立 / The spoiler effect and independence of irrelevant alternatives | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
+| 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
+| 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
+| 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
+| 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
+| 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
+| 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
@@ -3778,9 +3893,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 钱的层级：谁欠你的 / The hierarchy of money: whose IOU it is | ../economics/money/what-makes-a-stablecoin-stable/#ch1 | what-makes-a-stablecoin-stable |
 | 垄断定价与勒纳指数 / Monopoly pricing and the Lerner index | ../economics/markets/why-a-few-firms-win/#ch1 | why-a-few-firms-win |
 | 稀缺与机会成本 / Scarcity and opportunity cost | ../demos/scarcity-moves/#c1 | scarcity-moves |
+| 期权价格的五个输入：内在价值与时间价值 / The five inputs of an option's price: intrinsic and time value | ../investment/derivatives/what-the-greeks-measure/#ch1 | what-the-greeks-measure |
 | 节约悖论：所有人一起省钱 / The paradox of thrift | ../economics/macro/why-recessions-happen/#ch1 | why-recessions-happen |
 | 碳税：把外部成本放回价格里 / A carbon tax: putting the external cost back in the price | ../economics/public-finance/what-carbon-should-cost/#ch1 | what-carbon-should-cost |
 | 明天的钱今天值多少：折现 / What tomorrow's money is worth today | ../economics/money/why-one-rate-moves-everything/#ch1 | why-one-rate-moves-everything |
+| 已实现波动率的估计：收盘价与区间 / Estimating realised volatility: closing prices and the daily range | ../investment/derivatives/what-volatility-is/#ch1 | what-volatility-is |
 | 索洛模型：稳态、收敛与资本的极限 / Solow Model: Steady State, Convergence and the Limits of Capital | ../economics/growth/why-some-countries-got-rich/#ch3 | why-some-countries-got-rich |
 | 供需均衡 / Supply & demand equilibrium | ../math/applied/supply-demand/#step0 | supply-demand#step0 |
 | 关税归宿：楔子怎么分 / Tariff incidence | ../economics/trade/who-pays-a-tariff/#ch2 | who-pays-a-tariff |
@@ -3804,6 +3921,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 最小有效规模与自然垄断 / Minimum efficient scale and natural monopoly | ../economics/markets/why-a-few-firms-win/#ch2 | why-a-few-firms-win |
 | 买方垄断与最低工资 / Monopsony and the minimum wage | ../economics/labour/where-wages-come-from/#ch2 | where-wages-come-from |
 | 期权收益与看涨–看跌平价 / Option payoffs and put–call parity | ../investment/derivatives/a-fair-price-for-a-bet/#ch2 | a-fair-price-for-a-bet |
+| 期权盈亏归因：Delta、Gamma、Theta、Vega 四项 / Option P&L attribution: delta, gamma, theta and vega terms | ../investment/derivatives/what-the-greeks-measure/#ch4 | what-the-greeks-measure |
 | 支付清算与结算最终性 / Payment rails and settlement finality | ../economics/money/what-makes-a-stablecoin-stable/#ch2 | what-makes-a-stablecoin-stable |
 | 菲利普斯曲线的斜率：变平、移动和弯曲的证据 / The Phillips curve's slope: evidence that it flattened, shifted and bends | ../economics/macro/what-makes-prices-rise/#ch3 | what-makes-prices-rise |
 | 名义与实际、链式费雪指数与替代偏差 / Nominal vs Real, Chained Fisher & Substitution Bias | ../economics/macro/how-an-economy-is-measured/#ch2 | how-an-economy-is-measured |
@@ -3812,6 +3930,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
 | 市盈率与反向 DCF / The P/E ratio and reverse DCF | ../investment/basics/what-a-stock-is-worth/#ch4 | what-a-stock-is-worth |
+| 波动聚集与 GARCH(1,1) / Volatility clustering and GARCH(1,1) | ../investment/derivatives/what-volatility-is/#ch3 | what-volatility-is |
 | 提取率与耗尽年数 / Withdrawal rate and depletion time | ../investment/planning/how-long-will-the-money-last/#ch4 | how-long-will-the-money-last |
 | Diamond–Dybvig 挤兑博弈：两个均衡 / The Diamond–Dybvig run game: two equilibria | ../economics/money/why-banks-run/#ch4 | why-banks-run |
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
@@ -3821,6 +3940,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 备兑看涨与卖出看跌的等价 / Covered call and short put: the same payoff | ../investment/derivatives/what-the-wheel-earns/#ch2 | what-the-wheel-earns |
 | CPI 权重、等价租金 OER 与质量调整 / CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment | ../economics/macro/how-an-economy-is-measured/#ch3 | how-an-economy-is-measured |
 | 估计误差：最优组合为什么不稳 / Estimation error: why optimal portfolios are unstable | ../investment/portfolio/how-much-risk-is-worth-taking/#ch6 | how-much-risk-is-worth-taking |
+| Gamma 与 Theta 的交换：时间损耗是 Gamma 的租金 / The gamma–theta trade-off: time decay is the rent on gamma | ../investment/derivatives/what-the-greeks-measure/#ch5 | what-the-greeks-measure |
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
 | 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | ../economics/public-finance/what-carbon-should-cost/#ch3 | what-carbon-should-cost |
@@ -3837,6 +3957,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ACM 与 Kim–Wright：期限溢价的两种估计 / ACM and Kim–Wright: two estimates of the term premium | ../investment/rates/what-the-yield-curve-says/#ch5 | what-the-yield-curve-says |
 | 不可能三角与汇率制度 / The trilemma and exchange-rate regimes | ../economics/money/what-sets-an-exchange-rate/#ch7 | what-sets-an-exchange-rate |
 | 住房使用成本与租售比 / The user cost of housing and the price-to-rent ratio | ../economics/markets/why-housing-costs-so-much/#ch3 | why-housing-costs-so-much |
+| VIX 的算法：从一排期权到 30 天的方差 / How the VIX is computed: from a strip of options to 30-day variance | ../investment/derivatives/what-volatility-is/#ch4 | what-volatility-is |
 | 赖特定律：累计产量翻倍，成本降一截 / Wright's Law: Each Doubling of Output Cuts Cost | ../economics/growth/why-some-countries-got-rich/#ch7 | why-some-countries-got-rich |
 | 收益率曲线、即期利率与远期利率 / Yield curve, spot and forward rates | ../economics/money/why-one-rate-moves-everything/#ch3 | why-one-rate-moves-everything |
 | 共同持仓与甩卖传染 / Common holdings and fire-sale contagion | ../economics/money/how-a-crisis-spreads/#ch5 | how-a-crisis-spreads |
@@ -3853,6 +3974,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信息瀑布与羊群效应 / Information cascades and herding | ../investment/basics/why-markets-go-mad/#ch5 | why-markets-go-mad |
 | 银行账簿的利率风险：未实现亏损与未保险存款 / Interest-rate risk in the banking book: unrealised losses and uninsured deposits | ../economics/money/why-banks-run/#ch5 | why-banks-run |
 | 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
+| IV crush：财报前后的事件波动率 / IV crush: event volatility around earnings | ../investment/derivatives/what-the-greeks-measure/#ch6 | what-the-greeks-measure |
 | 月供上限、首付与信贷推房价 / Payment caps, down payments and credit-driven prices | ../economics/markets/why-housing-costs-so-much/#ch4 | why-housing-costs-so-much |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
 | 碳的社会成本与折现率之争 / The social cost of carbon and the discount-rate dispute | ../economics/public-finance/what-carbon-should-cost/#ch4 | what-carbon-should-cost |
@@ -3862,6 +3984,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 汇率抵消、贸易改道与报复 / Exchange-rate offset, trade diversion and retaliation | ../economics/trade/who-pays-a-tariff/#ch6 | who-pays-a-tariff |
 | 任务模型：替代效应、生产率效应与新任务 / The task model: displacement, productivity and new tasks | ../economics/labour/where-wages-come-from/#ch6 | where-wages-come-from |
 | 预期假说、期限溢价与收益率曲线倒挂 / Expectations, term premium and yield-curve inversion | ../economics/money/why-one-rate-moves-everything/#ch4 | why-one-rate-moves-everything |
+| 方差风险溢价：隐含为什么常高于实现 / The variance risk premium: why implied usually exceeds realised | ../investment/derivatives/what-volatility-is/#ch5 | what-volatility-is |
 | 增值税：按增加值一路抵扣 / VAT: tax on value added, credited down the chain | ../economics/public-finance/where-taxes-fall/#ch6 | where-taxes-fall |
 | 波动拖累：算术平均与几何平均 / Volatility drag: arithmetic and geometric returns | ../investment/portfolio/how-much-risk-is-worth-taking/#ch7 | how-much-risk-is-worth-taking |
 | 工资–物价螺旋与压通胀的代价 / Wage–price spirals and the cost of disinflation | ../economics/macro/what-makes-prices-rise/#ch5 | what-makes-prices-rise |
@@ -3889,8 +4012,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 再平衡与分散收益 / Rebalancing and the diversification return | ../investment/portfolio/how-much-risk-is-worth-taking/#ch8 | how-much-risk-is-worth-taking |
 | 准备金、利率走廊与地板体系 / Reserves, the corridor and the floor system | ../economics/money/why-one-rate-moves-everything/#ch5 | why-one-rate-moves-everything |
 | 延迟退休这根杠杆 / The retirement-age lever | ../economics/public-finance/can-a-country-go-bankrupt/#ch7 | can-a-country-go-bankrupt |
+| Rho、利率与股息对期权价格的影响 / Rho: how rates and dividends move option prices | ../investment/derivatives/what-the-greeks-measure/#ch7 | what-the-greeks-measure |
 | 信号：文凭、保修、口碑与花钱证明自己 / Signalling: diplomas, warranties, reputation and costly proof | ../economics/markets/when-buyers-cant-see-quality/#ch6 | when-buyers-cant-see-quality |
 | 脱锚与挤兑：储备、流动性和算法螺旋 / Depegs and runs: reserves, liquidity and the algorithmic spiral | ../economics/money/what-makes-a-stablecoin-stable/#ch5 | what-makes-a-stablecoin-stable |
+| 波动率期限结构与 VIX 期货的展期 / The volatility term structure and the roll of VIX futures | ../investment/derivatives/what-volatility-is/#ch6 | what-volatility-is |
 | AI 与就业的证据 / Evidence on AI and jobs | ../economics/labour/where-wages-come-from/#ch10 | where-wages-come-from |
 | AI 能把生产率提高多少：任务模型、J 曲线与证据 / How Much Can AI Raise Productivity: Task Models, the J-Curve and the Evidence | ../economics/growth/why-some-countries-got-rich/#ch9 | why-some-countries-got-rich |
 | 自动稳定器与政策时滞 / Automatic stabilisers and policy lags | ../economics/macro/why-recessions-happen/#ch7 | why-recessions-happen |
@@ -3915,8 +4040,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 锁定、路径依赖与转换成本 / Lock-in, path dependence and switching costs | ../economics/markets/why-a-few-firms-win/#ch6 | why-a-few-firms-win |
 | 转嫁率与双重差分 / Measuring pass-through | ../economics/trade/who-pays-a-tariff/#ch8 | who-pays-a-tariff |
 | 道德风险、自付比例与委托—代理 / Moral hazard, co-payment and principal–agent | ../economics/markets/when-buyers-cant-see-quality/#ch7 | when-buyers-cant-see-quality |
+| 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | ../investment/derivatives/what-the-greeks-measure/#ch8 | what-the-greeks-measure |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
+| 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | ../investment/derivatives/what-volatility-is/#ch10 | what-volatility-is |
 | 经济周期、潜在产出与萨姆规则 / Business Cycles, Potential Output & the Sahm Rule | ../economics/macro/how-an-economy-is-measured/#ch7 | how-an-economy-is-measured |
 | 碳定价的前沿：覆盖、价格与实测效果 / The carbon-pricing frontier: coverage, prices and measured effects | ../economics/public-finance/what-carbon-should-cost/#ch7 | what-carbon-should-cost |
 | 信贷配给：银行为什么不随便放贷 / Credit rationing: why banks refuse rather than raise rates | ../economics/markets/when-buyers-cant-see-quality/#ch8 | when-buyers-cant-see-quality |
@@ -3929,6 +4056,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 领先指标与衰退预测的记录 / Leading indicators and the forecasting record | ../economics/macro/why-recessions-happen/#ch8 | why-recessions-happen |
 | 市场会失灵 / Markets can fail | ../demos/scarcity-moves/#c6 | scarcity-moves |
 | 新凯恩斯模型与菲利普斯曲线 / The New Keynesian model and the Phillips curve | ../economics/money/why-one-rate-moves-everything/#ch7 | why-one-rate-moves-everything |
+| 期权希腊字母的前沿（2026 年 12 月） / Option Greeks: the frontier (December 2026) | ../investment/derivatives/what-the-greeks-measure/#ch10 | what-the-greeks-measure |
 | 组合研究的前沿（2026） / Portfolio research frontier (2026) | ../investment/portfolio/how-much-risk-is-worth-taking/#ch10 | how-much-risk-is-worth-taking |
 | 2026 年的国债读数：美国、日本、中国 / Public debt in 2026: US, Japan, China | ../economics/public-finance/can-a-country-go-bankrupt/#ch9 | can-a-country-go-bankrupt |
 | 反身性：价格反过来改变价值 / Reflexivity: prices that change the fundamentals | ../investment/basics/why-markets-go-mad/#ch9 | why-markets-go-mad |
@@ -3991,18 +4119,24 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | GPS 怎样定位：伪距与钟差 / How GPS finds you: pseudoranges and clock bias | ../tech/devices/inside-a-phone/#gps | inside-a-phone |
 | 转动惯量与电网频率 / Inertia and grid frequency | ../tech/energy/how-electricity-reaches-you/#ch1 | how-electricity-reaches-you |
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
+| X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | ../tech/medical/how-we-see-inside-the-body/#ch1 | how-we-see-inside-the-body |
 | 加速度计：弹簧上的检测质量 / Accelerometer: a proof mass on a spring | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| CT：从投影重建断面（拉东变换与滤波反投影） / CT: rebuilding a slice from projections (Radon transform and filtered back-projection) | ../tech/medical/how-we-see-inside-the-body/#ch2 | how-we-see-inside-the-body |
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
 | 能效比 COP 和它的卡诺上限 / The coefficient of performance and its Carnot ceiling | ../tech/home/how-a-heat-pump-moves-heat/#ch3 | how-a-heat-pump-moves-heat |
 | 惯性导航为什么会漂 / Why dead reckoning drifts | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
+| B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | ../tech/medical/how-we-see-inside-the-body/#ch3 | how-we-see-inside-the-body |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
 | 低温下的热泵：平衡点、辅助加热和除霜 / Heat pumps in the cold: balance point, backup heat and defrost | ../tech/home/how-a-heat-pump-moves-heat/#ch4 | how-a-heat-pump-moves-heat |
 | 为什么用高压输电 / Why transmission uses high voltage | ../tech/energy/how-electricity-reaches-you/#ch4 | how-electricity-reaches-you |
+| 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | ../tech/medical/how-we-see-inside-the-body/#ch5 | how-we-see-inside-the-body |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
+| 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | ../tech/medical/how-we-see-inside-the-body/#ch9 | how-we-see-inside-the-body |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
 | 变压器与交直流之争 / The transformer and AC vs DC | ../tech/energy/how-electricity-reaches-you/#ch5 | how-electricity-reaches-you |
+| 医学影像的前沿：光子计数 CT、全身 PET、便携和超高场核磁 / The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI | ../tech/medical/how-we-see-inside-the-body/#ch10 | how-we-see-inside-the-body |
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
@@ -4051,7 +4185,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-312 个页面拥有 1281 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+333 个页面拥有 1415 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6548,6 +6682,46 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | `childhood/parenting/discipline-that-works/#ch7` |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | `childhood/parenting/discipline-that-works/#ch10` |
 
+### 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate
+
+`computing/foundations/how-a-transistor-becomes-a-gate/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | `computing/foundations/how-a-transistor-becomes-a-gate/#ch2` |
+| CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | `computing/foundations/how-a-transistor-becomes-a-gate/#ch3` |
+| 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | `computing/foundations/how-a-transistor-becomes-a-gate/#ch4` |
+| 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | `computing/foundations/how-a-transistor-becomes-a-gate/#ch5` |
+| 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | `computing/foundations/how-a-transistor-becomes-a-gate/#ch6` |
+| 逻辑晶体管的前沿（2026 年 12 月） / The frontier of logic transistors (December 2026) | `computing/foundations/how-a-transistor-becomes-a-gate/#ch9` |
+
+### 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+`computing/foundations/how-everything-becomes-bits/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | `computing/foundations/how-everything-becomes-bits/#ch1` |
+| 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | `computing/foundations/how-everything-becomes-bits/#ch2` |
+| 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | `computing/foundations/how-everything-becomes-bits/#ch4` |
+| Unicode 和 UTF-8：码点不是字节 / Unicode and UTF-8: code points are not bytes | `computing/foundations/how-everything-becomes-bits/#ch5` |
+| 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | `computing/foundations/how-everything-becomes-bits/#ch6` |
+| 同一串位，不同读法：类型、文件头和魔数 / The same bits, read different ways: types, headers and magic numbers | `computing/foundations/how-everything-becomes-bits/#ch8` |
+| 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | `computing/foundations/how-everything-becomes-bits/#ch10` |
+
+### 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
+
+`computing/foundations/what-computers-cannot-compute/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | `computing/foundations/what-computers-cannot-compute/#ch1` |
+| 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | `computing/foundations/what-computers-cannot-compute/#ch3` |
+| 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | `computing/foundations/what-computers-cannot-compute/#ch5` |
+| 停机问题与忙碌海狸 / The halting problem and the busy beaver | `computing/foundations/what-computers-cannot-compute/#ch6` |
+| 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | `computing/foundations/what-computers-cannot-compute/#ch7` |
+| 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | `computing/foundations/what-computers-cannot-compute/#ch10` |
+
 ### 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
 
 `computing/ml/how-a-chatbot-writes/` · essay
@@ -6690,6 +6864,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 协议 v2、浅克隆与部分克隆 / Wire protocol v2, shallow & partial clones | `computing/software/how-git-stores-history/#ch9` |
 | Reftable 引用后端、SHA-256 与稀疏索引前沿 / Reftable backend, SHA-256 transition & sparse index | `computing/software/how-git-stores-history/#ch10` |
 
+### Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log
+
+`computing/software/how-kafka-stores-a-stream/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| Kafka 分区日志、segment 文件与稀疏索引 / Kafka partition logs, segment files & the sparse index | `computing/software/how-kafka-stores-a-stream/#ch2` |
+| Kafka 生产者攒批与 Record Batch v2 / Kafka producer batching & the v2 record batch | `computing/software/how-kafka-stores-a-stream/#ch3` |
+| Kafka 为什么快：顺序写、页缓存与 sendfile / Why Kafka is fast: sequential writes, the page cache & sendfile | `computing/software/how-kafka-stores-a-stream/#ch4` |
+| Kafka 副本：ISR、高水位、leader epoch 与 acks / Kafka replication: ISR, high watermark, leader epochs & acks | `computing/software/how-kafka-stores-a-stream/#ch5` |
+| Kafka 消费者组、offset 提交与再均衡 / Kafka consumer groups, offset commits & rebalancing | `computing/software/how-kafka-stores-a-stream/#ch7` |
+| Kafka 幂等生产者与事务（exactly-once） / Kafka idempotent producer & transactions (exactly-once) | `computing/software/how-kafka-stores-a-stream/#ch8` |
+| Kafka 的前沿：KRaft、分层存储、共享组与无盘设计 / Kafka's frontier: KRaft, tiered storage, share groups & diskless designs | `computing/software/how-kafka-stores-a-stream/#ch10` |
+
+### Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It
+
+`computing/software/how-kubernetes-keeps-a-cluster-running/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| Kubernetes 声明式对象：spec、status 与 resourceVersion / Kubernetes declarative objects: spec, status and resourceVersion | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch1` |
+| Kubernetes 控制器与调和循环 / Kubernetes controllers and the reconcile loop | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch3` |
+| Kubernetes 调度器：筛选、打分与绑定 / Kubernetes scheduler: filter, score and bind | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch5` |
+| kubelet 同步循环、探针与 QoS 驱逐 / kubelet sync loop, probes and QoS eviction | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch6` |
+| Kubernetes 滚动更新：maxSurge 与 maxUnavailable / Kubernetes rolling update: maxSurge and maxUnavailable | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch7` |
+| Kubernetes Service、EndpointSlice 与 kube-proxy / Kubernetes Service, EndpointSlice and kube-proxy | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch8` |
+| Kubernetes 前沿：sidecar、DRA、Gateway API 与超大集群 / Kubernetes frontier: sidecars, DRA, Gateway API and very large clusters | `computing/software/how-kubernetes-keeps-a-cluster-running/#ch10` |
+
 ### LLVM 如何把源码编译成机器码 / How LLVM Compiles Your Code
 
 `computing/software/how-llvm-compiles-your-code/` · essay
@@ -6778,6 +6980,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | SCAN 逆二进制游标与扩缩容遍历 / Reverse-binary SCAN cursor across resizes | `computing/software/how-redis-answers-in-microseconds/#ch9` |
 | Redis 8 Vector Sets、kvobj 与无共享架构 / Redis 8 Vector Sets, kvobj & shared-nothing engines | `computing/software/how-redis-answers-in-microseconds/#ch10` |
 
+### SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
+
+`computing/software/how-sqlite-fits-a-database-in-one-file/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| SQLite 文件格式：100 字节文件头与页 / SQLite file format: the 100-byte header and pages | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch2` |
+| SQLite B 树页：cell、varint、serial type 与页分裂 / SQLite B-tree pages: cells, varints, serial types and splits | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch4` |
+| SQLite 字节码（VDBE）与查询规划器 / SQLite bytecode (VDBE) and the query planner | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch5` |
+| SQLite 回滚日志与原子提交 / SQLite rollback journal and atomic commit | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch6` |
+| SQLite WAL 模式与检查点 / SQLite WAL mode and checkpoints | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch7` |
+| SQLite 文件锁与单写者 / SQLite file locks and the single writer | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch8` |
+| SQLite 前沿：WASM、并发写分支、复制与重写 / SQLite frontier: WASM, concurrent-write branches, replication and rewrites | `computing/software/how-sqlite-fits-a-database-in-one-file/#ch10` |
+
 ### Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
 
 `computing/software/how-threejs-draws-a-scene/` · essay
@@ -6799,6 +7015,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 四元数和球面插值 / Quaternions and slerp | `computing/software/how-threejs-draws-a-scene/#ch12` |
 | WebGPU 和 three.js 的新渲染器 / WebGPU and the new three.js renderer | `computing/software/how-threejs-draws-a-scene/#ch13` |
 
+### tmux 为什么断了线还在 / How tmux Keeps Your Session Alive
+
+`computing/software/how-tmux-keeps-sessions-alive/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 伪终端、行规程与挂断信号 / Pseudo-terminals, the line discipline and the hangup signal | `computing/software/how-tmux-keeps-sessions-alive/#ch2` |
+| tmux 的服务器与客户端：守护进程、Unix 套接字与终端交接 / tmux server and client: a daemon, a Unix socket and a handed-over terminal | `computing/software/how-tmux-keeps-sessions-alive/#ch4` |
+| tmux 的会话、窗口和窗格 / tmux sessions, windows and panes | `computing/software/how-tmux-keeps-sessions-alive/#ch5` |
+| tmux 为什么断线不掉 / Why tmux survives a dropped connection | `computing/software/how-tmux-keeps-sessions-alive/#ch6` |
+| tmux 的转义序列解析器与格子表 / tmux's escape-sequence parser and grid | `computing/software/how-tmux-keeps-sessions-alive/#ch7` |
+| tmux 的重画、窗口大小与 TERM / tmux redraw, window size and TERM | `computing/software/how-tmux-keeps-sessions-alive/#ch8` |
+| tmux 的边界与前沿（2026 年 12 月） / tmux limits and frontier (December 2026) | `computing/software/how-tmux-keeps-sessions-alive/#ch10` |
+
 ### V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript
 
 `computing/software/how-v8-runs-javascript/` · essay
@@ -6815,6 +7045,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Orinoco 分代与并发垃圾回收 / Orinoco generational & concurrent garbage collection | `computing/software/how-v8-runs-javascript/#ch8` |
 | 事件循环与微任务检查点接缝 / Event loop & microtask checkpoint seam | `computing/software/how-v8-runs-javascript/#ch9` |
 | Turboshaft、V8 堆沙箱与 WebAssembly JSPI 前沿 / Turboshaft, V8 Heap Sandbox & WebAssembly JSPI frontier | `computing/software/how-v8-runs-javascript/#ch10` |
+
+### 点一下“登录”之后发生了什么 / What Happens When You Click Sign In
+
+`computing/software/how-web-login-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| Cookie 与会话：无状态 HTTP 上的登录状态 / Cookies and sessions: login state on stateless HTTP | `computing/software/how-web-login-works/#ch2` |
+| 密码存储：加盐与慢哈希 / Password storage: salts and slow hashes | `computing/software/how-web-login-works/#ch3` |
+| OAuth 2.0 与 OpenID Connect 授权码流程（state 与 PKCE） / OAuth 2.0 and OpenID Connect authorization-code flow (state and PKCE) | `computing/software/how-web-login-works/#ch5` |
+| JWT、ID Token 与 JWKS 验签 / JWTs, ID tokens and JWKS verification | `computing/software/how-web-login-works/#ch6` |
+| 单点登录：一个登录中心，多个产品 / Single sign-on: one sign-in service, many products | `computing/software/how-web-login-works/#ch7` |
+| 通行密钥（Passkey）与 WebAuthn / Passkeys and WebAuthn | `computing/software/how-web-login-works/#ch8` |
+| 网页登录的前沿（2026 年） / The web sign-in frontier (2026) | `computing/software/how-web-login-works/#ch10` |
 
 ### 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
@@ -6848,6 +7092,32 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 激励、自私挖矿与 51% 攻击的成本 / Incentives, selfish mining and the cost of a 51% attack | `computing/systems/how-a-blockchain-agrees/#ch6` |
 | 智能合约：账本上的状态机 / Smart contracts: a state machine on the ledger | `computing/systems/how-a-blockchain-agrees/#ch7` |
 | 区块链前沿（2026 年 12 月）：吞吐量、最终性和能耗 / Blockchain frontier (December 2026): throughput, finality and energy | `computing/systems/how-a-blockchain-agrees/#ch8` |
+
+### 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees
+
+`computing/systems/how-a-database-keeps-its-promises/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | `computing/systems/how-a-database-keeps-its-promises/#ch1` |
+| 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | `computing/systems/how-a-database-keeps-its-promises/#ch2` |
+| 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | `computing/systems/how-a-database-keeps-its-promises/#ch3` |
+| 多版本、快照隔离与写偏斜 / Multiversioning, snapshot isolation and write skew | `computing/systems/how-a-database-keeps-its-promises/#ch5` |
+| 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | `computing/systems/how-a-database-keeps-its-promises/#ch6` |
+| 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | `computing/systems/how-a-database-keeps-its-promises/#ch10` |
+
+### 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once
+
+`computing/systems/how-an-os-shares-a-cpu/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 进程、线程与上下文切换 / Processes, threads and the context switch | `computing/systems/how-an-os-shares-a-cpu/#ch1` |
+| 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | `computing/systems/how-an-os-shares-a-cpu/#ch2` |
+| 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | `computing/systems/how-an-os-shares-a-cpu/#ch4` |
+| 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | `computing/systems/how-an-os-shares-a-cpu/#ch5` |
+| 优先级反转与优先级继承 / Priority inversion and priority inheritance | `computing/systems/how-an-os-shares-a-cpu/#ch6` |
+| 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | `computing/systems/how-an-os-shares-a-cpu/#ch9` |
 
 ### 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded
 
@@ -7161,6 +7431,58 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
 
+### 一块肉要煮多久 / How Long Food Takes to Cook
+
+`food/cooking/why-cooking-times-vary/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | `food/cooking/why-cooking-times-vary/#ch2` |
+| 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | `food/cooking/why-cooking-times-vary/#ch3` |
+| 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | `food/cooking/why-cooking-times-vary/#ch4` |
+| 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | `food/cooking/why-cooking-times-vary/#ch6` |
+| 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
+| 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
+
+### 运动到底改变了身体什么 / What Exercise Changes in the Body
+
+`health/body/what-exercise-changes/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 三条供能路与临界速度 / The three energy systems and critical speed | `health/body/what-exercise-changes/#ch1` |
+| 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | `health/body/what-exercise-changes/#ch2` |
+| 体能—疲劳模型：训练效果为什么滞后 / The fitness–fatigue model: why training pays off late | `health/body/what-exercise-changes/#ch3` |
+| 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | `health/body/what-exercise-changes/#ch5` |
+| 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | `health/body/what-exercise-changes/#ch8` |
+| 运动科学的前沿（2026） / The frontier of exercise science (2026) | `health/body/what-exercise-changes/#ch10` |
+
+### 一条健康新闻该信几分 / How to Read a Medical Study
+
+`health/evidence/how-to-read-a-medical-study/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 研究设计与健康用户效应：观察研究为什么会看错 / Study designs and the healthy-user effect: why observational studies mislead | `health/evidence/how-to-read-a-medical-study/#ch1` |
+| 需治人数：要治多少人才帮到一个 / Number needed to treat: how many must be treated for one to benefit | `health/evidence/how-to-read-a-medical-study/#ch3` |
+| 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | `health/evidence/how-to-read-a-medical-study/#ch4` |
+| 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | `health/evidence/how-to-read-a-medical-study/#ch5` |
+| 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | `health/evidence/how-to-read-a-medical-study/#ch7` |
+| 医学证据的前沿（2026） / The frontier of medical evidence (2026) | `health/evidence/how-to-read-a-medical-study/#ch10` |
+
+### 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
+
+`history/economy/why-the-industrial-revolution-started-in-britain/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | `history/economy/why-the-industrial-revolution-started-in-britain/#ch1` |
+| 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | `history/economy/why-the-industrial-revolution-started-in-britain/#ch3` |
+| 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | `history/economy/why-the-industrial-revolution-started-in-britain/#ch5` |
+| 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | `history/economy/why-the-industrial-revolution-started-in-britain/#ch6` |
+| 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | `history/economy/why-the-industrial-revolution-started-in-britain/#ch7` |
+| 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | `history/economy/why-the-industrial-revolution-started-in-britain/#ch10` |
+
 ### 一只股票值多少钱 / What a Stock Is Worth
 
 `investment/basics/what-a-stock-is-worth/` · essay
@@ -7211,6 +7533,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | `investment/derivatives/a-fair-price-for-a-bet/#ch10` |
 | 衍生品市场的前沿（2026 年 11 月） / The frontier of derivatives markets (November 2026) | `investment/derivatives/a-fair-price-for-a-bet/#ch11` |
 
+### 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure
+
+`investment/derivatives/what-the-greeks-measure/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 期权价格的五个输入：内在价值与时间价值 / The five inputs of an option's price: intrinsic and time value | `investment/derivatives/what-the-greeks-measure/#ch1` |
+| 期权盈亏归因：Delta、Gamma、Theta、Vega 四项 / Option P&L attribution: delta, gamma, theta and vega terms | `investment/derivatives/what-the-greeks-measure/#ch4` |
+| Gamma 与 Theta 的交换：时间损耗是 Gamma 的租金 / The gamma–theta trade-off: time decay is the rent on gamma | `investment/derivatives/what-the-greeks-measure/#ch5` |
+| IV crush：财报前后的事件波动率 / IV crush: event volatility around earnings | `investment/derivatives/what-the-greeks-measure/#ch6` |
+| Rho、利率与股息对期权价格的影响 / Rho: how rates and dividends move option prices | `investment/derivatives/what-the-greeks-measure/#ch7` |
+| 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | `investment/derivatives/what-the-greeks-measure/#ch8` |
+| 期权希腊字母的前沿（2026 年 12 月） / Option Greeks: the frontier (December 2026) | `investment/derivatives/what-the-greeks-measure/#ch10` |
+
 ### 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
 
 `investment/derivatives/what-the-wheel-earns/` · essay
@@ -7228,6 +7564,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 不偷看未来的回测：信号、成交和成本 / A backtest that does not peek: signals, fills and costs | `investment/derivatives/what-the-wheel-earns/#ch9` |
 | 除息前的提前行权 / Early exercise before an ex-dividend date | `investment/derivatives/what-the-wheel-earns/#ch10` |
 | 卖权指数与波动率风险溢价 / Put-writing indices and the volatility risk premium | `investment/derivatives/what-the-wheel-earns/#ch11` |
+
+### 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+`investment/derivatives/what-volatility-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 已实现波动率的估计：收盘价与区间 / Estimating realised volatility: closing prices and the daily range | `investment/derivatives/what-volatility-is/#ch1` |
+| 波动聚集与 GARCH(1,1) / Volatility clustering and GARCH(1,1) | `investment/derivatives/what-volatility-is/#ch3` |
+| VIX 的算法：从一排期权到 30 天的方差 / How the VIX is computed: from a strip of options to 30-day variance | `investment/derivatives/what-volatility-is/#ch4` |
+| 方差风险溢价：隐含为什么常高于实现 / The variance risk premium: why implied usually exceeds realised | `investment/derivatives/what-volatility-is/#ch5` |
+| 波动率期限结构与 VIX 期货的展期 / The volatility term structure and the roll of VIX futures | `investment/derivatives/what-volatility-is/#ch6` |
+| 波动率研究的前沿（2026 年 12 月） / Volatility research: the frontier (December 2026) | `investment/derivatives/what-volatility-is/#ch10` |
 
 ### 存的钱够花多少年 / How Long Will the Money Last?
 
@@ -7286,6 +7635,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | `language/statistics/why-a-few-words-do-most-of-the-work/#ch4` |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | `language/statistics/why-a-few-words-do-most-of-the-work/#ch5` |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | `language/statistics/why-a-few-words-do-most-of-the-work/#ch7` |
+
+### 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
+
+`language/writing/how-chinese-characters-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 汉字是语素音节文字：不是图画，也不是“表意” / Chinese is a morphosyllabic script: neither pictures nor ideographs | `language/writing/how-chinese-characters-work/#ch1` |
+| 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | `language/writing/how-chinese-characters-work/#ch2` |
+| 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | `language/writing/how-chinese-characters-work/#ch3` |
+| 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | `language/writing/how-chinese-characters-work/#ch7` |
+| 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | `language/writing/how-chinese-characters-work/#ch9` |
+| 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | `language/writing/how-chinese-characters-work/#ch10` |
 
 ### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
 
@@ -7394,6 +7756,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 赌徒破产与首次到达 / Gambler's Ruin and First Passage | `probability/stochastic/random-walks/#ch6` |
 | AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | `probability/stochastic/random-walks/#ch7` |
 
+### 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break
+
+`psychology/behaviour/how-habits-form/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | `psychology/behaviour/how-habits-form/#ch1` |
+| 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | `psychology/behaviour/how-habits-form/#ch2` |
+| 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | `psychology/behaviour/how-habits-form/#ch3` |
+| 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | `psychology/behaviour/how-habits-form/#ch4` |
+| 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | `psychology/behaviour/how-habits-form/#ch5` |
+| 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | `psychology/behaviour/how-habits-form/#ch6` |
+| 习惯研究的前沿（2026） / The frontier of habit research (2026) | `psychology/behaviour/how-habits-form/#ch9` |
+
 ### 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 
 `psychology/cognition/why-we-forget/` · essay
@@ -7423,6 +7799,32 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | `psychology/decision/why-we-choose-badly/#ch6` |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | `psychology/decision/why-we-choose-badly/#ch7` |
 | 行为经济学的前沿（2026） / The frontier of behavioural economics (2026) | `psychology/decision/why-we-choose-badly/#ch8` |
+
+### 钱能买到多少快乐 / How Much Happiness Money Buys
+
+`psychology/emotion/what-makes-people-happy/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | `psychology/emotion/what-makes-people-happy/#ch1` |
+| 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | `psychology/emotion/what-makes-people-happy/#ch2` |
+| 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | `psychology/emotion/what-makes-people-happy/#ch4` |
+| 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | `psychology/emotion/what-makes-people-happy/#ch5` |
+| 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | `psychology/emotion/what-makes-people-happy/#ch8` |
+| 幸福研究的前沿（2026） / The frontier of happiness research (2026) | `psychology/emotion/what-makes-people-happy/#ch10` |
+
+### 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+`psychology/social/why-we-go-along/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | `psychology/social/why-we-go-along/#ch1` |
+| 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | `psychology/social/why-we-go-along/#ch2` |
+| 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | `psychology/social/why-we-go-along/#ch3` |
+| 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | `psychology/social/why-we-go-along/#ch5` |
+| 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | `psychology/social/why-we-go-along/#ch6` |
+| 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | `psychology/social/why-we-go-along/#ch10` |
 
 ### 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 
@@ -7481,6 +7883,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | `tech/home/how-a-heat-pump-moves-heat/#ch5` |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | `tech/home/how-a-heat-pump-moves-heat/#ch6` |
 | 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | `tech/home/how-a-heat-pump-moves-heat/#ch7` |
+
+### X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+`tech/medical/how-we-see-inside-the-body/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | `tech/medical/how-we-see-inside-the-body/#ch1` |
+| CT：从投影重建断面（拉东变换与滤波反投影） / CT: rebuilding a slice from projections (Radon transform and filtered back-projection) | `tech/medical/how-we-see-inside-the-body/#ch2` |
+| B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | `tech/medical/how-we-see-inside-the-body/#ch3` |
+| 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | `tech/medical/how-we-see-inside-the-body/#ch5` |
+| 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | `tech/medical/how-we-see-inside-the-body/#ch9` |
+| 医学影像的前沿：光子计数 CT、全身 PET、便携和超高场核磁 / The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI | `tech/medical/how-we-see-inside-the-body/#ch10` |
 
 ### 一根线到底能传多少信息 / How Much a Wire Can Carry
 

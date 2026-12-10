@@ -25,10 +25,10 @@ const SVG_BUDGET = 150000;
 // Colour = family of a domain (specs/home.md "Colour"). A category not listed here is drawn in --dim.
 const FAMILY = {
   math: 'cyan', probability: 'cyan', signal: 'cyan',
-  physics: 'green', chemistry: 'green', earth: 'green', biology: 'green', food: 'green',
+  physics: 'green', chemistry: 'green', earth: 'green', biology: 'green', food: 'green', health: 'green',
   computing: 'violet', tech: 'violet', engineering: 'violet', leetcode: 'violet',
   economics: 'amber', investment: 'amber', society: 'amber', psychology: 'amber', language: 'amber', arts: 'amber',
-  childhood: 'amber',
+  childhood: 'amber', history: 'amber',
 };
 const COLOR = { cyan: '#67d7f9', green: '#4ade80', violet: '#b29cff', amber: '#f5b04c', dim: '#93a5bd' };
 // Hubs (the atlases, the LeetCode hub) have no figure of their own: never a cover, never in Latest.

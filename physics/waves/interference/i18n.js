@@ -126,7 +126,8 @@ const STR = {
     "site.bl.13": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.14": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.15": "<a href=\"../standing-wave/\">驻波 · 原地起伏的波</a>：<a href=\"../standing-wave/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../standing-wave/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
+    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
   },
   en: {
     docTitle: "Wave Interference · One Interaction per Step",
@@ -253,7 +254,8 @@ const STR = {
     "site.bl.13": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.14": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.15": "<a href=\"../standing-wave/\">Standing Waves · The Wave That Stays in Place</a>: <a href=\"../standing-wave/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../standing-wave/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
+    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
   }
 };
 let _lang = null;

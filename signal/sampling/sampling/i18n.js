@@ -140,14 +140,16 @@ const STR = {
     "site.crumb.sub": "采样与调制",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：→ <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a>；<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.4": "<a href=\"../modulation/\">调制与频移 · 把信号搬上高频运走</a>：<a href=\"../modulation/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.7": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../../transforms/z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../../transforms/z-transform/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../transforms/z-transform/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a>；<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.5": "<a href=\"../modulation/\">调制与频移 · 把信号搬上高频运走</a>：<a href=\"../modulation/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../../transforms/z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../../transforms/z-transform/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../transforms/z-transform/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Sampling & Aliasing · One Interaction at a Time",
@@ -281,14 +283,16 @@ const STR = {
     "site.crumb.sub": "Sampling & Modulation",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">its chapter 9</a>; <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.4": "<a href=\"../modulation/\">Modulation · Shipping Signals on a Carrier</a>: <a href=\"../modulation/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.7": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../../transforms/z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../../transforms/z-transform/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../transforms/z-transform/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.9": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>: <a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">its chapter 9</a>; <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.5": "<a href=\"../modulation/\">Modulation · Shipping Signals on a Carrier</a>: <a href=\"../modulation/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../../transforms/z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../../transforms/z-transform/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../transforms/z-transform/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

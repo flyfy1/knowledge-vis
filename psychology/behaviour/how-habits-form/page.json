@@ -9,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成，按“先写出来”的要求从已有知识写成，出处未逐条重新查证；模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition from its own knowledge, without re-checking each source; every number comes from the page's own models and is pinned by tests."
@@ -30,5 +30,28 @@
       "crf",
       "gap"
     ]
-  }
+  },
+  "category": "psychology",
+  "subtopic": "behaviour",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/behaviour/how-habits-form/",
+  "tags": [
+    {
+      "zh": "习惯",
+      "en": "Habits"
+    },
+    {
+      "zh": "行为改变",
+      "en": "Behaviour Change"
+    },
+    {
+      "zh": "学习心理学",
+      "en": "Psychology of Learning"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

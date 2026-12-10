@@ -29,6 +29,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

@@ -59,6 +59,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

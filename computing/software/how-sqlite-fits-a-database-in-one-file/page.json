@@ -35,7 +35,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude 从零编写，文件格式对照 sqlite.org 文档，所有字节与 EXPLAIN 输出取自本机 sqlite3 3.54.0 并由 tools/crosscheck.cjs 逐字节核对（独立评审待做）。",
     "en": "Written from scratch by Claude against the sqlite.org format documents; every byte and EXPLAIN listing comes from the local sqlite3 3.54.0 and is checked byte for byte by tools/crosscheck.cjs (independent review pending)."
@@ -126,5 +126,6 @@
         "figures/dg-*.html"
       ]
     }
-  ]
+  ],
+  "status": "live"
 }

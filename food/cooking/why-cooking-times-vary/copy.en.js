@@ -347,6 +347,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
+  "site.crumb.sub": "The Physics of Cooking",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",

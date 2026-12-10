@@ -7,26 +7,74 @@
   "path": "history/economy/why-the-industrial-revolution-started-in-britain/",
   "created": "2026-12-10",
   "tags": [
-    { "zh": "工业革命", "en": "Industrial Revolution" },
-    { "zh": "经济史", "en": "Economic History" },
-    { "zh": "大分流", "en": "Great Divergence" },
-    { "zh": "蒸汽机", "en": "Steam Engine" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "工业革命",
+      "en": "Industrial Revolution"
+    },
+    {
+      "zh": "经济史",
+      "en": "Economic History"
+    },
+    {
+      "zh": "大分流",
+      "en": "Great Divergence"
+    },
+    {
+      "zh": "蒸汽机",
+      "en": "Steam Engine"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写中文和英文两版，按要求凭已有知识写成，没有逐条打开出处；模型数字由页面代码算出并有测试钉住。历史数字都是取整的近似值。2026-12-10 由 Claude（Fable）评审：只凭已有知识通读了两版，改正和放软了若干说法，没有逐条打开出处。",
     "en": "Both editions of this essay were written from scratch with Claude Code (claude-opus-5-5) from the writer's own knowledge, as requested, without opening each source; every model number comes from the page's own code and is pinned by tests. Historical figures are rounded approximations. Reviewed on 2026-12-10 by Claude (Fable), which read both editions against its own knowledge only, corrected and softened several claims, and did not open each source."
   },
   "dynamicKeys": {
-    "ch1.say": ["trap", "escape"],
-    "ch3.say": ["pays", "no"],
-    "ch3.m": ["jenny", "engine"],
-    "ch3.p": ["en", "fr", "cn"],
-    "ch7.e": ["newcomen", "smeaton", "watt", "corn1814", "corn1844", "best"],
-    "ch7.say": ["base", "watt", "later"],
-    "ch8.say": ["cross", "never"]
-  }
+    "ch1.say": [
+      "trap",
+      "escape"
+    ],
+    "ch3.say": [
+      "pays",
+      "no"
+    ],
+    "ch3.m": [
+      "jenny",
+      "engine"
+    ],
+    "ch3.p": [
+      "en",
+      "fr",
+      "cn"
+    ],
+    "ch7.e": [
+      "newcomen",
+      "smeaton",
+      "watt",
+      "corn1814",
+      "corn1844",
+      "best"
+    ],
+    "ch7.say": [
+      "base",
+      "watt",
+      "later"
+    ],
+    "ch8.say": [
+      "cross",
+      "never"
+    ]
+  },
+  "status": "live"
 }

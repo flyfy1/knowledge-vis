@@ -39,6 +39,24 @@
    ]
   },
   {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "electric-fields",
    "links": [
     {

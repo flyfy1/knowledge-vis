@@ -440,6 +440,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-web-login-works/\">What Happens When You Click Sign In</a>: <a href=\"../how-web-login-works/#ch11\">its chapter 11</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>",
   "site.rel.2": "<a href=\"../../systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>",

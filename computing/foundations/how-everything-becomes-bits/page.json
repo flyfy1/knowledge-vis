@@ -9,7 +9,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；数字由页面代码算出并有测试钉住；独立评审待做。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests; independent review pending."
@@ -29,6 +29,25 @@
       "writes": [
         "figures/dg-*.html"
       ]
+    }
+  ],
+  "category": "computing",
+  "subtopic": "foundations",
+  "stage": "senior",
+  "status": "live",
+  "path": "computing/foundations/how-everything-becomes-bits/",
+  "tags": [
+    {
+      "zh": "编码",
+      "en": "Encoding"
+    },
+    {
+      "zh": "计算的基本原理",
+      "en": "Computing from First Principles"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
     }
   ]
 }

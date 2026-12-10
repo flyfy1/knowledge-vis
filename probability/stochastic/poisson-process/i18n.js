@@ -106,12 +106,13 @@ const STR = {
     "site.crumb.sub": "随机过程与信息",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../computing/systems/how-sas-works/\">服务器硬盘为什么用 SAS</a>：<a href=\"../../../computing/systems/how-sas-works/#ch5\">该文第 5 章</a>",
-    "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
+    "site.bl.2": "<a href=\"../../../computing/systems/how-an-os-shares-a-cpu/\">一颗 CPU 怎么同时跑一百个程序</a>：<a href=\"../../../computing/systems/how-an-os-shares-a-cpu/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../computing/systems/how-sas-works/\">服务器硬盘为什么用 SAS</a>：<a href=\"../../../computing/systems/how-sas-works/#ch5\">该文第 5 章</a>",
+    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">该文第 6 章</a>；<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">该文第 10 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -218,12 +219,13 @@ const STR = {
     "site.crumb.sub": "Stochastic Processes & Information",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../../computing/systems/how-a-blockchain-agrees/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../computing/systems/how-sas-works/\">Why Server Drives Use SAS</a>: <a href=\"../../../computing/systems/how-sas-works/#ch5\">its chapter 5</a>",
-    "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
+    "site.bl.2": "<a href=\"../../../computing/systems/how-an-os-shares-a-cpu/\">How One CPU Runs a Hundred Programs at Once</a>: <a href=\"../../../computing/systems/how-an-os-shares-a-cpu/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../computing/systems/how-sas-works/\">Why Server Drives Use SAS</a>: <a href=\"../../../computing/systems/how-sas-works/#ch5\">its chapter 5</a>",
+    "site.bl.4": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch6\">its chapter 6</a>; <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

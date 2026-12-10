@@ -98,7 +98,17 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "markov-chains",
   "entropy",

@@ -265,6 +265,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Language Statistics",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch3\">its chapter 3</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../writing/how-chinese-characters-work/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",

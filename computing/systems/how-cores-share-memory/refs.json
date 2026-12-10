@@ -80,6 +80,23 @@
    ]
   },
   {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": null,
+     "to": "ch5"
+    },
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-gpu-computes",
    "links": [
     {
@@ -92,6 +109,23 @@
     },
     {
      "from": "ch12",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
+     "to": "ch7"
+    },
+    {
+     "from": "ch10",
      "to": null
     }
    ]

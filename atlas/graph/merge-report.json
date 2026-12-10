@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1284,
+    "nodes": 1418,
     "edges": 2586,
     "trails": 14,
     "questions": 124,
-    "fragments": 283
+    "fragments": 304
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -1658,6 +1658,104 @@
       ]
     },
     {
+      "concept": "acid-transaction",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "isolation-anomalies",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "serializability-conflict-graph",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "snapshot-isolation-write-skew",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "write-ahead-log-recovery",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "write-ahead-log-recovery",
+      "page": "what-a-drive-is-made-of",
+      "taughtBy": [
+        "block-device-lba-sectors",
+        "hdd-seek-rotation-latency",
+        "smr-shingled-recording-hamr",
+        "nand-cell-levels-slc-qlc",
+        "flash-endurance-ecc-tbw",
+        "flash-translation-layer-gc",
+        "storage-interface-layer-map",
+        "ssd-vs-hdd-latency-bandwidth",
+        "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "transaction-frontier",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
       "concept": "latent-heat-refrigerant",
       "page": "frozen-bubble",
       "taughtBy": [
@@ -2462,6 +2560,45 @@
       ]
     },
     {
+      "concept": "process-thread-model",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "process-thread-model",
+      "page": "how-virtual-memory-works",
+      "taughtBy": [
+        "why-virtual-addresses",
+        "pages-and-flat-tables",
+        "x86-64-page-walk",
+        "tlb-and-reach",
+        "page-walk-cost",
+        "huge-pages",
+        "page-faults",
+        "page-replacement",
+        "fork-copy-on-write",
+        "context-switch-tlb",
+        "nested-paging",
+        "vm-frontier",
+        "vm-checklist"
+      ]
+    },
+    {
       "concept": "statistical-word-segmentation",
       "page": "markov-chains",
       "taughtBy": [
@@ -2550,6 +2687,94 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "morphosyllabic-writing",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "morphosyllabic-writing",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "six-categories-of-characters",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "phono-semantic-compounds",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "phono-semantic-compounds",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "character-frequency-coverage",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "character-frequency-coverage",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "chinese-input-unicode",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "chinese-input-unicode",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
       ]
     },
     {
@@ -3239,6 +3464,92 @@
       ]
     },
     {
+      "concept": "bits-name-things",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "bits-name-things",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "hexadecimal-notation",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "bitmap-pixels-channels",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "bitmap-pixels-channels",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "bits-need-interpretation",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
       "concept": "git-repository-regions",
       "page": "how-threejs-draws-a-scene",
       "taughtBy": [
@@ -3320,6 +3631,91 @@
       ]
     },
     {
+      "concept": "habit-vs-goal-directed",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "striatum-dopamine-prediction-error",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "striatum-dopamine-prediction-error",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "habit-formation-time",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "reinforcement-schedules-variable-reward",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "habit-context-discontinuity",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "habit-change-friction-if-then",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "habit-research-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "kv-cache-vs-fixed-state",
       "page": "attention-mechanism",
       "taughtBy": [
@@ -3352,6 +3748,194 @@
       "page": "llm-sampling",
       "taughtBy": [
         "llm-sampling"
+      ]
+    },
+    {
+      "concept": "kafka-partitioned-log-segments",
+      "page": "binary-search",
+      "taughtBy": [
+        "binary-search"
+      ]
+    },
+    {
+      "concept": "kafka-partitioned-log-segments",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "kafka-record-batch-producer",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "kafka-page-cache-zero-copy",
+      "page": "how-nginx-handles-ten-thousand-connections",
+      "taughtBy": [
+        "nginx-c10k-architecture",
+        "nginx-master-worker-reload",
+        "nginx-epoll-reuseport",
+        "nginx-http-phases-location",
+        "nginx-memory-pool",
+        "nginx-smooth-weighted-round-robin",
+        "nginx-limit-req-leaky-bucket",
+        "nginx-rbtree-timers",
+        "nginx-sendfile-proxy-buffering",
+        "nginx-http3-pingora-frontier"
+      ]
+    },
+    {
+      "concept": "kafka-page-cache-zero-copy",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "kafka-isr-high-watermark",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "kafka-isr-high-watermark",
+      "page": "storage-over-a-network",
+      "taughtBy": [
+        "block-file-object-storage",
+        "nas-file-protocols",
+        "iscsi",
+        "fibre-channel-credits",
+        "network-storage-latency",
+        "rdma-roce-lossless",
+        "nvme-over-fabrics",
+        "multipath-ana-alua",
+        "replication-vs-erasure-coding",
+        "network-storage-frontier",
+        "network-storage-checklist"
+      ]
+    },
+    {
+      "concept": "k8s-declarative-api-objects",
+      "page": "how-containers-isolate-a-process",
+      "taughtBy": [
+        "container-process-not-vm",
+        "container-oci-layer-chainid",
+        "container-overlayfs-copyup",
+        "container-linux-namespaces",
+        "container-veth-bridge-nat",
+        "container-cgroups-cpu-throttling",
+        "container-cgroups-memory-oom",
+        "container-seccomp-capabilities",
+        "container-pid1-signals-zombies",
+        "container-frontier-microvm-erofs-wasi"
+      ]
+    },
+    {
+      "concept": "k8s-declarative-api-objects",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "k8s-controller-reconcile-loop",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "k8s-controller-reconcile-loop",
+      "page": "how-react-updates-the-dom",
+      "taughtBy": [
+        "react-two-phase-render-commit",
+        "react-jsx-element-object",
+        "react-fiber-double-buffer",
+        "react-key-reconciliation",
+        "react-hooks-linked-list",
+        "react-subtree-flags",
+        "react-layout-vs-passive-effect",
+        "react-event-delegation-batching",
+        "react-lanes-scheduler",
+        "react-compiler-rsc-frontier"
+      ]
+    },
+    {
+      "concept": "k8s-kubelet-sync-loop",
+      "page": "how-containers-isolate-a-process",
+      "taughtBy": [
+        "container-process-not-vm",
+        "container-oci-layer-chainid",
+        "container-overlayfs-copyup",
+        "container-linux-namespaces",
+        "container-veth-bridge-nat",
+        "container-cgroups-cpu-throttling",
+        "container-cgroups-memory-oom",
+        "container-seccomp-capabilities",
+        "container-pid1-signals-zombies",
+        "container-frontier-microvm-erofs-wasi"
+      ]
+    },
+    {
+      "concept": "k8s-service-kube-proxy",
+      "page": "how-nginx-handles-ten-thousand-connections",
+      "taughtBy": [
+        "nginx-c10k-architecture",
+        "nginx-master-worker-reload",
+        "nginx-epoll-reuseport",
+        "nginx-http-phases-location",
+        "nginx-memory-pool",
+        "nginx-smooth-weighted-round-robin",
+        "nginx-limit-req-leaky-bucket",
+        "nginx-rbtree-timers",
+        "nginx-sendfile-proxy-buffering",
+        "nginx-http3-pingora-frontier"
+      ]
+    },
+    {
+      "concept": "k8s-service-kube-proxy",
+      "page": "how-containers-isolate-a-process",
+      "taughtBy": [
+        "container-process-not-vm",
+        "container-oci-layer-chainid",
+        "container-overlayfs-copyup",
+        "container-linux-namespaces",
+        "container-veth-bridge-nat",
+        "container-cgroups-cpu-throttling",
+        "container-cgroups-memory-oom",
+        "container-seccomp-capabilities",
+        "container-pid1-signals-zombies",
+        "container-frontier-microvm-erofs-wasi"
       ]
     },
     {
@@ -5212,6 +5796,186 @@
       ]
     },
     {
+      "concept": "sqlite-file-format-pages",
+      "page": "what-a-drive-is-made-of",
+      "taughtBy": [
+        "block-device-lba-sectors",
+        "hdd-seek-rotation-latency",
+        "smr-shingled-recording-hamr",
+        "nand-cell-levels-slc-qlc",
+        "flash-endurance-ecc-tbw",
+        "flash-translation-layer-gc",
+        "storage-interface-layer-map",
+        "ssd-vs-hdd-latency-bandwidth",
+        "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "sqlite-file-format-pages",
+      "page": "binary-search",
+      "taughtBy": [
+        "binary-search"
+      ]
+    },
+    {
+      "concept": "sqlite-btree-cells",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "sqlite-vdbe-bytecode",
+      "page": "how-v8-runs-javascript",
+      "taughtBy": [
+        "v8-tiered-pipeline",
+        "v8-pointer-tagging-compression",
+        "v8-hidden-classes-map",
+        "v8-inline-caches",
+        "v8-ignition-bytecode",
+        "v8-deoptimization-osr",
+        "v8-elements-kind",
+        "v8-orinoco-gc",
+        "v8-eventloop-microtasks",
+        "v8-turboshaft-sandbox-jspi-frontier"
+      ]
+    },
+    {
+      "concept": "sqlite-vdbe-bytecode",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "sqlite-rollback-journal-atomic-commit",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "sqlite-rollback-journal-atomic-commit",
+      "page": "what-a-drive-is-made-of",
+      "taughtBy": [
+        "block-device-lba-sectors",
+        "hdd-seek-rotation-latency",
+        "smr-shingled-recording-hamr",
+        "nand-cell-levels-slc-qlc",
+        "flash-endurance-ecc-tbw",
+        "flash-translation-layer-gc",
+        "storage-interface-layer-map",
+        "ssd-vs-hdd-latency-bandwidth",
+        "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "sqlite-wal-checkpoint",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "sqlite-wal-checkpoint",
+      "page": "how-virtual-memory-works",
+      "taughtBy": [
+        "why-virtual-addresses",
+        "pages-and-flat-tables",
+        "x86-64-page-walk",
+        "tlb-and-reach",
+        "page-walk-cost",
+        "huge-pages",
+        "page-faults",
+        "page-replacement",
+        "fork-copy-on-write",
+        "context-switch-tlb",
+        "nested-paging",
+        "vm-frontier",
+        "vm-checklist"
+      ]
+    },
+    {
+      "concept": "sqlite-locking-single-writer",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "sqlite-frontier",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
       "concept": "threejs-render-call",
       "page": "computer-graphics",
       "taughtBy": [
@@ -5321,6 +6085,61 @@
         "flash-drive-sd-card-speed",
         "usb-storage-frontier-2026",
         "reading-usb-speed-labels"
+      ]
+    },
+    {
+      "concept": "pseudo-terminal",
+      "page": "how-the-os-talks-to-hardware",
+      "taughtBy": [
+        "privilege-levels",
+        "system-call",
+        "syscall-cost",
+        "mmio",
+        "interrupt-handling",
+        "napi",
+        "descriptor-ring",
+        "dma-remapping",
+        "driver-model",
+        "io-stack",
+        "epoll-io-uring",
+        "kernel-bypass",
+        "os-hardware-frontier",
+        "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "pseudo-terminal",
+      "page": "how-containers-isolate-a-process",
+      "taughtBy": [
+        "container-process-not-vm",
+        "container-oci-layer-chainid",
+        "container-overlayfs-copyup",
+        "container-linux-namespaces",
+        "container-veth-bridge-nat",
+        "container-cgroups-cpu-throttling",
+        "container-cgroups-memory-oom",
+        "container-seccomp-capabilities",
+        "container-pid1-signals-zombies",
+        "container-frontier-microvm-erofs-wasi"
+      ]
+    },
+    {
+      "concept": "tmux-client-server",
+      "page": "how-virtual-memory-works",
+      "taughtBy": [
+        "why-virtual-addresses",
+        "pages-and-flat-tables",
+        "x86-64-page-walk",
+        "tlb-and-reach",
+        "page-walk-cost",
+        "huge-pages",
+        "page-faults",
+        "page-replacement",
+        "fork-copy-on-write",
+        "context-switch-tlb",
+        "nested-paging",
+        "vm-frontier",
+        "vm-checklist"
       ]
     },
     {
@@ -5481,6 +6300,159 @@
         "rowhammer",
         "memory-frontier-2026",
         "reading-a-memory-module"
+      ]
+    },
+    {
+      "concept": "study-designs-healthy-user",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "study-designs-healthy-user",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "number-needed-to-treat",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "number-needed-to-treat",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "surrogate-endpoint",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "surrogate-endpoint",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "lead-time-overdiagnosis",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "lead-time-overdiagnosis",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "meta-analysis-forest-plot",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "meta-analysis-forest-plot",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "medical-evidence-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -5992,6 +6964,159 @@
       ]
     },
     {
+      "concept": "xray-attenuation",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "xray-attenuation",
+      "page": "photoelectric-effect",
+      "taughtBy": [
+        "photoelectric-effect"
+      ]
+    },
+    {
+      "concept": "xray-attenuation",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "ct-filtered-back-projection",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "ct-filtered-back-projection",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "ultrasound-echo-doppler",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "ultrasound-echo-doppler",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "ultrasound-echo-doppler",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "ultrasound-echo-doppler",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "mri-spin-k-space",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "mri-spin-k-space",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "mri-spin-k-space",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "mri-spin-k-space",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "mri-spin-k-space",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "radiation-dose-sievert",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "radiation-dose-sievert",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
       "concept": "coriolis-geostrophic-wind",
       "page": "pressure",
       "taughtBy": [
@@ -6235,6 +7360,54 @@
         "interpretability-ablation",
         "frontier-2026",
         "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "password-hashing-salting",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "jwt-id-token",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "jwt-id-token",
+      "page": "rsa-encryption",
+      "taughtBy": [
+        "rsa-encryption"
+      ]
+    },
+    {
+      "concept": "passkeys-webauthn",
+      "page": "a-secret-in-public",
+      "taughtBy": [
+        "key-distribution-problem",
+        "modular-arithmetic-finite-fields",
+        "one-way-function-discrete-log",
+        "diffie-hellman-key-exchange",
+        "rsa-signatures-padding",
+        "elliptic-curve-cryptography",
+        "certificates-chain-of-trust",
+        "bits-of-security",
+        "quantum-threat-shor-grover",
+        "lattices-lwe-ml-kem",
+        "post-quantum-frontier-2026"
       ]
     },
     {
@@ -8108,6 +9281,172 @@
       ]
     },
     {
+      "concept": "turing-machine",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "universal-turing-machine",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "halting-problem",
+      "page": "recursion-divide",
+      "taughtBy": [
+        "recursion-divide"
+      ]
+    },
+    {
+      "concept": "energy-systems-critical-power",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "energy-systems-critical-power",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "vo2max-oxygen-chain",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "vo2max-oxygen-chain",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "fitness-fatigue-model",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "fitness-fatigue-model",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "strength-neural-hypertrophy",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "exercise-dose-response",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "exercise-dose-response",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "exercise-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "schwarzschild-radius",
       "page": "gravity-orbits",
       "taughtBy": [
@@ -8380,6 +9719,121 @@
         "loan-amortisation",
         "monetary-transmission",
         "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "life-evaluation-vs-experience",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "income-wellbeing-log",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "income-wellbeing-log",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "income-wellbeing-log",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "easterlin-paradox-relative-income",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "hedonic-adaptation",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "hedonic-adaptation",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "peak-end-rule",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "happiness-research-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -8856,6 +10310,189 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "option-price-inputs-time-value",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-pnl-attribution-gamma",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-pnl-attribution-gamma",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "gamma-theta-tradeoff",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "gamma-theta-tradeoff",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "iv-crush-event-volatility",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "rho-rates-dividends",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "position-greeks",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "position-greeks",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-greeks-frontier-2026",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-greeks-frontier-2026",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
       ]
     },
     {
@@ -9424,6 +11061,114 @@
         "handover-hysteresis",
         "battery-internal-resistance",
         "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "realized-volatility-estimators",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "realized-volatility-estimators",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "volatility-clustering-garch",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "vix-from-option-strip",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "variance-risk-premium",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "variance-risk-premium",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "vix-futures-term-structure-roll",
+      "page": "what-the-greeks-measure",
+      "taughtBy": [
+        "option-price-inputs-time-value",
+        "option-pnl-attribution-gamma",
+        "gamma-theta-tradeoff",
+        "iv-crush-event-volatility",
+        "rho-rates-dividends",
+        "position-greeks",
+        "option-greeks-frontier-2026"
+      ]
+    },
+    {
+      "concept": "volatility-trading-frontier-2026",
+      "page": "what-the-greeks-measure",
+      "taughtBy": [
+        "option-price-inputs-time-value",
+        "option-pnl-attribution-gamma",
+        "gamma-theta-tradeoff",
+        "iv-crush-event-volatility",
+        "rho-rates-dividends",
+        "position-greeks",
+        "option-greeks-frontier-2026"
       ]
     },
     {
@@ -11524,6 +13269,188 @@
       ]
     },
     {
+      "concept": "cooking-time-thickness",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "cooking-time-thickness",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "cooking-time-thickness",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "cooking-time-thickness",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "cooking-time-thickness",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "protein-set-temperatures",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "protein-set-temperatures",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "protein-set-temperatures",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "collagen-gelatin-time",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "collagen-gelatin-time",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "collagen-gelatin-time",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "carry-over-cooking",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "carry-over-cooking",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "time-temperature-pasteurisation",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "time-temperature-pasteurisation",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "time-temperature-pasteurisation",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "cooking-frontier",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
       "concept": "protein-hydrolysis-taste",
       "page": "enzymes",
       "taughtBy": [
@@ -12506,6 +14433,87 @@
       ]
     },
     {
+      "concept": "malthusian-trap",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "malthusian-trap",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "high-wage-induced-innovation",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "industrial-enlightenment",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "great-divergence-britain-china",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "steam-engine-duty-efficiency",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "steam-engine-duty-efficiency",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "industrial-revolution-explanations",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
       "concept": "planetary-energy-balance",
       "page": "climate-energy",
       "taughtBy": [
@@ -12907,13 +14915,164 @@
       "taughtBy": [
         "working-memory-attention"
       ]
+    },
+    {
+      "concept": "asch-conformity",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "asch-conformity",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "informational-normative-influence",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "informational-normative-influence",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "informational-normative-influence",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "obedience-authority-milgram",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "bystander-diffusion-responsibility",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "pluralistic-ignorance",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "pluralistic-ignorance",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "social-influence-frontier",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "social-influence-frontier",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3041951,
+  "sizeBytes": 3208871,
   "questionsBytes": 173006,
-  "combinedBytes": 3214957,
-  "indexBytes": 53250,
+  "combinedBytes": 3381877,
+  "indexBytes": 57503,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 199430,
@@ -12930,31 +15089,31 @@
     "measurement.nodes": 46144,
     "measurement.edges": 181797,
     "measurement.questions": 30126,
-    "matter.nodes": 61642,
+    "matter.nodes": 68489,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 59198,
+    "life.nodes": 90135,
     "life.edges": 90646,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 414890,
+    "computing.nodes": 482583,
     "computing.edges": 446138,
     "computing.questions": 2766,
-    "society.nodes": 249402,
+    "society.nodes": 277744,
     "society.edges": 455856,
     "society.questions": 3743,
-    "tech.nodes": 45223,
+    "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 46609,
-    "titles.en": 54531
+    "titles.zh": 53086,
+    "titles.en": 62138
   },
   "titleBytes": {
-    "zh": 46609,
-    "en": 54531
+    "zh": 53086,
+    "en": 62138
   },
-  "upfrontBytes": 107781
+  "upfrontBytes": 119641
 }

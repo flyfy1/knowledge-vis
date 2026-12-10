@@ -216,6 +216,74 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch7",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [

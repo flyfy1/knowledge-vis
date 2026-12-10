@@ -208,6 +208,53 @@
    ]
   },
   {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {
@@ -221,6 +268,24 @@
     {
      "from": "ch8",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
     }
    ]
   }

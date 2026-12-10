@@ -349,5 +349,6 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
   "site.rel.3": "<a href=\"../a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>",
-  "site.rel.4": "<a href=\"../what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>"
+  "site.rel.4": "<a href=\"../what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>",
+  "site.rel.5": "<a href=\"../what-the-greeks-measure/\">What the Option Greeks Measure</a>"
 };

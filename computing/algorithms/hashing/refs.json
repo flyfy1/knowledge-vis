@@ -4,6 +4,41 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-web-login-works",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": null
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "a-secret-in-public",
    "links": [
     {

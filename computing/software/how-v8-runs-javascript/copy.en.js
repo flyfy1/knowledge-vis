@@ -398,6 +398,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-sqlite-fits-a-database-in-one-file/\">How SQLite Fits a Whole Database in One File</a>: <a href=\"../how-sqlite-fits-a-database-in-one-file/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">How a CPU Runs a Program</a>",
   "site.rel.2": "<a href=\"../../systems/how-a-cpu-does-math/\">How a CPU Does Math: Real Numbers, and Many at Once</a>",

@@ -29,6 +29,27 @@
    ]
   },
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": null,
+     "to": "ch10"
+    },
+    {
+     "from": "ch2",
+     "to": "ch10"
+    },
+    {
+     "from": "ch4",
+     "to": "ch10"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-nginx-handles-ten-thousand-connections",
    "links": [
     {
@@ -84,11 +105,54 @@
    ]
   },
   {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": null,
+     "to": "ch10"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-tmux-keeps-sessions-alive",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": null,
+     "to": "ch11"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-computer-boots",
    "links": [
     {
      "from": "ch11",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": null,
+     "to": "ch10"
+    },
+    {
+     "from": "ch7",
+     "to": "ch10"
     }
    ]
   },
@@ -117,6 +181,31 @@
     },
     {
      "from": "ch14",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": null,
+     "to": "ch5"
+    },
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
      "to": null
     }
    ]

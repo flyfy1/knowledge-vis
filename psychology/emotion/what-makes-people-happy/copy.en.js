@@ -339,6 +339,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Psychology & Cognition",
+  "site.crumb.sub": "Emotion & Well-being",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",

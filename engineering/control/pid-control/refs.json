@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "how-kubernetes-keeps-a-cluster-running",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-is-priced",
    "links": [
     {

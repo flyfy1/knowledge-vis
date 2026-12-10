@@ -398,6 +398,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "How Things Work",
+  "site.crumb.sub": "Medical Imaging & Devices",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>",

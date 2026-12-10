@@ -322,6 +322,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "技术原理",
   "site.crumb.sub": "家里的机器",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",

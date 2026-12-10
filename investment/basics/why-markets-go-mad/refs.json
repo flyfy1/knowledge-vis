@@ -228,6 +228,40 @@
    ]
   },
   {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": null,
+     "to": "ch5"
+    },
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

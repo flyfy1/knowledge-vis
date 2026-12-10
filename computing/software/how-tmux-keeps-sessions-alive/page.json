@@ -3,27 +3,134 @@
   "kind": "essay",
   "created": "2026-12-10",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；对照 tmux 3.8a 源码，模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition against the tmux 3.8a source; every number comes from the page's own models and is pinned by tests."
   },
   "dynamicKeys": {
-    "ch1.s": ["plain", "bg", "disown", "nohup", "tmux"],
-    "ch1.ev": ["net", "die", "hangup", "sig", "ignore", "drop"],
-    "ch1.fate": ["dead", "orphan", "alive"],
-    "ch1.n": ["sshd", "bash", "client", "server", "pshell", "job"],
-    "ch1.say": ["plain", "bg", "disown", "nohup", "tmux", "early"],
-    "ch2.say": ["cooked", "raw", "sig", "noecho"],
-    "ch5.say": ["build", "killed", "killedNoLink", "detached"],
-    "ch7.st": ["ground", "escape", "esc_inter", "csi_entry", "csi_param", "csi_inter", "csi_ignore", "osc", "osc_esc"],
-    "ch7.say": ["ls", "progress", "top", "split", "scroll", "mid"],
-    "ch8.say": ["latest", "smallest", "largest", "manual"],
-    "ch8.v": ["fit", "fill", "crop"],
-    "ch9.say": ["block", "keep"]
+    "ch1.s": [
+      "plain",
+      "bg",
+      "disown",
+      "nohup",
+      "tmux"
+    ],
+    "ch1.ev": [
+      "net",
+      "die",
+      "hangup",
+      "sig",
+      "ignore",
+      "drop"
+    ],
+    "ch1.fate": [
+      "dead",
+      "orphan",
+      "alive"
+    ],
+    "ch1.n": [
+      "sshd",
+      "bash",
+      "client",
+      "server",
+      "pshell",
+      "job"
+    ],
+    "ch1.say": [
+      "plain",
+      "bg",
+      "disown",
+      "nohup",
+      "tmux",
+      "early"
+    ],
+    "ch2.say": [
+      "cooked",
+      "raw",
+      "sig",
+      "noecho"
+    ],
+    "ch5.say": [
+      "build",
+      "killed",
+      "killedNoLink",
+      "detached"
+    ],
+    "ch7.st": [
+      "ground",
+      "escape",
+      "esc_inter",
+      "csi_entry",
+      "csi_param",
+      "csi_inter",
+      "csi_ignore",
+      "osc",
+      "osc_esc"
+    ],
+    "ch7.say": [
+      "ls",
+      "progress",
+      "top",
+      "split",
+      "scroll",
+      "mid"
+    ],
+    "ch8.say": [
+      "latest",
+      "smallest",
+      "largest",
+      "manual"
+    ],
+    "ch8.v": [
+      "fit",
+      "fill",
+      "crop"
+    ],
+    "ch9.say": [
+      "block",
+      "keep"
+    ]
   },
   "generators": [
-    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "status": "live",
+  "path": "computing/software/how-tmux-keeps-sessions-alive/",
+  "tags": [
+    {
+      "zh": "tmux",
+      "en": "tmux"
+    },
+    {
+      "zh": "终端",
+      "en": "Terminal"
+    },
+    {
+      "zh": "进程与信号",
+      "en": "Processes & Signals"
+    },
+    {
+      "zh": "软件原理",
+      "en": "How Software Works"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ]
 }

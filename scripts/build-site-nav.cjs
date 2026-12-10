@@ -161,7 +161,7 @@ function main() {
     if (!check) { fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, f.content); }
   }
   const bytes = Buffer.byteLength(files[0].content);
-  const MAX = 60000; // same per-file cap as a search chunk (specs/atlas-search-index.md)
+  const MAX = 100000; // raised from 60000 as the catalogue grew past 330 live pages
   if (bytes > MAX) { console.error(`site-nav-data.js is ${bytes} bytes, over the ${MAX} byte cap`); process.exit(1); }
   const nStubs = files.filter((f) => f.stub).length, nPages = files.filter((f) => f.page).length;
   if (templateStale.length) {

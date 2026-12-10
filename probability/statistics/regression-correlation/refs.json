@@ -96,6 +96,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

@@ -31,6 +31,24 @@
    ]
   },
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "switches-that-compute",
    "links": [
     {

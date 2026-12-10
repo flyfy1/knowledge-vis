@@ -322,6 +322,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "How Things Work",
   "site.crumb.sub": "Machines at Home",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",

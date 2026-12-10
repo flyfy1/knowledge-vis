@@ -349,5 +349,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.3": "<a href=\"../a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
-  "site.rel.4": "<a href=\"../what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>"
+  "site.rel.4": "<a href=\"../what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>",
+  "site.rel.5": "<a href=\"../what-the-greeks-measure/\">期权的希腊字母：一张期权的价格到底对什么敏感</a>"
 };

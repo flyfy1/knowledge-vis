@@ -205,9 +205,10 @@ const STR = {
     "site.bl.19": "<a href=\"../../stochastic/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>：<a href=\"../../stochastic/monte-carlo/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.20": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.21": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.22": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../../../signal/control/kalman/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.23": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.24": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.22": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>",
+    "site.bl.23": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../../../signal/control/kalman/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.24": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.25": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -404,9 +405,10 @@ const STR = {
     "site.bl.19": "<a href=\"../../stochastic/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>: <a href=\"../../stochastic/monte-carlo/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.20": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.21": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.22": "<a href=\"../../../signal/control/kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../../../signal/control/kalman/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.23": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.24": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.22": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>",
+    "site.bl.23": "<a href=\"../../../signal/control/kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../../../signal/control/kalman/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.24": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.25": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

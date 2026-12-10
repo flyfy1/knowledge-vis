@@ -338,6 +338,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "语言与语言学",
+  "site.crumb.sub": "文字",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
   "site.rel.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",

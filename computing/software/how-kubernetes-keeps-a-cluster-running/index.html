@@ -157,6 +157,7 @@
     <p class="sub" data-i18n-html="hero.sub"><code>kubectl apply</code> 一份 YAML 之后，谁在什么时候做了什么，<br>才让三个副本出现在三台机器上，挂掉一个又自己补上？</p>
     <p class="lead" data-i18n-html="hero.lead">很多人把 Kubernetes 想成一个“很聪明的调度器”：你说要跑什么，它算好放哪儿，然后盯着。真实的结构恰好相反：没有总指挥，只有一张写着“想要什么样子”的表，和一群各管一小段的程序，每个只盯着和自己有关的几行，现实和表不一样就改一点，然后继续盯。这篇按顺序拆开：对象为什么只写目标（第 1 章）；API server 和 etcd 怎样保存唯一的真相并推送变化（第 2 章）；一次 <code>kubectl apply</code> 引发的接力（第 3 章）；控制器内部的缓存、队列和水平触发（第 4 章）；调度器的筛选和打分（第 5 章）；kubelet 怎样把 Pod 变成进程、又把它赶走（第 6 章）；滚动更新的算术（第 7 章）；一个不存在的 IP 怎样分流（第 8 章）；自定义资源和 operator（第 9 章）；然后是前沿，和出问题时先问的三件事。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章由 AI（Claude）按要求从自己的知识写成，以 <strong>Kubernetes v1.34</strong>（2025 年 8 月发布）的设计为准，没有在这个版本的源码上逐行复核；文中引用的默认值和源码包名都按作者所知写出，<code>BRIEF.md</code> 把每一条列成待核对清单。五个实验都是玩具模型：动作顺序和判断规则照着真实控制器写，时间上的假设（比如容器多久就绪）会在图注里标明。读之前最好知道容器是什么：命名空间、cgroups 和容器网络在<a href="../how-containers-isolate-a-process/">容器是如何把一个进程关进沙盒的</a>里讲过，这里只链接不重讲；etcd 内部的 Raft 共识留给本系列后面专门拆 etcd 的一篇；“反馈控制”这个一般概念见<a href="../../../signal/control/inverted-pendulum/#step2">反馈与控制</a>。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-kubernetes-keeps-a-cluster-running-20261210" data-source-revision="57f70623bc32e552b3539365a4f46781a2402bb9" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，没有在固定版本的源码上逐行复核；中英文由同一模型完成，默认值与版本日期列在 BRIEF.md 待核对清单里，独立评审待做。</span><span class="provenance-en" lang="en">Written by Claude (claude-opus-5-5) from its own knowledge, as requested, without re-reading the source at a pinned tag line by line; one model wrote both editions. Defaults and release dates are listed for checking in BRIEF.md. Independent review pending.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：Kubernetes 怎么让集群自己保持想要的样子。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How Kubernetes Keeps a Cluster the Way You Declared It.</span></p><p>claude-code-how-kubernetes-keeps-a-cluster-running-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/57f70623bc32e552b3539365a4f46781a2402bb9"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 57f70623</a></p></details>
   </div>
 </header>
 
@@ -423,10 +424,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>按 <strong>Kubernetes v1.34</strong>（2025 年 8 月）的设计与默认值写成，来自作者的知识，未在该版本源码上逐行复核。涉及的源码包：<code>staging/src/k8s.io/apiserver</code>（API server、watch 缓存）、<code>client-go/tools/cache</code> 与 <code>client-go/util/workqueue</code>（informer、DeltaFIFO、工作队列）、<code>pkg/controller/replicaset</code>、<code>pkg/controller/deployment</code>、<code>pkg/controller/nodelifecycle</code>、<code>pkg/scheduler/framework</code>、<code>pkg/kubelet</code>、<code>pkg/proxy</code>。另参考 kubernetes.io 概念文档、kubernetes/community 的 API 约定、kubernetes/enhancements 的 KEP、Verma 等（EuroSys 2015）的 Borg 论文和 Burns 等（ACM Queue 2016）《Borg, Omega, and Kubernetes》。待核对项列在本页目录的 <code>BRIEF.md</code> 里。</p><p><strong>模型。</strong>五个实验由 <code>models.js</code> 里的确定性脚本运行，不连接真实集群：控制循环按 ReplicaSet 的差值和节点生命周期控制器的超时推进；工作队列按 client-go 的去重与限速语义；调度器实现资源筛选、污点和两个打分公式；滚动更新按先扩新、再缩旧的顺序；Service 按 iptables 概率链、nftables 取模和 IPVS 轮询分配连接。容器启动时间等参数是模型假设。<code>tests/models.cjs</code> 从模型重新推导正文里的每个数字。本文由 AI（Claude）写作。</p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210b"></script>
+<script src="copy.zh.js?v=20261210b"></script>
+<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
+<script src="app.js?v=20261210b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

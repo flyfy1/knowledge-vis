@@ -37,6 +37,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

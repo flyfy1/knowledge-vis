@@ -3,29 +3,149 @@
   "kind": "essay",
   "created": "2026-12-10",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具引擎，文中的数字由它们算出并有测试钉住；2026-12-10 由 Antigravity（Gemini 4 Hydrogen）独立复核。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy engines that run on the page, and every number in the text comes from them and is pinned by tests; independently reviewed on 2026-12-10 by Antigravity (Gemini 4 Hydrogen)."
   },
   "dynamicKeys": {
-    "ch2.sc": ["dirty", "nrr", "phantom", "lost", "skew", "booking"],
-    "ch2.pg": ["dirty", "nrr", "phantom", "lost", "skew", "booking"],
-    "ch2.why": ["dirty", "nrr", "phantom", "lost", "skew", "booking"],
-    "ch2.op": ["r", "w", "count", "c", "a", "wait", "deadlock", "fcw", "ssi", "edge"],
-    "ch2.fate": ["c", "a", "run"],
-    "ch5w.fate": ["off", "stay", "a", "run"],
-    "ch5w.say": ["serial", "skew", "blocked", "ssi", "safe"],
-    "ch6.ev": ["begin", "upd", "flush", "commit"],
-    "ch6.say": ["ok", "lostCommit", "keptLoser", "both"],
-    "ch8.ev": ["prepare", "vote1", "vote2", "decide", "tell1", "tell2", "end"],
-    "ch8.st": ["working", "prepared", "committed", "aborted"],
-    "ch8.out": ["commit", "abort", "pending"],
-    "ch8.say": ["none", "early", "blocked", "settled", "recovered"],
-    "ch8.dec": ["commit", "none"]
+    "ch2.sc": [
+      "dirty",
+      "nrr",
+      "phantom",
+      "lost",
+      "skew",
+      "booking"
+    ],
+    "ch2.pg": [
+      "dirty",
+      "nrr",
+      "phantom",
+      "lost",
+      "skew",
+      "booking"
+    ],
+    "ch2.why": [
+      "dirty",
+      "nrr",
+      "phantom",
+      "lost",
+      "skew",
+      "booking"
+    ],
+    "ch2.op": [
+      "r",
+      "w",
+      "count",
+      "c",
+      "a",
+      "wait",
+      "deadlock",
+      "fcw",
+      "ssi",
+      "edge"
+    ],
+    "ch2.fate": [
+      "c",
+      "a",
+      "run"
+    ],
+    "ch5w.fate": [
+      "off",
+      "stay",
+      "a",
+      "run"
+    ],
+    "ch5w.say": [
+      "serial",
+      "skew",
+      "blocked",
+      "ssi",
+      "safe"
+    ],
+    "ch6.ev": [
+      "begin",
+      "upd",
+      "flush",
+      "commit"
+    ],
+    "ch6.say": [
+      "ok",
+      "lostCommit",
+      "keptLoser",
+      "both"
+    ],
+    "ch8.ev": [
+      "prepare",
+      "vote1",
+      "vote2",
+      "decide",
+      "tell1",
+      "tell2",
+      "end"
+    ],
+    "ch8.st": [
+      "working",
+      "prepared",
+      "committed",
+      "aborted"
+    ],
+    "ch8.out": [
+      "commit",
+      "abort",
+      "pending"
+    ],
+    "ch8.say": [
+      "none",
+      "early",
+      "blocked",
+      "settled",
+      "recovered"
+    ],
+    "ch8.dec": [
+      "commit",
+      "none"
+    ]
   },
   "generators": [
-    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "senior",
+  "status": "live",
+  "path": "computing/systems/how-a-database-keeps-its-promises/",
+  "tags": [
+    {
+      "zh": "数据库",
+      "en": "Databases"
+    },
+    {
+      "zh": "事务与隔离",
+      "en": "Transactions & Isolation"
+    },
+    {
+      "zh": "崩溃恢复",
+      "en": "Crash Recovery"
+    },
+    {
+      "zh": "计算机基础",
+      "en": "CS Fundamentals"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ]
 }

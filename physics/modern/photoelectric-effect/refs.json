@@ -62,6 +62,15 @@
    ]
   },
   {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-chips-are-hard",
    "links": [
     {

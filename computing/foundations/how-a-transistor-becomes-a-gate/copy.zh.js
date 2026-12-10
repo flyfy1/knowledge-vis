@@ -383,5 +383,6 @@ window.ESSAY_COPY.zh = {
   "footer": "<p><strong>来源（凭作者和评审者的知识写成，未逐条打开核对）。</strong>J. M. Rabaey、A. Chandrakasan、B. Nikolić，Digital Integrated Circuits: A Design Perspective，第 2 版，Prentice Hall 2003（反相器、噪声容限、对偶网络、动态功耗）。N. Weste、D. Harris，CMOS VLSI Design: A Circuits and Systems Perspective，第 4 版，Addison-Wesley 2010（开关级模型、逻辑努力、标准单元、FO4）。T. Sakurai、A. R. Newton，Alpha-power law MOSFET model，IEEE JSSC 25(2)，1990。R. Landauer，Irreversibility and heat generation in the computing process，IBM J. Res. Dev. 5(3)，1961。F. Wanlass、C. T. Sah，Nanowatt logic using field-effect metal-oxide semiconductor triodes，ISSCC 1963。R. H. Dennard 等，Design of ion-implanted MOSFET's with very small physical dimensions，IEEE JSSC 9(5)，1974。</p><p><strong>前沿（第 9 章）。</strong>英特尔 22 纳米三栅晶体管发布（2011）；三星 3 纳米 GAA 量产公告（2022）；台积电 N2、英特尔 18A 量产公告（2025）；IEDM 2023 上英特尔与台积电的堆叠 CFET 反相器论文；Vaire Computing 的测试芯片公告（2025）；复旦大学团队的二维半导体处理器（Nature，2025）；imec 逻辑路线图。日期和细节以原始公告和论文为准。</p><p><strong>模型。</strong>一个虚构的玩具工艺：V<sub>DD</sub> 1 伏，阈值 0.3 伏，平方律晶体管加沟道长度调制，P 管迁移率为 N 管一半。第 2、7 章是一个节点的时间积分；第 3 章对每个输入电压用二分法求输出；第 4 章逐级迭代那条传输曲线，噪声有界，用固定种子；第 5 章是开关级的穷举；第 6 章把整个环形振荡器在时间上积分，功率是模拟中累计的电流乘电压。这篇文章由 Claude（Anthropic 的 AI）写成；2026-12-10 由另一个 Claude 实例凭自己的知识评审并修订，没有打开出处逐条核对。</p>",
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
-  "site.crumb.cat": "计算与智能"
+  "site.crumb.cat": "计算与智能",
+  "site.crumb.sub": "计算基础"
 };

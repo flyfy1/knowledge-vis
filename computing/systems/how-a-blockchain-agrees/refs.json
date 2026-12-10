@@ -148,7 +148,26 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "hashing",
   "a-secret-in-public",

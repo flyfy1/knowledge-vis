@@ -10,6 +10,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-transistor-becomes-a-gate",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-power-reaches-the-cpu",
    "links": [
     {

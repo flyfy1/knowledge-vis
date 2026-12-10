@@ -354,6 +354,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "心理与认知",
+  "site.crumb.sub": "社会心理",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",
   "site.rel.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>",

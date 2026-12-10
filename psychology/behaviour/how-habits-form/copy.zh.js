@@ -334,6 +334,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "心理与认知",
+  "site.crumb.sub": "行为",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",

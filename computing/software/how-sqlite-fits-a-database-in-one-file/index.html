@@ -171,6 +171,7 @@
     <p class="sub" data-i18n-html="hero.sub">一条 INSERT 之后，那个 .db 文件里到底改了哪些字节，<br>写到一半断电，为什么它不会坏？</p>
     <p class="lead" data-i18n-html="hero.lead">你手机里的通讯录、短信、浏览器的历史记录和书签、很多聊天软件的本地消息库，底下多半是同一种东西：一个叫 SQLite 的 C 语言库，和它管着的一个普通文件。没有数据库服务器，没有端口，没有后台进程；程序把这个库链接进来，打开一个文件，就有了一个支持 SQL、支持事务、断电不坏的数据库。这篇文章只追一个问题：<strong>一条 INSERT 之后，那个文件里到底改了哪些字节，写到一半断电时它靠什么不坏？</strong> 十一章依次是：分层、文件头与页、一行怎么编码、页怎么长成树、字节码与规划器、回滚日志、WAL、文件锁、可靠性账本、前沿，以及出问题时先问的三件事。</p>
     <p class="note" data-i18n-html="hero.note"><strong>这篇由 AI 撰写。</strong>文件格式按 sqlite.org 的 fileformat2.html、atomiccommit.html、wal.html、lockingv3.html 等文档，代码位置只引到源文件和函数名，没有逐行核对某个发布标签。所有字节级的例子都在本机 macOS 自带的 <strong>sqlite3 3.54.0</strong>（2026-04-09 构建）上生成，页面里的模型由 tools/crosscheck.cjs 逐字节对照它的输出。最好先知道磁盘按块读写（<a href="../../systems/what-a-drive-is-made-of/#ch1">块设备与扇区</a>）、<code>fsync()</code> 要穿过哪几层（<a href="../../systems/how-the-os-talks-to-hardware/#ch10">一次 read() 穿过的每一层</a>）。通用的 B 树、事务和预写日志理论属于计算机基础系列，这里只复述两三句；PostgreSQL 的做法见<a href="../how-postgresql-runs-a-query/">PostgreSQL 如何执行一条查询</a>。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-sqlite-fits-a-database-in-one-file-20261210" data-source-revision="c1b5295e7914e0ff4be22ddde359fad17d7af124" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude 从零编写，文件格式对照 sqlite.org 文档，所有字节与 EXPLAIN 输出取自本机 sqlite3 3.54.0 并由 tools/crosscheck.cjs 逐字节核对（独立评审待做）。</span><span class="provenance-en" lang="en">Written from scratch by Claude against the sqlite.org format documents; every byte and EXPLAIN listing comes from the local sqlite3 3.54.0 and is checked byte for byte by tools/crosscheck.cjs (independent review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：SQLite 怎么把一整个数据库装进一个文件。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How SQLite Fits a Whole Database in One File.</span></p><p>claude-code-how-sqlite-fits-a-database-in-one-file-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/c1b5295e7914e0ff4be22ddde359fad17d7af124"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · c1b5295e</a></p></details>
   </div>
 </header>
 
@@ -531,10 +532,10 @@ t|t_qty|40 1</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>sqlite.org 的 fileformat2.html、atomiccommit.html、wal.html、lockingv3.html、howtocorrupt.html、testing.html、arch.html、opcode.html、queryplanner-ng.html。代码只引到文件和函数（btree.c 的 <code>balance_deeper</code> / <code>balance_quick</code> / <code>balance_nonroot</code>、pager.c、wal.c、vdbe.c、where.c、os_unix.c），没有在某个发布标签上逐行核对。字节、EXPLAIN 输出和默认值取自本机 macOS 自带的 sqlite3 3.54.0（2026-04-09 构建，每页保留 12 字节）。未核对项见 <code>BRIEF.md</code>。</p><p><strong>模型与交叉验证。</strong>五个模型由 <code>models.js</code> 重写；<code>tools/crosscheck.cjs</code> 调用本机 sqlite3，逐字节比对 0 到 120 行（含溢出页）的整个文件、20 万行表的叶子页数和树高、四段 EXPLAIN 清单与查询结果，并验证一个真实 WAL 文件的校验和。本文由 Claude（AI）撰写。</p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210b"></script>
+<script src="copy.zh.js?v=20261210b"></script>
+<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
+<script src="app.js?v=20261210b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

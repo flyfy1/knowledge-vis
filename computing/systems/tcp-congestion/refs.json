@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-nginx-handles-ten-thousand-connections",
    "links": [
     {

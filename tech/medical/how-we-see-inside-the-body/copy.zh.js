@@ -398,6 +398,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "技术原理",
+  "site.crumb.sub": "医学影像与设备",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/photoelectric-effect/\">光电效应 · 光是一份一份的</a>",

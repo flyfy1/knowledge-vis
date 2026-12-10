@@ -347,6 +347,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
+  "site.crumb.sub": "烹饪的物理",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",

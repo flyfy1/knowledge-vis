@@ -155,6 +155,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-a-heat-pump-moves-heat",
    "links": [
     {

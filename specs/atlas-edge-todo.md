@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1640 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **530 to do**.
+1786 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **676 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1408,6 +1408,102 @@ anchor; a link to the page top has no anchor).
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
 
+## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy
+
+- `how-a-transistor-becomes-a-gate` → `power-converters#step2`: ? → capacitor
+- `how-a-transistor-becomes-a-gate#ch6` → `power-converters#step2`: gate-delay-fan-out → capacitor
+
+## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make
+
+- `how-a-transistor-becomes-a-gate` → `why-chips-are-hard`
+- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch1`: nmos-pmos-switch → semiconductor-doping
+- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch2`: nmos-pmos-switch → pn-junction
+- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch3`: nmos-pmos-switch → mosfet-subthreshold-swing
+- `how-a-transistor-becomes-a-gate#ch3` → `why-chips-are-hard#ch4`: cmos-inverter → dennard-scaling
+- `how-a-transistor-becomes-a-gate#ch6` → `why-chips-are-hard#ch9`: gate-delay-fan-out → interconnect-rc-delay
+- `how-a-transistor-becomes-a-gate#ch7` → `why-chips-are-hard#ch4`: ? → dennard-scaling
+- `how-a-transistor-becomes-a-gate#ch7` → `why-chips-are-hard#ch3`: ? → mosfet-subthreshold-swing
+- `how-a-transistor-becomes-a-gate#ch8` → `why-chips-are-hard#ch8`: ? → finfet-gaa
+- `how-a-transistor-becomes-a-gate#ch8` → `why-chips-are-hard#ch9`: ? → interconnect-rc-delay
+- `how-a-transistor-becomes-a-gate#ch9` → `why-chips-are-hard#ch11`: cmos-logic-frontier-2026 → semiconductor-frontier
+- `how-a-transistor-becomes-a-gate#ch9` → `why-chips-are-hard#ch3`: cmos-logic-frontier-2026 → mosfet-subthreshold-swing
+- `how-a-transistor-becomes-a-gate#ch10` → `why-chips-are-hard`
+
+## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
+
+- `how-a-transistor-becomes-a-gate` → `switches-that-compute`
+- `how-a-transistor-becomes-a-gate#ch1` → `switches-that-compute#ch1`: ? → relay-logic-gates
+- `how-a-transistor-becomes-a-gate#ch5` → `switches-that-compute#ch2`: cmos-pull-up-pull-down → nand-universality
+- `how-a-transistor-becomes-a-gate#ch8` → `switches-that-compute#ch11`: ? → real-processor-scale
+- `how-a-transistor-becomes-a-gate#ch10` → `switches-that-compute`
+
+## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 电是怎么送进 CPU 的 / How Power Reaches the CPU
+
+- `how-a-transistor-becomes-a-gate#ch6` → `how-power-reaches-the-cpu#ch2`: gate-delay-fan-out → dynamic-power
+- `how-a-transistor-becomes-a-gate#ch7` → `how-power-reaches-the-cpu#ch2`: ? → dynamic-power
+- `how-a-transistor-becomes-a-gate#ch10` → `how-power-reaches-the-cpu`
+
+## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
+
+- `how-a-transistor-becomes-a-gate#ch10` → `how-a-cpu-runs-a-program`
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+
+- `how-everything-becomes-bits` → `entropy`
+- `how-everything-becomes-bits#ch1` → `entropy#step2`: bits-name-things → information-entropy
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
+
+- `how-everything-becomes-bits` → `switches-that-compute`
+- `how-everything-becomes-bits#ch2` → `switches-that-compute#ch3`: hexadecimal-notation → binary-numbers
+- `how-everything-becomes-bits#ch2` → `switches-that-compute#ch4`: hexadecimal-notation → ripple-carry-adder
+- `how-everything-becomes-bits#ch3` → `switches-that-compute#ch5`: ? → twos-complement-overflow
+- `how-everything-becomes-bits#ch3` → `switches-that-compute#ch10`: ? → floating-point-rounding
+- `how-everything-becomes-bits#ch8` → `switches-that-compute#ch9`: bits-need-interpretation → stored-program-machine
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
+
+- `how-everything-becomes-bits` → `how-a-cpu-does-math`
+- `how-everything-becomes-bits#ch3` → `how-a-cpu-does-math#ch1`: ? → ieee754-bit-layout
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+
+- `how-everything-becomes-bits` → `sampling`
+- `how-everything-becomes-bits#ch7` → `sampling#step3`: ? → sampling
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一根线到底能传多少信息 / How Much a Wire Can Carry
+
+- `how-everything-becomes-bits` → `how-much-a-wire-can-carry`
+- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch2`: ? → source-coding-huffman-arithmetic
+- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch3`: ? → compression-is-prediction
+- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch8`: ? → reed-solomon
+- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry`
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一部手机里的十个道理 / Ten Ideas Inside One Phone
+
+- `how-everything-becomes-bits#ch6` → `inside-a-phone#screen`: bitmap-pixels-channels → metamerism-rgb-subpixels
+- `how-everything-becomes-bits#ch9` → `inside-a-phone#ecc`: ? → hamming-code
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
+
+- `how-everything-becomes-bits#ch6` → `how-pixels-reach-a-screen`: bitmap-pixels-channels → ?
+
+## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
+
+- `what-computers-cannot-compute` → `switches-that-compute#ch9`: ? → stored-program-machine
+- `what-computers-cannot-compute` → `switches-that-compute#ch2`: ? → nand-universality
+- `what-computers-cannot-compute#ch3` → `switches-that-compute#ch9`: universal-turing-machine → stored-program-machine
+- `what-computers-cannot-compute#ch4` → `switches-that-compute#ch2`: ? → nand-universality
+
+## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
+
+- `what-computers-cannot-compute` → `what-quantum-computers-do#ch8`: ? → quantum-speedup-limits
+- `what-computers-cannot-compute#ch9` → `what-quantum-computers-do#ch8`: ? → quantum-speedup-limits
+
+## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 排序与大 O · 增长的形状 / Sorting & Big O · The Shape of Growth
+
+- `what-computers-cannot-compute` → `sorting#step4`: ? → big-o-notation
+
 ## 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
 - `how-a-chatbot-writes#ch5` → `attention-mechanism#step0`: attention-head → ?
@@ -1558,6 +1654,94 @@ anchor; a link to the page top has no anchor).
 
 - `how-git-stores-history#ch11` → `how-threejs-draws-a-scene`
 
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
+
+- `how-kafka-stores-a-stream` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
+- `how-kafka-stores-a-stream#ch2` → `how-the-os-talks-to-hardware#ch10`: kafka-partitioned-log-segments → io-stack
+- `how-kafka-stores-a-stream#ch4` → `how-the-os-talks-to-hardware#ch10`: kafka-page-cache-zero-copy → io-stack
+- `how-kafka-stores-a-stream#ch11` → `how-the-os-talks-to-hardware`
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
+
+- `how-kafka-stores-a-stream` → `distributed-systems#step0`: ? → quorum-replication
+- `how-kafka-stores-a-stream#ch5` → `distributed-systems#step0`: kafka-isr-high-watermark → quorum-replication
+- `how-kafka-stores-a-stream#ch11` → `distributed-systems`
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
+
+- `how-kafka-stores-a-stream#ch1` → `how-postgresql-runs-a-query#ch9`: ? → pg-wal-full-page-writes
+- `how-kafka-stores-a-stream#ch4` → `how-postgresql-runs-a-query#ch9`: kafka-page-cache-zero-copy → pg-wal-full-page-writes
+- `how-kafka-stores-a-stream#ch11` → `how-postgresql-runs-a-query`
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `how-kafka-stores-a-stream#ch1` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
+- `how-kafka-stores-a-stream#ch4` → `how-redis-answers-in-microseconds#ch7`: kafka-page-cache-zero-copy → redis-bgsave-cow-aof
+- `how-kafka-stores-a-stream#ch11` → `how-redis-answers-in-microseconds`
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
+
+- `how-kafka-stores-a-stream#ch1` → `how-a-blockchain-agrees#ch1`: ? → hash-chain-tamper-evidence
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
+
+- `how-kafka-stores-a-stream#ch2` → `binary-search`: kafka-partitioned-log-segments → ?
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
+
+- `how-kafka-stores-a-stream#ch3` → `hashing`: kafka-record-batch-producer → ?
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
+
+- `how-kafka-stores-a-stream#ch4` → `how-nginx-handles-ten-thousand-connections#ch9`: kafka-page-cache-zero-copy → nginx-sendfile-proxy-buffering
+- `how-kafka-stores-a-stream#ch11` → `how-nginx-handles-ten-thousand-connections`
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 芯片之间怎么共用内存 / How Chips Share Memory
+
+- `how-kafka-stores-a-stream#ch4` → `coherent-interconnects#ch1`: kafka-page-cache-zero-copy → copy-or-share
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 网络流 · 一封消息的旅程 / Network Flow · A Message’s Journey
+
+- `how-kafka-stores-a-stream#ch4` → `tcp-congestion#step4`: kafka-page-cache-zero-copy → tcp-congestion-control
+
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 隔着网线的硬盘 / Drives Across a Wire
+
+- `how-kafka-stores-a-stream#ch5` → `storage-over-a-network#ch9`: kafka-isr-high-watermark → replication-vs-erasure-coding
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
+
+- `how-kubernetes-keeps-a-cluster-running` → `how-containers-isolate-a-process`
+- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch5`: k8s-kubelet-sync-loop → container-veth-bridge-nat
+- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch4`: k8s-kubelet-sync-loop → container-linux-namespaces
+- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch9`: k8s-kubelet-sync-loop → container-pid1-signals-zombies
+- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch6`: k8s-kubelet-sync-loop → container-cgroups-cpu-throttling
+- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch7`: k8s-kubelet-sync-loop → container-cgroups-memory-oom
+- `how-kubernetes-keeps-a-cluster-running#ch8` → `how-containers-isolate-a-process#ch5`: k8s-service-kube-proxy → container-veth-bridge-nat
+- `how-kubernetes-keeps-a-cluster-running#ch11` → `how-containers-isolate-a-process`
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-kubernetes-keeps-a-cluster-running` → `inverted-pendulum#step2`: ? → feedback
+- `how-kubernetes-keeps-a-cluster-running#ch1` → `inverted-pendulum#step2`: k8s-declarative-api-objects → feedback
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
+
+- `how-kubernetes-keeps-a-cluster-running#ch2` → `distributed-systems#step0`: ? → quorum-replication
+- `how-kubernetes-keeps-a-cluster-running#ch11` → `distributed-systems`
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → React 如何更新网页 / How React Updates the DOM
+
+- `how-kubernetes-keeps-a-cluster-running#ch4` → `how-react-updates-the-dom#ch4`: ? → react-key-reconciliation
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
+
+- `how-kubernetes-keeps-a-cluster-running#ch8` → `how-nginx-handles-ten-thousand-connections#ch6`: k8s-service-kube-proxy → nginx-smooth-weighted-round-robin
+- `how-kubernetes-keeps-a-cluster-running#ch11` → `how-nginx-handles-ten-thousand-connections`
+
+## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
+
+- `how-kubernetes-keeps-a-cluster-running#ch9` → `pid-control#step1`: ? → pid-controller
+
 ## LLVM 如何把源码编译成机器码 / How LLVM Compiles Your Code → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
 - `how-llvm-compiles-your-code` → `switches-that-compute#ch1`: ? → relay-logic-gates
@@ -1608,14 +1792,105 @@ anchor; a link to the page top has no anchor).
 - `how-redis-answers-in-microseconds#ch1` → `why-compute-waits-for-memory#ch1`: redis-event-loop → pipeline-memory-stall
 - `how-redis-answers-in-microseconds#ch11` → `why-compute-waits-for-memory`
 
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 硬盘里到底是什么 / What a Drive Is Made Of
+
+- `how-sqlite-fits-a-database-in-one-file` → `what-a-drive-is-made-of#ch1`: ? → block-device-lba-sectors
+- `how-sqlite-fits-a-database-in-one-file#ch2` → `what-a-drive-is-made-of#ch1`: sqlite-file-format-pages → block-device-lba-sectors
+- `how-sqlite-fits-a-database-in-one-file#ch11` → `what-a-drive-is-made-of`
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
+
+- `how-sqlite-fits-a-database-in-one-file` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
+- `how-sqlite-fits-a-database-in-one-file#ch11` → `how-the-os-talks-to-hardware`
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
+
+- `how-sqlite-fits-a-database-in-one-file` → `how-postgresql-runs-a-query`
+- `how-sqlite-fits-a-database-in-one-file#ch1` → `how-postgresql-runs-a-query#ch1`: ? → pg-query-pipeline
+- `how-sqlite-fits-a-database-in-one-file#ch4` → `how-postgresql-runs-a-query#ch7`: sqlite-btree-cells → pg-nbtree-lehman-yao
+- `how-sqlite-fits-a-database-in-one-file#ch5` → `how-postgresql-runs-a-query#ch1`: sqlite-vdbe-bytecode → pg-query-pipeline
+- `how-sqlite-fits-a-database-in-one-file#ch6` → `how-postgresql-runs-a-query#ch9`: sqlite-rollback-journal-atomic-commit → pg-wal-full-page-writes
+- `how-sqlite-fits-a-database-in-one-file#ch7` → `how-postgresql-runs-a-query#ch4`: sqlite-wal-checkpoint → pg-mvcc-snapshot
+- `how-sqlite-fits-a-database-in-one-file#ch11` → `how-postgresql-runs-a-query`
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
+
+- `how-sqlite-fits-a-database-in-one-file#ch2` → `binary-search`: sqlite-file-format-pages → ?
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript
+
+- `how-sqlite-fits-a-database-in-one-file#ch5` → `how-v8-runs-javascript#ch5`: sqlite-vdbe-bytecode → v8-ignition-bytecode
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 虚拟内存是怎么工作的 / How Virtual Memory Works
+
+- `how-sqlite-fits-a-database-in-one-file#ch7` → `how-virtual-memory-works#ch9`: sqlite-wal-checkpoint → fork-copy-on-write
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
+
+- `how-sqlite-fits-a-database-in-one-file#ch11` → `hashing`
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `how-sqlite-fits-a-database-in-one-file#ch11` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
+
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
 - `how-threejs-draws-a-scene#ch14` → `robot-kinematics`
+
+## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
+
+- `how-tmux-keeps-sessions-alive` → `how-the-os-talks-to-hardware#ch2`: ? → system-call
+- `how-tmux-keeps-sessions-alive` → `how-the-os-talks-to-hardware#ch11`: ? → epoll-io-uring
+- `how-tmux-keeps-sessions-alive#ch11` → `how-the-os-talks-to-hardware`
+
+## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 虚拟内存是怎么工作的 / How Virtual Memory Works
+
+- `how-tmux-keeps-sessions-alive` → `how-virtual-memory-works#ch9`: ? → fork-copy-on-write
+- `how-tmux-keeps-sessions-alive#ch11` → `how-virtual-memory-works`
+
+## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
+
+- `how-tmux-keeps-sessions-alive` → `how-nginx-handles-ten-thousand-connections#ch3`: ? → nginx-epoll-reuseport
+- `how-tmux-keeps-sessions-alive#ch9` → `how-nginx-handles-ten-thousand-connections#ch3`: ? → nginx-epoll-reuseport
+- `how-tmux-keeps-sessions-alive#ch11` → `how-nginx-handles-ten-thousand-connections`
+
+## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
+
+- `how-tmux-keeps-sessions-alive#ch3` → `how-containers-isolate-a-process#ch9`: ? → container-pid1-signals-zombies
+- `how-tmux-keeps-sessions-alive#ch11` → `how-containers-isolate-a-process`
+
+## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `how-tmux-keeps-sessions-alive#ch9` → `how-redis-answers-in-microseconds#ch1`: ? → redis-event-loop
 
 ## V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
 
 - `how-v8-runs-javascript` → `how-a-cpu-runs-a-program`
 - `how-v8-runs-javascript#ch11` → `how-a-cpu-runs-a-program`
+
+## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
+
+- `how-web-login-works` → `hashing`
+- `how-web-login-works#ch3` → `hashing`: password-hashing-salting → ?
+- `how-web-login-works#ch11` → `hashing`
+
+## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `how-web-login-works` → `a-secret-in-public#ch4`: ? → rsa-signatures-padding
+- `how-web-login-works` → `a-secret-in-public#ch6`: ? → certificates-chain-of-trust
+- `how-web-login-works#ch6` → `a-secret-in-public#ch4`: jwt-id-token → rsa-signatures-padding
+- `how-web-login-works#ch6` → `a-secret-in-public#ch6`: jwt-id-token → certificates-chain-of-trust
+- `how-web-login-works#ch11` → `a-secret-in-public`
+
+## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
+
+- `how-web-login-works` → `rsa-encryption`
+- `how-web-login-works#ch11` → `rsa-encryption`
+
+## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page
+
+- `how-web-login-works` → `how-chromium-renders-a-web-page`
+- `how-web-login-works#ch11` → `how-chromium-renders-a-web-page`
 
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
@@ -1624,6 +1899,104 @@ anchor; a link to the page top has no anchor).
 ## 没有人管账，账本怎么对得上 / How a Blockchain Agrees → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
 
 - `how-a-blockchain-agrees#ch8` → `what-quantum-computers-do#ch7`: blockchain-frontier → shor-factoring
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 多个核心怎么共用一块内存 / How Cores Share Memory
+
+- `how-a-database-keeps-its-promises` → `how-cores-share-memory#ch5`: ? → lost-update-race
+- `how-a-database-keeps-its-promises#ch2` → `how-cores-share-memory#ch5`: isolation-anomalies → lost-update-race
+- `how-a-database-keeps-its-promises#ch11` → `how-cores-share-memory`
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
+
+- `how-a-database-keeps-its-promises` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
+- `how-a-database-keeps-its-promises#ch7` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
+
+- `how-a-database-keeps-its-promises` → `how-postgresql-runs-a-query`
+- `how-a-database-keeps-its-promises#ch5` → `how-postgresql-runs-a-query#ch5`: snapshot-isolation-write-skew → pg-vacuum-xid-wraparound
+- `how-a-database-keeps-its-promises#ch5` → `how-postgresql-runs-a-query#ch4`: snapshot-isolation-write-skew → pg-mvcc-snapshot
+- `how-a-database-keeps-its-promises#ch6` → `how-postgresql-runs-a-query#ch9`: write-ahead-log-recovery → pg-wal-full-page-writes
+- `how-a-database-keeps-its-promises#ch11` → `how-postgresql-runs-a-query`
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 图算法 · 让边带你走 / Graph Algorithms · Let Edges Lead
+
+- `how-a-database-keeps-its-promises#ch3` → `graph-algorithms`: serializability-conflict-graph → ?
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → Git 如何存下全部历史 / How Git Stores All History
+
+- `how-a-database-keeps-its-promises#ch5` → `how-git-stores-history#ch4`: snapshot-isolation-write-skew → git-commit-dag
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
+
+- `how-a-database-keeps-its-promises#ch7` → `distributed-systems`
+- `how-a-database-keeps-its-promises#ch11` → `distributed-systems`
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
+
+- `how-a-database-keeps-its-promises#ch8` → `how-a-blockchain-agrees#ch4`: ? → double-spend-confirmation
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `how-a-database-keeps-its-promises#ch11` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
+
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 硬盘里到底是什么 / What a Drive Is Made Of
+
+- `how-a-database-keeps-its-promises#ch11` → `what-a-drive-is-made-of`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
+
+- `how-an-os-shares-a-cpu` → `how-the-os-talks-to-hardware#ch2`: ? → system-call
+- `how-an-os-shares-a-cpu` → `how-the-os-talks-to-hardware#ch5`: ? → interrupt-handling
+- `how-an-os-shares-a-cpu#ch1` → `how-the-os-talks-to-hardware#ch5`: process-thread-model → interrupt-handling
+- `how-an-os-shares-a-cpu#ch1` → `how-the-os-talks-to-hardware#ch1`: process-thread-model → privilege-levels
+- `how-an-os-shares-a-cpu#ch10` → `how-the-os-talks-to-hardware`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 虚拟内存是怎么工作的 / How Virtual Memory Works
+
+- `how-an-os-shares-a-cpu` → `how-virtual-memory-works#ch1`: ? → why-virtual-addresses
+- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch1`: process-thread-model → why-virtual-addresses
+- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch9`: process-thread-model → fork-copy-on-write
+- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch10`: process-thread-model → context-switch-tlb
+- `how-an-os-shares-a-cpu#ch10` → `how-virtual-memory-works`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
+
+- `how-an-os-shares-a-cpu` → `how-a-cpu-runs-a-program`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 电脑是怎么开机的 / How a Computer Boots
+
+- `how-an-os-shares-a-cpu#ch1` → `how-a-computer-boots#ch11`: process-thread-model → kernel-handoff-smp
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 多个核心怎么共用一块内存 / How Cores Share Memory
+
+- `how-an-os-shares-a-cpu#ch1` → `how-cores-share-memory#ch5`: process-thread-model → lost-update-race
+- `how-an-os-shares-a-cpu#ch7` → `how-cores-share-memory#ch7`: ? → contended-cache-line
+- `how-an-os-shares-a-cpu#ch10` → `how-cores-share-memory`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
+
+- `how-an-os-shares-a-cpu#ch1` → `how-cpu-caches-work#ch1`: process-thread-model → cache-levels-why
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
+
+- `how-an-os-shares-a-cpu#ch5` → `how-containers-isolate-a-process#ch6`: proportional-share-scheduling → container-cgroups-cpu-throttling
+- `how-an-os-shares-a-cpu#ch8` → `how-containers-isolate-a-process#ch6`: ? → container-cgroups-cpu-throttling
+- `how-an-os-shares-a-cpu#ch10` → `how-containers-isolate-a-process#ch6`: ? → container-cgroups-cpu-throttling
+- `how-an-os-shares-a-cpu#ch10` → `how-containers-isolate-a-process`
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together
+
+- `how-an-os-shares-a-cpu#ch7` → `how-a-computer-is-wired#ch4`: ? → numa-two-socket
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 为什么计算一直在等内存 / Why Compute Waits for Memory
+
+- `how-an-os-shares-a-cpu#ch7` → `why-compute-waits-for-memory#ch5`: ? → amdahl-gustafson-bus-cap
+- `how-an-os-shares-a-cpu#ch8` → `why-compute-waits-for-memory#ch4`: ? → memory-wall-littles-law
+
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
+
+- `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
@@ -1849,6 +2222,147 @@ anchor; a link to the page top has no anchor).
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
 
+## 一块肉要煮多久 / How Long Food Takes to Cook → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `why-cooking-times-vary#ch1` → `kinetic-theory#step1`
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
+
+- `why-cooking-times-vary#ch1` → `thermodynamics#step1`: ? → first-law-thermodynamics
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
+
+- `why-cooking-times-vary#ch1` → `how-a-heat-pump-moves-heat#ch5`: ? → building-heat-loss
+- `why-cooking-times-vary#ch1` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
+- `why-cooking-times-vary#ch7` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+
+- `why-cooking-times-vary#ch1` → `blackbody-radiation#step5`: ? → blackbody-radiation
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `why-cooking-times-vary#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: ? → soy-sauce-browning
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `why-cooking-times-vary#ch2` → `random-walks#ch3`: cooking-time-thickness → brownian-motion-diffusion
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently
+
+- `why-cooking-times-vary#ch2` → `similarity-scaling#step2`: cooking-time-thickness → similarity-scaling
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-cooking-times-vary#ch3` → `why-atoms-stick-together#ch9`: protein-set-temperatures → protein-folding-hp
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
+
+- `why-cooking-times-vary#ch3` → `why-fermented-tofu-tastes-good#ch6`: protein-set-temperatures → century-egg-alkali
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+
+- `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
+- `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `why-cooking-times-vary#ch8` → `what-travels-through-empty-space#ch7`: ? → em-spectrum-photon-energy
+
+## 一块肉要煮多久 / How Long Food Takes to Cook → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `what-exercise-changes` → `body-in-balance#ch7`: ? → cardiac-output-budget
+- `what-exercise-changes` → `body-in-balance#ch1`: ? → steady-state-set-point
+- `what-exercise-changes#ch2` → `body-in-balance#ch7`: vo2max-oxygen-chain → cardiac-output-budget
+- `what-exercise-changes#ch3` → `body-in-balance#ch1`: fitness-fatigue-model → steady-state-set-point
+- `what-exercise-changes#ch4` → `body-in-balance#ch7`: ? → cardiac-output-budget
+- `what-exercise-changes#ch9` → `body-in-balance#ch1`: ? → steady-state-set-point
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 血液循环 / Blood Circulation
+
+- `what-exercise-changes` → `blood-circulation#step1`: ? → blood-circulation
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-exercise-changes` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+- `what-exercise-changes#ch8` → `how-we-know-what-causes-what#ch1`: exercise-dose-response → confounding-causal-diagram
+- `what-exercise-changes#ch8` → `how-we-know-what-causes-what#ch2`: exercise-dose-response → randomised-controlled-trial
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
+
+- `what-exercise-changes#ch1` → `which-way-reactions-go#ch8`: energy-systems-critical-power → coupled-reactions-ellingham
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 膜运输 · 梯度如何变成通量 / Membrane Transport · From Gradient to Flux
+
+- `what-exercise-changes#ch4` → `membrane-transport`
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 神经动作电位 · 一次脉冲如何跑过神经元 / Action Potentials · How One Pulse Travels
+
+- `what-exercise-changes#ch5` → `action-potential#step1`: strength-neural-hypertrophy → action-potential
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `how-to-read-a-medical-study` → `hypothesis-testing#step0`: ? → hypothesis-testing
+- `how-to-read-a-medical-study#ch6` → `hypothesis-testing#step0`: ? → hypothesis-testing
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
+- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+- `how-to-read-a-medical-study#ch1` → `how-we-know-what-causes-what#ch2`: study-designs-healthy-user → randomised-controlled-trial
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `how-to-read-a-medical-study` → `numbers-lie#c7`: ? → relative-vs-absolute-risk
+- `how-to-read-a-medical-study` → `numbers-lie#c4`: ? → multiple-comparisons
+- `how-to-read-a-medical-study#ch3` → `numbers-lie#c7`: number-needed-to-treat → relative-vs-absolute-risk
+- `how-to-read-a-medical-study#ch6` → `numbers-lie#c4`: ? → multiple-comparisons
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `how-to-read-a-medical-study` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+- `how-to-read-a-medical-study#ch7` → `why-we-choose-badly#ch7`: meta-analysis-forest-plot → behavioural-replication-record
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+
+- `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
+
+## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+
+- `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step2`: ? → gaussian
+
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
+
+- `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
+- `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
+- `why-the-industrial-revolution-started-in-britain#ch1` → `why-some-countries-got-rich#ch3`: malthusian-trap → solow-steady-state-convergence
+- `why-the-industrial-revolution-started-in-britain#ch2` → `why-some-countries-got-rich#ch1`
+- `why-the-industrial-revolution-started-in-britain#ch4` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
+- `why-the-industrial-revolution-started-in-britain#ch5` → `why-some-countries-got-rich#ch6`: industrial-enlightenment → ideas-nonrival-increasing-returns
+- `why-the-industrial-revolution-started-in-britain#ch7` → `why-some-countries-got-rich#ch7`: steam-engine-duty-efficiency → wrights-law-cost-curve
+- `why-the-industrial-revolution-started-in-britain#ch8` → `why-some-countries-got-rich#ch10`
+
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+
+- `why-the-industrial-revolution-started-in-britain#ch1` → `logistic-growth`: malthusian-trap → ?
+
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+
+- `why-the-industrial-revolution-started-in-britain#ch7` → `carnot-cycle#step4`: steam-engine-duty-efficiency → carnot-cycle
+
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
+
+- `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
 ## 一只股票值多少钱 / What a Stock Is Worth → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
 - `what-a-stock-is-worth` → `compound-interest`
@@ -1906,9 +2420,81 @@ anchor; a link to the page top has no anchor).
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
 
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch2`: ? → option-payoffs-put-call-parity
+- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
+- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
+- `what-the-greeks-measure#ch1` → `a-fair-price-for-a-bet#ch2`: option-price-inputs-time-value → option-payoffs-put-call-parity
+- `what-the-greeks-measure#ch2` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
+- `what-the-greeks-measure#ch3` → `a-fair-price-for-a-bet#ch3`: ? → binomial-replication-risk-neutral
+- `what-the-greeks-measure#ch4` → `a-fair-price-for-a-bet#ch7`: option-pnl-attribution-gamma → greeks-delta-hedging
+- `what-the-greeks-measure#ch5` → `a-fair-price-for-a-bet#ch6`: gamma-theta-tradeoff → black-scholes-formula-pde
+- `what-the-greeks-measure#ch6` → `a-fair-price-for-a-bet#ch8`: iv-crush-event-volatility → implied-volatility-smile-fat-tails
+- `what-the-greeks-measure#ch7` → `a-fair-price-for-a-bet#ch4`: rho-rates-dividends → crr-binomial-tree
+- `what-the-greeks-measure#ch9` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
+- `what-the-greeks-measure#ch9` → `a-fair-price-for-a-bet#ch8`: ? → implied-volatility-smile-fat-tails
+
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
+
+- `what-the-greeks-measure` → `what-the-wheel-earns#ch1`: ? → wheel-options-strategy, cash-secured-put
+- `what-the-greeks-measure#ch2` → `what-the-wheel-earns#ch3`: ? → delta-strike-selection
+- `what-the-greeks-measure#ch5` → `what-the-wheel-earns#ch11`: gamma-theta-tradeoff → put-write-index-evidence
+- `what-the-greeks-measure#ch7` → `what-the-wheel-earns#ch10`: rho-rates-dividends → early-exercise-before-dividend
+- `what-the-greeks-measure#ch8` → `what-the-wheel-earns#ch2`: position-greeks → covered-call-equals-short-put
+
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
+
+- `what-the-greeks-measure#ch1` → `derivative`: option-price-inputs-time-value → ?
+
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `what-the-greeks-measure#ch2` → `random-walks#ch4`
+
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `what-the-greeks-measure#ch2` → `binomial-normal`
+
+## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
+
+- `what-the-greeks-measure#ch2` → `risk-return`
+
 ## 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `what-the-wheel-earns#ch3` → `random-walks#ch4`: delta-strike-selection → ?
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `what-volatility-is` → `random-walks#ch2`: ? → random-walk-sqrt-t
+- `what-volatility-is#ch2` → `random-walks#ch2`: ? → random-walk-sqrt-t
+- `what-volatility-is#ch2` → `random-walks#ch5`: ? → fat-tails-levy-stable
+- `what-volatility-is#ch3` → `random-walks#ch5`: volatility-clustering-garch → fat-tails-levy-stable
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `what-volatility-is` → `binomial-normal`
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `what-volatility-is` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
+- `what-volatility-is` → `a-fair-price-for-a-bet#ch8`: ? → implied-volatility-smile-fat-tails
+- `what-volatility-is#ch4` → `a-fair-price-for-a-bet#ch8`: vix-from-option-strip → implied-volatility-smile-fat-tails
+- `what-volatility-is#ch6` → `a-fair-price-for-a-bet#ch9`: vix-futures-term-structure-roll → heston-stochastic-volatility, margin-leverage-central-clearing
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 多少风险值得冒 / How Much Risk Is Worth Taking
+
+- `what-volatility-is` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
+- `what-volatility-is#ch8` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
+- `what-volatility-is#ch8` → `how-much-risk-is-worth-taking#ch9`: ? → kelly-criterion
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
+
+- `what-volatility-is#ch5` → `what-the-wheel-earns#ch11`: variance-risk-premium → put-write-index-evidence
+- `what-volatility-is#ch7` → `what-the-wheel-earns#ch5`: ? → premium-is-not-profit
+
+## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns
+
+- `what-volatility-is#ch8` → `fees-compounding`
 
 ## 存的钱够花多少年 / How Long Will the Money Last? → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
 
@@ -1972,6 +2558,28 @@ anchor; a link to the page top has no anchor).
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-chinese-characters-work` → `how-children-learn-to-talk#ch1`: ? → statistical-word-segmentation
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast
+
+- `how-chinese-characters-work#ch1` → `phonemes#step1`: morphosyllabic-writing → phonemes
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `how-chinese-characters-work#ch7` → `why-a-few-words-do-most-of-the-work#ch1`: character-frequency-coverage → zipf-law
+- `how-chinese-characters-work#ch8` → `why-a-few-words-do-most-of-the-work#ch4`: ? → language-redundancy-entropy-rate
+- `how-chinese-characters-work` → `why-a-few-words-do-most-of-the-work`
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+
+- `how-chinese-characters-work#ch8` → `entropy#step2`: ? → information-entropy
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
 
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
@@ -2087,6 +2695,37 @@ anchor; a link to the page top has no anchor).
 
 - `random-walks#ch4` → `diversification`
 
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 神经科学基础 · 从静息到脉冲 / Neuroscience Basics · From Rest to Spike
+
+- `how-habits-form` → `neuroscience-basics`
+
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+
+- `how-habits-form` → `bandit-arms#step0`
+- `how-habits-form#ch2` → `bandit-arms#step0`: striatum-dopamine-prediction-error → ?
+- `how-habits-form#ch4` → `bandit-arms#step0`: reinforcement-schedules-variable-reward → ?
+
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `how-habits-form` → `why-we-choose-badly`
+- `how-habits-form#ch6` → `why-we-choose-badly`: habit-change-friction-if-then → ?
+- `how-habits-form#ch6` → `why-we-choose-badly#ch3`: habit-change-friction-if-then → default-effect-choice-architecture
+- `how-habits-form#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+- `how-habits-form#ch7` → `why-we-choose-badly#ch8`: ? → behavioural-frontier
+- `how-habits-form#ch9` → `why-we-choose-badly#ch8`: habit-research-frontier → behavioural-frontier
+
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
+
+- `how-habits-form#ch1` → `memory-attention#step0`: habit-vs-goal-directed → working-memory-attention
+
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-habits-form#ch2` → `how-we-know-what-causes-what#ch6`: striatum-dopamine-prediction-error → statistical-power-replication
+
+## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+
+- `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
+
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
 
 - `why-we-forget#ch1` → `overfitting`: forgetting-curve → ?
@@ -2124,6 +2763,66 @@ anchor; a link to the page top has no anchor).
 ## 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 
 - `why-we-choose-badly` → `expected-value#step1`: ? → expected-value
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `what-makes-people-happy` → `exponents-logarithms#step2`: ? → exp-log
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-makes-people-happy` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `what-makes-people-happy` → `why-markets-go-mad`
+- `what-makes-people-happy` → `why-markets-go-mad#ch6`: ? → prospect-theory-loss-aversion
+- `what-makes-people-happy#ch5` → `why-markets-go-mad#ch6`: hedonic-adaptation → prospect-theory-loss-aversion
+- `what-makes-people-happy#ch7` → `why-markets-go-mad#ch6`: ? → prospect-theory-loss-aversion
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `what-makes-people-happy` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+- `what-makes-people-happy#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 稀缺会搬家 / Scarcity Moves
+
+- `what-makes-people-happy#ch2` → `scarcity-moves#c2`: income-wellbeing-log → marginal-thinking, sunk-cost
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `what-makes-people-happy#ch2` → `numbers-lie#c8`: income-wellbeing-log → mean-vs-median-long-tail
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
+
+- `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `why-we-go-along` → `bayes-updating`
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `why-we-go-along` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+- `why-we-go-along#ch2` → `why-markets-go-mad#ch5`: informational-normative-influence → information-cascade-herding
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+- `why-we-go-along` → `how-small-choices-become-big-patterns#ch2`: ? → threshold-cascade
+- `why-we-go-along#ch6` → `how-small-choices-become-big-patterns#ch2`: pluralistic-ignorance → threshold-cascade
+- `why-we-go-along#ch10` → `how-small-choices-become-big-patterns#ch7`: social-influence-frontier → collective-behaviour-frontier
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `why-we-go-along` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+- `why-we-go-along#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
+
+- `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
 
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
 
@@ -2191,6 +2890,58 @@ anchor; a link to the page top has no anchor).
 ## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `how-a-heat-pump-moves-heat#ch4` → `inverted-pendulum#step2`: heat-pump-cold-climate → feedback
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `how-we-see-inside-the-body#ch1` → `what-travels-through-empty-space#ch7`: xray-attenuation → em-spectrum-photon-energy
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
+
+- `how-we-see-inside-the-body#ch1` → `photoelectric-effect#step0`: xray-attenuation → ?
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 天为什么是蓝的 / Why Is the Sky Blue?
+
+- `how-we-see-inside-the-body#ch1` → `why-the-sky-is-blue#ch5`: xray-attenuation → sunset-red-air-mass
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
+
+- `how-we-see-inside-the-body#ch2` → `convolution#step2`: ct-filtered-back-projection → convolution
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+
+- `how-we-see-inside-the-body#ch3` → `sound-waves#step1`: ultrasound-echo-doppler → sound-waves
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+
+- `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+
+- `how-we-see-inside-the-body#ch4` → `doppler-effect#step2`: ? → doppler-effect
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+
+- `how-we-see-inside-the-body#ch4` → `sampling#step3`: ? → sampling
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+- `how-we-see-inside-the-body#ch5` → `resonance#step1`: mri-spin-k-space → ?
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 电磁感应 · 磁通量一变，电压就来 / Electromagnetic Induction · Change the Flux, Get a Voltage
+
+- `how-we-see-inside-the-body#ch5` → `electromagnetic-induction#step1`: mri-spin-k-space → electromagnetic-induction
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `how-we-see-inside-the-body#ch6` → `fourier#step5`: ? → fourier, spectrum
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+
+- `how-we-see-inside-the-body#ch7` → `magnetic-force#step1`: ? → magnetic-force
+
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `how-we-see-inside-the-body#ch8` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
 

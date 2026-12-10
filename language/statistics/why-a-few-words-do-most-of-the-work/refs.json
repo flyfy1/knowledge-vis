@@ -140,6 +140,23 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    },
+    {
+     "from": null,
+     "to": null
+    }
+   ]
   }
  ],
  "related": [

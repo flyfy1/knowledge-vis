@@ -25,6 +25,23 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-transistor-becomes-a-gate",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-computer-boots",
    "links": [
     {

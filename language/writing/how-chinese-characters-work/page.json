@@ -10,7 +10,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；字的读音、笔画、部首和变体取自 Unicode 的 Unihan 数据库，字频由页面代码在鲁迅《呐喊》上数出，数字有测试钉住；独立评审待做。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; readings, stroke counts, radicals and variants come from Unicode's Unihan database, character frequencies are counted by the page's own code on Lu Xun's Call to Arms, and the numbers are pinned by tests; independent review pending."
@@ -43,5 +43,28 @@
       "uni",
       "bi"
     ]
-  }
+  },
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "status": "live",
+  "path": "language/writing/how-chinese-characters-work/",
+  "tags": [
+    {
+      "zh": "汉字",
+      "en": "Chinese Characters"
+    },
+    {
+      "zh": "文字系统",
+      "en": "Writing Systems"
+    },
+    {
+      "zh": "语言统计",
+      "en": "Language Statistics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

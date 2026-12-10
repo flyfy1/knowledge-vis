@@ -338,6 +338,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Language & Linguistics",
+  "site.crumb.sub": "Writing",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>",
   "site.rel.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",

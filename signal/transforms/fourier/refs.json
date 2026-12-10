@@ -203,6 +203,15 @@
    ]
   },
   {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "how-much-a-wire-can-carry",
    "links": [
     {

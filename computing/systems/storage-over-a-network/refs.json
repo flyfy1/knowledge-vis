@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "coherent-interconnects",
    "links": [
     {

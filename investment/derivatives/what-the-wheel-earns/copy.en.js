@@ -415,6 +415,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Derivatives",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../a-fair-price-for-a-bet/\">How Can a Bet on the Future Have a Fair Price?</a>: <a href=\"../a-fair-price-for-a-bet/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../what-the-greeks-measure/\">What the Option Greeks Measure</a>: → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../what-the-greeks-measure/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../what-the-greeks-measure/#ch5\">its chapter 5</a> → <a href=\"#ch11\">this page chapter 11</a>; <a href=\"../what-the-greeks-measure/#ch7\">its chapter 7</a> → <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../what-the-greeks-measure/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>: <a href=\"../what-volatility-is/#ch5\">its chapter 5</a> → <a href=\"#ch11\">this page chapter 11</a>; <a href=\"../what-volatility-is/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/risk-return/\">Risk & Return · Why Do Riskier Things Usually Promise More</a>",
   "site.rel.2": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>",

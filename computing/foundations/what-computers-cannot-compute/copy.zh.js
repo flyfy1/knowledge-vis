@@ -405,6 +405,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
+  "site.crumb.sub": "计算基础",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/recursion-divide/\">递归与分治 · 把大问题劈成小问题</a>"

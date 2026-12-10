@@ -8,7 +8,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，中英文由同一模型完成；协议细节对照 RFC 6265、RFC 6749、RFC 7636、OpenID Connect Core 与 WebAuthn Level 2 的公开规范，独立评审待做。",
     "en": "Written by Claude (claude-opus-5-5) from its own knowledge, as requested; one model wrote both editions. Protocol details follow the public specifications (RFC 6265, RFC 6749, RFC 7636, OpenID Connect Core, WebAuthn Level 2). Independent review pending."
@@ -147,6 +147,33 @@
       "writes": [
         "figures/dg-*.html"
       ]
+    }
+  ],
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "status": "live",
+  "path": "computing/software/how-web-login-works/",
+  "tags": [
+    {
+      "zh": "登录",
+      "en": "Sign-in"
+    },
+    {
+      "zh": "网络安全",
+      "en": "Web Security"
+    },
+    {
+      "zh": "身份认证",
+      "en": "Authentication"
+    },
+    {
+      "zh": "软件原理",
+      "en": "How Software Works"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
     }
   ]
 }

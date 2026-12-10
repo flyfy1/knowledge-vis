@@ -195,6 +195,7 @@
     <p class="sub" data-i18n-html="hero.sub">机器只有几颗核，却有几百个程序都觉得自己在独占 CPU。<br>谁决定下一个轮到谁，凭什么？</p>
     <p class="lead" data-i18n-html="hero.lead">打开任务管理器或者 <code>top</code>，一台普通笔记本上常常列着三四百个进程，线程更是上千个，而 CPU 只有八颗或十几颗核。每颗核在任何一个瞬间只能执行一条指令流。剩下的程序在哪？答案是：它们在排队，只是队伍换得太快，你看不出来。操作系统里有一段叫<strong>调度器</strong>的代码，每秒做几百到几千次同一件事：决定接下来让谁上 CPU，让多久。这篇文章拆开这个决定。第 1 章讲被调度的东西是什么（进程和线程），以及内核怎么把 CPU 从一个不肯让出的程序手里拿回来；第 2 到 4 章是三代排队规则：先来先服务、最短作业优先和时间片轮转，以及不知道作业多长时的多级反馈队列；第 5 章换一个目标，不求最快，只求按份额分；第 6 章是让火星车反复重启的优先级反转；第 7 章把一颗核换成很多颗；第 8、9 章是代价和前沿；第 10 章是一张判断机器为什么卡的清单。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。六个实验都是<strong>缩小的玩具调度器</strong>：几个作业、一颗 CPU、按毫秒走的时钟，规则照教科书和原始论文实现，文中的每个数都由页面上的代码算出；作业长度、切换开销这类参数是<strong>调出来的</strong>，不是测出来的。读之前最好知道系统调用和中断是什么（<a href="../how-the-os-talks-to-hardware/#ch2">系统调用</a>、<a href="../how-the-os-talks-to-hardware/#ch5">中断</a>），以及每个进程有自己的一套虚拟地址（<a href="../how-virtual-memory-works/#ch1">为什么要虚拟地址</a>）；CPU 怎样一条条执行指令，见<a href="../how-a-cpu-runs-a-program/">CPU 是怎么运行一个程序的</a>。这两件事在那两篇里讲透了，这里只用结论。<strong>这里不讲某一个操作系统的调度器怎么实现</strong>，Linux 只作为例子出现；本站计划中的另一篇会专门拆 Linux 的调度器。前沿一章的每条事实都标了日期和类别：<span class="g g1">已确立</span>是已经合入主线或写进标准的，<span class="g g2">已演示</span>是有人做出来、在用、但还在变动的，<span class="g g3">某方声称</span>是某个团队对自己系统的说法。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-an-os-shares-a-cpu-20261210" data-source-revision="b09e5cb2d0541f876d16d386dcb11e3533f75ec8" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具调度器，文中的数字由它们算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy schedulers that run on the page, and every number in the text comes from them and is pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once.</span></p><p>claude-code-how-an-os-shares-a-cpu-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/b09e5cb2d0541f876d16d386dcb11e3533f75ec8"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · b09e5cb2</a></p></details>
   </div>
 </header>
 
@@ -479,10 +480,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>R. H. Arpaci-Dusseau、A. C. Arpaci-Dusseau，《操作系统导论》（Operating Systems: Three Easy Pieces），第 4 章（进程）、第 6 章（受限直接执行：时钟中断和上下文切换）、第 7 章（调度入门：FIFO、SJF、STCF、RR 和本文第 2、3 章的例子）、第 8 章（多级反馈队列和它的五条规则）、第 9 章（比例份额：彩票、步长、CFS）、第 10 章（多处理器调度）、第 26 章（线程）。F. J. Corbató 等，CTSS，1962 年。C. A. Waldspurger、W. E. Weihl，彩票调度，OSDI 1994；步长调度，1995 年麻省理工学院技术报告。I. Stoica 等，EEVDF，1990 年代中期。L. Sha、R. Rajkumar、J. P. Lehoczky，《优先级继承协议》，IEEE Transactions on Computers，1990 年。G. Reeves 关于火星探路者重启的说明（1997 年 12 月）。R. D. Blumofe、C. E. Leiserson，工作窃取调度，1990 年代。J. Dean、L. A. Barroso，《大规模下的尾巴》，Communications of the ACM，2013 年。Linux 的版本号、年份和默认值凭记忆写成，未逐条核对。</p><p><strong>模型。</strong>第 1 章：一颗 CPU、毫秒为单位的时钟，协作式下程序自己阻塞才换人，时钟中断下每个间隔检查一次是否有人在等。第 2 章：FIFO、SJF、STCF、RR 和一个三级 MLFQ，复现 OSTEP 第 7 章的例子；SJF 最优性用穷举所有排法验证。第 3 章：时间片轮转加上每次切换的固定开销和换人后的半速热身，两者都是调出来的参数。第 4 章：OSTEP 第 8 章的规则，三级、时间片 10、20、40 毫秒，作业节奏是调出来的。第 5 章：彩票（固定种子的伪随机数）和步长调度，票数 3 : 2 : 1。第 6 章：固定优先级、一把锁，有无优先级继承。第 8 章：单服务台排队的公式 ρ/(1 − ρ)。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210b"></script>
+<script src="copy.zh.js?v=20261210b"></script>
+<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
+<script src="app.js?v=20261210b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

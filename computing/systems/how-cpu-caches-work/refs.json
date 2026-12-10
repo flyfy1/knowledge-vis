@@ -103,6 +103,15 @@
    ]
   },
   {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-cores-share-memory",
    "links": [
     {

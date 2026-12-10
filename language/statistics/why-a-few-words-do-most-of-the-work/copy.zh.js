@@ -265,6 +265,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "语言统计",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../writing/how-chinese-characters-work/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",

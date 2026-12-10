@@ -19,6 +19,15 @@
      "to": "step4"
     }
    ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

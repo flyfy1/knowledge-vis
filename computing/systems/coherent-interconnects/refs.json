@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-a-computer-is-wired",
    "links": [
     {

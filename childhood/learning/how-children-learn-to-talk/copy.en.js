@@ -405,6 +405,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Language, Drawing and Play",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",

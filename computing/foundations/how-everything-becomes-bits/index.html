@@ -179,12 +179,13 @@
 
 <header class="hero">
   <div class="wrap">
-    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=computing" data-crumb="cat" data-i18n="site.crumb.cat">计算与智能</a></li></ol></nav>
+    <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=computing" data-crumb="cat" data-i18n="site.crumb.cat">计算与智能</a></li><li><a href="../../../?category=computing&amp;subtopic=foundations" data-crumb="sub" data-i18n="site.crumb.sub">计算基础</a></li></ol></nav>
     <div class="kicker" data-i18n="hero.kicker">计算与智能 · 计算的基本原理 · 第 1 层 / 共 8 层</div>
     <h1 data-i18n="hero.title">一切是怎么变成 0 和 1 的</h1>
     <p class="sub" data-i18n-html="hero.sub">一张照片、一句“你好”、一首歌和数字 42，在机器里都是一串 0 和 1。<br>同一种东西怎么装得下这么不同的内容，机器又怎么知道哪串是什么？</p>
     <p class="lead" data-i18n-html="hero.lead">打开手机相册，一张照片几兆字节；发一条微信，“你好”两个字走过半个地球；耳机里的歌每秒钟要送进将近十万个数。这些东西看起来毫无共同之处，可在存储芯片和网线里，它们都只是一长串开和关、高和低、有和无。<strong>这篇文章只问一件事：一串 0 和 1 是怎么装下数、字、图和声音的，读的人又凭什么知道该怎么读？</strong>第 1 章讲一个比特到底是什么。第 2、3 章讲数：二进制、十六进制，负数和小数。第 4、5 章讲字：从 ASCII 到各国各编各的码，乱码是怎么来的，再到 Unicode 和 UTF-8。第 6 章讲图，第 7 章讲声音。第 8 章把前面的都翻过来看：同一串位，换一种读法就是另一样东西。第 9 章说真的机器比这里的模型多做了什么，第 10 章是前沿，第 11 章是两件能马上用上的事：看懂乱码，估算文件大小。</p>
     <p class="note" data-i18n-html="hero.note">这是“计算的基本原理”八篇里的第一篇，最底下一层：它不讲电路怎么做（那是下一篇《晶体管是怎么变成逻辑门的》），只讲“把东西写成位”这件事本身。读之前不需要任何计算机知识，会乘法和乘方就够了。有几件事别的页面讲得更深，这里只用三两句带过并给出链接：一条消息“值”多少位，在<a href="../../../variants/claude-code/entropy/">熵 · 惊讶的平均值</a>；二进制计数和补码，在<a href="../../systems/switches-that-compute/">一堆开关是怎么学会算数的</a>；浮点数的位怎么排，在<a href="../../systems/how-a-cpu-does-math/">CPU 是怎么算小数的，又怎么一次算一排</a>；采样为什么会看错，在<a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a>；压缩和纠错，在<a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>。这篇文章是 AI 写的。每个模型都是真东西的缩小版，但它们做的是精确的事：每一个字节都由页面上的代码算出来，文字编码直接用浏览器自带的编码表。每章最后一段写明模型省掉了什么。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-everything-becomes-bits-20261210" data-source-revision="60447b1f82332689c3add31c13be49dd30a07b2c" data-model="claude-opus-5-5" data-thinking="thinking default"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；数字由页面代码算出并有测试钉住；独立评审待做。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests; independent review pending.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-5 · 思考深度：thinking default</span><span class="provenance-en" lang="en">Model: claude-opus-5-5 · Thinking: thinking default</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：一切是怎么变成 0 和 1 的。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How Everything Becomes Zeros and Ones.</span></p><p>claude-code-how-everything-becomes-bits-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/60447b1f82332689c3add31c13be49dd30a07b2c"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 60447b1f</a></p></details>
   </div>
 </header>
 
@@ -522,10 +523,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>C. E. Shannon，A Mathematical Theory of Communication，Bell System Technical Journal 27，1948。ASA X3.4-1963 及 USAS X3.4-1967（ASCII）。GB 2312-1980《信息交换用汉字编码字符集 基本集》；《汉字内码扩展规范（GBK）》1.0 版，1995；GB 18030-2022《信息技术 中文编码字符集》。The Unicode Standard（Unicode Consortium，各版本说明）。F. Yergeau，UTF-8, a transformation format of ISO 10646，RFC 3629，2003。IEEE 754-2019，Standard for Floating-Point Arithmetic。WHATWG Encoding Standard（浏览器里 GBK、Windows-1252 和 UTF-16 的解码表）。W3C/IETF，PNG (Portable Network Graphics) Specification（RFC 2083，1997）。Microsoft，BMP 文件格式文档（BITMAPINFOHEADER）。Microsoft/IBM，RIFF WAVE 格式。IEC 60908（CD 数字音频，“红皮书”）。ITU-T G.711（电话的 64 kbit/s 脉冲编码调制）。W3Techs，Usage statistics of character encodings for websites。Python PEP 686。来源清单和每条事实的核对情况见本页目录下的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：对半查找，每一步问“是否 ≥ 中点”。第 2 章：任意整数按 2ᵂ 取模存入 W 位，再分别按无符号和补码读出。第 5 章：UTF-8 按 RFC 3629 手写；GBK、Windows-1252、UTF-16 用浏览器的 TextDecoder，GBK 和 Windows-1252 的写入由解码表反查得到。第 6 章：把 0–255 的值重新量化到 2ⁿ 级。第 7 章：中升型均匀量化器，信噪比对满幅正弦波的 20 万个样本实测。第 8 章：五个文件按 PNG、BMP、WAV 规范逐字节生成，PNG 的 CRC 和 Adler-32 校验由页面计算。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210b"></script>
+<script src="copy.zh.js?v=20261210b"></script>
+<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
+<script src="app.js?v=20261210b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

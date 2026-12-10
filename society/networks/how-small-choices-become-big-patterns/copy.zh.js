@@ -279,6 +279,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "网络与集体行为",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：→ <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../psychology/social/why-we-go-along/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">外部性与公地悲剧 · 账记在谁头上</a>",
   "site.rel.2": "<a href=\"../../civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",

@@ -31,6 +31,23 @@
    ]
   },
   {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch2",
+     "to": "step0"
+    },
+    {
+     "from": "ch4",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {

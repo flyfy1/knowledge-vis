@@ -334,6 +334,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Psychology & Cognition",
+  "site.crumb.sub": "Behaviour",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">Neuroscience Basics · From Rest to Spike</a>",

@@ -50,6 +50,81 @@
  ],
  "backlinks": [
   {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    },
+    {
+     "from": "ch4",
+     "to": "ch9"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch5",
+     "to": "ch5"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "the-best-under-constraints",
    "links": [
     {

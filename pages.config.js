@@ -33,8 +33,10 @@ window.KNOWLEDGE_CATEGORIES = [
   { id: "math",        name: { zh: "数学基础",   en: "Mathematical Foundations" } },
   { id: "chemistry",   name: { zh: "化学", en: "Chemistry" } },
   { id: "biology",     name: { zh: "生物", en: "Biology" } },
+  { id: "health",      name: { zh: "健康与身体", en: "Health & the Body" } },
   { id: "psychology",  name: { zh: "心理与认知", en: "Psychology & Cognition" } },
   { id: "childhood",   name: { zh: "儿童成长与养育", en: "Childhood & Parenting" } },
+  { id: "history",     name: { zh: "历史", en: "History" } },
   { id: "society",     name: { zh: "社会与公共选择", en: "Society & Collective Choice" } },
   { id: "language",    name: { zh: "语言与语言学", en: "Language & Linguistics" } },
   { id: "arts",        name: { zh: "艺术", en: "Arts" } },
@@ -101,7 +103,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "systems", name: { zh: "系统与安全", en: "Systems & Security" } },
     { id: "graphics", name: { zh: "图形与机器人", en: "Graphics & Robotics" } },
     { id: "quantum", name: { zh: "量子计算", en: "Quantum Computing" } },
-    { id: "software", name: { zh: "软件原理", en: "How Software Works" } }
+    { id: "software", name: { zh: "软件原理", en: "How Software Works" } },
+    { id: "foundations", name: { zh: "计算基础", en: "Foundations of Computing" } }
   ],
   "chemistry": [
     { id: "matter", name: { zh: "物质构成", en: "Structure of Matter" } },
@@ -118,7 +121,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "semiconductors", name: { zh: "半导体", en: "Semiconductors" } },
     { id: "energy", name: { zh: "能源与电网", en: "Energy & the Grid" } },
     { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
-    { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } }
+    { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } },
+    { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -130,7 +134,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "labour", name: { zh: "劳动", en: "Labour" } }
   ],
   "food": [
-    { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } }
+    { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } },
+    { id: "cooking", name: { zh: "烹饪的物理", en: "The Physics of Cooking" } }
   ],
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
@@ -151,7 +156,17 @@ window.KNOWLEDGE_SUBTOPICS = {
   "psychology": [
     { id: "cognition", name: { zh: "认知", en: "Cognition" } },
     { id: "ethics", name: { zh: "伦理", en: "Ethics" } },
-    { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } }
+    { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } },
+    { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
+    { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
+    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } }
+  ],
+  "health": [
+    { id: "body", name: { zh: "身体", en: "The Body" } },
+    { id: "evidence", name: { zh: "循证医学", en: "Medical Evidence" } }
+  ],
+  "history": [
+    { id: "economy", name: { zh: "经济史", en: "Economic History" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -160,7 +175,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
-    { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } }
+    { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
+    { id: "writing", name: { zh: "文字", en: "Writing" } }
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
@@ -282,7 +298,28 @@ window.KNOWLEDGE_ESSAYS = [
   "discipline-that-works",
   "how-children-learn-to-talk",
   "how-pretraining-works",
-  "scarcity-moves"
+  "scarcity-moves",
+  "what-the-greeks-measure",
+  "what-volatility-is",
+  "how-web-login-works",
+  "how-tmux-keeps-sessions-alive",
+  "how-sqlite-fits-a-database-in-one-file",
+  "how-kafka-stores-a-stream",
+  "how-kubernetes-keeps-a-cluster-running",
+  "how-an-os-shares-a-cpu",
+  "how-a-database-keeps-its-promises",
+  "how-everything-becomes-bits",
+  "how-a-transistor-becomes-a-gate",
+  "what-computers-cannot-compute",
+  "how-habits-form",
+  "what-makes-people-happy",
+  "why-we-go-along",
+  "why-the-industrial-revolution-started-in-britain",
+  "how-chinese-characters-work",
+  "what-exercise-changes",
+  "how-to-read-a-medical-study",
+  "how-we-see-inside-the-body",
+  "why-cooking-times-vary"
 ];
 
 /* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
@@ -2313,6 +2350,27 @@ window.KNOWLEDGE_PAGES = [
     category: "childhood", subtopic: "parenting", stage: "senior", status: "live", path: "childhood/parenting/discipline-that-works/", created: "2026-12-10"
   },
   {
+    slug: "how-a-transistor-becomes-a-gate",
+    title: { zh: "晶体管是怎么变成逻辑门的", en: "How a Transistor Becomes a Logic Gate" },
+    desc: { zh: "逻辑门的课总是从“假设有一个与非门”开始。这篇打开门看里面：一个用电压控制的开关，一上一下两只晶体管组成的反相器，为什么输出总比输入更干净，与非门和或非门怎样用串联和并联搭出来，门为什么要等、为什么发热。六个可以动手的电路模型，最后是 FinFET 之后的晶体管，和一套推理功耗、频率与电压的办法。", en: "Lessons on logic gates always begin with \"suppose we have a NAND gate\". This essay opens the gate: a switch controlled by a voltage, the inverter built from one transistor above and one below, why its output is always cleaner than its input, how NAND and NOR are wired from switches in series and in parallel, and why a gate takes time and makes heat. Six circuit models to play with, then the transistors after FinFET, and a way to reason about power, frequency and voltage." },
+    tags: [{ zh: "CMOS", en: "CMOS" }, { zh: "逻辑门", en: "Logic Gates" }, { zh: "计算的基本原理", en: "Computing from First Principles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "foundations", stage: "senior", status: "live", path: "computing/foundations/how-a-transistor-becomes-a-gate/", created: "2026-12-10"
+  },
+  {
+    slug: "how-everything-becomes-bits",
+    title: { zh: "一切是怎么变成 0 和 1 的", en: "How Everything Becomes Zeros and Ones" },
+    desc: { zh: "一张照片、一句“你好”、一首歌和数字 42，在机器里都是一串 0 和 1。这篇从一次二选一讲起：几个位能区分多少东西，二进制和十六进制，负数和小数，ASCII、GBK 和乱码，Unicode 与 UTF-8，像素和位深，采样和量化，再到文件头和“同一串位的不同读法”。六个可以动手的模型，每个字节都由页面上的代码算出。", en: "A photo, a hello, a song and the number 42 are all strings of zeros and ones inside a machine. Starting from a single yes-or-no, this essay covers how many things a handful of bits can name, binary and hexadecimal, negative numbers and fractions, ASCII, GBK and garbled text, Unicode and UTF-8, pixels and bit depth, sampling and quantisation, and file headers: the same bits read in different ways. Six hands-on models; every byte is computed by the page." },
+    tags: [{ zh: "编码", en: "Encoding" }, { zh: "计算的基本原理", en: "Computing from First Principles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "foundations", stage: "senior", status: "live", path: "computing/foundations/how-everything-becomes-bits/", created: "2026-12-10"
+  },
+  {
+    slug: "what-computers-cannot-compute",
+    title: { zh: "什么是“计算”，有什么是永远算不出来的", en: "What Computing Is, and What Can Never Be Computed" },
+    desc: { zh: "前六层造出了一台机器。换一种造法能造出更强的吗？有没有一个问题，不是太慢，而是任何机器永远答不了？这篇从 1936 年图灵的纸带机器讲起：动手写几台图灵机，通用图灵机和“存储程序”，只有一条指令也能计算，丘奇–图灵论题，对角线法，停机问题的完整证明，莱斯定理和“为什么没有完美的杀毒软件”，忙碌海狸和 2024 年确定的 BB(5)，哥德尔，以及考拉兹猜想这样的未解之谜。六个可以动手的模型，每台机器都在页面上真的运行。", en: "Six rungs down, we have built a machine. Could a different design build a stronger one? Is there a question that is not merely slow but that no machine can ever answer? Starting from Turing's 1936 tape machine, this essay writes a few Turing machines by hand, then covers the universal machine and the stored program, a computer with a single instruction, the Church–Turing thesis, the diagonal argument, a complete proof that the halting problem has no solution, Rice's theorem and why no virus scanner can be perfect, the busy beaver and BB(5), settled in 2024, Gödel, and open puzzles such as the Collatz conjecture. Six hands-on models; every machine really runs on the page." },
+    tags: [{ zh: "可计算性", en: "Computability" }, { zh: "计算的基本原理", en: "Computing from First Principles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "foundations", stage: "senior", status: "live", path: "computing/foundations/what-computers-cannot-compute/", created: "2026-12-10"
+  },
+  {
     slug: "how-a-chatbot-writes",
     title: { zh: "聊天 AI 是怎么“写”出一句话的", en: "How a Chatbot Writes a Sentence" },
     desc: { zh: "一次只写一个 token：切字、数次数、把词变成数、注意力、温度采样和训练。八个在页面里真正运行的小模型，从零训练，不联网。", en: "One token at a time: cutting text, counting pairs, turning words into numbers, attention, temperature sampling, and training. Eight small models run for real on this page, trained from scratch in your browser with no network access." },
@@ -2369,6 +2427,20 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-git-stores-history/", created: "2026-11-21"
   },
   {
+    slug: "how-kafka-stores-a-stream",
+    title: { zh: "Kafka 怎么把消息流存成一本日志", en: "How Kafka Turns a Stream into a Log" },
+    desc: { zh: "一条消息 send() 之后，落在哪台机器、哪个文件、哪个字节？这篇按 Apache Kafka 4.x 拆开这条路：分区就是只追加的日志，segment 文件和稀疏索引，Record Batch v2 的字节与 murmur2 分区器，顺序写、页缓存与 sendfile，ISR、高水位与 leader epoch，acks 与 min.insync.replicas 在哪种故障下丢数据，消费者组与再均衡，幂等生产者与事务，保留与日志压实，以及 KRaft、分层存储和共享组。六个可动手的模型在页面里跑同一套算法。", en: "Where does a message go after send(): which machine, which file, which byte? Following Apache Kafka 4.x, this essay takes the path apart: a partition as an append-only log, segment files and the sparse index, the bytes of a v2 record batch and the murmur2 partitioner, sequential writes, the page cache and sendfile, ISR, high watermark and leader epochs, which acks and min.insync.replicas settings lose data under which failures, consumer groups and rebalancing, the idempotent producer and transactions, retention and log compaction, and KRaft, tiered storage and share groups. Six hands-on models run the same algorithms in the page." },
+    tags: [{ zh: "Kafka", en: "Kafka" }, { zh: "日志", en: "Logs" }, { zh: "分布式系统", en: "Distributed Systems" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-kafka-stores-a-stream/", created: "2026-12-10"
+  },
+  {
+    slug: "how-kubernetes-keeps-a-cluster-running",
+    title: { zh: "Kubernetes 怎么让集群自己保持想要的样子", en: "How Kubernetes Keeps a Cluster the Way You Declared It" },
+    desc: { zh: "kubectl apply 一份 YAML 之后，三个副本出现在三台机器上，挂掉一个又自己补上。背后没有总指挥，只有一群各管一段的控制循环：对象只写“想要什么”，API server 和 etcd 保存唯一的真相并推送变化，控制器补上差距，调度器先筛后打分，kubelet 把 Pod 变成进程，kube-proxy 把一个虚拟 IP 分给后端。按 Kubernetes v1.34 的设计讲清这场接力，五个可动手的模型：删 Pod、断节点、暂停控制器，看集群自己收敛。", en: "Run kubectl apply on a YAML file and three replicas appear on three machines; kill one and it comes back. No conductor makes this happen. A crowd of small control loops does, each minding one part: objects record only what you want, the API server and etcd keep the single source of truth and push every change, the Deployment and ReplicaSet controllers close the gap, the scheduler filters and then scores, the kubelet turns Pods into processes, and kube-proxy spreads one virtual IP across the backends. Following the design of Kubernetes v1.34, this essay walks through the relay, with five hands-on models running in the page: delete Pods, cut a node, pause a controller, and watch the cluster converge by itself." },
+    tags: [{ zh: "Kubernetes", en: "Kubernetes" }, { zh: "分布式系统", en: "Distributed Systems" }, { zh: "控制循环", en: "Control Loops" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-kubernetes-keeps-a-cluster-running/"
+  },
+  {
     slug: "how-llvm-compiles-your-code",
     title: { zh: "LLVM 如何把源码编译成机器码", en: "How LLVM Compiles Your Code" },
     desc: { zh: "一行 clang -O2 sum.c 的背后，编译器到底做了什么？本文按宿主机 Apple Clang 21.0.0（LLVM 21）的实测中间表示、Pass 结构与 ARM64 / x86_64 汇编，把从源码到机器码的整条链拆开：三段式架构、-O0 的栈槽、SSA 与 mem2reg 的 phi 节点、Pass 不动点迭代、循环外提与 SIMD 向量化、未定义行为 nsw、指令选择、寄存器分配、ThinLTO 与 2026 年 11 月前沿。", en: "What actually happens inside clang -O2 sum.c between C syntax and AArch64 or x86_64 instructions? Verified directly against host Apple Clang 21.0.0 (LLVM 21), this essay traces the entire chain: the N+1+M decoupled pipeline, -O0 stack allocas, SSA phi insertion via dominance frontiers, fixed-point pass iteration, loop hoisting and SIMD vectorization, Undefined Behavior (nsw / poison), instruction selection, register allocation, ThinLTO, and the November 2026 frontier." },
@@ -2404,6 +2476,13 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-redis-answers-in-microseconds/", created: "2026-11-21"
   },
   {
+    slug: "how-sqlite-fits-a-database-in-one-file",
+    title: { zh: "SQLite 怎么把一整个数据库装进一个文件", en: "How SQLite Fits a Whole Database in One File" },
+    desc: { zh: "一条 INSERT 之后，那个 .db 文件里到底改了哪些字节，断电为什么不会坏？这篇按 SQLite 的文件格式文档和本机 sqlite3 3.54.0 的实际输出，把一个数据库文件从第一个字节拆到最后一个：100 字节文件头与页、cell 与 varint 与 serial type、按 rowid 追加时的页分裂、EXPLAIN 打印出来的字节码、回滚日志与两次以上的 fsync、WAL 的帧与校验和与被长读事务卡住的检查点、五级文件锁与唯一的写者，以及它凭什么敢说可靠。五个可动手模型都用页面里重写的同一套格式运行，并逐字节对照真实的 sqlite3 输出。", en: "After one INSERT, which bytes of the .db file actually change, and why does a power cut not corrupt it? Following SQLite's file-format documents and the real output of a local sqlite3 3.54.0, this essay takes a database file apart from its first byte to its last: the 100-byte header and pages, cells, varints and serial types, the page split on rowid-order appends, the bytecode EXPLAIN prints, the rollback journal and its fsyncs, WAL frames, checksums and the checkpoint a long reader holds back, the five file locks and the single writer, and why SQLite can claim to be reliable. Five hands-on models run the same format in the page and are checked byte for byte against real sqlite3 output." },
+    tags: [{ zh: "SQLite", en: "SQLite" }, { zh: "文件格式", en: "File Format" }, { zh: "日志与崩溃恢复", en: "Journals & Crash Recovery" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-sqlite-fits-a-database-in-one-file/", created: "2026-12-10"
+  },
+  {
     slug: "how-threejs-draws-a-scene",
     title: { zh: "Three.js 是怎么把一个场景画出来的", en: "How Three.js Draws a Scene" },
     desc: { zh: "二十行代码就能让一个立方体在网页里转起来，最后那一行 renderer.render(scene, camera) 每秒跑六十次。这篇按 three.js r187 的源码，把这一行拆开：场景树和矩阵，几何体的字节，相机和深度，剔除和排序，材质怎么变成着色器，一个像素的颜色，光栅化，纹理，阴影，draw call 的开销，拾取和四元数，以及 WebGPU。十几个可以动手的模型，都用页面里重写的同一套算法，并和 three.js 本身逐项对过数。", en: "A spinning cube in a web page takes twenty lines, and the last one, renderer.render(scene, camera), runs sixty times a second. Following the three.js r187 source, this essay takes that line apart: the scene tree and its matrices, the bytes of a geometry, the camera and depth, culling and sorting, how a material becomes a shader, the colour of one pixel, rasterisation, textures, shadows, what a draw call costs, picking and quaternions, and WebGPU. A dozen hands-on models run the same algorithms, rewritten in the page and checked number by number against three.js itself." },
@@ -2411,11 +2490,25 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-threejs-draws-a-scene/", created: "2026-11-20"
   },
   {
+    slug: "how-tmux-keeps-sessions-alive",
+    title: { zh: "tmux 为什么断了线还在", en: "How tmux Keeps Your Session Alive" },
+    desc: { zh: "SSH 一断，shell 和它跑着的程序为什么会一起死？tmux 凭什么让它们活下来？从伪终端、行规程、会话和 SIGHUP 讲起，再拆 tmux 3.8a 的源码：脱离终端的服务器、交出终端的客户端、会话—窗口—窗格的对象树、把字节流演成格子表的解析器、按客户端尺寸的重画、对付慢客户端的事件循环。六个可以动手的模型，最后是它管不到的地方、前沿和使用建议。", en: "Why does a dropped SSH connection take your shell and everything it was running down with it, and how does tmux keep them alive? Starting from pseudo-terminals, the line discipline, sessions and SIGHUP, this essay takes tmux 3.8a apart from its source: a server with no terminal, clients that hand their terminal over, the session, window and pane object tree, a parser that turns a byte stream into a grid, redrawing for clients of different sizes, and an event loop that copes with slow clients. Six hands-on models, then the limits, the frontier and practical advice." },
+    tags: [{ zh: "tmux", en: "tmux" }, { zh: "终端", en: "Terminal" }, { zh: "进程与信号", en: "Processes & Signals" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-tmux-keeps-sessions-alive/", created: "2026-12-10"
+  },
+  {
     slug: "how-v8-runs-javascript",
     title: { zh: "V8 是怎么跑起一段 JavaScript 的", en: "How V8 Runs JavaScript" },
     desc: { zh: "在终端敲下 node bench.js，动态类型的 JavaScript 没有提前编译成机器码，却能在热循环里跑出接近 C 的速度。这篇对照宿主机 V8 14.6.202.34-node.40（Node.js v26.12.1）的真实字节码、调试输出与参数阈值，从头拆解这条流水线：四级 JIT 与懒解析、指针标签与压缩、隐藏类与内联缓存、Ignition 累加器字节码、投机去优化、ElementsKind 单向格、Orinoco 分代垃圾回收、微任务接缝，以及 2026 年 11 月的前沿。", en: "Run node bench.js in a terminal and dynamically typed JavaScript, compiled with no ahead-of-time type annotations, hits near-C speed inside hot loops. Checked against the host V8 14.6.202.34-node.40 (Node.js v26.12.1) bytecode, native debug prints, and CLI thresholds, this essay traces the whole pipeline: the four JIT tiers and lazy parsing, pointer tagging and compression, hidden classes and inline caches, Ignition's accumulator bytecode, speculative deoptimization, the one-way ElementsKind lattice, Orinoco generational GC, the microtask seam, and the November 2026 frontier." },
     tags: [{ zh: "V8 引擎", en: "V8 Engine" }, { zh: "JavaScript", en: "JavaScript" }, { zh: "即时编译 JIT", en: "JIT Compilation" }, { zh: "垃圾回收 GC", en: "Garbage Collection" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-v8-runs-javascript/", created: "2026-11-21"
+  },
+  {
+    slug: "how-web-login-works",
+    title: { zh: "点一下“登录”之后发生了什么", en: "What Happens When You Click Sign In" },
+    desc: { zh: "打开一个网站，登录框里有时是“用 Google 继续”，有时是邮箱验证码，有时手机直接弹出指纹。这些登录方式是怎么按需出现的，点下去之后浏览器、网站和身份提供方之间又来回传了什么，才让网站在后面每一次请求里都认得你？这篇从无状态的 HTTP 讲起：Cookie 与会话及其作用范围、密码怎么存才对、登录页怎样由配置和浏览器能力拼出来、OAuth 2.0 与 OpenID Connect 的授权码流程（state、PKCE、ID Token 与 JWKS）、多个产品共用一个登录中心、邮件验证码与通行密钥，以及退出、过期和常见攻击。六个可动手的模型都在页面里真实运行。", en: "Open a website and the sign-in box might offer \"Continue with Google\", a code sent to your email, or a fingerprint prompt on your phone. How do those options appear on demand, and what passes between the browser, the site and the identity provider so that the site recognises you on every request after that? Starting from stateless HTTP, this essay covers cookies, sessions and their scope; storing passwords properly; how a sign-in page is assembled from configuration and browser capabilities; the OAuth 2.0 and OpenID Connect authorization-code flow (state, PKCE, the ID token and JWKS); several products sharing one sign-in service; email codes and passkeys; and sign-out, expiry and the common attacks. Six hands-on models run for real in the page." },
+    tags: [{ zh: "登录", en: "Sign-in" }, { zh: "网络安全", en: "Web Security" }, { zh: "身份认证", en: "Authentication" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-web-login-works/"
   },
   {
     slug: "a-secret-in-public",
@@ -2430,6 +2523,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一群互不信任、随时可以加入和退出的机器，怎么对“谁先付的钱”达成一致？这篇从哈希链讲起：改一页账为什么要重做后面的每一页，默克尔证明怎样用几百字节证明一笔交易在块里，工作量证明在算什么、难度怎样自动调整，商家为什么要等几个确认（中本聪的追赶概率就是赌徒破产），权益证明和拜占庭容错为什么要三分之二，矿工为什么守规矩、什么时候不守，以及账本上的程序为什么让“排序”变成权力。八个可以动手的模型，最后是吞吐量、最终性时间和能耗的实测数字。只讲机制，不是投资建议。", en: "How can a crowd of machines that do not trust each other, and that may join or leave at any moment, agree on who paid first? This essay starts from the hash chain: why changing one page of the ledger means redoing every page after it, how a Merkle proof shows in a few hundred bytes that a transaction is in a block, what proof-of-work miners actually compute and how the difficulty adjusts itself, why merchants wait for confirmations (Nakamoto's catch-up probability is gambler's ruin), why proof of stake and Byzantine fault tolerance need two thirds, why miners follow the rules and when they don't, and why programs on the ledger turn ordering into power. Eight hands-on models, ending with measured throughput, finality times and energy use. Mechanisms only, not investment advice." },
     tags: [{ zh: "区块链", en: "Blockchain" }, { zh: "分布式共识", en: "Distributed Consensus" }, { zh: "密码学哈希", en: "Cryptographic Hashing" }, { zh: "博弈与激励", en: "Games and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-a-blockchain-agrees/", created: "2026-12-02"
+  },
+  {
+    slug: "how-a-database-keeps-its-promises",
+    title: { zh: "数据库的事务到底保证了什么", en: "What a Database Transaction Actually Guarantees" },
+    desc: { zh: "两个人同时转账、机器中途断电，账为什么还能对？隔离级别每降一级，放进来的是哪一种错？这篇不讲某一个数据库，讲所有数据库都要满足的那套理论：ACID 四个字母各自管什么，脏读、不可重复读、幻读、丢失更新和写偏斜，可串行化与冲突图，两阶段锁与死锁，多版本、快照隔离和可串行快照隔离，预写日志与 ARIES 式的崩溃恢复，持久性到底靠 fsync 和一块不撒谎的盘，跨机器的两阶段提交为什么会卡住，以及怎么为自己的业务挑隔离级别。六个可动手的模型：两事务引擎、冲突图、版本链、值班医生、断电恢复和两阶段提交，文中每个数字都由它们算出。", en: "Two people transfer money at the same moment, the power fails halfway through, and the books still balance: why? And each time you lower the isolation level, which kind of error gets in? This essay is not about one database but about the theory every database has to meet: what each letter of ACID promises; dirty reads, non-repeatable reads, phantoms, lost updates and write skew; serializability and the conflict graph; two-phase locking and deadlock; multiversioning, snapshot isolation and serializable snapshot isolation; write-ahead logging and ARIES-style crash recovery; why durability rests on fsync and a disk that does not lie; why two-phase commit across machines can block; and how to choose an isolation level for your own code. Six hands-on models (a two-transaction engine, a conflict graph, a version chain, an on-call rota, a crash-and-recover log and a two-phase commit) compute every number in the text." },
+    tags: [{ zh: "数据库", en: "Databases" }, { zh: "事务与隔离", en: "Transactions & Isolation" }, { zh: "崩溃恢复", en: "Crash Recovery" }, { zh: "计算机基础", en: "CS Fundamentals" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-a-database-keeps-its-promises/", created: "2026-12-10"
+  },
+  {
+    slug: "how-an-os-shares-a-cpu",
+    title: { zh: "一颗 CPU 怎么同时跑一百个程序", en: "How One CPU Runs a Hundred Programs at Once" },
+    desc: { zh: "机器只有几颗核，却有几百个程序都觉得自己在独占 CPU。谁决定下一个轮到谁，凭什么？从进程、线程和把 CPU 抢回来的时钟中断讲起，到先来先服务、最短作业优先、时间片轮转、多级反馈队列、按份额分配、优先级反转和多核。六个可以动手的玩具调度器，最后是代价、前沿和一张判断机器为什么卡的清单。", en: "A machine has a few cores, yet hundreds of programs each behave as if the CPU were theirs. Who decides which one runs next, and by what rule? From processes, threads and the timer interrupt that takes the CPU back, through first-come-first-served, shortest job first, round robin, the multilevel feedback queue, proportional share, priority inversion and multicore. Six toy schedulers you can run, then the costs, the frontier and a checklist for telling why a machine feels slow." },
+    tags: [{ zh: "操作系统", en: "Operating Systems" }, { zh: "调度", en: "Scheduling" }, { zh: "进程与线程", en: "Processes & Threads" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-an-os-shares-a-cpu/", created: "2026-12-10"
   },
   {
     slug: "how-to-crack-an-encrypted-image",
@@ -2579,6 +2686,34 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "why-cooking-times-vary",
+    title: { zh: "一块肉要煮多久", en: "How Long Food Takes to Cook" },
+    desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
+    tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "热传导", en: "Heat Conduction" }, { zh: "食品科学", en: "Food Science" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
+  },
+  {
+    slug: "what-exercise-changes",
+    title: { zh: "运动到底改变了身体什么", en: "What Exercise Changes in the Body" },
+    desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
+    tags: [{ zh: "运动生理", en: "Exercise Physiology" }, { zh: "训练", en: "Training" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/"
+  },
+  {
+    slug: "how-to-read-a-medical-study",
+    title: { zh: "一条健康新闻该信几分", en: "How to Read a Medical Study" },
+    desc: { zh: "“研究发现 X 降低 30% 风险”，这句话可能来自几个病例、几十万人的随访，或者一项随机试验；可能是从 5% 降到 3.5%，也可能是从千分之一降到千分之零点七；可能测的是死亡，也可能只是一个化验指标。这篇从研究设计讲起，看健康用户和反向因果怎样骗过观察研究，相对风险怎样变成需治人数，替代终点和五年生存率为什么会误导，置信区间、亚组和荟萃分析怎么读，抽屉里没发表的试验和新闻稿怎样放大结论，六个可以动手的模型，再看哪些医学结论被推翻了、前沿在哪，最后是读一条健康新闻时要问的七个问题。", en: "“Study finds X cuts the risk by 30%” may come from a few case reports, from hundreds of thousands of people followed for years, or from a randomised trial; it may mean a fall from 5% to 3.5% or from one in a thousand to 0.7 in a thousand; it may count deaths or only a lab value. Starting from study designs, this essay shows how healthy users and reverse causation fool observational studies, how a relative risk becomes a number needed to treat, why surrogate endpoints and five-year survival mislead, how to read confidence intervals, subgroups and meta-analyses, and how unpublished trials and press releases inflate a finding, with six hands-on models; then which medical findings were overturned, the frontier, and seven questions to ask of any health story." },
+    tags: [{ zh: "循证医学", en: "Evidence-Based Medicine" }, { zh: "流行病学", en: "Epidemiology" }, { zh: "临床试验", en: "Clinical Trials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "evidence", stage: "senior", status: "live", path: "health/evidence/how-to-read-a-medical-study/", created: "2026-12-10"
+  },
+  {
+    slug: "why-the-industrial-revolution-started-in-britain",
+    title: { zh: "工业革命为什么先在英国发生", en: "Why the Industrial Revolution Began in Britain" },
+    desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
+    tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
     slug: "what-a-stock-is-worth",
     title: { zh: "一只股票值多少钱", en: "What a Stock Is Worth" },
     desc: { zh: "同一家公司，生意几乎没变，股价一年里却能上下差三成。这篇从“一股是对未来现金的一份索取权”讲起，经过折现、戈登增长模型、市盈率和席勒市盈率、股权风险溢价、CAPM 与因子、有效市场与过度波动、主动基金为什么大多跑不赢指数，再到泡沫和 2026 年 11 月的市场集中度与 AI 投资之争。十个可以动手的模型，八张示意图；只讲道理和证据，不是投资建议。", en: "The same company, its business barely changed, can see its share price swing thirty percent in a year. Starting from “a share is a claim on future cash”, the essay works through discounting, the Gordon growth model, P/E and Shiller's CAPE, the equity risk premium, CAPM and factors, efficient markets and excess volatility, why most active funds trail the index, bubbles, and the market concentration and AI-investment debate of November 2026. Ten models you can push, eight diagrams; mechanisms and evidence only, not investment advice." },
@@ -2600,11 +2735,25 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/a-fair-price-for-a-bet/", created: "2026-11-18"
   },
   {
+    slug: "what-the-greeks-measure",
+    title: { zh: "期权的希腊字母：一张期权的价格到底对什么敏感", en: "What the Option Greeks Measure" },
+    desc: { zh: "券商软件里每张期权旁边都挂着一排 Delta、Gamma、Theta、Vega、Rho。这篇从“期权价格是五个量的函数”讲起，用布莱克–斯科尔斯模型的直觉（一团对数正态的云）解释每个字母量的是什么：Delta 既是对冲比率又有点像概率，Gamma 是曲率和临近到期的刺痛，Theta 是时间的租金、和 Gamma 是一枚硬币的两面，Vega 和财报后的 IV crush，平时可以忽略的 Rho 和股息；再把备兑看涨、现金担保看跌、The Wheel、价差、跨式和铁鹰的希腊字母加起来读，最后看模型和现实差在哪里。六个可以动手的模型，八张图。只讲机制，不构成投资建议。", en: "Every option in a broker's app comes with a row of numbers: delta, gamma, theta, vega, rho. This essay starts from the idea that an option's price is a function of five inputs and uses the intuition behind Black–Scholes (a log-normal cloud of future prices) to explain what each letter measures: delta as a hedge ratio that also looks a bit like a probability, gamma as curvature and the sting near expiry, theta as the rent on time and the other side of gamma's coin, vega and the IV crush after earnings, and rho and dividends, which you can usually ignore. It then adds up the Greeks of covered calls, cash-secured puts, the Wheel, spreads, straddles and iron condors, and ends with where the model and reality part ways. Six models you can work, eight diagrams. Mechanisms only, not investment advice." },
+    tags: [{ zh: "期权希腊字母", en: "Option Greeks" }, { zh: "期权定价", en: "Option Pricing" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/what-the-greeks-measure/", created: "2026-12-10"
+  },
+  {
     slug: "what-the-wheel-earns",
     title: { zh: "卖期权收租：The Wheel 到底赚了多少", en: "Renting Out a Stock: What the Wheel Really Earns" },
     desc: { zh: "先卖看跌期权收一笔钱，被行权就接下股票，再卖看涨期权，股票被买走就回到现金：这个循环叫 The Wheel，常被说成“把股票租出去收租”。这篇用一份 2018–2025 年 SPY 的模型回测，从一张看跌期权的到期收益讲起，经过备兑看涨与看跌的平价、按 Delta 挑行权价、一轮循环的账本、净值和权利金的差别、和持股的公平比较、六段历史与定投、规则和波动率假设、回测方法与交易成本、美式期权的提前行权，走到关于卖权指数和波动率风险溢价的研究。十个可以动手的模型，九张示意图。期权价格是模型价，不是真实报价；只讲机制，不构成投资建议。", en: "Sell a put and collect the money; if it is exercised, take the shares; sell calls on them; when the shares are called away, you are back in cash. This loop is called the Wheel and is often sold as renting out a stock. Using a model backtest on SPY from 2018 to 2025, this essay starts from what one put pays at expiry and goes through the parity between covered calls and puts, picking strikes by delta, the ledger of one cycle, equity against premium, a fair comparison with holding the stock, six historical windows and regular investing, rules and volatility assumptions, backtest method and trading costs, and early exercise of American options, to the research on put-writing indices and the volatility risk premium. Ten models you can work, nine diagrams. Option prices are model prices, not market quotes; mechanisms only, not investment advice." },
     tags: [{ zh: "期权策略", en: "Option Strategies" }, { zh: "回测", en: "Backtesting" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/what-the-wheel-earns/", created: "2026-12-09"
+  },
+  {
+    slug: "what-volatility-is",
+    title: { zh: "波动率是什么，能不能拿来交易", en: "What Volatility Is, and Whether It Can Be Traded" },
+    desc: { zh: "期权价格里那个“波动率”，和后来真正发生的波动，差出来的那一块是谁赚走了？这篇从怎么量波动讲起：收盘价和最高最低价两种估计、样本短了有多不可信、平方根法则和它的边界；再看波动为什么会扎堆、尾巴为什么会变肥（GARCH）；隐含波动率和 VIX 是怎么从一排期权算出来的；隐含为什么通常高于实现（方差风险溢价），卖方平时小赚、偶尔巨亏；期限结构、VIX 期货的展期损耗、偏斜和“波动率的波动”；2018 年 2 月、2020 年 3 月和 2024 年 8 月三次波动率事件；最后是杠杆和波动拖累怎样吃掉复利。六个可以动手的模型，八张图。只讲机制，不构成投资建议。", en: "An option's price contains a \"volatility\", and the stock's later swings are another number. Who earns the gap between them? This essay starts with measuring volatility: closing prices against daily highs and lows, how unreliable a short sample is, and the square-root-of-time rule and where it breaks. It then looks at why volatility clusters and why that fattens the tails (GARCH); how implied volatility and the VIX are computed from a strip of options; why implied volatility usually sits above the volatility that follows (the variance risk premium), so that sellers make small gains most months and occasionally lose big; the term structure, the roll cost of VIX futures, skew and the volatility of volatility; three volatility events, in February 2018, March 2020 and August 2024; and how leverage turns volatility into a drag on compounding. Six models you can work, eight diagrams. Mechanisms only, not investment advice." },
+    tags: [{ zh: "波动率", en: "Volatility" }, { zh: "期权定价", en: "Option Pricing" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/what-volatility-is/", created: "2026-12-10"
   },
   {
     slug: "how-long-will-the-money-last",
@@ -2633,6 +2782,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。", en: "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models." },
     tags: [{ zh: "语言统计", en: "Language Statistics" }, { zh: "信息论", en: "Information Theory" }, { zh: "幂律", en: "Power Laws" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/why-a-few-words-do-most-of-the-work/", created: "2026-12-02"
+  },
+  {
+    slug: "how-chinese-characters-work",
+    title: { zh: "汉字是怎么造出来、又怎么被认出来的", en: "How Chinese Characters Are Built and Read" },
+    desc: { zh: "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。", en: "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen." },
+    tags: [{ zh: "汉字", en: "Chinese Characters" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "语言统计", en: "Language Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-chinese-characters-work/", created: "2026-12-10"
   },
   {
     slug: "the-best-under-constraints",
@@ -2684,6 +2840,13 @@ window.KNOWLEDGE_PAGES = [
     category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/random-walks/", created: "2026-11-25"
   },
   {
+    slug: "how-habits-form",
+    title: { zh: "习惯是怎么养成的，又为什么那么难改", en: "How Habits Form, and Why They're Hard to Break" },
+    desc: { zh: "一进门就摸手机，一坐下就想吃零食，下定决心的事过两周又回到老样子。这篇从心理学对习惯的定义讲起：习惯是情境触发的自动反应，和“想要什么”是两套系统；再看大脑里纹状体和多巴胺做了什么，养成一个习惯到底要多少天，不确定的奖励为什么最黏人，换个环境为什么最容易改，摩擦和“如果—那么”计划有多大用；然后看哪些流行说法站不住，健康和孩子的作息里习惯怎样起作用，以及研究的前沿。六个可以动手的模型。", en: "You walk in and reach for your phone, sit down and reach for a snack, and two weeks after a resolution you are back where you started. This essay starts from how psychology defines a habit: an automatic response triggered by a setting, run by a different system from \"what I want\". Then what the striatum and dopamine do, how many days a habit really takes, why unpredictable rewards stick hardest, why a change of setting is the easiest time to change, and how much friction and if-then plans help; then which popular claims fail, how habits work in health and in children's routines, and the research frontier. Six hands-on models." },
+    tags: [{ zh: "习惯", en: "Habits" }, { zh: "行为改变", en: "Behaviour Change" }, { zh: "学习心理学", en: "Psychology of Learning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "behaviour", stage: "senior", status: "live", path: "psychology/behaviour/how-habits-form/", created: "2026-12-10"
+  },
+  {
     slug: "why-we-forget",
     title: { zh: "背过的东西为什么会忘，怎样才记得住", en: "Why We Forget What We Studied, and What Makes It Stick" },
     desc: { zh: "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。", en: "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up." },
@@ -2696,6 +2859,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "先看到的数字会拖住估计，今天的耐心和下个月的耐心不一样，不选也是一种选，钱在心里分了账户，自以为有九成把握时常常对不到一半，容易想起的就觉得常见。这篇从锚定、现时偏好、默认选项、心理账户、过度自信和可得性讲起，七个可以动手的模型，再看大规模重复实验之后哪些结论站住了，最后是助推真实效果有多大的前沿。", en: "The first number you see drags your estimate, your patience today differs from your patience next month, not choosing is a choice, money gets split into mental accounts, \"90% sure\" is often right less than half the time, and what comes to mind easily seems common. Anchoring, present bias, defaults, mental accounting, overconfidence and availability, with seven hands-on models; then which findings survived large replications, and the frontier: how big the effect of a nudge really is." },
     tags: [{ zh: "行为经济学", en: "Behavioural Economics" }, { zh: "判断与决策", en: "Judgement and Decision-Making" }, { zh: "认知偏差", en: "Cognitive Biases" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "decision", stage: "senior", status: "live", path: "psychology/decision/why-we-choose-badly/", created: "2026-12-02"
+  },
+  {
+    slug: "what-makes-people-happy",
+    title: { zh: "钱能买到多少快乐", en: "How Much Happiness Money Buys" },
+    desc: { zh: "收入翻倍，人会快乐多少，能快乐多久？先分清“对生活的评价”和“当下的感受”两种量法，再看收入和快乐之间那条对数曲线、7.5 万美元封顶之争和它的和解、伊斯特林悖论、中奖者和事故幸存者的适应、适应不了的失业和通勤、和别人比、峰终规律，六个可以动手的模型，最后看哪些有名的结论站住了，以及钱和时间该往哪里花。", en: "If your income doubles, how much happier do you get, and for how long? Two ways of measuring happiness (how you rate your life and how you feel in the moment), the log curve between income and well-being, the $75,000 plateau dispute and how it was settled, the Easterlin paradox, adaptation in lottery winners and accident victims, what people never get used to (unemployment, commuting), comparison with others and the peak–end rule, with six hands-on models; then which famous findings held up, and where money and time are best spent." },
+    tags: [{ zh: "幸福感", en: "Well-being" }, { zh: "行为经济学", en: "Behavioural Economics" }, { zh: "情绪", en: "Emotion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-makes-people-happy/", created: "2026-12-10"
+  },
+  {
+    slug: "why-we-go-along",
+    title: { zh: "明明看得出别人错了，为什么还是跟着说", en: "Why We Go Along with Others" },
+    desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
+    tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
   },
   {
     slug: "how-small-choices-become-big-patterns",
@@ -2724,6 +2901,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。", en: "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery." },
     tags: [{ zh: "热泵", en: "Heat Pumps" }, { zh: "制冷", en: "Refrigeration" }, { zh: "热力学", en: "Thermodynamics" }, { zh: "建筑节能", en: "Building Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-a-heat-pump-moves-heat/", created: "2026-12-02"
+  },
+  {
+    slug: "how-we-see-inside-the-body",
+    title: { zh: "X 光、CT、B 超和核磁是怎么看见身体里面的", en: "How X-rays, CT, Ultrasound and MRI See Inside the Body" },
+    desc: { zh: "不切开身体，四种机器各靠什么得到一张里面的图？这篇从一张 X 光片讲起：骨头为什么是白的，CT 怎样从几百张“影子”算回一个断面，B 超怎样靠回声的时间量深度、靠音高的变化看血流，核磁怎样让身体里的氢核一起转动再听它们的回音、又为什么要用一次傅里叶变换才能成像，PET 怎样让病灶自己发光，以及这些检查的辐射剂量怎么用本底和坐飞机来比。六个可以动手的模型，最后是光子计数 CT、全身 PET 和便携核磁这些前沿，和读一张检查单的几个词。", en: "Without cutting the body open, what does each of these machines rely on to get a picture of the inside? Starting from a single X-ray: why bone shows up white, how CT works a cross-section back out of hundreds of shadows, how ultrasound measures depth by the timing of echoes and sees blood flow by the change in pitch, how MRI sets the body's hydrogen nuclei spinning together and listens to them, and why it takes a Fourier transform to make the picture, how PET makes a lesion light itself up, and how the radiation doses of these scans compare with natural background and with flying; six hands-on models, ending at the frontier of photon-counting CT, total-body PET and portable MRI, and a few words for reading a scan request." },
+    tags: [{ zh: "医学影像", en: "Medical Imaging" }, { zh: "X 光与 CT", en: "X-ray and CT" }, { zh: "超声", en: "Ultrasound" }, { zh: "核磁共振", en: "MRI" }, { zh: "辐射剂量", en: "Radiation Dose" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "medical", stage: "senior", status: "live", path: "tech/medical/how-we-see-inside-the-body/", created: "2026-12-10"
   },
   {
     slug: "how-much-a-wire-can-carry",

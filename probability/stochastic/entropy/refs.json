@@ -35,6 +35,19 @@
    ]
   },
   {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "attention-mechanism",
    "links": [
     {
@@ -111,6 +124,15 @@
     {
      "from": "ch4",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
     }
    ]
   },

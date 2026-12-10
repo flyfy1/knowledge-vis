@@ -107,12 +107,15 @@ const STR = {
     "site.crumb.cat": "计算与智能",
     "site.crumb.sub": "算法",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>：<a href=\"../../systems/a-secret-in-public/#ch6\">该文第 6 章</a>；<a href=\"../../systems/a-secret-in-public/#ch11\">该文第 11 章</a>",
-    "site.bl.2": "<a href=\"../../systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../systems/how-a-blockchain-agrees/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
-    "site.bl.5": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
-    "site.bl.6": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../../software/how-kafka-stores-a-stream/#ch3\">该文第 3 章</a>",
+    "site.bl.2": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">SQLite 怎么把一整个数据库装进一个文件</a>：<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch11\">该文第 11 章</a>",
+    "site.bl.3": "<a href=\"../../software/how-web-login-works/\">点一下“登录”之后发生了什么</a>：<a href=\"../../software/how-web-login-works/#ch3\">该文第 3 章</a>；<a href=\"../../software/how-web-login-works/#ch11\">该文第 11 章</a>",
+    "site.bl.4": "<a href=\"../../systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>：<a href=\"../../systems/a-secret-in-public/#ch6\">该文第 6 章</a>；<a href=\"../../systems/a-secret-in-public/#ch11\">该文第 11 章</a>",
+    "site.bl.5": "<a href=\"../../systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../systems/how-a-blockchain-agrees/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
+    "site.bl.8": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Hashing · Squeezing Any Input Into a Fixed Fingerprint",
@@ -221,12 +224,15 @@ const STR = {
     "site.crumb.cat": "Computing & AI",
     "site.crumb.sub": "Algorithms",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>: <a href=\"../../systems/a-secret-in-public/#ch6\">its chapter 6</a>; <a href=\"../../systems/a-secret-in-public/#ch11\">its chapter 11</a>",
-    "site.bl.2": "<a href=\"../../systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../systems/how-a-blockchain-agrees/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
-    "site.bl.5": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
-    "site.bl.6": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>: <a href=\"../../software/how-kafka-stores-a-stream/#ch3\">its chapter 3</a>",
+    "site.bl.2": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">How SQLite Fits a Whole Database in One File</a>: <a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch11\">its chapter 11</a>",
+    "site.bl.3": "<a href=\"../../software/how-web-login-works/\">What Happens When You Click Sign In</a>: <a href=\"../../software/how-web-login-works/#ch3\">its chapter 3</a>; <a href=\"../../software/how-web-login-works/#ch11\">its chapter 11</a>",
+    "site.bl.4": "<a href=\"../../systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>: <a href=\"../../systems/a-secret-in-public/#ch6\">its chapter 6</a>; <a href=\"../../systems/a-secret-in-public/#ch11\">its chapter 11</a>",
+    "site.bl.5": "<a href=\"../../systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../systems/how-a-blockchain-agrees/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
+    "site.bl.8": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

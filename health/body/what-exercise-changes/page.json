@@ -2,16 +2,92 @@
   "slug": "what-exercise-changes",
   "kind": "essay",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",  "dynamicKeys": {
-    "u": ["pct", "s", "kg", "ms", "m", "lmin", "mlkg", "bpm", "ml", "kcal", "day", "days", "w", "kj", "pace"],
-    "ch1.say": ["ok", "bad"],
-    "ch2.say": ["heart", "muscle"],
-    "ch2.lim": ["heart", "muscle"],
-    "ch3.say": ["one", "plan", "stop"],
-    "ch3.hint": ["late", "early", "on"],
-    "ch6.say": ["fail", "done", "easy"],
-    "ch8.say": ["raw", "strat"],
-    "ch9.say": ["zero", "some"]
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "s",
+      "kg",
+      "ms",
+      "m",
+      "lmin",
+      "mlkg",
+      "bpm",
+      "ml",
+      "kcal",
+      "day",
+      "days",
+      "w",
+      "kj",
+      "pace"
+    ],
+    "ch1.say": [
+      "ok",
+      "bad"
+    ],
+    "ch2.say": [
+      "heart",
+      "muscle"
+    ],
+    "ch2.lim": [
+      "heart",
+      "muscle"
+    ],
+    "ch3.say": [
+      "one",
+      "plan",
+      "stop"
+    ],
+    "ch3.hint": [
+      "late",
+      "early",
+      "on"
+    ],
+    "ch6.say": [
+      "fail",
+      "done",
+      "easy"
+    ],
+    "ch8.say": [
+      "raw",
+      "strat"
+    ],
+    "ch9.say": [
+      "zero",
+      "some"
+    ]
+  },
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/what-exercise-changes/",
+  "tags": [
+    {
+      "zh": "运动生理",
+      "en": "Exercise Physiology"
+    },
+    {
+      "zh": "训练",
+      "en": "Training"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；事实凭作者知识写成，模型数字由页面代码算出并经测试核对；已由独立会话评审。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5) in both Chinese and English; facts were written from the author's knowledge, model numbers are computed by the page's code and pinned by tests; independently reviewed."
   }
 }

@@ -3,21 +3,107 @@
   "kind": "essay",
   "created": "2026-12-10",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；按“先出稿、不做深入检索”的要求，事实凭模型已有知识写成，模型数字由页面代码算出并有测试钉住。2026-12-10 由 Antigravity（Gemini 4 Hydrogen）独立复核，并补全英文版与 BRIEF.md。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); as asked (output first, no deep research), the facts come from the model's own knowledge, and every model number comes from the page's own code and is pinned by tests. Independently reviewed on 2026-12-10 by Antigravity (Gemini 4 Hydrogen), which also completed the English edition and BRIEF.md."
   },
   "dynamicKeys": {
-    "ch1.say": ["low", "mid", "high"],
-    "ch2.say": ["few", "bp", "fbp"],
-    "ch3.say": ["ok", "air", "deep"],
-    "ui.tis": ["fat", "liver", "muscle", "blood", "cyst", "bone", "air"],
-    "ch5.say": ["t1", "t2", "pd", "mix"],
-    "ui.rx": ["wm", "gm", "csf", "fat"],
-    "ch6.say": ["centre", "edges", "skip"],
-    "ch9.say": ["low", "mid", "high"],
-    "ui.ex": ["dental", "limb", "chest", "mammo", "headCT", "lowCT", "chestCT", "abdCT", "pet", "us", "mri"]
-  }
+    "ch1.say": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "ch2.say": [
+      "few",
+      "bp",
+      "fbp"
+    ],
+    "ch3.say": [
+      "ok",
+      "air",
+      "deep"
+    ],
+    "ui.tis": [
+      "fat",
+      "liver",
+      "muscle",
+      "blood",
+      "cyst",
+      "bone",
+      "air"
+    ],
+    "ch5.say": [
+      "t1",
+      "t2",
+      "pd",
+      "mix"
+    ],
+    "ui.rx": [
+      "wm",
+      "gm",
+      "csf",
+      "fat"
+    ],
+    "ch6.say": [
+      "centre",
+      "edges",
+      "skip"
+    ],
+    "ch9.say": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "ui.ex": [
+      "dental",
+      "limb",
+      "chest",
+      "mammo",
+      "headCT",
+      "lowCT",
+      "chestCT",
+      "abdCT",
+      "pet",
+      "us",
+      "mri"
+    ]
+  },
+  "category": "tech",
+  "subtopic": "medical",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/medical/how-we-see-inside-the-body/",
+  "tags": [
+    {
+      "zh": "医学影像",
+      "en": "Medical Imaging"
+    },
+    {
+      "zh": "X 光与 CT",
+      "en": "X-ray and CT"
+    },
+    {
+      "zh": "超声",
+      "en": "Ultrasound"
+    },
+    {
+      "zh": "核磁共振",
+      "en": "MRI"
+    },
+    {
+      "zh": "辐射剂量",
+      "en": "Radiation Dose"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

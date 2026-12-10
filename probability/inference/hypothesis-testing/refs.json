@@ -13,6 +13,19 @@
    ]
   },
   {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    },
+    {
+     "from": "ch6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

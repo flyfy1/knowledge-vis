@@ -4593,6 +4593,300 @@
       "path": "computing/ml/how-pretraining-works/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default"
+    },
+    "what-the-greeks-measure": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-the-greeks-measure-20261210",
+      "kind": "original",
+      "sourceRevision": "bbefa01f71008d5283058d8cbfe736c59ee77cc6",
+      "scope": {
+        "zh": "整篇长文从零编写：期权的希腊字母：一张期权的价格到底对什么敏感",
+        "en": "Whole essay written from scratch: What the Option Greeks Measure"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "investment/derivatives/what-the-greeks-measure/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "what-volatility-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-volatility-is-20261210",
+      "kind": "original",
+      "sourceRevision": "d46d35c2b10e6a77dfb3a43b2424901d3b50c6c4",
+      "scope": {
+        "zh": "整篇长文从零编写：波动率是什么，能不能拿来交易",
+        "en": "Whole essay written from scratch: What Volatility Is, and Whether It Can Be Traded"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "investment/derivatives/what-volatility-is/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-web-login-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-web-login-works-20261210",
+      "kind": "original",
+      "sourceRevision": "44732e2ceb4f4a9304ce4aefc280ec3313c60a4c",
+      "scope": {
+        "zh": "整篇长文从零编写：点一下“登录”之后发生了什么",
+        "en": "Whole essay written from scratch: What Happens When You Click Sign In"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/software/how-web-login-works/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-tmux-keeps-sessions-alive": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-tmux-keeps-sessions-alive-20261210",
+      "kind": "original",
+      "sourceRevision": "cc4f9c2807c9d5142ca7c3bf3ed65073ec0b52fa",
+      "scope": {
+        "zh": "整篇长文从零编写：tmux 为什么断了线还在",
+        "en": "Whole essay written from scratch: How tmux Keeps Your Session Alive"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/software/how-tmux-keeps-sessions-alive/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-sqlite-fits-a-database-in-one-file": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-sqlite-fits-a-database-in-one-file-20261210",
+      "kind": "original",
+      "sourceRevision": "c1b5295e7914e0ff4be22ddde359fad17d7af124",
+      "scope": {
+        "zh": "整篇长文从零编写：SQLite 怎么把一整个数据库装进一个文件",
+        "en": "Whole essay written from scratch: How SQLite Fits a Whole Database in One File"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/software/how-sqlite-fits-a-database-in-one-file/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-kafka-stores-a-stream": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-kafka-stores-a-stream-20261210",
+      "kind": "original",
+      "sourceRevision": "c20a5a640a5b21222c5e20572c6b3f9405e3be6e",
+      "scope": {
+        "zh": "整篇长文从零编写：Kafka 怎么把消息流存成一本日志",
+        "en": "Whole essay written from scratch: How Kafka Turns a Stream into a Log"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/software/how-kafka-stores-a-stream/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-kubernetes-keeps-a-cluster-running": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-kubernetes-keeps-a-cluster-running-20261210",
+      "kind": "original",
+      "sourceRevision": "57f70623bc32e552b3539365a4f46781a2402bb9",
+      "scope": {
+        "zh": "整篇长文从零编写：Kubernetes 怎么让集群自己保持想要的样子",
+        "en": "Whole essay written from scratch: How Kubernetes Keeps a Cluster the Way You Declared It"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/software/how-kubernetes-keeps-a-cluster-running/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-an-os-shares-a-cpu": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-an-os-shares-a-cpu-20261210",
+      "kind": "original",
+      "sourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8",
+      "scope": {
+        "zh": "整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序",
+        "en": "Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/systems/how-an-os-shares-a-cpu/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-a-database-keeps-its-promises": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-database-keeps-its-promises-20261210",
+      "kind": "original",
+      "sourceRevision": "b74317acf2f496904d093e9bb3a285568d7e6b1f",
+      "scope": {
+        "zh": "整篇长文从零编写：数据库的事务到底保证了什么",
+        "en": "Whole essay written from scratch: What a Database Transaction Actually Guarantees"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/systems/how-a-database-keeps-its-promises/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-everything-becomes-bits": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-everything-becomes-bits-20261210",
+      "kind": "original",
+      "sourceRevision": "60447b1f82332689c3add31c13be49dd30a07b2c",
+      "scope": {
+        "zh": "整篇长文从零编写：一切是怎么变成 0 和 1 的",
+        "en": "Whole essay written from scratch: How Everything Becomes Zeros and Ones"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/foundations/how-everything-becomes-bits/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-a-transistor-becomes-a-gate": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-transistor-becomes-a-gate-20261210",
+      "kind": "original",
+      "sourceRevision": "3a48aff7aac080c1d3fdb480e8d969e48463fd97",
+      "scope": {
+        "zh": "整篇长文从零编写：晶体管是怎么变成逻辑门的",
+        "en": "Whole essay written from scratch: How a Transistor Becomes a Logic Gate"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/foundations/how-a-transistor-becomes-a-gate/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "what-computers-cannot-compute": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-computers-cannot-compute-20261210",
+      "kind": "original",
+      "sourceRevision": "e3029bc78fce1081322e1212e97a2dd4c7cdaae5",
+      "scope": {
+        "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
+        "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/foundations/what-computers-cannot-compute/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-habits-form": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-habits-form-20261210",
+      "kind": "original",
+      "sourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec",
+      "scope": {
+        "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
+        "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "psychology/behaviour/how-habits-form/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "what-makes-people-happy": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-makes-people-happy-20261210",
+      "kind": "original",
+      "sourceRevision": "a29fc7b1180e00b8428fa880efa71af5cb3b85a4",
+      "scope": {
+        "zh": "整篇长文从零编写：钱能买到多少快乐",
+        "en": "Whole essay written from scratch: How Much Happiness Money Buys"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "psychology/emotion/what-makes-people-happy/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "why-we-go-along": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-go-along-20261210",
+      "kind": "original",
+      "sourceRevision": "91049c6c6858a7226f584d838e50d8ece881e219",
+      "scope": {
+        "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
+        "en": "Whole essay written from scratch: Why We Go Along with Others"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "psychology/social/why-we-go-along/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "why-the-industrial-revolution-started-in-britain": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
+      "kind": "original",
+      "sourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff",
+      "scope": {
+        "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
+        "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-chinese-characters-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-chinese-characters-work-20261210",
+      "kind": "original",
+      "sourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c",
+      "scope": {
+        "zh": "整篇长文从零编写：汉字是怎么造出来、又怎么被认出来的",
+        "en": "Whole essay written from scratch: How Chinese Characters Are Built and Read"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "language/writing/how-chinese-characters-work/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "what-exercise-changes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-exercise-changes-20261210",
+      "kind": "original",
+      "sourceRevision": "8c05b7eaea66b672d9c0eec123f483187cdaccde",
+      "scope": {
+        "zh": "整篇长文从零编写：运动到底改变了身体什么",
+        "en": "Whole essay written from scratch: What Exercise Changes in the Body"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "health/body/what-exercise-changes/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-to-read-a-medical-study": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-to-read-a-medical-study-20261210",
+      "kind": "original",
+      "sourceRevision": "beda6f74b0a54467f691998db3f1092094ddece6",
+      "scope": {
+        "zh": "整篇长文从零编写：一条健康新闻该信几分",
+        "en": "Whole essay written from scratch: How to Read a Medical Study"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "health/evidence/how-to-read-a-medical-study/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "how-we-see-inside-the-body": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-we-see-inside-the-body-20261210",
+      "kind": "original",
+      "sourceRevision": "16619ab17fef4ba36c779d0dd1addffc45a33aa6",
+      "scope": {
+        "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
+        "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "tech/medical/how-we-see-inside-the-body/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "why-cooking-times-vary": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-cooking-times-vary-20261210",
+      "kind": "original",
+      "sourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9",
+      "scope": {
+        "zh": "整篇长文从零编写：一块肉要煮多久",
+        "en": "Whole essay written from scratch: How Long Food Takes to Cook"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "food/cooking/why-cooking-times-vary/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

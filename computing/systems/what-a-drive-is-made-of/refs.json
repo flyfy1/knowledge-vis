@@ -146,6 +146,23 @@
    ]
   },
   {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-computer-boots",
    "links": [
     {
@@ -164,6 +181,15 @@
     {
      "from": "ch10",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

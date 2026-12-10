@@ -118,7 +118,17 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "atomic-structure",
   "exponents-logarithms",

@@ -37,6 +37,15 @@
    ]
   },
   {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "how-memory-talks",
    "links": [
     {

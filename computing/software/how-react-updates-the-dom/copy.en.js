@@ -393,6 +393,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "How Software Works",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-kubernetes-keeps-a-cluster-running/\">How Kubernetes Keeps a Cluster the Way You Declared It</a>: <a href=\"../how-kubernetes-keeps-a-cluster-running/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>",
   "site.rel.2": "<a href=\"../how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>"

@@ -354,6 +354,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Psychology & Cognition",
+  "site.crumb.sub": "Social Psychology",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>",
   "site.rel.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>",

@@ -339,6 +339,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "心理与认知",
+  "site.crumb.sub": "情绪与幸福",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",

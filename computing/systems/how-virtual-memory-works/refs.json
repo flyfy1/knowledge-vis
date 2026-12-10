@@ -73,6 +73,28 @@
    ]
   },
   {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-tmux-keeps-sessions-alive",
+   "links": [
+    {
+     "from": null,
+     "to": "ch9"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "coherent-interconnects",
    "links": [
     {
@@ -112,6 +134,31 @@
     {
      "from": "ch12",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch1",
+     "to": "ch9"
+    },
+    {
+     "from": "ch1",
+     "to": "ch10"
+    },
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },
