@@ -1,0 +1,19 @@
+{
+  "slug": "why-children-melt-down",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch4.ep": ["sf", "re", "co"],
+    "ch4.m": ["pos", "gaze", "neg"],
+    "ch4.dir": ["down", "up"],
+    "ch6.p": ["lab36", "par36", "par12", "lab12", "ic36"],
+    "ch6.ok": ["yes", "no"]
+  }
+}

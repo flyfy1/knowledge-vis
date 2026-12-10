@@ -1,0 +1,120 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-children-melt-down",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "mean-median-mode",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "mean-median-mode",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p6",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "markov-chains",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p3",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "mean-median-mode",
+  "numbers-lie",
+  "memory-attention",
+  "markov-chains",
+  "body-in-balance",
+  "how-we-know-what-causes-what",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "ch2.med",
+  "ch2.mean",
+  "ch2.s10",
+  "ch2.s25",
+  "ch2.medLo",
+  "ch2.medHi",
+  "ch2.s25Lo",
+  "ch2.s25Hi",
+  "ch2.cnt",
+  "ch2.pmax",
+  "ch2.bel",
+  "ch2.sBel",
+  "dg.norms.any",
+  "dg.norms.daily",
+  "dg.norms.over5",
+  "dg.norms.hit",
+  "dg.sf.sfPos",
+  "dg.sf.sfGaze",
+  "dg.sf.sfNeg",
+  "dg.sf.rePos",
+  "dg.sf.reGaze",
+  "dg.sf.reNeg",
+  "dg.sf.coPos",
+  "dg.sf.coNeg",
+  "ch4.sfPos",
+  "ch4.sfPos0",
+  "ch4.coNeg",
+  "ch4.reNeg",
+  "dg.repair.mat",
+  "dg.repair.mis",
+  "ch5.mis",
+  "ch5.mat",
+  "ch5.pi",
+  "ch5.rpm",
+  "ch5.w2",
+  "ch5.half",
+  "ch5.dbl",
+  "ch6.a",
+  "ch6.c",
+  "ch6.e",
+  "ch6.icA",
+  "ch6.icC",
+  "dg.resp.non",
+  "dg.resp.sup",
+  "ch7.raw",
+  "ch7.part",
+  "ch7.share",
+  "ch7.raw0",
+  "dg.nap.pos",
+  "dg.nap.neg",
+  "ch10.irrInt",
+  "ch10.irrExt"
+ ]
+}

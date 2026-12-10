@@ -1,0 +1,100 @@
+{
+  "slug": "why-children-melt-down",
+  "path": "childhood/mind/why-children-melt-down/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "孩子为什么会崩溃大哭，大人能做什么",
+    "en": "Why Small Children Melt Down, and What an Adult Can Do"
+  },
+  "desc": {
+    "zh": "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。",
+    "en": "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home."
+  },
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "情绪", "en": "Emotion" },
+    { "zh": "养育", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "tantrum-anger-distress",
+      "anchor": "#ch1",
+      "title": { "zh": "发脾气的两个成分：愤怒先到顶，难过拖到最后", "en": "The two parts of a tantrum: anger peaks first, distress lasts" },
+      "desc": { "zh": "家长记录和家庭录音都显示，幼儿发脾气由两个独立而部分重叠的成分组成：愤怒在开头附近到顶后下降，哭和求安慰在整次里慢慢上升。", "en": "Parent narratives and home recordings both show a toddler tantrum as two independent, partly overlapping parts: anger peaks near the start and falls, while crying and comfort-seeking slowly rise." },
+      "aliases": {
+        "zh": ["发脾气", "崩溃大哭", "孩子发脾气怎么办", "孩子哭闹不止", "发脾气的过程", "满地打滚"],
+        "en": ["tantrum", "temper tantrum", "meltdown", "toddler tantrum", "anger and distress in tantrums"]
+      },
+      "relatedPages": ["mean-median-mode"]
+    },
+    {
+      "id": "tantrum-duration-distribution",
+      "anchor": "#ch2",
+      "title": { "zh": "发脾气多长、多频繁算常见", "en": "How long and how often tantrums usually are" },
+      "desc": { "zh": "最常见的发脾气只有半分钟到一分钟，四分之三在 5 分钟以内，分布有长尾；3 到 5 岁几乎人人有时发脾气，每天发的不到十分之一。", "en": "The most common tantrum lasts half a minute to a minute and three in four end within 5 minutes, with a long tail; nearly every 3-to-5-year-old has tantrums sometimes, but fewer than one in ten has them daily." },
+      "aliases": {
+        "zh": ["发脾气多久算正常", "可怕的两岁", "每天发脾气", "发脾气持续多久", "什么时候该带孩子看医生"],
+        "en": ["terrible twos", "how long do tantrums last", "daily tantrums", "tantrum frequency"]
+      },
+      "relatedPages": ["mean-median-mode", "numbers-lie"]
+    },
+    {
+      "id": "emotion-regulation-development",
+      "anchor": "#ch3",
+      "title": { "zh": "情绪调节的发展：从靠大人到靠自己", "en": "How emotion regulation develops: from the adult to the child" },
+      "desc": { "zh": "强烈的情绪反应生来就有，调节它的办法逐年叠加：找大人、转移注意力、用话说出来、想原因；18 到 48 个月里，孩子在等待中先转移注意力、后生气。", "en": "Strong emotional reactions are there from birth; the ways of regulating them pile up year by year: seeking an adult, shifting attention, words, thinking about causes. Between 18 and 48 months children learn to distract themselves before anger sets in." },
+      "aliases": {
+        "zh": ["情绪调节", "情绪管理", "孩子情绪控制", "转移注意力"],
+        "en": ["emotion regulation", "emotional self-regulation", "managing emotions in children"]
+      },
+      "relatedPages": ["memory-attention"]
+    },
+    {
+      "id": "co-regulation-mismatch-repair",
+      "anchor": "#ch4",
+      "title": { "zh": "共同调节：静止脸、失配与修复", "en": "Co-regulation: the still face, mismatch and repair" },
+      "desc": { "zh": "大人不回应时婴儿笑少、看少、更烦躁，恢复回应后烦躁还会延续；正常互动里七成以上时间并不同步，每 3 到 5 秒修复一次，修复的速度决定同步的比例。", "en": "When an adult stops responding, infants smile and look less and fuss more, and the fussing carries over after contact resumes; in ordinary play mother and infant are out of step over 70% of the time and repair every 3 to 5 seconds, so the speed of repair sets how much time they spend in step." },
+      "aliases": {
+        "zh": ["共同调节", "静止脸实验", "面无表情实验", "失配与修复", "亲子同步"],
+        "en": ["co-regulation", "still-face", "still face experiment", "mismatch and repair", "interactive repair"]
+      },
+      "relatedPages": ["markov-chains", "body-in-balance"]
+    },
+    {
+      "id": "temperament-goodness-of-fit",
+      "anchor": "#ch6",
+      "title": { "zh": "气质与契合度：天生的差别", "en": "Temperament and goodness of fit: inborn differences" },
+      "desc": { "zh": "孩子在反应强度和调节能力上从小就不同，可归为外向活跃、负面情绪、努力控制三个维度；双胞胎研究显示有中等的遗传影响，同一种气质的结果取决于和环境是否契合。", "en": "Children differ early in how strongly they react and how well they regulate, along three broad dimensions (surgency, negative affectivity, effortful control); twin studies show moderate genetic influence, and how a temperament turns out depends on its fit with the setting." },
+      "aliases": {
+        "zh": ["气质", "儿童气质", "高需求宝宝", "契合度", "难养型", "慢热型", "天生脾气急"],
+        "en": ["temperament", "child temperament", "goodness of fit", "difficult temperament", "high-need baby", "Falconer's formula"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "emotion-coaching-evidence",
+      "anchor": "#ch7",
+      "title": { "zh": "大人怎么回应孩子的情绪：情绪引导的证据", "en": "How adults respond to children's emotions: the evidence on emotion coaching" },
+      "desc": { "zh": "不当回事和惩罚与孩子的问题有小的相关，支持和引导与更好的发展有小的相关；其中一部分是孩子的气质同时推动了大人和孩子。随机试验显示情绪引导课程能改变父母的做法，包括香港的试验。", "en": "Dismissing and punishing responses correlate weakly with children's problems and supportive coaching weakly with better outcomes, and part of that is the child's temperament driving both. Randomised trials, including one in Hong Kong, show emotion-coaching courses change what parents do." },
+      "aliases": {
+        "zh": ["情绪引导", "情绪辅导", "情绪社会化", "孩子哭了要不要哄", "与孩子情绪同调"],
+        "en": ["emotion coaching", "emotion socialization", "Tuning in to Kids", "emotion dismissing"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "emotion-development-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "幼儿情绪研究的前沿（2026）", "en": "The frontier of research on young children's emotions (2026)" },
+      "desc": { "zh": "把幼儿易怒当成连续维度测量并追踪它预测什么，亲子生理同步，以及先帮父母调节自己情绪的课程。", "en": "Measuring early irritability as a dimension and following what it predicts, parent–child physiological synchrony, and programmes that first help parents regulate their own emotions." },
+      "aliases": {
+        "zh": ["幼儿易怒", "易激惹", "情绪发展前沿"],
+        "en": ["early childhood irritability", "preschool irritability", "parent-child synchrony"]
+      },
+      "relatedPages": ["why-we-choose-badly"]
+    }
+  ]
+}
