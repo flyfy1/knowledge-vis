@@ -1,0 +1,47 @@
+{
+  "slug": "how-chinese-characters-work",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": [
+    "hanzi-data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；字的读音、笔画、部首和变体取自 Unicode 的 Unihan 数据库，字频由页面代码在鲁迅《呐喊》上数出，数字有测试钉住；独立评审待做。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; readings, stroke counts, radicals and variants come from Unicode's Unihan database, character frequencies are counted by the page's own code on Lu Xun's Call to Arms, and the numbers are pinned by tests; independent review pending."
+  },
+  "dynamicKeys": {
+    "ch3.cls": [
+      "same",
+      "tone",
+      "rhyme",
+      "initial",
+      "none"
+    ],
+    "ch6.say": [
+      "char",
+      "phr"
+    ],
+    "ch7.say": [
+      "rank",
+      "level"
+    ],
+    "ch7.lv": [
+      "1",
+      "2"
+    ],
+    "ch8.say": [
+      "uni",
+      "bi"
+    ],
+    "ch9.say": [
+      "uni",
+      "bi"
+    ]
+  }
+}

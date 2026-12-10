@@ -1,0 +1,108 @@
+{
+  "slug": "how-chinese-characters-work",
+  "path": "language/writing/how-chinese-characters-work/",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "title": {
+    "zh": "汉字是怎么造出来、又怎么被认出来的",
+    "en": "How Chinese Characters Are Built and Read"
+  },
+  "desc": {
+    "zh": "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。",
+    "en": "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen."
+  },
+  "tags": [
+    { "zh": "汉字", "en": "Chinese Characters" },
+    { "zh": "文字系统", "en": "Writing Systems" },
+    { "zh": "语言统计", "en": "Language Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "morphosyllabic-writing",
+      "anchor": "#ch1",
+      "title": { "zh": "汉字是语素音节文字：不是图画，也不是“表意”", "en": "Chinese is a morphosyllabic script: neither pictures nor ideographs" },
+      "desc": { "zh": "字母记音位，音节文字记音节，汉字一个字记一个音节、通常也是一个语素。汉字记录的是汉语，不是脱离语言的意思；象形字只是一小部分，楷书里也已看不出画的是什么。", "en": "Alphabets write phonemes, syllabaries write syllables, and a Chinese character writes one syllable that is usually also one morpheme. Characters write the Chinese language, not ideas apart from it; pictographs are a small minority and no longer look like their objects in standard script." },
+      "aliases": {
+        "zh": ["语素文字", "语素音节文字", "汉字是象形文字吗", "汉字是表意文字吗", "表意的神话", "文字的三种类型", "汉字属于哪类文字"],
+        "en": ["morphosyllabic writing", "logographic writing", "are Chinese characters pictures", "ideographic myth", "types of writing systems", "is Chinese ideographic"]
+      },
+      "relatedPages": ["phonemes", "how-children-learn-to-talk"]
+    },
+    {
+      "id": "six-categories-of-characters",
+      "anchor": "#ch2",
+      "title": { "zh": "六书与三书：汉字怎样分类", "en": "The six categories and the three: how characters are classified" },
+      "desc": { "zh": "许慎《说文解字》的六书：象形、指事、会意、形声、转注、假借；转注说法不一，假借是借字记音而不是造字。现代多用裘锡圭的三书：表意字、假借字、形声字。借字后再加旁，是形声字大量产生的途径之一。", "en": "Xu Shen's six categories in the Shuowen Jiezi: pictographs, indicatives, compound ideographs, phono-semantic compounds, 'transfer' characters and loans; nobody agrees what the fifth means, and loans are a way of using characters, not making them. Modern scholars mostly use Qiu Xigui's three: semantographs, loans and phono-semantic compounds. Borrowing a character and then adding a component is one way compounds multiplied." },
+      "aliases": {
+        "zh": ["六书", "三书", "说文解字", "许慎", "假借字", "会意字", "象形字", "指事字", "转注"],
+        "en": ["six writings", "liushu", "Shuowen Jiezi", "Xu Shen", "rebus principle Chinese", "phonetic loan characters", "three categories Qiu Xigui"]
+      },
+      "relatedPages": ["phonemes"]
+    },
+    {
+      "id": "phono-semantic-compounds",
+      "anchor": "#ch3",
+      "title": { "zh": "形声字：形旁给类别，声旁给一个被磨模糊的读音", "en": "Phono-semantic compounds: a meaning class and a worn sound hint" },
+      "desc": { "zh": "大多数汉字是形声字。在 13 个有名的声旁、105 个常用字上，约一半和声旁音节相同（不计声调），完全同音的不到两成；三千年的音变让声旁只剩“提示”。", "en": "Most characters are phono-semantic compounds. Across 13 well-known phonetic components and 105 common characters, about half share the phonetic's syllable (ignoring tone) and fewer than one in five match it exactly; three thousand years of sound change leave the phonetic only a hint." },
+      "aliases": {
+        "zh": ["形声字", "声旁", "形旁", "声旁表音准确率", "秀才识字读半边", "部首和声旁", "汉字为什么不能看声旁读"],
+        "en": ["phono-semantic compound", "phonetic component", "semantic radical", "phonetic reliability Chinese", "reading half the character", "xingsheng"]
+      },
+      "relatedPages": ["phonemes", "why-a-few-words-do-most-of-the-work"]
+    },
+    {
+      "id": "character-frequency-coverage",
+      "anchor": "#ch7",
+      "title": { "zh": "字频与覆盖率：几千个字覆盖一本书", "en": "Character frequency and coverage: a few thousand characters cover a book" },
+      "desc": { "zh": "1988 年常用字表的统计是 2,500 字覆盖 97.97%；在《呐喊》上，按前 85% 的字频认 2,000 字，能认出后 15% 的约 97%，越往后每多一点都要成倍的字。认得字不等于懂得词。", "en": "The 1988 list reports that 2,500 characters cover 97.97% of text; on Call to Arms, the 2,000 most frequent characters of the first 85% cover about 97% of the last 15%, and each further step takes many more. Knowing the characters is not knowing the words." },
+      "aliases": {
+        "zh": ["汉字覆盖率", "常用字", "认识多少字能看书", "字频", "通用规范汉字表", "现代汉语常用字表", "识字量"],
+        "en": ["character coverage", "how many Chinese characters to read", "character frequency", "common characters list", "Chinese literacy character count"]
+      },
+      "relatedPages": ["why-a-few-words-do-most-of-the-work", "entropy"]
+    },
+    {
+      "id": "chinese-input-unicode",
+      "anchor": "#ch9",
+      "title": { "zh": "拼音输入法与 Unicode：猜字和统一编号", "en": "Pinyin input and Unicode: guessing characters, numbering them once" },
+      "desc": { "zh": "一个音节常对应十来个、多的几十个常用字，输入法是一个语言模型：只按字频猜，8 句没见过的话对三分之二；看前一个字，对八成以上。Unicode 把中日韩的汉字统一编码，同一编号可显示成不同地区的字形。", "en": "One syllable often maps to ten or more common characters, some to dozens, so an input method is a language model: guessing by frequency alone gets two thirds of eight unseen sentences right, and looking at the previous character gets over four fifths. Unicode encodes the characters of China, Japan and Korea once, and one code point may be drawn in each region's style." },
+      "aliases": {
+        "zh": ["拼音输入法原理", "输入法怎么猜字", "汉字编码", "中日韩统一表意文字", "汉字统一", "GB2312", "Unicode 汉字数量"],
+        "en": ["pinyin input method", "how Chinese input methods work", "Han unification", "CJK Unified Ideographs", "GB 2312", "how many Chinese characters in Unicode"]
+      },
+      "relatedPages": ["how-a-chatbot-writes", "markov-chains"]
+    },
+    {
+      "id": "chinese-characters-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：释读甲骨文、收齐罕用字、书写在变", "en": "Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting" },
+      "desc": { "zh": "流行说法核对：象形和“表意”不成立，“形声八成”“2,500 字读懂 98%”要加条件。前沿：2013 年《通用规范汉字表》8,105 字，GB 18030-2022 自 2023 年实施，Unicode 统一汉字超过十万；计算机辅助甲骨文释读只给出候选；“提笔忘字”的程度和后果仍有争论。", "en": "A check of popular claims: 'pictures' and 'ideographs' fail, while 'eighty per cent compounds' and '2,500 characters for 98%' need conditions. Frontier: the 2013 general list of 8,105 characters, GB 18030-2022 in force from 2023, over a hundred thousand unified ideographs in Unicode; computer-aided oracle-bone decipherment offers candidates only; how much typing erodes handwriting is still debated." },
+      "aliases": {
+        "zh": ["甲骨文释读", "提笔忘字", "汉字的未来", "汉字流行说法", "GB18030", "生僻字编码"],
+        "en": ["oracle bone decipherment AI", "character amnesia", "future of Chinese characters", "myths about Chinese characters", "GB 18030"]
+      },
+      "relatedPages": []
+    }
+  ],
+  "proposedEdges": [
+    "phonemes>morphosyllabic-writing:foundation",
+    "morphosyllabic-writing>six-categories-of-characters:foundation",
+    "six-categories-of-characters>phono-semantic-compounds:foundation",
+    "morphosyllabic-writing>phono-semantic-compounds:connection",
+    "phonemes>phono-semantic-compounds:connection",
+    "zipf-law>character-frequency-coverage:foundation",
+    "heaps-law-vocabulary-growth>character-frequency-coverage:connection",
+    "information-entropy>character-frequency-coverage:connection",
+    "language-redundancy-entropy-rate>character-frequency-coverage:connection",
+    "word-length-efficient-coding>morphosyllabic-writing:connection",
+    "next-token-bigram>chinese-input-unicode:foundation",
+    "markov-chains>chinese-input-unicode:connection",
+    "character-frequency-coverage>chinese-input-unicode:foundation",
+    "morphosyllabic-writing>chinese-input-unicode:connection",
+    "phono-semantic-compounds>chinese-characters-frontier:application",
+    "character-frequency-coverage>chinese-characters-frontier:application",
+    "chinese-input-unicode>chinese-characters-frontier:application"
+  ]
+}

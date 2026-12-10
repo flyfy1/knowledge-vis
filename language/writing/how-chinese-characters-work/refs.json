@@ -1,0 +1,130 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-chinese-characters-work",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "phonemes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "footer",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "phonemes",
+  "how-children-learn-to-talk",
+  "why-a-few-words-do-most-of-the-work",
+  "entropy",
+  "how-a-chatbot-writes",
+  "markov-chains"
+ ],
+ "bindings": [
+  "ch3.tot",
+  "ch3.syl",
+  "ch3.same",
+  "ch3.rhyme",
+  "ch3.none",
+  "ch3.fang",
+  "ch3.ye",
+  "ch4.l1",
+  "ch4.nrad",
+  "ch4.top10",
+  "ch4.hand",
+  "ch4.water",
+  "ch4.mouth",
+  "ch4.bucket",
+  "ch4.waterMean",
+  "ch4.waterMax",
+  "ch4.waterMaxAt",
+  "ch6.trad",
+  "ch6.simp",
+  "ch6.saved",
+  "ch6.changed",
+  "ch6.srcTypes",
+  "ch6.convTot",
+  "ch6.convChanged",
+  "ch6.naiveWrong",
+  "ch6.phrWrong",
+  "ch7.N",
+  "ch7.V",
+  "ch7.train",
+  "ch7.test",
+  "ch7.c100",
+  "ch7.c500",
+  "ch7.c1000",
+  "ch7.c2000",
+  "ch7.unseen",
+  "ch7.t80",
+  "ch7.t90",
+  "ch7.t99",
+  "ch7.once",
+  "ch7.l1",
+  "ch7.l2",
+  "ch7.tgh1",
+  "ch7.tgh2",
+  "ch7.tgh3",
+  "ch7.tghAll",
+  "ch8.H0",
+  "ch8.H1",
+  "ch8.xUni",
+  "ch8.xBi",
+  "ch8.letters",
+  "ch8.lpc",
+  "ch8.bpl",
+  "ch8.maxBits",
+  "ch8.shuoUni",
+  "ch8.shuoBi",
+  "ch9.gb1",
+  "ch9.gb2",
+  "ch9.gb",
+  "ch9.shi",
+  "ch9.tot",
+  "ch9.uniOk",
+  "ch9.uniAcc",
+  "ch9.biOk",
+  "ch9.biAcc",
+  "ch9.sBi",
+  "ch9.sUni",
+  "ch9.uro0",
+  "ch9.uro",
+  "ch9.extA",
+  "ch9.p2",
+  "ch9.p3",
+  "ch9.total",
+  "ch9.ver"
+ ]
+}
