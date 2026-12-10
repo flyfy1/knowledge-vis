@@ -1,0 +1,18 @@
+/* Integ Life family bar on published pages (specs/family-bar.md); loaded after vendor/integ-ui-0.8.2/styles.css. */
+/* Reserve the bar's height before the module defines the element, so the page does not jump down. */
+integ-family-bar:not(:defined) { display:block; height:var(--integ-familybar-height, 57px); }
+integ-family-bar[variant="floating"]:not(:defined) { display:none; }
+/* Full width even when the page gives <body> a margin or padding (family-bar.js measures it). */
+integ-family-bar > .il-family-bar:not(.il-family-bar--floating) { margin:var(--kg-bar-pull, 0); }
+/* Pages size their text in rem/em of their own; keep the bar at the shell's own sizes and font. */
+integ-family-bar .il-family-bar { font-size:16px; line-height:1.4; text-align:left; }
+/* Page-wide element rules must not reach into the bar (seen: svg{min-width:560px} on leetcode/218,
+   a{min-height:48px} on leetcode/321). */
+integ-family-bar .il-family-bar svg { min-width:0; min-height:0; max-width:none; margin:0; background:none; }
+/* Zero specificity beyond the element: the package's own .il-* sizes (40/44 px tap targets) still win. */
+:where(integ-family-bar .il-family-bar) :is(a, button, select) { min-width:0; min-height:0; margin:0; }
+/* One language control: the bar's. The page's 中 | EN buttons stay in the markup (the bar drives them) and come
+   back if the bar's module fails to load. */
+html.kg-family-bar #langToggle,
+html.kg-family-bar .lang-toggle,
+html.kg-family-bar .kg-lang-hidden { display:none !important; }

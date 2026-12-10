@@ -72,6 +72,8 @@ jobs:
           node scripts/inject-seo.cjs _site
           # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
           node scripts/inject-site-meta.cjs _site
+          # Integ Life family bar (@integ-life/ui 0.8.2) at the top of every page (specs/family-bar.md).
+          node scripts/inject-family-bar.cjs _site
           # Offline reading / PWA: manifest, service worker loader, offline-pages.json (specs/offline.md).
           node scripts/inject-offline.cjs _site "${GITHUB_SHA}"
 

@@ -19,7 +19,10 @@ const SCHEMA = 2;
 const MAX_NEIGHBOURS = 12;
 const AUTO_PAGE_MAX = 3 * 1024 * 1024; // pages above this (the atlas, 11 MB) are never prefetched automatically
 const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
-const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-provenance.css', '/lesson-shell.js', '/lesson-shell.css', '/canvas-label-guard.js', '/edition-compare.css'];
+const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-provenance.css', '/lesson-shell.js', '/lesson-shell.css', '/canvas-label-guard.js', '/edition-compare.css',
+  // Family bar (inject-family-bar.cjs, specs/family-bar.md): the modules static.js imports are not in any page's markup.
+  '/family-bar.js', '/family-bar.css', '/vendor/integ-ui-0.8.2/static.js', '/vendor/integ-ui-0.8.2/labels.js',
+  '/vendor/integ-ui-0.8.2/logos.js', '/vendor/integ-ui-0.8.2/icons.js', '/vendor/integ-ui-0.8.2/styles.css'];
 // Registers the worker on top-level https (or localhost) pages only; posts this page's URL and resources
 // so the worker can keep them even though this first load was not yet controlled by it.
 const LOADER = "<script>(function(){var n=navigator,l=location;if(!('serviceWorker' in n)||window.top!==window.self)return;" +

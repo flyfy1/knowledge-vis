@@ -77,7 +77,7 @@ def main():
                  ('scripts/build-registry.cjs', '--check'),
                  ('scripts/build-pagefind-index.cjs', '--check'),
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
-                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',)]:
+                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.
@@ -109,6 +109,8 @@ def main():
         run('node', 'scripts/inject-seo.cjs', directory, '--dates', str(dates))
         # Favicon links, canonical/description/OG/Twitter tags, cross-site footer (specs/site-meta.md).
         run('node', 'scripts/inject-site-meta.cjs', directory)
+        # Integ Life family bar (@integ-life/ui 0.8.2) at the top of every page (specs/family-bar.md).
+        run('node', 'scripts/inject-family-bar.cjs', directory)
         run('node', 'scripts/build-sitemap.cjs', directory, '--dates', str(dates))
         # Offline reading / PWA: manifest link + worker loader on every page, sw.mjs stamped, offline-pages.json (specs/offline.md).
         run('node', 'scripts/inject-offline.cjs', directory, revision)
