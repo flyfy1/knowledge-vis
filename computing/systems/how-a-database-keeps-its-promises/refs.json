@@ -1,0 +1,130 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-database-keeps-its-promises",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-cores-share-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "ch2.an4",
+   "to": "how-cores-share-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "graph-algorithms",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-git-stores-history",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "distributed-systems",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-cores-share-memory",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.links",
+   "to": "distributed-systems",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "what-a-drive-is-made-of",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-postgresql-runs-a-query",
+  "how-cores-share-memory",
+  "graph-algorithms",
+  "what-a-drive-is-made-of",
+  "distributed-systems"
+ ],
+ "bindings": [
+  "a.lostInter",
+  "a.skewInter",
+  "a.ruDirtyBad",
+  "a.ruDirtyRuns",
+  "a.rcLostBad",
+  "a.rcLostRuns",
+  "a.cells",
+  "a.allowed",
+  "l.rrSkewRuns",
+  "l.rrSkewAborts",
+  "l.rrBookBad",
+  "l.rrBookRuns",
+  "l.serLostAborts",
+  "l.serLostRuns",
+  "s.siSkewBad",
+  "s.siSkewRuns",
+  "s.siLostAborts",
+  "s.siLostRuns",
+  "s.ssiSkewAborts",
+  "s.vcKept",
+  "s.vcFree",
+  "s.vcSees",
+  "s.vcLatest",
+  "w.points",
+  "w.badNoWal",
+  "w.badNoForce",
+  "w.badLies",
+  "t.points",
+  "t.block"
+ ]
+}

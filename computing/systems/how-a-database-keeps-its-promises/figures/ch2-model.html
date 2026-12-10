@@ -1,0 +1,46 @@
+<figure class="lab" id="lab-ch2-model">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.sc" id="c2Sc">
+      <span class="lbl" data-i18n="ch2.ctl.sc"></span>
+      <label><input type="radio" name="c2Sc" value="dirty"><span data-i18n="ch2.sc.dirty"></span></label>
+      <label><input type="radio" name="c2Sc" value="nrr"><span data-i18n="ch2.sc.nrr"></span></label>
+      <label><input type="radio" name="c2Sc" value="phantom"><span data-i18n="ch2.sc.phantom"></span></label>
+      <label><input type="radio" name="c2Sc" value="lost" checked><span data-i18n="ch2.sc.lost"></span></label>
+      <label><input type="radio" name="c2Sc" value="skew"><span data-i18n="ch2.sc.skew"></span></label>
+      <label><input type="radio" name="c2Sc" value="booking"><span data-i18n="ch2.sc.booking"></span></label>
+    </div>
+  </div>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.lv" id="c2Lv">
+      <span class="lbl" data-i18n="ch2.ctl.lv"></span>
+      <label><input type="radio" name="c2Lv" value="ru"><span data-i18n="ch2.lv.ru"></span></label>
+      <label><input type="radio" name="c2Lv" value="rc" checked><span data-i18n="ch2.lv.rc"></span></label>
+      <label><input type="radio" name="c2Lv" value="rr"><span data-i18n="ch2.lv.rr"></span></label>
+      <label><input type="radio" name="c2Lv" value="si"><span data-i18n="ch2.lv.si"></span></label>
+      <label><input type="radio" name="c2Lv" value="ser"><span data-i18n="ch2.lv.ser"></span></label>
+      <label><input type="radio" name="c2Lv" value="ssi"><span data-i18n="ch2.lv.ssi"></span></label>
+    </div>
+  </div>
+  <div class="ctl">
+    <button type="button" class="btn t1" id="c2T1" data-i18n="ch2.btn.t1"></button>
+    <button type="button" class="btn t2" id="c2T2" data-i18n="ch2.btn.t2"></button>
+    <button type="button" class="btn" id="c2Next" data-i18n="ch2.btn.next"></button>
+    <button type="button" class="btn" id="c2Reset" data-i18n="ch2.btn.reset"></button>
+  </div>
+  <p class="small" id="c2Prog"></p>
+  <div class="tblwrap" tabindex="0" role="region" data-i18n-aria="ch2.tbl.aria">
+    <table class="fmt steps" id="c2Tbl">
+      <thead><tr><th data-i18n="ch2.col.n"></th><th data-i18n="ch2.col.t1"></th><th data-i18n="ch2.col.t2"></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch2.read.state"></span><b id="c2State" class="c"></b></div>
+    <div><span data-i18n="ch2.read.fate"></span><b id="c2Fate"></b></div>
+    <div><span data-i18n="ch2.read.verdict"></span><b id="c2Verdict" class="g"></b></div>
+    <div><span data-i18n="ch2.read.count"></span><b id="c2Count" class="r"></b></div>
+  </div>
+  <p class="say" id="c2Say" aria-live="polite"></p>
+</figure>

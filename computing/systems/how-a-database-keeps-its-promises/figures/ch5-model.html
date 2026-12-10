@@ -1,0 +1,22 @@
+<figure class="lab" id="lab-ch5-model">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.now"></span><input type="range" id="c5Now" min="1" max="12" step="1" value="12"><output id="c5Nowo" for="c5Now"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.snap"></span><input type="range" id="c5Snap" min="0" max="12" step="1" value="3"><output id="c5Snapo" for="c5Snap"></output></label>
+    <label class="chk"><input type="checkbox" id="c5Open" checked><span data-i18n="ch5.ctl.open"></span></label>
+  </div>
+  <canvas class="cv short" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="legend">
+    <span><i style="background:var(--gold)"></i><span data-i18n="ch5.leg.sees"></span></span>
+    <span><i style="background:var(--green)"></i><span data-i18n="ch5.leg.latest"></span></span>
+    <span><i style="background:var(--dimfill)"></i><span data-i18n="ch5.leg.free"></span></span>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch5.read.sees"></span><b id="c5Sees" class="g"></b></div>
+    <div><span data-i18n="ch5.read.latest"></span><b id="c5Latest" class="n"></b></div>
+    <div><span data-i18n="ch5.read.kept"></span><b id="c5Kept" class="c"></b></div>
+    <div><span data-i18n="ch5.read.free"></span><b id="c5Free"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

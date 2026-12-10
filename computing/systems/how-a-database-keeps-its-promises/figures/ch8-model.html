@@ -1,0 +1,20 @@
+<figure class="lab" id="lab-ch8-model">
+  <h3 data-i18n="ch8.model.title"></h3>
+  <p class="how" data-i18n="ch8.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch8.ctl.crash"></span><input type="range" id="c8Crash" min="0" max="7" step="1" value="4"><output id="c8Crasho" for="c8Crash"></output></label>
+  </div>
+  <div class="ctl">
+    <label class="chk"><input type="checkbox" id="c8No"><span data-i18n="ch8.ctl.no"></span></label>
+    <label class="chk"><input type="checkbox" id="c8Coop" checked><span data-i18n="ch8.ctl.coop"></span></label>
+    <label class="chk"><input type="checkbox" id="c8Rec"><span data-i18n="ch8.ctl.rec"></span></label>
+  </div>
+  <canvas class="cv tall" id="c8Cv" role="img" data-i18n-aria="ch8.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch8.read.p1"></span><b id="c8P1" class="c"></b></div>
+    <div><span data-i18n="ch8.read.p2"></span><b id="c8P2" class="v"></b></div>
+    <div><span data-i18n="ch8.read.out"></span><b id="c8Out" class="g"></b></div>
+    <div><span data-i18n="ch8.read.locks"></span><b id="c8Locks" class="r"></b></div>
+  </div>
+  <p class="say" id="c8Say" aria-live="polite"></p>
+</figure>

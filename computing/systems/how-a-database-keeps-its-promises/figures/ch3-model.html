@@ -1,0 +1,26 @@
+<figure class="lab" id="lab-ch3-model">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch3.ctl.pre">
+      <span class="lbl" data-i18n="ch3.ctl.pre"></span>
+      <label><input type="radio" name="c3Pre" value="ok"><span data-i18n="ch3.pre.ok"></span></label>
+      <label><input type="radio" name="c3Pre" value="lost" checked><span data-i18n="ch3.pre.lost"></span></label>
+      <label><input type="radio" name="c3Pre" value="three"><span data-i18n="ch3.pre.three"></span></label>
+      <label><input type="radio" name="c3Pre" value="blind"><span data-i18n="ch3.pre.blind"></span></label>
+    </div>
+  </div>
+  <div class="ops" id="c3Ops" role="group" data-i18n-aria="ch3.ops.aria"></div>
+  <div class="ctl">
+    <button type="button" class="btn" id="c3Left" data-i18n="ch3.btn.left"></button>
+    <button type="button" class="btn" id="c3Right" data-i18n="ch3.btn.right"></button>
+  </div>
+  <canvas class="cv short" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch3.read.edges"></span><b id="c3Edges" class="c"></b></div>
+    <div><span data-i18n="ch3.read.cycle"></span><b id="c3Cycle" class="r"></b></div>
+    <div><span data-i18n="ch3.read.order"></span><b id="c3Order" class="g"></b></div>
+    <div><span data-i18n="ch3.read.brute"></span><b id="c3Brute" class="n"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>
