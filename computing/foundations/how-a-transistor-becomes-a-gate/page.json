@@ -1,0 +1,17 @@
+{
+  "slug": "how-a-transistor-becomes-a-gate",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210b",
+  "created": "2026-12-10",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；模型数字由页面代码算出并有测试钉住。真实世界的数字凭作者的知识写成；2026-12-10 由另外的 Claude Code 会话凭自己的知识独立评审并修订（正确性、可读性、中英对照），没有逐条打开出处核对。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); every model number comes from the page's own code and is pinned by tests. Real-world figures were written from the writer's own knowledge; on 2026-12-10 separate Claude Code sessions reviewed and revised the essay from its own knowledge (correctness, readability, Chinese–English match), without opening the sources one by one."
+  }
+}

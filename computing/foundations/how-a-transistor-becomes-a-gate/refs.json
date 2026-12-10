@@ -1,0 +1,200 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-transistor-becomes-a-gate",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "power-converters",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-chips-are-hard",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "switches-that-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-chips-are-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-chips-are-hard",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-chips-are-hard",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-chips-are-hard",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-chips-are-hard",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "switches-that-compute",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "power-converters",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-chips-are-hard",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p8",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-chips-are-hard",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p10",
+   "to": "why-chips-are-hard",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p10",
+   "to": "why-chips-are-hard",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "why-chips-are-hard",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "why-chips-are-hard",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "switches-that-compute",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-chips-are-hard",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch9.open",
+   "to": "why-chips-are-hard",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.links",
+   "to": "switches-that-compute",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "why-chips-are-hard",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-power-reaches-the-cpu",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-a-cpu-runs-a-program",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [],
+ "bindings": [
+  "c2.vdd",
+  "c2.vt",
+  "c2.T",
+  "c2.lim",
+  "c2.n200",
+  "c2.t90",
+  "c2.pd",
+  "c2.ion",
+  "c3.wp",
+  "c3.vm",
+  "c3.vm1",
+  "c3.vm4",
+  "c3.vtsum",
+  "c3.gain",
+  "c3.ipk",
+  "c4.nml",
+  "c4.tol",
+  "c4.wLo",
+  "c4.wHi",
+  "c4.wDie",
+  "c4.lin9",
+  "c4.lin15",
+  "c5.good",
+  "c6.c1",
+  "c6.c4",
+  "c6.cin",
+  "c6.cpar",
+  "c6.isat",
+  "c6.tp0",
+  "c6.tp",
+  "c6.f11",
+  "c6.f5",
+  "c6.f21",
+  "c6.tpF2",
+  "c6.tpF4",
+  "c6.f08",
+  "c6.f06",
+  "c7.c",
+  "c7.es",
+  "c7.st",
+  "c7.ht",
+  "c7.exP",
+  "c7.exP2",
+  "c7.exR",
+  "c7.ring",
+  "c7.sc",
+  "c9.land",
+  "c9.esw",
+  "c9.eswJ",
+  "c9.ratio",
+  "c10.f08",
+  "c10.e08",
+  "c10.p08",
+  "c10.f12",
+  "c10.p12"
+ ]
+}

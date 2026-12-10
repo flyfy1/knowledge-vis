@@ -1,0 +1,9 @@
+<figure class="lab" id="lab3">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n="ch4.model.how"></p>
+    <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch4.ctl.mode"><span class="lbl" data-i18n="ch4.ctl.mode"></span><label><input type="radio" name="n3Mode" value="inv" checked><span data-i18n="ch4.opt.inv"></span></label><label><input type="radio" name="n3Mode" value="lin"><span data-i18n="ch4.opt.lin"></span></label></div><div class="seg" role="radiogroup" data-i18n-aria="ch4.ctl.kind"><span class="lbl" data-i18n="ch4.ctl.kind"></span><label><input type="radio" name="n3Kind" value="random" checked><span data-i18n="ch4.opt.rand"></span></label><label><input type="radio" name="n3Kind" value="worst"><span data-i18n="ch4.opt.worst"></span></label></div></div>
+    <div class="ctl"><label class="rng"><span data-i18n="ch4.ctl.noise"></span><input type="range" id="n3Z" min="0" max="0.5" step="0.01" value="0.3"><output id="n3Zo" for="n3Z"></output></label><label class="rng"><span data-i18n="ch4.ctl.n"></span><input type="range" id="n3N" min="1" max="1000" step="1" value="1000"><output id="n3No" for="n3N"></output></label><label class="rng"><span data-i18n="ch4.ctl.a"></span><input type="range" id="n3A" min="0.5" max="2" step="0.05" value="0.9"><output id="n3Ao" for="n3A"></output></label></div>
+    <canvas class="cv" id="n3Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch4.read.wrong"></span><b id="n3Rw" class="r"></b></div><div><span data-i18n="ch4.read.first"></span><b id="n3Rf"></b></div><div><span data-i18n="ch4.read.tol"></span><b id="n3Rt" class="g"></b></div></div>
+    <p class="say" id="n3Say" aria-live="polite"></p>
+  </figure>
