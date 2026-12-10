@@ -1,0 +1,201 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-cooking-times-vary",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "blackbody-radiation",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch1.p8",
+   "to": "how-soy-sauce-gets-its-flavor",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "why-fermented-tofu-tastes-good",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "activation-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "activation-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "exponents-logarithms",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "thermodynamics",
+  "random-walks",
+  "similarity-scaling",
+  "how-a-heat-pump-moves-heat",
+  "blackbody-radiation",
+  "why-atoms-stick-together",
+  "enzymes",
+  "how-soy-sauce-gets-its-flavor",
+  "activation-energy",
+  "reaction-rates",
+  "exponents-logarithms",
+  "what-travels-through-empty-space"
+ ],
+ "bindings": [
+  "ch1.slice",
+  "ch1.sliceX",
+  "ch11.ratio",
+  "ch11.est",
+  "ch11.pull",
+  "ch11.peak",
+  "ch1.alpha",
+  "ch1.hrad",
+  "ch1.biW",
+  "ch1.biO",
+  "ch1.biF",
+  "ch1.water",
+  "ch1.steam",
+  "ch1.fan",
+  "ch1.oven",
+  "ch1.pan",
+  "ch1.low",
+  "ch1.bath",
+  "ch1.greyPan",
+  "ch1.greyWater",
+  "ch1.greyLow",
+  "ch1.room",
+  "ch2.w1",
+  "ch2.w2",
+  "ch2.w4",
+  "ch2.wr",
+  "ch2.wr4",
+  "ch2.o1",
+  "ch2.o2",
+  "ch2.o4",
+  "ch2.or",
+  "ch2.or4",
+  "ch2.eW",
+  "ch2.eO",
+  "ch2.eO4",
+  "ch2.slab3",
+  "ch2.cyl3",
+  "ch2.sph3",
+  "ch2.tau3",
+  "ch3.R",
+  "ch3.rho",
+  "ch3.A",
+  "ch3.soft",
+  "ch3.jammy",
+  "ch3.hard",
+  "ch3.formula",
+  "ch3.pinned",
+  "ch3.room",
+  "ch3.big",
+  "ch3.small",
+  "ch3.lhasaHard",
+  "ch4.t95",
+  "ch4.t60",
+  "ch4.t70",
+  "ch4.t80",
+  "ch4.t100",
+  "ch4.ea",
+  "ch4.q10",
+  "ch4.w95",
+  "ch4.w60",
+  "ch4.w70",
+  "ch5.near15",
+  "ch5.near3",
+  "ch5.near6",
+  "ch6.panRise",
+  "ch6.panPeak",
+  "ch6.panTp",
+  "ch6.panNo",
+  "ch6.lowRise",
+  "ch6.lowCook",
+  "ch6.panCook",
+  "ch6.roastRise",
+  "ch6.roastTp",
+  "ch6.roastCook",
+  "ch6.hEvap",
+  "ch6.hConv",
+  "ch7.p3650",
+  "ch7.b1000",
+  "ch7.b2000",
+  "ch7.b3650",
+  "ch7.b5000",
+  "ch7.b8849",
+  "ch7.cooker",
+  "ch7.cookerL",
+  "ch7.cooker70",
+  "ch7.lhasaH",
+  "ch7.cookerMin",
+  "ch7.lhasaSoft",
+  "ch8.outer",
+  "ch8.centre",
+  "ch8.at1",
+  "ch8.surf",
+  "ch8.thin",
+  "ch9.D60",
+  "ch9.z",
+  "ch9.h55",
+  "ch9.h60",
+  "ch9.h63",
+  "ch9.h65",
+  "ch9.h74",
+  "ch9.safe60",
+  "ch9.near60",
+  "ch9.safe65"
+ ]
+}

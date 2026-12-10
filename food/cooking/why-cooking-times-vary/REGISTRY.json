@@ -1,0 +1,125 @@
+{
+  "slug": "why-cooking-times-vary",
+  "path": "food/cooking/why-cooking-times-vary/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "一块肉要煮多久",
+    "en": "How Long Food Takes to Cook"
+  },
+  "desc": {
+    "zh": "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。",
+    "en": "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked."
+  },
+  "tags": [
+    { "zh": "烹饪", "en": "Cooking" },
+    { "zh": "热传导", "en": "Heat Conduction" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "物理", "en": "Physics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "cooking-time-thickness",
+      "anchor": "#ch2",
+      "title": { "zh": "厚一倍，时间四倍：热扩散时间 L²/α", "en": "Twice as thick, four times as long: the diffusion time L²/α" },
+      "desc": {
+        "zh": "热靠导热一层层传进食物，走过厚度 L 要的时间按 L²/α 增长（α 是热扩散率，肉约 1.25 × 10⁻⁷ m²/s）；水和蒸汽把表面钉在 100 °C，时间几乎正比于厚度平方，烤箱的空气传热慢，薄块的时间更接近正比于厚度。",
+        "en": "Heat reaches the inside of food by conduction, layer by layer, and the time to cross a thickness L grows as L²/α (α is the thermal diffusivity, about 1.25 × 10⁻⁷ m²/s for meat); water and steam pin the surface at 100 °C and the time is close to the square of the thickness, while oven air hands heat over slowly and thin pieces scale closer to the thickness itself."
+      },
+      "aliases": {
+        "zh": ["肉要煮多久", "厚度和烹饪时间", "热扩散率", "热传导", "导热", "毕渥数", "为什么厚肉难熟", "蒸和煮哪个快", "烤箱和水煮哪个快"],
+        "en": ["how long to cook meat", "cooking time and thickness", "thermal diffusivity", "heat conduction", "Biot number", "why thick meat takes longer", "steaming versus boiling"]
+      },
+      "relatedPages": ["thermodynamics", "random-walks", "similarity-scaling", "how-a-heat-pump-moves-heat", "blackbody-radiation"]
+    },
+    {
+      "id": "protein-set-temperatures",
+      "anchor": "#ch3",
+      "title": { "zh": "鸡蛋和肉：蛋白质在几度凝固", "en": "Eggs and meat: the temperatures at which proteins set" },
+      "desc": {
+        "zh": "蛋清里的卵转铁蛋白约 62 °C 开始凝固、卵白蛋白约 80 °C，蛋黄约 65–70 °C 变稠变硬；肌球蛋白约 50 °C 收缩、肌动蛋白约 70 °C 以上收缩挤出汁水。熟度由中心温度决定，时间只是到达这个温度要多久。",
+        "en": "In egg white ovotransferrin starts to set near 62 °C and ovalbumin near 80 °C, and yolk thickens and firms at about 65–70 °C; in meat myosin contracts near 50 °C and actin above about 70 °C, squeezing out juice. Doneness is set by the centre temperature; time is only how long it takes to get there."
+      },
+      "aliases": {
+        "zh": ["溏心蛋", "煮鸡蛋要几分钟", "鸡蛋煮几分钟", "蛋白和蛋黄几度凝固", "牛排几分熟", "牛排熟度温度", "三分熟", "五分熟"],
+        "en": ["soft-boiled egg", "how long to boil an egg", "egg cooking temperatures", "steak doneness temperatures", "medium rare temperature"]
+      },
+      "relatedPages": ["why-atoms-stick-together", "enzymes", "how-soy-sauce-gets-its-flavor"]
+    },
+    {
+      "id": "collagen-gelatin-time",
+      "anchor": "#ch4",
+      "title": { "zh": "胶原变明胶：炖肉为什么要几个小时", "en": "Collagen into gelatin: why a braise takes hours" },
+      "desc": {
+        "zh": "肉的嫩有两件事：肌肉纤维在 50–70 °C 收缩变干，结缔组织里的胶原要在 60 °C 以上慢慢变成明胶，速率按阿伦尼乌斯随温度升高；本页的玩具模型里，95 °C 约 2.5 小时、60 °C 约两天，高压锅的 120 °C 约半小时。",
+        "en": "Tenderness is two things: muscle fibres shrink and dry between 50 and 70 °C, and the collagen of connective tissue turns slowly into gelatin above about 60 °C at a rate that rises with temperature by Arrhenius; in this page's toy model that takes about 2.5 hours at 95 °C, about two days at 60 °C and about half an hour at a pressure cooker's 120 °C."
+      },
+      "aliases": {
+        "zh": ["炖肉为什么要炖很久", "胶原蛋白变明胶", "明胶", "结缔组织", "牛腩要炖多久", "高压锅炖肉为什么快", "肉为什么越炖越烂"],
+        "en": ["why braising takes hours", "collagen to gelatin", "gelatin", "connective tissue", "pressure cooker stew", "why stewed meat falls apart"]
+      },
+      "relatedPages": ["activation-energy", "reaction-rates", "how-a-heat-pump-moves-heat"]
+    },
+    {
+      "id": "carry-over-cooking",
+      "anchor": "#ch6",
+      "title": { "zh": "离火以后还在熟：余温和静置", "en": "Still cooking off the heat: carry-over and resting" },
+      "desc": {
+        "zh": "离火时外层比中心热，热继续往里走，中心还要升几度；升多少取决于离火时的温度梯度：大火快煎的厚牛排在本页模型里升十度上下，低温烤箱烤的只升两三度。所以要提前离火，静置几分钟。",
+        "en": "Off the heat the outer layers are hotter than the centre, so heat keeps flowing inwards and the centre climbs a few more degrees; how many depends on the gradient at that moment: a thick steak seared hard rises about ten degrees in this page's model, one from a low oven two or three. So pull it early and let it rest."
+      },
+      "aliases": {
+        "zh": ["余温加热", "牛排为什么要静置", "肉要醒多久", "离火后温度还会升", "反向煎", "白切鸡浸熟"],
+        "en": ["carry-over cooking", "resting meat", "why rest a steak", "reverse sear"]
+      },
+      "relatedPages": ["thermodynamics", "how-a-heat-pump-moves-heat"]
+    },
+    {
+      "id": "time-temperature-pasteurisation",
+      "anchor": "#ch9",
+      "title": { "zh": "杀菌是温度乘时间：D 值和 z 值", "en": "Killing bacteria is temperature times time: D and z values" },
+      "desc": {
+        "zh": "细菌按对数死亡：每过一个 D 值的时间少九成，温度每升一个 z 值（沙门氏菌在禽肉里约 5–6 °C）D 值缩短到十分之一。所以 74 °C 几秒和 60 °C 半小时可以杀得一样多；低温慢煮的安全来自足够的保持时间，厚块还要先等中心升上来。",
+        "en": "Bacteria die logarithmically: each D-value of time removes nine-tenths, and each z-value of extra temperature (about 5–6 °C for Salmonella in poultry) cuts D tenfold. So a few seconds at 74 °C and half an hour at 60 °C can kill the same; sous-vide safety comes from enough holding time, after waiting for the centre of a thick piece to come up."
+      },
+      "aliases": {
+        "zh": ["巴氏杀菌", "低温慢煮", "低温慢煮安全吗", "鸡肉多少度才安全", "D 值", "z 值", "对数减少", "sous vide"],
+        "en": ["pasteurization", "pasteurisation", "sous vide", "is sous vide safe", "safe chicken temperature", "D value", "z value", "log reduction"]
+      },
+      "relatedPages": ["activation-energy", "exponents-logarithms", "how-soy-sauce-gets-its-flavor"]
+    },
+    {
+      "id": "cooking-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计", "en": "The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers" },
+      "desc": {
+        "zh": "按日期分三类：已确立的（美国农业部 2011 年把整块猪肉的推荐温度降到 63 °C 加静置三分钟、食品法典的时间温度表）、已演示的（2025 年用冷热交替煮出蛋清蛋黄各自合适的“周期煮蛋”）、某一方的说法（固态射频加热和预测完成时间的无线探针）。",
+        "en": "Dated and split three ways: established (the USDA's 2011 lowering of whole-cut pork to 63 °C with a three-minute rest; the Food Code's time–temperature tables), demonstrated (the 2025 'periodic cooking' of eggs, alternating hot and cool water to suit white and yolk), and claimed (solid-state RF heating and wireless probes that predict when food will be done)."
+      },
+      "aliases": {
+        "zh": ["周期煮蛋", "射频烤箱", "无线肉温计"],
+        "en": ["periodic cooking of eggs", "solid-state RF cooking", "wireless meat thermometer"]
+      },
+      "relatedPages": ["what-travels-through-empty-space"]
+    }
+  ],
+  "edges": [
+    "first-law-thermodynamics>cooking-time-thickness:foundation",
+    "brownian-motion-diffusion>cooking-time-thickness:foundation",
+    "similarity-scaling>cooking-time-thickness:connection",
+    "building-heat-loss>cooking-time-thickness:connection",
+    "protein-folding-hp>protein-set-temperatures:foundation",
+    "cooking-time-thickness>protein-set-temperatures:application",
+    "activation-energy>collagen-gelatin-time:foundation",
+    "protein-set-temperatures>collagen-gelatin-time:connection",
+    "latent-heat-refrigerant>collagen-gelatin-time:connection",
+    "cooking-time-thickness>carry-over-cooking:foundation",
+    "activation-energy>time-temperature-pasteurisation:foundation",
+    "cooking-time-thickness>time-temperature-pasteurisation:application",
+    "collagen-gelatin-time>time-temperature-pasteurisation:connection",
+    "cooking-time-thickness>cooking-frontier:application",
+    "em-spectrum-photon-energy>cooking-frontier:connection"
+  ]
+}
