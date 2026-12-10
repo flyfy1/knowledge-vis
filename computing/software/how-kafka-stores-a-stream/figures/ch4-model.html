@@ -1,0 +1,8 @@
+<figure class="lab" id="lab-ch4-model">
+    <h3 data-i18n="ch4.model.title"></h3>
+    <p class="how" data-i18n="ch4.model.how"></p>
+    <div class="ctl"><span class="seg"><span class="lbl" data-i18n="ch4.ctl.mode"></span><label><input type="radio" name="c4Mode" value="rw"><span data-i18n="ch4.mode.rw"></span></label><label><input type="radio" name="c4Mode" value="send" checked><span data-i18n="ch4.mode.send"></span></label><label><input type="radio" name="c4Mode" value="tls"><span data-i18n="ch4.mode.tls"></span></label></span><label class="rng"><span data-i18n="ch4.ctl.c"></span><input type="range" id="c4C" min="1" max="20" step="1" value="5"><output id="c4Co" for="c4C"></output></label><label class="rng"><span data-i18n="ch4.ctl.mb"></span><input type="range" id="c4Mb" min="10" max="500" step="10" value="100"><output id="c4Mbo" for="c4Mb"></output></label><label class="rng"><span data-i18n="ch4.ctl.lag"></span><input type="range" id="c4Lag" min="0" max="120" step="1" value="0"><output id="c4Lago" for="c4Lag"></output></label><label class="rng"><span data-i18n="ch4.ctl.cache"></span><input type="range" id="c4Cache" min="8" max="256" step="8" value="32"><output id="c4Cacheo" for="c4Cache"></output></label></div>
+    <canvas class="cv short" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch4.read.cpu"></span><b id="c4Cpu" class="r"></b></div><div><span data-i18n="ch4.read.disk"></span><b id="c4Disk" class="g"></b></div><div><span data-i18n="ch4.read.ctx"></span><b id="c4Ctx" class="c"></b></div><div><span data-i18n="ch4.read.lagmb"></span><b id="c4LagMb"></b></div></div>
+    <p class="say" id="c4Say" aria-live="polite"></p>
+  </figure>

@@ -1,0 +1,179 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-kafka-stores-a-stream",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "hero.note",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-a-blockchain-agrees",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.f2",
+   "to": "binary-search",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "coherent-interconnects",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "tcp-congestion",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "storage-over-a-network",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "distributed-systems",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "binary-search",
+  "how-the-os-talks-to-hardware",
+  "hashing",
+  "how-nginx-handles-ten-thousand-connections",
+  "distributed-systems",
+  "storage-over-a-network"
+ ],
+ "bindings": [
+  "ch2.batch",
+  "ch2.segs",
+  "ch2.file",
+  "ch2.entries",
+  "ch2.steps",
+  "ch2.scanned",
+  "ch2.full",
+  "ch2.realEntries",
+  "ch2.realIdxMiB",
+  "ch2.realSteps",
+  "ch2.segGiB",
+  "ch2.intervalKiB",
+  "ch2.idxMaxMiB",
+  "ch2.retDays",
+  "ch3.hdr",
+  "ch3.rec0",
+  "ch3.b10",
+  "ch3.v10",
+  "ch3.ovh10",
+  "ch3.v1ovh",
+  "ch3.b1",
+  "ch3.v1",
+  "ch3.crc",
+  "ch3.save10",
+  "ch3.p42",
+  "ch3.move7",
+  "ch3.move12",
+  "ch3.batchKiB",
+  "ch4.ratio",
+  "ch4.tlsCopy",
+  "ch4.sendCopy",
+  "ch4.coldLagGB",
+  "ch4.coldDisk",
+  "ch6.cases",
+  "ch6.all",
+  "ch6.a1loss",
+  "ch6.a1lossU",
+  "ch6.aAll1U",
+  "ch6.aAll1off",
+  "ch6.aAll2loss",
+  "ch6.aAll2rej",
+  "ch6.aAll3rej",
+  "ch6.dUtick",
+  "ch6.d1lost",
+  "ch6.dUlost",
+  "ch6.dUleo",
+  "ch7.offParts",
+  "ch8.dupLog",
+  "ch8.reoLog",
+  "ch8.reoInv",
+  "ch8.window",
+  "ch9.n",
+  "ch9.kept",
+  "ch9.keys",
+  "ch9.saved",
+  "ch9.dirty",
+  "ch9.delH"
+ ]
+}
