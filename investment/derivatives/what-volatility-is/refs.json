@@ -1,0 +1,181 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-volatility-is",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "binomial-normal",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "fees-compounding",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "random-walks",
+  "binomial-normal",
+  "a-fair-price-for-a-bet",
+  "what-the-wheel-earns"
+ ],
+ "bindings": [
+  "ch1.d1",
+  "ch1.cct",
+  "ch1.lo",
+  "ch1.hi",
+  "ch1.pkt",
+  "ch1.eff",
+  "ch1.n5",
+  "ch1.pk5",
+  "ch1.cc",
+  "ch1.ccs",
+  "ch1.pk",
+  "ch1.pks",
+  "ch1.gapb",
+  "ch1.bias",
+  "ch2.k",
+  "ch2.vm",
+  "ch2.a1",
+  "ch2.vrp",
+  "ch2.vrn",
+  "g.p",
+  "g.hl",
+  "g.kt",
+  "g.ac",
+  "g.ks",
+  "g.acs",
+  "g.acr",
+  "g.n4",
+  "g.e4",
+  "g.max",
+  "g.min",
+  "t.3n",
+  "t.3g",
+  "t.4n",
+  "t.4g",
+  "t.5n",
+  "t.5g",
+  "t.4r",
+  "t.s87",
+  "s.ix",
+  "s.gap",
+  "s.ps",
+  "s.far",
+  "s.flat",
+  "s.r10",
+  "ins.max",
+  "ins.loss40",
+  "v.imp",
+  "v.rv",
+  "v.win",
+  "v.avg",
+  "v.prem",
+  "v.tot",
+  "v.worst",
+  "v.k",
+  "v.dd",
+  "v.n",
+  "v.zero",
+  "v.zwin",
+  "v.fair",
+  "v.be",
+  "c.vix",
+  "c.f1",
+  "c.f2",
+  "c.roll",
+  "c.ry",
+  "c.vb",
+  "c.vm",
+  "c.fm",
+  "c.hvix",
+  "c.hf1",
+  "c.hroll",
+  "c.wipe",
+  "x.two",
+  "x.drop",
+  "d.f1",
+  "d.f3",
+  "d.ar3",
+  "d.c1",
+  "d.c3",
+  "d.w",
+  "d.mu",
+  "d.rv",
+  "d.pl3",
+  "d.log3",
+  "d.best",
+  "d.gbest"
+ ]
+}

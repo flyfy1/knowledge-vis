@@ -1,0 +1,33 @@
+{
+  "slug": "what-volatility-is",
+  "kind": "essay",
+  "layout": "essay",
+  "created": "2026-12-10",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版都由同一个模型写成，直接用 Markdown 站点模板写成。文中的模型数字都由本页代码（带固定随机种子的模拟和公式）算出并经测试核对；外部事实按作者的知识写成，出处见 BRIEF.md。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English editions directly in the Markdown site template. Every model number in the text is computed by this page's code (formulas and simulations with fixed random seeds) and checked by tests; outside facts were written from the author's knowledge, with sources listed in BRIEF.md."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["ok", "gap"],
+    "ch3.say": ["ok", "calm", "inf"],
+    "ch4.say": ["flat", "skew"],
+    "ch5.say": ["pos", "neg"],
+    "ch6.say": ["contango", "back", "wiped"],
+    "ch8.say": ["pos", "neg", "dead"]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "slug": "what-volatility-is",
+  "path": "investment/derivatives/what-volatility-is/",
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "title": {
+    "zh": "波动率是什么，能不能拿来交易",
+    "en": "What Volatility Is, and Whether It Can Be Traded"
+  },
+  "desc": {
+    "zh": "期权价格里那个“波动率”，和后来真正发生的波动，差出来的那一块是谁赚走了？这篇从怎么量波动讲起：收盘价和最高最低价两种估计、样本短了有多不可信、平方根法则和它的边界；再看波动为什么会扎堆、尾巴为什么会变肥（GARCH）；隐含波动率和 VIX 是怎么从一排期权算出来的；隐含为什么通常高于实现（方差风险溢价），卖方平时小赚、偶尔巨亏；期限结构、VIX 期货的展期损耗、偏斜和“波动率的波动”；2018 年 2 月、2020 年 3 月和 2024 年 8 月三次波动率事件；最后是杠杆和波动拖累怎样吃掉复利。六个可以动手的模型，八张图。只讲机制，不构成投资建议。",
+    "en": "An option's price contains a \"volatility\", and the stock's later swings are another number. Who earns the gap between them? This essay starts with measuring volatility: closing prices against daily highs and lows, how unreliable a short sample is, and the square-root-of-time rule and where it breaks. It then looks at why volatility clusters and why that fattens the tails (GARCH); how implied volatility and the VIX are computed from a strip of options; why implied volatility usually sits above the volatility that follows (the variance risk premium), so that sellers make small gains most months and occasionally lose big; the term structure, the roll cost of VIX futures, skew and the volatility of volatility; three volatility events, in February 2018, March 2020 and August 2024; and how leverage turns volatility into a drag on compounding. Six models you can work, eight diagrams. Mechanisms only, not investment advice."
+  },
+  "tags": [
+    {
+      "zh": "波动率",
+      "en": "Volatility"
+    },
+    {
+      "zh": "期权定价",
+      "en": "Option Pricing"
+    },
+    {
+      "zh": "衍生品",
+      "en": "Derivatives"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "realized-volatility-estimators",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "已实现波动率的估计：收盘价与区间",
+        "en": "Estimating realised volatility: closing prices and the daily range"
+      },
+      "desc": {
+        "zh": "收盘价到收盘价的 n 天估计，相对误差约 1/√(2(n−1))，21 天约 15.8%；Parkinson（1980）用每天最高价与最低价之比的平方除以 4·ln2，对连续随机游走的效率约是收盘价的 4.9 倍，但看不见隔夜跳空，离散成交时偏低。",
+        "en": "An n-day close-to-close estimate has a relative error of about 1/√(2(n−1)), 15.8% over 21 days; Parkinson (1980) divides the squared log of high over low by 4·ln2 and is about 4.9 times as efficient for a continuous random walk, but misses overnight gaps and reads low when trading is discrete."
+      },
+      "aliases": {
+        "zh": [
+          "已实现波动率",
+          "历史波动率",
+          "HV",
+          "HV20",
+          "收盘价波动率",
+          "Parkinson 波动率",
+          "区间波动率",
+          "高低价波动率",
+          "已实现方差",
+          "历史波动率怎么算"
+        ],
+        "en": [
+          "realized volatility",
+          "realised volatility",
+          "historical volatility",
+          "close-to-close volatility",
+          "Parkinson volatility",
+          "range-based volatility",
+          "high-low volatility estimator",
+          "realized variance",
+          "how to calculate historical volatility"
+        ]
+      },
+      "relatedPages": [
+        "random-walks",
+        "binomial-normal"
+      ]
+    },
+    {
+      "id": "volatility-clustering-garch",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "波动聚集与 GARCH(1,1)",
+        "en": "Volatility clustering and GARCH(1,1)"
+      },
+      "desc": {
+        "zh": "大波动之后常跟着大波动。GARCH(1,1) 让明天的方差 = ω + α·今天收益² + β·今天方差；α + β 接近 1 时冲击衰减很慢（0.98 时半衰期约 34 个交易日），即使每天的冲击是正态的，收益的分布也会长出肥尾（理论峰度约 5.1）。",
+        "en": "Large moves tend to follow large moves. GARCH(1,1) sets tomorrow's variance to ω + α·today's squared return + β·today's variance; with α + β near 1 shocks fade slowly (a half-life of about 34 trading days at 0.98), and even with normal daily shocks the return distribution grows fat tails (a theoretical kurtosis of about 5.1)."
+      },
+      "aliases": {
+        "zh": [
+          "波动聚集",
+          "波动率聚集",
+          "GARCH",
+          "GARCH 模型",
+          "ARCH 模型",
+          "波动率扎堆",
+          "条件异方差",
+          "波动率预测"
+        ],
+        "en": [
+          "volatility clustering",
+          "GARCH",
+          "GARCH(1,1)",
+          "ARCH model",
+          "conditional heteroskedasticity",
+          "volatility forecasting",
+          "Engle ARCH"
+        ]
+      },
+      "relatedPages": [
+        "random-walks"
+      ]
+    },
+    {
+      "id": "vix-from-option-strip",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "VIX 的算法：从一排期权到 30 天的方差",
+        "en": "How the VIX is computed: from a strip of options to 30-day variance"
+      },
+      "desc": {
+        "zh": "VIX 不是某一张期权的隐含波动率，而是把一排价外看跌和看涨期权按 ΔK/K² 加权求和，得到未来 30 天方差的风险中性期望（方差互换的复制），再开方。低行权价的看跌期权权重大，所以有偏斜时 VIX 高于平值隐含波动率；行权价覆盖不够宽时会偏低。",
+        "en": "The VIX is not one option's implied volatility: it sums out-of-the-money puts and calls weighted by ΔK/K² to get the risk-neutral expectation of 30-day variance (the variance-swap replication), then takes the square root. Low-strike puts weigh most, so with skew the VIX exceeds at-the-money implied volatility; too narrow a strip makes it read low."
+      },
+      "aliases": {
+        "zh": [
+          "VIX 怎么算",
+          "VIX 计算方法",
+          "VIX 公式",
+          "方差互换",
+          "方差互换复制",
+          "VIX 和隐含波动率的区别"
+        ],
+        "en": [
+          "how is the VIX calculated",
+          "VIX formula",
+          "VIX methodology",
+          "variance swap",
+          "variance swap replication",
+          "VIX vs implied volatility"
+        ]
+      },
+      "relatedPages": [
+        "a-fair-price-for-a-bet"
+      ]
+    },
+    {
+      "id": "variance-risk-premium",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "方差风险溢价：隐含为什么常高于实现",
+        "en": "The variance risk premium: why implied usually exceeds realised"
+      },
+      "desc": {
+        "zh": "股指期权的隐含波动率平均高于事后实现的波动率，差额是买方为崩盘保险付的钱、卖方承担尾部风险的报酬。卖方的收益是许多小赚加偶尔的大亏：本页模型里 20 年 240 个月，七成月份赚钱，最差的一个月抵掉近九个盈利月的平均收入。",
+        "en": "Implied volatility on index options averages above the volatility realised afterwards; the gap is what buyers pay for crash insurance and what sellers earn for bearing tail risk. The seller's record is many small gains and an occasional large loss: in this page's model, over 240 months, seven in ten months make money and the worst month wipes out nearly nine average winning months."
+      },
+      "aliases": {
+        "zh": [
+          "方差风险溢价",
+          "波动率风险溢价",
+          "隐含波动率高于实现波动率",
+          "IV 和 HV 的差",
+          "卖波动率",
+          "做空波动率",
+          "卖期权为什么赚钱"
+        ],
+        "en": [
+          "variance risk premium",
+          "implied minus realized volatility",
+          "IV vs HV",
+          "short volatility",
+          "selling volatility",
+          "why do option sellers make money"
+        ]
+      },
+      "relatedPages": [
+        "what-the-wheel-earns",
+        "a-fair-price-for-a-bet"
+      ]
+    },
+    {
+      "id": "vix-futures-term-structure-roll",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "波动率期限结构与 VIX 期货的展期",
+        "en": "The volatility term structure and the roll of VIX futures"
+      },
+      "desc": {
+        "zh": "平静时远期的隐含波动率高于近期（升水），恐慌时倒过来（倒挂）。VIX 期货在升水时会向现货收敛，长期持有的多头每月损耗展期成本；做空的产品平时赚这笔钱，波动率一跳就成倍亏损，每日 −1 倍的产品在期货一天涨 100% 时归零。",
+        "en": "In calm markets longer-dated implied volatility sits above near-dated (contango); in a panic the curve inverts. In contango VIX futures drift down to spot, so a long holder pays a monthly roll cost; short products earn it until volatility jumps, and a daily −1× product is wiped out when the futures rise 100% in a day."
+      },
+      "aliases": {
+        "zh": [
+          "波动率期限结构",
+          "VIX 期货",
+          "VIX 期货升水",
+          "VIX 期货展期损耗",
+          "VXX 为什么一直跌",
+          "做空 VIX ETF",
+          "XIV",
+          "升水和倒挂"
+        ],
+        "en": [
+          "volatility term structure",
+          "VIX futures",
+          "VIX futures contango",
+          "VIX roll yield",
+          "why does VXX always go down",
+          "inverse VIX ETF",
+          "XIV",
+          "contango and backwardation"
+        ]
+      },
+      "relatedPages": [
+        "what-the-greeks-measure"
+      ]
+    },
+    {
+      "id": "volatility-trading-frontier-2026",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "波动率研究的前沿（2026 年 12 月）",
+        "en": "Volatility research: the frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "已确立：波动聚集、方差风险溢价、偏斜和杠杆效应；已演示：本页模型里的估计误差、GARCH 肥尾、VIX 复制和展期损耗；某方声称：粗糙波动率、0DTE 对指数波动的影响、方差风险溢价是否在变薄。",
+        "en": "Established: volatility clustering, the variance risk premium, skew and the leverage effect; demonstrated: estimation error, GARCH fat tails, VIX replication and roll cost in this page's models; claimed: rough volatility, the effect of 0DTE options on index volatility, and whether the variance risk premium is shrinking."
+      },
+      "aliases": {
+        "zh": [
+          "波动率研究前沿",
+          "0DTE 和波动率",
+          "粗糙波动率",
+          "方差风险溢价还在吗"
+        ],
+        "en": [
+          "volatility research frontier",
+          "0DTE and volatility",
+          "rough volatility",
+          "is the variance risk premium shrinking"
+        ]
+      },
+      "relatedPages": [
+        "what-the-greeks-measure"
+      ]
+    }
+  ]
+}
