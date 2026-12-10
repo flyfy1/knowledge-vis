@@ -1,0 +1,113 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-habits-form",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "neuroscience-basics",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "bandit-arms",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-we-choose-badly",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p11",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "bandit-arms",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "why-we-forget",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p8",
+   "to": "bandit-arms",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-we-choose-badly",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "why-we-choose-badly",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.d2",
+   "to": "why-we-choose-badly",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "memory-attention",
+  "neuroscience-basics",
+  "bandit-arms",
+  "why-we-forget",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "ch1.wS",
+  "ch1.rS",
+  "ch1.wL",
+  "ch1.rL",
+  "ch1.half",
+  "ch2.cross",
+  "ch2.omit",
+  "ch3.sigma",
+  "ch3.by21",
+  "ch3.s21",
+  "ch3.d90",
+  "ch3.by100",
+  "ch4.fr",
+  "ch4.vr",
+  "ch4.ratio",
+  "ch4.fr2",
+  "ch4.vr2",
+  "ch5.old",
+  "ch5.sOld",
+  "ch5.new",
+  "ch5.sNew",
+  "ch5.d30",
+  "ch5.d90",
+  "ch5.half1",
+  "ch5.half9",
+  "ch6.before",
+  "ch6.after",
+  "ch6.drop",
+  "ch6.before3",
+  "ch6.after3",
+  "ch6.drop3",
+  "ch6.back"
+ ]
+}

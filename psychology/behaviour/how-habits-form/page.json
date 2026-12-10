@@ -1,0 +1,34 @@
+{
+  "slug": "how-habits-form",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成，按“先写出来”的要求从已有知识写成，出处未逐条重新查证；模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition from its own knowledge, without re-checking each source; every number comes from the page's own models and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": [
+      "goal",
+      "mix",
+      "habit"
+    ],
+    "ch2.say": [
+      "early",
+      "mid",
+      "late",
+      "omit"
+    ],
+    "ch4.say": [
+      "crf",
+      "gap"
+    ]
+  }
+}
