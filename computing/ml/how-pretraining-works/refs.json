@@ -1,0 +1,197 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-pretraining-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-a-chatbot-writes",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "gradient-descent",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p8",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "entropy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "embeddings",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p1",
+   "to": "backpropagation",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p2",
+   "to": "gradient-descent",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p3",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "how-a-cpu-does-math",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p9",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "embeddings",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p1",
+   "to": "attention-mechanism",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p5",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-a-chatbot-writes",
+  "what-a-frontier-model-takes",
+  "entropy",
+  "gradient-descent",
+  "attention-mechanism",
+  "embeddings"
+ ],
+ "bindings": [
+  "w.V",
+  "w.raw",
+  "w.floor",
+  "w.T",
+  "w.held",
+  "w.o1",
+  "w.o3",
+  "w.o5",
+  "w.o3s",
+  "w.o5s",
+  "w.T0",
+  "w.cross",
+  "w.ratio",
+  "w.kb0",
+  "w.kb5",
+  "w.f1",
+  "w.f3",
+  "w.fc3",
+  "w.fc5",
+  "w.s3",
+  "w.s5",
+  "w.city",
+  "w.cityTop",
+  "w.Te",
+  "w.hiE",
+  "w.loE",
+  "w.Tm",
+  "w.hiM",
+  "w.loM",
+  "q.const",
+  "q.cos",
+  "q.wsd",
+  "q.gain",
+  "q.max",
+  "q.floor8",
+  "q.floor64",
+  "q.T",
+  "q.K",
+  "p.bytes",
+  "p.tb",
+  "p.gpus",
+  "s.N0",
+  "s.D0",
+  "s.r0",
+  "s.NI",
+  "s.DI",
+  "s.rI",
+  "s.I",
+  "s.dL",
+  "s.llama",
+  "m.K",
+  "m.chance",
+  "m.n",
+  "m.c64",
+  "m.c128",
+  "m.c256",
+  "m.top",
+  "m.bot",
+  "m.once",
+  "m.bot32",
+  "m.bot128",
+  "m.top32",
+  "a.n",
+  "a.m",
+  "a.p",
+  "a.old0",
+  "a.ft",
+  "a.ft12",
+  "a.mx",
+  "a.new"
+ ]
+}

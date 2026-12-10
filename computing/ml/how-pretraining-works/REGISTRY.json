@@ -1,0 +1,100 @@
+{
+  "slug": "how-pretraining-works",
+  "path": "computing/ml/how-pretraining-works/",
+  "category": "computing",
+  "subtopic": "ml",
+  "stage": "university",
+  "title": {
+    "zh": "大模型的预训练：它到底在学什么，为什么学完就“知道”东西",
+    "en": "What Pretraining Teaches a Language Model"
+  },
+  "desc": {
+    "zh": "预训练只练一件事：猜下一个 token。这篇从数据怎么收集、清洗、去重和配比讲起，讲为什么“猜得准”就等于“压得小”，为什么这个练习会逼出语法、事实和推理的套路；训练怎么铺到几万张卡上，模型该多大、读多少；知识存在网络的哪里，为什么冷门的事记不牢；以及预训练之后还差什么，想给模型添新知识该用哪种办法。五个可以动手的小模型，最后是前沿和没有答案的问题。",
+    "en": "Pretraining practises one thing: guessing the next token. This essay starts with how the data is gathered, cleaned, deduplicated and mixed; then why predicting well is the same as compressing well, and why that one exercise forces a model to learn grammar, facts and patterns of reasoning; how training is spread over tens of thousands of chips, and how big a model should be for how much text; where knowledge sits inside the network and why rare facts are learned poorly; and what is still missing after pretraining, and which way to add new knowledge. Five small models you can run, then the frontier and the open questions."
+  },
+  "tags": [
+    { "zh": "大语言模型", "en": "Large Language Models" },
+    { "zh": "预训练", "en": "Pretraining" },
+    { "zh": "机器学习", "en": "Machine Learning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "pretraining-data-pipeline",
+      "anchor": "#ch1",
+      "title": { "zh": "预训练数据：抓取、过滤、去重与配比", "en": "Pretraining data: crawling, filtering, deduplication and mixing" },
+      "desc": { "zh": "预训练用的不是“整个互联网”，而是抽正文、识别语言、按规则和打分模型过滤、去掉完全相同和几乎相同的文档、剔除隐私和考题、再按比例混合各种来源后的一份教材。", "en": "Pretraining does not use 'the whole internet' but a curriculum: main text extracted, language identified, quality filtered by rules and classifiers, exact and near duplicates removed, personal data and test sets stripped out, and sources mixed in chosen proportions." },
+      "aliases": {
+        "zh": ["预训练数据", "训练数据从哪来", "大模型的训练数据", "数据清洗", "数据去重", "数据配比", "Common Crawl", "大模型读了哪些书", "预训练是什么", "大模型预训练"],
+        "en": ["pretraining data", "where does training data come from", "data filtering", "deduplication", "data mixture", "Common Crawl", "what did the model read", "what is pretraining", "LLM pretraining"]
+      },
+      "relatedPages": ["how-a-chatbot-writes", "what-a-frontier-model-takes"]
+    },
+    {
+      "id": "prediction-is-compression",
+      "anchor": "#ch3",
+      "title": { "zh": "预测即压缩：为什么猜下一个词会学到知识", "en": "Prediction is compression: why next-token prediction learns knowledge" },
+      "desc": { "zh": "模型给真正的下一个 token 概率 p，用它压缩就只需约 −log₂ p 比特；要把文本压得更小，就得学会语法、事实、计算乃至文本描述的世界。", "en": "A model that gives the true next token probability p can encode it in about −log₂ p bits; compressing text further forces it to learn grammar, facts, arithmetic and even the world the text describes." },
+      "aliases": {
+        "zh": ["预测就是压缩", "压缩即智能", "为什么预测下一个词能学会知识", "语言模型与压缩", "每个token几比特", "世界模型", "黑白棋实验"],
+        "en": ["prediction is compression", "compression is intelligence", "why does next-token prediction learn knowledge", "language modeling is compression", "bits per token", "world model in LLMs", "Othello-GPT"]
+      },
+      "relatedPages": ["entropy", "how-a-chatbot-writes"]
+    },
+    {
+      "id": "distributed-training-parallelism",
+      "anchor": "#ch4",
+      "title": { "zh": "把训练铺开：学习率衰减、损失尖峰与三种并行", "en": "Training at scale: learning-rate decay, loss spikes and three kinds of parallelism" },
+      "desc": { "zh": "学习率不降时损失停在噪声地板上，最后降学习率会再下一个台阶；步子过大会发散成损失尖峰。模型装不下一张卡，就用数据并行、张量并行和流水线并行拆开，并定期存检查点。", "en": "With a constant learning rate the loss sits on a noise floor, and decaying the rate at the end drops it another step; too large a step diverges into a loss spike. A model that fits no single chip is split by data, tensor and pipeline parallelism, with regular checkpoints." },
+      "aliases": {
+        "zh": ["数据并行", "张量并行", "流水线并行", "损失尖峰", "训练检查点", "学习率衰减", "余弦退火", "分布式训练", "大模型训练要多少显存"],
+        "en": ["data parallelism", "tensor parallelism", "pipeline parallelism", "loss spike", "training checkpoint", "learning rate decay", "cosine schedule", "distributed training", "how much memory to train an LLM"]
+      },
+      "relatedPages": ["gradient-descent", "what-a-frontier-model-takes"]
+    },
+    {
+      "id": "mlp-key-value-memory",
+      "anchor": "#ch6",
+      "title": { "zh": "知识存在哪里：前馈层像键—值记忆", "en": "Where knowledge lives: feed-forward layers as key–value memories" },
+      "desc": { "zh": "事实回忆大致是：中间层的前馈层在主语位置写入属性，注意力在最后一个位置取出要的那个；很多事实共享同一组参数，超过容量就互相干扰。", "en": "Factual recall roughly runs: middle-layer feed-forward blocks write attributes at the subject's position, and attention at the last position extracts the one asked for; many facts share the same parameters and interfere beyond capacity." },
+      "aliases": {
+        "zh": ["大模型的知识存在哪里", "前馈层", "MLP层", "键值记忆", "事实回忆", "知识神经元", "知识编辑", "因果追踪"],
+        "en": ["where is knowledge stored in an LLM", "feed-forward layer", "MLP layer", "key-value memory", "factual recall", "knowledge neurons", "knowledge editing", "causal tracing"]
+      },
+      "relatedPages": ["attention-mechanism", "embeddings", "what-a-frontier-model-takes"]
+    },
+    {
+      "id": "long-tail-knowledge-cutoff",
+      "anchor": "#ch7",
+      "title": { "zh": "冷门知识与知识截止", "en": "Long-tail knowledge and the knowledge cutoff" },
+      "desc": { "zh": "事实在训练数据里出现得越少越记不住，说法单一的更难被调出；记不住时模型照样给出流畅的答案。知识停在数据截止那天，越接近那天知道得越少。", "en": "The fewer times a fact appears in training data the worse it is learned, and facts stated only one way are hard to retrieve; the model still answers fluently when it does not know. Knowledge stops at the data cutoff, and thins out just before it." },
+      "aliases": {
+        "zh": ["长尾知识", "冷门知识", "知识截止", "知识截止日期", "为什么AI不知道最新的事", "逆转诅咒", "训练数据里出现几次才能记住"],
+        "en": ["long-tail knowledge", "knowledge cutoff", "training cutoff date", "why doesn't AI know recent events", "reversal curse", "how often must a fact appear in training data"]
+      },
+      "relatedPages": ["how-a-chatbot-writes"]
+    },
+    {
+      "id": "adding-knowledge-to-llm",
+      "anchor": "#ch9",
+      "title": { "zh": "给模型添新知识：继续预训练、微调还是检索", "en": "Adding knowledge to a model: continued pretraining, fine-tuning or retrieval" },
+      "desc": { "zh": "整个新领域用继续预训练（混入旧数据防遗忘），格式和用法用微调，会变的、要查证的事实用检索；往参数里写新东西会挤掉旧东西。", "en": "A whole new domain calls for continued pretraining (with old data mixed in against forgetting), format and usage for fine-tuning, and changing or checkable facts for retrieval; writing new things into the weights pushes old ones out." },
+      "aliases": {
+        "zh": ["继续预训练", "增量预训练", "领域预训练", "灾难性遗忘", "怎么让大模型学会新知识", "微调还是检索", "知识注入"],
+        "en": ["continued pretraining", "domain-adaptive pretraining", "catastrophic forgetting", "how to teach an LLM new facts", "fine-tuning vs retrieval", "knowledge injection"]
+      },
+      "relatedPages": ["what-a-frontier-model-takes"]
+    },
+    {
+      "id": "pretraining-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "预训练的前沿（2026 年 12 月）", "en": "The frontier of pretraining (December 2026)" },
+      "desc": { "zh": "小模型过度训练、数据重复与合成数据、数据会不会用完、模型崩溃之争，以及预训练在整个训练里还占多大分量。", "en": "Overtrained small models, repeated and synthetic data, whether data will run out, the model-collapse debate, and how much of training pretraining still is." },
+      "aliases": {
+        "zh": ["预训练的前沿", "合成数据", "模型崩溃", "预训练会结束吗", "数据墙", "过度训练"],
+        "en": ["pretraining frontier", "synthetic data", "model collapse", "is pretraining over", "data wall", "overtraining small models"]
+      },
+      "relatedPages": ["what-a-frontier-model-takes"]
+    }
+  ]
+}
