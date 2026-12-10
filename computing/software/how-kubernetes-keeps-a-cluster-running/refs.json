@@ -1,0 +1,147 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-kubernetes-keeps-a-cluster-running",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-containers-isolate-a-process",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "distributed-systems",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-react-updates-the-dom",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-containers-isolate-a-process",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "distributed-systems",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-containers-isolate-a-process",
+  "distributed-systems",
+  "inverted-pendulum",
+  "how-react-updates-the-dom",
+  "how-nginx-handles-ten-thousand-connections"
+ ],
+ "bindings": [
+  "ch2.compact",
+  "ch3.del1Conv",
+  "ch3.pauseConv",
+  "ch3.grace",
+  "ch3.toler",
+  "ch3.nodeDrop",
+  "ch3.nodeNew",
+  "ch3.nodeConv",
+  "ch3.crashConv",
+  "ch3.burst",
+  "ch3.batches",
+  "ch3.startup",
+  "ch4.base",
+  "ch4.seq",
+  "ch4.capS",
+  "ch4.capN",
+  "ch4.qps",
+  "ch4.burst",
+  "ch4.events",
+  "ch4.recs",
+  "ch4.webRuns",
+  "ch4.dedup",
+  "ch5.leastSeq",
+  "ch5.mostSeq",
+  "ch5.maxScore",
+  "ch5.nzCpu",
+  "ch5.nzMem",
+  "ch5.bigPending",
+  "ch6.backoff",
+  "ch6.backoffMax",
+  "ch6.reset",
+  "ch6.oomG",
+  "ch6.oomB",
+  "ch6.oomEx",
+  "ch6.grace",
+  "ch7.surge",
+  "ch7.unav",
+  "ch7.peak",
+  "ch7.min",
+  "ch7.done",
+  "ch7.stuckOld",
+  "ch7.stuckNew",
+  "ch7.deadline",
+  "ch7.r3",
+  "ch8.chain3",
+  "ch8.longMax",
+  "ch8.slice",
+  "ch10.nodes",
+  "ch10.pods",
+  "ch10.ctrs",
+  "ch10.ppn"
+ ]
+}

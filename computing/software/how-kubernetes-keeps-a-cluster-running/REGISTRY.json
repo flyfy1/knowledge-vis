@@ -1,0 +1,241 @@
+{
+  "slug": "how-kubernetes-keeps-a-cluster-running",
+  "path": "computing/software/how-kubernetes-keeps-a-cluster-running/",
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "title": {
+    "zh": "Kubernetes 怎么让集群自己保持想要的样子",
+    "en": "How Kubernetes Keeps a Cluster the Way You Declared It"
+  },
+  "desc": {
+    "zh": "kubectl apply 一份 YAML 之后，三个副本出现在三台机器上，挂掉一个又自己补上。背后没有总指挥，只有一群各管一段的控制循环：对象只写“想要什么”，API server 和 etcd 保存唯一的真相并推送变化，控制器补上差距，调度器先筛后打分，kubelet 把 Pod 变成进程，kube-proxy 把一个虚拟 IP 分给后端。按 Kubernetes v1.34 的设计讲清这场接力，五个可动手的模型：删 Pod、断节点、暂停控制器，看集群自己收敛。",
+    "en": "Run kubectl apply on a YAML file and three replicas appear on three machines; kill one and it comes back. No conductor makes this happen. A crowd of small control loops does, each minding one part: objects record only what you want, the API server and etcd keep the single source of truth and push every change, the Deployment and ReplicaSet controllers close the gap, the scheduler filters and then scores, the kubelet turns Pods into processes, and kube-proxy spreads one virtual IP across the backends. Following the design of Kubernetes v1.34, this essay walks through the relay, with five hands-on models running in the page: delete Pods, cut a node, pause a controller, and watch the cluster converge by itself."
+  },
+  "tags": [
+    {
+      "zh": "Kubernetes",
+      "en": "Kubernetes"
+    },
+    {
+      "zh": "分布式系统",
+      "en": "Distributed Systems"
+    },
+    {
+      "zh": "控制循环",
+      "en": "Control Loops"
+    },
+    {
+      "zh": "软件原理",
+      "en": "How Software Works"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "k8s-declarative-api-objects",
+      "title": {
+        "zh": "Kubernetes 声明式对象：spec、status 与 resourceVersion",
+        "en": "Kubernetes declarative objects: spec, status and resourceVersion"
+      },
+      "desc": {
+        "zh": "每个 Kubernetes 对象由用户写的 spec（目标）和控制器写的 status（观察）组成；只有 API server 读写 etcd，每次写入带递增的 resourceVersion，用于乐观并发和 watch 推送。",
+        "en": "Every Kubernetes object pairs a spec the user writes (the goal) with a status controllers write (what they observe); only the API server talks to etcd, and each write carries a rising resourceVersion used for optimistic concurrency and watch streams."
+      },
+      "anchor": "#ch1",
+      "aliases": {
+        "zh": [
+          "Kubernetes 声明式 API",
+          "K8s spec 和 status",
+          "Kubernetes resourceVersion",
+          "K8s 乐观并发",
+          "Kubernetes watch 机制"
+        ],
+        "en": [
+          "Kubernetes declarative API",
+          "Kubernetes spec and status",
+          "Kubernetes resourceVersion",
+          "Kubernetes watch"
+        ]
+      },
+      "relatedPages": [
+        "how-containers-isolate-a-process",
+        "distributed-systems"
+      ]
+    },
+    {
+      "id": "k8s-controller-reconcile-loop",
+      "title": {
+        "zh": "Kubernetes 控制器与调和循环",
+        "en": "Kubernetes controllers and the reconcile loop"
+      },
+      "desc": {
+        "zh": "控制器用 informer 把对象镜像到本地缓存，事件只把对象的键放进去重的工作队列，同步函数读当前完整状态、补上与目标的差距，出错按指数退避重试；这种水平触发让任何组件随时重启都能收敛。CRD 加 operator 就是再写一个这样的循环。",
+        "en": "A controller mirrors objects into a local cache with an informer; events only put an object's key on a deduplicating work queue, and the sync function reads the full current state, closes the gap to the goal and retries with exponential back-off. Being level-triggered lets any component restart at any time and still converge; a CRD plus an operator is one more such loop."
+      },
+      "anchor": "#ch3",
+      "aliases": {
+        "zh": [
+          "K8s 控制器",
+          "Kubernetes 控制循环",
+          "Kubernetes 调和循环",
+          "Kubernetes informer",
+          "client-go 工作队列",
+          "Kubernetes operator"
+        ],
+        "en": [
+          "Kubernetes controller",
+          "Kubernetes reconcile loop",
+          "Kubernetes informer",
+          "client-go workqueue",
+          "Kubernetes operator"
+        ]
+      },
+      "relatedPages": [
+        "inverted-pendulum",
+        "how-react-updates-the-dom"
+      ]
+    },
+    {
+      "id": "k8s-scheduler-filter-score",
+      "title": {
+        "zh": "Kubernetes 调度器：筛选、打分与绑定",
+        "en": "Kubernetes scheduler: filter, score and bind"
+      },
+      "desc": {
+        "zh": "kube-scheduler 给未分配机器的 Pod 先用过滤插件排除放不下的节点，再用打分插件（LeastAllocated 摊开、MostAllocated 装箱、资源均衡）排序并绑定；依据是 requests 而不是实际负载。",
+        "en": "kube-scheduler takes each unassigned Pod, filters out nodes it cannot fit, ranks the rest with score plugins (LeastAllocated spreads, MostAllocated packs, balanced allocation) and binds it; it goes by requests, not by live usage."
+      },
+      "anchor": "#ch5",
+      "aliases": {
+        "zh": [
+          "K8s 调度器",
+          "Kubernetes 调度原理",
+          "kube-scheduler",
+          "K8s requests 和调度"
+        ],
+        "en": [
+          "Kubernetes scheduler",
+          "kube-scheduler",
+          "Kubernetes filter and score"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "k8s-kubelet-sync-loop",
+      "title": {
+        "zh": "kubelet 同步循环、探针与 QoS 驱逐",
+        "en": "kubelet sync loop, probes and QoS eviction"
+      },
+      "desc": {
+        "zh": "每台机器上的 kubelet 用 syncLoop 把 Pod 翻译成 CRI 调用，按存活、就绪、启动探针管理容器，崩溃重启按退避等待，并把 requests/limits 写进 cgroups；内存紧张时按 Guaranteed、Burstable、BestEffort 三个 QoS 等级决定谁先被杀或被驱逐。",
+        "en": "On every node the kubelet's syncLoop turns Pods into CRI calls, manages containers with liveness, readiness and startup probes, backs off between crash restarts and writes requests and limits into cgroups; under memory pressure the Guaranteed, Burstable and BestEffort QoS classes decide who is killed or evicted first."
+      },
+      "anchor": "#ch6",
+      "aliases": {
+        "zh": [
+          "kubelet 原理",
+          "K8s QoS 等级",
+          "CrashLoopBackOff",
+          "Kubernetes 驱逐"
+        ],
+        "en": [
+          "kubelet",
+          "Kubernetes QoS classes",
+          "CrashLoopBackOff",
+          "Kubernetes eviction"
+        ]
+      },
+      "relatedPages": [
+        "how-containers-isolate-a-process"
+      ]
+    },
+    {
+      "id": "k8s-rolling-update",
+      "title": {
+        "zh": "Kubernetes 滚动更新：maxSurge 与 maxUnavailable",
+        "en": "Kubernetes rolling update: maxSurge and maxUnavailable"
+      },
+      "desc": {
+        "zh": "Deployment 改模板时新建一个 ReplicaSet，先在总数不超过 replicas+maxSurge 的前提下扩新，再在可用数不低于 replicas−maxUnavailable、且扣除未就绪新 Pod 的前提下缩旧；maxSurge 向上取整、maxUnavailable 向下取整，坏版本会停在可用下限而不会接管流量。",
+        "en": "A changed template makes the Deployment create a new ReplicaSet; it scales the new one up while the total stays within replicas + maxSurge, and the old one down while availability stays above replicas − maxUnavailable after discounting unready new Pods. maxSurge rounds up, maxUnavailable rounds down, and a broken version stalls at the availability floor instead of taking traffic."
+      },
+      "anchor": "#ch7",
+      "aliases": {
+        "zh": [
+          "K8s 滚动更新",
+          "Kubernetes 滚动更新",
+          "maxSurge 和 maxUnavailable",
+          "Deployment 滚动发布"
+        ],
+        "en": [
+          "Kubernetes rolling update",
+          "Deployment rolling update",
+          "maxSurge and maxUnavailable"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "k8s-service-kube-proxy",
+      "title": {
+        "zh": "Kubernetes Service、EndpointSlice 与 kube-proxy",
+        "en": "Kubernetes Service, EndpointSlice and kube-proxy"
+      },
+      "desc": {
+        "zh": "Service 的 ClusterIP 不在任何网卡上；EndpointSlice 控制器记录就绪的后端，kube-proxy 在每台机器上写 iptables 概率链、nftables 映射或 IPVS 规则，在连接建立时把虚拟 IP 改写为某个 Pod 的 IP，所以长连接会让负载不均。",
+        "en": "A Service's ClusterIP sits on no interface; the EndpointSlice controller records ready backends and kube-proxy on every node writes an iptables probability chain, an nftables map or IPVS rules that rewrite the virtual IP to one Pod's IP when a connection opens, which is why long-lived connections skew the load."
+      },
+      "anchor": "#ch8",
+      "aliases": {
+        "zh": [
+          "kube-proxy",
+          "K8s Service 原理",
+          "Kubernetes ClusterIP",
+          "K8s 负载均衡"
+        ],
+        "en": [
+          "kube-proxy",
+          "Kubernetes Service",
+          "Kubernetes ClusterIP",
+          "EndpointSlice"
+        ]
+      },
+      "relatedPages": [
+        "how-nginx-handles-ten-thousand-connections",
+        "how-containers-isolate-a-process"
+      ]
+    },
+    {
+      "id": "k8s-frontier",
+      "title": {
+        "zh": "Kubernetes 前沿：sidecar、DRA、Gateway API 与超大集群",
+        "en": "Kubernetes frontier: sidecars, DRA, Gateway API and very large clusters"
+      },
+      "desc": {
+        "zh": "截至 2026 年年中：原生 sidecar 容器与 nftables kube-proxy 在 v1.33 GA，动态资源分配在 v1.34 GA，原地调整 Pod 资源进入 beta，Gateway API 取代 Ingress；官方单集群建议仍是 5,000 节点，云厂商托管版本声称更大。",
+        "en": "As of mid-2026: native sidecar containers and nftables kube-proxy went GA in v1.33, dynamic resource allocation in v1.34, in-place Pod resize is beta and Gateway API replaces Ingress; the upstream single-cluster guidance is still 5,000 nodes, with cloud vendors claiming more for managed clusters."
+      },
+      "anchor": "#ch10",
+      "aliases": {
+        "zh": [
+          "Kubernetes 前沿",
+          "K8s 新特性",
+          "Kubernetes DRA",
+          "Kubernetes 原生 sidecar"
+        ],
+        "en": [
+          "Kubernetes frontier",
+          "Kubernetes DRA",
+          "Kubernetes native sidecar",
+          "Kubernetes Gateway API"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

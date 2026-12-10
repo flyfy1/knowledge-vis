@@ -1,0 +1,32 @@
+{
+  "slug": "how-kubernetes-keeps-a-cluster-running",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，没有在固定版本的源码上逐行复核；中英文由同一模型完成，默认值与版本日期列在 BRIEF.md 待核对清单里，独立评审待做。",
+    "en": "Written by Claude (claude-opus-5-5) from its own knowledge, as requested, without re-reading the source at a pinned tag line by line; one model wrote both editions. Defaults and release dates are listed for checking in BRIEF.md. Independent review pending."
+  },
+  "dynamicKeys": {
+    "ch3.say": ["del1", "del2", "crash", "node", "scale5", "scale1", "pause", "before"],
+    "ch4.say": ["clean", "fail"],
+    "ch5.say": ["placed", "pending", "noreq"],
+    "ch5.why": ["taint", "cpu", "mem"],
+    "ch7.say": ["done", "stuck", "zero"],
+    "ch8.say": ["short", "long"]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
