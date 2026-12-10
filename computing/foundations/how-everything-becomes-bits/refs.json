@@ -1,0 +1,176 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-everything-becomes-bits",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "entropy",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "switches-that-compute",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-a-cpu-does-math",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "sampling",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p5",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "switches-that-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "switches-that-compute",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "switches-that-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-a-cpu-does-math",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "switches-that-compute",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "inside-a-phone",
+   "anchor": "screen"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p2",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "switches-that-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "inside-a-phone",
+   "anchor": "ecc"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "entropy",
+  "switches-that-compute",
+  "sampling",
+  "inside-a-phone",
+  "how-a-cpu-does-math"
+ ],
+ "bindings": [
+  "ch1.b26",
+  "ch1.b52",
+  "ch1.b6763",
+  "ch1.uni",
+  "ch1.bUni",
+  "ch1.tb",
+  "ch1.secret",
+  "ch1.bits",
+  "ch2.e9dec",
+  "ch2.b42",
+  "ch2.b100",
+  "ch2.o755",
+  "ch2.r",
+  "ch2.g",
+  "ch2.b",
+  "ch2.ovf",
+  "ch2.u16",
+  "ch2.u32",
+  "ch3.m1",
+  "ch3.wrap",
+  "ch3.s32",
+  "ch3.q",
+  "ch3.qback",
+  "ch4.gbk",
+  "ch4.u8",
+  "ch4.kgbk",
+  "ch4.ksaved",
+  "ch4.nrep",
+  "ch4.nsaved",
+  "ch4.xx",
+  "ch4.xxu",
+  "ch5.ni",
+  "ch5.famCp",
+  "ch5.famU8",
+  "ch5.famU16",
+  "ch5.rare",
+  "ch5.rareU16",
+  "ch6.c24",
+  "ch6.used1",
+  "ch6.used4",
+  "ch6.used8",
+  "ch6.photo",
+  "ch6.uhd",
+  "ch6.uhd60",
+  "ch7.snr8t",
+  "ch7.snr8",
+  "ch7.snr16t",
+  "ch7.snr16",
+  "ch7.lv16",
+  "ch7.cdbr",
+  "ch7.cdmin",
+  "ch7.tel",
+  "ch7.vid",
+  "ch11.song",
+  "ch11.mp3",
+  "ch8.be",
+  "ch8.le",
+  "ch8.f",
+  "ch8.png",
+  "ch8.bmp"
+ ]
+}

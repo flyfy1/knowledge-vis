@@ -1,0 +1,34 @@
+{
+  "slug": "how-everything-becomes-bits",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；数字由页面代码算出并有测试钉住；独立评审待做。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; every number comes from the page's own models and is pinned by tests; independent review pending."
+  },
+  "dynamicKeys": {
+    "ch8.t": [
+      "png",
+      "bmp",
+      "wav",
+      "bom",
+      "unknown"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
