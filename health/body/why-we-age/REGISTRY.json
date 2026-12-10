@@ -1,0 +1,89 @@
+{
+  "slug": "why-we-age",
+  "path": "health/body/why-we-age/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "人为什么会变老",
+    "en": "Why We Age"
+  },
+  "desc": {
+    "zh": "身体每天都在修自己，为什么修着修着就修不动了？从成年后死亡率每八年翻一倍的冈珀茨曲线讲起，沿着演化上的“选择阴影”和拮抗多效性、把生物当成冗余机器的可靠性理论、端粒与细胞衰老、少吃能不能延寿、预期寿命和最长寿命为什么分开走，直到健康寿命与衰老前沿。",
+    "en": "The body repairs itself every day—so why does the repair eventually fall behind? Starting from the Gompertz curve where adult mortality doubles every eight years, through the evolutionary selection shadow and antagonistic pleiotropy, reliability theory of redundant machines, telomeres and cellular senescence, caloric restriction across species, why life expectancy rose while maximum lifespan barely moved, healthspan vs lifespan, and the frontier of ageing research."
+  },
+  "tags": [
+    { "zh": "衰老生物学", "en": "Biology of Ageing" },
+    { "zh": "演化", "en": "Evolution" },
+    { "zh": "健康", "en": "Health" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "gompertz-makeham-mortality",
+      "anchor": "#ch1",
+      "title": { "zh": "冈珀茨—梅克姆定律：死亡率每八年翻倍", "en": "The Gompertz–Makeham law: mortality doubles every eight years" },
+      "desc": { "zh": "成年人的年死亡风险由两项相加：不随年龄变的背景风险 A，加上从 30 岁起约每 8 年翻一倍的衰老项；把基线降一半，中位寿命推迟约 D 年。", "en": "Adult yearly death risk is the sum of an age-independent floor A and an ageing term that doubles roughly every 8 years from 30; halving the baseline shifts every death quantile later by D years." },
+      "aliases": {
+        "zh": ["人为什么会变老", "人为什么会衰老", "衰老曲线", "死亡率翻倍时间", "冈珀茨梅克姆", "人能活多久"],
+        "en": ["why do we age", "mortality rate doubling time", "Gompertz Makeham law", "human ageing curve", "why does death risk rise with age"]
+      },
+      "relatedPages": ["how-long-will-the-money-last", "body-in-balance"]
+    },
+    {
+      "id": "hamilton-selection-shadow",
+      "anchor": "#ch2",
+      "title": { "zh": "选择阴影：自然选择为什么不管老年", "en": "The selection shadow: why natural selection fades with age" },
+      "desc": { "zh": "即使生物完全不老，外在危险也在消耗存活率；越晚发作的有害突变，被淘汰前留下的后代越少，自然选择对它的“力量”按外在死亡率指数衰减。", "en": "Even without ageing, external hazards thin out survivors; a late-acting harmful mutation costs less remaining reproduction, so natural selection's force falls exponentially with age." },
+      "aliases": {
+        "zh": ["选择阴影", "自然选择为什么不淘汰衰老", "汉密尔顿选择力", "梅达沃突变积累", "为什么会遗传老年病"],
+        "en": ["selection shadow", "Hamilton force of selection", "mutation accumulation theory", "Medawar ageing", "why doesn't evolution stop ageing"]
+      },
+      "relatedPages": ["natural-selection", "how-a-reactor-stays-critical"]
+    },
+    {
+      "id": "antagonistic-pleiotropy",
+      "anchor": "#ch3",
+      "title": { "zh": "拮抗多效性：年轻时的好处，年老时的代价", "en": "Antagonistic pleiotropy: early gain, late cost" },
+      "desc": { "zh": "一个基因如果在年轻时提高一点生育或生存，即便在老年带来更大的死亡风险，在演化上仍然会被选中固定下来。", "en": "A gene variant that gives a small boost to early reproduction or survival can sweep through a population even if it carries a much larger mortality cost later in life." },
+      "aliases": {
+        "zh": ["拮抗多效性", "威廉姆斯衰老理论", "一次性体细胞理论", "年轻时有利年老时有害的基因"],
+        "en": ["antagonistic pleiotropy", "Williams ageing theory", "disposable soma", "trade-off between reproduction and lifespan"]
+      },
+      "relatedPages": ["natural-selection"]
+    },
+    {
+      "id": "reliability-theory-ageing",
+      "anchor": "#ch4",
+      "title": { "zh": "可靠性理论：冗余用完的机器", "en": "Reliability theory: machines that run out of redundancy" },
+      "desc": { "zh": "把生物看成串联的生命模块，每个模块里有并联的冗余零件；哪怕单个零件不衰老（恒定失效率），带初始缺陷的系统也会在青壮年走出指数上升的死亡率。", "en": "Model an organism as vital blocks in series, each built from parallel redundant parts with a constant failure rate; initial construction defects alone produce a Gompertz-like rise in mortality followed by a late-life plateau." },
+      "aliases": {
+        "zh": ["可靠性理论衰老", "加夫里洛夫衰老模型", "衰老冗余消耗", "为什么老了以后死亡率变平"],
+        "en": ["reliability theory of ageing", "Gavrilov ageing model", "mortality plateau at extreme old age", "redundancy exhaustion"]
+      },
+      "relatedPages": ["why-bridges-stand", "how-a-reactor-stays-critical"]
+    },
+    {
+      "id": "life-expectancy-vs-lifespan",
+      "anchor": "#ch8",
+      "title": { "zh": "预期寿命涨了，最长寿命为什么没怎么涨", "en": "Why life expectancy soared while maximum lifespan barely moved" },
+      "desc": { "zh": "十九世纪末以来预期寿命翻了一倍，主要靠压低婴幼儿和青壮年的外在死亡率（生存曲线“矩形化”）；成年后每八年翻倍的斜率几乎没变。", "en": "Life expectancy doubled since 1900 mainly by cutting infant and early-adult mortality (rectangularising the survival curve); the adult eight-year doubling slope barely budged." },
+      "aliases": {
+        "zh": ["预期寿命和最长寿命", "古代人平均寿命为什么只有三十多", "人类寿命极限", "生存曲线矩形化", "死亡率压缩"],
+        "en": ["life expectancy vs maximum lifespan", "why did ancient people die young", "rectangularisation of survival curve", "human lifespan limit"]
+      },
+      "relatedPages": ["how-long-will-the-money-last", "how-vaccines-work"]
+    },
+    {
+      "id": "ageing-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "衰老研究的前沿（2026）", "en": "The frontier of ageing research (2026)" },
+      "desc": { "zh": "雷帕霉素在小鼠中延长寿命、衰老细胞清除剂（Senolytics）与表观遗传钟的测量，以及部分重编程、二甲双胍 TAME 和 NAD+ 补充剂的争议。", "en": "Rapamycin extending mouse lifespan in ITP, senolytics and epigenetic clocks, alongside partial reprogramming, the TAME metformin trial, and disputes over NAD+ boosters." },
+      "aliases": {
+        "zh": ["抗衰老前沿", "雷帕霉素延寿", "衰老细胞清除", "表观遗传钟", "二甲双胍抗衰老"],
+        "en": ["anti-ageing frontier", "rapamycin longevity", "senolytics", "epigenetic clock", "Horvath clock"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    }
+  ]
+}

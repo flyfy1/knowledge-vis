@@ -1,0 +1,92 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-we-age",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "dna-replication",
+   "anchor": "step3"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "dna-replication",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.d2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-long-will-the-money-last",
+  "body-in-balance",
+  "natural-selection",
+  "how-a-reactor-stays-critical",
+  "why-bridges-stand",
+  "how-vaccines-work",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.h30",
+  "ch1.h50",
+  "ch1.h80",
+  "ch1.med",
+  "ch1.mean",
+  "ch1.mode",
+  "ch1.s80",
+  "ch1.s100",
+  "ch1.p1",
+  "ch1.medHalf",
+  "ch2.s20",
+  "ch2.s60",
+  "ch2.ratio",
+  "ch2.alive",
+  "ch2.blind",
+  "ch2.s40e10",
+  "ch3.wpct",
+  "ch3.half",
+  "ch3.lost",
+  "ch3.w40pct",
+  "ch3.lost40",
+  "ch4.h30",
+  "ch4.dbl4080",
+  "ch4.dbl80100",
+  "ch4.med",
+  "ch4.plat",
+  "ch4.fmed",
+  "ch8.e0H",
+  "ch8.e15H",
+  "ch8.e65H",
+  "ch8.u5H",
+  "ch8.p1H",
+  "ch8.e0L",
+  "ch8.e15L",
+  "ch8.e65L",
+  "ch8.u5L",
+  "ch8.p1L",
+  "ch9.baseE",
+  "ch9.nowE",
+  "ch9.gain",
+  "ch9.s100B",
+  "ch9.s100N",
+  "ch9.cureGain",
+  "ch9.cureDelay"
+ ]
+}
