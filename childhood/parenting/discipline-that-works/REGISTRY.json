@@ -1,0 +1,97 @@
+{
+  "slug": "discipline-that-works",
+  "path": "childhood/parenting/discipline-that-works/",
+  "category": "childhood",
+  "subtopic": "parenting",
+  "stage": "senior",
+  "title": { "zh": "管教：什么真的管用", "en": "Discipline: What Actually Works" },
+  "desc": {
+    "zh": "孩子打人、不听话的时候，罚、讲道理、奖励、冷处理，哪一种有证据，证据有多强？这篇从均值回归、匹配律、强制循环和消退讲起，再读懂“效应量”这把尺子，用它量打屁股和权威型教养的证据，看父母课程里哪些成分起作用，最后是体罚禁令之后发生了什么的前沿。",
+    "en": "When a small child hits or won't listen, which works: punishment, reasoning, rewards or ignoring, and how strong is the evidence? This essay starts from regression to the mean, the matching law, the coercion cycle and extinction, builds a ruler for reading effect sizes, uses it to weigh the evidence on spanking and on authoritative parenting, asks which parts of parenting programmes do the work, and ends at the frontier: what happened after countries banned corporal punishment."
+  },
+  "tags": [
+    { "zh": "儿童成长", "en": "Child Development" },
+    { "zh": "养育与管教", "en": "Parenting and Discipline" },
+    { "zh": "行为与学习", "en": "Behaviour and Learning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "matching-law-behaviour",
+      "anchor": "#ch2",
+      "title": { "zh": "强化、惩罚与匹配律：行为跟着后果走", "en": "Reinforcement, punishment and the matching law: behaviour follows its consequences" },
+      "desc": { "zh": "行为之后加上或拿走什么，决定它以后变多还是变少；几种办法并存时，行为的分配大致跟着回报的分配走（匹配律）。", "en": "Adding or removing something after a behaviour makes it more or less frequent; when several options compete, behaviour is split roughly as the payoffs are (the matching law)." },
+      "aliases": {
+        "zh": ["管教", "匹配律", "正强化", "负强化", "行为强化", "负惩罚", "正惩罚", "自然后果", "逻辑后果", "哭闹为什么越来越多"],
+        "en": ["discipline", "matching law", "positive reinforcement", "negative reinforcement", "negative punishment", "positive punishment", "natural consequences", "logical consequences"]
+      },
+      "relatedPages": ["numbers-lie"]
+    },
+    {
+      "id": "coercion-cycle",
+      "anchor": "#ch3",
+      "title": { "zh": "强制循环：大人和孩子互相训练", "en": "The coercion cycle: parent and child train each other" },
+      "desc": { "zh": "孩子升级、大人让步，双方都被对方强化，滑向一个稳定的坏状态；升级被奖励的机会少于好好说时，循环学不会。", "en": "The child escalates and the adult gives in; each is reinforced by the other and the pair slides into a stable bad state, which cannot be learned once escalating pays less often than asking nicely." },
+      "aliases": {
+        "zh": ["强制循环", "强制性家庭过程", "孩子一闹就让步", "越吼越凶"],
+        "en": ["coercion cycle", "coercive family process", "giving in to a child", "coercion theory"]
+      },
+      "relatedPages": ["game-theory", "prisoners-dilemma"]
+    },
+    {
+      "id": "partial-reinforcement-extinction-burst",
+      "anchor": "#ch4",
+      "title": { "zh": "部分强化、消退与消退爆发：偶尔让步最难改", "en": "Partial reinforcement, extinction and the extinction burst" },
+      "desc": { "zh": "只偶尔被奖励的行为，停掉奖励后坚持得更久；停掉的头几天常常先变本加厉。time-out 是“暂时离开正强化”。", "en": "Behaviour that was rewarded only now and then persists longer once rewards stop, and often gets worse first; time-out is \"time out from positive reinforcement\"." },
+      "aliases": {
+        "zh": ["行为消退", "消退爆发", "部分强化", "部分强化消退效应", "偶尔让步", "冷处理", "time-out", "暂停冷静"],
+        "en": ["behavioural extinction", "extinction burst", "partial reinforcement", "partial reinforcement extinction effect", "time-out"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "effect-size-overlap",
+      "anchor": "#ch5",
+      "title": { "zh": "效应量：两条分布重叠多少", "en": "Effect size: how much two distributions overlap" },
+      "desc": { "zh": "科恩 d 是两组平均值之差除以组内标准差；d = 0.33 时两条曲线仍重叠约 87%，可译成“超过对方中位数的比例”和“优势概率”。", "en": "Cohen's d is the difference between two group means divided by the within-group standard deviation; at d = 0.33 the curves still overlap by about 87%, and d translates into the share above the other median and the probability of superiority." },
+      "aliases": {
+        "zh": ["效应量", "科恩 d", "优势概率", "两条分布重叠", "效应量怎么看"],
+        "en": ["effect size", "Cohen's d", "probability of superiority", "overlap of two distributions"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "numbers-lie"]
+    },
+    {
+      "id": "physical-punishment-evidence",
+      "anchor": "#ch6",
+      "title": { "zh": "打屁股的证据：小而一致的关联，因果有争议", "en": "The evidence on spanking: a small, consistent link, a disputed cause" },
+      "desc": { "zh": "75 项研究平均 d = 0.33；控制孩子早先的行为后关联约减半；孩子驱动、混杂和基因让因果难定，没有设计可靠地显示长期好处。", "en": "75 studies average d = 0.33; controlling for earlier behaviour roughly halves the link; child-driven effects, confounding and genes make the cause hard to pin down, and no design has reliably shown long-term benefits." },
+      "aliases": {
+        "zh": ["打屁股", "体罚", "打孩子", "该不该打孩子", "棍棒底下出孝子", "不打不成器", "孩子驱动的效应"],
+        "en": ["spanking", "corporal punishment", "physical punishment", "should I spank my child", "child-driven effects"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "genetics-probability"]
+    },
+    {
+      "id": "authoritative-parenting-culture",
+      "anchor": "#ch7",
+      "title": { "zh": "权威型教养与文化：又暖又有规矩，和“管”", "en": "Authoritative parenting across cultures: warm, firm, and guan" },
+      "desc": { "zh": "温暖与规矩两条轴、四种教养方式；温暖的一半各文化都站得住，“严”的含义随文化而变，中国父母的“管”不等于专制。", "en": "Two axes, warmth and demands, and four parenting styles; the warmth half holds across cultures, while firmness changes meaning, and Chinese guan is not the same as authoritarian." },
+      "aliases": {
+        "zh": ["权威型", "权威型教养", "专制型", "教养方式", "虎妈", "严慈相济"],
+        "en": ["authoritative parenting", "authoritarian parenting", "parenting styles", "tiger parenting", "guan"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "discipline-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "管教研究的前沿（2026）", "en": "The frontier of discipline research (2026)" },
+      "desc": { "zh": "70 个国家全面禁止体罚之后发生了什么，父母课程对谁有效（个体数据元分析），以及线上课程。", "en": "What happened after 70 states banned corporal punishment, for whom parenting programmes work (individual participant data), and online programmes." },
+      "aliases": {
+        "zh": ["体罚禁令", "禁止体罚的国家", "父母课程", "个体数据元分析"],
+        "en": ["corporal punishment bans", "parenting programmes", "parenting programs", "individual participant data meta-analysis"]
+      },
+      "relatedPages": []
+    }
+  ]
+}

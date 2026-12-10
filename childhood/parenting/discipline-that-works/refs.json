@@ -1,0 +1,118 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "discipline-that-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch1.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p5",
+   "to": "prisoners-dilemma",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p9",
+   "to": "genetics-probability",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "footer",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "game-theory",
+  "prisoners-dilemma",
+  "how-we-know-what-causes-what",
+  "genetics-probability"
+ ],
+ "bindings": [
+  "ch1.share",
+  "ch1.week",
+  "ch1.today",
+  "ch1.next",
+  "ch1.better",
+  "ch1.better3",
+  "ch1.better8",
+  "ch2.r50",
+  "ch2.r90",
+  "ch2.s10",
+  "ch2.r50w5",
+  "ch3.basin",
+  "ch3.basinP3",
+  "ch3.basinR6",
+  "ch3.thr",
+  "ch3.sx",
+  "ch3.sy",
+  "ch4.e",
+  "ch4.e1",
+  "ch4.e10",
+  "dg.overlap.ovl",
+  "ch5.u3",
+  "ch5.ps",
+  "ch5.ovl",
+  "ch5.per",
+  "ch5.d14",
+  "ch5.d07",
+  "ch6.lam",
+  "ch6.adj8",
+  "ch6.adj7",
+  "ch8.per21",
+  "ch8.per69"
+ ]
+}

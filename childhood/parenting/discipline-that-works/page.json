@@ -1,0 +1,13 @@
+{
+  "slug": "discipline-that-works",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "dynamicKeys": {
+    "ch2.say": ["up", "down", "flat"],
+    "ch3.say": ["co", "calm", "hold"],
+    "ch3.end": ["co", "calm"]
+  }
+}
