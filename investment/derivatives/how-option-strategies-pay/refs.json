@@ -1,0 +1,152 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-option-strategies-pay",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "expected-value",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p1",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-the-wheel-earns",
+   "anchor": "ch8"
+  },
+  {
+   "from": "footer",
+   "to": "a-fair-price-for-a-bet",
+   "anchor": null
+  },
+  {
+   "from": "footer",
+   "to": "what-the-wheel-earns",
+   "anchor": null
+  },
+  {
+   "from": "footer",
+   "to": "how-much-risk-is-worth-taking",
+   "anchor": null
+  },
+  {
+   "from": "footer",
+   "to": "expected-value",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "a-fair-price-for-a-bet",
+  "what-the-wheel-earns",
+  "expected-value",
+  "how-much-risk-is-worth-taking"
+ ],
+ "bindings": [
+  "ch1.cPx",
+  "ch1.cCost",
+  "ch1.cBe",
+  "ch1.pPx",
+  "ch1.pCost",
+  "ch1.pBe",
+  "ch1.spCred",
+  "ch1.spBe",
+  "ch1.spMaxL",
+  "ch2.synCost",
+  "ch2.syn550",
+  "ch2.stk550",
+  "ch2.qDiff",
+  "ch3.bcCost",
+  "ch3.bcSave",
+  "ch3.bcPct",
+  "ch3.bcMaxP",
+  "ch3.bcBe",
+  "ch3.bpCred",
+  "ch3.bpMaxL",
+  "ch3.bpBe",
+  "ch3.ppCost",
+  "ch3.colNet",
+  "ch3.colMaxL",
+  "ch3.colMaxP",
+  "ch4.stCost",
+  "ch4.stLo",
+  "ch4.stHi",
+  "ch4.stPct",
+  "ch4.sgCost",
+  "ch4.sgLo",
+  "ch4.sgHi",
+  "ch4.icCred",
+  "ch4.icMaxL",
+  "ch4.icLo",
+  "ch4.icHi",
+  "ch4.flyCost",
+  "ch4.flyMaxP",
+  "ch4.ratCost",
+  "ch4.ratMaxP",
+  "ch4.ratBeHi",
+  "ch5.calCost",
+  "ch5.calPeak",
+  "ch5.cal460",
+  "ch5.cal540",
+  "ch5.calDrop",
+  "ch5.diagCost",
+  "ch5.diag520",
+  "ch6.lcPop",
+  "ch6.spPop",
+  "ch6.icPop",
+  "ch6.bcPop",
+  "ch6.icRealPop",
+  "ch6.icWin",
+  "ch6.icLoss",
+  "ch6.icEv",
+  "ch6.lcRealPop",
+  "ch6.lcEv",
+  "ch6.spRealPop",
+  "ch6.spEv",
+  "ch7.spCash",
+  "ch7.spMarg",
+  "ch7.bpMarg",
+  "ch7.icMarg",
+  "ch7.ssMarg",
+  "ch7.ccCash",
+  "ch7.ccMarg",
+  "ch8.ic15",
+  "ch8.ic525d15",
+  "ch8.ic525d30",
+  "ch8.stVdrop",
+  "ch9.ex",
+  "ch9.hold",
+  "ch9.tv",
+  "ch9.put",
+  "ch9.int",
+  "ch9.crit"
+ ]
+}

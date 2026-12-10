@@ -1,0 +1,10 @@
+<figure class="lab" id="lab-ch5-model">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.strat"><span class="lbl" data-i18n="ch5.ctl.strat"></span><label><input type="radio" name="s5Strat" value="calendar" checked><span data-i18n="ch5.st.calendar"></span></label><label><input type="radio" name="s5Strat" value="diagonal"><span data-i18n="ch5.st.diagonal"></span></label></div></div>
+  <div class="ctl"><label class="rng"><span data-i18n="ch5.ctl.el"></span><input type="range" id="s5El" min="0" max="30" step="1" value="30"><output id="s5Elo" for="s5El"></output></label><label class="rng"><span data-i18n="ch5.ctl.biv"></span><input type="range" id="s5BackIv" min="10" max="40" step="1" value="20"><output id="s5BackIvo" for="s5BackIv"></output></label><label class="rng"><span data-i18n="ch5.ctl.fiv"></span><input type="range" id="s5FrontIv" min="10" max="40" step="1" value="20"><output id="s5FrontIvo" for="s5FrontIv"></output></label></div>
+  <canvas class="cv" id="s5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="legend"><span><i style="background:var(--gold)"></i><span data-i18n="ch5.leg.now"></span></span><span><i style="background:var(--mute)"></i><span data-i18n="ch5.leg.d0"></span></span><span><i style="background:var(--red)"></i><span data-i18n="ch5.leg.spot"></span></span></div>
+  <div class="read"><div><span data-i18n="ch5.read.cost"></span><b id="s5Cost" class="g"></b></div><div><span data-i18n="ch5.read.peak"></span><b id="s5Peak" class="n"></b></div><div><span data-i18n="ch5.read.lo"></span><b id="s5Lo" class="r"></b></div><div><span data-i18n="ch5.read.hi"></span><b id="s5Hi" class="c"></b></div></div>
+  <p class="say" id="s5Say" aria-live="polite"></p>
+</figure>

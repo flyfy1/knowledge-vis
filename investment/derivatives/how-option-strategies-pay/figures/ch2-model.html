@@ -1,0 +1,16 @@
+<figure class="lab" id="lab-ch2-model">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.tgt"><span class="lbl" data-i18n="ch2.ctl.tgt"></span><label><input type="radio" name="s2Tgt" value="stock" checked><span data-i18n="ch2.tg.stock"></span></label><label><input type="radio" name="s2Tgt" value="call"><span data-i18n="ch2.tg.call"></span></label><label><input type="radio" name="s2Tgt" value="put"><span data-i18n="ch2.tg.put"></span></label><label><input type="radio" name="s2Tgt" value="shortput"><span data-i18n="ch2.tg.shortput"></span></label><label><input type="radio" name="s2Tgt" value="cc"><span data-i18n="ch2.tg.cc"></span></label><label><input type="radio" name="s2Tgt" value="protput"><span data-i18n="ch2.tg.protput"></span></label></div></div>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.stk"><span class="lbl" data-i18n="ch2.ctl.stk"></span><label><input type="radio" name="s2Stk" value="-1"><span>−1</span></label><label><input type="radio" name="s2Stk" value="0" checked><span>0</span></label><label><input type="radio" name="s2Stk" value="1"><span>+1</span></label></div>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.call"><span class="lbl" data-i18n="ch2.ctl.call"></span><label><input type="radio" name="s2Call" value="-1"><span>−1</span></label><label><input type="radio" name="s2Call" value="0"><span>0</span></label><label><input type="radio" name="s2Call" value="1" checked><span>+1</span></label></div>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.put"><span class="lbl" data-i18n="ch2.ctl.put"></span><label><input type="radio" name="s2Put" value="-1" checked><span>−1</span></label><label><input type="radio" name="s2Put" value="0"><span>0</span></label><label><input type="radio" name="s2Put" value="1"><span>+1</span></label></div>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.bond"><span class="lbl" data-i18n="ch2.ctl.bond"></span><label><input type="radio" name="s2Bond" value="-1"><span>−1</span></label><label><input type="radio" name="s2Bond" value="0"><span>0</span></label><label><input type="radio" name="s2Bond" value="1" checked><span>+1</span></label></div>
+  </div>
+  <div class="ctl"><label class="rng"><span data-i18n="ch2.ctl.q"></span><input type="range" id="s2Q" min="0" max="5" step="0.5" value="0"><output id="s2Qo" for="s2Q"></output></label></div>
+  <canvas class="cv" id="s2Cv" role="img" data-i18n-aria="ch2.cv.aria"></canvas>
+  <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch2.leg.tgt"></span></span><span><i style="background:var(--gold)"></i><span data-i18n="ch2.leg.rec"></span></span></div>
+  <div class="read"><div><span data-i18n="ch2.read.tgtc"></span><b id="s2TgtC" class="c"></b></div><div><span data-i18n="ch2.read.recc"></span><b id="s2RecC" class="g"></b></div><div><span data-i18n="ch2.read.diff"></span><b id="s2Diff"></b></div><div><span data-i18n="ch2.read.gap"></span><b id="s2Gap"></b></div></div>
+  <p class="say" id="s2Say" aria-live="polite"></p>
+</figure>
