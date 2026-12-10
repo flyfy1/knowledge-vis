@@ -404,6 +404,13 @@ the rest (`<br>`, `<span class="tag m">`, external `<a href>`). Escapes `\*`, `\
 literal character. A paragraph that would read as block syntax (`- `, `1. `, `#`, `:::`, `{#`, `<!--`) starts
 with a backslash, which is dropped.
 
+Inline code (2026-12-10): `` `text` `` becomes `<code>text</code>` (the page's own `code {…}` rule styles it) in
+every key the page shows as HTML (`data-i18n-html`: paragraphs, list items, footer, lab/diagram HTML keys). In keys
+shown as text (`data-i18n`: headings, TOC) the backticks are dropped; keys only app.js reads keep them as written.
+The inside of a span is shielded from `*em*` / `**bold**` / `[[ref]]` (`` `KEYS *` ``), `{=name}` still fills in,
+author-written entities (`&lt;`) stay and a bare `<` or `&` is escaped. Before this, the backticks were shown
+literally (10 computing essays, fixed 2026-12-10).
+
 **Directives.** Each `::: <type> <name> [keys=<prefix>]` block holds `key: value` lines (a value that starts
 or ends with a space, contains a line break or starts with `"` is written as a JSON string).
 - `strings`: labels, units, aria text, live sentences. `toc:` and the hero's `kicker:` are special.

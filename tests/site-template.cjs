@@ -41,6 +41,23 @@ const edit = (root, file, from, to) => {
   ok(/PASS: \d+ migrated page/.test(r.out), 'reports the migrated page count');
 }
 
+// 1b. Inline `code` (2026-12-10): shielded from *em* / **bold**, bound numbers still fill in, <code> only where the key is
+// shown as HTML, plain text where it is shown as text; and the live essays that use it carry no literal backticks.
+{
+  const T = require(path.join(repo, 'scripts', 'lib', 'template.cjs'));
+  const ctx = { bindings: { n: 44 }, lang: 'en', key: 'k' };
+  const md = 'Run `KEYS *` on a **`{=n}`-byte** `void *ptr`, then *really* `a < b && c &lt; d`.';
+  const inl = T.renderInline(md, ctx);
+  ok(inl === 'Run `KEYS *` on a <strong>`44`-byte</strong> `void *ptr`, then <em>really</em> `a < b && c &lt; d`.', 'renderInline shields code spans from em/strong: ' + inl);
+  ok(T.codeSpans(inl) === 'Run <code>KEYS *</code> on a <strong><code>44</code>-byte</strong> <code>void *ptr</code>, then <em>really</em> <code>a &lt; b &amp;&amp; c &lt; d</code>.', 'codeSpans renders <code> and escapes bare < and &: ' + T.codeSpans(inl));
+  ok(T.codeSpans('44-Byte `embstr`', false) === '44-Byte embstr', 'codeSpans(text) drops the backticks');
+  ok(T.codeSpans('no code here') === 'no code here', 'codeSpans leaves text without spans alone');
+  const redis = path.join(repo, 'computing/software/how-redis-answers-in-microseconds');
+  const html = fs.readFileSync(path.join(redis, 'index.html'), 'utf8'), en = fs.readFileSync(path.join(redis, 'copy.en.js'), 'utf8');
+  ok(html.includes('<code>ZRANGEBYSCORE</code>') && !html.includes('`'), 'redis essay: prefilled HTML has <code>, no backticks');
+  ok(en.includes('"ch9.p3": "<strong>Why does <code>KEYS *</code> hang') && en.includes('"ch3.title": "redisObject, 44-Byte embstr, and listpack'), 'redis essay: HTML keys get <code>, heading keys plain text');
+}
+
 // 2. The fixture builds, and what it builds is right.
 const good = freshSite();
 {
