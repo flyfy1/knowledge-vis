@@ -1,0 +1,129 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-drugs-work",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "body-in-balance",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "body-in-balance",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-vaccines-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "enzymes",
+  "body-in-balance",
+  "how-vaccines-work",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.n19",
+  "ch1.perCell",
+  "ch1.uM",
+  "ch2.occ10",
+  "ch2.occ30",
+  "ch2.occ90",
+  "ch2.occAnt",
+  "ch2.dr",
+  "ch2.ec50Ant",
+  "ch3.aMax",
+  "ch3.aEc50",
+  "ch3.aOcc",
+  "ch3.bMax",
+  "ch3.bEc50",
+  "ch3.aloneMix",
+  "ch3.withB",
+  "ch4.ti",
+  "ch4.pBen",
+  "ch4.pHarm",
+  "ch4.lo",
+  "ch4.hi",
+  "ch4.width",
+  "ch4.sdClose",
+  "ch5.F",
+  "ch5.tmax",
+  "ch5.cmax",
+  "ch5.cminSS",
+  "ch5.cmaxSS",
+  "ch5.accum",
+  "ch5.t90",
+  "ch5.dblPeak",
+  "ch6.fg2",
+  "ch6.gut",
+  "ch6.auc",
+  "ch6.hepAuc",
+  "ch6.proActive",
+  "ch8.enrolled",
+  "ch8.base",
+  "ch8.drop",
+  "ch8.none",
+  "ch8.placebo",
+  "ch8.drug",
+  "ch8.truePlShare",
+  "ch9.p1",
+  "ch9.p2",
+  "ch9.p3",
+  "ch9.pa",
+  "ch9.loa",
+  "ch9.per"
+ ]
+}

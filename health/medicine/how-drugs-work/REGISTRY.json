@@ -1,0 +1,89 @@
+{
+  "slug": "how-drugs-work",
+  "path": "health/medicine/how-drugs-work/",
+  "category": "health",
+  "subtopic": "medicine",
+  "stage": "senior",
+  "title": {
+    "zh": "药是怎么起作用的",
+    "en": "How Drugs Work"
+  },
+  "desc": {
+    "zh": "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。",
+    "en": "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label."
+  },
+  "tags": [
+    { "zh": "药理学", "en": "Pharmacology" },
+    { "zh": "医学", "en": "Medicine" },
+    { "zh": "健康", "en": "Health" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "drug-targets-occupancy",
+      "anchor": "#ch2",
+      "title": { "zh": "药物靶点与受体占位曲线", "en": "Drug targets and receptor occupancy" },
+      "desc": { "zh": "药物靠热运动碰撞结合受体、酶、离子通道和转运体；占位率服从质量作用定律，浓度等于 Kd 时占一半，竞争性拮抗剂把曲线向右推。", "en": "Drugs bind receptors, enzymes, ion channels, and transporters through random collisions; occupancy follows mass action (50% at Kd), and competitive antagonists shift the curve right." },
+      "aliases": {
+        "zh": ["药怎么知道去哪里", "止痛药怎么知道哪里痛", "药物靶点", "受体占位", "解离常数Kd", "竞争性拮抗剂", "一粒药有多少分子"],
+        "en": ["how does a pill know where to go", "drug targets", "receptor occupancy", "dissociation constant Kd", "competitive antagonist", "Schild plot"]
+      },
+      "relatedPages": ["enzymes", "body-in-balance"]
+    },
+    {
+      "id": "agonist-potency-efficacy",
+      "anchor": "#ch3",
+      "title": { "zh": "激动剂、部分激动剂与效价效能", "en": "Agonists, partial agonists, potency, and efficacy" },
+      "desc": { "zh": "效价决定多低浓度起效（左右位置），效能决定天花板多高；高亲和力的部分激动剂在强激动剂面前反而会拉低总效应。", "en": "Potency sets how low a concentration works (left–right shift), while efficacy sets the ceiling; a high-affinity partial agonist lowers total response in the presence of a full agonist." },
+      "aliases": {
+        "zh": ["激动剂和拮抗剂", "部分激动剂", "效价和效能的区别", "EC50是什么意思", "备用受体", "操作模型"],
+        "en": ["agonist vs antagonist", "partial agonist", "potency vs efficacy", "EC50", "spare receptors", "operational model"]
+      },
+      "relatedPages": ["body-in-balance"]
+    },
+    {
+      "id": "first-pass-bioavailability",
+      "anchor": "#ch5",
+      "title": { "zh": "口服吸收、首过效应与生物利用度", "en": "Oral absorption, first-pass effect, and bioavailability" },
+      "desc": { "zh": "口服药穿过肠壁后先经过门静脉流过肝脏被代谢掉一截，净剩比例 F 决定了血液峰谷浓度；漏服后补双倍容易把峰值顶出安全线。", "en": "Oral drugs cross the gut wall and pass through the liver before entering systemic blood; surviving bioavailability F shapes peaks and troughs, and doubling a missed dose spikes the peak." },
+      "aliases": {
+        "zh": ["首过效应", "生物利用度", "漏吃药能不能补吃两粒", "为什么有的药要舌下含服", "口服药多久起效", "Bateman曲线"],
+        "en": ["first-pass effect", "oral bioavailability", "should I double a missed dose", "why sublingual tablets", "Bateman curve"]
+      },
+      "relatedPages": ["body-in-balance"]
+    },
+    {
+      "id": "cyp-drug-interactions",
+      "anchor": "#ch6",
+      "title": { "zh": "肝酶相互作用、西柚汁与前药", "en": "Liver enzyme interactions, grapefruit juice, and prodrugs" },
+      "desc": { "zh": "西柚汁不可逆抑制肠壁 CYP3A4，可让高首过药物血浓度翻倍；酶抑制剂遇到需要酶激活的前药，反而会让药效哑火。", "en": "Grapefruit juice irreversibly blocks gut-wall CYP3A4, multiplying blood levels of high-first-pass drugs; when a pill is an inactive prodrug, enzyme inhibition silences its effect." },
+      "aliases": {
+        "zh": ["吃药为什么不能喝西柚汁", "葡萄柚汁和降压药", "肝酶相互作用", "CYP3A4", "前药是什么", "圣约翰草和药物冲突"],
+        "en": ["why no grapefruit juice with medicine", "CYP3A4 drug interaction", "what is a prodrug", "enzyme inducer", "St John's wort interaction"]
+      },
+      "relatedPages": ["enzymes", "body-in-balance"]
+    },
+    {
+      "id": "antibiotics-vs-viruses-trials",
+      "anchor": "#ch7",
+      "title": { "zh": "抗生素为什么对病毒没用", "en": "Why antibiotics do not work on viruses" },
+      "desc": { "zh": "抗生素打的是细菌自有的肽聚糖细胞壁与 70S 核糖体；病毒借用人类细胞 80S 核糖体复制，抗生素没有靶点可抓。", "en": "Antibiotics target bacteria's own peptidoglycan walls and 70S ribosomes; viruses hijack human 80S ribosomes inside our cells, leaving antibiotics with no selective target." },
+      "aliases": {
+        "zh": ["感冒吃阿莫西林有用吗", "抗生素为什么不能治病毒感冒", "消炎药和抗生素的区别", "细菌和病毒靶点区别"],
+        "en": ["do antibiotics work on colds", "why antibiotics don't treat viruses", "bacteria vs virus drug targets"]
+      },
+      "relatedPages": ["body-in-balance", "how-vaccines-work"]
+    },
+    {
+      "id": "pharmacology-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "药理学前沿：超越小分子钥匙（2026）", "en": "Pharmacology frontier: beyond small-molecule keys (2026)" },
+      "desc": { "zh": "蛋白降解剂（PROTAC）、siRNA/反义核酸、抗体偶联药物（ADC）与多靶点肠促胰素正在突破“不可成药靶点”，而二期临床仍是最大瓶颈。", "en": "Protein degraders (PROTACs), siRNA/ASOs, antibody-drug conjugates, and multi-agonist incretins are opening undruggable targets, while Phase II biology remains the main bottleneck." },
+      "aliases": {
+        "zh": ["药理学前沿", "PROTAC蛋白降解", "siRNA药物", "ADC抗体偶联药物", "不可成药靶点", "AI制药卡在哪"],
+        "en": ["pharmacology frontier", "PROTAC", "siRNA therapeutics", "antibody drug conjugate", "undruggable targets", "AI drug discovery bottleneck"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    }
+  ]
+}
