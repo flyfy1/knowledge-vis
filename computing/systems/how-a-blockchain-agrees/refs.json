@@ -166,6 +166,31 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch7"
+    },
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [

@@ -225,6 +225,28 @@
    ]
   },
   {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-weight-is-hard-to-lose",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-to-read-a-medical-study",
    "links": [
     {
@@ -241,6 +263,19 @@
     },
     {
      "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": "ch8",
      "to": "ch2"
     }
    ]

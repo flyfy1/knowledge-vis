@@ -50,6 +50,19 @@
    ]
   },
   {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-pcie-works",
    "links": [
     {

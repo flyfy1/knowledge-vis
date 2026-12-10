@@ -4887,6 +4887,118 @@
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default"
+    },
+    "how-machines-agree": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-machines-agree-20261210",
+      "kind": "original",
+      "sourceRevision": "6ffd1f058edcead74dfa0dfb785abf7821e4e9fd",
+      "scope": {
+        "zh": "整篇长文从零编写：几台随时会坏的机器怎么说出同一个答案",
+        "en": "Whole essay written from scratch: How Machines That Can Fail Agree on One Answer"
+      },
+      "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "computing/systems/how-machines-agree/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "why-browning-tastes-good": {
+      "developer": "Antigravity",
+      "edition": "antigravity-why-browning-tastes-good-20261210",
+      "kind": "original",
+      "sourceRevision": "abba85ad41ead66a45ffce67878f886d9115d978",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么煎过烤过的更香",
+        "en": "Whole essay written from scratch: Why Browned Food Tastes Better"
+      },
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "food/cooking/why-browning-tastes-good/index.html",
+      "model": "gemini-4-hydrogen",
+      "thinking": "thinking medium"
+    },
+    "why-weight-is-hard-to-lose": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-weight-is-hard-to-lose-20261210",
+      "kind": "original",
+      "sourceRevision": "2dffd2ad7bd43c431bc4178fce708f5f1824ca91",
+      "scope": {
+        "zh": "整篇长文从零编写：体重为什么难减",
+        "en": "Whole essay written from scratch: Why Weight Is Hard to Lose"
+      },
+      "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "health/body/why-weight-is-hard-to-lose/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
+    },
+    "why-we-age": {
+      "developer": "Antigravity",
+      "edition": "antigravity-why-we-age-20261210",
+      "kind": "original",
+      "sourceRevision": "0285f3bd053385e31ff171321928bf15abe5ff79",
+      "scope": {
+        "zh": "整篇长文从零编写：人为什么会变老",
+        "en": "Whole essay written from scratch: Why We Age"
+      },
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "health/body/why-we-age/index.html",
+      "model": "gemini-4-hydrogen",
+      "thinking": "thinking medium"
+    },
+    "how-drugs-work": {
+      "developer": "Antigravity",
+      "edition": "antigravity-how-drugs-work-20261210",
+      "kind": "original",
+      "sourceRevision": "6c9528b2cdc7066a0ec687dec26d48ca3821bbf6",
+      "scope": {
+        "zh": "整篇长文从零编写：药是怎么起作用的",
+        "en": "Whole essay written from scratch: How Drugs Work"
+      },
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "health/medicine/how-drugs-work/index.html",
+      "model": "gemini-4-hydrogen",
+      "thinking": "thinking medium"
+    },
+    "index-or-active": {
+      "developer": "Antigravity",
+      "edition": "antigravity-index-or-active-20261210",
+      "kind": "original",
+      "sourceRevision": "ccc559b314204e14a85b4f432fe155e00a3214d5",
+      "scope": {
+        "zh": "整篇长文从零编写：指数基金还是主动基金：什么都不挑的基金为什么长期排在前面",
+        "en": "Whole essay written from scratch: Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers"
+      },
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "investment/basics/index-or-active/index.html",
+      "model": "gemini-4-hydrogen",
+      "thinking": "thinking medium"
+    },
+    "how-option-strategies-pay": {
+      "developer": "Antigravity",
+      "edition": "antigravity-how-option-strategies-pay-20261210",
+      "kind": "original",
+      "sourceRevision": "4ef1e28dae9678983c418eb6d67915bb06600df7",
+      "scope": {
+        "zh": "整篇长文从零编写：期权策略各自在赌什么",
+        "en": "Whole essay written from scratch: What Each Option Strategy Bets On"
+      },
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "investment/derivatives/how-option-strategies-pay/index.html",
+      "model": "gemini-4-hydrogen",
+      "thinking": "thinking medium"
+    },
+    "why-fewer-babies": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-fewer-babies-20261210",
+      "kind": "original",
+      "sourceRevision": "c473aa0229fe369fcb15a1681746bb35ca25ca34",
+      "scope": {
+        "zh": "整篇长文从零编写：人口为什么会变少、变老",
+        "en": "Whole essay written from scratch: Why Populations Shrink and Age"
+      },
+      "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
+      "path": "society/population/why-fewer-babies/index.html",
+      "model": "claude-opus-5-5",
+      "thinking": "thinking default"
     }
   },
   "exceptions": {

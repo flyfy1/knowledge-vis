@@ -72,7 +72,8 @@ const STR={
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../body/body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
     "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Enzymes · Catalysts of the Living World",
@@ -146,7 +147,8 @@ const STR={
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../body/body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
     "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

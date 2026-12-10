@@ -9,18 +9,65 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210c",
   "provenanceNote": {
     "zh": "本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识编写，中英文两版同时在 Markdown 站点模板中完成，并于 2026-12-10 由 Antigravity（Gemini 4 Hydrogen）完成独立复核。文中的定量模拟由本页的 models.js 算出并经测试核对；外部事实与文献出处见 BRIEF.md。",
     "en": "This essay was written from model knowledge by Antigravity (Gemini 4 Hydrogen) in both Chinese and English directly in the Markdown site template, and independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10. Every model number in the text is computed by this page's models.js and checked by tests; outside facts and sources are listed in BRIEF.md."
   },
   "dynamicKeys": {
-    "ch2.say": ["beats", "trails"],
-    "ch3.say": ["heavy", "light"],
-    "ch4.say": ["most", "half"],
-    "ch5.say": ["zero", "some", "surv"],
-    "ch6.say": ["lucky", "clear"],
-    "ch7.say": ["create", "redeem", "hold"],
-    "ch7.act": ["create", "redeem", "hold"]
-  }
+    "ch2.say": [
+      "beats",
+      "trails"
+    ],
+    "ch3.say": [
+      "heavy",
+      "light"
+    ],
+    "ch4.say": [
+      "most",
+      "half"
+    ],
+    "ch5.say": [
+      "zero",
+      "some",
+      "surv"
+    ],
+    "ch6.say": [
+      "lucky",
+      "clear"
+    ],
+    "ch7.say": [
+      "create",
+      "redeem",
+      "hold"
+    ],
+    "ch7.act": [
+      "create",
+      "redeem",
+      "hold"
+    ]
+  },
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/basics/index-or-active/",
+  "tags": [
+    {
+      "zh": "指数基金",
+      "en": "Index Funds"
+    },
+    {
+      "zh": "主动管理",
+      "en": "Active Management"
+    },
+    {
+      "zh": "ETF",
+      "en": "ETF"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

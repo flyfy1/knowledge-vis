@@ -148,6 +148,19 @@
    ]
   },
   {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    },
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-the-os-talks-to-hardware",
    "links": [
     {

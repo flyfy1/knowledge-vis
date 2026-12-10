@@ -46,6 +46,19 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

@@ -142,6 +142,7 @@
     <p class="sub" data-i18n-html="hero.sub">一边是研究财报、调研公司、挑出“好股票”的基金经理；一边是什么都不挑、谁大就按比例多买一点的指数基金。<br>为什么长期算下来，什么都不挑的那一边反而赢了大多数人？</p>
     <p class="lead" data-i18n-html="hero.lead">在买基金这件事上，有一个看起来违背直觉的事实。做其他任何行业——做手术、写程序、打官司——受过训练的专业人士都几乎必然胜过随手按规则办事的机器。但在股票基金里，标准普尔的 SPIVA 统计追踪美国大盘主动基金二十年，跑输标普 500 指数的比例高达 92.89%。更让人意外的是，这并不是因为基金经理不懂财务、不够努力，恰恰相反，往往是因为他们太懂、太努力，而且人数太多、彼此互为对手。这篇文章只回答一个问题：<strong>一只什么都不挑的指数基金，凭什么在长期排在大多数主动基金经理的前面？</strong>第 1 章从指数本身怎么编出来讲起，看市值加权为什么几乎不需要交易。第 2 章讲威廉·夏普（William Sharpe）在 1991 年写下的那笔算术：扣费之前，主动投资者的整体回报必然等于市场，扣费之后就必然落后。第 3 章看二十年的真实战绩和 1% 年费率在复利下吃掉多少终值。第 4 章看另一个很少被提起的数学原因：股票回报极度右偏，少数几只赢家贡献了全部超额，漏掉它们比选错输家更致命。第 5 章用一千个抛硬币的经理模拟去年的冠军今年怎样，以及倒闭基金带来的幸存者偏差。第 6 章算一笔统计账：就算一位经理真的有本事，要多少年才能把它和运气分开。第 7 章拆开 ETF 怎么用一篮子股票的申购赎回把市价死死钉在净值附近。第 8 章问“如果所有人都买指数会怎样”，走进格罗斯曼–斯蒂格利茨悖论。第 9 章把模型切到散户占比更高的市场（例如 A 股）和小盘、债券市场，看主动管理什么时候更有机会。第 10 章整理截至 2026 年 12 月的集中度、被动占比与非弹性市场假说之争，第 11 章给出读一只基金说明书时要问的五个问题。</p>
     <p class="note" data-i18n-html="hero.note"><strong>本文所有的模拟数字都由本页的 JavaScript 模型算出，真实市场数据（SPIVA 2025 年底报告、贝森宾德研究、前十大成分股权重）已在文末和 BRIEF.md 中标注出处与日期。</strong>前序知识：股票现金流折现与主动管理算术的入门介绍见<a href="../what-a-stock-is-worth/#ch9">《一只股票值多少钱》第 9 章</a>，费率复利见<a href="../../../variants/claude-code/fees-compounding/">《费率与复利》</a>，分散投资见<a href="../../../variants/claude-code/diversification/">《分散投资》</a>，统计里的幸存者偏差与多重比较见<a href="../../../probability/everyday/numbers-lie/">《数字没有说谎》</a>。文章由 AI 写成；每个模型都是玩具，只保留讲清机制所需的部分。<strong>本文只讲机制与历史证据，仅用于教育，不构成投资建议。</strong></p>
+    <details class="page-provenance" data-developer="Antigravity" data-edition="antigravity-index-or-active-20261210" data-source-revision="ccc559b314204e14a85b4f432fe155e00a3214d5" data-model="gemini-4-hydrogen" data-thinking="thinking medium"><summary><span class="provenance-zh" lang="zh-CN">Antigravity 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Antigravity · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识编写，中英文两版同时在 Markdown 站点模板中完成，并于 2026-12-10 由 Antigravity（Gemini 4 Hydrogen）完成独立复核。文中的定量模拟由本页的 models.js 算出并经测试核对；外部事实与文献出处见 BRIEF.md。</span><span class="provenance-en" lang="en">This essay was written from model knowledge by Antigravity (Gemini 4 Hydrogen) in both Chinese and English directly in the Markdown site template, and independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10. Every model number in the text is computed by this page's models.js and checked by tests; outside facts and sources are listed in BRIEF.md.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：gemini-4-hydrogen · 思考深度：thinking medium</span><span class="provenance-en" lang="en">Model: gemini-4-hydrogen · Thinking: thinking medium</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：指数基金还是主动基金：什么都不挑的基金为什么长期排在前面。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers.</span></p><p>antigravity-index-or-active-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/ccc559b314204e14a85b4f432fe155e00a3214d5"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · ccc559b3</a></p></details>
   </div>
 </header>
 
@@ -579,10 +580,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p>关于数据与模型：本页所有模拟图与实验室数字均由随页加载的 <code>models.js</code> 实时计算，无外部数据库依赖。真实市场数据出处：SPIVA U.S. Scorecard Year-End 2025（S&P Dow Jones Indices，截至 2025-12-31）；RBC Wealth Management 标普 500 集中度报告（2026-01-22，截至 2025-12-31）；Hendrik Bessembinder (2018), <em>Journal of Financial Economics</em> 129(3)；William F. Sharpe (1991), <em>Financial Analysts Journal</em> 47(1)；Sanford J. Grossman & Joseph E. Stiglitz (1980), <em>American Economic Review</em>；Laurent Barras, Olivier Scaillet & Russ Wermers (2010), <em>Journal of Finance</em>。本文仅用于教育与机制科普，不构成任何投资建议。</p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210c"></script>
+<script src="copy.zh.js?v=20261210c"></script>
+<script src="copy.en.js?v=20261210c" onerror="void 0"></script>
+<script src="app.js?v=20261210c"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

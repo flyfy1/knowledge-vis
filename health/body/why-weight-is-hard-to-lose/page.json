@@ -2,18 +2,73 @@
   "slug": "why-weight-is-hard-to-lose",
   "kind": "essay",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210c",
   "provenanceNote": {
     "zh": "本文按作者模型知识直接写成（原始草稿由前序会话生成，由 Antigravity / Gemini 4 Hydrogen 补齐 BRIEF 与测试），并由 Antigravity / Gemini 4 Hydrogen 于 2026-12-10 完成独立审校（核对科学事实、模型一致性与双语文本；临床文献数字仍待人工对照原文）；所有模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written from model knowledge (initial draft from prior session, completed with BRIEF and tests by Antigravity / Gemini 4 Hydrogen), and independently reviewed by Antigravity / Gemini 4 Hydrogen on 2026-12-10 (scientific plausibility, model consistency, and bilingual parity checked; recalled trial figures remain to be verified against primary papers); every model number comes from the page's own code and is pinned by tests."
   },
   "dynamicKeys": {
-    "u": ["pct", "kg", "kcal", "kcald", "kcalkg", "mo", "wk", "wks", "yr"],
-    "ch2.say": ["loss", "gain", "zero"],
-    "ch3.say": ["old", "new"],
-    "ch4.say": ["loss", "gain", "zero"],
-    "ch6.say": ["ns", "sig"],
-    "ch8.say": ["main", "late"]
-  }
+    "u": [
+      "pct",
+      "kg",
+      "kcal",
+      "kcald",
+      "kcalkg",
+      "mo",
+      "wk",
+      "wks",
+      "yr"
+    ],
+    "ch2.say": [
+      "loss",
+      "gain",
+      "zero"
+    ],
+    "ch3.say": [
+      "old",
+      "new"
+    ],
+    "ch4.say": [
+      "loss",
+      "gain",
+      "zero"
+    ],
+    "ch6.say": [
+      "ns",
+      "sig"
+    ],
+    "ch8.say": [
+      "main",
+      "late"
+    ]
+  },
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/why-weight-is-hard-to-lose/",
+  "tags": [
+    {
+      "zh": "体重",
+      "en": "Body Weight"
+    },
+    {
+      "zh": "营养",
+      "en": "Nutrition"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

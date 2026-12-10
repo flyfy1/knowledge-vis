@@ -95,11 +95,12 @@ const STR = {
     "site.crumb.sub": "利率与成本",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../atlas/\">投资知识地图</a>：→ <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.2": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch9\">该文第 9 章</a>；<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
-    "site.bl.3": "<a href=\"../../derivatives/what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>：<a href=\"../../derivatives/what-the-wheel-earns/#ch9\">该文第 9 章</a>",
-    "site.bl.4": "<a href=\"../../derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>：<a href=\"../../derivatives/what-volatility-is/#ch8\">该文第 8 章</a>",
-    "site.bl.5": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch2\">该文第 2 章</a>",
-    "site.bl.6": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>"
+    "site.bl.2": "<a href=\"../../basics/index-or-active/\">指数基金还是主动基金：什么都不挑的基金为什么长期排在前面</a>：<a href=\"../../basics/index-or-active/#ch3\">该文第 3 章</a>",
+    "site.bl.3": "<a href=\"../../basics/what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../../basics/what-a-stock-is-worth/#ch9\">该文第 9 章</a>；<a href=\"../../basics/what-a-stock-is-worth/#ch12\">该文第 12 章</a>",
+    "site.bl.4": "<a href=\"../../derivatives/what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>：<a href=\"../../derivatives/what-the-wheel-earns/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>：<a href=\"../../derivatives/what-volatility-is/#ch8\">该文第 8 章</a>",
+    "site.bl.6": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch2\">该文第 2 章</a>",
+    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -195,11 +196,12 @@ const STR = {
     "site.crumb.sub": "Rates & Costs",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../atlas/\">Investment Atlas</a>: → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.2": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch9\">its chapter 9</a>; <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
-    "site.bl.3": "<a href=\"../../derivatives/what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>: <a href=\"../../derivatives/what-the-wheel-earns/#ch9\">its chapter 9</a>",
-    "site.bl.4": "<a href=\"../../derivatives/what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>: <a href=\"../../derivatives/what-volatility-is/#ch8\">its chapter 8</a>",
-    "site.bl.5": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch2\">its chapter 2</a>",
-    "site.bl.6": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>"
+    "site.bl.2": "<a href=\"../../basics/index-or-active/\">Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers</a>: <a href=\"../../basics/index-or-active/#ch3\">its chapter 3</a>",
+    "site.bl.3": "<a href=\"../../basics/what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../../basics/what-a-stock-is-worth/#ch9\">its chapter 9</a>; <a href=\"../../basics/what-a-stock-is-worth/#ch12\">its chapter 12</a>",
+    "site.bl.4": "<a href=\"../../derivatives/what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>: <a href=\"../../derivatives/what-the-wheel-earns/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../derivatives/what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>: <a href=\"../../derivatives/what-volatility-is/#ch8\">its chapter 8</a>",
+    "site.bl.6": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch2\">its chapter 2</a>",
+    "site.bl.7": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>"
   }
 };
 

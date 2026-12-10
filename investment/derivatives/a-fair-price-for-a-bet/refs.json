@@ -210,6 +210,27 @@
    ]
   },
   {
+   "from": "how-option-strategies-pay",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    },
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    },
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-the-greeks-measure",
    "links": [
     {

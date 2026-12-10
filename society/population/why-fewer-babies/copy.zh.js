@@ -356,6 +356,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "社会与公共选择",
+  "site.crumb.sub": "人口与家庭",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>",

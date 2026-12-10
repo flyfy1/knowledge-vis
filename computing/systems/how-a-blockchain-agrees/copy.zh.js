@@ -318,6 +318,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../../software/how-kafka-stores-a-stream/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../how-a-database-keeps-its-promises/\">数据库的事务到底保证了什么</a>：<a href=\"../how-a-database-keeps-its-promises/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：<a href=\"../how-machines-agree/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch5\">本页第 5 章</a>；<a href=\"../how-machines-agree/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/hashing/\">哈希 · 把任意输入压成固定指纹</a>",
   "site.rel.2": "<a href=\"../a-secret-in-public/\">当着所有人的面约定一个秘密</a>",

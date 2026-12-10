@@ -219,6 +219,19 @@
    ]
   },
   {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-a-solar-cell-works",
    "links": [
     {

@@ -279,6 +279,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Economics & Money",
   "site.crumb.sub": "Markets",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",

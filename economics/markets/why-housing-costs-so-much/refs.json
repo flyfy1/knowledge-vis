@@ -133,7 +133,17 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "where-taxes-fall",
   "scarcity-moves",

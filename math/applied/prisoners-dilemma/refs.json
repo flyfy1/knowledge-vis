@@ -28,6 +28,15 @@
    ]
   },
   {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

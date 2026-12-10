@@ -83,6 +83,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

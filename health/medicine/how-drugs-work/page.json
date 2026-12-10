@@ -2,21 +2,81 @@
   "slug": "how-drugs-work",
   "kind": "essay",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210c",
   "provenanceNote": {
     "zh": "本文由 Antigravity（Gemini 4 Hydrogen）基于模型知识撰写，并于 2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立复核（实证数字来自模型知识，未逐一查证原始文献）。",
     "en": "Written by Antigravity (Gemini 4 Hydrogen) from model knowledge; independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10 (empirical figures recalled from model knowledge without primary-source lookup)."
   },
   "dynamicKeys": {
-    "u": ["pct", "mg", "h", "nm", "um", "mgl", "x", "pts"],
-    "ch1.say": ["ok"],
-    "ch2.say": ["free", "ant"],
-    "ch3.say": ["alone", "mix"],
-    "ch4.say": ["open", "closed"],
-    "ch5.say": ["ok", "miss", "double"],
-    "ch6.say": ["inhib", "induce", "pro"],
-    "ch8.say": ["ok"],
-    "ch9.say": ["ok"]
-  }
+    "u": [
+      "pct",
+      "mg",
+      "h",
+      "nm",
+      "um",
+      "mgl",
+      "x",
+      "pts"
+    ],
+    "ch1.say": [
+      "ok"
+    ],
+    "ch2.say": [
+      "free",
+      "ant"
+    ],
+    "ch3.say": [
+      "alone",
+      "mix"
+    ],
+    "ch4.say": [
+      "open",
+      "closed"
+    ],
+    "ch5.say": [
+      "ok",
+      "miss",
+      "double"
+    ],
+    "ch6.say": [
+      "inhib",
+      "induce",
+      "pro"
+    ],
+    "ch8.say": [
+      "ok"
+    ],
+    "ch9.say": [
+      "ok"
+    ]
+  },
+  "category": "health",
+  "subtopic": "medicine",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/medicine/how-drugs-work/",
+  "tags": [
+    {
+      "zh": "药理学",
+      "en": "Pharmacology"
+    },
+    {
+      "zh": "医学",
+      "en": "Medicine"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

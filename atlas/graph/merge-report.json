@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1418,
+    "nodes": 1466,
     "edges": 2586,
     "trails": 14,
     "questions": 124,
-    "fragments": 304
+    "fragments": 312
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3067,6 +3067,122 @@
       ]
     },
     {
+      "concept": "drug-targets-occupancy",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "drug-targets-occupancy",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "agonist-potency-efficacy",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "first-pass-bioavailability",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "cyp-drug-interactions",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "cyp-drug-interactions",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "antibiotics-vs-viruses-trials",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "antibiotics-vs-viruses-trials",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "pharmacology-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "merit-order-marginal-pricing",
       "page": "supply-demand",
       "taughtBy": [
@@ -4249,6 +4365,76 @@
       ]
     },
     {
+      "concept": "two-generals-flp",
+      "page": "how-a-blockchain-agrees",
+      "taughtBy": [
+        "hash-chain-tamper-evidence",
+        "merkle-proof",
+        "proof-of-work-difficulty",
+        "double-spend-confirmation",
+        "proof-of-stake-bft",
+        "consensus-incentives-51-attack",
+        "smart-contract-state-machine",
+        "blockchain-frontier"
+      ]
+    },
+    {
+      "concept": "two-generals-flp",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "quorums-and-paxos",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "linearizability-consistency",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "cap-pacelc-leases",
+      "page": "distributed-systems",
+      "taughtBy": [
+        "quorum-replication"
+      ]
+    },
+    {
+      "concept": "cap-pacelc-leases",
+      "page": "storage-over-a-network",
+      "taughtBy": [
+        "block-file-object-storage",
+        "nas-file-protocols",
+        "iscsi",
+        "fibre-channel-credits",
+        "network-storage-latency",
+        "rdma-roce-lossless",
+        "nvme-over-fabrics",
+        "multipath-ana-alua",
+        "replication-vs-erasure-coding",
+        "network-storage-frontier",
+        "network-storage-checklist"
+      ]
+    },
+    {
       "concept": "source-coding-huffman-arithmetic",
       "page": "entropy",
       "taughtBy": [
@@ -4833,6 +5019,196 @@
       "taughtBy": [
         "latency-bandwidth",
         "tcp-congestion-control"
+      ]
+    },
+    {
+      "concept": "vertical-spread-collar",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "vertical-spread-collar",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "iron-condor-butterfly-straddle",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "iron-condor-butterfly-straddle",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "calendar-diagonal-spread",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-pop-vs-expected-value",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "option-pop-vs-expected-value",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "option-pop-vs-expected-value",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-margin-buying-power",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
+      ]
+    },
+    {
+      "concept": "option-margin-buying-power",
+      "page": "how-much-risk-is-worth-taking",
+      "taughtBy": [
+        "mean-variance-efficient-frontier",
+        "sharpe-ratio-capital-market-line",
+        "estimation-error-portfolio",
+        "volatility-drag-geometric-return",
+        "rebalancing-diversification-return",
+        "kelly-criterion",
+        "portfolio-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-strategies-frontier-2026",
+      "page": "a-fair-price-for-a-bet",
+      "taughtBy": [
+        "forward-price-cost-of-carry",
+        "option-payoffs-put-call-parity",
+        "binomial-replication-risk-neutral",
+        "crr-binomial-tree",
+        "geometric-brownian-motion",
+        "black-scholes-formula-pde",
+        "greeks-delta-hedging",
+        "implied-volatility-smile-fat-tails",
+        "heston-stochastic-volatility",
+        "margin-leverage-central-clearing",
+        "hedging-basis-risk-notional",
+        "derivatives-frontier-2026"
+      ]
+    },
+    {
+      "concept": "option-strategies-frontier-2026",
+      "page": "what-the-wheel-earns",
+      "taughtBy": [
+        "wheel-options-strategy",
+        "cash-secured-put",
+        "covered-call-equals-short-put",
+        "delta-strike-selection",
+        "premium-is-not-profit",
+        "exposure-matched-benchmark",
+        "returns-with-deposits",
+        "model-priced-backtest",
+        "honest-option-backtest",
+        "early-exercise-before-dividend",
+        "put-write-index-evidence"
       ]
     },
     {
@@ -7408,6 +7784,161 @@
         "quantum-threat-shor-grover",
         "lattices-lwe-ml-kem",
         "post-quantum-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cap-weighted-index-construction",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cap-weighted-index-construction",
+      "page": "diversification",
+      "taughtBy": [
+        "diversification"
+      ]
+    },
+    {
+      "concept": "cap-weighted-index-construction",
+      "page": "fees-compounding",
+      "taughtBy": [
+        "fees-compounding"
+      ]
+    },
+    {
+      "concept": "return-skewness-bessembinder",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "return-skewness-bessembinder",
+      "page": "diversification",
+      "taughtBy": [
+        "diversification"
+      ]
+    },
+    {
+      "concept": "return-skewness-bessembinder",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "luck-vs-skill-persistence",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "luck-vs-skill-persistence",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "luck-vs-skill-persistence",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "etf-creation-redemption-arbitrage",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "etf-creation-redemption-arbitrage",
+      "page": "fees-compounding",
+      "taughtBy": [
+        "fees-compounding"
+      ]
+    },
+    {
+      "concept": "grossman-stiglitz-passive-equilibrium",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "grossman-stiglitz-passive-equilibrium",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "index-or-active-frontier-2026",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
       ]
     },
     {
@@ -13041,6 +13572,141 @@
       ]
     },
     {
+      "concept": "maillard-vs-caramelisation",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "maillard-vs-caramelisation",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "maillard-vs-caramelisation",
+      "page": "why-fermented-tofu-tastes-good",
+      "taughtBy": [
+        "protein-hydrolysis-taste",
+        "endo-exo-peptidase",
+        "umami-synergy",
+        "salt-water-activity",
+        "odour-activity-value",
+        "century-egg-alkali",
+        "fermented-food-family",
+        "why-stinky-smells",
+        "fermented-tofu-safety"
+      ]
+    },
+    {
+      "concept": "surface-drying-water-wall",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "surface-drying-water-wall",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "alkali-maillard-ph",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "alkali-maillard-ph",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "aroma-window-overcooking",
+      "page": "why-fermented-tofu-tastes-good",
+      "taughtBy": [
+        "protein-hydrolysis-taste",
+        "endo-exo-peptidase",
+        "umami-synergy",
+        "salt-water-activity",
+        "odour-activity-value",
+        "century-egg-alkali",
+        "fermented-food-family",
+        "why-stinky-smells",
+        "fermented-tofu-safety"
+      ]
+    },
+    {
+      "concept": "aroma-window-overcooking",
+      "page": "reaction-rates",
+      "taughtBy": [
+        "collision-theory"
+      ]
+    },
+    {
+      "concept": "aroma-window-overcooking",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "searing-juices-reverse-sear",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "searing-juices-reverse-sear",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "browning-frontier",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
       "concept": "tantrum-anger-distress",
       "page": "mean-median-mode",
       "taughtBy": [
@@ -13504,6 +14170,85 @@
       "page": "membrane-transport",
       "taughtBy": [
         "membrane-transport"
+      ]
+    },
+    {
+      "concept": "total-fertility-replacement",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "population-momentum",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "population-momentum",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "demographic-transition",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "demographic-transition",
+      "page": "population-ecology",
+      "taughtBy": [
+        "logistic-growth",
+        "predator-prey"
+      ]
+    },
+    {
+      "concept": "demographic-transition",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "pronatal-policy-effects",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
       ]
     },
     {
@@ -14633,6 +15378,132 @@
       ]
     },
     {
+      "concept": "gompertz-makeham-mortality",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "gompertz-makeham-mortality",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "hamilton-selection-shadow",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "hamilton-selection-shadow",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "antagonistic-pleiotropy",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "reliability-theory-ageing",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "reliability-theory-ageing",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "life-expectancy-vs-lifespan",
+      "page": "how-long-will-the-money-last",
+      "taughtBy": [
+        "lifetime-budget-saving-rate",
+        "withdrawal-rate-depletion",
+        "sequence-of-returns-risk",
+        "survival-curve-gompertz",
+        "longevity-risk-annuity",
+        "emergency-fund-self-insurance",
+        "regular-investing-lump-sum",
+        "retirement-income-frontier-2026"
+      ]
+    },
+    {
+      "concept": "life-expectancy-vs-lifespan",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "ageing-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "anchoring-adjustment",
       "page": "why-markets-go-mad",
       "taughtBy": [
@@ -15066,13 +15937,142 @@
         "reflexivity-price-feedback",
         "behavioural-finance-frontier-2026"
       ]
+    },
+    {
+      "concept": "body-weight-energy-dynamics",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "body-weight-energy-dynamics",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "metabolic-adaptation",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "appetite-feedback-leptin",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "appetite-feedback-leptin",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "diet-trials-low-carb-low-fat",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "diet-trials-low-carb-low-fat",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "glp1-weight-loss-drugs",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "glp1-weight-loss-drugs",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "weight-loss-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3208871,
+  "sizeBytes": 3264894,
   "questionsBytes": 173006,
-  "combinedBytes": 3381877,
-  "indexBytes": 57503,
+  "combinedBytes": 3437900,
+  "indexBytes": 59019,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 199430,
@@ -15089,31 +16089,31 @@
     "measurement.nodes": 46144,
     "measurement.edges": 181797,
     "measurement.questions": 30126,
-    "matter.nodes": 68489,
+    "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 90135,
+    "life.nodes": 106611,
     "life.edges": 90646,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 482583,
+    "computing.nodes": 488819,
     "computing.edges": 446138,
     "computing.questions": 2766,
-    "society.nodes": 277744,
+    "society.nodes": 296574,
     "society.edges": 455856,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 53086,
-    "titles.en": 62138
+    "titles.zh": 55364,
+    "titles.en": 64755
   },
   "titleBytes": {
-    "zh": 53086,
-    "en": 62138
+    "zh": 55364,
+    "en": 64755
   },
-  "upfrontBytes": 119641
+  "upfrontBytes": 123774
 }

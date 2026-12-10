@@ -279,6 +279,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "经济与金钱",
   "site.crumb.sub": "市场",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",

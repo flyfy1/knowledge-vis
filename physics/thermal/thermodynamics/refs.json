@@ -39,7 +39,25 @@
    ]
   },
   {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-weight-is-hard-to-lose",
    "links": [
     {
      "from": "ch1",

@@ -2,19 +2,71 @@
   "slug": "why-we-age",
   "kind": "essay",
   "layout": "essay",
-  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261210a",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210c",
   "provenanceNote": {
     "zh": "由 Antigravity（Gemini 4 Hydrogen）凭模型知识写成；2026-12-10 经 Antigravity（Gemini 4 Hydrogen）独立复核（对照模型知识核对机制、公式与双语一致性，未逐篇查阅原始论文）。",
     "en": "Written by Antigravity (Gemini 4 Hydrogen) from model knowledge; independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10 (mechanisms, formulas, and bilingual parity checked from model knowledge; primary papers not opened)."
   },
   "dynamicKeys": {
-    "u": ["pct", "yr", "yrs", "gen", "gens"],
-    "ch1.say": ["line"],
-    "ch2.say": ["line"],
-    "ch3.say": ["fix", "lost", "neutral"],
-    "ch4.say": ["defects", "full"],
-    "ch8.say": ["line"],
-    "ch9.say": ["both", "cure", "slow", "none"]
-  }
+    "u": [
+      "pct",
+      "yr",
+      "yrs",
+      "gen",
+      "gens"
+    ],
+    "ch1.say": [
+      "line"
+    ],
+    "ch2.say": [
+      "line"
+    ],
+    "ch3.say": [
+      "fix",
+      "lost",
+      "neutral"
+    ],
+    "ch4.say": [
+      "defects",
+      "full"
+    ],
+    "ch8.say": [
+      "line"
+    ],
+    "ch9.say": [
+      "both",
+      "cure",
+      "slow",
+      "none"
+    ]
+  },
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/why-we-age/",
+  "tags": [
+    {
+      "zh": "衰老生物学",
+      "en": "Biology of Ageing"
+    },
+    {
+      "zh": "演化",
+      "en": "Evolution"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ]
 }

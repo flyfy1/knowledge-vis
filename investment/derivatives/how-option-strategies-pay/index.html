@@ -141,6 +141,7 @@
     <p class="sub" data-i18n-html="hero.sub">价差、跨式、铁鹰、日历，几十个名字背后，其实只有几件事可赌。<br>每一张多腿组合，到底是在押方向、押波动、押时间，还是在卖保险？</p>
     <p class="lead" data-i18n-html="hero.lead">打开任何一家券商的期权交易界面，策略菜单里总有二三十个名字：牛市看涨价差、熊市看跌价差、跨式、宽跨式、铁鹰、蝶式、日历、对角、领口、比率价差。新手常常把它们背成一张菜单，以为每个名字背后都有一种神秘的“行情配合”。其实恰恰相反：到期时所有单日到期的期权组合，不过是一张由几段直线拼成的折线图。真正需要问的只有一句话：<strong>这个组合到底在赌哪一件事，又把哪一部分风险留给了自己？</strong>第 1–2 章先搭出四块积木和合成等价，看清哪些名字其实是一回事。第 3–5 章拆开三大类常见组合：垂直价差与领口、跨式与铁鹰蝶式、日历与对角价差。第 6–9 章看很多人下单前漏算的四本账：胜率与期望值的背离、保证金与资金效率、到期前曲线的三张脸，以及除息日前的提前行权陷阱。第 10 章是截至 2026 年 12 月的研究前沿，第 11 章是下单前把任何组合翻译成一句话的检查表。</p>
     <p class="note" data-i18n-html="hero.note"><strong>本文所有期权数字都由本页的布莱克–斯科尔斯–默顿代码实时算出，沿用统一假设标的：现价 500 美元、离到期 30 天（除非另有说明，如日历价差远月 60 天）、年化波动率 20%、无风险利率 3%、不计股息（第 2 章与第 9 章单独加入股息）。</strong>每张合约按美股惯例代表 100 股。前置知识：期权基本收益与看涨–看跌平价见<a href="../a-fair-price-for-a-bet/#ch2">《对未来的一个赌注》第 2 章</a>，布莱克–斯科尔斯定价与希腊字母对冲见同文<a href="../a-fair-price-for-a-bet/#ch6">第 6–7 章</a>，卖看跌、备兑看涨和 The Wheel 的实盘账本见<a href="../what-the-wheel-earns/#ch1">《卖期权收租》</a>。文章由 AI 写成；每个模型都是玩具，只保留讲清机制所需的维度。<strong>本文只讲机制，仅用于教育，不构成投资建议；期权交易可能导致损失全部权利金甚至远超本金。</strong></p>
+    <details class="page-provenance" data-developer="Antigravity" data-edition="antigravity-how-option-strategies-pay-20261210" data-source-revision="4ef1e28dae9678983c418eb6d67915bb06600df7" data-model="gemini-4-hydrogen" data-thinking="thinking medium"><summary><span class="provenance-zh" lang="zh-CN">Antigravity 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Antigravity · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Antigravity（gemini-4-hydrogen）基于模型知识编写（中英文两版同时写成），并于 2026-12-10 由 Antigravity（Gemini 4 Hydrogen）独立审校。文中的期权数字均由本页的布莱克–斯科尔斯代码算出并经测试核对；外部事实与文献出处见 BRIEF.md。</span><span class="provenance-en" lang="en">This essay was written by Antigravity (gemini-4-hydrogen) from model knowledge in both Chinese and English, and independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10. Every option number in the text is computed by this page's Black–Scholes code and checked by tests; outside facts and sources are listed in BRIEF.md.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：gemini-4-hydrogen · 思考深度：thinking medium</span><span class="provenance-en" lang="en">Model: gemini-4-hydrogen · Thinking: thinking medium</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：期权策略各自在赌什么。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What Each Option Strategy Bets On.</span></p><p>antigravity-how-option-strategies-pay-20261210 · <a href="https://github.com/flyfy1/knowledge-vis/commit/4ef1e28dae9678983c418eb6d67915bb06600df7"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 4ef1e28d</a></p></details>
   </div>
 </header>
 
@@ -463,10 +464,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p>- 数值均由本页 <code>models.js</code>（布莱克–斯科尔斯–默顿模型）实时计算，默认标的 500 美元、30 天（日历/对角远月 60 天）、波动率 20%、无风险利率 3%、无股息，每张合约 100 股；真实市场报价含波动率偏斜、买卖价差、保证金差异与美式提前行权细节。 - 相关长文：<a href="../a-fair-price-for-a-bet/">《对未来的一个赌注》</a> · <a href="../what-the-wheel-earns/">《卖期权收租》</a> · <a href="../../portfolio/how-much-risk-is-worth-taking/">《多少风险才值得冒》</a> · <a href="../../../variants/claude-code/expected-value/">《期望值》</a></p></div></footer>
 
-<script src="models.js?v=20261210a"></script>
-<script src="copy.zh.js?v=20261210a"></script>
-<script src="copy.en.js?v=20261210a" onerror="void 0"></script>
-<script src="app.js?v=20261210a"></script>
+<script src="models.js?v=20261210c"></script>
+<script src="copy.zh.js?v=20261210c"></script>
+<script src="copy.en.js?v=20261210c" onerror="void 0"></script>
+<script src="app.js?v=20261210c"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

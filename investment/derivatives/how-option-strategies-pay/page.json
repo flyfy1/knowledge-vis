@@ -9,18 +9,41 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210a",
+  "version": "20261210c",
   "provenanceNote": {
     "zh": "本文由 Antigravity（gemini-4-hydrogen）基于模型知识编写（中英文两版同时写成），并于 2026-12-10 由 Antigravity（Gemini 4 Hydrogen）独立审校。文中的期权数字均由本页的布莱克–斯科尔斯代码算出并经测试核对；外部事实与文献出处见 BRIEF.md。",
     "en": "This essay was written by Antigravity (gemini-4-hydrogen) from model knowledge in both Chinese and English, and independently reviewed by Antigravity (Gemini 4 Hydrogen) on 2026-12-10. Every option number in the text is computed by this page's Black–Scholes code and checked by tests; outside facts and sources are listed in BRIEF.md."
   },
   "dynamicKeys": {
-    "ch1.say": ["dir", "range", "ratio"],
-    "ch2.say": ["match", "gap", "div"],
-    "ch4.say": ["long", "short", "ratio"],
-    "ch5.say": ["win", "wing", "crush"],
-    "ch6.say": ["pos", "neg", "zero"],
-    "ch9.say": ["ex", "hold"]
+    "ch1.say": [
+      "dir",
+      "range",
+      "ratio"
+    ],
+    "ch2.say": [
+      "match",
+      "gap",
+      "div"
+    ],
+    "ch4.say": [
+      "long",
+      "short",
+      "ratio"
+    ],
+    "ch5.say": [
+      "win",
+      "wing",
+      "crush"
+    ],
+    "ch6.say": [
+      "pos",
+      "neg",
+      "zero"
+    ],
+    "ch9.say": [
+      "ex",
+      "hold"
+    ]
   },
   "generators": [
     {
@@ -28,6 +51,29 @@
       "writes": [
         "figures/dg-*.html"
       ]
+    }
+  ],
+  "category": "investment",
+  "subtopic": "derivatives",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/derivatives/how-option-strategies-pay/",
+  "tags": [
+    {
+      "zh": "期权策略",
+      "en": "Option Strategies"
+    },
+    {
+      "zh": "衍生品",
+      "en": "Derivatives"
+    },
+    {
+      "zh": "期权定价",
+      "en": "Option Pricing"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
     }
   ]
 }

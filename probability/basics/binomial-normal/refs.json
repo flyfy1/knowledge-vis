@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "what-a-drive-is-made-of",
    "links": [
     {

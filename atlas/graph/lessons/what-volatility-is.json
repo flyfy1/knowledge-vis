@@ -107,8 +107,8 @@
       "stage": "university",
       "order": 52,
       "title": {
-        "zh": "VIX 的算法：从一排期权到 30 天的方差",
-        "en": "How the VIX is computed: from a strip of options to 30-day variance"
+        "zh": "从一排期权到 30 天的方差（VIX 算法）",
+        "en": "From a strip of options to 30-day variance (how the VIX is computed)"
       },
       "description": {
         "zh": "VIX 不是某一张期权的隐含波动率，而是把一排价外看跌和看涨期权按 ΔK/K² 加权求和，得到未来 30 天方差的风险中性期望（方差互换的复制），再开方。低行权价的看跌期权权重大，所以有偏斜时 VIX 高于平值隐含波动率；行权价覆盖不够宽时会偏低。",

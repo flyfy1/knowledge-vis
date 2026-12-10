@@ -139,7 +139,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
-    { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } }
+    { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
+    { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
     { id: "astronomy", name: { zh: "天文", en: "Astronomy" } },
@@ -163,7 +164,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
-    { id: "evidence", name: { zh: "循证医学", en: "Medical Evidence" } }
+    { id: "evidence", name: { zh: "循证医学", en: "Medical Evidence" } },
+    { id: "medicine", name: { zh: "药物", en: "Medicine" } }
   ],
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } }
@@ -319,7 +321,15 @@ window.KNOWLEDGE_ESSAYS = [
   "what-exercise-changes",
   "how-to-read-a-medical-study",
   "how-we-see-inside-the-body",
-  "why-cooking-times-vary"
+  "why-cooking-times-vary",
+  "how-machines-agree",
+  "why-browning-tastes-good",
+  "why-weight-is-hard-to-lose",
+  "why-we-age",
+  "how-drugs-work",
+  "index-or-active",
+  "how-option-strategies-pay",
+  "why-fewer-babies"
 ];
 
 /* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
@@ -2539,6 +2549,13 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-an-os-shares-a-cpu/", created: "2026-12-10"
   },
   {
+    slug: "how-machines-agree",
+    title: { zh: "几台随时会坏的机器怎么说出同一个答案", en: "How Machines That Can Fail Agree on One Answer" },
+    desc: { zh: "消息会丢会慢，机器会宕，谁也分不清对方是死了还是慢了。这篇讲两将军问题和 FLP 说明了什么做不到，多数派为什么必然相交，Paxos 和 Raft 怎样选主、复制日志、决定什么算“定了”；再讲线性一致与最终一致、CAP 和 PACELC 的准确说法，以及时钟和租约的危险。六个可动手的模型，包括一个可以宕机、断网、丢包的五台 Raft 集群。", en: "Messages drop or stall, machines crash, and nobody can tell dead from slow. This essay explains what Two Generals and FLP prove impossible, why majorities always intersect, how Paxos and Raft elect leaders, replicate logs and decide when a command is committed; then linearizability vs eventual consistency, what CAP and PACELC actually say, and the hazard of clocks and leases. Six hands-on models, including a five-node Raft cluster you can crash, partition and drop packets on." },
+    tags: [{ zh: "分布式共识", en: "Distributed Consensus" }, { zh: "Raft 与 Paxos", en: "Raft and Paxos" }, { zh: "一致性模型", en: "Consistency Models" }, { zh: "计算机基础", en: "Computing Fundamentals" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-machines-agree/", created: "2026-12-10"
+  },
+  {
     slug: "how-to-crack-an-encrypted-image",
     title: { zh: "一张加密图片是怎么被解开的", en: "How an Encrypted Local Image Gets Decoded" },
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
@@ -2686,6 +2703,13 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "why-browning-tastes-good",
+    title: { zh: "为什么煎过烤过的更香", en: "Why Browned Food Tastes Better" },
+    desc: { zh: "同一块肉，水煮和油煎为什么是两种味道？这篇从美拉德反应和焦糖化讲起：为什么有水的地方过不了 100 °C，表面必须先干才开始上色，温度每升十度快多少，小苏打为什么让洋葱更快变棕，香味分子从哪来、为什么火太大反而没那么香，“锁住肉汁”为什么是错的、先煎还是后煎，爆炒里的锅气怎么来的，丙烯酰胺和焦煳的风险，最后是前沿和让任何东西更香的四个旋钮。", en: "Why do boiled meat and seared meat taste like two completely different foods? Starting from Maillard browning and caramelisation: why liquid water pins the surface at 100 °C, why the surface must dry before it browns, how much faster browning runs for every ten degrees, why baking soda speeds up caramelising onions, where the aroma molecules come from and why too much heat makes them sparser, why \"searing seals in juices\" is wrong and whether to sear first or last, how wok hei happens in fractions of a second, acrylamide and charring risks, and finally the frontier and four knobs to brown anything better." },
+    tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "美拉德反应", en: "Maillard Reaction" }, { zh: "食品化学", en: "Food Chemistry" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-browning-tastes-good/", created: "2026-12-10"
+  },
+  {
     slug: "why-cooking-times-vary",
     title: { zh: "一块肉要煮多久", en: "How Long Food Takes to Cook" },
     desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
@@ -2700,6 +2724,20 @@ window.KNOWLEDGE_PAGES = [
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/"
   },
   {
+    slug: "why-we-age",
+    title: { zh: "人为什么会变老", en: "Why We Age" },
+    desc: { zh: "身体每天都在修自己，为什么修着修着就修不动了？从成年后死亡率每八年翻一倍的冈珀茨曲线讲起，沿着演化上的“选择阴影”和拮抗多效性、把生物当成冗余机器的可靠性理论、端粒与细胞衰老、少吃能不能延寿、预期寿命和最长寿命为什么分开走，直到健康寿命与衰老前沿。", en: "The body repairs itself every day—so why does the repair eventually fall behind? Starting from the Gompertz curve where adult mortality doubles every eight years, through the evolutionary selection shadow and antagonistic pleiotropy, reliability theory of redundant machines, telomeres and cellular senescence, caloric restriction across species, why life expectancy rose while maximum lifespan barely moved, healthspan vs lifespan, and the frontier of ageing research." },
+    tags: [{ zh: "衰老生物学", en: "Biology of Ageing" }, { zh: "演化", en: "Evolution" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-we-age/"
+  },
+  {
+    slug: "why-weight-is-hard-to-lose",
+    title: { zh: "体重为什么难减", en: "Why Weight Is Hard to Lose" },
+    desc: { zh: "少吃 500 大卡，为什么体重不会一直往下掉？从能量守恒在人身上怎么记账讲起，看“7700 大卡一公斤”错在哪、身体怎样省着用、食欲怎样反推、设定点和沉降点之争、低脂和低碳的随机试验、超加工食品的病房试验、运动对体重和对健康的不同分量，以及 GLP-1 类药物改的是哪个环节、停药以后会怎样。五个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读一条减肥建议。", en: "Eat 500 kcal a day less and your weight does not keep falling. Why not? Starting from how energy balance is kept in a human body, the essay looks at what is wrong with \"7,700 kcal per kilogram\", how the body economises, how appetite pushes back, the set point and settling point debate, the low-fat versus low-carb trials, the ward trial of ultra-processed food, why exercise weighs less for weight than for health, and which part of the loop GLP-1 drugs change and what happens when they stop. Five hands-on models, a ledger of which claims held up, then the frontier and how to read a piece of weight-loss advice." },
+    tags: [{ zh: "体重", en: "Body Weight" }, { zh: "营养", en: "Nutrition" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-weight-is-hard-to-lose/"
+  },
+  {
     slug: "how-to-read-a-medical-study",
     title: { zh: "一条健康新闻该信几分", en: "How to Read a Medical Study" },
     desc: { zh: "“研究发现 X 降低 30% 风险”，这句话可能来自几个病例、几十万人的随访，或者一项随机试验；可能是从 5% 降到 3.5%，也可能是从千分之一降到千分之零点七；可能测的是死亡，也可能只是一个化验指标。这篇从研究设计讲起，看健康用户和反向因果怎样骗过观察研究，相对风险怎样变成需治人数，替代终点和五年生存率为什么会误导，置信区间、亚组和荟萃分析怎么读，抽屉里没发表的试验和新闻稿怎样放大结论，六个可以动手的模型，再看哪些医学结论被推翻了、前沿在哪，最后是读一条健康新闻时要问的七个问题。", en: "“Study finds X cuts the risk by 30%” may come from a few case reports, from hundreds of thousands of people followed for years, or from a randomised trial; it may mean a fall from 5% to 3.5% or from one in a thousand to 0.7 in a thousand; it may count deaths or only a lab value. Starting from study designs, this essay shows how healthy users and reverse causation fool observational studies, how a relative risk becomes a number needed to treat, why surrogate endpoints and five-year survival mislead, how to read confidence intervals, subgroups and meta-analyses, and how unpublished trials and press releases inflate a finding, with six hands-on models; then which medical findings were overturned, the frontier, and seven questions to ask of any health story." },
@@ -2707,11 +2745,25 @@ window.KNOWLEDGE_PAGES = [
     category: "health", subtopic: "evidence", stage: "senior", status: "live", path: "health/evidence/how-to-read-a-medical-study/", created: "2026-12-10"
   },
   {
+    slug: "how-drugs-work",
+    title: { zh: "药是怎么起作用的", en: "How Drugs Work" },
+    desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
+    tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/"
+  },
+  {
     slug: "why-the-industrial-revolution-started-in-britain",
     title: { zh: "工业革命为什么先在英国发生", en: "Why the Industrial Revolution Began in Britain" },
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "index-or-active",
+    title: { zh: "指数基金还是主动基金：什么都不挑的基金为什么长期排在前面", en: "Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers" },
+    desc: { zh: "一只什么都不研究、只按市值买进整个市场的指数基金，为什么二十年里能排在超过九成主动基金经理的前面？这篇从指数的编制和自动调样讲起，穿过夏普的算术、费率复利拖累、正偏斜分布与少数赢家、幸存者偏差、区分运气和本事所需的几十年、ETF 申购赎回套利带、格罗斯曼–斯蒂格利茨悖论、低效市场里的三方零和，直到 2026 年 12 月的市场集中度与被动占比之争，最后给出读基金说明书时的五个问题。六个可以动手的模型，七张示意图。只讲机制与证据，不构成投资建议。", en: "Why does an index fund that researches nothing and simply buys the market by market value rank ahead of more than ninety percent of active fund managers over twenty years? Starting from how an index is built and why market-cap weighting needs almost no trading, this essay walks through Sharpe's arithmetic, fee compounding drag, return skewness and the handful of winners, survivorship bias, how many decades it takes to separate skill from luck, the ETF creation–redemption arbitrage band, the Grossman–Stiglitz paradox, three-party zero-sum games in less-efficient markets, the December 2026 debate on concentration and passive share, and five questions to ask when reading a fund prospectus. Six interactive models, seven diagrams. Mechanisms and evidence only, not investment advice." },
+    tags: [{ zh: "指数基金", en: "Index Funds" }, { zh: "主动管理", en: "Active Management" }, { zh: "ETF", en: "ETF" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/index-or-active/", created: "2026-12-10"
   },
   {
     slug: "what-a-stock-is-worth",
@@ -2733,6 +2785,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没人知道一年后的股价，期权却每天有成千上万笔按差不多的价格成交。这篇从“远期价不是预测”讲起，一步步走到二叉树、几何布朗运动、布莱克–斯科尔斯公式和它的偏微分方程、希腊字母与对冲，再看它在哪里失灵：波动率微笑、肥尾、保证金与清算，最后是 2026 年 11 月的市场现状。十三个可以动手的模型，只讲数学和市场结构，不是投资建议。", en: "Nobody knows next year's share price, yet options on it trade thousands of times a day at nearly the same price. This essay starts from \"a forward price is not a forecast\" and climbs through the binomial tree, geometric Brownian motion, the Black–Scholes formula and its partial differential equation, the Greeks and hedging, then shows where it fails: the volatility smile, fat tails, margin and clearing, and the state of the market in November 2026. Thirteen hands-on models. Mathematics and market structure only; not investment advice." },
     tags: [{ zh: "期权定价", en: "Option Pricing" }, { zh: "布莱克–斯科尔斯", en: "Black–Scholes" }, { zh: "衍生品", en: "Derivatives" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/a-fair-price-for-a-bet/", created: "2026-11-18"
+  },
+  {
+    slug: "how-option-strategies-pay",
+    title: { zh: "期权策略各自在赌什么", en: "What Each Option Strategy Bets On" },
+    desc: { zh: "价差、跨式、铁鹰、日历、领口，券商软件里几十个名字看起来像另一门外语。这篇从“四块积木和分段折线”讲起，用布莱克–斯科尔斯模型把常见策略拆开：哪些只是同一张损益图的不同写法（合成等价），垂直价差和领口如何用上限换成本，跨式和铁鹰怎样把方向换成波动率或区间，日历价差赌的为什么是近月和远月的时间差，高胜率为什么不等于正期望，保证金怎样改变资金效率，以及除息日前的提前行权陷阱。六个可以动手的模型，八张图。只讲机制，不构成投资建议。", en: "Spreads, straddles, iron condors, calendars, collars—dozens of names in a broker's app can read like a foreign language. This essay starts from four building blocks and piecewise-linear payoffs, using Black–Scholes to unpack what each strategy actually bets on: which names are the same payoff written differently (synthetic equivalence), how vertical spreads and collars trade upside for cost, how straddles and iron condors swap direction for movement or stillness, why calendars bet on time and term structure, why high win rates do not imply positive expected value, how margin changes return on capital, and the ex-dividend early-exercise trap. Six interactive models, eight diagrams. Mechanisms only, not investment advice." },
+    tags: [{ zh: "期权策略", en: "Option Strategies" }, { zh: "衍生品", en: "Derivatives" }, { zh: "期权定价", en: "Option Pricing" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "derivatives", stage: "university", status: "live", path: "investment/derivatives/how-option-strategies-pay/", created: "2026-12-10"
   },
   {
     slug: "what-the-greeks-measure",
@@ -2880,6 +2939,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有人想要隔离、踩踏或一夜爆红，它们为什么还是发生？这篇从“每个人只看身边几个人”讲起：谢林隔离模型、格兰诺维特的阈值与雪崩、六度分隔的小世界、富者愈富长出的枢纽、你的朋友为什么比你朋友多、东西在网络上怎么传，八个可以动手的模型，最后是在几千万人身上做的社交网络实验。", en: "Nobody wants segregation, a stampede or an overnight hit, so why do they happen anyway? Starting from people who only look at the few people around them: Schelling's segregation model, Granovetter's thresholds and avalanches, the small world of six degrees, hubs grown by the rich getting richer, why your friends have more friends than you, and how things spread on a network, with eight hands-on models, ending with social-network experiments run on tens of millions of people." },
     tags: [{ zh: "社会网络", en: "Social Networks" }, { zh: "集体行为", en: "Collective Behaviour" }, { zh: "传播与扩散", en: "Contagion & Diffusion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "networks", stage: "senior", status: "live", path: "society/networks/how-small-choices-become-big-patterns/", created: "2026-12-02"
+  },
+  {
+    slug: "why-fewer-babies",
+    title: { zh: "人口为什么会变少、变老", en: "Why Populations Shrink and Age" },
+    desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
+    tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
   },
   {
     slug: "how-a-solar-cell-works",

@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "index-or-active",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

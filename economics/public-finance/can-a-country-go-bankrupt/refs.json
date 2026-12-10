@@ -255,6 +255,19 @@
      "to": "ch6"
     }
    ]
+  },
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [

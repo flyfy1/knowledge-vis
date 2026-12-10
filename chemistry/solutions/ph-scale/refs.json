@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {

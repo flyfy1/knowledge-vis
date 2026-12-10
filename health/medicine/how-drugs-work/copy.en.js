@@ -356,6 +356,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
+  "site.crumb.sub": "Medicine",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">Enzymes · Catalysts of the Living World</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",

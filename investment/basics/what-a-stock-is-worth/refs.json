@@ -183,6 +183,19 @@
    ]
   },
   {
+   "from": "index-or-active",
+   "links": [
+    {
+     "from": null,
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {

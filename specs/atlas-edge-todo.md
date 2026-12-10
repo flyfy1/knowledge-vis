@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1786 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **676 to do**.
+1828 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **718 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1998,6 +1998,42 @@ anchor; a link to the page top has no anchor).
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
+
+- `how-machines-agree` → `distributed-systems#step0`: ? → quorum-replication
+- `how-machines-agree#ch3` → `distributed-systems#step0`: quorums-and-paxos → quorum-replication
+- `how-machines-agree#ch7` → `distributed-systems#step0`: cap-pacelc-leases → quorum-replication
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
+
+- `how-machines-agree` → `how-a-blockchain-agrees`
+- `how-machines-agree#ch1` → `how-a-blockchain-agrees#ch7`: ? → smart-contract-state-machine
+- `how-machines-agree#ch1` → `how-a-blockchain-agrees#ch5`: ? → proof-of-stake-bft
+- `how-machines-agree#ch9` → `how-a-blockchain-agrees#ch5`: ? → proof-of-stake-bft
+- `how-machines-agree#ch9` → `how-a-blockchain-agrees#ch4`: ? → double-spend-confirmation
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 多个核心怎么共用一块内存 / How Cores Share Memory
+
+- `how-machines-agree` → `how-cores-share-memory#ch8`: ? → sequential-consistency-store-buffer
+- `how-machines-agree#ch6` → `how-cores-share-memory#ch8`: linearizability-consistency → sequential-consistency-store-buffer
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives
+
+- `how-machines-agree#ch1` → `prisoners-dilemma#step3`: ? → prisoners-dilemma
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `how-machines-agree#ch3` → `binomial-normal#step3`: quorums-and-paxos → binomial-normal
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 隔着网线的硬盘 / Drives Across a Wire
+
+- `how-machines-agree#ch9` → `storage-over-a-network#ch5`: ? → network-storage-latency
+- `how-machines-agree#ch9` → `storage-over-a-network#ch9`: ? → replication-vs-erasure-coding
+
+## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
+
+- `how-machines-agree#ch9` → `how-redis-answers-in-microseconds#ch9`: ? → redis-hash-slots, redis-scan-reverse-cursor
+
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
@@ -2222,6 +2258,34 @@ anchor; a link to the page top has no anchor).
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
 
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `why-browning-tastes-good#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: maillard-vs-caramelisation → soy-sauce-browning
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
+
+- `why-browning-tastes-good#ch2` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
+
+- `why-browning-tastes-good#ch2` → `thermodynamics#step1`: ? → first-law-thermodynamics
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
+
+- `why-browning-tastes-good#ch4` → `activation-energy#step2`: ? → activation-energy
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
+
+- `why-browning-tastes-good#ch4` → `reaction-rates#step0`: ? → collision-theory
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → pH 标度 / The pH Scale
+
+- `why-browning-tastes-good#ch5` → `ph-scale#step1`: alkali-maillard-ph → ph-scale
+
+## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
+
+- `why-browning-tastes-good#ch6` → `why-fermented-tofu-tastes-good#ch5`: aroma-window-overcooking → odour-activity-value
+
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
 - `why-cooking-times-vary#ch1` → `kinetic-theory#step1`
@@ -2308,6 +2372,43 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
 
+## 人为什么会变老 / Why We Age → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `why-we-age` → `body-in-balance#ch1`: ? → steady-state-set-point
+
+## 人为什么会变老 / Why We Age → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `why-we-age` → `natural-selection#step2`: ? → natural-selection
+
+## 人为什么会变老 / Why We Age → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
+
+- `why-we-age` → `dna-replication#step3`: ? → dna-replication
+- `why-we-age#ch5` → `dna-replication#step3`: ? → dna-replication
+
+## 人为什么会变老 / Why We Age → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-we-age` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+- `why-we-age#ch10` → `how-we-know-what-causes-what#ch1`: ageing-frontier → confounding-causal-diagram
+
+## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `why-weight-is-hard-to-lose` → `body-in-balance#ch1`: ? → steady-state-set-point
+- `why-weight-is-hard-to-lose` → `body-in-balance#ch4`: ? → glucose-feedback
+- `why-weight-is-hard-to-lose#ch2` → `body-in-balance#ch1`: body-weight-energy-dynamics → steady-state-set-point
+- `why-weight-is-hard-to-lose#ch5` → `body-in-balance#ch5`: ? → fever-set-point
+
+## 体重为什么难减 / Why Weight Is Hard to Lose → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-weight-is-hard-to-lose` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
+
+## 体重为什么难减 / Why Weight Is Hard to Lose → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
+
+- `why-weight-is-hard-to-lose#ch1` → `thermodynamics#step1`: ? → first-law-thermodynamics
+
+## 体重为什么难减 / Why Weight Is Hard to Lose → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `why-weight-is-hard-to-lose#ch6` → `numbers-lie#c1`: diet-trials-low-carb-low-fat → regression-to-the-mean
+
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
 
 - `how-to-read-a-medical-study` → `hypothesis-testing#step0`: ? → hypothesis-testing
@@ -2340,6 +2441,34 @@ anchor; a link to the page top has no anchor).
 
 - `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step2`: ? → gaussian
 
+## 药是怎么起作用的 / How Drugs Work → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-drugs-work` → `body-in-balance#ch2`: ? → drug-half-life-plateau
+- `how-drugs-work` → `body-in-balance#ch6`: ? → therapeutic-window
+- `how-drugs-work#ch4` → `body-in-balance#ch6`: ? → therapeutic-window
+- `how-drugs-work#ch5` → `body-in-balance#ch2`: first-pass-bioavailability → drug-half-life-plateau
+- `how-drugs-work#ch6` → `body-in-balance#ch3`: cyp-drug-interactions → alcohol-zero-order
+- `how-drugs-work#ch7` → `body-in-balance#ch8`: antibiotics-vs-viruses-trials → antibiotic-selection-window
+
+## 药是怎么起作用的 / How Drugs Work → 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+
+- `how-drugs-work` → `enzymes#step1`: ? → enzymes
+- `how-drugs-work#ch1` → `enzymes#step1`: ? → enzymes
+
+## 药是怎么起作用的 / How Drugs Work → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-drugs-work` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
+- `how-drugs-work#ch8` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
+
+## 药是怎么起作用的 / How Drugs Work → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `how-drugs-work` → `numbers-lie#c1`: ? → regression-to-the-mean
+- `how-drugs-work#ch8` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 药是怎么起作用的 / How Drugs Work → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `how-drugs-work#ch7` → `how-vaccines-work#ch1`: antibiotics-vs-viruses-trials → primary-immune-response
+
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
 - `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
@@ -2362,6 +2491,30 @@ anchor; a link to the page top has no anchor).
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
+## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
+
+- `index-or-active` → `what-a-stock-is-worth#ch9`: ? → active-management-arithmetic
+- `index-or-active#ch10` → `what-a-stock-is-worth#ch11`: index-or-active-frontier-2026 → stock-market-frontier-2026
+
+## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns
+
+- `index-or-active` → `fees-compounding`
+- `index-or-active#ch3` → `fees-compounding`
+
+## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
+
+- `index-or-active` → `diversification`
+
+## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `index-or-active` → `numbers-lie`
+- `index-or-active#ch5` → `numbers-lie`: luck-vs-skill-persistence → ?
+- `index-or-active#ch6` → `numbers-lie`
+
+## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `index-or-active#ch6` → `hypothesis-testing`
 
 ## 一只股票值多少钱 / What a Stock Is Worth → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -2419,6 +2572,30 @@ anchor; a link to the page top has no anchor).
 ## 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price? → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
+
+## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
+
+- `how-option-strategies-pay` → `a-fair-price-for-a-bet#ch2`: ? → option-payoffs-put-call-parity
+- `how-option-strategies-pay` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
+- `how-option-strategies-pay#ch8` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
+- `how-option-strategies-pay` → `a-fair-price-for-a-bet`
+
+## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
+
+- `how-option-strategies-pay` → `what-the-wheel-earns#ch1`: ? → wheel-options-strategy, cash-secured-put
+- `how-option-strategies-pay#ch2` → `what-the-wheel-earns#ch2`: ? → covered-call-equals-short-put
+- `how-option-strategies-pay#ch10` → `what-the-wheel-earns#ch8`: option-strategies-frontier-2026 → model-priced-backtest
+- `how-option-strategies-pay` → `what-the-wheel-earns`
+
+## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `how-option-strategies-pay#ch6` → `expected-value`: option-pop-vs-expected-value → ?
+- `how-option-strategies-pay` → `expected-value`
+
+## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 多少风险值得冒 / How Much Risk Is Worth Taking
+
+- `how-option-strategies-pay#ch7` → `how-much-risk-is-worth-taking`: option-margin-buying-power → ?
+- `how-option-strategies-pay` → `how-much-risk-is-worth-taking`
 
 ## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
@@ -2827,6 +3004,33 @@ anchor; a link to the page top has no anchor).
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链 · 下一步只看现在 / Markov Chains · The Next Step Depends Only on Now
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 存的钱够花多少年 / How Long Will the Money Last?
+
+- `why-fewer-babies#ch1` → `how-long-will-the-money-last#ch6`: ? → survival-curve-gompertz
+- `why-fewer-babies#ch8` → `how-long-will-the-money-last#ch7`: ? → longevity-risk-annuity
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+
+- `why-fewer-babies#ch5` → `logistic-growth#step2`: demographic-transition → logistic-growth
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
+
+- `why-fewer-babies#ch5` → `population-ecology`: demographic-transition → ?
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 房价为什么这么贵 / Why Housing Costs So Much
+
+- `why-fewer-babies#ch5` → `why-housing-costs-so-much#ch5`: demographic-transition → housing-demand-demographics
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `why-fewer-babies#ch8` → `can-a-country-go-bankrupt#ch6`: ? → pension-paygo-dependency
+- `why-fewer-babies#ch8` → `can-a-country-go-bankrupt#ch7`: ? → retirement-age-levers
+
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 为什么有的国家富 / Why Some Countries Got Rich
+
+- `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
+- `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
 

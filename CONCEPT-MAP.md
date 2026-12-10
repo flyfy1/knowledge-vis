@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1418 个概念 · 2586 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1466 个概念 · 2586 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3020,21 +3020,27 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
+| 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
 | 蛋白质切成氨基酸才有味道 / Protein has to be cut into amino acids before you taste it | ../food/flavor/why-fermented-tofu-tastes-good/#ch1 | why-fermented-tofu-tastes-good |
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
+| 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
+| 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
+| 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
+| “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
+| 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
@@ -3091,9 +3097,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | ../biology/body/action-potential/#step1 | action-potential#step1, neuroscience-basics#step1 |
 | 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
 | 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | ../psychology/social/why-we-go-along/#ch1 | why-we-go-along |
+| 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
+| 药物靶点与受体占位曲线 / Drug targets and receptor occupancy | ../health/medicine/how-drugs-work/#ch2 | how-drugs-work |
 | 三条供能路与临界速度 / The three energy systems and critical speed | ../health/body/what-exercise-changes/#ch1 | what-exercise-changes |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
+| 冈珀茨—梅克姆定律：死亡率每八年翻倍 / The Gompertz–Makeham law: mortality doubles every eight years | ../health/body/why-we-age/#ch1 | why-we-age |
 | 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
@@ -3107,10 +3116,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 研究设计与健康用户效应：观察研究为什么会看错 / Study designs and the healthy-user effect: why observational studies mislead | ../health/evidence/how-to-read-a-medical-study/#ch1 | how-to-read-a-medical-study |
 | 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | ../childhood/mind/why-children-melt-down/#ch1 | why-children-melt-down |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
+| 激动剂、部分激动剂与效价效能 / Agonists, partial agonists, potency, and efficacy | ../health/medicine/how-drugs-work/#ch3 | how-drugs-work |
 | 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
+| 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
+| 代谢适应：减重后消耗下降得比组织更多 / Metabolic adaptation: expenditure falls more than the lost tissue explains | ../health/body/why-weight-is-hard-to-lose/#ch3 | why-weight-is-hard-to-lose |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
 | 需治人数：要治多少人才帮到一个 / Number needed to treat: how many must be treated for one to benefit | ../health/evidence/how-to-read-a-medical-study/#ch3 | how-to-read-a-medical-study |
 | 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | ../childhood/learning/how-children-learn-to-talk/#ch2 | how-children-learn-to-talk |
@@ -3120,9 +3132,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
+| 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
+| 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
 | 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
+| 口服吸收、首过效应与生物利用度 / Oral absorption, first-pass effect, and bioavailability | ../health/medicine/how-drugs-work/#ch5 | how-drugs-work |
 | 体能—疲劳模型：训练效果为什么滞后 / The fitness–fatigue model: why training pays off late | ../health/body/what-exercise-changes/#ch3 | what-exercise-changes |
 | 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
@@ -3133,6 +3148,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
+| 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
+| 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | ../health/body/why-weight-is-hard-to-lose/#ch6 | why-weight-is-hard-to-lose |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
@@ -3140,13 +3157,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
+| 可靠性理论：冗余用完的机器 / Reliability theory: machines that run out of redundancy | ../health/body/why-we-age/#ch4 | why-we-age |
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
+| 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
+| 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | ../health/body/why-we-age/#ch8 | why-we-age |
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
 | 过度自信与校准：九成把握的范围太窄 / Overconfidence and calibration: 90% intervals that are too narrow | ../psychology/decision/why-we-choose-badly/#ch5 | why-we-choose-badly |
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | ../psychology/emotion/what-makes-people-happy/#ch8 | what-makes-people-happy |
@@ -3155,6 +3176,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | ../childhood/mind/why-children-melt-down/#ch6 | why-children-melt-down |
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
+| 衰老研究的前沿（2026） / The frontier of ageing research (2026) | ../health/body/why-we-age/#ch10 | why-we-age |
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
@@ -3163,10 +3185,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
+| 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
+| 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
@@ -3340,6 +3364,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | TCP 拥塞控制 · 试探与退让 / TCP congestion control · probe and back off | ../computing/systems/tcp-congestion/#step4 | tcp-congestion#step4 |
 | renderer.render() 每一帧做什么 / What renderer.render() does each frame | ../computing/software/how-threejs-draws-a-scene/#ch1 | how-threejs-draws-a-scene |
 | Transformer 的一层 / The transformer block | ../computing/ml/what-a-frontier-model-takes/#ch1 | what-a-frontier-model-takes |
+| 两将军问题与 FLP 不可能性 / Two Generals and FLP Impossibility | ../computing/systems/how-machines-agree/#ch2 | how-machines-agree |
 | USB-C 的 24 根针和 CC 线 / The 24 Pins of USB-C and the CC Line | ../computing/systems/how-thunderbolt-works/#ch1 | how-thunderbolt-works |
 | USB 存储在协议地图上的位置：两段协议和一颗桥接芯片 / Where USB Storage Sits: Two Stacks and a Bridge Chip | ../computing/systems/how-usb-drives-talk/#ch1 | how-usb-drives-talk |
 | V8 四级执行管线与懒解析 / V8 4-tier execution pipeline & lazy parsing | ../computing/software/how-v8-runs-javascript/#ch1 | how-v8-runs-javascript |
@@ -3376,6 +3401,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | PostgreSQL 代价优化器与扫描路径选择 / PostgreSQL Cost-Based Planner & Scan Crossover | ../computing/software/how-postgresql-runs-a-query/#ch2 | how-postgresql-runs-a-query |
 | 像素时钟与消隐：按真实时序表算 / Pixel clock and blanking, from real timing tables | ../computing/systems/how-pixels-reach-a-screen/#ch2 | how-pixels-reach-a-screen |
 | 预测即压缩：为什么猜下一个词会学到知识 / Prediction is compression: why next-token prediction learns knowledge | ../computing/ml/how-pretraining-works/#ch3 | how-pretraining-works |
+| 多数派交集与 Paxos 两阶段 / Majority Intersection and Paxos | ../computing/systems/how-machines-agree/#ch3 | how-machines-agree |
 | JSX 与 React Element 对象 / JSX and React Element objects | ../computing/software/how-react-updates-the-dom/#ch2 | how-react-updates-the-dom |
 | RESP 协议与管道（Pipelining） / RESP wire framing & pipelining | ../computing/software/how-redis-answers-in-microseconds/#ch2 | how-redis-answers-in-microseconds |
 | 复位向量：第一条指令在 0xFFFFFFF0 / The reset vector: the first instruction at 0xFFFFFFF0 | ../computing/systems/how-a-computer-boots/#ch2 | how-a-computer-boots |
@@ -3419,6 +3445,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 8 KiB 分槽页与 HOT 同页更新 / 8 KiB Slotted Pages & HOT Updates | ../computing/software/how-postgresql-runs-a-query/#ch3 | how-postgresql-runs-a-query |
 | 工作量证明、出块间隔与难度调整 / Proof of work, block intervals and difficulty adjustment | ../computing/systems/how-a-blockchain-agrees/#ch3 | how-a-blockchain-agrees |
 | 电源效率与 80 PLUS / PSU efficiency and 80 PLUS | ../computing/systems/how-power-reaches-the-cpu/#ch3 | how-power-reaches-the-cpu |
+| Raft：任期选主、日志复制与图 8 提交规则 / Raft: Leader Election, Log Replication, and Figure 8 | ../computing/systems/how-machines-agree/#ch4 | how-machines-agree |
 | Fiber 链表与双缓冲架构 / Fiber linked list and double buffering | ../computing/software/how-react-updates-the-dom/#ch3 | how-react-updates-the-dom |
 | redisObject、44 字节 embstr 与 listpack / redisObject, 44-byte embstr & listpack | ../computing/software/how-redis-answers-in-microseconds/#ch3 | how-redis-answers-in-microseconds |
 | 残差连接与层归一化 / Residual connections and layer normalisation | ../computing/ml/what-a-frontier-model-takes/#ch2 | what-a-frontier-model-takes |
@@ -3457,6 +3484,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | kubelet 同步循环、探针与 QoS 驱逐 / kubelet sync loop, probes and QoS eviction | ../computing/software/how-kubernetes-keeps-a-cluster-running/#ch6 | how-kubernetes-keeps-a-cluster-running |
 | Kafka 副本：ISR、高水位、leader epoch 与 acks / Kafka replication: ISR, high watermark, leader epochs & acks | ../computing/software/how-kafka-stores-a-stream/#ch5 | how-kafka-stores-a-stream |
 | 已知明文校验与碰撞概率 / Known-Plaintext Oracle & Collision Probability | ../computing/systems/how-to-crack-an-encrypted-image/#ch4 | how-to-crack-an-encrypted-image |
+| 线性一致性、顺序一致性与 CRDT / Linearizability, Sequential Consistency, and CRDTs | ../computing/systems/how-machines-agree/#ch6 | how-machines-agree |
 | Pass 管线与不动点迭代化简 / Optimization pass pipeline & fixed-point iteration | ../computing/software/how-llvm-compiles-your-code/#ch4 | how-llvm-compiles-your-code |
 | 内存墙与利特尔法则 / The Memory Wall and Little's Law | ../computing/systems/why-compute-waits-for-memory/#ch4 | why-compute-waits-for-memory |
 | 知识存在哪里：前馈层像键—值记忆 / Where knowledge lives: feed-forward layers as key–value memories | ../computing/ml/how-pretraining-works/#ch6 | how-pretraining-works |
@@ -3490,6 +3518,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 用缓存当内存，以及开机时间花在哪 / Cache as RAM, and where boot time goes | ../computing/systems/how-a-computer-boots/#ch5 | how-a-computer-boots |
 | 写回、写直达与写缓冲 / Write-back, write-through and the write buffer | ../computing/systems/how-cpu-caches-work/#ch5 | how-cpu-caches-work |
 | 灾难性抵消与求和算法 / Catastrophic cancellation and summation | ../computing/systems/how-a-cpu-does-math/#ch5 | how-a-cpu-does-math |
+| CAP、PACELC 与时钟租约的边界 / CAP, PACELC, Clocks, and Leases | ../computing/systems/how-machines-agree/#ch7 | how-machines-agree |
 | 今天的主板：CPU 直连和芯片组的上行链路 / Today's Motherboard: CPU Lanes and the Chipset Uplink | ../computing/systems/how-a-computer-is-wired/#ch5 | how-a-computer-is-wired |
 | Pre-Paint 与四棵属性树（Transform / Clip / Effect / Scroll） / Pre-Paint & the four Property Trees | ../computing/software/how-chromium-renders-a-web-page/#ch5 | how-chromium-renders-a-web-page |
 | 最慢的那条指令定了时钟 / The slowest instruction sets the clock | ../computing/systems/how-a-cpu-runs-a-program/#ch5 | how-a-cpu-runs-a-program |
@@ -3539,6 +3568,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 三级各管什么：包含、排他与共享 L3 / What each level does: inclusive, exclusive and the shared L3 | ../computing/systems/how-cpu-caches-work/#ch6 | how-cpu-caches-work |
 | PaintRecord 绘制清单与层爆炸陷阱 / PaintRecord display lists & the layer explosion trap | ../computing/software/how-chromium-renders-a-web-page/#ch6 | how-chromium-renders-a-web-page |
 | 分块并行训练与结构化状态空间对偶 / Chunkwise Training & State Space Duality | ../computing/ml/how-hybrid-attention-remembers/#ch6 | how-hybrid-attention-remembers |
+| 共识的前沿：EPaxos、灵活法定人数、HLC 与形式化验证 / Consensus Frontier: EPaxos, Flexible Quorums, HLC, and Verified Raft | ../computing/systems/how-machines-agree/#ch10 | how-machines-agree |
 | 激励、自私挖矿与 51% 攻击的成本 / Incentives, selfish mining and the cost of a 51% attack | ../computing/systems/how-a-blockchain-agrees/#ch6 | how-a-blockchain-agrees |
 | cgroups v2 CPU 带宽节流与毛刺 / cgroups v2 CPU throttling and tail stalls | ../computing/software/how-containers-isolate-a-process/#ch6 | how-containers-isolate-a-process |
 | 几百安怎么进到晶粒里 / How hundreds of amps get into the die | ../computing/systems/how-power-reaches-the-cpu/#ch6 | how-power-reaches-the-cpu |
@@ -3822,11 +3852,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 名义年利率、月利率与实际年利率 / Nominal rate, periodic rate and effective annual rate | ../economics/money/where-a-mortgage-payment-goes/#ch1 | where-a-mortgage-payment-goes |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
+| 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
 | 元音空间 · 共振峰 F1 与 F2 / Vowel space · formants F1 and F2 | ../language/phonology/vowel-space/#step1 | vowel-space#step1 |
 | 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
+| 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
@@ -3838,9 +3870,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
+| 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
+| 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
@@ -3852,6 +3886,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
@@ -3860,6 +3895,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
+| 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
@@ -3876,6 +3912,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 需求拉动与成本推动：两种通胀 / Demand-pull and cost-push: two kinds of inflation | ../economics/macro/what-makes-prices-rise/#ch2 | what-makes-prices-rise |
 | 国际收支与外汇市场的供求 / The balance of payments and the FX market | ../economics/money/what-sets-an-exchange-rate/#ch1 | what-sets-an-exchange-rate |
 | 泡沫与转售期权 / Bubbles and the resale option | ../investment/basics/why-markets-go-mad/#ch2 | why-markets-go-mad |
+| 市值加权指数与自动调样 / Market-cap-weighted index construction and turnover | ../investment/basics/index-or-active/#ch1 | index-or-active |
 | 风险厌恶与确定性等价：为什么买平均亏钱的保险 / Risk aversion and the certainty equivalent: why buy insurance that loses on average | ../economics/markets/when-buyers-cant-see-quality/#ch1 | when-buyers-cant-see-quality |
 | 抵押品、折扣率与回购 / Collateral, haircuts and repo | ../economics/money/how-a-crisis-spreads/#ch2 | how-a-crisis-spreads |
 | 同一条曲线，两种读法：预期和期限溢价为什么分不开 / One curve, two readings: why expectations and the term premium cannot be told apart | ../investment/rates/what-the-yield-curve-says/#ch3 | what-the-yield-curve-says |
@@ -3902,6 +3939,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 供需均衡 / Supply & demand equilibrium | ../math/applied/supply-demand/#step0 | supply-demand#step0 |
 | 关税归宿：楔子怎么分 / Tariff incidence | ../economics/trade/who-pays-a-tariff/#ch2 | who-pays-a-tariff |
 | 税负怎么分：只看弹性 / How a tax is shared: only elasticities matter | ../economics/public-finance/where-taxes-fall/#ch2 | where-taxes-fall |
+| 垂直价差与领口：用上限换成本 / Vertical spreads and collars: trading upside for cost | ../investment/derivatives/how-option-strategies-pay/#ch3 | how-option-strategies-pay |
 | 工资与边际产出 / Wages and marginal product | ../economics/labour/where-wages-come-from/#ch1 | where-wages-come-from |
 | The Wheel（卖看跌、接货、卖看涨的循环） / The Wheel (sell puts, take assignment, sell calls) | ../investment/derivatives/what-the-wheel-earns/#ch1 | what-the-wheel-earns |
 | 加速数：投资跟着销售的变化走 / The accelerator principle | ../economics/macro/why-recessions-happen/#ch2 | why-recessions-happen |
@@ -3914,6 +3952,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 持有期回报、骑乘曲线与远期利率的打平点 / Holding-period return, roll-down and the forward as break-even | ../investment/rates/what-the-yield-curve-says/#ch4 | what-the-yield-curve-says |
 | 住房供给弹性与规划管制 / Housing supply elasticity and zoning | ../economics/markets/why-housing-costs-so-much/#ch2 | why-housing-costs-so-much |
 | 想法的非竞争性与半内生增长 / Non-rival Ideas and Semi-endogenous Growth | ../economics/growth/why-some-countries-got-rich/#ch6 | why-some-countries-got-rich |
+| 跨式、铁鹰与蝶式：赌波动还是赌区间 / Straddles, iron condors and butterflies: betting on movement vs range | ../investment/derivatives/how-option-strategies-pay/#ch4 | how-option-strategies-pay |
 | 柠檬市场与逆向选择 / The market for lemons and adverse selection | ../economics/markets/when-buyers-cant-see-quality/#ch3 | when-buyers-cant-see-quality |
 | 杠杆与股本垫子 / Leverage and the equity cushion | ../economics/money/why-banks-run/#ch2 | why-banks-run |
 | 套利的极限 / The limits to arbitrage | ../investment/basics/why-markets-go-mad/#ch3 | why-markets-go-mad |
@@ -3926,6 +3965,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 菲利普斯曲线的斜率：变平、移动和弯曲的证据 / The Phillips curve's slope: evidence that it flattened, shifted and bends | ../economics/macro/what-makes-prices-rise/#ch3 | what-makes-prices-rise |
 | 名义与实际、链式费雪指数与替代偏差 / Nominal vs Real, Chained Fisher & Substitution Bias | ../economics/macro/how-an-economy-is-measured/#ch2 | how-an-economy-is-measured |
 | 本币债与外币债：谁持有国债 / Own-currency vs foreign-currency debt | ../economics/public-finance/can-a-country-go-bankrupt/#ch4 | can-a-country-go-bankrupt |
+| 股票回报右偏与少数大赢家 / Right-skewed stock returns and the handful of winners | ../investment/basics/index-or-active/#ch4 | index-or-active |
 | 稀缺电价：需求几乎不动时的价格 / Scarcity pricing with near-vertical demand | ../economics/markets/how-electricity-is-priced/#ch4 | how-electricity-is-priced |
 | 夏普比率与资本市场线 / Sharpe ratio and the capital market line | ../investment/portfolio/how-much-risk-is-worth-taking/#ch3 | how-much-risk-is-worth-taking |
 | 关税福利账本与最优关税 / Tariff welfare and the optimal tariff | ../economics/trade/who-pays-a-tariff/#ch3 | who-pays-a-tariff |
@@ -3935,6 +3975,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Diamond–Dybvig 挤兑博弈：两个均衡 / The Diamond–Dybvig run game: two equilibria | ../economics/money/why-banks-run/#ch4 | why-banks-run |
 | 一步二叉树：复制与风险中性概率 / One-step binomial: replication and risk-neutral probability | ../investment/derivatives/a-fair-price-for-a-bet/#ch3 | a-fair-price-for-a-bet |
 | 比特币是货币吗：记账单位的检验 / Is bitcoin money? The unit-of-account test | ../economics/money/what-makes-a-stablecoin-stable/#ch3 | what-makes-a-stablecoin-stable |
+| 日历价差与对角价差：赌时间与期限结构 / Calendar and diagonal spreads: betting on time and term structure | ../investment/derivatives/how-option-strategies-pay/#ch5 | how-option-strategies-pay |
 | 席勒市盈率（CAPE） / Shiller's cyclically adjusted P/E (CAPE) | ../investment/basics/what-a-stock-is-worth/#ch5 | what-a-stock-is-worth |
 | 寡头竞争：古诺、伯特兰与 HHI / Oligopoly: Cournot, Bertrand and the HHI | ../economics/markets/why-a-few-firms-win/#ch3 | why-a-few-firms-win |
 | 备兑看涨与卖出看跌的等价 / Covered call and short put: the same payoff | ../investment/derivatives/what-the-wheel-earns/#ch2 | what-the-wheel-earns |
@@ -3943,6 +3984,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Gamma 与 Theta 的交换：时间损耗是 Gamma 的租金 / The gamma–theta trade-off: time decay is the rent on gamma | ../investment/derivatives/what-the-greeks-measure/#ch5 | what-the-greeks-measure |
 | 通胀预期：锚住与松动 / Inflation expectations: anchored and de-anchored | ../economics/macro/what-makes-prices-rise/#ch4 | what-makes-prices-rise |
 | 死亡螺旋、强制参保与核保 / Death spirals, mandates and underwriting | ../economics/markets/when-buyers-cant-see-quality/#ch4 | when-buyers-cant-see-quality |
+| 幸存者偏差与区分运气和本事 / Survivorship bias, mean reversion, and telling skill from luck | ../investment/basics/index-or-active/#ch5 | index-or-active |
 | 边际减排成本曲线与等边际原则 / The marginal abatement cost curve and the equimarginal principle | ../economics/public-finance/what-carbon-should-cost/#ch3 | what-carbon-should-cost |
 | 边际税率、平均税率与断崖 / Marginal and average tax rates, and notches | ../economics/public-finance/where-taxes-fall/#ch5 | where-taxes-fall |
 | 乘数–加速数：周期为什么会自己摆 / Why cycles oscillate: multiplier–accelerator | ../economics/macro/why-recessions-happen/#ch3 | why-recessions-happen |
@@ -3968,6 +4010,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 按 Delta 挑行权价 / Choosing a strike by delta | ../investment/derivatives/what-the-wheel-earns/#ch3 | what-the-wheel-earns |
 | 人口与增长：劳动年龄人口见顶以后 / Demographics and Growth: After the Working-Age Peak | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 股权风险溢价 / The equity risk premium | ../investment/basics/what-a-stock-is-worth/#ch6 | what-a-stock-is-worth |
+| ETF 申购赎回机制与套利带 / ETF creation–redemption and the arbitrage band | ../investment/basics/index-or-active/#ch7 | index-or-active |
 | 自由进入、沉没成本与可竞争市场 / Free entry, sunk costs and contestable markets | ../economics/markets/why-a-few-firms-win/#ch4 | why-a-few-firms-win |
 | 折年率、基数效应、季节调整与数据修订 / Annualised Rates, Base Effects, Seasonal Adjustment & Revisions | ../economics/macro/how-an-economy-is-measured/#ch4 | how-an-economy-is-measured |
 | 凸性、免疫与哑铃型组合 / Convexity, immunisation and the barbell | ../investment/rates/what-the-yield-curve-says/#ch7 | what-the-yield-curve-says |
@@ -3976,6 +4019,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 库存周期与牛鞭效应 / Inventory cycles and the bullwhip effect | ../economics/macro/why-recessions-happen/#ch4 | why-recessions-happen |
 | IV crush：财报前后的事件波动率 / IV crush: event volatility around earnings | ../investment/derivatives/what-the-greeks-measure/#ch6 | what-the-greeks-measure |
 | 月供上限、首付与信贷推房价 / Payment caps, down payments and credit-driven prices | ../economics/markets/why-housing-costs-so-much/#ch4 | why-housing-costs-so-much |
+| 胜率高不等于期望为正：期权的概率与赔率 / High probability of profit is not positive expected value | ../investment/derivatives/how-option-strategies-pay/#ch6 | how-option-strategies-pay |
 | 现收现付养老金与抚养比 / Pay-as-you-go pensions and the dependency ratio | ../economics/public-finance/can-a-country-go-bankrupt/#ch6 | can-a-country-go-bankrupt |
 | 碳的社会成本与折现率之争 / The social cost of carbon and the discount-rate dispute | ../economics/public-finance/what-carbon-should-cost/#ch4 | what-carbon-should-cost |
 | 稳定币怎样保持 1 美元：储备、赎回与套利 / How a stablecoin keeps its peg: reserves, redemption and arbitrage | ../economics/money/what-makes-a-stablecoin-stable/#ch4 | what-makes-a-stablecoin-stable |
@@ -3998,12 +4042,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 出口管制与卡脖子点 / Export controls and chokepoints | ../economics/trade/who-pays-a-tariff/#ch7 | who-pays-a-tariff |
 | 外币债与资产负债表效应 / Foreign-currency debt and balance-sheet effects | ../economics/money/what-sets-an-exchange-rate/#ch9 | what-sets-an-exchange-rate |
 | 几何布朗运动与波动率 / Geometric Brownian motion and volatility | ../investment/derivatives/a-fair-price-for-a-bet/#ch5 | a-fair-price-for-a-bet |
+| 格罗斯曼–斯蒂格利茨悖论与主动/被动均衡 / The Grossman–Stiglitz paradox and the active–passive equilibrium | ../investment/basics/index-or-active/#ch8 | index-or-active |
 | 人口、城镇化与住房建设量 / Population, urbanisation and how much gets built | ../economics/markets/why-housing-costs-so-much/#ch5 | why-housing-costs-so-much |
 | 制度、追赶与中等收入陷阱 / Institutions, Catch-up and the Middle-Income Trap | ../economics/growth/why-some-countries-got-rich/#ch8 | why-some-countries-got-rich |
 | 曲线的三种动法：水平、斜率、曲率 / Level, slope and curvature | ../investment/rates/what-the-yield-curve-says/#ch8 | what-the-yield-curve-says |
 | 长寿风险与年金 / Longevity risk and annuities | ../investment/planning/how-long-will-the-money-last/#ch7 | how-long-will-the-money-last |
 | 缺失的钱与容量电价 / The missing money and capacity payments | ../economics/markets/how-electricity-is-priced/#ch8 | how-electricity-is-priced |
 | 网络效应与临界规模 / Network effects and critical mass | ../economics/markets/why-a-few-firms-win/#ch5 | why-a-few-firms-win |
+| 期权保证金与资金效率：定义风险与裸卖 / Option margin and buying power: defined risk vs naked shorts | ../investment/derivatives/how-option-strategies-pay/#ch7 | how-option-strategies-pay |
 | 购买力平价 PPP、均值与中位数及基尼系数 / Purchasing Power Parity, Mean vs Median & Gini Coefficient | ../economics/macro/how-an-economy-is-measured/#ch5 | how-an-economy-is-measured |
 | 权利金不等于利润：净值 = 现金 + 股票 − 期权负债 / Premium is not profit: equity = cash + stock − option liability | ../investment/derivatives/what-the-wheel-earns/#ch5 | what-the-wheel-earns |
 | 限价、短缺与排队 / Price controls and shortages | ../economics/public-finance/where-taxes-fall/#ch8 | where-taxes-fall |
@@ -4032,6 +4078,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 房子作为资产与抵押品：价格与信贷的回路 / Housing as asset and collateral: the price–credit loop | ../economics/markets/why-housing-costs-so-much/#ch6 | why-housing-costs-so-much |
 | 铸币税与恶性通胀 / Seigniorage and hyperinflation | ../economics/macro/what-makes-prices-rise/#ch9 | what-makes-prices-rise |
 | 激励 / Incentives | ../demos/scarcity-moves/#c5 | scarcity-moves |
+| 指数与主动之争的前沿（2026 年 12 月） / Index vs. active: the frontier (December 2026) | ../investment/basics/index-or-active/#ch10 | index-or-active |
 | 倒挂是降息预期还是期限溢价太低 / Is an inversion rate-cut expectations or a low term premium? | ../investment/rates/what-the-yield-curve-says/#ch9 | what-the-yield-curve-says |
 | 凯利公式：下多大注 / The Kelly criterion | ../investment/portfolio/how-much-risk-is-worth-taking/#ch9 | how-much-risk-is-worth-taking |
 | U-3 与 U-6 失业率、贝弗里奇曲线与奥肯定律 / U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law | ../economics/macro/how-an-economy-is-measured/#ch6 | how-an-economy-is-measured |
@@ -4040,6 +4087,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 锁定、路径依赖与转换成本 / Lock-in, path dependence and switching costs | ../economics/markets/why-a-few-firms-win/#ch6 | why-a-few-firms-win |
 | 转嫁率与双重差分 / Measuring pass-through | ../economics/trade/who-pays-a-tariff/#ch8 | who-pays-a-tariff |
 | 道德风险、自付比例与委托—代理 / Moral hazard, co-payment and principal–agent | ../economics/markets/when-buyers-cant-see-quality/#ch7 | when-buyers-cant-see-quality |
+| 期权策略的前沿（2026 年 12 月） / Option strategies: the frontier (December 2026) | ../investment/derivatives/how-option-strategies-pay/#ch10 | how-option-strategies-pay |
 | 组合的希腊字母：把策略读成净 Delta、Gamma、Theta、Vega / Position Greeks: reading a strategy as net delta, gamma, theta and vega | ../investment/derivatives/what-the-greeks-measure/#ch8 | what-the-greeks-measure |
 | 人民币中间价与有管理的浮动 / The renminbi fixing and the managed float | ../economics/money/what-sets-an-exchange-rate/#ch10 | what-sets-an-exchange-rate |
 | 泰勒规则与自然利率 r* / The Taylor rule and the neutral rate r* | ../economics/money/why-one-rate-moves-everything/#ch6 | why-one-rate-moves-everything |
@@ -4185,7 +4233,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-333 个页面拥有 1415 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+341 个页面拥有 1463 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7119,6 +7167,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | `computing/systems/how-an-os-shares-a-cpu/#ch6` |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | `computing/systems/how-an-os-shares-a-cpu/#ch9` |
 
+### 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer
+
+`computing/systems/how-machines-agree/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 两将军问题与 FLP 不可能性 / Two Generals and FLP Impossibility | `computing/systems/how-machines-agree/#ch2` |
+| 多数派交集与 Paxos 两阶段 / Majority Intersection and Paxos | `computing/systems/how-machines-agree/#ch3` |
+| Raft：任期选主、日志复制与图 8 提交规则 / Raft: Leader Election, Log Replication, and Figure 8 | `computing/systems/how-machines-agree/#ch4` |
+| 线性一致性、顺序一致性与 CRDT / Linearizability, Sequential Consistency, and CRDTs | `computing/systems/how-machines-agree/#ch6` |
+| CAP、PACELC 与时钟租约的边界 / CAP, PACELC, Clocks, and Leases | `computing/systems/how-machines-agree/#ch7` |
+| 共识的前沿：EPaxos、灵活法定人数、HLC 与形式化验证 / Consensus Frontier: EPaxos, Flexible Quorums, HLC, and Verified Raft | `computing/systems/how-machines-agree/#ch10` |
+
 ### 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded
 
 `computing/systems/how-to-crack-an-encrypted-image/` · essay
@@ -7431,6 +7492,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
 
+### 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+`food/cooking/why-browning-tastes-good/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | `food/cooking/why-browning-tastes-good/#ch1` |
+| 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | `food/cooking/why-browning-tastes-good/#ch3` |
+| 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | `food/cooking/why-browning-tastes-good/#ch5` |
+| 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | `food/cooking/why-browning-tastes-good/#ch6` |
+| “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | `food/cooking/why-browning-tastes-good/#ch7` |
+| 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | `food/cooking/why-browning-tastes-good/#ch10` |
+
 ### 一块肉要煮多久 / How Long Food Takes to Cook
 
 `food/cooking/why-cooking-times-vary/` · essay
@@ -7457,6 +7531,32 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | `health/body/what-exercise-changes/#ch8` |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | `health/body/what-exercise-changes/#ch10` |
 
+### 人为什么会变老 / Why We Age
+
+`health/body/why-we-age/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 冈珀茨—梅克姆定律：死亡率每八年翻倍 / The Gompertz–Makeham law: mortality doubles every eight years | `health/body/why-we-age/#ch1` |
+| 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | `health/body/why-we-age/#ch2` |
+| 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | `health/body/why-we-age/#ch3` |
+| 可靠性理论：冗余用完的机器 / Reliability theory: machines that run out of redundancy | `health/body/why-we-age/#ch4` |
+| 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | `health/body/why-we-age/#ch8` |
+| 衰老研究的前沿（2026） / The frontier of ageing research (2026) | `health/body/why-we-age/#ch10` |
+
+### 体重为什么难减 / Why Weight Is Hard to Lose
+
+`health/body/why-weight-is-hard-to-lose/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | `health/body/why-weight-is-hard-to-lose/#ch2` |
+| 代谢适应：减重后消耗下降得比组织更多 / Metabolic adaptation: expenditure falls more than the lost tissue explains | `health/body/why-weight-is-hard-to-lose/#ch3` |
+| 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | `health/body/why-weight-is-hard-to-lose/#ch4` |
+| 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | `health/body/why-weight-is-hard-to-lose/#ch6` |
+| GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | `health/body/why-weight-is-hard-to-lose/#ch8` |
+| 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | `health/body/why-weight-is-hard-to-lose/#ch10` |
+
 ### 一条健康新闻该信几分 / How to Read a Medical Study
 
 `health/evidence/how-to-read-a-medical-study/` · essay
@@ -7470,6 +7570,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | `health/evidence/how-to-read-a-medical-study/#ch7` |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | `health/evidence/how-to-read-a-medical-study/#ch10` |
 
+### 药是怎么起作用的 / How Drugs Work
+
+`health/medicine/how-drugs-work/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 药物靶点与受体占位曲线 / Drug targets and receptor occupancy | `health/medicine/how-drugs-work/#ch2` |
+| 激动剂、部分激动剂与效价效能 / Agonists, partial agonists, potency, and efficacy | `health/medicine/how-drugs-work/#ch3` |
+| 口服吸收、首过效应与生物利用度 / Oral absorption, first-pass effect, and bioavailability | `health/medicine/how-drugs-work/#ch5` |
+| 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | `health/medicine/how-drugs-work/#ch6` |
+| 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | `health/medicine/how-drugs-work/#ch7` |
+| 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | `health/medicine/how-drugs-work/#ch10` |
+
 ### 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 
 `history/economy/why-the-industrial-revolution-started-in-britain/` · essay
@@ -7482,6 +7595,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | `history/economy/why-the-industrial-revolution-started-in-britain/#ch6` |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | `history/economy/why-the-industrial-revolution-started-in-britain/#ch7` |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | `history/economy/why-the-industrial-revolution-started-in-britain/#ch10` |
+
+### 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers
+
+`investment/basics/index-or-active/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 市值加权指数与自动调样 / Market-cap-weighted index construction and turnover | `investment/basics/index-or-active/#ch1` |
+| 股票回报右偏与少数大赢家 / Right-skewed stock returns and the handful of winners | `investment/basics/index-or-active/#ch4` |
+| 幸存者偏差与区分运气和本事 / Survivorship bias, mean reversion, and telling skill from luck | `investment/basics/index-or-active/#ch5` |
+| ETF 申购赎回机制与套利带 / ETF creation–redemption and the arbitrage band | `investment/basics/index-or-active/#ch7` |
+| 格罗斯曼–斯蒂格利茨悖论与主动/被动均衡 / The Grossman–Stiglitz paradox and the active–passive equilibrium | `investment/basics/index-or-active/#ch8` |
+| 指数与主动之争的前沿（2026 年 12 月） / Index vs. active: the frontier (December 2026) | `investment/basics/index-or-active/#ch10` |
 
 ### 一只股票值多少钱 / What a Stock Is Worth
 
@@ -7532,6 +7658,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 保证金、杠杆与中央清算 / Margin, leverage and central clearing | `investment/derivatives/a-fair-price-for-a-bet/#ch9` |
 | 套期保值、基差风险与名义本金 / Hedging, basis risk and notional amounts | `investment/derivatives/a-fair-price-for-a-bet/#ch10` |
 | 衍生品市场的前沿（2026 年 11 月） / The frontier of derivatives markets (November 2026) | `investment/derivatives/a-fair-price-for-a-bet/#ch11` |
+
+### 期权策略各自在赌什么 / What Each Option Strategy Bets On
+
+`investment/derivatives/how-option-strategies-pay/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 垂直价差与领口：用上限换成本 / Vertical spreads and collars: trading upside for cost | `investment/derivatives/how-option-strategies-pay/#ch3` |
+| 跨式、铁鹰与蝶式：赌波动还是赌区间 / Straddles, iron condors and butterflies: betting on movement vs range | `investment/derivatives/how-option-strategies-pay/#ch4` |
+| 日历价差与对角价差：赌时间与期限结构 / Calendar and diagonal spreads: betting on time and term structure | `investment/derivatives/how-option-strategies-pay/#ch5` |
+| 胜率高不等于期望为正：期权的概率与赔率 / High probability of profit is not positive expected value | `investment/derivatives/how-option-strategies-pay/#ch6` |
+| 期权保证金与资金效率：定义风险与裸卖 / Option margin and buying power: defined risk vs naked shorts | `investment/derivatives/how-option-strategies-pay/#ch7` |
+| 期权策略的前沿（2026 年 12 月） / Option strategies: the frontier (December 2026) | `investment/derivatives/how-option-strategies-pay/#ch10` |
 
 ### 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure
 
@@ -7839,6 +7978,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | `society/networks/how-small-choices-become-big-patterns/#ch5` |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | `society/networks/how-small-choices-become-big-patterns/#ch6` |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | `society/networks/how-small-choices-become-big-patterns/#ch7` |
+
+### 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+`society/population/why-fewer-babies/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | `society/population/why-fewer-babies/#ch2` |
+| 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | `society/population/why-fewer-babies/#ch3` |
+| 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | `society/population/why-fewer-babies/#ch4` |
+| 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | `society/population/why-fewer-babies/#ch5` |
+| 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | `society/population/why-fewer-babies/#ch7` |
+| 人口前沿（2026 年 12 月） / The population frontier (December 2026) | `society/population/why-fewer-babies/#ch10` |
 
 ### 一块硅片怎么把阳光变成电 / How a Solar Cell Turns Light into Current
 

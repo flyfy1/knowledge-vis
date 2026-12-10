@@ -318,6 +318,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>: <a href=\"../../software/how-kafka-stores-a-stream/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../how-a-database-keeps-its-promises/\">What a Database Transaction Actually Guarantees</a>: <a href=\"../how-a-database-keeps-its-promises/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>: <a href=\"../how-machines-agree/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>, <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../how-machines-agree/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/hashing/\">Hashing · Squeezing Any Input Into a Fixed Fingerprint</a>",
   "site.rel.2": "<a href=\"../a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>",

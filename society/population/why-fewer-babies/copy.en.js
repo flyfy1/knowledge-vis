@@ -356,6 +356,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Society & Collective Choice",
+  "site.crumb.sub": "Population & Family",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>",

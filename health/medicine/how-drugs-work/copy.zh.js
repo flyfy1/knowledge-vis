@@ -356,6 +356,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
+  "site.crumb.sub": "药物",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">酶 · 生物体内的催化剂</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",

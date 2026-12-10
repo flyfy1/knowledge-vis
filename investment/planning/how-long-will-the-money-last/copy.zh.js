@@ -367,6 +367,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../derivatives/what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>：<a href=\"../../derivatives/what-the-wheel-earns/#ch7\">该文第 7 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.3": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../society/population/why-fewer-babies/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
   "site.rel.2": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",

@@ -284,21 +284,27 @@ Buffer solutions & buffer capacity
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
 Chemical equilibrium · dynamic balance and Le Chatelier
+Maillard vs caramelisation: two browning routes
 Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
 Endopeptidases and exopeptidases working together
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
+The 100 °C water wall: dry first, brown second
+pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
 Why soy sauce uses wheat
 Umami and umami synergy
+The aroma window: why too much heat burns aroma
 Still cooking off the heat: carry-over and resting
 The relay in brine: lactic bacteria then yeast
 Salt, water activity and what can grow
 Odour activity value: what you smell is not what is most abundant
+Searing does not seal in juices; reverse searing
 Why soy sauce is brown
 Killing bacteria is temperature times time: D and z values
+The frontier of browning science: asparaginase, PEF and vision control
 Century egg: alkali soaking into an egg
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Where soy sauce aroma comes from
@@ -350,9 +356,12 @@ Photosynthesis
 The action potential · an all-or-none nerve pulse
 Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
+Dynamic energy balance: weight approaches a new level instead of falling in a line
+Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
 The forgetting curve
+The Gompertz–Makeham law: mortality doubles every eight years
 Habits and goal-directed action: do you still act once the outcome is devalued?
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
@@ -366,10 +375,13 @@ Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
 The two parts of a tantrum: anger peaks first, distress lasts
 Working memory & attention
+Agonists, partial agonists, potency, and efficacy
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
+The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
+Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
 Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
@@ -379,9 +391,12 @@ Striatum and dopamine: how prediction errors stamp in an action
 How long and how often tantrums usually are
 VO2max: the product of an oxygen chain
 Zero-order elimination of alcohol
+Antagonistic pleiotropy: early gain, late cost
+Appetite feedback: leptin, ghrelin and a body that defends its lower limit
 Defaults and choice architecture: not choosing is a choice
 The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
+Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
 How long a habit takes: the asymptotic curve and where "21 days" came from
 Protection against infection vs severe disease
@@ -392,6 +407,8 @@ Surrogate endpoints: a better number is not a healthier person
 The vocabulary spurt: acceleration without a switch
 The bystander effect and diffusion of responsibility
 Co-regulation: the still face, mismatch and repair
+Liver enzyme interactions, grapefruit juice, and prodrugs
+Low-fat versus low-carb: what the diet trials found
 Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
@@ -399,13 +416,17 @@ Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
 Schedules of reinforcement: why variable rewards are the hardest to quit
+Reliability theory: machines that run out of redundancy
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
+Why antibiotics do not work on viruses
 The dose curve of exercise and lifespan
 Fever as a raised set point
+GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
 Context and habit discontinuity: change the setting and the habit loosens
 Language input: child-directed speech, conversational turns and the word gap
+Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
 Overconfidence and calibration: 90% intervals that are too narrow
 The peak–end rule and duration neglect: memory is not experience
@@ -414,6 +435,7 @@ Pluralistic ignorance: everyone thinks everyone else agrees
 Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 The vaccinated share of cases
+The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
@@ -422,10 +444,12 @@ The frontier of exercise science (2026)
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 The frontier of medical evidence (2026)
+Pharmacology frontier: beyond small-molecule keys (2026)
 Review workload and target retention
 The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
+The frontier of weight-loss research (2026)
 The replication record of behavioural science: what held up
 Cardiac output = heart rate × stroke volume
 The frontier of discipline research (2026)
@@ -589,6 +613,7 @@ SQLite file format: the 100-byte header and pages
 TCP congestion control · probe and back off
 What renderer.render() does each frame
 The transformer block
+Two Generals and FLP Impossibility
 The 24 Pins of USB-C and the CC Line
 Where USB Storage Sits: Two Stacks and a Bridge Chip
 V8 4-tier execution pipeline & lazy parsing
@@ -625,6 +650,7 @@ PCIe Lanes and Generations: x16, x4 and the Rate of Each Generation
 PostgreSQL Cost-Based Planner & Scan Crossover
 Pixel clock and blanking, from real timing tables
 Prediction is compression: why next-token prediction learns knowledge
+Majority Intersection and Paxos
 JSX and React Element objects
 RESP wire framing & pipelining
 The reset vector: the first instruction at 0xFFFFFFF0
@@ -668,6 +694,7 @@ TLPs: the Packets and Headers of PCIe
 8 KiB Slotted Pages & HOT Updates
 Proof of work, block intervals and difficulty adjustment
 PSU efficiency and 80 PLUS
+Raft: Leader Election, Log Replication, and Figure 8
 Fiber linked list and double buffering
 redisObject, 44-byte embstr & listpack
 Residual connections and layer normalisation
@@ -706,6 +733,7 @@ JWTs, ID tokens and JWKS verification
 kubelet sync loop, probes and QoS eviction
 Kafka replication: ISR, high watermark, leader epochs & acks
 Known-Plaintext Oracle & Collision Probability
+Linearizability, Sequential Consistency, and CRDTs
 Optimization pass pipeline & fixed-point iteration
 The Memory Wall and Little's Law
 Where knowledge lives: feed-forward layers as key–value memories
@@ -739,6 +767,7 @@ Branch target buffer and return address stack
 Cache as RAM, and where boot time goes
 Write-back, write-through and the write buffer
 Catastrophic cancellation and summation
+CAP, PACELC, Clocks, and Leases
 Today's Motherboard: CPU Lanes and the Chipset Uplink
 Pre-Paint & the four Property Trees
 The slowest instruction sets the clock
@@ -788,6 +817,7 @@ Bank groups and tCCD_L
 What each level does: inclusive, exclusive and the shared L3
 PaintRecord display lists & the layer explosion trap
 Chunkwise Training & State Space Duality
+Consensus Frontier: EPaxos, Flexible Quorums, HLC, and Verified Raft
 Incentives, selfish mining and the cost of a 51% attack
 cgroups v2 CPU throttling and tail stalls
 How hundreds of amps get into the die
@@ -1066,11 +1096,13 @@ Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
 Schelling's segregation model: mild preferences, strong patterns
+Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
 Vowel space · formants F1 and F2
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
+The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
@@ -1082,9 +1114,11 @@ Bank runs and deposit insurance
 Duverger's tendency
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Phono-semantic compounds: a meaning class and a worn sound hint
+Population momentum: the people already born set the next decades
 Small-world networks and six degrees
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
+The demographic transition and why fertility falls
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
 Redundancy and entropy rate of language
@@ -1096,6 +1130,7 @@ The Condorcet paradox (majority cycles)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Prepaying: shorten the term or lower the payment
+How much pro-natal policies achieve
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
@@ -1104,6 +1139,7 @@ Explaining the Industrial Revolution: A Ledger and the Frontier
 Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
+The population frontier (December 2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
@@ -1120,6 +1156,7 @@ How to read a claim that a system is fair
 Demand-pull and cost-push: two kinds of inflation
 The balance of payments and the FX market
 Bubbles and the resale option
+Market-cap-weighted index construction and turnover
 Risk aversion and the certainty equivalent: why buy insurance that loses on average
 Collateral, haircuts and repo
 One curve, two readings: why expectations and the term premium cannot be told apart
@@ -1146,6 +1183,7 @@ Solow Model: Steady State, Convergence and the Limits of Capital
 Supply & demand equilibrium
 Tariff incidence
 How a tax is shared: only elasticities matter
+Vertical spreads and collars: trading upside for cost
 Wages and marginal product
 The Wheel (sell puts, take assignment, sell calls)
 The accelerator principle
@@ -1158,6 +1196,7 @@ Fire sales and liquidity spirals
 Holding-period return, roll-down and the forward as break-even
 Housing supply elasticity and zoning
 Non-rival Ideas and Semi-endogenous Growth
+Straddles, iron condors and butterflies: betting on movement vs range
 The market for lemons and adverse selection
 Leverage and the equity cushion
 The limits to arbitrage
@@ -1170,6 +1209,7 @@ Payment rails and settlement finality
 The Phillips curve's slope: evidence that it flattened, shifted and bends
 Nominal vs Real, Chained Fisher & Substitution Bias
 Own-currency vs foreign-currency debt
+Right-skewed stock returns and the handful of winners
 Scarcity pricing with near-vertical demand
 Sharpe ratio and the capital market line
 Tariff welfare and the optimal tariff
@@ -1179,6 +1219,7 @@ Withdrawal rate and depletion time
 The Diamond–Dybvig run game: two equilibria
 One-step binomial: replication and risk-neutral probability
 Is bitcoin money? The unit-of-account test
+Calendar and diagonal spreads: betting on time and term structure
 Shiller's cyclically adjusted P/E (CAPE)
 Oligopoly: Cournot, Bertrand and the HHI
 Covered call and short put: the same payoff
@@ -1187,6 +1228,7 @@ Estimation error: why optimal portfolios are unstable
 The gamma–theta trade-off: time decay is the rent on gamma
 Inflation expectations: anchored and de-anchored
 Death spirals, mandates and underwriting
+Survivorship bias, mean reversion, and telling skill from luck
 The marginal abatement cost curve and the equimarginal principle
 Marginal and average tax rates, and notches
 Why cycles oscillate: multiplier–accelerator
@@ -1201,7 +1243,7 @@ Sunk cost
 ACM and Kim–Wright: two estimates of the term premium
 The trilemma and exchange-rate regimes
 The user cost of housing and the price-to-rent ratio
-How the VIX is computed: from a strip of options to 30-day variance
+From a strip of options to 30-day variance (how the VIX is computed)
 Wright's Law: Each Doubling of Output Cuts Cost
 Yield curve, spot and forward rates
 Common holdings and fire-sale contagion
@@ -1212,6 +1254,7 @@ Deductible menus and screening
 Choosing a strike by delta
 Demographics and Growth: After the Working-Age Peak
 The equity risk premium
+ETF creation–redemption and the arbitrage band
 Free entry, sunk costs and contestable markets
 Annualised Rates, Base Effects, Seasonal Adjustment & Revisions
 Convexity, immunisation and the barbell
@@ -1220,6 +1263,7 @@ Interest-rate risk in the banking book: unrealised losses and uninsured deposits
 Inventory cycles and the bullwhip effect
 IV crush: event volatility around earnings
 Payment caps, down payments and credit-driven prices
+High probability of profit is not positive expected value
 Pay-as-you-go pensions and the dependency ratio
 The social cost of carbon and the discount-rate dispute
 How a stablecoin keeps its peg: reserves, redemption and arbitrage
@@ -1242,12 +1286,14 @@ Deflation and debt deflation: Japan and China
 Export controls and chokepoints
 Foreign-currency debt and balance-sheet effects
 Geometric Brownian motion and volatility
+The Grossman–Stiglitz paradox and the active–passive equilibrium
 Population, urbanisation and how much gets built
 Institutions, Catch-up and the Middle-Income Trap
 Level, slope and curvature
 Longevity risk and annuities
 The missing money and capacity payments
 Network effects and critical mass
+Option margin and buying power: defined risk vs naked shorts
 Purchasing Power Parity, Mean vs Median & Gini Coefficient
 Premium is not profit: equity = cash + stock − option liability
 Price controls and shortages
@@ -1276,6 +1322,7 @@ The fiscal multiplier
 Housing as asset and collateral: the price–credit loop
 Seigniorage and hyperinflation
 Incentives
+Index vs. active: the frontier (December 2026)
 Is an inversion rate-cut expectations or a low term premium?
 The Kelly criterion
 U-3 vs U-6 Unemployment, Beveridge Curve & Okun's Law
@@ -1284,6 +1331,7 @@ LCOE and the capture price
 Lock-in, path dependence and switching costs
 Measuring pass-through
 Moral hazard, co-payment and principal–agent
+Option strategies: the frontier (December 2026)
 Position Greeks: reading a strategy as net delta, gamma, theta and vega
 The renminbi fixing and the managed float
 The Taylor rule and the neutral rate r*

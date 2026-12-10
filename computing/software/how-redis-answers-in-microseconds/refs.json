@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {
