@@ -7,7 +7,7 @@ docTitle: 一次函数 · 斜率是陡缓，截距是起点 —— 一步一交�
 back: ← 知识索引
 pageTitle: 一次函数 · 直线与它的方程
 tagline: y = kx + b 不是符号游戏：k 是每走一步抬高多少（坡的陡缓），b 是还没出发就站在多高（起点）。这一页把直线和它那行方程一一对上——拖直线，方程跟着变；拖方程，直线跟着动，你会发现这本来就是同一件事的两面。
-foot: visual.integ.life · 一次函数 Linear Functions —— 一步一交互系列
+foot: knowledge.integ.life · 一次函数 Linear Functions —— 一步一交互系列
 sep: 、
 :::
 

@@ -13,7 +13,7 @@ nav2: 2 I：记账
 nav3: 3 D：看趋势
 nav4: 4 稳定性检查
 nav5: 5 收束
-foot: visual.integ.life · 反馈控制 Feedback Control
+foot: knowledge.integ.life · 反馈控制 Feedback Control
 settleNA: 未收敛
 seconds: " s"
 :::

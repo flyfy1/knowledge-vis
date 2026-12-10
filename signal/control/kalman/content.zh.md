@@ -7,7 +7,7 @@ docTitle: 卡尔曼滤波 · 怎样结合预测与测量 · 一步一交互
 back: ← 知识索引
 pageTitle: 卡尔曼滤波 · 用测量修正预测
 tagline: 手机定位会抖动，我们却想知道人实际在哪。卡尔曼滤波先用运动模型预测位置，再用传感器的新测量修正预测。模型是对运动规律的简化描述；预测和测量各可能偏多少，决定修正多少。本页用可重复生成的模拟数据演示这个过程。
-foot: visual.integ.life · 卡尔曼滤波 Kalman Filter —— 一步一交互系列
+foot: knowledge.integ.life · 卡尔曼滤波 Kalman Filter —— 一步一交互系列
 lgTruth: 真实位置
 lgMeas: 测量（十字标）
 lgEst: 卡尔曼估计

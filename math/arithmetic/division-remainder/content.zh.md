@@ -7,7 +7,7 @@ docTitle: 除法与余数 · 分公平，剩下的叫余数 —— 一步一交�
 back: ← 知识索引
 pageTitle: 除法与余数 · 分公平，剩下的叫余数
 tagline: 乘法是把东西合起来数，除法是把东西分开来数。分得完是运气，分不完才是常态——剩下的那一点点有个名字，叫余数。这一页从头发糖果开始：商、余数、被除数、除数全在盘子里看得见，最后收成一本谁都能自己验的账：被除数 = 除数 × 商 + 余数。
-foot: visual.integ.life · 除法与余数 Division & Remainders —— 一步一交互系列
+foot: knowledge.integ.life · 除法与余数 Division & Remainders —— 一步一交互系列
 :::
 
 ## 分糖果：分不完的那一颗 {#step0 h2=s0t}

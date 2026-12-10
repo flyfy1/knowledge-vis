@@ -7,7 +7,7 @@ docTitle: Complex Numbers · Multiplying by i Is a 90° Turn — One Interaction
 back: ← Knowledge Index
 pageTitle: Complex Numbers · Multiplication Is Rotation Plus Scaling
 tagline: In the textbook, i drops out of the sky: “define i² = −1”. You memorise it, you can compute with it, but you never learn what it is. This page tells it differently: first bring numbers back from a line onto a plane — a complex number (a number of the form a + bi, with a and b real) is a point on the plane, an arrow; addition slides the arrow, multiplication rotates and scales it. Then i² = −1 needs no memorising: multiplying by i is a 90° turn, and two turns point you exactly at −1. Every modulus, argument, sum and product on this page is computed on the spot from (a, b) alone — picture and readout share one source.
-foot: visual.integ.life · Complex Numbers —— one interaction at a time
+foot: knowledge.integ.life · Complex Numbers —— one interaction at a time
 :::
 
 ## The Number Line Is Not Enough: Where Does the Solution of x² = −1 Stand? {#step0 h2=s0t}

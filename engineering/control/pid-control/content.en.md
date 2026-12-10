@@ -13,7 +13,7 @@ nav2: 2 I: memory
 nav3: 3 D: trend
 nav4: 4 Stability check
 nav5: 5 Wrap-up
-foot: visual.integ.life · Feedback Control
+foot: knowledge.integ.life · Feedback Control
 settleNA: not settled
 seconds: " s"
 :::

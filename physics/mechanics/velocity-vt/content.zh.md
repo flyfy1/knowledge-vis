@@ -7,7 +7,7 @@ docTitle: 速度与 v-t 图 · 线下面的面积就是走过的路 —— 一�
 back: ← 知识索引
 pageTitle: 速度与 v-t 图 · 面积就是路
 tagline: 速度会变的时候，走过的路怎么算？这一页先赛一场跑，再把同一场比赛画成两种图：x-t 图和 v-t 图。最后你会发现，v-t 图下面的面积不是装饰——把图切成小条一条条加起来，路自己就出来了。这是高中积分的第一颗种子，先把手感种下。
-foot: visual.integ.life · 速度与 v-t 图 Velocity-Time Graphs —— 一步一交互系列
+foot: knowledge.integ.life · 速度与 v-t 图 Velocity-Time Graphs —— 一步一交互系列
 :::
 
 ## 赛跑：跑道和图，讲的是同一场比赛 {#step0 h2=s0t}

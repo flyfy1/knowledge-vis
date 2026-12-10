@@ -341,5 +341,5 @@ window.ESSAY_COPY.zh = {
   /* ── footer ── */
   "foot.models": "文中的模型：水平加运气的两次测验（均值回归）、规模不同的学校平均分（棣莫弗的平方根关系）、带关闭门槛的随机收益基金（幸存者偏差）、独立的零效应检验（多重比较）、两组加权平均（辛普森悖论）、一万人的期望计数（基础比率、相对与绝对风险）、对数正态收入（平均数与中位数）、按指标模仿的演化模型（古德哈特定律）。随机部分都用固定种子，每次打开看到的一样。它们都是教学用的简化。",
   "foot.sources": "真实数字的出处：卡尼曼与飞行教官见 Tversky & Kahneman (1974), Science 185:1124，以及 Kahneman (2011),《思考，快与慢》第 17 章；学校数据见 Wainer (2007), “The Most Dangerous Equation”, American Scientist 95(3)；Wald 的故事及其可信度见 AMS Feature Column, “The Legend of Abraham Wald” (2016)；软糖见 xkcd 882；肾结石数据见 Charig et al. (1986), BMJ 292:879；1995 年避孕药警告的后果见 Del Bono, Francesconi & Best (2011), University of Essex Discussion Paper 696；血栓的绝对风险见 Drife (2001), BMJ 323:119；Goodhart (1975) 与 Strathern (1997), European Review 5(3)。",
-  "foot.site": "概率与统计 · visual.integ.life"
+  "foot.site": "概率与统计 · knowledge.integ.life"
 };

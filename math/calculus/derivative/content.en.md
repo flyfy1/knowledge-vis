@@ -7,7 +7,7 @@ docTitle: The Derivative · Squeezing an Interval into a Point — One Interacti
 back: ← Knowledge index
 pageTitle: The Derivative · Squeezing an Interval into a Point
 tagline: Everyone can compute an average velocity — but how fast is it at this very instant? Shrink the interval toward a single point: the two ends of a secant line close in, its slope is forced toward the tangent slope — and the number it is forced to is the derivative.
-foot: visual.integ.life · The Derivative —— one interaction per step
+foot: knowledge.integ.life · The Derivative —— one interaction per step
 cT: Time t (s)
 cS: Displacement s (m)
 cSec: secant

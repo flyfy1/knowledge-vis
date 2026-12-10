@@ -7,7 +7,7 @@ docTitle: Exponentials & Logarithms · Multiply It Out, Ask It Back — One Inte
 back: ← Knowledge Index
 pageTitle: Exponentials & Logarithms · Multiply Out, Ask Back
 tagline: Some growth is not “add a bit each time” but “multiply by the same factor each time” — unremarkable at first, explosive later. That is the exponential. And the logarithm, for all its intimidating notation, is just the exponential question turned around: if 2 raised to some power gives 8, the logarithm is that power. Every number on this page is computed on the spot with Math.pow / Math.log: values that come out exact are stated exactly, values that do not are always marked ≈ — never dressed up as exact.
-foot: visual.integ.life · Exponentials & Logarithms —— one interaction at a time
+foot: knowledge.integ.life · Exponentials & Logarithms —— one interaction at a time
 :::
 
 ## The Doubling World: It Is Multiply, Not Add {#step0 h2=s0t}

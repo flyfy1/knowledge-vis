@@ -7,7 +7,7 @@ docTitle: Sampling & Aliasing · One Interaction at a Time
 back: ← Knowledge Index
 pageTitle: Sampling & Aliasing
 tagline: Why can a wheel turn backwards on video? How do equally spaced samples differ from the continuous world between them? Compare sine, wheel and image examples, then test reconstruction under a known bandlimit.
-foot: visual.integ.life · Sampling & Aliasing — one interaction at a time
+foot: knowledge.integ.life · Sampling & Aliasing — one interaction at a time
 :::
 
 ## Which way is this wheel actually turning? {#step0 h2=s0t}

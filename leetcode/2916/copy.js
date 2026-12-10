@@ -98,5 +98,5 @@ window.LEETCODE_COPY = {
   takeaway:['你真正可以带走的解题方法','The reusable idea'],
   takeawayBody:['不是先猜数据结构，而是先问：能否按一个端点分组？加入一个元素时，哪些状态会改变？这些状态是否连续？目标函数变化后，需要保留哪些汇总量？当答案变成「连续区间更新 + 可合并的统计」时，线段树才自然出现。','Start by asking: can one endpoint partition the work? Which states change when one element arrives? Are they contiguous? What summaries does the change in the objective require? When the answers become “interval updates plus mergeable summaries,” the segment tree follows naturally.'],
   relatedSorting:['大 O：看算法的工作量怎样增长 →','Big O: see how algorithmic work grows →'],relatedDivide:['分而治之：从归并看递归与合并 →','Divide and conquer: explore splitting and merging →'],
-  foot:['visual.integ.life · LeetCode 2916 · 题解代码：Python','visual.integ.life · LeetCode 2916 · Solution language: Python']
+  foot:['knowledge.integ.life · LeetCode 2916 · 题解代码：Python','knowledge.integ.life · LeetCode 2916 · Solution language: Python']
 };

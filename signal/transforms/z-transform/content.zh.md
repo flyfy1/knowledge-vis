@@ -7,7 +7,7 @@ docTitle: Z 变换 · 把 s 平面卷成单位圆 · 一步一交互
 back: ← 知识索引
 pageTitle: Z 变换 · 单位圆
 tagline: 拉普拉斯页的终章里，有一颗点沿着虚轴滑动，它的像始终落在一个圆上——那不是彩蛋，那是离散世界的整张地图。离散信号没有连续时间，它的变换不住在平面上，住在一个圆里：把 s 平面按 z = e^{sT} 卷起来，左半平面卷进单位圆内，虚轴卷成圆周，收敛域变成圆环，稳定性变成一句话。
-foot: visual.integ.life · Z 变换 Z-Transform —— 一步一交互系列
+foot: knowledge.integ.life · Z 变换 Z-Transform —— 一步一交互系列
 :::
 
 ## 把平面卷起来 {#step0 h2=s0t}

@@ -13,7 +13,7 @@ nav2: 2 三组说话人
 nav3: 3 拿男性模板去认
 nav4: 4 整体缩放
 nav5: 5 收束
-foot: visual.integ.life · 元音空间 Vowel Space
+foot: knowledge.integ.life · 元音空间 Vowel Space
 :::
 
 ## 基频定音高，共振峰定元音 {#step0 h2=s0t}

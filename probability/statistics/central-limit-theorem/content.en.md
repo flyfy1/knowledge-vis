@@ -7,7 +7,7 @@ docTitle: Central Limit Theorem · Averages Always Become Bell-Shaped · Step by
 back: ← Knowledge Index
 pageTitle: Central Limit Theorem
 tagline: Whatever a single random variable looks like — flat, skewed, bimodal — average enough of them and the result is always bell-shaped. Roll the dice yourself, swap parent distributions, drag the sample size, and verify three things live: the center of the average never moves, its spread shrinks as σ/√n, and the shape is independent of the parent (condition: finite variance). Two symbols first: μ is the "center" (the theoretical mean) and σ is the "width" (the standard deviation — how spread out the values are); step 1 shows where both symbols come from.
-foot: visual.integ.life · Central Limit Theorem CLT —— a step-by-step interactive series
+foot: knowledge.integ.life · Central Limit Theorem CLT —— a step-by-step interactive series
 :::
 
 ## The Metamorphosis of Dice Averages {#step0 h2=s0t}

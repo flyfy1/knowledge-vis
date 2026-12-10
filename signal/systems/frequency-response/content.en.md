@@ -7,7 +7,7 @@ docTitle: Frequency Response & Filters · The Picky Box · One Interaction per S
 back: ← Knowledge Index
 pageTitle: Frequency Response & Filters · The Picky Box
 tagline: An LTI box answers a sine wave with a sine wave of the same frequency — only scaled, only delayed. Plot the pass rate |H(ω)| and the lateness φ(ω) against frequency and you have the box’s entire character: its frequency response. It is both a system’s medical report and a filter’s blueprint — filtering is just being picky by frequency. Every curve on this page is measured and computed live.
-foot: visual.integ.life · Frequency Response & Filters — one interaction per step
+foot: knowledge.integ.life · Frequency Response & Filters — one interaction per step
 :::
 
 ## A box that is picky by frequency {#step0 h2=s0t}

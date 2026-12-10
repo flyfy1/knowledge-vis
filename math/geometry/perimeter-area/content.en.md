@@ -7,7 +7,7 @@ docTitle: Perimeter vs Area · The Rope and the Tiles — One Interaction at a T
 back: ← Knowledge Index
 pageTitle: Perimeter vs Area · The Rope and the Tiles
 tagline: A 24-metre rope fences a garden plot. Reshape it — does the land inside stay the same size? This page untangles the most common mix-up in primary maths: perimeter and area are not the same thing. Perimeter is the rope around the edge; area is the tiles covering the inside. The same rope, pulled flatter, encloses far less — and the same area can need a rope more than twice as long.
-foot: visual.integ.life · Perimeter & Area —— one interaction at a time
+foot: knowledge.integ.life · Perimeter & Area —— one interaction at a time
 :::
 
 ## One Rope: the Perimeter Stays, the Area Moves {#step0 h2=s0t}

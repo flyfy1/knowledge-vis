@@ -6,7 +6,7 @@ lang: en
 back: ← Knowledge Index
 pageTitle: Monte Carlo
 tagline: Uniform points in a square estimate the circle’s area ratio π/4. Start with estimating π, then compare repeated estimates and the effect of sample count before exploring other areas, needles and higher dimensions.
-foot: visual.integ.life · Monte Carlo — one interaction at a time
+foot: knowledge.integ.life · Monte Carlo — one interaction at a time
 play: Start dropping
 :::
 

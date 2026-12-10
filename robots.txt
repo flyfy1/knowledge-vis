@@ -1,4 +1,4 @@
-# visual.integ.life: all crawlers welcome, search engines and AI crawlers included
+# knowledge.integ.life: all crawlers welcome, search engines and AI crawlers included
 User-agent: *
 Allow: /
 
@@ -27,4 +27,4 @@ User-agent: cohere-ai
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://visual.integ.life/sitemap.xml
+Sitemap: https://knowledge.integ.life/sitemap.xml

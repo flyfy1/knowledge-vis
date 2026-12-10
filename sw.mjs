@@ -1,4 +1,4 @@
-/* Offline service worker for visual.integ.life. See specs/offline.md.
+/* Offline service worker for knowledge.integ.life. See specs/offline.md.
    Served as .mjs on purpose: Cloudflare edge-caches *.js for 4 h, but not *.mjs, so a new deploy's
    worker reaches browsers on their next navigation. Loaded as a classic worker (no import/export).
    RELEASE and SHELL are stamped by scripts/inject-offline.cjs in the publication package only. */

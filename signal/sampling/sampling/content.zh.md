@@ -7,7 +7,7 @@ docTitle: 采样与混叠 · 一步一交互
 back: ← 知识索引
 pageTitle: 采样与混叠
 tagline: 车轮为什么会在视频里倒转？按固定间隔记录的点，与点之间的连续世界有何区别？用正弦、车轮和图像比较采样与显示，再检查已知带限下的重建条件。
-foot: visual.integ.life · 采样与混叠 Sampling & Aliasing —— 一步一交互系列
+foot: knowledge.integ.life · 采样与混叠 Sampling & Aliasing —— 一步一交互系列
 :::
 
 ## 这个轮子，到底在往哪边转？ {#step0 h2=s0t}

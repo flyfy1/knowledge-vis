@@ -7,7 +7,7 @@ docTitle: Linear Functions · Slope Is Steepness, Intercept Is the Start — One
 back: ← Knowledge Index
 pageTitle: Linear Functions · A Line and Its Equation
 tagline: y = kx + b is not symbol juggling: k is how much you rise for each step forward (the steepness of the ramp), and b is how high you already stand before moving (the starting height). This page matches every line to its equation one-to-one — drag the line and the equation follows; drag the equation and the line follows. Two views of the same thing.
-foot: visual.integ.life · Linear Functions 一次函数 — One Interaction at a Time series
+foot: knowledge.integ.life · Linear Functions 一次函数 — One Interaction at a Time series
 sep: ", "
 :::
 

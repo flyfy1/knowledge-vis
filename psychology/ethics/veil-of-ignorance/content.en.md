@@ -13,7 +13,7 @@ nav2: 2 Maximin
 nav3: 3 Risk attitude
 nav4: 4 Cost of levelling
 nav5: 5 Wrap-up
-foot: visual.integ.life · The Veil of Ignorance
+foot: knowledge.integ.life · The Veil of Ignorance
 posLabel: position
 :::
 

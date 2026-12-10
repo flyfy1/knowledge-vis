@@ -32,12 +32,12 @@ try {
   const home = read('index.html');
   assert.ok(!home.includes('href="data:,"'), 'placeholder icon replaced');
   assert.equal((home.match(/rel="icon"/g) || []).length, 2);
-  assert.ok(home.includes('<link rel="canonical" href="https://visual.integ.life/">'));
+  assert.ok(home.includes('<link rel="canonical" href="https://knowledge.integ.life/">'));
   assert.ok(home.includes('<meta property="og:description" content="首页简介">'));
   assert.equal((home.match(/name="description"/g) || []).length, 1, 'existing description kept, not duplicated');
   assert.ok(home.includes('<meta property="og:type" content="website">'));
   assert.ok(home.includes('<meta name="twitter:card" content="summary_large_image">'));
-  assert.ok(home.includes('<meta property="og:image" content="https://visual.integ.life/og-image.png">'));
+  assert.ok(home.includes('<meta property="og:image" content="https://knowledge.integ.life/og-image.png">'));
   assert.ok(!home.includes('integ-sisters'), 'no footer on the index');
 
   const lesson = read('physics/a/lesson/index.html');
@@ -50,7 +50,7 @@ try {
   assert.ok(lesson.trimEnd().endsWith('</body></html>'));
 
   const edition = read('variants/claude-code/lesson/index.html');
-  assert.ok(edition.includes('<link rel="canonical" href="https://visual.integ.life/physics/a/lesson/">'), 'edition canonical is the original');
+  assert.ok(edition.includes('<link rel="canonical" href="https://knowledge.integ.life/physics/a/lesson/">'), 'edition canonical is the original');
   assert.ok(edition.includes('<meta name="description" content="English summary" id="metaDesc">'), 'empty description filled in place, en by html lang');
   assert.equal((edition.match(/name="description"/g) || []).length, 1);
 

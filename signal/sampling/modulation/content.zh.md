@@ -7,7 +7,7 @@ docTitle: 调制与频移 · 把信号搬上高频运走 · 一步一交互
 back: ← 知识索引
 pageTitle: 调制与频移 · 把信号搬上高频运走
 tagline: 声音本身跑不远，还都挤在同一段低频里。调制做的事，是把消息的频谱整包搬到一条高频载波旁边运走，到站再原样搬回来——时域里乘一个余弦，频域里就是一次搬家。AM 搬的是幅度的形状，FM 搬的是频率的摆动；从矿石收音机到 WiFi，搬运工从未换人。本页每张频谱都由真采样 FFT 当场算出，每次解调都逐点真算。
-foot: visual.integ.life · 调制与频移 Modulation & Frequency Shifting —— 一步一交互系列
+foot: knowledge.integ.life · 调制与频移 Modulation & Frequency Shifting —— 一步一交互系列
 :::
 
 ## 声音住在低频，却要搬去高频住 {#step0 h2=s0t}

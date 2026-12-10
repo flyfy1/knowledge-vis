@@ -96,7 +96,7 @@ try {
     assert.doesNotMatch(html, /location\.replace|http-equiv="refresh"/, 'no redirect');
     assert.ok(html.includes('<a href="' + alt + '" hreflang="' + back + '"'), 'plain link to the other language');
     assert.deepEqual([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map(m => m[1] + ' ' + m[2]),
-      ['zh-Hans https://visual.integ.life/bio/blood/', 'en https://visual.integ.life/en/bio/blood/', 'x-default https://visual.integ.life/en/bio/blood/']);
+      ['zh-Hans https://knowledge.integ.life/bio/blood/', 'en https://knowledge.integ.life/en/bio/blood/', 'x-default https://knowledge.integ.life/en/bio/blood/']);
   }
   assert.doesNotMatch(read('en/variants/alt/blood/index.html'), /hreflang="x-default"/, 'an alternate edition is not canonical: no hreflang');
   // Home: description in each language (the English one from the intro line), dictionary read from the inline script.
@@ -116,15 +116,15 @@ try {
   meta.inject(root);
   const count = sitemap.build(root, {'bio/blood/app.js': '2026-12-01T10:00:00+08:00'}).count;
   zh = read('bio/blood/index.html'); en = read('en/bio/blood/index.html');
-  assert.match(en, /<link rel="canonical" href="https:\/\/visual\.integ\.life\/en\/bio\/blood\/">/);
-  assert.match(zh, /<link rel="canonical" href="https:\/\/visual\.integ\.life\/bio\/blood\/">/);
+  assert.match(en, /<link rel="canonical" href="https:\/\/knowledge\.integ\.life\/en\/bio\/blood\/">/);
+  assert.match(zh, /<link rel="canonical" href="https:\/\/knowledge\.integ\.life\/bio\/blood\/">/);
   assert.match(en, /<meta name="description" content="The route of a drop of blood">/);
   assert.match(zh, /<meta name="description" content="一滴血的路线">/);
-  assert.match(read('en/variants/alt/blood/index.html'), /<link rel="canonical" href="https:\/\/visual\.integ\.life\/en\/bio\/blood\/">/);
-  assert.match(read('variants/alt/blood/index.html'), /<link rel="canonical" href="https:\/\/visual\.integ\.life\/bio\/blood\/">/);
+  assert.match(read('en/variants/alt/blood/index.html'), /<link rel="canonical" href="https:\/\/knowledge\.integ\.life\/en\/bio\/blood\/">/);
+  assert.match(read('variants/alt/blood/index.html'), /<link rel="canonical" href="https:\/\/knowledge\.integ\.life\/bio\/blood\/">/);
   const [article, crumbs] = lds(en);
-  assert.equal(article.inLanguage, 'en'); assert.equal(article.url, 'https://visual.integ.life/en/bio/blood/'); assert.equal(article.headline, 'Blood Circulation');
-  assert.deepEqual(crumbs.itemListElement.map(i => i.item), ['https://visual.integ.life/en/', 'https://visual.integ.life/en/?category=bio', 'https://visual.integ.life/en/bio/blood/']);
+  assert.equal(article.inLanguage, 'en'); assert.equal(article.url, 'https://knowledge.integ.life/en/bio/blood/'); assert.equal(article.headline, 'Blood Circulation');
+  assert.deepEqual(crumbs.itemListElement.map(i => i.item), ['https://knowledge.integ.life/en/', 'https://knowledge.integ.life/en/?category=bio', 'https://knowledge.integ.life/en/bio/blood/']);
   assert.equal(lds(zh)[0].inLanguage, 'zh-CN');
   assert.ok(en.includes('More from Integ Life') && !en.includes('的其他作品') && zh.includes('的其他作品') && !zh.includes('More from Integ Life'), 'footer in the page language only');
   const lcEn = read('en/leetcode/7/index.html'), lcZh = read('leetcode/7/index.html');
@@ -136,21 +136,21 @@ try {
   const homeEn = read('en/index.html'), homeZh = read('index.html');
   assert.ok(homeEn.includes('<summary>All pages (2)</summary>') && homeEn.includes('<li><a href="/en/bio/blood/">Blood Circulation</a></li>') && homeEn.includes('<li><a href="/bio/draft/">Half done</a></li>'));
   assert.ok(homeZh.includes('<summary>全部页面 (2)</summary>') && homeZh.includes('<li><a href="/bio/blood/">血液循环</a></li>') && !homeZh.includes('Blood Circulation'));
-  assert.equal(lds(homeEn)[0].url, 'https://visual.integ.life/en/'); assert.equal(lds(homeEn)[0].inLanguage, 'en');
+  assert.equal(lds(homeEn)[0].url, 'https://knowledge.integ.life/en/'); assert.equal(lds(homeEn)[0].inLanguage, 'en');
   // The page that stayed one URL keeps both languages in its footer and has no hreflang.
   assert.ok(read('bio/draft/index.html').includes('More from Integ Life') && read('bio/draft/index.html').includes('的其他作品'));
   assert.doesNotMatch(read('bio/draft/index.html'), /hreflang=|data-lang-url/);
 
   // Sitemap: both URLs of a pair, each with the pair's alternates; alternate editions and symlinks are not listed.
   const xml = read('sitemap.xml');
-  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace('https://visual.integ.life', ''));
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace('https://knowledge.integ.life', ''));
   assert.deepEqual(locs, ['/', '/bio/blood/', '/bio/draft/', '/bio/own/', '/bio/plain/', '/en/', '/en/bio/blood/', '/en/leetcode/7/', '/leetcode/', '/leetcode/7/']);
   assert.equal(count, 10);
   assert.match(xml, /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/);
-  const links = '<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://visual.integ.life/bio/blood/"/><xhtml:link rel="alternate" hreflang="en" href="https://visual.integ.life/en/bio/blood/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://visual.integ.life/en/bio/blood/"/>';
-  assert.ok(xml.includes('<url><loc>https://visual.integ.life/bio/blood/</loc><lastmod>2026-12-01</lastmod>' + links + '</url>'));
-  assert.ok(xml.includes('<url><loc>https://visual.integ.life/en/bio/blood/</loc><lastmod>2026-12-01</lastmod>' + links + '</url>'), 'the English URL shares the lesson date');
-  assert.ok(xml.includes('<url><loc>https://visual.integ.life/bio/draft/</loc></url>'));
+  const links = '<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://knowledge.integ.life/bio/blood/"/><xhtml:link rel="alternate" hreflang="en" href="https://knowledge.integ.life/en/bio/blood/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.integ.life/en/bio/blood/"/>';
+  assert.ok(xml.includes('<url><loc>https://knowledge.integ.life/bio/blood/</loc><lastmod>2026-12-01</lastmod>' + links + '</url>'));
+  assert.ok(xml.includes('<url><loc>https://knowledge.integ.life/en/bio/blood/</loc><lastmod>2026-12-01</lastmod>' + links + '</url>'), 'the English URL shares the lesson date');
+  assert.ok(xml.includes('<url><loc>https://knowledge.integ.life/bio/draft/</loc></url>'));
   console.log('PASS: one URL per language (build-lang-pages + seo, site-meta, sitemap on both trees)');
 } finally {
   fs.rmSync(root, {recursive: true, force: true});

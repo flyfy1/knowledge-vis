@@ -4,7 +4,7 @@ Added 2026-12-08. Yangyu: 「我希望有办法让它可以有 offline access」
 
 ## What a reader gets
 
-- **Open once, works offline.** Every page opened on visual.integ.life is kept in that browser (page, scripts,
+- **Open once, works offline.** Every page opened on knowledge.integ.life is kept in that browser (page, scripts,
   styles, figures), so it opens and stays interactive without a network. The very first visit counts too.
 - **Save all.** `/offline/` (linked from the index header: 「离线阅读」) has an explicit button
   「保存全部 N 页（约 X MB）」 that downloads every page with its files: about 720 pages, about 90 MB on
@@ -121,7 +121,7 @@ node tests/offline.cjs
 python3 -m http.server 18871 --bind 127.0.0.1 --directory <package>
 OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<package> NODE_PATH=… node tests/offline-browser.cjs
 # Live, after a deploy (no update rewrite):
-OFFLINE_BASE_URL=https://visual.integ.life/ NODE_PATH=… node tests/offline-browser.cjs
+OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-browser.cjs
 ```
 
 ## Not done / later

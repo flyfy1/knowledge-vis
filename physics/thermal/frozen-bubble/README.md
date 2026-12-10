@@ -1,6 +1,6 @@
 # Frozen soap bubbles
 
-Integrated lesson for visual.integ.life, registered under Physics & Circuits / Junior High.
+Integrated lesson for knowledge.integ.life, registered under Physics & Circuits / Junior High.
 
 From the repository root:
 

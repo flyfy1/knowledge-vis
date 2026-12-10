@@ -14,7 +14,7 @@ nav3: 3 固有频率 ωn
 nav4: 4 极点
 nav5: 5 设计挑战
 nav6: 6 收束
-foot: visual.integ.life · 阶跃响应 Step Response
+foot: knowledge.integ.life · 阶跃响应 Step Response
 na: 不适用
 notSettled: 本次模拟内未稳定
 seconds: " s"

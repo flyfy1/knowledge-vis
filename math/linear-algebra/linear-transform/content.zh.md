@@ -8,7 +8,7 @@ back: ← 知识索引
 pageTitle: 二维线性变换 · 基向量怎样带着整个平面走
 tagline: 把平面上的每个点都看成两根基向量的组合。拖动矩阵，亲眼看见网格被拉伸、剪切或翻面；行列式读出面积怎样变，退化时一整片平面怎样压成一条线。
 provenance: 本页用纯二维实矩阵讲解基向量、行列式与可逆性；数值读数四舍五入，计算仍用浮点真值。
-foot: visual.integ.life · 二维线性变换 Linear Maps
+foot: knowledge.integ.life · 二维线性变换 Linear Maps
 :::
 
 ## 四个数，拖动整个平面 {#step0 h2=s0t}

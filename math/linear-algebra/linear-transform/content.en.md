@@ -8,7 +8,7 @@ back: ← Knowledge Index
 pageTitle: 2D Linear Maps · How Basis Vectors Carry a Plane
 tagline: Treat every point as a combination of two basis vectors. Drag the matrix and watch the grid stretch, shear, or flip; the determinant reports the area change and shows when a whole plane collapses to a line.
 provenance: A self-contained lesson on 2D real matrices, basis vectors, determinants, and invertibility. Displayed values are rounded; calculations keep floating-point precision.
-foot: visual.integ.life · 2D Linear Maps 二维线性变换
+foot: knowledge.integ.life · 2D Linear Maps 二维线性变换
 :::
 
 ## Four numbers move the whole plane {#step0 h2=s0t}

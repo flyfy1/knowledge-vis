@@ -7,7 +7,7 @@ docTitle: Negative Numbers · The World Below Zero — One Interaction at a Time
 back: ← Knowledge Index
 pageTitle: Negative Numbers · The World Below Zero
 tagline: Does the number line end at 0? Of course not. Complete it to the left, stand it up as a thermometer, fit it into a building as an elevator — and you will find a whole family of numbers living on the other side of 0: the negative numbers. They do not record “how much you owe”; they record direction and position.
-foot: visual.integ.life · Negative Numbers —— one interaction at a time
+foot: knowledge.integ.life · Negative Numbers —— one interaction at a time
 :::
 
 ## Growing Left: The Other Side of 0 {#step0 h2=s0t}

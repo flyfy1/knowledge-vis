@@ -7,7 +7,7 @@ docTitle: Modulation & Frequency Shifting · Moving Signals Up in Frequency · O
 back: ← Knowledge Index
 pageTitle: Modulation & Frequency Shifting
 tagline: A voice on its own does not travel far, and every voice crowds into the same low-frequency corner. Modulation packs a message’s whole spectrum up next to a high-frequency carrier for the trip, then unpacks it on arrival — multiply by a cosine in time, and the spectrum moves house. AM writes the message into amplitude, FM into the swing of frequency; from crystal radios to WiFi, the mover has never changed. Every spectrum on this page is computed live by FFT from real samples, and every demodulation is computed sample by sample.
-foot: visual.integ.life · Modulation & Frequency Shifting —— one interaction per step
+foot: knowledge.integ.life · Modulation & Frequency Shifting —— one interaction per step
 :::
 
 ## Voices live down low — but they have to move up high {#step0 h2=s0t}

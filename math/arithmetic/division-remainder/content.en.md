@@ -7,7 +7,7 @@ docTitle: Division & Remainders · Share Fairly, Name What Is Left — One Inter
 back: ← Knowledge Index
 pageTitle: Division & Remainders · Share Fairly, Name What Is Left
 tagline: Multiplication gathers things up to count them; division shares them out. Dividing evenly is luck — having something left over is the norm, and that leftover has a name: the remainder. This page starts by dealing out candies, so quotient, remainder, dividend and divisor are all visible in the trays, and ends with one ledger anyone can check: dividend = divisor × quotient + remainder.
-foot: visual.integ.life · Division & Remainders —— one interaction at a time
+foot: knowledge.integ.life · Division & Remainders —— one interaction at a time
 :::
 
 ## Dealing Candies: The One That Will Not Divide {#step0 h2=s0t}

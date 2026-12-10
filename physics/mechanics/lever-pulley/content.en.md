@@ -7,7 +7,7 @@ docTitle: Levers & Pulleys · Move the Fulcrum, Feel the Trade — One Interacti
 back: ← Knowledge Index
 pageTitle: Levers & Pulleys · Move the Fulcrum, Feel the Trade
 tagline: How can a small force lift a huge weight? This page keeps two ledgers. The turning ledger is torque: force × lever arm — when both sides match, the lever balances, and sliding the fulcrum changes the force you need at once. But saved force is never free: the work ledger always balances, so every multiple of force saved costs the same multiple of distance. For pulley systems it is even simpler — do not compute, just count the rope segments holding the load. Throughout, g = 10 N/kg and forces are in newtons (N).
-foot: visual.integ.life · Levers & Pulleys —— One Interaction per Step series
+foot: knowledge.integ.life · Levers & Pulleys —— One Interaction per Step series
 :::
 
 ## The adult scoots toward the fulcrum — and balances the child {#step0 h2=s0t}

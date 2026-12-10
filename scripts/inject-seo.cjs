@@ -16,7 +16,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const ORIGIN = 'https://visual.integ.life';
+const ORIGIN = 'https://knowledge.integ.life';
 const SITE = 'Integ Visual';
 const KEY_FILE = path.join(__dirname, 'indexnow.key');
 const LD_START = '<!-- seo-ld -->', LD_END = '<!-- /seo-ld -->';
@@ -255,7 +255,7 @@ function inject(root, opts = {}) {
   const line = p => { const t = two(p.title), d = two(p.desc); return '- [' + t.en + (t.zh !== t.en ? ' / ' + t.zh : '') + '](' + urlIn('en/', p.path) + ')' + (d.en ? ': ' + d.en : ''); };
   const lessonsByCat = cats.filter(c => c.items.some(p => kinds.lesson.includes(p)))
     .map(c => '### ' + c.name.en + ' / ' + c.name.zh + '\n\n' + c.items.filter(p => kinds.lesson.includes(p)).map(line).join('\n')).join('\n\n');
-  const llms = '# Integ Visual (visual.integ.life)\n\n' +
+  const llms = '# Integ Visual (knowledge.integ.life)\n\n' +
     '> Turn hard ideas into interactive pages you can try for yourself. One topic per page, one interaction per step. ' +
     (paired ? 'Static pages in Chinese and English, one URL per language: /<path> is Chinese, /en/<path> is English; ' : 'Static pages with a Chinese / English toggle; ') +
     live.length + ' registered pages plus ' + (problems || []).length + ' LeetCode lessons.\n\n' +

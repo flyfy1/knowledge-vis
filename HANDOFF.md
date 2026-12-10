@@ -160,7 +160,7 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 
 ### 总览：现在到哪了（2026-11-18，接手先读这一节）
 
-本节是摘要，细节在下面各节；有冲突以本节为准。线上与 `origin/main` 一致，到 `5df928f9` 为止（https://visual.integ.life，部署方式见第 2 条）。工作区干净，只有别人的未跟踪草稿目录（见下面「未上线：17 篇中文草稿」），不要碰。
+本节是摘要，细节在下面各节；有冲突以本节为准。线上与 `origin/main` 一致，到 `5df928f9` 为止（https://knowledge.integ.life，部署方式见第 2 条）。工作区干净，只有别人的未跟踪草稿目录（见下面「未上线：17 篇中文草稿」），不要碰。
 
 **已完成**
 - **站点模板（Yangyu 2026-11-16 批准，D1–D10）**：Phase 0–3 全部完成并上线。规格 [specs/site-template.md](specs/site-template.md)，记录见下面「模板迁移与示意图补齐」第 1–1g 条。
@@ -225,7 +225,7 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 
 ### 已上线
 
-线上内容到 `b38d9e07` 为止（其后只有本文件和任务书的更新）（https://visual.integ.life），已推送到 `origin/main`。
+线上内容到 `b38d9e07` 为止（其后只有本文件和任务书的更新）（https://knowledge.integ.life），已推送到 `origin/main`。
 
 - **长文 30 篇加《稀缺》**，都是中英双语、经过独立评审；另有 Antigravity 的 4 篇只做过自查（见 specs/essays.md）。清单见 `pages.config.js` 的 `KNOWLEDGE_ESSAYS`。
 - **食物分区**（Yangyu 2026-11-12 提出）：新分类 `food`（饮食与风味）、子主题 `flavor`（味道从哪来），第一篇是 `food/flavor/why-fermented-tofu-tastes-good/`（酱豆腐为什么好吃，兼讲松花蛋）。图谱里归在 `matter` 分区，后续食物长文导入时继续用 `--region matter`。任务书在 [specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md](specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md)，可作为下一篇的模板。第二篇是 `food/flavor/how-soy-sauce-gets-its-flavor/`（酱油是怎么酿出来的），任务书 [specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md](specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md)。草稿分支 `drafts/food-20261112` 上的两篇都已被 `main` 上的版本取代。它的第 7 章有一张「谁来切、切什么、靠什么挡住腐败」的表（酱油、奶酪、火腿、鱼露、纳豆、臭豆腐），每一行都可以是这个分区的下一篇。

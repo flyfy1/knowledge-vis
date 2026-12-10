@@ -6,7 +6,7 @@ lang: zh
 back: ← 知识索引
 pageTitle: 蒙特卡洛
 tagline: 在正方形里均匀撒点，圆内比例的长期目标是π/4，因此数点可以估π。本页从这个例子看重复估计怎样波动、样本量怎样改变误差尺度，再走向其他面积、投针与高维例子。
-foot: visual.integ.life · 蒙特卡洛 Monte Carlo —— 一步一交互系列
+foot: knowledge.integ.life · 蒙特卡洛 Monte Carlo —— 一步一交互系列
 play: 开始撒点
 :::
 

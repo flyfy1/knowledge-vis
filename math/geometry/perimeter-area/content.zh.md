@@ -7,7 +7,7 @@ docTitle: 周长 vs 面积 · 绳子和地砖 —— 一步一交互
 back: ← 知识索引
 pageTitle: 周长 vs 面积 · 绳子和地砖
 tagline: 一根 24 米的绳子围菜园，怎么围，里面的地一样大吗？这一页专治一个最常见的混淆：周长和面积不是一回事——周长是绕一圈的绳子长，面积是里面铺的地砖数。同一根绳子，围得越扁面积越小；反过来面积一样，绳子却能差出一倍多。
-foot: visual.integ.life · 周长与面积 Perimeter & Area —— 一步一交互系列
+foot: knowledge.integ.life · 周长与面积 Perimeter & Area —— 一步一交互系列
 :::
 
 ## 一根绳子围地：周长不变，面积在变 {#step0 h2=s0t}

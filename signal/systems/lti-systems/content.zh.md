@@ -6,7 +6,7 @@ lang: zh
 back: ← 知识索引
 pageTitle: 冲激与 LTI · 一巴掌
 tagline: 想认识一个系统，别一个个试它对每种输入的反应——扇它一巴掌，把它对冲激 δ 的全部回答录下来。这一段录音 h[n] 就是系统的指纹：只要它是线性时不变的（LTI），它对任何输入的回答，都是这份指纹的加权叠加。本页全程离散时间，每句结论都当场算给你看。
-foot: visual.integ.life · 冲激与 LTI Impulse & LTI —— 一步一交互系列
+foot: knowledge.integ.life · 冲激与 LTI Impulse & LTI —— 一步一交互系列
 :::
 
 ## 扇一巴掌，听回声 {#step0 h2=s0t}

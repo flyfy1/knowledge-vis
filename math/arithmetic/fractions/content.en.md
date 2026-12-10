@@ -7,7 +7,7 @@ docTitle: Fractions · Cutting the Whole into Equal Parts — One Interaction at
 back: ← Knowledge Index
 pageTitle: Fractions · One Number, Cut to Size
 tagline: A fraction is not two numbers stacked on top of each other — it is one number: cut the whole into equal parts, take some of them. Once that clicks, equivalence, comparison and addition are all corollaries of the same picture. On this page every cell is truly equal and every value is computed with exact integers — what you measure, what you say and what you compute must be the same number.
-foot: visual.integ.life · Fractions —— one interaction at a time
+foot: knowledge.integ.life · Fractions —— one interaction at a time
 :::
 
 ## One Chocolate Bar, Two Ways to Cut It {#step0 h2=s0t}

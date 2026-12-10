@@ -7,7 +7,7 @@ docTitle: Convex Lens Imaging · Move the Candle, Change the Image — One Inter
 back: ← Knowledge Index
 pageTitle: Convex Lens Imaging · Move the Candle, Change the Image
 tagline: A candle stands before a convex lens: far away, its image is small and upside-down; drag it closer and the image grows; drag it past one special point and the image suddenly jumps to the same side of the lens, upright and magnified. No magic — just two watershed points: one focal length splits real from virtual, two focal lengths split shrinking from magnifying. Every image on this page is computed live from the lens formula 1/f = 1/u + 1/v — what the picture shows and what the words say are the same image.
-foot: visual.integ.life · Convex Lens Imaging —— One Interaction per Step series
+foot: knowledge.integ.life · Convex Lens Imaging —— One Interaction per Step series
 navLabel: Step navigation
 :::
 

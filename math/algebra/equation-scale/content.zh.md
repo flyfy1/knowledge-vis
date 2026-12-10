@@ -7,7 +7,7 @@ docTitle: 方程天平 · 两边同做一件事 —— 一步一交互
 back: ← 知识索引
 pageTitle: 方程天平 · 两边同做一件事
 tagline: 等号不是「算出答案」的信号，是一架天平的指针：指针归零，两边一样重。这一页我们只学一招——不管做什么，对两边同时做相同的事——用这一招把 x 一个人留在天平左边。
-foot: visual.integ.life · 方程天平 Equations on a Balance —— 一步一交互系列
+foot: knowledge.integ.life · 方程天平 Equations on a Balance —— 一步一交互系列
 cLeft: 左盘
 cRight: 右盘
 cBeam: 横梁

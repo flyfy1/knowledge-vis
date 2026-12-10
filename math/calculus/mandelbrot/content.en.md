@@ -7,7 +7,7 @@ docTitle: The Mandelbrot Set · Zoom Forever
 back: ← Knowledge Index
 pageTitle: The Mandelbrot Set
 tagline: One line of primary-school arithmetic — square z, add c, repeat — draws a map of infinite complexity. This page lets you zoom into it: a hundred billion times deeper, and the scenery is still not finished.
-foot: visual.integ.life · The Mandelbrot Set — the One Interaction at a Time series
+foot: knowledge.integ.life · The Mandelbrot Set — the One Interaction at a Time series
 :::
 
 ## Zoom in a hundred billion times — still no bottom {#step0 h2=s0t}

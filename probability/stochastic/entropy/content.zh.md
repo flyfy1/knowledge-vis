@@ -7,7 +7,7 @@ docTitle: 熵 · 惊讶的平均值 · 一步一交互
 back: ← 知识索引
 pageTitle: 熵
 tagline: 熵是「平均的惊讶」：越意外的事，发生时带来的信息量越大；熵把一个随机源的整体不确定性压成一个数。它是压缩的绝对极限、机器学习损失函数的老祖宗，还与热力学的熵同源同式。这一页从猜符号游戏开始，让你亲手把这把秤造出来、用它称密码、称模型、称宇宙。
-foot: visual.integ.life · 熵 Entropy —— 一步一交互系列
+foot: knowledge.integ.life · 熵 Entropy —— 一步一交互系列
 reset: 重置
 :::
 

@@ -7,7 +7,7 @@ docTitle: The Coordinate Plane · x First, Then y — Every Point Has an Address
 back: ← Knowledge Index
 pageTitle: The Coordinate Plane · An Address for Every Position
 tagline: A position can be pinned down by numbers: one number for a position on a line, a pair of numbers for a position on a plane. And the pair has an order — across first, then up; swap them and you land at a different address. Starting from the number line, this page lays out the coordinate grid one cell at a time.
-foot: visual.integ.life · Coordinate Plane 坐标系与点的位置 — One Interaction at a Time series
+foot: knowledge.integ.life · Coordinate Plane 坐标系与点的位置 — One Interaction at a Time series
 :::
 
 ## On a line, one number is enough {#step0 h2=s0t}

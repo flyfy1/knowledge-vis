@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const {inject} = require('../scripts/inject-google-analytics.cjs');
 const code = fs.readFileSync(path.join(__dirname, '../google-analytics.js'), 'utf8');
-function browser(host = 'visual.integ.life', route = '/computing/systems/example/', embedded = false, search = '?s=PRIVATE', referrer = 'PRIVATE', cookie = '') {
+function browser(host = 'knowledge.integ.life', route = '/computing/systems/example/', embedded = false, search = '?s=PRIVATE', referrer = 'PRIVATE', cookie = '') {
   const scripts = [];
   const window = {location: {hostname: host, search, hash: '#PRIVATE'}, dataLayer: []};
   window.self = window; window.top = embedded ? {} : window;
@@ -29,14 +29,14 @@ production.scripts[1].onload();
 const productionView = production.commands.find(c => c[1] === 'page_view')[2];
 assert.deepEqual(JSON.parse(JSON.stringify(started)), [{ga_id: 'G-LPRZ9XLGWX', kind: 'content', page_location: productionView.page_location, page_title: productionView.page_title, page_referrer: productionView.page_referrer}]);
 // Internal visits (?internal=1 sets the family cookie; the cookie alone keeps it silent; ?internal=0 clears it).
-const internalOn = browser('visual.integ.life', '/', false, '?internal=1');
+const internalOn = browser('knowledge.integ.life', '/', false, '?internal=1');
 assert.equal(internalOn.scripts.length, 0);
 assert.equal(internalOn.window.dataLayer.length, 0);
 assert.equal(internalOn.cookieWrites[0], 'integ_internal=1; Domain=.integ.life; Path=/; Max-Age=63072000; SameSite=Lax; Secure');
-const internalCookie = browser('visual.integ.life', '/', false, '', '', 'other=1; integ_internal=1');
+const internalCookie = browser('knowledge.integ.life', '/', false, '', '', 'other=1; integ_internal=1');
 assert.equal(internalCookie.scripts.length, 0);
 assert.equal(internalCookie.window.dataLayer.length, 0);
-const internalOff = browser('visual.integ.life', '/', false, '?internal=0', '', 'integ_internal=1');
+const internalOff = browser('knowledge.integ.life', '/', false, '?internal=0', '', 'integ_internal=1');
 assert.equal(internalOff.cookieWrites[0], 'integ_internal=; Domain=.integ.life; Path=/; Max-Age=0; SameSite=Lax; Secure');
 assert.equal(internalOff.scripts.length, 2);
 assert.deepEqual(production.commands.map(c => c[0]), ['consent', 'set', 'js', 'config', 'config', 'event']);
@@ -59,7 +59,7 @@ for (const command of production.commands) {
   if (command[0] === 'set') Object.assign(globalSettings, command[1]);
   if (command[0] === 'js') {
     if (globalSettings.send_page_view !== false) autoViews++;
-    assert.equal(globalSettings.page_location, 'https://visual.integ.life/computing/systems/example/');
+    assert.equal(globalSettings.page_location, 'https://knowledge.integ.life/computing/systems/example/');
     assert.equal(globalSettings.allow_enhanced_conversions, false);
   }
 }
@@ -67,18 +67,18 @@ assert.equal(autoViews, 0);
 assert.equal(production.commands.filter(c => c[1] === 'page_view').length, 1);
 assert.equal(production.commands.find(c => c[0] === 'config')[2].send_page_view, false);
 assert.equal(production.commands.find(c => c[0] === 'config')[2].allow_google_signals, false);
-assert.equal(production.commands.find(c => c[1] === 'page_view')[2].page_location, 'https://visual.integ.life/computing/systems/example/');
+assert.equal(production.commands.find(c => c[1] === 'page_view')[2].page_location, 'https://knowledge.integ.life/computing/systems/example/');
 assert.ok(!JSON.stringify({commands: production.commands, scripts: production.scripts, started}).includes('PRIVATE'));
-for (const host of ['localhost', 'preview.integ.life', 'visual.integ.life.evil.example']) assert.equal(browser(host).scripts.length, 0);
-assert.equal(browser('visual.integ.life', '/', true).scripts.length, 0);
-assert.equal(browser('visual.integ.life', '/?secret=x').scripts.length, 0);
+for (const host of ['localhost', 'preview.integ.life', 'knowledge.integ.life.evil.example']) assert.equal(browser(host).scripts.length, 0);
+assert.equal(browser('knowledge.integ.life', '/', true).scripts.length, 0);
+assert.equal(browser('knowledge.integ.life', '/?secret=x').scripts.length, 0);
 // Traffic-source attribution (2026-12-08): external referrer origin, utm tags kept, other parameters dropped.
-const sourced = browser('visual.integ.life', '/', false, '?utm_source=sitecheck&utm_medium=test&foo=bar', 'https://www.google.com/search?q=x');
+const sourced = browser('knowledge.integ.life', '/', false, '?utm_source=sitecheck&utm_medium=test&foo=bar', 'https://www.google.com/search?q=x');
 const sourcedView = sourced.commands.find(c => c[1] === 'page_view')[2];
 assert.equal(sourcedView.page_referrer, 'https://www.google.com/');
-assert.equal(sourcedView.page_location, 'https://visual.integ.life/?utm_source=sitecheck&utm_medium=test');
+assert.equal(sourcedView.page_location, 'https://knowledge.integ.life/?utm_source=sitecheck&utm_medium=test');
 assert.ok(!JSON.stringify(sourced.commands).includes('foo'));
-assert.equal(browser('visual.integ.life', '/', false, '', 'https://visual.integ.life/atlas/').commands.find(c => c[1] === 'page_view')[2].page_referrer, '');
+assert.equal(browser('knowledge.integ.life', '/', false, '', 'https://knowledge.integ.life/atlas/').commands.find(c => c[1] === 'page_view')[2].page_referrer, '');
 fs.mkdirSync('/tmp/agent-tasks', {recursive: true});
 const root = fs.mkdtempSync('/tmp/agent-tasks/visual-ga-test-');
 try {

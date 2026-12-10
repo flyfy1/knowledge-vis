@@ -114,7 +114,7 @@ function loadWorker(release) {
   const res = body => ({status: 200, type: 'basic', redirected: false, body, clone() { return res(body); }});
   let online = true;
   const self = {
-    location: {origin: 'https://visual.integ.life'}, addEventListener: (t, f) => { listeners[t] = f; },
+    location: {origin: 'https://knowledge.integ.life'}, addEventListener: (t, f) => { listeners[t] = f; },
     skipWaiting: async () => {}, clients: {claim: async () => { self.claimed = true; }},
   };
   const fetch = async (r) => { const u = typeof r === 'string' ? r : r.url; fetched.push(u); if (!online) throw new TypeError('offline'); return res('net:' + u); };
@@ -140,33 +140,33 @@ function loadWorker(release) {
   assert.ok(w.stores.has('visual-shell-r1') && w.stores.has('other-app') && w.self.claimed);
   // Never intercepted: cross-origin GA / APIs, the same-origin GA loader, Cloudflare beacon, the worker.
   for (const u of ['https://www.googletagmanager.com/gtag/js?id=G-LPRZ9XLGWX', 'https://www.google-analytics.com/g/collect?v=2',
-    'https://api.integ.life/x', 'https://visual.integ.life/google-analytics.js?v=1', 'https://visual.integ.life/integ-gtm.js?v=1', 'https://visual.integ.life/cdn-cgi/rum?', 'https://visual.integ.life/sw.mjs']) {
+    'https://api.integ.life/x', 'https://knowledge.integ.life/google-analytics.js?v=1', 'https://knowledge.integ.life/integ-gtm.js?v=1', 'https://knowledge.integ.life/cdn-cgi/rum?', 'https://knowledge.integ.life/sw.mjs']) {
     assert.equal(await w.request(u), null, u);
   }
   // Pages: keyed by path; a visited page answers offline, with any query.
-  await w.request('https://visual.integ.life/physics/a/?utm_source=x', 'navigate');
-  assert.ok(w.stores.get('visual-pages-v1').has('https://visual.integ.life/physics/a/'));
+  await w.request('https://knowledge.integ.life/physics/a/?utm_source=x', 'navigate');
+  assert.ok(w.stores.get('visual-pages-v1').has('https://knowledge.integ.life/physics/a/'));
   w.setOnline(false);
-  assert.equal((await w.request('https://visual.integ.life/physics/a/?category=y#ch2', 'navigate')).body, 'net:https://visual.integ.life/physics/a/?utm_source=x');
-  assert.deepEqual(await w.request('https://visual.integ.life/physics/a?x=1', 'navigate'), {redirect: '/physics/a/?x=1', status: 301}, 'offline /a → saved /a/');
+  assert.equal((await w.request('https://knowledge.integ.life/physics/a/?category=y#ch2', 'navigate')).body, 'net:https://knowledge.integ.life/physics/a/?utm_source=x');
+  assert.deepEqual(await w.request('https://knowledge.integ.life/physics/a?x=1', 'navigate'), {redirect: '/physics/a/?x=1', status: 301}, 'offline /a → saved /a/');
   // Unvisited page offline → the precached offline page.
-  assert.equal((await w.request('https://visual.integ.life/never/', 'navigate')).body, 'net:/offline/');
+  assert.equal((await w.request('https://knowledge.integ.life/never/', 'navigate')).body, 'net:/offline/');
   // Assets: stale-while-revalidate, ?v= or not (a stale ?v= tag must not freeze a file); offline falls back across ?v=.
   w.setOnline(true);
-  await w.request('https://visual.integ.life/a/app.js?v=1');
-  const again = await w.request('https://visual.integ.life/a/app.js?v=1');
-  assert.equal(again.body, 'net:https://visual.integ.life/a/app.js?v=1');
+  await w.request('https://knowledge.integ.life/a/app.js?v=1');
+  const again = await w.request('https://knowledge.integ.life/a/app.js?v=1');
+  assert.equal(again.body, 'net:https://knowledge.integ.life/a/app.js?v=1');
   assert.equal(w.fetched.filter(u => u.endsWith('/a/app.js?v=1')).length, 2, 'versioned asset also revalidated');
-  await w.request('https://visual.integ.life/page.css');
-  await w.request('https://visual.integ.life/page.css');
+  await w.request('https://knowledge.integ.life/page.css');
+  await w.request('https://knowledge.integ.life/page.css');
   assert.equal(w.fetched.filter(u => u.endsWith('/page.css')).length, 2, 'unversioned asset revalidated');
   w.setOnline(false);
-  assert.equal((await w.request('https://visual.integ.life/a/app.js?v=2')).body, 'net:https://visual.integ.life/a/app.js?v=1');
+  assert.equal((await w.request('https://knowledge.integ.life/a/app.js?v=2')).body, 'net:https://knowledge.integ.life/a/app.js?v=1');
   // One copy per asset path: a new ?v= replaces the old entry (site-nav-data.js changes ?v= hourly).
   w.setOnline(true);
-  await w.request('https://visual.integ.life/a/app.js?v=3');
+  await w.request('https://knowledge.integ.life/a/app.js?v=3');
   const kept = [...w.stores.get('visual-assets-v1').keys()].filter(k => k.includes('/a/app.js'));
-  assert.deepEqual(kept, ['https://visual.integ.life/a/app.js?v=3']);
+  assert.deepEqual(kept, ['https://knowledge.integ.life/a/app.js?v=3']);
   w.setOnline(false);
   // A new release replaces the shell cache but keeps the visited pages.
   const w2 = loadWorker('r2');

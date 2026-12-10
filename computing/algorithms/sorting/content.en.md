@@ -7,7 +7,7 @@ docTitle: Sorting & Big O · The Shape of Growth · One Interaction per Step
 back: ← Knowledge Index
 pageTitle: Sorting & Big O · The Shape of Growth
 tagline: Sorting algorithms do not differ in whether they can sort, but in how the number of comparisons grows with n. Big O records not the stopwatch but the shape of growth: when n doubles, how many times over does the work multiply? Every counter on this page is incremented by a real sorting implementation as it runs — every number on the formula cards can be re-derived by hand from the seed.
-foot: visual.integ.life · Sorting & Big O — one interaction per step
+foot: knowledge.integ.life · Sorting & Big O — one interaction per step
 :::
 
 ## The same shuffled deck, two fates {#step0 h2=s0t}

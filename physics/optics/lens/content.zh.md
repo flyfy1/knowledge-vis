@@ -7,7 +7,7 @@ docTitle: 凸透镜成像 · 蜡烛远近，像变样 —— 一步一交互
 back: ← 知识索引
 pageTitle: 凸透镜成像 · 蜡烛远近，像变样
 tagline: 一支蜡烛立在凸透镜前：离得远，像小而倒；拖近一点，像大起来；再拖过一个点，像忽然跳到镜子同一侧、正立放大。变的不是魔法，是两条分水岭：一倍焦距分虚实，二倍焦距分大小。这一页所有的像，都由透镜公式 1/f = 1/u + 1/v 当场算出来——图上画的、嘴里说的，必须是同一个像。
-foot: visual.integ.life · 凸透镜成像 Convex Lens Imaging —— 一步一交互系列
+foot: knowledge.integ.life · 凸透镜成像 Convex Lens Imaging —— 一步一交互系列
 navLabel: 步骤导航
 :::
 

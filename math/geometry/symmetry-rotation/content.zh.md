@@ -7,7 +7,7 @@ docTitle: 对称与旋转 · 翻一翻，转一转 —— 一步一交互
 back: ← 知识索引
 pageTitle: 对称与旋转 · 翻一翻，转一转
 tagline: 有些图形对折一下，两边严丝合缝；有些转过一个角度，又和自己一模一样。这一页只问一件事：一个图形有哪些「动一下还能变回自己」的办法？办法一是翻——沿对称轴对折；办法二是转——绕着中心旋转。最后把两种办法合起来，你画一小块，万花筒帮你长出一整幅图案。
-foot: visual.integ.life · 对称与旋转 Symmetry & Rotation —— 一步一交互系列
+foot: knowledge.integ.life · 对称与旋转 Symmetry & Rotation —— 一步一交互系列
 :::
 
 ## 沿哪条线对折，两边能完全重合？ {#step0 h2=s0t}

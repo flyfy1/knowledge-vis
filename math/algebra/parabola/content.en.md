@@ -7,7 +7,7 @@ docTitle: Quadratic Functions & the Parabola · The Arc of a Shot — One Intera
 back: ← Knowledge Index
 pageTitle: Quadratic Functions & the Parabola · The Arc of a Shot
 tagline: The arc of a basketball shot is a parabola: in y = ax², a sets which way it opens and how fat it is; slide the whole arc around and its vertex (the highest or lowest point) travels with it. Written in vertex form, the equation shows you the vertex, the axis of symmetry, and the ground crossings — all readable straight off the formula.
-foot: visual.integ.life · Quadratic Functions & the Parabola 二次函数与抛物线 — One Interaction at a Time series
+foot: knowledge.integ.life · Quadratic Functions & the Parabola 二次函数与抛物线 — One Interaction at a Time series
 :::
 
 ## The shot: join the ball’s position every 0.1 seconds {#step0 h2=s0t}

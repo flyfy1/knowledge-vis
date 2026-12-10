@@ -6,7 +6,7 @@ lang: en
 back: ← Knowledge Index
 pageTitle: Bayes
 tagline: A test says you have a disease only 1% of people get, and the test itself is pretty accurate — yet your actual chance of having it is only about 9%. Bayes' theorem is not about how good the test is; it is about how thin the base rate underneath the evidence is. This page turns priors, likelihood ratios and posteriors into a ledger you update with your own hands: check the base rate first, then weigh the evidence.
-foot: visual.integ.life · Bayes — one interaction per step
+foot: knowledge.integ.life · Bayes — one interaction per step
 :::
 
 ## The test says positive — hold on, place a bet first {#step0 h2=s0t}

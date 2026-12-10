@@ -7,7 +7,7 @@ docTitle: 三角函数 · 单位圆 —— 一步一交互
 back: ← 知识索引
 pageTitle: 三角函数 · 单位圆
 tagline: sin、cos 背了三年，其实只是一个点绕着圆走时，它的身高和站位。点走一圈，身高画出正弦波、站位画出余弦波、斜率给出正切——三个函数，是同一个圆的三个投影。这一页是傅里叶的「前传」：那里满天飞的旋转圆，单个拿出来，就是这一页。
-foot: visual.integ.life · 三角函数 · 单位圆 Trig Functions & the Unit Circle —— 一步一交互系列
+foot: knowledge.integ.life · 三角函数 · 单位圆 Trig Functions & the Unit Circle —— 一步一交互系列
 play: ▶ 播放
 :::
 

@@ -1,7 +1,7 @@
 /* Production-only, page-level GA4. See specs/google-analytics.md. */
 (function () {
   'use strict';
-  if (window.location.hostname !== 'visual.integ.life' || window.top !== window.self || window.__visualGA) return;
+  if (window.location.hostname !== 'knowledge.integ.life' || window.top !== window.self || window.__visualGA) return;
   // Internal visits (the owner's own devices): send nothing, load neither gtag.js nor the container.
   // Same cookie and regex as internalVisit() in /integ-gtm.js (which loads later, so this keeps its own copy).
   if (internalVisit()) return;
@@ -25,7 +25,7 @@
   } catch (e) {
     referrer = '';
   }
-  var page = {page_location: 'https://visual.integ.life' + path + (utm.toString() ? '?' + utm.toString() : ''), page_title: 'Integ Visual', page_referrer: referrer};
+  var page = {page_location: 'https://knowledge.integ.life' + path + (utm.toString() ? '?' + utm.toString() : ''), page_title: 'Integ Visual', page_referrer: referrer};
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   gtag('consent', 'default', {

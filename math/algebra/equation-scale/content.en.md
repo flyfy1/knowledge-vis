@@ -7,7 +7,7 @@ docTitle: Equations on a Balance · Do the Same to Both Sides — One Interactio
 back: ← Knowledge Index
 pageTitle: Equations on a Balance · Do the Same to Both Sides
 tagline: The equals sign is not a “compute the answer” button; it is the needle of a balance — at zero, both sides weigh the same. This page teaches one move only: whatever you do, do the same to both sides — and use it to leave x alone on the left.
-foot: visual.integ.life · Equations on a Balance —— One Interaction at a Time series
+foot: knowledge.integ.life · Equations on a Balance —— One Interaction at a Time series
 cLeft: Left pan
 cRight: Right pan
 cBeam: Beam

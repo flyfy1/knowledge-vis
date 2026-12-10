@@ -7,7 +7,7 @@ docTitle: 特征值与特征向量 · 矩阵不转的那些方向 · 一步一�
 back: ← 知识索引
 pageTitle: 特征值与特征向量 · 矩阵不转的那些方向
 tagline: 矩阵是一台拉伸机器：它作用在空间上，几乎每根箭头都会被转走——只有少数方向例外，只被拉长、缩短或者翻转，方向（或反方向）纹丝不动。这些方向叫特征向量，拉伸的倍数叫特征值。这一页从「圆被捏成椭圆」开始，亲手把不转的方向一个个拖出来，最后走到谷歌排名背后的那个 λ = 1。
-foot: visual.integ.life · 特征值与特征向量 Eigenvalues & Eigenvectors —— 一步一交互系列
+foot: knowledge.integ.life · 特征值与特征向量 Eigenvalues & Eigenvectors —— 一步一交互系列
 :::
 
 ## 圆被捏成椭圆，只剩两个方向没转 {#step0 h2=s0t}

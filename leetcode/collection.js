@@ -7,7 +7,7 @@
     intro:['先观察一个小例子，再猜规律、找反例、推公式，最后把想法写成代码。每题都是一篇可以动手验证的知识讲解。','Observe a small example, make a prediction, test it, derive the rule, and turn it into code. Each problem becomes a lesson you can explore.'],
     path:['学习路线：读懂题目 → 手算 → 暴力解法 → 找出重复工作 → 推导优化 → 实现 → 自己验证。','The learning path: understand → work by hand → brute force → identify repeated work → derive an improvement → implement → verify.'],
     official:['LeetCode 原题 ↗','View on LeetCode ↗'],hard:['困难','Hard'],open:['开始推导 →','Explore the lesson →'],
-    footer:['visual.integ.life · LeetCode 专区 · 优先使用 Python / TypeScript；必要时使用题目要求的语言','visual.integ.life · LeetCode collection · Python / TypeScript preferred; the required language where needed'],
+    footer:['knowledge.integ.life · LeetCode 专区 · 优先使用 Python / TypeScript；必要时使用题目要求的语言','knowledge.integ.life · LeetCode collection · Python / TypeScript preferred; the required language where needed'],
     searchLabel:['查找课程','Find a lesson'],
     searchHelp:['输入准确题号（如 #51）、中英文题名或知识点。多个词用空格分隔，需同时匹配。','Enter an exact ID (such as #51), a title in either language, or a topic. Space-separated words must all match.'],
     clear:['清空搜索','Clear search'],

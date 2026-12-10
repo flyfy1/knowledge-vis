@@ -7,7 +7,7 @@ docTitle: 负数 · 0 以下的世界 —— 一步一交互
 back: ← 知识索引
 pageTitle: 负数 · 0 以下的世界
 tagline: 数轴到了 0 就结束了吗？当然不。把数轴向左补完、立起来当温度计、装进楼里当电梯——你会发现 0 的另一边住着一整套数：负数。它们记的不是「欠了多少」，而是方向与位置。
-foot: visual.integ.life · 负数 Negative Numbers —— 一步一交互系列
+foot: knowledge.integ.life · 负数 Negative Numbers —— 一步一交互系列
 :::
 
 ## 数轴向左长：0 的另一边 {#step0 h2=s0t}

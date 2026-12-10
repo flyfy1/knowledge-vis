@@ -13,7 +13,7 @@ nav2: 2 最大最小
 nav3: 3 风险态度
 nav4: 4 拉平的代价
 nav5: 5 收束
-foot: visual.integ.life · 无知之幕 Veil of Ignorance
+foot: knowledge.integ.life · 无知之幕 Veil of Ignorance
 posLabel: 位置
 :::
 

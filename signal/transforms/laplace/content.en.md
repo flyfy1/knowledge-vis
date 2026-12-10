@@ -7,7 +7,7 @@ docTitle: Laplace & the ROC · A Lifetime for Every Frequency · One Interaction
 back: ← Knowledge Index
 pageTitle: Laplace & the ROC
 tagline: The Fourier transform only listens to tones that ring forever — it assumes every frequency keeps singing indefinitely. Real signals decay, or blow up. Laplace asks one extra question: is this tone fading, or growing? That single question turns the transform from a curve into a whole landscape over the s-plane: poles, regions of convergence and stability all become questions of position.
-foot: visual.integ.life · Laplace Transform — one interaction per step series
+foot: knowledge.integ.life · Laplace Transform — one interaction per step series
 :::
 
 ## First question: is it still alive? {#step0 h2=s0t}

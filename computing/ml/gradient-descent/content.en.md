@@ -7,7 +7,7 @@ docTitle: Gradient Descent · Downhill in the Dark · One Interaction per Step
 back: ← Knowledge Index
 pageTitle: Gradient Descent · Downhill in the Dark
 tagline: Training a model, at bottom, is walking downhill on terrain you cannot see: the slope under your feet (the gradient) is the only information you get, and how big a step you dare to take (the learning rate) decides whether you reach the valley floor, pace in place, or get launched into orbit. Every neural network ever trained runs the loop on this page — so first, crank the step size until something explodes.
-foot: visual.integ.life · Gradient Descent —— the one-interaction-per-step series
+foot: knowledge.integ.life · Gradient Descent —— the one-interaction-per-step series
 :::
 
 ## One ball, one step-size line between life and death {#step0 h2=s0t}

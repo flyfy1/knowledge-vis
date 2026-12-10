@@ -8,7 +8,7 @@ back: ← 知识索引
 pageTitle: 种群增长 · S 形曲线从哪来
 tagline: 没有天花板时，种群按倍数狂奔；有了容纳量 K，越接近 K 涨得越慢，曲线被压成 S 形。这一页的数量、增长率、翻倍时间全部由迭代与公式当场实算，没有一条曲线是手画的。细菌情境只是示意，数字都是模拟值。
 navLabel: 步骤导航
-foot: visual.integ.life · 种群增长 Population Growth —— 一步一交互系列
+foot: knowledge.integ.life · 种群增长 Population Growth —— 一步一交互系列
 :::
 
 ## 每一代都翻倍：先猜，再数 {#step0 h2=s0t}

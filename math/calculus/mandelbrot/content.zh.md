@@ -7,7 +7,7 @@ docTitle: Mandelbrot 分形 · 无限放大
 back: ← 知识索引
 pageTitle: Mandelbrot 分形
 tagline: 一行幼儿园算术——z 一遍遍平方再加 c——画出了一张无限复杂的地图。这一页带你对着它一直放大：放大一千亿倍，风景还没看完。
-foot: visual.integ.life · Mandelbrot 分形 —— 一步一交互系列
+foot: knowledge.integ.life · Mandelbrot 分形 —— 一步一交互系列
 :::
 
 ## 放大一千亿倍，还没到底 {#step0 h2=s0t}

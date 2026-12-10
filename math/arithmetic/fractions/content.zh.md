@@ -7,7 +7,7 @@ docTitle: 分数 · 把整体切开来数 —— 一步一交互
 back: ← 知识索引
 pageTitle: 分数 · 把整体切开来数
 tagline: 分数不是两个数上下叠着写，而是一个数：把整体切成几等份、取其中几份。看懂这一件事，等值、比大小、加减法就全是同一幅图的推论。这一页所有的格子都真等分、所有的数都用整数精确计算——图上量的、嘴里说的、心里算的，必须是同一个数。
-foot: visual.integ.life · 分数 Fractions —— 一步一交互系列
+foot: knowledge.integ.life · 分数 Fractions —— 一步一交互系列
 :::
 
 ## 一块巧克力，两种切法 {#step0 h2=s0t}

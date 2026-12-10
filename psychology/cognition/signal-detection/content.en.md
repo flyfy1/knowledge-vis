@@ -14,7 +14,7 @@ nav3: 3 Sensitivity d'
 nav4: 4 ROC curve
 nav5: 5 Best criterion
 nav6: 6 Wrap-up
-foot: visual.integ.life · Signal Detection Theory
+foot: knowledge.integ.life · Signal Detection Theory
 :::
 
 ## Two detectors are both 80% correct — which one discriminates better? {#step0 h2=s0t}

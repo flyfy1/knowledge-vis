@@ -13,7 +13,7 @@ nav2: 2 Three speaker groups
 nav3: 3 Recognise with men’s template
 nav4: 4 Rescale
 nav5: 5 Wrap-up
-foot: visual.integ.life · Vowel Space
+foot: knowledge.integ.life · Vowel Space
 :::
 
 ## F0 sets the pitch; the formants set the vowel {#step0 h2=s0t}

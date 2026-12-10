@@ -11,7 +11,7 @@ nav: Lesson steps
 nav0: 01 Watch ice grow
 nav1: 02 Watch ice move
 nav2: 03 Explain color
-footer: visual.integ.life · Qualitative teaching model · Local drawing, no external asset requests
+footer: knowledge.integ.life · Qualitative teaching model · Local drawing, no external asset requests
 film: Film facing you
 air: Add a small ice seed
 base: Icy base

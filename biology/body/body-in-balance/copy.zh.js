@@ -354,5 +354,5 @@ window.ESSAY_COPY.zh = {
   "common.min": "{v} 分钟",
   "common.replay": "从头再放",
 
-  "footer": "身体是怎么稳住的 · <a href=\"../../../\">visual.integ.life</a><br>文中的模型：一级动力学的单室模型与多次给药的叠加、Michaelis–Menten 消除（酒精）、带延迟的血糖负反馈（示意，思路接近 Bergman 最小模型）、比例控制的体温调节、Hill 剂量—反应曲线、心输出量 = 心率 × 每搏量、两种细菌的选择模型（突变选择窗）、Reed–Frost 链式二项模型。它们都是教学用的简化。<br>生理数值的出处：Jones 2010《法医科学国际》（酒精消除速率与 Km）；美国疾控中心 CDC（血糖范围）；Geneva 等 2019《开放论坛传染病》与 StatPearls《发烧生理》（体温）；OpenStax《解剖学与生理学》第 2 版 19.4 节（心输出量、每搏量、心率）；Tanaka 等 2001《美国心脏病学会杂志》（最大心率）；Guerra 等 2017《柳叶刀·传染病》（麻疹 R₀）；Fine 等 2011（群体免疫阈值）；Drlica 与 Zhao 2007、Cui 等 2006（突变选择窗）；Llewelyn 等 2017 BMJ（疗程争议）。"
+  "footer": "身体是怎么稳住的 · <a href=\"../../../\">knowledge.integ.life</a><br>文中的模型：一级动力学的单室模型与多次给药的叠加、Michaelis–Menten 消除（酒精）、带延迟的血糖负反馈（示意，思路接近 Bergman 最小模型）、比例控制的体温调节、Hill 剂量—反应曲线、心输出量 = 心率 × 每搏量、两种细菌的选择模型（突变选择窗）、Reed–Frost 链式二项模型。它们都是教学用的简化。<br>生理数值的出处：Jones 2010《法医科学国际》（酒精消除速率与 Km）；美国疾控中心 CDC（血糖范围）；Geneva 等 2019《开放论坛传染病》与 StatPearls《发烧生理》（体温）；OpenStax《解剖学与生理学》第 2 版 19.4 节（心输出量、每搏量、心率）；Tanaka 等 2001《美国心脏病学会杂志》（最大心率）；Guerra 等 2017《柳叶刀·传染病》（麻疹 R₀）；Fine 等 2011（群体免疫阈值）；Drlica 与 Zhao 2007、Cui 等 2006（突变选择窗）；Llewelyn 等 2017 BMJ（疗程争议）。"
 };

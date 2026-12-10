@@ -14,7 +14,7 @@ nav3: 3 Natural frequency ωn
 nav4: 4 Poles
 nav5: 5 Design challenge
 nav6: 6 Wrap-up
-foot: visual.integ.life · Step Response
+foot: knowledge.integ.life · Step Response
 na: n/a
 notSettled: not settled within this run
 seconds: " s"

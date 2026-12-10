@@ -7,7 +7,7 @@ docTitle: Eigenvalues & Eigenvectors · The Directions a Matrix Won’t Turn · 
 back: ← Knowledge Index
 pageTitle: Eigenvalues & Eigenvectors · The Directions a Matrix Won’t Turn
 tagline: A matrix is a stretching machine: applied to space, it turns almost every arrow — except a few special directions that only get stretched, shrunk, or flipped, their line never bending. Those directions are eigenvectors; the stretch factors are eigenvalues. We start with a circle squeezed into an ellipse, drag the unturned directions out by hand, and end at the λ = 1 hiding behind Google’s ranking.
-foot: visual.integ.life · Eigenvalues & Eigenvectors — one interaction per step
+foot: knowledge.integ.life · Eigenvalues & Eigenvectors — one interaction per step
 :::
 
 ## A circle squeezed into an ellipse — two directions refuse to turn {#step0 h2=s0t}

@@ -7,7 +7,7 @@ docTitle: 语音与音位 · 从口腔到对立
 back: ← 知识索引
 pageTitle: 语音与音位 · 从口腔到对立
 tagline: 把“听起来像什么”拆成三层：发音动作、音位对立、语境中的实际变体。拖动、点击、替换，观察一个细小的特征怎样改变意义。
-foot: visual.integ.life · 语音与音位 Phonology — 一步一交互系列
+foot: knowledge.integ.life · 语音与音位 Phonology — 一步一交互系列
 :::
 
 ## 同一个声道，改变一个开关就换了音 {#step0 h2=s0t}

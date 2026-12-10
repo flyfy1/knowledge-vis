@@ -7,7 +7,7 @@ docTitle: Symmetry & Rotation · Flip It, Spin It — One Interaction at a Time
 back: ← Knowledge Index
 pageTitle: Symmetry & Rotation · Flip It, Spin It
 tagline: Fold some shapes and the two halves match exactly; spin others by just the right angle and they land back on themselves. This page asks one question: in how many ways can a shape “move and become itself again”? Way one is a flip — folding along an axis of symmetry. Way two is a turn — rotating around a centre. At the end the two combine: you draw one small piece and a kaleidoscope grows the whole pattern.
-foot: visual.integ.life · Symmetry & Rotation —— one interaction at a time
+foot: knowledge.integ.life · Symmetry & Rotation —— one interaction at a time
 :::
 
 ## Along Which Line Does It Fold Onto Itself? {#step0 h2=s0t}

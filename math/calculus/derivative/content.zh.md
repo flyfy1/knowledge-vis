@@ -7,7 +7,7 @@ docTitle: 导数 · 把「一段」压成「一点」 —— 一步一交互
 back: ← 知识索引
 pageTitle: 导数 · 把「一段」压成「一点」
 tagline: 平均速度人人会算，可「这一刻」有多快，平均速度答不了。办法是把区间向一点无限收缩：割线两点越靠越拢，割线斜率就被逼向切线斜率——那个被逼出来的数，就是导数。
-foot: visual.integ.life · 导数 The Derivative —— 一步一交互系列
+foot: knowledge.integ.life · 导数 The Derivative —— 一步一交互系列
 cT: 时间 t（秒）
 cS: 位移 s（米）
 cSec: 割线

@@ -62,12 +62,12 @@ try {
   assert.ok(lc.includes('<div data-i18n-html="rich"><b>Bold</b></div>'), 'data-i18n-html keeps its markup');
   const [lcLd, lcCrumbs] = lds(lc);
   assert.deepEqual(lcLd['@type'], ['LearningResource', 'TechArticle']);
-  assert.equal(lcLd.url, 'https://visual.integ.life/leetcode/7/');
+  assert.equal(lcLd.url, 'https://knowledge.integ.life/leetcode/7/');
   assert.equal(lcCrumbs['@type'], 'BreadcrumbList');
   assert.equal(lcCrumbs.itemListElement.length, 3);
   const lessonLd = lds(read('physics/a/lesson/index.html'));
   assert.deepEqual(lessonLd[0]['@type'], ['Article', 'LearningResource'], 'lessons get Article + LearningResource');
-  assert.equal(lessonLd[1].itemListElement[1].item, 'https://visual.integ.life/?category=physics');
+  assert.equal(lessonLd[1].itemListElement[1].item, 'https://knowledge.integ.life/?category=physics');
   assert.ok(read('physics/a/lesson/index.html').includes('<h1 data-i18n="t">课 &lt;一&gt;</h1>'));
   assert.ok(read('demos/unregistered/index.html').includes('<h1></h1>'), 'unregistered pages untouched');
 
@@ -76,7 +76,7 @@ try {
   assert.equal(article['@type'], 'Article');
   assert.equal(article.headline, 'Essay');
   assert.equal(article.description, 'An essay: $1 or $& or $10,000', '$ patterns kept literally');
-  assert.equal(article.url, 'https://visual.integ.life/demos/essay/');
+  assert.equal(article.url, 'https://knowledge.integ.life/demos/essay/');
   assert.equal(article.datePublished, '2026-11-01');
   assert.equal(article.dateModified, '2026-11-25', 'latest commit of a file directly in the page directory');
   assert.equal(article.inLanguage, 'en');
@@ -84,18 +84,18 @@ try {
   assert.ok(!/"author":\{"@type":"Person"/.test(essay), 'no invented person');
 
   const llms = read('llms.txt');
-  assert.ok(llms.startsWith('# Integ Visual (visual.integ.life)\n\n> '));
-  assert.ok(llms.includes('- [Essay / 长文](https://visual.integ.life/demos/essay/): An essay'));
-  assert.ok(llms.includes('- [LeetCode 7 · Problem / 题目](https://visual.integ.life/leetcode/7/)'));
+  assert.ok(llms.startsWith('# Integ Visual (knowledge.integ.life)\n\n> '));
+  assert.ok(llms.includes('- [Essay / 长文](https://knowledge.integ.life/demos/essay/): An essay'));
+  assert.ok(llms.includes('- [LeetCode 7 · Problem / 题目](https://knowledge.integ.life/leetcode/7/)'));
   assert.ok(!llms.includes('unregistered') && !llms.includes('Soon'));
   const key = fs.readFileSync(path.join(__dirname, '..', 'scripts', 'indexnow.key'), 'utf8').trim();
   assert.equal(read(key + '.txt'), key, 'IndexNow key file at the root');
 
   build(root, dates);
   const sitemap = read('sitemap.xml');
-  assert.ok(sitemap.includes('<url><loc>https://visual.integ.life/</loc><lastmod>2026-12-08</lastmod></url>'));
-  assert.ok(sitemap.includes('<url><loc>https://visual.integ.life/demos/essay/</loc><lastmod>2026-11-25</lastmod></url>'));
-  assert.ok(sitemap.includes('<url><loc>https://visual.integ.life/leetcode/7/</loc></url>'), 'no lastmod when unknown');
+  assert.ok(sitemap.includes('<url><loc>https://knowledge.integ.life/</loc><lastmod>2026-12-08</lastmod></url>'));
+  assert.ok(sitemap.includes('<url><loc>https://knowledge.integ.life/demos/essay/</loc><lastmod>2026-11-25</lastmod></url>'));
+  assert.ok(sitemap.includes('<url><loc>https://knowledge.integ.life/leetcode/7/</loc></url>'), 'no lastmod when unknown');
   build(root);
   assert.ok(!read('sitemap.xml').includes('<lastmod>'), 'no dates, no lastmod');
 

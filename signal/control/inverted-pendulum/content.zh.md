@@ -7,7 +7,7 @@ docTitle: 反馈与控制 · 一步一交互
 back: ← 知识索引
 pageTitle: 反馈与控制
 tagline: 一辆双轮车，天生站不住。让它站住的不是更大的电机，而是一个每秒转几百圈的圈：量一下、算一下、推一下。这一页把这个圈一层层拆开——先让你亲手当一回控制器。
-foot: visual.integ.life · 反馈与控制 Feedback & Control —— 一步一交互系列
+foot: knowledge.integ.life · 反馈与控制 Feedback & Control —— 一步一交互系列
 rTheta: 倾角 θ
 rOmega: 角速度
 rMotor: 电机出力

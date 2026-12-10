@@ -7,7 +7,7 @@ docTitle: 指数与对数 · 乘出来是指数，问回去是对数 —— 一�
 back: ← 知识索引
 pageTitle: 指数与对数 · 乘出来，问回去
 tagline: 有些增长不是「每次加一点」，而是「每次乘一个倍数」——起步慢得不起眼，后面快到吓人，这就是指数。对数听起来唬人，其实只是把指数的问句倒过来：已知 2 的几次方等于 8，反过来问「几次方」，这个答案就叫对数。这一页所有的数都用 Math.pow / Math.log 当场实算：写得尽的是精确值，写不尽的一律标 ≈，绝不冒充。
-foot: visual.integ.life · 指数与对数 Exponentials & Logarithms —— 一步一交互系列
+foot: knowledge.integ.life · 指数与对数 Exponentials & Logarithms —— 一步一交互系列
 :::
 
 ## 翻倍的世界：差在「乘」，不在「加」 {#step0 h2=s0t}

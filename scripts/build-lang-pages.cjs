@@ -22,7 +22,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const ORIGIN = 'https://visual.integ.life';
+const ORIGIN = 'https://knowledge.integ.life';
 const EN_DIR = 'en';
 const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
 const HEAD_START = '<!-- lang-url -->', HEAD_END = '<!-- /lang-url -->';

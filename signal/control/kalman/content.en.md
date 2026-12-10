@@ -7,7 +7,7 @@ docTitle: Kalman Filter · Combining Predictions and Measurements · One Interac
 back: ← Knowledge Index
 pageTitle: Kalman Filter · Correcting Predictions with Measurements
 tagline: A phone reports a jittery location. How can we estimate where its user actually is? A Kalman filter predicts a position using a motion model, then corrects it with a new sensor reading. The model is a simplified description of how motion works. The correction depends on how uncertain the prediction and the reading are. This page uses reproducible simulated data.
-foot: visual.integ.life · Kalman Filter — one interaction per step
+foot: knowledge.integ.life · Kalman Filter — one interaction per step
 lgTruth: True position
 lgMeas: Measurements (crosses)
 lgEst: Kalman estimate

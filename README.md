@@ -1,4 +1,4 @@
-# visual.integ.life — 知识索引站（原 knowledge.integ.life，已改名）
+# knowledge.integ.life — 知识索引站（2026-12-10 起的正式域名；旧域名 visual.integ.life 永久 301 到这里）
 
 把难懂的知识点做成可以上手玩的交互页：每页一个主题，由浅入深，一步一交互。
 
@@ -37,7 +37,7 @@
 - 长文（一篇讲透一个领域、每章配一个模型的单页）的标准、文件布局与登记步骤见 [specs/essays.md](specs/essays.md)
 - `pages.config.js` — **索引配置**：新增知识页 = 在此数组加一条（填 `category`、`subtopic`、`path: "<分类>/<子主题>/<slug>/"`）+ 把页面放进同名目录
 - `atlas/` — Bilingual mathematics and physics map with sourced relations, editorial routes and integrated teaching experiments. See [current development/handoff index](atlas/README.md) for verified scope, iteration evidence and next work. Lesson links in the graph are atlas-relative: `../<category>/<subtopic>/<slug>/#stepN`.
-- `leetcode/` — Interactive algorithm lessons, with a dedicated collection and Python solutions. Register new problems in `leetcode/problems.config.js`; the first ten Hard problems by ascending ID (4, 10, 23, 25, 30, 32, 37, 41, 42, 44) and the original [2916](https://visual.integ.life/leetcode/2916/) are available.
+- `leetcode/` — Interactive algorithm lessons, with a dedicated collection and Python solutions. Register new problems in `leetcode/problems.config.js`; the first ten Hard problems by ascending ID (4, 10, 23, 25, 30, 32, 37, 41, 42, 44) and the original [2916](https://knowledge.integ.life/leetcode/2916/) are available.
 - `lesson-shell.css/js`、`page-provenance.css/json` — 知识页共享样式与版本归因清单
 - `specs/` — Reusable lesson authoring and verification guidance. Start with [LeetCode explainers](specs/leetcode-explainers.md) and the problem-local `BRIEF.md`. Batch-specific failure prevention is in [Hard lesson trace specification](specs/leetcode-hard-traces.md).
 - `scripts/`、`tests/` — 构建脚本（如 `scripts/build-atlas-data.cjs`）与站点级测试
@@ -57,7 +57,10 @@ Codex 改进版本在页头显示“Codex 开发”，展开可见改进范围�
 2026-11-21 起，先提交并推送 main，再用 `python3 scripts/deploy-pi.py` 发布。脚本只导出已提交版本，运行检查，为所有发布 HTML 注入 GA4（`G-LPRZ9XLGWX`）后同步 Pi；不要直接 rsync 原始源码，否则会覆盖埋点。GitHub Pages 工作流也使用同一注入器。统计边界与验证见 [GA4 规范](specs/google-analytics.md)。
 
 Pi：`~/projects/visual-site/`，systemd `visual-site.service`（python http.server :18513），
-CF Tunnel ingress visual.integ.life → localhost:18513（隧道脚本在 `deploy/cf_tunnel_visual.py`）。
+CF Tunnel ingress knowledge.integ.life → localhost:18513（2026-12-10 起；`deploy/cf_tunnel_*.py` 是历史脚本）。
+旧域名 visual.integ.life：CF Tunnel ingress → localhost:18080，由 Pi 的 Caddy（`/etc/caddy/Caddyfile` 里的
+`http://visual.integ.life:18080` 块）对每个路径回 301 到 `https://knowledge.integ.life{路径+参数}`（带 `X-Robots-Tag: noindex`）；
+`/sw.mjs` 例外，返回一个注销自己并清缓存的 Service Worker，让老访客的离线缓存不再挡住跳转。
 
 2026-11 起链接格式改为 `/<分类>/<子主题>/<页面>/`，旧 URL 不再保留跳转（已确认可以失效）。删除旧 URL 时需专门核对并清理生产残留；当前 GA 接入发布为增量同步，不删除其他发布管理的文件。
 

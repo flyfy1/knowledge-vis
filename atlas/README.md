@@ -72,7 +72,7 @@ Start with [WORKFLOW](../WORKFLOW.md), [UI/bilingual policy](../UI-I18N-SPEC.md)
 
 - **Current iteration (38concepts/48relations/11routes):** one signal-fingerprint route connects existing LTI, impulse, convolution and discrete frequency-response experiments with per-station tasks and a sourced representation relation. [Spec](../specs/atlas-signal-path.md). Included in origin release227f37b6; public manifest access from the verifier remains403/1010. Use `/visual-release.json` where accessible for actual published status.
 
-- **Historical first production release:**accepted mathematics/physics and signal resources were published to https://visual.integ.life under `visual-20261026T000401Z-c960509c493a`. [Release record](../specs/reviews/visual-release-20261026.md). That historical release excluded unfinished power work; later accepted power/galaxy/LTI releases supersede it. This bullet is not the current production version.
+- **Historical first production release:**accepted mathematics/physics and signal resources were published to https://knowledge.integ.life under `visual-20261026T000401Z-c960509c493a`. [Release record](../specs/reviews/visual-release-20261026.md). That historical release excluded unfinished power work; later accepted power/galaxy/LTI releases supersede it. This bullet is not the current production version.
 
 - **Signal-domain short audit:**repairs the existing reachable moving-averageπ measurement/native-control mismatch, sampling bandlimit/interpolation claims and CT/DT/Hz/rad units across the existing lessons. No graph growth or new runtime/store. [Design](../specs/reviews/signal-domain-design-20261026.md) · [verification/limits](../specs/reviews/signal-domain-verification-20261026.md).
 

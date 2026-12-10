@@ -14,7 +14,7 @@ nav3: 3 敏感度 d'
 nav4: 4 ROC 曲线
 nav5: 5 最佳判据
 nav6: 6 收束
-foot: visual.integ.life · 信号检测论 Signal Detection Theory
+foot: knowledge.integ.life · 信号检测论 Signal Detection Theory
 :::
 
 ## 两位检测者都对了 80%，谁更会分辨？ {#step0 h2=s0t}

@@ -7,7 +7,7 @@ docTitle: Feedback & Control · One Interaction at a Time
 back: ← Knowledge Index
 pageTitle: Feedback & Control
 tagline: A two-wheeled robot is born unable to stand. What keeps it up is not a bigger motor but a loop spinning hundreds of times a second: measure, compute, push. This page takes that loop apart, layer by layer — and first, it lets you be the controller.
-foot: visual.integ.life · Feedback & Control — one interaction at a time
+foot: knowledge.integ.life · Feedback & Control — one interaction at a time
 rTheta: Tilt θ
 rOmega: Angular velocity
 rMotor: Motor output

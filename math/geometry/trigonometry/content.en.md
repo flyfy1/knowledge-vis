@@ -7,7 +7,7 @@ docTitle: Trig Functions · The Unit Circle — One Interaction at a Time
 back: ← Knowledge Index
 pageTitle: Trig Functions · The Unit Circle
 tagline: Three years of memorising sin and cos — and all along they were just the height and the sideways position of a point walking around a circle. One lap draws a sine wave out of the height, a cosine wave out of the position, and the tangent out of the slope: three functions, three projections of one circle. This page is the prequel to Fourier: the sky full of spinning circles over there is this single circle, many times over.
-foot: visual.integ.life · Trig Functions & the Unit Circle — one interaction at a time
+foot: knowledge.integ.life · Trig Functions & the Unit Circle — one interaction at a time
 play: ▶ Play
 :::
 

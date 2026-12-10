@@ -7,7 +7,7 @@ docTitle: 梯度下降 · 摸黑下山 · 一步一交互
 back: ← 知识索引
 pageTitle: 梯度下降 · 摸黑下山
 tagline: 训练一个模型，说到底是在一片看不见的地形上摸黑下山：脚下的坡度（梯度）是你唯一的信息，步子（学习率）迈多大，决定你是走到谷底、原地打转，还是直接飞出去。所有神经网络的训练，剥到最底层就是这一页的循环——先亲手把步子迈飞一次，再一句句往回学。
-foot: visual.integ.life · 梯度下降 Gradient Descent —— 一步一交互系列
+foot: knowledge.integ.life · 梯度下降 Gradient Descent —— 一步一交互系列
 :::
 
 ## 一颗球，一条步长生死线 {#step0 h2=s0t}

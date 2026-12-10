@@ -7,7 +7,7 @@ docTitle: 二次函数与抛物线 · 投篮的弧线 —— 一步一交互
 back: ← 知识索引
 pageTitle: 二次函数与抛物线 · 投篮的弧线
 tagline: 投篮的弧线就是抛物线：y = ax² 里的 a 管开口方向和胖瘦，把整条弧线平移，顶点（最高点或最低点）跟着走——式子写成顶点式，顶点、对称轴、和地面的交点，全都能直接从式子里读出来。
-foot: visual.integ.life · 二次函数与抛物线 Quadratic Functions & the Parabola —— 一步一交互系列
+foot: knowledge.integ.life · 二次函数与抛物线 Quadratic Functions & the Parabola —— 一步一交互系列
 :::
 
 ## 投篮：把球每 0.1 秒的位置连起来 {#step0 h2=s0t}

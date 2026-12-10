@@ -7,7 +7,7 @@ docTitle: 频率响应与滤波 · 按频率挑食的盒子 · 一步一交互
 back: ← 知识索引
 pageTitle: 频率响应与滤波 · 挑食的盒子
 tagline: 一个线性时不变的盒子，对正弦的回答永远是同频正弦——只被缩放、只被推迟。把「放行率」|H(ω)| 和「迟到量」φ(ω) 随频率画出来，就是这个盒子的全部性格：频率响应。它既是系统的体检报告，也是滤波器的设计图：所谓滤波，就是按频率挑食。本页每条曲线都当场量、当场算给你看。
-foot: visual.integ.life · 频率响应与滤波 Frequency Response & Filters —— 一步一交互系列
+foot: knowledge.integ.life · 频率响应与滤波 Frequency Response & Filters —— 一步一交互系列
 :::
 
 ## 盒子在按频率挑食 {#step0 h2=s0t}

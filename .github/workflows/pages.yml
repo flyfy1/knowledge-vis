@@ -1,4 +1,4 @@
-# 发布 visual.integ.life 到 GitHub Pages。
+# 发布 knowledge.integ.life 到 GitHub Pages。
 # 原则：线上 = git。只发布本次提交里的文件；不生成页面，只按排除规则筛掉非站点文件。
 # 排除规则的依据与体积核算见 README「部署」一节。
 name: Pages

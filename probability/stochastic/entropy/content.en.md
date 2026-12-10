@@ -7,7 +7,7 @@ docTitle: Entropy · The Average Surprise · One Interaction per Step
 back: ← Knowledge Index
 pageTitle: Entropy
 tagline: Entropy is the average surprise: the rarer an event, the more information its occurrence carries, and entropy compresses a source's total uncertainty into a single number. It is the absolute limit of compression, the ancestor of machine-learning loss functions, and the same formula as thermodynamic entropy. This page starts with a guessing game and lets you build the scale yourself — then weigh passwords, models, and the universe with it.
-foot: visual.integ.life · Entropy — one interaction per step
+foot: knowledge.integ.life · Entropy — one interaction per step
 reset: Reset
 :::
 

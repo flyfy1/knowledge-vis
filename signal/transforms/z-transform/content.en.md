@@ -7,7 +7,7 @@ docTitle: The Z-Transform · Rolling the s-Plane into the Unit Circle · One Int
 back: ← Knowledge Index
 pageTitle: Z-Transform · The Unit Circle
 tagline: In the finale of the Laplace page, a point slid along the imaginary axis and its image always landed on one circle — that was no Easter egg; it was the entire map of the discrete world. Discrete signals have no continuous time, so their transform does not live on a plane — it lives on a circle: roll the s-plane up by z = e^{sT} and the left half-plane lands inside the unit circle, the axis becomes the circumference, ROCs become annuli, and stability becomes a single sentence.
-foot: visual.integ.life · Z-Transform — one interaction per step series
+foot: knowledge.integ.life · Z-Transform — one interaction per step series
 :::
 
 ## Roll the plane up {#step0 h2=s0t}

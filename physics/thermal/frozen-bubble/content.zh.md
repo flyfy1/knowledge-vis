@@ -11,7 +11,7 @@ nav: 课程步骤
 nav0: 01 看冰纹长大
 nav1: 02 看冰晶移动
 nav2: 03 理解颜色
-footer: visual.integ.life · 定性教学模型 · 本地绘制，零外部素材请求
+footer: knowledge.integ.life · 定性教学模型 · 本地绘制，零外部素材请求
 film: 朝向你的膜面
 air: 先放入一粒小冰
 base: 冰底座

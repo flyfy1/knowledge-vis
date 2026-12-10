@@ -7,7 +7,7 @@ docTitle: Velocity & v–t Graphs · The Area Under the Line Is the Distance —
 back: ← Knowledge Index
 pageTitle: Velocity & v–t Graphs · Area Is Distance
 tagline: When the speed keeps changing, how far have you actually gone? This page starts with a race, then draws the same race two ways: an x–t graph and a v–t graph. By the end you will see that the area under a v–t graph is not decoration — slice the region into thin strips, add them up, and the distance computes itself. This is the first seed of integration in senior school; here we plant the intuition.
-foot: visual.integ.life · Velocity & v–t Graphs —— one interaction at a time
+foot: knowledge.integ.life · Velocity & v–t Graphs —— one interaction at a time
 :::
 
 ## A Race: The Track and the Graph Tell the Same Story {#step0 h2=s0t}

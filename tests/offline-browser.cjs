@@ -1,6 +1,6 @@
 'use strict';
 /* Browser check for offline reading (specs/offline.md). Needs a built publication package (the worker and the
-   head block exist only there) served at OFFLINE_BASE_URL, e.g. https://visual.integ.life/ after a deploy, or
+   head block exist only there) served at OFFLINE_BASE_URL, e.g. https://knowledge.integ.life/ after a deploy, or
    a local package: python3 -m http.server 18871 --bind 127.0.0.1 --directory <package>.
    With OFFLINE_PKG_DIR=<that package> it also rewrites the release in sw.mjs and checks that the new worker
    takes over on the next navigation (the update flow); against production it only reports the live release.

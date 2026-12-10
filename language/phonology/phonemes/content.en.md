@@ -7,7 +7,7 @@ docTitle: Speech Sounds & Phonemes · From Mouth to Contrast
 back: ← Knowledge Index
 pageTitle: Speech Sounds & Phonemes · From Mouth to Contrast
 tagline: Split “what it sounds like” into three layers: articulation, phonemic contrast, and context-shaped variants. Click, swap, and watch one small feature change meaning.
-foot: visual.integ.life · Speech Sounds & Phonology — One Interaction at a Time
+foot: knowledge.integ.life · Speech Sounds & Phonology — One Interaction at a Time
 :::
 
 ## One vocal tract, one switch, a different sound {#step0 h2=s0t}

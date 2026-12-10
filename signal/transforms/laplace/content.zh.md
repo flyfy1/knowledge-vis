@@ -7,7 +7,7 @@ docTitle: 拉普拉斯与 ROC · 给频率配一个寿命 · 一步一交互
 back: ← 知识索引
 pageTitle: 拉普拉斯与 ROC
 tagline: 傅里叶变换只听「永远在响的音」：它默认每个频率都会一直唱下去。可真实信号会衰减、会爆炸。拉普拉斯多问了一句：这个音是在变弱，还是在变强？就这一句，变换从一条曲线变成 s 平面上的一整张地形图——极点、收敛域、稳定性，全成了位置问题。
-foot: visual.integ.life · 拉普拉斯变换 Laplace Transform —— 一步一交互系列
+foot: knowledge.integ.life · 拉普拉斯变换 Laplace Transform —— 一步一交互系列
 :::
 
 ## 先问一句：它还活着吗？ {#step0 h2=s0t}

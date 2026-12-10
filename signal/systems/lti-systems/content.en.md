@@ -6,7 +6,7 @@ lang: en
 back: ← Knowledge Index
 pageTitle: Impulse & LTI · One Slap
 tagline: To get to know a system, don’t probe it input by input — slap it once, and record everything it answers to an impulse δ. That recording, h[n], is the system’s fingerprint: as long as the system is linear and time-invariant (LTI), its answer to any input is a weighted stacking of this one fingerprint. Everything on this page is discrete-time, and every claim is computed in front of you.
-foot: visual.integ.life · Impulse & LTI —— one interaction per step
+foot: knowledge.integ.life · Impulse & LTI —— one interaction per step
 :::
 
 ## Slap it, and listen to the echo {#step0 h2=s0t}

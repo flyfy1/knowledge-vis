@@ -7,7 +7,7 @@ docTitle: 排序与大 O · 增长的形状 · 一步一交互
 back: ← 知识索引
 pageTitle: 排序与大 O · 增长的形状
 tagline: 排序算法之间的差别，不在能不能排，而在「比较了多少次」如何随数据量增长。大 O 记的不是秒表，而是增长的形状：n 翻倍时工作量翻几倍。这一页的每个计数都由真实排序代码当场数出来——公式牌上的每个数，都能拿种子自己复算。
-foot: visual.integ.life · 排序与大 O Sorting & Big O —— 一步一交互系列
+foot: knowledge.integ.life · 排序与大 O Sorting & Big O —— 一步一交互系列
 :::
 
 ## 同一副乱牌，两种命运 {#step0 h2=s0t}

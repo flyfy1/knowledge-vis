@@ -13,7 +13,7 @@ import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-ORIGIN = 'https://visual.integ.life'
+ORIGIN = 'https://knowledge.integ.life'
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -56,7 +56,7 @@ def indexnow(directory, previous, everything):
     if not urls:
         print('IndexNow: no changed pages')
         return
-    body = json.dumps({'host': 'visual.integ.life', 'key': key, 'keyLocation': ORIGIN + '/' + key + '.txt', 'urlList': urls[:10000]}).encode()
+    body = json.dumps({'host': 'knowledge.integ.life', 'key': key, 'keyLocation': ORIGIN + '/' + key + '.txt', 'urlList': urls[:10000]}).encode()
     request = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, method='POST',
                                      headers={'Content-Type': 'application/json; charset=utf-8', 'User-Agent': 'visual-deploy'})
     try:
@@ -113,7 +113,7 @@ def main():
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
         # Preserve independently managed assets; no deletion or service restart is required.
         run('rsync', '-a', directory + '/', 'songyy-pi:/home/songyy/projects/visual-site/')
-        print('Published visual.integ.life at ' + revision)
+        print('Published knowledge.integ.life at ' + revision)
         indexnow(directory, previous, everything)
 
 if __name__ == '__main__':

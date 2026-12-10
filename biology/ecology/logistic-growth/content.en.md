@@ -8,7 +8,7 @@ back: ← Knowledge Index
 pageTitle: Population Growth · Where the S-Curve Comes From
 tagline: With no ceiling, a population multiplies wildly; with a carrying capacity K, growth slows as N nears K and the curve bends into an S. Every count, growth rate and doubling time on this page is computed live by iteration and formula — no curve is hand-drawn. The bacteria scenario is illustrative; all numbers are simulated.
 navLabel: Step navigation
-foot: visual.integ.life · Population Growth — one interaction per step
+foot: knowledge.integ.life · Population Growth — one interaction per step
 :::
 
 ## Doubling every generation: guess first, then count {#step0 h2=s0t}

@@ -7,7 +7,7 @@ docTitle: 坐标系与点的位置 · 先横后纵，点有地址 —— 一步�
 back: ← 知识索引
 pageTitle: 坐标系与点的位置 · 给每个位置一个地址
 tagline: 位置可以被数钉死：一条线上的位置用一个数，平面上的位置用一对数。这一对数有顺序——先横后纵，写反了就是另一个地址。这一页从数轴开始，把坐标系这张「地址网」一格一格铺给你看。
-foot: visual.integ.life · 坐标系与点的位置 Coordinate Plane —— 一步一交互系列
+foot: knowledge.integ.life · 坐标系与点的位置 Coordinate Plane —— 一步一交互系列
 :::
 
 ## 一条线上的点，一个数就够 {#step0 h2=s0t}
