@@ -1,0 +1,15 @@
+<figure class="lab" id="lab-ch2-model">
+    <h3 data-i18n="ch2.model.title"></h3>
+    <p class="how" data-i18n="ch2.model.how"></p>
+    <div class="ctl">
+      <span class="seg"><span class="lbl">Domain</span><label><input type="radio" name="c2Dom" value="host" checked><span data-i18n="ch2.dom.host"></span></label><label><input type="radio" name="c2Dom" value="parent"><span>example.com</span></label></span>
+      <span class="seg"><span class="lbl">Path</span><label><input type="radio" name="c2Path" value="/" checked><span>/</span></label><label><input type="radio" name="c2Path" value="/account"><span>/account</span></label></span>
+      <span class="seg"><span class="lbl">SameSite</span><label><input type="radio" name="c2SS" value="Strict"><span>Strict</span></label><label><input type="radio" name="c2SS" value="Lax" checked><span>Lax</span></label><label><input type="radio" name="c2SS" value="None"><span>None</span></label><label><input type="radio" name="c2SS" value="unset"><span data-i18n="ch2.ss.unset"></span></label></span>
+      <label class="chk"><input type="checkbox" id="c2Sec" checked><span>Secure</span></label>
+      <label class="chk"><input type="checkbox" id="c2Http" checked><span>HttpOnly</span></label>
+    </div>
+    <pre class="code" id="c2Hdr" tabindex="0" data-i18n-aria="ch2.hdr.aria"></pre>
+    <div class="tblwrap" tabindex="0" data-i18n-aria="ch2.tbl.aria"><table class="req"><thead><tr><th data-i18n="ch2.th.req"></th><th data-i18n="ch2.th.res"></th></tr></thead><tbody id="c2Rows"></tbody></table></div>
+    <div class="read"><div><span data-i18n="ch2.read.sent"></span><b id="c2Sent" class="g"></b></div><div><span data-i18n="ch2.read.sib"></span><b id="c2Sib" class="c"></b></div><div><span data-i18n="ch2.read.csrf"></span><b id="c2Csrf" class="r"></b></div><div><span data-i18n="ch2.read.js"></span><b id="c2Js" class="v"></b></div></div>
+    <p class="say" id="c2Say" aria-live="polite"></p>
+  </figure>

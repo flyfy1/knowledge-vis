@@ -1,0 +1,96 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-web-login-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "a-secret-in-public",
+   "anchor": "ch4"
+  },
+  {
+   "from": "hero.note",
+   "to": "rsa-encryption",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "a-secret-in-public",
+   "anchor": "ch6"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-chromium-renders-a-web-page",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p3",
+   "to": "a-secret-in-public",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "a-secret-in-public",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.links",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "a-secret-in-public",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "rsa-encryption",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-chromium-renders-a-web-page",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "hashing",
+  "a-secret-in-public",
+  "rsa-encryption"
+ ],
+ "bindings": [
+  "ch2.total",
+  "ch2.tightSent",
+  "ch2.wideSent",
+  "ch3.fastRate",
+  "ch3.slowRate",
+  "ch3.lower8Space",
+  "ch3.lower8Bits",
+  "ch3.lower8FastSec",
+  "ch3.lower8SlowDays",
+  "ch3.lower8SaltAllDays",
+  "ch3.words4Bits",
+  "ch3.words4SlowYears",
+  "ch3.rand8Bits",
+  "ch3.commonSlowSec",
+  "ch3.users",
+  "ch5.combos",
+  "ch5.wins",
+  "ch5.steps",
+  "ch5.rfcVerifier",
+  "ch5.rfcChallenge",
+  "ch6.checks",
+  "ch6.leeway"
+ ]
+}

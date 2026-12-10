@@ -1,0 +1,152 @@
+{
+  "slug": "how-web-login-works",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude（claude-opus-5-5）按要求从自己的知识写成，中英文由同一模型完成；协议细节对照 RFC 6265、RFC 6749、RFC 7636、OpenID Connect Core 与 WebAuthn Level 2 的公开规范，独立评审待做。",
+    "en": "Written by Claude (claude-opus-5-5) from its own knowledge, as requested; one model wrote both editions. Protocol details follow the public specifications (RFC 6265, RFC 6749, RFC 7636, OpenID Connect Core, WebAuthn Level 2). Independent review pending."
+  },
+  "dynamicKeys": {
+    "ch2.req": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8",
+      "r9",
+      "r10"
+    ],
+    "ch2.why": [
+      "ok",
+      "script",
+      "rejected",
+      "domain",
+      "path",
+      "secure",
+      "httponly",
+      "samesite"
+    ],
+    "ch2.say": [
+      "tight",
+      "wide",
+      "rejected",
+      "mid"
+    ],
+    "ch3.say": [
+      "plain",
+      "common",
+      "fast",
+      "salt",
+      "slow"
+    ],
+    "ch4.item": [
+      "passkey",
+      "google",
+      "apple",
+      "email",
+      "password"
+    ],
+    "ch4.how": [
+      "webauthn",
+      "redirect",
+      "openbrowser",
+      "form"
+    ],
+    "ch4.hide": [
+      "nojs",
+      "nowebauthn",
+      "nojs-shell"
+    ],
+    "ch4.say": [
+      "normal",
+      "blank",
+      "webview",
+      "nojs"
+    ],
+    "ch5.step": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "ch5.st": [
+      "ok",
+      "skip",
+      "attacker",
+      "leak",
+      "blocked",
+      "never",
+      "bad"
+    ],
+    "ch5.out": [
+      "login",
+      "blocked",
+      "loginAsAttacker",
+      "accountTaken"
+    ],
+    "ch5.def": [
+      "state",
+      "pkce",
+      "exact"
+    ],
+    "ch5.say": [
+      "none",
+      "blocked",
+      "loginAsAttacker",
+      "accountTaken"
+    ],
+    "ch6.chk": [
+      "sig",
+      "alg",
+      "iss",
+      "aud",
+      "exp",
+      "nonce"
+    ],
+    "ch6.say": [
+      "valid",
+      "editSub",
+      "algNone",
+      "wrongAud",
+      "expired",
+      "otherKey"
+    ],
+    "ch8.chk": [
+      "type",
+      "challenge",
+      "origin",
+      "rpid",
+      "uv",
+      "count"
+    ],
+    "ch8.say": [
+      "normal",
+      "phish",
+      "replay",
+      "dbleak"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

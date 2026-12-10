@@ -1,0 +1,11 @@
+<figure class="lab" id="lab-ch3-model">
+    <h3 data-i18n="ch3.model.title"></h3>
+    <p class="how" data-i18n="ch3.model.how"></p>
+    <div class="ctl">
+      <span class="seg"><span class="lbl" data-i18n="ch3.ctl.kind"></span><label><input type="radio" name="c3Kind" value="common"><span data-i18n="ch3.kind.common"></span></label><label><input type="radio" name="c3Kind" value="lower8" checked><span data-i18n="ch3.kind.lower8"></span></label><label><input type="radio" name="c3Kind" value="rand8"><span data-i18n="ch3.kind.rand8"></span></label><label><input type="radio" name="c3Kind" value="words4"><span data-i18n="ch3.kind.words4"></span></label><label><input type="radio" name="c3Kind" value="rand12"><span data-i18n="ch3.kind.rand12"></span></label></span>
+      <span class="seg"><span class="lbl" data-i18n="ch3.ctl.store"></span><label><input type="radio" name="c3Store" value="plain"><span data-i18n="ch3.store.plain"></span></label><label><input type="radio" name="c3Store" value="fast"><span data-i18n="ch3.store.fast"></span></label><label><input type="radio" name="c3Store" value="fastSalt"><span data-i18n="ch3.store.fastSalt"></span></label><label><input type="radio" name="c3Store" value="slowSalt" checked><span data-i18n="ch3.store.slowSalt"></span></label></span>
+      <label class="rng"><span data-i18n="ch3.ctl.rate"></span><input type="range" id="c3Rate" min="2" max="12" step="1" value="4"><output id="c3Rateo" for="c3Rate"></output></label>
+    </div>
+    <div class="read"><div><span data-i18n="ch3.read.bits"></span><b id="c3Bits" class="c"></b></div><div><span data-i18n="ch3.read.guesses"></span><b id="c3Guess"></b></div><div><span data-i18n="ch3.read.one"></span><b id="c3One" class="g"></b></div><div><span data-i18n="ch3.read.all"></span><b id="c3All" class="r"></b></div></div>
+    <p class="say" id="c3Say" aria-live="polite"></p>
+  </figure>

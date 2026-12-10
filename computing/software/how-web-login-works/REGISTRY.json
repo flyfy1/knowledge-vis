@@ -1,0 +1,122 @@
+{
+  "slug": "how-web-login-works",
+  "path": "computing/software/how-web-login-works/",
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "university",
+  "title": {
+    "zh": "点一下“登录”之后发生了什么",
+    "en": "What Happens When You Click Sign In"
+  },
+  "desc": {
+    "zh": "打开一个网站，登录框里有时是“用 Google 继续”，有时是邮箱验证码，有时手机直接弹出指纹。这些登录方式是怎么按需出现的，点下去之后浏览器、网站和身份提供方之间又来回传了什么，才让网站在后面每一次请求里都认得你？这篇从无状态的 HTTP 讲起：Cookie 与会话及其作用范围、密码怎么存才对、登录页怎样由配置和浏览器能力拼出来、OAuth 2.0 与 OpenID Connect 的授权码流程（state、PKCE、ID Token 与 JWKS）、多个产品共用一个登录中心、邮件验证码与通行密钥，以及退出、过期和常见攻击。六个可动手的模型都在页面里真实运行。",
+    "en": "Open a website and the sign-in box might offer \"Continue with Google\", a code sent to your email, or a fingerprint prompt on your phone. How do those options appear on demand, and what passes between the browser, the site and the identity provider so that the site recognises you on every request after that? Starting from stateless HTTP, this essay covers cookies, sessions and their scope; storing passwords properly; how a sign-in page is assembled from configuration and browser capabilities; the OAuth 2.0 and OpenID Connect authorization-code flow (state, PKCE, the ID token and JWKS); several products sharing one sign-in service; email codes and passkeys; and sign-out, expiry and the common attacks. Six hands-on models run for real in the page."
+  },
+  "tags": [
+    { "zh": "登录", "en": "Sign-in" },
+    { "zh": "网络安全", "en": "Web Security" },
+    { "zh": "身份认证", "en": "Authentication" },
+    { "zh": "软件原理", "en": "How Software Works" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "http-cookie-session",
+      "title": { "zh": "Cookie 与会话：无状态 HTTP 上的登录状态", "en": "Cookies and sessions: login state on stateless HTTP" },
+      "desc": {
+        "zh": "HTTP 不记得上一次请求；网站在登录后发一个随机会话标识放进 Cookie，浏览器按 Domain、Path、Secure、HttpOnly、SameSite 决定把它带到哪些请求里。",
+        "en": "HTTP forgets every request; after sign-in a site hands out a random session ID in a cookie, and the browser uses Domain, Path, Secure, HttpOnly and SameSite to decide which requests carry it."
+      },
+      "anchor": "#ch2",
+      "aliases": {
+        "zh": ["Cookie 是什么", "会话 Cookie", "SameSite", "HttpOnly", "Cookie 的 Domain 属性", "网站怎么记住我登录了", "HTTP 无状态"],
+        "en": ["what is a cookie", "session cookie", "SameSite cookie", "HttpOnly cookie", "cookie domain attribute", "how do websites remember login", "stateless HTTP"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "password-hashing-salting",
+      "title": { "zh": "密码存储：加盐与慢哈希", "en": "Password storage: salts and slow hashes" },
+      "desc": {
+        "zh": "网站不该存密码本身，而是存加盐后的慢哈希（bcrypt、scrypt、Argon2id）；盐让每个用户各算一遍，慢哈希让每一次猜测都变贵。",
+        "en": "A site should store a salted slow hash (bcrypt, scrypt, Argon2id), not the password; the salt forces a separate search per user and the slow hash makes every guess expensive."
+      },
+      "anchor": "#ch3",
+      "aliases": {
+        "zh": ["密码加盐", "密码哈希", "密码怎么存", "bcrypt", "Argon2", "彩虹表", "撞库"],
+        "en": ["password salting", "password hashing", "how to store passwords", "bcrypt", "Argon2id", "rainbow table", "credential stuffing"]
+      },
+      "relatedPages": ["hashing"]
+    },
+    {
+      "id": "oauth-oidc-authorization-code",
+      "title": { "zh": "OAuth 2.0 与 OpenID Connect 授权码流程（state 与 PKCE）", "en": "OAuth 2.0 and OpenID Connect authorization-code flow (state and PKCE)" },
+      "desc": {
+        "zh": "“用 Google 登录”是一串重定向：网站带着 state 和 PKCE 挑战把你送去身份提供方，拿回一次性授权码，再在服务器之间换成令牌；state 防伪造回调，PKCE 防授权码被截走后兑换。",
+        "en": "\"Sign in with Google\" is a chain of redirects: the site sends you to the identity provider with a state value and a PKCE challenge, gets back a one-time code, and swaps it server-to-server for tokens; state stops forged callbacks and PKCE stops a stolen code being redeemed."
+      },
+      "anchor": "#ch5",
+      "aliases": {
+        "zh": ["OAuth 是什么", "OAuth2 授权码", "OpenID Connect", "PKCE", "用 Google 登录的原理", "第三方登录原理", "OAuth state 参数"],
+        "en": ["what is OAuth", "OAuth authorization code flow", "OpenID Connect", "PKCE", "how sign in with Google works", "social login", "OAuth state parameter"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "jwt-id-token",
+      "title": { "zh": "JWT、ID Token 与 JWKS 验签", "en": "JWTs, ID tokens and JWKS verification" },
+      "desc": {
+        "zh": "ID Token 是一张签了名的 JWT：头部、内容、签名三段用点连起来；网站用身份提供方公布的公钥集（JWKS）验签，再核对签发者、受众、过期时间和 nonce。",
+        "en": "An ID token is a signed JWT: header, payload and signature joined by dots; the site checks the signature against the provider's published key set (JWKS), then the issuer, audience, expiry and nonce."
+      },
+      "anchor": "#ch6",
+      "aliases": {
+        "zh": ["JWT 是什么", "ID Token", "JWKS", "JWT 验签", "alg none 漏洞"],
+        "en": ["what is a JWT", "ID token", "JWKS", "JWT signature verification", "alg none vulnerability"]
+      },
+      "relatedPages": ["a-secret-in-public", "rsa-encryption"]
+    },
+    {
+      "id": "web-single-sign-on",
+      "title": { "zh": "单点登录：一个登录中心，多个产品", "en": "Single sign-on: one sign-in service, many products" },
+      "desc": {
+        "zh": "几个产品把登录交给一个中心认证域：产品把你重定向过去，中心认出你后发回授权码，产品各自建立自己的会话；回跳地址必须精确登记，否则就是开放重定向。",
+        "en": "Several products hand sign-in to one central auth domain: a product redirects you there, the centre recognises you and sends back a code, and each product starts its own session; return URLs must be registered exactly or they become open redirects."
+      },
+      "anchor": "#ch7",
+      "aliases": {
+        "zh": ["单点登录", "统一登录", "登录中心", "开放重定向", "redirect_uri"],
+        "en": ["single sign-on", "web SSO", "central login service", "open redirect", "redirect_uri"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "passkeys-webauthn",
+      "title": { "zh": "通行密钥（Passkey）与 WebAuthn", "en": "Passkeys and WebAuthn" },
+      "desc": {
+        "zh": "通行密钥是绑定到网站域名的一对公私钥：网站只存公钥，每次登录发一个随机挑战让设备签名；浏览器只允许页面使用自己域名的密钥，所以仿冒网站拿不到可用的签名。",
+        "en": "A passkey is a key pair bound to a site's domain: the site keeps only the public key and sends a fresh challenge for the device to sign; the browser lets a page use only its own domain's keys, so a look-alike site gets nothing usable."
+      },
+      "anchor": "#ch8",
+      "aliases": {
+        "zh": ["通行密钥", "Passkey 是什么", "WebAuthn", "FIDO2", "无密码登录", "通行密钥为什么防钓鱼"],
+        "en": ["passkey", "what is a passkey", "WebAuthn", "FIDO2", "passwordless login", "why passkeys resist phishing"]
+      },
+      "relatedPages": ["a-secret-in-public"]
+    },
+    {
+      "id": "web-login-frontier-2026",
+      "title": { "zh": "网页登录的前沿（2026 年）", "en": "The web sign-in frontier (2026)" },
+      "desc": {
+        "zh": "截至 2026 年：通行密钥普及与同步、FedCM 取代依赖第三方 Cookie 的登录组件、设备绑定会话、OAuth 2.1 草案与发送方约束令牌，以及各方说法的口径。",
+        "en": "As of 2026: passkey roll-out and syncing, FedCM replacing sign-in widgets that relied on third-party cookies, device-bound sessions, the OAuth 2.1 draft and sender-constrained tokens, and how to read the claims."
+      },
+      "anchor": "#ch10",
+      "aliases": {
+        "zh": ["FedCM", "设备绑定会话", "OAuth 2.1", "DPoP"],
+        "en": ["FedCM", "device bound session credentials", "OAuth 2.1", "DPoP"]
+      },
+      "relatedPages": []
+    }
+  ]
+}
