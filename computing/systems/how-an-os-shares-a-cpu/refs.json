@@ -1,0 +1,201 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-an-os-shares-a-cpu",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch5"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-a-cpu-runs-a-program",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-a-computer-boots",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-cores-share-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p8",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch1.p9",
+   "to": "how-cpu-caches-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "how-cores-share-memory",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "how-a-computer-is-wired",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "why-compute-waits-for-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "why-compute-waits-for-memory",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.q5",
+   "to": "how-containers-isolate-a-process",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-virtual-memory-works",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-cores-share-memory",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-containers-isolate-a-process",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-the-os-talks-to-hardware",
+  "how-virtual-memory-works"
+ ],
+ "bindings": [
+  "ch1.horizon",
+  "ch1.burst",
+  "ch1.coopWorst",
+  "ch1.keys",
+  "ch1.coopLoopLeft",
+  "ch1.coopLoopShare",
+  "ch1.loopStart",
+  "ch1.t4Worst",
+  "ch1.t1Worst",
+  "ch1.t10Worst",
+  "ch1.t1Sw",
+  "ch1.t10Sw",
+  "ch2.equalFifo",
+  "ch2.convoyFifo",
+  "ch2.convoySjf",
+  "ch2.lateSjf",
+  "ch2.lateStcf",
+  "ch2.bfCount",
+  "ch2.bfBest",
+  "ch2.bfWorst",
+  "ch2.bfOrder",
+  "ch2.ioFifoUtil",
+  "ch2.ioStcfUtil",
+  "ch2.ioFifoB",
+  "ch2.ioStcfB",
+  "ch3.rrResp",
+  "ch3.rrTurn",
+  "ch3.sjfResp",
+  "ch3.sjfTurn",
+  "ch3.perSwitch",
+  "ch3.lost01",
+  "ch3.lost1",
+  "ch3.lost10",
+  "ch3.lat01",
+  "ch3.lat1",
+  "ch3.lat10",
+  "ch3.lat100",
+  "ch3.bestQ",
+  "ch3.bestLat",
+  "ch3.bestLost",
+  "ch4.starveA",
+  "ch4.boostA",
+  "ch4.boostGap",
+  "ch4.gameOld",
+  "ch4.gameNew",
+  "ch4.gameAt",
+  "ch4.gameOldAfter",
+  "ch4.mixWait",
+  "ch4.mixA",
+  "ch5.strideMax",
+  "ch5.lotAbs100",
+  "ch5.lotAbs10k",
+  "ch5.lotRel100",
+  "ch5.lotRel1k",
+  "ch5.lotRel10k",
+  "ch5.zeroStreak",
+  "ch5.join",
+  "ch6.cs",
+  "ch6.raw10",
+  "ch6.raw40",
+  "ch6.inh",
+  "ch6.rawResp",
+  "ch6.inhResp",
+  "ch8.convoyFifoA",
+  "ch8.convoySjfA",
+  "ch8.w50",
+  "ch8.w90",
+  "ch8.w95"
+ ]
+}

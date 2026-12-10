@@ -1,0 +1,23 @@
+{
+  "slug": "how-an-os-shares-a-cpu",
+  "kind": "essay",
+  "created": "2026-12-10",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261210a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，中英文两版由同一个模型写成；六个模型都是页面上能运行的玩具调度器，文中的数字由它们算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5), which wrote both the Chinese and the English edition; the six models are toy schedulers that run on the page, and every number in the text comes from them and is pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch1.say": ["coop", "coopLoop", "timer", "timerLoop"],
+    "ch2.say": ["equal", "convoy", "late", "rr", "io"],
+    "ch3.say": ["small", "mid", "big"],
+    "ch4.say": ["starve", "starveOk", "game", "gameFixed", "mix"],
+    "ch5.say": ["lottery", "stride", "zero"],
+    "ch6.say": ["inh", "raw"]
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ]
+}

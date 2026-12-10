@@ -1,0 +1,10 @@
+<figure class="lab" id="lab2">
+    <h3 data-i18n="ch2.model.title"></h3>
+    <p class="how" data-i18n-html="ch2.model.how"></p>
+    <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.work"><span class="lbl" data-i18n="ch2.ctl.work"></span><label><input type="radio" name="b2w" value="equal"><span data-i18n="ch2.w.equal"></span></label><label><input type="radio" name="b2w" value="convoy" checked><span data-i18n="ch2.w.convoy"></span></label><label><input type="radio" name="b2w" value="late"><span data-i18n="ch2.w.late"></span></label><label><input type="radio" name="b2w" value="rr"><span data-i18n="ch2.w.rr"></span></label><label><input type="radio" name="b2w" value="io"><span data-i18n="ch2.w.io"></span></label></div></div>
+    <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.pol"><span class="lbl" data-i18n="ch2.ctl.pol"></span><label><input type="radio" name="b2p" value="fifo" checked><span>FIFO</span></label><label><input type="radio" name="b2p" value="sjf"><span>SJF</span></label><label><input type="radio" name="b2p" value="stcf"><span>STCF</span></label><label><input type="radio" name="b2p" value="rr"><span>RR</span></label><label><input type="radio" name="b2p" value="mlfq"><span>MLFQ</span></label></div></div>
+    <div class="ctl"><label class="rng"><span data-i18n="ch2.ctl.q"></span><input type="range" id="b2Q" min="1" max="20" step="1" value="1"><output id="b2Qo" for="b2Q"></output></label></div>
+    <canvas class="cv short" id="b2Cv" role="img" data-i18n-aria="ch2.model.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch2.read.turn"></span><b id="b2T" class="n"></b></div><div><span data-i18n="ch2.read.resp"></span><b id="b2R" class="v"></b></div><div><span data-i18n="ch2.read.util"></span><b id="b2U" class="g"></b></div><div><span data-i18n="ch2.read.sw"></span><b id="b2S" class="c"></b></div></div>
+    <p class="say" id="b2Say" aria-live="polite"></p>
+  </figure>
