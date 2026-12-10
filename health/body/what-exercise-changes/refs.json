@@ -1,0 +1,134 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-exercise-changes",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch7"
+  },
+  {
+   "from": "hero.note",
+   "to": "blood-circulation",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "which-way-reactions-go",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "body-in-balance",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "membrane-transport",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "body-in-balance",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "action-potential",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.q3",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "body-in-balance",
+  "which-way-reactions-go",
+  "blood-circulation",
+  "inverted-pendulum",
+  "action-potential",
+  "how-we-know-what-causes-what",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch1.cs",
+  "ch1.pace",
+  "ch1.dp",
+  "ch1.hold",
+  "ch1.p800",
+  "ch1.pmar",
+  "ch1.mycs",
+  "ch1.my10",
+  "ch2.cao2",
+  "ch2.avd",
+  "ch2.hr",
+  "ch2.q",
+  "ch2.vo2",
+  "ch2.rel",
+  "ch2.relT",
+  "ch2.cross",
+  "ch3.zero",
+  "ch3.peak",
+  "ch3.bestNo",
+  "ch3.after",
+  "ch3.taper",
+  "ch4.svOnly",
+  "ch4.svGain",
+  "ch4.gain",
+  "ch6.tlim",
+  "ch6.tau",
+  "ch6.fail",
+  "ch6.into",
+  "ch6.rec2",
+  "ch6.long",
+  "ch7.rise",
+  "ch7.half",
+  "ch7.fat",
+  "ch8.rr",
+  "ch8.low",
+  "ch8.rr1",
+  "ch8.low1",
+  "ch8.illA",
+  "ch8.illI",
+  "ch9.burn",
+  "ch9.y1",
+  "ch9.eq",
+  "ch9.naive",
+  "ch9.y1c",
+  "ch9.tau",
+  "ch9.run5"
+ ]
+}

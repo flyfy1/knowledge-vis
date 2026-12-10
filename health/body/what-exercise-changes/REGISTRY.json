@@ -1,0 +1,89 @@
+{
+  "slug": "what-exercise-changes",
+  "path": "health/body/what-exercise-changes/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "运动到底改变了身体什么",
+    "en": "What Exercise Changes in the Body"
+  },
+  "desc": {
+    "zh": "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。",
+    "en": "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan."
+  },
+  "tags": [
+    { "zh": "运动生理", "en": "Exercise Physiology" },
+    { "zh": "训练", "en": "Training" },
+    { "zh": "健康", "en": "Health" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "energy-systems-critical-power",
+      "anchor": "#ch1",
+      "title": { "zh": "三条供能路与临界速度", "en": "The three energy systems and critical speed" },
+      "desc": { "zh": "磷酸肌酸撑几秒、糖酵解撑一两分钟、有氧代谢撑几小时；两分钟到半小时的全力运动里，距离 ≈ 临界速度 × 时间 + D′，世界纪录拟合出约 6.2 米/秒。", "en": "Phosphocreatine lasts seconds, glycolysis a minute or two, aerobic metabolism hours; in all-out efforts of two to thirty minutes, distance ≈ critical speed × time + D′, and world records give about 6.2 m/s." },
+      "aliases": {
+        "zh": ["供能系统", "三大供能系统", "无氧运动和有氧运动的区别", "磷酸肌酸", "糖酵解", "临界速度", "临界功率", "跑步成绩预测", "能跑多快能跑多久"],
+        "en": ["energy systems", "phosphocreatine", "anaerobic vs aerobic exercise", "critical speed", "critical power", "W prime", "race time prediction"]
+      },
+      "relatedPages": ["body-in-balance", "which-way-reactions-go"]
+    },
+    {
+      "id": "vo2max-oxygen-chain",
+      "anchor": "#ch2",
+      "title": { "zh": "最大摄氧量：一条供氧链的乘积", "en": "VO2max: the product of an oxygen chain" },
+      "desc": { "zh": "摄氧量 = 心率 × 每搏量 × 动静脉氧差（菲克方程）；健康人做全身运动时，先卡住的通常是心脏送血，而不是肌肉用氧。", "en": "Oxygen uptake = heart rate × stroke volume × arteriovenous O2 difference (the Fick equation); in whole-body exercise in healthy people the usual limit is the heart's delivery, not the muscle's use." },
+      "aliases": {
+        "zh": ["最大摄氧量", "最大摄氧量是什么", "菲克方程", "动静脉氧差", "有氧能力", "心肺耐力", "为什么运动员心肺好", "血液兴奋剂"],
+        "en": ["VO2max", "maximal oxygen uptake", "Fick equation", "Fick principle", "arteriovenous oxygen difference", "aerobic capacity", "cardiorespiratory fitness", "blood doping"]
+      },
+      "relatedPages": ["body-in-balance", "blood-circulation"]
+    },
+    {
+      "id": "fitness-fatigue-model",
+      "anchor": "#ch3",
+      "title": { "zh": "体能—疲劳模型：训练效果为什么滞后", "en": "The fitness–fatigue model: why training pays off late" },
+      "desc": { "zh": "每次训练同时加进慢散的体能和快散的疲劳；常用参数下，一次训练第 6 天前后扯平、第 21 天前后效果最高，赛前减量卸掉的是疲劳。", "en": "Each session adds to a slowly fading fitness and a quickly fading fatigue; with common parameters one session breaks even around day 6 and peaks around day 21, and a taper sheds fatigue." },
+      "aliases": {
+        "zh": ["体能疲劳模型", "班尼斯特模型", "超量恢复", "赛前减量", "练了为什么反而变慢", "运动过度训练", "渐进超负荷", "训练多久见效"],
+        "en": ["fitness-fatigue model", "Banister model", "impulse-response model", "supercompensation", "taper", "tapering", "overtraining", "progressive overload"]
+      },
+      "relatedPages": ["body-in-balance", "inverted-pendulum"]
+    },
+    {
+      "id": "strength-neural-hypertrophy",
+      "anchor": "#ch5",
+      "title": { "zh": "力量训练：先是神经，后是肌肉", "en": "Strength training: nerves first, muscle later" },
+      "desc": { "zh": "力量训练头几周的进步大多来自神经更会调动肌纤维，肌肉变粗要几个月；轻重量练到接近力竭也能增肌，重重量更长力量。", "en": "Most of the first weeks' strength gain comes from the nervous system recruiting fibres better; muscle growth takes months; light loads taken near failure also build muscle, heavy loads build more strength." },
+      "aliases": {
+        "zh": ["力量训练", "增肌", "肌肥大", "神经适应", "为什么刚开始练力量涨得快", "老年人力量训练", "肌少症", "交叉迁移"],
+        "en": ["strength training", "resistance training", "muscle hypertrophy", "neural adaptation", "why strength rises fast at first", "sarcopenia", "cross-education"]
+      },
+      "relatedPages": ["action-potential"]
+    },
+    {
+      "id": "exercise-dose-response",
+      "anchor": "#ch8",
+      "title": { "zh": "运动量和寿命的剂量曲线", "en": "The dose curve of exercise and lifespan" },
+      "desc": { "zh": "从几乎不动到动一点，死亡风险差得最多，再往上越来越平；这条曲线多来自观察研究，生病的人本来就动得少，会让运动的效果显得更大。", "en": "Going from almost no activity to some makes the biggest difference in death risk, and the curve flattens after that; it comes mostly from observational studies, where people who are ill move less, which makes exercise look stronger than it is." },
+      "aliases": {
+        "zh": ["运动能延长寿命吗", "每周运动多少分钟", "每周150分钟", "运动剂量", "运动和寿命", "每天走多少步", "久坐的危害"],
+        "en": ["does exercise extend life", "how much exercise per week", "150 minutes a week", "exercise dose response", "exercise and lifespan", "how many steps a day", "sedentary risk"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "numbers-lie"]
+    },
+    {
+      "id": "exercise-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "运动科学的前沿（2026）", "en": "The frontier of exercise science (2026)" },
+      "desc": { "zh": "用随机试验检验运动和寿命、运动在分子层面改变了什么、计步器和可穿戴设备给出的剂量曲线，以及减重药物时代的肌肉问题。", "en": "Randomised trials of exercise and lifespan, what exercise changes at the molecular level, dose curves from step counters and wearables, and the question of muscle in the era of weight-loss drugs." },
+      "aliases": {
+        "zh": ["运动科学前沿", "运动组学", "周末运动", "运动零食"],
+        "en": ["exercise science frontier", "MoTrPAC", "weekend warrior", "exercise snacks"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    }
+  ]
+}
