@@ -1,0 +1,104 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-we-go-along",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "same-votes-different-winner",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch2.p7",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "same-votes-different-winner",
+  "why-markets-go-mad",
+  "bayes-updating",
+  "why-we-choose-badly",
+  "how-small-choices-become-big-patterns"
+ ],
+ "bindings": [
+  "ch1.mean",
+  "ch1.never",
+  "ch1.all",
+  "ch1.atl1",
+  "ch1.allyAtl1",
+  "dg.size.one",
+  "dg.size.two",
+  "dg.size.three",
+  "dg.size.seven",
+  "dg.size.ally",
+  "ch2.p7",
+  "ch2.p1",
+  "ch2.kflip",
+  "ch2.asch2",
+  "dg.mil.remote",
+  "dg.mil.voice",
+  "dg.mil.prox",
+  "dg.mil.touch",
+  "dg.mil.phone",
+  "dg.mil.office",
+  "dg.mil.peers",
+  "ch5.p2",
+  "ch5.p5",
+  "ch5.a",
+  "ch5.some",
+  "ch5.e5h",
+  "ch5.s5h",
+  "ch6.quiet",
+  "ch6.seen",
+  "ch6.poll",
+  "ch6.tip",
+  "ch7.before",
+  "ch7.known",
+  "ch7.after",
+  "ch7.factor",
+  "dg.min.cons",
+  "dg.min.inc",
+  "dg.min.ctl"
+ ]
+}

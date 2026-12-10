@@ -1,0 +1,89 @@
+{
+  "slug": "why-we-go-along",
+  "path": "psychology/social/why-we-go-along/",
+  "category": "psychology",
+  "subtopic": "social",
+  "stage": "senior",
+  "title": {
+    "zh": "明明看得出别人错了，为什么还是跟着说",
+    "en": "Why We Go Along with Others"
+  },
+  "desc": {
+    "zh": "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。",
+    "en": "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement."
+  },
+  "tags": [
+    { "zh": "社会心理学", "en": "Social Psychology" },
+    { "zh": "从众与服从", "en": "Conformity and Obedience" },
+    { "zh": "重复危机", "en": "Replication Crisis" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "asch-conformity",
+      "anchor": "#ch1",
+      "title": { "zh": "阿希从众实验：一致比人数更要紧", "en": "Asch's conformity experiment: unanimity matters more than numbers" },
+      "desc": { "zh": "面对一致答错的多数，36.8% 的回答跟了错的，但约四分之一的人从不跟；反对者到三人后效果饱和，一个同伴就让从众降到约四分之一。", "en": "Facing a unanimous wrong majority, 36.8% of answers went along, yet about a quarter of people never did; the effect saturates at three opponents, and one ally cuts conformity to about a quarter." },
+      "aliases": {
+        "zh": ["从众实验", "阿希实验", "阿希从众实验", "线段实验", "从众心理", "从众效应", "为什么明知道错还跟着说", "同伴压力", "从众的文化差异"],
+        "en": ["conformity", "Asch conformity experiment", "Asch experiment", "line judgment task", "peer pressure", "conformity and culture", "why do people conform"]
+      },
+      "relatedPages": ["same-votes-different-winner", "why-markets-go-mad"]
+    },
+    {
+      "id": "informational-normative-influence",
+      "anchor": "#ch2",
+      "title": { "zh": "信息性影响与规范性影响：两种从众", "en": "Informational and normative influence: two kinds of conformity" },
+      "desc": { "zh": "别人的选择可以是证据（私下也会改变），也可以是压力（只在被看着时出现）；一致的多数只在彼此独立时才携带很多信息。", "en": "Other people's choices can be evidence (which changes private belief) or pressure (which shows only when watched); a unanimous majority carries much information only if its members judged independently." },
+      "aliases": {
+        "zh": ["信息性社会影响", "规范性社会影响", "谢里夫光点实验", "自动运动效应", "私下接受和公开顺从", "多数人一定对吗"],
+        "en": ["informational social influence", "normative social influence", "Sherif autokinetic experiment", "private acceptance vs public compliance", "compliance identification internalization", "is the majority usually right"]
+      },
+      "relatedPages": ["why-markets-go-mad", "same-votes-different-winner", "bayes-updating"]
+    },
+    {
+      "id": "obedience-authority-milgram",
+      "anchor": "#ch3",
+      "title": { "zh": "米尔格拉姆服从实验，和后来的重读", "en": "Milgram's obedience studies and their rereading" },
+      "desc": { "zh": "隔墙听得见叫声时 40 人里 25 人按到 450 伏；受害者越近、权威越远、有同伴拒绝，服从越少；档案显示催促并不统一，不少人怀疑电击是真的。", "en": "With the victim heard through the wall, 25 of 40 went to 450 volts; obedience fell as the victim came closer, the authority moved away or peers refused; the archives show uneven prods and many participants who doubted the shocks were real." },
+      "aliases": {
+        "zh": ["米尔格拉姆实验", "米尔格拉姆", "电击实验", "服从权威", "服从实验", "斯坦福监狱实验", "斯坦福监狱实验是假的吗", "需求特征", "投入的追随"],
+        "en": ["Milgram experiment", "obedience to authority", "Milgram shock experiment", "Burger replication", "Stanford prison experiment", "is the Stanford prison experiment fake", "demand characteristics", "engaged followership"]
+      },
+      "relatedPages": ["why-we-choose-badly"]
+    },
+    {
+      "id": "bystander-diffusion-responsibility",
+      "anchor": "#ch5",
+      "title": { "zh": "旁观者效应与责任分散", "en": "The bystander effect and diffusion of responsibility" },
+      "desc": { "zh": "人越多，每个人越不伸手；若责任按人数平分，至少一人出手的概率不变；真实街头录像里约九成冲突有人干预，人多反而更可能有人出手。", "en": "The more people present, the less each one helps; if responsibility is split evenly, the chance that someone helps stays the same; in real CCTV footage someone intervened in about nine conflicts in ten, more often when more people were there." },
+      "aliases": {
+        "zh": ["旁观者效应", "责任分散", "旁观者冷漠", "吉诺维斯案", "38 个目击者", "为什么人多没人帮", "遇到紧急情况怎么求助"],
+        "en": ["bystander effect", "diffusion of responsibility", "bystander apathy", "Kitty Genovese", "38 witnesses", "why nobody helps in a crowd", "how to get help in an emergency"]
+      },
+      "relatedPages": ["how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "pluralistic-ignorance",
+      "anchor": "#ch6",
+      "title": { "zh": "多数无知：人人都以为别人赞成", "en": "Pluralistic ignorance: everyone thinks everyone else agrees" },
+      "desc": { "zh": "多数人私下反对、却都看到别人沉默，于是都以为只有自己反对；在阈值模型里，沉默和公开表态是两个稳定状态，一次匿名投票或足够的坚定少数就能翻转。", "en": "Most people privately disagree but see only others' silence, so each thinks they alone disagree; on a threshold model, silence and open dissent are two stable states, and an anonymous poll or a large enough committed minority flips the room." },
+      "aliases": {
+        "zh": ["多数无知", "人众无知", "皇帝的新衣效应", "沉默的螺旋", "社会认同", "社会证明", "描述性规范", "酒店毛巾实验"],
+        "en": ["pluralistic ignorance", "spiral of silence", "social proof", "descriptive norms", "hotel towel study", "misperceived social norms", "emperor's new clothes effect"]
+      },
+      "relatedPages": ["how-small-choices-become-big-patterns", "why-we-choose-badly"]
+    },
+    {
+      "id": "social-influence-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "从众研究的前沿：线上的从众（2026）", "en": "The frontier of conformity research: conformity online (2026)" },
+      "desc": { "zh": "点赞和评分里的从众偏差、社会影响让热门更难预测、坚定少数的临界点、推荐算法与极化的实验，以及会附和用户的 AI。", "en": "Herding in up-votes and ratings, social influence that makes hits unpredictable, the tipping point of a committed minority, experiments on feed algorithms and polarisation, and AI that agrees with its user." },
+      "aliases": {
+        "zh": ["线上从众", "点赞从众", "网上评分可信吗", "回音室", "坚定少数的临界点", "AI 迎合用户"],
+        "en": ["online conformity", "social influence bias", "herding in online ratings", "echo chambers", "tipping point committed minority", "AI sycophancy"]
+      },
+      "relatedPages": ["how-small-choices-become-big-patterns", "why-markets-go-mad"]
+    }
+  ]
+}
