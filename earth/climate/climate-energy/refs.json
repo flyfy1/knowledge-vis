@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "atmospheric-circulation",
    "anchor": "step0"
+  },
+  {
+   "from": "s2e",
+   "to": "carbon-cycle",
+   "anchor": "step0"
   }
  ],
  "backlinks": [
@@ -30,6 +35,10 @@
   {
    "from": "carbon-cycle",
    "links": [
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

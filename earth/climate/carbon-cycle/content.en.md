@@ -11,10 +11,10 @@ navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 tagline: A ledger of five carbon reservoirs shows why natural flows balance, why a small extra emission accumulates, and why the atmosphere falls slowly after emissions stop.
-docTitle: The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+docTitle: "Carbon Cycle: Stores, Flows and Where Our CO₂ Goes"
 :::
 
-## In which reservoirs does Earth’s carbon sit, and how much is in each? {#step0 h2=s0t pre=1}
+## What is the carbon cycle? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Stocks and flows
@@ -25,7 +25,34 @@ s0step: "Step 0 · "
 s0k: Stocks and flows
 :::
 
-<b>This step answers: how big is each reservoir, how fast does carbon move through it, and how long does it stay?</b> Units are GtC (billions of tonnes of carbon). Residence time = stock ÷ yearly outflow. The air holds only about 590 GtC but 210 GtC flows in and out each year, so a carbon atom stays in the air for just a few years; the deep ocean holds 37,000 GtC and keeps it for centuries. Select a reservoir to see arrow thickness (flow) and the readout. {#s0e .explain}
+The **carbon cycle** is the movement of carbon among the air, living things, soils, the ocean and rocks. Plants take carbon dioxide (CO₂) out of the air by photosynthesis; breathing, decay and fire put it back. The sea surface also absorbs and releases CO₂. Over millions of years, weathering, burial and volcanoes move carbon between the air and rock. Burning coal, oil and gas adds rock carbon to the air far faster than those slow processes can remove it, and roughly half of what we emit each year stays in the air. {#s0a .explain}
+
+::: html step0-3
+flH1: Process
+flH2: Carbon moves
+flH3: Rough flow, GtC per year
+fl1: Photosynthesis
+fl1a: Air → plants
+fl1b: "120"
+fl2: Respiration, decay and fire
+fl2a: Plants and soils → air
+fl2b: "120"
+fl3: Gas exchange at the sea surface
+fl3a: Air ⇄ ocean
+fl3b: 90 each way
+fl4: Burning fossil fuels
+fl4a: Rock → air
+fl4b: "10"
+fl5: Volcanoes; weathering and burial
+fl5a: Rock → air; air → rock
+fl5b: Well under 1
+:::
+
+The first four values are the rounded ones used in the model below. Real estimates differ by a few tens of percent, depending on the year and the method. {#s0b .hint i18n=text}
+
+In which reservoirs does Earth’s carbon sit, and how much is in each? {#s0h .sub tag=h3 i18n=text}
+
+<b>This step answers: how big is each reservoir, how fast does carbon move through it, and how long does it stay?</b> Units are GtC (billions of tonnes of carbon). Residence time = stock ÷ yearly outflow. Before industry the air held only about 590 GtC (today it is about 900 GtC, since CO₂ has passed 420 ppm), but 210 GtC flows in and out each year, so a carbon atom stays in the air for just a few years; the deep ocean holds 37,000 GtC and keeps it for centuries. Select a reservoir to see arrow thickness (flow) and the readout. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Five reservoir boxes (air, land, surface ocean, deep ocean, fossil fuel) and the carbon-flow arrows between them
@@ -143,6 +170,45 @@ lblStop: stop
 s4ro: Stop at year {ys}: air at {pk} ppm at that moment; 100 years later {later} ppm, still {rem}% of the original excess; at year 300 {end} ppm.
 :::
 
+## How do you do the sums of the carbon cycle? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: Worked example
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Example 1: how long does carbon stay in a store? {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: Residence time = stock ÷ yearly outflow
+ex2: "Air: 590 ÷ (120 + 90) ≈ 2.8 years"
+ex3: "Deep ocean: 37,000 ÷ 60 ≈ 617 years"
+:::
+
+These are average times before a carbon atom moves on to another store. They do not say how quickly extra carbon disappears; see the questions below. {#s6a .explain}
+
+Example 2: from tonnes to ppm {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "Fossil fuels release about 10 GtC a year. Each carbon atom (mass 12) leaves as CO₂ (mass 44), so that is 10 × 44/12 ≈ 37 billion tonnes of CO₂"
+ex5: "If all of it stayed in the air: 10 ÷ 2.12 ≈ 4.7 ppm a year"
+ex6: "The measured rise in recent years is about 2.5 ppm a year, or 2.5 × 2.12 ≈ 5.3 GtC"
+ex7: "So roughly half stays in the air; land and ocean take up the rest"
+:::
+
+Clearing forests adds about another 1 GtC a year, which is why the airborne share is usually quoted as a little under half of all human emissions. {#s6b .explain}
+
+Example 3: the ledger after 100 years in this page’s model {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex8: "Emit 10 GtC a year for 100 years: 1000 GtC in total"
+ex9: "It ends up as air 466 + land 232 + ocean 302 = 1000 GtC"
+ex10: "Air: 278 + 466 ÷ 2.12 ≈ 498 ppm, with 47% of the emissions still airborne"
+:::
+
+You can read the same numbers in steps 2 and 3 by setting E = 10 and year 100. {#s6c .explain}
+
 ## How different is the air after 150 years under different emission paths? {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -154,7 +220,7 @@ s5step: "Step 5 · "
 s5k: Finale · scenarios
 :::
 
-<b>This step answers: how does the emission path decide the future concentration?</b> Four paths: keep emitting 10, halve at year 30, decline linearly to zero over fifty years, stop immediately. The thick line is the one you selected; the readout gives the peak, the level at year 150 and the cumulative emissions. The later emissions are cut, the more is emitted in total and the more stays in the air. {#s5e .explain}
+<b>This step answers: how does the emission path decide the future concentration?</b> All four start in year 0 from the pre-industrial level. The paths are: keep emitting 10, halve at year 30, decline linearly to zero over fifty years, stop immediately. The thick line is the one you selected; the readout gives the peak, the level at year 150 and the cumulative emissions. The later emissions are cut, the more is emitted in total and the more stays in the air. {#s5e .explain}
 
 ::: html step5-2
 s5cv: CO₂ over 150 years under four emission paths with the selected path in bold
@@ -173,6 +239,42 @@ link1: → Energy Pyramid: carbon and energy moving along the food chain
 link2: → Climate Energy Ledger: how the greenhouse effect changes the balance
 link3: → Climate Feedback: how warming amplifies or damps itself
 :::
+
+## Questions people ask about the carbon cycle {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Where is most of Earth’s carbon? {#q1 .sub tag=h3 i18n=text}
+
+In rocks, mainly limestone, which hold tens of millions of GtC. That carbon hardly moves on a human timescale, so the model leaves it out. Among the stores that exchange carbon within centuries, the deep ocean is by far the largest. {#a1 .explain}
+
+What is the difference between the fast and slow carbon cycles? {#q2 .sub tag=h3 i18n=text}
+
+The fast cycle runs through plants, soils, the air and the sea surface, over days to centuries. The slow cycle runs through rocks, by weathering, burial on the sea floor and volcanoes, over hundreds of thousands to millions of years. Burning fossil fuels moves carbon from the slow cycle into the fast one. {#a2 .explain}
+
+If nature releases 20 times more CO₂ than we do, why do our emissions matter? {#q3 .sub tag=h3 i18n=text}
+
+Because nature also takes that amount back. In step 0 the natural flows into and out of the air are both 210 GtC, so they cancel. Ours goes one way. In fact land and sea now absorb more than they release; without that, the air would be gaining about twice as much CO₂. {#a3 .explain}
+
+A carbon atom stays in the air only a few years, so why does the excess last for centuries? {#q4 .sub tag=h3 i18n=text}
+
+Most atoms that leave are swapped for others coming back from plants or the sea surface, so the total hardly changes. The excess shrinks only as carbon is stored for longer, above all in the deep ocean, which mixes slowly. Step 4 shows this: the level falls quickly at first and then very slowly. {#a4 .explain}
+
+Does our breathing add CO₂ to the air? {#q5 .sub tag=h3 i18n=text}
+
+Not on balance. The carbon we breathe out came from food, and the plants behind that food took it from the air not long before. [[photosynthesis#step2|Photosynthesis, step 2]] follows that carbon. The fuel used to grow and transport food is a different matter. {#a5 .explain}
+
+Can planting trees cancel our emissions? {#q6 .sub tag=h3 i18n=text}
+
+Only in part. A growing forest stores carbon, but a mature one takes up and releases nearly equal amounts, and fire or felling returns the stored carbon to the air. The land available is also limited compared with 10 GtC of emissions every year. {#a6 .explain}
+
+What does the extra CO₂ do? {#q7 .sub tag=h3 i18n=text}
+
+In the air it strengthens the greenhouse effect: [[climate-energy#step2|Climate Energy Ledger, step 2]] shows the mechanism, and [[why-the-planet-warms#ch1|Why the Planet Warms]] works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. {#a7 .explain}
 
 Page complete. {#done .readout .success i18n=text}
 

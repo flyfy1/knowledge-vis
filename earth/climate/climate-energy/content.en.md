@@ -58,7 +58,7 @@ nav2: 2 Greenhouse effect
 
 Step 2 · Greenhouse effect {#s2k .step-kicker i18n=text}
 
-After absorbing shortwave light, the surface cools by infrared radiation. Greenhouse gases absorb and re-emit some of that infrared; the system warms until **outgoing energy = absorbed energy**. {#s2e .explain}
+After absorbing shortwave light, the surface cools by infrared radiation. Greenhouse gases absorb and re-emit some of that infrared; the system warms until **outgoing energy = absorbed energy**. How much CO₂ stays in the air is decided by the [[carbon-cycle#step0|carbon cycle]]. {#s2e .explain}
 
 ::: html step2-1
 greenhouse: Greenhouse opacity

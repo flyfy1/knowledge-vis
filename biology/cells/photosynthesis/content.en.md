@@ -167,7 +167,7 @@ who_both: The planks are level; both are equally short.
 
 Step 5 · A day's accounts {#s5k .step-kicker i18n=text}
 
-The question here: sugar is made in daylight and burned around the clock, so what is the day's **net income**? The upper part of the chart below shows light across a day (on a sunny day, sunrise at 6, brightest at 12, sunset at 18). The lower part adds up the net rate moment by moment into a **running net income**: rising means saving sugar, falling means spending it. Everything is computed with the same model as before, in "illustrative units × hours". Press "Play the day", then change the weather or the CO₂ level and compare. {#s5e .explain}
+The question here: sugar is made in daylight and burned around the clock, so what is the day's **net income**? The upper part of the chart below shows light across a day (on a sunny day, sunrise at 6, brightest at 12, sunset at 18). The lower part adds up the net rate moment by moment into a **running net income**: rising means saving sugar, falling means spending it. Everything is computed with the same model as before, in "illustrative units × hours". Press "Play the day", then change the weather or the CO₂ level and compare. Added up over all plants, this income and spending is the land part of the [[carbon-cycle#step0|carbon cycle]]. {#s5e .explain}
 
 ::: html step5-1
 c5a: Light and running net income over one day

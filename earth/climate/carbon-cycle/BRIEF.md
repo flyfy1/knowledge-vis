@@ -18,3 +18,9 @@ GtC, reservoir/stock, flux, residence time (0); net flux, ppm conversion (1); ai
 Five boxes with first-order exchange; no temperature feedback, acidification, weathering or land-use; round-number stocks (fossil ≈ 4000 GtC is an uncertain resource estimate); parameters tuned, not fitted; trends only, not forecasts.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+Title and description now start with the search term; step 0 opens with a definition and a table of the main processes; step 6 (worked examples, before the finale) and step 7 (Q&A) are new.
+Numbers recomputed with app.js: residence 590/210 = 2.8 yr and 37000/60 = 617 yr; 10 GtC = 36.7 Gt CO2 = 4.7 ppm; year 100 at 10 GtC/yr: 466 + 232 + 302 = 1000 GtC, 498 ppm, 47 %. Present-day figures (about 900 GtC in the air, about 2.5 ppm/yr, 1 GtC/yr from land clearing, pH down about 0.1) are rounded general knowledge, not taken from a cited source on the page.
+Fixed: step 1's chart frame was 250-350 ppm while its lines reach about 514 and 137 ppm, so both ran out of the picture; step 0 did not say that 590 GtC is the pre-industrial stock; step 5 did not say its paths start from the pre-industrial level.
+Links in: photosynthesis#step5, climate-energy#step2.

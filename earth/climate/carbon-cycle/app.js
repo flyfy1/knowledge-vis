@@ -85,12 +85,12 @@ function render0() {
   $('ro0').textContent = t('s0ro', { name: t('box_' + S.box), stock: f0(info.stock), inn: f0(info.inn), out: f0(info.out), turn: info.turn >= 100 ? f0(info.turn) : f1(info.turn), note: t('note_' + S.box) });
 }
 function render1() {
-  const { ctx, w, h } = setup($('cv1')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, net = netLand(S.imb), years = 50, lo = 250, hi = 350, X = yy => L.x + yy / years * L.w, Y = pp => L.y + L.h - (pp - lo) / (hi - lo) * L.h;
+  const { ctx, w, h } = setup($('cv1')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, net = netLand(S.imb), years = 50, lo = 100, hi = 550, X = yy => L.x + yy / years * L.w, Y = pp => L.y + L.h - (pp - lo) / (hi - lo) * L.h;
   axes(ctx, L); const base = toPpm(P.A0), human = 10 / P.ppm;
   line(ctx, L.x, Y(base), L.x + L.w, Y(base), COL.muted, 1, [4, 4]);
-  curve(ctx, [[X(0), Y(base)], [X(years), Y(base + human * years)]], COL.red, 2); text(ctx, t('lblHuman'), X(years) - 4, Y(base + human * years) + 14, { align: 'right', size: 11, color: COL.red });
-  curve(ctx, [[X(0), Y(base)], [X(years), Y(base - net / P.ppm * years)]], COL.orange, 3); text(ctx, t('lblImb'), X(years) - 4, Y(base - net / P.ppm * years) - 6, { align: 'right', size: 11, color: COL.orange });
-  [0, 25, 50].forEach(yy => text(ctx, yy + '', X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [250, 300, 350].forEach(pp => text(ctx, pp + '', L.x - 4, Y(pp) + 3, { align: 'right', size: 10 }));
+  curve(ctx, [[X(0), Y(base)], [X(years), Y(base + human * years)]], COL.red, 2); text(ctx, t('lblHuman'), X(years) - 4, Y(base + human * years) - 6, { align: 'right', size: 11, color: COL.red });
+  curve(ctx, [[X(0), Y(base)], [X(years), Y(base - net / P.ppm * years)]], COL.orange, 3); text(ctx, t('lblImb'), X(years) - 4, Y(base - net / P.ppm * years) + (net > 0 ? 14 : -6), { align: 'right', size: 11, color: COL.orange });
+  [0, 25, 50].forEach(yy => text(ctx, yy + '', X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [100, 200, 300, 400, 500].forEach(pp => text(ctx, pp + '', L.x - 4, Y(pp) + 3, { align: 'right', size: 10 }));
   text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
   $('ro1').textContent = t('s1ro', { p: S.imb, net: f1(net), ppm: f1(net / P.ppm), share: f0(Math.abs(net) / 10 * 100), dir: net > 0 ? t('dirDown') : net < 0 ? t('dirUp') : t('dirFlat') });
 }
