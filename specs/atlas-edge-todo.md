@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1851 linked page pairs · 1111 covered by an atlas edge · 14 with no concept on one side · **726 to do**.
+1854 linked page pairs · 1112 covered by an atlas edge · 14 with no concept on one side · **728 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -976,6 +976,10 @@ anchor; a link to the page top has no anchor).
 
 - `real-number-line#step5` → `coordinate-plane#step0`
 
+## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
+
+- `similarity-scaling#step2` → `solid-geometry#step1`: similarity-scaling → ?
+
 ## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `similarity-scaling#step5` → `area-model#step0`
@@ -1256,6 +1260,10 @@ anchor; a link to the page top has no anchor).
 ## 最短路 · 从起点像洪水一样漫开 / Shortest Path · Flooding Out From the Start → 网络流 · 一封消息的旅程 / Network Flow · A Message’s Journey
 
 - `shortest-path#step5` → `tcp-congestion#step0`
+
+## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently
+
+- `solid-geometry#step7` → `similarity-scaling#step2`: ? → similarity-scaling
 
 ## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
 

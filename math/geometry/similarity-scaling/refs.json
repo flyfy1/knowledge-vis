@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "similarity-scaling",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "solid-geometry",
+   "anchor": "step1"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-bridges-stand",
@@ -17,6 +23,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "solid-geometry",
+   "links": [
+    {
+     "from": "step7",
      "to": "step2"
     }
    ]

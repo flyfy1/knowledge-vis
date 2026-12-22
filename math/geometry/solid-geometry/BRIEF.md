@@ -58,3 +58,8 @@
 纯静态零依赖；读数全部由 app.js 中的纯函数按当前参数实时计算（探针独立手算核对）；中英文字典键集一致；canvas 文字经 t()；DPR/resize 幂等；播放类控件可重放、减弱动态时直接显示终态、页面隐藏时停止。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+Title and description start with the search term (titleKey is docTitle); step 0 opens with a definition and a formula table; step 6 (worked examples) and step 7 (Q&A) are new.
+Numbers recomputed: 3×2×2 box S = 32, V = 12, k = 2 gives 128 and 96; pyramid 6×6×4 gives 48, slant 5, 96; r = 3, h = 6 gives 54π, 36π, 18π. The (1,1,1) section turns from triangle to hexagon at positions 1/3 and 2/3 (app.js `section`).
+Links in: similarity-scaling#step2.

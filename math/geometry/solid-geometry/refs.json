@@ -1,8 +1,34 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "solid-geometry",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "a3",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "a4",
+   "to": "space-diagonal",
+   "anchor": "step1"
+  },
+  {
+   "from": "a6",
+   "to": "three-views",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "similarity-scaling",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }
