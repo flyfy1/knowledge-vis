@@ -31,7 +31,7 @@ const STR = {
     nav2: "2 一颗颗发射",
     s2step: "第 2 步 · ",
     s2k: "一颗一颗地发射",
-    s2e: "<b>这一步回答：单个粒子的落点怎样一点点累积成条纹？</b>每颗粒子在屏上只留下一个点，位置按上面的强度曲线随机抽取（固定随机种子，可重复）。几十颗时像一团乱点，几千颗后条纹清晰可见——条纹是概率分布，不是单个粒子的轨迹。读数统计落在“暗纹区”（强度小于 5%）的粒子数。",
+    s2e: "<b>这一步回答：单个粒子的落点怎样一点点累积成条纹？</b>每颗粒子在屏上只留下一个点（光也是一份一份交出能量的，见<a href=\"../photoelectric-effect/#step0\">光电效应</a>），位置按上面的强度曲线随机抽取（固定随机种子，可重复）。几十颗时像一团乱点，几千颗后条纹清晰可见——条纹是概率分布，不是单个粒子的轨迹。读数统计落在“暗纹区”（强度小于 5%）的粒子数。",
     s2cv: "落点计数直方图逐渐显现条纹，橙线是理论强度曲线",
     fire1: "发射 1 颗",
     fire10: "发射 10 颗",
@@ -103,7 +103,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">该文第 2 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
     "site.bl.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">该文第 11 章</a>",
-    "site.bl.3": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
+    "site.bl.3": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -135,7 +136,7 @@ const STR = {
     nav2: "2 One at a time",
     s2step: "Step 2 · ",
     s2k: "One particle at a time",
-    s2e: "<b>This step answers: how do individual landing points accumulate into fringes?</b> Each particle leaves a single dot on the screen, its position drawn at random from the intensity curve above (a fixed seed, so it is repeatable). A few dozen look like scattered dots; after thousands, clear fringes appear. The fringes are a probability distribution, not the path of any one particle. The readout counts particles that land in dark zones (intensity below 5%).",
+    s2e: "<b>This step answers: how do individual landing points accumulate into fringes?</b> Each particle leaves a single dot on the screen (light, too, gives up its energy in single lumps, as <a href=\"../photoelectric-effect/#step0\">the photoelectric effect</a> shows), its position drawn at random from the intensity curve above (a fixed seed, so it is repeatable). A few dozen look like scattered dots; after thousands, clear fringes appear. The fringes are a probability distribution, not the path of any one particle. The readout counts particles that land in dark zones (intensity below 5%).",
     s2cv: "A histogram of landing counts gradually revealing fringes with the theoretical intensity as an orange line",
     fire1: "Fire 1",
     fire10: "Fire 10",
@@ -207,7 +208,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch2\">its chapter 2</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
     "site.bl.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch11\">its chapter 11</a>",
-    "site.bl.3": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
+    "site.bl.3": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

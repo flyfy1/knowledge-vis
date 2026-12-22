@@ -145,7 +145,7 @@ s5step: "Step 5 · "
 s5k: Finale · energy quanta
 :::
 
-<b>This step answers: why does the lump hypothesis stop the divergence?</b> Planck proposed that light of frequency ν can only carry energy in whole units hν = hc/λ. Let x = hc/(λkT), the ratio of one unit to the thermal energy kT. When x is small (long wavelength) a unit is tiny and the classical share 1/x holds; when x is large (short wavelength) one unit exceeds the thermal energy and is rarely excited, so the average number 1/(e^x − 1) is squashed exponentially. Red is classical, orange is quantum, and the vertical line is your chosen λ and T. {#s5e .explain}
+<b>This step answers: why does the lump hypothesis stop the divergence?</b> Planck proposed that light of frequency ν can only carry energy in whole units hν = hc/λ. Let x = hc/(λkT), the ratio of one unit to the thermal energy kT. When x is small (long wavelength) a unit is tiny and the classical share 1/x holds; when x is large (short wavelength) one unit exceeds the thermal energy and is rarely excited, so the average number 1/(e^x − 1) is squashed exponentially. Einstein used the same lumps to explain [[photoelectric-effect#step0|the photoelectric effect]]. Red is classical, orange is quantum, and the vertical line is your chosen λ and T. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Average number of quanta versus x: classical (red) and quantum (orange)

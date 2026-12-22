@@ -63,7 +63,7 @@ s2step: "Step 2 · "
 s2k: One particle at a time
 :::
 
-<b>This step answers: how do individual landing points accumulate into fringes?</b> Each particle leaves a single dot on the screen, its position drawn at random from the intensity curve above (a fixed seed, so it is repeatable). A few dozen look like scattered dots; after thousands, clear fringes appear. The fringes are a probability distribution, not the path of any one particle. The readout counts particles that land in dark zones (intensity below 5%). {#s2e .explain}
+<b>This step answers: how do individual landing points accumulate into fringes?</b> Each particle leaves a single dot on the screen (light, too, gives up its energy in single lumps, as [[photoelectric-effect#step0|the photoelectric effect]] shows), its position drawn at random from the intensity curve above (a fixed seed, so it is repeatable). A few dozen look like scattered dots; after thousands, clear fringes appear. The fringes are a probability distribution, not the path of any one particle. The readout counts particles that land in dark zones (intensity below 5%). {#s2e .explain}
 
 ::: html step2-2
 s2cv: A histogram of landing counts gradually revealing fringes with the theoretical intensity as an orange line

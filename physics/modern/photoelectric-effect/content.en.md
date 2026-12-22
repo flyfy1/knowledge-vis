@@ -3,20 +3,42 @@ lang: en
 ---
 
 ::: strings
+docTitle: "Photoelectric Effect: Definition, Equation and Examples"
 pageTitle: The Photoelectric Effect · Light Comes in Packets
 tagline: Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons' maximum energy follows only the frequency, and brightness sets only how many.
 :::
 
-## Light on a metal: when do electrons come out? {#step0 h2=s0t pre=1}
+## What is the photoelectric effect? {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Light on metal
+nav0: 0 What it is
 :::
 
 ::: html step0-1
 :::
 
-This step answers: when light hits a metal plate, under what conditions are electrons knocked out? Press play: the dots arriving from the left are **photons** (light in packets, with energy E = hf, where h is Planck's constant and f the light frequency), and the metal plate is on the right. When a photon is absorbed and E exceeds the metal's **work function** φ (the least energy needed to pull an electron out), one electron is ejected (idealised here as one electron per photon; real yields are far lower). Colour shows frequency, with dim violet/red for beyond the visible range. The metal here is sodium (φ ≈ 2.36 eV). {#s0e .explain}
+The **photoelectric effect** is the release of electrons from a material, usually a metal, when light shines on it. Electrons come out only if the frequency of the light is above a threshold that depends on the metal. The fastest of them leave with kinetic energy **E<sub>k,max</sub> = hf − φ**, where hf is the energy of one packet of light and φ, the work function, is the least energy needed to pull an electron out. {#s0a .explain}
+
+::: html step0-3
+oH1: If you change
+oH2: What happens
+o1: Brighter light, above the threshold
+o1a: More electrons each second; their maximum energy stays the same
+o2: Higher frequency
+o2a: A higher maximum energy for each electron
+o3: Light below the threshold
+o3a: No electrons, however bright the light
+o4: A different metal
+o4a: A different threshold; the maximum energy still rises with frequency at the same rate, h
+o5: Switching the light on
+o5a: Electrons appear at once, even in dim light
+:::
+
+A continuous wave cannot explain the second, third and fifth rows; light that arrives in packets explains them all. Heinrich Hertz noticed the effect in 1887, Philipp Lenard measured it in 1902, and Albert Einstein explained it in 1905 using packets of energy, an idea Max Planck had introduced for [[blackbody-radiation#step5|the glow of hot objects]]. {#s0b .explain}
+
+See it happen: photons in, electrons out {#s0h .sub tag=h3 i18n=text}
+
+Press play: the dots arriving from the left are **photons** (light in packets, with energy E = hf, where h is Planck's constant and f the light frequency), and the metal plate is on the right. When a photon is absorbed and E exceeds the metal's **work function** φ (the least energy needed to pull an electron out), one electron is ejected (idealised here as one electron per photon; real yields are far lower). Colour shows frequency, with dim violet/red for beyond the visible range. The metal here is sodium (φ ≈ 2.36 eV). {#s0e .explain}
 
 ::: html step0-2
 s0o: First set f low (about 4) and play: photons keep arriving but no electrons leave; then raise f to 8 and replay: each photon frees one electron; raise the intensity and watch the electron count grow faster.
@@ -122,6 +144,32 @@ lIlog: Intensity I (order of magnitude 10^x W/m²)
 r4: I = {i} W/m²: the wave model needs {tc} s of accumulation per atom; the photon model gives the first electron from the whole plate after about {tp} s.
 :::
 
+## How do you solve a photoelectric effect problem? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: Worked example
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Three facts are enough: a photon’s energy is E = hf = hc/λ; hc ≈ 1240 eV·nm, so E in eV is 1240 divided by the wavelength in nm; and 1 eV = 1.602 × 10⁻¹⁹ J. {#s6a .explain}
+
+Example 1: violet light of 400 nm on sodium (φ = 2.36 eV) {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Photon energy: E = 1240/400 = 3.10 eV. This is more than 2.36 eV, so electrons come out."
+ex2: "Maximum kinetic energy: E<sub>k,max</sub> = 3.10 − 2.36 = 0.74 eV ≈ 1.19 × 10⁻¹⁹ J."
+ex3: "Stopping voltage: V<sub>s</sub> = 0.74 V. An energy of 0.74 eV is what an electron loses in crossing 0.74 V."
+ex4: "Fastest electrons: v = √(2E<sub>k,max</sub>/m) ≈ 5.1 × 10⁵ m/s, with m = 9.11 × 10⁻³¹ kg."
+ex5: "Threshold: f₀ = φ/h ≈ 5.7 × 10¹⁴ Hz, a wavelength of 1240/2.36 ≈ 525 nm, which is green."
+:::
+
+A wavelength of 400 nm is a frequency of about 7.5 × 10¹⁴ Hz. Choose sodium and set f to 7.5 in step 1 or step 3 to see the same numbers. {#s6b .explain}
+
+Example 2: red light of 700 nm on sodium {#s6h2 .sub tag=h3 i18n=text}
+
+E = 1240/700 ≈ 1.77 eV, less than 2.36 eV, so no electrons come out. Making the red light ten times brighter sends ten times as many photons, and each one still falls short. Zinc (φ ≈ 4.3 eV) needs wavelengths below about 288 nm, so visible light cannot do it and ultraviolet can. {#s6c .explain}
+
 ## Recap and self-check {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -147,3 +195,39 @@ lk2: Interference: evidence for the wave nature of light, complementary to the p
 ::: strings
 qwhy: One photon has hf < φ, which is not enough to free an electron; more intensity just means more photons that each still fall short (check in step 1).
 :::
+
+## Questions people ask about the photoelectric effect {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Does brighter light give faster electrons? {#q1 .sub tag=h3 i18n=text}
+
+No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. {#a1 .explain}
+
+Why does the equation give a maximum energy and not one energy? {#q2 .sub tag=h3 i18n=text}
+
+The work function is the least energy needed to escape. Electrons that start deeper in the metal, or collide on the way out, lose more than that and leave with less kinetic energy. {#a2 .explain}
+
+Can two photons team up to free one electron? {#q3 .sub tag=h3 i18n=text}
+
+In ordinary light this is so rare that it can be ignored, which is why the threshold is sharp. In the very intense light of a pulsed laser an electron can absorb two or more photons almost at once, and electrons do then appear below the usual threshold. {#a3 .explain}
+
+Does it prove that light is made of particles? {#q4 .sub tag=h3 i18n=text}
+
+It shows that light gives up its energy in packets of hf. Light still spreads and interferes like a wave, and [[double-slit#step2|the double-slit experiment]] shows both sides at once. Later experiments with single photons made the case for light quanta stronger than this effect does alone. {#a4 .explain}
+
+Is this how solar panels work? {#q5 .sub tag=h3 i18n=text}
+
+It is a close relative. In [[how-a-solar-cell-works#ch1|a solar cell]] a photon also has to exceed an energy threshold, but the electron stays inside the semiconductor and is lifted across the band gap. In the photoelectric effect it leaves the material altogether. {#a5 .explain}
+
+Where is it used? {#q6 .sub tag=h3 i18n=text}
+
+Photomultiplier tubes use it to detect very faint light, down to single photons. Photoelectron spectroscopy measures the energies of the released electrons to find out which elements a surface contains and how they are bonded. {#a6 .explain}
+
+Did Einstein win the Nobel Prize for this? {#q7 .sub tag=h3 i18n=text}
+
+Yes. His 1921 prize was given for his services to theoretical physics and especially for the law of the photoelectric effect, not for relativity. Robert Millikan’s careful measurements, published in 1916, had confirmed the straight line of step 2. {#a7 .explain}

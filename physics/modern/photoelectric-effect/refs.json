@@ -1,7 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "photoelectric-effect",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0b",
+   "to": "blackbody-radiation",
+   "anchor": "step5"
+  },
+  {
+   "from": "a4",
+   "to": "double-slit",
+   "anchor": "step2"
+  },
+  {
+   "from": "a5",
+   "to": "how-a-solar-cell-works",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-travels-through-empty-space",
@@ -28,6 +44,10 @@
   {
    "from": "double-slit",
    "links": [
+    {
+     "from": "step2",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step0"

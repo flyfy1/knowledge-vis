@@ -17,3 +17,8 @@ Photon (0); work function φ (0); threshold frequency f₀ (1); maximum kinetic 
 Work functions are rounded textbook values; real quantum efficiency 0.1–10%; contact potential, surface state, temperature ignored; I(V) shape simplified; slow-motion animation.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-22 search improvement (Claude Code, claude-opus-5-6, self-check)
+- Google ranks the page about 7th for "photoelectric effect" with almost no clicks (cause not established). The published title now starts with the term (`docTitle`; the h1 keeps `pageTitle`). The description was fixed separately (f4549eb3) and is not touched here.
+- Step 0 opens with the definition, the equation and a table of the five observations (`figures/step0-3.html`). New step6 (worked examples, before the recap) and step7 (questions). step0–step5 ids unchanged.
+- Numbers, computed with hc = 1239.84 eV·nm: 400 nm on Na 3.10 − 2.36 = 0.74 eV, v = 5.10×10⁵ m/s; thresholds Na 525 nm / 5.71×10¹⁴ Hz, Zn 288 nm; 700 nm = 1.77 eV.

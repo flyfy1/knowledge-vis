@@ -17,6 +17,6 @@ function applyLang(l){
   document.querySelectorAll('[data-i18n-html]').forEach(function(e){e.innerHTML=t(e.dataset.i18nHtml)});
   document.querySelectorAll('[data-i18n-aria]').forEach(function(e){e.setAttribute('aria-label',t(e.dataset.i18nAria))});
   document.querySelectorAll('#langToggle button').forEach(function(b){const on=b.dataset.lang===LANG;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});
-  document.title=t('pageTitle');
+  document.title=t('docTitle');
 }
 if(typeof module!=='undefined')module.exports={STR:STR};

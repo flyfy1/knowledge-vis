@@ -77,7 +77,7 @@ const STR = {
     nav5: "5 能量一份份",
     s5step: "第 5 步 · ",
     s5k: "终章 · 能量量子",
-    s5e: "<b>这一步回答：量子假设为什么能避免发散？</b>普朗克假设：频率 ν 的光，能量只能以 hν = hc/λ 的整份出现。令 x = hc/(λkT)，即一份能量与热能 kT 之比。x 小时（长波）一份很小，经典均分 1/x 成立；x 大时（短波）一份比热能还大，很难被激发，平均份数 1/(e^x − 1) 被指数压下去。红线是经典，橙线是量子，竖线是你选的 λ 与 T。",
+    s5e: "<b>这一步回答：量子假设为什么能避免发散？</b>普朗克假设：频率 ν 的光，能量只能以 hν = hc/λ 的整份出现。令 x = hc/(λkT)，即一份能量与热能 kT 之比。x 小时（长波）一份很小，经典均分 1/x 成立；x 大时（短波）一份比热能还大，很难被激发，平均份数 1/(e^x − 1) 被指数压下去。爱因斯坦用同样的「份」解释了<a href=\"../photoelectric-effect/#step0\">光电效应</a>。红线是经典，橙线是量子，竖线是你选的 λ 与 T。",
     s5cv: "平均激发份数随 x 的经典曲线（红）与量子曲线（橙）",
     recapTitle: "回顾",
     recap1: "温度越高，峰值波长越短（λmax·T = b），光谱整体抬高，总功率按 T⁴ 增长。",
@@ -99,8 +99,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">该文第 7 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.6": "<a href=\"../../optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../optics/why-the-sky-is-blue/#ch3\">该文第 3 章</a>；<a href=\"../../optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.6": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step0\">该课第 0 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.7": "<a href=\"../../optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../optics/why-the-sky-is-blue/#ch3\">该文第 3 章</a>；<a href=\"../../optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -178,7 +179,7 @@ const STR = {
     nav5: "5 Energy in lumps",
     s5step: "Step 5 · ",
     s5k: "Finale · energy quanta",
-    s5e: "<b>This step answers: why does the lump hypothesis stop the divergence?</b> Planck proposed that light of frequency ν can only carry energy in whole units hν = hc/λ. Let x = hc/(λkT), the ratio of one unit to the thermal energy kT. When x is small (long wavelength) a unit is tiny and the classical share 1/x holds; when x is large (short wavelength) one unit exceeds the thermal energy and is rarely excited, so the average number 1/(e^x − 1) is squashed exponentially. Red is classical, orange is quantum, and the vertical line is your chosen λ and T.",
+    s5e: "<b>This step answers: why does the lump hypothesis stop the divergence?</b> Planck proposed that light of frequency ν can only carry energy in whole units hν = hc/λ. Let x = hc/(λkT), the ratio of one unit to the thermal energy kT. When x is small (long wavelength) a unit is tiny and the classical share 1/x holds; when x is large (short wavelength) one unit exceeds the thermal energy and is rarely excited, so the average number 1/(e^x − 1) is squashed exponentially. Einstein used the same lumps to explain <a href=\"../photoelectric-effect/#step0\">the photoelectric effect</a>. Red is classical, orange is quantum, and the vertical line is your chosen λ and T.",
     s5cv: "Average number of quanta versus x: classical (red) and quantum (orange)",
     recapTitle: "Recap",
     recap1: "The hotter the object, the shorter the peak wavelength (λmax·T = b), the higher the whole spectrum and the total power grows as T⁴.",
@@ -200,8 +201,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">its chapter 7</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.6": "<a href=\"../../optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../optics/why-the-sky-is-blue/#ch3\">its chapter 3</a>; <a href=\"../../optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.6": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step0\">its step 0</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.7": "<a href=\"../../optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../optics/why-the-sky-is-blue/#ch3\">its chapter 3</a>; <a href=\"../../optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

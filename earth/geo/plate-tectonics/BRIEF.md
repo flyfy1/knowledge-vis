@@ -20,3 +20,4 @@ Canvas drawings are schematic. Values in step 2 are relative teaching quantities
 - Step 0 opens with the definition; step 1 has a table of boundary types with examples; new step4 (causes, worked rate example; placed before step 3) and step5 (questions). step0–step3 ids are unchanged.
 - Fixed: the English page showed Chinese boundary readouts, evidence cards and check message; all are string-table keys now. Step 1 no longer mentions a speed control it does not have. The step-2 "Seafloor spread" value was labelled km / Myr but is speed × heat, a relative value, and is labelled so.
 - Worked example: 1 cm/yr = 10 km/Myr; 4 × 10 × 50 = 2,000 km; 5,000 km ÷ 25 km/Myr = 200 Myr.
+- Fixed: the “Start exploring” button had no handler; it now scrolls to step 1.

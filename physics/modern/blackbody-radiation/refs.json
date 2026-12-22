@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "blackbody-radiation",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "photoelectric-effect",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -53,6 +59,15 @@
     {
      "from": "ch13",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "photoelectric-effect",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step5"
     }
    ]
   },

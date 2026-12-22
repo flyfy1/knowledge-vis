@@ -157,11 +157,19 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "photoelectric-effect",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
   "why-atoms-stick-together",
-  "photoelectric-effect",
   "blackbody-radiation",
   "why-the-sky-is-blue",
   "why-the-planet-warms",

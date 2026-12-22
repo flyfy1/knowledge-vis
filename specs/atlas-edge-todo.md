@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1838 linked page pairs · 1101 covered by an atlas edge · 14 with no concept on one side · **723 to do**.
+1841 linked page pairs · 1103 covered by an atlas edge · 14 with no concept on one side · **724 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -763,6 +763,10 @@ anchor; a link to the page top has no anchor).
 
 - `ph-scale#step5` → `buffer-capacity#step2`
 
+## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
+
+- `photoelectric-effect#step7` → `double-slit#step2`: ? → double-slit
+
 ## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
 
 - `photoelectric-effect#step5` → `atomic-structure#step2`
@@ -1095,6 +1099,7 @@ anchor; a link to the page top has no anchor).
 
 ## 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
 
+- `double-slit#step2` → `photoelectric-effect#step0`: double-slit → ?
 - `double-slit#step5` → `photoelectric-effect#step0`
 
 ## 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape

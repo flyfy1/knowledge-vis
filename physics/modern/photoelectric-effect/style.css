@@ -43,3 +43,6 @@ main{max-width:var(--max);margin:auto}
 .site-foot{text-align:center;color:var(--muted);padding:28px 16px 40px;font-size:13px}
 @media(max-width:520px){.site-head{padding-top:20px;flex-direction:column}.lang-toggle{order:-1;align-self:flex-end}.step{padding-block:34px}.btn-row button{flex:1 1 130px}.step-nav{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sub{font-size:1.12rem;line-height:1.4;margin:24px 0 6px}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.cmp thead th{color:var(--primary)}.cmp tbody th{font-weight:500;width:40%}
+.calc{color:#d3e1e7;margin:12px 0;padding-left:1.4em}.calc li{margin:5px 0}

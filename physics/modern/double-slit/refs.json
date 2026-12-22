@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "double-slit",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "photoelectric-effect",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-quantum-computers-do",
@@ -22,6 +28,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "photoelectric-effect",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step2"
     }
    ]
   },
