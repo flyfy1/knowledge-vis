@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1847 linked page pairs · 1108 covered by an atlas edge · 14 with no concept on one side · **725 to do**.
+1849 linked page pairs · 1109 covered by an atlas edge · 14 with no concept on one side · **726 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -491,6 +491,10 @@ anchor; a link to the page top has no anchor).
 
 - `derivative#step3` → `parabola#step2`: ? → parabola
 - `derivative#step5` → `parabola#step2`: ? → parabola
+
+## 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `lens#step5` → `gravitational-lensing#step0`
 
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
@@ -1120,19 +1124,21 @@ anchor; a link to the page top has no anchor).
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
 
+- `gravitational-lensing#step7` → `lens#step0`
 - `gravitational-lensing#step5` → `lens#step2`: ? → convex-lens
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
 
 - `gravitational-lensing#step5` → `cosmology-expansion#step0`
 
+## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `gravity-orbits#step0` → `gravitational-lensing#step0`
+- `gravity-orbits#step5` → `gravitational-lensing#step0`
+
 ## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 地球公转与四季 / Earth’s Orbit & the Seasons
 
 - `gravity-orbits#step5` → `seasons-orbit#step1`
-
-## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
-
-- `gravity-orbits#step5` → `gravitational-lensing#step0`
 
 ## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
 

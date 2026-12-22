@@ -18,3 +18,9 @@ Deflection angle (0), lens equation, Einstein ring (1), Einstein radius, mas (2)
 Point-mass thin lens, weak field, Euclidean distance subtraction (not cosmological angular-diameter distances), no shear or ellipticity, no source structure beyond a circle.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+Title and description now start with "gravitational lens"; step 0 opens with a definition; step 4 ends with the three kinds of lensing; step 6 (worked examples, before the finale) and step 7 (Q&A) are new.
+Numbers recomputed with app.js constants: Sun limb 8.49e-6 rad = 1.751"; ring 1.5" at 1000/2000 Mpc gives 5.5e11 M_sun; beta 0.5 gives 1.281, -0.781, total 2.18; solar focal distance 8.19e10 km = 548 au.
+Fixed: step 0 printed masses such as 3.1622776601683795; step 1 opened at beta 5 while its slider said 0.5; angles below 1 mas printed as 8.24e-1 mas; cluster masses printed as 100.00x10^12; step 5 drew the bent rays at the true angle, so they looked straight; "too small for current telescopes" was too strong, since interferometers have separated a few.
+Links in: gravity-orbits#step0, lens#step5.

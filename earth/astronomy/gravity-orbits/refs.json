@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "gravity-orbits",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "gravitational-lensing",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "kepler-orbits",

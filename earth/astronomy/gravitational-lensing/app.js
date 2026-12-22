@@ -63,10 +63,13 @@ const uOfT = (u0, t) => Math.sqrt(u0 * u0 + t * t);
 const mapPoint = (bx, by) => { const b = Math.hypot(bx, by); if (b < 1e-9) return null; const p = imagePos(b), ex = bx / b, ey = by / b; return { plus: [p.plus * ex, p.plus * ey], minus: [p.minus * ex, p.minus * ey] }; };
 const R_SUN = 6.957e8, KPC = 1000 * PC, MPC = 1e6 * PC;
 const SCEN = [{ id: 'sStar', M: 1, Dl: 4 * KPC, Ds: 8 * KPC }, { id: 'sGalaxy', M: 1e12, Dl: 1000 * MPC, Ds: 2000 * MPC }, { id: 'sCluster', M: 1e14, Dl: 1500 * MPC, Ds: 3000 * MPC }];
-const fmtAng = rad => { const mas = rad * ASEC * 1000; return mas >= 1000 ? (mas / 1000).toFixed(2) + '″' : mas >= 1 ? mas.toFixed(2) + ' mas' : mas.toExponential(2) + ' mas'; };
-const fmtMass = m => m >= 1e9 ? (m / 1e12 >= 0.01 ? (m / 1e12).toFixed(2) + '×10¹² M☉' : (m / 1e9).toFixed(1) + '×10⁹ M☉') : m.toPrecision(3) + ' M☉';
+const sup = n => String(n).replace(/\d/g, d => '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]);
+const fmtNum = v => { if (v < 1000) return String(Number(v.toPrecision(3))); const [m, e] = v.toExponential(2).split('e+'); return m + '×10' + sup(+e); };
+const fmtSec = a => a.toFixed(a >= 100 ? 0 : a >= 10 ? 1 : a >= 0.01 ? 3 : 4);
+const fmtAng = rad => { const mas = rad * ASEC * 1000; return mas >= 1000 ? (mas / 1000).toFixed(2) + '″' : mas >= 1 ? mas.toFixed(2) + ' mas' : (mas * 1000).toFixed(0) + ' µas'; };
+const fmtMass = m => fmtNum(m) + ' M☉';
 const f1 = v => (Math.round(v * 10) / 10).toFixed(1), f2 = v => (Math.round(v * 100) / 100).toFixed(2);
-const S = { logM0: 0, b0: 3, beta1: 5, sc2: 0, logM2: 0, x2: 50, u03: 0.3, t3: 0, beta4: 0.3, rho4: 0.2, th5: 15, Dl5: 1000, f5: 20 };
+const S = { logM0: 0, b0: 3, beta1: 0.5, sc2: 0, logM2: 0, x2: 50, u03: 0.3, t3: 0, beta4: 0.3, rho4: 0.2, th5: 15, Dl5: 1000, f5: 20 };
 function sky(ctx, L, scale, cx, cy) { ctx.strokeStyle = '#25384a'; ctx.lineWidth = 1; ctx.strokeRect(L.x, L.y, L.w, L.h); dot(ctx, cx, cy, 5, COL.ink); ctx.strokeStyle = COL.muted; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.arc(cx, cy, scale, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]); }
 function render0() {
   $('logM0v').textContent = '10^' + S.logM0.toFixed(1); $('b0v').textContent = S.b0 + ' R☉';
@@ -74,7 +77,7 @@ function render0() {
   const off = (h * 0.28) * (b - 1) / 49 + 14, y = cy - off - r * 0.4; dot(ctx, cx, cy, Math.min(18, 8 + Math.log10(M) * 2), '#f6d36b'); text(ctx, t('lblMass'), cx, cy + 34, { align: 'center', size: 11, color: '#f6d36b' });
   const ang = Math.min(0.7, 0.3 * Math.sqrt(alpha * ASEC)); line(ctx, 10, y, cx, y, COL.cyan, 2); const ex = cx + (w / 2 - 20) * Math.cos(ang), ey = y + (w / 2 - 20) * Math.sin(ang); line(ctx, cx, y, ex, ey, COL.cyan, 2);
   line(ctx, cx, cy, cx, y, COL.muted, 1, [3, 3]); text(ctx, 'b', cx + 6, (cy + y) / 2, { size: 12 }); text(ctx, t('lblExag'), 10, h - 8, { size: 10 }); line(ctx, cx, y, cx + 70, y, COL.muted, 1, [3, 3]);
-  $('ro0').textContent = t('s0ro', { M: M >= 1000 ? M.toExponential(0) : M, b: b, a: (alpha * ASEC).toFixed(alpha * ASEC < 0.01 ? 4 : 3), n: (alpha * ASEC / 2).toFixed(alpha * ASEC < 0.01 ? 4 : 3) });
+  $('ro0').textContent = t('s0ro', { M: fmtNum(M), b: b, a: fmtSec(alpha * ASEC), n: fmtSec(alpha * ASEC / 2) });
 }
 function render1() {
   const { ctx, w, h } = setup($('cv1')), beta = S.beta1, s = Math.min(w, h) * 0.14, cx = w / 2, cy = h / 2, L = { x: 6, y: 6, w: w - 12, h: h - 12 }, im = imagePos(beta), mg = magnification(Math.max(beta, 0.01));
@@ -109,8 +112,8 @@ function render4() {
 }
 function render5() {
   const { ctx, w, h } = setup($('cv5')), th = S.th5 / 10 / ASEC, Dl = S.Dl5 * MPC, Ds = Dl * S.f5 / 10, M = lensMass(th, Dl, Ds), cy = h * 0.45, ox = 24, lx = ox + (w - 80) * 0.35, sx = w - 30;
-  line(ctx, ox, cy, sx, cy, '#25384a', 1.5, [4, 4]); dot(ctx, ox, cy, 6, COL.cyan); text(ctx, t('lblObs'), ox, cy + 22, { align: 'center', size: 11 }); dot(ctx, lx, cy, 9, '#f6d36b'); text(ctx, t('lblLensG'), lx, cy + 22, { align: 'center', size: 11, color: '#f6d36b' }); dot(ctx, sx, cy, 6, COL.green); text(ctx, t('lblSrc'), w - 6, cy + 22, { align: 'right', size: 11, color: COL.green });
-  const ang = Math.min(0.5, th * 6); [-1, 1].forEach(sg => { line(ctx, sx, cy, lx, cy + sg * (lx - ox) * Math.tan(ang) * 0.6, COL.orange, 1.6); line(ctx, lx, cy + sg * (lx - ox) * Math.tan(ang) * 0.6, ox, cy, COL.orange, 1.6); });
+  line(ctx, ox, cy, sx, cy, '#25384a', 1.5, [4, 4]); dot(ctx, ox, cy, 6, COL.cyan); text(ctx, t('lblObs'), ox, cy + 22, { align: 'center', size: 11 }); dot(ctx, lx, cy, 9, '#f6d36b'); text(ctx, t('lblLensG'), lx, cy + (lx - ox) * Math.tan(0.12 + 0.38 * S.th5 / 30) * 0.6 + 18, { align: 'center', size: 11, color: '#f6d36b' }); dot(ctx, sx, cy, 6, COL.green); text(ctx, t('lblSrc'), w - 6, cy + 22, { align: 'right', size: 11, color: COL.green });
+  const ang = 0.12 + 0.38 * S.th5 / 30; [-1, 1].forEach(sg => { line(ctx, sx, cy, lx, cy + sg * (lx - ox) * Math.tan(ang) * 0.6, COL.orange, 1.6); line(ctx, lx, cy + sg * (lx - ox) * Math.tan(ang) * 0.6, ox, cy, COL.orange, 1.6); });
   text(ctx, t('lblDlDs', { dl: S.Dl5, ds: Math.round(S.Dl5 * S.f5 / 10) }), w / 2, 18, { align: 'center', size: 11 }); text(ctx, t('lblInferred', { m: fmtMass(M) }), w / 2, h - 18, { align: 'center', size: 14, color: COL.orange, bold: true });
   $('th5v').textContent = (S.th5 / 10).toFixed(1) + '″'; $('Dl5v').textContent = S.Dl5 + ' Mpc'; $('f5v').textContent = '×' + (S.f5 / 10).toFixed(1);
   $('ro5').textContent = t('s5ro', { th: (S.th5 / 10).toFixed(1), Dl: S.Dl5, Ds: Math.round(S.Dl5 * S.f5 / 10), m: fmtMass(M) });

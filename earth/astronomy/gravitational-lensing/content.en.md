@@ -11,10 +11,10 @@ navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: Gravitational Lensing · A Cosmic Convex Lens
 tagline: A massive object bends spacetime and passing light follows: a distant source is magnified, split into two images, even smeared into a ring.
-docTitle: Gravitational Lensing · A Cosmic Convex Lens
+docTitle: "Gravitational Lens: How Gravity Bends and Magnifies Light"
 :::
 
-## How much does light grazing the Sun’s edge bend? {#step0 h2=s0t pre=1}
+## What is a gravitational lens? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Bending of light
@@ -24,6 +24,10 @@ nav0: 0 Bending of light
 s0step: "Step 0 · "
 s0k: How light bends
 :::
+
+A **gravitational lens** is a massive object, such as a star, a galaxy or a cluster of galaxies, whose gravity bends light from something farther away on its way to us. The source behind it can look brighter, shifted, doubled, drawn out into arcs, or spread into a complete **Einstein ring**. The effect is called **gravitational lensing**. It depends on mass, whether or not that mass shines, so astronomers use it to weigh galaxies and dark matter, to find planets, and to see galaxies that would otherwise be too faint. {#s0a .explain}
+
+How much does light grazing the Sun’s edge bend? {#s0h .sub tag=h3 i18n=text}
 
 <b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. {#s0e .explain}
 
@@ -62,7 +66,7 @@ s2step: "Step 2 · "
 s2k: The Einstein radius
 :::
 
-<b>This step answers: what decides the angular radius of the Einstein ring?</b> θ<sub>E</sub> = √(4GM/c² · D<sub>ls</sub>/(D<sub>l</sub>D<sub>s</sub>)) grows with the square root of the mass and depends on how the lens sits between us and the source. A single star in the Milky Way gives θ<sub>E</sub> of about a milliarcsecond, too small for current telescopes to separate the images (we only see a brightening); a galaxy or cluster gives arcseconds, so the images can be resolved and stretched into rings and arcs. Pick a scenario and drag the mass and the lens position. {#s2e .explain}
+<b>This step answers: what decides the angular radius of the Einstein ring?</b> θ<sub>E</sub> = √(4GM/c² · D<sub>ls</sub>/(D<sub>l</sub>D<sub>s</sub>)) grows with the square root of the mass and depends on how the lens sits between us and the source. A single star in the Milky Way gives θ<sub>E</sub> of about a milliarcsecond, too small for an ordinary telescope to separate the images, so what we usually see is one star brightening; a galaxy or cluster gives arcseconds, so the images can be resolved and stretched into rings and arcs. Pick a scenario and drag the mass and the lens position. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The Einstein angular radius on a logarithmic angular scale compared with telescope resolution
@@ -90,7 +94,7 @@ lblEin: θE = {v}
 axAng: angular scale (log, 1 microarcsecond to 300 arcseconds)
 vResolved: the images can be resolved
 vUnresolved: the images cannot be resolved; only a brightening is seen
-s2ro: {sc}: M = {M}, D_l = {Dl}, D_s = {Ds}: θE = {th}; {res}.
+s2ro: "Distances as for “{sc}”: M = {M}, D_l = {Dl}, D_s = {Ds}: θE = {th}; {res}."
 axTimeE: time (tE)
 axAmp: total magnification A
 s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A}.
@@ -144,6 +148,57 @@ s4cv: The dashed green circle (the source) and its two images in orange (arcs or
 lblRho: Source radius ρ (θE)
 :::
 
+Three kinds of gravitational lensing {#s4h .sub tag=h3 i18n=text}
+
+::: html step4-3
+tyH1: Kind
+tyH2: What we see
+tyH3: Used for
+ty1: "Strong lensing<br>(galaxy or cluster centre)"
+ty1a: Separate images, long arcs, rings
+ty1b: Weighing the lens; magnifying very distant galaxies
+ty2: "Weak lensing<br>(outskirts of clusters, large-scale structure)"
+ty2a: Each background galaxy stretched very slightly; it shows only when many are averaged
+ty2b: Mapping dark matter
+ty3: "Microlensing<br>(a star or planet)"
+ty3a: Images too close to separate; one star brightens for a while
+ty3b: Finding planets and dark or faint objects
+:::
+
+## How do you calculate a gravitational lens? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: Worked example
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Example 1: starlight grazing the Sun {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "For the Sun, GM/c² ≈ 1.477 km; its radius is b ≈ 695,700 km"
+ex2: "α = 4GM/(c²b) = 4 × 1.477 / 695,700 ≈ 8.49×10⁻⁶ radian"
+ex3: "One radian is 206,265 arcseconds, so α ≈ 1.75″"
+:::
+
+Eclipse expeditions in 1919 set out to test this value against the Newtonian half of it, by photographing stars next to the darkened Sun. Their results favoured general relativity, and radio measurements have since confirmed it far more precisely. {#s6b .explain}
+
+Example 2: weighing a galaxy from its ring {#s6h2 .sub tag=h3 i18n=text}
+
+Use the starting settings of step 5: θ<sub>E</sub> = 1.5″, D<sub>l</sub> = 1000 Mpc and D<sub>s</sub> = 2000 Mpc. {#s6c .explain}
+
+::: html step6-2
+ex4: "In radians, θ<sub>E</sub> = 1.5 / 206,265 ≈ 7.27×10⁻⁶"
+ex5: "D<sub>l</sub>D<sub>s</sub>/D<sub>ls</sub> = 1000 × 2000 / 1000 = 2000 Mpc ≈ 6.17×10²⁵ m, and c²/(4G) ≈ 3.37×10²⁶ kg/m"
+ex6: "M ≈ 3.37×10²⁶ × (7.27×10⁻⁶)² × 6.17×10²⁵ ≈ 1.1×10⁴² kg, about 5.5×10¹¹ Suns"
+:::
+
+Because θ<sub>E</sub> is squared, a ring twice as wide at the same distances means four times the mass. {#s6d .explain}
+
+Example 3: two images of one source {#s6h3 .sub tag=h3 i18n=text}
+
+With the source at β = 0.5 θ<sub>E</sub>, the images are at (0.5 ± √4.25)/2, which is 1.28 and −0.78 θ<sub>E</sub>. They lie 2.06 θ<sub>E</sub> apart, and together they are 2.18 times as bright as the unlensed source. For a source near the axis the two images are always about 2 θ<sub>E</sub> apart, so half their separation is a quick estimate of the ring radius. {#s6e .explain}
+
 ## Can we measure the lens’s mass from the size of the ring? {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -158,7 +213,7 @@ s5k: Finale · weighing with a lens
 <b>This step answers: how do you turn a deflection into a mass?</b> Invert the Einstein-radius formula: M = c²/(4G) · θ<sub>E</sub>² · D<sub>l</sub>D<sub>s</sub>/D<sub>ls</sub>. Measure the angular radius of the ring and know the two distances and you get the total mass inside it, whether it shines or not: a gravitational lens weighs everything. Drag the ring radius, the lens distance and the source-distance factor. {#s5e .explain}
 
 ::: html step5-2
-s5cv: A sketch of the observer, the lensing galaxy and the background source with bent rays
+s5cv: A sketch of the observer, the lensing galaxy and the background source with bent rays (angles exaggerated)
 lblTheta: Ring angular radius θE (″)
 lblDl: Lens distance D_l (Mpc)
 lblFac: Source distance / lens distance
@@ -172,5 +227,41 @@ link0: → Convex Lens Imaging: how an ordinary lens forms images
 link1: → Cosmic Expansion: distances and redshift
 link2: → Reflection & Refraction: why light bends at an interface
 :::
+
+## Questions people ask about gravitational lenses {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+How does it differ from a glass lens? {#q1 .sub tag=h3 i18n=text}
+
+A [[lens#step0|convex glass lens]] bends light more the farther it passes from the centre, so parallel rays meet at one focus. A gravitational lens does the reverse: rays passing closest are bent most. It has no single focus, which is why a source directly behind it appears as a ring and not as a sharp point. It also bends all colours equally, while glass splits them slightly. {#a1 .explain}
+
+Does a gravitational lens have to be a black hole? {#q2 .sub tag=h3 i18n=text}
+
+No. Any mass bends light, including the Sun and planets, and most known lenses are ordinary galaxies and clusters. Close to a black hole the bending becomes so strong that the formulas on this page fail; [[what-is-a-black-hole#ch7|What a black hole looks like]] covers that case. {#a2 .explain}
+
+What is an Einstein cross? {#q3 .sub tag=h3 i18n=text}
+
+Four images of one distant source arranged around a lensing galaxy. Real galaxies are not perfectly round, and an uneven mass can give four bright images where the point mass on this page gives two. The best-known example is a quasar seen around the centre of a much nearer spiral galaxy. {#a3 .explain}
+
+Where does the extra light come from? {#q4 .sub tag=h3 i18n=text}
+
+No light is created. The lens redirects toward us rays that would have missed us. The image covers more sky at the same surface brightness, so its total brightness is higher. {#a4 .explain}
+
+How does lensing reveal dark matter? {#q5 .sub tag=h3 i18n=text}
+
+Example 2 gives the total mass inside the ring. For galaxies and especially clusters, that is more than the stars and gas can account for. Weak lensing shows how the extra mass is spread out. {#a5 .explain}
+
+How long does a microlensing event last? {#q6 .sub tag=h3 i18n=text}
+
+For stars in the Milky Way, usually from days to months, depending on the mass of the lens and how fast it crosses the line of sight. A planet beside the lens star can add a short extra spike or dip lasting hours to days. {#a6 .explain}
+
+Could the Sun be our telescope? {#q7 .sub tag=h3 i18n=text}
+
+In principle. Rays grazing the Sun are bent by 1.75″, so they meet at a distance of 695,700 km ÷ 8.49×10⁻⁶ ≈ 8.2×10¹⁰ km, about 550 times the Earth–Sun distance. A telescope would have to go at least that far, well beyond Pluto. From Earth we see only small shifts of stars near the Sun. {#a7 .explain}
 
 Page complete. {#done .readout .success i18n=text}

@@ -1,11 +1,26 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "gravitational-lensing",
- "refs": [],
+ "refs": [
+  {
+   "from": "a1",
+   "to": "lens",
+   "anchor": "step0"
+  },
+  {
+   "from": "a2",
+   "to": "what-is-a-black-hole",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
   {
    "from": "gravity-orbits",
    "links": [
+    {
+     "from": "step0",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step0"
@@ -22,6 +37,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "lens",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
     }
    ]
   }

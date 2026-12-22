@@ -1,11 +1,21 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "lens",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "gravitational-lensing",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "gravitational-lensing",
    "links": [
+    {
+     "from": "step7",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step2"
