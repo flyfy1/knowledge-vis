@@ -21,3 +21,7 @@ Canvas drawings are schematic. Values in step 2 are relative teaching quantities
 - Fixed: the English page showed Chinese boundary readouts, evidence cards and check message; all are string-table keys now. Step 1 no longer mentions a speed control it does not have. The step-2 "Seafloor spread" value was labelled km / Myr but is speed × heat, a relative value, and is labelled so.
 - Worked example: 1 cm/yr = 10 km/Myr; 4 × 10 × 50 = 2,000 km; 5,000 km ÷ 25 km/Myr = 200 Myr.
 - Fixed: the “Start exploring” button had no handler; it now scrolls to step 1.
+
+## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
+- Rate example recomputed (2,000 km; 200 Myr): correct.
+- Fixed: deep earthquakes lie in the direction the plate sinks, not always "inland"; *Mesosaurus* is no longer called "freshwater" (its habitat is debated); step 0's canvas always said "50 Ma" whatever the slider showed; step 1's transform boundary drew no motion and the convergent arrows crossed, now real arrows, with the transform case drawn as a map view because its motion is horizontal.
