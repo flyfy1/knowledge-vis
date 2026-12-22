@@ -182,7 +182,7 @@ STEP 4 · CATALYST {#step4k .step-kicker i18n=text}
 
 Run two copies from the same initial state and the same random seed. The catalyst multiplies forward and reverse probabilities by the same factor. The chart overlays both B curves; compare the frame each run covers 80% of the way, and the final B share. {#step4e .explain i18n=text}
 
-Start without a catalyst, then turn it on: compare frames to balance and check whether the final B share stays the same. {#step4bridge .hint i18n=text}
+Both runs are drawn together: compare their frames to balance and check whether the final B share stays the same. {#step4bridge .hint i18n=text}
 
 ::: html step4-1
 :::
@@ -224,7 +224,7 @@ WORKED EXAMPLES {#step6k .step-kicker i18n=text}
 
 Example 1: this page’s A ⇌ B model {#s6h1 .sub tag=h3 i18n=text}
 
-At the baseline, each A has a 0.02 chance per frame of turning into B and each B a 0.03 chance of turning back. There are 240 particles. {#s6a .explain}
+In steps 1 to 4, at the baseline temperature, each A has a 0.02 chance per frame of turning into B and each B a 0.03 chance of turning back. There are 240 particles. {#s6a .explain}
 
 ::: html step6-1
 ex1: "Equal rates: 0.02 × A = 0.03 × B, so K = B/A = 0.02/0.03 ≈ 0.67"
@@ -233,7 +233,7 @@ ex3: "Now add 30 A. At that moment Q = 96/174 ≈ 0.55, below K, so the net chan
 ex4: "New balance with 270 particles: A = 162 and B = 108. The ratio is 0.67 again"
 :::
 
-Of the 30 particles added, 12 end up as B. A falls from 174 to 162 but not back to 144: the shift offsets only part of the push, and K has not moved. You can try this in step 2; its counts scatter around such values because its particles convert at random. {#s6b .explain}
+Of the 30 particles added, 12 end up as B. A falls from 174 to 162 but not back to 144: the shift offsets only part of the push, and K has not moved. You can try this in step 2 with the slider at 30. That run settles at about 153 A and 117 B, not exactly 162 and 108: its particles convert at random, and with so few of them the counts wander by several either way. {#s6b .explain}
 
 Example 2: H₂ + I₂ ⇌ 2HI {#s6h2 .sub tag=h3 i18n=text}
 

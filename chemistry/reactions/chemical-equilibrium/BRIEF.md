@@ -64,3 +64,6 @@ Title and description now start with the search term (titleKey is docTitle); ste
 Numbers recomputed from app.js constants: K = 0.02/0.03 = 0.667, 144 A / 96 B of 240; after +30 A, Q = 0.552, new balance 162 / 108. HI example: K = 50, x = 0.7795, [H2] = 0.2205, [HI] = 1.559.
 Fixed: the two closing links showed raw slugs ("reaction-rates", "mass-conservation") in both languages. All step-0 to step-4 buttons and readouts tested in English.
 Links in: reaction-rates#step5, which-way-reactions-go (now anchored to step 0).
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+Examples 1 and 2 recomputed and confirmed. Fixed: example 1 sent readers to step 2 for 162 / 108, but that seeded run settles at 153.4 / 116.6 (now stated); example 1 did not say it leaves out step 0, which uses equal probabilities; step 4 told readers to turn on a catalyst that has no switch; the "Does K change?" header broke inside a word at 390 px.
