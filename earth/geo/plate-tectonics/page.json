@@ -32,11 +32,6 @@
   "order": 1100,
   "layout": "lesson",
   "titleKey": "docTitle",
-  "enCjk": [
-    "divergent",
-    "convergent",
-    "transform"
-  ],
   "legacyLayout": {
     "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
     "section": {
@@ -95,5 +90,5 @@
       "foot"
     ]
   },
-  "version": "20261222d"
+  "version": "20261222e"
 }

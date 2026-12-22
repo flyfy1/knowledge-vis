@@ -34,7 +34,7 @@ o5: Switching the light on
 o5a: Electrons appear at once, even in dim light
 :::
 
-A continuous wave cannot explain the second, third and fifth rows; light that arrives in packets explains them all. Heinrich Hertz noticed the effect in 1887, Philipp Lenard measured it in 1902, and Albert Einstein explained it in 1905 using packets of energy, an idea Max Planck had introduced for [[blackbody-radiation#step5|the glow of hot objects]]. {#s0b .explain}
+If light were only a continuous wave, brighter light should give faster electrons, any colour should work if bright enough, and dim light should need time to build up. None of that is seen. Light that arrives in packets explains every row. Heinrich Hertz noticed the effect in 1887, Philipp Lenard measured it in 1902, and Albert Einstein explained it in 1905 using packets of energy, an idea Max Planck had introduced for [[blackbody-radiation#step5|the glow of hot objects]]. {#s0b .explain}
 
 See it happen: photons in, electrons out {#s0h .sub tag=h3 i18n=text}
 

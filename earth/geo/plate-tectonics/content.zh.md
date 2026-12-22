@@ -40,9 +40,9 @@ nav1: 1 三种边界
 区别在于两块板块的相对运动：分开（**分离边界**，也叫张裂边界）、靠拢（**汇聚边界**）或水平错动（**转换边界**）。在图中选一种类型，箭头表示相对运动，下面一行说明常见的结果。 {#s1e .explain}
 
 ::: html step1-1
-divergent: 分离 · Divergent
-convergent: 汇聚 · Convergent
-transform: 转换 · Transform
+divergent: 分离
+convergent: 汇聚
+transform: 转换
 :::
 
 ::: html step1-2

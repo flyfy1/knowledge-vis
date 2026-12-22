@@ -40,9 +40,9 @@ Step 1 · Three boundaries {#s1k .step-kicker i18n=text}
 They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type in the diagram; the arrows show the relative motion and the line below names the common result. {#s1e .explain}
 
 ::: html step1-1
-divergent: Divergent · 分离
-convergent: Convergent · 汇聚
-transform: Transform · 转换
+divergent: Divergent
+convergent: Convergent
+transform: Transform
 :::
 
 ::: html step1-2
