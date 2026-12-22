@@ -137,7 +137,7 @@ const STR={
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../chemistry/matter/molecular-shapes/\">Molecular Shapes · Electron Pairs Keeping Out of Each Other\\</a>: <a href=\"../../../chemistry/matter/molecular-shapes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.1": "<a href=\"../../../chemistry/matter/molecular-shapes/\">Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way</a>: <a href=\"../../../chemistry/matter/molecular-shapes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../chemistry/matter/periodic-trends/\">Periodic Trends · Gradients Across the Periodic Table</a>: <a href=\"../../../chemistry/matter/periodic-trends/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../../chemistry/reactions/electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../../../chemistry/reactions/electrochemistry/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../circuits/ohms-law/\">Ohm’s Law · Current You Tune by Hand</a>: <a href=\"../../circuits/ohms-law/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",

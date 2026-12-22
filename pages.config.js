@@ -1507,7 +1507,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "electromagnetic-induction",
     title: { zh: "电磁感应 · 磁通量一变，电压就来", en: "Electromagnetic Induction · Change the Flux, Get a Voltage" },
-    desc: { zh: "让磁铁穿过线圈，看磁通量的变化率怎样变成电压，再看楞次定律如何定方向、转动线圈如何发电。", en: "Pass a magnet through a coil, see how the rate of change of flux becomes a voltage, then how Lenz\\" },
+    desc: { zh: "让磁铁穿过线圈，看磁通量的变化率怎样变成电压，再看楞次定律如何定方向、转动线圈如何发电。", en: "Pass a magnet through a coil, see how the rate of change of flux becomes a voltage, then how Lenz's law sets the direction and a spinning coil makes a generator." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "electromagnetism", stage: "senior", status: "live", path: "physics/electromagnetism/electromagnetic-induction/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/electromagnetic-induction/" }
@@ -1515,7 +1515,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "energy-pyramid",
     title: { zh: "能量金字塔 · 为什么顶级捕食者那么少", en: "The Energy Pyramid · Why Top Predators Are Rare" },
-    desc: { zh: "阳光的能量一级一级往上传，每上一级只剩一成左右；顶级食肉动物为什么稀有、人吃素为什么养得活更多人，都能算出来。", en: "Sunlight\\" },
+    desc: { zh: "阳光的能量一级一级往上传，每上一级只剩一成左右；顶级食肉动物为什么稀有、人吃素为什么养得活更多人，都能算出来。", en: "Sunlight's energy passes up level by level and only about a tenth survives each step; why top carnivores are rare and why a plant-based diet feeds more people can all be calculated." },
     tags: [{ zh: "生物", en: "Biology" }],
     category: "biology", subtopic: "ecology", stage: "junior", status: "live", path: "biology/ecology/energy-pyramid/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/energy-pyramid/" }
@@ -1586,7 +1586,7 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "molecular-shapes",
-    title: { zh: "分子构型 · 电子对互相躲开", en: "Molecular Shapes · Electron Pairs Keeping Out of Each Other\\" },
+    title: { zh: "分子构型 · 电子对互相躲开", en: "Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way" },
     desc: { zh: "中心原子周围的电子对彼此排斥，自己排成最分散的队形；水为什么弯、甲烷为什么是正四面体，都从这里来。", en: "Electron pairs around a central atom repel one another and settle into the most spread-out arrangement; that is why water is bent and methane is a regular tetrahedron." },
     tags: [{ zh: "化学", en: "Chemistry" }],
     category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/molecular-shapes/", created: "2026-10-30",
@@ -1635,7 +1635,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "photoelectric-effect",
     title: { zh: "光电效应 · 光是一份一份的", en: "The Photoelectric Effect · Light Comes in Packets" },
-    desc: { zh: "光照金属：频率不到门槛，再亮也打不出电子；过了门槛，电子的最大动能只随频率走，亮度只决定个数。", en: "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons\\" },
+    desc: { zh: "光照金属：频率不到门槛，再亮也打不出电子；过了门槛，电子的最大动能只随频率走，亮度只决定个数。", en: "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons' maximum energy follows only the frequency, and brightness sets only how many." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }

@@ -5904,7 +5904,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | `biology/cells/meiosis/#step2` |
 
-### 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other\
+### 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way
 
 `chemistry/matter/molecular-shapes/` · lesson
 
