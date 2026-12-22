@@ -106,9 +106,11 @@ function render4() {
   const { ctx, w, h } = setup($('cv4')), beta = S.beta4, rho = S.rho4, s = Math.min(w, h) * 0.3, cx = w / 2, cy = h / 2, L = { x: 6, y: 6, w: w - 12, h: h - 12 }; sky(ctx, L, s, cx, cy);
   ctx.strokeStyle = COL.green; ctx.lineWidth = 1.5; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.arc(cx + beta * s, cy, rho * s, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]);
   const N = 240, outer = [], inner = []; for (let i = 0; i <= N; i++) { const a = i / N * 6.2832, im = mapPoint(beta + rho * Math.cos(a), rho * Math.sin(a)); if (!im) continue; outer.push([cx + im.plus[0] * s, cy - im.plus[1] * s]); inner.push([cx + im.minus[0] * s, cy - im.minus[1] * s]); }
-  [outer, inner].forEach(poly => { ctx.fillStyle = 'rgba(246,164,91,.55)'; ctx.strokeStyle = COL.orange; ctx.lineWidth = 1.5; ctx.beginPath(); poly.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); ctx.fill(); ctx.stroke(); });
+  // One path, even-odd fill: when the source covers the axis (beta < rho) the two outlines are the edges of one closed ring, not two filled discs.
+  ctx.fillStyle = 'rgba(246,164,91,.55)'; ctx.strokeStyle = COL.orange; ctx.lineWidth = 1.5; ctx.beginPath();
+  [outer, inner].forEach(poly => { poly.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); }); ctx.fill('evenodd'); ctx.stroke();
   text(ctx, t('lblSourceExt'), cx + beta * s, cy + rho * s + 14, { align: 'center', size: 10, color: COL.green }); $('beta4v').textContent = beta.toFixed(2); $('rho4v').textContent = rho.toFixed(2);
-  $('ro4').textContent = t('s4ro', { b: f2(beta), r: f2(rho), kind: beta < rho * 0.6 ? t('kRingLike') : beta < 1 ? t('kArc') : t('kTwo') });
+  $('ro4').textContent = t('s4ro', { b: f2(beta), r: f2(rho), kind: beta < rho ? t('kRingLike') : beta < 1 ? t('kArc') : t('kTwo') });
 }
 function render5() {
   const { ctx, w, h } = setup($('cv5')), th = S.th5 / 10 / ASEC, Dl = S.Dl5 * MPC, Ds = Dl * S.f5 / 10, M = lensMass(th, Dl, Ds), cy = h * 0.45, ox = 24, lx = ox + (w - 80) * 0.35, sx = w - 30;

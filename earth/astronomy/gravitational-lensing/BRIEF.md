@@ -24,3 +24,6 @@ Title and description now start with "gravitational lens"; step 0 opens with a d
 Numbers recomputed with app.js constants: Sun limb 8.49e-6 rad = 1.751"; ring 1.5" at 1000/2000 Mpc gives 5.5e11 M_sun; beta 0.5 gives 1.281, -0.781, total 2.18; solar focal distance 8.19e10 km = 548 au.
 Fixed: step 0 printed masses such as 3.1622776601683795; step 1 opened at beta 5 while its slider said 0.5; angles below 1 mas printed as 8.24e-1 mas; cluster masses printed as 100.00x10^12; step 5 drew the bent rays at the true angle, so they looked straight; "too small for current telescopes" was too strong, since interferometers have separated a few.
 Links in: gravity-orbits#step0, lens#step5.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+Examples 1 to 3 and the solar focal distance recomputed and confirmed. Fixed: step 4 filled a solid disc where the text promises a ring (both outlines were filled; now one even-odd path), and the readout called it a ring only below 0.6 ρ (now β < ρ, when the source covers the axis); the step 2 axis claimed to start at 1 µas but starts at 0.3 mas; the zh link text promised rings from a glass lens.

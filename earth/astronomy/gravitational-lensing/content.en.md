@@ -91,7 +91,7 @@ lblAsec: 1 arcsec
 lblHst: space-telescope resolution ≈ 0.05″
 lblSeeing: ground seeing
 lblEin: θE = {v}
-axAng: angular scale (log, 1 microarcsecond to 300 arcseconds)
+axAng: angular scale (log, about 0.3 mas to 300 arcsec)
 vResolved: the images can be resolved
 vUnresolved: the images cannot be resolved; only a brightening is seen
 s2ro: "Distances as for “{sc}”: M = {M}, D_l = {Dl}, D_s = {Ds}: θE = {th}; {res}."
@@ -99,7 +99,7 @@ axTimeE: time (tE)
 axAmp: total magnification A
 s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A}.
 lblSourceExt: source
-kRingLike: nearly a ring
+kRingLike: "a closed ring (the source covers the axis)"
 kArc: a stretched arc
 kTwo: two separate images
 s4ro: β = {b}, source radius ρ = {r}: {kind}.
@@ -141,7 +141,7 @@ s4step: "Step 4 · "
 s4k: Arcs and rings
 :::
 
-<b>This step answers: what shape do the images of a real, extended galaxy take?</b> Map every point of the dashed green circle through the lens equation into two images and you get the two orange shapes: the outer one stretched into an arc and the inner one small and faint. The closer the source is to the axis (small β) the longer the arc, joining into a complete ring as β → 0; the larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
+<b>This step answers: what shape do the images of a real, extended galaxy take?</b> Map every point of the dashed green circle through the lens equation into two images and you get the two orange shapes: the outer one stretched into an arc and the inner one small and faint. The closer the source is to the axis (small β) the longer the arc. Once the source covers the axis (β < ρ) the two images join into a closed ring, which is even all the way round at β = 0. The larger the source, the thicker the arc. Drag the position and the size. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The dashed green circle (the source) and its two images in orange (arcs or a ring)
