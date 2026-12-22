@@ -4508,8 +4508,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "60aaeea08c266863f4313bcaa67377ac65f49940",
+      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -5004,7 +5004,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-planes-fly-20261222",
       "kind": "original",
-      "sourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
       "previousSourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
       "scope": {
         "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
