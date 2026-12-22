@@ -737,7 +737,7 @@ anchor; a link to the page top has no anchor).
 
 ## 分子与原子 / Atoms and Molecules → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
-- `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
+- `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
@@ -1060,10 +1060,10 @@ anchor; a link to the page top has no anchor).
 
 - `carnot-cycle#step0` → `why-the-industrial-revolution-started-in-britain#ch7`: ? → steam-engine-duty-efficiency
 
-## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
 
-- `carnot-cycle#step6` → `entropy#step0`
-- `carnot-cycle#step5` → `entropy#step0`
+- `carnot-cycle#step6` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
+- `carnot-cycle#step5` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
 
 ## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 

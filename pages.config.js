@@ -1635,7 +1635,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "photoelectric-effect",
     title: { zh: "光电效应 · 光是一份一份的", en: "The Photoelectric Effect · Light Comes in Packets" },
-    desc: { zh: "光照金属：频率不到门槛，再亮也打不出电子；过了门槛，电子的最大动能只随频率走，亮度只决定个数。", en: "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons' maximum energy follows only the frequency, and brightness sets only how many." },
+    desc: { zh: "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。", en: "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }
@@ -1987,7 +1987,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "carnot-cycle",
     title: { zh: "卡诺循环 · 热机的效率上限", en: "The Carnot Cycle · The Ceiling on Heat-Engine Efficiency" },
-    desc: { zh: "卡诺循环是效率最高的热机循环。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "The Carnot cycle is the most efficient heat-engine cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
+    desc: { zh: "卡诺循环给出两个温度之间热机效率的上限。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "No heat engine between two temperatures can beat the Carnot cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/carnot-cycle/" }

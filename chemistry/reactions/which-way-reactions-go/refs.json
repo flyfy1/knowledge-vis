@@ -164,6 +164,19 @@
    ]
   },
   {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch1"
+    },
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-a-heat-pump-moves-heat",
    "links": [
     {
@@ -179,7 +192,6 @@
  ],
  "related": [
   "thermodynamics",
-  "carnot-cycle",
   "entropy",
   "kinetic-theory",
   "activation-energy",

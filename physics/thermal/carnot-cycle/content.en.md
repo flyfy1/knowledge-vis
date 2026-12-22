@@ -10,7 +10,7 @@ langLabel: Language
 navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
-tagline: "The most efficient cycle a heat engine can follow: two isothermal and two adiabatic steps. Its efficiency depends only on the hot and cold temperatures."
+tagline: "No heat engine working between two given temperatures can beat this cycle of two isothermal and two adiabatic steps. Its efficiency depends only on those temperatures."
 docTitle: "Carnot Cycle: Four Steps, Efficiency Formula and Example"
 :::
 
@@ -133,7 +133,7 @@ s4step: "Step 4 · "
 s4k: The efficiency ceiling
 :::
 
-<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). Real machines also have friction and heat leaks and fall short of the ceiling. {#s4e .explain}
+<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The Carnot efficiency falling linearly with T_c/T_h with the chosen operating point marked
@@ -185,7 +185,7 @@ ex3: "Net work: W = Q<sub>h</sub> − Q<sub>c</sub> ≈ 183 J"
 ex4: "Efficiency: η = W/Q<sub>h</sub> = 183/458 ≈ 40%, the same as 1 − 300/500"
 :::
 
-The second line uses V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>. That holds because on an adiabat TV<sup>γ−1</sup> is constant, so both adiabatic steps stretch the volume by the same factor, (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>. The two logarithms are therefore equal and cancel, leaving Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>. This is why neither the gas nor the size of the engine appears in the efficiency. {#s6b .explain}
+The second line uses V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>. That holds because on an adiabat TV<sup>γ−1</sup> is constant, so both adiabatic steps change the volume by the same factor (one expands it, the other compresses it), (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>. The two logarithms are therefore equal and cancel, leaving Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>. This is why neither the gas nor the size of the engine appears in the efficiency. {#s6b .explain}
 
 Example 2: a steam plant at 600 °C cooled by water at 30 °C {#s6h2 .sub tag=h3 i18n=text}
 
@@ -193,7 +193,7 @@ Convert to kelvin first: T<sub>h</sub> = 873 K and T<sub>c</sub> = 303 K. Then �
 
 The same result from entropy {#s6h3 .sub tag=h3 i18n=text}
 
-A reversible cycle leaves total [[entropy#step0|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. {#s6d .explain}
+A reversible cycle leaves total [[which-way-reactions-go#ch1|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. {#s6d .explain}
 
 ## Run the loop backwards: can work move heat from cold to hot? {#step5 h2=s5t pre=1}
 
@@ -219,7 +219,7 @@ recap3: Efficiency ceiling η = 1 − T_c/T_h; the reversed refrigerator has COP
 modelTitle: Scope and limits of the model
 modelText: Model: a monatomic ideal gas with nR = 1 J/K (γ = 5/3), reversible, frictionless and infinitely slow; the vertical joins in step 1 are only a sketch. Real engines are irreversible and fall below the Carnot ceiling; the presets use only temperature scales, not the parameters of a specific machine.
 link0: → Thermodynamics: engine efficiency and the first law
-link1: → Entropy: why heat does not flow from cold to hot by itself
+link1: → Which Way a Reaction Goes: entropy and the second law
 link2: → Kinetic Theory: temperature and mean kinetic energy
 :::
 
