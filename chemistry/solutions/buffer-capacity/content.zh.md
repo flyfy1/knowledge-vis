@@ -11,6 +11,12 @@ navLabel: 步骤导航
 foot: 缓冲溶液 · 抵抗酸碱扰动
 acid: 酸
 base: 碱
+cvBuffer: 缓冲液
+cvWater: 水
+cvRatio: 比值 → pH
+cvDelta: 加入 0.01 mol/L 酸后的 ΔpH
+cvDilute: 稀
+cvConc: 浓
 :::
 
 ## 先看谁接住了外来的 H⁺ / OH⁻ {#step0 h2=s0t}
@@ -64,7 +70,7 @@ nav2: 2 加酸或碱
 
 第 2 步 · 滴定曲线 {#s2k .step-kicker i18n=text}
 
-沿横轴加入强酸或强碱，比较相同初始 pH 的缓冲液与纯水。曲线由每个当量的中和与平衡计算得到：缓冲液会延迟 pH 的剧烈变化，但加得太多仍会耗尽。 {#s2e .explain}
+沿横轴加入强酸或强碱，比较 0.1 mol/L 缓冲液与初始 pH 相同、但没有缓冲能力的水。曲线由每个当量的中和与平衡计算得到：缓冲液会延迟 pH 的剧烈变化，但加得太多仍会耗尽。 {#s2e .explain}
 
 ::: html step2-1
 curveLabel: 缓冲液与纯水的滴定曲线
@@ -73,7 +79,7 @@ baseLab: 累计外加碱（mol/L）
 :::
 
 ::: strings
-s2ro: 外加净当量 {net} · 缓冲液 pH {buffer} · 纯水近似 pH {water}
+s2ro: 外加碱减外加酸 {net} mol/L · 缓冲液 pH {buffer} · 水的 pH {water}
 s2feedback: 误解反馈：缓冲液不是把 pH 锁死；当 HA 或 A⁻ 快耗尽，曲线会离开缓冲区并变陡。
 :::
 
@@ -94,6 +100,7 @@ concLab: 总缓冲浓度 C（mol/L）
 
 ::: strings
 s3ro: C = {c} mol/L · 加入 {dose} mol/L 酸后 pH {pH} · 初始 pH {initial} · ΔpH {delta}
+s3roBase: C = {c} mol/L · 加入 {dose} mol/L 碱后 pH {pH} · 初始 pH {initial} · ΔpH {delta}
 s3feedback: 误解反馈：缓冲容量不是 pH 数字；它是抵抗外来酸碱、让 pH 少移动的“库存”。
 :::
 
@@ -109,7 +116,7 @@ nav4: 4 收束
 
 ::: html step4-1
 modelTitle: 模型假设
-modelBody: 本页用理想浓度、固定温度与 Henderson–Hasselbalch 近似建立直觉；忽略活度、水的自解离和体积变化。真实滴定中应使用完整平衡和体积修正。
+modelBody: 本页用理想浓度和固定温度（25 °C）。第 1 步用 Henderson–Hasselbalch 公式；加入酸或碱之后，pH 由完整的电荷平衡算出，包含水的自解离。没有考虑活度和体积变化，真实滴定中两者都要修正。
 linkAcid: → 回到酸碱平衡：看 Ka、稀释与共同离子
 linkEq: → 去化学平衡：看扰动后的新平衡
 :::
