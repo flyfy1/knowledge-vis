@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "carnot-cycle",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0b",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch7"
+  },
+  {
+   "from": "s6d",
+   "to": "entropy",
+   "anchor": "step0"
+  },
+  {
+   "from": "a5",
+   "to": "thermodynamics",
+   "anchor": "step2"
+  },
+  {
+   "from": "a7",
+   "to": "how-a-heat-pump-moves-heat",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "which-way-reactions-go",
@@ -58,6 +79,15 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "thermodynamics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step0"
     }
    ]
   },

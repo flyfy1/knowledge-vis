@@ -311,9 +311,10 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "历史",
   "site.crumb.sub": "经济史",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>"
 };

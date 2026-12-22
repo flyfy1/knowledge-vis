@@ -311,9 +311,10 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "History",
   "site.crumb.sub": "Economic History",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>"
 };

@@ -325,6 +325,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its step 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
@@ -332,11 +333,10 @@ window.ESSAY_COPY.en = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",
-  "site.rel.8": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>",
-  "site.rel.9": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>",
-  "site.rel.10": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
-  "site.rel.11": "<a href=\"../../devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
-  "site.rel.12": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
-  "site.rel.13": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>"
+  "site.rel.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>",
+  "site.rel.8": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">How Power Reaches the CPU</a>",
+  "site.rel.9": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
+  "site.rel.10": "<a href=\"../../devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
+  "site.rel.11": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
+  "site.rel.12": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>"
 };

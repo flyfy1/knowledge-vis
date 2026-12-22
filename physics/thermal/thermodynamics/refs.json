@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "thermodynamics",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3body",
+   "to": "carnot-cycle",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "which-way-reactions-go",
@@ -95,6 +101,10 @@
   {
    "from": "carnot-cycle",
    "links": [
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step3"

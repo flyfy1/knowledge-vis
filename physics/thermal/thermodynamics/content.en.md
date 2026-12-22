@@ -118,7 +118,7 @@ nav3: 04 Engine
 ::: html step3-1
 :::
 
-An engine takes Q<sub>in</sub> from a hot reservoir, rejects Q<sub>out</sub> to a cold reservoir, and keeps the rest as net work W<sub>net</sub>. Efficiency η = W<sub>net</sub>/Q<sub>in</sub>; the Carnot ceiling depends only on the two temperatures. {#s3body .explain}
+An engine takes Q<sub>in</sub> from a hot reservoir, rejects Q<sub>out</sub> to a cold reservoir, and keeps the rest as net work W<sub>net</sub>. Efficiency η = W<sub>net</sub>/Q<sub>in</sub>; the [[carnot-cycle#step0|Carnot ceiling]] depends only on the two temperatures. {#s3body .explain}
 
 ::: html step3-2
 engineAlt: Heat-engine energy flow diagram

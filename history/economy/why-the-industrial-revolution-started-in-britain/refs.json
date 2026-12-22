@@ -63,11 +63,20 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "logistic-growth",
   "why-some-countries-got-rich",
-  "carnot-cycle",
   "thermodynamics"
  ],
  "bindings": [

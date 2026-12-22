@@ -58,7 +58,7 @@ const STR = {
     compareReadout: "起点 {Pi} kPa / {Ti} K → 终点 {Pf} kPa / {Tf} K",
     s3title: "热机：把守恒变成效率上限",
     nav3: "04 热机",
-    s3body: "热机从高温热源吸热 Q<sub>in</sub>，向低温热源放热 Q<sub>out</sub>，剩下的就是净功 W<sub>net</sub>。效率 η = W<sub>net</sub>/Q<sub>in</sub>，而卡诺上限只由两端温度决定。",
+    s3body: "热机从高温热源吸热 Q<sub>in</sub>，向低温热源放热 Q<sub>out</sub>，剩下的就是净功 W<sub>net</sub>。效率 η = W<sub>net</sub>/Q<sub>in</sub>，而<a href=\"../carnot-cycle/#step0\">卡诺上限</a>只由两端温度决定。",
     engineAlt: "热机能量流图",
     hotLabel: "高温热源 Th",
     coldLabel: "低温热源 Tc",
@@ -86,7 +86,7 @@ const STR = {
     "site.bl.7": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../electromagnetism/electric-fields/\">电场 · 看不见的力画成图</a>：<a href=\"../../electromagnetism/electric-fields/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.9": "<a href=\"../../modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.10": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.11": "<a href=\"../kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
@@ -147,7 +147,7 @@ const STR = {
     compareReadout: "Start {Pi} kPa / {Ti} K → end {Pf} kPa / {Tf} K",
     s3title: "Heat engine: turn conservation into an efficiency limit",
     nav3: "04 Engine",
-    s3body: "An engine takes Q<sub>in</sub> from a hot reservoir, rejects Q<sub>out</sub> to a cold reservoir, and keeps the rest as net work W<sub>net</sub>. Efficiency η = W<sub>net</sub>/Q<sub>in</sub>; the Carnot ceiling depends only on the two temperatures.",
+    s3body: "An engine takes Q<sub>in</sub> from a hot reservoir, rejects Q<sub>out</sub> to a cold reservoir, and keeps the rest as net work W<sub>net</sub>. Efficiency η = W<sub>net</sub>/Q<sub>in</sub>; the <a href=\"../carnot-cycle/#step0\">Carnot ceiling</a> depends only on the two temperatures.",
     engineAlt: "Heat-engine energy flow diagram",
     hotLabel: "Hot reservoir Th",
     coldLabel: "Cold reservoir Tc",
@@ -175,7 +175,7 @@ const STR = {
     "site.bl.7": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../electromagnetism/electric-fields/\">Electric Fields · Drawing an Invisible Force</a>: <a href=\"../../electromagnetism/electric-fields/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.9": "<a href=\"../../modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.10": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.11": "<a href=\"../kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../kinetic-theory/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
   }

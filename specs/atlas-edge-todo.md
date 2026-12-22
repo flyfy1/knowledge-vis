@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1833 linked page pairs · 1097 covered by an atlas edge · 14 with no concept on one side · **722 to do**.
+1836 linked page pairs · 1099 covered by an atlas edge · 14 with no concept on one side · **723 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1052,8 +1052,13 @@ anchor; a link to the page top has no anchor).
 
 - `carbon-cycle#step5` → `energy-pyramid#step0`
 
+## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
+
+- `carnot-cycle#step0` → `why-the-industrial-revolution-started-in-britain#ch7`: ? → steam-engine-duty-efficiency
+
 ## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
 
+- `carnot-cycle#step6` → `entropy#step0`
 - `carnot-cycle#step5` → `entropy#step0`
 
 ## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits

@@ -118,7 +118,7 @@ nav3: 04 热机
 ::: html step3-1
 :::
 
-热机从高温热源吸热 Q<sub>in</sub>，向低温热源放热 Q<sub>out</sub>，剩下的就是净功 W<sub>net</sub>。效率 η = W<sub>net</sub>/Q<sub>in</sub>，而卡诺上限只由两端温度决定。 {#s3body .explain}
+热机从高温热源吸热 Q<sub>in</sub>，向低温热源放热 Q<sub>out</sub>，剩下的就是净功 W<sub>net</sub>。效率 η = W<sub>net</sub>/Q<sub>in</sub>，而[[carnot-cycle#step0|卡诺上限]]只由两端温度决定。 {#s3body .explain}
 
 ::: html step3-2
 engineAlt: 热机能量流图

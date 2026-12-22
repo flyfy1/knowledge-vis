@@ -10,22 +10,51 @@ langLabel: Language
 navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
-tagline: Four steps around a p–V loop: the net work is the enclosed area, and the efficiency depends only on the hot and cold temperatures.
-docTitle: The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
+tagline: "The most efficient cycle a heat engine can follow: two isothermal and two adiabatic steps. Its efficiency, 1 − T_c/T_h, depends only on the hot and cold temperatures."
+docTitle: "Carnot Cycle: Four Steps, Efficiency Formula and Example"
 :::
 
-## How much work does the gas do when it expands? {#step0 h2=s0t pre=1}
+## What is the Carnot cycle? {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Work is area
+nav0: 0 What it is
 :::
 
 ::: html step0-1
 s0step: "Step 0 · "
-s0k: Work is area
+s0k: What it is
 :::
 
-<b>This step answers: how do you read work on a p–V diagram?</b> When a gas expands, the work it does is W = ∫P dV, the area under the curve. For an isothermal expansion P = nRT/V and the area is W = nRT·ln(V₂/V₁). This page takes nR = 1 J/K and V₁ = 1 to keep numbers readable. Drag the temperature and the end volume and compare the formula with a numerical sum of strips under the curve. {#s0e .explain}
+The **Carnot cycle** is an ideal, fully reversible cycle for a heat engine that takes heat from a hot source at temperature T<sub>h</sub> and rejects heat to a cold sink at T<sub>c</sub>. A gas goes through four steps and returns to where it began: isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression. Its efficiency is **η = 1 − T<sub>c</sub>/T<sub>h</sub>**, with both temperatures in kelvin, and no engine working between the same two temperatures can do better. {#s0a .explain}
+
+::: html step0-3
+stH1: Step
+stH2: Temperature
+stH3: Heat
+stH4: Work
+st1: "1 → 2: isothermal expansion"
+st1t: Stays at T<sub>h</sub>
+st1q: Takes in Q<sub>h</sub>
+st1w: Done by the gas
+st2: "2 → 3: adiabatic expansion"
+st2t: Falls from T<sub>h</sub> to T<sub>c</sub>
+st2q: None
+st2w: Done by the gas
+st3: "3 → 4: isothermal compression"
+st3t: Stays at T<sub>c</sub>
+st3q: Gives out Q<sub>c</sub>
+st3w: Done on the gas
+st4: "4 → 1: adiabatic compression"
+st4t: Rises from T<sub>c</sub> to T<sub>h</sub>
+st4q: None
+st4w: Done on the gas
+:::
+
+“Isothermal” means at constant temperature; “adiabatic” means with no heat exchanged. The French engineer Sadi Carnot published the idea in 1824, while asking how much work the [[why-the-industrial-revolution-started-in-britain#ch7|steam engines of his day]] could ever get out of heat. {#s0b .explain}
+
+First, how do you read work on a P–V diagram? {#s0h .sub tag=h3 i18n=text}
+
+When a gas expands, the work it does is W = ∫P dV, the area under the curve. For an isothermal expansion P = nRT/V and the area is W = nRT·ln(V₂/V₁). This page takes nR = 1 J/K and V₁ = 1 to keep numbers readable. Drag the temperature and the end volume and compare the formula with a numerical sum of strips under the curve. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Isothermal expansion curve with the area beneath it shaded
@@ -137,6 +166,35 @@ lblReverse: reversed: refrigeration
 s5ro: Hot side {Th} K, cold side {Tc} K: COP = T_c/(T_h − T_c) = {cop}; moving 1000 J of heat takes {w} J of work and releases {qh} J to the hot side.
 :::
 
+## How do you calculate Carnot efficiency? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: Worked example
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Example 1: a gas engine between 500 K and 300 K {#s6h1 .sub tag=h3 i18n=text}
+
+Use the starting settings of step 2: T<sub>h</sub> = 500 K, T<sub>c</sub> = 300 K, V<sub>2</sub>/V<sub>1</sub> = 2.5 and nR = 1 J/K. {#s6a .explain}
+
+::: html step6-1
+ex1: "Heat in: Q<sub>h</sub> = nRT<sub>h</sub> ln(V<sub>2</sub>/V<sub>1</sub>) = 500 × ln 2.5 ≈ 458 J"
+ex2: "Heat out: Q<sub>c</sub> = nRT<sub>c</sub> ln(V<sub>3</sub>/V<sub>4</sub>) = 300 × ln 2.5 ≈ 275 J"
+ex3: "Net work: W = Q<sub>h</sub> − Q<sub>c</sub> ≈ 183 J"
+ex4: "Efficiency: η = W/Q<sub>h</sub> = 183/458 ≈ 40%, the same as 1 − 300/500"
+:::
+
+The second line uses V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>. That holds because on an adiabat TV<sup>γ−1</sup> is constant, so both adiabatic steps stretch the volume by the same factor, (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>. The two logarithms are therefore equal and cancel, leaving Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>. This is why neither the gas nor the size of the engine appears in the efficiency. {#s6b .explain}
+
+Example 2: a steam plant at 600 °C cooled by water at 30 °C {#s6h2 .sub tag=h3 i18n=text}
+
+Convert to kelvin first: T<sub>h</sub> = 873 K and T<sub>c</sub> = 303 K. Then η = 1 − 303/873 ≈ 0.65, a ceiling of about 65%. For every 1000 J of heat taken in, at most about 653 J can become work and at least 347 J must go to the cooling water. Real steam plants convert roughly 35–45%, because heat crosses finite temperature gaps, the steam does not take in all its heat at the top temperature, and there are friction and leaks. {#s6c .explain}
+
+The same result from entropy {#s6h3 .sub tag=h3 i18n=text}
+
+A reversible cycle leaves total [[entropy#step0|entropy]] unchanged: what the hot source loses, Q<sub>h</sub>/T<sub>h</sub>, the cold sink gains, Q<sub>c</sub>/T<sub>c</sub>. In example 1 both are about 0.916 J/K. On a temperature–entropy (T–S) diagram the Carnot cycle is a plain rectangle, with the isothermal steps as its horizontal sides and the adiabatic steps as its vertical ones. {#s6d .explain}
+
 ## Run the loop backwards: can work move heat from cold to hot? {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -164,5 +222,41 @@ link0: → Thermodynamics: engine efficiency and the first law
 link1: → Entropy: why heat does not flow from cold to hot by itself
 link2: → Kinetic Theory: temperature and mean kinetic energy
 :::
+
+## Questions people ask about the Carnot cycle {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Why can no engine beat the Carnot efficiency? {#q1 .sub tag=h3 i18n=text}
+
+Suppose one did. Let it drive a Carnot cycle running backwards between the same two temperatures. The pair would then move heat from the cold side to the hot side with no work supplied from outside, which the second law of thermodynamics forbids. So the better engine cannot exist. {#a1 .explain}
+
+Why don’t real engines use the Carnot cycle? {#q2 .sub tag=h3 i18n=text}
+
+Its isothermal steps need heat to flow with almost no temperature difference, so they would take almost forever and the engine would deliver almost no power. Petrol engines, diesels, gas turbines and steam plants follow other cycles (Otto, Diesel, Brayton, Rankine) that give up some efficiency for power. The Carnot cycle serves as the yardstick. {#a2 .explain}
+
+Can I put Celsius temperatures into the formula? {#q3 .sub tag=h3 i18n=text}
+
+No. Example 2 in Celsius would give 1 − 30/600 = 95%, which is wrong; the correct ceiling is about 65%. Add 273.15 to each temperature first. {#a3 .explain}
+
+Would an engine without friction be 100% efficient? {#q4 .sub tag=h3 i18n=text}
+
+No. The Carnot cycle already has no friction and no leaks, and it still rejects Q<sub>c</sub>. Some heat has to go to the cold side for the gas to return to its starting state. {#a4 .explain}
+
+Does “adiabatic” mean the temperature stays the same? {#q5 .sub tag=h3 i18n=text}
+
+No, that is “isothermal”. In an adiabatic expansion no heat enters, so the gas pays for the work out of its own internal energy and cools. [[thermodynamics#step2|Thermodynamics, step 2]] draws the two curves from the same starting point. {#a5 .explain}
+
+Is it better to raise T<sub>h</sub> or to lower T<sub>c</sub>? {#q6 .sub tag=h3}
+
+Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 300 K (40%), a source 10 K hotter gives 41.2%, while a sink 10 K colder gives 42.0%; you can check both in step 4. In practice the cold side is fixed by the air, a river or the sea, so engineers work on raising T<sub>h</sub>. {#a6 .explain}
+
+What is the Carnot cycle used for if it runs backwards? {#q7 .sub tag=h3 i18n=text}
+
+It sets the limit for refrigerators and heat pumps. For cooling, the best possible COP is T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>), as in step 5; for heating it is T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>). [[how-a-heat-pump-moves-heat#ch3|How close real heat pumps get]] is worked out in a separate essay. {#a7 .explain}
 
 Page complete. {#done .readout .success i18n=text}

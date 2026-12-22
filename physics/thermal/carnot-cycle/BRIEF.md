@@ -18,3 +18,8 @@ Isothermal, adiabatic (2), ∫P dV (0), Q_h/Q_c (2), efficiency (3–4), second-
 Ideal gas, reversible, infinitely slow cycle; nR = 1 J/K for readable numbers (multiply by n·8.31 for moles); the strip sum is a numerical check, not a measurement; real engines are irreversible.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-22 search improvement (Claude Code, claude-opus-5-6, self-check)
+- Google ranks the page about 7th for "carnot cycle" with almost no clicks; the cause is not established. Title and description now start with the term and say what the page gives.
+- Step 0 opens with the definition, the formula and a table of the four steps (`figures/step0-3.html`; its 1–4 match the numbered corners of the step 2 loop). The work-is-area lab follows unchanged.
+- New step6 (worked examples, before the finale) and step7 (questions, after it); ids step0–step5 are unchanged because other pages link to them. Example 1 is step 2's default state computed with app.js (458.1, 274.9, 183.3 J, 0.4); example 2: 1 − 303.15/873.15 = 0.653.

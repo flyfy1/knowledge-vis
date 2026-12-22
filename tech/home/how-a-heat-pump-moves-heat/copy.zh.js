@@ -325,6 +325,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/frozen-bubble/\">冰冻肥皂泡 · 水膜里的结晶</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
@@ -332,11 +333,10 @@ window.ESSAY_COPY.zh = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
-  "site.rel.8": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>",
-  "site.rel.9": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>",
-  "site.rel.10": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
-  "site.rel.11": "<a href=\"../../devices/inside-a-phone/\">一部手机里的十个道理</a>",
-  "site.rel.12": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
-  "site.rel.13": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>"
+  "site.rel.7": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>",
+  "site.rel.8": "<a href=\"../../../computing/systems/how-power-reaches-the-cpu/\">电是怎么送进 CPU 的</a>",
+  "site.rel.9": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
+  "site.rel.10": "<a href=\"../../devices/inside-a-phone/\">一部手机里的十个道理</a>",
+  "site.rel.11": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
+  "site.rel.12": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>"
 };

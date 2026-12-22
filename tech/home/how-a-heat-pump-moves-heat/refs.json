@@ -139,6 +139,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [
@@ -148,7 +157,6 @@
   "pressure",
   "kinetic-theory",
   "thermodynamics",
-  "carnot-cycle",
   "which-way-reactions-go",
   "how-power-reaches-the-cpu",
   "pid-control",

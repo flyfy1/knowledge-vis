@@ -1987,7 +1987,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "carnot-cycle",
     title: { zh: "卡诺循环 · 热机的效率上限", en: "The Carnot Cycle · The Ceiling on Heat-Engine Efficiency" },
-    desc: { zh: "在 p–V 图上走完四步一圈，净功就是围出的面积；效率只由热源和冷源两个温度决定。", en: "Four steps around a p–V loop: the net work is the enclosed area, and the efficiency depends only on the hot and cold temperatures." },
+    desc: { zh: "卡诺循环是效率最高的热机循环。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "The Carnot cycle is the most efficient heat-engine cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/carnot-cycle/" }

@@ -10,22 +10,51 @@ langLabel: 语言
 navLabel: 步骤导航
 foot: 由 Claude Sonnet（Mini Claude Code）构建 · Built with Claude Sonnet via Mini Claude Code
 pageTitle: 卡诺循环 · 热机的效率上限
-tagline: 在 p–V 图上走完四步一圈，净功就是围出的面积；效率只由热源和冷源两个温度决定。
-docTitle: 卡诺循环 · 热机的效率上限
+tagline: 热机能走的效率最高的循环：两步等温、两步绝热。效率 1 − T_c/T_h 只由热源和冷源的温度决定。
+docTitle: 卡诺循环：四个过程、效率公式与计算例题
 :::
 
-## 气体膨胀时对外做了多少功？ {#step0 h2=s0t pre=1}
+## 卡诺循环是什么？ {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 功是面积
+nav0: 0 是什么
 :::
 
 ::: html step0-1
 s0step: "第 0 步 · "
-s0k: 功是面积
+s0k: 是什么
 :::
 
-<b>这一步回答：p–V 图上的功怎么读？</b>气体膨胀时对外做的功 W = ∫P dV，就是曲线下方的面积。恒温（等温）膨胀时 P = nRT/V，面积是 W = nRT·ln(V₂/V₁)。本页取 nR = 1 J/K、V₁ = 1，数字更好读。拖动温度和终点体积，对照公式值与对曲线逐段相加的数值面积。 {#s0e .explain}
+**卡诺循环**是一种理想的、完全可逆的热机循环：从温度为 T<sub>h</sub> 的热源吸热，向温度为 T<sub>c</sub> 的冷源放热。气体依次经过等温膨胀、绝热膨胀、等温压缩、绝热压缩四步，回到起点。它的效率是 **η = 1 − T<sub>c</sub>/T<sub>h</sub>**（温度用开尔文），工作在同样两个温度之间的任何热机都不会比它更高。 {#s0a .explain}
+
+::: html step0-3
+stH1: 过程
+stH2: 温度
+stH3: 热量
+stH4: 做功
+st1: 1 → 2：等温膨胀
+st1t: 保持 T<sub>h</sub>
+st1q: 吸热 Q<sub>h</sub>
+st1w: 气体对外做功
+st2: 2 → 3：绝热膨胀
+st2t: 从 T<sub>h</sub> 降到 T<sub>c</sub>
+st2q: 无
+st2w: 气体对外做功
+st3: 3 → 4：等温压缩
+st3t: 保持 T<sub>c</sub>
+st3q: 放热 Q<sub>c</sub>
+st3w: 外界对气体做功
+st4: 4 → 1：绝热压缩
+st4t: 从 T<sub>c</sub> 升到 T<sub>h</sub>
+st4q: 无
+st4w: 外界对气体做功
+:::
+
+「等温」是温度不变，「绝热」是不与外界交换热量。法国工程师萨迪·卡诺在 1824 年发表了这个想法，他当时想弄清楚：[[why-the-industrial-revolution-started-in-britain#ch7|那个年代的蒸汽机]]最多能从热里得到多少功。 {#s0b .explain}
+
+先看懂 p–V 图：功怎么读？ {#s0h .sub tag=h3 i18n=text}
+
+气体膨胀时对外做的功 W = ∫P dV，就是曲线下方的面积。恒温（等温）膨胀时 P = nRT/V，面积是 W = nRT·ln(V₂/V₁)。本页取 nR = 1 J/K、V₁ = 1，数字更好读。拖动温度和终点体积，对照公式值与对曲线逐段相加的数值面积。 {#s0e .explain}
 
 ::: html step0-2
 s0cv: 等温膨胀曲线及其下方的阴影面积
@@ -137,6 +166,35 @@ lblReverse: 倒转：制冷
 s5ro: 热侧 {Th} K，冷侧 {Tc} K：COP = T_c/(T_h − T_c) = {cop}；搬走 1000 J 的热要做功 {w} J，向热侧放出 {qh} J。
 :::
 
+## 卡诺效率怎么算？ {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: 计算例题
+:::
+
+计算例题 {#s6k .step-kicker i18n=text}
+
+例 1：工作在 500 K 和 300 K 之间的气体热机 {#s6h1 .sub tag=h3 i18n=text}
+
+用第 2 步的初始设置：T<sub>h</sub> = 500 K，T<sub>c</sub> = 300 K，V<sub>2</sub>/V<sub>1</sub> = 2.5，nR = 1 J/K。 {#s6a .explain}
+
+::: html step6-1
+ex1: 吸热：Q<sub>h</sub> = nRT<sub>h</sub> ln(V<sub>2</sub>/V<sub>1</sub>) = 500 × ln 2.5 ≈ 458 J
+ex2: 放热：Q<sub>c</sub> = nRT<sub>c</sub> ln(V<sub>3</sub>/V<sub>4</sub>) = 300 × ln 2.5 ≈ 275 J
+ex3: 净功：W = Q<sub>h</sub> − Q<sub>c</sub> ≈ 183 J
+ex4: 效率：η = W/Q<sub>h</sub> = 183/458 ≈ 40%，与 1 − 300/500 相同
+:::
+
+第二行用到了 V<sub>3</sub>/V<sub>4</sub> = V<sub>2</sub>/V<sub>1</sub>。原因是绝热过程中 TV<sup>γ−1</sup> 不变，两段绝热过程把体积放大或缩小的倍数相同，都是 (T<sub>h</sub>/T<sub>c</sub>)<sup>1/(γ−1)</sup>。于是两个对数相等、可以约掉，只剩 Q<sub>c</sub>/Q<sub>h</sub> = T<sub>c</sub>/T<sub>h</sub>。所以效率公式里既没有气体的种类，也没有热机的大小。 {#s6b .explain}
+
+例 2：蒸汽 600 ℃、冷却水 30 ℃ 的电厂 {#s6h2 .sub tag=h3 i18n=text}
+
+先换成开尔文：T<sub>h</sub> = 873 K，T<sub>c</sub> = 303 K。η = 1 − 303/873 ≈ 0.65，上限约 65%。每吸收 1000 J 的热，最多约 653 J 能变成功，至少 347 J 要排给冷却水。实际蒸汽电厂的效率大约是 35–45%：传热要靠温差，蒸汽也不是全程都在最高温度下吸热，另外还有摩擦和泄漏。 {#s6c .explain}
+
+用熵得到同样的结果 {#s6h3 .sub tag=h3 i18n=text}
+
+可逆循环不改变总[[entropy#step0|熵]]：热源失去的 Q<sub>h</sub>/T<sub>h</sub>，正好等于冷源得到的 Q<sub>c</sub>/T<sub>c</sub>。例 1 中两者都约为 0.916 J/K。画在温度–熵（T–S）图上，卡诺循环就是一个矩形：等温过程是上下两条水平边，绝热过程是左右两条竖直边。 {#s6d .explain}
+
 ## 把循环倒过来，花功就能把热从冷处搬到热处吗？ {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -164,5 +222,41 @@ link0: → 热力学：热机效率与第一定律
 link1: → 熵：为什么热不会自己从冷处流向热处
 link2: → 气体压强的微观图景：温度与平均动能
 :::
+
+## 关于卡诺循环的常见问题 {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: 问答
+:::
+
+常见问题与常见错误 {#s7k .step-kicker i18n=text}
+
+为什么没有热机能超过卡诺效率？ {#q1 .sub tag=h3 i18n=text}
+
+假设有一台超过了。让它带动一台在同样两个温度之间倒转的卡诺机，两台合起来就会在外界不做功的情况下，把热从冷处搬到热处，而热力学第二定律不允许这样。所以这台更好的热机不存在。 {#a1 .explain}
+
+实际的发动机为什么不用卡诺循环？ {#q2 .sub tag=h3 i18n=text}
+
+等温过程要在几乎没有温差的情况下传热，会慢得几乎停住，发动机也就几乎没有功率。汽油机、柴油机、燃气轮机和蒸汽电厂用的是别的循环（奥托、狄塞尔、布雷顿、朗肯），牺牲一部分效率来换功率。卡诺循环的用处是当标尺。 {#a2 .explain}
+
+公式里能直接代入摄氏温度吗？ {#q3 .sub tag=h3 i18n=text}
+
+不能。例 2 若用摄氏度，会得到 1 − 30/600 = 95%，这是错的，正确的上限约 65%。要先给每个温度加上 273.15。 {#a3 .explain}
+
+没有摩擦的热机，效率就是 100% 吗？ {#q4 .sub tag=h3 i18n=text}
+
+不是。卡诺循环本来就没有摩擦、没有泄漏，仍然要排出 Q<sub>c</sub>。气体要回到起点，就必须把一部分热交给冷源。 {#a4 .explain}
+
+「绝热」就是温度不变吗？ {#q5 .sub tag=h3 i18n=text}
+
+不是，温度不变叫「等温」。绝热膨胀时没有热量进来，气体只能用自己的内能做功，所以温度下降。[[thermodynamics#step2|热力学一课的第 2 步]]从同一起点画出了这两条曲线。 {#a5 .explain}
+
+提高 T<sub>h</sub> 和降低 T<sub>c</sub>，哪个更有效？ {#q6 .sub tag=h3}
+
+改变同样的度数，降低 T<sub>c</sub> 更有效。从 500 K 和 300 K（40%）出发，热源升高 10 K 得到 41.2%，冷源降低 10 K 得到 42.0%，在第 4 步可以验证。实际中冷源的温度由空气、河水或海水决定，所以工程师主要设法提高 T<sub>h</sub>。 {#a6 .explain}
+
+卡诺循环倒过来有什么用？ {#q7 .sub tag=h3 i18n=text}
+
+它给出冰箱和热泵的上限。制冷时，性能系数 COP 最高是 T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)，见第 5 步；制热时最高是 T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>)。[[how-a-heat-pump-moves-heat#ch3|真实的热泵离上限有多远]]，另有一篇长文细算。 {#a7 .explain}
 
 本页完成。 {#done .readout .success i18n=text}
