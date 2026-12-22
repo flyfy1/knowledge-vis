@@ -49,7 +49,7 @@ s1step: "STEP 1 · "
 s1k: Draw circles by distance
 :::
 
-This step asks: one station tells you “how far” but not “which way” — how do you fix the epicentre? Each station turns its S−P time into a distance and draws a circle around itself; the epicentre must lie on the circle, and the three circles meet at one point, the epicentre (red). **What to do:** drag the epicentre: the three circles always meet at the red dot; then raise the “timing error” (assuming the three stations’ S−P are off by +1, −1 and +½ of it): the circles no longer meet at one point and a small triangle appears — that is the location uncertainty, which more stations reduce. This is a flat approximation with epicentre and stations on the ground plane, and each station’s S−P comes from step 0’s formula. {#s1e .explain}
+This step asks: one station tells you “how far” but not “which way” — how do you fix the epicentre? Each station turns its S−P time into a distance and draws a circle around itself; the epicentre must lie on the circle, and the three circles meet at one point, the epicentre (red). Plotted on a map, the epicentres of many earthquakes trace the [[plate-tectonics#step1|edges of the plates]]. **What to do:** drag the epicentre: the three circles always meet at the red dot; then raise the “timing error” (assuming the three stations’ S−P are off by +1, −1 and +½ of it): the circles no longer meet at one point and a small triangle appears — that is the location uncertainty, which more stations reduce. This is a flat approximation with epicentre and stations on the ground plane, and each station’s S−P comes from step 0’s formula. {#s1e .explain}
 
 ::: html step1-2
 s1cv: Three stations (squares) and the distance circles from S−P: they meet at the epicentre (red)

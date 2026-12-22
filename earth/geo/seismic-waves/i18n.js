@@ -25,7 +25,7 @@ const STR = {
     nav1: "1 三个台站定震中",
     s1step: "第 1 步 · ",
     s1k: "用距离画圆",
-    s1e: "这一步要回答：一个台站只告诉你“多远”，不告诉你“哪个方向”，怎样确定震中位置？每个台站由 S−P 时间算出距离，以台站为圆心画一个圆，震中一定在圆上；三个台站的三个圆交于一点，就是震中（红点）。<strong>观察：</strong>拖动震中位置，三个圆始终相交于红点；再增大“计时误差”（假定三个台站的 S−P 各有 +、−、+半的偏差），三个圆不再交于一点，出现一个小三角形——这就是定位不确定度，台站越多越准。这里是平面近似，震中和台站都在地表平面上，每个台站的 S−P 来自第 0 步的公式。",
+    s1e: "这一步要回答：一个台站只告诉你“多远”，不告诉你“哪个方向”，怎样确定震中位置？每个台站由 S−P 时间算出距离，以台站为圆心画一个圆，震中一定在圆上；三个台站的三个圆交于一点，就是震中（红点）。把许多震中标在地图上，就勾出了<a href=\"../plate-tectonics/#step1\">板块的边界</a>。<strong>观察：</strong>拖动震中位置，三个圆始终相交于红点；再增大“计时误差”（假定三个台站的 S−P 各有 +、−、+半的偏差），三个圆不再交于一点，出现一个小三角形——这就是定位不确定度，台站越多越准。这里是平面近似，震中和台站都在地表平面上，每个台站的 S−P 来自第 0 步的公式。",
     s1cv: "三个台站（方块）与由 S−P 画出的距离圆：交点为震中（红）",
     exL: "震中 x（km）",
     eyL: "震中 y（km）",
@@ -106,7 +106,8 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>"
+    "site.bl.1": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -132,7 +133,7 @@ const STR = {
     nav1: "1 Three stations find the epicentre",
     s1step: "STEP 1 · ",
     s1k: "Draw circles by distance",
-    s1e: "This step asks: one station tells you “how far” but not “which way” — how do you fix the epicentre? Each station turns its S−P time into a distance and draws a circle around itself; the epicentre must lie on the circle, and the three circles meet at one point, the epicentre (red). <strong>What to do:</strong> drag the epicentre: the three circles always meet at the red dot; then raise the “timing error” (assuming the three stations’ S−P are off by +1, −1 and +½ of it): the circles no longer meet at one point and a small triangle appears — that is the location uncertainty, which more stations reduce. This is a flat approximation with epicentre and stations on the ground plane, and each station’s S−P comes from step 0’s formula.",
+    s1e: "This step asks: one station tells you “how far” but not “which way” — how do you fix the epicentre? Each station turns its S−P time into a distance and draws a circle around itself; the epicentre must lie on the circle, and the three circles meet at one point, the epicentre (red). Plotted on a map, the epicentres of many earthquakes trace the <a href=\"../plate-tectonics/#step1\">edges of the plates</a>. <strong>What to do:</strong> drag the epicentre: the three circles always meet at the red dot; then raise the “timing error” (assuming the three stations’ S−P are off by +1, −1 and +½ of it): the circles no longer meet at one point and a small triangle appears — that is the location uncertainty, which more stations reduce. This is a flat approximation with epicentre and stations on the ground plane, and each station’s S−P comes from step 0’s formula.",
     s1cv: "Three stations (squares) and the distance circles from S−P: they meet at the epicentre (red)",
     exL: "Epicentre x (km)",
     eyL: "Epicentre y (km)",
@@ -213,7 +214,8 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>"
+    "site.bl.1": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>"
   }
 };
 let currentLang = 'en';

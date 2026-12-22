@@ -10,7 +10,7 @@ langLabel: 语言
 navLabel: 步骤导航
 foot: 由 Claude Sonnet（Mini Claude Code）构建 · Built with Claude Sonnet via Mini Claude Code
 pageTitle: 卡诺循环 · 热机的效率上限
-tagline: 热机能走的效率最高的循环：两步等温、两步绝热。效率 1 − T_c/T_h 只由热源和冷源的温度决定。
+tagline: 热机能走的效率最高的循环：两步等温、两步绝热。它的效率只由热源和冷源的温度决定。
 docTitle: 卡诺循环：四个过程、效率公式与计算例题
 :::
 

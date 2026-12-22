@@ -10,7 +10,7 @@ langLabel: Language
 navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
-tagline: "The most efficient cycle a heat engine can follow: two isothermal and two adiabatic steps. Its efficiency, 1 − T_c/T_h, depends only on the hot and cold temperatures."
+tagline: "The most efficient cycle a heat engine can follow: two isothermal and two adiabatic steps. Its efficiency depends only on the hot and cold temperatures."
 docTitle: "Carnot Cycle: Four Steps, Efficiency Formula and Example"
 :::
 

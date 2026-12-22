@@ -1189,8 +1189,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "plate-tectonics",
-    title: { zh: "板块构造 · 边界如何留下证据", en: "Plate Tectonics · How Boundaries Leave Evidence" },
-    desc: { zh: "区分张裂、汇聚和转换边界，再把相对运动连到洋脊、海沟与地震证据。", en: "Distinguish divergent, convergent and transform boundaries, then connect relative motion to ridges, trenches and earthquake evidence." },
+    title: { zh: "板块构造 · 三种边界与证据", en: "Plate Tectonics · Boundaries, Causes and Evidence" },
+    desc: { zh: "板块构造认为地球外壳分成若干移动的板块。本页讲清三种板块边界及实例、板块为什么会动、移动有多快，以及磁条、地震和 GPS 等证据，并回答常见问题。", en: "Plate tectonics says the Earth’s outer shell is split into moving plates. See the three boundary types with examples, what drives them, and the evidence." },
     tags: [{ zh: "板块边界", en: "Plate Boundaries" }, { zh: "地质时间", en: "Geologic Time" }, { zh: "地震证据", en: "Earthquake Evidence" }],
     category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29",
     editions: { "claude-code": "variants/claude-code/plate-tectonics/" }

@@ -3,12 +3,30 @@
  "page": "seismic-waves",
  "refs": [
   {
+   "from": "s1e",
+   "to": "plate-tectonics",
+   "anchor": "step1"
+  },
+  {
    "from": "s2e",
    "to": "reflection-refraction",
    "anchor": "step1"
   }
  ],
  "backlinks": [
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step1"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "what-magnitude-means",
    "links": [

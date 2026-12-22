@@ -5500,7 +5500,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | `earth/astronomy/kepler-orbits/` |
 
-### 板块构造 · 边界如何留下证据 / Plate Tectonics · How Boundaries Leave Evidence
+### 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 
 `earth/geo/plate-tectonics/` · lesson
 
