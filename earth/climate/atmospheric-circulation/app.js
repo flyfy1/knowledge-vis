@@ -69,7 +69,8 @@ function monsoonWind(month) { const d = landSeaDelta(month); return Math.abs(d) 
 function wetIndex(lat, shift) { return Math.round((0.5 + 0.5 * Math.cos(6 * (lat - shift) * Math.PI / 180)) * 1e6) / 1e6; } // rounded so the 0.25 and 0.75 limits do not depend on float noise
 const fmt1 = v => (Math.round(v * 10) / 10).toFixed(1), fmt2 = v => (Math.round(v * 100) / 100).toFixed(2);
 const fmtF = v => Number.isFinite(v) ? fmt2(v) : '∞';
-const S = { lat0: 60, dT: 30, parcel: 0, lat2: 30, lat3: 15, month: 7, lat5: 30, shift: 0 };
+const fmtE = v => { const [m, x] = v.toExponential(2).split('e'); return m.replace('-', '−') + '×10' + x.replace(/[-\d]/g, c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]); };
+const S = { lat0: 60, dT: 30, parcel: 0, lat2: 20, lat3: 15, month: 7, lat5: 30, shift: 0 };
 const loop1 = ticker(dt => { S.parcel = (S.parcel + dt * loopSpeed(S.dT) * 0.6) % 1; render1(); });
 
 /* ---- Step 0: heating vs latitude ---- */
@@ -131,7 +132,7 @@ function render2() {
   arrow(ctx, cx, cy, cx, cy + dy, COL.cyan, 3); arrow(ctx, cx, cy, cx + dx, cy + dy, COL.orange, 3.5);
   dot(ctx, cx, cy, 5, COL.ink);
   text(ctx, t('pushLbl'), cx + 8, cy + dy * 0.5, { size: 11, color: COL.cyan }); text(ctx, t('windLbl'), cx + dx + (dx >= 0 ? 8 : -8), cy + dy + (dy < 0 ? -6 : 14), { size: 11, color: COL.orange, align: dx >= 0 ? 'left' : 'right' });
-  $('ro2').textContent = lat === 0 ? t('s2ro0') : t('s2ro', { lat: lat, f: f.toExponential(2), dir: f > 0 ? t('deflR') : t('deflL'), mer: mv > 0 ? t('toNorth') : t('toSouth'), res: zs < 0 ? t('easterly') : t('westerly') });
+  $('ro2').textContent = lat === 0 ? t('s2ro0') : t('s2ro', { lat: lat, f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL'), mer: mv > 0 ? t('toNorth') : t('toSouth'), res: zs < 0 ? t('easterly') : t('westerly') });
 }
 /* ---- Step 3: three cells ---- */
 function render3() {
@@ -145,7 +146,7 @@ function render3() {
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.ink, 2, [5, 3]);
   
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), v = verticalAt(lat);
-  $('ro3').textContent = lat === 0 ? t('s3ro0') : t('s3ro', { lat: lat, belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
+  $('ro3').textContent = lat === 0 ? t('s3ro0') : Math.abs(lat) === 30 ? t('s3ro30', { lat: lat }) : Math.abs(lat) === 60 ? t('s3ro60', { lat: lat }) : t('s3ro', { lat: lat, belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
 }
 /* ---- Step 4: monsoon ---- */
 function render4() {

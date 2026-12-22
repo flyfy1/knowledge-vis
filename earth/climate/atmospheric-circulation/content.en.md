@@ -32,7 +32,7 @@ Why does the same beam of sunlight get thinner toward the poles? {#s0h .sub tag=
 <b>This step answers: how does latitude set the heat each patch of ground receives?</b> A beam of fixed width hitting the ground at latitude φ spreads over 1/cos φ times the area, so heat per area falls roughly as cos φ. (This is exact for the noon Sun at an equinox. Averaged over the whole year the poles still receive about 40% of what the equator does, thanks to their long summer days.) Drag the latitude and watch the spread-out beam and the point on the orange curve move together. {#s0e .explain}
 
 ::: html step0-2
-s0cv: Curve of mean heating versus latitude with a diagram of a beam spreading out
+s0cv: Curve of relative heating (cos φ) versus latitude with a diagram of a beam spreading out
 latLbl: Latitude (°, north positive)
 :::
 
@@ -95,7 +95,7 @@ s2step: "Step 2 · "
 s2k: Coriolis deflection
 :::
 
-<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. {#s2e .explain}
+<b>This step answers: how does Earth’s spin bend the wind?</b> Spin deflects moving air to the right in the northern hemisphere and to the left in the southern, with strength proportional to f = 2Ω sin φ (Ω ≈ 7.292×10⁻⁵ s⁻¹ is the spin rate). At the equator f = 0, so there is no deflection. Cyan is the direction the pressure push alone would give; orange is the deflected wind. Below 30° and above 60° the push along the ground is toward the equator; between them it is toward the pole, for the reason step 3 gives. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Arrows showing the pressure-driven direction and the deflected wind at the chosen latitude
@@ -150,6 +150,8 @@ vert_sink: air sinks here
 vert_none: no strong vertical motion here
 s3ro: "Latitude {lat}°: {belt}; surface flow {mer}, deflected into {zon}; {vert}."
 s3ro0: "Latitude 0°: the trade winds of the two hemispheres meet here; surface winds are weak and air rises."
+s3ro30: "Latitude {lat}°: the boundary between the trade winds and the westerlies; surface winds are weak and air sinks."
+s3ro60: "Latitude {lat}°: the westerlies meet the polar easterlies here, and air rises."
 sea: sea
 land: land
 aloft: return flow aloft
@@ -180,7 +182,7 @@ s4step: "Step 4 · "
 s4k: Monsoon
 :::
 
-<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The small curve below is the land-minus-sea difference (a toy sinusoid peaking in July). Drag the month: the arrows change direction and length with the difference. {#s4e .explain}
+<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The small curve below is the land-minus-sea difference (a toy sinusoid peaking in July, as in the northern hemisphere). Drag the month: the arrows change direction and length with the difference. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Coastline cross-section with surface and upper-level wind arrows and the yearly temperature-difference curve
@@ -217,7 +219,7 @@ ex5: "At 30°: u = 465 × 0.25 / 0.866 ≈ 134 m/s"
 ex6: "At 60°: u = 465 × 0.75 / 0.5 ≈ 697 m/s"
 :::
 
-Real winds never get that fast. Well before then the fast westerly flow becomes unstable and breaks into the travelling highs and lows of middle latitudes, which take over the job of carrying heat poleward. That is why the Hadley cell ends near 30°, and why a fast westerly **jet stream** blows high above its edge. {#s6d .explain}
+On average, real upper winds near 30° blow at only a few tens of metres per second. Long before it could reach the values above, the fast westerly flow becomes unstable and breaks into the travelling highs and lows of middle latitudes, which take over the job of carrying heat poleward. That is why the Hadley cell ends near 30°, and why a fast westerly **jet stream** blows high above its edge. {#s6d .explain}
 
 ## Why do deserts and rainforests sit at particular latitudes? {#step5 h2=s5t pre=1}
 

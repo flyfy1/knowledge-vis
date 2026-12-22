@@ -25,3 +25,6 @@ Numbers recomputed: f(45°) 1.031e-4 /s; 10 m/s gives 1.03e-3 m/s2, 0.052 m afte
 Fixed: "becomes an westerly" and "becomes an no deflection" (step 2); step 3 called the equator a westerly belt; the 1/cos spread was silently capped at 20 near the poles; step 5 labelled the two shifts with wetness 0.25 differently (float noise); the zh step 2 heading called an equatorward wind a south wind.
 Step 1 now has the south pole on the left, as in the later charts.
 Links in: climate-energy#step0, seasons-orbit#step2.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing toward the equator but opened at 30°, where the model draws a poleward push (now 20°); step 3 called ±30° and ±60° the middle of a belt; the step 0 label called cos φ the annual mean, against the 40% stated beside it; "real winds never get that fast" (individual jet streaks can come close) now speaks of average winds; the zh monsoon readout read "land is −10 K than sea".
