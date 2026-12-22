@@ -1,8 +1,37 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "atmospheric-circulation",
- "refs": [],
+ "refs": [
+  {
+   "from": "a2",
+   "to": "seasons-orbit",
+   "anchor": "step2"
+  },
+  {
+   "from": "a6",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "climate-energy",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "how-weather-is-forecast",
    "links": [

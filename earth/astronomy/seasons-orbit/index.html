@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261209a"></script>
+<script src="i18n.js?v=20261223a"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
 </head>
@@ -37,7 +37,7 @@
 <p class="readout" id="s1-ro" aria-live="polite"></p><p class="readout" data-i18n="s1result">结论：一年里直射点在北纬 23.4° 与南纬 23.4° 之间往返一次；地轴倾斜 + 方向不变是原因。条件：用近似 δ = ε·sin(2π(N − 79.5)/365.25)，ε = 23.44°；地轴方向的缓慢进动忽略。</p>
 </div></section>
 <section class="step" id="step2" data-step="2"><div class="step-inner">
-<p class="step-kicker" data-i18n="s2k">第 2 步 · 正午太阳多高</p><h2 data-i18n="s2t">同一个地方，夏天和冬天正午的太阳一样高吗？</h2><p class="explain" data-i18n-html="s2e">这一步要回答：正午时太阳离地平线多高，和季节有什么关系，为什么这决定冷热？正午太阳高度 h = 90° − |纬度 − 直射点纬度|。太阳越高，同样一束阳光铺在地面上的面积越小，单位面积受热越多：相对强度 ∝ sin h。选纬度、拖日期，看太阳高度和曲线。</p>
+<p class="step-kicker" data-i18n="s2k">第 2 步 · 正午太阳多高</p><h2 data-i18n="s2t">同一个地方，夏天和冬天正午的太阳一样高吗？</h2><p class="explain" data-i18n-html="s2e">这一步要回答：正午时太阳离地平线多高，和季节有什么关系，为什么这决定冷热？正午太阳高度 h = 90° − |纬度 − 直射点纬度|。太阳越高，同样一束阳光铺在地面上的面积越小，单位面积受热越多：相对强度 ∝ sin h。选纬度、拖日期，看太阳高度和曲线。热带雨带也跟着太阳一年南北移动一次，见<a href="../../climate/atmospheric-circulation/#step5">大气环流第 5 步</a>。</p>
 <div class="stage"><p class="stage-title" data-i18n="s2stage">上：站在所选纬度看正午的太阳（虚线是地平线）；下：一年中正午太阳高度的曲线，橙点是所选日期</p><canvas id="s2-cv" height="340" tabindex="0" role="img" data-i18n-aria="s2canvas" aria-label="正午太阳的高度示意和一年的高度曲线：夏天高，冬天低"></canvas></div>
 <div class="controls"><label for="s2-lat"><span><span data-i18n="s2lat">观察者的纬度（北为正）</span> <output id="s2-lat-o" for="s2-lat"></output></span><input id="s2-lat" data-step="2" type="range" min="-90" max="90" step="1" value="40"></label><label for="s2-day"><span><span data-i18n="s2day">日期</span> <output id="s2-day-o" for="s2-day"></output></span><input id="s2-day" data-step="2" type="range" min="0" max="365" step="1" value="171"></label></div>
 <p class="readout" id="s2-ro" aria-live="polite"></p><p class="readout" data-i18n="s2result">结论：太阳越高，单位面积地面受到的阳光越多，所以夏天热；冬天太阳低，阳光「斜着摊开」。条件：只看正午的几何，不含大气吸收、云和地面热惯性（所以最热的日子要比夏至晚一些）。</p>
@@ -69,7 +69,7 @@
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../gravity-orbits/">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href="../gravity-orbits/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.2"><a href="../kepler-orbits/">轨道运动 · 椭圆、速度与凌日</a>：<a href="../kepler-orbits/#step0">该课第 0 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../kepler-orbits/#step6">该课第 6 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../climate/atmospheric-circulation/">大气环流与季风 · 风从哪里来</a>：<a href="../../climate/atmospheric-circulation/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../climate/atmospheric-circulation/">大气环流与季风 · 风从哪里来</a>：<a href="../../climate/atmospheric-circulation/#step7">该课第 7 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../climate/atmospheric-circulation/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../climate/how-weather-is-forecast/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a>：<a href="../../climate/why-the-planet-warms/#ch1">该文第 1 章</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../geo/latitude-longitude/">经纬网</a>：<a href="../../geo/latitude-longitude/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>

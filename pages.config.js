@@ -1947,7 +1947,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "atmospheric-circulation",
     title: { zh: "大气环流与季风 · 风从哪里来", en: "Atmospheric Circulation & Monsoons · Where Winds Come From" },
-    desc: { zh: "赤道多晒、极地少晒，空气因此转圈；地球自转把圈拧成三圈和信风，陆海温差又让风随季节掉头。", en: "The equator gets more sun than the poles, so air turns over in loops; Earth’s spin twists them into three cells and trade winds, and land–sea contrast flips the wind with the season." },
+    desc: { zh: "大气环流把热带多余的热量送往两极。本页用可拖动的图讲清三圈环流、地转偏向力、信风与西风带，以及季风为什么随季节反向，附算例和常见误解。", en: "Atmospheric circulation moves heat from the tropics to the poles. See how three cells, the Coriolis effect and land–sea contrast make wind belts and monsoons." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
     category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }

@@ -54,7 +54,7 @@ function pointerXY(c, ev) { const r = c.getBoundingClientRect(); return [ev.clie
 /* Model: schematic idealised Earth (no continents). Each function is pure. */
 const OMEGA = 7.292e-5;
 const insolation = lat => Math.max(0, Math.cos(lat * Math.PI / 180));          // annual-mean-like heating relative to the equator
-const footprint = lat => 1 / Math.max(0.05, Math.cos(lat * Math.PI / 180));    // ground area covered by a unit-width beam
+const footprint = lat => Math.abs(lat) >= 90 ? Infinity : 1 / Math.cos(lat * Math.PI / 180);    // ground area covered by a unit-width beam
 const coriolis = lat => 2 * OMEGA * Math.sin(lat * Math.PI / 180);             // f, in 1/s
 /* Cell structure: surface meridional flow direction (+1 poleward, -1 equatorward) in the northern hemisphere. */
 function cellOf(lat) { const a = Math.abs(lat); return a < 30 ? 0 : a < 60 ? 1 : 2; }
@@ -66,8 +66,9 @@ function verticalAt(lat) { const a = Math.abs(lat); return a < 12 ? 'rise' : (a 
 function loopSpeed(dT) { return dT <= 0 ? 0 : 0.35 * Math.sqrt(dT / 30); }       // toy: speed grows with the temperature contrast, arbitrary units
 function landSeaDelta(month) { const ph = (month - 7) / 12 * 2 * Math.PI; return 10 * Math.cos(ph) ; } // land minus sea temperature anomaly (K, toy) peaking in July
 function monsoonWind(month) { const d = landSeaDelta(month); return Math.abs(d) < 0.5 ? 'calm' : d > 0 ? 'onshore' : 'offshore'; }
-function wetIndex(lat, shift) { return 0.5 + 0.5 * Math.cos(6 * (lat - shift) * Math.PI / 180); }
+function wetIndex(lat, shift) { return Math.round((0.5 + 0.5 * Math.cos(6 * (lat - shift) * Math.PI / 180)) * 1e6) / 1e6; } // rounded so the 0.25 and 0.75 limits do not depend on float noise
 const fmt1 = v => (Math.round(v * 10) / 10).toFixed(1), fmt2 = v => (Math.round(v * 100) / 100).toFixed(2);
+const fmtF = v => Number.isFinite(v) ? fmt2(v) : '∞';
 const S = { lat0: 60, dT: 30, parcel: 0, lat2: 30, lat3: 15, month: 7, lat5: 30, shift: 0 };
 const loop1 = ticker(dt => { S.parcel = (S.parcel + dt * loopSpeed(S.dT) * 0.6) % 1; render1(); });
 
@@ -86,13 +87,13 @@ function render0() {
   const cx = w / 2; ctx.fillStyle = 'rgba(246,164,91,.25)'; ctx.fillRect(cx - bw / 2, by - 4, bw, 3);
   for (let i = 0; i < 5; i++) arrow(ctx, cx - bw / 2 + bw * i / 4, by - 4 - 0, cx - fw / 2 + fw * i / 4, by + 22, COL.orange, 1.5);
   ctx.fillStyle = COL.cyan; ctx.fillRect(cx - fw / 2, by + 22, fw, 4);
-  text(ctx, t('beamNote', { f: fmt2(fp) }), cx, by + 44, { align: 'center', size: 11 });
-  $('ro0').textContent = t('s0ro', { lat: lat, i: fmt2(insolation(lat)), f: fmt2(fp), pct: Math.round(insolation(lat) * 100) });
+  text(ctx, t('beamNote', { f: fmtF(fp) }), cx, by + 44, { align: 'center', size: 11 });
+  $('ro0').textContent = t('s0ro', { lat: lat, i: fmt2(insolation(lat)), f: fmtF(fp), pct: Math.round(insolation(lat) * 100) });
 }
 /* ---- Step 1: single cell ---- */
 function render1() {
   const { ctx, w, h } = setup($('cv1')), dT = S.dT, v = loopSpeed(dT), cx = w / 2, cy = h * 0.5, rx = w * 0.4, ry = h * 0.32;
-  text(ctx, t('eqLabel'), cx, h - 6, { align: 'center', size: 11 }); text(ctx, t('polN'), 8, 14, { size: 11 }); text(ctx, t('polS'), w - 8, 14, { align: 'right', size: 11 });
+  text(ctx, t('eqLabel'), cx, h - 6, { align: 'center', size: 11 }); text(ctx, t('polS'), 8, 14, { size: 11 }); text(ctx, t('polN'), w - 8, 14, { align: 'right', size: 11 });
   ctx.fillStyle = '#15303f'; ctx.fillRect(10, cy + ry + 6, w - 20, 8); // ground
   const th = Math.min(7, 0.8 + dT / 6);
   /* loop: surface equatorward (toward the middle), rise at the equator, poleward aloft, sink at the poles */
@@ -130,7 +131,7 @@ function render2() {
   arrow(ctx, cx, cy, cx, cy + dy, COL.cyan, 3); arrow(ctx, cx, cy, cx + dx, cy + dy, COL.orange, 3.5);
   dot(ctx, cx, cy, 5, COL.ink);
   text(ctx, t('pushLbl'), cx + 8, cy + dy * 0.5, { size: 11, color: COL.cyan }); text(ctx, t('windLbl'), cx + dx + (dx >= 0 ? 8 : -8), cy + dy + (dy < 0 ? -6 : 14), { size: 11, color: COL.orange, align: dx >= 0 ? 'left' : 'right' });
-  $('ro2').textContent = t('s2ro', { lat: lat, f: f.toExponential(2), dir: lat === 0 ? t('noDeflect') : (f > 0 ? t('deflR') : t('deflL')), res: lat === 0 ? t('noDeflect') : (zs < 0 ? t('easterly') : t('westerly')) });
+  $('ro2').textContent = lat === 0 ? t('s2ro0') : t('s2ro', { lat: lat, f: f.toExponential(2), dir: f > 0 ? t('deflR') : t('deflL'), mer: mv > 0 ? t('toNorth') : t('toSouth'), res: zs < 0 ? t('easterly') : t('westerly') });
 }
 /* ---- Step 3: three cells ---- */
 function render3() {
@@ -144,7 +145,7 @@ function render3() {
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.ink, 2, [5, 3]);
   
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), v = verticalAt(lat);
-  $('ro3').textContent = t('s3ro', { lat: lat, belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
+  $('ro3').textContent = lat === 0 ? t('s3ro0') : t('s3ro', { lat: lat, belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
 }
 /* ---- Step 4: monsoon ---- */
 function render4() {
@@ -156,7 +157,7 @@ function render4() {
   const y = h * 0.2;
   if (wind !== 'calm') { const dir = wind === 'onshore' ? 1 : -1; arrow(ctx, shore - dir * len / 2, h * 0.9 - 4, shore + dir * len / 2, h * 0.9 - 4, COL.cyan, 3.5); arrow(ctx, shore + dir * len / 2, y, shore - dir * len / 2, y, COL.orange, 2.5);
     text(ctx, t('aloft'), shore, y - 6, { align: 'center', size: 10, color: COL.orange }); text(ctx, t('surf'), shore, h * 0.9 - 10, { align: 'center', size: 10, color: COL.cyan }); }
-  if (d > 0.5) arrow(ctx, shore + (w - shore) * 0.5, h * 0.3 + sh * 0.5 + 4, shore + (w - shore) * 0.5, h * 0.3 - 4, COL.red, 3);
+  if (d > 0.5) arrow(ctx, shore + (w - shore) * 0.8, h * 0.3 + sh * 0.5 + 4, shore + (w - shore) * 0.8, h * 0.3 - 4, COL.red, 3);
   // small plot of the annual difference along the bottom strip
   const P = { x: 10, y: h * 0.86 + 8, w: w - 20, h: h * 0.12 };
   const pts = []; for (let mm = 1; mm <= 12.01; mm += 0.25) pts.push([P.x + (mm - 1) / 11 * P.w, P.y + P.h / 2 - landSeaDelta(mm) / 10 * P.h / 2]);

@@ -11,10 +11,10 @@ navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
 pageTitle: Atmospheric Circulation & Monsoons · Where Winds Come From
 tagline: The equator gets more sun than the poles, so air turns over in loops; Earth’s spin twists them into three cells and trade winds, and land–sea contrast flips the wind with the season.
-docTitle: Atmospheric Circulation & Monsoons · Where Winds Come From
+docTitle: "Atmospheric Circulation: Three Cells, Winds and Monsoons"
 :::
 
-## Why does the same beam of sunlight get thinner toward the poles? {#step0 h2=s0t pre=1}
+## What is atmospheric circulation? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Uneven heating
@@ -25,7 +25,11 @@ s0step: "Step 0 · "
 s0k: Uneven heating
 :::
 
-<b>This step answers: how does latitude set the heat each patch of ground receives?</b> A beam of fixed width hitting the ground at latitude φ spreads over 1/cos φ times the area, so heat per area falls roughly as cos φ. Drag the latitude and watch the spread-out beam and the point on the orange curve move together. {#s0e .explain}
+**Atmospheric circulation** is the large-scale, long-lasting movement of air that carries heat from the tropics toward the poles. The Sun heats the tropics more than the poles, and that difference drives the air; Earth’s rotation then turns the moving air sideways. Averaged over time, each hemisphere has three cells, the **Hadley**, **Ferrel** and **polar** cells. The winds along the ground beneath them are the **trade winds**, the **westerlies** and the **polar easterlies**. A **monsoon** is a wind that reverses with the season, mainly because land and sea heat up at different rates. {#s0a .explain}
+
+Why does the same beam of sunlight get thinner toward the poles? {#s0h .sub tag=h3 i18n=text}
+
+<b>This step answers: how does latitude set the heat each patch of ground receives?</b> A beam of fixed width hitting the ground at latitude φ spreads over 1/cos φ times the area, so heat per area falls roughly as cos φ. (This is exact for the noon Sun at an equinox. Averaged over the whole year the poles still receive about 40% of what the equator does, thanks to their long summer days.) Drag the latitude and watch the spread-out beam and the point on the orange curve move together. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Curve of mean heating versus latitude with a diagram of a beam spreading out
@@ -74,9 +78,10 @@ windLbl: actual wind
 noDeflect: no deflection
 deflR: deflected right
 deflL: deflected left
-easterly: easterly (blowing toward the west)
-westerly: westerly (blowing toward the east)
-s2ro: Latitude {lat}°: f = {f} s⁻¹, {dir}; the surface air flowing toward the equator or pole therefore becomes an {res}.
+easterly: an easterly wind (blowing toward the west)
+westerly: a westerly wind (blowing toward the east)
+s2ro: "Latitude {lat}°: f = {f} s⁻¹, {dir}; surface air flowing {mer} therefore becomes {res}."
+s2ro0: "Latitude 0°: f = 0, so there is no deflection and the wind simply follows the pressure push."
 :::
 
 ## Why isn’t a wind blowing toward the equator a straight north–south wind? {#step2 h2=s2t pre=1}
@@ -115,6 +120,25 @@ legend3a: cyan: surface north–south flow · orange: deflected east–west wind
 legend3b: ↑ rising air · ↓ sinking air
 :::
 
+The three cells and their winds {#s3h .sub tag=h3 i18n=text}
+
+::: html step3-3
+cH1: Cell
+cH2: Surface wind
+cH3: Air rises / sinks
+c1: "Hadley cell<br>0–30°"
+c1a: "Trade winds: from the northeast in the north, from the southeast in the south"
+c1b: Rises near the equator, sinks near 30°
+c2: "Ferrel cell<br>30–60°"
+c2a: "Westerlies: from the southwest in the north, from the northwest in the south"
+c2b: Sinks near 30°, rises near 60°
+c3: "Polar cell<br>60–90°"
+c3a: "Polar easterlies: from the northeast in the north, from the southeast in the south"
+c3b: Rises near 60°, sinks at the pole
+:::
+
+Winds are named after where they come **from**: a northeast trade wind blows toward the southwest. The boundaries at 30° and 60° are averages that shift with the season, and on any given day storms and land hide the neat pattern. {#s3b .explain}
+
 ::: strings
 belt_trade: trade-wind belt (Hadley cell)
 belt_westerlies: westerlies (Ferrel cell)
@@ -124,7 +148,8 @@ toSouth: toward the south
 vert_rise: air rises here
 vert_sink: air sinks here
 vert_none: no strong vertical motion here
-s3ro: Latitude {lat}°: {belt}; surface flow {mer}, deflected into {zon}; {vert}.
+s3ro: "Latitude {lat}°: {belt}; surface flow {mer}, deflected into {zon}; {vert}."
+s3ro0: "Latitude 0°: the trade winds of the two hemispheres meet here; surface winds are weak and air rises."
 sea: sea
 land: land
 aloft: return flow aloft
@@ -162,6 +187,38 @@ s4cv: Coastline cross-section with surface and upper-level wind arrows and the y
 monLbl: Month
 :::
 
+## How strong is the Coriolis effect? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: Worked example
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Example 1: a 10 m/s wind at 45° N {#s6h1 .sub tag=h3 i18n=text}
+
+The sideways acceleration is f·v, with f = 2Ω sin φ from step 2. {#s6a .explain}
+
+::: html step6-1
+ex1: "f = 2 × 7.292×10⁻⁵ × sin 45° ≈ 1.03×10⁻⁴ s⁻¹"
+ex2: "Sideways acceleration: f·v ≈ 1.03×10⁻³ m/s², about one ten-thousandth of gravity"
+ex3: "Sideways shift ½·f·v·t²: about 5 cm after 10 seconds, but about 6.7 km after 1 hour, while the air has travelled 36 km"
+:::
+
+So the effect is far too weak to notice across a room, yet it governs winds that blow for hours or days over hundreds of kilometres. (The estimate holds while the shift is small compared with the distance travelled.) {#s6b .explain}
+
+Example 2: why the Hadley cell does not reach the pole {#s6h2 .sub tag=h3 i18n=text}
+
+Air at rest above the equator already moves east with the ground, at the equator’s speed Ωa, where a ≈ 6.371×10⁶ m is Earth’s radius. If it drifts poleward without friction it keeps its angular momentum. It gets closer to the axis, so it must circle faster, like a skater pulling in their arms. Its wind relative to the ground is u = Ωa·sin²φ / cos φ. {#s6c .explain}
+
+::: html step6-2
+ex4: "Ωa = 7.292×10⁻⁵ × 6.371×10⁶ ≈ 465 m/s"
+ex5: "At 30°: u = 465 × 0.25 / 0.866 ≈ 134 m/s"
+ex6: "At 60°: u = 465 × 0.75 / 0.5 ≈ 697 m/s"
+:::
+
+Real winds never get that fast. Well before then the fast westerly flow becomes unstable and breaks into the travelling highs and lows of middle latitudes, which take over the job of carrying heat poleward. That is why the Hadley cell ends near 30°, and why a fast westerly **jet stream** blows high above its edge. {#s6d .explain}
+
 ## Why do deserts and rainforests sit at particular latitudes? {#step5 h2=s5t pre=1}
 
 ::: strings
@@ -188,5 +245,41 @@ link0: → Seasons & Orbit: how the overhead Sun moves north and south
 link1: → Climate Energy Ledger: how latitude changes the heating
 link2: → Latitude & Longitude: how latitude is measured
 :::
+
+## Questions people ask about atmospheric circulation {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Why are there three cells instead of one? {#q1 .sub tag=h3 i18n=text}
+
+Because Earth spins fast. Example 2 shows that a single cell reaching the pole would need impossibly fast winds. The Hadley and polar cells are driven directly by warm air rising and cold air sinking. The Ferrel cell between them is different: it is an average left behind by the storms of middle latitudes, and it runs in the opposite sense. {#a1 .explain}
+
+What is the ITCZ? {#q2 .sub tag=h3 i18n=text}
+
+The intertropical convergence zone is the band near the equator where the trade winds of the two hemispheres meet. Air rises there and heavy showers form. It follows the season, lying farther north in July and farther south in January; the “seasonal shift” slider in step 5 imitates this. The [[seasons-orbit#step2|yearly swing of the noon Sun]] is the cause. {#a2 .explain}
+
+Is a monsoon the same as heavy rain? {#q3 .sub tag=h3 i18n=text}
+
+No. The word describes a seasonal reversal of the wind. The summer monsoon usually brings rain because it blows from the sea and carries moisture; the winter monsoon blows from the land and is mostly dry. {#a3 .explain}
+
+How does a monsoon differ from a sea breeze? {#q4 .sub tag=h3 i18n=text}
+
+Both start from land and sea warming at different rates. A sea breeze reverses between day and night and reaches some tens of kilometres inland. A monsoon reverses between summer and winter, spans much of a continent, and is also shaped by the movement of the ITCZ, by mountains and by Earth’s rotation. {#a4 .explain}
+
+Does the Coriolis effect decide which way a sink drains? {#q5 .sub tag=h3 i18n=text}
+
+No. Example 1 gives a shift of centimetres over 100 metres of travel. In a sink, the shape of the basin and leftover motion in the water matter far more. {#a5 .explain}
+
+Why do winds blow around a low instead of straight into it? {#q6 .sub tag=h3 i18n=text}
+
+Away from the equator, the Coriolis effect grows until it balances the pressure push, and the wind ends up almost parallel to the isobars. [[how-weather-is-forecast#ch1|Why wind circles a low]] works through this balance. {#a6 .explain}
+
+Why are many deserts near 30° latitude? {#q7 .sub tag=h3 i18n=text}
+
+Air that rose near the equator has already dropped most of its water as rain. When it sinks near 30° it is compressed and warms, so its relative humidity falls and clouds seldom form. Distance from the sea, mountains and cold ocean currents decide where in that belt the deserts actually lie. {#a7 .explain}
 
 Page complete. {#done .readout .success i18n=text}

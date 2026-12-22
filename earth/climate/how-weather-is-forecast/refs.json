@@ -168,13 +168,22 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "atmospheric-circulation",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "pressure",
   "newton-laws",
   "day-night-rotation",
   "latitude-longitude",
-  "atmospheric-circulation",
   "kinetic-theory",
   "seasons-orbit",
   "buoyancy-archimedes",

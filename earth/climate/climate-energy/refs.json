@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "climate-energy",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "atmospheric-circulation",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "seasons-orbit",

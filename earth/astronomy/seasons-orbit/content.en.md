@@ -76,7 +76,7 @@ nav2: 2 Noon Sun height
 
 Step 2 · Noon Sun height {#s2k .step-kicker i18n=text}
 
-This step asks: how high is the Sun at noon, how does that change with the seasons, and why does that decide how warm it is? Noon Sun altitude h = 90° − |latitude − subsolar latitude|. The higher the Sun, the smaller the ground area one beam is spread over, so each square metre gets more heat: relative intensity ∝ sin h. Pick a latitude, drag the date and watch the altitude and the curve. {#s2e .explain}
+This step asks: how high is the Sun at noon, how does that change with the seasons, and why does that decide how warm it is? Noon Sun altitude h = 90° − |latitude − subsolar latitude|. The higher the Sun, the smaller the ground area one beam is spread over, so each square metre gets more heat: relative intensity ∝ sin h. Pick a latitude, drag the date and watch the altitude and the curve. The tropical rain belt follows the same yearly swing: see [[atmospheric-circulation#step5|Atmospheric Circulation, step 5]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Top: the noon Sun as seen from the chosen latitude (dashed line is the horizon); bottom: noon Sun altitude through the year, the orange dot is the chosen date

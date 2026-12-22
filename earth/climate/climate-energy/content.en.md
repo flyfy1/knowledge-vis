@@ -23,7 +23,7 @@ nav0: 0 Latitude & input
 
 Step 0 · Latitude & input {#s0k .step-kicker i18n=text}
 
-Incoming solar power is approximately **solar constant × projected area**. At higher latitude the rays arrive at a shallower angle, spreading the same energy over more ground. {#s0e .explain}
+Incoming solar power is approximately **solar constant × projected area**. At higher latitude the rays arrive at a shallower angle, spreading the same energy over more ground. Moving air carries part of the tropical surplus toward the poles; [[atmospheric-circulation#step0|Atmospheric Circulation]] follows it. {#s0e .explain}
 
 ::: html step0-1
 latitude: Latitude
