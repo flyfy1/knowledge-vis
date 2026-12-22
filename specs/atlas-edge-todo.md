@@ -717,7 +717,7 @@ anchor; a link to the page top has no anchor).
 
 - `meiosis#step5` → `cell-structure#step1`: ? → cell-structure
 
-## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other\ → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
 
 - `molecular-shapes#step5` → `atomic-structure#step3`: ? → electron-shells
 

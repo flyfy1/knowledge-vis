@@ -7,7 +7,7 @@
   },
   "desc": {
     "zh": "光照金属：频率不到门槛，再亮也打不出电子；过了门槛，电子的最大动能只随频率走，亮度只决定个数。",
-    "en": "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons\\"
+    "en": "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons' maximum energy follows only the frequency, and brightness sets only how many."
   },
   "tags": [
     {

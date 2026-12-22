@@ -11,7 +11,7 @@ const fs = require('node:fs');
 const zlib = require('node:zlib');
 const vm = require('node:vm');
 const path = require('node:path');
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
+const {omitted} = require('./lib/publish-omit.cjs');
 const START = '<!-- offline -->', END = '<!-- /offline -->';
 const MAX_FILE = 5 * 1024 * 1024; // save-all skips any single file above this (none on 2026-12-08)
 const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|layout\.html)$/i;
@@ -192,7 +192,7 @@ function inject(root, release) {
   const htmlFiles = [], allFiles = [];
   (function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (omitted(root, dir, entry.name)) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile()) continue;

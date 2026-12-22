@@ -6,7 +6,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://knowledge.integ.life';
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
+const {omitted} = require('./lib/publish-omit.cjs');
 // ?v= busts Cloudflare's 4 h cache of the card and social scrapers' caches; bump it whenever og-image.png changes.
 const OG_IMAGE = {url: ORIGIN + '/og-image.png?v=kg-261210', width: 1200, height: 630};
 const HEAD_START = '<!-- site-meta -->', HEAD_END = '<!-- /site-meta -->';
@@ -81,7 +81,7 @@ function inject(root) {
   const stats = {pages: 0, meta: 0, described: 0, undescribed: [], footers: 0};
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (omitted(root, dir, entry.name)) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html')) continue;

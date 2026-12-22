@@ -249,7 +249,7 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../molecular-shapes/\">Molecular Shapes · Electron Pairs Keeping Out of Each Other\\</a>: <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.1": "<a href=\"../molecular-shapes/\">Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way</a>: <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../molecules-atoms/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../molecules-atoms/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../periodic-trends/\">Periodic Trends · Gradients Across the Periodic Table</a>: <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>",

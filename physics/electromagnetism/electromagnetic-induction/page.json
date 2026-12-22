@@ -7,7 +7,7 @@
   },
   "desc": {
     "zh": "让磁铁穿过线圈，看磁通量的变化率怎样变成电压，再看楞次定律如何定方向、转动线圈如何发电。",
-    "en": "Pass a magnet through a coil, see how the rate of change of flux becomes a voltage, then how Lenz\\"
+    "en": "Pass a magnet through a coil, see how the rate of change of flux becomes a voltage, then how Lenz's law sets the direction and a spinning coil makes a generator."
   },
   "tags": [
     {

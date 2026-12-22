@@ -146,6 +146,7 @@ package, never source pages.
 3. **`offline-pages.json`** (schema 2, fields above; the base is `{release, maxFileBytes, skipped, pages: [{p, t, b, f: [[url, bytes]…]}]}`). One
    entry per `index.html` route except `noindex` pages and templates. Redirect index pages such as `/economics/`
    are included with no files: offline they still lead to the cached index.
+   Directories skipped: `scripts/lib/publish-omit.cjs` (site-meta.md "Which directories the steps enter").
    - Files are relative to `p` unless they start with `/`. They are the page's same-origin `<script>`, stylesheet,
      icon, `<img>`/`<source>`/`<iframe>` references (with their `?v=`), plus every file in its directory tree
      that no deeper page owns.

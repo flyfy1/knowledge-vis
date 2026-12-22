@@ -11,7 +11,7 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots', 'vendor']);
+const {omitted} = require('./lib/publish-omit.cjs');
 const UI = '/vendor/integ-ui-0.8.2/';
 // Bump when family-bar.js or family-bar.css change (Cloudflare caches JS/CSS for 4 h, HTML not at all).
 const VERSION = 'fb-20261210a';
@@ -58,7 +58,7 @@ function inject(root) {
   const stats = {pages: 0, floating: 0};
   (function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (omitted(root, dir, entry.name, ['vendor'])) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       // Real files only: /en/ holds generated HTML plus symlinks into the root tree, which are done once there.

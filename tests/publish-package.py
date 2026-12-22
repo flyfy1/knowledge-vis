@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """The publication package never contains internal files (BRIEF.md, REGISTRY.json, *.cjs, tests/, ...), nothing in it
 links to one, and the offline manifest lists only files that are in it. Rules: scripts/publish_filter.py.
+Every registered page (site-registry.json) went through every publication step: canonical, GA tag, sitemap, offline.
 
     python3 tests/publish-package.py              # builds the package of HEAD (deploy-pi.py --package) in a temp dir
     python3 tests/publish-package.py DIR          # checks an already built package
@@ -80,6 +81,37 @@ def package(directory):
         check((root / rel).exists(), 'offline-pages.json lists missing %s' % name)
         check(not publish_filter.is_internal(rel), 'offline-pages.json lists internal %s' % name)
     check(len(listed) > 1000, 'offline-pages.json lists only %d files' % len(listed))
+    registered_pages(root)
+
+
+def registered_pages(root):
+    """Every live registered page got every publication step. The list comes from the registry, not from walking the
+    package: a directory the injectors skip (health/evidence/ until 2026-12-22) would be skipped here as well."""
+    pages = json.loads((root / 'site-registry.json').read_text())['pages'].values()
+    routes = sorted({'/' + page['path'].strip('/') + '/' for page in pages if page.get('status') == 'live' and page.get('path')})
+    check(len(routes) > 200, 'site-registry.json has only %d live pages' % len(routes))
+    sitemap = set(re.findall(r'<loc>https://knowledge\.integ\.life([^<]*)</loc>', (root / 'sitemap.xml').read_text()))
+    offline = {page['p'] for page in json.loads((root / 'offline-pages.json').read_text())['pages']}
+    english = 0
+    for route in routes:
+        page = root / route.strip('/') / 'index.html'
+        if not page.is_file():
+            check(False, '%s is registered but not in the package' % route)
+            continue
+        # The offline list names the root tree only: /en/ shares its files (specs/offline.md).
+        check(route in offline, '%s is not in offline-pages.json' % route)
+        versions = [(route, page)]
+        # A generated English page is a real file; a page with no English version is only a symlink under en/.
+        translated = root / 'en' / route.strip('/') / 'index.html'
+        if translated.is_file() and translated.resolve() == root.resolve() / 'en' / route.strip('/') / 'index.html':
+            versions.append(('/en' + route, translated))
+            english += 1
+        for url, file in versions:
+            html = file.read_text()
+            check(url in sitemap, '%s is not in sitemap.xml' % url)
+            check(re.search(r'<link\b[^>]*\brel=["\']canonical["\']', html), '%s has no canonical link' % url)
+            check('data-page="%s"' % url in html and '/google-analytics.js?v=' in html, '%s has no GA tag' % url)
+    check(english > 200, 'only %d registered pages have an English version' % english)
 
 
 def main():
