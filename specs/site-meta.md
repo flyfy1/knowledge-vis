@@ -49,6 +49,11 @@ Every step that walks the package (`build-lang-pages`, `build-sitemap`, `inject-
 GA tag, sitemap entry or offline entry. `tests/publish-package.py` now checks those four for every live page in
 `site-registry.json`, and `deploy-pi.py` runs it before publishing.
 
+**Descriptions cut at an apostrophe (fixed 2026-12-22).** No script in the repo writes `title` / `desc` into a new
+`page.json`; the one-off parse behind the bulk registration 1cab9fb6 stopped at the escaped apostrophe in `i18n.js`.
+Restored from each page's own `tagline` / `pageTitle`: the English `desc` of energy-pyramid, electromagnetic-induction
+and photoelectric-effect, and the English `title` of molecular-shapes. A backslash in either field means such a cut.
+
 ## Assets
 
 `favicon.svg` (a wave with a dot, index colours), `favicon.ico`, `apple-touch-icon.png` and `og-image.png` are
