@@ -39,6 +39,16 @@ Everything goes inside `<!-- site-meta -->` … `<!-- /site-meta -->` before `</
   chapter and search buttons (site-nav.js) never cover a link. A 390 px sweep of all footer pages checks that the
   footer is the last thing on the page and that none of its four links is covered.
 
+## Which directories the steps enter (2026-12-22)
+
+Every step that walks the package (`build-lang-pages`, `build-sitemap`, `inject-google-analytics`, `inject-site-meta`,
+`inject-family-bar`, `inject-offline`) asks `scripts/lib/publish-omit.cjs`. It skips internal directory names such as
+`tests/` and `evidence/`, except the public subtopic `health/evidence/` and its English tree `en/health/evidence/`.
+`scripts/publish_filter.py` decides what is published and carries the same exemption: change both together. Until
+2026-12-22 five steps had their own list without it, so `how-to-read-a-medical-study` was live with no canonical,
+GA tag, sitemap entry or offline entry. `tests/publish-package.py` now checks those four for every live page in
+`site-registry.json`, and `deploy-pi.py` runs it before publishing.
+
 ## Assets
 
 `favicon.svg` (a wave with a dot, index colours), `favicon.ico`, `apple-touch-icon.png` and `og-image.png` are

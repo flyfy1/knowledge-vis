@@ -8,7 +8,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://knowledge.integ.life';
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots', 'pagefind', 'variants']);
+const {omitted} = require('./lib/publish-omit.cjs');
 function build(root, dates) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
@@ -18,7 +18,7 @@ function build(root, dates) {
   const alternates = new Map();
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (omitted(root, dir, entry.name, ['pagefind', 'variants'])) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === '404.html' || entry.name === 'layout.html') continue;

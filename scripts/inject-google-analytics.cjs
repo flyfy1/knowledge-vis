@@ -4,7 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const OMIT = new Set(['.git', '.github', '.agent', '.runs', '.claude', 'node_modules', 'specs', 'docs', 'worklog', 'tests', 'evidence', 'provenance', 'authorship', 'templates', 'scripts', 'deploy', 'platform-shots', 'platform-review-shots']);
+const {omitted} = require('./lib/publish-omit.cjs');
 const TAG = /<script\b[^>]*\bsrc=["'][^"']*\/google-analytics\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script>\s*/gi;
 function inject(root) {
   root = path.resolve(root);
@@ -18,7 +18,7 @@ function inject(root) {
   let count = 0;
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-      if (entry.name.startsWith('.') || OMIT.has(entry.name)) continue;
+      if (omitted(root, dir, entry.name)) continue;
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
