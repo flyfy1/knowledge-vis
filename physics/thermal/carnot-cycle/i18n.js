@@ -141,7 +141,7 @@ const STR = {
     q5: "「绝热」就是温度不变吗？",
     a5: "不是，温度不变叫「等温」。绝热膨胀时没有热量进来，气体只能用自己的内能做功，所以温度下降。<a href=\"../thermodynamics/#step2\">热力学一课的第 2 步</a>从同一起点画出了这两条曲线。",
     q6: "提高 T<sub>h</sub> 和降低 T<sub>c</sub>，哪个更有效？",
-    a6: "改变同样的度数，降低 T<sub>c</sub> 更有效。从 500 K 和 300 K（40%）出发，热源升高 10 K 得到 41.2%，冷源降低 10 K 得到 42.0%，在第 4 步可以验证。实际中冷源的温度由空气、河水或海水决定，所以工程师主要设法提高 T<sub>h</sub>。",
+    a6: "改变同样的度数，降低 T<sub>c</sub> 更有效。从 500 K 和 300 K（40%）出发，热源升高 10 K 得到 41.2%，冷源降低 10 K 得到 42.0%，在第 4 步可以验证。实际中冷源的温度由空气、河水或海水决定，所以工程师主要设法提高 T<sub>h</sub>。喷气发动机就是例子：涡轮叶片在比自身熔点还高的燃气里工作，见<a href=\"../../../engineering/flight/why-planes-fly/#ch8\">《飞机为什么能飞》第 8 章</a>。",
     q7: "卡诺循环倒过来有什么用？",
     a7: "它给出冰箱和热泵的上限。制冷时，性能系数 COP 最高是 T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>)，见第 5 步；制热时最高是 T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>)。<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">真实的热泵离上限有多远</a>，另有一篇长文细算。",
     done: "本页完成。",
@@ -153,13 +153,14 @@ const STR = {
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../../modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch8\">该文第 8 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.7": "<a href=\"../thermodynamics/\">热力学 · 一口气追踪能量</a>：<a href=\"../thermodynamics/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch8\">该文第 8 章</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.8": "<a href=\"../thermodynamics/\">热力学 · 一口气追踪能量</a>：<a href=\"../thermodynamics/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -301,7 +302,7 @@ const STR = {
     q5: "Does “adiabatic” mean the temperature stays the same?",
     a5: "No, that is “isothermal”. In an adiabatic expansion no heat enters, so the gas pays for the work out of its own internal energy and cools. <a href=\"../thermodynamics/#step2\">Thermodynamics, step 2</a> draws the two curves from the same starting point.",
     q6: "Is it better to raise T<sub>h</sub> or to lower T<sub>c</sub>?",
-    a6: "Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 300 K (40%), a source 10 K hotter gives 41.2%, while a sink 10 K colder gives 42.0%; you can check both in step 4. In practice the cold side is fixed by the air, a river or the sea, so engineers work on raising T<sub>h</sub>.",
+    a6: "Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 300 K (40%), a source 10 K hotter gives 41.2%, while a sink 10 K colder gives 42.0%; you can check both in step 4. In practice the cold side is fixed by the air, a river or the sea, so engineers work on raising T<sub>h</sub>. Jet engines are an example: their turbine blades work in gas hotter than their own melting point (see <a href=\"../../../engineering/flight/why-planes-fly/#ch8\">How Do Planes Fly?, chapter 8</a>).",
     q7: "What is the Carnot cycle used for if it runs backwards?",
     a7: "It sets the limit for refrigerators and heat pumps. For cooling, the best possible COP is T<sub>c</sub>/(T<sub>h</sub> − T<sub>c</sub>), as in step 5; for heating it is T<sub>h</sub>/(T<sub>h</sub> − T<sub>c</sub>). <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">How close real heat pumps get</a> is worked out in a separate essay.",
     done: "Page complete.",
@@ -313,13 +314,14 @@ const STR = {
     "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../../modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch8\">its chapter 8</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.7": "<a href=\"../thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>: <a href=\"../thermodynamics/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step4\">this page step 4</a>"
+    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch8\">its chapter 8</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.8": "<a href=\"../thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>: <a href=\"../thermodynamics/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

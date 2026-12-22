@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "similarity-scaling",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "why-planes-fly",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [

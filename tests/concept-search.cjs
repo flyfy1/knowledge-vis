@@ -1169,6 +1169,17 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// why-planes-fly (2026-12-22, engineering/flight). The whole question opens the page, each part its chapter.
+const FLY = 'engineering/flight/why-planes-fly/';
+chapters.push(
+  ['飞机为什么能飞', 'how do planes fly', FLY],
+  ['升力是怎么产生的', 'how do wings generate lift', FLY + '#ch2'],
+  ['等时说', 'Kutta condition', FLY + '#ch3'],
+  ['飞机为什么会失速', 'why do planes stall', FLY + '#ch4'],
+  ['升阻比', 'how far can a plane glide', FLY + '#ch5'],
+  ['机翼为什么细长', 'winglets', FLY + '#ch6'],
+  ['飞机能飞多远', 'how far can a plane fly', FLY + '#ch9'],
+);
 for (const [q, href] of [['强化学习', 'probability/stochastic/bandit-arms/'], ['表扬了就变差', 'probability/everyday/numbers-lie/#c1'], ['激励', 'demos/scarcity-moves/']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);

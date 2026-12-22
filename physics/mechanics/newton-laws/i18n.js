@@ -56,7 +56,7 @@ const STR = {
     nav4: "4 作用力与反作用力",
     s4step: "第 4 步 · ",
     s4k: "作用力与反作用力",
-    s4e: "这一步要回答：两个物体互相推时，各自的加速度由什么决定？牛顿第三定律：A 推 B 的力，与 B 推 A 的力<strong>大小相等、方向相反、作用在不同物体上</strong>。两辆无摩擦小车相向被一根弹簧推开 0.5 秒，之后各自匀速滑行。两辆车受的力一样大，但 a = F/m，所以质量小的那辆加速度大。<strong>观察：</strong>固定 F，改任一辆车的质量，看哪边残影跑得远；读数里的“质量×速度”在两侧总是同样大、方向相反（<a href=\"../momentum-collision/#step1\">动量</a>在碰撞页详述）。",
+    s4e: "这一步要回答：两个物体互相推时，各自的加速度由什么决定？牛顿第三定律：A 推 B 的力，与 B 推 A 的力<strong>大小相等、方向相反、作用在不同物体上</strong>。两辆无摩擦小车相向被一根弹簧推开 0.5 秒，之后各自匀速滑行。两辆车受的力一样大，但 a = F/m，所以质量小的那辆加速度大。<strong>观察：</strong>固定 F，改任一辆车的质量，看哪边残影跑得远；读数里的“质量×速度”在两侧总是同样大、方向相反（<a href=\"../momentum-collision/#step1\">动量</a>在碰撞页详述）。机翼托住飞机靠的也是这一条：它把空气往下推，空气就把它往上推（见<a href=\"../../../engineering/flight/why-planes-fly/#ch2\">《飞机为什么能飞》第 2 章</a>）。",
     s4cv: "频闪图：两辆小车被弹簧推开，力相同、加速度不同",
     replay4: "▶ 重放 2 秒",
     pairL: "弹簧推力 F（N）",
@@ -98,11 +98,12 @@ const STR = {
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../modern/relativity/\">狭义相对论 · 同时性的线倾斜了</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../../modern/relativity/\">狭义相对论 · 同时性的线倾斜了</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -159,7 +160,7 @@ const STR = {
     nav4: "4 Action and reaction",
     s4step: "STEP 4 · ",
     s4k: "Action and reaction",
-    s4e: "This step asks: when two objects push on each other, what sets each one’s acceleration? Newton’s third law: the force A exerts on B and the force B exerts on A are <strong>equal in size, opposite in direction, and act on different objects</strong>. Two frictionless carts are pushed apart by a spring for 0.5 s, then coast. Both feel the same force, but a = F/m, so the lighter cart accelerates more. <strong>What to do:</strong> fix F, change either mass, and see which side runs farther. The readout shows mass × speed is equal and opposite on both sides (<a href=\"../momentum-collision/#step1\">momentum</a> is the topic of the collision page).",
+    s4e: "This step asks: when two objects push on each other, what sets each one’s acceleration? Newton’s third law: the force A exerts on B and the force B exerts on A are <strong>equal in size, opposite in direction, and act on different objects</strong>. Two frictionless carts are pushed apart by a spring for 0.5 s, then coast. Both feel the same force, but a = F/m, so the lighter cart accelerates more. <strong>What to do:</strong> fix F, change either mass, and see which side runs farther. The readout shows mass × speed is equal and opposite on both sides (<a href=\"../momentum-collision/#step1\">momentum</a> is the topic of the collision page). A wing holds a plane up by the same law: it pushes air down, and the air pushes it up (see <a href=\"../../../engineering/flight/why-planes-fly/#ch2\">How Do Planes Fly?, chapter 2</a>).",
     s4cv: "Stroboscopic picture: two carts pushed apart by a spring; same force, different accelerations",
     replay4: "▶ Replay 2 s",
     pairL: "Spring force F (N)",
@@ -201,11 +202,12 @@ const STR = {
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../modern/relativity/\">Special Relativity · The Lines of “Now” Tilt</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../../modern/relativity/\">Special Relativity · The Lines of “Now” Tilt</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

@@ -116,7 +116,7 @@ s4step: "STEP 4 · "
 s4k: Action and reaction
 :::
 
-This step asks: when two objects push on each other, what sets each one’s acceleration? Newton’s third law: the force A exerts on B and the force B exerts on A are **equal in size, opposite in direction, and act on different objects**. Two frictionless carts are pushed apart by a spring for 0.5 s, then coast. Both feel the same force, but a = F/m, so the lighter cart accelerates more. **What to do:** fix F, change either mass, and see which side runs farther. The readout shows mass × speed is equal and opposite on both sides ([[momentum-collision#step1|momentum]] is the topic of the collision page). {#s4e .explain}
+This step asks: when two objects push on each other, what sets each one’s acceleration? Newton’s third law: the force A exerts on B and the force B exerts on A are **equal in size, opposite in direction, and act on different objects**. Two frictionless carts are pushed apart by a spring for 0.5 s, then coast. Both feel the same force, but a = F/m, so the lighter cart accelerates more. **What to do:** fix F, change either mass, and see which side runs farther. The readout shows mass × speed is equal and opposite on both sides ([[momentum-collision#step1|momentum]] is the topic of the collision page). A wing holds a plane up by the same law: it pushes air down, and the air pushes it up (see [[why-planes-fly#ch2|How Do Planes Fly?, chapter 2]]). {#s4e .explain}
 
 ::: html step4-2
 s4cv: Stroboscopic picture: two carts pushed apart by a spring; same force, different accelerations

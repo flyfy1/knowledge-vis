@@ -106,3 +106,10 @@ quadrature test; accident reports and programme status looked up; link targets a
   atmospheric-circulation → step3. Labs 4, 5 and 9 now say their aircraft values are typical.
 - Not opened: textbooks, the 1902–1919 papers.
 - Checks: `187/187 model checks passed`, `70/70 browser checks passed`, 320 px overflow 0 in zh and en, build `--check` OK.
+
+## Status 2026-12-22 (registrar)
+
+Registered as engineering/flight, stage senior, atlas region systems. All 15 proposed edges added; `exponents-logarithms` became the
+atlas id `exp-log`, and the bridge edge is a `connection` ("contrast" is not an atlas type). Back-links added on newton-laws, pressure,
+mechanical-energy, similarity-scaling, why-bridges-stand and carnot-cycle (in its Q&A on raising the hot temperature, step 7).
+Chapter 8 (jet engines) has no concept of its own, so the concept search has no entry for 喷气发动机 / "jet engine".

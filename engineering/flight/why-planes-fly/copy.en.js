@@ -311,13 +311,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
+  "site.crumb.sub": "Flight",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.4": "<a href=\"../../../physics/mechanics/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../../../physics/mechanics/mechanical-energy/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.6": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its step 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/momentum-collision/\">Momentum & Collisions · Speed Is Not the Whole Story</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
-  "site.rel.6": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">Momentum & Collisions · Speed Is Not the Whole Story</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
 };

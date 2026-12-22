@@ -4999,6 +4999,21 @@
       "path": "society/population/why-fewer-babies/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default"
+    },
+    "why-planes-fly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-planes-fly-20261222",
+      "kind": "original",
+      "sourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "previousSourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "scope": {
+        "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
+        "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-22 by a separate Claude Code session (claude-opus-5-6), which looked up the accident reports and the programme status and corrected both editions, see the page BRIEF.md",
+      "path": "engineering/flight/why-planes-fly/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

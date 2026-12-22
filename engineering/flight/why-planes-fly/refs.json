@@ -63,15 +63,64 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "similarity-scaling",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "pressure",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "newton-laws",
-  "pressure",
   "momentum-collision",
-  "similarity-scaling",
-  "mechanical-energy",
-  "why-bridges-stand",
-  "carnot-cycle",
   "exponents-logarithms"
  ],
  "bindings": [

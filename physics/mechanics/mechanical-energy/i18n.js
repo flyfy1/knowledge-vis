@@ -31,7 +31,7 @@ const STR = {
     nav2: "2 摩擦",
     s2step: "第 2 步 · ",
     s2k: "有摩擦的账本",
-    s2e: "<b>这一步回答：摩擦怎样改变能量账本？</b>滑动摩擦力做功，把机械能变成内能（热）。小车来回滑动，每次爬到的最高点都越来越低，直到停在谷底。红色柱 Q 是累计产生的热，E<sub>p</sub> + E<sub>k</sub> + Q 始终等于出发时的总能量——能量没有消失，只是转移了。这里摩擦力 = μ × 正压力，拖动 μ 看小车多快停下。点“播放”。",
+    s2e: "<b>这一步回答：摩擦怎样改变能量账本？</b>滑动摩擦力做功，把机械能变成内能（热）。小车来回滑动，每次爬到的最高点都越来越低，直到停在谷底。红色柱 Q 是累计产生的热，E<sub>p</sub> + E<sub>k</sub> + Q 始终等于出发时的总能量——能量没有消失，只是转移了。这里摩擦力 = μ × 正压力，拖动 μ 看小车多快停下。点“播放”。飞机没了发动机也在记这本账：阻力每米吃掉一点能量，由下降来补，所以它能滑很远（见<a href=\"../../../engineering/flight/why-planes-fly/#ch7\">《飞机为什么能飞》第 7 章</a>）。",
     s2cv: "小车在轨道上来回滑动的轨迹与势能、动能、热三根柱",
     lblMu: "摩擦系数 μ",
     play: "播放",
@@ -106,8 +106,9 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
-    "site.bl.2": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -139,7 +140,7 @@ const STR = {
     nav2: "2 Friction",
     s2step: "Step 2 · ",
     s2k: "The ledger with friction",
-    s2e: "<b>This step answers: how does friction change the energy ledger?</b> Sliding friction does work that turns mechanical energy into internal energy (heat). The cart rolls back and forth, each time reaching a lower peak, until it rests in the valley. The red bar Q is the heat produced so far, and E<sub>p</sub> + E<sub>k</sub> + Q always equals the starting energy: nothing disappears, it is only transferred. Friction here is μ × the normal force; drag μ to see how fast the cart stops. Press Play.",
+    s2e: "<b>This step answers: how does friction change the energy ledger?</b> Sliding friction does work that turns mechanical energy into internal energy (heat). The cart rolls back and forth, each time reaching a lower peak, until it rests in the valley. The red bar Q is the heat produced so far, and E<sub>p</sub> + E<sub>k</sub> + Q always equals the starting energy: nothing disappears, it is only transferred. Friction here is μ × the normal force; drag μ to see how fast the cart stops. Press Play. A plane with its engines off keeps the same ledger: drag takes a little energy each metre and losing height pays for it, which is why it can glide a long way (see <a href=\"../../../engineering/flight/why-planes-fly/#ch7\">How Do Planes Fly?, chapter 7</a>).",
     s2cv: "The cart sliding back and forth on the track with bars for potential, kinetic and heat",
     lblMu: "Friction coefficient μ",
     play: "Play",
@@ -214,8 +215,9 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
-    "site.bl.2": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
+    "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

@@ -136,7 +136,7 @@ s5step: "STEP 5 · "
 s5k: WRAP-UP
 :::
 
-This step answers: why can’t everything just be scaled up as it is? Enlarge a creature k times: height ×k, bone cross-section ×k², weight (proportional to volume) ×k³. The weight each square centimetre of bone must carry = weight ÷ cross-section, which becomes ×k. Treat “bone breaks when its load reaches 3 times the original” as an illustrative threshold and drag k. {#s5e .explain}
+This step answers: why can’t everything just be scaled up as it is? Enlarge a creature k times: height ×k, bone cross-section ×k², weight (proportional to volume) ×k³. The weight each square centimetre of bone must carry = weight ÷ cross-section, which becomes ×k. Treat “bone breaks when its load reaches 3 times the original” as an illustrative threshold and drag k. Planes face the same sum: double every length and the weight goes up 8 times but the wing area only 4, so big planes must fly faster (see [[why-planes-fly#ch4|How Do Planes Fly?, chapter 4]]). {#s5e .explain}
 
 ::: html step5-2
 s5cv: Length, area, volume and the load on the bones

@@ -88,7 +88,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "engineering": [
     { id: "control", name: { zh: "控制工程", en: "Control Engineering" } },
-    { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } }
+    { id: "structures", name: { zh: "结构工程", en: "Structural Engineering" } },
+    { id: "flight", name: { zh: "飞行", en: "Flight" } }
   ],
   "probability": [
     { id: "basics", name: { zh: "概率基础", en: "Probability Basics" } },
@@ -329,6 +330,7 @@ window.KNOWLEDGE_ESSAYS = [
   "index-or-active",
   "how-option-strategies-pay",
   "why-fewer-babies",
+  "why-planes-fly",
   "scarcity-moves"
 ];
 
@@ -2694,6 +2696,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
     tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "why-planes-fly",
+    title: { zh: "飞机为什么能飞", en: "How Do Planes Fly?" },
+    desc: { zh: "飞机能飞，是因为机翼不停地把空气往下推，空气也以同样大的力往上托机翼。这篇讲清“等时说”错在哪、升力从哪来、为什么会失速、没有动力能滑多远、航程由什么决定。", en: "Planes fly because their wings keep pushing air down, and the air pushes back up. What makes lift, why the equal-time story is wrong, and why planes stall." },
+    tags: [{ zh: "空气动力学", en: "Aerodynamics" }, { zh: "飞行", en: "Flight" }, { zh: "流体", en: "Fluids" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/why-planes-fly/", created: "2026-12-22"
   },
   {
     slug: "why-bridges-stand",

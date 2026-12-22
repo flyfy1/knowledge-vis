@@ -56,7 +56,7 @@ const STR = {
     nav5: "5 终章",
     s5step: "第 5 步 · ",
     s5k: "终章",
-    s5e: "这一步要回答：放大后为什么不能一切照旧？把一个生物整体放大 k 倍：身高 ×k，骨头的横截面积 ×k²，体重（正比于体积）×k³。每平方厘米骨头承受的重量 = 体重 ÷ 截面积，变成 ×k。把“骨头承受的重量达到原来 3 倍就折断”当作示意阈值，拖动 k。",
+    s5e: "这一步要回答：放大后为什么不能一切照旧？把一个生物整体放大 k 倍：身高 ×k，骨头的横截面积 ×k²，体重（正比于体积）×k³。每平方厘米骨头承受的重量 = 体重 ÷ 截面积，变成 ×k。把“骨头承受的重量达到原来 3 倍就折断”当作示意阈值，拖动 k。飞机也躲不开这笔账：尺寸放大一倍，重量变成 8 倍，机翼面积只有 4 倍，所以大飞机必须飞得更快（见<a href=\"../../../engineering/flight/why-planes-fly/#ch4\">《飞机为什么能飞》第 4 章</a>）。",
     s5cv: "长度、面积、体积与骨头受力",
     kG: "放大倍数 k",
     recapTitle: "回顾",
@@ -78,8 +78,9 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -136,7 +137,7 @@ const STR = {
     nav5: "5 Wrap-up",
     s5step: "STEP 5 · ",
     s5k: "WRAP-UP",
-    s5e: "This step answers: why can’t everything just be scaled up as it is? Enlarge a creature k times: height ×k, bone cross-section ×k², weight (proportional to volume) ×k³. The weight each square centimetre of bone must carry = weight ÷ cross-section, which becomes ×k. Treat “bone breaks when its load reaches 3 times the original” as an illustrative threshold and drag k.",
+    s5e: "This step answers: why can’t everything just be scaled up as it is? Enlarge a creature k times: height ×k, bone cross-section ×k², weight (proportional to volume) ×k³. The weight each square centimetre of bone must carry = weight ÷ cross-section, which becomes ×k. Treat “bone breaks when its load reaches 3 times the original” as an illustrative threshold and drag k. Planes face the same sum: double every length and the weight goes up 8 times but the wing area only 4, so big planes must fly faster (see <a href=\"../../../engineering/flight/why-planes-fly/#ch4\">How Do Planes Fly?, chapter 4</a>).",
     s5cv: "Length, area, volume and the load on the bones",
     kG: "Enlargement factor k",
     recapTitle: "Recap",
@@ -158,8 +159,9 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

@@ -18,6 +18,11 @@
    "anchor": "step2"
   },
   {
+   "from": "a6",
+   "to": "why-planes-fly",
+   "anchor": "ch8"
+  },
+  {
    "from": "a7",
    "to": "how-a-heat-pump-moves-heat",
    "anchor": "ch3"
@@ -47,6 +52,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step4"
     }
    ]

@@ -253,7 +253,7 @@ No, that is “isothermal”. In an adiabatic expansion no heat enters, so the g
 
 Is it better to raise T<sub>h</sub> or to lower T<sub>c</sub>? {#q6 .sub tag=h3}
 
-Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 300 K (40%), a source 10 K hotter gives 41.2%, while a sink 10 K colder gives 42.0%; you can check both in step 4. In practice the cold side is fixed by the air, a river or the sea, so engineers work on raising T<sub>h</sub>. {#a6 .explain}
+Degree for degree, lowering T<sub>c</sub> helps more. Starting from 500 K and 300 K (40%), a source 10 K hotter gives 41.2%, while a sink 10 K colder gives 42.0%; you can check both in step 4. In practice the cold side is fixed by the air, a river or the sea, so engineers work on raising T<sub>h</sub>. Jet engines are an example: their turbine blades work in gas hotter than their own melting point (see [[why-planes-fly#ch8|How Do Planes Fly?, chapter 8]]). {#a6 .explain}
 
 What is the Carnot cycle used for if it runs backwards? {#q7 .sub tag=h3 i18n=text}
 

@@ -311,13 +311,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
+  "site.crumb.sub": "飞行",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.2": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/mechanics/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../../../physics/mechanics/mechanical-energy/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
-  "site.rel.6": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
 };

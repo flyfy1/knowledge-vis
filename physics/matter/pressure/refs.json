@@ -6,6 +6,11 @@
    "from": "s2e",
    "to": "density",
    "anchor": "step0"
+  },
+  {
+   "from": "s3e",
+   "to": "why-planes-fly",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -28,6 +33,15 @@
     {
      "from": "ch1",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": null,
+     "to": "step3"
     }
    ]
   },

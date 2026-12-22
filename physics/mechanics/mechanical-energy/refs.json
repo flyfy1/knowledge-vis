@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "mechanical-energy",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "why-planes-fly",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [

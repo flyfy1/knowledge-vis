@@ -83,6 +83,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch5.p3",
+   "to": "why-planes-fly",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.p5",
    "to": "buoyancy-archimedes",
    "anchor": "step1"
@@ -133,7 +138,17 @@
    "anchor": "step1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "newton-laws",
   "simultaneous-equations",
