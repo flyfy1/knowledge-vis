@@ -1,0 +1,25 @@
+{
+  "slug": "why-planes-fly",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261222a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）凭模型知识写成，模型数字由页面代码算出并有测试钉住；2026-12-22 由另一个 Claude Code 会话（claude-opus-5-6）独立评审。",
+    "en": "Written by Claude Code (claude-opus-5-6) from model knowledge; every model number comes from the page's own code and is pinned by tests. Independently reviewed on 2026-12-22 by a separate Claude Code session (claude-opus-5-6)."
+  },
+  "dynamicKeys": {
+    "u": ["deg", "ms", "m", "km", "t", "kg", "kn", "n", "g", "chord", "hour", "whkg"],
+    "ch1.say": ["lead", "none", "neg"],
+    "ch2.say": ["mom", "prs", "even"],
+    "ch3.say": ["kutta", "low", "high", "zero"],
+    "ch4.say": ["ok", "near", "stall"],
+    "ch5.say": ["slow", "fast", "best", "stall"],
+    "ch9.say": ["jet", "batt"]
+  }
+}
