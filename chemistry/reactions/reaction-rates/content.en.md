@@ -143,7 +143,7 @@ nav5: 5 Wrap-up
 
 STEP 5 · WRAP-UP {#s5k .step-kicker i18n=text}
 
-Concentration↑ makes collisions more frequent; temperature↑ makes them more frequent and raises the above-threshold share; surface area↑ expands the contactable list; catalyst↓ lowers the activation gate. They all increase successful collisions, but by different routes. {#s5e .explain}
+Concentration↑ makes collisions more frequent; temperature↑ makes them more frequent and raises the above-threshold share; surface area↑ expands the contactable list; catalyst↓ lowers the activation gate. They all increase successful collisions, but by different routes. When a reaction can also run backwards, the two rates meet and hold a balance: see [[chemical-equilibrium#step0|Chemical Equilibrium]]. {#s5e .explain}
 
 ::: html step5-1
 modelTitle: Model assumptions and mismatch

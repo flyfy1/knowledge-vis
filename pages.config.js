@@ -1079,7 +1079,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "chemical-equilibrium",
     title: { zh: "化学平衡 · 人数不变，人还在跑", en: "Chemical Equilibrium · Still Moving at Balance" },
-    desc: { zh: "平衡不是反应停了，而是正、逆两个方向跑得一样快：计数走平，粒子还在互变。加一把料、升一次温，看平衡点如何移动；再验证催化剂只改快慢、不改终点。", en: "Equilibrium is not the reaction stopping — it is both directions running equally fast: counts level off while particles keep swapping. Add material, raise the temperature and watch the balance point shift; then check that a catalyst changes only the speed, never the endpoint." },
+    desc: { zh: "化学平衡是正、逆反应速率相等的状态。本页用粒子模拟看平衡怎样建立，用平衡常数 K 和反应商 Q 做算例，再看浓度、压强、温度和催化剂各有什么影响。", en: "Chemical equilibrium is when forward and reverse reactions run at equal rates. Watch it form, calculate with K and Q, and see what shifts it and what does not." },
     tags: [{ zh: "动态平衡", en: "Dynamic Equilibrium" }, { zh: "勒夏特列", en: "Le Chatelier" }, { zh: "速率相等", en: "Equal Rates" }],
     category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21",
     editions: { "claude-code": "variants/claude-code/chemical-equilibrium/" }

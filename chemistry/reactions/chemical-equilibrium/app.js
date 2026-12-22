@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('s2-inject').onclick=()=>{s2=simulate({seed:C.seed2,addAt:C.addAt,addCount:Number(add.value)});s2Control=simulate({seed:C.seed2});s2Injected=true;render2();};
   document.getElementById('s2-reset').onclick=()=>{s2=simulate({seed:C.seed2});s2Control=s2;s2Injected=false;render2();};
   document.querySelectorAll('[data-temp]').forEach(b=>b.addEventListener('click',()=>{s3Temp=b.dataset.temp;syncLabels();render3();}));
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav-step').forEach((n,i)=>n.classList.toggle('active',i===Number(e.target.dataset.step)));}}),{threshold:.35});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav-step').forEach(n=>n.classList.toggle('active',n.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});
   document.querySelectorAll('.step').forEach(s=>io.observe(s));
   add.value='16';document.getElementById('s2-add-val').textContent='16';
   reset();applyLang(getLang());setInterval(tick,160);window.addEventListener('resize',renderAll);

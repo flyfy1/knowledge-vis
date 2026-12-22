@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1844 linked page pairs · 1106 covered by an atlas edge · 14 with no concept on one side · **724 to do**.
+1847 linked page pairs · 1108 covered by an atlas edge · 14 with no concept on one side · **725 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -555,6 +555,10 @@ anchor; a link to the page top has no anchor).
 ## 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `logistic-growth#step5` → `chemical-equilibrium#step2`
+
+## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+
+- `chemical-equilibrium#step7` → `buffer-capacity#step0`
 
 ## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
 
