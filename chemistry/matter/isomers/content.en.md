@@ -16,7 +16,7 @@ nav0: 0 One formula, two molecules
 ::: html step0-1
 :::
 
-This step answers: must molecules with the same formula be the same substance? No. **Isomers** have the same molecular formula but different connections between atoms (a different skeleton). The carbon skeleton of an alkane (a chain with only C–C and C–H bonds) is a "tree": each carbon has at most 4 bonds and the rest go to hydrogen. In the figure a circle is a carbon atom, the number inside is how many hydrogens it carries, and a line is a C–C bond. The readout counts C and H straight from the picture and sets them beside measured boiling points: a different skeleton means different physical properties. {#s0e .explain}
+This step answers: must molecules with the same formula be the same substance? No. **Isomers** have the same [[molecules-atoms#step0|molecular formula]] but different connections between atoms (a different skeleton). The carbon skeleton of an alkane (a chain with only C–C and C–H bonds) is a "tree": each carbon has at most 4 bonds and the rest go to hydrogen. In the figure a circle is a carbon atom, the number inside is how many hydrogens it carries, and a line is a C–C bond. The readout counts C and H straight from the picture and sets them beside measured boiling points: a different skeleton means different physical properties. {#s0e .explain}
 
 ::: html step0-2
 s0o: Look at the two isomers for n = 4: check whether the counts of C and H in the readout match and whether the boiling points do; then move n to 5 and 6 and step through each isomer, noticing how boiling point changes as branching increases.

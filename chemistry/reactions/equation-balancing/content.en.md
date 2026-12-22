@@ -22,7 +22,7 @@ nav0: 0 Why balance
 
 Step 0 · Why balance {#s0k .step-kicker i18n=text}
 
-This step asks: why is H₂ + O₂ → H₂O, hydrogen and oxygen making water, not yet a correct equation? A **chemical equation** uses formulas and an arrow: **reactants** on the left, **products** on the right. The number in front of a formula is its **coefficient** (how many of that molecule; omitted when it is 1); the small subscripts inside a formula count atoms in one molecule, so when balancing you **change coefficients only, never subscripts**. Each element gets a little scale; unequal counts tip it. Drag the coefficients until every scale is level. {#s0e .explain}
+This step asks: why is H₂ + O₂ → H₂O, hydrogen and oxygen making water, not yet a correct equation? A **chemical equation** uses formulas and an arrow: **reactants** on the left, **products** on the right. The number in front of a formula is its **coefficient** (how many of that molecule; omitted when it is 1); the small subscripts inside a formula count [[molecules-atoms#step0|atoms in one molecule]], so when balancing you **change coefficients only, never subscripts**. Each element gets a little scale; unequal counts tip it. Drag the coefficients until every scale is level. {#s0e .explain}
 
 ::: html step0-1
 s0stage: One little scale per element: the left pan is that atom’s total on the reactant side, the right pan the product side; green when level, pink when off

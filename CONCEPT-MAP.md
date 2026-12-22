@@ -5912,7 +5912,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 分子构型与极性 / Molecular shapes and polarity | `chemistry/matter/molecular-shapes/#step0` |
 
-### 分子与原子 / Molecules & Atoms
+### 分子与原子 / Atoms and Molecules
 
 `chemistry/matter/molecules-atoms/` · lesson
 

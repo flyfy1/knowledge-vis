@@ -16,6 +16,10 @@
    "from": "molecules-atoms",
    "links": [
     {
+     "from": "step0",
+     "to": "step0"
+    },
+    {
      "from": "step5",
      "to": "step1"
     }

@@ -14,7 +14,7 @@ const STR = {
     s0t: "H₂ + O₂ → H₂O 这样写，哪里不对？",
     nav0: "0 为什么要配平",
     s0k: "第 0 步 · 为什么要配平",
-    s0e: "这一步要回答：把氢气和氧气生成水写成 H₂ + O₂ → H₂O，为什么还不能算对？<strong>化学方程式</strong>用化学式和箭头表示反应：箭头左边是<strong>反应物</strong>，右边是<strong>生成物</strong>。化学式前面的数字叫<strong>系数</strong>（有几个这样的分子，等于 1 时省略不写）；化学式里的小下标则是一个分子里的原子数，配平时<strong>只改系数，不改下标</strong>。每种原子各有一杆小天平，左边和右边的个数不等就会翘起来。拖系数，让每杆天平都平。",
+    s0e: "这一步要回答：把氢气和氧气生成水写成 H₂ + O₂ → H₂O，为什么还不能算对？<strong>化学方程式</strong>用化学式和箭头表示反应：箭头左边是<strong>反应物</strong>，右边是<strong>生成物</strong>。化学式前面的数字叫<strong>系数</strong>（有几个这样的分子，等于 1 时省略不写）；化学式里的小下标则是<a href=\"../../matter/molecules-atoms/#step0\">一个分子里的原子数</a>，配平时<strong>只改系数，不改下标</strong>。每种原子各有一杆小天平，左边和右边的个数不等就会翘起来。拖系数，让每杆天平都平。",
     s0stage: "每个元素一杆小天平：左盘是反应物侧该原子的总数，右盘是生成物侧；平了变绿，翘了变粉",
     s0canvas: "氢和氧两杆小天平，系数改变时两侧原子数与横梁倾斜随之变化",
     coef1: "第 1 个物质的系数",
@@ -105,7 +105,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "化学",
-    "site.crumb.sub": "化学反应"
+    "site.crumb.sub": "化学反应",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../matter/molecules-atoms/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -120,7 +122,7 @@ const STR = {
     s0t: "What is wrong with writing H₂ + O₂ → H₂O?",
     nav0: "0 Why balance",
     s0k: "Step 0 · Why balance",
-    s0e: "This step asks: why is H₂ + O₂ → H₂O, hydrogen and oxygen making water, not yet a correct equation? A <strong>chemical equation</strong> uses formulas and an arrow: <strong>reactants</strong> on the left, <strong>products</strong> on the right. The number in front of a formula is its <strong>coefficient</strong> (how many of that molecule; omitted when it is 1); the small subscripts inside a formula count atoms in one molecule, so when balancing you <strong>change coefficients only, never subscripts</strong>. Each element gets a little scale; unequal counts tip it. Drag the coefficients until every scale is level.",
+    s0e: "This step asks: why is H₂ + O₂ → H₂O, hydrogen and oxygen making water, not yet a correct equation? A <strong>chemical equation</strong> uses formulas and an arrow: <strong>reactants</strong> on the left, <strong>products</strong> on the right. The number in front of a formula is its <strong>coefficient</strong> (how many of that molecule; omitted when it is 1); the small subscripts inside a formula count <a href=\"../../matter/molecules-atoms/#step0\">atoms in one molecule</a>, so when balancing you <strong>change coefficients only, never subscripts</strong>. Each element gets a little scale; unequal counts tip it. Drag the coefficients until every scale is level.",
     s0stage: "One little scale per element: the left pan is that atom’s total on the reactant side, the right pan the product side; green when level, pink when off",
     s0canvas: "Hydrogen and oxygen scales: atom totals and beam tilt change with the coefficients",
     coef1: "Coefficient of substance 1",
@@ -211,7 +213,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Chemistry",
-    "site.crumb.sub": "Reactions"
+    "site.crumb.sub": "Reactions",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../../matter/molecules-atoms/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = null;

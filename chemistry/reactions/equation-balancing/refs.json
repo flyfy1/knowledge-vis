@@ -1,8 +1,24 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "equation-balancing",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "molecules-atoms",
+   "anchor": "step0"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "molecules-atoms",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step0"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

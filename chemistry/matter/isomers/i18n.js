@@ -5,7 +5,7 @@ const STR={
     tagline: "分子式相同、原子连接方式不同，就是不同的分子：数骨架、判断“画法不同还是分子不同”，再看单键与双键怎样让镜像般的异构体分得开。",
     s0t: "同样是 C₄H₁₀，却是两种不同的分子",
     nav0: "0 一个式，两种分子",
-    s0e: "这一步要回答：分子式相同的分子一定是同一种物质吗？不一定。<strong>同分异构体</strong>是分子式相同、原子连接方式（骨架）不同的分子。烷烃（只含碳碳单键和碳氢键的链）的碳骨架就是一棵“树”：每个碳最多连 4 个键，剩下的键连氢。图中圆圈代表碳原子，圆圈里的数字是它连的氢原子数；线是碳碳键。读数从图自动数出 C 和 H 的个数，并与实测沸点对照：骨架不同，物理性质也不同。",
+    s0e: "这一步要回答：分子式相同的分子一定是同一种物质吗？不一定。<strong>同分异构体</strong>是<a href=\"../molecules-atoms/#step0\">分子式</a>相同、原子连接方式（骨架）不同的分子。烷烃（只含碳碳单键和碳氢键的链）的碳骨架就是一棵“树”：每个碳最多连 4 个键，剩下的键连氢。图中圆圈代表碳原子，圆圈里的数字是它连的氢原子数；线是碳碳键。读数从图自动数出 C 和 H 的个数，并与实测沸点对照：骨架不同，物理性质也不同。",
     s0o: "先看 n = 4 的两个异构体：数一数读数里 C、H 个数是否相同、沸点是否相同；再把 n 调到 5、6，逐个翻看（第几个异构体），观察分支越多沸点怎样变化。",
     lN: "碳原子数 n",
     lI: "第几个异构体",
@@ -87,14 +87,15 @@ const STR={
     "site.crumb.cat": "化学",
     "site.crumb.sub": "物质构成",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch8\">该文第 8 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
+    "site.bl.1": "<a href=\"../molecules-atoms/\">分子与原子</a>：<a href=\"../molecules-atoms/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch8\">该文第 8 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
   },
   en: {
     pageTitle: "Isomers · The Same Atoms, Put Together Differently",
     tagline: "Same molecular formula, different connections between atoms, means different molecules: count the skeletons, tell \"drawn differently\" from \"really different\", and see why double bonds keep cis and trans apart.",
     s0t: "Both are C₄H₁₀, yet they are two different molecules",
     nav0: "0 One formula, two molecules",
-    s0e: "This step answers: must molecules with the same formula be the same substance? No. <strong>Isomers</strong> have the same molecular formula but different connections between atoms (a different skeleton). The carbon skeleton of an alkane (a chain with only C–C and C–H bonds) is a \"tree\": each carbon has at most 4 bonds and the rest go to hydrogen. In the figure a circle is a carbon atom, the number inside is how many hydrogens it carries, and a line is a C–C bond. The readout counts C and H straight from the picture and sets them beside measured boiling points: a different skeleton means different physical properties.",
+    s0e: "This step answers: must molecules with the same formula be the same substance? No. <strong>Isomers</strong> have the same <a href=\"../molecules-atoms/#step0\">molecular formula</a> but different connections between atoms (a different skeleton). The carbon skeleton of an alkane (a chain with only C–C and C–H bonds) is a \"tree\": each carbon has at most 4 bonds and the rest go to hydrogen. In the figure a circle is a carbon atom, the number inside is how many hydrogens it carries, and a line is a C–C bond. The readout counts C and H straight from the picture and sets them beside measured boiling points: a different skeleton means different physical properties.",
     s0o: "Look at the two isomers for n = 4: check whether the counts of C and H in the readout match and whether the boiling points do; then move n to 5 and 6 and step through each isomer, noticing how boiling point changes as branching increases.",
     lN: "Number of carbons n",
     lI: "Which isomer",
@@ -176,7 +177,8 @@ const STR={
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch8\">its chapter 8</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
+    "site.bl.1": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../molecules-atoms/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch8\">its chapter 8</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
   }
 };
 

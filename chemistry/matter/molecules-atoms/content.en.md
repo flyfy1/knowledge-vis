@@ -8,21 +8,47 @@ back: ← Knowledge Index
 navLabel: Step navigation
 catBadge: Chemistry
 stageBadge: Junior High
-foot: Molecules & Atoms · Built by Claude Sonnet via Mini Claude Code · static bilingual page
-docTitle: Molecules & Atoms · Chemical Change Rearranges Atoms
-pageTitle: Molecules & Atoms
-tagline: Boiling water and electrolysing water both “change the water”, but one only moves the molecules and the other tears them apart and rebuilds — atoms stay, molecules change.
+foot: Atoms and Molecules · Built by Claude Sonnet via Mini Claude Code · static bilingual page
+docTitle: Atoms and Molecules: What Is the Difference?
+pageTitle: Atoms and Molecules
+tagline: An atom is the smallest unit of an element. A molecule is two or more atoms bonded together. Chemical change breaks molecules apart and builds new ones; the atoms themselves survive.
 :::
 
-## What does the small number in H₂O mean? {#step0 h2=s0t}
+## What is the difference between an atom and a molecule? {#step0 h2=s0t}
 
 ::: strings
-nav0: 0 Read a formula
+nav0: 0 Atom or molecule
 :::
 
-Step 0 · Read a formula {#s0k .step-kicker i18n=text}
+Step 0 · Atom or molecule {#s0k .step-kicker i18n=text}
 
-This step asks: what does the 2 in H₂O say? An **atom** is the smallest piece that stays intact in a chemical change; a **molecule** is a small cluster of bonded atoms that acts as one unit of a substance. The small number after an element symbol counts atoms **in one molecule**. Pick a molecule, then drag the number of molecules: the coefficient in front of a formula counts how many of them. {#s0e .explain}
+An **atom** is the smallest unit of an element: one hydrogen atom, one oxygen atom. A **molecule** is two or more atoms held together by chemical bonds and moving about as one unit: a water molecule, H₂O, is one oxygen atom bonded to two hydrogen atoms. So molecules are made of atoms. {#s0a .explain}
+
+::: html step0-2
+cmpA: Atom
+cmpM: Molecule
+cmp1: What it is
+cmp1a: The smallest unit of an element
+cmp1m: Two or more atoms bonded into one unit
+cmp2: Made of
+cmp2a: A nucleus (protons and neutrons) with electrons around it
+cmp2m: Atoms, of the same element or of different ones
+cmp3: Examples
+cmp3a: H, C, O, Fe
+cmp3m: H₂, O₂, H₂O, CO₂
+cmp4: Written as
+cmp4a: An element symbol, such as O
+cmp4m: A molecular formula, such as O₂
+cmp5: In a chemical change
+cmp5a: Kept, but joined up differently
+cmp5m: Broken up; new molecules form
+:::
+
+What sits inside an atom is the subject of [[atomic-structure#step0|Atomic Structure]]; why atoms bond at all is explained in [[why-atoms-stick-together#ch2|Why Atoms Stick Together]]. {#s0more .explain}
+
+Reading a formula: what does the small number in H₂O mean? {#s0h .sub tag=h3 i18n=text}
+
+The small number after an element symbol counts atoms **in one molecule**: H₂O holds two hydrogen atoms and, with no number written, one oxygen atom. A number in front, the **coefficient**, counts whole molecules: 3 H₂O is three water molecules. Pick a molecule, then drag the number of molecules and watch the totals. {#s0e .explain}
 
 ::: html step0-1
 s0stage: Ball-and-stick view: each colour is an element’s atoms, sticks show which atoms are bonded
@@ -150,6 +176,28 @@ s4e2: Reactions done
 s4ro: After {e} reactions: CH₄ {a}, O₂ {b}, CO₂ {c}, H₂O {d}; atom totals C {tc}, H {th}, O {to} (before: C {c0}, H {h0}, O {o0}).
 :::
 
+## What kinds of molecules are there, and which substances have none? {#step6 h2=s6t}
+
+::: strings
+nav6: Types & example
+:::
+
+Types and a worked example {#s6k .step-kicker i18n=text}
+
+**Molecules of one element.** Hydrogen (H₂), oxygen (O₂) and nitrogen (N₂) go about in pairs, and ozone is three oxygen atoms, O₃. These are molecules but not compounds, because only one element is present. {#s6a .explain}
+
+**Molecules of different elements.** Water (H₂O), carbon dioxide (CO₂), methane (CH₄) and glucose (C₆H₁₂O₆) are both molecules and compounds. The formula does not say how the atoms are connected: ethanol and dimethyl ether are both C₂H₆O and are quite different substances. See [[isomers#step0|Isomers]]. {#s6b .explain}
+
+**Single atoms.** Helium, neon and argon atoms hardly ever bond, so these gases are made of separate atoms. Some textbooks call them monatomic molecules. {#s6c .explain}
+
+**No molecules at all.** Table salt is a repeating lattice of sodium and chloride ions, iron is a lattice of iron atoms, and diamond is one continuous network of carbon. Here a formula such as NaCl gives only the simplest ratio of the elements, not the contents of one molecule. {#s6d .explain}
+
+Worked example: how many atoms are in 3 molecules of glucose? {#s6h .sub tag=h3 i18n=text}
+
+One molecule of C₆H₁₂O₆ holds 6 + 12 + 6 = 24 atoms. Three molecules hold 3 × 24 = 72 atoms: 18 carbon, 36 hydrogen and 18 oxygen. To check the method against the picture in step 0, choose carbon dioxide and set the slider to 3: 3 CO₂ is 3 carbon and 6 oxygen atoms, 9 in all. {#s6e .explain}
+
+**From atoms to grams.** Real samples hold far too many molecules to count one by one, so chemists count in moles: 1 mole is about 6.022 × 10²³ of anything. One mole of water has a mass of about 18.0 g, so 18.0 g of water, a little over a tablespoon, holds about 6.022 × 10²³ molecules. With 3 atoms in each, that is about 1.81 × 10²⁴ atoms. {#s6f .explain}
+
 ## Tell the molecule–atom story to a friend {#step5 h2=s5t h2part=1}
 
 ::: strings
@@ -174,6 +222,42 @@ l1: Mass Conservation · step 1: split molecules into atoms and count each eleme
 l2: Particles & States · step 2: melting loosens the particle pattern — a physical change
 l3: Atomic Structure · step 1: what is inside an atom and what fixes the element
 :::
+
+## Questions people ask about atoms and molecules {#step7 h2=s7t}
+
+::: strings
+nav7: Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Is O₂ an atom or a molecule? {#q1 .sub tag=h3 i18n=text}
+
+A molecule: two oxygen atoms bonded together. It is still an element and not a compound, because both atoms are oxygen. A single O is an atom. {#a1 .explain}
+
+Is water an element, a compound or a molecule? {#q2 .sub tag=h3 i18n=text}
+
+Water is a compound, because it combines two elements in a fixed ratio, and it is made of molecules. “Compound” describes the substance; “molecule” describes the particle it is made of. {#a2 .explain}
+
+Is 2 H₂O the same as H₄O₂? {#q3 .sub tag=h3 i18n=text}
+
+No, although the atoms add up the same. 2 H₂O is two separate water molecules. H₄O₂ would be one molecule with six atoms bonded together, which is a different claim. This is why you change only the coefficients when [[equation-balancing#step0|balancing an equation]], never the small numbers. {#a3 .explain}
+
+Do molecules get bigger when a substance is heated? {#q4 .sub tag=h3 i18n=text}
+
+Hardly at all. They move faster and usually end up farther apart, so the substance expands while each molecule stays essentially the same size. [[particles-states#step1|Particles & States]] shows this motion. {#a4 .explain}
+
+Is a molecule always bigger than an atom? {#q5 .sub tag=h3 i18n=text}
+
+It is bigger than any atom it contains, but not than every atom: a caesium atom is larger than a hydrogen molecule, H₂. {#a5 .explain}
+
+Can an atom be split? {#q6 .sub tag=h3 i18n=text}
+
+Not by a chemical change, which only rearranges electrons and bonds. A nuclear reaction can split the nucleus and turn one element into others; that is what happens in [[how-a-reactor-stays-critical#ch1|a nuclear reactor]]. {#a6 .explain}
+
+What holds a molecule together? {#q7 .sub tag=h3 i18n=text}
+
+Chemical bonds: neighbouring atoms share electrons, and the shared electrons attract both nuclei. The pull between one molecule and the next is [[why-atoms-stick-together#ch7|much weaker]], which is why boiling water separates the molecules without breaking them. {#a7 .explain}
 
 ::: strings
 el_H: hydrogen

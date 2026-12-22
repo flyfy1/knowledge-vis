@@ -109,6 +109,19 @@
    ]
   },
   {
+   "from": "molecules-atoms",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    },
+    {
+     "from": "step7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {
@@ -186,7 +199,6 @@
   "eigenvectors",
   "isomers",
   "periodic-trends",
-  "molecules-atoms",
   "dissolution-saturation",
   "electrochemistry",
   "photoelectric-effect",

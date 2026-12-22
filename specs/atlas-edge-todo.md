@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1828 linked page pairs · 1096 covered by an atlas edge · 14 with no concept on one side · **718 to do**.
+1833 linked page pairs · 1097 covered by an atlas edge · 14 with no concept on one side · **722 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -701,6 +701,10 @@ anchor; a link to the page top has no anchor).
 
 - `food-web#step5` → `logistic-growth#step3`
 
+## 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently → 分子与原子 / Atoms and Molecules
+
+- `isomers#step0` → `molecules-atoms#step0`
+
 ## 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
 - `isomers#step5` → `particles-states#step4`
@@ -717,9 +721,23 @@ anchor; a link to the page top has no anchor).
 
 - `molecular-shapes#step5` → `atomic-structure#step3`: ? → electron-shells
 
-## 分子与原子 / Molecules & Atoms → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子与原子 / Atoms and Molecules → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
 
+- `molecules-atoms#step0` → `atomic-structure#step0`
 - `molecules-atoms#step5` → `atomic-structure#step1`: ? → atomic-structure
+
+## 分子与原子 / Atoms and Molecules → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `molecules-atoms#step0` → `why-atoms-stick-together#ch2`: ? → h2-plus-lcao
+- `molecules-atoms#step7` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
+
+## 分子与原子 / Atoms and Molecules → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
+
+- `molecules-atoms#step6` → `isomers#step0`
+
+## 分子与原子 / Atoms and Molecules → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 

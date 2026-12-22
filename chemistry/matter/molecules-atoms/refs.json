@@ -1,8 +1,53 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "molecules-atoms",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0more",
+   "to": "atomic-structure",
+   "anchor": "step0"
+  },
+  {
+   "from": "s0more",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s6b",
+   "to": "isomers",
+   "anchor": "step0"
+  },
+  {
+   "from": "a3",
+   "to": "equation-balancing",
+   "anchor": "step0"
+  },
+  {
+   "from": "a4",
+   "to": "particles-states",
+   "anchor": "step1"
+  },
+  {
+   "from": "a6",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "a7",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "isomers",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "particles-states",
    "links": [
@@ -15,6 +60,10 @@
   {
    "from": "equation-balancing",
    "links": [
+    {
+     "from": "step0",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step4"

@@ -3,11 +3,11 @@
   "kind": "lesson",
   "title": {
     "zh": "分子与原子",
-    "en": "Molecules & Atoms"
+    "en": "Atoms and Molecules"
   },
   "desc": {
-    "zh": "水烧开、水通电都是「水变了」，可一个是分子换了位置，一个是分子被拆开重组——原子不变，分子才变。",
-    "en": "Boiling water and electrolysing water both “change the water”, but one only moves the molecules and the other tears them apart and rebuilds — atoms stay, molecules change."
+    "zh": "原子是元素的最小单位，分子是两个或更多原子连成的整体。本页用对照表和可动手的图讲清区别：读懂 H₂O 这样的分子式、数原子、判断物理变化与化学变化。",
+    "en": "An atom is the smallest unit of an element; a molecule is two or more atoms bonded together. Compare them, read formulas like H₂O and count the atoms."
   },
   "tags": [
     {
@@ -34,7 +34,9 @@
         "\n</div></section>",
         "\n</div></section>",
         "\n</div></section>",
-        "</div></section>"
+        "\n</div></section>",
+        "</div></section>",
+        "\n</div></section>"
       ]
     },
     "indent": "",
@@ -57,6 +59,8 @@
       "\n",
       "\n",
       "\n",
+      "\n",
+      "\n",
       "\n"
     ],
     "stepNav": {
@@ -64,5 +68,5 @@
       "end": ""
     }
   },
-  "version": "20261116a"
+  "version": "20261222a"
 }

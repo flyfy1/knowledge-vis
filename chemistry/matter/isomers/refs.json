@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "isomers",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "molecules-atoms",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "molecules-atoms",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "why-atoms-stick-together",
    "links": [
