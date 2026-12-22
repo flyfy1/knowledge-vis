@@ -24,3 +24,6 @@ Title and description now start with the search term; step 0 opens with a defini
 Numbers recomputed with app.js: residence 590/210 = 2.8 yr and 37000/60 = 617 yr; 10 GtC = 36.7 Gt CO2 = 4.7 ppm; year 100 at 10 GtC/yr: 466 + 232 + 302 = 1000 GtC, 498 ppm, 47 %. Present-day figures (about 900 GtC in the air, about 2.5 ppm/yr, 1 GtC/yr from land clearing, pH down about 0.1) are rounded general knowledge, not taken from a cited source on the page.
 Fixed: step 1's chart frame was 250-350 ppm while its lines reach about 514 and 137 ppm, so both ran out of the picture; step 0 did not say that 590 GtC is the pre-industrial stock; step 5 did not say its paths start from the pre-industrial level.
 Links in: photosynthesis#step5, climate-energy#step2.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+All worked numbers recomputed with app.js and confirmed; no wrong claim found. Fixed on the canvases: dark text on the dark sea, deep-ocean and fossil boxes was close to unreadable; the deep-ocean arrows ran over its label; steps 4 and 5 quote ppm but their axes had no numbers.
