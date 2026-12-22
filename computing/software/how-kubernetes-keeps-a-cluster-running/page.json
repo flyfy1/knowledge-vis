@@ -60,6 +60,7 @@
   "subtopic": "software",
   "stage": "university",
   "status": "live",
+  "created": "2026-12-10",
   "path": "computing/software/how-kubernetes-keeps-a-cluster-running/",
   "tags": [
     {

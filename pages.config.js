@@ -300,7 +300,6 @@ window.KNOWLEDGE_ESSAYS = [
   "discipline-that-works",
   "how-children-learn-to-talk",
   "how-pretraining-works",
-  "scarcity-moves",
   "what-the-greeks-measure",
   "what-volatility-is",
   "how-web-login-works",
@@ -329,7 +328,8 @@ window.KNOWLEDGE_ESSAYS = [
   "how-drugs-work",
   "index-or-active",
   "how-option-strategies-pay",
-  "why-fewer-babies"
+  "why-fewer-babies",
+  "scarcity-moves"
 ];
 
 /* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
@@ -2448,7 +2448,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "Kubernetes 怎么让集群自己保持想要的样子", en: "How Kubernetes Keeps a Cluster the Way You Declared It" },
     desc: { zh: "kubectl apply 一份 YAML 之后，三个副本出现在三台机器上，挂掉一个又自己补上。背后没有总指挥，只有一群各管一段的控制循环：对象只写“想要什么”，API server 和 etcd 保存唯一的真相并推送变化，控制器补上差距，调度器先筛后打分，kubelet 把 Pod 变成进程，kube-proxy 把一个虚拟 IP 分给后端。按 Kubernetes v1.34 的设计讲清这场接力，五个可动手的模型：删 Pod、断节点、暂停控制器，看集群自己收敛。", en: "Run kubectl apply on a YAML file and three replicas appear on three machines; kill one and it comes back. No conductor makes this happen. A crowd of small control loops does, each minding one part: objects record only what you want, the API server and etcd keep the single source of truth and push every change, the Deployment and ReplicaSet controllers close the gap, the scheduler filters and then scores, the kubelet turns Pods into processes, and kube-proxy spreads one virtual IP across the backends. Following the design of Kubernetes v1.34, this essay walks through the relay, with five hands-on models running in the page: delete Pods, cut a node, pause a controller, and watch the cluster converge by itself." },
     tags: [{ zh: "Kubernetes", en: "Kubernetes" }, { zh: "分布式系统", en: "Distributed Systems" }, { zh: "控制循环", en: "Control Loops" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-kubernetes-keeps-a-cluster-running/"
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-kubernetes-keeps-a-cluster-running/", created: "2026-12-10"
   },
   {
     slug: "how-llvm-compiles-your-code",
@@ -2518,7 +2518,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "点一下“登录”之后发生了什么", en: "What Happens When You Click Sign In" },
     desc: { zh: "打开一个网站，登录框里有时是“用 Google 继续”，有时是邮箱验证码，有时手机直接弹出指纹。这些登录方式是怎么按需出现的，点下去之后浏览器、网站和身份提供方之间又来回传了什么，才让网站在后面每一次请求里都认得你？这篇从无状态的 HTTP 讲起：Cookie 与会话及其作用范围、密码怎么存才对、登录页怎样由配置和浏览器能力拼出来、OAuth 2.0 与 OpenID Connect 的授权码流程（state、PKCE、ID Token 与 JWKS）、多个产品共用一个登录中心、邮件验证码与通行密钥，以及退出、过期和常见攻击。六个可动手的模型都在页面里真实运行。", en: "Open a website and the sign-in box might offer \"Continue with Google\", a code sent to your email, or a fingerprint prompt on your phone. How do those options appear on demand, and what passes between the browser, the site and the identity provider so that the site recognises you on every request after that? Starting from stateless HTTP, this essay covers cookies, sessions and their scope; storing passwords properly; how a sign-in page is assembled from configuration and browser capabilities; the OAuth 2.0 and OpenID Connect authorization-code flow (state, PKCE, the ID token and JWKS); several products sharing one sign-in service; email codes and passkeys; and sign-out, expiry and the common attacks. Six hands-on models run for real in the page." },
     tags: [{ zh: "登录", en: "Sign-in" }, { zh: "网络安全", en: "Web Security" }, { zh: "身份认证", en: "Authentication" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-web-login-works/"
+    category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-web-login-works/", created: "2026-12-10"
   },
   {
     slug: "a-secret-in-public",
@@ -2721,21 +2721,21 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "运动到底改变了身体什么", en: "What Exercise Changes in the Body" },
     desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
     tags: [{ zh: "运动生理", en: "Exercise Physiology" }, { zh: "训练", en: "Training" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/"
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/", created: "2026-12-10"
   },
   {
     slug: "why-we-age",
     title: { zh: "人为什么会变老", en: "Why We Age" },
     desc: { zh: "身体每天都在修自己，为什么修着修着就修不动了？从成年后死亡率每八年翻一倍的冈珀茨曲线讲起，沿着演化上的“选择阴影”和拮抗多效性、把生物当成冗余机器的可靠性理论、端粒与细胞衰老、少吃能不能延寿、预期寿命和最长寿命为什么分开走，直到健康寿命与衰老前沿。", en: "The body repairs itself every day—so why does the repair eventually fall behind? Starting from the Gompertz curve where adult mortality doubles every eight years, through the evolutionary selection shadow and antagonistic pleiotropy, reliability theory of redundant machines, telomeres and cellular senescence, caloric restriction across species, why life expectancy rose while maximum lifespan barely moved, healthspan vs lifespan, and the frontier of ageing research." },
     tags: [{ zh: "衰老生物学", en: "Biology of Ageing" }, { zh: "演化", en: "Evolution" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-we-age/"
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-we-age/", created: "2026-12-10"
   },
   {
     slug: "why-weight-is-hard-to-lose",
     title: { zh: "体重为什么难减", en: "Why Weight Is Hard to Lose" },
     desc: { zh: "少吃 500 大卡，为什么体重不会一直往下掉？从能量守恒在人身上怎么记账讲起，看“7700 大卡一公斤”错在哪、身体怎样省着用、食欲怎样反推、设定点和沉降点之争、低脂和低碳的随机试验、超加工食品的病房试验、运动对体重和对健康的不同分量，以及 GLP-1 类药物改的是哪个环节、停药以后会怎样。五个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读一条减肥建议。", en: "Eat 500 kcal a day less and your weight does not keep falling. Why not? Starting from how energy balance is kept in a human body, the essay looks at what is wrong with \"7,700 kcal per kilogram\", how the body economises, how appetite pushes back, the set point and settling point debate, the low-fat versus low-carb trials, the ward trial of ultra-processed food, why exercise weighs less for weight than for health, and which part of the loop GLP-1 drugs change and what happens when they stop. Five hands-on models, a ledger of which claims held up, then the frontier and how to read a piece of weight-loss advice." },
     tags: [{ zh: "体重", en: "Body Weight" }, { zh: "营养", en: "Nutrition" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-weight-is-hard-to-lose/"
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-weight-is-hard-to-lose/", created: "2026-12-10"
   },
   {
     slug: "how-to-read-a-medical-study",
@@ -2749,7 +2749,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "药是怎么起作用的", en: "How Drugs Work" },
     desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
-    category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/"
+    category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",
