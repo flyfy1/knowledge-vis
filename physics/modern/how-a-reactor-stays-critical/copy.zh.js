@@ -339,7 +339,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "物理与电路",
   "site.crumb.sub": "近代物理",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../chemistry/matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../../chemistry/matter/molecules-atoms/#step7\">该课第 7 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.1": "<a href=\"../../../chemistry/matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../../chemistry/matter/molecules-atoms/#step7\">该课第 7 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/atomic-structure/\">原子结构 · 质子数定它是谁</a>",

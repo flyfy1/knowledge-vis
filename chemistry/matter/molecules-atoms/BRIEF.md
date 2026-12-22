@@ -35,3 +35,6 @@
 - 第 0 步先直接回答「原子和分子有什么区别」（对照表 `figures/step0-2.html`），原来的读分子式实验放在它后面，控件和 id 不变。
 - 新增 step6（分类与例题，放在收束之前）和 step7（问答，放在收束之后）。已有的 step0–step5 锚点不变，别的页面在用。例题数字用 app.js 的 `atomTotal` 和 N_A = 6.022×10²³、M(H₂O) = 18.015 核对过。
 - 修正：第 4 步滑杆的标签误用了整段说明 `s4e`，改为 `s4e2`（已反应次数）。
+
+## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
+- Every fact and number re-checked, zh against en, and a 390 px zh screenshot looked at. One fix: the "nuclear reactor" link opened the chapter on decay; it now opens the fission chapter (#ch2).
