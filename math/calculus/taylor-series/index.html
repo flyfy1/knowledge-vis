@@ -23,7 +23,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k0">公式与算例</p>
     <h2 data-i18n="h0t">什么是泰勒级数？泰勒公式怎么用？</h2>
-    <p class="explain" data-i18n-html="x0p1"><strong>泰勒级数</strong>把一个函数写成多项式：在点 a 附近，f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …，第 k 项的系数是 <strong>f⁽ᵏ⁾(a)/k!</strong>。取 a = 0 时又叫<strong>麦克劳林级数</strong>（<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>）。只留前几项，就得到一个近似值。</p>
+    <p class="explain" data-i18n-html="x0p1"><strong>泰勒级数</strong>把一个函数写成多项式：在点 a 附近，f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …，第 k 项的系数是 <strong>f⁽ᵏ⁾(a)/k!</strong>（k! 是 k 的阶乘 1·2·…·k，f⁽ᵏ⁾ 是第 k 阶导数）。取 a = 0 时又叫<strong>麦克劳林级数</strong>（<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>）。只留前几项，就得到一个近似值。</p>
     <p class="explain" data-i18n-html="x0p2"><strong>算例：求 sin 0.5。</strong> sin x 的展开式是 x − x³/3! + x⁵/5! − …，代入得 0.5 − 0.020833 + 0.000260 = <strong>0.479427</strong>。真值是 0.479426，三项就准到小数点后五位。</p>
     <h3 class="sub" data-i18n="x0h3">给 sin x 一项项加高次项</h3>
     <p class="explain" data-i18n-html="s2e">Pₙ 是在 0 处与 sin x 对齐到第 n 阶导数的多项式，系数怎么来见<a href="#step3">系数公式</a>。它能用到离 0 多远，这里用一个具体标准：<strong>好用范围</strong> = 最大的 r，使得 |x| ≤ r 时误差 |sin x − Pₙ(x)| 都小于 0.01（误差：同一 x 上真值与近似之差的绝对值）。图中浅绿带就是这个范围；每个试过的次数会留下一条灰线，方便对比。</p>
@@ -49,7 +49,7 @@
 <tr><td>arctan x</td><td>x − x³/3 + x⁵/5 − …</td><td>−1 ≤ x ≤ 1</td></tr>
 <tr><td>(1+x)ʳ</td><td>1 + rx + r(r−1)/2!·x² + …</td><td>−1 < x < 1</td></tr>
 </tbody></table></div>
-    <p class="explain" data-i18n-html="x1p2">展开式和收敛范围来自<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series" rel="noopener">OpenStax</a>；最后一行的 r 是正整数或 0 时只有有限项，对所有 x 都成立。换一个中心，只需把 x 换成 x − a，并在 a 处求导：例如 ln x 在 1 处的展开式是 (x − 1) − (x − 1)²/2 + …。</p>
+    <p class="explain" data-i18n-html="x1p2">“收敛”指项加得越多，和就越接近函数的真值，细节见<a href="#step2">收敛半径</a>。展开式和收敛范围来自<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series" rel="noopener">OpenStax</a>；最后一行的 r 是正整数或 0 时只有有限项，对所有 x 都成立。换一个中心，只需把 x 换成 x − a，并在 a 处求导：例如 ln x 在 1 处的展开式是 (x − 1) − (x − 1)²/2 + …。</p>
   </div>
 </section>
 
@@ -58,7 +58,7 @@
     <p class="step-kicker" data-i18n="k3">系数</p>
     <h2 data-i18n="h3t">泰勒级数的系数怎么求？为什么要除以 k!？</h2>
     <p class="explain" data-i18n-html="x3p1">求 k 次导数，代入中心点，再除以 k!。除以 k! 是因为 xᵏ 求 k 次导数会多出一个因子 k!，要把它抵消掉。</p>
-    <p class="explain" data-i18n-html="s1e">把多项式 P(x) = c₀ + c₁x + … + c₈x⁸ 求 k 次导数，再代入 x = 0：次数低于 k 的项求导后已经变成 0；次数高于 k 的项还带着 x 的因子，代入 0 也是 0；只有 cₖxᵏ 留下一个常数 <strong>k!·cₖ</strong>（k! 读作 k 的阶乘，= 1·2·…·k，并约定 0! = 1）。要让它等于函数的 k 阶导数 f⁽ᵏ⁾(0)，只能取 <strong>cₖ = f⁽ᵏ⁾(0) / k!</strong>。这样定出系数的多项式叫 f 在 0 处的 <strong>n 次泰勒多项式</strong> Pₙ；把项一直加下去的无穷和叫<strong>泰勒级数</strong>。柱状图画出 c₀ 到 c₈；下方一排方块列出每一项求 k 次导数后在 0 处剩下什么。</p>
+    <p class="explain" data-i18n-html="s1e">把多项式 P(x) = c₀ + c₁x + … + c₈x⁸ 求 k 次导数，再代入 x = 0：次数低于 k 的项求导后已经变成 0；次数高于 k 的项还带着 x 的因子，代入 0 也是 0；只有 cₖxᵏ 留下一个常数 <strong>k!·cₖ</strong>（约定 0! = 1）。要让它等于函数的 k 阶导数 f⁽ᵏ⁾(0)，只能取 <strong>cₖ = f⁽ᵏ⁾(0) / k!</strong>。这样定出系数的多项式叫 f 在 0 处的 <strong>n 次泰勒多项式</strong> Pₙ；把项一直加下去的无穷和叫<strong>泰勒级数</strong>。柱状图画出 c₀ 到 c₈；下方一排方块列出每一项求 k 次导数后在 0 处剩下什么。</p>
     <div class="btn-row seg" id="fnPick" role="group" data-i18n-aria="fnPick" aria-label="选择函数">
 <button class="btn toggle" type="button" data-step="1" data-fn="exp">eˣ</button><button class="btn toggle" type="button" data-step="1" data-fn="sin">sin x</button><button class="btn toggle" type="button" data-step="1" data-fn="cos">cos x</button><button class="btn toggle" type="button" data-step="1" data-fn="ln1p">ln(1+x)</button><button class="btn toggle" type="button" data-step="1" data-fn="geo">1/(1−x)</button>
 </div>
@@ -109,7 +109,18 @@
     <p class="step-kicker" data-i18n="k2">收敛半径</p>
     <h2 data-i18n="h2t">泰勒级数在哪里收敛？收敛半径怎么求？</h2>
     <p class="explain" data-i18n-html="x2p1">看中心到最近的「坏点」（奇点）有多远。1/(1−x) 的坏点在 x = 1，所以在 0 处展开时半径是 1，超出以后加的项越多越离谱；eˣ、sin x、cos x 没有坏点，对所有 x 都收敛。</p>
-    <p class="explain" data-i18n-html="s4e">把泰勒多项式的项一直加下去，就是泰勒级数。项数越多越接近真值，叫<strong>收敛</strong>；能收敛到离中心多远，由一个距离 R 决定，叫<strong>收敛半径</strong>：|x − a| < R 处收敛，|x − a| > R 处发散（项越加越大）。这里把中心 a 也变成可调的：泰勒多项式改成 Σ cₖ(x − a)ᵏ，cₖ = f⁽ᵏ⁾(a)/k!。函数 1/(1+x²) 在实数上没有任何断点，但把 x 换成<strong>复数</strong>（平面上的点，横坐标是实部、纵坐标是虚部）以后，x = ±i 时分母 1 + x² = 0（<a href="../../algebra/complex-numbers/#step1">复数：复数是平面上的点</a>）。复分析的一个定理说：R 等于中心到最近的这种<strong>奇点</strong>（函数在那里没有定义或趋于无穷的点）的距离，所以 R = √(1 + a²)。第二张图是复平面，绿色圆盘就是收敛范围；它在实数轴上截出的那一段，正是第一张图里的绿带。</p>
+    <p class="explain" data-i18n-html="x2p2">先看四个函数。下图的纵轴是误差，用对数刻度（相邻两条横线差 10⁴ 倍）；粉色虚线标出收敛范围的两端。</p>
+    <div class="btn-row" id="fn6"><button class="btn" type="button" data-fn6="geo">1/(1−x)</button> <button class="btn" type="button" data-fn6="ln1p">ln(1+x)</button> <button class="btn" type="button" data-fn6="sin">sin x</button> <button class="btn" type="button" data-fn6="exp">eˣ</button></div>
+<div class="stage"><canvas id="c6" height="400" role="img" data-i18n-aria="c6a" aria-label="函数与 n 次泰勒多项式"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lgF6">函数</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgP6">n 次泰勒多项式；下图：误差</span></span><span class="lg"><span class="sw sw-pole"></span><span data-i18n="lgR6">收敛范围的两端</span></span></p>
+<div class="controls">
+<label><span data-i18n="nSlider6">次数 n</span><output id="n6v"></output><input id="n6" type="range" min="0" max="20" step="1" value="4"></label>
+<label><span data-i18n="aSlider6">中心 a</span><output id="a6v"></output><input id="a6" type="range" min="-0.5" max="0.5" step="0.25" value="0"></label>
+</div>
+<p class="readout" id="r6" aria-live="polite"></p>
+    <p class="hint" data-i18n="x2p3">观察顺序：先选 1/(1−x)，把 n 从 4 拖到 20。两条虚线之间，误差曲线整条往下沉；虚线外面，整条往上升。虚线就是方向翻转的地方。换成 sin x：没有虚线，误差到处都往下沉。再回到 1/(1−x) 移动中心 a：坏点 x = 1 不动，离它越近，范围越窄。</p>
+    <h3 class="sub" data-i18n="x2h4">实数轴上没有坏点的函数，也可能有收敛半径</h3>
+    <p class="explain" data-i18n-html="s4e"><strong>收敛半径</strong> R 就是能收敛到离中心多远：|x − a| < R 处收敛，|x − a| > R 处发散（项越加越大）。这里把中心 a 也变成可调的：泰勒多项式改成 Σ cₖ(x − a)ᵏ，cₖ = f⁽ᵏ⁾(a)/k!。函数 1/(1+x²) 在实数上没有任何断点，但把 x 换成<strong>复数</strong>（平面上的点，横坐标是实部、纵坐标是虚部）以后，x = ±i 时分母 1 + x² = 0（<a href="../../algebra/complex-numbers/#step1">复数：复数是平面上的点</a>）。复分析的一个定理说：R 等于中心到最近的这种<strong>奇点</strong>（函数在那里没有定义或趋于无穷的点）的距离，所以 R = √(1 + a²)。第二张图是复平面，绿色圆盘就是收敛范围；它在实数轴上截出的那一段，正是第一张图里的绿带。</p>
     <div class="stage twin"><canvas id="c4" height="310" role="img" data-i18n-aria="c4a" aria-label="实数轴上：1/(1+x²) 与 n 次泰勒多项式"></canvas><canvas id="c4b" height="310" role="img" data-i18n-aria="c4b" aria-label="复平面：中心 a、奇点 ±i、收敛圆"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lgLor">1/(1+x²)</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgPn4">中心为 a 的 n 次泰勒多项式</span></span><span class="lg"><span class="sw sw-band"></span><span data-i18n="lgDisk">收敛范围 |x − a| &lt; R</span></span><span class="lg"><span class="sw sw-pole"></span><span data-i18n="lgPole">奇点 ±i</span></span></p>
 <div class="controls">
@@ -117,8 +128,8 @@
 <label><span data-i18n="nSlider4">次数 n</span><output id="n4v"></output><input id="n4" data-step="4" type="range" min="0" max="40" step="2" value="10"></label>
 </div>
 <p class="readout" id="r4" aria-live="polite"></p>
-<div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt">想一想：以 0 为中心，1/(1+x²) 的泰勒级数在 x = 1.5 处为什么不收敛？</p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA">函数在 x = 1.5 处不可导</span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB">复平面上 ±i 处分母为 0，它们离中心 0 的距离是 1，而 1.5 &gt; 1</span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC">项数还不够多，加到 100 项就会收敛</span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
     <p class="hint" data-i18n="s4hint">观察顺序：先保持 a = 0，把 n 从 0 拖到 40：绿带（−1 到 1）里青线越来越贴白线，带外的青线上下乱甩、离白线越来越远；读数里圈内误差变小、圈外误差变大。再把 a 拖到 2：复平面图的圆变大（半径 √5 ≈ 2.24），曲线图绿带随之变宽并右移。实数轴上看不到任何原因，原因在复平面上。</p>
+    <div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt">小测：把 1/(1−x) 改在 a = −1 处展开，级数在哪里收敛？</p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA">−1 &lt; x &lt; 1</span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB">−3 &lt; x &lt; 1</span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC">所有 x</span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
   </div>
 </section>
 
@@ -148,7 +159,16 @@
 <tr><td data-i18n="x5t1r4a">对函数的要求</td><td data-i18n="x5t1r4b">在中心有各阶导数</td><td data-i18n="x5t1r4c">可以有折角和跳跃</td></tr>
 <tr><td data-i18n="x5t1r5a">常见用途</td><td data-i18n="x5t1r5b">算函数值、小角度近似、误差分析</td><td data-i18n="x5t1r5c">声音、图像、周期信号</td></tr>
 </tbody></table></div>
-    <p class="explain" data-i18n-html="x5p2">例如 1/(1+x²)：在 0 处展开的 10 次泰勒多项式，在 x = 0.5 处误差只有约 0.0002，到 x = 2 处却给出 −819，真值是 0.2。傅里叶的做法见<a href="../../../variants/claude-code/fourier/">傅里叶变换</a>。</p>
+    <p class="explain" data-i18n-html="x5p1">例如 1/(1+x²)：在 0 处展开的 10 次泰勒多项式，在 x = 0.5 处误差只有约 0.0002，到 x = 2 处却给出 −819，真值是 0.2。用下面两个滑杆比一比两种拼法。</p>
+    <div class="stage"><canvas id="c7" height="300" role="img" data-i18n-aria="c7a" aria-label="1/(1+x²) 在 −π 到 π 之间的两种近似"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lgLor7">1/(1+x²)</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgT7">泰勒多项式</span></span><span class="lg"><span class="sw sw-cut"></span><span data-i18n="lgF7">傅里叶部分和</span></span></p>
+<div class="controls">
+<label><span data-i18n="ntSlider">泰勒多项式的次数</span><output id="nt7v"></output><input id="nt7" type="range" min="0" max="20" step="2" value="4"></label>
+<label><span data-i18n="nfSlider">傅里叶的余弦项数</span><output id="nf7v"></output><input id="nf7" type="range" min="0" max="12" step="1" value="2"></label>
+</div>
+<p class="readout" id="r7" aria-live="polite"></p>
+    <p class="hint" data-i18n="x5p3">先加泰勒的次数：中间越来越准，|x| &gt; 1 的地方越来越离谱。再加傅里叶的项数：整段一起变准，中间反而不如泰勒精确。</p>
+    <p class="explain" data-i18n-html="x5p2">傅里叶的做法见<a href="../../../variants/claude-code/fourier/">傅里叶变换</a>。</p>
   </div>
 </section>
 
@@ -181,6 +201,7 @@
 <a class="xlink" href="../../../math/calculus/newton-method/#step0" data-i18n="lk2">牛顿法：用切线（一次泰勒多项式）找根 →</a>
 <a class="xlink" href="../../../math/calculus/limits-epsilon/#step4" data-i18n="lk3">极限：数列的 ε–N 定义（「收敛」的严格说法）→</a>
 <a class="xlink" href="../../../signal/transforms/fourier/#step5" data-i18n="lk4">傅里叶变换：频谱视角（整体近似，与泰勒的局部近似对照）→</a>
+<a class="xlink" href="../../../math/algebra/exponents-logarithms/" data-i18n="lk5">指数与对数（eˣ 和 ln x 从哪里来）→</a>
 </div>
   </div>
 </section>

@@ -32,7 +32,7 @@ nav0: "Formula"
 k0: "Formula"
 :::
 
-A **Taylor series** writes a function as a polynomial. Near a point a, f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …, and the k-th coefficient is **f⁽ᵏ⁾(a)/k!**. With a = 0 it is also called a **Maclaurin series** (<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>). Keep only the first few terms and you have an approximation. {#x0p1 .explain}
+A **Taylor series** writes a function as a polynomial. Near a point a, f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …, and the k-th coefficient is **f⁽ᵏ⁾(a)/k!** (k! is k factorial, 1·2·…·k, and f⁽ᵏ⁾ is the k-th derivative). With a = 0 it is also called a **Maclaurin series** (<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>). Keep only the first few terms and you have an approximation. {#x0p1 .explain}
 
 **Worked example: sin 0.5.** The series of sin x is x − x³/3! + x⁵/5! − …, which gives 0.5 − 0.020833 + 0.000260 = **0.479427**. The true value is 0.479426, so three terms are right to five decimal places. {#x0p2 .explain}
 
@@ -54,7 +54,7 @@ clear2: "Clear grey traces"
 What to try: press play, or drag n up from 1. Each new odd degree pushes the band out by roughly 0.65–0.75 on each side (±0.39 at n = 1, ±5.50 at n = 15); even degrees change nothing. Outside the band Pₙ shoots off the plot: the top power always overwhelms the bounded sin x eventually. So any fixed n is good only on a finite stretch, but the stretch grows with n, and for sin x it has no upper limit. {#s2hint .hint i18n=text}
 
 ::: strings
-s2readout: "{prog}n = {n}: for |x| ≤ {r}, Pₙ stays within 0.01 of sin x everywhere. {same}"
+s2readout: "{prog}n = {n}: for |x| ≤ {r}, Pₙ stays within 0.01 of sin x everywhere. At x = 1.5: Pₙ = {v}, sin 1.5 = {sv}, error {e}. {same}"
 s2progress: "degree {c}/{N} · "
 s2same: "sin x has no even-degree terms, so P{nb} and P{mb} are the same polynomial."
 :::
@@ -78,7 +78,7 @@ x1t1r2c: "every x"
 x1t1r3c: "every x"
 :::
 
-Series and intervals are from <a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series" rel="noopener">OpenStax</a>. In the last row, if r is a whole number (0, 1, 2, …) the series is finite and holds for every x. For another centre, replace x by x − a and take the derivatives at a: about 1, for example, ln x = (x − 1) − (x − 1)²/2 + …. {#x1p2 .explain}
+“Converges” means that adding more terms brings the sum closer to the true value; see <a href="#step2">radius of convergence</a>. Series and intervals are from <a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series" rel="noopener">OpenStax</a>. In the last row, if r is a whole number (0, 1, 2, …) the series is finite and holds for every x. For another centre, replace x by x − a and take the derivatives at a: about 1, for example, ln x = (x − 1) − (x − 1)²/2 + …. {#x1p2 .explain}
 
 ## How do you find the coefficients, and why divide by k!? {#step3 h2=h3t pre=1}
 
@@ -92,7 +92,7 @@ k3: "Coefficients"
 
 Differentiate k times, put in the centre, divide by k!. The k! is there because differentiating xᵏ k times produces a factor of k!, which has to be cancelled. {#x3p1 .explain}
 
-Differentiate P(x) = c₀ + c₁x + … + c₈x⁸ k times and set x = 0. Terms of degree below k have already become 0; terms of degree above k still carry a factor of x, so they vanish at 0 too; only cₖxᵏ leaves a constant, **k!·cₖ** (k factorial, 1·2·…·k, with 0! = 1). For that to equal the function’s k-th derivative f⁽ᵏ⁾(0), the only choice is **cₖ = f⁽ᵏ⁾(0) / k!**. The polynomial built this way is the **degree-n Taylor polynomial** Pₙ of f at 0; keep adding terms forever and you get the **Taylor series**. The bars show c₀ to c₈; the row of tiles below lists what each term leaves at 0 after k derivatives. {#s1e .explain}
+Differentiate P(x) = c₀ + c₁x + … + c₈x⁸ k times and set x = 0. Terms of degree below k have already become 0; terms of degree above k still carry a factor of x, so they vanish at 0 too; only cₖxᵏ leaves a constant, **k!·cₖ** (with 0! = 1). For that to equal the function’s k-th derivative f⁽ᵏ⁾(0), the only choice is **cₖ = f⁽ᵏ⁾(0) / k!**. The polynomial built this way is the **degree-n Taylor polynomial** Pₙ of f at 0; keep adding terms forever and you get the **Taylor series**. The bars show c₀ to c₈; the row of tiles below lists what each term leaves at 0 after k derivatives. {#s1e .explain}
 
 ::: html step3-2
 fnPick: "Choose a function"
@@ -180,7 +180,28 @@ k2: "Radius"
 
 It is the distance from the centre to the nearest bad point (singularity). For 1/(1−x) that is x = 1, so about 0 the radius is 1, and beyond it more terms make things worse. eˣ, sin x and cos x have no bad points and converge for every x. {#x2p1 .explain}
 
-Keep adding terms to a Taylor polynomial forever and you have the Taylor series. It **converges** if more terms bring you closer to the true value. How far from the centre that works is set by a distance R, the **radius of convergence**: the series converges where |x − a| < R and diverges (terms keep growing) where |x − a| > R. Here the centre a is adjustable too: the polynomial becomes Σ cₖ(x − a)ᵏ with cₖ = f⁽ᵏ⁾(a)/k!. On the real line 1/(1+x²) has no breaks at all, but let x be a **complex number** (a point in the plane: real part across, imaginary part up) and the denominator 1 + x² is zero at x = ±i ([[complex-numbers#step1|Complex numbers: numbers as points in the plane]]). A theorem of complex analysis says R is the distance from the centre to the nearest such **singularity** (a point where the function is undefined or blows up), so R = √(1 + a²). The second plot is the complex plane and the green disc is where the series converges; the stretch it cuts out of the real axis is exactly the green band in the first plot. {#s4e .explain}
+Start with four functions. The lower plot shows the error on a log scale (neighbouring lines are a factor 10⁴ apart); pink dashed lines mark the ends of the range where the series converges. {#x2p2 .explain}
+
+::: html step2-3
+c6a: "The function and its degree-n Taylor polynomial"
+c6b: "Error |f(x) − Pₙ(x)| (log scale)"
+lgF6: "function"
+lgP6: "degree-n Taylor polynomial; below: its error"
+lgR6: "ends of the range of convergence"
+nSlider6: "Degree n"
+aSlider6: "Centre a"
+:::
+
+What to try: choose 1/(1−x) and drag n from 4 to 20. Between the dashed lines the whole error curve sinks; outside them it rises. The dashed lines are where the direction flips. Switch to sin x: no dashed lines, and the error sinks everywhere. Back to 1/(1−x), move the centre a: the bad point x = 1 stays put, and the closer you are to it, the narrower the range. {#x2p3 .hint i18n=text}
+
+::: strings
+s6readout: "Centre a = {a}, radius of convergence {R}, range {lo} to {hi}. n = {n}: error {e1} at x = {x1} (inside), {e2} at x = {x2} (outside)."
+s6readoutInf: "Centre a = {a}: converges for every x. n = {n}: error {e1} at x = {x1}, {e2} at x = {x2}."
+:::
+
+A function can have a radius of convergence without a bad point on the real line {#x2h4 .sub tag=h3 i18n=text}
+
+The **radius of convergence** R says how far from the centre this works: the series converges where |x − a| < R and diverges (terms keep growing) where |x − a| > R. Here the centre a is adjustable too: the polynomial becomes Σ cₖ(x − a)ᵏ with cₖ = f⁽ᵏ⁾(a)/k!. On the real line 1/(1+x²) has no breaks at all, but let x be a **complex number** (a point in the plane: real part across, imaginary part up) and the denominator 1 + x² is zero at x = ±i ([[complex-numbers#step1|Complex numbers: numbers as points in the plane]]). A theorem of complex analysis says R is the distance from the centre to the nearest such **singularity** (a point where the function is undefined or blows up), so R = √(1 + a²). The second plot is the complex plane and the green disc is where the series converges; the stretch it cuts out of the real axis is exactly the green band in the first plot. {#s4e .explain}
 
 ::: html step2-2
 c4a: "On the real line: 1/(1+x²) and its degree-n Taylor polynomial"
@@ -191,18 +212,21 @@ lgDisk: "convergence region |x − a| < R"
 lgPole: "singularities ±i"
 aSlider: "centre a"
 nSlider4: "degree n"
-quizPrompt: "Think: why does the Taylor series of 1/(1+x²) about 0 fail to converge at x = 1.5?"
-quizA: "The function is not differentiable at x = 1.5"
-quizB: "The denominator is zero at ±i in the complex plane, distance 1 from the centre, and 1.5 > 1"
-quizC: "Not enough terms yet; at 100 terms it will converge"
-check: "Check"
 :::
 
 What to try: keep a = 0 and drag n from 0 to 40. Inside the band (−1 to 1) the cyan curve settles onto the white one; outside it whips up and down and drifts further away, and the readout shows the inside error falling while the outside error grows. Then drag a to 2: the disc grows (radius √5 ≈ 2.24) and the green band widens and shifts right. Nothing on the real line explains this; the reason lives in the complex plane. {#s4hint .hint i18n=text}
 
+::: html step2-4
+quizPrompt: "Quick check: expand 1/(1−x) about a = −1 instead. Where does the series converge?"
+quizA: "−1 < x < 1"
+quizB: "−3 < x < 1"
+quizC: "every x"
+check: "Check"
+:::
+
 ::: strings
-correct: "Right. The radius is set by the nearest singularity to the centre, whether or not the function looks smooth on the real line. 1.5 is outside the disc, so the terms keep growing."
-wrong: "Look again: on the real line this function is differentiable everywhere. Drag n and watch whether the error at x = 1.5 shrinks or grows, then look at the disc in the complex plane."
+correct: "Right. The only singularity is x = 1, at distance 2 from the centre −1, so it converges for −3 < x < 1."
+wrong: "Look again: find the bad point of 1/(1−x), then measure how far it is from the centre −1."
 s4readout: "Centre a = {a}: the nearest singularities ±i are R = √(1+a²) = {R} away, so the interval of convergence is ({lo}, {hi}). At n = {n}: inside, at x = a + 0.8R = {xin}, the error is {ein}; outside, at x = a + 1.2R = {xout}, it is {eout}."
 :::
 
@@ -270,7 +294,24 @@ x5t1r5b: "computing values, small-angle formulas, error analysis"
 x5t1r5c: "sound, images, periodic signals"
 :::
 
-Take 1/(1+x²). Its degree-10 Taylor polynomial about 0 is off by only about 0.0002 at x = 0.5, yet at x = 2 it gives −819, where the true value is 0.2. For Fourier’s way, see [[fourier|the Fourier transform]]. {#x5p2 .explain}
+Take 1/(1+x²). Its degree-10 Taylor polynomial about 0 is off by only about 0.0002 at x = 0.5, yet at x = 2 it gives −819, where the true value is 0.2. Compare the two methods with the sliders below. {#x5p1 .explain}
+
+::: html step5-3
+c7a: "Two approximations of 1/(1+x²) from −π to π"
+lgLor7: "1/(1+x²)"
+lgT7: "Taylor polynomial"
+lgF7: "Fourier partial sum"
+ntSlider: "Degree of the Taylor polynomial"
+nfSlider: "Number of cosine terms (Fourier)"
+:::
+
+First raise the Taylor degree: the middle gets better and better, while everything beyond |x| = 1 goes wild. Then add Fourier terms: the whole range improves together, though the middle never gets as exact as Taylor’s. {#x5p3 .hint i18n=text}
+
+::: strings
+s7readout: "At x = {x} (true value {tv}): error {te} for the degree-{n} Taylor polynomial, {fe} for the Fourier sum with cosine terms: {m}. Taylor’s error at x = 0.3 is {c}; Fourier’s largest error over the whole range is {w}."
+:::
+
+ For Fourier’s way, see [[fourier|the Fourier transform]]. {#x5p2 .explain}
 
 ## Common questions about Taylor series {#step8 h2=h8t pre=1}
 
@@ -321,4 +362,5 @@ lk1: "Derivative: a slope at every point (the f⁽ᵏ⁾ behind each cₖ) →"
 lk2: "Newton’s method: root-finding with a tangent, the degree-1 Taylor polynomial →"
 lk3: "Limits: the ε–N definition for sequences (what “converges” means precisely) →"
 lk4: "Fourier transform: the spectrum view (global approximation, the counterpart to Taylor’s local one) →"
+lk5: "Exponents and logarithms (where eˣ and ln x come from) →"
 :::
