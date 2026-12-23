@@ -1,10 +1,10 @@
 'use strict';
-// Seismic waves (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Seismic waves core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const both = (key, s, s2 = s) => { ok(STRINGS.zh[key].includes(s), `zh.${key} quotes ${s}`); ok(STRINGS.en[key].includes(s2), `en.${key} quotes ${s2}`); };
@@ -82,13 +82,22 @@ ok(matches >= 1 && matches <= 6, 'only a narrow band of radii matches within 0.5
 // ---- finale ----
 for (const l of ['zh', 'en']) { ok(STRINGS[l].s6fin.includes('8.4') && STRINGS[l].s6fin.includes('101°') && STRINGS[l].s6fin.includes('3480'), 'finale numbers'); ok(STRINGS[l].formula.includes('8.4'), 'formula'); }
 
+// ---- added at this address: worked trace, magnitudes, travel times ----
+near(M.arrivals(200).tP, 33, 0.5, 'P at 200 km'); near(M.arrivals(200).tS, 57, 0.5, 'S at 200 km'); near(24 * M.kmPerSecond, 200, 2, '24 s is about 200 km'); near(M.arrivals(100).tS, 29, 0.5, 'S at 100 km'); both('fa3', '29');
+{ const sup = { '⁰': 0, '¹': 1, '²': 2, '³': 3, '⁴': 4, '⁵': 5, '⁶': 6, '⁷': 7, '⁸': 8, '⁹': 9 }, tnt = [480, 15000, 480000, 15e6, 480e6];
+  for (let m = 5; m <= 9; m++) { const E = 10 ** (1.5 * m + 4.8), [a, b] = STRINGS.en['mg' + (m - 4) + 'c'].split(' × 10'); near(Number(a) * 10 ** Number([...b].map(c => sup[c]).join('')) / E, 1, 0.02, 'energy M' + m); near(tnt[m - 5] / (E / 4.184e9), 1, 0.02, 'TNT M' + m); }
+  const FP = M.fan('P', M.RCMB, { n: 1500 }), FS = M.fan('S', M.RCMB, { n: 1500 });
+  [30, 60, 90, 120, 180].forEach((d, i) => { const a = M.firstArrivals(d, FP, FS), r = 'tt' + (i + 1), n = k => Number(STRINGS.en[k].match(/([\d.]+) (?:min|km)/)[1]);
+    near(n(r + 'b'), d * Math.PI / 180 * M.RE, 1, 'ground distance'); near(n(r + 'c'), (a.P || a.PKP) / 60, 0.051, 'P time ' + d);
+    if (d <= 90) { near(n(r + 'd'), a.S / 60, 0.051, 'S time'); near(n(r + 'e'), (a.S - a.P) / 60, 0.051, 'S − P'); } else ok(a.P === null && a.S === null, 'no direct waves at ' + d); }); }
+
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(Object.keys(STRINGS.zh).filter(k => STRINGS.zh[k] === STRINGS.en[k] && /^(s0lg[PS]|s4lg|s4arr)/.test(k)));
-for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(NEUTRAL.has(k) || /^[a-z]{2}\d+[a-g]$/.test(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left chart|right chart|left panel|right panel/i.test(v), `no left/right chart wording in ${l}.${k}`);
 
@@ -99,7 +108,7 @@ for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !==
 for (const m of app.matchAll(/'(s3via[A-Za-z]+|s5(?:bigger|smaller)|mode(?:No|Outer|Full))'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['r0', 'r1', 'r2', 'r3', 'r4', 'r5', 'd0', 'play0', 'ex1', 'ey1', 'dl1', 'i2', 'i3', 'modeNo', 'modeOuter', 'modeFull', 'st4', 'rc5']) ok(html.includes(`id="${id}"`), 'control ' + id);
 ok(!html.includes('canvas-label-guard') && !app.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder + stylesheet');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) {
@@ -108,8 +117,6 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../earth/geo/seismic-waves/index.html')), 'comparison link target exists');
-ok(html.includes('href="../../../earth/geo/seismic-waves/"'), 'comparison link');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS seismic-waves core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

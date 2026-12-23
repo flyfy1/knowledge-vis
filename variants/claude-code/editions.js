@@ -816,11 +816,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "seismic-waves",
-  "original": "seismic-waves",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "sequences-series",
   "original": "sequences-series",
   "model": "claude-opus-5-5"

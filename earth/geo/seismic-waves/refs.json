@@ -3,14 +3,19 @@
  "page": "seismic-waves",
  "refs": [
   {
-   "from": "s1e",
-   "to": "plate-tectonics",
-   "anchor": "step1"
+   "from": "s0e",
+   "to": "sound-waves",
+   "anchor": "step4"
   },
   {
    "from": "s2e",
    "to": "reflection-refraction",
    "anchor": "step2"
+  },
+  {
+   "from": "fa5",
+   "to": "sound-waves",
+   "anchor": null
   }
  ],
  "backlinks": [
@@ -46,6 +51,15 @@
     {
      "from": "step6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
     }
    ]
   }

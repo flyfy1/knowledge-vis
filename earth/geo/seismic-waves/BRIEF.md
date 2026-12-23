@@ -58,3 +58,12 @@
 纯静态零依赖；读数全部由 app.js 中的纯函数按当前参数实时计算（探针独立手算核对）；中英文字典键集一致；canvas 文字经 t()；DPR/resize 幂等；播放类控件可重放、减弱动态时直接显示终态、页面隐藏时停止。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (rays traced shell by shell through a PREM-like Earth, P and S shadow zones with and without a core, the core radius inferred from the shadow), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: magnitude and energy (now a table) and reading a seismogram (a worked trace and an exercise, app.js draw8). New: a direct answer, a table of P, S, Love and Rayleigh waves (people search for 'L waves'), travel times from the model, questions.
+Corrected: Lehmann inferred an inner core in 1936; that it is solid was shown later.
+Anchors: 0 kinds of wave and S − P, 1 epicentre, 2 bending, 3 P shadow and the liquid outer core, 4 magnitude, 5 reading a trace, 6 S shadow and travel times, 7 sizing the core, 8 summary, 9 questions. Shown in the order 0, 1, 5, 4, 2, 3, 6, 7, 9, 8 without step numbers.
+Sources opened: OpenStax University Physics 17.2 (speeds, S waves and the liquid core), Michigan Tech (body and surface waves). The USGS page on magnitude could only be read through a search summary (tenfold amplitude, about 32 times the energy).

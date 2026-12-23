@@ -2322,18 +2322,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/gravity-orbits/index.html"
     },
-    "cc-seismic-waves": {
-      "developer": "Claude Code",
-      "edition": "claude-code-seismic-waves-20261109",
-      "kind": "original",
-      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《地震波探地心 · 地核是被波“照”出来的》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Seismic Waves · The Core Was “Lit Up” by Waves"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/seismic-waves/index.html"
-    },
     "cc-dna-replication": {
       "developer": "Claude Code",
       "edition": "claude-code-dna-replication-20261109",
@@ -5060,6 +5048,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (55c508012dbbe2a21fea8ee3f9b2814241442d26, variants/claude-code/sound-waves/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which took over beats, the hearing range and thunder from the earlier lesson by Claude Sonnet, kept its anchors and added a worked example, tables and questions; self-checked, no independent review yet",
       "path": "physics/waves/sound-waves/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "seismic-waves": {
+      "developer": "Claude Code",
+      "edition": "claude-code-seismic-waves-20261223",
+      "kind": "original",
+      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (b671cf3df6062cd1c087e9497080adf9119b484e, variants/claude-code/seismic-waves/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which rewrote the magnitude section and the seismogram exercise of the earlier lesson by Claude Sonnet and added surface waves, tables, a worked trace and questions; self-checked, no independent review yet",
+      "path": "earth/geo/seismic-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     }
