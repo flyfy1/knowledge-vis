@@ -5458,6 +5458,21 @@
       "path": "language/change/how-a-home-language-gets-lost/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-consciousness-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-consciousness-is-20261223",
+      "kind": "original",
+      "sourceRevision": "4a43bf9bc1e304be64f88fd22eaf80c67c62188f",
+      "previousSourceRevision": "4a43bf9bc1e304be64f88fd22eaf80c67c62188f",
+      "scope": {
+        "zh": "整篇长文从零编写：“意识”这个词是什么意思？；什么是意识的难问题？；怎么用实验研究意识？；没看见的东西，也会影响你吗？盲视和掩蔽；大脑比你先做决定吗？里贝特实验；意识的主要理论有哪些？；整合信息理论是什么？Φ 怎么算；两个对手理论面对面检验，结果怎样？；意识只是大脑活动吗？二元论、泛心论和错觉论；没有反应的病人，会不会还有意识？；动物有意识吗？人工智能会有意识吗？；看到“科学家解开意识之谜”，该问哪五个问题？",
+        "en": "Whole essay written from scratch: What does “consciousness” mean?; What is the hard problem of consciousness?; How can you study consciousness in an experiment?; Can you respond to something you never saw? Blindsight and masking; Does your brain decide before you do? The Libet experiment; What are the main theories of consciousness?; What is integrated information theory? Computing Φ; Two rival theories, one experiment: who won?; Is consciousness just brain activity? Dualism, panpsychism, illusionism; Can an unresponsive patient be aware?; Are animals conscious? Can AI be conscious?; “Scientists solve the mystery of consciousness”: five questions to ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/mind/what-consciousness-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

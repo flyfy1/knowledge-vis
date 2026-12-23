@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1803,
-    "edges": 3147,
+    "nodes": 1810,
+    "edges": 3159,
     "trails": 14,
     "questions": 124,
-    "fragments": 361
+    "fragments": 362
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -13347,6 +13347,67 @@
       ]
     },
     {
+      "concept": "neural-correlates-of-consciousness",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "global-workspace-ignition",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "mind-body-positions",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "machine-consciousness-question",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "consciousness-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "divorce-prediction-crossvalidation",
       "page": "overfitting",
       "taughtBy": [
@@ -21934,10 +21995,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3894128,
+  "sizeBytes": 3907194,
   "questionsBytes": 173006,
-  "combinedBytes": 4067134,
-  "indexBytes": 72192,
+  "combinedBytes": 4080200,
+  "indexBytes": 72473,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214436,
@@ -21951,8 +22012,8 @@
     "systems.nodes": 45956,
     "systems.edges": 138299,
     "systems.questions": 21577,
-    "measurement.nodes": 61837,
-    "measurement.edges": 240385,
+    "measurement.nodes": 66743,
+    "measurement.edges": 246235,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
@@ -21964,10 +22025,10 @@
     "earth.edges": 103501,
     "earth.questions": 6822,
     "computing.nodes": 515751,
-    "computing.edges": 489252,
+    "computing.edges": 489744,
     "computing.questions": 2766,
     "society.nodes": 372013,
-    "society.edges": 528078,
+    "society.edges": 528559,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -21977,7 +22038,7 @@
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 2917,
+    "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
@@ -21988,7 +22049,7 @@
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3372,
+    "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
@@ -22001,7 +22062,7 @@
     "titles.zh.waves": 3150,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 2917,
+    "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
@@ -22012,7 +22073,7 @@
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3372,
+    "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
@@ -22024,5 +22085,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 99647
+  "upfrontBytes": 99928
 }

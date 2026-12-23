@@ -208,6 +208,15 @@
    ]
   },
   {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {

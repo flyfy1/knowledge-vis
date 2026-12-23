@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s2e",
+   "to": "what-consciousness-is",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch10"
@@ -79,6 +84,19 @@
     {
      "from": "ch10",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

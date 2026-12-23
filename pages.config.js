@@ -180,7 +180,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
   ],
   "philosophy": [
-    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } }
+    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } },
+    { id: "mind", name: { zh: "心智", en: "Mind" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -392,6 +393,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-negotiation-works",
   "how-gps-finds-you",
   "how-a-home-language-gets-lost",
+  "what-consciousness-is",
   "scarcity-moves"
 ];
 
@@ -3101,6 +3103,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "what-consciousness-is",
+    title: { zh: "意识是什么：几种理论，以及人工智能会不会有意识", en: "What Is Consciousness? The Hard Problem, the Main Theories, and AI" },
+    desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
+    tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
   },
   {
     slug: "how-arguments-work",

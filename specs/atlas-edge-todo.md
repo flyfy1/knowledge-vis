@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2677 linked page pairs · 1706 covered by an atlas edge · 14 with no concept on one side · **957 to do**.
+2690 linked page pairs · 1714 covered by an atlas edge · 14 with no concept on one side · **962 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2935,6 +2935,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
 
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `what-sleep-does#ch3` → `what-consciousness-is#ch1`: rem-vs-deep-sleep → ?
+
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
 - `what-sleep-does#ch4` → `frequency-response#step5`: ? → resonance
@@ -3482,6 +3486,18 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `what-consciousness-is#ch1` → `what-sleep-does#ch3`: ? → rem-vs-deep-sleep
+
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 颜色到底是什么 / What Colour Is
+
+- `what-consciousness-is#ch3` → `what-colour-is#ch1`: neural-correlates-of-consciousness → cone-response-trichromacy
+
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
+
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 
 - `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
@@ -3685,6 +3701,10 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `how-the-brain-divides-its-work#ch7` → `what-consciousness-is#ch4`
 
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
 

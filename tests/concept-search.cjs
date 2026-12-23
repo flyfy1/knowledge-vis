@@ -1487,6 +1487,17 @@ chapters.push(
   ['语言竞争模型', 'why do languages die', HOMELANG + '#ch9'],
   ['怎样让孩子保住母语', 'heritage language maintenance', HOMELANG + '#ch10'],
 );
+// what-consciousness-is (2026-12-23, philosophy/mind).
+const CONSCIOUS = 'philosophy/mind/what-consciousness-is/';
+chapters.push(
+  ['意识的难问题', 'hard problem of consciousness', CONSCIOUS + '#ch2'],
+  ['盲视', 'blindsight', CONSCIOUS + '#ch3'],
+  ['全局工作空间理论', 'global workspace theory', CONSCIOUS + '#ch6'],
+  ['整合信息理论', 'integrated information theory', CONSCIOUS + '#ch7'],
+  ['对抗式合作', 'Cogitate consortium', CONSCIOUS + '#ch8'],
+  ['身心问题', 'mind-body problem', CONSCIOUS + '#ch9'],
+  ['AI 有意识吗', 'can AI be conscious', CONSCIOUS + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

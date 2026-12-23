@@ -81,6 +81,6 @@ const heun = ({ left, right, fatigue, noise, T }) => {
   ok('same keys in both languages', Object.keys(Z).sort().join() === Object.keys(E).sort().join());
   const V = ['ch6.gwt', 'ch6.rpt', 'ch6.hot', 'ch6.pp', 'ch7.iit', 'ch9.phy', 'ch9.dua', 'ch9.pan', 'ch9.ill'], len = (L, k) => String(L[k] || '').replace(/<[^>]+>/g, '').length;
   for (const [nm, L] of [['zh', Z], ['en', E]]) { for (const v of V) ok(`${nm} ${v}: best case and objection`, len(L, v + '.pro') > 30 && len(L, v + '.con') > 30, `${len(L, v + '.pro')} ${len(L, v + '.con')}`); const s = V.map(v => len(L, v + '.con') / len(L, v + '.pro')); ok(nm + ': no view has an objection more than three times its best case, or the reverse', s.every(x => x < 3 && x > 1 / 3), s.map(x => x.toFixed(1)).join()); }
-  ok('no registrar field', !('status' in PJ)); ok('no first person in English', !/\b(I|I’m|I’ve|my)\b/.test(Object.keys(E).filter(k => !/^(ch4\.ok|footer|dg\.)/.test(k)).map(k => String(E[k]).replace(/“[^”]*”/g, '')).join(' ')), (Object.keys(E).filter(k => /\b(I|I’m|I’ve|my)\b/.test(String(E[k]).replace(/“[^”]*”/g, '')))).join());
+  ok('page is live', PJ.status === 'live'); ok('no first person in English', !/\b(I|I’m|I’ve|my)\b/.test(Object.keys(E).filter(k => !/^(ch4\.ok|footer|dg\.)/.test(k)).map(k => String(E[k]).replace(/“[^”]*”/g, '')).join(' ')), (Object.keys(E).filter(k => /\b(I|I’m|I’ve|my)\b/.test(String(E[k]).replace(/“[^”]*”/g, '')))).join());
 }
 console.log(`${n - fails}/${n} model checks passed`); process.exit(fails ? 1 : 0);

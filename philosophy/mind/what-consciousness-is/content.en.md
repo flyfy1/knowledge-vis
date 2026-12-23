@@ -60,7 +60,7 @@ n: no
 m: it varies
 :::
 
-Sleep shows how the two separate. People woken from rapid-eye-movement sleep can usually describe a dream, and people woken from other stages can often describe something too. The details are in <a href="../../../health/body/what-sleep-does/#ch3">Stages of Sleep, Chapter 3</a>.
+Sleep shows how the two separate. People woken from rapid-eye-movement sleep can usually describe a dream, and people woken from other stages can often describe something too. The details are in [[what-sleep-does#ch3|Stages of Sleep, Chapter 3]].
 
 Whether the second and third meanings can come apart is where the argument starts. Some think that once something is available to the whole brain, the feeling is already there and nothing is left over. Others think that you feel more than you can report. Keep the distinction in mind, because Chapter 6 depends on it.
 
@@ -92,7 +92,7 @@ n: Does the right need its own explanation?
 
 Those who think the problem is real often ask you to imagine a perfect physical copy of yourself that says and does everything you do but feels nothing inside. Philosophers call it a **zombie**, which has nothing to do with the films. If such a thing even makes sense, then the physical facts alone do not seem to guarantee feeling.
 
-Opponents attack one step in that reasoning: being able to imagine something does not make it possible. People could once imagine that water was not H₂O, and yet water is H₂O. That is the difference between a valid argument and one whose premises are true, covered in <a href="../../reasoning/how-arguments-work/#ch2">Logical Fallacies and Valid vs Sound Arguments, Chapter 2</a>. The skeleton of the argument is fine. The fight is over a premise.
+Opponents attack one step in that reasoning: being able to imagine something does not make it possible. People could once imagine that water was not H₂O, and yet water is H₂O. That is the difference between a valid argument and one whose premises are true, covered in [[how-arguments-work#ch2|Logical Fallacies and Valid vs Sound Arguments, Chapter 2]]. The skeleton of the argument is fine. The fight is over a premise.
 
 Others say that the hard problem only looks hard, and will fade as the easy ones are solved. In a 2020 survey of philosophers, mostly from North America, Europe and Australasia, 62% accepted or leaned towards there being a hard problem, and 30% towards there not being one.
 
@@ -221,7 +221,7 @@ The dispute is over what these people mean when they say they saw nothing.
 
 ### Split brains {#h.split .sub3}
 
-When the main connection between the two halves of the brain is cut, the half that speaks often cannot say what the other half saw. The classic reading is that one head now holds two streams of consciousness. New tests of two patients, published in 2017, came out differently, and in 2020 a review written jointly by both sides agreed that the evidence does not yet settle it. The figures and both readings are in <a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch7">Parts of the Brain and What They Do, Chapter 7</a>.
+When the main connection between the two halves of the brain is cut, the half that speaks often cannot say what the other half saw. The classic reading is that one head now holds two streams of consciousness. New tests of two patients, published in 2017, came out differently, and in 2020 a review written jointly by both sides agreed that the evidence does not yet settle it. The figures and both readings are in [[how-the-brain-divides-its-work#ch7|Parts of the Brain and What They Do, Chapter 7]].
 
 What the experiments show is that **report** and **performance** can come apart. “So nothing was felt” is an interpretation, not a measurement. Every dispute in this chapter turns on that step. {.take}
 
@@ -408,7 +408,7 @@ Four things are worth noticing. First, in the paper’s example A and B together
 
 The formula itself keeps changing. For one small network, three exclusive-or gates, the documentation of the PyPhi software gives 1.875 under the third version of the theory, which defined the quantity differently, 1.5 under the 2023 version, and 0 once a condition added in 2026 is included. The lab shows a similar drop in another network. Choose the ring, switch versions, and the value for all three goes from {=ch7.ring23} to {=ch7.ring26}.
 
-In 2023 more than a hundred researchers signed an open letter. It said that press reports had oversold the theory, that recent experiments had not tested its core, and that until the theory as a whole can be tested the label “pseudoscience” should apply. Some researchers objected to the label itself. David Chalmers compared it to “dropping a nuclear bomb over a regional dispute”. In 2025 both sides wrote again in *Nature Neuroscience*. The critics said that the core claims cannot be tested even in principle, while calling work inspired by the theory on the complexity of brain activity “assuredly scientific”. Tononi and colleagues replied under the title “Consciousness or pseudo-consciousness? A clash of two paradigms”. (Only the title was available for this page.) Their answer to the worry about testing had been given in 2015: check a theory first where we can check it, on our own waking, sleep and anaesthesia, and only then extend it to cases that cannot be tested directly. For how that label works, and why it is hard to apply, see <a href="../../reasoning/how-science-decides/#ch7">What Is Falsifiability?, Chapter 7</a>.
+In 2023 more than a hundred researchers signed an open letter. It said that press reports had oversold the theory, that recent experiments had not tested its core, and that until the theory as a whole can be tested the label “pseudoscience” should apply. Some researchers objected to the label itself. David Chalmers compared it to “dropping a nuclear bomb over a regional dispute”. In 2025 both sides wrote again in *Nature Neuroscience*. The critics said that the core claims cannot be tested even in principle, while calling work inspired by the theory on the complexity of brain activity “assuredly scientific”. Tononi and colleagues replied under the title “Consciousness or pseudo-consciousness? A clash of two paradigms”. (Only the title was available for this page.) Their answer to the worry about testing had been given in 2015: check a theory first where we can check it, on our own waking, sleep and anaesthesia, and only then extend it to cases that cannot be tested directly. For how that label works, and why it is hard to apply, see [[how-science-decides#ch7|What Is Falsifiability?, Chapter 7]].
 
 Don’t read the numbers in the lab as an “amount of consciousness”. These are three switches. The work grows explosively with the number of units, and the software’s documentation puts the practical limit for a full exact analysis at about 10 to 12. Nobody has computed φ for a human brain, and no known method could. {.take}
 
@@ -448,7 +448,7 @@ The two sides read this differently, and the paper’s supplement prints a reply
 
 The neutral authors add cautions of their own. Only 12 of the implanted electrodes were in the earliest visual areas, so synchrony may have been missed. Measurements from outside the head mix signals from different places. And because every picture was clearly visible, the experiment tested how conscious content is held, not how conscious differs from unconscious. The authors chose this on purpose, and Dehaene counts it as a weakness.
 
-This does not mean that both theories have been refuted. A theory can keep its core and change its details. When such repairs are reasonable, and when they are an excuse, is the subject of <a href="../../reasoning/how-science-decides/#ch6">What Is Falsifiability?, Chapter 6</a>.
+This does not mean that both theories have been refuted. A theory can keep its core and change its details. When such repairs are reasonable, and when they are an excuse, is the subject of [[how-science-decides#ch6|What Is Falsifiability?, Chapter 6]].
 
 The biggest gain may be the method. Both sides had committed themselves beforehand, so the failed predictions stay on record, whatever either side says afterwards. Another collaboration, called INTREPID, is comparing integrated information with two versions of predictive processing in the same way. When this page was written, in December 2026, a search found no published main results from it. {.take}
 
