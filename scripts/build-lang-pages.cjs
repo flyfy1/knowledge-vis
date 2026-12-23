@@ -393,6 +393,7 @@ function build(root) {
   let links = 0;
   (function mirror(rel) {
     const from = path.join(root, rel), to = path.join(root, EN_DIR, rel);
+    fs.mkdirSync(to, {recursive: true}); // a redirect page's directory holds no generated page
     for (const entry of fs.readdirSync(from, {withFileTypes: true})) {
       if ((rel === '' && entry.name === EN_DIR) || omitted(root, from, entry.name) || /\.(md|cjs|sh)$/.test(entry.name)) continue; // solution.py stays: lessons link to it
       const child = rel ? rel + '/' + entry.name : entry.name;

@@ -91,11 +91,11 @@ try {
     const R = json(root, 'site-registry.json').pages['fixture-target'];
     ok(R.href === 'variants/claude-code/fixture-target/' && R.editions['claude-code'] && !R.pinnedBy, 'site-registry.json: editions and where page links go');
 
-    // a retired edition: its index.html is a redirect page, so the page has no edition and links stay canonical
+    // a retired edition: its index.html is a redirect page, so the page has no edition; without editions the registry gives no href and links go to its path
     const lesson = read(root, VARIANT);
     write(root, VARIANT, '<!DOCTYPE html>\n<html><head><meta http-equiv="refresh" content="0; url=../../../demo/basics/fixture-target/"></head></html>\n');
     eq(ED.redirectTarget(path.join(root, VARIANT)), '../../../demo/basics/fixture-target/', 'the redirect target is read from the page');
-    ok(reg(root).code === 0 && !('editions' in rowsOf(root)['fixture-target']) && json(root, 'site-registry.json').pages['fixture-target'].href === 'demo/basics/fixture-target/', 'a retired edition is not an edition');
+    ok(reg(root).code === 0 && !('editions' in rowsOf(root)['fixture-target']) && !json(root, 'site-registry.json').pages['fixture-target'].editions && !json(root, 'site-registry.json').pages['fixture-target'].href, 'a retired edition is not an edition');
     write(root, VARIANT, lesson);
     reg(root);
 
