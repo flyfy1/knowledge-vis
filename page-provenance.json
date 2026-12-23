@@ -3848,8 +3848,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
         "en": "Whole essay written from scratch: the exchange rate as a price and the balance of payments, the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and balance-sheet effects, the renminbi fixing and managed float, why the dollar is the world's currency, the de-dollarisation evidence at the end of 2026, reading an exchange-rate headline"
@@ -3893,7 +3893,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-prices-rise-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
       "scope": {
         "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
         "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
@@ -3902,7 +3902,7 @@
       "path": "economics/macro/what-makes-prices-rise/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking unavailable",
-      "previousSourceRevision": "25bdda4c42788c1f84a65c4b00f330a8336f627c"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "who-pays-a-tariff": {
       "developer": "Claude Code",
@@ -4193,8 +4193,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-a-wire-can-carry-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "7959c899da57c96a5161d83168eedba6507182dd",
+      "sourceRevision": "6b34b72b074f57cdc99f9299db8adc0ba629f342",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：意外有多少比特；压缩有一个底；压缩就是预测；噪声会翻转比特；带宽和信噪比；香农定理最惊人的那半句；汉明码：用距离换纠错；里德–所罗门：有限域上的多项式；逼近极限：稀疏图上的置信传播；极化码：把信道分成好的和坏的；调制：一个符号带几个比特；多根天线：空间里的平行通道；前沿在哪里；读懂一张规格表",
         "en": "Whole essay written from scratch: How many bits is a surprise; Compression has a floor; Compression is prediction; Noise flips bits; Bandwidth and signal-to-noise ratio; The most astonishing half of Shannon's theorem; Hamming codes: trading distance for correction; Reed–Solomon: polynomials over a finite field; Approaching the limit: belief propagation on sparse graphs; Polar codes: sorting the channel into good and bad; Modulation: several bits per symbol; Multiple antennas: parallel channels in space; Where the frontier is; Reading a spec sheet"
