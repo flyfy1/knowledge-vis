@@ -155,6 +155,11 @@ package, never source pages.
    - The root page owns only its references: root-level folders such as `pagefind/` are shared data, cached when
      used.
 
+A page inside a route's directory without a route of its own (`atlas/galaxy.html`) travels with that route: its own
+references are added, plus the files named in its `<meta name="offline-files">` (what it loads at run time from
+elsewhere, here Three.js; a missing file stops the publication). `atlas/data.js` and `atlas/questions.js` are left
+out of the list since 2026-12-23: no page loads them.
+
 ## Worker rules (`sw.mjs`)
 
 - **Caches.**

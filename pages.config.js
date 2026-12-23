@@ -810,8 +810,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "频率响应与滤波 · 按频率挑食的盒子", en: "Frequency Response & Filters · A Box That Eats by Frequency" },
     desc: { zh: "频率响应说明系统对每个频率的正弦波放大多少、推迟多少。本页教你读波特图、找截止频率，用算例设计滤波器，并在图上亲手验证。", en: "Frequency response is how much a system scales and delays each frequency. Read a Bode plot, find the cutoff, work through RC examples and design a filter." },
     tags: [{ zh: "频率响应", en: "Frequency Response" }, { zh: "滤波器", en: "Filters" }, { zh: "波特图", en: "Bode Plot" }],
-    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/frequency-response/" }
+    category: "signal", subtopic: "systems", stage: "university", status: "live", path: "signal/systems/frequency-response/", created: "2026-10-16"
   },
   {
     slug: "modulation",
@@ -1254,8 +1253,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
     desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
-    category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/linear-transform/" }
+    category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29"
   },
   {
     slug: "probability-distribution",
@@ -2230,8 +2228,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "立体几何 · 转一转，再切一刀", en: "Solid Geometry · Turn It, Then Cut It" },
     desc: { zh: "立体几何研究三维图形。本页给出七种常见立体的体积和表面积公式，附逐步算例，再让你亲手转动、切开和展开一个立方体。", en: "Solid geometry studies 3D shapes. Get the volume and surface area formulas for seven solids, follow worked examples, then turn, slice and unfold a cube." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/solid-geometry/" }
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/solid-geometry/", created: "2026-10-30"
   },
   {
     slug: "sound-waves",

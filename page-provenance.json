@@ -5,13 +5,13 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
       "scope": {
         "zh": "并入供电与网卡两篇长文的 26 个章节概念与 38 条关系；并入 SIMD 与浮点一篇长文的 13 个章节概念与 21 条关系",
         "en": "adds 26 chapter concepts and 38 relations from the power and NIC essays; adds 13 chapter concepts and 21 relations from the SIMD and floating-point essay"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "complex-numbers": {
       "developer": "Codex",
@@ -45,14 +45,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
+      "sourceRevision": "9afb286a2dc5ab870d556c68543ba7288350305a",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
+      "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -260,15 +260,15 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-galaxy-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "0d9de521b301a80effad729b680778b7cb5c21a6",
       "scope": {
-        "zh": "保留既有三维知识星图；标题与说明改为通用知识地图；共享图谱并入另外 66 个课程页的概念，以及十三篇长文、存储系列五篇长文、总线系列五篇长文、体系结构系列十二篇长文与《稀缺会搬家》的章节概念",
-        "en": "Retains the 3D galaxy; title and descriptions reframed for the general knowledge atlas; its shared graph adds concepts for 66 more lesson pages and the chapter concepts of thirteen long-form essays, of the five storage-series essays, of the five bus-series essays, of the twelve architecture-series essays and of Scarcity Moves"
+        "zh": "分步载入：先显示各主题的星云，打开主题后再载入它的概念、页面与联系；位置改在构建时算好。保留 Codex 的三维星图、路径追踪、手势与列表",
+        "en": "Loads in steps: the subject nebulae first, then a subject's concepts, pages and connections when it is opened; positions are computed at build time. Keeps Codex's 3D galaxy, path tracing, gestures and lists"
       },
       "originalAuthorship": "existing atlas contributions retained; galaxy presentation developed with Codex",
       "path": "atlas/galaxy.html",
       "integrationRevision": "cb457b914170078cb61f96eb6377b35ab68fd0a1",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "712342775cee36e4a0bcf54e1e2e12fe2317eb58"
     },
     "leetcode/42": {
       "developer": "Codex",
@@ -452,7 +452,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
+      "sourceRevision": "648f262bacac94aac38448797d0c332d1eb4a03f",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -460,7 +460,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "previousSourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
@@ -856,20 +856,6 @@
       "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
       "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
     },
-    "cc-linear-transform": {
-      "developer": "Claude Code",
-      "edition": "claude-code-linear-transform-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《二维线性变换 · 矩阵如何挪动平面》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson 2D Linear Transformations · How Matrices Move the Plane"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/linear-transform/index.html",
-      "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
-      "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
-    },
     "cc-mandelbrot": {
       "developer": "Claude Code",
       "edition": "claude-code-mandelbrot-20261109",
@@ -1147,20 +1133,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/vectors/index.html",
-      "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
-      "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
-    "cc-solid-geometry": {
-      "developer": "Claude Code",
-      "edition": "claude-code-solid-geometry-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《立体几何 · 转一转，再切一刀》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Solid Geometry · Turn It, Then Cut It"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/solid-geometry/index.html",
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
     },
@@ -1733,18 +1705,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lti-systems/index.html"
-    },
-    "cc-frequency-response": {
-      "developer": "Claude Code",
-      "edition": "claude-code-frequency-response-20261109",
-      "kind": "original",
-      "sourceRevision": "a7b874eb96bdfb8205f45316a5b147067f1ca019",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《频率响应与滤波 · 按频率挑食的盒子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Frequency Response & Filters · A Box That Eats by Frequency"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/frequency-response/index.html"
     },
     "cc-modulation": {
       "developer": "Claude Code",
@@ -3370,7 +3330,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-os-talks-to-hardware-20261115",
       "kind": "original",
-      "sourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda",
+      "sourceRevision": "22bc959ae5037d9bdefae965403126588ed3911f",
       "scope": {
         "zh": "整篇长文从零编写：特权级、系统调用与它的代价、设备寄存器（MMIO 与端口 I/O）、中断走过的路、中断与轮询和 NAPI、DMA 与描述符环、IOMMU、驱动怎么认出设备、一次 read() 穿过的每一层、epoll 与 io_uring、绕开内核、操作系统与硬件的前沿",
         "en": "Whole essay written from scratch: privilege levels, system calls and their cost, device registers (MMIO and port I/O), the path of an interrupt, interrupts, polling and NAPI, DMA and descriptor rings, the IOMMU, how drivers find devices, every layer of one read(), epoll and io_uring, kernel bypass, the OS-and-hardware frontier"
@@ -3378,7 +3338,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-the-os-talks-to-hardware-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-the-os-talks-to-hardware/index.html",
       "originalSourceRevision": "20a942e2f71f7b831c9f3843c8362a004b8558a3",
-      "previousSourceRevision": "c3cef443bee88cb580a52b84e8efa8466f3d1f20"
+      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
     },
     "how-pixels-reach-a-screen": {
       "developer": "Claude Code",
@@ -4360,8 +4320,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "945519da39c4087c6a99fb88d770bcf12386133c",
+      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"

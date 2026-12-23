@@ -73,3 +73,8 @@ Examples 1 and 2 recomputed and confirmed. Fixed: example 1 sent readers to step
 - Borrowed: the history of a single particle (step 0, hidden until the bet is placed); why warming moves K and a catalyst does not, in terms of the barrier in each direction (steps 3 and 4); a worked example of the size of the shift (step 6, example 3).
 - Numbers: barriers 30 and 20 kJ/mol, R = 8.314 J/(mol K), 300 → 340 K: factors 4.12 and 2.57, K 0.667 → 1.069, B share 40.0% → 51.7%.
 - Not borrowed: the "measure the balance share" temperature lab (step 3 already compares three temperatures) and the reaction-quotient readout (step 6 has it). The old edition used 200 particles and forward/reverse chances of 2% and 3%, the same ratio as here, so the editions agree.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- Fixed: example 3 ends at 52% B, while Warm in step 3 ends near 47% (its factors are 1.6 and 1.2); the text now says the two are not the same calculation.
+- `tests/core.cjs` is new and derives example 3 from the barriers.
+- Checked: placing a bet alone reveals the single-particle strip.

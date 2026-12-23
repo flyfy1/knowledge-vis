@@ -282,7 +282,7 @@ Because Earth spins fast. Example 2 shows that a single cell reaching the pole w
 
 What if Earth spun faster or slower? {#q8 .sub tag=h3 i18n=text}
 
-The faster the spin, the narrower the Hadley cell. An estimate by Held and Hou (1980) makes its width inversely proportional to the spin rate and proportional to the square root of the equator–pole temperature gap there would be without transport. With Earth’s values it gives about 31°, close to the real edge near 30°. With a 12-hour day it would shrink to about 15°; with a 48-hour day it would reach well into higher latitudes, where the estimate shows only the trend. {#a8 .explain}
+The faster the spin, the narrower the Hadley cell. An estimate by Held and Hou (1980) makes its width inversely proportional to the spin rate and proportional to the square root of the equator–pole temperature gap there would be without transport. With the gap of about 120 °C from step 1 and a layer of air 10 km deep, it gives about 32°, close to the real edge near 30°. With a 12-hour day it would shrink to about 16°; with a 48-hour day it would reach well into higher latitudes, where the estimate shows only the trend. {#a8 .explain}
 
 What is the ITCZ? {#q2 .sub tag=h3 i18n=text}
 

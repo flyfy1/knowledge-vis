@@ -86,11 +86,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "frequency-response",
-  "original": "frequency-response",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "modulation",
   "original": "modulation",
   "model": "claude-opus-5-5"
@@ -343,11 +338,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "climate-feedback",
   "original": "climate-feedback",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "linear-transform",
-  "original": "linear-transform",
   "model": "claude-opus-5-5"
  },
  {
@@ -918,11 +908,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "shortest-path",
   "original": "shortest-path",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "solid-geometry",
-  "original": "solid-geometry",
   "model": "claude-opus-5-5"
  },
  {

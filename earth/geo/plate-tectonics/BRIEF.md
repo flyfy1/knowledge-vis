@@ -32,3 +32,8 @@ Canvas drawings are schematic. Values in step 2 are relative teaching quantities
 - Numbers: normal intervals 0–0.78, 0.99–1.07, 1.77–1.95, 2.58–3.04, 3.11–3.22, 3.33–3.58 Ma and the four short ones back to 5.23 Ma (Cande & Kent 1995, rounded); 0.78 Myr at 5 cm/yr = 39 km; arc distance = 100 km ÷ tan(dip) = 100 km at 45°, 173 km at 30°; 3 m ÷ 3 cm/yr = 100 yr. Densities 2.7 / 2.9 / 3.3 g/cm³ are typical values.
 - Editions differed on the deepest earthquakes (about 700 km here, 670 km there). Kept 700: 670 km is about the depth of the mantle boundary, and well-located earthquakes occur down to nearly 700 km.
 - Not borrowed: the old edition's own subduction, stick-slip and boundary labs; steps 1, 2 and 4 already carry those ideas.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- Deepest earthquakes: 700 km is right. The USGS says earthquakes occur from the surface to about 700 km (usgs.gov FAQ "At what depth do earthquakes occur?"), and its catalogue lists M 5.5 to 6.1 events at 688 to 700 km near Fiji (1985, 2002, 2007). 670 km is too shallow.
+- Fixed: the arc-to-trench distances were stated as facts; they are a straight-line estimate, and real slabs steepen with depth. The last question repeated two rows of the step 1 table. The Chinese stripe readout mixed "Myr" into a Chinese sentence.
+- Recomputed: 39 km and 16 km stripe distances, 100 and 173 km, 100 years.

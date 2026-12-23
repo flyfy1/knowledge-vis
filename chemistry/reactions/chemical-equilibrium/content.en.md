@@ -273,7 +273,7 @@ ex10: "K becomes 0.67 × 4.12 / 2.57 ≈ 1.07"
 ex11: "The share of B, K/(1 + K), rises from 40% to about 52%"
 :::
 
-Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. {#s6f .explain}
+Both directions are faster, so balance is also reached sooner; it moves only because they do not speed up equally. The barriers are chosen for illustration and do not belong to a real reaction. The Warm button in step 3 uses its own schematic factors, so the share of B rises less there. {#s6f .explain}
 
 Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
 

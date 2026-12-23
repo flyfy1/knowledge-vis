@@ -80,6 +80,13 @@ def package(directory):
         rel = urllib.parse.unquote(name.split('?')[0]).lstrip('/')
         check((root / rel).exists(), 'offline-pages.json lists missing %s' % name)
         check(not publish_filter.is_internal(rel), 'offline-pages.json lists internal %s' % name)
+    # The 3D galaxy opens every subject offline (specs/atlas-galaxy.md): page, data files and Three.js.
+    saved = {name.split('?')[0].lstrip('/') for name in listed}
+    subjects = [s['id'] for s in json.loads((root / 'atlas/galaxy/data/overview.json').read_text())['subjects']]
+    for name in ['atlas/galaxy.html', 'atlas/galaxy/app.mjs', 'atlas/galaxy/renderer.mjs', 'earth/astronomy/day-night-rotation/vendor/three/three.core.js',
+                 *('atlas/galaxy/data/%s.json' % n for n in ['overview', 'map', 'search', *subjects]),
+                 *('atlas/details/%s.%s.js' % (n, kind) for n in subjects for kind in ('nodes', 'edges'))]:
+        check(name in saved, 'the offline copy of the galaxy lacks %s' % name)
     check(len(listed) > 1000, 'offline-pages.json lists only %d files' % len(listed))
     registered_pages(root)
 

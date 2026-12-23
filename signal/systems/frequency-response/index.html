@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>频率响应与滤波器：波特图、截止频率与算例</title>
 <link rel="stylesheet" href="style.css?v=20261223a">
-<script src="i18n.js?v=20261223b"></script>
+<script src="i18n.js?v=20261223f"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
-  <link rel="stylesheet" href="../../../edition-compare.css">
+
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
 </head>
 <body>
@@ -21,12 +21,12 @@
     <h1 data-i18n="pageTitle">频率响应与滤波 · 挑食的盒子</h1>
     <p class="tagline" data-i18n="tagline">一个线性时不变的盒子，对正弦的回答永远是同频正弦——只被缩放、只被推迟。把「放行率」和「迟到量」随频率画出来，就是这个盒子的全部性格：频率响应。它既是系统的体检报告，也是滤波器的设计图。本页每条曲线都当场量、当场算给你看。</p>
 
-    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="fb580dc3de868b48a73a6dc1d2333c8e6bea5103" data-model="model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6" data-thinking="thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable">
+    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="9afb286a2dc5ab870d556c68543ba7288350305a" data-model="model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6" data-thinking="thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable">
       <summary><span class="provenance-zh" lang="zh-CN">Codex 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Codex · Revised edition</span></summary>
       <p><span class="provenance-zh" lang="zh-CN">模型：model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · 思考深度：thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span><span class="provenance-en" lang="en">Model: model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6 · Thinking: thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable</span></p>
       <p><span class="provenance-zh" lang="zh-CN">原页面的贡献保留；本版本的改进由 Codex 完成。</span><span class="provenance-en" lang="en">This edition includes Codex improvements and retains the original contributors’ work.</span></p>
       <p><span class="provenance-zh" lang="zh-CN">改进范围：共振、频率响应与稳态边界说明。</span><span class="provenance-en" lang="en">Scope: Resonance, frequency response and steady-state boundaries.</span></p>
-      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/fb580dc3de868b48a73a6dc1d2333c8e6bea5103"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;fb580dc3</a></p>
+      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/9afb286a2dc5ab870d556c68543ba7288350305a"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;9afb286a</a></p>
     </details>
 </div>
   <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
@@ -34,7 +34,6 @@
     <button type="button" data-lang="en">EN</button>
   </div>
 </header>
-<p class="edition-compare"><a href="../../../variants/claude-code/frequency-response/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
 
 <nav class="step-nav" id="stepNav" aria-label="步骤导航">
   <a href="#step0" class="nav-step" data-nav="0" data-i18n="nav0">0 挑食的盒子</a>
@@ -164,7 +163,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s4k">第 4 步 · 相位</p>
     <h2 data-i18n="s4t">相位也是性格：波形会被迟到毁掉</h2>
-    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。</p>
+    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。反过来看，频率远低于 1/τ 的成分几乎不变弱，又都迟到大约 τ，所以变化缓慢的信号通过 RC，只是晚到，形状几乎不变。</p>
     <div class="controls">
       <label><span><span data-i18n="s4sigLab">测试信号</span></span>
         <span class="btn-row" style="margin:0">
@@ -193,7 +192,7 @@
     </div>
     <div class="stage"><canvas id="s5-hp" height="240" style="height:240px"></canvas></div>
     <p class="readout" id="s5-hp-ro"></p>
-    <p class="explain" data-i18n-html="s5e2">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a></p>
+    <p class="explain" data-i18n-html="s5e2">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。两个半功率点还满足 f₁·f₂ = f₀²：f₀ = 100 Hz、Q = 1 时，它们在约 61.8 Hz 和 161.8 Hz，按赫兹数算，离峰并不一样远。下图看上去左右对称，是因为横轴用了对数刻度。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a></p>
     <div class="controls">
       <label><span><span data-i18n="s5f0Lab">带通峰频 f₀</span> <span class="val" id="s5-f0-val">100 Hz</span></span>
         <input type="range" id="s5-f0" min="1.3" max="2.7" step="0.01" value="2"></label>
@@ -316,7 +315,7 @@
 
 <footer class="site-foot" data-i18n="foot">knowledge.integ.life · 频率响应与滤波 Frequency Response &amp; Filters —— 一步一交互系列</footer>
 
-<script src="app.js?v=20261223b"></script>
+<script src="app.js?v=20261223f"></script>
 <script src="../../../lesson-shell.js?v=20261116"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>

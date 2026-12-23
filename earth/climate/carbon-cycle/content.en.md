@@ -48,7 +48,7 @@ fl5a: Rock → air; air → rock
 fl5b: Well under 1
 :::
 
-The first four values are the rounded ones used in the model below. Real estimates differ by a few tens of percent, depending on the year and the method. {#s0b .hint i18n=text}
+The first four values are the rounded ones used in the model below. Real estimates differ by a few tens of percent, depending on the year and the method. For the time before industry, for example, the IPCC’s 2013 report gives about 109 for photosynthesis and about 60 each way at the sea surface. {#s0b .hint i18n=text}
 
 In which reservoirs does Earth’s carbon sit, and how much is in each? {#s0h .sub tag=h3 i18n=text}
 
@@ -206,7 +206,7 @@ ex2: "Air: 590 ÷ (120 + 90) ≈ 2.8 years"
 ex3: "Deep ocean: 37,000 ÷ 60 ≈ 617 years"
 :::
 
-These are average times before a carbon atom moves on to another store. They do not say how quickly extra carbon disappears; see the questions below. {#s6a .explain}
+These are average times before a carbon atom moves on to another store. They do not say how quickly extra carbon disappears; see step 4. They also depend on the flows used. With the pre-industrial flows in the IPCC’s 2013 report, the air gives 589 ÷ (109 + 60) ≈ 3.5 years and the intermediate and deep ocean 37,100 ÷ 101 ≈ 370 years. “A few years” and “centuries” are the safe statements. {#s6a .explain}
 
 Example 2: from tonnes to ppm {#s6h2 .sub tag=h3 i18n=text}
 
@@ -282,7 +282,7 @@ Because nature also takes that amount back. In step 0 the natural flows into and
 
 A carbon atom stays in the air only a few years, so why does the excess last for centuries? {#q4 .sub tag=h3 i18n=text}
 
-Most atoms that leave are swapped for others coming back from plants or the sea surface, so the total hardly changes. The excess shrinks only as carbon is stored for longer, above all in the deep ocean, which mixes slowly. Step 4 shows this: the level falls quickly at first and then very slowly. {#a4 .explain}
+Because these are two different times: how soon one atom is swapped, and how soon the total comes down. The second chart in step 4 shows both. After 100 years only about 6% of the marked atoms are left, but about a third of the extra carbon is. The total keeps falling only as carbon is stored in the deep ocean, which mixes slowly. {#a4 .explain}
 
 Does our breathing add CO₂ to the air? {#q5 .sub tag=h3 i18n=text}
 
