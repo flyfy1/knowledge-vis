@@ -1,0 +1,77 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-courts-decide",
+ "refs": [
+  {
+   "from": "ch3.p4",
+   "to": "signal-detection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "why-we-forget",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "bayes-updating",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "same-votes-different-winner",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-we-go-along",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p7",
+   "to": "why-we-choose-badly",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "hypothesis-testing",
+  "signal-detection",
+  "bayes-updating",
+  "bayes-diagnostics",
+  "numbers-lie",
+  "game-theory",
+  "expected-value",
+  "why-we-choose-badly",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch3.wrong50",
+  "ch3.freed50",
+  "ch3.wrong90",
+  "ch3.freed90",
+  "ch3.wrongd3",
+  "ch3.freedd3",
+  "ch5.others",
+  "ch5.prob",
+  "ch5.prob2",
+  "ch7.cn0",
+  "ch7.de0",
+  "ch7.demiss0",
+  "ch7.floor",
+  "ch7.us1",
+  "ch7.usmiss1",
+  "ch9.min",
+  "ch9.max",
+  "ch9.gap",
+  "ch9.gapl",
+  "ch10.first",
+  "ch10.last",
+  "ch10.drop"
+ ]
+}
