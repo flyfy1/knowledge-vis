@@ -39,3 +39,8 @@ Numbers: 50/5 = 10 m; 2 cm at 1:25,000 is 500 m, 50/500 = 10% = 5.7 degrees; the
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 Recomputed: 500 m and 10% = 5.7 degrees, 134 m, 84 m / 40 m / 14 degrees at step 1. Corrected: step 2 said that a bump lower than one interval cannot be drawn, but in the lab the 22 m knoll (top about 36 m) still shows at 25, 30 and 35 m because a line crosses it. Added: the side view of step 0 misses the knoll. Link target the-best-under-constraints#ch2 is about contours and tangency, as promised.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the landform lab (summit, ridge, valley, saddle, basin on one map, with a 3-D view and a cut), now the second half of step 2, as landforms.js. The table in step 0 lists these patterns, but none of the four terrains here showed a valley, and nothing showed the ground along a cut.
+Not borrowed: flooding the hill (the slicing plane does the same), reading a height between two lines (example 3), the profile step (steps 1 and 4) and the raindrops (step 3).

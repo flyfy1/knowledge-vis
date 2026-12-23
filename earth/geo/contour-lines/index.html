@@ -6,9 +6,8 @@
 <meta name="category" content="earth"><meta name="stage" content="junior">
 <title>等高线：怎么看懂，怎么判断坡陡坡缓</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=20261223a">
-<script src="i18n.js?v=20261223r"></script>
-  <link rel="stylesheet" href="../../../edition-compare.css">
+<link rel="stylesheet" href="style.css?v=20261223s">
+<script src="i18n.js?v=20261223s"></script>
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
@@ -18,7 +17,6 @@
 <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria" aria-label="页面位置"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=earth" data-crumb="cat" data-i18n="site.crumb.cat">地球与太空</a></li><li><a href="../../../?category=earth&amp;subtopic=geo" data-crumb="sub" data-i18n="site.crumb.sub">地理与地质</a></li></ol></nav>
 <h1 data-i18n="pageTitle">等高线</h1><p class="tagline" data-i18n="tagline">地图上那些一圈圈的曲线，是把山体按相同高度一层层切开、再从正上方看下去的样子——圈越密的地方越陡。</p>
 </div><div class="lang-toggle" id="langToggle" role="group" data-i18n-aria="languageLabel" aria-label="语言切换"><button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button></div></header>
-<p class="edition-compare"><a href="../../../variants/claude-code/contour-lines/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
 <nav class="step-nav" data-i18n-aria="navLabel" aria-label="步骤导航"><a class="nav-step" href="#step0" data-nav="0" data-i18n="nav0">0 切开的山</a><a class="nav-step" href="#step1" data-nav="1" data-i18n="nav1">1 疏密看陡缓</a><a class="nav-step" href="#step2" data-nav="2" data-i18n="nav2">2 间距与细节</a><a class="nav-step" href="#step3" data-nav="3" data-i18n="nav3">3 水往哪流</a><a class="nav-step" href="#step4" data-nav="4" data-i18n="nav4">4 走一条路线</a><a class="nav-step" href="#step5" data-nav="5" data-i18n="nav5">5 收束</a><a class="nav-step" href="#step6" data-nav="6" data-i18n="nav6">6 算例</a><a class="nav-step" href="#step7" data-nav="7" data-i18n="nav7">7 问答</a></nav>
 <main>
 <section class="step" id="step0" data-step="0"><div class="step-inner">
@@ -38,7 +36,10 @@
 <p class="step-kicker" data-i18n="s2k">第 2 步 · 间距与细节</p><h2 data-i18n="s2t">等高距取大还是取小？小山包会不会被漏掉？</h2><p class="explain" data-i18n-html="s2e">这一步要回答：等高距选得越大，地图上会丢掉什么？<strong>等高距</strong>是相邻两条等高线的海拔差。选一种地形，拖等高距：等高距小，线多，细节多，但图更密；等高距大，线少，图清爽，但低于一个等高距的起伏（比如小山包）可能从图上消失，除非碰巧有一条线穿过它。</p>
 <div class="stage"><p class="stage-title" data-i18n="s2stage">同一块地形用不同等高距画出：数字是整条线的海拔（米），每 5 条标一次</p><canvas id="s2-cv" height="340" tabindex="0" role="img" data-i18n-aria="s2canvas" aria-label="所选地形的等高线图：等高距越大，等高线越少，小起伏消失"></canvas></div>
 <div class="controls"><label for="s2-ter"><span data-i18n="s2ter">地形</span><select id="s2-ter" data-step="2"></select></label><label for="s2-iv"><span><span data-i18n="s2iv">等高距</span> <output id="s2-iv-o" for="s2-iv"></output></span><input id="s2-iv" data-step="2" type="range" min="5" max="50" step="5" value="10"></label></div>
-<p class="readout" id="s2-ro" aria-live="polite"></p><p class="readout" data-i18n="s2result">结论：比一个等高距高的起伏一定会画出来，比它低的就要看有没有线碰巧穿过。等高距越大越概括，越小越详细。条件：本页地形是虚构函数，用等距栅格近似画线，线条略有锯齿。</p>
+<p class="readout" id="s2-ro" aria-live="polite"></p><p class="readout" data-i18n="s2result">结论：比一个等高距高的起伏一定会画出来，比它低的就要看有没有线碰巧穿过。等高距越大越概括，越小越详细。条件：本页地形是虚构函数，用等距栅格近似画线，线条略有锯齿。</p><h3 class="sub" data-i18n="s2h2">山顶、山脊、山谷、鞍部和盆地，在图上各是什么样？</h3><p class="explain" data-i18n-html="s2lf">这里换一片虚构的山地，每 20 m 一条线。点一个按钮：地图圈出这种地形并画一条剖切线，立体图用竖针标出同一个地方，剖面图画出沿线地面的高低。先看清立体形状，再回到地图对照三件事：线是不是闭合，往哪边弯，数字往里是变大还是变小。</p><div class="stage twin"><canvas id="lf-map" data-fit="map" height="400" role="img" data-i18n-aria="lfMap" aria-label="等高线地图（等高距 20 m）"></canvas><canvas id="lf-3d" height="400" role="img" data-i18n-aria="lf3d" aria-label="立体图"></canvas></div>
+<p class="legend"><span><i class="sw sw-ring"></i><span data-i18n="lfLgHi">选中的地形</span></span><span><i class="sw sw-cut"></i><span data-i18n="lfLgCut">剖面的位置</span></span><span><i class="sw sw-thick"></i><span data-i18n="lfLgIdx">粗线：100 m</span></span></p>
+<div class="btn-row feature-row"><button class="btn" type="button" data-feature="peak" data-i18n="fPeak">山顶</button><button class="btn" type="button" data-feature="ridge" data-i18n="fRidge">山脊</button><button class="btn" type="button" data-feature="valley" data-i18n="fValley">山谷</button><button class="btn" type="button" data-feature="saddle" data-i18n="fSaddle">鞍部</button><button class="btn" type="button" data-feature="basin" data-i18n="fBasin">盆地</button></div>
+<p class="readout" id="lf-ro" aria-live="polite"></p><p class="explain" data-i18n-html="s2lf2">最该记住的是盆地：它的线和山顶的线看起来一样，只有数字能把它们分开。</p>
 </div></section>
 <section class="step" id="step3" data-step="3"><div class="step-inner">
 <p class="step-kicker" data-i18n="s3k">第 3 步 · 水往哪流</p><h2 data-i18n="s3t">把一滴水放在山坡上，它会沿什么方向流？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：水在地形上往哪个方向流，和等高线有什么几何关系？水总是沿<strong>最陡的下坡方向</strong>流，这个方向和等高线垂直。选一块地形，设好水滴的位置，按「放水」，看水滴走出来的路径怎样一路垂直穿过等高线，最后流到哪里。</p>
@@ -62,7 +63,7 @@
 </div></div></section>
 <section class="step" id="step6" data-step="6"><div class="step-inner"><p class="step-kicker" data-i18n="s6k">第 6 步 · 动手算</p><h2 data-i18n="s6t">算例：等高距、坡度和海拔</h2><h3 class="sub" data-i18n="s6h1">等高距是多少？</h3><ol class="calc"><li data-i18n-html="ex1">两条粗线分别标着 100 m 和 150 m，中间有四条细线。</li><li data-i18n-html="ex2">四条细线把 50 m 分成五等份。</li><li data-i18n-html="ex3">50 ÷ 5 = <b>10 m</b>，四条细线依次是 110、120、130、140 m。</li></ol><h3 class="sub" data-i18n="s6h2">这条路有多陡？</h3><ol class="calc"><li data-i18n-html="ex4">在 1:25,000 的地图上，一条直路从 120 m 线走到 170 m 线，图上两点相距 2 cm。</li><li data-i18n-html="ex5">实地距离是 2 × 25,000 = 50,000 cm = 500 m，升高 170 − 120 = 50 m。</li><li data-i18n-html="ex6">坡度是 50/500 = <b>10%</b>，换成角度是 arctan 0.1 ≈ 5.7°。</li></ol><h3 class="sub" data-i18n="s6h3">两条线之间的点有多高？</h3><ol class="calc"><li data-i18n-html="ex7">一个点在 130 m 线到 140 m 线之间，离 130 m 线五分之二处。如果坡面均匀，海拔约为 130 + 0.4 × 10 = <b>134 m</b>。</li><li data-i18n-html="ex8">山丘最高的一圈是 150 m，等高距 10 m，所以山顶在 <b>150 m 到 160 m 之间</b>。只看这些圈，没法更准。</li><li data-i18n-html="ex9">本页第 1 步打开时，探测点海拔约 84 m，相邻两线相距 40 m，坡度是 arctan(10/40) ≈ <b>14°</b>。</li></ol>
 </div></section>
-<section class="step" id="step7" data-step="7"><div class="step-inner"><p class="step-kicker" data-i18n="s7k">第 7 步 · 问答</p><h2 data-i18n="s7t">关于等高线的常见问题</h2><h3 class="sub" data-i18n="fq1">等高线会相交吗？</h3><p class="explain" data-i18n-html="fa1">在普通的地面上不会，因为同一个点不可能有两个海拔。在直立的陡崖，几条线会并到一起；只有悬空突出的崖壁，才可能让它们相交。</p><h3 class="sub" data-i18n="fq2">怎么分辨山谷和山脊？</h3><p class="explain" data-i18n-html="fa2">把弯曲方向和海拔放在一起看：山谷的等高线向高处弯，山脊的等高线向低处弯。第 3 步里，水从山脊往两边流走，汇到低处。</p><h3 class="sub" data-i18n="fq3">凹坡和凸坡的等高线有什么不同？</h3><p class="explain" data-i18n-html="fa3"><strong>凹坡</strong>上密下疏，上面陡、下面缓；<strong>凸坡</strong>上疏下密，站在坡顶可能看不到坡脚。<strong>陡坎</strong>（长长的一道陡坡，上下两边都比较平缓）在图上是一条很密的带子，两侧的线都比较疏。</p><h3 class="sub" data-i18n="fq4">相邻两条线一定相差一个等高距吗？</h3><p class="explain" data-i18n-html="fa4">在同一面坡上是的。隔着山脊、山谷或鞍部时，相邻两条线的海拔可以相同，所以数线之前先看标注的数字。</p><h3 class="sub" data-i18n="fq5">除了海拔图，哪里还有等高线？</h3><p class="explain" data-i18n-html="fa5">天气图把气压相同的点连成等压线，把气温相同的点连成等温线，规律一样：线越密，变化越快。数学里的等高线表示函数值相同的地方，<a href="../../../math/calculus/the-best-under-constraints/#ch2">带约束的优化</a>就用它找最优点。</p>
+<section class="step" id="step7" data-step="7"><div class="step-inner"><p class="step-kicker" data-i18n="s7k">第 7 步 · 问答</p><h2 data-i18n="s7t">关于等高线的常见问题</h2><h3 class="sub" data-i18n="fq1">等高线会相交吗？</h3><p class="explain" data-i18n-html="fa1">在普通的地面上不会，因为同一个点不可能有两个海拔。在直立的陡崖，几条线会并到一起；只有悬空突出的崖壁，才可能让它们相交。</p><h3 class="sub" data-i18n="fq2">怎么分辨山谷和山脊？</h3><p class="explain" data-i18n-html="fa2">把弯曲方向和海拔放在一起看：山谷的等高线向高处弯，山脊的等高线向低处弯，第 2 步的第二张地图上两种都有。第 3 步里，水从山脊往两边流走，汇到低处。</p><h3 class="sub" data-i18n="fq3">凹坡和凸坡的等高线有什么不同？</h3><p class="explain" data-i18n-html="fa3"><strong>凹坡</strong>上密下疏，上面陡、下面缓；<strong>凸坡</strong>上疏下密，站在坡顶可能看不到坡脚。<strong>陡坎</strong>（长长的一道陡坡，上下两边都比较平缓）在图上是一条很密的带子，两侧的线都比较疏。</p><h3 class="sub" data-i18n="fq4">相邻两条线一定相差一个等高距吗？</h3><p class="explain" data-i18n-html="fa4">在同一面坡上是的。隔着山脊、山谷或鞍部时，相邻两条线的海拔可以相同，所以数线之前先看标注的数字。</p><h3 class="sub" data-i18n="fq5">除了海拔图，哪里还有等高线？</h3><p class="explain" data-i18n-html="fa5">天气图把气压相同的点连成等压线，把气温相同的点连成等温线，规律一样：线越密，变化越快。数学里的等高线表示函数值相同的地方，<a href="../../../math/calculus/the-best-under-constraints/#ch2">带约束的优化</a>就用它找最优点。</p>
 </div></section>
 </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
@@ -74,6 +75,7 @@
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">等高线 · 由 Claude Sonnet 经 Mini Claude Code 构建 · 纯静态双语页</footer>
-<script src="app.js"></script>
+<script src="landforms.js?v=20261223s"></script>
+<script src="app.js?v=20261223s"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body></html>

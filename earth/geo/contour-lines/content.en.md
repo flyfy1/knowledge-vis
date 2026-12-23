@@ -112,8 +112,36 @@ Takeaway: a bump taller than one interval always shows; a lower one shows only i
 
 ::: strings
 s2ro: {ter}: highest point about {top} m, interval {iv} m, {n} contour lines drawn. {note}
-s2lost: Note: some small bumps (like the knoll) are lower than one interval and may have vanished from the map.
+s2lost: Note: at this interval no line makes a separate ring around the smaller rise; at most a bulge in the lines hints at it.
 s2ok: Note: at this interval the main landforms are all drawn.
+:::
+
+What do a summit, a ridge, a valley, a saddle and a basin look like? {#s2h2 .sub tag=h3 i18n=text}
+
+Here is a different made-up upland, with a line every 20 m. Press a button: the map circles the landform and draws a cut through it, the 3-D view marks the same place with a pin, and the profile shows the ground along the cut. Look at the shape first, then go back to the map and check three things: do the lines close, which way do they bend, and do the numbers rise or fall inwards? {#s2lf .explain}
+
+::: html step2-2
+lfMap: "Contour map (interval 20 m)"
+lf3d: "3-D view"
+lfLgHi: "selected landform"
+lfLgCut: "where the profile runs"
+lfLgIdx: "thick: 100 m"
+fPeak: "Summit"
+fRidge: "Ridge"
+fValley: "Valley"
+fSaddle: "Saddle"
+fBasin: "Basin"
+:::
+
+The basin is the one to remember: its rings look just like those of a summit, and only the numbers tell them apart. {#s2lf2 .explain}
+
+::: strings
+lfCut: "Profile along the orange line (m)"
+rdPeak: "Summit: elevation {h} m. It sits inside the closed 180 m ring; from outside in, the 140, 160 and 180 m rings climb one after another. The profile is high in the middle and low on both sides."
+rdRidge: "Ridge: this point is at {h} m. A profile across the ridge is low on both sides and high in the middle; on the map the contours here bulge south-west, toward lower ground. Follow the ridge north-east and it climbs all the way to the summit."
+rdValley: "Valley: this point is at {h} m. A profile across the valley is high on both sides and low in the middle; on the map the contours here bulge north, toward higher ground. Follow the valley floor south and it keeps dropping; rainwater leaves the map this way."
+rdSaddle: "Saddle: elevation {h} m, between two summits ({p1} m and {p2} m). Along the line joining them it is the lowest point; across that line it is the highest. Each 80 m line rings one summit, while the 60 m line wraps both together."
+rdBasin: "Basin: the floor is at {h} m. The 60 m line appears twice here, an inner ring and an outer ring, and the ring of high ground between them is at least {rim} m even at its lowest point, so inside the inner ring is lower still. The profile is low in the middle and high on both sides. Without the numbers it would be hard to tell from a summit."
 :::
 
 ## Put a drop of water on a slope — which way does it flow? {#step3 h2=s3t}
@@ -239,7 +267,7 @@ No, not on ordinary ground, because one point cannot have two heights. At a vert
 
 How do you tell a valley from a ridge? {#fq2 .sub tag=h3 i18n=text}
 
-Look at the bend and the heights together. In a valley the lines bend towards higher ground; on a ridge they bend towards lower ground. In step 3, water runs away from the ridge and collects in the low ground. {#fa2 .explain}
+Look at the bend and the heights together. In a valley the lines bend towards higher ground; on a ridge they bend towards lower ground. The second map in step 2 has one of each. In step 3, water runs away from the ridge and collects in the low ground. {#fa2 .explain}
 
 What do concave and convex slopes look like? {#fq3 .sub tag=h3 i18n=text}
 

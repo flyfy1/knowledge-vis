@@ -172,7 +172,7 @@ function roS4() {
 function redraw() { drawS0(); drawS1(); drawS2(); drawS3(); drawS4(); roS0(); roS1(); roS2(); roS3(); roS4(); }
 function fillAll() { fillTer('s2-ter', S.ter2); fillTer('s3-ter', S.ter3); }
 function boot() {
-  Anim.redraw = redraw; window.onLang = () => { fillAll(); redraw(); };
+  Anim.redraw = redraw; window.onLang = () => { fillAll(); redraw(); window.drawLandforms(); };
   bindLang(); bindSpy();
   const on = (id, ev, fn) => $(id).addEventListener(ev, fn);
   on('s0-h', 'input', e => { S.h0 = Number(e.target.value); Anim.set('h0', S.h0); redraw(); });
