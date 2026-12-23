@@ -14,7 +14,7 @@ const num = id => Number($(id).value);
 const D2R = Math.PI / 180;
 // Trim trailing zeros only when there is a decimal point; show −0 as 0.
 const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
-const km = v => Math.round(v).toLocaleString('en-US');
+const km = v => { const s = Math.round(v).toLocaleString('en-US'); return document.documentElement.lang === 'en' ? s : s.replace(/,/g, ''); };
 const latText = v => (Math.abs(v) < 0.05 ? t('fEq') : t(v > 0 ? 'fN' : 'fS', { v: fmt(Math.abs(v)) }));
 const lonText = v => { const a = Math.abs(v); if (a < 0.05) return t('fPM'); if (a > 179.95) return t('f180'); return t(v > 0 ? 'fE' : 'fW', { v: fmt(a) }); };
 const latTick = v => (v === 0 ? '0°' : Math.abs(v) + (v > 0 ? '°N' : '°S'));
