@@ -58,6 +58,8 @@ minute: Minute
 s1ro: {time}: hour hand {hb}°, minute hand {mb}°, difference {raw}°, so the smaller angle = {ang}°.
 :::
 
+In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. [[day-night-rotation#step4|Day, Night and Rotation, step 4]] covers that turn. {#s1x .explain}
+
 ## In 12 hours, how many times do the hands form a right angle? {#step2 h2=s2t pre=1}
 
 ::: strings
