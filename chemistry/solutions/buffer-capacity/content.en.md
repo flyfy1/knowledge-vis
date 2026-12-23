@@ -13,11 +13,12 @@ acid: acid
 base: base
 cvBuffer: buffer
 cvWater: water
-cvRatio: ratio → pH
+cvAcidEnd: acid 0.18 mol/L
+cvBaseEnd: base 0.18 mol/L
 cvDelta: ΔpH after adding {dose} mol/L acid
 cvDeltaBase: ΔpH after adding {dose} mol/L base
-cvDilute: dilute
-cvConc: concentrated
+cvDilute: dilute, 0.02 mol/L
+cvConc: concentrated, 0.50 mol/L
 :::
 
 ## What is a buffer solution, and what catches the added acid? {#step0 h2=s0t}

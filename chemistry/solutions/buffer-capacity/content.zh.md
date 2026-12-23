@@ -13,11 +13,12 @@ acid: 酸
 base: 碱
 cvBuffer: 缓冲液
 cvWater: 水
-cvRatio: 比值 → pH
+cvAcidEnd: 酸 0.18 mol/L
+cvBaseEnd: 碱 0.18 mol/L
 cvDelta: 加入 {dose} mol/L 酸后的 ΔpH
 cvDeltaBase: 加入 {dose} mol/L 碱后的 ΔpH
-cvDilute: 稀
-cvConc: 浓
+cvDilute: 稀，0.02 mol/L
+cvConc: 浓，0.50 mol/L
 :::
 
 ## 什么是缓冲溶液？谁接住了外来的酸碱？ {#step0 h2=s0t}

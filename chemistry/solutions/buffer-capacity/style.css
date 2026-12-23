@@ -11,3 +11,5 @@
 .sub{font-size:18px;line-height:1.4;margin:24px 0 6px}.calc{color:#c9d5e3;font-size:16px;margin:10px 0 18px;padding-left:1.4em}.calc li{margin:4px 0}
 .cmp{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:15px}.cmp th,.cmp td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}.cmp thead th{color:var(--cyan)}.cmp tbody th{font-weight:600}
 @media(max-width:520px){.cmp{font-size:13px}.cmp th,.cmp td{padding:6px 5px}}
+
+.misconception:empty{display:none}
