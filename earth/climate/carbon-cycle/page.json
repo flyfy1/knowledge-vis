@@ -58,5 +58,6 @@
     }
   },
   "version": "20261223b",
-  "titleKey": "docTitle"
+  "titleKey": "docTitle",
+  "defaultEdition": "original"
 }

@@ -510,5 +510,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.10": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>",
   "site.rel.11": "<a href=\"../../../biology/cells/photosynthesis/\">光合作用 · 用光开工的糖厂</a>",
   "site.rel.12": "<a href=\"../../matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.13": "<a href=\"../../../variants/claude-code/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
+  "site.rel.13": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
 };

@@ -1082,7 +1082,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "化学平衡是正、逆反应速率相等的状态。本页用粒子模拟看平衡怎样建立，用平衡常数 K 和反应商 Q 做算例，再看浓度、压强、温度和催化剂各有什么影响。", en: "Chemical equilibrium is when forward and reverse reactions run at equal rates. Watch it form, calculate with K and Q, and see what shifts it and what does not." },
     tags: [{ zh: "动态平衡", en: "Dynamic Equilibrium" }, { zh: "勒夏特列", en: "Le Chatelier" }, { zh: "速率相等", en: "Equal Rates" }],
     category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/chemical-equilibrium/" }
+    editions: { "claude-code": "variants/claude-code/chemical-equilibrium/" }, defaultEdition: "original"
   },
   {
     slug: "acid-base-equilibrium",
@@ -1193,7 +1193,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "板块构造认为地球外壳分成若干移动的板块。本页讲清三种板块边界及实例、板块为什么会动、移动有多快，以及磁条、地震和 GPS 等证据，并回答常见问题。", en: "Plate tectonics says the Earth’s outer shell is split into moving plates. See the three boundary types with examples, what drives them, and the evidence." },
     tags: [{ zh: "板块边界", en: "Plate Boundaries" }, { zh: "地质时间", en: "Geologic Time" }, { zh: "地震证据", en: "Earthquake Evidence" }],
     category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/plate-tectonics/" }
+    editions: { "claude-code": "variants/claude-code/plate-tectonics/" }, defaultEdition: "original"
   },
   {
     slug: "climate-energy",
@@ -1598,7 +1598,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "原子是元素的最小单位，分子是两个或更多原子连成的整体。本页用对照表和可动手的图讲清区别：读懂 H₂O 这样的分子式、数原子、判断物理变化与化学变化。", en: "An atom is the smallest unit of an element; a molecule is two or more atoms bonded together. Compare them, read formulas like H₂O and count the atoms." },
     tags: [{ zh: "化学", en: "Chemistry" }],
     category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/molecules-atoms/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/molecules-atoms/" }
+    editions: { "claude-code": "variants/claude-code/molecules-atoms/" }, defaultEdition: "original"
   },
   {
     slug: "natural-selection",
@@ -1638,7 +1638,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。", en: "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }
+    editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }, defaultEdition: "original"
   },
   {
     slug: "pressure",
@@ -1950,7 +1950,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大气环流把热带多余的热量送往两极。本页用可拖动的图讲清三圈环流、地转偏向力、信风与西风带，以及季风为什么随季节反向，附算例和常见误解。", en: "Atmospheric circulation moves heat from the tropics to the poles. See how three cells, the Coriolis effect and land–sea contrast make wind belts and monsoons." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
     category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }
+    editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }, defaultEdition: "original"
   },
   {
     slug: "auction-basics",
@@ -1982,7 +1982,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "碳循环是碳在大气、陆地、海洋和岩石之间的流动。本页用可操作的账本看每个碳库有多大、流量有多少，并用算例说明排放的二氧化碳去了哪里、为什么降得慢。", en: "The carbon cycle moves carbon among air, land, ocean and rock. See how big each store is, work out where emitted CO₂ ends up, and why its level falls so slowly." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
     category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carbon-cycle/" }
+    editions: { "claude-code": "variants/claude-code/carbon-cycle/" }, defaultEdition: "original"
   },
   {
     slug: "carnot-cycle",
@@ -1990,7 +1990,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "卡诺循环给出两个温度之间热机效率的上限。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "No heat engine between two temperatures can beat the Carnot cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
     category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carnot-cycle/" }
+    editions: { "claude-code": "variants/claude-code/carnot-cycle/" }, defaultEdition: "original"
   },
   {
     slug: "chaos-threebody",
@@ -2062,7 +2062,7 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "引力透镜是把背后天体的光弯折过来的大质量天体。本页用可拖动的图看双像、弧和爱因斯坦环怎样形成，并用算例求偏折角、环的大小和透镜质量。", en: "A gravitational lens is a mass that bends light from something behind it. Watch double images, arcs and rings form, then calculate ring size and lens mass." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
     category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/gravitational-lensing/" }
+    editions: { "claude-code": "variants/claude-code/gravitational-lensing/" }, defaultEdition: "original"
   },
   {
     slug: "gravity-orbits",

@@ -180,7 +180,7 @@ try {
   const withEd = entries.filter(e => e.row.editions);
   eq(withEd.map(e => e.row.slug).sort(), variants.sort(), 'every variant directory is the edition of a registered page, and only those pages have editions');
   const pinned = Object.fromEntries(withEd.filter(e => e.row.defaultEdition === 'original').map(e => [e.row.slug, e.pin]));
-  eq(pinned, { 'power-converters': 'page.json', 'kepler-orbits': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json' }, 'the five pinned pages');
+  eq(pinned, { 'power-converters': 'page.json', 'kepler-orbits': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', 'molecules-atoms': 'page.json', 'carnot-cycle': 'page.json', 'plate-tectonics': 'page.json', 'photoelectric-effect': 'page.json', 'atmospheric-circulation': 'page.json', 'chemical-equilibrium': 'page.json', 'gravitational-lensing': 'page.json', 'carbon-cycle': 'page.json' }, 'the thirteen pinned pages');
   for (const s of ['kepler-orbits', 'acid-base-equilibrium', 'bayes-diagnostics', 'photosynthesis']) {
     const e = entries.find(x => x.row.slug === s), meta = Object.assign({}, e.meta);
     delete meta.defaultEdition;
