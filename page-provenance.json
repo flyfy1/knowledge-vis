@@ -4087,8 +4087,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-heat-pump-moves-heat-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "a26b8054abf52340f14b372ff4ca853a68c1c7d3",
+      "sourceRevision": "0f9d520f1acfcd19940a7d4c39b8e244904f7590",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：蒸发吸热，凝结放热；压缩、冷凝、节流、蒸发：一圈下来；搬热比造热省：COP 和它的上限；外面越冷越难搬；房子漏多少热；制冷剂的账：臭氧和温室效应；前沿在哪（2026 年 12 月）：严寒实测、工业高温热泵、把房子当电池；收尾：看到热泵新闻，问三件事",
         "en": "Whole essay written from scratch: Evaporation absorbs heat, condensation releases it; Compression, condensation, throttling, evaporation: one full turn; Moving heat beats making it: COP and its ceiling; Moving heat gets harder as it gets colder outside; How much heat a house loses; The refrigerant's ledger: ozone and global warming; Where the frontier is (December 2026): cold-climate field data, industrial high-temperature heat pumps, and houses as batteries; Wrap-up: when you see heat pump news, ask three questions"
@@ -4147,8 +4147,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
-      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
+      "sourceRevision": "0f9d520f1acfcd19940a7d4c39b8e244904f7590",
+      "previousSourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"

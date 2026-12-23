@@ -19,6 +19,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = 'https://knowledge.integ.life'
 PI_HOST = 'songyy-pi'
 PI_DIR = '/home/songyy/projects/visual-site'
+# Files that tell a visitor, a crawler or the offline worker about new addresses (rsync patterns; a leading / means
+# the site root). They are copied last, so a new page is never announced before its scripts and styles are there.
+ANNOUNCING = ('*.html', '/sitemap.xml', '/sw.mjs', '/offline-pages.json', '/pages.config.js', '/home-data.js',
+              '/site-nav-data.js', '/llms.txt', '/pagefind/pagefind-entry.json', '/analytics-release.json')
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -69,6 +73,12 @@ def indexnow(directory, previous, everything):
             print('IndexNow: submitted %d URLs, HTTP %d' % (len(urls), response.status))
     except Exception as error:
         print('IndexNow: submission failed (' + str(error) + ')')
+
+def copy_passes(directory, destination):
+    """The rsync commands that publish directory, in order: everything that announces nothing, then the full copy.
+    Neither uses --delete."""
+    full = ('rsync', '-a', directory + '/', destination + '/')
+    return [full[:2] + tuple('--exclude=' + pattern for pattern in ANNOUNCING) + full[2:], full]
 
 def build_package(directory, revision):
     """Write the publication package of HEAD into directory (empty): committed files minus internal ones, with every
@@ -143,7 +153,8 @@ def main():
         run(sys.executable, 'tests/publish-package.py', directory)
         # Preserve independently managed assets: no --delete. Old copies of internal files (from before they were
         # excluded) are removed by the same rules as the package instead (scripts/publish_filter.py).
-        run('rsync', '-a', directory + '/', PI_HOST + ':' + PI_DIR + '/')
+        for command in copy_passes(directory, PI_HOST + ':' + PI_DIR):
+            run(*command)
         with open(ROOT / 'scripts' / 'publish_filter.py', 'rb') as rules:
             run('ssh', PI_HOST, 'python3', '-', PI_DIR, '--apply', stdin=rules, stdout=subprocess.DEVNULL)
         print('Published knowledge.integ.life at ' + revision)
