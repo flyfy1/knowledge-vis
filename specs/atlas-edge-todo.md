@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2898 linked page pairs · 1851 covered by an atlas edge · 14 with no concept on one side · **1033 to do**.
+2919 linked page pairs · 1865 covered by an atlas edge · 14 with no concept on one side · **1040 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -64,6 +64,10 @@ anchor; a link to the page top has no anchor).
 ## 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You → 贝叶斯诊断 · 阳性结果说明什么？ / Bayes Diagnostics · What Does a Positive Mean?
 
 - `how-vaccines-work#ch8` → `bayes-diagnostics`: reading-vaccine-numbers → ?
+
+## 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-vaccines-work#ch8` → `how-bacteria-beat-antibiotics#ch8`: reading-vaccine-numbers → ?
 
 ## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
@@ -983,6 +987,10 @@ anchor; a link to the page top has no anchor).
 
 - `seasons-orbit#step2` → `climate-energy#step0`: seasons-orbit → ?
 - `seasons-orbit#step5` → `climate-energy#step0`
+
+## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `seasons-orbit#step6` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
 
 ## 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
 
@@ -2651,6 +2659,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
 
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+
+- `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
+
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
+
+- `how-the-solar-system-formed#ch7` → `seismic-waves#step3`: giant-impact-moon → seismic-waves
+
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `how-the-solar-system-formed#ch7` → `what-causes-tides#ch9`: giant-impact-moon → ?
+
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
+
+- `how-the-solar-system-formed#ch11` → `plate-tectonics#step0`
+
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
 
 - `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
@@ -2658,6 +2682,10 @@ anchor; a link to the page top has no anchor).
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `what-causes-tides#ch5` → `how-ocean-currents-work#ch8`: amphidromic-rotating-tides → el-nino-bjerknes-feedback
+
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-causes-tides#ch9` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
 
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 

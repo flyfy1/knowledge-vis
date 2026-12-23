@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "kepler-orbits",
    "links": [
     {

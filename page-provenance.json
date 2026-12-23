@@ -5616,6 +5616,21 @@
       "path": "biology/cells/how-bacteria-beat-antibiotics/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-the-solar-system-formed": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-the-solar-system-formed-20261224",
+      "kind": "original",
+      "sourceRevision": "1e6300d5d88c6a385e418f3ec52f888868adfc1b",
+      "previousSourceRevision": "1e6300d5d88c6a385e418f3ec52f888868adfc1b",
+      "scope": {
+        "zh": "整篇长文从零编写：太阳系有什么线索？同一个平面，同一个方向；气体云为什么会变成一个扁盘？；为什么里面是岩石，外面是巨行星？雪线；尘埃怎么变成星子？一米的坎；岩石行星是怎么长成的？；木星为什么那么大？巨行星又搬过家吗？；月亮是撞出来的吗？；太阳系的年龄是怎么量出来的？；剩下的边角料说了什么？小行星、彗星和水；别的行星系也是这样吗？（2026）；你自己能看到什么？",
+        "en": "Whole essay written from scratch: What are the clues? One plane, one direction; Why did the gas cloud become a flat disc?; Why are the inner planets rocky and the outer ones giants? The snow line; How does dust become planetesimals? The metre barrier; How did the rocky planets form?; Why is Jupiter so big, and did the giant planets move?; How was the Moon formed?; How do we know the age of the Solar System?; What do the leftovers tell us? Asteroids, comets and water; Do other planetary systems look like ours? (2026); What can you see for yourself?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/how-the-solar-system-formed/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

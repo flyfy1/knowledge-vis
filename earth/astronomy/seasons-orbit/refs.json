@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "fa2",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch7"
+  },
+  {
    "from": "fa5",
    "to": "atmospheric-circulation",
    "anchor": "step5"
@@ -63,6 +68,15 @@
     },
     {
      "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch5",
      "to": "step1"
     }
    ]

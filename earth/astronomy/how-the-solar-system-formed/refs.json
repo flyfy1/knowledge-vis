@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.p2",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch2.p3",
    "to": "gravity-orbits",
    "anchor": "step1"
@@ -53,6 +58,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch7.p6",
+   "to": "what-causes-tides",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch8.p1",
    "to": "how-a-reactor-stays-critical",
    "anchor": "ch1"
@@ -68,20 +78,75 @@
    "anchor": "step0"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    },
+    {
+     "from": "step5",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "kepler-orbits",
   "gravity-orbits",
   "why-the-planet-warms",
   "blackbody-radiation",
   "particles-states",
   "momentum-collision",
   "chaos-threebody",
-  "resonance",
   "moon-phases",
   "seismic-waves",
-  "seasons-orbit",
-  "how-a-reactor-stays-critical",
   "plate-tectonics"
  ],
  "bindings": [

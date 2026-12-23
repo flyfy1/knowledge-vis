@@ -33,6 +33,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch2.p1",
    "to": "public-health",
    "anchor": "step0"
@@ -149,6 +154,15 @@
      "from": "ch2",
      "to": "ch5"
     },
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
     {
      "from": "ch8",
      "to": "ch1"

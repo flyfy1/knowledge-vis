@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1879,
-    "edges": 3274,
+    "nodes": 1886,
+    "edges": 3288,
     "trails": 14,
     "questions": 124,
-    "fragments": 372
+    "fragments": 373
   },
   "conflicts": [
     {
@@ -9996,6 +9996,131 @@
         "mean-vs-median-long-tail",
         "goodharts-law",
         "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "nebular-hypothesis-disc",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "nebular-hypothesis-disc",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "snow-line-condensation",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "snow-line-condensation",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "snow-line-condensation",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "planetesimal-accretion",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "planetesimal-accretion",
+      "page": "momentum-collision",
+      "taughtBy": [
+        "momentum-collision"
+      ]
+    },
+    {
+      "concept": "planetesimal-accretion",
+      "page": "chaos-threebody",
+      "taughtBy": [
+        "chaos-threebody"
+      ]
+    },
+    {
+      "concept": "planetary-migration",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "planetary-migration",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "giant-impact-moon",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "giant-impact-moon",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "giant-impact-moon",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "meteorite-age-solar-system",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "meteorite-age-solar-system",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "planet-formation-frontier",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
       ]
     },
     {
@@ -23358,34 +23483,34 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4027836,
+  "sizeBytes": 4041872,
   "questionsBytes": 173006,
-  "combinedBytes": 4200842,
-  "indexBytes": 74992,
+  "combinedBytes": 4214878,
+  "indexBytes": 75260,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 216270,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 175080,
+    "waves.edges": 175861,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 91331,
+    "circuits.edges": 91806,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 139621,
+    "systems.edges": 140524,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
     "measurement.edges": 260124,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
-    "matter.edges": 100004,
+    "matter.edges": 100418,
     "matter.questions": 7898,
     "life.nodes": 186635,
     "life.edges": 180008,
     "life.questions": 2806,
-    "earth.nodes": 64364,
-    "earth.edges": 103501,
+    "earth.nodes": 70230,
+    "earth.edges": 109601,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 490228,
@@ -23404,7 +23529,7 @@
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 2918,
+    "titles.zh.earth": 3145,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
@@ -23415,7 +23540,7 @@
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 11506,
-    "titles.en.earth": 3498,
+    "titles.en.earth": 3805,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
     "titles.en.tech": 4616
@@ -23428,7 +23553,7 @@
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 2918,
+    "titles.zh.earth": 3145,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
@@ -23439,7 +23564,7 @@
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 11506,
-    "titles.en.earth": 3498,
+    "titles.en.earth": 3805,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
     "titles.en.tech": 4616
@@ -23448,5 +23573,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 102447
+  "upfrontBytes": 102715
 }

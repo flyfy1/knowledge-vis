@@ -241,10 +241,11 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
-    "site.bl.3": "<a href=\"../../../physics/optics/reflection-refraction/\">光的反射与折射：区别、定律和算例</a>：<a href=\"../../../physics/optics/reflection-refraction/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step8\">该课第 8 步</a>"
+    "site.bl.1": "<a href=\"../../astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../astronomy/how-the-solar-system-formed/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
+    "site.bl.4": "<a href=\"../../../physics/optics/reflection-refraction/\">光的反射与折射：区别、定律和算例</a>：<a href=\"../../../physics/optics/reflection-refraction/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step8\">该课第 8 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -486,10 +487,11 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
-    "site.bl.3": "<a href=\"../../../physics/optics/reflection-refraction/\">Reflection vs Refraction: Differences, Laws and Examples</a>: <a href=\"../../../physics/optics/reflection-refraction/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step8\">its step 8</a>"
+    "site.bl.1": "<a href=\"../../astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../astronomy/how-the-solar-system-formed/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
+    "site.bl.4": "<a href=\"../../../physics/optics/reflection-refraction/\">Reflection vs Refraction: Differences, Laws and Examples</a>: <a href=\"../../../physics/optics/reflection-refraction/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step8\">its step 8</a>"
   }
 };
 let currentLang = 'en';

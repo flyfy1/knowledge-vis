@@ -99,7 +99,7 @@ Shrink and you spin faster. Spin can stop gas falling towards the axis, but not 
 
 Sit on a swivel chair, start turning with your arms out, then pull them in. You suddenly spin faster, though nobody pushed you. What stays the same is **angular momentum**: mass times distance from the axis times the speed around it. When the distance drops, the speed has to rise. The same rule makes [[kepler-orbits#step1|a planet speed up when it comes close to the Sun]].
 
-Stars are born in cold, dense cloud cores about a third of a light-year across. <a href="../how-stars-live-and-die/#ch1">Which clouds collapse</a> is the subject of another essay. Cores turn extremely slowly: on average the energy of their rotation is only a few per cent of the energy of their gravity <span class="tag ob">Measured</span>, and in some it is far less. At first that hardly matters. But a core has to shrink a few million times over to become a Sun, and along the way the spin takes charge.
+Stars are born in cold, dense cloud cores about a third of a light-year across. [[how-stars-live-and-die#ch1|Which clouds collapse]] is the subject of another essay. Cores turn extremely slowly: on average the energy of their rotation is only a few per cent of the energy of their gravity <span class="tag ob">Measured</span>, and in some it is far less. At first that hardly matters. But a core has to shrink a few million times over to become a Sun, and along the way the spin takes charge.
 
 The direction is what counts. Gas falling along the axis meets nothing in its way. The streams from above and below hit each other at the middle, and the heat of the collision escapes as light. Gas falling in towards the axis turns faster the closer it gets, until it is simply going round and can fall no farther. ([[gravity-orbits#step1|Throw something fast enough and it circles]], for the same reason.) Squashed from above and below, held up at the sides: what remains is a disc.
 
@@ -399,7 +399,7 @@ Every version has a price. The fast-spin and equal-halves versions leave too muc
 
 **How old is the Moon?** Zircon crystals brought back by Apollo 14 say it had already separated into layers 4.51 billion years ago. Most Moon rocks, though, point to 4.35 billion. In 2024 a compromise was proposed. The Moon is old, but around 4.35 billion years ago the Earth's tides flexed and heated it so much that most of it melted again and the clocks were reset.
 
-What came after is clearer. The Moon formed close to the Earth and was then <a href="../what-causes-tides/#ch9">pushed away by the tides</a>. It is still leaving, at 3.8 centimetres a year.
+What came after is clearer. The Moon formed close to the Earth and was then [[what-causes-tides#ch9|pushed away by the tides]]. It is still leaving, at 3.8 centimetres a year.
 
 The giant impact is the best explanation we have, not a proven fact. Nobody has seen a piece of Theia, and no version satisfies the mass, the iron, the rotation and the isotopes all at once without strain. {.take}
 

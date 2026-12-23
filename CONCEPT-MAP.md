@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1879 个概念 · 3274 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1886 个概念 · 3288 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3402,6 +3402,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
+| 星云假说：旋转的云塌成盘 / The nebular hypothesis: a turning cloud becomes a disc | ../earth/astronomy/how-the-solar-system-formed/#ch2 | how-the-solar-system-formed |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
@@ -3413,12 +3414,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 副热带环流与西边界急流：黑潮和湾流 / Ocean gyres and western jets: the Gulf Stream and the Kuroshio | ../earth/climate/how-ocean-currents-work/#ch3 | how-ocean-currents-work |
+| 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
+| 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | ../earth/astronomy/how-the-solar-system-formed/#ch4 | how-the-solar-system-formed |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
 | 温盐环流：冷而咸的水沉进深海 / Thermohaline circulation: cold, salty water sinks | ../earth/climate/how-ocean-currents-work/#ch4 | how-ocean-currents-work |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
@@ -3426,18 +3429,21 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
 | 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
+| 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | ../earth/astronomy/how-the-solar-system-formed/#ch6 | how-the-solar-system-formed |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
+| 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
 | 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
 | 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
+| 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
 | 大西洋翻转环流会不会突然停下 / Could the Atlantic overturning suddenly stop? | ../earth/climate/how-ocean-currents-work/#ch9 | how-ocean-currents-work |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
@@ -3447,6 +3453,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
+| 行星形成的前沿（2026） / Open questions about planet formation (2026) | ../earth/astronomy/how-the-solar-system-formed/#ch10 | how-the-solar-system-formed |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
 | 潮汐研究的前沿（2026） / The frontier of tide research (2026) | ../earth/astronomy/what-causes-tides/#ch10 | what-causes-tides |
 | 为什么地震报不准 / Why earthquakes can't be predicted | ../earth/geo/what-magnitude-means/#ch8 | what-magnitude-means |
@@ -4646,7 +4653,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-401 个页面拥有 1876 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+402 个页面拥有 1883 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7803,6 +7810,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | `earth/astronomy/how-stars-live-and-die/#ch8` |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | `earth/astronomy/how-stars-live-and-die/#ch9` |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | `earth/astronomy/how-stars-live-and-die/#ch10` |
+
+### 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+`earth/astronomy/how-the-solar-system-formed/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 星云假说：旋转的云塌成盘 / The nebular hypothesis: a turning cloud becomes a disc | `earth/astronomy/how-the-solar-system-formed/#ch2` |
+| 雪线：哪里能结冰 / The snow line: where ice can form | `earth/astronomy/how-the-solar-system-formed/#ch3` |
+| 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | `earth/astronomy/how-the-solar-system-formed/#ch4` |
+| 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | `earth/astronomy/how-the-solar-system-formed/#ch6` |
+| 大碰撞：月球的来历 / The giant impact: how the Moon formed | `earth/astronomy/how-the-solar-system-formed/#ch7` |
+| 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | `earth/astronomy/how-the-solar-system-formed/#ch8` |
+| 行星形成的前沿（2026） / Open questions about planet formation (2026) | `earth/astronomy/how-the-solar-system-formed/#ch10` |
 
 ### 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 

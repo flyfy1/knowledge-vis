@@ -102,12 +102,13 @@ const STR = {
     "site.bl.5": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch7\">该文第 7 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>",
     "site.bl.6": "<a href=\"../../reactions/reaction-rates/\">反应速率 · 数一数成功碰撞</a>：<a href=\"../../reactions/reaction-rates/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.7": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../../../earth/climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../../../earth/climate/water-cycle/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/water-cycle/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../../physics/thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../../physics/thermal/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../../../physics/thermal/kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.8": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../earth/climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../../../earth/climate/water-cycle/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/water-cycle/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../../physics/thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../physics/thermal/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../../../physics/thermal/kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Particles & States of Matter · One Interaction per Step",
@@ -210,12 +211,13 @@ const STR = {
     "site.bl.5": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch7\">its chapter 7</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>",
     "site.bl.6": "<a href=\"../../reactions/reaction-rates/\">Reaction Rates · Counting Successful Collisions</a>: <a href=\"../../reactions/reaction-rates/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.7": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/water-cycle/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.9": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../physics/thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../../physics/thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../../physics/thermal/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../../../physics/thermal/kinetic-theory/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.13": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.8": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/water-cycle/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.10": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../physics/thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../../physics/thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../physics/thermal/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../../../physics/thermal/kinetic-theory/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.14": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let _lang = null;

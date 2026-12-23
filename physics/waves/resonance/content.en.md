@@ -65,7 +65,7 @@ nav2: 2 Driven oscillator
 ::: html step2-1
 :::
 
-This step answers: what happens when a damped oscillator is pushed by a periodic force F cos Ωt? The equation is x″ + 2ζω₀x′ + ω₀²x = F cos Ωt (F = 1, ω₀ = 2). The first few cycles are a "transient"; then it settles into a **steady state** oscillating at the driving frequency Ω with fixed amplitude A = F/√((ω₀²−Ω²)² + (2ζω₀Ω)²). Press play: orange is x(t), the dashed cyan line is the push (scaled). The "measured amplitude" is the largest displacement over the last two driving cycles. {#s2e .explain}
+This step answers: what happens when a damped oscillator is pushed by a periodic force F cos Ωt? The equation is x″ + 2ζω₀x′ + ω₀²x = F cos Ωt (F = 1, ω₀ = 2). The first few cycles are a "transient"; then it settles into a **steady state** oscillating at the driving frequency Ω with fixed amplitude A = F/√((ω₀²−Ω²)² + (2ζω₀Ω)²). Press play: orange is x(t), the dashed cyan line is the push (scaled). The "measured amplitude" is the largest displacement over the last two driving cycles. Planets have resonances too, and one of them keeps Pluto clear of Neptune; see [[how-the-solar-system-formed#ch6|How Did the Solar System Form?, chapter 6]]. {#s2e .explain}
 
 ::: html step2-2
 s2o: Set Ω/ω₀ = 0.5 and play, noting the steady amplitude; then set 1 (pushing at the natural frequency) and replay: how large does it get? Then try 1.6.

@@ -318,7 +318,7 @@ An imaginary line through the centre of the Earth from pole to pole. The planet 
 
 Why is Earth tilted? {#fq2 .sub tag=h3 i18n=text}
 
-Scientists think something big hit Earth when it was very young and knocked the axis over (<a class="xlink" href="https://spaceplace.nasa.gov/seasons/en/" rel="noopener">NASA Space Place</a>). The Moon probably formed from the debris of the same collision. {#fa2 .explain}
+Scientists think something big hit Earth when it was very young and knocked the axis over (<a class="xlink" href="https://spaceplace.nasa.gov/seasons/en/" rel="noopener">NASA Space Place</a>). The Moon probably formed from the debris of the same collision. For the evidence behind this idea and what it still cannot explain, see [[how-the-solar-system-formed#ch7|How Did the Solar System Form?, chapter 7]]. {#fa2 .explain}
 
 If Earth is closest to the Sun in January, why is it cold in the north? {#fq3 .sub tag=h3 i18n=text}
 

@@ -408,6 +408,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-courts-decide",
   "how-religions-spread",
   "how-bacteria-beat-antibiotics",
+  "how-the-solar-system-formed",
   "scarcity-moves"
 ];
 
@@ -2676,6 +2677,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
     tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "恒星演化", en: "Stellar Evolution" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
+  },
+  {
+    slug: "how-the-solar-system-formed",
+    title: { zh: "太阳系是怎么形成的：从一团气体到八颗行星", en: "How Did the Solar System Form? From Gas Cloud to Planets" },
+    desc: { zh: "约 46 亿年前，一团冷气体塌缩、转快、摊成盘，盘里的尘埃一步步长成行星。六个能动手的模型，讲清雪线、行星搬家、月亮的来历，以及年龄怎么量。", en: "About 4.6 billion years ago a cold gas cloud collapsed, spun up and flattened into a disc, and its dust grew into planets. Six models you can run yourself." },
+    tags: [{ zh: "太阳系", en: "Solar System" }, { zh: "行星形成", en: "Planet Formation" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-the-solar-system-formed/", created: "2026-12-24"
   },
   {
     slug: "what-causes-tides",

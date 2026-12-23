@@ -1603,6 +1603,17 @@ chapters.push(
   ['新抗生素研发', 'new antibiotics pipeline', BACTERIA + '#ch9'],
   ['噬菌体疗法', 'phage therapy', BACTERIA + '#ch10'],
 );
+// how-the-solar-system-formed (2026-12-24, earth/astronomy).
+const SOLSYS = 'earth/astronomy/how-the-solar-system-formed/';
+chapters.push(
+  ['星云假说', 'nebular hypothesis', SOLSYS + '#ch2'],
+  ['冰线', 'frost line', SOLSYS + '#ch3'],
+  ['星子', 'planetesimal', SOLSYS + '#ch4'],
+  ['行星迁移', 'Grand Tack', SOLSYS + '#ch6'],
+  ['大碰撞假说', 'giant impact hypothesis', SOLSYS + '#ch7'],
+  ['太阳系的年龄', 'how old is the solar system', SOLSYS + '#ch8'],
+  ['第九行星', 'Planet Nine', SOLSYS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

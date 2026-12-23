@@ -25,6 +25,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "plate-tectonics",
    "links": [
     {
