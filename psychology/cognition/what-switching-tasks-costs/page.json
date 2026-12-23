@@ -1,6 +1,18 @@
 {
   "slug": "what-switching-tasks-costs",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "psychology",
+  "subtopic": "cognition",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/cognition/what-switching-tasks-costs/",
+  "tags": [
+    { "zh": "注意力", "en": "Attention" },
+    { "zh": "多任务", "en": "Multitasking" },
+    { "zh": "证据", "en": "Evidence" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261223b",

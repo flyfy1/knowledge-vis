@@ -399,7 +399,7 @@ Is there real data? In one Italian court cases are assigned to judges at random,
 
 Then why do computers rotate at all? Because they do not know which job is short, and do not want short ones stuck behind long ones. Tick "The last job is short" to see it. In turn, it finishes on day {=ch7.sTurn}; in rotation, on day {=ch7.sMix}, while the average finish barely moves ({=ch7.sAvgT} and {=ch7.sAvgM}). An operating system's [[concept:multilevel-feedback-queue|multilevel feedback queue]] is built for this. People have the same reason: **when something small can be finished quickly and someone is waiting for it, letting it in is right.** If you can tell which job is short, doing it first beats blind rotation.
 
-This assumes every job can always go forward. If one is waiting for somebody's reply, working on another is of course better than sitting still. The point is not to go back and forth needlessly between two jobs that could both move. {.take}
+This assumes every job can always go forward. If one is waiting for somebody's reply, working on another is of course better than sitting still. The point is not to go back and forth needlessly between two jobs that could both move. For why work that passes through other teams is slow as well, see [[why-projects-run-late#ch5|Why Projects Run Late, chapter 5]]. {.take}
 
 ## Do heavy media multitaskers have worse attention? {#ch8}
 
@@ -465,7 +465,7 @@ The three results on **notifications** disagree. One possible reason is that not
 
 Nearly every "better" in the table is what people said, not output that was measured. They knew which method they were using, and expecting it to help can change how you feel.
 
-The experiments were short, mostly with students or volunteers. A method with no average effect may still suit you, and one with an average effect may not. The last chapter suggests how to try one yourself. {.take}
+The experiments were short, mostly with students or volunteers. A method with no average effect may still suit you, and one with an average effect may not. The last chapter suggests how to try one yourself. If the hard part is starting, not being interrupted, see [[what-keeps-us-going#ch3|Intrinsic vs Extrinsic Motivation, chapter 3]]. {.take}
 
 ## The frontier: what is still unknown about switching? {#ch10}
 
@@ -482,7 +482,7 @@ Laboratories measure precisely, but with tiny tasks. In offices the tasks are re
 - **Who are the exceptions?** Do those 2.5% have a stable ability, or did they have a lucky day? {#c5}
 - **Long randomised trials.** Notifications, protected time and limits on open projects could all be assigned at random, with output measured objectively over months. Most of what exists lasted days and measured feelings. {#c6}
 
-Brain scans show more activity in frontal and parietal areas during switching, but a lit-up spot does not mean that "the switching centre" is there. <a href="../how-the-brain-divides-its-work/#ch8">Chapter 8 of Parts of the Brain and What They Do</a> explains why: the spots measure blood flow, and they do not show whether the task could be done without that area. {.take}
+Brain scans show more activity in frontal and parietal areas during switching, but a lit-up spot does not mean that "the switching centre" is there. [[how-the-brain-divides-its-work#ch8|Chapter 8 of Parts of the Brain and What They Do]] explains why: the spots measure blood flow, and they do not show whether the task could be done without that area. {.take}
 
 ## When is it worth switching tasks? {#ch11}
 

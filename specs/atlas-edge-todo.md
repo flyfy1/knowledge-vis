@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2574 linked page pairs · 1636 covered by an atlas edge · 14 with no concept on one side · **924 to do**.
+2590 linked page pairs · 1647 covered by an atlas edge · 14 with no concept on one side · **929 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -20,6 +20,10 @@ anchor; a link to the page top has no anchor).
 ## 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
 - `power-converters#step3` → `fourier#step5`: pwm, switch-diode → fourier, spectrum
+
+## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
+
+- `numbers-lie` → `what-switching-tasks-costs#ch5`: ? → interruption-return-time
 
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -3616,6 +3620,18 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
+
+- `how-the-brain-divides-its-work#ch8` → `what-switching-tasks-costs#ch3`: fmri-bold-signal → dual-task-interference
+
+## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `what-switching-tasks-costs#ch9` → `what-keeps-us-going#ch3`: ? → temporal-motivation-procrastination
+
+## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `what-switching-tasks-costs#ch10` → `how-the-brain-divides-its-work#ch8`: attention-frontier-at-work → fmri-bold-signal
+
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `why-we-believe-wrong-things#ch2` → `how-arguments-work#ch3`: ? → conditional-reasoning-forms
@@ -3762,6 +3778,10 @@ anchor; a link to the page top has no anchor).
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 管教：什么真的管用 / Discipline: What Actually Works
 
 - `what-keeps-us-going#ch6` → `discipline-that-works#ch5`: overjustification-crowding-out → effect-size-overlap
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
+
+- `what-keeps-us-going#ch8` → `what-switching-tasks-costs#ch5`: ? → interruption-return-time
 
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 

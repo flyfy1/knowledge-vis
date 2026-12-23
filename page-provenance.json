@@ -5390,6 +5390,21 @@
       "path": "society/work/why-performance-ratings-go-wrong/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-switching-tasks-costs": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-switching-tasks-costs-20261223",
+      "kind": "original",
+      "sourceRevision": "43f96b0053e4ca481867eee462f630661e5e68a4",
+      "previousSourceRevision": "43f96b0053e4ca481867eee462f630661e5e68a4",
+      "scope": {
+        "zh": "整篇长文从零编写：切换任务会慢多少？先测一次自己；切换一次要多久？“浪费 40% 的时间”从哪来？；能同时做两件事吗？走路、听歌、开车看手机；只被打断几秒，为什么会做错步骤？；被打断后要 23 分钟才能重新专心吗？；注意力残留是什么？打断一定是坏事吗？；几件事轮着做，为什么件件都晚？；经常开很多窗口的人，注意力更差吗？；番茄钟、关通知、留整块时间，有用吗？；前沿：关于切换，还有什么不知道？；什么时候值得切换？",
+        "en": "Whole essay written from scratch: How much does switching tasks slow you down? Test yourself; How long does task switching take, and does it waste 40% of your time?; Can you really do two things at once? Walking, music, phones at the wheel; Why do a few seconds of interruption cause mistakes?; Does it take 23 minutes to refocus after an interruption?; What is attention residue, and are interruptions always bad?; Why does working on everything at once make everything late?; Do heavy media multitaskers have worse attention?; Does the Pomodoro Technique work? And turning off notifications, or time blocking?; The frontier: what is still unknown about switching?; When is it worth switching tasks?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/cognition/what-switching-tasks-costs/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

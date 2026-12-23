@@ -421,7 +421,7 @@ A threshold of p = 0.001 sounds strict. But with 8,064 independent voxels it sti
 
 A check published in 2016 found that corrections made voxel by voxel are sound, if anything cautious. Another common approach, which judges how large a connected blob is, could give false positives up to 70% of the time in some settings, when it should have been 5%. So the trouble lay in methods of analysis; it does not make every brain map worthless. The analysis adds uncertainty of its own too. In 2020, 70 teams were given the same scans and the same 9 hypotheses to test. No two teams used identical steps, and their conclusions differed noticeably, even though their intermediate maps were often very similar.
 
-The salmon’s 16 voxels cannot be set directly beside the model’s {=ch8.exp}. In a real scan, neighbouring voxels are correlated, and that analysis also required at least three voxels in a cluster. The blood signal may also reflect how much input an area receives more than how many pulses it sends out. {.take}
+The salmon’s 16 voxels cannot be set directly beside the model’s {=ch8.exp}. In a real scan, neighbouring voxels are correlated, and that analysis also required at least three voxels in a cluster. The blood signal may also reflect how much input an area receives more than how many pulses it sends out. For why it is hard to do two things truly at once, see [[what-switching-tasks-costs#ch3|Is Multitasking a Myth?, chapter 3]]. {.take}
 
 ## How many parts of the brain does it take to pick up a glass of water? {#ch9}
 

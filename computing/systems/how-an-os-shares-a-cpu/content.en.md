@@ -233,7 +233,7 @@ That is why slices usually sit between a few and a few tens of milliseconds: lon
 
 RR has one more property to set beside the I/O example of chapter 2. Interactive jobs spend most of their time blocked; when they wake they join the back of the queue and wait at most one round. But if the queue holds many batch jobs, "one round" is long. Chapter 2 concluded "favour the jobs that wait for I/O", while RR treats everyone alike. The next chapter resolves that tension.
 
-The warm-up in the model is a straight step: half speed at first, full speed after. Real cache losses depend on the program's working set and on how much of the cache others have evicted, and can be larger or almost nothing. The model also leaves out the cost of the timer interrupt itself. {.take}
+The warm-up in the model is a straight step: half speed at first, full speed after. Real cache losses depend on the program's working set and on how much of the cache others have evicted, and can be larger or almost nothing. The model also leaves out the cost of the timer interrupt itself. People pay a price for switching tasks too, for different reasons; see [[what-switching-tasks-costs#ch2|Is Multitasking a Myth?, chapter 2]]. {.take}
 
 ## Not Knowing How Long a Job Is: the Multilevel Feedback Queue {#ch4}
 

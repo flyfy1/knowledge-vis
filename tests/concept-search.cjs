@@ -1436,6 +1436,16 @@ chapters.push(
   ['末位淘汰', 'stack ranking', RATING + '#ch6'],
   ['彼得原理', 'Peter principle', RATING + '#ch9'],
 );
+// what-switching-tasks-costs (2026-12-23, psychology/cognition).
+const SWITCHING = 'psychology/cognition/what-switching-tasks-costs/';
+chapters.push(
+  ['切换成本', 'is multitasking a myth', SWITCHING + '#ch2'],
+  ['一心二用', 'can you do two things at once', SWITCHING + '#ch3'],
+  ['工作被打断', 'interruptions cause errors', SWITCHING + '#ch4'],
+  ['注意力残留', 'attention residue', SWITCHING + '#ch5'],
+  ['在制品限制', 'WIP limit', SWITCHING + '#ch7'],
+  ['媒体多任务', 'media multitasking', SWITCHING + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

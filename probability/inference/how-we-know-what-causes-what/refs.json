@@ -153,6 +153,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.c2",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -444,6 +449,15 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },

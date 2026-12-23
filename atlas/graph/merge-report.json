@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1768,
-    "edges": 3088,
+    "nodes": 1775,
+    "edges": 3099,
     "trails": 14,
     "questions": 124,
-    "fragments": 356
+    "fragments": 357
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14365,6 +14365,105 @@
       ]
     },
     {
+      "concept": "task-switch-cost",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "task-switch-cost",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "dual-task-interference",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "interruption-sequence-errors",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "interruption-return-time",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "work-in-progress-juggling",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "media-multitasking-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "media-multitasking-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "attention-frontier-at-work",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "plague-transmission-routes",
       "page": "public-health",
       "taughtBy": [
@@ -21317,10 +21416,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3827376,
+  "sizeBytes": 3840723,
   "questionsBytes": 173006,
-  "combinedBytes": 4000382,
-  "indexBytes": 70828,
+  "combinedBytes": 4013729,
+  "indexBytes": 71097,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 213393,
@@ -21335,22 +21434,22 @@
     "systems.edges": 136869,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 234630,
+    "measurement.edges": 235592,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
-    "life.nodes": 159747,
-    "life.edges": 146256,
+    "life.nodes": 165434,
+    "life.edges": 151846,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
     "earth.questions": 6822,
     "computing.nodes": 515751,
-    "computing.edges": 488197,
+    "computing.edges": 489252,
     "computing.questions": 2766,
     "society.nodes": 360961,
-    "society.edges": 516999,
+    "society.edges": 517496,
     "society.questions": 3743,
     "tech.nodes": 69799,
     "tech.edges": 122808,
@@ -21362,7 +21461,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8181,
+    "titles.zh.life": 8503,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15621,
@@ -21373,7 +21472,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9925,
+    "titles.en.life": 10298,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18307,
@@ -21386,7 +21485,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8181,
+    "titles.zh.life": 8503,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15621,
@@ -21397,7 +21496,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9925,
+    "titles.en.life": 10298,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18307,
@@ -21407,5 +21506,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 98283
+  "upfrontBytes": 98552
 }

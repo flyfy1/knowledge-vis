@@ -35,11 +35,13 @@ Statistical learning and word segmentation: finding words in speech without spac
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
 The two parts of a tantrum: anger peaks first, distress lasts
+Task-switch cost: how much a change of rule slows you
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
 The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
+Dual-task interference: two tasks, one bottleneck
 Response vigour and the opportunity cost of time
 The four horsemen and the 5 to 1 ratio: averages, not rules
 The selection shadow: why natural selection fades with age
@@ -78,6 +80,7 @@ How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
 Protection against infection vs severe disease
 Intellectual and visual realism: drawing what you know or what you see
+Interruptions and sequence errors: losing your place
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
 To wait or not: expected delay and trust in the adult
@@ -102,6 +105,7 @@ The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
 Hindsight bias: I knew it all along
+The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
@@ -136,6 +140,7 @@ Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
+The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
@@ -152,6 +157,7 @@ Goal setting: effects and side effects
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Insomnia: what guidelines say and when to see a doctor
+Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
 Review workload and target retention
@@ -161,6 +167,7 @@ The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
+The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume

@@ -431,7 +431,7 @@ And flow and performance? Across 22 studies of sport and video games the correla
 
 What you can use here are old friends from Chapters 2 to 4: make the task a little hard but doable, make each step show a result at once, and move interruptions away. That won't guarantee flow, but it removes reasons to drift off. For the balance between the new and the familiar, try the lesson on [[bandit-arms|multi-armed bandits]].
 
-Flow is mostly measured by recall or by questionnaires that pop up at random. It is an experience, not a switch, and you can do good work without it. {.take}
+Flow is mostly measured by recall or by questionnaires that pop up at random. It is an experience, not a switch, and you can do good work without it. For how long it takes to get back to work after an interruption, see [[what-switching-tasks-costs#ch5|Is Multitasking a Myth?, chapter 5]]. {.take}
 
 ## Does Willpower Run Out? {#ch9}
 

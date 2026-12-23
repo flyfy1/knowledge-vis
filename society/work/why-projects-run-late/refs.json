@@ -56,6 +56,11 @@
    "from": "ch8.e2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -92,6 +97,15 @@
     {
      "from": "ch5",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
     }
    ]
   },

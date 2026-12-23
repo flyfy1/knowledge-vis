@@ -391,7 +391,7 @@ Is there evidence? Some, but none of it tests that sentence directly.
 
 I found no study that decided at random whether to add people. Brooks's sentence is best read as a well-argued warning, not a measured rule. {#lim}
 
-The model assumes that work can be split freely. If what is left must be done by one person from start to finish, adding people does not help even when there is a lot of it. {.take}
+The model assumes that work can be split freely. If what is left must be done by one person from start to finish, adding people does not help even when there is a lot of it. For why everything finishes late when one person juggles several jobs, see [[what-switching-tasks-costs#ch7|Is Multitasking a Myth?, chapter 7]]. {.take}
 
 ## What actually helps? Reference class forecasting and smaller steps {#ch9}
 

@@ -387,6 +387,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-couples-arguments-predict",
   "why-3d-prints-fail",
   "why-performance-ratings-go-wrong",
+  "what-switching-tasks-costs",
   "scarcity-moves"
 ];
 
@@ -3160,6 +3161,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
     tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
+  },
+  {
+    slug: "what-switching-tasks-costs",
+    title: { zh: "一心多用真的行吗：切换任务要付多少代价", en: "Is Multitasking a Myth? What Context Switching Costs Your Attention" },
+    desc: { zh: "切换任务到底慢多少？“浪费40%”“23分钟才能专心”从哪来？自己测一次，再看注意力残留、多任务、开车用手机、番茄钟和关通知各有多少证据。", en: "How much does task switching slow you down? Test yourself, then trace the 40% and 23-minute claims, attention residue, phones at the wheel and Pomodoro." },
+    tags: [{ zh: "注意力", en: "Attention" }, { zh: "多任务", en: "Multitasking" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/what-switching-tasks-costs/", created: "2026-12-23"
   },
   {
     slug: "why-we-believe-wrong-things",

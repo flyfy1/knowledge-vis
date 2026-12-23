@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.p3",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -88,6 +93,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch3"
     }
    ]
