@@ -1,0 +1,97 @@
+{
+  "slug": "why-children-draw-that-way",
+  "path": "childhood/learning/why-children-draw-that-way/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": { "zh": "孩子的画为什么是那个样子？", "en": "Why Do Children Draw That Way?" },
+  "desc": {
+    "zh": "四岁的孩子为什么把人画成一个大头长两条腿？这篇讲涂鸦、蝌蚪人到写实的大致年龄和出处，知道、看见、计划和手各起什么作用，画能不能看出智力和情绪，以及大人怎么说。",
+    "en": "Why do 4-year-olds draw people as a head with legs? Drawing stages by age, what children know and see, and what a drawing can't tell you about a child."
+  },
+  "tags": [
+    { "zh": "儿童画", "en": "Children's Drawings" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "scribble-to-shape",
+      "anchor": "#ch1",
+      "title": { "zh": "从涂鸦到形状：画画的阶段和年龄", "en": "From scribbles to shapes: the stages of drawing by age" },
+      "desc": { "zh": "约一岁半起涂鸦，三岁前后画出封闭形状，五到八岁画出有身体的人；年龄是范围，方向比年龄稳，涂鸦内部没有人人相同的阶梯。", "en": "Scribbles from about 18 months, closed shapes around three, people with bodies at about five to eight; the ages are ranges, the direction is steadier than the ages, and scribbling has no fixed inner sequence." },
+      "aliases": {
+        "zh": ["儿童画", "涂鸦期", "画画发展", "孩子画画的阶段", "几岁会画圆"],
+        "en": ["children's drawings", "scribbling", "stages of drawing", "drawing stages by age", "when do toddlers start scribbling"]
+      },
+      "relatedPages": ["how-children-learn-to-talk"]
+    },
+    {
+      "id": "tadpole-figure",
+      "anchor": "#ch2",
+      "title": { "zh": "蝌蚪人：一个头直接长出腿", "en": "The tadpole figure: a head with legs" },
+      "desc": { "zh": "三四岁常见的画人方式，很多文化里都有；孩子多半知道肚子在哪，先画头又没留地方会让头偏大，身体为什么不见还没有定论。", "en": "A common way of drawing people at about three or four, seen in many cultures; most children know where the tummy is, drawing the head first without leaving room makes it too big, and why the trunk is missing is not settled." },
+      "aliases": {
+        "zh": ["蝌蚪人", "头足人", "孩子画人没有身体", "孩子画人头很大"],
+        "en": ["tadpole figure", "tadpole person", "tadpole drawing", "why do kids draw people without bodies", "head with legs drawing"]
+      },
+      "relatedPages": ["memory-attention"]
+    },
+    {
+      "id": "intellectual-visual-realism",
+      "anchor": "#ch3",
+      "title": { "zh": "智力写实与视觉写实：画知道的，还是看到的", "en": "Intellectual and visual realism: drawing what you know or what you see" },
+      "desc": { "zh": "把手藏到背后，小一些的孩子常照样画出来；画“这是什么”和画“从这里看到什么”是两个问题，说清任务，会有更多五岁的孩子画后一种。", "en": "With a cup's handle turned out of sight, younger children often draw it anyway; what a thing is and what it looks like from here are two questions, and with clear instructions more five-year-olds answer the second." },
+      "aliases": {
+        "zh": ["智力写实", "视觉写实", "画知道的不是看到的", "吕凯"],
+        "en": ["intellectual realism", "visual realism", "draw what they know not what they see", "Luquet"]
+      },
+      "relatedPages": ["eye-vision"]
+    },
+    {
+      "id": "dual-representation-symbols",
+      "anchor": "#ch4",
+      "title": { "zh": "双重表征：既是一样东西，又代表另一样", "en": "Dual representation: being one thing and standing for another" },
+      "desc": { "zh": "用房间模型找玩具，三岁孩子一次找对 77%，两岁半只有 15%；相信房间真的被缩小后，两岁半也有 76%（德洛奇）。", "en": "Using a model room to find a toy, three-year-olds succeed on 77% of first tries and two-and-a-half-year-olds on 15%; told the room itself was shrunk, the younger ones reach 76% (DeLoache)." },
+      "aliases": {
+        "zh": ["双重表征", "模型房间实验", "德洛奇"],
+        "en": ["dual representation", "scale model task", "shrinking room experiment", "DeLoache"]
+      },
+      "relatedPages": ["how-children-learn-to-talk"]
+    },
+    {
+      "id": "hand-and-planning-drawing",
+      "anchor": "#ch5",
+      "title": { "zh": "手和计划：画画时的精细动作", "en": "Hand and planning: fine motor control in drawing" },
+      "desc": { "zh": "5 到 6 岁的孩子点准目标要成人约 1.7 倍的时间；描线一样稳时，大孩子的画仍更容易认，所以不只是手。", "en": "Children of 5 to 6 need about 1.7 times an adult's time to hit a target; at equal tracing skill older children's drawings are still easier to recognise, so it is not only the hand." },
+      "aliases": {
+        "zh": ["握笔", "精细动作", "孩子手不稳"],
+        "en": ["fine motor", "pencil grip", "fine motor skills drawing"]
+      },
+      "relatedPages": ["memory-attention"]
+    },
+    {
+      "id": "drawing-as-test-validity",
+      "anchor": "#ch7",
+      "title": { "zh": "拿画当测验：看不准智力，看不出虐待", "en": "Drawings as tests: weak for intelligence, no use for spotting abuse" },
+      "desc": { "zh": "画人得分和智力相关约 0.2 到 0.33，对单个孩子几乎没用；没有哪个画中记号有足够证据能看出虐待。", "en": "Drawing scores correlate about 0.2 to 0.33 with intelligence, almost useless for one child; no sign in a drawing has enough evidence behind it to detect abuse." },
+      "aliases": {
+        "zh": ["绘人测验", "房树人", "从画看心理", "儿童画心理分析", "投射测验"],
+        "en": ["draw-a-person test", "house-tree-person test", "projective drawing test", "what do children's drawings mean", "children's drawings psychology"]
+      },
+      "relatedPages": ["regression-correlation", "signal-detection", "numbers-lie"]
+    },
+    {
+      "id": "drawing-development-frontier",
+      "anchor": "#ch9",
+      "title": { "zh": "儿童画研究的前沿（2026）", "en": "The frontier of research on children's drawing (2026)" },
+      "desc": { "zh": "上万张画加机器识别能量出“认得出来”怎样随年龄变化；手、计划和心里的样子各占多少，仍不知道。", "en": "Tens of thousands of drawings and machine recognition can measure how recognisability changes with age; how much is hand, planning or inner picture is still unknown." },
+      "aliases": {
+        "zh": ["儿童画研究前沿", "机器识别儿童画"],
+        "en": ["children's drawing dataset", "machine recognition of children's drawings"]
+      },
+      "relatedPages": []
+    }
+  ]
+}
