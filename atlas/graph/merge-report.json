@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1521,
-    "edges": 2693,
+    "nodes": 1541,
+    "edges": 2718,
     "trails": 14,
     "questions": 124,
-    "fragments": 320
+    "fragments": 323
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4148,6 +4148,125 @@
       ]
     },
     {
+      "concept": "regular-sound-change",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "regular-sound-change",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "comparative-method",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "tonogenesis",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "tonogenesis",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "dialect-continuum",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "glottochronology",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "glottochronology",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "language-change-frontier",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
       "concept": "llvm-three-phase-ir",
       "page": "how-a-cpu-runs-a-program",
       "taughtBy": [
@@ -5366,6 +5485,148 @@
         "sas4-fec",
         "sas-frontier",
         "reading-sas-specs"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "pinhole-camera",
+      "taughtBy": [
+        "pinhole-ratio"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "similarity-scaling",
+      "taughtBy": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "concept": "picture-plane-projection",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "vanishing-point-horizon",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "vanishing-point-horizon",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "one-two-three-point-perspective",
+      "page": "linear-transform",
+      "taughtBy": [
+        "determinant",
+        "matrix-transform"
+      ]
+    },
+    {
+      "concept": "one-two-three-point-perspective",
+      "page": "three-views",
+      "taughtBy": [
+        "three-views"
+      ]
+    },
+    {
+      "concept": "parallel-projection-scroll",
+      "page": "three-views",
+      "taughtBy": [
+        "three-views"
+      ]
+    },
+    {
+      "concept": "camera-distance-perspective",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "camera-distance-perspective",
+      "page": "pinhole-camera",
+      "taughtBy": [
+        "pinhole-ratio"
+      ]
+    },
+    {
+      "concept": "size-constancy-anamorphosis",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "size-constancy-anamorphosis",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "picture-to-3d-frontier",
+      "page": "how-threejs-draws-a-scene",
+      "taughtBy": [
+        "threejs-render-call",
+        "scene-graph-world-matrix",
+        "buffer-geometry",
+        "projection-depth-precision",
+        "frustum-culling-render-order",
+        "shader-program-cache",
+        "standard-material-brdf",
+        "rasterization-depth-test",
+        "mipmap-texture-filtering",
+        "shadow-mapping",
+        "draw-call-cost",
+        "raycaster-picking",
+        "quaternion-slerp",
+        "webgpu-frontier"
+      ]
+    },
+    {
+      "concept": "picture-to-3d-frontier",
+      "page": "noise-into-pictures",
+      "taughtBy": [
+        "generation-as-sampling",
+        "forward-diffusion-process",
+        "score-and-langevin",
+        "denoising-objective-tweedie",
+        "ddpm-vs-ddim",
+        "probability-flow-and-flow-matching",
+        "classifier-free-guidance",
+        "diffusion-memorisation",
+        "latent-diffusion-cross-attention",
+        "generative-model-frontier-2026"
       ]
     },
     {
@@ -14884,6 +15145,122 @@
       ]
     },
     {
+      "concept": "dynastic-cycle",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "dynastic-cycle",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "demographic-fiscal-model",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "demographic-fiscal-model",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "tax-base-erosion-spiral",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "tax-base-erosion-spiral",
+      "page": "can-a-country-go-bankrupt",
+      "taughtBy": [
+        "deficit-primary-balance",
+        "public-debt-holders-currency",
+        "sovereign-default-restructuring",
+        "pension-paygo-dependency",
+        "retirement-age-levers",
+        "fiscal-multiplier",
+        "public-debt-2026-frontier"
+      ]
+    },
+    {
+      "concept": "elite-overproduction",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "diminishing-returns-complexity",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "state-collapse-frontier-2026",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "protein-hydrolysis-taste",
       "page": "enzymes",
       "taughtBy": [
@@ -16934,31 +17311,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3380945,
+  "sizeBytes": 3414412,
   "questionsBytes": 173006,
-  "combinedBytes": 3553951,
-  "indexBytes": 61093,
+  "combinedBytes": 3587418,
+  "indexBytes": 61794,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 204039,
+    "math.edges": 205061,
     "math.questions": 36438,
-    "waves.nodes": 74385,
-    "waves.edges": 158983,
+    "waves.nodes": 80345,
+    "waves.edges": 163994,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 83865,
+    "circuits.edges": 84376,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
     "systems.edges": 118178,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 186417,
+    "measurement.edges": 187854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
     "life.nodes": 117028,
-    "life.edges": 100442,
+    "life.edges": 101404,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -16966,19 +17343,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 302462,
-    "society.edges": 460612,
+    "society.nodes": 312661,
+    "society.edges": 467855,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 57527,
-    "titles.en": 67353
+    "titles.zh": 58309,
+    "titles.en": 68280
   },
   "titleBytes": {
-    "zh": 57527,
-    "en": 67353
+    "zh": 58309,
+    "en": 68280
   },
-  "upfrontBytes": 128446
+  "upfrontBytes": 130074
 }

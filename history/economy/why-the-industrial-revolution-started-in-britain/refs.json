@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p5",
    "to": "why-some-countries-got-rich",
    "anchor": "ch1"
@@ -64,6 +69,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "carnot-cycle",
    "links": [

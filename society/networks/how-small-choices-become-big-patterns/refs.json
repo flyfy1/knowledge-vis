@@ -58,6 +58,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch3.p3",
    "to": "shortest-path",
    "anchor": "step1"
@@ -134,6 +139,24 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [

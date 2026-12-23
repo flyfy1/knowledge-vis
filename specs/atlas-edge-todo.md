@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2006 linked page pairs · 1223 covered by an atlas edge · 14 with no concept on one side · **769 to do**.
+2049 linked page pairs · 1252 covered by an atlas edge · 14 with no concept on one side · **783 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -52,6 +52,10 @@ anchor; a link to the page top has no anchor).
 ## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地球公转与四季 / Earth’s Orbit & the Seasons
 
 - `why-the-planet-warms#ch1` → `seasons-orbit#step0`: planetary-energy-balance → ?
+
+## 天为什么是蓝的 / Why Is the Sky Blue? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `why-the-sky-is-blue#ch6` → `how-perspective-works#ch8`: sky-gradient-horizon-white → ?
 
 ## 天为什么是蓝的 / Why Is the Sky Blue? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 
@@ -626,6 +630,10 @@ anchor; a link to the page top has no anchor).
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
+
+## 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `linear-transform#step0` → `how-perspective-works#ch4`: matrix-transform → ?
 
 ## 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
@@ -1410,6 +1418,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch10` → `resonance`
 
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+
+- `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane
+
+- `how-perspective-works#ch4` → `linear-transform#step0`: ? → matrix-transform
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
+
+- `how-perspective-works#ch4` → `how-threejs-draws-a-scene#ch4`: ? → projection-depth-precision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
+
+- `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
@@ -1986,6 +2010,10 @@ anchor; a link to the page top has no anchor).
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
 
 - `how-sqlite-fits-a-database-in-one-file#ch11` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
+
+## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-threejs-draws-a-scene#ch4` → `how-perspective-works#ch2`: projection-depth-precision → vanishing-point-horizon
 
 ## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
@@ -2698,6 +2726,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
 
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
+
+- `why-dynasties-cycle#ch6` → `scarcity-moves#c10`: ? → institutions-trust
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-dynasties-cycle#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
 
 - `index-or-active` → `what-a-stock-is-worth#ch9`: ? → active-management-arithmetic
@@ -2938,6 +2974,23 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
+## 语言为什么会变 / Why Languages Change → 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
+
+- `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
+
+## 语言为什么会变 / Why Languages Change → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `how-languages-change#ch6` → `why-a-few-words-do-most-of-the-work#ch3`: ? → word-length-efficient-coding
+- `how-languages-change#ch9` → `why-a-few-words-do-most-of-the-work#ch1`: glottochronology → zipf-law
+
+## 语言为什么会变 / Why Languages Change → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
+
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
+
+- `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
+
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
@@ -2949,6 +3002,10 @@ anchor; a link to the page top has no anchor).
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast
 
 - `how-chinese-characters-work#ch1` → `phonemes#step1`: morphosyllabic-writing → phonemes
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语言为什么会变 / Why Languages Change
+
+- `how-chinese-characters-work#ch3` → `how-languages-change#ch3`: phono-semantic-compounds → comparative-method
 
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 

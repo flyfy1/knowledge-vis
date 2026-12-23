@@ -1,0 +1,97 @@
+{
+  "slug": "how-perspective-works",
+  "path": "arts/visual/how-perspective-works/",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "title": { "zh": "一张平的画，为什么看着有远近？", "en": "How Does Perspective Work?" },
+  "desc": {
+    "zh": "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。",
+    "en": "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length."
+  },
+  "tags": [
+    { "zh": "透视", "en": "Perspective" },
+    { "zh": "绘画", "en": "Drawing" },
+    { "zh": "摄影", "en": "Photography" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "picture-plane-projection",
+      "anchor": "#ch1",
+      "title": { "zh": "画面投影：隔着一扇窗，用一只眼看", "en": "Projection onto a picture plane: one window, one eye" },
+      "desc": { "zh": "透视画记下光线射向一只眼睛时穿过玻璃的位置；画出来的大小等于真实大小乘以眼到玻璃的距离，再除以眼到物体的距离。", "en": "A perspective picture records where light heading for one eye crosses a pane of glass; drawn size is real size times eye-to-glass distance over eye-to-object distance." },
+      "aliases": {
+        "zh": ["近大远小", "透视画法", "透视原理", "平面画怎么有立体感", "阿尔贝蒂的窗", "线性透视"],
+        "en": ["linear perspective", "how does perspective work", "how to draw perspective", "why do far things look smaller", "picture plane", "Alberti's window"]
+      },
+      "relatedPages": ["pinhole-camera", "similarity-scaling", "eye-vision"]
+    },
+    {
+      "id": "vanishing-point-horizon",
+      "anchor": "#ch2",
+      "title": { "zh": "消失点与地平线：平行线为什么会相交", "en": "Vanishing points and the horizon: why parallel lines meet" },
+      "desc": { "zh": "同一方向的平行线共用一个消失点，它是平行于这些线的视线穿过画面的位置；水平线的消失点都在与眼睛同高的地平线上。", "en": "Parallel lines share one vanishing point, where a line of sight in their direction crosses the picture; for level lines it lies on the horizon, at eye height." },
+      "aliases": {
+        "zh": ["消失点", "灭点", "视平线", "地平线在画里的位置", "铁轨为什么在远处相交", "平行线为什么会相交"],
+        "en": ["vanishing point", "horizon line in drawing", "eye level line", "why do parallel lines meet", "why do railway tracks converge", "find the vanishing point in a photo"]
+      },
+      "relatedPages": ["linear-transform", "how-threejs-draws-a-scene"]
+    },
+    {
+      "id": "one-two-three-point-perspective",
+      "anchor": "#ch3",
+      "title": { "zh": "一点、两点、三点透视：同一种投影", "en": "One-, two- and three-point perspective: one projection" },
+      "desc": { "zh": "方盒子的三组棱有几组不和画面平行，就有几个消失点；两个消失点的位置能倒推出眼睛到画面的距离。", "en": "A box has as many vanishing points as it has sets of edges not parallel to the picture; two of them give back the distance from eye to picture." },
+      "aliases": {
+        "zh": ["一点透视", "两点透视", "三点透视", "成角透视", "平行透视和成角透视"],
+        "en": ["one-point perspective", "two-point perspective", "three-point perspective", "1 point vs 2 point perspective", "types of perspective in drawing"]
+      },
+      "relatedPages": ["linear-transform", "three-views"]
+    },
+    {
+      "id": "parallel-projection-scroll",
+      "anchor": "#ch5",
+      "title": { "zh": "长卷与平行画法：不用一个视点", "en": "Handscrolls and parallel projection: no single viewpoint" },
+      "desc": { "zh": "手卷边展边看，单一视点会把两端画得极度拉长；平行画法让每一段都一样，不靠大小表示远近。宗炳、沈括和郭熙的画论。", "en": "A handscroll is viewed section by section; one viewpoint would stretch its ends, while parallel drawing keeps every section alike and does not use size to show distance. With Zong Bing, Shen Kuo and Guo Xi." },
+      "aliases": {
+        "zh": ["散点透视", "三远", "高远深远平远", "以大观小", "清明上河图的透视", "轴测图", "斜投影", "平行投影"],
+        "en": ["parallel projection", "oblique projection", "axonometric projection", "Chinese scroll perspective", "scattered perspective", "three distances Guo Xi", "Along the River During the Qingming Festival perspective"]
+      },
+      "relatedPages": ["three-views"]
+    },
+    {
+      "id": "camera-distance-perspective",
+      "anchor": "#ch6",
+      "title": { "zh": "焦距不改变透视，距离才改变：滑动变焦", "en": "Distance, not focal length, sets perspective: the dolly zoom" },
+      "desc": { "zh": "焦距同时放大前后景，比例不变；人与背景的大小比例只由相机位置决定。滑动变焦让焦距与距离成比例，人不变大，背景后退。", "en": "Focal length enlarges near and far alike, so their ratio is fixed by the camera's position. A dolly zoom keeps focal length proportional to distance: the person stays the same size while the background recedes." },
+      "aliases": {
+        "zh": ["滑动变焦", "希区柯克变焦", "长焦压缩空间", "广角畸变", "自拍鼻子为什么显大", "焦距和透视的关系"],
+        "en": ["dolly zoom", "vertigo effect", "Hitchcock zoom", "lens compression", "does focal length change perspective", "why does my nose look big in selfies", "wide angle distortion"]
+      },
+      "relatedPages": ["lens", "pinhole-camera"]
+    },
+    {
+      "id": "size-constancy-anamorphosis",
+      "anchor": "#ch9",
+      "title": { "zh": "大小恒常、透视错觉与歪像", "en": "Size constancy, perspective illusions and anamorphosis" },
+      "desc": { "zh": "大脑按距离修正大小，画面因此能骗过它：蓬佐错觉、艾姆斯房间，以及只在一个位置才成形的歪像。", "en": "The brain corrects size for distance, and pictures can exploit that: the Ponzo illusion, the Ames room, and drawings that come right from only one spot." },
+      "aliases": {
+        "zh": ["大小恒常性", "蓬佐错觉", "艾姆斯房间", "歪像", "变形画", "立体地画", "大使们 骷髅"],
+        "en": ["size constancy", "Ponzo illusion", "Ames room", "anamorphosis", "anamorphic art", "3D street art how it works", "Holbein Ambassadors skull"]
+      },
+      "relatedPages": ["eye-vision", "what-colour-is"]
+    },
+    {
+      "id": "picture-to-3d-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "从图片倒推三维：前沿（2026）", "en": "From pictures back to three dimensions: the frontier (2026)" },
+      "desc": { "zh": "多张照片重建场景、单张照片估计距离、用消失点检查生成图，以及人怎样看懂一张画。", "en": "Rebuilding scenes from photos, judging depth from a single image, checking generated images by their vanishing points, and how people understand pictures." },
+      "aliases": {
+        "zh": ["神经辐射场", "三维高斯泼溅", "单目深度估计", "照片变三维", "怎么从消失点看出 AI 图"],
+        "en": ["NeRF", "3D Gaussian splatting", "monocular depth estimation", "photo to 3D", "spot AI images by perspective"]
+      },
+      "relatedPages": ["how-threejs-draws-a-scene", "noise-into-pictures"]
+    }
+  ]
+}

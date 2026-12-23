@@ -1,0 +1,156 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-languages-change",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "phonemes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "vowel-space",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "phonemes",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.g1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-small-choices-become-big-patterns",
+  "how-a-reactor-stays-critical",
+  "how-children-learn-to-talk"
+ ],
+ "bindings": [
+  "ch2.grimm",
+  "ch2.g0",
+  "ch3.bj",
+  "ch3.bjgz",
+  "ch4.N",
+  "ch4.i0",
+  "ch4.t0110",
+  "ch4.t4555",
+  "ch4.t1090",
+  "ch5.N",
+  "ch5.i0",
+  "ch5.neutral",
+  "ch5.r11",
+  "ch5.one",
+  "ch8.L",
+  "ch8.W",
+  "ch8.near",
+  "ch8.ends",
+  "ch8.linked",
+  "ch8.strict",
+  "ch8.pair",
+  "ch8.pairw",
+  "ch9.c1",
+  "ch9.c3",
+  "ch9.c5",
+  "ch9.c10",
+  "ch9.ice",
+  "ch9.nor",
+  "ch9.k5a",
+  "ch9.k5b",
+  "ch9.t5a",
+  "ch9.t5b"
+ ]
+}

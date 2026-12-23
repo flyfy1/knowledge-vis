@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-the-sky-is-blue",
    "links": [
     {

@@ -28,6 +28,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch11"
@@ -218,6 +223,19 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch5"
     }
    ]
   },

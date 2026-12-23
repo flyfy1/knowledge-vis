@@ -90,7 +90,7 @@ s3step: "STEP 3 · "
 s3k: SHADOW HEIGHT
 :::
 
-This step answers: how do similar triangles help us measure height? At one moment sunlight rays are parallel, so a vertical stick and a tree each form a right triangle with their shadows, and the two triangles are **similar**: corresponding sides are in proportion, tree height ÷ tree shadow = stick height ÷ stick shadow. The stick is 1.5 m tall; drag the two shadow lengths and the tree height is worked out. {#s3e .explain}
+This step answers: how do similar triangles help us measure height? At one moment sunlight rays are parallel, so a vertical stick and a tree each form a right triangle with their shadows, and the two triangles are **similar**: corresponding sides are in proportion, tree height ÷ tree shadow = stick height ÷ stick shadow. The stick is 1.5 m tall; drag the two shadow lengths and the tree height is worked out. Painters place near and far things on a picture with the same pair of similar triangles; see [[how-perspective-works#ch1|How Does Perspective Work?, chapter 1]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: The stick, the tree and their shadows

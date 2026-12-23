@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
   <link rel="stylesheet" href="style.css?v=20261223a">
   <link rel="stylesheet" href="../../../page-provenance.css">
-  <script src="i18n.js?v=20261223e"></script>
+  <script src="i18n.js?v=20261223f"></script>
 
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
 </head>
@@ -43,7 +43,7 @@
         <p class="explain" data-i18n-html="s0a"><strong>线性变换</strong>（也叫<strong>线性映射</strong>）是移动向量的一种规则 T，它保持两件事：T(u + v) = T(u) + T(v)，以及对任意数 c 有 T(cu) = cT(u)。在平面上，每个这样的规则都等于乘一个 2 × 2 矩阵：第一列是 (1, 0) 的去处，第二列是 (0, 1) 的去处。</p>
         <table class="cmp"><thead><tr><th scope="col" data-i18n="mtH1">变换</th><th scope="col" data-i18n="mtH2">矩阵（逐行写）</th><th scope="col" data-i18n="mtH3">行列式</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="mt1">恒等（什么都不动）</th><td data-i18n-html="mt1a">[[1, 0], [0, 1]]</td><td data-i18n-html="mt1b">1</td></tr><tr><th scope="row" data-i18n-html="mt2">放大 k 倍</th><td data-i18n-html="mt2a">[[k, 0], [0, k]]</td><td data-i18n-html="mt2b">k²</td></tr><tr><th scope="row" data-i18n-html="mt3">逆时针旋转 θ</th><td data-i18n-html="mt3a">[[cos θ, −sin θ], [sin θ, cos θ]]</td><td data-i18n-html="mt3b">1</td></tr><tr><th scope="row" data-i18n-html="mt4">关于 x 轴反射</th><td data-i18n-html="mt4a">[[1, 0], [0, −1]]</td><td data-i18n-html="mt4b">−1</td></tr><tr><th scope="row" data-i18n-html="mt5">水平剪切 k</th><td data-i18n-html="mt5a">[[1, k], [0, 1]]</td><td data-i18n-html="mt5b">1</td></tr><tr><th scope="row" data-i18n-html="mt6">投影到 x 轴</th><td data-i18n-html="mt6a">[[1, 0], [0, 0]]</td><td data-i18n-html="mt6b">0</td></tr></tbody></table>
         <h3 class="sub" data-i18n="s0h">四个数，拖动整个平面</h3>
-        <p class="explain" data-i18n-html="s0e">矩阵 <strong>A</strong> 不需要逐点告诉平面怎么走：只要说清楚两根基向量 <strong>e₁=(1,0)</strong>、<strong>e₂=(0,1)</strong> 去了哪里，所有网格点就跟着被决定。拖动四个数，看网格、两个基向量和单位正方形一起变。</p>
+        <p class="explain" data-i18n-html="s0e">矩阵 <strong>A</strong> 不需要逐点告诉平面怎么走：只要说清楚两根基向量 <strong>e₁=(1,0)</strong>、<strong>e₂=(0,1)</strong> 去了哪里，所有网格点就跟着被决定。拖动四个数，看网格、两个基向量和单位正方形一起变。网格线始终平行、等距，所以单靠矩阵画不出近大远小，见<a href="../../../arts/visual/how-perspective-works/#ch4">《一张平的画，为什么看着有远近？》第 4 章</a>。</p>
         <p class="formula">A = <span id="matrix0">[[1.20, 0.35], [−0.20, 0.80]]</span></p>
         <div class="stage"><canvas id="grid-canvas" height="430" role="img" data-i18n-aria="gridAria" aria-label="二维网格与变换后的基向量"></canvas></div>
         <div class="matrix-controls" id="matrix-controls">
@@ -155,20 +155,21 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../arts/colour/what-colour-is/">颜色到底是什么</a>：<a href="../../../arts/colour/what-colour-is/#ch2">该文第 2 章</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../computing/ml/attention-mechanism/">注意力机制 · 每个词决定看谁</a>：<a href="../../../computing/ml/attention-mechanism/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../computing/ml/embeddings/">词向量 · 把词摆成地图</a>：<a href="../../../computing/ml/embeddings/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../computing/ml/what-a-neural-network-is/">神经网络到底是什么</a>：<a href="../../../computing/ml/what-a-neural-network-is/#ch9">该文第 9 章</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../computing/quantum/what-quantum-computers-do/">量子计算机到底能做什么</a>：<a href="../../../computing/quantum/what-quantum-computers-do/#ch2">该文第 2 章</a>；<a href="../../../computing/quantum/what-quantum-computers-do/#ch12">该文第 12 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../computing/software/how-threejs-draws-a-scene/">Three.js 是怎么把一个场景画出来的</a>：<a href="../../../computing/software/how-threejs-draws-a-scene/#ch14">该文第 14 章</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../algebra/simultaneous-equations/">二元一次方程组 · 两条直线的交点</a>：<a href="../../algebra/simultaneous-equations/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../how-much-is-in-a-table/">一张大表里到底有多少信息</a>：→ <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a>；<a href="../how-much-is-in-a-table/#ch1">该文第 1 章</a> → <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../vectors/">向量 · 有方向的量</a>：<a href="../vectors/#step2">该课第 2 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../vectors/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../arts/visual/how-perspective-works/">一张平的画，为什么看着有远近？</a>：<a href="../../../arts/visual/how-perspective-works/#ch4">该文第 4 章</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../computing/ml/attention-mechanism/">注意力机制 · 每个词决定看谁</a>：<a href="../../../computing/ml/attention-mechanism/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../computing/ml/embeddings/">词向量 · 把词摆成地图</a>：<a href="../../../computing/ml/embeddings/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../computing/ml/what-a-neural-network-is/">神经网络到底是什么</a>：<a href="../../../computing/ml/what-a-neural-network-is/#ch9">该文第 9 章</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../computing/quantum/what-quantum-computers-do/">量子计算机到底能做什么</a>：<a href="../../../computing/quantum/what-quantum-computers-do/#ch2">该文第 2 章</a>；<a href="../../../computing/quantum/what-quantum-computers-do/#ch12">该文第 12 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../computing/software/how-threejs-draws-a-scene/">Three.js 是怎么把一个场景画出来的</a>：<a href="../../../computing/software/how-threejs-draws-a-scene/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../algebra/simultaneous-equations/">二元一次方程组 · 两条直线的交点</a>：<a href="../../algebra/simultaneous-equations/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../how-much-is-in-a-table/">一张大表里到底有多少信息</a>：→ <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a>；<a href="../how-much-is-in-a-table/#ch1">该文第 1 章</a> → <a href="#step0">本页第 0 步</a>、<a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../vectors/">向量 · 有方向的量</a>：<a href="../vectors/#step2">该课第 2 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../vectors/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
     </ul>
   </div>
 </section>
   <footer class="site-foot"><span data-i18n="foot">knowledge.integ.life · 二维线性变换 Linear Maps</span></footer>
   <script src="../../../canvas-label-guard.js"></script>
-  <script src="app.js?v=20261223e"></script>
+  <script src="app.js?v=20261223f"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

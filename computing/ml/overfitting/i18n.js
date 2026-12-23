@@ -55,7 +55,7 @@ const STR = {
     s3t: "同一个模型，换一批数据会怎样？",
     nav3: "3 换批数据",
     s3k: "第 3 步 · 换批数据",
-    s3e: "这一步要回答：高次拟合为什么「不稳定」？每按一次按钮，就用一批新的 12 个带噪声的点重新拟合一次，橙色细线累积在图上，绿线是这些拟合的平均。拖动次数 d：d 小时，每次拟合都差不多，但整体偏离真实曲线（<strong>偏差</strong>大）；d 大时，平均线接近真实曲线，但每次拟合各不相同，散布很大（<strong>方差</strong>大）。读数给出两者的数值：偏差² = 平均拟合与真实曲线之差的平方的平均；方差 = 各次拟合偏离平均拟合的平方的平均（都在 0 到 1 之间的 41 个格点上算，至少 2 批才有值）。",
+    s3e: "这一步要回答：高次拟合为什么「不稳定」？每按一次按钮，就用一批新的 12 个带噪声的点重新拟合一次，橙色细线累积在图上，绿线是这些拟合的平均。拖动次数 d：d 小时，每次拟合都差不多，但整体偏离真实曲线（<strong>偏差</strong>大）；d 大时，平均线接近真实曲线，但每次拟合各不相同，散布很大（<strong>方差</strong>大）。读数给出两者的数值：偏差² = 平均拟合与真实曲线之差的平方的平均；方差 = 各次拟合偏离平均拟合的平方的平均（都在 0 到 1 之间的 41 个格点上算，至少 2 批才有值）。用方程去解释历史也会遇到同样的问题，见<a href=\"../../../history/states/why-dynasties-cycle/#ch9\">《王朝为什么兴衰：“周期”是真的吗》第 9 章</a>。",
     s3mL: "已拟合的批数",
     cv3: "多批训练数据的拟合曲线与平均",
     s3dL: "多项式次数 d",
@@ -107,8 +107,9 @@ const STR = {
     "site.bl.3": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-a-neural-network-is/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
+    "site.bl.6": "<a href=\"../../../history/states/why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../../../history/states/why-dynasties-cycle/#ch9\">该文第 9 章</a>",
+    "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
   },
   en: {
     docTitle: "Overfitting · Training Error Keeps Falling, Test Error Turns Back",
@@ -165,7 +166,7 @@ const STR = {
     s3t: "Same model, a different batch of data: what changes?",
     nav3: "3 New samples",
     s3k: "Step 3 · New samples",
-    s3e: "This step answers: why is a high-degree fit “unstable”? Each press of the button refits on a fresh batch of 12 noisy points; the thin orange lines pile up on the chart and the green line is their average. Drag the degree d: for small d every fit is similar but the whole family sits away from the true curve (large <strong>bias</strong>); for large d the average is close to the true curve but the individual fits all differ and scatter widely (large <strong>variance</strong>). The readout gives both numbers: bias² = the mean over the grid of the squared gap between the average fit and the true curve; variance = the mean of the squared deviation of each fit from the average fit (both computed on 41 grid points between 0 and 1, and defined only from 2 batches on).",
+    s3e: "This step answers: why is a high-degree fit “unstable”? Each press of the button refits on a fresh batch of 12 noisy points; the thin orange lines pile up on the chart and the green line is their average. Drag the degree d: for small d every fit is similar but the whole family sits away from the true curve (large <strong>bias</strong>); for large d the average is close to the true curve but the individual fits all differ and scatter widely (large <strong>variance</strong>). The readout gives both numbers: bias² = the mean over the grid of the squared gap between the average fit and the true curve; variance = the mean of the squared deviation of each fit from the average fit (both computed on 41 grid points between 0 and 1, and defined only from 2 batches on). Explaining history with equations runs into the same problem; see <a href=\"../../../history/states/why-dynasties-cycle/#ch9\">Why Did Chinese Dynasties Rise and Fall?, chapter 9</a>.",
     s3mL: "Batches fitted",
     cv3: "Fits to many batches of training data and their average",
     s3dL: "Polynomial degree d",
@@ -217,8 +218,9 @@ const STR = {
     "site.bl.3": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-a-neural-network-is/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
+    "site.bl.6": "<a href=\"../../../history/states/why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>: <a href=\"../../../history/states/why-dynasties-cycle/#ch9\">its chapter 9</a>",
+    "site.bl.7": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "logistic-growth",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-languages-change",
+   "anchor": "ch4"
+  },
+  {
+   "from": "s3e",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "food-web",
@@ -31,11 +42,29 @@
    ]
   },
   {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "compound-interest",
    "links": [
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

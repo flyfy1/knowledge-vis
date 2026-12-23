@@ -8,12 +8,26 @@
    "anchor": "step1"
   },
   {
+   "from": "s3e",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  },
+  {
    "from": "s5e",
    "to": "why-planes-fly",
    "anchor": "ch4"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "why-planes-fly",
    "links": [

@@ -73,7 +73,7 @@ s2step: "STEP 2 · "
 s2k: LINE UP
 :::
 
-This step answers: how do the three views fit together? Three rules: **length aligned** (front and top views have the same width), **height level** (front and left views have the same height) and **width equal** (the top view’s depth equals the left view’s width). Drag “highlight column”: dashed lines link that column’s place in the three pictures. {#s2e .explain}
+This step answers: how do the three views fit together? Three rules: **length aligned** (front and top views have the same width), **height level** (front and left views have the same height) and **width equal** (the top view’s depth equals the left view’s width). Drag “highlight column”: dashed lines link that column’s place in the three pictures. To show several faces in one picture and still be able to measure it, use parallel projection; see [[how-perspective-works#ch5|How Does Perspective Work?, chapter 5]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Front view (top left), left view (top right), top view (bottom left) lined up

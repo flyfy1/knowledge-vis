@@ -95,7 +95,8 @@ const STR = {
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -191,7 +192,8 @@ const STR = {
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';
