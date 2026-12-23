@@ -60,6 +60,10 @@ s1ro: {time}: hour hand {hb}°, minute hand {mb}°, difference {raw}°, so the s
 
 In astronomy, “hour angle” means something else: how far a star has turned past its highest point, at about 15° per hour, because Earth turns 360° in about 24 hours. [[day-night-rotation#step4|Day, Night and Rotation, step 4]] covers that turn. {#s1x .explain}
 
+The part people forget: the hour hand has moved too {#s1h2 .sub tag=h3 i18n=text}
+
+At 3:30 the hands are not at 90°. The hour hand has gone on 0.5° × 30 = 15° past the 3, so it stands at 105°; the minute hand is at 180°, and the angle is 75°. At 9:45 the hour hand has moved 22.5° past the 9 and stands at 292.5°; the minute hand is at 270°, and the angle is 22.5°, not 0°. {#s1trap .explain}
+
 ## In 12 hours, how many times do the hands form a right angle? {#step2 h2=s2t pre=1}
 
 ::: strings
@@ -107,6 +111,10 @@ pause: Pause
 s3ro: {time}: angle {ang}°; {c} of {tot} overlaps passed.
 :::
 
+Why 11 times and not 12? {#s3h2 .sub tag=h3 i18n=text}
+
+In 12 hours the minute hand makes 12 turns and the hour hand 1, so the minute hand gains 11 full turns, and each turn gained is one overlap. They are 720 ÷ 11 = 65 5/11 minutes apart, about 65 minutes 27 seconds: after 12:00 the next one is at about 1:05:27. {#s3why .explain}
+
 ## Given the angle, what time in that hour? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -130,6 +138,10 @@ theta: Target angle θ (degrees)
 s4ro: In the {h} o’clock hour, the angle is {th}° at: {list}.
 s4roNone: In the {h} o’clock hour the hands never make {th}°.
 :::
+
+Why does an angle come up 22 times in 12 hours? {#s4h2 .sub tag=h3 i18n=text}
+
+In each of the 11 turns gained, the angle goes up from 0° to 180° and back down, so it passes any size in between twice: 22 times. Only 0° and 180° come up 11 times. Since 22 right angles have to share 12 hours, two of the hours get only one: from 2 to 3 o’clock and from 8 to 9 o’clock. The second one falls exactly on 3:00 and on 9:00. {#s4why .explain}
 
 ## Try it: estimate, then compute {#step5 h2=s5t pre=1}
 
