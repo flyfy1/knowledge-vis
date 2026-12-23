@@ -133,6 +133,8 @@ Now, in the publication package (`scripts/build-lang-pages.cjs`, after `inject-g
 - **GA path.** The GA tag is injected before this step with `data-page="/<path>"`; the English page's tag is
   rewritten to `data-page="/en/<path>"`, so each URL reports its own path (and the family container derives
   `page_lang` from it).
+- **Home links keep the language** (2026-12-23): on `/en/` pages a root-absolute `<a href="/">` becomes `/en/`. Some
+  40 lessons sent English readers to the Chinese home. Links that carry `hreflang` are language switches and stay.
 - **`/en/` is HTML plus symlinks.** Only the generated `index.html` files are real; every other entry is a relative
   symlink into the root tree, so relative URLs (`app.js`, `../../../site-nav.js`, links between lessons) work and
   stay inside `/en/`. `rsync -a` keeps the symlinks and `http.server` follows them. The Pages artifact would
