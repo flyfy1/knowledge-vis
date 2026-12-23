@@ -391,6 +391,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-genes-become-traits",
   "how-negotiation-works",
   "how-gps-finds-you",
+  "how-a-home-language-gets-lost",
   "scarcity-moves"
 ];
 
@@ -3051,6 +3052,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "把同一个借款人一年、两年……十年的利率连成一条线，新闻说它“倒挂了”“陡峭了”“预示衰退”。这篇从零息债券讲起，一步步拆出远期利率、预期和期限溢价，再讲久期、凸性、曲线的三种动法和倒挂的成因，接着走到公司债：违约概率、回收率、信用利差和垃圾债的违约为什么扎堆，最后是 2022–2026 年这条曲线的真实经历。十二个可以动手的模型，只讲机制，不是投资建议。", en: "Line up one borrower's one-, two- … ten-year interest rates and you get a curve the news calls “inverted”, “steepening” or “a recession signal”. Starting from zero-coupon bonds, this essay separates forward rates, expectations and the term premium, then covers duration, convexity, the three ways a curve moves and why it inverts, and moves on to corporate bonds: default probability, recovery, credit spreads and why junk-bond defaults cluster, ending with what the curve actually did in 2022–2026. Twelve hands-on models; mechanisms only, not investment advice." },
     tags: [{ zh: "收益率曲线", en: "Yield Curve" }, { zh: "债券", en: "Bonds" }, { zh: "信用利差", en: "Credit Spreads" }, { zh: "利率", en: "Interest Rates" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
+  },
+  {
+    slug: "how-a-home-language-gets-lost",
+    title: { zh: "母语会忘吗：孩子为什么慢慢不说家里的语言了", en: "Can You Forget Your Native Language? How Families Lose or Keep a Home Language" },
+    desc: { zh: "家里明明一直在说，孩子上学几年后却只肯用外面的语言回答。母语会不会忘光，要听多少才够，三代人之间丢掉多少，汉语方言怎么样，什么做法有证据。", en: "Can you forget your native language? Why children stop answering in it, how much exposure they need, what three generations lose, and what helps." },
+    tags: [{ zh: "双语", en: "Bilingualism" }, { zh: "语言变化", en: "Language Change" }, { zh: "方言", en: "Chinese Dialects" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-a-home-language-gets-lost/", created: "2026-12-23"
   },
   {
     slug: "how-languages-change",

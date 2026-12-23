@@ -10,6 +10,7 @@ Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+First language attrition: can you forget your native language?
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
@@ -44,6 +45,7 @@ High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
+Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
@@ -53,6 +55,7 @@ Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
+Heritage language loss after school starts
 Independent Origins of Agriculture
 Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
@@ -79,6 +82,7 @@ Elite overproduction
 Equal-principal versus equal-payment repayment
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
+Language shift across three generations
 The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
@@ -103,6 +107,7 @@ Who wins and loses from inflation
 Trading across issues: how both sides gain
 Intergenerational income mobility
 The keju and social mobility debate
+Language competition model: must one language win?
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
@@ -122,6 +127,7 @@ Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
 The frontier of research on the keju (2026)
+Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager

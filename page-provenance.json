@@ -5443,6 +5443,21 @@
       "path": "tech/networks/how-gps-finds-you/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-a-home-language-gets-lost": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-home-language-gets-lost-20261223",
+      "kind": "original",
+      "sourceRevision": "2bb16349837d69c7024f016f2ed52ab62660057a",
+      "previousSourceRevision": "2bb16349837d69c7024f016f2ed52ab62660057a",
+      "scope": {
+        "zh": "整篇长文从零编写：母语真的会忘光吗？；为什么孩子听得懂，却不肯用它回答？；为什么一上学就变了？；几岁离开最容易丢？大人也会忘吗？；要听多少才够？“30%”有根据吗？；兄弟姐妹和朋友，为什么比父母更有影响？；三代人之间，一门语言会丢掉多少？；汉语方言、威尔士语、爱尔兰语：别处怎么样？；两种语言放在一起，一定有一种会赢吗？；什么做法被证明有用？；一个家可以做什么？",
+        "en": "Whole essay written from scratch: Can you really forget your native language completely?; Why does my child understand but answer in the other language?; Why do children stop speaking it once school starts?; At what age is a first language easiest to lose? Do adults forget too?; How much exposure does a bilingual child need? Is \"30%\" real?; Why do siblings and friends matter so much?; How much of a heritage language is lost in three generations?; Why do languages die out? Chinese dialects, Welsh, Irish and Māori; When two languages compete, must one of them win?; What has been shown to help children keep a home language?; How can a family keep a home language?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/change/how-a-home-language-gets-lost/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -35,7 +35,7 @@ A few words first, used the same way throughout:
 
 - **Home language**: what the family normally speaks to the child. There can be two. {#w1}
 - **Native language**, or mother tongue: the language a person learned first. People also use "mother tongue" for the language of their people, and Singapore's schools assign one by ethnic group. The three often do not match. {#w2}
-- **Chinese dialects**: the usual English name for Shanghainese, Hokkien, Cantonese, Hakka and others. Many are not mutually intelligible. "Dialect" follows custom here and does not mean that one belongs under another; see <a href="../how-languages-change/#ch8">How Languages Change, chapter 8</a>. {#w3}
+- **Chinese dialects**: the usual English name for Shanghainese, Hokkien, Cantonese, Hakka and others. Many are not mutually intelligible. "Dialect" follows custom here and does not mean that one belongs under another; see [[how-languages-change#ch8|How Languages Change, chapter 8]]. {#w3}
 - **Mandarin**: the standard language of mainland China, where it is called Putonghua. Taiwan calls its standard Guoyu, Singapore Huayu. For many children today, Mandarin is the native language. {#w4}
 
 The most complete forgetting is found in children adopted into another country. Almost overnight, they go from one language to another. In 2003 Christophe Pallier and colleagues found eight adults in France who had been born in Korea, adopted between the ages of three and eight, and had no contact with Korean since. They heard sentences in five foreign languages and were asked which were Korean. They did no better than French people who had never learned any. In the scanner, their brains showed no special response to Korean either.

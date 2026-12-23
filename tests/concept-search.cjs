@@ -1477,6 +1477,16 @@ chapters.push(
   ['室内定位', 'indoor positioning', GPS + '#ch8'],
   ['载波相位', 'carrier phase', GPS + '#ch10'],
 );
+// how-a-home-language-gets-lost (2026-12-23, language/change).
+const HOMELANG = 'language/change/how-a-home-language-gets-lost/';
+chapters.push(
+  ['母语会忘吗', 'can you forget your native language', HOMELANG + '#ch1'],
+  ['听得懂不会说', 'receptive bilingual', HOMELANG + '#ch2'],
+  ['传承语', 'heritage language loss', HOMELANG + '#ch3'],
+  ['语言转用', 'language shift', HOMELANG + '#ch7'],
+  ['语言竞争模型', 'why do languages die', HOMELANG + '#ch9'],
+  ['怎样让孩子保住母语', 'heritage language maintenance', HOMELANG + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

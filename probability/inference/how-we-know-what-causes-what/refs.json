@@ -88,6 +88,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch3.p3",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -415,6 +420,15 @@
     {
      "from": "ch7",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
     }
    ]
   },

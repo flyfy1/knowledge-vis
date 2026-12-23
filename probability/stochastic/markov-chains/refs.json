@@ -13,6 +13,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s1e",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "eigenvectors",
    "anchor": "step6"
@@ -87,6 +92,15 @@
    "links": [
     {
      "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch7",
      "to": null
     }
    ]

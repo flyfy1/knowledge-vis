@@ -3,6 +3,11 @@
  "page": "how-a-home-language-gets-lost",
  "refs": [
   {
+   "from": "ch1.w3",
+   "to": "how-languages-change",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch1.p6",
    "to": "how-children-learn-to-talk",
    "anchor": "ch2"
@@ -33,14 +38,67 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
- "related": [
-  "how-children-learn-to-talk",
-  "phonemes",
-  "markov-chains",
-  "logistic-growth",
-  "how-we-know-what-causes-what"
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  }
  ],
+ "related": [],
  "bindings": [
   "l.school",
   "l.after",

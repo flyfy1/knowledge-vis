@@ -160,7 +160,7 @@ nav2: "Capacity K"
 k2: "Capacity K"
 :::
 
-When food and space run short, the simplest assumption is that the more crowded it gets, the less each individual adds: the per-capita growth rate starts at r when N is small and falls in a straight line, reaching 0 at N = **K**. K is the **carrying capacity**, the largest population the environment can sustain in the long run. As a formula, per-capita growth rate = r(1 − N/K), so dN/dt = rN(1 − N/K), the **logistic equation**. The chart titled "Population N" draws it alongside exponential growth with the same r and the same start N₀ = 10; the chart titled "Per-capita growth rate" shows the brake itself: a straight line falling from r to 0. {#s2e .explain}
+When food and space run short, the simplest assumption is that the more crowded it gets, the less each individual adds: the per-capita growth rate starts at r when N is small and falls in a straight line, reaching 0 at N = **K**. K is the **carrying capacity**, the largest population the environment can sustain in the long run. As a formula, per-capita growth rate = r(1 − N/K), so dN/dt = rN(1 − N/K), the **logistic equation**. The chart titled "Population N" draws it alongside exponential growth with the same r and the same start N₀ = 10; the chart titled "Per-capita growth rate" shows the brake itself: a straight line falling from r to 0. Similar equations have been used for two languages competing for speakers; see [[how-a-home-language-gets-lost#ch9|Can You Forget Your Native Language?, chapter 9]]. {#s2e .explain}
 
 ::: html step2-2
 c2a: "Logistic and exponential growth compared"

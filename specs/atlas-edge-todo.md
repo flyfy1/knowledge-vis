@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2665 linked page pairs · 1696 covered by an atlas edge · 14 with no concept on one side · **955 to do**.
+2677 linked page pairs · 1706 covered by an atlas edge · 14 with no concept on one side · **957 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -670,6 +670,10 @@ anchor; a link to the page top has no anchor).
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
+
+## 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
+
+- `phonemes#step1` → `how-a-home-language-gets-lost#ch1`: phonemes → first-language-attrition
 
 ## 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
@@ -3402,6 +3406,10 @@ anchor; a link to the page top has no anchor).
 ## 收益率曲线在说什么 / What the Yield Curve Says → 国家会破产吗 / Can a Country Go Bankrupt?
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
+
+## 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language → 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast
+
+- `how-a-home-language-gets-lost#ch1` → `phonemes`: first-language-attrition → ?
 
 ## 语言为什么会变 / Why Languages Change → 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
 

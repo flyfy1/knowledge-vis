@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1797,
-    "edges": 3137,
+    "nodes": 1803,
+    "edges": 3147,
     "trails": 14,
     "questions": 124,
-    "fragments": 360
+    "fragments": 361
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2029,6 +2029,79 @@
         "missing-money-capacity-payment",
         "lcoe-capture-price",
         "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "first-language-attrition",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "first-language-attrition",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "receptive-bilingualism",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "heritage-language-school-age",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "intergenerational-language-shift",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "language-competition-model",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "language-maintenance-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -21861,10 +21934,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3881970,
+  "sizeBytes": 3894128,
   "questionsBytes": 173006,
-  "combinedBytes": 4054976,
-  "indexBytes": 71935,
+  "combinedBytes": 4067134,
+  "indexBytes": 72192,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214436,
@@ -21879,13 +21952,13 @@
     "systems.edges": 138299,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 239339,
+    "measurement.edges": 240385,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
     "life.nodes": 171584,
-    "life.edges": 158466,
+    "life.edges": 160497,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -21893,8 +21966,8 @@
     "computing.nodes": 515751,
     "computing.edges": 489252,
     "computing.questions": 2766,
-    "society.nodes": 366779,
-    "society.edges": 523034,
+    "society.nodes": 372013,
+    "society.edges": 528078,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -21909,7 +21982,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15929,
+    "titles.zh.society": 16190,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21920,7 +21993,7 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18632,
+    "titles.en.society": 18948,
     "titles.en.tech": 4306
   },
   "titleBytes": {
@@ -21933,7 +22006,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15929,
+    "titles.zh.society": 16190,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -21944,12 +22017,12 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18632,
+    "titles.en.society": 18948,
     "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 99390
+  "upfrontBytes": 99647
 }
