@@ -52,7 +52,8 @@ if (!functions.zh.length && !functions.en.length) {
     const tail = rest.match(/^[ \t]*;[ \t]*\n?/);
     if (!tail) fail('the STR declaration does not end with ";"');
     next = app.slice(0, decl.index) + rest.slice(tail[0].length);
-  } else next = app.slice(0, from) + 'STR' + rest;
+  // the typeof guard keeps app.js loadable by the node tests, which do not load i18n.js
+  } else next = app.slice(0, from) + "typeof STR!=='undefined'?STR:{zh:{},en:{}}" + rest;
 } else {
   if (name === 'STR') fail('a STR table with functions');
   const entry = ([k, src]) => (new RegExp(`^(async\\s+)?${k}\\s*\\(`).test(src) ? src : `${k}:${src}`);
