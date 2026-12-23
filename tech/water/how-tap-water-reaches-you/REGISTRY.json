@@ -1,0 +1,121 @@
+{
+  "slug": "how-tap-water-reaches-you",
+  "path": "tech/water/how-tap-water-reaches-you/",
+  "category": "tech",
+  "subtopic": "water",
+  "stage": "senior",
+  "title": {
+    "zh": "自来水是怎么来的，能直接喝吗",
+    "en": "How Water Treatment and Water Towers Work: From River to Tap"
+  },
+  "desc": {
+    "zh": "自来水是怎么来的？从河水到水龙头：混凝、沉淀、过滤、消毒，再靠水塔和水泵送上楼。水塔有什么用、为什么有氯味、能不能直接喝，配六个能动手的模型。",
+    "en": "How is drinking water treated, how do water towers work, and is tap water safe to drink? Follow it from river to tap, with six models you can try."
+  },
+  "tags": [
+    { "zh": "自来水", "en": "Tap Water" },
+    { "zh": "水处理", "en": "Water Treatment" },
+    { "zh": "水塔", "en": "Water Towers" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "coagulation-flocculation",
+      "anchor": "#ch2",
+      "title": { "zh": "混凝与絮凝：让细粒抱成团", "en": "Coagulation and flocculation: making fine grains clump" },
+      "desc": {
+        "zh": "黏土细粒带负电，互相推开。铝盐或铁盐中和电荷，轻轻搅拌后细粒粘成絮体，才沉得下去、滤得住。",
+        "en": "Fine clay grains are negatively charged and repel each other. Aluminium or iron salts cancel the charge, and gentle stirring builds floc that can settle and be filtered."
+      },
+      "aliases": {
+        "zh": ["自来水是怎么来的", "自来水厂处理流程", "混凝", "絮凝", "絮凝剂", "自来水净化过程"],
+        "en": ["how is drinking water treated", "water treatment process", "coagulation in water treatment", "flocculation", "water treatment steps"]
+      },
+      "relatedPages": ["density", "water-cycle", "random-walks"]
+    },
+    {
+      "id": "settling-velocity-stokes",
+      "anchor": "#ch2",
+      "title": { "zh": "斯托克斯沉降：越小沉得越慢", "en": "Stokes settling: smaller sinks far more slowly" },
+      "desc": {
+        "zh": "小颗粒的下沉速度和直径的平方成正比。沉淀池能留下多少，取决于流量除以水面面积，与深度无关。",
+        "en": "A small particle’s sinking speed grows with the square of its diameter. What a settling tank keeps depends on flow divided by surface area, not on depth."
+      },
+      "aliases": {
+        "zh": ["斯托克斯公式", "沉降速度", "沉淀池", "浑水为什么不会变清"],
+        "en": ["Stokes’ law", "settling velocity", "sedimentation tank", "why does muddy water stay cloudy"]
+      },
+      "relatedPages": ["density", "float-sink"]
+    },
+    {
+      "id": "disinfection-ct-value",
+      "anchor": "#ch4",
+      "title": { "zh": "消毒的 CT 值：浓度乘以时间", "en": "CT value: disinfection is concentration times time" },
+      "desc": {
+        "zh": "氯杀灭微生物的效果看浓度与接触时间的乘积，还受水温、pH 和水池形状影响。隐孢子虫不怕氯，要靠过滤或紫外线。",
+        "en": "How well chlorine kills depends on concentration times contact time, and on temperature, pH and the shape of the tank. Cryptosporidium resists it and is stopped by filters or ultraviolet light."
+      },
+      "aliases": {
+        "zh": ["自来水怎么消毒", "加氯消毒", "紫外线消毒自来水", "消毒副产物"],
+        "en": ["CT value", "contact time chlorine", "how is drinking water disinfected", "UV disinfection of water", "disinfection by-products"]
+      },
+      "relatedPages": ["why-cooking-times-vary", "ph-scale", "how-vaccines-work"]
+    },
+    {
+      "id": "residual-chlorine",
+      "anchor": "#ch5",
+      "title": { "zh": "余氯：自来水为什么有氯味", "en": "Chlorine residual: why tap water smells" },
+      "desc": {
+        "zh": "出厂水里留一点氯，护送它走完管网。余氯按比例衰减，水越热、管子越旧越细，减得越快。",
+        "en": "A little chlorine is left in the water to protect it in the pipes. It decays by a fixed share per day, faster in warm water and in old, narrow pipes."
+      },
+      "aliases": {
+        "zh": ["余氯", "自来水有氯味怎么办", "自来水为什么有漂白粉味", "自来水能直接喝吗"],
+        "en": ["chlorine residual", "why does tap water smell like chlorine", "chloramine", "is tap water safe to drink"]
+      },
+      "relatedPages": ["body-in-balance"]
+    },
+    {
+      "id": "water-tower-pressure-head",
+      "anchor": "#ch6",
+      "title": { "zh": "水塔与水头：水面多高，压力多大", "en": "Water towers and head: height sets the pressure" },
+      "desc": {
+        "zh": "龙头的压力取决于水塔水面比它高多少，再减去管道摩擦。水塔夜里存水、高峰放水，水泵就能匀速运行。",
+        "en": "Pressure at a tap is the height of the tower’s water surface above it, less friction in the pipes. The tower stores water at night and releases it at peak hours, so pumps can run steadily."
+      },
+      "aliases": {
+        "zh": ["水塔有什么用", "水塔原理", "水头", "高楼怎么供水", "二次供水", "自来水压力"],
+        "en": ["how do water towers work", "what is a water tower for", "pressure head", "water pressure in tall buildings", "Hazen-Williams"]
+      },
+      "relatedPages": ["pressure"]
+    },
+    {
+      "id": "pipe-network-leakage",
+      "anchor": "#ch7",
+      "title": { "zh": "管网漏损与水锤", "en": "Leaking mains and water hammer" },
+      "desc": {
+        "zh": "压力越高漏得越快；阀门关得比压力波来回还快，就会产生水锤。各地的漏损率从约 3% 到近两成不等。",
+        "en": "Higher pressure means faster leaks, and a valve shut faster than the pressure wave’s round trip causes water hammer. Losses range from about 3% to nearly a fifth."
+      },
+      "aliases": {
+        "zh": ["水锤", "水管为什么会响", "漏损率", "自来水管网漏水"],
+        "en": ["water hammer", "why do pipes bang", "non-revenue water", "water main leaks", "Joukowsky equation"]
+      },
+      "relatedPages": ["pressure", "why-a-few-firms-win"]
+    },
+    {
+      "id": "drinking-water-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "饮用水的前沿（2026）", "en": "The frontier of drinking water (2026)" },
+      "desc": {
+        "zh": "埋在地下的旧管和铅管、全氟化合物的限值、管网里要不要留氯，以及把用过的水直接处理成饮用水。",
+        "en": "Old mains and lead pipes, limits on PFAS, whether chlorine should stay in the pipes, and turning used water straight back into drinking water."
+      },
+      "aliases": {
+        "zh": ["全氟化合物饮用水", "铅水管", "再生水直接饮用"],
+        "en": ["PFAS in drinking water", "lead service lines", "direct potable reuse"]
+      },
+      "relatedPages": ["water-cycle"]
+    }
+  ]
+}
