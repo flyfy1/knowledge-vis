@@ -29,5 +29,9 @@
   "status": "live",
   "path": "probability/basics/genetics-probability/",
   "created": "2026-10-29",
-  "order": 1030
+  "order": 1030,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
