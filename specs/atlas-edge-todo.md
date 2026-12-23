@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1925 linked page pairs · 1163 covered by an atlas edge · 14 with no concept on one side · **748 to do**.
+1928 linked page pairs · 1163 covered by an atlas edge · 14 with no concept on one side · **751 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -297,6 +297,10 @@ anchor; a link to the page top has no anchor).
 ## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
 - `how-the-os-talks-to-hardware#ch4` → `how-cpu-caches-work`: mmio → ?
+
+## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `how-the-os-talks-to-hardware#ch7` → `poisson-process#step0`: descriptor-ring → ?
 
 ## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → 芯片之间怎么共用内存 / How Chips Share Memory
 
@@ -1077,6 +1081,10 @@ anchor; a link to the page top has no anchor).
 
 - `auction-basics#step5` → `probability-distribution#step1`
 
+## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `binomial-normal#step4` → `poisson-process#step2`: ? → poisson-process
+
 ## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `binomial-normal#step5` → `probability-distribution#step1`
@@ -1209,12 +1217,16 @@ anchor; a link to the page top has no anchor).
 
 - `ohms-law#step5` → `electric-fields#step3`
 
-## 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `poisson-process#step2` → `probability-distribution#step2`: poisson-process → ?
 - `poisson-process#step5` → `probability-distribution#step2`
 
-## 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `poisson-process#step7` → `binomial-normal#step2`
+
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `poisson-process#step5` → `central-limit-theorem#step3`: ? → variance
 
@@ -2120,7 +2132,7 @@ anchor; a link to the page top has no anchor).
 - `how-an-os-shares-a-cpu#ch7` → `why-compute-waits-for-memory#ch5`: ? → amdahl-gustafson-bus-cap
 - `how-an-os-shares-a-cpu#ch8` → `why-compute-waits-for-memory#ch4`: ? → memory-wall-littles-law
 
-## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 

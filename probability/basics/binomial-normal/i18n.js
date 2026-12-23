@@ -61,7 +61,7 @@ const STR = {
     nav4: "4 要多大 n",
     s4step: "第 4 步 · ",
     s4k: "拟合误差随 n",
-    s4e: "<b>这一步回答：拟合误差怎样随 n 缩小，又怎样被 p 拖慢？</b>曲线是“最大差距÷峰高”随 n 的变化，大致按 1/√n 缩小。p 越偏离 0.5，曲线越高、下降越慢。常用经验规则：np ≥ 10 且 n(1−p) ≥ 10，读数会告诉你当前是否满足。",
+    s4e: "<b>这一步回答：拟合误差怎样随 n 缩小，又怎样被 p 拖慢？</b>曲线是“最大差距÷峰高”随 n 的变化，大致按 1/√n 缩小。p 越偏离 0.5，曲线越高、下降越慢。常用经验规则：np ≥ 10 且 n(1−p) ≥ 10，读数会告诉你当前是否满足。如果 n 很大而 np 很小，<a href=\"../../stochastic/poisson-process/#step2\">泊松分布</a>比正态曲线更合适。",
     s4cv: "拟合相对误差随 n 变化的曲线，标出所选 n",
     s5t: "抛 n 次公平硬币，正面至少 k 次的概率能心算吗？",
     nav5: "5 用正态算尾部",
@@ -96,9 +96,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../../investment/derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>",
     "site.bl.9": "<a href=\"../../inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../inference/hypothesis-testing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.10": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链 · 下一步只看现在</a>：<a href=\"../../stochastic/markov-chains/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
-    "site.bl.12": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.11": "<a href=\"../../stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../stochastic/poisson-process/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a>",
+    "site.bl.13": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.14": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -160,7 +161,7 @@ const STR = {
     nav4: "4 How large n",
     s4step: "Step 4 · ",
     s4k: "Fit error versus n",
-    s4e: "<b>This step answers: how does the fit error shrink with n, and how does p slow it down?</b> The curve plots “largest gap ÷ peak height” against n and falls roughly like 1/√n. The more p departs from 0.5, the higher the curve and the slower the drop. A common rule of thumb is np ≥ 10 and n(1−p) ≥ 10; the readout tells you whether you meet it.",
+    s4e: "<b>This step answers: how does the fit error shrink with n, and how does p slow it down?</b> The curve plots “largest gap ÷ peak height” against n and falls roughly like 1/√n. The more p departs from 0.5, the higher the curve and the slower the drop. A common rule of thumb is np ≥ 10 and n(1−p) ≥ 10; the readout tells you whether you meet it. When n is large but np stays small, the <a href=\"../../stochastic/poisson-process/#step2\">Poisson distribution</a> fits better than the normal curve.",
     s4cv: "Relative fit error against n with the chosen n marked",
     s5t: "Flip a fair coin n times: can you estimate the chance of at least k heads without summing?",
     nav5: "5 Tail by normal",
@@ -195,9 +196,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../../investment/derivatives/what-volatility-is/\">What Volatility Is, and Whether It Can Be Traded</a>",
     "site.bl.9": "<a href=\"../../inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../inference/hypothesis-testing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.10": "<a href=\"../../stochastic/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>: <a href=\"../../stochastic/markov-chains/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
-    "site.bl.12": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.11": "<a href=\"../../stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../stochastic/poisson-process/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a>",
+    "site.bl.13": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.14": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

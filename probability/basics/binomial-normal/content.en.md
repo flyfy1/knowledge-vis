@@ -118,7 +118,7 @@ s4step: "Step 4 · "
 s4k: Fit error versus n
 :::
 
-<b>This step answers: how does the fit error shrink with n, and how does p slow it down?</b> The curve plots “largest gap ÷ peak height” against n and falls roughly like 1/√n. The more p departs from 0.5, the higher the curve and the slower the drop. A common rule of thumb is np ≥ 10 and n(1−p) ≥ 10; the readout tells you whether you meet it. {#s4e .explain}
+<b>This step answers: how does the fit error shrink with n, and how does p slow it down?</b> The curve plots “largest gap ÷ peak height” against n and falls roughly like 1/√n. The more p departs from 0.5, the higher the curve and the slower the drop. A common rule of thumb is np ≥ 10 and n(1−p) ≥ 10; the readout tells you whether you meet it. When n is large but np stays small, the [[poisson-process#step2|Poisson distribution]] fits better than the normal curve. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Relative fit error against n with the chosen n marked

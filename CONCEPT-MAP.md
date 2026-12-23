@@ -6462,7 +6462,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 欧姆定律 / Ohm’s Law | `physics/circuits/ohms-law/#step0` |
 
-### 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
+### 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
 `probability/stochastic/poisson-process/` · lesson
 

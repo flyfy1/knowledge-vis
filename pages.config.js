@@ -2126,8 +2126,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "poisson-process",
-    title: { zh: "泊松过程 · 随机到达的规律", en: "The Poisson Process · The Pattern in Random Arrivals" },
-    desc: { zh: "放射性计数、排队来人：事件随机到达，却有精确的统计规律——间隔是指数分布，窗口里的个数是泊松分布。", en: "Radioactive counts, people joining a queue: arrivals are random yet follow exact statistics — gaps are exponential, counts per window are Poisson." },
+    title: { zh: "泊松过程：定义、公式和算例", en: "Poisson Process: Definition, Formulas and Worked Examples" },
+    desc: { zh: "泊松过程描述以稳定平均速率随机发生的事件。本页给出定义、公式表和三组算例，说明它和泊松分布、泊松抽样的区别，并可动手模拟。", en: "A Poisson process models events that arrive at random at a steady average rate. See the formulas, work through examples, and how Poisson sampling differs." },
     tags: [{ zh: "概率与统计", en: "Probability & Statistics" }],
     category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/poisson-process/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/poisson-process/" }

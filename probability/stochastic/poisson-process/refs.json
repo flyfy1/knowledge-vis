@@ -6,6 +6,11 @@
    "from": "s2e",
    "to": "probability-distribution",
    "anchor": "step2"
+  },
+  {
+   "from": "fa5",
+   "to": "binomial-normal",
+   "anchor": "step2"
   }
  ],
  "backlinks": [
@@ -37,6 +42,15 @@
    ]
   },
   {
+   "from": "how-the-os-talks-to-hardware",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {
@@ -59,6 +73,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "binomial-normal",
+   "links": [
+    {
+     "from": "step4",
      "to": "step2"
     }
    ]
