@@ -24,3 +24,7 @@
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.
+
+## 2026-12-23 language of the English address (Claude Code, claude-opus-5-6; self-check only)
+
+The page under /en/ showed Chinese to every visitor: its script started in Chinese and ignored the address. It now starts in the language of `data-lang-url`, which scripts/build-lang-pages.cjs writes on `<html>`.
