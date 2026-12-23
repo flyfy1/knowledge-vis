@@ -61,6 +61,8 @@ const magnification = u => { const a = (u * u + 2) / (u * Math.sqrt(u * u + 4));
 const lensMass = (thetaE, Dl, Ds) => thetaE * thetaE * C * C * Dl * Ds / (4 * G * (Ds - Dl)) / MSUN;
 const uOfT = (u0, t) => Math.sqrt(u0 * u0 + t * t);
 const mapPoint = (bx, by) => { const b = Math.hypot(bx, by); if (b < 1e-9) return null; const p = imagePos(b), ex = bx / b, ey = by / b; return { plus: [p.plus * ex, p.plus * ey], minus: [p.minus * ex, p.minus * ey] }; };
+/* Which half of an extended source (centre beta on the x axis, radius rho) is seen in sky direction (tx, ty)? 0 = upper, 1 = lower, -1 = not the source. */
+const sourceHalf = (tx, ty, beta, rho) => { const r2 = tx * tx + ty * ty; if (r2 < 1e-9) return -1; const f = 1 - 1 / r2, bx = tx * f, by = ty * f; return Math.hypot(bx - beta, by) > rho ? -1 : by >= 0 ? 0 : 1; };
 const R_SUN = 6.957e8, KPC = 1000 * PC, MPC = 1e6 * PC;
 const SCEN = [{ id: 'sStar', M: 1, Dl: 4 * KPC, Ds: 8 * KPC }, { id: 'sGalaxy', M: 1e12, Dl: 1000 * MPC, Ds: 2000 * MPC }, { id: 'sCluster', M: 1e14, Dl: 1500 * MPC, Ds: 3000 * MPC }];
 const sup = n => String(n).replace(/\d/g, d => '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]);
@@ -106,9 +108,13 @@ function render4() {
   const { ctx, w, h } = setup($('cv4')), beta = S.beta4, rho = S.rho4, s = Math.min(w, h) * 0.3, cx = w / 2, cy = h / 2, L = { x: 6, y: 6, w: w - 12, h: h - 12 }; sky(ctx, L, s, cx, cy);
   ctx.strokeStyle = COL.green; ctx.lineWidth = 1.5; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.arc(cx + beta * s, cy, rho * s, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]);
   const N = 240, outer = [], inner = []; for (let i = 0; i <= N; i++) { const a = i / N * 6.2832, im = mapPoint(beta + rho * Math.cos(a), rho * Math.sin(a)); if (!im) continue; outer.push([cx + im.plus[0] * s, cy - im.plus[1] * s]); inner.push([cx + im.minus[0] * s, cy - im.minus[1] * s]); }
-  // One path, even-odd fill: when the source covers the axis (beta < rho) the two outlines are the edges of one closed ring, not two filled discs.
-  ctx.fillStyle = 'rgba(246,164,91,.55)'; ctx.strokeStyle = COL.orange; ctx.lineWidth = 1.5; ctx.beginPath();
-  [outer, inner].forEach(poly => { poly.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); }); ctx.fill('evenodd'); ctx.stroke();
+  // Fill by inverse ray tracing: each patch of sky looks back to a source point beta = theta (1 - 1/|theta|^2), coloured by the half of the source it lands in.
+  const q = 2, half = ['rgba(103,215,249,.75)', 'rgba(183,156,255,.75)'];
+  for (let x = L.x; x < L.x + L.w; x += q) for (let y = L.y; y < L.y + L.h; y += q) { const k = sourceHalf((x + q / 2 - cx) / s, (cy - y - q / 2) / s, beta, rho); if (k >= 0) { ctx.fillStyle = half[k]; ctx.fillRect(x, y, q, q); } }
+  [0, 1].forEach(k => { ctx.fillStyle = half[k].replace('.75', '.35'); ctx.beginPath(); ctx.arc(cx + beta * s, cy, rho * s, k ? 0 : Math.PI, k ? Math.PI : 2 * Math.PI); ctx.fill(); });
+  // One path: when the source covers the axis (beta < rho) the two outlines are the edges of one closed ring.
+  ctx.strokeStyle = COL.orange; ctx.lineWidth = 1.5; ctx.beginPath();
+  [outer, inner].forEach(poly => { poly.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); }); ctx.stroke();
   text(ctx, t('lblSourceExt'), cx + beta * s, cy + rho * s + 14, { align: 'center', size: 10, color: COL.green }); $('beta4v').textContent = beta.toFixed(2); $('rho4v').textContent = rho.toFixed(2);
   $('ro4').textContent = t('s4ro', { b: f2(beta), r: f2(rho), kind: beta < rho ? t('kRingLike') : beta < 1 ? t('kArc') : t('kTwo') });
 }
@@ -146,4 +152,4 @@ function boot() {
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { deflection, einsteinAngle, imagePos, magnification, lensMass, uOfT, mapPoint, SCEN, ASEC, MSUN, R_SUN, MPC, KPC };
+if (typeof module !== 'undefined') module.exports = { deflection, einsteinAngle, imagePos, magnification, lensMass, uOfT, mapPoint, sourceHalf, SCEN, ASEC, MSUN, R_SUN, MPC, KPC };
