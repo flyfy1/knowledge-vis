@@ -7,7 +7,7 @@
   },
   "desc": {
     "zh": "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。",
-    "en": "A linear transformation keeps vector sums and multiples intact. Drag a 2 × 2 matrix, see the grid move, and work through determinants, inverses and order."
+    "en": "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses."
   },
   "tags": [
     {
@@ -107,7 +107,7 @@
       "final3",
       "foot"
     ],
-    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\" data-model=\"{{model}}\" data-thinking=\"{{thinking}}\"><summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary><p><span class=\"provenance-zh\" lang=\"zh-CN\">模型：{{model}} · 思考深度：{{thinking}}</span><span class=\"provenance-en\" lang=\"en\">Model: {{model}} · Thinking: {{thinking}}</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">建页提交未写 Built-By；作者由 Yangyu 于 2026-11-09 确认，记在 authorship/overrides.json。</span><span class=\"provenance-en\" lang=\"en\">The creating commit has no Built-By; Yangyu confirmed the author on 2026-11-09 (recorded in authorship/overrides.json).</span></p><p>{{edition}} · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span> · {{short}}</a></p></details>"
+    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\" data-model=\"{{model}}\" data-thinking=\"{{thinking}}\"><summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary><p><span class=\"provenance-zh\" lang=\"zh-CN\">模型：{{model}} · 思考深度：{{thinking}}</span><span class=\"provenance-en\" lang=\"en\">Model: {{model}} · Thinking: {{thinking}}</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">建页提交未写 Built-By；作者由站长于 2026-11-09 确认，记在 authorship/overrides.json。</span><span class=\"provenance-en\" lang=\"en\">The creating commit has no Built-By; the site owner confirmed the author on 2026-11-09 (recorded in authorship/overrides.json).</span></p><p>{{edition}} · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span> · {{short}}</a></p></details>"
   },
-  "version": "20261223a"
+  "version": "20261223b"
 }
