@@ -36,7 +36,7 @@ nav1: 1 Rate of change = voltage
 ::: html step1-1
 :::
 
-This step answers: where does the voltage across the coil come from? **Faraday's law**: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes. {#s1e .explain}
+This step answers: where does the voltage across the coil come from? **Faraday's law**: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes. This voltage is also why an electric motor loses pull at high speed; see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: After playing, notice ε = 0 where Φ peaks (magnet at the centre) and ε is largest where Φ changes fastest; double ω and replay: by what factor does the peak of ε change?
@@ -59,7 +59,7 @@ nav2: 2 Lenz's law
 ::: html step2-1
 :::
 
-This step answers: which way does the induced current circulate? **Lenz's law**: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes. {#s2e .explain}
+This step answers: which way does the induced current circulate? **Lenz's law**: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes. An electric car slows when you lift off the pedal because of this opposition; see [[how-an-engine-moves-a-car#ch7|How Car Engines and Electric Motors Work, chapter 7]]. {#s2e .explain}
 
 ::: html step2-2
 s2o: Swing v from positive to negative (approach to retreat): the current reverses; press flip: it reverses again; at v = 0 there is no current.

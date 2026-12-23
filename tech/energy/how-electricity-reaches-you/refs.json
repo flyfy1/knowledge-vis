@@ -123,6 +123,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.p3",
    "to": "how-electricity-is-priced",
    "anchor": null
@@ -267,6 +272,15 @@
     {
      "from": "ch5",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
     }
    ]
   }

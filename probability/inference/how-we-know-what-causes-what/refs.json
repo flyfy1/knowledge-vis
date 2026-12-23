@@ -304,6 +304,15 @@
    ]
   },
   {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {

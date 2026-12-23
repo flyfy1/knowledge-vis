@@ -8,6 +8,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "s4e",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch2"
+  },
+  {
    "from": "s6d",
    "to": "which-way-reactions-go",
    "anchor": "ch1"
@@ -132,6 +137,19 @@
     },
     {
      "from": "ch3",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    },
+    {
+     "from": "ch2",
      "to": "step4"
     }
    ]

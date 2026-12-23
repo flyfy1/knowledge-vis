@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "magnetic-force",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch5"
+  }
+ ],
  "backlinks": [
   {
    "from": "electromagnetic-induction",
@@ -57,6 +63,15 @@
     {
      "from": "ch7",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
     }
    ]
   }

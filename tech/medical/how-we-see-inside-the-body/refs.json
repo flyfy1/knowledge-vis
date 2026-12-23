@@ -53,6 +53,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p2",
    "to": "fourier",
    "anchor": "step5"
@@ -68,7 +73,17 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "what-travels-through-empty-space",
   "photoelectric-effect",

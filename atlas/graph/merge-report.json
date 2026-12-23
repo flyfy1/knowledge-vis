@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1541,
-    "edges": 2718,
+    "nodes": 1562,
+    "edges": 2760,
     "trails": 14,
     "questions": 124,
-    "fragments": 323
+    "fragments": 326
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2557,6 +2557,127 @@
         "loan-amortisation",
         "monetary-transmission",
         "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "otto-cycle-compression-ratio",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "otto-cycle-compression-ratio",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "gearbox-torque-wheel-force",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "gearbox-torque-wheel-force",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "car-energy-ledger",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "regenerative-braking",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "regenerative-braking",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "well-to-wheel-emissions",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "well-to-wheel-emissions",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "car-powertrain-frontier-2026",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
       ]
     },
     {
@@ -6703,6 +6824,304 @@
         "pg-wal-full-page-writes",
         "pg-aio-skipscan-pgvector-frontier",
         "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "main-sequence-lifetime",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "main-sequence-lifetime",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "hertzsprung-russell-diagram",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "white-dwarf-degeneracy",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "white-dwarf-degeneracy",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "stellar-frontier",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "brain-regions-overview",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "brain-regions-overview",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "lesion-double-dissociation",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "lesion-double-dissociation",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "cortical-maps-plasticity",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "hemisphere-lateralisation",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "fmri-bold-signal",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "distributed-brain-networks",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
       ]
     },
     {
@@ -17311,51 +17730,51 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3414412,
+  "sizeBytes": 3459185,
   "questionsBytes": 173006,
-  "combinedBytes": 3587418,
-  "indexBytes": 61794,
+  "combinedBytes": 3632191,
+  "indexBytes": 62620,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
     "math.questions": 36438,
     "waves.nodes": 80345,
-    "waves.edges": 163994,
+    "waves.edges": 164842,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 84376,
+    "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 118178,
+    "systems.edges": 119960,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 187854,
+    "measurement.edges": 188854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
-    "matter.edges": 89624,
+    "matter.edges": 91105,
     "matter.questions": 7898,
-    "life.nodes": 117028,
-    "life.edges": 101404,
+    "life.nodes": 122512,
+    "life.edges": 106315,
     "life.questions": 2806,
-    "earth.nodes": 41408,
-    "earth.edges": 75386,
+    "earth.nodes": 47491,
+    "earth.edges": 84216,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
     "society.nodes": 312661,
-    "society.edges": 467855,
+    "society.edges": 468273,
     "society.questions": 3743,
-    "tech.nodes": 53177,
-    "tech.edges": 103872,
+    "tech.nodes": 59292,
+    "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 58309,
-    "titles.en": 68280
+    "titles.zh": 59152,
+    "titles.en": 69313
   },
   "titleBytes": {
-    "zh": 58309,
-    "en": 68280
+    "zh": 59152,
+    "en": 69313
   },
-  "upfrontBytes": 130074
+  "upfrontBytes": 131933
 }

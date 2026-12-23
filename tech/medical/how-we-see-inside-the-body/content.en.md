@@ -334,7 +334,7 @@ The defaults—TR 500 ms and TE 15 ms—are classic T1-weighted settings. Fat gi
 
 Signal strength scales roughly with the excess aligned protons times the precession frequency (induced voltage scales with how fast magnetic flux changes), so higher field gives stronger signal—allowing finer pixels or faster scans, which is why hospitals pay for 3 T scanners. Keeping such a strong, uniform field requires superconducting coils bathed in liquid helium at −269 °C: once current is flowing, it circulates without power, so an MRI magnet stays on day and night.
 
-Changing the field strength changes the Larmor frequency and the thermal excess: a 0.064 T portable scanner runs at only {=ch5.f064} MHz with far fewer excess protons, needing longer averaging to tame noise. The T1 and T2 values in the model are typical 1.5 T figures recalled from memory; published measurements vary by around 30%, and T1 lengthens at higher fields, which the model holds fixed when switching field strength. {.take}
+Changing the field strength changes the Larmor frequency and the thermal excess: a 0.064 T portable scanner runs at only {=ch5.f064} MHz with far fewer excess protons, needing longer averaging to tame noise. The T1 and T2 values in the model are typical 1.5 T figures recalled from memory; published measurements vary by around 30%, and T1 lengthens at higher fields, which the model holds fixed when switching field strength. For how the same machine shows which parts of the brain are busy, see [[how-the-brain-divides-its-work#ch8|Parts of the Brain and What They Do, chapter 8]]. {.take}
 
 ## Encoding Position with Gradients: The Image Is a Fourier Transform {#ch6}
 

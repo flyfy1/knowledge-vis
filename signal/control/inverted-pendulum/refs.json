@@ -26,6 +26,15 @@
    ]
   },
   {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-makes-prices-rise",
    "links": [
     {

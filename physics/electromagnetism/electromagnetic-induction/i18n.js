@@ -11,7 +11,7 @@ const STR={
     r0: "z = {z}：Φ = 1/(1+z²)^{3/2} = {phi}（相对于最大值 {pct}%）。",
     s1t: "磁通量变化得越快，电压越大",
     nav1: "1 变化率就是电压",
-    s1e: "这一步要回答：线圈两端的电压从哪里来？<strong>法拉第定律</strong>：感应电动势 ε = −N dΦ/dt（N 是匝数，这里 N = 1），即磁通量对时间的变化率；Φ 不变就没有电压。磁铁按 z = 3 sin ωt 往复穿过线圈。点播放：青色是 Φ(t)，橙色是 ε(t)，曲线随时间累积在右侧。",
+    s1e: "这一步要回答：线圈两端的电压从哪里来？<strong>法拉第定律</strong>：感应电动势 ε = −N dΦ/dt（N 是匝数，这里 N = 1），即磁通量对时间的变化率；Φ 不变就没有电压。磁铁按 z = 3 sin ωt 往复穿过线圈。点播放：青色是 Φ(t)，橙色是 ε(t)，曲线随时间累积在右侧。电动机转快了会没力，也是因为这个电压，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">《发动机和电动机的工作原理》第 5 章</a>。",
     s1o: "播放后注意：Φ 在最高点（磁铁在线圈中心）时 ε = 0，Φ 变化最陡处 ε 最大；把 ω 加倍重播，ε 的峰值变成几倍？",
     lW: "磁铁往复角频率 ω",
     bPlay: "播放 / 暂停",
@@ -20,7 +20,7 @@ const STR={
     hint1: "按“播放”开始",
     s2t: "楞次定律：感应电流总是反对变化",
     nav2: "2 楞次定律",
-    s2e: "这一步要回答：感应电流朝哪个方向转？<strong>楞次定律</strong>：感应电流产生的磁场总是反抗磁通量的变化（变大就削弱，变小就补偿）。从右侧（+z 一侧）看，逆时针电流产生向右（+z）的磁场。磁铁在线圈左边 z = −1.5，速度 v 为正表示靠近。画面中绿色是感应电流，粉色箭头是它产生的磁场。",
+    s2e: "这一步要回答：感应电流朝哪个方向转？<strong>楞次定律</strong>：感应电流产生的磁场总是反抗磁通量的变化（变大就削弱，变小就补偿）。从右侧（+z 一侧）看，逆时针电流产生向右（+z）的磁场。磁铁在线圈左边 z = −1.5，速度 v 为正表示靠近。画面中绿色是感应电流，粉色箭头是它产生的磁场。电动车松开踏板就减速，靠的就是这种反抗，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">《发动机和电动机的工作原理》第 7 章</a>。",
     s2o: "把 v 从正拉到负（靠近变远离）：电流方向反转；再点翻转磁铁：电流再次反转；v = 0：没有电流。",
     lV: "磁铁速度 v",
     bFlip: "翻转磁铁（N、S 对调）",
@@ -66,7 +66,8 @@ const STR={
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch2\">该文第 2 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Electromagnetic Induction · Change the Flux, Get a Voltage",
@@ -79,7 +80,7 @@ const STR={
     r0: "z = {z}: Φ = 1/(1+z²)^{3/2} = {phi} ({pct}% of the maximum).",
     s1t: "The faster the flux changes, the bigger the voltage",
     nav1: "1 Rate of change = voltage",
-    s1e: "This step answers: where does the voltage across the coil come from? <strong>Faraday's law</strong>: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes.",
+    s1e: "This step answers: where does the voltage across the coil come from? <strong>Faraday's law</strong>: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes. This voltage is also why an electric motor loses pull at high speed; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">How Car Engines and Electric Motors Work, chapter 5</a>.",
     s1o: "After playing, notice ε = 0 where Φ peaks (magnet at the centre) and ε is largest where Φ changes fastest; double ω and replay: by what factor does the peak of ε change?",
     lW: "Magnet oscillation frequency ω",
     bPlay: "Play / Pause",
@@ -88,7 +89,7 @@ const STR={
     hint1: "Press Play to start",
     s2t: "Lenz's law: the induced current opposes the change",
     nav2: "2 Lenz's law",
-    s2e: "This step answers: which way does the induced current circulate? <strong>Lenz's law</strong>: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes.",
+    s2e: "This step answers: which way does the induced current circulate? <strong>Lenz's law</strong>: the field made by the induced current opposes the change in flux (it weakens an increase and compensates a decrease). Seen from the right (+z side), a counter-clockwise current makes a field pointing right (+z). The magnet sits left of the coil at z = −1.5; a positive velocity v means approaching. Green is the induced current and the pink arrow is the field it makes. An electric car slows when you lift off the pedal because of this opposition; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">How Car Engines and Electric Motors Work, chapter 7</a>.",
     s2o: "Swing v from positive to negative (approach to retreat): the current reverses; press flip: it reverses again; at v = 0 there is no current.",
     lV: "Magnet velocity v",
     bFlip: "Flip the magnet (swap N and S)",
@@ -134,7 +135,8 @@ const STR={
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch2\">its chapter 2</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.3": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

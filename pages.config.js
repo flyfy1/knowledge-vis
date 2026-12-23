@@ -123,7 +123,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "energy", name: { zh: "能源与电网", en: "Energy & the Grid" } },
     { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
     { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } },
-    { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } }
+    { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } },
+    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -344,6 +345,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-perspective-works",
   "why-dynasties-cycle",
   "how-languages-change",
+  "how-stars-live-and-die",
+  "how-the-brain-divides-its-work",
+  "how-an-engine-moves-a-car",
   "scarcity-moves"
 ];
 
@@ -2602,6 +2606,13 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
   },
   {
+    slug: "how-stars-live-and-die",
+    title: { zh: "恒星的一生", en: "The Life Cycle of a Star: How Stars Live and Die" },
+    desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
+    tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "恒星演化", en: "Stellar Evolution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
+  },
+  {
     slug: "how-weather-is-forecast",
     title: { zh: "天气预报是怎么算出来的", en: "How Weather Is Forecast" },
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
@@ -2980,6 +2991,13 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "behaviour", stage: "senior", status: "live", path: "psychology/behaviour/how-habits-form/", created: "2026-12-10"
   },
   {
+    slug: "how-the-brain-divides-its-work",
+    title: { zh: "大脑是怎么分工的", en: "Parts of the Brain and What They Do" },
+    desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
+    tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
+  },
+  {
     slug: "why-we-forget",
     title: { zh: "背过的东西为什么会忘，怎样才记得住", en: "Why We Forget What We Studied, and What Makes It Stick" },
     desc: { zh: "遗忘曲线、间隔效应、复习的工作量、考自己和重读的差别、为什么“觉得会了”靠不住。每一章都用已发表的模型或实验数据，标明哪些是模型算的、哪些是实验测的，以及每条结论有多可靠。", en: "The forgetting curve, the spacing effect, the cost of a review schedule, testing versus rereading, and why feeling you know it misleads. Every chapter uses a published model or published data, marks what is modelled and what was measured, and says how well each finding holds up." },
@@ -3069,6 +3087,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从硅里的电子讲到 2nm、高数值孔径 EUV 和背面供电：十个可以拖动的模型，看清晶体管密度、每瓦性能、每颗良品的成本和光刻分辨率分别被什么卡住。", en: "From electrons in silicon to 2 nm, high-NA EUV and backside power: ten draggable models that show what holds back transistor density, performance per watt, cost per good die and lithographic resolution." },
     tags: [{ zh: "半导体", en: "Semiconductors" }, { zh: "晶体管", en: "Transistors" }, { zh: "光刻", en: "Lithography" }, { zh: "前沿", en: "Frontier" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "semiconductors", stage: "university", status: "live", path: "tech/semiconductors/why-chips-are-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "how-an-engine-moves-a-car",
+    title: { zh: "发动机和电动机的工作原理：油车和电车差在哪", en: "How Car Engines and Electric Motors Work: Gas vs Electric" },
+    desc: { zh: "发动机先把汽油烧成热，电动机直接用磁场拧动轮子。这篇讲清两者怎么工作，油车为什么要变速箱，一百公里的能量去了哪，以及用煤电的电车还干不干净。", en: "How a gas (petrol) engine and an electric motor make torque, why only one needs a gearbox, where the energy goes over 100 km, and which is cleaner." },
+    tags: [{ zh: "汽车", en: "Cars" }, { zh: "发动机", en: "Engines" }, { zh: "电动车", en: "Electric Vehicles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "vehicles", stage: "senior", status: "live", path: "tech/vehicles/how-an-engine-moves-a-car/", created: "2026-12-23"
   }
 ];
 /* ===== END GENERATED: KNOWLEDGE_PAGES ===== */

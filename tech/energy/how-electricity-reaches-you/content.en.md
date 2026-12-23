@@ -387,7 +387,7 @@ A more intuitive view is to draw each phase as an arrow rotating around a centre
 
 The voltage between two phases is 2·sin(spacing/2) times one phase, which at 120° is exactly √3 ≈ 1.732. So China's 220 V (phase to neutral) and 380 V (phase to phase) low-voltage distribution are the same system: 220 × 1.732 ≈ 381. Factory three-phase motors run at 380 V, while your home socket takes 220 V from one phase.
 
-Here the three-phase load is perfectly balanced and purely resistive. Real household loads are not balanced, so current flows on the neutral wire; loads such as motors also have a phase difference (power factor), which this page does not cover. {.take}
+Here the three-phase load is perfectly balanced and purely resistive. Real household loads are not balanced, so current flows on the neutral wire; loads such as motors also have a phase difference (power factor), which this page does not cover. For how three-phase current turns a motor, see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. {.take}
 
 ## Who generates: a queue already set {#ch7}
 

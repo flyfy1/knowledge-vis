@@ -1,0 +1,24 @@
+<figure class="lab" id="lab6">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.pt.lbl"><span class="lbl" data-i18n="ch6.pt.lbl"></span><label><input type="radio" name="c6p" value="petrol" checked><span data-i18n="ch6.pt.petrol"></span></label><label><input type="radio" name="c6p" value="hybrid"><span data-i18n="ch6.pt.hybrid"></span></label><label><input type="radio" name="c6p" value="ev"><span data-i18n="ch6.pt.ev"></span></label></div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch6.prof.lbl"><span class="lbl" data-i18n="ch6.prof.lbl"></span><label><input type="radio" name="c6f" value="city" checked><span data-i18n="ch6.prof.city"></span></label><label><input type="radio" name="c6f" value="hwy"><span data-i18n="ch6.prof.hwy"></span></label><label><input type="radio" name="c6f" value="steady"><span data-i18n="ch6.prof.steady"></span></label></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch6.ctl.v"></span><input type="range" id="c6V" min="20" max="150" step="1" value="110"><output id="c6Vo" for="c6V"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.load"></span><input type="range" id="c6L" min="0" max="500" step="25" value="0"><output id="c6Lo" for="c6L"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.drag"></span><input type="range" id="c6D" min="0.6" max="1.5" step="0.05" value="1"><output id="c6Do" for="c6D"></output></label>
+    <label class="chk"><input type="checkbox" id="c6Rg" checked><span data-i18n="ch6.ctl.regen"></span></label>
+  </div>
+  <canvas class="cv " id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria1"></canvas>
+  <div class="legend"><span><i class="sq" style="background:#7ad6a0"></i><span data-i18n="ch6.leg.roll"></span></span><span><i class="sq" style="background:#63c7e6"></i><span data-i18n="ch6.leg.air"></span></span><span><i class="sq" style="background:#f07a6d"></i><span data-i18n="ch6.leg.brake"></span></span><span><i class="sq" style="background:#5b647a"></i><span data-i18n="ch6.leg.loss"></span></span></div>
+  <canvas class="cv " id="c6Sp" role="img" data-i18n-aria="ch6.cv.aria2"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch6.read.in"></span><b id="c6In" class="g"></b></div>
+    <div><span data-i18n="ch6.read.pos"></span><b id="c6Po" class="n"></b></div>
+    <div><span data-i18n="ch6.read.sh"></span><b id="c6Sh" class="c"></b></div>
+    <div><span data-i18n="ch6.read.brake"></span><b id="c6Br" class="r"></b></div>
+    <div><span data-i18n="ch6.read.loss"></span><b id="c6Ls" class="v"></b></div>
+    <div><span data-i18n="ch6.read.l"></span><b id="c6Li" class="g"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+</figure>
