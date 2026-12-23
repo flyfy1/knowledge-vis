@@ -133,7 +133,7 @@ nav4: 4 Where waves fail
 ::: html step4-1
 :::
 
-This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately: in 1928 Lawrence and Beams found the first ones within about 3 × 10⁻⁹ s of the light arriving, consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
+This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately: in 1928 Lawrence and Beams found that emission begins less than 3 × 10⁻⁹ s after the light arrives (an upper limit), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
 
 ::: html step4-2
 s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from hours to the order of a second, yet it stays far longer than the blue bar (photon model, at most about 5 × 10⁻¹¹ s).
@@ -186,7 +186,7 @@ qq: Light below the threshold frequency shines on a metal and you raise its inte
 qo0: Electrons come out, 10 times as many as before
 qo1: Still no electrons
 qo2: The electron count stays the same but the energy rises
-s5m: This is an idealised model: one photon frees at most one electron (real quantum efficiency is about 0.1%–10%), electron energies are uniformly distributed (reality is more complex), and contact potentials, temperature, surface condition and space charge are ignored. Work functions are common textbook approximations; the measurement error in step 2 is added artificially; step 4 is an order-of-magnitude estimate; the animation is a teaching slow-motion and photon or electron speeds are not real.
+s5m: This is an idealised model: one photon frees at most one electron (real quantum efficiency is about 0.1%–10%), electron energies are uniformly distributed (reality is more complex), and contact potentials, temperature, surface condition and space charge are ignored. Work functions are common textbook approximations, and tables differ by a few tenths of an eV with the surface and the method (sodium is often given as 2.28 or 2.36, zinc as 4.3); the measurement error in step 2 is added artificially; step 4 is an order-of-magnitude estimate; the animation is a teaching slow-motion and photon or electron speeds are not real.
 lk0: Atomic structure: why electrons are bound to atoms and need energy to break free
 lk1: Lens: geometric optics, to contrast with light behaving as particles here
 lk2: Interference: evidence for the wave nature of light, complementary to the photoelectric effect
@@ -206,7 +206,7 @@ Questions and common mistakes {#s7k .step-kicker i18n=text}
 
 Does brighter light give faster electrons? {#q1 .sub tag=h3 i18n=text}
 
-No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. One catch when comparing colours: at the same light power, a shorter wavelength means more energy per photon and so fewer photons per second. The electrons come out faster, but not in greater numbers. {#a1 .explain}
+No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. One catch when comparing colours: at the same light power, a shorter wavelength means more energy per photon and so fewer photons per second. With one electron per photon, as on this page, the electrons come out faster but fewer. In a real metal the chance that a photon frees an electron also changes with frequency. {#a1 .explain}
 
 Why does the equation give a maximum energy and not one energy? {#q2 .sub tag=h3 i18n=text}
 
