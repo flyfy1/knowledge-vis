@@ -23,4 +23,7 @@ assert(js.includes('window.GeneticsProbability')&&js.includes('recomb'),'core mo
 assert(css.includes('.causal-flow')&&css.includes('.conditional-token')&&css.includes('.bar-fill'),'causal visuals missing');
 assert(brief.includes('分离')&&brief.includes('条件概率')&&spec.includes('重组率'),'teaching docs incomplete');
 assert(cfg.includes('genetics-probability')&&cfg.includes('category: "probability"'),'config entry missing');
+const bm=js.match(/const binom=(.*);\n/);assert(bm,'binomial model missing');const binom=new Function('return '+bm[1])();
+assert(Math.abs(binom(4,1)-27/64)<1e-12&&Math.abs(binom(4,0)-81/256)<1e-12,'4 offspring: 42.2% and 31.6%');
+for(let n=4;n<=12;n++){let s=0,m=0;for(let k=0;k<=n;k++){const p=binom(n,k);s+=p;m+=k*p;assert(p<=.5,'bar scale')}assert(Math.abs(s-1)<1e-12&&Math.abs(m-n/4)<1e-12,'binomial sums')}
 console.log('genetics-probability core checks passed');

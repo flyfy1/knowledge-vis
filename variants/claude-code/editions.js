@@ -261,11 +261,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "genetics-probability",
-  "original": "genetics-probability",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "supply-demand",
   "original": "supply-demand",
   "model": "claude-opus-5-5"
