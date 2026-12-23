@@ -73,15 +73,73 @@
    "anchor": "step4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "gradient-descent",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "pid-control",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "convolution",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "lti-systems",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "interference",
-  "sound-waves",
-  "frequency-response",
-  "pid-control",
-  "inverted-pendulum",
-  "gradient-descent",
-  "convolution"
+  "inverted-pendulum"
  ],
  "bindings": [
   "ch2.p10",

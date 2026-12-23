@@ -1278,6 +1278,16 @@ chapters.push(
   ['范式转移', 'paradigm shift', SCI + '#ch6'],
   ['什么是伪科学', 'pseudoscience examples', SCI + '#ch7'],
 );
+// how-noise-cancelling-works (2026-12-23, tech/home).
+const QUIET = 'tech/home/how-noise-cancelling-works/';
+chapters.push(
+  ['降噪耳机', 'noise cancelling', QUIET + '#ch1'],
+  ['为什么降噪只对低频有效', 'cancellation depth', QUIET + '#ch3'],
+  ['啸叫', 'waterbed effect', QUIET + '#ch6'],
+  ['自适应滤波', 'LMS algorithm', QUIET + '#ch7'],
+  ['被动隔音', 'passive noise isolation', QUIET + '#ch8'],
+  ['通透模式', 'transparency mode', QUIET + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

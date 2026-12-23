@@ -99,7 +99,7 @@ const STR = {
     s4step: "迈一步",
     s4play: "连播",
     s4reset: "重置",
-    s4hint: "注意读数里的损失：两条路径报的都是「全量损失」（拿全部数据算的），所以可以直接比谁更低——SGD 前期靠步数便宜领先，后期在谷底附近抖着下不去，这正是实际训练里要把学习率逐渐调小（学习率衰减）的原因。还有一件事留到下一步：这种抖动不全是坏事——它能把你从不该停的地方抖出去。",
+    s4hint: "注意读数里的损失：两条路径报的都是「全量损失」（拿全部数据算的），所以可以直接比谁更低——SGD 前期靠步数便宜领先，后期在谷底附近抖着下不去，这正是实际训练里要把学习率逐渐调小（学习率衰减）的原因。还有一件事留到下一步：这种抖动不全是坏事——它能把你从不该停的地方抖出去。每次只看一个新数据就挪一小步，降噪耳机里的自适应滤波器就是这样学的，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">《降噪耳机原理》第 7 章</a>。",
     s4e: "真实训练的数据多到每步都看完不现实。办法：每步只抽一小把样本（一个 batch），用它们的平均梯度迈步——这就是<strong>随机梯度下降（SGD）</strong>。 <a class=\"fourier-link\" href=\"../../../probability/stochastic/monte-carlo/#step2\">小样本平均的误差按 1/√N 定价：蒙特卡洛的账 →</a> 左边是带种子固定的 {N} 条数据和两条拟合线（随右边参数同步）；右边是损失地形的等高线：青线是每步看全部数据的全批量 GD，光滑笔直；橙线是每步只看 batch 条数据的 SGD，走得歪歪扭扭。每个参数点上方画了两支箭头：青的是全量梯度（准星），橙的是这一步抽到的 batch 的梯度（偏的）——SGD 的每一步都迈得不准，但平均而言方向没错，而且步数便宜得多。把 batch 拉小，抖动变大；拉到全量，抖动消失、两条路径逐点重合。",
     s4formula: "L(w, b) = (1/N)·Σᵢ (w·xᵢ + b − yᵢ)²，数据种子 = {seed}，N = {N}",
     s4bFull: "全量 {N}",
@@ -189,7 +189,8 @@ const STR = {
     "site.bl.13": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step5\">本页第 5 步</a>、<a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
     "site.bl.14": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.15": "<a href=\"../../../probability/statistics/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../../../probability/statistics/regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>"
+    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step5\">该课第 5 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Gradient Descent · Downhill in the Dark · One Interaction per Step",
@@ -282,7 +283,7 @@ const STR = {
     s4step: "Take a step",
     s4play: "Play",
     s4reset: "Reset",
-    s4hint: "Both losses in the readout are the true full-data loss, so the two paths can be compared fairly: SGD races ahead early on cheap steps, then hovers near the floor, jittering without settling — which is exactly why real training schedules shrink the learning rate over time. And keep the jitter in mind for one more step: it is not all downside — it can shake you out of places you should never have stopped at.",
+    s4hint: "Both losses in the readout are the true full-data loss, so the two paths can be compared fairly: SGD races ahead early on cheap steps, then hovers near the floor, jittering without settling — which is exactly why real training schedules shrink the learning rate over time. And keep the jitter in mind for one more step: it is not all downside — it can shake you out of places you should never have stopped at. The adaptive filter in noise-cancelling headphones learns this way, with one small step for each new sample; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">How Does Noise Cancelling Work?, chapter 7</a>.",
     s4e: "Real training data is far too large to read in full before every step. The fix: at each step, sample a small handful of points (a batch), average their gradients, and step with that — <strong>stochastic gradient descent (SGD)</strong>. <a class=\"fourier-link\" href=\"../../../probability/stochastic/monte-carlo/#step2\">A small-sample average’s error is priced at 1/√N: Monte Carlo’s ledger →</a> On the left, the seeded dataset of {N} points and the two fitted lines (kept in sync with the parameters on the right); on the right, the loss terrain’s contours: the cyan path is full-batch GD, smooth and straight; the orange path is SGD looking at only batch points per step, wobbling its way down. Above each current point sit two arrows: cyan is the full-batch gradient (the true aim), orange is this step’s batch gradient (off target) — every SGD step aims slightly wrong, yet on average it aims right, and each step is far cheaper. Shrink the batch and the wobble grows; set it to full and the wobble vanishes — the two paths coincide point for point.",
     s4formula: "L(w, b) = (1/N)·Σᵢ (w·xᵢ + b − yᵢ)², data seed = {seed}, N = {N}",
     s4bFull: "full {N}",
@@ -372,7 +373,8 @@ const STR = {
     "site.bl.13": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step5\">this page step 5</a>, <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
     "site.bl.14": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.15": "<a href=\"../../../probability/statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../../probability/statistics/regression-correlation/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>"
+    "site.bl.16": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step5\">its step 5</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.17": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

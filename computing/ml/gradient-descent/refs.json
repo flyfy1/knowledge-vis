@@ -11,6 +11,11 @@
    "from": "s1e",
    "to": "contour-lines",
    "anchor": "step0"
+  },
+  {
+   "from": "s4hint",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -199,6 +204,15 @@
     {
      "from": "step5",
      "to": "step6"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step4"
     }
    ]
   }

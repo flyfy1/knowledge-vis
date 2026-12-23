@@ -29,7 +29,8 @@
   const quietRadius = (d, f) => phaseFor(d) / (2 * PI) * (SOUND / f) / 2; // copy from the opposite side: path changes by 2 × step
 
   /* Active insertion loss in 1/3-octave bands, three over-ear headphones, artificial head in a reverberation chamber
-     (Zatorska, Łuczyński, Bartnik 2024, Acoustics 6(4), tables 1–3, CC BY 4.0). Only bands above 3 dB are listed there. [Hz, dB] */
+     (Zatorska, Łuczyński, Bartnik 2024, Acoustics 6(4), tables 1–3, https://www.mdpi.com/2624-599X/6/4/60 ;
+     used under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; values copied from the tables and redrawn as dots). Only bands above 3 dB are listed there. [Hz, dB] */
   const MEASURED = {
     a: [[50, 26.4], [63, 21.7], [80, 18.4], [100, 20.3], [125, 19.8], [160, 24.4], [200, 17.7], [250, 13.7], [315, 11.7], [400, 13.0], [500, 12.2], [630, 9.9], [800, 8.1], [1000, 3.5]],
     b: [[50, 19.9], [63, 19.0], [80, 20.7], [100, 26.5], [125, 25.8], [160, 30.3], [200, 29.7], [250, 24.4], [315, 19.5], [400, 19.7], [500, 17.2], [630, 8.2]],

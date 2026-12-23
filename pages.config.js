@@ -366,6 +366,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-farming-began",
   "why-we-believe-wrong-things",
   "how-science-decides",
+  "how-noise-cancelling-works",
   "scarcity-moves"
 ];
 
@@ -1305,7 +1306,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "quantum-basics",
     title: { zh: "量子基础 · 可能性先于结果", en: "Quantum Basics · Possibility Before Outcome" },
     desc: { zh: "从振幅、测量、相位到干涉，拖动一个量子比特的状态，观察概率如何先于结果出现。", en: "From amplitudes and measurement to phase and interference, tune one qubit and watch probability appear before the outcome." },
-    tags: [{ zh: "振幅", en: "Amplitudes" }, { zh: "测量", en: "Measurement" }, { zh: "干涉", en: "Interference" }],
+    tags: [{ zh: "振幅", en: "Amplitudes" }, { zh: "测量", en: "Measurement" }, { zh: "量子干涉", en: "Quantum Interference" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/quantum-basics/", created: "2026-10-29",
     editions: { "claude-code": "variants/claude-code/quantum-basics/" }
   },
@@ -3163,6 +3164,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。", en: "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery." },
     tags: [{ zh: "热泵", en: "Heat Pumps" }, { zh: "制冷", en: "Refrigeration" }, { zh: "热力学", en: "Thermodynamics" }, { zh: "建筑节能", en: "Building Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-a-heat-pump-moves-heat/", created: "2026-12-02"
+  },
+  {
+    slug: "how-noise-cancelling-works",
+    title: { zh: "降噪耳机原理：声音是怎么被抵消的", en: "How Does Noise Cancelling Work? Headphones That Subtract Sound" },
+    desc: { zh: "降噪耳机为什么能让声音变小？从一列波加上它的反相讲起：为什么低沉稳定的声音最好消，人声和突然的响声难消，能量去了哪里，耳压感和通透模式是怎么回事，以及它能不能保护听力。五个可以动手的模型，数字对照公开的实测。", en: "How noise-cancelling headphones subtract sound, why low hums vanish but voices get through, where the energy goes, and what causes ear pressure." },
+    tags: [{ zh: "主动降噪", en: "Noise Cancelling" }, { zh: "声学", en: "Acoustics" }, { zh: "反馈控制", en: "Feedback Control" }, { zh: "信号处理", en: "Signal Processing" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-noise-cancelling-works/", created: "2026-12-23"
   },
   {
     slug: "how-we-see-inside-the-body",

@@ -100,7 +100,7 @@ s3metrics: Kd={kd} · peak overshoot {overshoot}% · settle {settling} · error 
 
 Step 4 · Tuning lab {#s4k .step-kicker i18n=text}
 
-Now tune Kp, Ki and Kd together. Read the response, control effort and metrics, then answer the check below. Each option is a real engineering trade-off: speed, overshoot, noise and saturation cannot all improve without limit. {#s4e .explain}
+Now tune Kp, Ki and Kd together. Read the response, control effort and metrics, then answer the check below. Each option is a real engineering trade-off: speed, overshoot, noise and saturation cannot all improve without limit. Feedback inside noise-cancelling headphones faces the same trade-off, and if it pushes too hard it howls; see [[how-noise-cancelling-works#ch6|How Does Noise Cancelling Work?, chapter 6]]. {#s4e .explain}
 
 ::: html step4-1
 setpointShort: Setpoint

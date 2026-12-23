@@ -19,6 +19,10 @@
     "zh": ["为什么会有四季", "四季是怎么来的", "四季成因", "夏天为什么热"],
     "en": ["why do we have seasons", "why are there seasons", "what causes the seasons", "why is summer hot"]
   },
+  "interference": {
+    "zh": ["干涉", "相长干涉", "相消干涉"],
+    "en": ["interference", "constructive interference", "destructive interference"]
+  },
   "moon-phases": {
     "zh": ["月亮", "月亮为什么有圆缺", "月有阴晴圆缺", "月亮圆缺", "上弦月 下弦月"],
     "en": ["why does the moon change shape", "phases of the moon", "half moon", "crescent moon"]

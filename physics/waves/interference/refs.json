@@ -9,6 +9,11 @@
   },
   {
    "from": "fa3",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "fa3",
    "to": "standing-wave",
    "anchor": "step1"
   },
@@ -193,6 +198,23 @@
     },
     {
      "from": "step6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
      "to": "step2"
     }
    ]

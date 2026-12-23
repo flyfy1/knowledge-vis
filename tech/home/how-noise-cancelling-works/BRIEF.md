@@ -99,3 +99,11 @@ Checks on the final build:
 Not verified in full text: the 2025 AES paper, Elliott 1988 and 1991, Freudenberg and Looze 1987, Kuo and Morgan 1999, Lichenstein 2012 (abstract).
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer: cold read of both languages, sources, models recomputed separately, labs and diagrams at 320 px
+
+## Status 2026-12-23 (registrar)
+
+Registered as tech/home, stage senior. All 17 proposed edges added after checking each against its chapter. 降噪 became a search name of
+active-noise-cancellation. The comment on the measured data in models.js now also gives the paper's address, the licence address and what was done with
+the numbers; the footer credit is unchanged. Back-links added on interference (question 3, where headphones were already mentioned), sound-waves (step 5),
+frequency-response (step 4), pid-control (step 4), convolution (step 5), lti-systems (step 2) and gradient-descent (step 4).
+There was no draft check in the tests to flip.

@@ -176,6 +176,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

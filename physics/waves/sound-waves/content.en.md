@@ -161,7 +161,7 @@ s5step: "STEP 5 · "
 s5k: What we can hear
 :::
 
-This step asks: how wide is the range of sound-wave frequencies and which part can we hear? The horizontal axis is frequency (log scale, 1 Hz to 1 MHz). The human ear hears roughly 20 Hz to 20,000 Hz; below that is **infrasound** (violet, such as elephant rumbles and earthquakes) and above it **ultrasound** (orange, such as bats and medical imaging). The cyan bars are rough ranges for some sources. Drag the slider to read the wavelength in air, λ = 343/f: about 17 m at 20 Hz and only about 1.7 cm at 20 kHz. There is also a classification question: choose which band the frequency belongs to and press Check; “Next” gives another frequency and “Start over” zeroes the score. {#s5e .explain}
+This step asks: how wide is the range of sound-wave frequencies and which part can we hear? The horizontal axis is frequency (log scale, 1 Hz to 1 MHz). The human ear hears roughly 20 Hz to 20,000 Hz; below that is **infrasound** (violet, such as elephant rumbles and earthquakes) and above it **ultrasound** (orange, such as bats and medical imaging). The cyan bars are rough ranges for some sources. Drag the slider to read the wavelength in air, λ = 343/f: about 17 m at 20 Hz and only about 1.7 cm at 20 kHz. There is also a classification question: choose which band the frequency belongs to and press Check; “Next” gives another frequency and “Start over” zeroes the score. Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: The frequency axis (log): infrasound, audible and ultrasound, and the rough ranges of some sources

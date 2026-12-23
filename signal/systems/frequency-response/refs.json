@@ -3,6 +3,11 @@
  "page": "frequency-response",
  "refs": [
   {
+   "from": "s4e",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "a3",
    "to": "laplace",
    "anchor": "step2"
@@ -115,6 +120,15 @@
     {
      "from": "ch1",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
     }
    ]
   }

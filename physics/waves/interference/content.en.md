@@ -234,7 +234,7 @@ The waves must be of the same kind, overlap, share one frequency and keep a cons
 
 Where can you see or hear interference? {#fq3 .sub tag=h3 i18n=text}
 
-The colours of a [[what-colour-is#ch7|soap bubble]] come from light reflected by the two sides of the film. Noise-cancelling headphones play a wave opposite to the outside sound. On a guitar string, a wave and its reflection add up to a [[standing-wave#step1|standing wave]] with nodes that never move. {#fa3 .explain}
+The colours of a [[what-colour-is#ch7|soap bubble]] come from light reflected by the two sides of the film. [[how-noise-cancelling-works#ch1|Noise-cancelling headphones]] play a wave opposite to the outside sound. On a guitar string, a wave and its reflection add up to a [[standing-wave#step1|standing wave]] with nodes that never move. {#fa3 .explain}
 
 What is the difference between interference and diffraction? {#fq4 .sub tag=h3 i18n=text}
 

@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "lti-systems",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
   {
    "from": "inverted-pendulum",
@@ -47,6 +53,15 @@
     },
     {
      "from": "step6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch7",
      "to": "step2"
     }
    ]

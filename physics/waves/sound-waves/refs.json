@@ -16,6 +16,11 @@
    "from": "s2e",
    "to": "interference",
    "anchor": "step1"
+  },
+  {
+   "from": "s5e",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -51,6 +56,15 @@
     {
      "from": "step7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
     }
    ]
   },

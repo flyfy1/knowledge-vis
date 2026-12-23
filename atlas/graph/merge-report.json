@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1652,
-    "edges": 2890,
+    "nodes": 1659,
+    "edges": 2907,
     "trails": 14,
     "questions": 124,
-    "fragments": 339
+    "fragments": 340
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5693,6 +5693,85 @@
       "taughtBy": [
         "latency-bandwidth",
         "tcp-congestion-control"
+      ]
+    },
+    {
+      "concept": "active-noise-cancellation",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "active-noise-cancellation",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "cancellation-delay-limit",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "cancellation-delay-limit",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "adaptive-filter-lms",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "adaptive-filter-lms",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "passive-isolation-voices",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "transparency-mode",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
       ]
     },
     {
@@ -19334,22 +19413,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3611325,
+  "sizeBytes": 3625944,
   "questionsBytes": 173006,
-  "combinedBytes": 3784331,
-  "indexBytes": 65807,
+  "combinedBytes": 3798950,
+  "indexBytes": 66083,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205946,
     "math.questions": 36438,
-    "waves.nodes": 80345,
-    "waves.edges": 166648,
+    "waves.nodes": 80480,
+    "waves.edges": 168702,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 120968,
+    "systems.edges": 123470,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
     "measurement.edges": 216687,
@@ -19369,16 +19448,16 @@
     "society.nodes": 332938,
     "society.edges": 486330,
     "society.questions": 3743,
-    "tech.nodes": 59292,
-    "tech.edges": 111080,
+    "tech.nodes": 64372,
+    "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 62202,
-    "titles.en": 72952
+    "titles.zh": 62462,
+    "titles.en": 73302
   },
   "titleBytes": {
-    "zh": 62202,
-    "en": 72952
+    "zh": 62462,
+    "en": 73302
   },
-  "upfrontBytes": 138759
+  "upfrontBytes": 139385
 }
