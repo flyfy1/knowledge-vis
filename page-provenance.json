@@ -2982,8 +2982,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
-      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -3052,14 +3052,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-switches-that-compute-20261111",
       "kind": "original",
-      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：继电器与逻辑门、与非门的完备性、二进制、加法器、补码与溢出、锁存器与存储程序计算机、浮点舍入",
         "en": "Whole essay written from scratch: relays and logic gates, NAND universality, binary, adders, two’s complement and overflow, latches and the stored-program machine, floating-point rounding"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/switches-that-compute/index.html",
-      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
+      "previousSourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "originalSourceRevision": "9451df5d55d135ce5b9fa1c2f823bc787f7e4670"
     },
     "what-is-a-black-hole": {
@@ -3571,7 +3571,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -3579,7 +3579,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
+      "previousSourceRevision": "249637eaecf3e01b3b8acb7333386a7845df66a9"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",
@@ -4303,8 +4303,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -5052,8 +5052,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-from-truth-tables-to-an-alu-20261223",
       "kind": "original",
-      "sourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
-      "previousSourceRevision": "0bac4a9273347caa4192f6ab49569c2da6aa65c9",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "previousSourceRevision": "554ec3ee107c1fdeed6db4cbd152d10773409f64",
       "scope": {
         "zh": "整篇长文从零编写：布尔代数是什么？只有两个数的算术；怎样把任意一张真值表变成电路？；怎样化简电路？卡诺图：把相邻的 1 圈在一起；译码器和多路选择器是什么？会选路的电路；加法器为什么慢？让进位提前算出来；计算机怎么做减法、比较、移位和乘法？；ALU 里面有什么？拼出小机的运算器；真机和这个模型差在哪；前沿在哪（2026 年 12 月）；能用的：怎样检查一条规则有没有漏洞",
         "en": "Whole essay written from scratch: What Is Boolean Algebra? Arithmetic with Two Numbers; How Do You Turn a Truth Table into a Logic Circuit?; How Do You Simplify Logic? Karnaugh Maps, Explained; What Are Decoders and Multiplexers?; Why Is a Ripple-Carry Adder Slow, and How Does Carry-Lookahead Fix It?; How Do Computers Subtract, Compare, Shift and Multiply?; What Is Inside an ALU? Building One for the Tiny; How Do Real ALUs Differ from This Model?; The Frontier: Can AI Design Better Circuits? (December 2026); How Do You Check a Rule, or an if Statement, for Gaps?"
@@ -5322,7 +5322,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "e394dc39c9d7c74260f5db6dd2adfcbadf222ba8",
+      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "previousSourceRevision": "e394dc39c9d7c74260f5db6dd2adfcbadf222ba8",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
