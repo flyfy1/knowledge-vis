@@ -40,12 +40,12 @@ function clampOffPoints(pos, forb) {
 const S = {
   s0: { pos: 250 },
   s1: { central: 80, pos: 250, ledger: [] },
-  s2: { central: 80, stage: 0, hl: null },
+  s2: { central: 80, stage: 0, hl: null, out: false },
   s3: { d: 0, pos: 250, ledger: [] },
-  s4: { pos: 250 },
+  s4: { pos: 250, central: 80 },
   s5: { q: { q1: { pick: null, locked: false }, q2: { pick: null, locked: false }, q3: { pick: null, locked: false } }, q4pos: 90, q4done: false }
 };
-const ANSWERS = { q1: '40', q2: 'true', q3: '115' };
+const ANSWERS = { q1: '55', q2: 'true', q3: '115' };
 const AB1 = c => [90 + c/2, 90 - c/2]; // [φA, φB]，劣弧在顶部
 
 /* ---------- 画布脚手架（与 pythagoras 同构） ---------- */
@@ -110,6 +110,11 @@ function ptLetter(ctx, P, letter, color, inward = 16) {
   const a = posOf(P) * Math.PI/180;
   text(ctx, letter, P[0] + Math.cos(a)*inward, P[1] - Math.sin(a)*inward, color, 14);
 }
+/* a label beside the line VX, on the side away from O */
+function outLabel(ctx, V, X, along, off, str, color) {
+  const dx = X[0]-V[0], dy = X[1]-V[1], l = Math.hypot(dx, dy) || 1, s = (O[0]-V[0])*(-dy) + (O[1]-V[1])*dx > 0 ? -1 : 1;
+  text(ctx, str, V[0] + dx/l*along - dy/l*off*s, V[1] + dy/l*along + dx/l*off*s, color, 11.5);
+}
 function tick(ctx, P, Q) { // 线段 PQ 中点处的等长刻痕
   const mx = (P[0]+Q[0])/2, my = (P[1]+Q[1])/2;
   let dx = Q[0]-P[0], dy = Q[1]-P[1]; const l = Math.hypot(dx,dy) || 1; dx/=l; dy/=l;
@@ -133,7 +138,7 @@ function render0() {
   angArcC(ctx, g.P, g.A, g.B, 24, orange, 2.2);
   const lp = ptAt(S.s0.pos, R + 20);
   text(ctx, '∠APB · ' + t('lbInscribed'), lp[0], lp[1], orange, 12);
-  text(ctx, t('lbMinor'), ...ptAt(90, R + 17), cyan, 12);
+  if (Math.abs(S.s0.pos - 90) > 40) text(ctx, t('lbMinor'), ...ptAt(90, R + 17), cyan, 12); else text(ctx, t('lbMinor'), ...ptAt(S.s0.pos >= 90 ? 53 : 127, R + 20), cyan, 12);
   const midOA = [(O[0]+g.A[0])/2, (O[1]+g.A[1])/2];
   text(ctx, t('lbRadius'), midOA[0] - 20, midOA[1] - 6, muted, 12);
   const midAB = [(g.A[0]+g.B[0])/2, (g.A[1]+g.B[1])/2];
@@ -141,7 +146,7 @@ function render0() {
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   ctx.restore();
-  ro('s0-ro', t('s0ro', { aob: fmt1(g.aob), apb: fmt1(g.apb) }));
+  ro('s0-ro', t(S.s0.pos > g.fb && S.s0.pos < g.fa ? 's0roMinor' : 's0ro', { aob: fmt1(g.aob), apb: fmt1(g.apb) }));
   $('s0-pos').value = S.s0.pos;
 }
 function set0(pos) { S.s0.pos = clampOffPoints(pos, [140, 40]); render0(); }
@@ -180,7 +185,7 @@ function render1() {
 
 /* ---------- 第 2 步（证明） ---------- */
 function geom2() {
-  const [fa, fb] = AB1(S.s2.central), A = ptAt(fa), B = ptAt(fb), P = ptAt(250), D = ptAt(70);
+  const [fa, fb] = AB1(S.s2.central), A = ptAt(fa), B = ptAt(fb), pP = S.s2.out ? 203 : 250, P = ptAt(pP), D = ptAt(pP - 180);
   return { fa, fb, A, B, P, D,
     aob: angAt(O, A, B), apb: angAt(P, A, B),
     opa: angAt(P, O, A), opb: angAt(P, O, B),
@@ -205,14 +210,14 @@ function render2() {
     dot(ctx, g.D, violet); ptLetter(ctx, g.D, 'D', violet);
   }
   if (s.stage >= 2) {
-    angArcC(ctx, g.A, O, g.P, 19, cyan, 2); angLabel(ctx, g.A, O, g.P, 33, fmt1(g.oap) + '°', cyan, 11.5);
-    angArcC(ctx, g.P, O, g.A, 16, cyan, 2); angLabel(ctx, g.P, O, g.A, 30, fmt1(g.opa) + '°', cyan, 11.5);
-    angArcC(ctx, g.B, O, g.P, 19, pink, 2); angLabel(ctx, g.B, O, g.P, 33, fmt1(g.obp) + '°', pink, 11.5);
-    angArcC(ctx, g.P, O, g.B, 23, pink, 2); angLabel(ctx, g.P, O, g.B, 40, fmt1(g.opb) + '°', pink, 11.5);
+    angArcC(ctx, g.A, O, g.P, 19, cyan, 2); if (!(s.out && s.stage >= 3)) s.out ? angLabel(ctx, g.A, O, g.P, 33, fmt1(g.oap) + '°', cyan, 11.5) : outLabel(ctx, g.A, g.P, 46, 22, fmt1(g.oap) + '°', cyan);
+    angArcC(ctx, g.P, O, g.A, 16, cyan, 2); if (s.out) angLabel(ctx, g.P, O, g.A, 48, fmt1(g.opa) + '°', cyan, 11.5); else outLabel(ctx, g.P, g.A, 46, 22, fmt1(g.opa) + '°', cyan);
+    angArcC(ctx, g.B, O, g.P, 19, pink, 2); if (!(s.out && s.stage >= 3)) s.out ? angLabel(ctx, g.B, O, g.P, 33, fmt1(g.obp) + '°', pink, 11.5) : outLabel(ctx, g.B, g.P, 46, 22, fmt1(g.obp) + '°', pink);
+    angArcC(ctx, g.P, O, g.B, 23, pink, 2); if (s.out) text(ctx, fmt1(g.opb) + '°', g.P[0] + 66, g.P[1] - 6, pink, 11.5); else outLabel(ctx, g.P, g.B, 46, 22, fmt1(g.opb) + '°', pink);
   }
   if (s.stage >= 3) {
-    angArcC(ctx, O, g.A, g.D, 36, cyan, 2.2); angLabel(ctx, O, g.A, g.D, 56, '∠AOD ' + fmt1(g.aod) + '°', cyan, 11.5);
-    angArcC(ctx, O, g.B, g.D, 46, pink, 2.2); angLabel(ctx, O, g.B, g.D, 66, '∠BOD ' + fmt1(g.bod) + '°', pink, 11.5);
+    angArcC(ctx, O, g.A, g.D, 36, cyan, 2.2); if (s.out) text(ctx, '∠AOD ' + fmt1(g.aod) + '°', O[0], O[1] - 56, cyan, 11.5); else { const q = ptAt(g.fa + 42, 80); text(ctx, '∠AOD ' + fmt1(g.aod) + '°', q[0], q[1], cyan, 11.5); }
+    angArcC(ctx, O, g.B, g.D, 46, pink, 2.2); if (s.out) text(ctx, '∠BOD ' + fmt1(g.bod) + '°', O[0] + 62, O[1] + 4, pink, 11.5); else { const q = ptAt(g.fb - 42, 80); text(ctx, '∠BOD ' + fmt1(g.bod) + '°', q[0], q[1], pink, 11.5); }
   }
   angArcC(ctx, g.P, g.A, g.B, 30, orange, 1.6);
   if (s.hl) { // 等式项高亮联动
@@ -230,18 +235,19 @@ function render2() {
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink); ptLetter(ctx, g.P, 'P', orange);
   ctx.restore();
   const stageText = [t('s2stage0'), t('s2stage1'),
-    t('s2stage2', { opa: fmt1(g.opa), opb: fmt1(g.opb) }),
+    t(s.out ? 's2stage2out' : 's2stage2', { opa: fmt1(g.opa), opb: fmt1(g.opb) }),
     t('s2stage3', { opa: fmt1(g.opa), opb: fmt1(g.opb), aod: fmt1(g.aod), bod: fmt1(g.bod) }),
-    t('s2stage4')][s.stage];
+    (s.out ? t('s2outNote') + ' ' : '') + t('s2stage4')][s.stage];
   ro('s2-ro', stageText);
   const eq = $('s2-eq');
   if (s.stage >= 4) {
     const term = (id, label, v) => `<span data-hl="${id}" class="${s.hl === id ? 'hl' : ''}">${label} ${fmt1(v)}°</span>`;
-    eq.innerHTML = term('aob', '∠AOB', g.aob) + ' = ' + term('aod', '∠AOD', g.aod) + ' + ' + term('bod', '∠BOD', g.bod) +
-      ' = 2 × (' + term('opa', '∠OPA', g.opa) + ' + ' + term('opb', '∠OPB', g.opb) + ') = 2 × ' + term('apb', '∠APB', g.apb);
+    eq.innerHTML = term('aob', '∠AOB', g.aob) + ' = ' + term('aod', '∠AOD', g.aod) + (s.out ? ' − ' : ' + ') + term('bod', '∠BOD', g.bod) +
+      ' = 2 × (' + term('opa', '∠OPA', g.opa) + (s.out ? ' − ' : ' + ') + term('opb', '∠OPB', g.opb) + ') = 2 × ' + term('apb', '∠APB', g.apb);
   } else eq.innerHTML = '';
   $('s2-next').disabled = s.stage >= 4;
-  $('s2-central').value = S.s2.central;
+  $('s2-central').max = s.out ? 110 : 160; $('s2-central').value = S.s2.central;
+  [['s2-in', !s.out], ['s2-out', s.out]].forEach(([id, on]) => { $(id).classList.toggle('primary', on); $(id).setAttribute('aria-pressed', String(on)); });
 }
 
 /* ---------- 第 3 步（直径 / 泰勒斯） ---------- */
@@ -271,7 +277,7 @@ function render3() {
   dot(ctx, g.A, cyan); dot(ctx, g.B, pink); dot(ctx, g.P, orange);
   ptLetter(ctx, g.A, 'A', cyan); ptLetter(ctx, g.B, 'B', pink);
   ctx.restore();
-  ro('s3-ro', t('s3ro', { apb: fmt1(g.apb), d }));
+  ro('s3-ro', t('s3ro', { apb: fmt1(g.apb), d: d === 0 ? '0' : (d / R).toFixed(2) }));
   const vd = $('s3-verdict');
   vd.textContent = t(d === 0 ? 's3right' : 's3not');
   vd.style.color = d === 0 ? 'var(--good)' : 'var(--accent3)';
@@ -289,7 +295,7 @@ function render3() {
 
 /* ---------- 第 4 步（换弧互补） ---------- */
 function geom4() {
-  const [fa, fb] = [130, 50], A = ptAt(fa), B = ptAt(fb), P = ptAt(S.s4.pos);
+  const [fa, fb] = AB1(S.s4.central), A = ptAt(fa), B = ptAt(fb), P = ptAt(S.s4.pos);
   const onMinor = norm360(S.s4.pos - fb) <= fa - fb;
   const Pp = ptAt(onMinor ? 250 : 90);
   const minor = angAt(O, A, B), apb = angAt(P, A, B), apb2 = angAt(Pp, A, B);
@@ -316,9 +322,9 @@ function render4() {
   ctx.restore();
   ro('s4-ro1', t('s4ro1', { arc: t(g.onMinor ? 'arcNameMinor' : 'arcNameMajor'), apb: fmt1(g.apb), apb2: fmt1(g.apb2), sum: fmt1(g.apb + g.apb2) }));
   ro('s4-ro2', t('s4ro2', { minor: fmt1(g.minor), reflex: fmt1(g.reflex), onMinor: fmt1(g.onMinor ? g.apb : g.apb2), halfReflex: fmt1(g.reflex/2) }));
-  $('s4-pos').value = S.s4.pos;
+  $('s4-pos').value = S.s4.pos; $('s4-central').value = S.s4.central;
 }
-function set4Pos(pos) { S.s4.pos = clampOffPoints(pos, [130, 50]); render4(); }
+function set4Pos(pos) { S.s4.pos = clampOffPoints(pos, AB1(S.s4.central)); render4(); }
 
 /* ---------- 第 5 步（自测） ---------- */
 function geom5() {
@@ -389,9 +395,10 @@ function bind() {
   $('s1-reset').onclick = () => { S.s1 = { central: 80, pos: 250, ledger: [] }; render1(); };
   drag('s1-canvas', (x, y) => set1Pos(posOf([x, y])));
 
-  $('s2-central').oninput = e => { S.s2.central = clamp(Number(e.target.value), 60, 160); render2(); };
+  $('s2-central').oninput = e => { S.s2.central = clamp(Number(e.target.value), 60, S.s2.out ? 110 : 160); render2(); };
+  $('s2-in').onclick = () => { S.s2.out = false; render2(); }; $('s2-out').onclick = () => { S.s2.out = true; S.s2.central = Math.min(110, S.s2.central); render2(); };
   $('s2-next').onclick = () => { S.s2.stage = Math.min(4, S.s2.stage + 1); render2(); };
-  $('s2-reset').onclick = () => { S.s2 = { central: 80, stage: 0, hl: null }; render2(); };
+  $('s2-reset').onclick = () => { S.s2 = { central: 80, stage: 0, hl: null, out: false }; render2(); };
   $('s2-eq').addEventListener('click', e => {
     const sp = e.target.closest('[data-hl]'); if (!sp) return;
     S.s2.hl = S.s2.hl === sp.dataset.hl ? null : sp.dataset.hl; render2();
@@ -404,7 +411,8 @@ function bind() {
   drag('s3-canvas', (x, y) => set3Pos(posOf([x, y])));
 
   $('s4-pos').oninput = e => set4Pos(Number(e.target.value));
-  $('s4-reset').onclick = () => set4Pos(250);
+  $('s4-central').oninput = e => { S.s4.central = clamp(Number(e.target.value), 50, 150); set4Pos(S.s4.pos); };
+  $('s4-reset').onclick = () => { S.s4.central = 80; set4Pos(250); };
   drag('s4-canvas', (x, y) => set4Pos(posOf([x, y])));
 
   document.querySelectorAll('[data-q]').forEach(b => b.onclick = () => {

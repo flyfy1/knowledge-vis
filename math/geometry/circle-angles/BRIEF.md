@@ -69,3 +69,16 @@ Not borrowed: the chart of angle against position (the ledger in step 1 does the
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 No error found. The set-square construction was run for every corner position (0 to 359 degrees) and tilt (-40 to 40): the corner is always 90 degrees and XY always 2 radii. The Chinese and English texts agree.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Dragging P during the proof, so that the sum becomes a difference | restored in step 2 as two buttons, O inside and O outside the angle; dragging freely is left out because the labels run into each other near A and B |
+| Central angle in the two-arcs step | restored as a slider in step 4 |
+| Why the two angles add up to 180° | restored in step 4 |
+| Chart of angle against position | covered by the ledger in step 1 |
+| "Cyclic quadrilateral" missing in English | added to the first table |
+| "No conclusion yet" below the theorem; self-test 4 gave its own answer; the plate method told twice | corrected |
