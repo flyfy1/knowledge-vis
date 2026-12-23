@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1741,
-    "edges": 3043,
+    "nodes": 1748,
+    "edges": 3054,
     "trails": 14,
     "questions": 124,
-    "fragments": 352
+    "fragments": 353
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6100,6 +6100,140 @@
       "page": "climate-feedback",
       "taughtBy": [
         "climate-feedback"
+      ]
+    },
+    {
+      "concept": "real-time-bidding",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "real-time-bidding",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "first-price-bid-shading",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "first-price-bid-shading",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "position-auction-gsp",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "position-auction-gsp",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "ad-reserve-price",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "ad-reserve-price",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "publisher-revenue-chain",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "publisher-revenue-chain",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "ad-tracking-value",
+      "page": "how-web-login-works",
+      "taughtBy": [
+        "http-cookie-session",
+        "password-hashing-salting",
+        "oauth-oidc-authorization-code",
+        "jwt-id-token",
+        "web-single-sign-on",
+        "passkeys-webauthn",
+        "web-login-frontier-2026"
+      ]
+    },
+    {
+      "concept": "ad-tracking-value",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "online-ads-frontier",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
       ]
     },
     {
@@ -20905,13 +21039,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3777180,
+  "sizeBytes": 3788902,
   "questionsBytes": 173006,
-  "combinedBytes": 3950186,
-  "indexBytes": 69799,
+  "combinedBytes": 3961908,
+  "indexBytes": 70034,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 212443,
+    "math.edges": 212920,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 172773,
@@ -20923,7 +21057,7 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 227347,
+    "measurement.edges": 228306,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
@@ -20935,10 +21069,10 @@
     "earth.edges": 102971,
     "earth.questions": 6822,
     "computing.nodes": 515751,
-    "computing.edges": 487233,
+    "computing.edges": 488197,
     "computing.questions": 2766,
-    "society.nodes": 349706,
-    "society.edges": 505850,
+    "society.nodes": 354422,
+    "society.edges": 510991,
     "society.questions": 3743,
     "tech.nodes": 69799,
     "tech.edges": 122808,
@@ -20953,7 +21087,7 @@
     "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15072,
+    "titles.zh.society": 15329,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -20964,7 +21098,7 @@
     "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17663,
+    "titles.en.society": 17951,
     "titles.en.tech": 4035
   },
   "titleBytes": {
@@ -20977,7 +21111,7 @@
     "titles.zh.life": 7887,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 15072,
+    "titles.zh.society": 15329,
     "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -20988,12 +21122,12 @@
     "titles.en.life": 9601,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17663,
+    "titles.en.society": 17951,
     "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 97254
+  "upfrontBytes": 97489
 }

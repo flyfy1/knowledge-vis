@@ -1398,6 +1398,15 @@ chapters.push(
   ['布鲁克斯定律', 'Brooks\'s law', LATE + '#ch8'],
   ['参考类预测', 'reference class forecasting', LATE + '#ch9'],
 );
+// how-online-ads-pay-a-page (2026-12-23, economics/markets).
+const ADS = 'economics/markets/how-online-ads-pay-a-page/';
+chapters.push(
+  ['实时竞价', 'programmatic advertising', ADS + '#ch1'],
+  ['第一价格广告拍卖', 'bid shading', ADS + '#ch4'],
+  ['广义第二价格拍卖', 'generalized second-price auction', ADS + '#ch5'],
+  ['网站广告收入', 'how does AdSense work', ADS + '#ch7'],
+  ['第三方 Cookie', 'third-party cookies', ADS + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

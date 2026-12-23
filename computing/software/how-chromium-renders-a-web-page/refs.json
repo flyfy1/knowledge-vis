@@ -75,6 +75,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [

@@ -20,6 +20,7 @@ Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
+Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
@@ -33,6 +34,7 @@ The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
+Bid shading: from second price to first price
 Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
@@ -53,6 +55,7 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
+Search ad slots: the generalized second-price auction
 Regional examination quotas
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -61,6 +64,7 @@ The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
+Floor prices for ads
 Character frequency and coverage: a few thousand characters cover a book
 The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
@@ -92,9 +96,11 @@ The keju and social mobility debate
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
+From advertiser spend to page income
 The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
+What ad tracking is worth, and who pays
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
@@ -120,6 +126,7 @@ The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+Open questions about online ads (2026)
 Ancient DNA and the Black Death: Open Questions (2026)
 The frontier of project forecasting: what is not known
 Apportionment and the Alabama paradox

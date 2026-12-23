@@ -240,7 +240,7 @@
     <p data-i18n-html="ch2.p6">默认的组合（不写 Domain、Path=/、Secure、HttpOnly、SameSite=Lax）在 10 个请求里只让 3 个带上纸条：两个在 app 自己页面上的请求，加上你从别的网站点链接跳过来的那一次。最后这一次之所以要带，是因为你确实是想打开账户页，要是连这次都不带，用户就得在每次从外链进来时重新登录，这正是 Lax 比 Strict 更常用的原因。把属性放宽到 <code>Domain=example.com; SameSite=None</code> 并去掉 HttpOnly，带上纸条的请求变成 8 个，其中包括别的网站在后台偷偷提交的转账表单，这就是第 9 章要讲的跨站请求伪造。</p>
     <p data-i18n-html="ch2.p7">仿冒网址那一行无论怎么调都不会带：<code>app.example.com.evil.test</code> 看起来以 <code>app.example.com</code> 开头，但浏览器从右往左按点分段比对，它属于 <code>evil.test</code>。人眼容易被骗，浏览器的规则不会。</p>
     <p data-i18n-html="ch2.p8">两个后面会用到的名字：<strong>最小作用域</strong>，登录 Cookie 默认不写 Domain；<strong>站点与源的区别</strong>，SameSite 挡不住同一站点下的兄弟子域。第 7 章讲登录中心时会回到这个实验。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型省掉了：<code>__Host-</code> 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（<code>Expires</code> / <code>Max-Age</code>）。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型省掉了：<code>__Host-</code> 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（<code>Expires</code> / <code>Max-Age</code>）。第三方 Cookie 对网站的广告收入值多少，见<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch9">《网站广告是怎么赚钱的》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -501,6 +501,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../economics/markets/how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href="../../../economics/markets/how-online-ads-pay-a-page/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/hashing/">哈希 · 把任意输入压成固定指纹</a></li>
@@ -513,10 +517,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>RFC 6265 与 RFC 6265bis 草案（Cookie、SameSite）；RFC 6749（OAuth 2.0）、RFC 7636（PKCE，附录 B 示例值由本页复算）、RFC 9700（OAuth 安全最佳实践）；OpenID Connect Core 1.0 第 3.1.3.7 节与 RFC 7519（ID Token、JWT）；W3C WebAuthn Level 2（通行密钥）；OWASP 的密码存储、会话管理、认证与 CSRF 防护备忘单；NIST SP 800-63B。第 7 章的例子来自本站作者自己的登录服务的设计文档与源代码，只描述架构。未逐条核查的内容列在本页 BRIEF.md。</p><p><strong>模型。</strong>六个模型都由本页 <code>models.js</code> 实现，无外部依赖：Cookie 匹配按 RFC 6265 的规则；破解时间是精确的密码空间除以读者可调的假设速度；SHA-256 为自行实现，用 RFC 7636 示例值交叉核对；JWT 与通行密钥的签名用浏览器自带的 WebCrypto（P-256 ECDSA）真实生成与验证，密钥只在你的浏览器里。本文由 Claude（AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

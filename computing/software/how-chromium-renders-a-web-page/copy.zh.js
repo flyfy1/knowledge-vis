@@ -443,6 +443,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../how-search-engines-rank-pages/\">搜索引擎怎样给网页排名：好文章为什么没人来</a>：<a href=\"../how-search-engines-rank-pages/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../how-web-login-works/\">点一下“登录”之后发生了什么</a>：<a href=\"../how-web-login-works/#ch11\">该文第 11 章</a>",
+  "site.bl.3": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>",
   "site.rel.2": "<a href=\"../../systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>",

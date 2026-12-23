@@ -5328,6 +5328,21 @@
       "path": "society/work/why-projects-run-late/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-online-ads-pay-a-page": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-online-ads-pay-a-page-20261223",
+      "kind": "original",
+      "sourceRevision": "4754a9d8fe9ea9c55d3e3759ae6b8503decae58a",
+      "previousSourceRevision": "4754a9d8fe9ea9c55d3e3759ae6b8503decae58a",
+      "scope": {
+        "zh": "整篇长文从零编写：打开网页的一瞬间，广告位是怎么卖掉的；谁在出价，凭什么出这个价；按点击付钱和按展示付钱，怎么放在一起比；赢了的人付自己的出价，还是付第二名的价；搜索结果页上的几个广告位怎么排；底价定多高才合适；广告主花一块钱，网站拿到几毛；同样一千次浏览，收入为什么差这么多；跟踪、拦截和作弊，各让谁付出代价；还没有答案的问题；怎样估一张页面能赚多少：给范围，不给数字",
+        "en": "Whole essay written from scratch: How is an ad slot sold while the page loads?; Who bids for an ad slot, and how do they choose a price?; How do you compare paying per click with paying per view?; First-price or second-price: what does the winner pay?; How do Google's search ad auctions sell several slots at once?; How high should a floor price be?; How much of an advertiser's dollar reaches the publisher?; How much do 1,000 page views earn, and why does it vary so much?; What do tracking, ad blocking and invalid clicks cost, and whom?; What is still unknown about online ads?; How do you estimate what a page could earn? A range, not a number"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/how-online-ads-pay-a-page/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

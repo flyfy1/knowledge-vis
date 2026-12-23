@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2512 linked page pairs · 1589 covered by an atlas edge · 14 with no concept on one side · **909 to do**.
+2526 linked page pairs · 1602 covered by an atlas edge · 14 with no concept on one side · **910 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2536,6 +2536,10 @@ anchor; a link to the page top has no anchor).
 ## 电价是怎么定出来的 / How Electricity Is Priced → 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round
 
 - `how-electricity-is-priced#ch9` → `simple-circuits#step3`: ? → simple-circuits
+
+## 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page → Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page
+
+- `how-online-ads-pay-a-page#ch9` → `how-chromium-renders-a-web-page#ch1`: ad-tracking-value → chromium-renderingng-pipeline
 
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
 

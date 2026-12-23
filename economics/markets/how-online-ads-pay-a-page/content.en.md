@@ -248,7 +248,7 @@ say.none: A click is worth so little to you that an honest bid wins no place, an
 
 The starting settings are the paper's counter-example: first place earns ${=ch5.p1} and second place earns ${=ch5.p2}. Drag the clicks in second place below {=ch5.turn} and honest bidding becomes best again. Then change the rule to “the harm you do to others”. Whatever you drag, honest bidding is always best. That rule is called VCG, and the [[mechanism-design#s1|lesson on mechanism design]] explains why.
 
-Real search ads also weigh quality. Google says an ad's rank depends on the bid, the quality of the ad and its landing page, the context of the search and other factors, and that you pay the least needed to hold your place. <span class="ev d">official</span> The money goes to the search company, not to the pages in the results. Google also states that payment does not buy a higher rank among the ordinary results.
+Real search ads also weigh quality. Google says an ad's rank depends on the bid, the quality of the ad and its landing page, the context of the search and other factors, and that you pay the least needed to hold your place. <span class="ev d">official</span> The money goes to the search company, not to the pages in the results. Google also states that payment does not buy a higher rank among the ordinary results; for how those are ranked, see [[how-search-engines-rank-pages#ch7|How Search Engines Rank Pages, chapter 7]].
 
 In the model you bid once and know what the others bid. In life people keep changing bids and cannot see their rivals clearly, and things may settle in several different places. {.take}
 
@@ -512,7 +512,7 @@ None of this is in force yet. On 2 October the two sides filed a joint draft of 
 {.tags}
 - Could the time and data that ads cost readers be shown to sites and advertisers, the way a price is? {#o1}
 - How different is the money that audits could not trace from the money that they could? {#o2}
-- If AI answers questions directly and fewer people visit pages, are those who still come worth more or less? {#o3}
+- If AI answers questions directly and fewer people visit pages ([[how-search-engines-rank-pages#ch10|How Search Engines Rank Pages, chapter 10]]), are those who still come worth more or less? {#o3}
 
 There are many questions I have not listed. This essay leaves out ads in phone apps and on television in particular. {.take}
 

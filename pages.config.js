@@ -382,6 +382,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-keeps-us-going",
   "what-a-smartwatch-can-measure",
   "why-projects-run-late",
+  "how-online-ads-pay-a-page",
   "scarcity-moves"
 ];
 
@@ -2721,6 +2722,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同一度电，中午可以是负的，傍晚可以是平时的好几倍。一种存不住的商品，价格怎么每隔几分钟定一次？从“每一秒都要平衡”出发，经过优先顺序与边际定价、统一出清和按报价付费之争、几乎不动的需求与稀缺电价、风光把中午电价压到零以下、储能低买高卖又把自己的利润压平、“缺失的钱”与容量电价、输电阻塞与节点电价，走到度电成本 LCOE 为什么不等于一座电站的价值，以及 2026 年的数据中心负荷与市场改革。九个可以拖动的模型，九张示意图。", en: "The same kilowatt-hour can be worth less than nothing at noon and several times the usual price at dusk. How is a good that cannot be stored priced every few minutes? From a grid that must balance every second, through the merit order and marginal pricing, uniform price against pay-as-bid, near-vertical demand and scarcity prices, wind and sun pushing midday prices below zero, storage that buys low, sells high and flattens its own profit, the missing money and capacity payments, congestion and nodal prices, to why LCOE is not the value of a plant, and the data-centre load and market reforms of 2026. Nine models you can drag, nine diagrams." },
     tags: [{ zh: "电力市场", en: "Electricity Markets" }, { zh: "边际定价", en: "Marginal Pricing" }, { zh: "储能", en: "Energy Storage" }, { zh: "能源转型", en: "Energy Transition" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/how-electricity-is-priced/", created: "2026-12-02"
+  },
+  {
+    slug: "how-online-ads-pay-a-page",
+    title: { zh: "网站广告是怎么赚钱的：一次展示背后的竞价", en: "How Ad Auctions Work, and How Much AdSense Pays a Web Page" },
+    desc: { zh: "打开网页的一瞬间，广告位怎样被拍卖？谁在出价，底价和中间商各起什么作用，网站能分到多少，一千次浏览的收入为什么差得很远。", en: "How does a web page earn from ads? How ad auctions work, how much AdSense pays per 1,000 views, who takes a cut on the way, and why earnings vary so widely." },
+    tags: [{ zh: "网络广告", en: "Online Advertising" }, { zh: "拍卖", en: "Auctions" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-online-ads-pay-a-page/", created: "2026-12-23"
   },
   {
     slug: "when-buyers-cant-see-quality",

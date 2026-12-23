@@ -250,6 +250,15 @@
    ]
   },
   {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "what-carbon-should-cost",
    "links": [
     {

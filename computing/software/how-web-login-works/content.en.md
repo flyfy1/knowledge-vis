@@ -142,7 +142,7 @@ The look-alike row never gets the cookie, whatever you choose. `app.example.com.
 
 Two names will come up again. **Least scope**: a sign-in cookie leaves Domain out. **Site versus origin**: SameSite does not separate sibling subdomains within one site. Chapter 7, on a central sign-in service, comes back to this lab.
 
-Left out of the model: the `__Host-` name prefix (it forces Secure and Path=/ and forbids Domain, a good way to lock a sign-in cookie); Chromium's short transition window in which a new cookie without SameSite still goes out on a cross-site POST; the blocking and partitioning of third-party cookies; and expiry (`Expires` / `Max-Age`). {.take}
+Left out of the model: the `__Host-` name prefix (it forces Secure and Path=/ and forbids Domain, a good way to lock a sign-in cookie); Chromium's short transition window in which a new cookie without SameSite still goes out on a cross-site POST; the blocking and partitioning of third-party cookies; and expiry (`Expires` / `Max-Age`). For what third-party cookies are worth to a site’s ad income, see [[how-online-ads-pay-a-page#ch9|How Ad Auctions Work, chapter 9]]. {.take}
 
 ## Storing Passwords Properly: Hashes, Salts and Slow Hashes {#ch3}
 

@@ -162,7 +162,7 @@ s5step: "Step 5 · "
 s5k: Finale · winner’s curse
 :::
 
-<b>This step answers: why does the bidder with the highest estimate so often lose by winning?</b> Suppose the true value V is unknown and each bidder gets a noisy estimate V + ε. If everyone bids their estimate, the winner is the one with the largest noise ε and overpays by about σ(n−1)/(n+1) on average. More bidders and more noise make it worse. Raise the shading slider to cancel the bias, the same idea of shading as before for a different reason. {#s5e .explain}
+<b>This step answers: why does the bidder with the highest estimate so often lose by winning?</b> Suppose the true value V is unknown and each bidder gets a noisy estimate V + ε. If everyone bids their estimate, the winner is the one with the largest noise ε and overpays by about σ(n−1)/(n+1) on average. More bidders and more noise make it worse. Raise the shading slider to cancel the bias, the same idea of shading as before for a different reason. For what happened when online ads moved from second price to first price, see [[how-online-ads-pay-a-page#ch4|How Ad Auctions Work, chapter 4]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Bars of the winner’s average profit for different numbers of bidders

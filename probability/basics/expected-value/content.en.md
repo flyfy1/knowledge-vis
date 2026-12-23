@@ -116,7 +116,7 @@ s3step: "Step 3 · "
 s3k: Expectation is additive
 :::
 
-<b>This step answers: how do you compute the expectation of a sum?</b> E[X + Y] = E[X] + E[Y], with no independence required; E[aX + b] = aE[X] + b. Roll n dice, each with E = 3.5, and the expected sum is 3.5n; shift everything by b and the expectation shifts by b. The bars show the full distribution of the sum (built by convolving die by die) and the orange line sits at 3.5n + b. Drag the number of dice and the shift. {#s3e .explain}
+<b>This step answers: how do you compute the expectation of a sum?</b> E[X + Y] = E[X] + E[Y], with no independence required; E[aX + b] = aE[X] + b. Roll n dice, each with E = 3.5, and the expected sum is 3.5n; shift everything by b and the expectation shifts by b. The bars show the full distribution of the sum (built by convolving die by die) and the orange line sits at 3.5n + b. Drag the number of dice and the shift. Comparing an ad paid per click with one paid per view is an expected value too; see [[how-online-ads-pay-a-page#ch3|How Ad Auctions Work, chapter 3]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Bars of the distribution of the sum of n dice with the expectation as an orange line

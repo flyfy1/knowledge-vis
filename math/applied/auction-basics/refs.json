@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "auction-basics",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-electricity-is-priced",
@@ -9,6 +15,23 @@
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step5"
     }
    ]
   },

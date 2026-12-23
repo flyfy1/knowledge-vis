@@ -443,6 +443,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../how-search-engines-rank-pages/\">How Search Engines Rank Pages, and Why a Good Page Gets No Visitors</a>: <a href=\"../how-search-engines-rank-pages/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../how-web-login-works/\">What Happens When You Click Sign In</a>: <a href=\"../how-web-login-works/#ch11\">its chapter 11</a>",
+  "site.bl.3": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">How Ad Auctions Work, and How Much AdSense Pays a Web Page</a>: <a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>",
   "site.rel.2": "<a href=\"../../systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>",

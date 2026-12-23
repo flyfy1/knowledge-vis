@@ -142,7 +142,7 @@ say.rejected: SameSite=None 没配 Secure，Chromium 直接拒收这个 Cookie�
 
 两个后面会用到的名字：**最小作用域**，登录 Cookie 默认不写 Domain；**站点与源的区别**，SameSite 挡不住同一站点下的兄弟子域。第 7 章讲登录中心时会回到这个实验。
 
-模型省掉了：`__Host-` 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（`Expires` / `Max-Age`）。 {.take}
+模型省掉了：`__Host-` 名字前缀（强制 Secure、Path=/、不写 Domain，给登录 Cookie 加锁的好办法）；Chromium 对未声明 SameSite 的新 Cookie 短时间内放行跨站 POST 的过渡规则；第三方 Cookie 的拦截与分区；以及过期时间（`Expires` / `Max-Age`）。第三方 Cookie 对网站的广告收入值多少，见[[how-online-ads-pay-a-page#ch9|《网站广告是怎么赚钱的》第 9 章]]。 {.take}
 
 ## 密码怎么存才对：哈希、加盐与慢哈希 {#ch3}
 
