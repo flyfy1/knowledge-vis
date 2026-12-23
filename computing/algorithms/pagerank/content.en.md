@@ -162,7 +162,7 @@ nav5: 5 Finale
 
 Step 5 · Finale {#s5k .step-kicker i18n=text}
 
-PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more. Links are only part of how search results are ranked; for the rest see [[how-search-engines-rank-pages#ch7|How Search Engines Rank Pages, chapter 7]]. {#s5e .explain i18n=text}
+PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more. Links are only part of how search results are ranked; for the rest see [[how-search-engines-rank-pages#ch7|How Search Engines Rank Pages, chapter 7]]. {#s5e .explain}
 
 ::: html step5-1
 c1t: In-link counts can mislead
