@@ -1,0 +1,254 @@
+{
+  "slug": "what-stress-does",
+  "path": "psychology/emotion/what-stress-does/",
+  "category": "psychology",
+  "subtopic": "emotion",
+  "stage": "senior",
+  "title": {
+    "zh": "压力对身体和脑做了什么",
+    "en": "What Stress Does to Your Body and Brain"
+  },
+  "desc": {
+    "zh": "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。",
+    "en": "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed."
+  },
+  "tags": [
+    {
+      "zh": "压力",
+      "en": "Stress"
+    },
+    {
+      "zh": "情绪",
+      "en": "Emotion"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hpa-axis-cortisol-feedback",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "HPA 轴：皮质醇怎样关掉自己",
+        "en": "The HPA axis: how cortisol switches itself off"
+      },
+      "desc": {
+        "zh": "下丘脑、垂体、肾上腺皮质三级接力放出皮质醇，皮质醇再抑制前两级，所以压力反应能自己停下来。",
+        "en": "A three-stage relay from hypothalamus to pituitary to adrenal cortex releases cortisol, which then restrains the first two stages, so the stress response can end by itself."
+      },
+      "aliases": {
+        "zh": [
+          "皮质醇",
+          "压力激素",
+          "HPA轴",
+          "下丘脑垂体肾上腺轴",
+          "皮质醇高怎么回事",
+          "战斗或逃跑反应"
+        ],
+        "en": [
+          "cortisol",
+          "stress hormones",
+          "HPA axis",
+          "what does cortisol do",
+          "fight or flight response",
+          "stress response"
+        ]
+      },
+      "relatedPages": [
+        "body-in-balance",
+        "inverted-pendulum",
+        "pid-control"
+      ]
+    },
+    {
+      "id": "arousal-performance-inverted-u",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "倒 U 曲线：压力和表现，以及证据有多弱",
+        "en": "The inverted U: stress and performance, and how weak the evidence is"
+      },
+      "desc": {
+        "zh": "任务越难，最佳唤醒度可能越低；但原始实验是小鼠和电击，三组的小研究在没有任何效应时也有三分之一的机会让中间组最好。",
+        "en": "Harder tasks may peak at lower arousal, but the original experiment used mice and shocks, and a three-group study finds the middle best a third of the time even with no effect."
+      },
+      "aliases": {
+        "zh": [
+          "耶基斯多德森定律",
+          "倒U曲线",
+          "压力与表现",
+          "适度压力",
+          "唤醒度"
+        ],
+        "en": [
+          "Yerkes-Dodson law",
+          "inverted U stress performance",
+          "is some stress good for you",
+          "optimal stress level",
+          "arousal and performance"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "why-we-choose-badly"
+      ]
+    },
+    {
+      "id": "allostatic-load",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "稳态应变负荷：长期压力的磨损",
+        "en": "Allostatic load: the wear of chronic stress"
+      },
+      "desc": {
+        "zh": "压力反应开得太频繁或关不掉时，刹车可能变软，同样的压力代价越来越高。",
+        "en": "When the stress response fires too often or will not switch off, its brake may soften, so the same stress costs more."
+      },
+      "aliases": {
+        "zh": [
+          "慢性压力",
+          "长期压力的影响",
+          "压力大对身体的影响",
+          "稳态应变负荷",
+          "压力大容易感冒吗"
+        ],
+        "en": [
+          "allostatic load",
+          "chronic stress effects",
+          "how stress affects the body",
+          "can stress make you sick",
+          "long-term stress"
+        ]
+      },
+      "relatedPages": [
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "controllability-learned-helplessness",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "可控性与习得性无助：后来被改写的结论",
+        "en": "Controllability and learned helplessness: a conclusion rewritten"
+      },
+      "desc": {
+        "zh": "同样的打击，能停下它的一方受伤更轻；新的看法是被动为默认反应，学到的是控制。",
+        "en": "Identical blows hurt less when you can stop them; the revised view is that passivity is the default and control is what gets learned."
+      },
+      "aliases": {
+        "zh": [
+          "习得性无助",
+          "控制感",
+          "塞利格曼 狗 实验",
+          "可控的压力"
+        ],
+        "en": [
+          "learned helplessness",
+          "sense of control and stress",
+          "Seligman dog experiment",
+          "controllable stress"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly"
+      ]
+    },
+    {
+      "id": "challenge-threat-appraisal",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "评估：挑战还是威胁",
+        "en": "Appraisal: challenge or threat"
+      },
+      "desc": {
+        "zh": "反应取决于要求和本钱的差；本页的玩具模型推演：假如担心占掉本钱，状态可能突然翻转，而且不容易翻回来。",
+        "en": "The response depends on demands against resources; a toy model on this page shows how, if worry uses up resources, the state could tip suddenly and be slow to return."
+      },
+      "aliases": {
+        "zh": [
+          "压力评估",
+          "挑战与威胁",
+          "拉扎勒斯",
+          "越担心越做不好"
+        ],
+        "en": [
+          "stress appraisal",
+          "challenge vs threat",
+          "Lazarus and Folkman",
+          "stress mindset"
+        ]
+      },
+      "relatedPages": [
+        "what-makes-people-happy"
+      ]
+    },
+    {
+      "id": "social-gradient-health",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "白厅研究：职位与健康的梯度",
+        "en": "The Whitehall studies: the gradient between rank and health"
+      },
+      "desc": {
+        "zh": "职位越低心脏病死亡率越高；用 E 值问一个隐藏原因要多强才能造出同样的相关。",
+        "en": "Lower rank goes with more heart-disease deaths; the E-value asks how strong a hidden cause would have to be to produce the same link."
+      },
+      "aliases": {
+        "zh": [
+          "白厅研究",
+          "工作压力和心脏病",
+          "E值",
+          "健康的社会梯度",
+          "要求控制模型"
+        ],
+        "en": [
+          "Whitehall study",
+          "job strain and heart disease",
+          "E-value",
+          "social gradient in health",
+          "does stress cause heart disease"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "stress-research-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "压力研究：站住的、没站住的和前沿（2026）",
+        "en": "Stress research: what held up, what fell, and the frontier (2026)"
+      },
+      "desc": {
+        "zh": "哪些著名说法没有被重复出来，以及韧性、头发皮质醇、炎症等还没有答案的问题。",
+        "en": "Which famous claims were not replicated, and open questions on resilience, hair cortisol and inflammation."
+      },
+      "aliases": {
+        "zh": [
+          "压力会导致胃溃疡吗",
+          "肾上腺疲劳",
+          "A型性格",
+          "高能量姿势",
+          "心理韧性"
+        ],
+        "en": [
+          "do ulcers come from stress",
+          "adrenal fatigue",
+          "Type A personality",
+          "power posing",
+          "stress myths"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly"
+      ]
+    }
+  ]
+}

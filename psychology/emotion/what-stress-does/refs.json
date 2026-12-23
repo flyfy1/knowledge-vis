@@ -1,0 +1,99 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-stress-does",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.m.ex",
+   "to": "what-exercise-changes",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.m.soc",
+   "to": "why-children-melt-down",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "body-in-balance",
+  "inverted-pendulum",
+  "pid-control",
+  "how-we-know-what-causes-what",
+  "why-we-choose-badly",
+  "what-makes-people-happy",
+  "how-to-read-a-medical-study"
+ ],
+ "bindings": [
+  "ch2.tp",
+  "ch2.peak",
+  "ch2.back",
+  "ch2.eback",
+  "ch2.openPeak",
+  "ch2.openBack",
+  "ch2.halfRest",
+  "ch3.pk1",
+  "ch3.pk6",
+  "ch3.nul",
+  "ch3.win3",
+  "ch4.r",
+  "ch4.first",
+  "ch4.last",
+  "ch4.back",
+  "ch4.rOff",
+  "ch4.rCram",
+  "ch6.oldB",
+  "ch6.newB",
+  "ch6.oldOffB",
+  "ch6.newOffA",
+  "ch7.tip",
+  "ch7.free",
+  "ch7.flat",
+  "ch8.rr",
+  "ch8.adj",
+  "ch8.eadj",
+  "ch8.e",
+  "ch8.e3",
+  "ch8.p",
+  "ch8.paf"
+ ]
+}
