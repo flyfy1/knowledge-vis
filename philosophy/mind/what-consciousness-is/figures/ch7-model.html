@@ -1,0 +1,47 @@
+<figure class="lab" id="lab7">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch7.net.label">
+    <span class="lbl" data-i18n="ch7.net.label"></span>
+    <label><input type="radio" name="c7N" value="paper" checked><span data-i18n="ch7.net.paper"></span></label>
+    <label><input type="radio" name="c7N" value="ring"><span data-i18n="ch7.net.ring"></span></label>
+    <label><input type="radio" name="c7N" value="chain"><span data-i18n="ch7.net.chain"></span></label>
+  </div>
+  <div class="pre"><span class="lbl" data-i18n="ch7.links"></span>
+    <div class="links7">
+      <button type="button" class="btn" data-link="00" aria-pressed="true">A → A</button>
+      <button type="button" class="btn" data-link="01" aria-pressed="true">A → B</button>
+      <button type="button" class="btn" data-link="02" aria-pressed="true">A → C</button>
+      <button type="button" class="btn" data-link="10" aria-pressed="true">B → A</button>
+      <button type="button" class="btn" data-link="11" aria-pressed="true">B → B</button>
+      <button type="button" class="btn" data-link="12" aria-pressed="true">B → C</button>
+      <button type="button" class="btn" data-link="20" aria-pressed="true">C → A</button>
+      <button type="button" class="btn" data-link="21" aria-pressed="true">C → B</button>
+      <button type="button" class="btn" data-link="22" aria-pressed="true">C → C</button>
+    </div></div>
+  <div class="pre"><span class="lbl" data-i18n="ch7.units"></span>
+    <div class="links7">
+      <button type="button" class="btn" data-unit="0" aria-pressed="true">A</button>
+      <button type="button" class="btn" data-unit="1" aria-pressed="true">B</button>
+      <button type="button" class="btn" data-unit="2" aria-pressed="true">C</button>
+    </div></div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch7.ctl.k"></span><input type="range" id="c7K" min="5" max="40" step="5" value="40"><output id="c7Ko" for="c7K"></output></label>
+  </div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch7.rule.label">
+    <span class="lbl" data-i18n="ch7.rule.label"></span>
+    <label><input type="radio" name="c7V" value="23" checked><span data-i18n="ch7.rule.y23"></span></label>
+    <label><input type="radio" name="c7V" value="26"><span data-i18n="ch7.rule.y26"></span></label>
+  </div>
+  <canvas class="cv" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+  <div class="read">
+    <div><span>φ(A)</span><b id="c7pA"></b></div>
+    <div><span>φ(B)</span><b id="c7pB"></b></div>
+    <div><span>φ(C)</span><b id="c7pC"></b></div>
+    <div><span>φ(A, B)</span><b id="c7pAB"></b></div>
+    <div><span>φ(A, C)</span><b id="c7pAC"></b></div>
+    <div><span>φ(B, C)</span><b id="c7pBC"></b></div>
+    <div><span>φ(A, B, C)</span><b id="c7pABC"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>
