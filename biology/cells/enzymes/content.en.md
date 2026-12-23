@@ -29,7 +29,8 @@ bReset: Reset: clear the product count
 :::
 
 ::: strings
-r0: Substrate: {kind} (relative binding chance {p}%); ran {t} s, {n} products; rate over the last 8 s {rate} per s.
+relAct: relative activity
+r0: Substrate: {kind} (relative binding chance {p}%); ran {t} s, products: {n}; rate over the last 8 s {rate} per s.
 kMatch: matching shape
 kNear: similar shape
 kMiss: wrong shape
@@ -51,7 +52,7 @@ nav1: 1 Saturation
 This step answers: does more substrate always mean a faster reaction? At low substrate concentration [S] (in mM, millimoles per litre) most enzymes are empty, and more substrate means more binding, so the rate rises with [S]; but each enzyme handles one substrate at a time, and once all enzymes are occupied (**saturation**) the rate tops out at the **maximum rate** Vmax (proportional to the amount of enzyme). Michaelis–Menten equation: v = Vmax·[S]/(Kₘ + [S]). Kₘ is the substrate concentration at which the rate is half of Vmax; a smaller Kₘ means the enzyme binds its substrate more readily. The 10 enzyme icons below are shaded by the occupied fraction [S]/(Kₘ + [S]). {#s1e .explain}
 
 ::: html step1-2
-s1o: Move [S] from 0 to 10: the curve is steep and then flat while the enzyme icons fill up; set [S] equal to Kₘ and the rate is exactly half of Vmax; double the amount of enzyme and the whole curve doubles in height, but the half-way position (Kₘ) stays.
+s1o: Move [S] from 0 to 10: the curve is steep and then flat while the enzyme icons fill up; set [S] equal to Kₘ and the rate is exactly half of Vmax; double the amount of enzyme and the whole curve doubles in height, but the half-way position (Kₘ) stays. The grey line marks Vmax, the green dashed line Kₘ.
 lS: Substrate concentration [S] (mM)
 lKm: Michaelis constant Kₘ (mM)
 lE: Amount of enzyme [E] (relative)
@@ -106,7 +107,7 @@ nav3: 3 pH
 This step answers: why does a stomach enzyme stop working in the small intestine? In the simple picture used here, two groups in the active site matter: one must have lost its H⁺ and the other must have kept it. In too acidic a solution the first cannot let go; in too alkaline a solution the second cannot hold on. Stronger acid or base also spoils the shape of the whole enzyme. This page uses a simple two-step ionisation: activity = 1/(1 + 10^(pK₁ − pH) + 10^(pH − pK₂)), highest midway between pK₁ and pK₂. Here pK₁ is the pH at which half of the molecules have lost the first H⁺, and pK₂ the same for the second. The readout gives the activity as a share of the enzyme’s own best. The three enzymes have different optima: pepsin about 2, salivary amylase about 7 and trypsin about 8. {#s3e .explain}
 
 ::: html step3-2
-s3o: Choose pepsin and move pH from 2 to 8; then choose trypsin and do the same: see where each peak is. For comparison: the stomach is at about pH 2, the mouth at about 6.8, and the small intestine between about 6 and 8, rising along the way.
+s3o: Choose pepsin and move pH from 2 to 8; then choose trypsin and do the same: see where each peak is. The thick curve is the enzyme you chose; the thin grey ones are the other two. For comparison: the stomach is at about pH 2, the mouth at about 6.8, and the small intestine between about 6 and 8, rising along the way.
 lPh: Solution pH
 ePepsin: Pepsin (stomach)
 eAmylase: Salivary amylase (mouth)
