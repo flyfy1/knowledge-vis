@@ -2354,18 +2354,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/molecular-shapes/index.html"
     },
-    "cc-molecules-atoms": {
-      "developer": "Claude Code",
-      "edition": "claude-code-molecules-atoms-20261109",
-      "kind": "original",
-      "sourceRevision": "fb22e334b44c8217197772242fa7e5149c59c50f",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《分子与原子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Molecules & Atoms"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/molecules-atoms/index.html"
-    },
     "cc-periodic-trends": {
       "developer": "Claude Code",
       "edition": "claude-code-periodic-trends-20261109",

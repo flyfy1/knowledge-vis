@@ -566,11 +566,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "molecules-atoms",
-  "original": "molecules-atoms",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "natural-selection",
   "original": "natural-selection",
   "model": "claude-opus-5-5"
