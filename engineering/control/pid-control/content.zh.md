@@ -100,7 +100,7 @@ s3metrics: Kd={kd} · 峰值超调 {overshoot}% · 收敛 {settling} · 误差�
 
 第 4 步 · 调参实验室 {#s4k .step-kicker i18n=text}
 
-现在可以同时调 Kp、Ki、Kd。观察响应曲线、控制输出和指标，再回答下面的判断题。每个选项都对应一个真实的工程取舍：速度、超调、噪声和饱和不能同时无限变好。 {#s4e .explain}
+现在可以同时调 Kp、Ki、Kd。观察响应曲线、控制输出和指标，再回答下面的判断题。每个选项都对应一个真实的工程取舍：速度、超调、噪声和饱和不能同时无限变好。耳机里的反馈降噪也有这样的取舍：推得太狠就会啸叫，见[[how-noise-cancelling-works#ch6|《降噪耳机原理》第 6 章]]。 {#s4e .explain}
 
 ::: html step4-1
 setpointShort: 设定值

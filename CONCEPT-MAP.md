@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1645 个概念 · 2878 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1666 个概念 · 2919 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2969,6 +2969,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
 | 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
+| 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | ../biology/cells/meiosis/#step2 | meiosis#step2 |
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
 | 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | ../probability/basics/why-probability-fools-us/#ch1 | why-probability-fools-us |
@@ -2981,20 +2982,26 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
+| 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | ../philosophy/reasoning/how-science-decides/#ch2 | how-science-decides |
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
+| 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
+| 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
+| 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
+| 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
+| 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | ../philosophy/reasoning/how-science-decides/#ch10 | how-science-decides |
 | 人真的不擅长概率吗（2026） / Are people bad at probability? (2026) | ../probability/basics/why-probability-fools-us/#ch10 | why-probability-fools-us |
 | 相对风险与绝对风险 / Relative versus absolute risk | ../probability/everyday/numbers-lie/#c7 | numbers-lie |
 | 长尾里的平均数与中位数 / Mean versus median in a long tail | ../probability/everyday/numbers-lie/#c8 | numbers-lie |
@@ -3303,6 +3310,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
+| 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
@@ -3310,17 +3318,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
+| 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
+| 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
+| 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
@@ -3328,12 +3339,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
+| 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
+| 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
+| 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
@@ -4336,27 +4350,32 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
+| 主动降噪：用反相声抵消噪声 / Active noise cancellation: subtracting sound with its opposite | ../tech/home/how-noise-cancelling-works/#ch1 | how-noise-cancelling-works |
 | GPS 怎样定位：伪距与钟差 / How GPS finds you: pseudoranges and clock bias | ../tech/devices/inside-a-phone/#gps | inside-a-phone |
 | 转动惯量与电网频率 / Inertia and grid frequency | ../tech/energy/how-electricity-reaches-you/#ch1 | how-electricity-reaches-you |
 | 蒸发吸热、凝结放热：制冷剂与沸点 / Evaporation absorbs heat, condensation releases it: refrigerants and boiling point | ../tech/home/how-a-heat-pump-moves-heat/#ch1 | how-a-heat-pump-moves-heat |
 | 奥托循环与压缩比 / The Otto cycle and compression ratio | ../tech/vehicles/how-an-engine-moves-a-car/#ch2 | how-an-engine-moves-a-car |
 | X 光衰减：骨头为什么是白的 / X-ray attenuation: why bone shows up white | ../tech/medical/how-we-see-inside-the-body/#ch1 | how-we-see-inside-the-body |
 | 加速度计：弹簧上的检测质量 / Accelerometer: a proof mass on a spring | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 延迟决定能消到多高的频率 / Delay sets the highest frequency that can be cancelled | ../tech/home/how-noise-cancelling-works/#ch3 | how-noise-cancelling-works |
 | CT：从投影重建断面（拉东变换与滤波反投影） / CT: rebuilding a slice from projections (Radon transform and filtered back-projection) | ../tech/medical/how-we-see-inside-the-body/#ch2 | how-we-see-inside-the-body |
 | 扭矩、功率与变速箱 / Torque, power and the gearbox | ../tech/vehicles/how-an-engine-moves-a-car/#ch4 | how-an-engine-moves-a-car |
 | 调速器下垂与自动发电控制 / Governor droop and automatic generation control | ../tech/energy/how-electricity-reaches-you/#ch2 | how-electricity-reaches-you |
 | 蒸气压缩循环：压缩、冷凝、节流、蒸发 / The vapour-compression cycle: compress, condense, throttle, evaporate | ../tech/home/how-a-heat-pump-moves-heat/#ch2 | how-a-heat-pump-moves-heat |
 | 能效比 COP 和它的卡诺上限 / The coefficient of performance and its Carnot ceiling | ../tech/home/how-a-heat-pump-moves-heat/#ch3 | how-a-heat-pump-moves-heat |
 | 惯性导航为什么会漂 / Why dead reckoning drifts | ../tech/devices/inside-a-phone/#accel | inside-a-phone |
+| 反馈降噪、啸叫与水床效应 / Feedback cancelling, howling and the waterbed effect | ../tech/home/how-noise-cancelling-works/#ch6 | how-noise-cancelling-works |
 | 跟着负荷曲线调度 / Following the load curve | ../tech/energy/how-electricity-reaches-you/#ch3 | how-electricity-reaches-you |
 | 电动机怎么产生扭矩 / How an electric motor makes torque | ../tech/vehicles/how-an-engine-moves-a-car/#ch5 | how-an-engine-moves-a-car |
 | B 超：回声时间、声阻抗和多普勒 / Ultrasound: echo timing, acoustic impedance and Doppler | ../tech/medical/how-we-see-inside-the-body/#ch3 | how-we-see-inside-the-body |
+| 自适应滤波与 LMS / Adaptive filters and LMS | ../tech/home/how-noise-cancelling-works/#ch7 | how-noise-cancelling-works |
 | 电容触摸屏与插值定位 / Capacitive touch and interpolation | ../tech/devices/inside-a-phone/#touch | inside-a-phone |
 | 汽车每一百公里的能量账 / Where a car's energy goes over 100 km | ../tech/vehicles/how-an-engine-moves-a-car/#ch6 | how-an-engine-moves-a-car |
 | 低温下的热泵：平衡点、辅助加热和除霜 / Heat pumps in the cold: balance point, backup heat and defrost | ../tech/home/how-a-heat-pump-moves-heat/#ch4 | how-a-heat-pump-moves-heat |
 | 为什么用高压输电 / Why transmission uses high voltage | ../tech/energy/how-electricity-reaches-you/#ch4 | how-electricity-reaches-you |
 | 核磁共振成像：进动、T1/T2 和 k 空间 / MRI: precession, T1/T2 and k-space | ../tech/medical/how-we-see-inside-the-body/#ch5 | how-we-see-inside-the-body |
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | ../tech/home/how-a-heat-pump-moves-heat/#ch5 | how-a-heat-pump-moves-heat |
+| 被动隔音，以及为什么还听得见人声 / Passive isolation, and why voices still get through | ../tech/home/how-noise-cancelling-works/#ch8 | how-noise-cancelling-works |
 | 辐射剂量：毫希沃特、本底和各种检查 / Radiation dose: millisieverts, background and common scans | ../tech/medical/how-we-see-inside-the-body/#ch9 | how-we-see-inside-the-body |
 | 动能回收与高速风阻 / Regenerative braking and motorway drag | ../tech/vehicles/how-an-engine-moves-a-car/#ch7 | how-an-engine-moves-a-car |
 | 散粒噪声与多帧叠加 / Shot noise and frame stacking | ../tech/devices/inside-a-phone/#camera | inside-a-phone |
@@ -4365,10 +4384,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 同色异谱：屏幕怎样骗过眼睛 / Metamerism: how a screen fools the eye | ../tech/devices/inside-a-phone/#screen | inside-a-phone |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | ../tech/home/how-a-heat-pump-moves-heat/#ch6 | how-a-heat-pump-moves-heat |
 | 三相电 / Three-phase power | ../tech/energy/how-electricity-reaches-you/#ch6 | how-electricity-reaches-you |
+| 通透模式 / Transparency mode | ../tech/home/how-noise-cancelling-works/#ch9 | how-noise-cancelling-works |
 | 从油井到车轮：电车和电网 / Well-to-wheel emissions and the grid | ../tech/vehicles/how-an-engine-moves-a-car/#ch8 | how-an-engine-moves-a-car |
 | 汽车动力的前沿（2026） / The frontier of car powertrains (2026) | ../tech/vehicles/how-an-engine-moves-a-car/#ch10 | how-an-engine-moves-a-car |
 | 鸭子曲线与净负荷 / The duck curve and net load | ../tech/energy/how-electricity-reaches-you/#ch8 | how-electricity-reaches-you |
 | 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | ../tech/home/how-a-heat-pump-moves-heat/#ch7 | how-a-heat-pump-moves-heat |
+| 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | ../tech/home/how-noise-cancelling-works/#ch11 | how-noise-cancelling-works |
 | 压缩：只存猜不中的部分 / Compression: store only the surprise | ../tech/devices/inside-a-phone/#compress | inside-a-phone |
 | 储能与往返效率 / Grid storage and round-trip efficiency | ../tech/energy/how-electricity-reaches-you/#ch9 | how-electricity-reaches-you |
 | 路径损耗与香农容量 / Path loss and Shannon capacity | ../tech/devices/inside-a-phone/#radio | inside-a-phone |
@@ -4412,7 +4433,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-367 个页面拥有 1642 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+370 个页面拥有 1663 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7457,6 +7478,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | `computing/systems/why-concurrent-programs-break/#ch7` |
 | 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | `computing/systems/why-concurrent-programs-break/#ch9` |
 
+### 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+`earth/astronomy/how-calendars-keep-time/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 闰年：为什么四年多一天 / Leap years | `earth/astronomy/how-calendars-keep-time/#ch1` |
+| 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | `earth/astronomy/how-calendars-keep-time/#ch2` |
+| 格里高利历改革 / The Gregorian calendar reform | `earth/astronomy/how-calendars-keep-time/#ch4` |
+| 伊斯兰历：只跟月亮的历法 / The Islamic calendar | `earth/astronomy/how-calendars-keep-time/#ch5` |
+| 二十四节气 / The 24 solar terms | `earth/astronomy/how-calendars-keep-time/#ch8` |
+| 农历的闰月 / The Chinese leap month | `earth/astronomy/how-calendars-keep-time/#ch9` |
+| 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | `earth/astronomy/how-calendars-keep-time/#ch10` |
+
 ### 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
 
 `earth/astronomy/how-stars-live-and-die/` · essay
@@ -8274,6 +8309,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | `philosophy/reasoning/how-arguments-work/#ch8` |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | `philosophy/reasoning/how-arguments-work/#ch10` |
 
+### 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+`philosophy/reasoning/how-science-decides/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | `philosophy/reasoning/how-science-decides/#ch1` |
+| 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | `philosophy/reasoning/how-science-decides/#ch2` |
+| 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | `philosophy/reasoning/how-science-decides/#ch3` |
+| 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | `philosophy/reasoning/how-science-decides/#ch5` |
+| 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | `philosophy/reasoning/how-science-decides/#ch6` |
+| 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | `philosophy/reasoning/how-science-decides/#ch7` |
+| 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | `philosophy/reasoning/how-science-decides/#ch10` |
+
 ### 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
 `physics/electromagnetism/what-travels-through-empty-space/` · essay
@@ -8561,6 +8610,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 房子漏多少热：UA、度日数和采暖费 / How much heat a house loses: UA, degree days and the heating bill | `tech/home/how-a-heat-pump-moves-heat/#ch5` |
 | 制冷剂的账：臭氧层和全球变暖潜能值 / The refrigerant bill: ozone and global warming potential | `tech/home/how-a-heat-pump-moves-heat/#ch6` |
 | 热泵的前沿：房子当电池、严寒实测、工业高温热泵 / The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps | `tech/home/how-a-heat-pump-moves-heat/#ch7` |
+
+### 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
+
+`tech/home/how-noise-cancelling-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 主动降噪：用反相声抵消噪声 / Active noise cancellation: subtracting sound with its opposite | `tech/home/how-noise-cancelling-works/#ch1` |
+| 延迟决定能消到多高的频率 / Delay sets the highest frequency that can be cancelled | `tech/home/how-noise-cancelling-works/#ch3` |
+| 反馈降噪、啸叫与水床效应 / Feedback cancelling, howling and the waterbed effect | `tech/home/how-noise-cancelling-works/#ch6` |
+| 自适应滤波与 LMS / Adaptive filters and LMS | `tech/home/how-noise-cancelling-works/#ch7` |
+| 被动隔音，以及为什么还听得见人声 / Passive isolation, and why voices still get through | `tech/home/how-noise-cancelling-works/#ch8` |
+| 通透模式 / Transparency mode | `tech/home/how-noise-cancelling-works/#ch9` |
+| 降噪的前沿：更早听到、适应每个人、挑着消 / The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove | `tech/home/how-noise-cancelling-works/#ch11` |
 
 ### X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
 

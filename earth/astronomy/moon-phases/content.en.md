@@ -71,7 +71,7 @@ s2step: "STEP 2 · "
 s2k: ONE MONTH
 :::
 
-This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a **synodic month**), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. Around new and full Moon the tides on the coast are at their largest too; see [[what-causes-tides#ch4|What Causes Tides, chapter 4]]. {#s2e .explain}
+This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a **synodic month**), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. Around new and full Moon the tides on the coast are at their largest too; see [[what-causes-tides#ch4|What Causes Tides, chapter 4]]. Twelve such months fall about 11 days short of a year; for how calendars make that up, see [[how-calendars-keep-time#ch2|Why Do We Have Leap Years?, chapter 2]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The Moon over one month, eight phases appearing in turn

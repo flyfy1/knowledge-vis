@@ -1,0 +1,158 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-science-decides",
+ "refs": [
+  {
+   "from": "ch2.p3",
+   "to": "how-arguments-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p8",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.h.src",
+   "to": "gravitational-lensing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "bayes-updating",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "plate-tectonics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "hypothesis-testing",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch10.o1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "footer",
+   "to": "how-we-know-what-causes-what",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "overfitting",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "gravitational-lensing",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "kepler-orbits",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "ch1.most50",
+  "ch3.m15",
+  "ch3.v15",
+  "ch3.vlaw",
+  "ch3.e15",
+  "ch3.elaw",
+  "ch4.v5",
+  "ch4.v20",
+  "ch5.n5",
+  "ch5.n4",
+  "ch8.all",
+  "ch8.ring",
+  "ch8.tall",
+  "ch8.tring",
+  "ch8.gap01"
+ ]
+}

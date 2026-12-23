@@ -82,6 +82,19 @@
    ]
   },
   {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

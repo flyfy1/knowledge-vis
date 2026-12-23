@@ -17,7 +17,7 @@ const STR = {
     s0k: "光线怎么弯",
     s0a: "<strong>引力透镜</strong>是一个大质量天体，比如恒星、星系或星系团，它的引力会弯折从更远处射来的光。背后的光源看上去可能变亮、移位、变成两个，被拉成弧，甚至铺成一整圈<strong>爱因斯坦环</strong>。这种现象叫<strong>引力透镜效应</strong>。它只取决于质量，不管这些质量发不发光，所以天文学家用它称量星系和暗物质、寻找行星，也用它看清原本太暗的遥远星系。",
     s0h: "光擦着太阳边缘飞过，会偏折多少？",
-    s0e: "<b>这一步回答：质量怎样让光偏折、偏折多大？</b>广义相对论给出偏折角 α = 4GM/(c²b)，b 是光线离质量中心的最近距离。对太阳（M = 1 M☉）擦边（b = R☉）α ≈ 1.75 角秒，是只按牛顿引力估算的两倍。偏折角和质量成正比、和距离成反比。下图为了看得见，把角度夸大了；读数才是真实的角秒数。",
+    s0e: "<b>这一步回答：质量怎样让光偏折、偏折多大？</b>广义相对论给出偏折角 α = 4GM/(c²b)，b 是光线离质量中心的最近距离。对太阳（M = 1 M☉）擦边（b = R☉）α ≈ 1.75 角秒，是只按牛顿引力估算的两倍。偏折角和质量成正比、和距离成反比。下图为了看得见，把角度夸大了；读数才是真实的角秒数。1919 年的日食观测拿这两个数作过比较，见<a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">《可证伪性是什么意思》第 4 章</a>。",
     s0cv: "光线从质量旁路过并被偏折（角度夸大）",
     lblLogM: "质量（M☉，对数）",
     lblImpact: "最近距离 b（R☉）",
@@ -158,7 +158,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.3": "<a href=\"../../../physics/optics/lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../../../physics/optics/lens/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../../physics/optics/lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../../../physics/optics/lens/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -176,7 +177,7 @@ const STR = {
     s0k: "How light bends",
     s0a: "A <strong>gravitational lens</strong> is a massive object, such as a star, a galaxy or a cluster of galaxies, whose gravity bends light from something farther away on its way to us. The source behind it can look brighter, shifted, doubled, drawn out into arcs, or spread into a complete <strong>Einstein ring</strong>. The effect is called <strong>gravitational lensing</strong>. It depends on mass, whether or not that mass shines, so astronomers use it to weigh galaxies and dark matter, to find planets, and to see galaxies that would otherwise be too faint.",
     s0h: "How much does light grazing the Sun’s edge bend?",
-    s0e: "<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds.",
+    s0e: "<b>This step answers: how does mass bend light and by how much?</b> General relativity gives the deflection α = 4GM/(c²b), where b is the closest distance of the ray from the mass. For the Sun (M = 1 M☉) at the limb (b = R☉) α ≈ 1.75 arcseconds, twice what you get from Newtonian gravity alone. The angle is proportional to mass and inversely proportional to distance. The drawing exaggerates the angle so it is visible; the readout gives the true angle in arcseconds. The eclipse expeditions of 1919 put these two values to the test; see <a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">What Is Falsifiability?, chapter 4</a>.",
     s0cv: "A light ray passing a mass and being deflected (angle exaggerated)",
     lblLogM: "Mass (M☉, log)",
     lblImpact: "Closest distance b (R☉)",
@@ -317,7 +318,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.3": "<a href=\"../../../physics/optics/lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../../../physics/optics/lens/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../../physics/optics/lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../../../physics/optics/lens/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

@@ -3997,8 +3997,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -4988,8 +4988,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
-      "previousSourceRevision": "642e5392bccea91ed589f7fdd433255067c39c38",
+      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
+      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -5115,6 +5115,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "psychology/cognition/why-we-believe-wrong-things/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-science-decides": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-science-decides-20261223",
+      "kind": "original",
+      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
+      "previousSourceRevision": "b96a03db2dc2191846d8f48cdb777b5cfc40a51d",
+      "scope": {
+        "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
+        "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/how-science-decides/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-noise-cancelling-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-noise-cancelling-works-20261223",
+      "kind": "original",
+      "sourceRevision": "8de1e78a7ac101604e20e5afc41a06ba6f28508d",
+      "previousSourceRevision": "0ea10c68b4cb32c179746257fd40cb3116c127a4",
+      "scope": {
+        "zh": "整篇长文从零编写：声音是怎么被另一个声音抵消的？；反相声要多准，噪声才会消失？；为什么降噪只对低沉的声音管用？；能量去哪了？两个声音加起来怎么会更少；耳机怎么提前知道噪声要来？；耳朵边的麦克风怎么纠错？又为什么会啸叫？；为什么稳定的嗡嗡声好消，突然的响声难消？；为什么开了降噪还听得见人声？；通透模式是怎么工作的？；耳压感从哪来？降噪耳机能保护听力吗？；降噪的前沿在哪里？怎么读懂一条降噪曲线？",
+        "en": "Whole essay written from scratch: How can one sound cancel another?; How exact must the opposite sound be?; Why does noise cancelling only work on low sounds?; Where does the energy go?; How do the headphones know the noise is coming?; Why do some headphones squeal? The microphone at your ear; Why is a steady hum easy and a sudden noise hard?; Why can I still hear voices with noise cancelling on?; How does transparency mode work?; Why does noise cancelling cause ear pressure, and does it protect your hearing?; What comes next, and how do you read a noise-cancelling graph?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "tech/home/how-noise-cancelling-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-calendars-keep-time": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-calendars-keep-time-20261223",
+      "kind": "original",
+      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
+      "previousSourceRevision": "eb7975967e590d1f3e53f6a0052f228bbce4ca56",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么要有闰年？因为一年多出不到四分之一天；为什么 12 个月凑不成一年？；九月为什么叫 September？月份名字的来历；1582 年消失的十天是怎么回事？；伊斯兰历为什么每年提前十一天左右？；希伯来历怎样让逾越节总在春天？；农历的初一是怎么定的？大月小月谁说了算；二十四节气是怎么来的？它是太阳的刻度；为什么有闰月？闰几月是怎么定的；还有什么没定下来？闰秒、远日期和统一的伊斯兰历；农历生日怎么算？换算器和用法",
+        "en": "Whole essay written from scratch: Why do we have leap years? Because a year has almost a quarter of a day left over; Why don’t 12 lunar months make a year?; Why is September the ninth month? How the months got their names; What happened to the ten lost days of 1582?; Why does Ramadan move about 11 days earlier each year?; How does the Hebrew calendar keep Passover in spring?; Is the Chinese calendar a lunar calendar? How its months begin; What are the 24 solar terms? Marks on the Sun’s path; How is the Chinese leap month chosen?; What is still unsettled? Leap seconds, far-off dates and a shared Islamic calendar; How do I find my Chinese calendar birthday? A converter"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/how-calendars-keep-time/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

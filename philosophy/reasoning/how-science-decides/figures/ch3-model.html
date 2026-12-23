@@ -1,0 +1,26 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch3.kind.label">
+    <span class="lbl" data-i18n="ch3.kind.label"></span>
+    <label><input type="radio" name="c3K" value="planet" checked><span data-i18n="ch3.kind.planet"></span></label>
+    <label><input type="radio" name="c3K" value="law"><span data-i18n="ch3.kind.law"></span></label>
+    <label><input type="radio" name="c3K" value="gr"><span data-i18n="ch3.kind.gr"></span></label>
+  </div>
+  <div class="ctl knobs" id="c3Planet">
+    <label class="rng"><span data-i18n="ch3.ctl.s"></span><input type="range" id="c3S" min="0.10" max="0.20" step="0.01" value="0.15"><output id="c3So" for="c3S"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.m"></span><input type="range" id="c3M" min="0" max="0.5" step="0.0005" value="0.1"><output id="c3Mo" for="c3M"></output></label>
+  </div>
+  <div class="ctl knobs" id="c3Law" hidden>
+    <label class="rng"><span data-i18n="ch3.ctl.d"></span><input type="range" id="c3D" min="0" max="3" step="0.1" value="0.5"><output id="c3Do" for="c3D"></output></label>
+  </div>
+  <div class="btns" id="c3FitRow"><button type="button" class="btn" id="c3Go" data-i18n="ch3.fit"></button></div>
+  <canvas class="cv" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch3.read.mercury"></span><b id="c3mercury" class=""></b></div>
+    <div><span data-i18n="ch3.read.venus"></span><b id="c3venus" class=""></b></div>
+    <div><span data-i18n="ch3.read.earth"></span><b id="c3earth" class=""></b></div>
+    <div><span data-i18n="ch3.read.fit"></span><b id="c3Fit" class="g"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>

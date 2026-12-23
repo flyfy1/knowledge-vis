@@ -92,7 +92,7 @@ const STR = {
     s4t: "朝哪个方向转？转一圈多久？",
     nav4: "4 朝哪个方向转",
     s4k: "第 4 步 · 方向与周期",
-    s4e: "这一步要回答：地球到底朝哪个方向转，我们怎么知道？转反了又会怎样？<br>先回收第 0 步那一句：本页让太阳固定、只转地球，是因为昼夜只由「哪一面朝向太阳」决定，让谁转都一样；让地球转，才看得清自转本身。<br>再认一个新词：地球还一边自转、一边绕着太阳转，绕一圈是一年——这叫<strong>公转</strong>；公转加上地轴是斜的，才有了四季，那是另一页的事，本页不展开。",
+    s4e: "这一步要回答：地球到底朝哪个方向转，我们怎么知道？转反了又会怎样？<br>先回收第 0 步那一句：本页让太阳固定、只转地球，是因为昼夜只由「哪一面朝向太阳」决定，让谁转都一样；让地球转，才看得清自转本身。<br>再认一个新词：地球还一边自转、一边绕着太阳转，绕一圈是一年——这叫<strong>公转</strong>；公转加上地轴是斜的，才有了四季，那是另一页的事，本页不展开。一年里装不下整数个昼夜，多出来的零头怎么办，见<a href=\"../how-calendars-keep-time/#ch1\">《农历是怎么算的》第 1 章</a>。",
     revNote: "这是假想按钮：按下去，自转反过来、时间倒着走，看日出会从哪边来。",
     speedNote: "这里调的是动画快慢，不是地球真正的转速。",
     s4result: "结论：地球自转的方向是自西向东（从北极上空看是逆时针）；自转一圈就是一天，24 小时。转得越快，一天就越短。",
@@ -162,12 +162,13 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../moon-phases/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../seasons-orbit/\">地球公转与四季</a>：<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../moon-phases/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../seasons-orbit/\">地球公转与四季</a>：<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Day and Night · The Earth Itself Is Turning",
@@ -260,7 +261,7 @@ const STR = {
     s4t: "Which way does it turn — and how long is one turn?",
     nav4: "4 Which way does it turn?",
     s4k: "Step 4 · Direction and period",
-    s4e: "Question: which way does the Earth actually turn, how can we know, and what would happen if it turned the other way?<br>First, a promise from step 0 to keep: this page holds the Sun still and turns only the Earth because day and night depend only on which side faces the Sun — turning either one would show the same thing, and turning the Earth itself is what lets us study the rotation.<br>One more new word: while it rotates, the Earth also travels around the Sun, taking one year per lap — that is called <strong>revolution</strong>; revolution plus a tilted axis is what makes the seasons, which is another page's story, not this one's.",
+    s4e: "Question: which way does the Earth actually turn, how can we know, and what would happen if it turned the other way?<br>First, a promise from step 0 to keep: this page holds the Sun still and turns only the Earth because day and night depend only on which side faces the Sun — turning either one would show the same thing, and turning the Earth itself is what lets us study the rotation.<br>One more new word: while it rotates, the Earth also travels around the Sun, taking one year per lap — that is called <strong>revolution</strong>; revolution plus a tilted axis is what makes the seasons, which is another page's story, not this one's. A year does not hold a whole number of days; for what happens to the leftover, see <a href=\"../how-calendars-keep-time/#ch1\">Why Do We Have Leap Years?, chapter 1</a>.",
     revNote: "This is an imagination button: press it and the rotation flips around and time runs backwards — watch where sunrise would come from then.",
     speedNote: "This slider changes the animation speed, not how fast the real Earth turns.",
     s4result: "Takeaway: the Earth rotates from west to east (counterclockwise, seen from above the North Pole), and one full rotation is one day — 24 hours. The faster it turned, the shorter a day would be.",
@@ -330,12 +331,13 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../moon-phases/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../seasons-orbit/\">Earth’s Orbit & the Seasons</a>: <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../moon-phases/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../seasons-orbit/\">Earth’s Orbit & the Seasons</a>: <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang;

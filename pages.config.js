@@ -365,6 +365,9 @@ window.KNOWLEDGE_ESSAYS = [
   "why-spicy-is-not-a-taste",
   "why-farming-began",
   "why-we-believe-wrong-things",
+  "how-science-decides",
+  "how-noise-cancelling-works",
+  "how-calendars-keep-time",
   "scarcity-moves"
 ];
 
@@ -1304,7 +1307,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "quantum-basics",
     title: { zh: "量子基础 · 可能性先于结果", en: "Quantum Basics · Possibility Before Outcome" },
     desc: { zh: "从振幅、测量、相位到干涉，拖动一个量子比特的状态，观察概率如何先于结果出现。", en: "From amplitudes and measurement to phase and interference, tune one qubit and watch probability appear before the outcome." },
-    tags: [{ zh: "振幅", en: "Amplitudes" }, { zh: "测量", en: "Measurement" }, { zh: "干涉", en: "Interference" }],
+    tags: [{ zh: "振幅", en: "Amplitudes" }, { zh: "测量", en: "Measurement" }, { zh: "量子干涉", en: "Quantum Interference" }],
     category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/quantum-basics/", created: "2026-10-29",
     editions: { "claude-code": "variants/claude-code/quantum-basics/" }
   },
@@ -2616,6 +2619,13 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
   },
   {
+    slug: "how-calendars-keep-time",
+    title: { zh: "农历是怎么算的：闰年、闰月和二十四节气", en: "Why Do We Have Leap Years? How Solar and Lunar Calendars Work" },
+    desc: { zh: "农历每月从朔日开始，闰月加在没有中气的月份。从一年为什么不是整数天讲起，说清公历闰年、伊斯兰历、希伯来历、二十四节气和 2033 年闰十一月，附 1929—2100 年公历农历换算。", en: "A year is 365.2422 days, so calendars add leap days or leap months. See how the Gregorian, Islamic, Hebrew and Chinese calendars and the 24 solar terms work." },
+    tags: [{ zh: "历法", en: "Calendars" }, { zh: "闰年", en: "Leap Years" }, { zh: "二十四节气", en: "Solar Terms" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-calendars-keep-time/", created: "2026-12-23"
+  },
+  {
     slug: "how-stars-live-and-die",
     title: { zh: "恒星的一生", en: "The Life Cycle of a Star: How Stars Live and Die" },
     desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
@@ -3015,6 +3025,13 @@ window.KNOWLEDGE_PAGES = [
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-arguments-work/", created: "2026-12-23"
   },
   {
+    slug: "how-science-decides",
+    title: { zh: "可证伪性是什么意思：科学和伪科学怎么区分", en: "What Is Falsifiability? Science vs Pseudoscience" },
+    desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
+    tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
     slug: "what-travels-through-empty-space",
     title: { zh: "信号穿过真空的时候，到底是什么在传", en: "What Is Actually Travelling When a Signal Crosses Empty Space" },
     desc: { zh: "旅行者 1 号离我们一光日，中间什么都没有，信号还是到了。这篇从电场和磁场讲起：麦克斯韦的四条定律怎么让波自己跑起来，光速从哪两个常数里算出来，波怎么被甩出来、带着什么、遇到物质和大气会怎样，再到调制、链路预算、光纤、衍射极限和相控阵，最后是 2026 年的前沿。十四个可以动手的模型，每个都是真方程的缩小版。", en: "Voyager 1 is one light-day away with nothing in between, and its signal still arrives. This essay starts from electric and magnetic fields: how Maxwell's four laws make a wave that carries itself, how the speed of light falls out of two bench-top constants, how waves are radiated, what they carry, and what matter and the atmosphere do to them; then modulation, link budgets, optical fibre, the diffraction limit and phased arrays, and the frontier as of 2026. Fourteen hands-on models, each the real equation at small scale." },
@@ -3153,6 +3170,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一度电怎么能送出三四度电的热，这不违反能量守恒吗？这篇从液体蒸发吸热讲起：制冷剂为什么在低压下零下几十度就沸腾、压缩—冷凝—节流—蒸发怎样转成一圈、能效比 COP 为什么有卡诺上限、外面越冷为什么越难搬、一栋房子一年漏掉多少热、热泵和燃气锅炉谁更省钱，以及制冷剂自己的温室账。七个可以动手的模型，最后是低温机型的实测、工业高温热泵和把房子当成电池用的前沿。", en: "How can one unit of electricity deliver three or four units of heat without breaking energy conservation? Starting from the heat a liquid takes to evaporate: why a refrigerant boils at tens of degrees below zero at low pressure, how compression, condensation, throttling and evaporation make one loop, why the coefficient of performance has a Carnot ceiling, why heat is harder to move when it is colder outside, how much heat a house loses in a year, whether a heat pump or a gas boiler costs less to run, and the refrigerant's own climate bill; seven hands-on models, ending at the frontier of cold-climate field data, industrial high-temperature heat pumps and using a house as a battery." },
     tags: [{ zh: "热泵", en: "Heat Pumps" }, { zh: "制冷", en: "Refrigeration" }, { zh: "热力学", en: "Thermodynamics" }, { zh: "建筑节能", en: "Building Energy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-a-heat-pump-moves-heat/", created: "2026-12-02"
+  },
+  {
+    slug: "how-noise-cancelling-works",
+    title: { zh: "降噪耳机原理：声音是怎么被抵消的", en: "How Does Noise Cancelling Work? Headphones That Subtract Sound" },
+    desc: { zh: "降噪耳机为什么能让声音变小？从一列波加上它的反相讲起：为什么低沉稳定的声音最好消，人声和突然的响声难消，能量去了哪里，耳压感和通透模式是怎么回事，以及它能不能保护听力。五个可以动手的模型，数字对照公开的实测。", en: "How noise-cancelling headphones subtract sound, why low hums vanish but voices get through, where the energy goes, and what causes ear pressure." },
+    tags: [{ zh: "主动降噪", en: "Noise Cancelling" }, { zh: "声学", en: "Acoustics" }, { zh: "反馈控制", en: "Feedback Control" }, { zh: "信号处理", en: "Signal Processing" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "home", stage: "senior", status: "live", path: "tech/home/how-noise-cancelling-works/", created: "2026-12-23"
   },
   {
     slug: "how-we-see-inside-the-body",

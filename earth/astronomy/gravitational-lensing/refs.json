@@ -3,6 +3,11 @@
  "page": "gravitational-lensing",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-science-decides",
+   "anchor": "ch4"
+  },
+  {
    "from": "a1",
    "to": "lens",
    "anchor": "step0"
@@ -37,6 +42,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
     }
    ]
   },

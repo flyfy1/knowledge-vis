@@ -101,7 +101,7 @@ const STR = {
     s5t: "同一个运算，三个马甲",
     nav5: "5 三个马甲",
     s5k: "第 5 步 · 换个场景",
-    s5e: "认出骨架之后，你会发现卷积到处都是：声音的回声、照片的虚化、数据的平滑——全都是「输出的每一点 = 输入邻域的加权和，权重来自核」。逐个点开看看。大脑扫描里的血流信号也是这样一次次叠加出来的，见<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">《大脑是怎么分工的》第 8 章</a>。",
+    s5e: "认出骨架之后，你会发现卷积到处都是：声音的回声、照片的虚化、数据的平滑——全都是「输出的每一点 = 输入邻域的加权和，权重来自核」。逐个点开看看。大脑扫描里的血流信号也是这样一次次叠加出来的，见<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">《大脑是怎么分工的》第 8 章</a>。降噪耳机里那排会自己学的权重，做的也是卷积，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">《降噪耳机原理》第 7 章</a>。",
     tabAudio: "① 音频回声",
     tabPhoto: "② 照片虚化",
     tabData: "③ 平滑数据",
@@ -154,7 +154,8 @@ const STR = {
     "site.bl.8": "<a href=\"../lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../lti-systems/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Convolution · One Interaction at a Time",
@@ -249,7 +250,7 @@ const STR = {
     s5t: "One operation, three disguises",
     nav5: "5 Three disguises",
     s5k: "Step 5 · Same skeleton, new scene",
-    s5e: "Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn. The blood signal in a brain scan adds up in the same way; see <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">Parts of the Brain and What They Do, chapter 8</a>.",
+    s5e: "Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn. The blood signal in a brain scan adds up in the same way; see <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch8\">Parts of the Brain and What They Do, chapter 8</a>. The row of weights that noise-cancelling headphones learn is a convolution too; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">How Does Noise Cancelling Work?, chapter 7</a>.",
     tabAudio: "① Audio echo",
     tabPhoto: "② Photo blur",
     tabData: "③ Smoothing data",
@@ -302,7 +303,8 @@ const STR = {
     "site.bl.8": "<a href=\"../lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../lti-systems/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

@@ -133,6 +133,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-science-decides",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch7.c2",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -345,6 +350,27 @@
     {
      "from": "ch3",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    },
+    {
+     "from": "ch10",
+     "to": "ch6"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    },
+    {
+     "from": null,
+     "to": null
     }
    ]
   },

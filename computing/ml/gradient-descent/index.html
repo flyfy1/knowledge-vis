@@ -7,7 +7,7 @@
 <title>梯度下降 · 摸黑下山</title>
 <link rel="stylesheet" href="style.css?v=w2a">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261223b"></script>
+<script src="i18n.js?v=20261223c"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
@@ -180,7 +180,7 @@
       <button class="btn" id="s4-reset" data-i18n="s4reset">重置</button>
     </div>
     <p class="readout" id="s4-readout"></p>
-    <p class="hint" data-i18n-html="s4hint">注意读数里的损失：两条路径报的都是「全量损失」（拿全部数据算的），所以可以直接比谁更低——SGD 前期靠步数便宜领先，后期在谷底附近抖着下不去，这正是实际训练里要把学习率逐渐调小（学习率衰减）的原因。还有一件事留到下一步：这种抖动不全是坏事——它能把你从不该停的地方抖出去。</p>
+    <p class="hint" data-i18n-html="s4hint">注意读数里的损失：两条路径报的都是「全量损失」（拿全部数据算的），所以可以直接比谁更低——SGD 前期靠步数便宜领先，后期在谷底附近抖着下不去，这正是实际训练里要把学习率逐渐调小（学习率衰减）的原因。还有一件事留到下一步：这种抖动不全是坏事——它能把你从不该停的地方抖出去。每次只看一个新数据就挪一小步，降噪耳机里的自适应滤波器就是这样学的，见<a href="../../../tech/home/how-noise-cancelling-works/#ch7">《降噪耳机原理》第 7 章</a>。</p>
   </div>
 </section>
 
@@ -276,6 +276,7 @@
       <li data-i18n-html="site.bl.14"><a href="../../../math/linear-algebra/eigenvectors/">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href="../../../math/linear-algebra/eigenvectors/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../math/linear-algebra/eigenvectors/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.15"><a href="../../../probability/statistics/regression-correlation/">回归与相关 · 散点云里拉一条最贴的线</a>：<a href="../../../probability/statistics/regression-correlation/#step5">该课第 5 步</a> → <a href="#step6">本页第 6 步</a></li>
       <li data-i18n-html="site.bl.16"><a href="../../../probability/stochastic/entropy/">熵 · 惊讶的平均值</a>：<a href="../../../probability/stochastic/entropy/#step5">该课第 5 步</a> → <a href="#step6">本页第 6 步</a></li>
+      <li data-i18n-html="site.bl.17"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch7">该文第 7 章</a> → <a href="#step4">本页第 4 步</a></li>
     </ul>
   </div>
 </section>

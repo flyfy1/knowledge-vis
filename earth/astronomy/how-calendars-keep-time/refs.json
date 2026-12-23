@@ -1,0 +1,113 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-calendars-keep-time",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "day-night-rotation",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "moon-phases",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "seasons-orbit",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "moon-phases",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "seasons-orbit",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "gravity-orbits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.o2",
+   "to": "what-causes-tides",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "moon-phases",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "kepler-orbits"
+ ],
+ "bindings": [
+  "ch1.h",
+  "ch1.m",
+  "ch1.none",
+  "ch1.j",
+  "ch1.l400",
+  "ch2.y12",
+  "ch2.gap",
+  "ch2.ratio",
+  "ch2.e19",
+  "ch4.drift",
+  "ch5.round",
+  "ch6.year",
+  "ch6.per",
+  "ch8.min",
+  "ch8.max",
+  "ch9.summer",
+  "ch9.winter",
+  "ch9.leaps",
+  "ch11.same",
+  "ch11.near"
+ ]
+}

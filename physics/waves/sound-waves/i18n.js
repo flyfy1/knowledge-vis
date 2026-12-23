@@ -81,7 +81,7 @@ const STR = {
     nav5: "5 听得见的范围",
     s5step: "第 5 步 · ",
     s5k: "听得见的范围",
-    s5e: "这一步要回答：声波的频率范围有多大，人耳能听到哪一段？横轴是频率（对数刻度，1 Hz 到 1 MHz）。人耳大约听到 20 Hz 到 20000 Hz：低于它的是<strong>次声</strong>（紫色区，如大象的低频叫声、地震），高于它的是<strong>超声</strong>（橙色区，如蝙蝠、医学成像）。青色条是一些声源的大致频率范围。拖动滑杆查看某个频率在空气中的波长 λ = 343/f：20 Hz 约 17 m，20 kHz 只有约 1.7 cm。下面还有一道分类题：按钮选这个频率属于哪一段，点「检查」；「下一题」换一个频率，「重来」清零得分。",
+    s5e: "这一步要回答：声波的频率范围有多大，人耳能听到哪一段？横轴是频率（对数刻度，1 Hz 到 1 MHz）。人耳大约听到 20 Hz 到 20000 Hz：低于它的是<strong>次声</strong>（紫色区，如大象的低频叫声、地震），高于它的是<strong>超声</strong>（橙色区，如蝙蝠、医学成像）。青色条是一些声源的大致频率范围。拖动滑杆查看某个频率在空气中的波长 λ = 343/f：20 Hz 约 17 m，20 kHz 只有约 1.7 cm。下面还有一道分类题：按钮选这个频率属于哪一段，点「检查」；「下一题」换一个频率，「重来」清零得分。同样晚一点点，低音还能抵消，高音就不行了，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">《降噪耳机原理》第 3 章</a>。",
     s5cv: "频率轴（对数）：次声、可听声与超声，以及一些声源的大致范围",
     logFreqL: "频率（对数滑杆）",
     infra: "次声",
@@ -118,7 +118,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -200,7 +201,7 @@ const STR = {
     nav5: "5 What we can hear",
     s5step: "STEP 5 · ",
     s5k: "What we can hear",
-    s5e: "This step asks: how wide is the range of sound-wave frequencies and which part can we hear? The horizontal axis is frequency (log scale, 1 Hz to 1 MHz). The human ear hears roughly 20 Hz to 20,000 Hz; below that is <strong>infrasound</strong> (violet, such as elephant rumbles and earthquakes) and above it <strong>ultrasound</strong> (orange, such as bats and medical imaging). The cyan bars are rough ranges for some sources. Drag the slider to read the wavelength in air, λ = 343/f: about 17 m at 20 Hz and only about 1.7 cm at 20 kHz. There is also a classification question: choose which band the frequency belongs to and press Check; “Next” gives another frequency and “Start over” zeroes the score.",
+    s5e: "This step asks: how wide is the range of sound-wave frequencies and which part can we hear? The horizontal axis is frequency (log scale, 1 Hz to 1 MHz). The human ear hears roughly 20 Hz to 20,000 Hz; below that is <strong>infrasound</strong> (violet, such as elephant rumbles and earthquakes) and above it <strong>ultrasound</strong> (orange, such as bats and medical imaging). The cyan bars are rough ranges for some sources. Drag the slider to read the wavelength in air, λ = 343/f: about 17 m at 20 Hz and only about 1.7 cm at 20 kHz. There is also a classification question: choose which band the frequency belongs to and press Check; “Next” gives another frequency and “Start over” zeroes the score. Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">How Does Noise Cancelling Work?, chapter 3</a>.",
     s5cv: "The frequency axis (log): infrasound, audible and ultrasound, and the rough ranges of some sources",
     logFreqL: "Frequency (log slider)",
     infra: "Infrasound",
@@ -237,7 +238,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
     "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

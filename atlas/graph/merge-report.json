@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1645,
-    "edges": 2878,
+    "nodes": 1666,
+    "edges": 2919,
     "trails": 14,
     "questions": 124,
-    "fragments": 338
+    "fragments": 341
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2947,6 +2947,97 @@
       ]
     },
     {
+      "concept": "leap-year-rule",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "leap-year-rule",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "lunisolar-calendar",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "lunisolar-calendar",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "gregorian-reform-1582",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "islamic-lunar-calendar",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "chinese-leap-month",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "chinese-leap-month",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "calendar-frontier",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "calendar-frontier",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
       "concept": "statistical-word-segmentation",
       "page": "markov-chains",
       "taughtBy": [
@@ -5696,6 +5787,85 @@
       ]
     },
     {
+      "concept": "active-noise-cancellation",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "active-noise-cancellation",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "cancellation-delay-limit",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "cancellation-delay-limit",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "feedback-waterbed",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "adaptive-filter-lms",
+      "page": "gradient-descent",
+      "taughtBy": [
+        "gradient-descent"
+      ]
+    },
+    {
+      "concept": "adaptive-filter-lms",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "passive-isolation-voices",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "transparency-mode",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
       "concept": "vertical-spread-collar",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -6667,6 +6837,82 @@
         "ssd-write-amplification-trim",
         "nvme-polling-vs-interrupts",
         "nvme-pcie6-zns-gpudirect"
+      ]
+    },
+    {
+      "concept": "falsifiability",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "problem-of-induction",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "auxiliary-hypotheses-duhem",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "simplicity-model-choice",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "paradigm-shift",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "demarcation-problem",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "philosophy-of-science-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "philosophy-of-science-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -19258,34 +19504,34 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3598797,
+  "sizeBytes": 3638307,
   "questionsBytes": 173006,
-  "combinedBytes": 3771803,
-  "indexBytes": 65563,
+  "combinedBytes": 3811313,
+  "indexBytes": 66318,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205946,
     "math.questions": 36438,
-    "waves.nodes": 80345,
-    "waves.edges": 166648,
+    "waves.nodes": 80480,
+    "waves.edges": 168702,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 120968,
+    "systems.edges": 123941,
     "systems.questions": 21577,
-    "measurement.nodes": 56751,
-    "measurement.edges": 211340,
+    "measurement.nodes": 61837,
+    "measurement.edges": 216687,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 138524,
-    "life.edges": 123357,
+    "life.edges": 123794,
     "life.questions": 2806,
-    "earth.nodes": 53182,
-    "earth.edges": 90490,
+    "earth.nodes": 58600,
+    "earth.edges": 96632,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 480606,
@@ -19293,16 +19539,16 @@
     "society.nodes": 332938,
     "society.edges": 486330,
     "society.questions": 3743,
-    "tech.nodes": 59292,
-    "tech.edges": 111080,
+    "tech.nodes": 64372,
+    "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61895,
-    "titles.en": 72599
+    "titles.zh": 62659,
+    "titles.en": 73487
   },
   "titleBytes": {
-    "zh": 61895,
-    "en": 72599
+    "zh": 62659,
+    "en": 73487
   },
-  "upfrontBytes": 138162
+  "upfrontBytes": 139805
 }

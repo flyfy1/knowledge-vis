@@ -33,7 +33,7 @@ const STR = {
     nav2: "2 一个月",
     s2step: "第 2 步 · ",
     s2k: "一个月",
-    s2e: "这一步要回答：月相循环的顺序和周期？月亮绕地球转一圈相对太阳约需 29.53 天（<strong>朔望月</strong>），每天转约 12.2°。按“播放”或拖动天数：下方八个小月亮依次点亮，记录已经出现过的相位。新月和满月前后，海边的潮也涨落得最厉害，见<a href=\"../what-causes-tides/#ch4\">《潮汐是怎么形成的》第 4 章</a>。",
+    s2e: "这一步要回答：月相循环的顺序和周期？月亮绕地球转一圈相对太阳约需 29.53 天（<strong>朔望月</strong>），每天转约 12.2°。按“播放”或拖动天数：下方八个小月亮依次点亮，记录已经出现过的相位。新月和满月前后，海边的潮也涨落得最厉害，见<a href=\"../what-causes-tides/#ch4\">《潮汐是怎么形成的》第 4 章</a>。十二个这样的月比一年少约 11 天，日历怎么补，见<a href=\"../how-calendars-keep-time/#ch2\">《农历是怎么算的》第 2 章</a>。",
     s2cv: "月亮在轨道上走一个月，八种相位依次出现",
     play: "播放",
     reset2: "重置到新月",
@@ -96,7 +96,8 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-causes-tides/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-calendars-keep-time/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-causes-tides/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -130,7 +131,7 @@ const STR = {
     nav2: "2 One month",
     s2step: "STEP 2 · ",
     s2k: "ONE MONTH",
-    s2e: "This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a <strong>synodic month</strong>), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. Around new and full Moon the tides on the coast are at their largest too; see <a href=\"../what-causes-tides/#ch4\">What Causes Tides, chapter 4</a>.",
+    s2e: "This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a <strong>synodic month</strong>), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. Around new and full Moon the tides on the coast are at their largest too; see <a href=\"../what-causes-tides/#ch4\">What Causes Tides, chapter 4</a>. Twelve such months fall about 11 days short of a year; for how calendars make that up, see <a href=\"../how-calendars-keep-time/#ch2\">Why Do We Have Leap Years?, chapter 2</a>.",
     s2cv: "The Moon over one month, eight phases appearing in turn",
     play: "Play",
     reset2: "Reset to New Moon",
@@ -193,7 +194,8 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-causes-tides/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-calendars-keep-time/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-causes-tides/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

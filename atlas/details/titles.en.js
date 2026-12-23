@@ -238,6 +238,7 @@ Probability & frequency · the law of large numbers
 Binomial to normal
 Confidence intervals & standard error
 Estimation & uncertainty
+Falsifiability: say what would prove it wrong
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
@@ -250,20 +251,26 @@ Titration curves and indicators
 Valid vs sound arguments: truth is about statements, validity about the link
 Four conditional inferences: two valid, two invalid
 How the news reached you: does the host know?
+The problem of induction: why theories cannot be proved
 Small samples swing more
+Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 Survivorship bias
 Testing a syllogism with a Venn diagram
 The boy or girl paradox
 Common logical fallacies, and when they are not mistakes
 Many comparisons
+Simplicity: fitting the past is not predicting the future
 The birthday paradox: 23 people are enough
+Paradigm shift: Kuhn and Lakatos
 Simpson's paradox and confounding
 Straw man and steelman
 Base-rate neglect
+The demarcation problem: science vs pseudoscience
 The law of truly large numbers: why coincidences are common
 Slippery slope: the probability of a chain
 Machines and arguments: the frontier (December 2026)
+How science works: the frontier (December 2026)
 Are people bad at probability? (2026)
 Relative versus absolute risk
 Mean versus median in a long tail
@@ -557,6 +564,7 @@ The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
 Hydrostatic equilibrium: why stars are stable
+Leap years
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
@@ -564,17 +572,20 @@ Stick–slip and elastic rebound
 Tide-raising force: a difference in gravity
 Black hole size and 'density'
 Greenhouse effect: one infrared-absorbing layer
+Solar, lunar and lunisolar calendars
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Why there are two high tides a day
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
+The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
 Spring and neap tides
 Amphidromic points and rotating tides
 "Already saturated" and logarithmic forcing
 Innermost stable orbit and the photon sphere
+The Islamic calendar
 S−P location and earthquake early warning
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
@@ -582,12 +593,15 @@ Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 Tides and spaghettification
 Tidal resonance in bays, and tidal bores
+The 24 solar terms
+The Chinese leap month
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Tidal constituents and tide tables
 The black hole shadow
+What is still unsettled in calendars (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
 Open questions about stars (2026)
@@ -1575,27 +1589,32 @@ The frontier of derivatives markets (November 2026)
 Work and wages: AI replaces tasks
 What gets cheaper, what gets dearer
 A forecast for after AI
+Active noise cancellation: subtracting sound with its opposite
 How GPS finds you: pseudoranges and clock bias
 Inertia and grid frequency
 Evaporation absorbs heat, condensation releases it: refrigerants and boiling point
 The Otto cycle and compression ratio
 X-ray attenuation: why bone shows up white
 Accelerometer: a proof mass on a spring
+Delay sets the highest frequency that can be cancelled
 CT: rebuilding a slice from projections (Radon transform and filtered back-projection)
 Torque, power and the gearbox
 Governor droop and automatic generation control
 The vapour-compression cycle: compress, condense, throttle, evaporate
 The coefficient of performance and its Carnot ceiling
 Why dead reckoning drifts
+Feedback cancelling, howling and the waterbed effect
 Following the load curve
 How an electric motor makes torque
 Ultrasound: echo timing, acoustic impedance and Doppler
+Adaptive filters and LMS
 Capacitive touch and interpolation
 Where a car's energy goes over 100 km
 Heat pumps in the cold: balance point, backup heat and defrost
 Why transmission uses high voltage
 MRI: precession, T1/T2 and k-space
 How much heat a house loses: UA, degree days and the heating bill
+Passive isolation, and why voices still get through
 Radiation dose: millisieverts, background and common scans
 Regenerative braking and motorway drag
 Shot noise and frame stacking
@@ -1604,10 +1623,12 @@ The medical imaging frontier: photon-counting CT, total-body PET, portable and u
 Metamerism: how a screen fools the eye
 The refrigerant bill: ozone and global warming potential
 Three-phase power
+Transparency mode
 Well-to-wheel emissions and the grid
 The frontier of car powertrains (2026)
 The duck curve and net load
 The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps
+The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove
 Compression: store only the surprise
 Grid storage and round-trip efficiency
 Path loss and Shannon capacity

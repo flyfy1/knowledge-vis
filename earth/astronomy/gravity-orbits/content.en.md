@@ -85,7 +85,7 @@ s3step: "Step 3 · "
 s3k: Kepler’s second law
 :::
 
-<b>This step answers: what do equal times sweep out?</b> The orbit is split into 8 equal time intervals, and each sweeps a wedge between the body and the centre (coloured alternately). Wedges near the centre are wide and short, those far away narrow and long, yet their areas are equal: the geometric form of conservation of angular momentum (Kepler’s second law). The readout gives the areas of three of the wedges (found by numerical integration), which should equal ½·L·T/8. Drag the launch speed to change how elongated the ellipse is. {#s3e .explain}
+<b>This step answers: what do equal times sweep out?</b> The orbit is split into 8 equal time intervals, and each sweeps a wedge between the body and the centre (coloured alternately). Wedges near the centre are wide and short, those far away narrow and long, yet their areas are equal: the geometric form of conservation of angular momentum (Kepler’s second law). The readout gives the areas of three of the wedges (found by numerical integration), which should equal ½·L·T/8. Drag the launch speed to change how elongated the ellipse is. The Earth too moves faster when it is nearer the Sun, so the steps between the 24 solar terms are shorter in winter than in summer; see [[how-calendars-keep-time#ch8|Why Do We Have Leap Years?, chapter 8]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: An elliptical orbit divided into 8 equal-time wedges of equal area

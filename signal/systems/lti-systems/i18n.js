@@ -63,7 +63,7 @@ const STR = {
     s2t: "h[n]：认识它，就认识系统对一切输入的回答",
     nav2: "2 h 是指纹",
     s2k: "第 2 步 · h 是指纹",
-    s2e: "现在给系统录指纹。选一个系统，第一个动作永远一样：<strong>送 δ[n]，把回答记作 h[n]</strong>。然后送进一段真信号 x[n]（灰针）。按第 1 步的分解，x 是若干份冲激分量的和；如果系统是<strong>线性</strong>的，第 k 份分量 x[k]·δ[n−k] 的回答必是 x[k]·h[n−k]（放大 x[k] 倍的那份 h）；如果还是<strong>时不变</strong>的，每份回答都平移 k 步、模样不变。于是输出 = <strong>所有「缩放平移的 h」叠起来</strong>。画里半透明的每一坨就是一份，橙针是总和。图下还有一行对账：同一段输入再按系统定义式直接递推一遍，两条路逐点比——差多少，当场报数。",
+    s2e: "现在给系统录指纹。选一个系统，第一个动作永远一样：<strong>送 δ[n]，把回答记作 h[n]</strong>。然后送进一段真信号 x[n]（灰针）。按第 1 步的分解，x 是若干份冲激分量的和；如果系统是<strong>线性</strong>的，第 k 份分量 x[k]·δ[n−k] 的回答必是 x[k]·h[n−k]（放大 x[k] 倍的那份 h）；如果还是<strong>时不变</strong>的，每份回答都平移 k 步、模样不变。于是输出 = <strong>所有「缩放平移的 h」叠起来</strong>。画里半透明的每一坨就是一份，橙针是总和。图下还有一行对账：同一段输入再按系统定义式直接递推一遍，两条路逐点比——差多少，当场报数。不送冲激也能学到这个指纹：降噪耳机一边听一边把它估出来，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">《降噪耳机原理》第 7 章</a>。",
     s2sysMa: "3 点滑动平均",
     s2sysAcc: "指数衰减累加器",
     s2sysDiff: "差分器",
@@ -204,7 +204,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../control/inverted-pendulum/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../control/inverted-pendulum/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../../control/kalman/\">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href=\"../../control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../convolution/\">卷积 · 一步一交互</a>：<a href=\"../convolution/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../convolution/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../frequency-response/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.4": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../frequency-response/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -261,7 +262,7 @@ const STR = {
     s2t: "h[n]: know it, and you know the answer to every input",
     nav2: "2 h the Fingerprint",
     s2k: "Step 2 · h the Fingerprint",
-    s2e: "Now record a fingerprint. Pick a system; the first move is always the same: <strong>feed δ[n] and write the answer down as h[n]</strong>. Then feed a real signal x[n] (gray stems). By step 1, x is a sum of impulse components; if the system is <strong>linear</strong>, the answer to component k, x[k]·δ[n−k], must be x[k]·h[n−k] — that copy of h scaled by x[k]; if it is also <strong>time-invariant</strong>, every copy is shifted by k and otherwise identical. So the output is <strong>all those scaled, shifted copies of h stacked up</strong>. In the picture, each translucent mound is one copy; the orange stems are the total. Underneath is an audit: run the same input through the system’s defining equation directly, and compare the two routes point by point — the difference is reported, not asserted.",
+    s2e: "Now record a fingerprint. Pick a system; the first move is always the same: <strong>feed δ[n] and write the answer down as h[n]</strong>. Then feed a real signal x[n] (gray stems). By step 1, x is a sum of impulse components; if the system is <strong>linear</strong>, the answer to component k, x[k]·δ[n−k], must be x[k]·h[n−k] — that copy of h scaled by x[k]; if it is also <strong>time-invariant</strong>, every copy is shifted by k and otherwise identical. So the output is <strong>all those scaled, shifted copies of h stacked up</strong>. In the picture, each translucent mound is one copy; the orange stems are the total. Underneath is an audit: run the same input through the system’s defining equation directly, and compare the two routes point by point — the difference is reported, not asserted. The fingerprint can also be learned without sending an impulse: noise-cancelling headphones estimate it while they listen; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">How Does Noise Cancelling Work?, chapter 7</a>.",
     s2sysMa: "3-point moving average",
     s2sysAcc: "Exponential-decay accumulator",
     s2sysDiff: "Differencer",
@@ -402,7 +403,8 @@ const STR = {
     "site.bl.1": "<a href=\"../../control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../control/inverted-pendulum/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../control/inverted-pendulum/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../../control/kalman/\">Kalman Filter · Weighing Prediction Against Measurement</a>: <a href=\"../../control/kalman/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../convolution/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../convolution/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../frequency-response/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.4": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../frequency-response/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

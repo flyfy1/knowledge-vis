@@ -8,12 +8,30 @@
    "anchor": "ch4"
   },
   {
+   "from": "s2e",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch2"
+  },
+  {
    "from": "s4e",
    "to": "what-causes-tides",
    "anchor": "ch9"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch7",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "what-causes-tides",
    "links": [

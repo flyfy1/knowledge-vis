@@ -53,5 +53,5 @@
     "stepNav": false,
     "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\" data-model=\"{{model}}\" data-thinking=\"{{thinking}}\"><summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary><p><span class=\"provenance-zh\" lang=\"zh-CN\">模型：{{model}} · 思考深度：{{thinking}}</span><span class=\"provenance-en\" lang=\"en\">Model: {{model}} · Thinking: {{thinking}}</span></p><p><span class=\"provenance-zh\" lang=\"zh-CN\">保留原课程与贡献；原版提交署名 Alberto/Muse。本次{{scope.zh}}由 {{developer}} 修订。</span><span class=\"provenance-en\" lang=\"en\">Original course and contributors retained; its original commit credits Alberto/Muse. {{developer}} revised {{scope.en}}.</span></p><p>{{edition}} · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span> · {{short}}</a></p></details>"
   },
-  "version": "20261223t"
+  "version": "20261223u"
 }

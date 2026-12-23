@@ -234,7 +234,7 @@ nav7: 7 问答
 
 哪里能看到或听到干涉？ {#fq3 .sub tag=h3 i18n=text}
 
-[[what-colour-is#ch7|肥皂泡]]的颜色来自薄膜两面反射的光。降噪耳机会播放与外界声音相反的波。吉他弦上，一列波和它的反射波相加，成为节点永远不动的[[standing-wave#step1|驻波]]。 {#fa3 .explain}
+[[what-colour-is#ch7|肥皂泡]]的颜色来自薄膜两面反射的光。[[how-noise-cancelling-works#ch1|降噪耳机]]会播放与外界声音相反的波。吉他弦上，一列波和它的反射波相加，成为节点永远不动的[[standing-wave#step1|驻波]]。 {#fa3 .explain}
 
 干涉和衍射有什么区别？ {#fq4 .sub tag=h3 i18n=text}
 

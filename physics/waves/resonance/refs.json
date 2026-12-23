@@ -94,6 +94,15 @@
    ]
   },
   {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-we-see-inside-the-body",
    "links": [
     {

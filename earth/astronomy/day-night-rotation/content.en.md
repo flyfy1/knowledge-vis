@@ -156,7 +156,7 @@ nav4: 4 Which way does it turn?
 
 Step 4 · Direction and period {#s4k .step-kicker i18n=text}
 
-Question: which way does the Earth actually turn, how can we know, and what would happen if it turned the other way?<br>First, a promise from step 0 to keep: this page holds the Sun still and turns only the Earth because day and night depend only on which side faces the Sun — turning either one would show the same thing, and turning the Earth itself is what lets us study the rotation.<br>One more new word: while it rotates, the Earth also travels around the Sun, taking one year per lap — that is called **revolution**; revolution plus a tilted axis is what makes the seasons, which is another page's story, not this one's. {#s4e .explain}
+Question: which way does the Earth actually turn, how can we know, and what would happen if it turned the other way?<br>First, a promise from step 0 to keep: this page holds the Sun still and turns only the Earth because day and night depend only on which side faces the Sun — turning either one would show the same thing, and turning the Earth itself is what lets us study the rotation.<br>One more new word: while it rotates, the Earth also travels around the Sun, taking one year per lap — that is called **revolution**; revolution plus a tilted axis is what makes the seasons, which is another page's story, not this one's. A year does not hold a whole number of days; for what happens to the leftover, see [[how-calendars-keep-time#ch1|Why Do We Have Leap Years?, chapter 1]]. {#s4e .explain}
 
 ::: html step4-1
 :::
