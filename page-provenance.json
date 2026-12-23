@@ -258,7 +258,7 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-galaxy-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
+      "sourceRevision": "712342775cee36e4a0bcf54e1e2e12fe2317eb58",
       "scope": {
         "zh": "分步载入：先显示各主题的星云，打开主题后再载入它的概念、页面与联系；位置改在构建时算好。保留 Codex 的三维星图、路径追踪、手势与列表",
         "en": "Loads in steps: the subject nebulae first, then a subject's concepts, pages and connections when it is opened; positions are computed at build time. Keeps Codex's 3D galaxy, path tracing, gestures and lists"
@@ -266,7 +266,7 @@
       "originalAuthorship": "existing atlas contributions retained; galaxy presentation developed with Codex",
       "path": "atlas/galaxy.html",
       "integrationRevision": "cb457b914170078cb61f96eb6377b35ab68fd0a1",
-      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
+      "previousSourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d"
     },
     "leetcode/42": {
       "developer": "Codex",
