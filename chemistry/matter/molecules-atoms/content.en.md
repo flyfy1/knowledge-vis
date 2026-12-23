@@ -51,7 +51,7 @@ Reading a formula: what does the small number in H₂O mean? {#s0h .sub tag=h3 i
 The small number after an element symbol counts atoms **in one molecule**: H₂O holds two hydrogen atoms and, with no number written, one oxygen atom. A number in front, the **coefficient**, counts whole molecules: 3 H₂O is three water molecules. Pick a molecule, then drag the number of molecules and watch the totals. {#s0e .explain}
 
 ::: html step0-1
-s0stage: Ball-and-stick view: each colour is an element’s atoms, sticks show which atoms are bonded
+s0stage: Ball-and-stick view: each colour is an element’s atoms (white hydrogen, pink oxygen, grey carbon, blue nitrogen), sticks show which atoms are bonded
 s0canvas: Ball-and-stick picture of the chosen molecule repeated the chosen number of times, atoms coloured by element
 s0mol: Pick a molecule
 s0n: Number of molecules (coefficient)
@@ -83,7 +83,7 @@ Takeaway: a change of state alters distances and motion, not the molecules, whic
 
 ::: strings
 s1ro: {T} °C: {state}. {n} molecules, each still H₂O; total atoms {atoms}.
-s1liq: liquid: molecules touch and only jiggle in place
+s1liq: liquid: molecules stay close together, jiggle and slide past one another (the sliding is not drawn)
 s1boil: near boiling: molecules are breaking free and spreading
 s1gas: gas: molecules far apart and flying freely
 :::

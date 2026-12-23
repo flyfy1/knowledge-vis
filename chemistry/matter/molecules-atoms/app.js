@@ -139,7 +139,7 @@ function drawS2() {
     for (let i = 0; i < tb.cnt; i++) drawMol(c, tb.k, tb.x - 18 + (i % 2) * 36, tankTop - 18 - Math.floor(i / 2) * 26, 8, 0);
     tx(c, FORM[tb.k] + ' × ' + tb.cnt, tb.x, 14, tb.col === EL_COL.H ? C.text : C.pink, 13);
   });
-  tx(c, FORM.H2O + ' × ' + q.H2O, W / 2, H - 8, C.cyan, 13);
+  tx(c, FORM.H2O + ' × ' + q.H2O, W / 2, H - 24, C.cyan, 13);
 }
 function roS2() {
   const n = S.n2, max = n / 2, e = Math.floor(Anim.get('ev', 0) + 1e-9), q = electro(n, e), tot = atomTotal(q);
