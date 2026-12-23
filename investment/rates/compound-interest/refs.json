@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s1e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -192,6 +197,19 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

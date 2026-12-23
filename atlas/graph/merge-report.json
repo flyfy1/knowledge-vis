@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1983,
-    "edges": 3444,
+    "nodes": 1990,
+    "edges": 3458,
     "trails": 14,
     "questions": 124,
-    "fragments": 387
+    "fragments": 388
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15402,6 +15402,136 @@
       ]
     },
     {
+      "concept": "eulers-number",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "eulers-number",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "eulers-number",
+      "page": "taylor-series",
+      "taughtBy": [
+        "taylor-series"
+      ]
+    },
+    {
+      "concept": "exponential-own-derivative",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "exponential-own-derivative",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "natural-logarithm",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "natural-logarithm",
+      "page": "integral",
+      "taughtBy": [
+        "integral"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "exponential-decay-equation",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "exponential-decay-equation",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "e-pi-transcendence-frontier",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
       "concept": "intrinsic-extrinsic-motivation",
       "page": "how-habits-form",
       "taughtBy": [
@@ -25160,28 +25290,28 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4208127,
+  "sizeBytes": 4220419,
   "questionsBytes": 173006,
-  "combinedBytes": 4381133,
-  "indexBytes": 78731,
+  "combinedBytes": 4393425,
+  "indexBytes": 78990,
   "chunkBytes": {
-    "math.nodes": 72088,
-    "math.edges": 218334,
+    "math.nodes": 76353,
+    "math.edges": 224237,
     "math.questions": 36438,
     "waves.nodes": 100743,
-    "waves.edges": 195181,
+    "waves.edges": 195645,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 94126,
+    "circuits.edges": 94534,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
     "systems.edges": 144784,
     "systems.questions": 21577,
     "measurement.nodes": 71900,
-    "measurement.edges": 268918,
+    "measurement.edges": 269767,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
-    "matter.edges": 111308,
+    "matter.edges": 111720,
     "matter.questions": 7898,
     "life.nodes": 191299,
     "life.edges": 191205,
@@ -25199,7 +25329,7 @@
     "tech.edges": 142222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 3036,
+    "titles.zh.math": 3345,
     "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
@@ -25210,7 +25340,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
-    "titles.en.math": 3582,
+    "titles.en.math": 3935,
     "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
@@ -25223,7 +25353,7 @@
     "titles.en.tech": 4894
   },
   "titleBytes": {
-    "titles.zh.math": 3036,
+    "titles.zh.math": 3345,
     "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
@@ -25234,7 +25364,7 @@
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
-    "titles.en.math": 3582,
+    "titles.en.math": 3935,
     "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
@@ -25250,5 +25380,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 106186
+  "upfrontBytes": 106445
 }

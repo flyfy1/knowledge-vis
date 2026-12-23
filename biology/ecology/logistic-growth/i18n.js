@@ -90,7 +90,7 @@ const STR = {
     h1t: "增长率 r 和翻倍时间",
     nav1: "增长率 r",
     k1: "增长率 r",
-    s1e: "多数种群不会整齐地一代一代翻倍，而是随时都有出生和死亡，这时用<strong>内禀增长率 r</strong>描述增长：在资源不受限时，平均每个个体每小时带来的净增数（出生率减死亡率）。于是整个种群每小时增加 r·N，写成 dN/dt = rN，解是 N(t) = N₀e<sup>rt</sup>，叫<strong>指数增长</strong>。它翻一倍需要的时间固定为 ln2 ÷ r，与此刻有多少个体无关（<a href=\"../../../math/algebra/exponents-logarithms/#step2\">指数与对数：用对数求翻倍时间</a>）。本页最关键的一个量是<strong>个体平均增长率</strong>（dN/dt）÷ N，也就是平均每个个体每小时带来几个新增；在指数模型里它恒等于 r。下面两张图：标题为「个体数 N」的图画出 N₀ = 10 时的增长，标题为「个体平均增长率」的图画出这个量与 N 的关系。",
+    s1e: "多数种群不会整齐地一代一代翻倍，而是随时都有出生和死亡，这时用<strong>内禀增长率 r</strong>描述增长：在资源不受限时，平均每个个体每小时带来的净增数（出生率减死亡率）。于是整个种群每小时增加 r·N，写成 dN/dt = rN，解是 N(t) = N₀e<sup>rt</sup>，叫<strong>指数增长</strong>。它翻一倍需要的时间固定为 ln2 ÷ r，与此刻有多少个体无关（<a href=\"../../../math/algebra/exponents-logarithms/#step2\">指数与对数：用对数求翻倍时间</a>）。本页最关键的一个量是<strong>个体平均增长率</strong>（dN/dt）÷ N，也就是平均每个个体每小时带来几个新增；在指数模型里它恒等于 r。下面两张图：标题为「个体数 N」的图画出 N₀ = 10 时的增长，标题为「个体平均增长率」的图画出这个量与 N 的关系。这里为什么用 e 作底，见<a href=\"../../../math/calculus/what-is-eulers-number/#ch3\">《自然常数 e 是怎么来的》第 3 章</a>。",
     c1a: "指数增长曲线",
     c1b: "个体平均增长率与个体数的关系",
     lgExp: "指数增长 N₀e^(rt)",
@@ -223,12 +223,13 @@ const STR = {
     "site.bl.12": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.13": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.14": "<a href=\"../../../math/calculus/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../../../math/calculus/ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.15": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.17": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.18": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.19": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.20": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.16": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.19": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.20": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.21": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -319,7 +320,7 @@ const STR = {
     h1t: "The growth rate r and the doubling time",
     nav1: "Rate r",
     k1: "Rate r",
-    s1e: "Most populations do not double in neat generations; births and deaths happen all the time. What describes growth then is the <strong>intrinsic growth rate r</strong>: with unlimited resources, the average net number of newcomers each individual adds per hour (birth rate minus death rate). The whole population then gains r·N per hour, written dN/dt = rN, whose solution N(t) = N₀e<sup>rt</sup> is called <strong>exponential growth</strong>. The time to double is always ln2 ÷ r, however many individuals there are (<a href=\"../../../math/algebra/exponents-logarithms/#step2\">Exponents & Logarithms: logarithms give the doubling time</a>). The key quantity for this whole page is the <strong>per-capita growth rate</strong> (dN/dt) ÷ N, the average number of newcomers per individual per hour; in the exponential model it always equals r. In the two charts below, the one titled \"Population N\" shows growth from N₀ = 10, and the one titled \"Per-capita growth rate\" plots that quantity against N.",
+    s1e: "Most populations do not double in neat generations; births and deaths happen all the time. What describes growth then is the <strong>intrinsic growth rate r</strong>: with unlimited resources, the average net number of newcomers each individual adds per hour (birth rate minus death rate). The whole population then gains r·N per hour, written dN/dt = rN, whose solution N(t) = N₀e<sup>rt</sup> is called <strong>exponential growth</strong>. The time to double is always ln2 ÷ r, however many individuals there are (<a href=\"../../../math/algebra/exponents-logarithms/#step2\">Exponents & Logarithms: logarithms give the doubling time</a>). The key quantity for this whole page is the <strong>per-capita growth rate</strong> (dN/dt) ÷ N, the average number of newcomers per individual per hour; in the exponential model it always equals r. In the two charts below, the one titled \"Population N\" shows growth from N₀ = 10, and the one titled \"Per-capita growth rate\" plots that quantity against N. For why the base here is e, see <a href=\"../../../math/calculus/what-is-eulers-number/#ch3\">What Is Euler's Number (e)?, chapter 3</a>.",
     c1a: "Exponential growth curve",
     c1b: "Per-capita growth rate against population size",
     lgExp: "exponential growth N₀e^(rt)",
@@ -452,12 +453,13 @@ const STR = {
     "site.bl.12": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.13": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.14": "<a href=\"../../../math/calculus/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../../../math/calculus/ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.15": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.17": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.18": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.19": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.20": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.16": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.19": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.20": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.21": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

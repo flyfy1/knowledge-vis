@@ -35,7 +35,7 @@
       "id": "eulers-number",
       "anchor": "#ch2",
       "title": {
-        "zh": "自然常数 e：付息越来越勤的极限",
+        "zh": "付息越来越勤，逼近自然常数 e",
         "en": "Euler's number e: the limit of ever more frequent interest"
       },
       "desc": {
@@ -44,17 +44,13 @@
       },
       "aliases": {
         "zh": [
-          "自然常数",
-          "自然常数e的由来",
-          "自然常数e是什么",
+          "e 是什么",
           "2.71828",
           "欧拉数",
           "连续复利的极限"
         ],
         "en": [
-          "euler's number",
-          "what is euler's number",
-          "what is euler's number used for",
+          "number e",
           "e = 2.718",
           "value of e",
           "what is e in math"

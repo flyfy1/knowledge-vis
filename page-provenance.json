@@ -5845,6 +5845,21 @@
       "path": "biology/ecology/what-killed-the-dinosaurs/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-is-eulers-number": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-is-eulers-number-20261224",
+      "kind": "original",
+      "sourceRevision": "17be78c0e7ce0602a3aba36e1f44ec734568b6ab",
+      "previousSourceRevision": "17be78c0e7ce0602a3aba36e1f44ec734568b6ab",
+      "scope": {
+        "zh": "整篇长文从零编写：自然常数 e 是什么，有什么用？；复利和 e 有什么关系？；e 的 x 次方为什么特别？陡度等于高度；自然对数为什么叫“自然”？；e 的数值怎么算？1 + 1 + 1/2 + 1/6 + …；37% 法则：1/e 为什么总在概率里出现？；冷却、药物和放射性衰变：为什么是同一个方程？；欧拉公式和欧拉恒等式：e 的虚数次方是什么意思？；正态分布的钟形曲线里为什么也有 e？；e 是无理数还是超越数？e + π 呢？；e 是谁发现的，为什么叫 e？",
+        "en": "Whole essay written from scratch: What is Euler's number, and what is e used for?; How does compound interest lead to e?; Why is e to the x special? Its slope equals its height; What is the natural logarithm (ln), and why “natural”?; How is e calculated? 1 + 1 + 1/2 + 1/6 + …; The 37% rule: why does 1/e keep turning up in probability?; Cooling, caffeine and radioactive decay: why is it one equation?; Euler's formula and Euler's identity: what does e to an imaginary power mean?; Why is e in the bell curve (normal distribution)?; Is e irrational or transcendental? And what about e + π?; Who discovered e, and why is it called e?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "math/calculus/what-is-eulers-number/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -13,6 +13,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "s2e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch6"
+  },
+  {
    "from": "s5e",
    "to": "why-projects-run-late",
    "anchor": "ch5"
@@ -111,6 +116,15 @@
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
     }
    ]
   },

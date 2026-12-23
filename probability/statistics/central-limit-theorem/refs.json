@@ -55,6 +55,15 @@
    ]
   },
   {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "bar-charts",
    "links": [
     {

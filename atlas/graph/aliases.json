@@ -324,8 +324,8 @@
     "en": ["expected value", "why the house always wins", "house edge", "expectation"]
   },
   "exp-log": {
-    "zh": ["指数函数", "对数函数", "自然常数e", "e 是什么"],
-    "en": ["exponential function", "exponential", "logarithm", "number e"]
+    "zh": ["指数函数", "对数函数"],
+    "en": ["exponential function", "exponential", "logarithm"]
   },
   "integral": {
     "zh": ["积分", "定积分"],

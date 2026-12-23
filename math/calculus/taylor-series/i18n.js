@@ -25,7 +25,7 @@ const STR = {
     x0p1: "<strong>泰勒级数</strong>把一个函数写成多项式：在点 a 附近，f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …，第 k 项的系数是 <strong>f⁽ᵏ⁾(a)/k!</strong>。取 a = 0 时又叫<strong>麦克劳林级数</strong>（<a class=\"xlink\" href=\"https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series\" rel=\"noopener\">OpenStax</a>）。只留前几项，就得到一个近似值。",
     x0p2: "<strong>算例：求 sin 0.5。</strong> sin x 的展开式是 x − x³/3! + x⁵/5! − …，代入得 0.5 − 0.020833 + 0.000260 = <strong>0.479427</strong>。真值是 0.479426，三项就准到小数点后五位。",
     x0h3: "给 sin x 一项项加高次项",
-    s2e: "Pₙ 是在 0 处与 sin x 对齐到第 n 阶导数的多项式，系数怎么来见<a href=\"#step3\">系数公式</a>。它能用到离 0 多远，这里用一个具体标准：<strong>好用范围</strong> = 最大的 r，使得 |x| ≤ r 时误差 |sin x − Pₙ(x)| 都小于 0.01（误差：同一 x 上真值与近似之差的绝对值）。图中浅绿带就是这个范围；每个试过的次数会留下一条灰线，方便对比。",
+    s2e: "Pₙ 是在 0 处与 sin x 对齐到第 n 阶导数的多项式，系数怎么来见<a href=\"#step3\">系数公式</a>。它能用到离 0 多远，这里用一个具体标准：<strong>好用范围</strong> = 最大的 r，使得 |x| ≤ r 时误差 |sin x − Pₙ(x)| 都小于 0.01（误差：同一 x 上真值与近似之差的绝对值）。图中浅绿带就是这个范围；每个试过的次数会留下一条灰线，方便对比。用同样的办法把 e 算到许多位，见<a href=\"../what-is-eulers-number/#ch5\">《自然常数 e 是怎么来的》第 5 章</a>。",
     c2a: "sin x 与泰勒多项式 Pₙ(x)",
     lgSin: "sin x",
     lgPn: "当前 Pₙ(x)",
@@ -177,7 +177,8 @@ const STR = {
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch4\">该文第 4 章</a>",
-    "site.bl.2": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -203,7 +204,7 @@ const STR = {
     x0p1: "A <strong>Taylor series</strong> writes a function as a polynomial. Near a point a, f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …, and the k-th coefficient is <strong>f⁽ᵏ⁾(a)/k!</strong>. With a = 0 it is also called a <strong>Maclaurin series</strong> (<a class=\"xlink\" href=\"https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series\" rel=\"noopener\">OpenStax</a>). Keep only the first few terms and you have an approximation.",
     x0p2: "<strong>Worked example: sin 0.5.</strong> The series of sin x is x − x³/3! + x⁵/5! − …, which gives 0.5 − 0.020833 + 0.000260 = <strong>0.479427</strong>. The true value is 0.479426, so three terms are right to five decimal places.",
     x0h3: "Add terms to sin x one by one",
-    s2e: "Pₙ is the polynomial that matches sin x at 0 up to the n-th derivative; for its coefficients see <a href=\"#step3\">the coefficient rule</a>. To say how far from 0 it can be used, take one concrete yardstick: the <strong>usable range</strong> is the largest r such that the error |sin x − Pₙ(x)| stays below 0.01 for every |x| ≤ r (error: the gap between true and approximate value at the same x). The pale green band is that range; every degree you try leaves a grey trace for comparison.",
+    s2e: "Pₙ is the polynomial that matches sin x at 0 up to the n-th derivative; for its coefficients see <a href=\"#step3\">the coefficient rule</a>. To say how far from 0 it can be used, take one concrete yardstick: the <strong>usable range</strong> is the largest r such that the error |sin x − Pₙ(x)| stays below 0.01 for every |x| ≤ r (error: the gap between true and approximate value at the same x). The pale green band is that range; every degree you try leaves a grey trace for comparison. For using the same idea to work out many digits of e, see <a href=\"../what-is-eulers-number/#ch5\">What Is Euler's Number (e)?, chapter 5</a>.",
     c2a: "sin x and the Taylor polynomial Pₙ(x)",
     lgSin: "sin x",
     lgPn: "current Pₙ(x)",
@@ -355,7 +356,8 @@ const STR = {
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch4\">its chapter 4</a>",
-    "site.bl.2": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

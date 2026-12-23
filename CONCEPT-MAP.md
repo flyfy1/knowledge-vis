@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1983 个概念 · 3444 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1990 个概念 · 3458 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2744,6 +2744,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 圆锥曲线 / Conic sections | ../math/geometry/conic-sections/#step1 | conic-sections#step1 |
 | 排列与组合 / Permutations & combinations | ../probability/basics/counting-permutations/#step3 | counting-permutations#step3, number-combinatorics#step2 |
 | 导数与瞬时变化率 / Derivatives & instantaneous rates | ../math/calculus/derivative/#step2 | derivative#step2 |
+| 付息越来越勤，逼近自然常数 e / Euler's number e: the limit of ever more frequent interest | ../math/calculus/what-is-eulers-number/#ch2 | what-is-eulers-number |
 | 指数与对数 / Exponents & logarithms | ../math/algebra/exponents-logarithms/#step2 | exponents-logarithms#step2 |
 | 期望 / Expected value | ../probability/basics/expected-value/#step1 | expected-value#step1 |
 | 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | ../math/arithmetic/is-the-golden-ratio-real/#ch1 | is-the-golden-ratio-real |
@@ -2754,11 +2755,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| eˣ 的陡度等于高度 / eˣ is its own slope | ../math/calculus/what-is-eulers-number/#ch3 | what-is-eulers-number |
 | 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | ../math/arithmetic/is-the-golden-ratio-real/#ch3 | is-the-golden-ratio-real |
+| 自然对数 ln：长到 b 要多久 / The natural logarithm ln: the time to grow to b | ../math/calculus/what-is-eulers-number/#ch4 | what-is-eulers-number |
 | 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | ../math/arithmetic/is-the-golden-ratio-real/#ch5 | is-the-golden-ratio-real |
 | 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | ../math/arithmetic/is-the-golden-ratio-real/#ch7 | is-the-golden-ratio-real |
+| 1/e 与 37%：全部落空、错排和最佳选择 / 1/e and 37%: all misses, derangements and the best choice | ../math/calculus/what-is-eulers-number/#ch6 | what-is-eulers-number |
+| 指数衰减：冷却、药物、放射性是一个方程 / Exponential decay: cooling, medicine and radioactivity in one equation | ../math/calculus/what-is-eulers-number/#ch7 | what-is-eulers-number |
 | 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | ../math/arithmetic/is-the-golden-ratio-real/#ch8 | is-the-golden-ratio-real |
+| 欧拉恒等式：转半圈到 −1 / Euler's identity: half a turn to −1 | ../math/calculus/what-is-eulers-number/#ch8 | what-is-eulers-number |
 | 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | ../math/arithmetic/is-the-golden-ratio-real/#ch10 | is-the-golden-ratio-real |
+| 前沿：e、π 与沙努埃尔猜想（2026 年 12 月） / Frontier: e, π and Schanuel's conjecture (December 2026) | ../math/calculus/what-is-eulers-number/#ch10 | what-is-eulers-number |
 | 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | ../math/calculus/the-best-under-constraints/#ch1 | the-best-under-constraints |
 | 行列式 · 有符号的面积倍率 / The determinant · a signed area scale factor | ../math/linear-algebra/linear-transform/#step2 | linear-transform#step2 |
 | 特征向量 / Eigenvectors | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1 |
@@ -4750,7 +4757,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-416 个页面拥有 1980 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+417 个页面拥有 1987 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8971,6 +8978,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 随机梯度的噪声与临界批量 / Stochastic gradient noise and the critical batch size | `math/calculus/the-best-under-constraints/#ch6` |
 | 整数规划与分支定界：为什么整数难 / Integer programming and branch and bound: why whole numbers are hard | `math/calculus/the-best-under-constraints/#ch7` |
 | 最优化的前沿：内点法、一阶求解器、学出来的启发式（2026） / The optimisation frontier: interior points, first-order solvers, learned heuristics (2026) | `math/calculus/the-best-under-constraints/#ch8` |
+
+### 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+`math/calculus/what-is-eulers-number/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 付息越来越勤，逼近自然常数 e / Euler's number e: the limit of ever more frequent interest | `math/calculus/what-is-eulers-number/#ch2` |
+| eˣ 的陡度等于高度 / eˣ is its own slope | `math/calculus/what-is-eulers-number/#ch3` |
+| 自然对数 ln：长到 b 要多久 / The natural logarithm ln: the time to grow to b | `math/calculus/what-is-eulers-number/#ch4` |
+| 1/e 与 37%：全部落空、错排和最佳选择 / 1/e and 37%: all misses, derangements and the best choice | `math/calculus/what-is-eulers-number/#ch6` |
+| 指数衰减：冷却、药物、放射性是一个方程 / Exponential decay: cooling, medicine and radioactivity in one equation | `math/calculus/what-is-eulers-number/#ch7` |
+| 欧拉恒等式：转半圈到 −1 / Euler's identity: half a turn to −1 | `math/calculus/what-is-eulers-number/#ch8` |
+| 前沿：e、π 与沙努埃尔猜想（2026 年 12 月） / Frontier: e, π and Schanuel's conjecture (December 2026) | `math/calculus/what-is-eulers-number/#ch10` |
 
 ### 一张大表里到底有多少信息 / How Much Is Really in a Big Table?
 

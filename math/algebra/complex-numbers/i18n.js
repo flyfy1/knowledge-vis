@@ -70,7 +70,7 @@ const STR = {
     s3t: "乘 i：什么都不改，只转 90°",
     nav3: "3 乘 i 转 90°",
     s3k: "第 3 步 · 乘 i",
-    s3e: "这一步要回答：<strong>i 自己到底「是」什么？</strong>选一个起点，按「× i」按钮连着按：每按一次，箭头就逆时针转 90°——盯住读数：模纹丝不动，辐角每次恰好 +90°（超过 180° 就按主值归回来）。落点和弧线全程留痕，连按四次，箭头回到原来的方向。下面还有一条单位点巡演：1 → i → −1 → −i → 1，落点逐个钉在坐标轴上。",
+    s3e: "这一步要回答：<strong>i 自己到底「是」什么？</strong>选一个起点，按「× i」按钮连着按：每按一次，箭头就逆时针转 90°——盯住读数：模纹丝不动，辐角每次恰好 +90°（超过 180° 就按主值归回来）。落点和弧线全程留痕，连按四次，箭头回到原来的方向。下面还有一条单位点巡演：1 → i → −1 → −i → 1，落点逐个钉在坐标轴上。每次只转一点点，转半圈正好到 −1，见<a href=\"../../calculus/what-is-eulers-number/#ch8\">《自然常数 e 是怎么来的》第 8 章</a>。",
     s3startLab: "起点 z：",
     s3p1: "1（单位点）",
     s3p2: "3 + 2i",
@@ -150,9 +150,10 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch1\">该文第 1 章</a>；<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">该文第 12 章</a>",
     "site.bl.2": "<a href=\"../../calculus/taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../../calculus/taylor-series/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
   },
   en: {
     docTitle: "Complex Numbers · Multiplying by i Is a 90° Turn — One Interaction at a Time",
@@ -216,7 +217,7 @@ const STR = {
     s3t: "Multiply by i: Nothing Changes Except a 90° Turn",
     nav3: "3 ×i Turns 90°",
     s3k: "Step 3 · Multiply by i",
-    s3e: "This step answers: <strong>what is i, itself?</strong> Pick a starting point and keep pressing “× i”: each press turns the arrow 90° counter-clockwise — watch the readout: the modulus does not budge, the argument gains exactly +90° each time (wrapping back by the principal value past 180°). Landing points and arcs stay on stage the whole time; press four times and the arrow faces its original direction again. Below runs the unit-point tour: 1 → i → −1 → −i → 1, landings pinned one by one on the axes.",
+    s3e: "This step answers: <strong>what is i, itself?</strong> Pick a starting point and keep pressing “× i”: each press turns the arrow 90° counter-clockwise — watch the readout: the modulus does not budge, the argument gains exactly +90° each time (wrapping back by the principal value past 180°). Landing points and arcs stay on stage the whole time; press four times and the arrow faces its original direction again. Below runs the unit-point tour: 1 → i → −1 → −i → 1, landings pinned one by one on the axes. Turn a little at a time and half a turn lands on −1; see <a href=\"../../calculus/what-is-eulers-number/#ch8\">What Is Euler's Number (e)?, chapter 8</a>.",
     s3startLab: "Starting point z:",
     s3p1: "1 (the unit point)",
     s3p2: "3 + 2i",
@@ -296,9 +297,10 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch1\">its chapter 1</a>; <a href=\"../../../computing/quantum/what-quantum-computers-do/#ch12\">its chapter 12</a>",
     "site.bl.2": "<a href=\"../../calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../../calculus/taylor-series/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
   }
 };
 

@@ -428,6 +428,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-causes-the-northern-lights",
   "how-film-editing-works",
   "what-killed-the-dinosaurs",
+  "what-is-eulers-number",
   "scarcity-moves"
 ];
 
@@ -3221,6 +3222,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "预算、产能、时间都有上限，「最好」在哪里，放宽一点上限又值多少？这篇从碗和山地讲起：凸的问题只有一个谷底，所以好解；约束和等高线相切的地方就是最优，拉格朗日乘数是多一块钱能换来多少；不等式约束只有贴住的那几条才算数；线性规划的答案总在角上，每个问题都有一个给资源定价的影子问题，电力市场的出清价就是它的解；只看一小批数据也能下山，批量大到一定程度就不再省步数；整数一进来，问题就难得多。最后是求解器的规模、内点法和学习出来的启发式。八个可以动手的模型，其中一个是四台机组的电网。", en: "Budgets, capacity and time all have limits. Where is the best point, and what is it worth to loosen a limit a little? Starting from bowls and hills: convex problems have a single valley, which is why they are easy; the optimum sits where a constraint touches a contour, and the Lagrange multiplier says what one more yuan buys; with inequality constraints only the ones you press against count; a linear program's answer is always at a corner, and every such problem has a shadow problem that prices the resources, whose solution is the clearing price of an electricity market; a small batch of data is enough to walk downhill, until a larger batch stops saving steps; and once answers must be whole numbers, the problem gets much harder. Then the frontier: solver scale, interior-point methods and learned heuristics. Eight hands-on models, one of them a four-plant power grid." },
     tags: [{ zh: "微积分", en: "Calculus" }, { zh: "最优化", en: "Optimisation" }, { zh: "线性规划", en: "Linear Programming" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/the-best-under-constraints/", created: "2026-12-02"
+  },
+  {
+    slug: "what-is-eulers-number",
+    title: { zh: "自然常数 e 是怎么来的：从复利到欧拉公式", en: "What Is Euler's Number (e)? From Compound Interest to Euler's Identity" },
+    desc: { zh: "自然常数 e 约等于 2.71828。从利息的极限、陡度等于高度的曲线到欧拉公式，一步步算给你看：它怎么来的，有什么用，自然对数为什么自然，还有哪些没弄清。", en: "Euler's number e is about 2.71828. See where it comes from, what it is used for in interest, decay and the bell curve, and what Euler's identity really says." },
+    tags: [{ zh: "自然常数 e", en: "Euler's Number" }, { zh: "指数增长与衰减", en: "Exponential Growth and Decay" }, { zh: "欧拉公式", en: "Euler's Formula" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "calculus", stage: "senior", status: "live", path: "math/calculus/what-is-eulers-number/", created: "2026-12-24"
   },
   {
     slug: "how-much-is-in-a-table",

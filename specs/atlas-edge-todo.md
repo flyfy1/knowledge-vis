@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3157 linked page pairs · 2013 covered by an atlas edge · 14 with no concept on one side · **1130 to do**.
+3182 linked page pairs · 2030 covered by an atlas edge · 14 with no concept on one side · **1138 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -648,6 +648,10 @@ anchor; a link to the page top has no anchor).
 
 - `logistic-growth#step0` → `sequences-series#step2`
 - `logistic-growth#step5` → `sequences-series#step2`
+
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `logistic-growth#step1` → `what-is-eulers-number#ch3`: ? → exponential-own-derivative
 
 ## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 人口为什么会变少、变老 / Why Populations Shrink and Age
 
@@ -3992,6 +3996,36 @@ anchor; a link to the page top has no anchor).
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up
+
+- `what-is-eulers-number#ch4` → `integral#step1`: natural-logarithm → ?
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
+
+- `what-is-eulers-number#ch4` → `logistic-growth#step2`: natural-logarithm → logistic-growth
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `what-is-eulers-number#ch7` → `body-in-balance#ch2`: exponential-decay-equation → drug-half-life-plateau
+- `what-is-eulers-number#ch7` → `body-in-balance#ch3`: exponential-decay-equation → alcohol-zero-order
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
+
+- `what-is-eulers-number#ch8` → `trigonometry#step8`: euler-identity-rotation → ?
+- `what-is-eulers-number#ch8` → `trigonometry#step1`: euler-identity-rotation → unit-circle
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `what-is-eulers-number#ch9` → `binomial-normal#step3`: ? → binomial-normal
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `what-is-eulers-number#ch10` → `real-number-line#step1`: e-pi-transcendence-frontier → ?
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `what-is-eulers-number#ch10` → `is-the-golden-ratio-real#ch2`: e-pi-transcendence-frontier → ?
 
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 

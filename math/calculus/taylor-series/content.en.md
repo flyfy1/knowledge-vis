@@ -38,7 +38,7 @@ A **Taylor series** writes a function as a polynomial. Near a point a, f(x) = f(
 
 Add terms to sin x one by one {#x0h3 .sub tag=h3 i18n=text}
 
-Pₙ is the polynomial that matches sin x at 0 up to the n-th derivative; for its coefficients see <a href="#step3">the coefficient rule</a>. To say how far from 0 it can be used, take one concrete yardstick: the **usable range** is the largest r such that the error |sin x − Pₙ(x)| stays below 0.01 for every |x| ≤ r (error: the gap between true and approximate value at the same x). The pale green band is that range; every degree you try leaves a grey trace for comparison. {#s2e .explain}
+Pₙ is the polynomial that matches sin x at 0 up to the n-th derivative; for its coefficients see <a href="#step3">the coefficient rule</a>. To say how far from 0 it can be used, take one concrete yardstick: the **usable range** is the largest r such that the error |sin x − Pₙ(x)| stays below 0.01 for every |x| ≤ r (error: the gap between true and approximate value at the same x). The pale green band is that range; every degree you try leaves a grey trace for comparison. For using the same idea to work out many digits of e, see [[what-is-eulers-number#ch5|What Is Euler's Number (e)?, chapter 5]]. {#s2e .explain}
 
 ::: html step0-2
 c2a: "sin x and the Taylor polynomial Pₙ(x)"

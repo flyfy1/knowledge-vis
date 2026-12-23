@@ -37,7 +37,7 @@ const STR = {
     s1t: "「年利率 8%，按月计息」，一年后实际涨了多少？",
     nav1: "1 计息频率",
     s1k: "第 1 步 · 计息频率",
-    s1e: "这一步要回答：同样标着年利率 r，一年里结息的次数越多，钱是不是越多？会不会多到没有上限？<strong>计息频率</strong> m 指一年里把利息结进本金几次：每次按 r ÷ m 计息，一年要乘 m 次，所以一年后是 (1 + r/m)ᵐ 倍。<strong>实际年利率</strong>就是这个倍数减 1，它才是一年真正涨了多少。m 越大，倍数越大，但增长越来越慢，最后逼近 eʳ（e ≈ 2.718）——把结息次数推到无穷，叫<strong>连续复利</strong>。上图横轴是一年内的月份，纵轴是余额（本金记为 1）：青色台阶在每次结息时跳一级，白色虚线是连续复利 eʳᵗ。下图横轴是一年结息次数 m（对数刻度，最右的点代表连续复利），纵轴是实际年利率；橙点是七种频率，白色虚线是上限 eʳ − 1。",
+    s1e: "这一步要回答：同样标着年利率 r，一年里结息的次数越多，钱是不是越多？会不会多到没有上限？<strong>计息频率</strong> m 指一年里把利息结进本金几次：每次按 r ÷ m 计息，一年要乘 m 次，所以一年后是 (1 + r/m)ᵐ 倍。<strong>实际年利率</strong>就是这个倍数减 1，它才是一年真正涨了多少。m 越大，倍数越大，但增长越来越慢，最后逼近 eʳ（e ≈ 2.718）——把结息次数推到无穷，叫<strong>连续复利</strong>。上图横轴是一年内的月份，纵轴是余额（本金记为 1）：青色台阶在每次结息时跳一级，白色虚线是连续复利 eʳᵗ。下图横轴是一年结息次数 m（对数刻度，最右的点代表连续复利），纵轴是实际年利率；橙点是七种频率，白色虚线是上限 eʳ − 1。这个 e 是怎么冒出来的，见<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">《自然常数 e 是怎么来的》第 2 章</a>。",
     c1a: "上：一年内余额随结息台阶上升；下：实际年利率随结息次数 m 变化并逼近上限",
     lgPath: "当前频率下的余额",
     lgCont: "连续复利（上图的曲线、下图的上限）",
@@ -161,8 +161,9 @@ const STR = {
     "site.bl.12": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
-    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.16": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.16": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.17": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -200,7 +201,7 @@ const STR = {
     s1t: "“8% a year, compounded monthly”: how much does the money really grow in a year?",
     nav1: "1 How often",
     s1k: "Step 1 · How often interest is paid",
-    s1e: "The question for this step: with the same quoted annual rate r, does paying interest more often give you more money, and is there any limit? The <strong>compounding frequency</strong> m is how many times a year interest is added to the balance. Each time it pays r ÷ m, and it does so m times, so after a year you have (1 + r/m)ᵐ times the money. The <strong>effective annual rate</strong> is that multiple minus 1: what the money actually grows by in a year. A bigger m gives a bigger multiple, but the gains shrink, and the multiple approaches eʳ (e ≈ 2.718). Pushing m to infinity is called <strong>continuous compounding</strong>. In the top panel, across is the month within the year and up is the balance (deposit = 1): the cyan staircase steps up at each payment, and the white dashed curve is continuous compounding, eʳᵗ. In the bottom panel, across is the number of payments a year, m (log scale; the rightmost dot stands for continuous), and up is the effective annual rate; the orange dots are seven frequencies and the white dashed line is the ceiling eʳ − 1.",
+    s1e: "The question for this step: with the same quoted annual rate r, does paying interest more often give you more money, and is there any limit? The <strong>compounding frequency</strong> m is how many times a year interest is added to the balance. Each time it pays r ÷ m, and it does so m times, so after a year you have (1 + r/m)ᵐ times the money. The <strong>effective annual rate</strong> is that multiple minus 1: what the money actually grows by in a year. A bigger m gives a bigger multiple, but the gains shrink, and the multiple approaches eʳ (e ≈ 2.718). Pushing m to infinity is called <strong>continuous compounding</strong>. In the top panel, across is the month within the year and up is the balance (deposit = 1): the cyan staircase steps up at each payment, and the white dashed curve is continuous compounding, eʳᵗ. In the bottom panel, across is the number of payments a year, m (log scale; the rightmost dot stands for continuous), and up is the effective annual rate; the orange dots are seven frequencies and the white dashed line is the ceiling eʳ − 1. For where this e comes from, see <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">What Is Euler's Number (e)?, chapter 2</a>.",
     c1a: "Top: balance stepping up through one year. Bottom: effective annual rate against payments per year, approaching a ceiling",
     lgPath: "Balance at the chosen frequency",
     lgCont: "Continuous compounding (curve on top, ceiling below)",
@@ -324,8 +325,9 @@ const STR = {
     "site.bl.12": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
-    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.16": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.15": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.16": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.17": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

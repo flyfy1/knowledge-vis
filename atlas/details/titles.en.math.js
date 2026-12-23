@@ -33,6 +33,7 @@ Compound interest & discounting
 Conic sections
 Permutations & combinations
 Derivatives & instantaneous rates
+Euler's number e: the limit of ever more frequent interest
 Exponents & logarithms
 Expected value
 The golden ratio: whole to longer as longer to shorter
@@ -43,11 +44,17 @@ Molecular shapes and polarity
 Musical intervals & frequency ratios
 Periodic trends
 Sequences & Series
+eˣ is its own slope
 Fibonacci sequence: ratios of neighbours approach the golden ratio
+The natural logarithm ln: the time to grow to b
 Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals
 The logarithmic spiral and the nautilus: not a golden spiral
+1/e and 37%: all misses, derangements and the best choice
+Exponential decay: cooling, medicine and radioactivity in one equation
 Golden ratio myths: Parthenon, pyramids, faces and beauty
+Euler's identity: half a turn to −1
 Frontier: how flower heads make Fibonacci numbers, and how old the pattern is
+Frontier: e, π and Schanuel's conjecture (December 2026)
 Convex functions: a local minimum is the global one
 The determinant · a signed area scale factor
 Eigenvectors

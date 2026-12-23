@@ -66,7 +66,7 @@ const STR = {
     s3t: "三把尺子：对数把乘法翻译成加法",
     nav3: "3 三把尺子",
     s3k: "第 3 步 · 对数的运算律",
-    s3e: "这一步要回答：<strong>对数凭什么能「把大数算小」？</strong>下面是一台实测台，图上是 y = 2<sup>x</sup> 与四个点。逐把尺子点过去，每条运算律都当场用 Math.log 算给你看、三栏对账——律不是背出来的，是量出来的（证明不在这一页展开，这点明说）。",
+    s3e: "这一步要回答：<strong>对数凭什么能「把大数算小」？</strong>下面是一台实测台，图上是 y = 2<sup>x</sup> 与四个点。逐把尺子点过去，每条运算律都当场用 Math.log 算给你看、三栏对账——律不是背出来的，是量出来的（证明不在这一页展开，这点明说）。以 e 为底的对数为什么叫“自然”对数，见<a href=\"../../calculus/what-is-eulers-number/#ch4\">《自然常数 e 是怎么来的》第 4 章</a>。",
     s3r1: "尺子一 · 乘变加",
     s3r2: "尺子二 · 幂变乘",
     s3r3: "尺子三 · 换把尺子量",
@@ -137,13 +137,14 @@ const STR = {
     "site.bl.23": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.24": "<a href=\"../sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.25": "<a href=\"../../arithmetic/place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../../arithmetic/place-value/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.26": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a>",
-    "site.bl.27": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.28": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.29": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.30": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.31": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.32": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a>"
+    "site.bl.26": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.27": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a>",
+    "site.bl.28": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.29": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.30": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.31": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.32": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.33": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">该文第 1 章</a>"
   },
   en: {
     docTitle: "Exponentials & Logarithms · Multiply It Out, Ask It Back — One Interaction at a Time",
@@ -203,7 +204,7 @@ const STR = {
     s3t: "Three Rulers: Logarithms Translate Multiplication into Addition",
     nav3: "3 Three Rulers",
     s3k: "Step 3 · The Laws of Logarithms",
-    s3e: "This step answers: <strong>why can logarithms “make big numbers small”?</strong> Below is a measuring bench: the graph shows y = 2<sup>x</sup> with four points marked. Click through the three rulers; every law is computed live with Math.log and checked in three columns — the laws are measured, not memorised (proofs are not expanded on this page, and that is said out loud).",
+    s3e: "This step answers: <strong>why can logarithms “make big numbers small”?</strong> Below is a measuring bench: the graph shows y = 2<sup>x</sup> with four points marked. Click through the three rulers; every law is computed live with Math.log and checked in three columns — the laws are measured, not memorised (proofs are not expanded on this page, and that is said out loud). For why the logarithm to base e is called “natural”, see <a href=\"../../calculus/what-is-eulers-number/#ch4\">What Is Euler's Number (e)?, chapter 4</a>.",
     s3r1: "Ruler 1 · Product → sum",
     s3r2: "Ruler 2 · Power → product",
     s3r3: "Ruler 3 · Change the ruler",
@@ -274,13 +275,14 @@ const STR = {
     "site.bl.23": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.24": "<a href=\"../sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.25": "<a href=\"../../arithmetic/place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../../arithmetic/place-value/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.26": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">its chapter 9</a>",
-    "site.bl.27": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.28": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.29": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.30": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.31": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.32": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a>"
+    "site.bl.26": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.27": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">its chapter 9</a>",
+    "site.bl.28": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.29": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.30": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.31": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.32": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.33": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch1\">its chapter 1</a>"
   }
 };
 

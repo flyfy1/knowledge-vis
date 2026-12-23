@@ -146,6 +146,7 @@
     <p class="sub" data-i18n-html="hero.sub">利息、衰变和转圈，<br>为什么都藏着同一个数？</p>
     <p class="lead" data-i18n-html="hero.lead"><strong>自然常数 e 约等于 2.71828，小数写不完，也不循环。</strong>一样东西从 1 开始，每一刻的增长速度都正好等于它此刻的大小，过一个单位时间，它就是 e。利息、细菌、凉茶、放射性都符合或大致符合“变化的快慢和现有的多少成正比”，所以算它们都会用到 e。把“变多”换成“变少”，得到衰变；把变化的方向转 90°，得到转圈，这就是欧拉公式。第 1 到第 5 章讲 e 是什么、怎么算，第 6 到第 9 章讲它在哪里冒出来、为什么，第 10 章讲还有什么不知道，第 11 章讲历史，最后给你三个问题，用来认出它。</p>
     <p class="note" data-i18n-html="hero.note">这篇由 AI 写成。模型里的数由本页代码现场算出，设定是我选的，会逐个说明。历史和测量数字在写作时打开过来源，列在文末；没有看到原始文献、只是转述的，会在正文或文末写明。你需要会用乘方，手边有个带 xʸ 键的手机计算器更好；虚数用到时会从头说。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-what-is-eulers-number-20261224" data-source-revision="17be78c0e7ce0602a3aba36e1f44ec734568b6ab" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：自然常数 e 是什么，有什么用？；复利和 e 有什么关系？；e 的 x 次方为什么特别？陡度等于高度；自然对数为什么叫“自然”？；e 的数值怎么算？1 + 1 + 1/2 + 1/6 + …；37% 法则：1/e 为什么总在概率里出现？；冷却、药物和放射性衰变：为什么是同一个方程？；欧拉公式和欧拉恒等式：e 的虚数次方是什么意思？；正态分布的钟形曲线里为什么也有 e？；e 是无理数还是超越数？e + π 呢？；e 是谁发现的，为什么叫 e？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: What is Euler's number, and what is e used for?; How does compound interest lead to e?; Why is e to the x special? Its slope equals its height; What is the natural logarithm (ln), and why “natural”?; How is e calculated? 1 + 1 + 1/2 + 1/6 + …; The 37% rule: why does 1/e keep turning up in probability?; Cooling, caffeine and radioactive decay: why is it one equation?; Euler's formula and Euler's identity: what does e to an imaginary power mean?; Why is e in the bell curve (normal distribution)?; Is e irrational or transcendental? And what about e + π?; Who discovered e, and why is it called e?.</span></p><p>claude-code-what-is-eulers-number-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/17be78c0e7ce0602a3aba36e1f44ec734568b6ab"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 17be78c0</a></p></details>
   </div>
 </header>
 
@@ -388,7 +389,7 @@
     <p data-i18n-html="ch7.p3">三件事，同一个式子，只是“什么在变少”和 k 不一样：</p>
     <ul>
       <li data-i18n-html="ch7.e1"><strong>茶比屋子热多少</strong>。k 取决于杯子、风和盖子。这叫牛顿冷却定律。有风吹着时它很准，静止空气里只是近似，下面的模型会比较。</li>
-      <li data-i18n-html="ch7.e2"><strong>身体里的咖啡因</strong>。欧洲食品安全局（EFSA）说，健康成年人平均约 4 小时减半，k = 0.693 ÷ 4 ≈ 0.173（每小时）。从下午 3 点体内的量算起，晚上 11 点还剩约 25%。各人差别很大，EFSA 给的范围是 2 到 8 小时，对应剩下 6% 到 50%。</li>
+      <li data-i18n-html="ch7.e2"><strong>身体里的咖啡因</strong>。欧洲食品安全局（EFSA）说，健康成年人平均约 4 小时减半，k = 0.693 ÷ 4 ≈ 0.173（每小时）。从下午 3 点体内的量算起，晚上 11 点还剩约 25%。各人差别很大，EFSA 给的范围是 2 到 8 小时，对应剩下 6% 到 50%。喝下去的咖啡因怎么散掉，见<a href="../../../food/drinks/how-coffee-and-tea-extract/#ch9">《咖啡和茶是怎么泡出味道的》第 9 章</a>。</li>
       <li data-i18n-html="ch7.e3"><strong>碘-131</strong>。8.02 天减半，k ≈ 0.0864（每天），30 天后剩 7.5%。</li>
     </ul>
     <p data-i18n-html="ch7.p4">为什么会成比例？原子核互不商量，每个核在下一秒衰变的机会都一样，所以核越多，每秒衰变得越多（见<a href="../../../physics/modern/how-a-reactor-stays-critical/#ch1">衰变与半衰期</a>）。药的情形是，许多药每小时被清掉的是“现有的几分之几”（见<a href="../../../biology/body/body-in-balance/#ch2">药物的半衰期</a>）。</p>
@@ -544,23 +545,27 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../biology/ecology/logistic-growth/">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href="../../../biology/ecology/logistic-growth/#step1">该课第 1 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../investment/rates/compound-interest/">复利与贴现 · 时间是钱的形状</a>：<a href="../../../investment/rates/compound-interest/#step1">该课第 1 步</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../algebra/complex-numbers/">复数 · 平面上的旋转</a>：<a href="../../algebra/complex-numbers/#step3">该课第 3 步</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a>：<a href="../../algebra/exponents-logarithms/#step3">该课第 3 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../taylor-series/">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href="../taylor-series/#step0">该课第 0 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../../../probability/stochastic/poisson-process/#step2">该课第 2 步</a> → <a href="#ch6">本页第 6 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../investment/rates/compound-interest/">复利与贴现 · 时间是钱的形状</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/limits-epsilon/">极限与 ε–δ · 你说多近，我就能多近</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../taylor-series/">泰勒级数（泰勒展开）：公式、常用展开式与误差</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/derivative/">导数 · 把平均压成此刻</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/exponents-logarithms/">指数与对数 · 翻倍与逆问</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/integral/">定积分 · 把小条加回整体</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/counting-permutations/">排列与组合 · 数清楚有多少种</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../biology/body/body-in-balance/">身体是怎么稳住的</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/complex-numbers/">复数 · 平面上的旋转</a></li>
-      <li data-i18n-html="site.rel.13"><a href="../../geometry/trigonometry/">单位圆：sin、cos、tan 的定义、数值表与图像</a></li>
-      <li data-i18n-html="site.rel.14"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.15"><a href="../../../variants/claude-code/real-number-line/">实数与数轴 · √2 落在哪一点</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/limits-epsilon/">极限与 ε–δ · 你说多近，我就能多近</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/derivative/">导数 · 把平均压成此刻</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/integral/">定积分 · 把小条加回整体</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/counting-permutations/">排列与组合 · 数清楚有多少种</a></li>
+      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../biology/body/body-in-balance/">身体是怎么稳住的</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../geometry/trigonometry/">单位圆：sin、cos、tan 的定义、数值表与图像</a></li>
+      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
+      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/real-number-line/">实数与数轴 · √2 落在哪一点</a></li>
     </ul>
   </div>
 </section>
@@ -568,10 +573,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>写作时打开过：雅各布·伯努利，《教师学报》1690 年第 222 页影印件（见 Bill McCallum 的文章）；欧拉，《无穷小分析引论》1748 年第 7、8 章（Ian Bruce 英译，第 122 节另看了原书影印件）；Euler Archive 的 E15、E71、E853 条目；棣莫弗 1733 年结果的英文版（约克大学）；弗格森，“Who Solved the Secretary Problem?”，《Statistical Science》1989；MacTutor 的“The number e”、Jeff Miller 的数学符号史；美国环保署的碘-131 页；欧洲食品安全局 2015 年的咖啡因说明（EFSA explains risk assessment: Caffeine）；schoolphysics.co.uk 的冷却一节；安德鲁·萨瑟兰的 Lean 检查页（2026 年 12 月 19 日更新）、OpenAI 数学库里的手稿和更新记录、《科学美国人》2026 年 12 月 12 日和《Quanta》12 月 17 日的报道。英文维基百科：e、e 的无理性、欧拉公式、欧拉恒等式、牛顿冷却定律、沙努埃尔猜想；傅里叶的证明、欧拉 1737 年证明的内容、科茨、埃尔米特、威尔逊的说法、关于小数各占十分之一的猜想依据它们。</p><p><strong>模型。</strong>第 2 章：正确值用 exp(n × ln(1 + 1/n)) 计算，其中 ln(1 + 1/n) 用不把小数加到 1 上的算法；计算器一栏是浏览器的双精度乘方，“10 位”是先把 1 + 1/n 舍入到 10 位有效数字。第 3 章：陡度是 (bˣ⁺ʰ − bˣ) ÷ h。第 6 章：随机数有固定种子，刷新后结果相同。第 7 章：剩余量 y 满足 dy/dt = −k yᵖ，p 取 1、1.25 或 0，k 由两次读数定。第 8 章：从 1 开始，连乘 n 次 (1 + (a + bi)/n)。茶、酵母和 100% 的利率是我编的例子。</p><p>由 Claude Code（claude-opus-5-6）写成。图和模型都是为本页制作的。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
+<script src="models.js?v=20261224b"></script>
+<script src="copy.zh.js?v=20261224b"></script>
+<script src="copy.en.js?v=20261224b" onerror="void 0"></script>
+<script src="app.js?v=20261224b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

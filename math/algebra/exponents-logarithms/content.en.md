@@ -116,7 +116,7 @@ nav3: 3 Three Rulers
 
 Step 3 · The Laws of Logarithms {#s3k .step-kicker i18n=text}
 
-This step answers: **why can logarithms “make big numbers small”?** Below is a measuring bench: the graph shows y = 2<sup>x</sup> with four points marked. Click through the three rulers; every law is computed live with Math.log and checked in three columns — the laws are measured, not memorised (proofs are not expanded on this page, and that is said out loud). {#s3e .explain}
+This step answers: **why can logarithms “make big numbers small”?** Below is a measuring bench: the graph shows y = 2<sup>x</sup> with four points marked. Click through the three rulers; every law is computed live with Math.log and checked in three columns — the laws are measured, not memorised (proofs are not expanded on this page, and that is said out loud). For why the logarithm to base e is called “natural”, see [[what-is-eulers-number#ch4|What Is Euler's Number (e)?, chapter 4]]. {#s3e .explain}
 
 ::: html step3-1
 s3r1: Ruler 1 · Product → sum

@@ -1769,6 +1769,18 @@ chapters.push(
   ['第六次大灭绝', 'sixth mass extinction', DINO + '#ch10'],
   ['德干火山', 'Deccan Traps', DINO + '#ch11'],
 );
+// what-is-eulers-number (2026-12-24, math/calculus).
+const EULER = 'math/calculus/what-is-eulers-number/';
+chapters.push(
+  ['连续复利的极限', 'value of e', EULER + '#ch2'],
+  ['e 是什么', 'number e', EULER + '#ch2'],
+  ['e的x次方的导数', 'derivative of e^x', EULER + '#ch3'],
+  ['自然对数', 'natural logarithm', EULER + '#ch4'],
+  ['37%法则', 'secretary problem', EULER + '#ch6'],
+  ['牛顿冷却定律', 'newton\'s law of cooling', EULER + '#ch7'],
+  ['欧拉恒等式', 'euler\'s identity', EULER + '#ch8'],
+  ['超越数', 'is e irrational', EULER + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1960,6 +1972,11 @@ for (const q of ['蒙太奇是什么', 'film editing']) {
 for (const q of ['恐龙是怎么灭绝的', 'what killed the dinosaurs']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === DINO, `"${q}" opens the page ${DINO} itself (got ${hit && hit.href})`);
+}
+// what-is-eulers-number: the question of the whole page opens the page itself.
+for (const q of ['自然常数', '自然常数 e', 'euler\'s number', '自然常数 e 是怎么来的', 'what is euler\'s number']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === EULER, `"${q}" opens the page ${EULER} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

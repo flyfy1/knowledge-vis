@@ -58,6 +58,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch7.e2",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch7.p4",
    "to": "how-a-reactor-stays-critical",
    "anchor": "ch1"
@@ -113,20 +118,70 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "compound-interest",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "complex-numbers",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "compound-interest",
   "limits-epsilon",
-  "taylor-series",
   "derivative",
-  "exponents-logarithms",
   "integral",
-  "poisson-process",
   "counting-permutations",
   "expected-value",
   "how-a-reactor-stays-critical",
   "body-in-balance",
-  "complex-numbers",
   "trigonometry",
   "fourier",
   "real-number-line"
