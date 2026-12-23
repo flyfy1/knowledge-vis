@@ -38,6 +38,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.limit",
+   "to": "how-evolution-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch3.p2",
    "to": "kinetic-theory",
    "anchor": null
@@ -124,6 +129,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "noise-into-pictures",
    "links": [

@@ -1170,6 +1170,41 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-caused-the-great-depression (2026-12-23, history/economy).
+const SLUMP = 'history/economy/what-caused-the-great-depression/';
+chapters.push(
+  ['1929年股市崩盘', 'stock market crash of 1929', SLUMP + '#ch2'],
+  ['大萧条银行倒闭', 'bank failures 1930s', SLUMP + '#ch3'],
+  ['金本位', 'gold standard', SLUMP + '#ch5'],
+  ['银本位', 'silver purchase act', SLUMP + '#ch8'],
+  ['斯穆特霍利关税法', 'smoot-hawley', SLUMP + '#ch9'],
+  ['新政有没有结束大萧条', 'what ended the great depression', SLUMP + '#ch10'],
+);
+// how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
+const EVO = 'biology/ecology/how-evolution-works/';
+chapters.push(
+  ['突变是随机的吗', 'are mutations random', EVO + '#ch2'],
+  ['选择系数', 'fixation probability', EVO + '#ch3'],
+  ['遗传漂变', 'genetic drift', EVO + '#ch4'],
+  ['新物种是怎么产生的', 'what is speciation', EVO + '#ch5'],
+  ['人是猴子变的吗', 'did humans evolve from monkeys', EVO + '#ch6'],
+  ['眼睛是怎么进化来的', 'how did the eye evolve', EVO + '#ch7'],
+);
+for (const q of ['自然选择', 'natural selection', '适者生存', 'peppered moth']) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith('biology/ecology/natural-selection/'), `"${q}" opens natural-selection (got ${hit && hit.href})`);
+}
+// what-the-black-death-changed (2026-12-23, history/economy).
+const PLAGUE = 'history/economy/what-the-black-death-changed/';
+chapters.push(
+  ['鼠疫是怎么传播的', 'bubonic vs pneumonic plague', PLAGUE + '#ch2'],
+  ['黑死病死了多少人', 'black death mortality rate', PLAGUE + '#ch4'],
+  ['劳动力短缺为什么涨工资', 'effects of the black death on europe', PLAGUE + '#ch6'],
+  ['劳工条例', 'statute of labourers 1351', PLAGUE + '#ch7'],
+  ['黑死病终结了封建制度吗', 'second serfdom', PLAGUE + '#ch8'],
+  ['瘟疫与替罪羊', 'why were jews blamed for the black death', PLAGUE + '#ch9'],
+  ['黑死病起源', 'erap2 black death', PLAGUE + '#ch11'],
+);
 // how-an-engine-moves-a-car (2026-12-23, tech/vehicles).
 const CAR = 'tech/vehicles/how-an-engine-moves-a-car/';
 chapters.push(

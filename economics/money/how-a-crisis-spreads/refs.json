@@ -68,6 +68,11 @@
    "anchor": null
   },
   {
+   "from": "ch7.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch9.p2",
    "to": "what-the-yield-curve-says",
    "anchor": "ch10"
@@ -154,6 +159,15 @@
     {
      "from": "ch4",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   },

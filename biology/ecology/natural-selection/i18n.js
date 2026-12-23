@@ -35,7 +35,7 @@ const STR={
     r3: "第 {g} 代：树皮 b = {b}，深色蛾比例 {p}%；树皮在第 {bu} 代升过 0.5、第 {bd} 代降到 0.5 以下；深色蛾比例在第 {up} 代升过 50%、第 {dn} 代降到 50% 以下。",
     s4t: "偶然 vs 选择：小种群里，没有选择也会“漂变”",
     nav4: "4 偶然 vs 选择",
-    s4e: "这一步要回答：颜色比例的变化一定是选择造成的吗？不一定。每代从上一代随机抽 N 个后代，即使两种颜色同样适应（没有选择，起始各 50%），比例也会随机涨落，这叫<strong>遗传漂变</strong>；种群越小，涨落越大，甚至一种颜色会完全消失（<strong>固定</strong>）。单代抽样的方差是 p(1 − p)/N。图中是 5 个互相独立的种群 100 代的轨迹。读数用 40 个重复统计第 100 代时比例的标准差，并与理论值对比。",
+    s4e: "这一步要回答：颜色比例的变化一定是选择造成的吗？不一定。每代从上一代随机抽 N 个后代，即使两种颜色同样适应（没有选择，起始各 50%），比例也会随机涨落，这叫<strong>遗传漂变</strong>；种群越小，涨落越大，甚至一种颜色会完全消失（<strong>固定</strong>）。单代抽样的方差是 p(1 − p)/N。图中是 5 个互相独立的种群 100 代的轨迹。读数用 40 个重复统计第 100 代时比例的标准差，并与理论值对比。有人在一百多瓶果蝇里真的数过这种漂变，见<a href=\"../how-evolution-works/#ch4\">《进化是怎么发生的》第 4 章</a>。",
     s4o: "把 N 从 10 增大到 1000：轨迹从剧烈乱窜到几乎一条水平线；统计里“已固定”的个数减少；点“再随机跑 5 个群体”换一批轨迹，比较。",
     lLogN: "种群大小 N = 10^x",
     bNewPops: "再随机跑 5 个群体",
@@ -61,10 +61,11 @@ const STR={
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-evolution-works/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
@@ -101,7 +102,7 @@ const STR={
     r3: "Generation {g}: bark b = {b}, dark share {p}%; the bark rises past 0.5 at generation {bu} and falls below it at {bd}; the dark share rises past 50% at generation {up} and falls below it at {dn}.",
     s4t: "Chance vs selection: in small populations the ratio drifts even with no selection",
     nav4: "4 Chance vs selection",
-    s4e: "This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is <strong>genetic drift</strong>; the smaller the population the larger the fluctuation, and one colour can vanish altogether (<strong>fixation</strong>). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory.",
+    s4e: "This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is <strong>genetic drift</strong>; the smaller the population the larger the fluctuation, and one colour can vanish altogether (<strong>fixation</strong>). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. Someone has counted this drift in bottles of real fruit flies; see <a href=\"../how-evolution-works/#ch4\">How Evolution Works, chapter 4</a>.",
     s4o: "Increase N from 10 to 1000: the paths go from wild to almost flat; the number \"fixed\" in the statistics falls; press \"run 5 new random populations\" for a fresh batch and compare.",
     lLogN: "Population size N = 10^x",
     bNewPops: "Run 5 new random populations",
@@ -127,10 +128,11 @@ const STR={
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-evolution-works/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

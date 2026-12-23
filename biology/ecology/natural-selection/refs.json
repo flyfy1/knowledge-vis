@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "how-the-immune-system-decides",
    "anchor": "ch6"
+  },
+  {
+   "from": "s4e",
+   "to": "how-evolution-works",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -20,6 +25,23 @@
     {
      "from": "ch8",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step4"
     }
    ]
   },

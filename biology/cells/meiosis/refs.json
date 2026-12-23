@@ -1,8 +1,24 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "meiosis",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

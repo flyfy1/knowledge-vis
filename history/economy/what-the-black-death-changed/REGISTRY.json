@@ -1,0 +1,233 @@
+{
+  "slug": "what-the-black-death-changed",
+  "path": "history/economy/what-the-black-death-changed/",
+  "category": "history",
+  "subtopic": "economy",
+  "subtopicName": {
+    "zh": "经济史",
+    "en": "Economic History"
+  },
+  "stage": "senior",
+  "title": {
+    "zh": "黑死病是怎么传播、怎么结束的，改变了欧洲什么",
+    "en": "The Black Death: How It Spread, How It Ended and What It Changed"
+  },
+  "desc": {
+    "zh": "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。",
+    "en": "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records."
+  },
+  "tags": {
+    "zh": [
+      "黑死病",
+      "鼠疫",
+      "中世纪",
+      "劳工法",
+      "农奴制",
+      "古 DNA"
+    ],
+    "en": [
+      "Black Death",
+      "plague",
+      "Middle Ages",
+      "Statute of Labourers",
+      "serfdom",
+      "ancient DNA"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "plague-transmission-routes",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "鼠疫的三条传播途径",
+        "en": "How Plague Spreads: Rats, Fleas and Lungs"
+      },
+      "desc": {
+        "zh": "老鼠和鼠蚤、人自己的跳蚤和虱子、肺里的飞沫，各留下不同的死亡曲线；1348 年各占多少没有定论。",
+        "en": "Rats and their fleas, people's own fleas and lice, and droplets from the lungs each leave a different curve of deaths; their shares in 1348 are unsettled."
+      },
+      "aliases": {
+        "zh": [
+          "黑死病是怎么传播的",
+          "鼠疫是怎么传播的",
+          "黑死病和老鼠",
+          "腺鼠疫和肺鼠疫的区别"
+        ],
+        "en": [
+          "how did the black death spread",
+          "bubonic plague transmission",
+          "did rats cause the black death",
+          "bubonic vs pneumonic plague"
+        ]
+      },
+      "relatedPages": [
+        "public-health"
+      ]
+    },
+    {
+      "id": "medieval-mortality-estimates",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "黑死病死了多少人",
+        "en": "How Many People Died in the Black Death"
+      },
+      "desc": {
+        "zh": "三成到六成，按约 8000 万人口算是约 2400 万到 5000 万：人口底数、有记录处的死亡率和没有记录处的死亡率相乘的结果。",
+        "en": "Three to six in ten, or 24 to 50 million out of about 80 million: the product of a guessed population, recorded death rates and unrecorded ones."
+      },
+      "aliases": {
+        "zh": [
+          "黑死病死了多少人",
+          "黑死病死亡率",
+          "黑死病死亡人数"
+        ],
+        "en": [
+          "how many people died in the black death",
+          "black death death toll",
+          "black death mortality rate"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "labour-scarcity-real-wages",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "人少了，工资为什么涨",
+        "en": "Labour Scarcity and Real Wages"
+      },
+      "desc": {
+        "zh": "土地还在、人少了，每个人的劳动更值钱；反复发作才让高工资维持一百年。",
+        "en": "Land stays while people are fewer, so labour is worth more; repeated epidemics kept wages high for a century."
+      },
+      "aliases": {
+        "zh": [
+          "黑死病对欧洲的影响",
+          "劳动力短缺为什么涨工资",
+          "中世纪的实际工资"
+        ],
+        "en": [
+          "effects of the black death on europe",
+          "labour shortage after the black death",
+          "medieval real wages"
+        ]
+      },
+      "relatedPages": [
+        "why-the-industrial-revolution-started-in-britain",
+        "supply-demand",
+        "where-wages-come-from"
+      ]
+    },
+    {
+      "id": "statute-of-labourers",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "《劳工法》：用法律压工资",
+        "en": "The Statute of Labourers: Capping Wages by Law"
+      },
+      "desc": {
+        "zh": "1349 和 1351 年英格兰把工资定在瘟疫前；差价越大，绕开法律的人越多。",
+        "en": "In 1349 and 1351 England fixed wages at pre-plague rates; the wider the gap, the more people went round the law."
+      },
+      "aliases": {
+        "zh": [
+          "英国劳工法 1351",
+          "劳工条例",
+          "限制工资的法律"
+        ],
+        "en": [
+          "statute of labourers 1351",
+          "ordinance of labourers",
+          "medieval wage controls"
+        ]
+      },
+      "relatedPages": [
+        "where-taxes-fall"
+      ]
+    },
+    {
+      "id": "second-serfdom-divergence",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "黑死病与农奴制：西欧瓦解，东欧加强",
+        "en": "The Black Death and Serfdom: Two Paths"
+      },
+      "desc": {
+        "zh": "劳动稀缺既让农民更值钱，也让领主更想强迫；结果取决于农民有没有出路。",
+        "en": "Scarce labour raises peasants' worth and lords' wish to coerce; the outcome depends on whether peasants can leave."
+      },
+      "aliases": {
+        "zh": [
+          "黑死病终结了封建制度吗",
+          "再版农奴制",
+          "农奴制为什么瓦解"
+        ],
+        "en": [
+          "how did the black death end feudalism",
+          "second serfdom",
+          "why did serfdom end"
+        ]
+      },
+      "relatedPages": [
+        "why-some-countries-got-rich",
+        "how-small-choices-become-big-patterns"
+      ]
+    },
+    {
+      "id": "epidemic-scapegoating",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "瘟疫与替罪羊",
+        "en": "Epidemics and Scapegoats"
+      },
+      "desc": {
+        "zh": "1348 到 1351 年，犹太社区因投毒谣言遭屠杀和驱逐；在斯特拉斯堡，屠杀先于瘟疫。",
+        "en": "In 1348–51 Jewish communities were killed or expelled over a false rumour of poisoning; in Strasbourg the massacre came before the plague."
+      },
+      "aliases": {
+        "zh": [
+          "黑死病时期迫害犹太人",
+          "瘟疫与替罪羊"
+        ],
+        "en": [
+          "persecution of jews during the black death",
+          "why were jews blamed for the black death",
+          "strasbourg massacre 1349",
+          "scapegoating in epidemics"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "plague-history-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "古 DNA 与黑死病：前沿与争论（2026）",
+        "en": "Ancient DNA and the Black Death: Open Questions (2026)"
+      },
+      "desc": {
+        "zh": "病原体和 1338 年的祖先菌株已经清楚；路线、宿主和是否改变人类基因仍有争论。",
+        "en": "The germ and its 1338 ancestor are clear; the route, the reservoirs and any effect on human genes are still disputed."
+      },
+      "aliases": {
+        "zh": [
+          "鼠疫古DNA",
+          "黑死病起源",
+          "ERAP2 基因"
+        ],
+        "en": [
+          "ancient dna plague",
+          "origin of the black death",
+          "erap2 black death"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    }
+  ]
+}

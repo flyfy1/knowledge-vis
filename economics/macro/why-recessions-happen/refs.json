@@ -93,6 +93,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p1",
    "to": "can-a-country-go-bankrupt",
    "anchor": "ch8"
@@ -180,6 +185,19 @@
     },
     {
      "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
+    },
+    {
+     "from": "ch4",
      "to": "ch1"
     }
    ]

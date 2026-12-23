@@ -1,0 +1,20 @@
+<figure class="lab" id="lab6">
+  <h3 data-i18n="ch6.model.title"></h3>
+  <p class="how" data-i18n="ch6.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch6.ctl.l"></span><input type="range" id="c6L" min="0" max="5" step="1" value="3"><output id="c6Lo" for="c6L"></output></label>
+    <label class="rng"><span data-i18n="ch6.ctl.mu"></span><input type="range" id="c6Mu" min="0.01" max="0.5" step="0.01" value="0.05"><output id="c6Muo" for="c6Mu"></output></label>
+    <div class="seg" role="group" data-i18n-aria="ch6.ctl.m"><span class="lbl" data-i18n="ch6.ctl.m"></span><label><input type="radio" name="c6m" value="nj" checked><span data-i18n="ch6.ctl.nj"></span></label><label><input type="radio" name="c6m" value="upgma"><span data-i18n="ch6.ctl.upgma"></span></label></div>
+    <label class="chk"><input type="checkbox" id="c6F"><span data-i18n="ch6.ctl.f"></span></label>
+  </div>
+  <div class="btns" id="c6Split"></div>
+  <div class="btns"><button type="button" class="btn" id="c6Pass" data-i18n="ch6.btn.pass"></button><button type="button" class="btn" id="c6Reset" data-i18n="ch6.btn.reset"></button><button type="button" class="btn" id="c6Demo" data-i18n="ch6.btn.demo"></button><button type="button" class="btn" id="c6Seed" data-i18n="ch6.btn.seed"></button></div>
+  <canvas class="cv pair" id="c6Cv" role="img" data-i18n-aria="ch6.cv.aria"></canvas>
+  <canvas class="cv strip" id="c6Str" role="img" data-i18n-aria="ch6.cv.aria2"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch6.read.r"></span><b id="c6R" class="n"></b></div>
+    <div><span data-i18n="ch6.read.a"></span><b id="c6A" class="g"></b></div>
+    <div><span data-i18n="ch6.read.t"></span><b id="c6T" class="c"></b></div>
+  </div>
+  <p class="say" id="c6Say" aria-live="polite"></p>
+</figure>

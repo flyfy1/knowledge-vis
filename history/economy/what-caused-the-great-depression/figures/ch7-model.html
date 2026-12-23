@@ -1,0 +1,19 @@
+<figure class="lab" id="lab7">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch7.ctl.year"></span><input type="range" id="c7Y" min="1930" max="1938" step="1" value="1935"><output id="c7Yo" for="c7Y"></output></label>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch7.ctl.cut"><span class="lbl" data-i18n="ch7.ctl.cut"></span>
+      <label><input type="radio" name="c7cut" value="1931"><span data-i18n="ch7.ctl.c31"></span></label>
+      <label><input type="radio" name="c7cut" value="1933" checked><span data-i18n="ch7.ctl.c33"></span></label>
+    </div>
+  </div>
+  <canvas class="cv rows" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch7.read.e"></span><b id="c7E" class="g"></b></div>
+    <div><span data-i18n="ch7.read.l"></span><b id="c7L" class="c"></b></div>
+    <div><span data-i18n="ch7.read.gap"></span><b id="c7G" class="n"></b></div>
+    <div><span data-i18n="ch7.read.p"></span><b id="c7P" class="r"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>

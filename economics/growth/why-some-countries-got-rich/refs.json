@@ -98,6 +98,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch9.p1",
    "to": "scarcity-moves",
    "anchor": "c11"
@@ -160,6 +165,15 @@
     {
      "from": "ch3",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
     }
    ]
   },

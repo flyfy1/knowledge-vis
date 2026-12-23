@@ -388,7 +388,7 @@ How a country's own rate is set (reserves, the rate corridor, the Taylor rule, a
 
 The triangle is also contested. Rey (2013) argues that in a "global financial cycle" driven by US interest rates and global risk appetite, even a country with a floating exchange rate and free capital finds it hard to set its rates fully independently: the trilemma is in effect a "dilemma", in which an independent monetary policy requires managing capital flows. Other studies (for example Obstfeld, Ostry and Qureshi 2019) find that floating exchange rates still cushion external shocks noticeably. Both views have data behind them; the disagreement is about how much cushioning counts as independence.
 
-In the model the exchange rate is determined by UIP alone: there is no overshooting from sticky prices and no risk premium. The half-and-half split under "managed float" is set for illustration, not as an estimate of the People's Bank of China's behaviour. {.take}
+In the model the exchange rate is determined by UIP alone: there is no overshooting from sticky prices and no risk premium. The half-and-half split under "managed float" is set for illustration, not as an estimate of the People's Bank of China's behaviour. For how countries on gold faced this choice in the 1930s, see [[what-caused-the-great-depression#ch7|What Caused the Great Depression?, chapter 7]]. {.take}
 
 ## Using reserves to defend a fixed exchange rate {#ch8}
 

@@ -42,7 +42,7 @@ const STR={
     nextNone: "尚未开始",
     s4t: "突变：改一个字母，蛋白质会怎样？",
     nav4: "4 突变",
-    s4e: "这一步要回答：DNA 上的小变化会让蛋白质变成什么样？在 mRNA 上选一个位置：<strong>替换</strong>一个碱基；或<strong>删除</strong>、<strong>插入</strong>一个碱基。结果有几类：<strong>同义突变</strong>（密码子变了但氨基酸没变）、<strong>错义突变</strong>（换了一个氨基酸）、<strong>无义突变</strong>（变成终止密码子，肽链提前结束）、<strong>移码突变</strong>（插入或删除 1–2 个碱基，后面所有密码子的分组都错位）。页面把改后的 mRNA 重新翻译，与原蛋白质比对后自动判类。基因按第 3 步的选择（可在此切换）。",
+    s4e: "这一步要回答：DNA 上的小变化会让蛋白质变成什么样？在 mRNA 上选一个位置：<strong>替换</strong>一个碱基；或<strong>删除</strong>、<strong>插入</strong>一个碱基。结果有几类：<strong>同义突变</strong>（密码子变了但氨基酸没变）、<strong>错义突变</strong>（换了一个氨基酸）、<strong>无义突变</strong>（变成终止密码子，肽链提前结束）、<strong>移码突变</strong>（插入或删除 1–2 个碱基，后面所有密码子的分组都错位）。页面把改后的 mRNA 重新翻译，与原蛋白质比对后自动判类。基因按第 3 步的选择（可在此切换）。这样的新突变每个人身上大约有多少、会不会应需要而来，见<a href=\"../../ecology/how-evolution-works/#ch2\">《进化是怎么发生的》第 2 章</a>。",
     s4o: "以基因 1 为例试一试：把第 6 位改成任意碱基（GCU→GCx 都是丙氨酸 Ala，同义）；把第 4 位改成 C（GCU→CCU，Ala 变 Pro，错义）；把第 9 位改成 A（UAC→UAA，出现终止密码子，无义）；删除一个碱基（移码）。点重置恢复。",
     subA: "把此位置改成 A",
     subU: "把此位置改成 U",
@@ -83,8 +83,9 @@ const STR={
     "site.crumb.cat": "生物",
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "DNA Replication and Translation · A Zipper, a Copy and an Assembly Line",
@@ -128,7 +129,7 @@ const STR={
     nextNone: "not started",
     s4t: "Mutations: change one letter, what happens to the protein?",
     nav4: "4 Mutations",
-    s4e: "This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and <strong>substitute</strong> a base, or <strong>delete</strong> or <strong>insert</strong> one. The outcomes fall in classes: <strong>silent</strong> (the codon changes but the amino acid does not), <strong>missense</strong> (a different amino acid), <strong>nonsense</strong> (a stop codon appears and the chain ends early) and <strong>frameshift</strong> (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here).",
+    s4e: "This step answers: what do small changes in DNA do to the protein? Pick a position on the mRNA and <strong>substitute</strong> a base, or <strong>delete</strong> or <strong>insert</strong> one. The outcomes fall in classes: <strong>silent</strong> (the codon changes but the amino acid does not), <strong>missense</strong> (a different amino acid), <strong>nonsense</strong> (a stop codon appears and the chain ends early) and <strong>frameshift</strong> (inserting or deleting 1–2 bases shifts the grouping of every codon after it). The page re-translates the changed mRNA and compares it with the original protein to name the class. The gene is the one picked in step 3 (you can switch it here). For how many new mutations each of us carries, and whether they come when needed, see <a href=\"../../ecology/how-evolution-works/#ch2\">How Evolution Works, chapter 2</a>.",
     s4o: "With gene 1, try: change position 6 to any base (GCU→GCx is always alanine, Ala: silent); change position 4 to C (GCU→CCU, Ala becomes Pro: missense); change position 9 to A (UAC→UAA, a stop codon appears: nonsense); delete a base (frameshift). Press reset to restore.",
     subA: "Change this position to A",
     subU: "Change this position to U",
@@ -169,8 +170,9 @@ const STR={
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 
