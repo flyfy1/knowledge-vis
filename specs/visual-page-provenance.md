@@ -176,5 +176,8 @@ How the lineage is recorded, so later promotions do the same:
 - When present on a template page's provenance record, `provenanceLabel()` emits `data-model="…"` /
   `data-thinking="…"` on `<details class="page-provenance">` and renders a localized summary paragraph
   (`模型：… · 思考深度：…` / `Model: … · Thinking: …`).
+- A converted lesson with its own `legacyLayout.label` in `page.json` does not use `provenanceLabel()`. Before its record gets
+  `model` / `thinking`, put `data-model="{{model}}"`, `data-thinking="{{thinking}}"` and the same summary paragraph in that
+  label (example: `signal/systems/frequency-response/page.json`, 2026-12-23), or the core check stops every deploy.
 - `tests/page-provenance-core.cjs` enforces that whenever `p.model` or `p.thinking` is present in `page-provenance.json`,
   the matching attribute and value appear in the page's static `<details class="page-provenance">` block.

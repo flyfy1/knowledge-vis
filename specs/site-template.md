@@ -264,7 +264,8 @@ content to render but missing from the frame fails.
   `--no-prefill` fills exactly these, so the round trip is byte for byte; the normal build pre-fills every empty element
   (§8) anyway;
 - `label`: the hand-written shape of the provenance label with `{{developer}}`, `{{edition}}`, `{{sourceRevision}}`,
-  `{{short}}`, `{{scope.zh}}`, `{{scope.en}}`, `{{kind.zh}}`, `{{kind.en}}`; the values come from `page-provenance.json`,
+  `{{short}}`, `{{scope.zh}}`, `{{scope.en}}`, `{{kind.zh}}`, `{{kind.en}}`, `{{model}}`, `{{thinking}}`; the values come
+  from `page-provenance.json`,
   so a repoint is an edit there plus a rebuild. Without `label` the standard label (§8) renders.
 
 **i18n.js.** Generated: a GENERATED comment, then `i18n.shell.js` with the table in place of the marker, written as
