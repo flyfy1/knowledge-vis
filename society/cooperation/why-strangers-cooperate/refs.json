@@ -1,0 +1,117 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-strangers-cooperate",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "prisoners-dilemma",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "prisoners-dilemma",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "scarcity-moves",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-we-go-along",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "externalities",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "scarcity-moves",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "scarcity-moves",
+   "anchor": "c10"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "how-to-read-a-medical-study",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p2",
+   "to": "mechanism-design",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "prisoners-dilemma",
+  "game-theory",
+  "how-small-choices-become-big-patterns",
+  "when-buyers-cant-see-quality",
+  "why-we-go-along",
+  "scarcity-moves",
+  "mechanism-design",
+  "externalities",
+  "logistic-growth"
+ ],
+ "bindings": [
+  "ch2.stay",
+  "ch2.cheat",
+  "ch2.half",
+  "ch2.lowS",
+  "ch2.lowC",
+  "ch3.tft",
+  "ch3.gra",
+  "ch3.graT",
+  "ch3.dow",
+  "ch4.self",
+  "ch4.long",
+  "ch4.gself",
+  "ch4.r0",
+  "ch4.r1",
+  "ch4.exA",
+  "ch4.exB",
+  "ch4.exS",
+  "ch6.all",
+  "ch6.none",
+  "ch6.ride",
+  "ch6.alone",
+  "ch6.a",
+  "ch6.b",
+  "ch7.tip",
+  "ch7.w10",
+  "ch7.n10",
+  "ch7.w50",
+  "ch7.n50",
+  "ch7.back",
+  "ch7.backF",
+  "ch7.backS",
+  "ch8.need"
+ ]
+}
