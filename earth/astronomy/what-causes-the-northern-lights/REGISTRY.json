@@ -1,0 +1,66 @@
+{
+  "slug": "what-causes-the-northern-lights",
+  "path": "earth/astronomy/what-causes-the-northern-lights/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": { "zh": "极光是怎么形成的，太阳风暴有多危险", "en": "What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field" },
+  "desc": { "zh": "太阳风把地球磁场拉出一条长尾巴，尾巴松手时把电子推进高空，空气就亮了。六个能动手的模型，讲清极光的颜色、位置和预报，以及太阳风暴对电网、卫星和导航的影响。", "en": "The solar wind stretches Earth's magnetic field into a tail. When the tail lets go, electrons rush down and make the air glow. Six models you can run yourself." },
+  "tags": [
+    { "zh": "极光", "en": "Aurora" },
+    { "zh": "太阳风暴", "en": "Solar Storms" },
+    { "zh": "天文", "en": "Astronomy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "auroral-emission-lines", "anchor": "#ch2",
+      "title": { "zh": "极光的颜色：谁来得及发光", "en": "The colours of the aurora: which atoms get to shine" },
+      "desc": { "zh": "电子撞上氧和氮，它们等一会儿才发光。红光要等一两分钟，只能在空气极稀的高处；绿光约 1 秒，多在 115 公里上下；最猛时底下露紫边。", "en": "Electrons excite oxygen and nitrogen, which wait before they shine. Red waits minutes and needs very thin air; green takes a second and peaks near 115 km; a purple hem shows in the strongest displays." },
+      "aliases": { "zh": ["极光", "极光是怎么形成的", "北极光", "南极光", "极光为什么有不同颜色", "极光为什么是绿色的"], "en": ["aurora", "aurora borealis", "northern lights", "what causes the northern lights", "why are the northern lights green", "aurora colors"] },
+      "relatedPages": ["atomic-structure", "blackbody-radiation"]
+    },
+    {
+      "id": "magnetosphere-mirror", "anchor": "#ch4",
+      "title": { "zh": "磁层与磁镜：为什么不会直接灌进来", "en": "The magnetosphere and the magnetic mirror" },
+      "desc": { "zh": "地球磁场在外面挡开太阳风，在里面把带电粒子弹回去：越近磁极磁场越密，每一千个电子只有约一个能落进大气。", "en": "Earth's field deflects the solar wind outside and reflects charged particles inside. Near the poles it tightens, so only about one electron in a thousand reaches the air." },
+      "aliases": { "zh": ["磁层", "地球磁层", "磁镜", "损失锥", "地球磁场怎样保护我们"], "en": ["magnetosphere", "Earth's magnetosphere", "magnetic mirror", "loss cone", "how does Earth's magnetic field protect us"] },
+      "relatedPages": ["magnetic-force", "why-fusion-is-hard", "magnets"]
+    },
+    {
+      "id": "magnetotail-substorm", "anchor": "#ch5",
+      "title": { "zh": "磁尾与亚暴：攒够了才放", "en": "The magnetic tail and substorms: load, then release" },
+      "desc": { "zh": "磁场朝南的太阳风把能量存进地球背后的磁尾。磁力线断开重连，能量突然放出，电子被推回地球，极光爆发。", "en": "A solar wind with a southward field loads energy into the tail behind Earth. When field lines reconnect it is released at once, and electrons are driven back to light the aurora." },
+      "aliases": { "zh": ["磁尾", "磁重联", "亚暴", "磁层亚暴", "极光爆发"], "en": ["magnetotail", "magnetic reconnection", "auroral substorm", "magnetospheric substorm"] },
+      "relatedPages": ["magnetic-force"]
+    },
+    {
+      "id": "auroral-oval-kp", "anchor": "#ch6",
+      "title": { "zh": "极光圈与 Kp 指数", "en": "The auroral oval and the Kp index" },
+      "desc": { "zh": "极光是套在地磁极周围的圈。Kp 每加 1，圈的边缘约往赤道挪 2 度；看得见看不见取决于磁纬，不是地理纬度。大风暴时规则会失准。", "en": "Auroras form a ring around the geomagnetic pole. Its edge moves about 2 degrees equatorward per step of Kp. What counts is magnetic latitude, and the rule fails in great storms." },
+      "aliases": { "zh": ["极光圈", "极光椭圆", "Kp 指数", "磁纬", "哪里能看到极光", "怎样看极光"], "en": ["auroral oval", "Kp index", "magnetic latitude", "where can you see the northern lights", "how to see the northern lights"] },
+      "relatedPages": ["magnetic-force"]
+    },
+    {
+      "id": "cme-travel-forecast", "anchor": "#ch7",
+      "title": { "zh": "太阳风与日冕物质抛射：多久到，准不准", "en": "Solar wind and coronal mass ejections: when they arrive" },
+      "desc": { "zh": "太阳风一直在吹，大团的日冕物质抛射要走十几小时到几天。到达时间常差十个小时，磁场朝向要到最后不到一小时才知道。", "en": "The solar wind always blows; a coronal mass ejection takes from under a day to several days. Arrival forecasts are often ten hours off, and the field's direction is known only in the last hour." },
+      "aliases": { "zh": ["太阳风", "日冕物质抛射", "空间天气", "空间天气预报", "极光预报", "太阳活动周期"], "en": ["solar wind", "coronal mass ejection", "CME", "space weather", "space weather forecast", "aurora forecast", "solar cycle"] },
+      "relatedPages": ["how-weather-is-forecast", "how-stars-live-and-die"]
+    },
+    {
+      "id": "geomagnetic-storm-grid", "anchor": "#ch8",
+      "title": { "zh": "太阳风暴的风险：电网、卫星、导航", "en": "Solar storm risk: grids, satellites and GPS" },
+      "desc": { "zh": "变化的磁场在长电线里推出电流，1989 年让魁北克六百多万人停电。再来一场卡林顿级风暴，十年内的机会从不到 1% 到 12% 都有人算，后果也在争。", "en": "A changing field drives current through long lines and blacked out Quebec in 1989. Estimates of a Carrington-class storm range from under 1% to 12% a decade, and its effects are disputed." },
+      "aliases": { "zh": ["太阳风暴", "地磁暴", "磁暴", "卡林顿事件", "太阳风暴有多危险", "地磁感应电流", "魁北克大停电"], "en": ["solar storm", "geomagnetic storm", "Carrington Event", "how dangerous are solar storms", "geomagnetically induced current", "1989 Quebec blackout"] },
+      "relatedPages": ["electromagnetic-induction", "how-electricity-reaches-you", "how-gps-finds-you"]
+    },
+    {
+      "id": "aurora-frontier", "anchor": "#ch10",
+      "title": { "zh": "别的行星的极光与没弄懂的事（2026）", "en": "Auroras elsewhere and open questions (2026)" },
+      "desc": { "zh": "木星靠木卫一喂料，火星没有整体磁场也会亮。磁尾被什么触发、极光弧为什么那么薄、STEVE 是什么，都还没有定论。", "en": "Jupiter's auroras are fed by Io, and Mars glows without a global field. What trips the tail, why arcs are so thin and what STEVE is remain open." },
+      "aliases": { "zh": ["木星极光", "火星极光", "别的行星有极光吗", "SMILE 卫星", "微笑卫星"], "en": ["Jupiter aurora", "Mars aurora", "do other planets have auroras", "STEVE aurora", "SMILE mission"] },
+      "relatedPages": ["magnetic-force"]
+    }
+  ]
+}

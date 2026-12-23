@@ -1,0 +1,106 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-causes-the-northern-lights",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "atomic-structure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "blackbody-radiation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "what-travels-through-empty-space",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "magnetic-force",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-weather-is-forecast",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p2",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.m3",
+   "to": "how-gps-finds-you",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-the-solar-system-formed",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "atomic-structure",
+  "blackbody-radiation",
+  "magnetic-force",
+  "why-fusion-is-hard",
+  "magnets",
+  "how-weather-is-forecast",
+  "how-stars-live-and-die",
+  "electromagnetic-induction",
+  "how-electricity-reaches-you",
+  "how-gps-finds-you"
+ ],
+ "bindings": [
+  "ch1.chicago",
+  "ch1.beijing",
+  "ch1.mohe",
+  "ch1.beijing2",
+  "ch2.life",
+  "ch2.hits115",
+  "ch2.half",
+  "ch2.life2",
+  "ch2.half2",
+  "ch2.g100",
+  "ch2.peak4",
+  "ch4.cone",
+  "ch4.share",
+  "ch4.share5",
+  "ch4.gain",
+  "ch5.d",
+  "ch5.p",
+  "ch5.w",
+  "ch6.hg",
+  "ch6.kmg",
+  "ch6.hr",
+  "ch6.london",
+  "ch6.mohe",
+  "ch6.beijing",
+  "ch7.t3000",
+  "ch7.clear",
+  "ch7.oct28",
+  "ch7.oct29",
+  "ch7.oct28c",
+  "ch7.oct29c"
+ ]
+}

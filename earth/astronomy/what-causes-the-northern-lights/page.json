@@ -1,0 +1,22 @@
+{
+  "slug": "what-causes-the-northern-lights",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md，其中不少论文只读了摘要，正文在用到的地方注明；模型数字由页面代码算出并有测试钉住。另一个 Claude Code 代理（claude-opus-5-6）做了独立评审：读了中英文全文，重算了六个模型的关键数字，重查了部分来源；没有逐条重查所有数值，也没有空间物理学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources while writing, listed in BRIEF.md; many papers were read only as abstracts, and the text says so where they are used. Model numbers come from the page's own code and are pinned by tests. A separate Claude Code agent (claude-opus-5-6) reviewed it independently: both languages in full, key numbers in all six models and part of the sources. It did not recheck every value, and no space physicist has reviewed the page."
+  },
+  "dynamicKeys": {
+    "u": ["km", "kev", "kv", "volt", "kms", "ntm", "pct", "sec", "min", "hour", "deg", "pow", "kwh", "ohm", "vkm", "amp", "times", "south", "north", "kp"],
+    "ch2.say": ["slow", "mid", "fast"],
+    "ch4.say": ["back", "hit", "help"],
+    "ch5.say": ["none", "steady", "gusty", "quiet"],
+    "ch6.say": ["over", "green", "red", "none"],
+    "ch6.city": ["tromso", "fairbanks", "yellowknife", "reykjavik", "edinburgh", "toronto", "london", "chicago", "paris", "mohe", "dallas", "harbin", "beijing", "shanghai", "hobart", "queenstown", "melbourne"],
+    "ch7.say": ["fast", "mid", "slow"],
+    "ch8.say": ["low", "mid", "high"]
+  }
+}
