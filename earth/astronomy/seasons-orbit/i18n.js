@@ -14,7 +14,7 @@ const STR = {
     s0t: "北半球的夏天，地球是离太阳最近的时候吗？",
     nav0: "0 离得近就热？",
     s0k: "第 0 步 · 离得近就热？",
-    s0e: "这一步要回答：夏天热，是因为地球那时离太阳更近吗？地球绕太阳一圈叫<strong>公转</strong>，一圈约 365 天，轨道是一个很扁的椭圆。<strong>天文单位 AU</strong> 是日地平均距离（约 1.5 亿千米）。拖日期，看日地距离怎么变，再看北半球那时是什么季节。",
+    s0e: "这一步要回答：夏天热，是因为地球那时离太阳更近吗？地球绕太阳一圈叫<strong>公转</strong>，一圈约 365 天，轨道是一个很扁的椭圆。<strong>天文单位 AU</strong> 是日地平均距离（约 1.5 亿千米）。拖日期，看日地距离怎么变，再看北半球那时是什么季节。准确地说，四季一轮是 365.2422 天，所以要有闰年，见<a href=\"../how-calendars-keep-time/#ch1\">《农历是怎么算的》第 1 章</a>。",
     s0stage: "上：按真实比例的轨道（几乎是正圆），橙点是地球；下：日地距离随日期的曲线（纵轴放大了很多倍才看得出来）",
     s0canvas: "地球轨道图和日地距离曲线：距离一年只变化约 3%，最近在 1 月初",
     s0day: "日期",
@@ -125,13 +125,14 @@ const STR = {
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-calendars-keep-time/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -146,7 +147,7 @@ const STR = {
     s0t: "Is Earth closest to the Sun in the northern summer?",
     nav0: "0 Closer = hotter?",
     s0k: "Step 0 · Closer = hotter?",
-    s0e: "This step asks: is summer hot because Earth is nearer the Sun then? Earth’s trip once around the Sun is its <strong>revolution</strong> (orbit), about 365 days, along a slightly squashed ellipse. The <strong>astronomical unit (AU)</strong> is the average Earth–Sun distance (about 150 million km). Drag the date, watch how the distance changes, and check what season it is in the north at that time.",
+    s0e: "This step asks: is summer hot because Earth is nearer the Sun then? Earth’s trip once around the Sun is its <strong>revolution</strong> (orbit), about 365 days, along a slightly squashed ellipse. The <strong>astronomical unit (AU)</strong> is the average Earth–Sun distance (about 150 million km). Drag the date, watch how the distance changes, and check what season it is in the north at that time. More exactly, the seasons take 365.2422 days to come round, which is why there are leap years; see <a href=\"../how-calendars-keep-time/#ch1\">Why Do We Have Leap Years?, chapter 1</a>.",
     s0stage: "Top: the orbit to true scale (almost a circle), the orange dot is Earth; bottom: Earth–Sun distance through the year (the vertical axis is stretched a lot to make the change visible)",
     s0canvas: "Earth’s orbit and the Earth–Sun distance curve: the distance varies only about 3% and is smallest in early January",
     s0day: "Date",
@@ -257,13 +258,14 @@ const STR = {
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>: <a href=\"../gravity-orbits/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-calendars-keep-time/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = null;

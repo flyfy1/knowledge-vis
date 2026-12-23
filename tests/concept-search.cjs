@@ -1288,6 +1288,16 @@ chapters.push(
   ['被动隔音', 'passive noise isolation', QUIET + '#ch8'],
   ['通透模式', 'transparency mode', QUIET + '#ch9'],
 );
+// how-calendars-keep-time (2026-12-23, earth/astronomy).
+const CAL = 'earth/astronomy/how-calendars-keep-time/';
+chapters.push(
+  ['闰年怎么算', 'why do we have leap years', CAL + '#ch1'],
+  ['阴历和阳历的区别', 'lunisolar calendar', CAL + '#ch2'],
+  ['格里高利历', 'Gregorian calendar', CAL + '#ch4'],
+  ['伊斯兰历', 'Islamic calendar', CAL + '#ch5'],
+  ['二十四节气', '24 solar terms', CAL + '#ch8'],
+  ['为什么有闰月', 'Chinese leap month', CAL + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

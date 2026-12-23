@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1659,
-    "edges": 2907,
+    "nodes": 1666,
+    "edges": 2919,
     "trails": 14,
     "questions": 124,
-    "fragments": 340
+    "fragments": 341
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2944,6 +2944,97 @@
         "aroma-window-overcooking",
         "searing-juices-reverse-sear",
         "browning-frontier"
+      ]
+    },
+    {
+      "concept": "leap-year-rule",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "leap-year-rule",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "lunisolar-calendar",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "lunisolar-calendar",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "gregorian-reform-1582",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "islamic-lunar-calendar",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "twenty-four-solar-terms",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "chinese-leap-month",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "chinese-leap-month",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "calendar-frontier",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "calendar-frontier",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
       ]
     },
     {
@@ -19413,10 +19504,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3625944,
+  "sizeBytes": 3638307,
   "questionsBytes": 173006,
-  "combinedBytes": 3798950,
-  "indexBytes": 66083,
+  "combinedBytes": 3811313,
+  "indexBytes": 66318,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205946,
@@ -19428,7 +19519,7 @@
     "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 123470,
+    "systems.edges": 123941,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
     "measurement.edges": 216687,
@@ -19439,8 +19530,8 @@
     "life.nodes": 138524,
     "life.edges": 123794,
     "life.questions": 2806,
-    "earth.nodes": 53182,
-    "earth.edges": 91389,
+    "earth.nodes": 58600,
+    "earth.edges": 96632,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 480606,
@@ -19452,12 +19543,12 @@
     "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 62462,
-    "titles.en": 73302
+    "titles.zh": 62659,
+    "titles.en": 73487
   },
   "titleBytes": {
-    "zh": 62462,
-    "en": 73302
+    "zh": 62659,
+    "en": 73487
   },
-  "upfrontBytes": 139385
+  "upfrontBytes": 139805
 }

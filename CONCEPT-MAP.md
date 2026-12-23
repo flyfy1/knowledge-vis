@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1659 个概念 · 2907 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1666 个概念 · 2919 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3310,6 +3310,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
+| 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
@@ -3317,17 +3318,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
+| 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
+| 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
+| 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
@@ -3335,12 +3339,15 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
+| 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
+| 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
+| 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
@@ -4426,7 +4433,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-369 个页面拥有 1656 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+370 个页面拥有 1663 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7470,6 +7477,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | `computing/systems/why-concurrent-programs-break/#ch5` |
 | 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | `computing/systems/why-concurrent-programs-break/#ch7` |
 | 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | `computing/systems/why-concurrent-programs-break/#ch9` |
+
+### 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+`earth/astronomy/how-calendars-keep-time/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 闰年：为什么四年多一天 / Leap years | `earth/astronomy/how-calendars-keep-time/#ch1` |
+| 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | `earth/astronomy/how-calendars-keep-time/#ch2` |
+| 格里高利历改革 / The Gregorian calendar reform | `earth/astronomy/how-calendars-keep-time/#ch4` |
+| 伊斯兰历：只跟月亮的历法 / The Islamic calendar | `earth/astronomy/how-calendars-keep-time/#ch5` |
+| 二十四节气 / The 24 solar terms | `earth/astronomy/how-calendars-keep-time/#ch8` |
+| 农历的闰月 / The Chinese leap month | `earth/astronomy/how-calendars-keep-time/#ch9` |
+| 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | `earth/astronomy/how-calendars-keep-time/#ch10` |
 
 ### 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
 

@@ -367,6 +367,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-we-believe-wrong-things",
   "how-science-decides",
   "how-noise-cancelling-works",
+  "how-calendars-keep-time",
   "scarcity-moves"
 ];
 
@@ -2618,6 +2619,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同一段代码单独跑永远对，两个线程一起跑却偶尔出错。错误来自步骤的交错。这篇文章数清所有交错，再讲互斥锁、条件变量、死锁、CAS 与 ABA、线性一致性、消息传递和 async/await，六个模型都可以动手。", en: "Why code that works in one thread fails in two: race conditions, mutexes, condition variables, deadlock, the ABA problem and async/await, with six labs to run." },
     tags: [{ zh: "并发", en: "Concurrency" }, { zh: "操作系统", en: "Operating Systems" }, { zh: "锁与死锁", en: "Locks & Deadlock" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
+  },
+  {
+    slug: "how-calendars-keep-time",
+    title: { zh: "农历是怎么算的：闰年、闰月和二十四节气", en: "Why Do We Have Leap Years? How Solar and Lunar Calendars Work" },
+    desc: { zh: "农历每月从朔日开始，闰月加在没有中气的月份。从一年为什么不是整数天讲起，说清公历闰年、伊斯兰历、希伯来历、二十四节气和 2033 年闰十一月，附 1929—2100 年公历农历换算。", en: "A year is 365.2422 days, so calendars add leap days or leap months. See how the Gregorian, Islamic, Hebrew and Chinese calendars and the 24 solar terms work." },
+    tags: [{ zh: "历法", en: "Calendars" }, { zh: "闰年", en: "Leap Years" }, { zh: "二十四节气", en: "Solar Terms" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-calendars-keep-time/", created: "2026-12-23"
   },
   {
     slug: "how-stars-live-and-die",

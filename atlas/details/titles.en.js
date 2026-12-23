@@ -564,6 +564,7 @@ The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
 Hydrostatic equilibrium: why stars are stable
+Leap years
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
@@ -571,17 +572,20 @@ Stick–slip and elastic rebound
 Tide-raising force: a difference in gravity
 Black hole size and 'density'
 Greenhouse effect: one infrared-absorbing layer
+Solar, lunar and lunisolar calendars
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Why there are two high tides a day
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
+The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
 Spring and neap tides
 Amphidromic points and rotating tides
 "Already saturated" and logarithmic forcing
 Innermost stable orbit and the photon sphere
+The Islamic calendar
 S−P location and earthquake early warning
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
@@ -589,12 +593,15 @@ Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 Tides and spaghettification
 Tidal resonance in bays, and tidal bores
+The 24 solar terms
+The Chinese leap month
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Tidal constituents and tide tables
 The black hole shadow
+What is still unsettled in calendars (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
 Open questions about stars (2026)

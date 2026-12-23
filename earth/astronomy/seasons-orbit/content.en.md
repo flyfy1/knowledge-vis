@@ -22,7 +22,7 @@ nav0: 0 Closer = hotter?
 
 Step 0 · Closer = hotter? {#s0k .step-kicker i18n=text}
 
-This step asks: is summer hot because Earth is nearer the Sun then? Earth’s trip once around the Sun is its **revolution** (orbit), about 365 days, along a slightly squashed ellipse. The **astronomical unit (AU)** is the average Earth–Sun distance (about 150 million km). Drag the date, watch how the distance changes, and check what season it is in the north at that time. {#s0e .explain}
+This step asks: is summer hot because Earth is nearer the Sun then? Earth’s trip once around the Sun is its **revolution** (orbit), about 365 days, along a slightly squashed ellipse. The **astronomical unit (AU)** is the average Earth–Sun distance (about 150 million km). Drag the date, watch how the distance changes, and check what season it is in the north at that time. More exactly, the seasons take 365.2422 days to come round, which is why there are leap years; see [[how-calendars-keep-time#ch1|Why Do We Have Leap Years?, chapter 1]]. {#s0e .explain}
 
 ::: html step0-1
 s0stage: Top: the orbit to true scale (almost a circle), the orange dot is Earth; bottom: Earth–Sun distance through the year (the vertical axis is stretched a lot to make the change visible)

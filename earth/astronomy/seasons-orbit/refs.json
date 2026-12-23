@@ -3,6 +3,11 @@
  "page": "seasons-orbit",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch1"
+  },
+  {
    "from": "s2e",
    "to": "atmospheric-circulation",
    "anchor": "step5"
@@ -14,6 +19,19 @@
    "links": [
     {
      "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch8",
      "to": "step1"
     }
    ]

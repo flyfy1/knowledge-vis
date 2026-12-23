@@ -135,3 +135,10 @@ Not verified: the official text of GB/T 33661-2017; Poole's article itself; whic
 Checks after the last edit: build --check OK; 261/261 model checks; 428/428 browser checks; canvas sweep PASS over 564 states; every canvas and diagram looked at at 320 px in both languages.
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer: text in both languages, models, converter against DE440s and the HKO tables, sources marked above, labs and diagrams at 320 px
+
+## Status 2026-12-23 (registrar)
+
+Registered as earth/astronomy, stage senior, after what-causes-tides went live. All 12 proposed edges added after checking each against its chapter. The raw
+link in ch10 item o2 is [[what-causes-tides#ch9|…]] in both languages; page.json status is live and the matching model check changed with it. Search names
+added: 日历, 历法, "calendar" (lunisolar-calendar), 春节, 农历, "Chinese New Year" (chinese-leap-month), 复活节, "Easter date" (gregorian-reform-1582).
+Back-links added on moon-phases (step 2), seasons-orbit (step 0), day-night-rotation (step 4), gravity-orbits (step 3) and what-causes-tides (ch4).

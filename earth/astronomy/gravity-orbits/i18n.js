@@ -39,7 +39,7 @@ const STR = {
     nav3: "3 第二定律",
     s3step: "第 3 步 · ",
     s3k: "开普勒第二定律",
-    s3e: "<b>这一步回答：相等时间扫过的面积怎样？</b>把一圈轨道按时间分成 8 等份，每份与中心连线扫过一个扇形（交替涂色）。近处的扇形又宽又短，远处的又窄又长，但面积相同——角动量守恒的几何表述（开普勒第二定律）。读数给出三份扇形的面积（数值积分算出），应与 ½·L·T/8 相等。拖动发射速度改变椭圆的扁度。",
+    s3e: "<b>这一步回答：相等时间扫过的面积怎样？</b>把一圈轨道按时间分成 8 等份，每份与中心连线扫过一个扇形（交替涂色）。近处的扇形又宽又短，远处的又窄又长，但面积相同——角动量守恒的几何表述（开普勒第二定律）。读数给出三份扇形的面积（数值积分算出），应与 ½·L·T/8 相等。拖动发射速度改变椭圆的扁度。地球也是离太阳近时走得快，所以二十四节气的间隔冬天短、夏天长，见<a href=\"../how-calendars-keep-time/#ch8\">《农历是怎么算的》第 8 章</a>。",
     s3cv: "一圈椭圆轨道被分成 8 个等时间扇形，面积相等",
     s4t: "轨道越大，一圈要多久？",
     nav4: "4 第三定律",
@@ -107,11 +107,12 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：<a href=\"../how-calendars-keep-time/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -151,7 +152,7 @@ const STR = {
     nav3: "3 Equal areas",
     s3step: "Step 3 · ",
     s3k: "Kepler’s second law",
-    s3e: "<b>This step answers: what do equal times sweep out?</b> The orbit is split into 8 equal time intervals, and each sweeps a wedge between the body and the centre (coloured alternately). Wedges near the centre are wide and short, those far away narrow and long, yet their areas are equal: the geometric form of conservation of angular momentum (Kepler’s second law). The readout gives the areas of three of the wedges (found by numerical integration), which should equal ½·L·T/8. Drag the launch speed to change how elongated the ellipse is.",
+    s3e: "<b>This step answers: what do equal times sweep out?</b> The orbit is split into 8 equal time intervals, and each sweeps a wedge between the body and the centre (coloured alternately). Wedges near the centre are wide and short, those far away narrow and long, yet their areas are equal: the geometric form of conservation of angular momentum (Kepler’s second law). The readout gives the areas of three of the wedges (found by numerical integration), which should equal ½·L·T/8. Drag the launch speed to change how elongated the ellipse is. The Earth too moves faster when it is nearer the Sun, so the steps between the 24 solar terms are shorter in winter than in summer; see <a href=\"../how-calendars-keep-time/#ch8\">Why Do We Have Leap Years?, chapter 8</a>.",
     s3cv: "An elliptical orbit divided into 8 equal-time wedges of equal area",
     s4t: "The bigger the orbit, how long does one lap take?",
     nav4: "4 T² and a³",
@@ -219,11 +220,12 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: <a href=\"../how-calendars-keep-time/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

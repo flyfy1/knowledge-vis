@@ -16,8 +16,8 @@
     "en": ["convolutional neural network", "CNN"]
   },
   "seasons-orbit": {
-    "zh": ["为什么会有四季", "四季是怎么来的", "四季成因", "夏天为什么热"],
-    "en": ["why do we have seasons", "why are there seasons", "what causes the seasons", "why is summer hot"]
+    "zh": ["春分", "冬至", "夏至", "秋分", "为什么会有四季", "四季是怎么来的", "四季成因", "夏天为什么热"],
+    "en": ["seasons", "equinox", "solstice", "why do we have seasons", "why are there seasons", "what causes the seasons", "why is summer hot"]
   },
   "interference": {
     "zh": ["干涉", "相长干涉", "相消干涉"],

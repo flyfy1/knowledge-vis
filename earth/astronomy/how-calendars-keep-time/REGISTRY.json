@@ -81,7 +81,9 @@
           "朔望月",
           "默冬章",
           "十九年七闰",
-          "希伯来历"
+          "希伯来历",
+          "日历",
+          "历法"
         ],
         "en": [
           "lunisolar calendar",
@@ -89,7 +91,8 @@
           "solar calendar vs lunar calendar",
           "synodic month",
           "Metonic cycle",
-          "Hebrew calendar"
+          "Hebrew calendar",
+          "calendar"
         ]
       },
       "relatedPages": [
@@ -113,13 +116,15 @@
           "格里高利历",
           "儒略历",
           "1582 年消失的十天",
-          "公历的由来"
+          "公历的由来",
+          "复活节"
         ],
         "en": [
           "Gregorian calendar",
           "Julian calendar",
           "ten lost days of 1582",
-          "give us our eleven days"
+          "give us our eleven days",
+          "Easter date"
         ]
       },
       "relatedPages": [
@@ -206,7 +211,9 @@
           "农历是怎么算的",
           "无中气置闰",
           "2033 年闰十一月",
-          "农历生日怎么算"
+          "农历生日怎么算",
+          "春节",
+          "农历"
         ],
         "en": [
           "Chinese leap month",
@@ -214,7 +221,8 @@
           "how does the Chinese calendar work",
           "leap month",
           "2033 problem",
-          "Chinese New Year date"
+          "Chinese New Year date",
+          "Chinese New Year"
         ]
       },
       "relatedPages": [

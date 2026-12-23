@@ -457,10 +457,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "地球与太空",
   "site.crumb.sub": "天文",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../day-night-rotation/\">昼夜交替 · 地球自己在转</a>：<a href=\"../day-night-rotation/#step4\">该课第 4 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href=\"../gravity-orbits/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../moon-phases/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../seasons-orbit/\">地球公转与四季</a>：<a href=\"../seasons-orbit/#step0\">该课第 0 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../what-causes-tides/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/seasons-orbit/\">地球公转与四季</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/day-night-rotation/\">昼夜交替 · 地球自己在转</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/moon-phases/\">月相 · 从地球看被照亮的那一半</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",
-  "site.rel.5": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>"
+  "site.rel.1": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>"
 };
