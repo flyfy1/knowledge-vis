@@ -123,6 +123,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-the-rich-get-richer",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch7.e6",
    "to": "where-taxes-fall",
    "anchor": "ch8"
@@ -134,6 +139,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "why-fewer-babies",
    "links": [

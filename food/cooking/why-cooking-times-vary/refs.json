@@ -43,6 +43,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-bread-rises",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p1",
    "to": "why-atoms-stick-together",
    "anchor": "ch9"
@@ -78,7 +83,25 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "thermodynamics",
   "random-walks",

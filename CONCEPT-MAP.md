@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1583 个概念 · 2788 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1603 个概念 · 2816 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3034,10 +3034,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
+| 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
 | 蛋白质切成氨基酸才有味道 / Protein has to be cut into amino acids before you taste it | ../food/flavor/why-fermented-tofu-tastes-good/#ch1 | why-fermented-tofu-tastes-good |
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
+| 含水量与烘焙百分比 / Dough hydration and baker's percentage | ../food/cooking/how-bread-rises/#ch3 | how-bread-rises |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
@@ -3046,11 +3048,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
+| 酵母发面：糖变成气 / How yeast makes dough rise | ../food/cooking/how-bread-rises/#ch4 | how-bread-rises |
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
+| 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
+| 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
@@ -3058,7 +3063,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
+| 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | ../food/cooking/how-bread-rises/#ch8 | how-bread-rises |
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
+| 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
 | 酿半年和做几天：酿造酱油、低盐固态和酸水解 / Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch8 | how-soy-sauce-gets-its-flavor |
 | 为什么有人觉得臭 / Why some people find it stinky | ../food/flavor/why-fermented-tofu-tastes-good/#ch8 | why-fermented-tofu-tastes-good |
@@ -3265,14 +3272,18 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
 | 粘滑与弹性回跳 / Stick–slip and elastic rebound | ../earth/geo/what-magnitude-means/#ch1 | what-magnitude-means |
+| 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
+| 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
+| 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
+| 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
@@ -3281,14 +3292,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
+| 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
+| 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | ../earth/astronomy/how-stars-live-and-die/#ch10 | how-stars-live-and-die |
+| 潮汐研究的前沿（2026） / The frontier of tide research (2026) | ../earth/astronomy/what-causes-tides/#ch10 | what-causes-tides |
 | 为什么地震报不准 / Why earthquakes can't be predicted | ../earth/geo/what-magnitude-means/#ch8 | what-magnitude-means |
 | 恒星 S2 称出人马座 A* / Weighing Sgr A* with the star S2 | ../earth/astronomy/what-is-a-black-hole/#ch8 | what-is-a-black-hole |
 | 引力波与黑洞合并 / Gravitational waves from merging black holes | ../earth/astronomy/what-is-a-black-hole/#ch9 | what-is-a-black-hole |
@@ -3922,6 +3936,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
+| 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
@@ -3941,6 +3956,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
+| 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
@@ -3961,6 +3977,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 税基流失：越重越逃，越逃越重 / The shrinking tax base: heavier loads, more flight | ../history/states/why-dynasties-cycle/#ch3 | why-dynasties-cycle |
 | 1930 年代的银行恐慌与货币收缩 / The banking panics of the 1930s and the shrinking of money | ../history/economy/what-caused-the-great-depression/#ch3 | what-caused-the-great-depression |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
+| 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
@@ -3971,6 +3988,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
+| r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
@@ -3980,6 +3998,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
+| 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
@@ -3990,6 +4009,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
+| 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | ../society/inequality/why-the-rich-get-richer/#ch10 | why-the-rich-get-richer |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
@@ -4350,7 +4370,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-358 个页面拥有 1580 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+361 个页面拥有 1600 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7409,6 +7429,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | `earth/astronomy/how-stars-live-and-die/#ch9` |
 | 恒星研究的前沿（2026） / Open questions about stars (2026) | `earth/astronomy/how-stars-live-and-die/#ch10` |
 
+### 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+`earth/astronomy/what-causes-tides/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | `earth/astronomy/what-causes-tides/#ch1` |
+| 为什么一天涨两次潮 / Why there are two high tides a day | `earth/astronomy/what-causes-tides/#ch2` |
+| 大潮和小潮 / Spring and neap tides | `earth/astronomy/what-causes-tides/#ch4` |
+| 无潮点和旋转的潮波 / Amphidromic points and rotating tides | `earth/astronomy/what-causes-tides/#ch5` |
+| 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | `earth/astronomy/what-causes-tides/#ch7` |
+| 分潮与潮汐表 / Tidal constituents and tide tables | `earth/astronomy/what-causes-tides/#ch8` |
+| 潮汐研究的前沿（2026） / The frontier of tide research (2026) | `earth/astronomy/what-causes-tides/#ch10` |
+
 ### 天气预报是怎么算出来的 / How Weather Is Forecast
 
 `earth/climate/how-weather-is-forecast/` · essay
@@ -7719,6 +7753,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 桥的振动：阻尼、调谐质量阻尼器与负阻尼 / Bridge vibration: damping, tuned mass dampers and negative damping | `engineering/structures/why-bridges-stand/#ch6` |
 | 安全系数、失效概率与金属疲劳 / Safety factors, probability of failure and metal fatigue | `engineering/structures/why-bridges-stand/#ch7` |
 | 桥梁的前沿（2026 年 12 月）：最长跨度、健康监测与垮塌调查 / The bridge frontier (December 2026): record spans, health monitoring and collapse investigations | `engineering/structures/why-bridges-stand/#ch8` |
+
+### 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
+
+`food/cooking/how-bread-rises/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 面筋：兜住气的网 / Gluten: the net that holds the gas | `food/cooking/how-bread-rises/#ch2` |
+| 含水量与烘焙百分比 / Dough hydration and baker's percentage | `food/cooking/how-bread-rises/#ch3` |
+| 酵母发面：糖变成气 / How yeast makes dough rise | `food/cooking/how-bread-rises/#ch4` |
+| 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | `food/cooking/how-bread-rises/#ch6` |
+| 炉内膨胀：进炉后的最后一胀 / Oven spring | `food/cooking/how-bread-rises/#ch7` |
+| 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | `food/cooking/how-bread-rises/#ch8` |
+| 面包科学的前沿与争议 / Open questions in bread science | `food/cooking/how-bread-rises/#ch10` |
 
 ### 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
@@ -8303,6 +8351,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | `psychology/social/why-we-go-along/#ch5` |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | `psychology/social/why-we-go-along/#ch6` |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | `psychology/social/why-we-go-along/#ch10` |
+
+### 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+`society/inequality/why-the-rich-get-richer/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | `society/inequality/why-the-rich-get-richer/#ch1` |
+| 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | `society/inequality/why-the-rich-get-richer/#ch3` |
+| 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | `society/inequality/why-the-rich-get-richer/#ch5` |
+| r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | `society/inequality/why-the-rich-get-richer/#ch6` |
+| 代际收入流动 / Intergenerational income mobility | `society/inequality/why-the-rich-get-richer/#ch8` |
+| 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | `society/inequality/why-the-rich-get-richer/#ch10` |
 
 ### 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 

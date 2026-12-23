@@ -29,7 +29,7 @@ const STR={
     r1: "[S] = {s} mM，Kₘ = {km} mM，Vmax = {vmax}：v = {v}（是 Vmax 的 {pct}%）；约 {occ}/10 的酶被底物占据。",
     s2t: "温度：先加快，再因变性而崩溃",
     nav2: "2 温度",
-    s2e: "这一步要回答：为什么升温先让酶变快，太热又让它失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C，速率约为原来的 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，通常不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。本页的峰值约在 46 °C，是由“50 °C 时一半变性”这个假设算出来的。真实的酶各不相同，而且测的时间越长，高温下变性的酶越多，测出的最适温度就越低。",
+    s2e: "这一步要回答：为什么升温先让酶变快，太热又让它失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C，速率约为原来的 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，通常不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。本页的峰值约在 46 °C，是由“50 °C 时一半变性”这个假设算出来的。真实的酶各不相同，而且测的时间越长，高温下变性的酶越多，测出的最适温度就越低。面粉里的酶怎样给酵母准备糖，见<a href=\"../../../food/cooking/how-bread-rises/#ch4\">《面团是怎么变成面包和馒头的》第 4 章</a>。",
     s2cool: "煮过的酶冷却后能恢复吗？把温度拉到 60 °C，按「加热，冷却到 37 °C，再测」。绿点是回到 37 °C 后测到的活性，画在曾经加热到的温度上方。本页的模型假设展开的酶不会再折回去，所以被高温毁掉的活性就回不来了。低温不同：它只让酶变慢，升温后速度就回来。",
     bHeat: "加热，冷却到 37 °C，再测",
     bFresh: "换一管新的",
@@ -90,9 +90,10 @@ const STR={
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../body/body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units",
@@ -123,7 +124,7 @@ const STR={
     r1: "[S] = {s} mM, Kₘ = {km} mM, Vmax = {vmax}: v = {v} ({pct}% of Vmax); about {occ}/10 of the enzymes are occupied.",
     s2t: "Temperature: faster at first, then a collapse from denaturation",
     nav2: "2 Temperature",
-    s2e: "This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure.",
+    s2e: "This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. For how enzymes in flour make sugar for yeast, see <a href=\"../../../food/cooking/how-bread-rises/#ch4\">How Dough Becomes Bread, chapter 4</a>.",
     s2cool: "Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Heat, cool to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the temperature the tube was heated to. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back.",
     bHeat: "Heat, cool to 37 °C, measure",
     bFresh: "Fresh tube",
@@ -184,9 +185,10 @@ const STR={
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../body/body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

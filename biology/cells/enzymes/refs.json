@@ -6,6 +6,11 @@
    "from": "s0x",
    "to": "activation-energy",
    "anchor": "step3"
+  },
+  {
+   "from": "s2e",
+   "to": "how-bread-rises",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -28,6 +33,15 @@
     {
      "from": "ch7",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step0"
     }
    ]
   },

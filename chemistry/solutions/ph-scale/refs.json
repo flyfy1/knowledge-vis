@@ -17,6 +17,15 @@
    ]
   },
   {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-browning-tastes-good",
    "links": [
     {

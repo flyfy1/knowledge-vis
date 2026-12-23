@@ -1,0 +1,129 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-bread-rises",
+ "refs": [
+  {
+   "from": "ch4.p2",
+   "to": "enzymes",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p8",
+   "to": "how-soy-sauce-gets-its-flavor",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-soy-sauce-gets-its-flavor",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ph-scale",
+  "kinetic-theory"
+ ],
+ "bindings": [
+  "ch3.salt",
+  "ch4.gas",
+  "ch4.sugar",
+  "ch5.purlis",
+  "ch5.lo",
+  "ch5.hi",
+  "ch6.ty24",
+  "ch6.ty32",
+  "ch7.heat",
+  "ch7.all",
+  "ch7.rise",
+  "ch7.be",
+  "ch7.hs",
+  "ch7.vs",
+  "ch9.loaf",
+  "ch9.bun",
+  "ch9.bun9",
+  "ch9.pup10",
+  "ch9.pup13",
+  "ch9.loss"
+ ]
+}

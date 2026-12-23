@@ -1,0 +1,20 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.lat"></span><input type="range" id="c5L" min="-65" max="65" step="5" value="50"><output id="c5Lo" for="c5L"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.dep"></span><input type="range" id="c5D" min="30" max="120" step="5" value="60"><output id="c5Do" for="c5D"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.r"></span><input type="range" id="c5R" min="0.3" max="1" step="0.05" value="0.8"><output id="c5Ro" for="c5R"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.g"></span><input type="range" id="c5G" min="0" max="1" step="0.01" value="0.2"><output id="c5Go" for="c5G"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.t"></span><input type="range" id="c5T" min="0" max="12.4" step="0.1" value="2"><output id="c5To" for="c5T"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c5Play"></button></div>
+  <canvas class="cv map" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.a"></span><b id="c5A" class="r"></b></div>
+    <div><span data-i18n="ch5.read.h"></span><b id="c5H" class="g"></b></div>
+    <div><span data-i18n="ch5.read.n"></span><b id="c5N" class="c"></b></div>
+    <div><span data-i18n="ch5.read.d"></span><b id="c5W" class="n"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

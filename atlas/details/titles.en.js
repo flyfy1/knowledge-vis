@@ -298,10 +298,12 @@ Buffer solutions & buffer capacity
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
 Chemical equilibrium · dynamic balance and Le Chatelier
+Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
 Protein has to be cut into amino acids before you taste it
 Soy sauce in three stages: koji, moromi, heating
 Weak-acid equilibrium · Ka
+Dough hydration and baker's percentage
 Endopeptidases and exopeptidases working together
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
@@ -310,11 +312,14 @@ pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
 Why soy sauce uses wheat
 Umami and umami synergy
+How yeast makes dough rise
 The aroma window: why too much heat burns aroma
 Still cooking off the heat: carry-over and resting
 The relay in brine: lactic bacteria then yeast
 Salt, water activity and what can grow
+Sourdough: the balance of yeast and lactic bacteria
 Odour activity value: what you smell is not what is most abundant
+Oven spring
 Searing does not seal in juices; reverse searing
 Why soy sauce is brown
 Killing bacteria is temperature times time: D and z values
@@ -322,7 +327,9 @@ The frontier of browning science: asparaginase, PEF and vision control
 Century egg: alkali soaking into an egg
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Where soy sauce aroma comes from
+Starch gelatinisation, crumb setting and staling
 Amino-acid nitrogen: the number on the bottle
+Open questions in bread science
 Do fermented foods work by the same principle?
 Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed
 Why some people find it stinky
@@ -519,14 +526,18 @@ Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
+Tide-raising force: a difference in gravity
 Black hole size and 'density'
 Greenhouse effect: one infrared-absorbing layer
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
+Why there are two high tides a day
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
+Spring and neap tides
+Amphidromic points and rotating tides
 "Already saturated" and logarithmic forcing
 Innermost stable orbit and the photon sphere
 S−P location and earthquake early warning
@@ -535,14 +546,17 @@ Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 Tides and spaghettification
+Tidal resonance in bays, and tidal bores
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
+Tidal constituents and tide tables
 The black hole shadow
 Ocean lag and the time constant
 Omori's law and aftershock probability
 Open questions about stars (2026)
+The frontier of tide research (2026)
 Why earthquakes can't be predicted
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes
@@ -1166,6 +1180,7 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
@@ -1185,6 +1200,7 @@ The level-payment (annuity) formula
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The tempo effect: postponement lowers period fertility
+Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
@@ -1205,6 +1221,7 @@ How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
+The yard-sale model: fair trades that concentrate wealth
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
 Elite overproduction
@@ -1215,6 +1232,7 @@ Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+r > g and the tail of the wealth distribution
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 China's silver standard in the 1930s
@@ -1224,6 +1242,7 @@ Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
+Intergenerational income mobility
 Prepaying: shorten the term or lower the payment
 How much pro-natal policies achieve
 The Black Death and Serfdom: Two Paths
@@ -1234,6 +1253,7 @@ Epidemics and Scapegoats
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
+The dispute over measuring inequality (2026)
 Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion

@@ -109,7 +109,8 @@ const STR = {
     "site.bl.11": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">该文第 7 章</a>",
     "site.bl.12": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>"
+    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
+    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -219,7 +220,8 @@ const STR = {
     "site.bl.11": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch7\">its chapter 7</a>",
     "site.bl.12": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.13": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>"
+    "site.bl.14": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
+    "site.bl.15": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

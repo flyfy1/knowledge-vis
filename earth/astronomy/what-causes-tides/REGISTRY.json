@@ -1,0 +1,257 @@
+{
+  "slug": "what-causes-tides",
+  "path": "earth/astronomy/what-causes-tides/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": {
+    "zh": "潮汐是怎么形成的，为什么一天涨两次",
+    "en": "What Causes Tides, and Why Are There Two High Tides a Day?"
+  },
+  "desc": {
+    "zh": "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。",
+    "en": "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work."
+  },
+  "tags": [
+    {
+      "zh": "潮汐",
+      "en": "Tides"
+    },
+    {
+      "zh": "月球",
+      "en": "The Moon"
+    },
+    {
+      "zh": "海洋",
+      "en": "Oceans"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tidal-force-differential",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "引潮力：两处引力的差",
+        "en": "Tide-raising force: a difference in gravity"
+      },
+      "desc": {
+        "zh": "引潮力等于当地受到的引力减去地心受到的引力。它按距离的立方减弱，所以太阳引起的潮不到月亮的一半。",
+        "en": "The tide-raising force is the local pull minus the pull at the Earth’s centre. It weakens with the cube of distance, so the Sun’s tide is less than half the Moon’s."
+      },
+      "aliases": {
+        "zh": [
+          "引潮力",
+          "潮汐是怎么形成的",
+          "潮汐的成因",
+          "潮汐是什么力引起的",
+          "涨潮落潮的原因"
+        ],
+        "en": [
+          "tide-raising force",
+          "what causes tides",
+          "tide",
+          "what causes ocean tides",
+          "how does the Moon cause tides",
+          "tide-generating force"
+        ]
+      },
+      "relatedPages": [
+        "gravity-orbits",
+        "what-is-a-black-hole",
+        "newton-laws"
+      ]
+    },
+    {
+      "id": "two-tidal-bulges",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "为什么一天涨两次潮",
+        "en": "Why there are two high tides a day"
+      },
+      "desc": {
+        "zh": "近月的一面被拉到前面，背月的一面落在后面，所以有两头高；地球每个太阴日经过两头各一次，两次高潮相隔 12 小时 25 分。",
+        "en": "The near side is pulled ahead and the far side falls behind, giving two high ends. The Earth turns past both each lunar day, so high tides come 12 hours 25 minutes apart."
+      },
+      "aliases": {
+        "zh": [
+          "为什么一天涨两次潮",
+          "背着月亮的一面为什么涨潮",
+          "太阴日",
+          "潮汐为什么每天晚五十分钟",
+          "潮汐和离心力"
+        ],
+        "en": [
+          "why are there two high tides a day",
+          "tidal bulge",
+          "lunar day",
+          "why is there a high tide on the far side",
+          "do tides come from centrifugal force"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases",
+        "day-night-rotation"
+      ]
+    },
+    {
+      "id": "spring-neap-tides",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "大潮和小潮",
+        "en": "Spring and neap tides"
+      },
+      "desc": {
+        "zh": "新月和满月时太阳潮和月亮潮相加，潮差大；上弦和下弦时相互抵消，潮差小。两个节拍每 14.8 天对上一次。",
+        "en": "At new and full Moon the solar and lunar tides add up and the range is large; at the half Moons they work against each other. The two beats meet every 14.8 days."
+      },
+      "aliases": {
+        "zh": [
+          "大潮和小潮",
+          "大潮小潮的区别",
+          "初一十五涨大潮",
+          "朔望大潮"
+        ],
+        "en": [
+          "spring tide",
+          "neap tide",
+          "spring tide vs neap tide",
+          "king tide",
+          "perigean spring tide"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases",
+        "fourier"
+      ]
+    },
+    {
+      "id": "amphidromic-rotating-tides",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "无潮点和旋转的潮波",
+        "en": "Amphidromic points and rotating tides"
+      },
+      "desc": {
+        "zh": "真实的海里没有两个跟着月亮走的水包。潮波被大陆反射、被地球自转偏转，绕着不涨不落的无潮点打转。",
+        "en": "The real ocean has no pair of bulges following the Moon. Tidal waves are reflected by land and turned by the Earth’s rotation, and circle points where the water does not rise or fall."
+      },
+      "aliases": {
+        "zh": [
+          "无潮点",
+          "开尔文波",
+          "潮波",
+          "海里真的有两个水包吗"
+        ],
+        "en": [
+          "amphidromic point",
+          "Kelvin wave",
+          "rotary tide",
+          "cotidal lines",
+          "are there really two tidal bulges"
+        ]
+      },
+      "relatedPages": [
+        "how-weather-is-forecast",
+        "resonance"
+      ]
+    },
+    {
+      "id": "tidal-resonance-bay",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "海湾共振与涌潮",
+        "en": "Tidal resonance in bays, and tidal bores"
+      },
+      "desc": {
+        "zh": "海湾自己的周期接近潮汐时，湾底潮差会放大很多，芬迪湾就是例子。钱塘江涌潮则来自漏斗形海湾和浅沙坎，水深处的波追上浅处的波。",
+        "en": "When a bay’s own period is close to the tide’s, the range at its head grows large, as in the Bay of Fundy. A bore is different: in a shallow funnel, waves in deeper water behind catch up with the front."
+      },
+      "aliases": {
+        "zh": [
+          "潮汐共振",
+          "芬迪湾为什么潮差大",
+          "钱塘江大潮",
+          "涌潮",
+          "钱塘江大潮是怎么形成的"
+        ],
+        "en": [
+          "tidal resonance",
+          "why are Bay of Fundy tides so high",
+          "tidal bore",
+          "highest tides in the world"
+        ]
+      },
+      "relatedPages": [
+        "resonance"
+      ]
+    },
+    {
+      "id": "tidal-constituents-prediction",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "分潮与潮汐表",
+        "en": "Tidal constituents and tide tables"
+      },
+      "desc": {
+        "zh": "把一个港口的潮拆成节奏固定的分潮，量出各自的大小和早晚，再加起来预报未来。有的港口以一天一次的分潮为主，所以一天只涨一次。",
+        "en": "Split a port’s tide into constituents with fixed rhythms, measure the size and delay of each, and add them up to predict. Where the once-a-day parts dominate, there is only one high tide a day."
+      },
+      "aliases": {
+        "zh": [
+          "潮汐表怎么看",
+          "潮汐表是怎么算出来的",
+          "调和分析",
+          "全日潮",
+          "半日潮",
+          "为什么有的地方一天只涨一次潮"
+        ],
+        "en": [
+          "how do tide tables work",
+          "how to read a tide table",
+          "tidal constituents",
+          "harmonic analysis of tides",
+          "diurnal tide",
+          "semidiurnal tide"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "interference"
+      ]
+    },
+    {
+      "id": "tide-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "潮汐研究的前沿（2026）",
+        "en": "The frontier of tide research (2026)"
+      },
+      "desc": {
+        "zh": "潮汐能量在哪里消耗、月亮为什么远去、一天是否曾停在 19 小时、潮汐发电的进展，以及人怎样改变了河口的潮差。",
+        "en": "Where tidal energy is lost, why the Moon recedes, whether the day once stalled at 19 hours, how tidal power is doing, and how people have changed the tides in estuaries."
+      },
+      "aliases": {
+        "zh": [
+          "潮汐能",
+          "潮汐发电",
+          "月亮正在远离地球",
+          "一天会变长吗"
+        ],
+        "en": [
+          "tidal energy",
+          "tidal power",
+          "is the Moon moving away from Earth",
+          "are days getting longer"
+        ]
+      },
+      "relatedPages": [
+        "how-electricity-reaches-you",
+        "moon-phases"
+      ]
+    }
+  ]
+}

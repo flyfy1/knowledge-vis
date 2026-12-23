@@ -68,6 +68,11 @@
    "anchor": "c5"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-the-rich-get-richer",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p1",
    "to": "how-an-economy-is-measured",
    "anchor": "ch1"
@@ -183,6 +188,19 @@
     {
      "from": "ch7",
      "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
     }
    ]
   }

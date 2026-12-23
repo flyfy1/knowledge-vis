@@ -178,7 +178,7 @@ This matters most for something as big as a Thanksgiving turkey. A 2 kg chicken 
 
 Noodles and rice work the same way. Thin wheat noodles take two or three minutes and thick udon or wide starch noodles ten or so, twice as thick and about four times as long; here what moves in is not only heat but water, which diffuses through starch far more slowly than heat does, which is why rice is soaked first.
 
-The model is a single finite-volume solver run on three symmetric shapes, slab, cylinder and sphere, with a centre target of 57 °C; the tests check it against the exact series solutions for the slab and the sphere. A real steak is not infinite and also takes heat through its edges; a whole chicken is no regular shape at all. {.take}
+The model is a single finite-volume solver run on three symmetric shapes, slab, cylinder and sphere, with a centre target of 57 °C; the tests check it against the exact series solutions for the slab and the sphere. A real steak is not infinite and also takes heat through its edges; a whole chicken is no regular shape at all. For how long bread and steamed buns take, see [[how-bread-rises#ch9|How Dough Becomes Bread, chapter 9]]. {.take}
 
 ## Eggs: what happens at which temperature {#ch3}
 

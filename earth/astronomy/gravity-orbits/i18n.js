@@ -15,7 +15,7 @@ const STR = {
     nav0: "0 平方反比",
     s0step: "第 0 步 · ",
     s0k: "引力随距离减弱",
-    s0e: "<b>这一步回答：引力和距离是什么关系？</b>万有引力 F = GMm/r²，所以加速度 g(r) = GM/r²：距离翻倍，引力变成四分之一。以地球半径 R⊕ 为单位，地面（r = 1）g ≈ 9.81 m/s²，距地心 2 R⊕ 处只有约 2.45 m/s²。拖动距离，看曲线上的点和右边箭头的长度一起变。引力还会弯折光，让恒星或星系变成一面<a href=\"../gravitational-lensing/#step0\">引力透镜</a>。",
+    s0e: "<b>这一步回答：引力和距离是什么关系？</b>万有引力 F = GMm/r²，所以加速度 g(r) = GM/r²：距离翻倍，引力变成四分之一。以地球半径 R⊕ 为单位，地面（r = 1）g ≈ 9.81 m/s²，距地心 2 R⊕ 处只有约 2.45 m/s²。拖动距离，看曲线上的点和右边箭头的长度一起变。引力还会弯折光，让恒星或星系变成一面<a href=\"../gravitational-lensing/#step0\">引力透镜</a>。地球近月和背月两面受到的拉力不一样大，这个差造成了潮汐，见<a href=\"../what-causes-tides/#ch1\">《潮汐是怎么形成的》第 1 章</a>。",
     s0cv: "引力加速度随地心距离下降的曲线，右侧是地球与受力小球",
     lblDist: "距地心距离 r",
     s1t: "从同一高度横着扔出去，速度不同，路径会怎样？",
@@ -109,8 +109,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../kepler-orbits/#step2\">该课第 2 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../kepler-orbits/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
+    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -126,7 +127,7 @@ const STR = {
     nav0: "0 Inverse square",
     s0step: "Step 0 · ",
     s0k: "The pull weakens with distance",
-    s0e: "<b>This step answers: how does gravity depend on distance?</b> Gravitation F = GMm/r² gives an acceleration g(r) = GM/r²: double the distance and the pull is a quarter. In units of the Earth’s radius R⊕, at the surface (r = 1) g ≈ 9.81 m/s², and at 2 R⊕ from the centre only about 2.45 m/s². Drag the distance and watch the dot on the curve and the length of the arrow on the right change together. Gravity bends light too, which turns a star or a galaxy into a <a href=\"../gravitational-lensing/#step0\">gravitational lens</a>.",
+    s0e: "<b>This step answers: how does gravity depend on distance?</b> Gravitation F = GMm/r² gives an acceleration g(r) = GM/r²: double the distance and the pull is a quarter. In units of the Earth’s radius R⊕, at the surface (r = 1) g ≈ 9.81 m/s², and at 2 R⊕ from the centre only about 2.45 m/s². Drag the distance and watch the dot on the curve and the length of the arrow on the right change together. Gravity bends light too, which turns a star or a galaxy into a <a href=\"../gravitational-lensing/#step0\">gravitational lens</a>. The near and far sides of the Earth feel different pulls from the Moon, and that difference causes the tides; see <a href=\"../what-causes-tides/#ch1\">What Causes Tides, chapter 1</a>.",
     s0cv: "Gravitational acceleration falling with distance from the Earth’s centre, with the Earth and the pulled ball on the right",
     lblDist: "Distance from Earth’s centre r",
     s1t: "Throw from the same height with different sideways speeds: what path results?",
@@ -220,8 +221,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../kepler-orbits/#step2\">its step 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../kepler-orbits/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
+    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

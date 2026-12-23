@@ -32,7 +32,7 @@ const STR={
     r2: "Ω = {W}（Ω/ω₀ = {r}），ζ = {z}；公式稳态振幅 A = {A}；实测最近两个驱动周期最大位移 = {Am}；t = {t}。",
     s3t: "共振曲线：只有一个频率附近振幅冲得高",
     nav3: "3 共振曲线",
-    s3e: "这一步要回答：推力频率扫过一遍，稳态振幅怎么变？横轴是 Ω/ω₀，纵轴是稳态振幅 A。振幅峰在 Ω ≈ ω₀√(1−2ζ²) 处（阻尼小时就是 ω₀），峰高约 F/(2ζω₀²)。品质因数 Q = 1/(2ζ)：阻尼越小，峰越高越窄；在振幅为峰值 1/√2 处量，全宽约 ω₀/Q。当前 ζ 的曲线为橙色，ζ = 0.05、0.15、0.5 的参考曲线为灰色。<a href=\"../../../signal/systems/frequency-response/#step5\">频率响应</a>用同样的想法做出只放行一段频率的滤波器。",
+    s3e: "这一步要回答：推力频率扫过一遍，稳态振幅怎么变？横轴是 Ω/ω₀，纵轴是稳态振幅 A。振幅峰在 Ω ≈ ω₀√(1−2ζ²) 处（阻尼小时就是 ω₀），峰高约 F/(2ζω₀²)。品质因数 Q = 1/(2ζ)：阻尼越小，峰越高越窄；在振幅为峰值 1/√2 处量，全宽约 ω₀/Q。当前 ζ 的曲线为橙色，ζ = 0.05、0.15、0.5 的参考曲线为灰色。<a href=\"../../../signal/systems/frequency-response/#step5\">频率响应</a>用同样的想法做出只放行一段频率的滤波器。海湾也有自己的节拍：芬迪湾的大潮差就是这样来的，见<a href=\"../../../earth/astronomy/what-causes-tides/#ch7\">《潮汐是怎么形成的》第 7 章</a>。",
     s3o: "把 ζ 从 0.5 调到 0.05：峰变高变窄；移动 Ω/ω₀，看圆点沿曲线走到峰顶，核对读数里的峰位置与峰高。",
     r3: "Ω/ω₀ = {r}，A = {A}；峰位置 Ω/ω₀ = {pk}，峰高 = {ph}；Q = 1/(2ζ) = {Q}，宽度约 {bw}（以 Ω/ω₀ 计）。",
     s4t: "相位：响应总是迟到一点",
@@ -58,12 +58,13 @@ const STR={
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
-    "site.bl.2": "<a href=\"../../../engineering/control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../../engineering/control/step-response/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/control/step-response/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
-    "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../../language/phonology/vowel-space/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../language/phonology/vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../../earth/astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../../../earth/astronomy/what-causes-tides/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../earth/astronomy/what-causes-tides/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../../engineering/control/step-response/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/control/step-response/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
+    "site.bl.5": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../../language/phonology/vowel-space/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../language/phonology/vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Resonance · Push in Time and a Small Force Goes a Long Way",
@@ -97,7 +98,7 @@ const STR={
     r2: "Ω = {W} (Ω/ω₀ = {r}), ζ = {z}; formula steady amplitude A = {A}; measured max displacement over the last two driving cycles = {Am}; t = {t}.",
     s3t: "The resonance curve: only near one frequency does the swing get large",
     nav3: "3 Resonance curve",
-    s3e: "This step answers: sweeping the driving frequency, how does the steady amplitude change? The horizontal axis is Ω/ω₀ and the vertical axis is the steady amplitude A. The peak sits at Ω ≈ ω₀√(1−2ζ²) (essentially ω₀ for light damping) and its height is about F/(2ζω₀²). The quality factor Q = 1/(2ζ): the lighter the damping, the taller and narrower the peak. Its full width, measured where the amplitude is 1/√2 of the peak, is about ω₀/Q. The current ζ is orange; grey reference curves are ζ = 0.05, 0.15 and 0.5. <a href=\"../../../signal/systems/frequency-response/#step5\">Frequency response</a> uses the same idea to build filters that pick out one band.",
+    s3e: "This step answers: sweeping the driving frequency, how does the steady amplitude change? The horizontal axis is Ω/ω₀ and the vertical axis is the steady amplitude A. The peak sits at Ω ≈ ω₀√(1−2ζ²) (essentially ω₀ for light damping) and its height is about F/(2ζω₀²). The quality factor Q = 1/(2ζ): the lighter the damping, the taller and narrower the peak. Its full width, measured where the amplitude is 1/√2 of the peak, is about ω₀/Q. The current ζ is orange; grey reference curves are ζ = 0.05, 0.15 and 0.5. <a href=\"../../../signal/systems/frequency-response/#step5\">Frequency response</a> uses the same idea to build filters that pick out one band. Bays have a rhythm of their own as well, which is how the Bay of Fundy gets its huge tides; see <a href=\"../../../earth/astronomy/what-causes-tides/#ch7\">What Causes Tides, chapter 7</a>.",
     s3o: "Lower ζ from 0.5 to 0.05: the peak gets taller and narrower; move Ω/ω₀ and watch the dot travel along the curve to the top, then check the peak position and height in the readout.",
     r3: "Ω/ω₀ = {r}, A = {A}; peak at Ω/ω₀ = {pk}, peak height = {ph}; Q = 1/(2ζ) = {Q}, width about {bw} (in Ω/ω₀ units).",
     s4t: "Phase: the response always arrives a little late",
@@ -123,12 +124,13 @@ const STR={
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
-    "site.bl.2": "<a href=\"../../../engineering/control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../../engineering/control/step-response/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/control/step-response/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
-    "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../../language/phonology/vowel-space/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../language/phonology/vowel-space/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../../earth/astronomy/what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../../../earth/astronomy/what-causes-tides/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../earth/astronomy/what-causes-tides/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../../engineering/control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../../engineering/control/step-response/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/control/step-response/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
+    "site.bl.5": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../../language/phonology/vowel-space/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../language/phonology/vowel-space/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

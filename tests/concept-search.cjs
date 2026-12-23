@@ -1180,6 +1180,36 @@ chapters.push(
   ['斯穆特霍利关税法', 'smoot-hawley', SLUMP + '#ch9'],
   ['新政有没有结束大萧条', 'what ended the great depression', SLUMP + '#ch10'],
 );
+// why-the-rich-get-richer (2026-12-23, society/inequality). It owns the Gini names since registration; "inequality" stays with the older pages.
+const RICH = 'society/inequality/why-the-rich-get-richer/';
+chapters.push(
+  ['基尼系数', 'gini coefficient', RICH + '#ch1'],
+  ['洛伦兹曲线', 'lorenz curve', RICH + '#ch1'],
+  ['各国基尼系数', 'gini coefficient by country', RICH + '#ch3'],
+  ['庭院旧货模型', 'yard-sale model', RICH + '#ch5'],
+  ['皮凯蒂', 'piketty', RICH + '#ch6'],
+  ['代际收入流动', 'intergenerational income mobility', RICH + '#ch8'],
+);
+// what-causes-tides (2026-12-23, earth/astronomy).
+const TIDES = 'earth/astronomy/what-causes-tides/';
+chapters.push(
+  ['潮汐是怎么形成的', 'what causes tides', TIDES + '#ch1'],
+  ['为什么一天涨两次潮', 'why are there two high tides a day', TIDES + '#ch2'],
+  ['大潮和小潮', 'spring tide', TIDES + '#ch4'],
+  ['无潮点', 'amphidromic point', TIDES + '#ch5'],
+  ['钱塘江大潮', 'bay of fundy', TIDES + '#ch7'],
+  ['潮汐能', 'tidal energy', TIDES + '#ch10'],
+);
+// how-bread-rises (2026-12-23, food/cooking).
+const BREAD = 'food/cooking/how-bread-rises/';
+chapters.push(
+  ['面筋是什么', 'what is gluten', BREAD + '#ch2'],
+  ['面团含水量', 'dough hydration', BREAD + '#ch3'],
+  ['为什么面团发不起来', 'why is my dough not rising', BREAD + '#ch4'],
+  ['老面馒头', 'sourdough starter temperature', BREAD + '#ch6'],
+  ['炉内膨胀', 'oven spring', BREAD + '#ch7'],
+  ['面包为什么会变硬', 'why does bread go stale', BREAD + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

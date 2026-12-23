@@ -1,0 +1,160 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-the-rich-get-richer",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "scarcity-moves",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "compound-interest",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.o2",
+   "to": "why-housing-costs-so-much",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "where-wages-come-from",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "markov-chains",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.t1",
+   "to": "where-taxes-fall",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.t2",
+   "to": "where-taxes-fall",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "veil-of-ignorance",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "scarcity-moves",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-an-economy-is-measured",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "integral",
+  "numbers-lie",
+  "random-walks",
+  "compound-interest",
+  "markov-chains",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.sum",
+  "ch1.gap",
+  "ch1.g",
+  "ch2.area",
+  "ch2.A",
+  "ch2.one",
+  "ch3.us",
+  "ch3.usMine",
+  "ch4.saver",
+  "ch5.g",
+  "ch5.top",
+  "ch5.below",
+  "ch5.lo",
+  "ch5.hi",
+  "ch5.top1000",
+  "ch5.mean",
+  "ch5.chi1",
+  "ch5.chi5",
+  "ch6.top",
+  "ch6.top55",
+  "ch6.topS",
+  "ch6.half",
+  "ch7.own",
+  "ch7.rand",
+  "ch8.up",
+  "ch8.stay",
+  "ch8.fade",
+  "ch9.after"
+ ]
+}
