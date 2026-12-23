@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sorting",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "from-truth-tables-to-an-alu",
+   "anchor": "ch5"
+  }
+ ],
  "backlinks": [
   {
    "from": "recursion-divide",
@@ -9,6 +15,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
     }
    ]
   },

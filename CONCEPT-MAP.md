@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1480 个概念 · 2619 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1487 个概念 · 2631 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3268,6 +3268,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- | --- |
 | 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | ../computing/systems/how-a-database-keeps-its-promises/#ch1 | how-a-database-keeps-its-promises |
 | 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | ../computing/foundations/how-everything-becomes-bits/#ch1 | how-everything-becomes-bits |
+| 布尔恒等式与德摩根律 / Boolean identities and De Morgan's laws | ../computing/foundations/from-truth-tables-to-an-alu/#ch1 | from-truth-tables-to-an-alu |
 | 机器学习：不写规则，给例子 / Machine learning: examples instead of rules | ../computing/ml/what-a-neural-network-is/#ch1 | what-a-neural-network-is |
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
@@ -3281,16 +3282,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 与非门的通用性 / NAND Is Universal | ../computing/systems/switches-that-compute/#ch2 | switches-that-compute |
 | 预测下一个 token（二元模型） / Predicting the next token (bigram model) | ../computing/ml/how-a-chatbot-writes/#ch2 | how-a-chatbot-writes |
 | 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
+| 积之和：任何真值表都能变成电路 / Sum of products: any truth table becomes a circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch2 | from-truth-tables-to-an-alu |
 | 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
+| 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
 | 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | ../computing/systems/how-an-os-shares-a-cpu/#ch4 | how-an-os-shares-a-cpu |
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
+| 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
 | 停机问题与忙碌海狸 / The halting problem and the busy beaver | ../computing/foundations/what-computers-cannot-compute/#ch6 | what-computers-cannot-compute |
 | 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | ../computing/systems/how-an-os-shares-a-cpu/#ch5 | how-an-os-shares-a-cpu |
 | 加法器与进位链 / Adders and the Carry Chain | ../computing/systems/switches-that-compute/#ch4 | switches-that-compute |
@@ -3300,6 +3304,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 词向量：把词变成一串数 / Word vectors: words as lists of numbers | ../computing/ml/how-a-chatbot-writes/#ch4 | how-a-chatbot-writes |
 | 一个注意力头怎么算 / How one attention head computes | ../computing/ml/how-a-chatbot-writes/#ch5 | how-a-chatbot-writes |
 | 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | ../computing/foundations/how-everything-becomes-bits/#ch6 | how-everything-becomes-bits |
+| 超前进位：让进位提前算出来 / Carry-lookahead: working out the carry early | ../computing/foundations/from-truth-tables-to-an-alu/#ch5 | from-truth-tables-to-an-alu |
 | 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch6 | how-a-transistor-becomes-a-gate |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
@@ -3312,10 +3317,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
 | 学出来的特征与表示 / Learned features and representations | ../computing/ml/what-a-neural-network-is/#ch7 | what-a-neural-network-is |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
+| 移位相加：电路怎么做乘法 / Shift and add: how circuits multiply | ../computing/foundations/from-truth-tables-to-an-alu/#ch6 | from-truth-tables-to-an-alu |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
+| 逻辑综合与 AI 设计电路的前沿（2026 年 12 月） / The frontier of logic synthesis and AI-designed circuits (December 2026) | ../computing/foundations/from-truth-tables-to-an-alu/#ch9 | from-truth-tables-to-an-alu |
 | 神经网络的前沿（2026）：规模改变了什么 / The frontier of neural networks (2026): what scale changed | ../computing/ml/what-a-neural-network-is/#ch10 | what-a-neural-network-is |
 | 训练：用梯度下降压低交叉熵 / Training: gradient descent on cross-entropy | ../computing/ml/how-a-chatbot-writes/#ch7 | how-a-chatbot-writes |
 | 一次一个 token 的生成循环与规模 / The token-by-token loop, and scale | ../computing/ml/how-a-chatbot-writes/#ch8 | how-a-chatbot-writes |
@@ -4247,7 +4254,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-343 个页面拥有 1477 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+344 个页面拥有 1484 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6743,6 +6750,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | `childhood/parenting/discipline-that-works/#ch6` |
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | `childhood/parenting/discipline-that-works/#ch7` |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | `childhood/parenting/discipline-that-works/#ch10` |
+
+### 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+`computing/foundations/from-truth-tables-to-an-alu/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 布尔恒等式与德摩根律 / Boolean identities and De Morgan's laws | `computing/foundations/from-truth-tables-to-an-alu/#ch1` |
+| 积之和：任何真值表都能变成电路 / Sum of products: any truth table becomes a circuit | `computing/foundations/from-truth-tables-to-an-alu/#ch2` |
+| 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | `computing/foundations/from-truth-tables-to-an-alu/#ch3` |
+| 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | `computing/foundations/from-truth-tables-to-an-alu/#ch4` |
+| 超前进位：让进位提前算出来 / Carry-lookahead: working out the carry early | `computing/foundations/from-truth-tables-to-an-alu/#ch5` |
+| 移位相加：电路怎么做乘法 / Shift and add: how circuits multiply | `computing/foundations/from-truth-tables-to-an-alu/#ch6` |
+| 逻辑综合与 AI 设计电路的前沿（2026 年 12 月） / The frontier of logic synthesis and AI-designed circuits (December 2026) | `computing/foundations/from-truth-tables-to-an-alu/#ch9` |
 
 ### 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate
 

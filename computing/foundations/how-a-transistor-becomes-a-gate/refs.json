@@ -119,6 +119,11 @@
   },
   {
    "from": "ch10.links",
+   "to": "from-truth-tables-to-an-alu",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
    "to": "switches-that-compute",
    "anchor": null
   },
@@ -138,7 +143,29 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": [
   "c2.vdd",
