@@ -35,3 +35,13 @@ Not borrowed: the orbital-box animation (step 6 explains both dips in words), th
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 Corrected: step 3 said that the pull on the outer electron hardly changes from sodium down. It is the net charge (Zeff) that hardly changes; the pull weakens because the electron is farther away. Recomputed and unchanged: Zeff 2.2 (Na, K, Rb), 3.5 (Al), 5.0 (Ga), also from this page's own zeff(); 496, 419 and 403 kJ/mol.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Orbital boxes along a period (the earlier decision to leave them out is reversed) | restored in step 1; the example in step 6 stays |
+| Zeff beside the property down a group, groups 13 and 14 | restored in step 3: Zeff under each bar, two more groups |
+| Reasons in the feedback of step 4 | restored for every exception that can come up |
+| What the radius measures; terms and units used before they were explained | explained in the opening and beside the heat map |
+| Period 5 columns | left out: rubidium's numbers in the text are enough |
