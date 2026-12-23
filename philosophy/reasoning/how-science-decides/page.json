@@ -1,0 +1,24 @@
+{
+  "slug": "how-science-decides",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["networks.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；哲学观点、科学史和数字在写作时对照过公开来源，清单见 BRIEF.md；模型由页面代码计算，并在测试里用另外的算法重算、与已发表的数值对照。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Philosophical views, history and figures were checked against published sources while writing, listed in BRIEF.md. The models are computed by the page’s own code, recomputed in tests with different algorithms and compared with published values. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "dynamicKeys": {
+    "u": ["pct", "of", "sec", "as", "au", "em", "odds", "oddsbig", "against", "oddslow", "times", "rounds", "tiny", "near"],
+    "ch1.say": ["none", "excuse", "bold", "weak"],
+    "ch3.say": ["planetmiss", "planetfit", "lawmiss", "lawfit", "gr"],
+    "ch3.pl": ["mercury", "venus", "earth"],
+    "ch4.say": ["full", "half", "vague"],
+    "ch5.say": ["wait", "poly", "five", "bode"],
+    "ch8.say": ["hard", "easy", "same"],
+    "ch8.one": ["idle", "run", "right", "wrong"]
+  }
+}
