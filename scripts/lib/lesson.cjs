@@ -206,7 +206,7 @@ function provenanceFrom(site, page, dir, meta, errors) {
   if (tpl == null) return entry ? t.provenanceLabel(site, page, meta) : '';
   if (!entry) { errors.push('page.json legacyLayout.label is set, but page-provenance.json has no entry for ' + page.slug); return ''; }
   const v = {
-    developer: entry.developer, edition: entry.edition, sourceRevision: entry.sourceRevision, short: String(entry.sourceRevision).slice(0, 8),
+    developer: entry.developer, model: entry.model, thinking: entry.thinking, edition: entry.edition, sourceRevision: entry.sourceRevision, short: String(entry.sourceRevision).slice(0, 8),
     short7: String(entry.sourceRevision).slice(0, 7), 'scope.zh': (entry.scope || {}).zh, 'scope.en': (entry.scope || {}).en,
     'kind.zh': entry.kind === 'original' ? '原创版本' : '改进版本', 'kind.en': entry.kind === 'original' ? 'Original edition' : 'Revised edition',
   };
