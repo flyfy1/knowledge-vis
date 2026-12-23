@@ -147,7 +147,7 @@
   @media (max-width:640px) { .cv.code { height:240px; } .cv.duo { height:560px; } }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -162,7 +162,8 @@
     <h1 data-i18n="hero.title">基因是怎么决定性状的</h1>
     <p class="sub" data-i18n-html="hero.sub">每个细胞里的 DNA 几乎一样，为什么长成不同的样子？<br>又为什么找不到“身高基因”？</p>
     <p class="lead" data-i18n-html="hero.lead">基因是一段写着做法的 DNA。细胞先把它抄成 RNA，多数再照着 RNA 造出蛋白质，蛋白质干活，活干得多少、干得怎样，最后显成你看得见的特征，也就是<strong>性状</strong>。这条路上有两处常被漏掉。第一，细胞并不是所有基因都读，<strong>哪些读、什么时候读、读多少，叫基因表达</strong>，皮肤和肝的区别就在这里。第二，一个基因管一个性状是少数情况。身高这样的性状，由上万处微小的 DNA 差别加上营养、疾病和运气一起决定，所以找不到一个“身高基因”。</p>
-    <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。每个模型都是缩小的玩具，数字由页面上的代码算出，哪些设定是我自己挑的，会在用到的地方写明。DNA 怎么复制、三个字母一组怎么读，<a href="../../../variants/claude-code/dna-replication/">《DNA 复制与翻译》</a>一步一步演示过；父母的基因怎么分给孩子，见<a href="../../../variants/claude-code/genetics-probability/">《遗传与概率》</a>。本文讲到疾病只是为了说明道理，不是医疗建议。</p>
+    <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。每个模型都是缩小的玩具，数字由页面上的代码算出，哪些设定是我自己挑的，会在用到的地方写明。DNA 怎么复制、三个字母一组怎么读，<a href="../../../variants/claude-code/dna-replication/">《DNA 复制与翻译》</a>一步一步演示过；父母的基因怎么分给孩子，见<a href="../../../probability/basics/genetics-probability/">《遗传与概率》</a>。本文讲到疾病只是为了说明道理，不是医疗建议。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-genes-become-traits-20261223" data-source-revision="d0b0e1f6388f8de606562dc9a761ae54f5c69051" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字与说法逐条查过来源（多数只读到摘要，见 BRIEF.md），模型数字有测试钉住。另一个没有参与写作的 Claude Code 会话（claude-opus-5-6）于 2026-12-23 独立审校并修改；审校者也是 AI。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures and claims were checked against sources (many only in abstract, see BRIEF.md) and the model numbers are pinned by tests. A separate Claude Code session (claude-opus-5-6) that took no part in the writing reviewed and corrected it on 2026-12-23; the reviewer is also an AI.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”.</span></p><p>claude-code-how-genes-become-traits-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/d0b0e1f6388f8de606562dc9a761ae54f5c69051"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · d0b0e1f6</a></p></details>
   </div>
 </header>
 
@@ -336,7 +337,7 @@
     <div class="num">07</div>
     <h2 data-i18n="ch7.title">遗传率 80% 是什么意思？身高有多少由遗传决定？</h2>
     <p class="law" data-i18n-html="ch7.law">遗传率说的是：在这一群人、这个环境里，人和人的差别有多少来自基因的差别。它不说你这个人有几成是遗传的。</p>
-    <p data-i18n-html="ch7.p1">先说准确的定义。把一群人某个性状的差异（方差）算作 100%，其中由基因的相加作用造成的那一份，就是<strong>遗传率</strong>，写作 <em>h²</em>。如果一家人相像只因为基因，它就等于孩子随父母平均值变化的斜率，也就是本站讲进化的那篇用来预测下一代的那个数。如果把基因之间的相互作用也算进来，叫广义遗传率。</p>
+    <p data-i18n-html="ch7.p1">先说准确的定义。把一群人某个性状的差异（方差）算作 100%，其中由基因的相加作用造成的那一份，就是<strong>遗传率</strong>，写作 <em>h²</em>。如果一家人相像只因为基因，它就等于孩子随父母平均值变化的斜率，也就是<a href="../../ecology/how-evolution-works/#ch1">《进化是怎么发生的》第 1 章</a>用来预测下一代的那个数。如果把基因之间的相互作用也算进来，叫广义遗传率。</p>
     <p data-i18n-html="ch7.p2">它是一个比例，分子分母都会变，所以有四件事它<strong>没有</strong>说。</p>
     <ul class="qs">
       <li data-i18n-html="ch7.n1"><strong>不是“你有几成是遗传的”。</strong>你的 170 厘米里，没法分出 136 厘米归基因、34 厘米归吃饭。长方形的面积有多少来自长、多少来自宽？对一个长方形，这问题没有答案；对一堆长方形，可以问它们面积的差别主要来自哪边。</li>
@@ -467,16 +468,23 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../dna-replication/">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href="../dna-replication/#step2">该课第 2 步</a> → <a href="#ch2">本页第 2 章</a>；<a href="../dna-replication/#step4">该课第 4 步</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../meiosis/">减数分裂 · 洗牌、切半，造配子</a>：<a href="../meiosis/#step2">该课第 2 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../ecology/how-evolution-works/">进化是怎么发生的</a>：<a href="../../ecology/how-evolution-works/#ch1">该文第 1 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../childhood/mind/why-children-melt-down/">孩子为什么会崩溃大哭，大人能做什么</a>：<a href="../../../childhood/mind/why-children-melt-down/#ch6">该文第 6 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../health/body/why-weight-is-hard-to-lose/">体重为什么难减</a>：<a href="../../../health/body/why-weight-is-hard-to-lose/#ch5">该文第 5 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../probability/basics/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a>：<a href="../../../probability/basics/binomial-normal/#step3">该课第 3 步</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a>：→ <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a>：<a href="../../../probability/inference/how-we-know-what-causes-what/#ch1">该文第 1 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../psychology/emotion/what-makes-people-happy/">钱能买到多少快乐</a>：<a href="../../../psychology/emotion/what-makes-people-happy/#ch9">该文第 9 章</a> → <a href="#ch7">本页第 7 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/dna-replication/">DNA 复制与翻译 · 拉链、抄写和流水线</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/cell-structure/">细胞 · 生命的最小单位间</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/genetics-probability/">遗传与概率 · 从配子到表型</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/meiosis/">减数分裂 · 洗牌、切半，造配子</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/regression-correlation/">回归与相关 · 散点云里拉一条最贴的线</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/cell-structure/">细胞 · 生命的最小单位间</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../probability/basics/genetics-probability/">遗传与概率 · 从配子到表型</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/regression-correlation/">回归与相关 · 散点云里拉一条最贴的线</a></li>
     </ul>
   </div>
 </section>
@@ -484,10 +492,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>第 1 章：<em>HBB</em> 序列取自 NCBI 的 NM_000518.5，密码子表取自 NCBI 的标准遗传密码；镰状细胞的说明取自美国国家心肺血液研究所和 MedlinePlus。第 2 章：Melé 等 2015（Science 348）；人类蛋白质图谱第 23 版；Wilmut 等 1997（Nature 385，摘要）关于多莉；Kaelin 等与 Toh 等 2025（Current Biology，摘要）关于橙猫。第 3 章：Jacob 和 Monod 1961（未读全文，乳糖基因的说明参考维基百科）；Enattah 等 2002（Nature Genetics，摘要）；Gardner、Cantor 和 Collins 2000（Nature 403，读了全文）；Frangoul 等 2024（NEJM，摘要）；美国食品药品监督管理局 2023 年 12 月 8 日的公告。第 4 章：Yoshiura 等 2006（摘要）；OMIM 2021 年的统计；卷舌的两组数字出自 Komai 1951 和 Matlock 1952（都在 Journal of Heredity），两篇原文我没有读到，数字由 John McDonald 的《人类遗传学的神话》网站转引，耳垂的说法也参考了它；眼色的家庭资料是 Helene M. Boas 1918（American Journal of Physical Anthropology 2，读了原文）；Shaffer 等 2017、Simcoe 等 2021（摘要）；Schmutz 等 2002（摘要）关于狗。第 5 章：Fisher 1918（未读，转引自 Visscher 等 2006）；Jelenkovic 等 2016（eLife 5）。第 6 章：Pe'er 等 2008（摘要）；Yengo 等 2022（Nature 610）；Frayling 等 2007 和 Claussnitzer 等 2015（摘要）；Hamer 和 Sirota 2000（摘要）；Howe 等 2022（摘要）。第 7 章：Visscher 等 2008（摘要）；MedlinePlus 关于遗传率和苯丙酮尿症的页面；NCD-RisC 2016（摘要）；Young 等 2018（摘要）；Wainschtein 等，2025 年 11 月网上发表（Nature 649，读了相关部分；2026 年 12 月 8 日有一则作者更正，说扩展数据图 2b 误用了一版较早的错误数据，已换成与正文和附表一致的，本文用的 71% 和 88% 来自正文的表，没有改动）。第 8 章：Lyons 等 2005（摘要）；Kucharski 等 2008（摘要）；Heijmans 等 2008（摘要）；Guo 等 2014（摘要）；Horsthemke 2018（读了相关部分）。第 9 章：Khera 等 2018、Martin 等 2019（读了相关部分）；Ding 等 2023、Tandy-Connor 等 2018（摘要）。第 10 章：Boyle 等 2017、Avsec 等 2026、Musunuru 等 2025（摘要）。每条的网址和读到什么程度，列在本页目录的 BRIEF.md 里。</p><p><strong>模型。</strong>第 1 章：按标准密码表逐组翻译。第 3 章：Gardner 等人的两个方程，逐步积分。第 5 章：每个基因 0、1、2 份的精确二项分布，加上钟形的环境差异；家庭是随机抽取的。第 6 章：每处位置的检验值服从中心为 √(人数 × 该处解释的比例) 的钟形。第 7 章：基因、家庭和其他三份方差相加。第 9 章：患病倾向的阈值模型。没有注明来源的设定都是本页自己的。</p><p>由 Claude Code（claude-opus-5-6）写成，中英文两版出自同一个模型。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

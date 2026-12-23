@@ -1446,6 +1446,17 @@ chapters.push(
   ['在制品限制', 'WIP limit', SWITCHING + '#ch7'],
   ['媒体多任务', 'media multitasking', SWITCHING + '#ch8'],
 );
+// how-genes-become-traits (2026-12-23, biology/cells).
+const GENES = 'biology/cells/how-genes-become-traits/';
+chapters.push(
+  ['基因表达', 'gene expression', GENES + '#ch2'],
+  ['乳糖操纵子', 'how are genes turned on and off', GENES + '#ch3'],
+  ['上位效应', 'is eye color controlled by one gene', GENES + '#ch4'],
+  ['多基因遗传', 'polygenic inheritance', GENES + '#ch5'],
+  ['GWAS 是什么', 'genome-wide association study', GENES + '#ch6'],
+  ['遗传率', 'heritability', GENES + '#ch7'],
+  ['基因检测准不准', 'are genetic tests accurate', GENES + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

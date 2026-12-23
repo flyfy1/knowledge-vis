@@ -317,7 +317,7 @@ toc: What heritability does and doesn't say
 
 Heritability says how much of the difference between people, in this group and this environment, comes from differences in their genes. It does not say how much of you is genetic. {.law}
 
-Here is the exact definition. Take all the variation in a trait within a group, measured as variance, and call it 100%. The share that comes from the added-up effects of genes is the **heritability**, written *h²*. If genes are the only reason relatives are alike, it is also the slope you get when you plot children against the average of their parents. It is the same number that this site's essay on evolution uses to predict the next generation. If you also count the ways genes interact with each other, the result is called broad-sense heritability.
+Here is the exact definition. Take all the variation in a trait within a group, measured as variance, and call it 100%. The share that comes from the added-up effects of genes is the **heritability**, written *h²*. If genes are the only reason relatives are alike, it is also the slope you get when you plot children against the average of their parents. It is the same number that [[how-evolution-works#ch1|How Evolution Works, chapter 1]] uses to predict the next generation. If you also count the ways genes interact with each other, the result is called broad-sense heritability.
 
 It is a fraction, and both its top and its bottom can change. So there are four things it does **not** say.
 

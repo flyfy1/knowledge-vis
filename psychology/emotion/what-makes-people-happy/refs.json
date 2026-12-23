@@ -66,6 +66,11 @@
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2590 linked page pairs · 1647 covered by an atlas edge · 14 with no concept on one side · **929 to do**.
+2608 linked page pairs · 1660 covered by an atlas edge · 14 with no concept on one side · **934 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1493,10 +1493,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
 
+## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `how-genes-become-traits#ch1` → `why-atoms-stick-together#ch9`: ? → protein-folding-hp
+
+## 基因是怎么决定性状的 / How Genes Become Traits → 进化是怎么发生的 / How Evolution Works
+
+- `how-genes-become-traits#ch7` → `how-evolution-works#ch1`: heritability → ?
+
 ## 进化是怎么发生的 / How Evolution Works → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
 - `how-evolution-works` → `dna-replication#step1`
 - `how-evolution-works#ch2` → `dna-replication#step4`: sources-of-genetic-variation → ?
+
+## 进化是怎么发生的 / How Evolution Works → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `how-evolution-works#ch1` → `how-genes-become-traits#ch7`: ? → heritability
 
 ## 进化是怎么发生的 / How Evolution Works → 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes
 
@@ -2938,6 +2950,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-weight-is-hard-to-lose#ch1` → `thermodynamics#step1`: ? → first-law-thermodynamics
 
+## 体重为什么难减 / Why Weight Is Hard to Lose → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `why-weight-is-hard-to-lose#ch5` → `how-genes-become-traits#ch7`: ? → heritability
+
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
 - `why-weight-is-hard-to-lose#ch6` → `numbers-lie#c1`: diet-trials-low-carb-low-fat → regression-to-the-mean
@@ -3737,6 +3753,10 @@ anchor; a link to the page top has no anchor).
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `what-makes-people-happy#ch9` → `how-genes-become-traits#ch7`: ? → heritability
 
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 

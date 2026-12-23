@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1775,
-    "edges": 3099,
+    "nodes": 1783,
+    "edges": 3112,
     "trails": 14,
     "questions": 124,
-    "fragments": 357
+    "fragments": 358
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4429,6 +4429,135 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "cell-differentiation-same-genome",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "cell-differentiation-same-genome",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "gene-regulation-switch",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "epistasis-gene-interaction",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "polygenic-trait-bell-curve",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "genome-wide-association",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "heritability",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "heritability",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "polygenic-score-limits",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "polygenic-score-limits",
+      "page": "genetics-probability",
+      "taughtBy": [
+        "mendelian-inheritance"
+      ]
+    },
+    {
+      "concept": "genotype-phenotype-frontier",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
       ]
     },
     {
@@ -21416,10 +21545,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3840723,
+  "sizeBytes": 3855191,
   "questionsBytes": 173006,
-  "combinedBytes": 4013729,
-  "indexBytes": 71097,
+  "combinedBytes": 4028197,
+  "indexBytes": 71397,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 213393,
@@ -21430,17 +21559,17 @@
     "circuits.nodes": 31833,
     "circuits.edges": 90862,
     "circuits.questions": 12351,
-    "systems.nodes": 45974,
-    "systems.edges": 136869,
+    "systems.nodes": 45956,
+    "systems.edges": 137347,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 235592,
+    "measurement.edges": 238414,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
-    "life.nodes": 165434,
-    "life.edges": 151846,
+    "life.nodes": 171584,
+    "life.edges": 157992,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -21461,7 +21590,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8503,
+    "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15621,
@@ -21472,7 +21601,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 10298,
+    "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18307,
@@ -21485,7 +21614,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8503,
+    "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 15621,
@@ -21496,7 +21625,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 10298,
+    "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 18307,
@@ -21506,5 +21635,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 98552
+  "upfrontBytes": 98852
 }

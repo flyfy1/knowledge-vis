@@ -43,21 +43,107 @@
    "anchor": null
   },
   {
+   "from": "ch7.p1",
+   "to": "how-evolution-works",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch7.p3",
    "to": "why-children-melt-down",
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "dna-replication",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    },
+    {
+     "from": "step4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-weight-is-hard-to-lose",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "binomial-normal",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "dna-replication",
   "cell-structure",
-  "binomial-normal",
   "genetics-probability",
-  "meiosis",
-  "numbers-lie",
-  "regression-correlation",
-  "how-we-know-what-causes-what"
+  "regression-correlation"
  ],
  "bindings": [
   "ch1.silent",

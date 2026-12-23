@@ -9,6 +9,7 @@ Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
+Same DNA, different cells
 Confirmation bias: testing only what will say yes
 The marshmallow test: how delay of gratification is measured
 Divorce prediction on new couples: why the 90% falls
@@ -43,6 +44,7 @@ The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
 Response vigour and the opportunity cost of time
+Gene switches: repressors, activators and memory
 The four horsemen and the 5 to 1 ratio: averages, not rules
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
@@ -73,6 +75,7 @@ Do arguments cause unhappiness, or the reverse?
 Defaults and choice architecture: not choosing is a choice
 The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
+Epistasis, and traits wrongly blamed on one gene
 Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
 Genetic drift: evolution without selection
@@ -109,6 +112,7 @@ The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
+Polygenic traits and the bell curve
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
 How new species form: reproductive isolation
@@ -123,6 +127,7 @@ The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
+Genome-wide association studies
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
 Context and habit discontinuity: change the setting and the habit loosens
 Hand and planning: fine motor control in drawing
@@ -156,6 +161,7 @@ The frontier of exercise science (2026)
 Goal setting: effects and side effects
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
+Heritability: what it does and does not say
 Insomnia: what guidelines say and when to see a doctor
 Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)
@@ -180,6 +186,7 @@ The frontier of immunology (2026)
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
 The frontier of motivation research (2026)
+What a polygenic risk score can and cannot say
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
@@ -187,6 +194,7 @@ The testing effect (retrieval practice)
 Waning protection and boosters
 Antibiotics and selection for resistance
 The frontier of behavioural economics (2026)
+The frontier from genotype to trait (2026)
 Feeling of knowing versus what you remember
 Three questions for any vaccine number
 Herd immunity threshold`.split('\n');

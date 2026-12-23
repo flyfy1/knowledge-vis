@@ -388,6 +388,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-3d-prints-fail",
   "why-performance-ratings-go-wrong",
   "what-switching-tasks-costs",
+  "how-genes-become-traits",
   "scarcity-moves"
 ];
 
@@ -2349,6 +2350,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
     tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
+  },
+  {
+    slug: "how-genes-become-traits",
+    title: { zh: "基因是怎么决定性状的", en: "How Genes Become Traits" },
+    desc: { zh: "基因是怎么决定性状的？亲手把一段真实的 DNA 译成蛋白质，再看基因开关、多基因遗传、身高的遗传率、全基因组关联分析和基因检测的风险分到底说明什么。", en: "How do genes determine traits? Translate real DNA by hand, then see gene expression, polygenic traits, how much of height is genetic, and what risk scores mean." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "遗传", en: "Genetics" }, { zh: "基因", en: "Genes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-genes-become-traits/", created: "2026-12-23"
   },
   {
     slug: "how-evolution-works",

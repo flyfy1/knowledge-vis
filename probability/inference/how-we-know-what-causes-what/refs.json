@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-genes-become-traits",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -174,6 +179,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "how-children-learn-to-talk",
    "links": [

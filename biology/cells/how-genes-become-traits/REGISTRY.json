@@ -44,12 +44,14 @@
       },
       "aliases": {
         "zh": [
+          "基因表达",
           "细胞分化",
           "为什么细胞 DNA 一样却长得不同",
           "三花猫为什么有三种颜色",
           "X 染色体失活"
         ],
         "en": [
+          "gene expression",
           "cell differentiation",
           "why do cells with the same DNA look different",
           "why are calico cats female",
@@ -96,6 +98,35 @@
       ]
     },
     {
+      "id": "epistasis-gene-interaction",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "上位效应与“一个基因一个性状”的错例",
+        "en": "Epistasis, and traits wrongly blamed on one gene"
+      },
+      "desc": {
+        "zh": "卷舌头、耳垂和眼睛颜色都不是一个基因决定的。两个基因也会互相影响：一个盖住另一个，9:3:3:1 就成了 9:3:4，拉布拉多犬的毛色就是这样。",
+        "en": "Tongue rolling, earlobes and eye colour are not set by one gene. Genes also affect each other: when one hides another, 9:3:3:1 becomes 9:3:4, as in the coats of Labradors."
+      },
+      "aliases": {
+        "zh": [
+          "上位效应",
+          "眼睛颜色是一个基因决定的吗",
+          "卷舌头 遗传",
+          "单基因性状"
+        ],
+        "en": [
+          "epistasis",
+          "is eye color controlled by one gene",
+          "is tongue rolling genetic",
+          "single-gene trait"
+        ]
+      },
+      "relatedPages": [
+        "genetics-probability"
+      ]
+    },
+    {
       "id": "polygenic-trait-bell-curve",
       "anchor": "#ch5",
       "title": {
@@ -111,17 +142,13 @@
           "多基因遗传",
           "多基因性状",
           "数量性状",
-          "身高基因",
-          "眼睛颜色是一个基因决定的吗",
-          "卷舌头 遗传"
+          "身高基因"
         ],
         "en": [
           "polygenic trait",
           "polygenic inheritance",
           "quantitative trait",
-          "height gene",
-          "is eye color controlled by one gene",
-          "is tongue rolling genetic"
+          "height gene"
         ]
       },
       "relatedPages": [

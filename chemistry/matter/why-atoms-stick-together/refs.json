@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "molecules-atoms",
    "links": [
     {

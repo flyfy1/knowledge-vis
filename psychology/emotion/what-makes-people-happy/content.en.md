@@ -477,7 +477,7 @@ The third is the **positivity ratio**. A 2005 paper claimed that people "flouris
 
 The three cases have something in common: each offered a **simple, precise, reassuring** answer. The findings that held up tend instead to be a shape (a log curve), a direction (unemployment hurts) or a qualified statement (who levels off and who does not).
 
-The grouping in this chapter is this essay's summary, and some entries (for instance the effect of spending on others, or whether experiences beat things) are still disputed among researchers; "held up" means that the direction is consistent across large samples and several methods, not that the size of the effect is settled. {.take}
+The grouping in this chapter is this essay's summary, and some entries (for instance the effect of spending on others, or whether experiences beat things) are still disputed among researchers; "held up" means that the direction is consistent across large samples and several methods, not that the size of the effect is settled. For why heritability is not the share that cannot change, see [[how-genes-become-traits#ch7|How Genes Become Traits, chapter 7]]. {.take}
 
 ## The frontier {#ch10}
 

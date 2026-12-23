@@ -6,9 +6,23 @@
    "from": "s2e",
    "to": "how-evolution-works",
    "anchor": "ch2"
+  },
+  {
+   "from": "s2e",
+   "to": "how-genes-become-traits",
+   "anchor": "ch5"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-evolution-works",
    "links": [
