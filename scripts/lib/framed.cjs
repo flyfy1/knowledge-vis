@@ -141,6 +141,8 @@ function unflatten(flat) {
 const tableLiteral = (t, indent) => '{\n' + Object.entries(t).map(([k, v]) => `${indent}  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + `\n${indent}}`;
 function tableOutputs(dir, meta, copy) {
   const spec = meta.table || { type: 'copy' };
+  // "none": the page has no string table; layout.html takes every string by {{zh:key}} / {{en:key}}
+  if (spec.type === 'none') return {};
   if (spec.type === 'i18n') {
     const shell = fs.readFileSync(path.join(dir, 'i18n.shell.js'), 'utf8');
     if (!shell.includes(MARKER)) throw new T.TemplateError('i18n.shell.js has no ' + MARKER);

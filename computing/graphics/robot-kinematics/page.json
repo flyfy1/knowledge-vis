@@ -29,5 +29,9 @@
   "status": "live",
   "path": "computing/graphics/robot-kinematics/",
   "created": "2026-10-29",
-  "order": 1340
+  "order": 1340,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

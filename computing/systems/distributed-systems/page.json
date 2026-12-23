@@ -29,5 +29,9 @@
   "status": "live",
   "path": "computing/systems/distributed-systems/",
   "created": "2026-10-29",
-  "order": 1270
+  "order": 1270,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
