@@ -1,0 +1,18 @@
+<figure class="lab" id="lab10">
+  <h3 data-i18n="ch10.model.title"></h3>
+  <p class="how" data-i18n="ch10.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch10.ctl.gap"></span><input type="range" id="c10G" min="0.05" max="0.5" step="0.001" value="0.349"><output id="c10Go" for="c10G"></output></label>
+    <label class="rng"><span data-i18n="ch10.ctl.pace"></span><input type="range" id="c10P" min="0.035" max="0.12" step="0.001" value="0.094"><output id="c10Po" for="c10P"></output></label>
+    <label class="rng"><span data-i18n="ch10.ctl.trend"></span><input type="range" id="c10T" min="0.015" max="0.045" step="0.0005" value="0.0315"><output id="c10To" for="c10T"></output></label>
+    <label class="chk"><input type="checkbox" id="c10X"><span data-i18n="ch10.ctl.dip"></span></label>
+  </div>
+  <canvas class="cv tall" id="c10Cv" role="img" data-i18n-aria="ch10.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch10.read.need"></span><b id="c10N" class="r"></b></div>
+    <div><span data-i18n="ch10.read.peak"></span><b id="c10K" class="g"></b></div>
+    <div><span data-i18n="ch10.read.back"></span><b id="c10B" class="c"></b></div>
+    <div><span data-i18n="ch10.read.when"></span><b id="c10W" class="n"></b></div>
+  </div>
+  <p class="say" id="c10Say" aria-live="polite"></p>
+</figure>

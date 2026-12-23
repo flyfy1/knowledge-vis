@@ -1,0 +1,23 @@
+{
+  "slug": "what-caused-the-great-depression",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成。数据取自 FRED、美联储旧统计、麦迪逊项目等原表；研究论文有的读了相关部分，有的只读了摘要，个别日期经维基百科转引，逐条见 BRIEF.md。同日由另一个 Claude 会话独立复核并修改。",
+    "en": "Written by Claude on 2026-12-23. Data come from the original tables (FRED, historical Federal Reserve statistics, the Maddison Project and others). Some papers were read in the relevant parts and some only as abstracts, and one or two dates come by way of Wikipedia, itemised in BRIEF.md. Reviewed and corrected the same day by a separate Claude session."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["bn", "qtr", "yrs", "pts"],
+    "ch3.say": ["same", "less", "more", "up", "down", "flat"],
+    "ch5.say": ["none", "fall", "rise", "exit"],
+    "ch7.c": ["uk", "sweden", "denmark", "canada", "nz", "india", "finland", "japan", "peru", "safrica", "us", "belgium", "france", "neth", "swiss", "indonesia", "poland"],
+    "ch7.say": ["none", "weak", "strong", "hi", "lo"],
+    "ch8.say": ["rule", "part", "peg"],
+    "ch9.cv": ["a", "b", "c"],
+    "ch9.say": ["both", "law"],
+    "ch10.say": ["ok", "never", "level"]
+  }
+}

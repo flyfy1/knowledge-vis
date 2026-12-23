@@ -1,0 +1,165 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-caused-the-great-depression",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "how-an-economy-is-measured",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p5",
+   "to": "why-recessions-happen",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p2",
+   "to": "why-one-rate-moves-everything",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p1",
+   "to": "why-banks-run",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p4",
+   "to": "where-money-comes-from",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p8",
+   "to": "how-we-know-what-causes-what",
+   "anchor": null
+  },
+  {
+   "from": "ch3.limit",
+   "to": "where-money-comes-from",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "what-makes-prices-rise",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "why-recessions-happen",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "where-wages-come-from",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p6",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-a-crisis-spreads",
+   "anchor": null
+  },
+  {
+   "from": "ch9.a2",
+   "to": "who-pays-a-tariff",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "can-a-country-go-bankrupt",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch12.p3",
+   "to": "why-banks-run",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch12.p3",
+   "to": "where-money-comes-from",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-recessions-happen",
+  "what-makes-prices-rise",
+  "how-a-crisis-spreads",
+  "why-banks-run",
+  "where-money-comes-from",
+  "what-sets-an-exchange-rate",
+  "why-one-rate-moves-everything",
+  "who-pays-a-tariff",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.gdp",
+  "ch1.cpi",
+  "ch1.ip",
+  "ch2.ip0",
+  "ch2.d30",
+  "ch2.c30",
+  "ch3.banks",
+  "ch3.fall",
+  "ch3.Hup",
+  "ch3.c29",
+  "ch3.c33",
+  "ch3.r29",
+  "ch3.r33",
+  "ch3.onlyC",
+  "ch3.onlyR",
+  "ch3.need",
+  "ch4.inv",
+  "ch4.infl",
+  "ch4.back",
+  "ch4.real",
+  "ch5.world",
+  "ch5.two28",
+  "ch5.two32",
+  "ch5.rest",
+  "ch5.p",
+  "ch5.sh",
+  "ch5.net",
+  "ch5.pnet",
+  "ch7.n",
+  "ch7.e31",
+  "ch7.l31",
+  "ch7.e35",
+  "ch7.l35",
+  "ch7.all",
+  "ch7.p",
+  "ch7.p31",
+  "ch7.p2",
+  "ch7.p312",
+  "ch7.de32",
+  "ch7.de",
+  "ch8.up",
+  "ch8.usdown",
+  "ch8.rule",
+  "ch8.down",
+  "ch8.miss2",
+  "ch8.yeh",
+  "ch9.t29",
+  "ch9.t32",
+  "ch9.fall",
+  "ch9.rate",
+  "ch9.hi",
+  "ch9.gov",
+  "ch10.pace",
+  "ch10.need",
+  "ch10.peak",
+  "ch10.back",
+  "ch10.back2",
+  "ch10.y40",
+  "ch12.cpiNew",
+  "ch12.cpiOld"
+ ]
+}
