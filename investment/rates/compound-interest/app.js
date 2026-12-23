@@ -167,7 +167,7 @@ function draw1() {
   curve(ctx, B, lx => M.ear(r, Math.pow(10, lx)), 0, Math.log10(365), C.grey, 1.4);
   M.FREQS.forEach(m => dot(ctx, B.x(xOf(m)), B.y(M.ear(r, m)), m === mm ? 6.5 : 4.5, C.orange, m === mm ? C.text : C.bg));
   const e = M.ear(r, mm);
-  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: hi - e > 0 && (hi - e) * 100 < 0.001 ? '<0.001' : fmt((hi - e) * 100, 3) });
+  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: hi - e > 0 && (hi - e) * 100 < 0.001 ? t('tinyGap') : fmt((hi - e) * 100, 3) }).replace('还差 不', '还差不');
   const yrs = num('t1'), D = 10000, A1 = D * M.factor(r, 1, yrs), Am = D * M.factor(r, mm, yrs), Ac = D * M.factor(r, Infinity, yrs); $('t1v').textContent = String(yrs);
   $('rd1y').textContent = t(mm === 1 ? 's1yearly' : mm === Infinity ? 's1cont' : 's1years', { t: yrs, A: money(Am), A1: money(A1), d: money(Math.round(Am) - Math.round(A1)), g: money(Math.round(Ac) - Math.round(Am)) });
 }
@@ -189,7 +189,7 @@ function draw3() {
   vguide(ctx, m.x(tt), m.P.t, m.P.b);
   const pv = M.pv(F3, r, tt), pv1 = M.pv(F3, r + 0.01, tt);
   dot(ctx, m.x(tt), m.y(pv), 5.5, C.cyan, C.bg); dot(ctx, m.x(tt), m.y(pv1), 5, C.pink, C.bg);
-  $('rd3').textContent = t('s3readout', { r: pct(r), t: tt, pv: money(pv), df: fmt(M.dfac(r, tt), 4), F: money(M.compound(pv, r, tt)), r1: pct(r + 0.01), pv1: money(pv1), drop: pct(M.pvDrop(r, tt, 0.01), 1) });
+  $('rd3').textContent = t(tt ? 's3readout' : 's3now', { r: pct(r), t: tt, pv: money(pv), df: fmt(M.dfac(r, tt), 4), F: money(M.compound(pv, r, tt)), r1: pct(r + 0.01), pv1: money(pv1), drop: pct(M.pvDrop(r, tt, 0.01), 1) });
 }
 
 /* ---------- step 4: saving the same amount every year (from the earlier lesson at this address) ---------- */
@@ -246,7 +246,7 @@ function draw5() {
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(B.x(0), B.y(L));
   s.months.forEach(mo => ctx.lineTo(B.x(mo.k / 12), B.y(mo.bal))); ctx.stroke(); ctx.restore();
   const hy = n / 2; vguide(ctx, B.x(hy), B.P.t, B.P.b, C.orange); dot(ctx, B.x(hy), B.y(s.halfBal), 5, C.orange, C.bg);
-  $('rd5').textContent = t('s5readout', { L: money(L), r: pct(r, 2), n, M: money(s.M), total: money(s.M * n * 12), int: money(s.totalInterest), ratio: pct(s.totalInterest / L, 0), half: fmt(hy, 1), hb: money(s.halfBal), hs: pct(s.halfBal / L, 0),
+  $('rd5').textContent = t('s5readout', { L: money(L), r: pct(r, 2), n, M: money(s.M), total: money(s.M * n * 12), int: money(s.totalInterest), ratio: pct(s.totalInterest / L, 0), half: fmt(hy, hy % 1 ? 1 : 0), hb: money(s.halfBal), hs: pct(s.halfBal / L, 0),
     cross: s.crossMonth === 1 ? t('s5crossFirst') : t('s5cross', { k: s.crossMonth }) });
 }
 

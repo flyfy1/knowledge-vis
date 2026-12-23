@@ -148,6 +148,8 @@ What to try: fix r and drag t from 0 to 40. The present value keeps falling, but
 
 ::: strings
 c3title: "Present value of $10,000 ($) against years of waiting"
+tinyGap: "less than 0.001"
+s3now: "r = {r}, t = 0 years: the money arrives today, so its present value is {pv}. With no wait, the discount rate makes no difference."
 s3readout: "r = {r}, t = {t} years: present value {pv} (discount factor {df}). Check: deposit {pv} at {r} for {t} years and it grows back to exactly {F}. If the discount rate rises to {r1}, the present value falls to {pv1}, a drop of {drop}."
 :::
 
@@ -182,6 +184,7 @@ c4a: "Top: face amounts and present values of the three prizes by year. Bottom: 
 offerNow: "$10,000 today"
 offerStream: "$1,000 a year for 15 years"
 offerLater: "$25,000 in 20 years"
+lgLead: "the lead changes"
 lgNominal: "Face amount"
 :::
 
@@ -224,7 +227,7 @@ What to try: at the default 30 years and 5%, the first year’s bar is mostly or
 ::: strings
 c5top: "Paid each year ($): interest + principal"
 c5bot: "Balance still owed at year end ($)"
-s5readout: "Borrow {L} at {r} over {n} years: the monthly payment is {M}, you repay {total} in all, of which {int} is interest ({ratio} of the amount borrowed). Halfway through (end of year {half}) you still owe {hb}, {hs} of the loan. {cross}"
+s5readout: "Borrow {L} at {r} over {n} years: the monthly payment is {M}, you repay {total} in all, of which {int} is interest ({ratio} of the amount borrowed). Halfway through (after {half} years) you still owe {hb}, {hs} of the loan. {cross}"
 s5cross: "Only from month {k} on does more of each payment go to principal than to interest."
 s5crossFirst: "From the very first month, more of each payment goes to principal than to interest."
 :::
