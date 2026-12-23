@@ -1,0 +1,103 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-to-read-financial-statements",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "stocks-bonds",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-banks-run",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "what-a-stock-is-worth",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "stocks-bonds",
+  "why-banks-run",
+  "what-a-stock-is-worth",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch1.ni",
+  "ch1.cash",
+  "ch1.cfoOut",
+  "ch1.low80",
+  "ch1.n80",
+  "ch1.cash0",
+  "ch2.assets",
+  "ch2.liabs",
+  "ch2.equity",
+  "ch2.ar",
+  "ch2.arPct",
+  "ch2.cur",
+  "ch2.quick",
+  "ch3.gm",
+  "ch3.om",
+  "ch3.nm",
+  "ch3.ebit",
+  "ch3.ebitda",
+  "ch4.dep",
+  "ch4.dar",
+  "ch4.dinv",
+  "ch4.dap",
+  "ch4.fcf",
+  "ch4.cff",
+  "ch5.cash",
+  "ch5.hi",
+  "ch5.lo",
+  "ch5.mid",
+  "ch5.total",
+  "ch6.ni1",
+  "ch6.cfo1",
+  "ch6.capex1",
+  "ch6.cash1",
+  "ch6.ni2",
+  "ch6.hole2",
+  "ch6.star",
+  "ch6.ccc",
+  "ch6.n",
+  "ch6.m",
+  "ch6.flat",
+  "ch6.cccS",
+  "ch6.dso",
+  "ch7.roe",
+  "ch7.shopB",
+  "ch7.brandB",
+  "ch7.gridB",
+  "ch7.shopN",
+  "ch7.gridN",
+  "ch7.brandN",
+  "ch8.fair",
+  "ch8.eps0",
+  "ch8.eps25",
+  "ch8.eps40",
+  "ch8.val40",
+  "ch8.epsS",
+  "ch8.valS",
+  "ch8.shS",
+  "ch8.even",
+  "ch8.yield",
+  "ch9.pre",
+  "ch9.preC",
+  "ch9.cfo",
+  "ch9.cfoC"
+ ]
+}

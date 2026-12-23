@@ -1,0 +1,22 @@
+{
+  "slug": "how-to-read-financial-statements",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261222",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "由 Claude Code（Claude Opus 5.6）凭模型知识写成；2026-12-23 由另一个 Claude Code（Claude Opus 5.6）会话独立复核（重算模型数字、核对事实来源、对照中英文）。",
+    "en": "Written by Claude Code (Claude Opus 5.6) from model knowledge; independently reviewed on 2026-12-23 by a separate Claude Code (Claude Opus 5.6) session (model numbers re-derived, facts checked against sources, English compared with Chinese)."
+  },
+  "dynamicKeys": {
+    "u": ["yr", "yrs", "days", "pts", "check", "broken"],
+    "st": ["cash", "ar", "inv", "ppe", "assets", "ap", "debt", "cap", "reEnd", "claims", "rev", "cogs", "opex", "dep", "int", "tax", "ni", "cfo", "cfi", "cff", "dcash"],
+    "ch1.tx": ["t0", "t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10"],
+    "ch1.say": ["mid", "gap", "fine", "broke"],
+    "ch5.say": ["same", "above", "below"],
+    "ch6.say": ["self", "strain", "broke"],
+    "ch7.say": ["none", "helps", "flat", "hurts", "loss"],
+    "ch8.say": ["none", "split", "both", "neutral", "down"]
+  }
+}
