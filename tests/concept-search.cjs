@@ -1909,7 +1909,7 @@ for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR 
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
 // The bare words open the essay itself: its first screen has the meaning and the formula (2026-12-24).
-for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['Standard Deviation', STDEV]]) {
+for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['Standard Deviation', STDEV], ['what does standard deviation mean', STDEV]]) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === href, `"${q}" opens the page ${href} itself (got ${hit && hit.href})`);
 }

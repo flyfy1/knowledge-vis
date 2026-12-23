@@ -199,7 +199,7 @@ const zh = fs.readFileSync(path.join(DIR, 'content.zh.md'), 'utf8');
   const refs = JSON.parse(fs.readFileSync(path.join(DIR, 'refs.json'), 'utf8')).refs.map(r => r.to + (r.anchor ? '#' + r.anchor : ''));
   const must = ['eye-vision#step2', 'fourier#step5', 'inside-a-phone#screen', 'why-the-sky-is-blue#ch2', 'why-the-sky-is-blue#ch3', 'why-the-sky-is-blue#ch4', 'why-the-sky-is-blue#ch7',
     'how-pixels-reach-a-screen#ch1', 'how-pixels-reach-a-screen#ch5', 'how-pixels-reach-a-screen#ch6', 'how-pixels-reach-a-screen#ch7', 'how-pixels-reach-a-screen#ch10',
-    'blackbody-radiation#step5', 'interference#step1', 'frozen-bubble#step0', 'why-atoms-stick-together#ch3', 'how-soy-sauce-gets-its-flavor#ch5', 'eigenvectors#step1',
+    'blackbody-radiation#step5', 'interference#step1', 'frozen-bubble#step2', 'why-atoms-stick-together#ch3', 'how-soy-sauce-gets-its-flavor#ch5', 'eigenvectors#step1',
     'linear-transform#step0', 'how-threejs-draws-a-scene#ch7', 'how-threejs-draws-a-scene#ch9', 'signal-detection#step3', 'genetics-probability#step1'];
   const miss = must.filter(m => !refs.includes(m));
   ok('every must-link (brief §4 C18) is a [[ref]]', miss.length === 0, miss.join());
