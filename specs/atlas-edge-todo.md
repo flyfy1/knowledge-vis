@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2078 linked page pairs · 1285 covered by an atlas edge · 14 with no concept on one side · **779 to do**.
+2094 linked page pairs · 1300 covered by an atlas edge · 14 with no concept on one side · **780 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2678,6 +2678,10 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+
+## 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
 
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 

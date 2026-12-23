@@ -5226,6 +5226,21 @@
       "path": "tech/vehicles/how-an-engine-moves-a-car/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-the-black-death-changed": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-the-black-death-changed-20261223",
+      "kind": "original",
+      "sourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
+      "previousSourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
+      "scope": {
+        "zh": "整篇长文从零编写：黑死病是什么，从哪里来？；黑死病是怎么传播的：老鼠、跳蚤还是人？；黑死病传播得有多快？；黑死病到底死了多少人？；黑死病是怎么结束的？；为什么黑死病以后工资会上涨？；国王能用法律把工资压回去吗？；黑死病终结了封建制度吗？；黑死病时，为什么犹太人被当成替罪羊？；黑死病让欧洲变富了吗？西欧以外呢？；古 DNA 说清了什么，今天的疫情像它吗？",
+        "en": "Whole essay written from scratch: What Was the Black Death, and Where Did It Start?; How Did the Black Death Spread: Rats, Fleas or People?; How Fast Did the Black Death Spread Across Europe?; How Many People Died in the Black Death?; How Did the Black Death End?; Why Did Wages Rise After the Black Death?; Could a King Push Wages Back Down by Law?; Did the Black Death End Feudalism?; Why Were Jews Blamed for the Black Death?; Did the Black Death Make Europe Rich? And Beyond Europe?; What Has Ancient DNA Settled, and Is a Modern Pandemic Like This?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/what-the-black-death-changed/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

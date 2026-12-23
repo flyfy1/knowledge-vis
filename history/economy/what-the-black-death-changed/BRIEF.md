@@ -82,3 +82,12 @@ Status 2026-12-23 (writer): built, tested; not registered, not reviewed.
 
 Status 2026-12-23 (reviewer): READY for registration. Corrected: Venice plague hospital 1403 to 1423; Naples 1.25 million to a range; the Pope's count (disputed what it covers); Charles IV; Königshofen's distance from events; effect of the labour laws in the 1350s; Stenseth's and Hymes's positions; the ERAP2 dispute; unsupported figures for Tuscany and Venice, and the Visby case, removed. Added limits: Tunis miss and circularity (ch3), Domar's channel missing from the model (ch8). Chapter 9 heading reworded.
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer. Scope: zh and en read in full and compared; figures checked against Dean Table 3, Boerner and Severgnini p. 24, Clark Table 4, Broadberry Tables 16-17, Borsch Table 3, Jedwab et al. Table 1, Alfani Table 1; ch2 (lice route and threshold), ch4, ch6 and ch7 numbers re-derived in a separate script, ch3 and ch8 recomputed from models.js; build, model, browser and canvas checks rerun. Most arrival dates remain unverified against specialist works.
+
+## Status 2026-12-23 (registrar)
+
+Registered as history/economy, stage senior. 11 of the 13 proposed edges added after checking each against its chapter (prerequisite becomes foundation,
+related becomes connection, applied in becomes application). Left out: small-world-network and friendship-paradox > ch3, because ch3 has no concept.
+where-wages-come-from is a page, so that edge goes to wage-marginal-product. The tag 工资 / wages became 劳工法 / Statute of Labourers: it took the
+searches for those two words away from where-wages-come-from. ch10 now links why-dynasties-cycle ch7. Back-links added on
+why-the-industrial-revolution-started-in-britain (ch1), where-taxes-fall (ch8), how-small-choices-become-big-patterns (ch3), why-some-countries-got-rich
+(ch8), where-wages-come-from (ch1) and public-health (step 0).

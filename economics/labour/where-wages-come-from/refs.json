@@ -23,6 +23,11 @@
    "anchor": "c9"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p1",
    "to": "why-a-few-firms-win",
    "anchor": "ch1"
@@ -125,6 +130,15 @@
     {
      "from": "ch9",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   },

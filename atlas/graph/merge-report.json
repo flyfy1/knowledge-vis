@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1562,
-    "edges": 2760,
+    "nodes": 1569,
+    "edges": 2771,
     "trails": 14,
     "questions": 124,
-    "fragments": 326
+    "fragments": 327
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -12129,6 +12129,125 @@
       ]
     },
     {
+      "concept": "plague-transmission-routes",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "medieval-mortality-estimates",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "statute-of-labourers",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "second-serfdom-divergence",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "second-serfdom-divergence",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "epidemic-scapegoating",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "plague-history-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "option-price-inputs-time-value",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -17730,10 +17849,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3459185,
+  "sizeBytes": 3471555,
   "questionsBytes": 173006,
-  "combinedBytes": 3632191,
-  "indexBytes": 62620,
+  "combinedBytes": 3644561,
+  "indexBytes": 62892,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17748,13 +17867,13 @@
     "systems.edges": 119960,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 188854,
+    "measurement.edges": 189916,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 91105,
     "matter.questions": 7898,
     "life.nodes": 122512,
-    "life.edges": 106315,
+    "life.edges": 107399,
     "life.questions": 2806,
     "earth.nodes": 47491,
     "earth.edges": 84216,
@@ -17762,19 +17881,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 312661,
-    "society.edges": 468273,
+    "society.nodes": 317565,
+    "society.edges": 473835,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 59152,
-    "titles.en": 69313
+    "titles.zh": 59393,
+    "titles.en": 69592
   },
   "titleBytes": {
-    "zh": 59152,
-    "en": 69313
+    "zh": 59393,
+    "en": 69592
   },
-  "upfrontBytes": 131933
+  "upfrontBytes": 132484
 }

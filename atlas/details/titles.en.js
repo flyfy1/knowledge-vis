@@ -1165,6 +1165,7 @@ Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
+How Plague Spreads: Rats, Fleas and Lungs
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
@@ -1179,6 +1180,7 @@ The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
+How Many People Died in the Black Death
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Threshold models: how many must go first
@@ -1186,6 +1188,7 @@ The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
+Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Small-world networks and six degrees
@@ -1201,6 +1204,7 @@ Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
@@ -1210,9 +1214,11 @@ The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Prepaying: shorten the term or lower the payment
 How much pro-natal policies achieve
+The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
+Epidemics and Scapegoats
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
@@ -1227,6 +1233,7 @@ Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
 The frontier of language change (2026)
 Loan amortisation and extra payments
+Ancient DNA and the Black Death: Open Questions (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

@@ -348,6 +348,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-stars-live-and-die",
   "how-the-brain-divides-its-work",
   "how-an-engine-moves-a-car",
+  "what-the-black-death-changed",
   "scarcity-moves"
 ];
 
@@ -2825,6 +2826,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
+  },
+  {
+    slug: "what-the-black-death-changed",
+    title: { zh: "黑死病是怎么传播、怎么结束的，改变了欧洲什么", en: "The Black Death: How It Spread, How It Ended and What It Changed" },
+    desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
+    tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",

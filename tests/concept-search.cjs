@@ -1168,6 +1168,17 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-the-black-death-changed (2026-12-23, history/economy).
+const PLAGUE = 'history/economy/what-the-black-death-changed/';
+chapters.push(
+  ['鼠疫是怎么传播的', 'bubonic vs pneumonic plague', PLAGUE + '#ch2'],
+  ['黑死病死了多少人', 'black death mortality rate', PLAGUE + '#ch4'],
+  ['劳动力短缺为什么涨工资', 'effects of the black death on europe', PLAGUE + '#ch6'],
+  ['劳工条例', 'statute of labourers 1351', PLAGUE + '#ch7'],
+  ['黑死病终结了封建制度吗', 'second serfdom', PLAGUE + '#ch8'],
+  ['瘟疫与替罪羊', 'why were jews blamed for the black death', PLAGUE + '#ch9'],
+  ['黑死病起源', 'erap2 black death', PLAGUE + '#ch11'],
+);
 // how-an-engine-moves-a-car (2026-12-23, tech/vehicles).
 const CAR = 'tech/vehicles/how-an-engine-moves-a-car/';
 chapters.push(

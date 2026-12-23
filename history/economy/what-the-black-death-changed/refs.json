@@ -63,21 +63,67 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch10.p3",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch10.p4",
    "to": "why-the-industrial-revolution-started-in-britain",
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-some-countries-got-rich",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "where-taxes-fall",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "public-health",
   "numbers-lie",
-  "why-the-industrial-revolution-started-in-britain",
   "supply-demand",
-  "where-wages-come-from",
-  "where-taxes-fall",
-  "why-some-countries-got-rich",
-  "how-small-choices-become-big-patterns",
   "how-we-know-what-causes-what"
  ],
  "bindings": [
