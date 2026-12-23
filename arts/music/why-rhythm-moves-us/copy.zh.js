@@ -396,9 +396,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "音乐",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../why-notes-sound-good-together/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>",
-  "site.rel.2": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/number-combinatorics/\">数论与组合 · 把结构算出来</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>"
+  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/number-combinatorics/\">数论与组合 · 把结构算出来</a>"
 };

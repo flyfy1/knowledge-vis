@@ -1680,6 +1680,17 @@ chapters.push(
   ['技术普及越来越快吗', 'adoption lag', SPREAD + '#ch10'],
   ['生产率悖论', 'productivity paradox', SPREAD + '#ch11'],
 );
+// why-rhythm-moves-us (2026-12-24, arts/music).
+const RHYTHM = 'arts/music/why-rhythm-moves-us/';
+chapters.push(
+  ['拍号', 'difference between rhythm and beat', RHYTHM + '#ch3'],
+  ['切分音', 'syncopation', RHYTHM + '#ch4'],
+  ['复节奏', 'polyrhythm', RHYTHM + '#ch5'],
+  ['摇摆比', 'swing ratio', RHYTHM + '#ch6'],
+  ['跟拍子', 'sensorimotor synchronization', RHYTHM + '#ch7'],
+  ['板眼', 'odd time signatures', RHYTHM + '#ch10'],
+  ['怎么数拍子', 'how to count beats in a song', RHYTHM + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

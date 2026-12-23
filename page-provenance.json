@@ -5724,6 +5724,21 @@
       "path": "history/technology/why-inventions-spread-slowly/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-rhythm-moves-us": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-rhythm-moves-us-20261224",
+      "kind": "original",
+      "sourceRevision": "c4bffc8d71dca93b14e59ff071b190cc1808da97",
+      "previousSourceRevision": "c4bffc8d71dca93b14e59ff071b190cc1808da97",
+      "scope": {
+        "zh": "整篇长文从零编写：节奏和节拍有什么区别？；多快的拍子最舒服？；拍号是什么意思？3/4 和 6/8 差在哪里？；什么是切分音？；复节奏是怎么算出来的？；摇摆是什么？机器打的鼓为什么听着硬？；你跟拍子能跟多准？；为什么有的音乐让人特别想动？；一起动为什么会亲近？动物也会打拍子吗？；世界各地都是这样数拍子的吗？；还有什么没弄清？怎么给一首歌数拍子？",
+        "en": "Whole essay written from scratch: What is the difference between rhythm and beat?; What tempo feels most natural?; What does a time signature mean, and how do 3/4 and 6/8 differ?; What is syncopation?; How does a polyrhythm work?; What is swing, and why can drum machines sound stiff?; How accurately can you tap to a beat?; Why does some music make you want to move so much?; Why does moving together bring people closer, and can animals keep a beat?; Does everyone in the world count beats this way?; What is still unknown, and how do you count a song?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/music/why-rhythm-moves-us/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

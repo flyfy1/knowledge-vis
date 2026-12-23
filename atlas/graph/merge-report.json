@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1928,
-    "edges": 3354,
+    "nodes": 1935,
+    "edges": 3365,
     "trails": 14,
     "questions": 124,
-    "fragments": 379
+    "fragments": 380
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -22334,6 +22334,65 @@
       ]
     },
     {
+      "concept": "rhythm-beat-metre",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "syncopation-groove",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "polyrhythm-lcm",
+      "page": "number-combinatorics",
+      "taughtBy": [
+        "euclidean-algorithm",
+        "prime-factorization",
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "polyrhythm-lcm",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "sensorimotor-synchronisation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
       "concept": "solow-steady-state-convergence",
       "page": "how-an-economy-is-measured",
       "taughtBy": [
@@ -24248,16 +24307,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4113957,
+  "sizeBytes": 4124918,
   "questionsBytes": 173006,
-  "combinedBytes": 4286963,
-  "indexBytes": 76801,
+  "combinedBytes": 4297924,
+  "indexBytes": 77026,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 217481,
+    "math.edges": 217923,
     "math.questions": 36438,
-    "waves.nodes": 86427,
-    "waves.edges": 180777,
+    "waves.nodes": 91029,
+    "waves.edges": 185412,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 92254,
@@ -24288,7 +24347,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3379,
+    "titles.zh.waves": 3575,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -24299,7 +24358,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4106,
+    "titles.en.waves": 4337,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -24312,7 +24371,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3379,
+    "titles.zh.waves": 3575,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -24323,7 +24382,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4106,
+    "titles.en.waves": 4337,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -24338,5 +24397,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 104256
+  "upfrontBytes": 104481
 }

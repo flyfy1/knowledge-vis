@@ -396,9 +396,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Music",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../why-notes-sound-good-together/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>",
-  "site.rel.2": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/number-combinatorics/\">Number Theory & Counting · Compute the Structure</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>"
+  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/number-combinatorics/\">Number Theory & Counting · Compute the Structure</a>"
 };

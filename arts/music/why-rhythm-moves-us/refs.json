@@ -53,12 +53,47 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-notes-sound-good-together",
   "how-habits-form",
-  "number-combinatorics",
-  "resonance"
+  "number-combinatorics"
  ],
  "bindings": [
   "ch2.b120",

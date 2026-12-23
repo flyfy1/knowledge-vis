@@ -418,6 +418,7 @@ window.KNOWLEDGE_ESSAYS = [
   "where-wastewater-goes",
   "why-learning-a-language-is-hard",
   "why-inventions-spread-slowly",
+  "why-rhythm-moves-us",
   "scarcity-moves"
 ];
 
@@ -2343,6 +2344,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
     tags: [{ zh: "泛音", en: "Harmonics" }, { zh: "协和与不协和", en: "Consonance & Dissonance" }, { zh: "律制", en: "Tuning Systems" }, { zh: "十二平均律", en: "Equal Temperament" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-notes-sound-good-together/", created: "2026-11-18"
+  },
+  {
+    slug: "why-rhythm-moves-us",
+    title: { zh: "节奏和节拍有什么区别：为什么听了想动", en: "Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move" },
+    desc: { zh: "节拍是你心里均匀的脉搏，节奏是声音实际落下的位置，两者错开一点，人就想动。从一下一下的拍子讲到拍号、切分、复节奏和摇摆，再看跟拍误差、想动的实验、会打拍子的动物和各地的数拍法。八个可以听、也可以静音看的模型。", en: "The beat is the even pulse you feel; the rhythm is where sounds fall. Hear time signatures, syncopation, polyrhythm and swing, and why music moves us." },
+    tags: [{ zh: "节奏", en: "Rhythm" }, { zh: "节拍与拍号", en: "Metre and Time Signatures" }, { zh: "切分音", en: "Syncopation" }, { zh: "音乐心理学", en: "Music Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-rhythm-moves-us/", created: "2026-12-24"
   },
   {
     slug: "how-perspective-works",

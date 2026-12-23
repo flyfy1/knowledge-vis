@@ -155,7 +155,7 @@ Count them: among the first 10 partials, the octave has 5 coinciding pairs, the 
 
 Coincidence in itself makes no sound. What the ear actually notices are the partials that are **just a little off** from coinciding: detune the fifth by a few cents, and the gold tooth splits into two teeth very close together. What happens when two frequencies that are very close are played together? {#ch2.p4}
 
-This assumes every partial is present, with strength falling smoothly. Real instruments have some partials weak and some missing (for example the string plucked at the exact middle in the previous chapter), and the number of coinciding pairs changes accordingly. Counting coincidences alone also cannot say whether a minor third or a major second is more dissonant; that needs the roughness of the next chapter. {#ch2.limit .take}
+This assumes every partial is present, with strength falling smoothly. Real instruments have some partials weak and some missing (for example the string plucked at the exact middle in the previous chapter), and the number of coinciding pairs changes accordingly. Counting coincidences alone also cannot say whether a minor third or a major second is more dissonant; that needs the roughness of the next chapter. Slow the same whole-number ratios down many times and you hear a rhythm, not an interval; see [[why-rhythm-moves-us#ch5|Rhythm, Time Signatures and Syncopation, chapter 5]]. {#ch2.limit .take}
 :::
 
 ::: strings

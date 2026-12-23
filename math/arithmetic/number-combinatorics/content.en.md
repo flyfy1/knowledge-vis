@@ -48,7 +48,7 @@ Step 1 · Euclid’s algorithm {#s1k .step-kicker i18n=text}
 ## The gcd comes from a chain of remainders {#s1t}
 
 ::: prose step1-2
-To find gcd(a,b), do not list every factor. Divide the larger by the smaller, keep the remainder, and continue with divisor and remainder until the remainder is zero. The last non-zero remainder is the gcd. {#s1e .explain}
+To find gcd(a,b), do not list every factor. Divide the larger by the smaller, keep the remainder, and continue with divisor and remainder until the remainder is zero. The last non-zero remainder is the gcd. When one hand beats three and the other two, common factors also tell you when they meet again; see [[why-rhythm-moves-us#ch5|Rhythm, Time Signatures and Syncopation, chapter 5]]. {#s1e .explain}
 :::
 
 ::: strings

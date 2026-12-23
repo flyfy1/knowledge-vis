@@ -36,6 +36,15 @@
    ]
   },
   {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "atlas",
    "links": [
     {

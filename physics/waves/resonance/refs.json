@@ -13,6 +13,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "why-rhythm-moves-us",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "frequency-response",
    "anchor": "step5"
@@ -30,6 +35,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
     }
    ]
   },

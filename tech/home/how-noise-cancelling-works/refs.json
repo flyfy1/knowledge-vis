@@ -71,9 +71,23 @@
    "from": "ch7.p2",
    "to": "gradient-descent",
    "anchor": "step4"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-rhythm-moves-us",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "gradient-descent",
    "links": [

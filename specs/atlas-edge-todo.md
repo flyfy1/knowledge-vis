@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3025 linked page pairs · 1929 covered by an atlas edge · 14 with no concept on one side · **1082 to do**.
+3037 linked page pairs · 1933 covered by an atlas edge · 14 with no concept on one side · **1090 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1661,6 +1661,30 @@ anchor; a link to the page top has no anchor).
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
 - `why-notes-sound-good-together#ch10` → `resonance`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `why-rhythm-moves-us#ch1` → `fourier#step0`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `why-rhythm-moves-us#ch5` → `sound-waves#step0`: polyrhythm-lcm → ?
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
+
+- `why-rhythm-moves-us#ch7` → `how-noise-cancelling-works#ch7`: sensorimotor-synchronisation → adaptive-filter-lms
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `why-rhythm-moves-us#ch8` → `how-the-brain-divides-its-work#ch11`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `why-rhythm-moves-us#ch8` → `how-habits-form#ch2`: ? → striatum-dopamine-prediction-error
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-rhythm-moves-us#ch9` → `how-to-read-a-medical-study`
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 
@@ -4109,6 +4133,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-brain-divides-its-work#ch8` → `what-switching-tasks-costs#ch3`: fmri-bold-signal → dual-task-interference
 
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-the-brain-divides-its-work#ch11` → `why-rhythm-moves-us#ch8`
+
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `what-switching-tasks-costs#ch9` → `what-keeps-us-going#ch3`: ? → temporal-motivation-procrastination
@@ -4587,6 +4615,10 @@ anchor; a link to the page top has no anchor).
 ## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `how-a-heat-pump-moves-heat#ch4` → `inverted-pendulum#step2`: heat-pump-cold-climate → feedback
+
+## 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-noise-cancelling-works#ch7` → `why-rhythm-moves-us#ch7`: adaptive-filter-lms → sensorimotor-synchronisation
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 
