@@ -5,7 +5,7 @@ const STR={
     tagline: "同一种蛾有浅色和深色两种；鸟看得见的先被吃掉，剩下的繁殖——树皮颜色一变，几代之后种群的颜色比例就跟着翻转。",
     s0t: "鸟只吃它看得见的：颜色决定存活率",
     nav0: "0 谁被吃掉",
-    s0e: "这一步要回答：为什么环境会改变哪些个体活下来？同一种蛾有两种可遗传的颜色：浅色和深色。鸟靠视觉捕食，和树皮反差越大的蛾越容易被发现。设树皮深浅为 b（0 是浅色，1 是全黑）。浅色蛾的存活概率 w浅 = 1 − k·b，深色蛾 w深 = 1 − k·(1 − b)，k = 0.5 是鸟的捕食强度（被完全看见时被吃掉的概率）。点“让鸟捕食一轮”：每只蛾按各自的存活概率随机存活。",
+    s0e: "这一步要回答：为什么环境会改变哪些个体活下来？同一种蛾有两种可遗传的颜色：浅色和深色。鸟靠视觉捕食，和树皮反差越大的蛾越容易被发现。设树皮深浅为 b（0 是浅色，1 是全黑）。浅色蛾的存活概率 w浅 = 1 − k·b，深色蛾 w深 = 1 − k·(1 − b)，k = 0.5 是鸟的捕食强度（被完全看见时被吃掉的概率）。点“让鸟捕食一轮”：每只蛾按各自的存活概率随机存活。人也会无意中当一回“环境”：镰刀和口袋把野草选成了庄稼，见<a href=\"../../../history/economy/why-farming-began/#ch4\">《新石器革命》第 4 章</a>。",
     s0o: "先把树皮调浅（b = 0.2）捕食几轮（每轮前点重置）：浅色蛾存活更多；再把树皮调深（b = 0.9）：结果颠倒；对照读数里的实测存活率与公式值（随机，会有偏差）。",
     lBark: "树皮的深浅（0 浅 ~ 1 深）",
     bHunt: "让鸟捕食一轮",
@@ -64,15 +64,16 @@ const STR={
     "site.bl.2": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-evolution-works/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.5": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
     tagline: "One species of moth comes in light and dark forms; birds eat what they can see, the survivors breed, and when the bark colour changes the colour ratio flips within a few generations.",
     s0t: "Birds eat only what they can see: colour decides survival",
     nav0: "0 Who gets eaten",
-    s0e: "This step answers: why does the environment decide which individuals survive? The moth has two heritable colours: light and dark. Birds hunt by sight, and the more a moth contrasts with the bark the easier it is to spot. Let the bark darkness be b (0 is pale, 1 is black). A light moth survives with probability w_light = 1 − k·b and a dark moth with w_dark = 1 − k·(1 − b), with k = 0.5 the predation strength (the chance of being eaten when fully visible). Press \"let the birds hunt one round\": each moth survives at random with its own survival probability.",
+    s0e: "This step answers: why does the environment decide which individuals survive? The moth has two heritable colours: light and dark. Birds hunt by sight, and the more a moth contrasts with the bark the easier it is to spot. Let the bark darkness be b (0 is pale, 1 is black). A light moth survives with probability w_light = 1 − k·b and a dark moth with w_dark = 1 − k·(1 − b), with k = 0.5 the predation strength (the chance of being eaten when fully visible). Press \"let the birds hunt one round\": each moth survives at random with its own survival probability. People can be the environment without meaning to: sickles and baskets turned wild grasses into crops; see <a href=\"../../../history/economy/why-farming-began/#ch4\">The Neolithic Revolution, chapter 4</a>.",
     s0o: "Set the bark pale first (b = 0.2) and hunt a few rounds (resetting before each): light moths survive better; then set the bark dark (b = 0.9): the result reverses; compare the measured survival rates in the readout with the formula values (random, so they deviate).",
     lBark: "Bark darkness (0 pale to 1 dark)",
     bHunt: "Let the birds hunt one round",
@@ -131,8 +132,9 @@ const STR={
     "site.bl.2": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-evolution-works/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.5": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

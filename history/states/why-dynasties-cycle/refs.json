@@ -28,6 +28,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.p6",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch2"
@@ -82,6 +87,15 @@
     {
      "from": "ch10",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
     }
    ]
   },

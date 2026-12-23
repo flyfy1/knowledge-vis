@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "hypothesis-testing",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "where-wages-come-from",
@@ -93,6 +99,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
     }
    ]
   },

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2246 linked page pairs · 1405 covered by an atlas edge · 14 with no concept on one side · **827 to do**.
+2297 linked page pairs · 1433 covered by an atlas edge · 14 with no concept on one side · **850 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -86,6 +86,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-soy-sauce-gets-its-flavor#ch4` → `population-ecology`: moromi-microbial-relay → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `population-ecology`
+
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-soy-sauce-gets-its-flavor#ch6` → `why-spicy-is-not-a-taste#ch1`: soy-sauce-aroma-sources → ?
 
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
 
@@ -1471,6 +1475,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
 
+## 进化是怎么发生的 / How Evolution Works → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-evolution-works#ch3` → `why-farming-began#ch4`: selection-coefficient-fixation → domestication-syndrome
+
 ## 进化是怎么发生的 / How Evolution Works → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
@@ -2624,6 +2632,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
 
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
+
+- `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-spicy-is-not-a-taste#ch9` → `how-we-know-what-causes-what#ch1`: spicy-food-health-evidence → confounding-causal-diagram
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-spicy-is-not-a-taste#ch9` → `how-to-read-a-medical-study#ch1`: spicy-food-health-evidence → study-designs-healthy-user
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `why-spicy-is-not-a-taste#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `why-spicy-is-not-a-taste#ch11` → `how-soy-sauce-gets-its-flavor#ch6`: ? → soy-sauce-aroma-sources
+
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 药是怎么起作用的 / How Drugs Work
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
@@ -2756,6 +2784,10 @@ anchor; a link to the page top has no anchor).
 - `how-to-read-a-medical-study` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 - `how-to-read-a-medical-study#ch7` → `why-we-choose-badly#ch7`: meta-analysis-forest-plot → behavioural-replication-record
 
+## 一条健康新闻该信几分 / How to Read a Medical Study → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
+
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
 
 - `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
@@ -2787,6 +2819,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-drugs-work` → `numbers-lie#c1`: ? → regression-to-the-mean
 - `how-drugs-work#ch8` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 药是怎么起作用的 / How Drugs Work → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-drugs-work#ch1` → `why-spicy-is-not-a-taste#ch2`: ? → capsaicin-trpv1
 
 ## 药是怎么起作用的 / How Drugs Work → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
@@ -2824,6 +2860,30 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `why-farming-began#ch1` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `why-farming-began#ch3` → `carbon-cycle#step2`: ? → carbon-cycle
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 进化是怎么发生的 / How Evolution Works
+
+- `why-farming-began#ch4` → `how-evolution-works#ch3`: domestication-syndrome → selection-coefficient-fixation
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
+
+- `why-farming-began#ch5` → `energy-pyramid#step1`: ? → energy-pyramid
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `why-farming-began#ch8` → `why-dynasties-cycle#ch2`: population-ratchet-farming → demographic-fiscal-model
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `why-farming-began#ch8` → `what-the-black-death-changed#ch6`: population-ratchet-farming → labour-scarcity-real-wages
+
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
 - `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
@@ -2846,6 +2906,10 @@ anchor; a link to the page top has no anchor).
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
 
@@ -3154,6 +3218,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
 
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 
 - `what-travels-through-empty-space` → `magnets`
@@ -3325,6 +3393,26 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `why-we-believe-wrong-things#ch2` → `how-arguments-work#ch3`: ? → conditional-reasoning-forms
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `why-we-believe-wrong-things#ch3` → `why-probability-fools-us#ch2`: motivated-reasoning → information-protocol
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+
+- `why-we-believe-wrong-things#ch6` → `why-we-forget#ch8`: hindsight-bias → illusion-of-learning
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `why-we-believe-wrong-things#ch9` → `how-vaccines-work`: backfire-effect → ?
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `why-we-believe-wrong-things#ch10` → `how-a-chatbot-writes#ch9`: misinformation-frontier → using-chatbots-wisely
+
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
 
 - `why-we-forget#ch1` → `overfitting`: forgetting-curve → ?
@@ -3350,6 +3438,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch3`: mixture-of-exponentials → fast-weight-capacity
 - `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch5`: mixture-of-exponentials → gated-deltanet-forgetting
+
+## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `why-we-forget#ch8` → `why-we-believe-wrong-things#ch5`: illusion-of-learning → illusory-truth-effect
 
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
 

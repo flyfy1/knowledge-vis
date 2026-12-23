@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "signal-detection",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch10"
+  }
+ ],
  "backlinks": [
   {
    "from": "what-colour-is",
@@ -40,11 +46,29 @@
    ]
   },
   {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {
      "from": "ch10",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
     }
    ]
   },

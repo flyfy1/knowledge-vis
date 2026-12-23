@@ -1,0 +1,105 @@
+{
+  "slug": "why-farming-began",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "history",
+  "subtopic": "economy",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/economy/why-farming-began/",
+  "tags": [
+    { "zh": "新石器革命", "en": "Neolithic Revolution" },
+    { "zh": "农业起源", "en": "origins of agriculture" },
+    { "zh": "驯化", "en": "domestication" },
+    { "zh": "水稻", "en": "rice" },
+    { "zh": "考古", "en": "archaeology" },
+    { "zh": "古 DNA", "en": "ancient DNA" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成。史实与数字对照来源写作：约一半论文读了全文或相关部分，其余只读了摘要，少数经别的论文转述，逐条见 BRIEF.md。2026-12-23 由另一个 Claude 会话独立评审并修改。",
+    "en": "Written by Claude on 2026-12-23. Facts and figures were written against sources: about half the papers read in full or in part, the rest only as abstracts, and a few cited by way of other papers, itemised in BRIEF.md. Reviewed and corrected on 2026-12-23 by a separate Claude session."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "kcal",
+      "yrs",
+      "never",
+      "pct",
+      "of",
+      "ofnear",
+      "yes",
+      "no",
+      "age",
+      "peryear",
+      "people",
+      "kmy",
+      "km",
+      "perk",
+      "year",
+      "stall",
+      "in",
+      "fast",
+      "slow"
+    ],
+    "ch2.food": [
+      "honey",
+      "deer",
+      "armadillo",
+      "peccary",
+      "paca",
+      "fibre",
+      "nut",
+      "monkey",
+      "palmlarva",
+      "bamboolarva",
+      "grain"
+    ],
+    "ch2.say": [
+      "yes",
+      "no"
+    ],
+    "ch4.say": [
+      "beat",
+      "green",
+      "sickle",
+      "mixed",
+      "slight",
+      "stuck"
+    ],
+    "ch7.say": [
+      "same",
+      "less",
+      "more",
+      "fine"
+    ],
+    "ch8.say": [
+      "up",
+      "better",
+      "slow",
+      "down"
+    ],
+    "ch9.say": [
+      "people",
+      "ideas",
+      "off",
+      "mix",
+      "never"
+    ]
+  }
+}

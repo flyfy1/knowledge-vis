@@ -238,6 +238,19 @@
    ]
   },
   {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {

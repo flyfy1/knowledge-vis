@@ -33,6 +33,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.p2",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p4",
    "to": "body-in-balance",
    "anchor": "ch6"

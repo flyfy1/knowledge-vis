@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1624,
-    "edges": 2849,
+    "nodes": 1645,
+    "edges": 2878,
     "trails": 14,
     "questions": 124,
-    "fragments": 335
+    "fragments": 338
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -16550,6 +16550,108 @@
       ]
     },
     {
+      "concept": "foraging-return-rates",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "domestication-syndrome",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "independent-origins-agriculture",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "neolithic-health-cost",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "neolithic-health-cost",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "population-ratchet-farming",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "population-ratchet-farming",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "farming-spread-wave",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "agriculture-origins-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "protein-hydrolysis-taste",
       "page": "enzymes",
       "taughtBy": [
@@ -17824,6 +17926,96 @@
       ]
     },
     {
+      "concept": "capsaicin-trpv1",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "capsaicin-trpv1",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "capsaicin-trpv1",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "sichuan-pepper-tingle",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "scoville-scale",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "burn-log-dose",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "capsaicin-desensitisation",
+      "page": "what-makes-people-happy",
+      "taughtBy": [
+        "life-evaluation-vs-experience",
+        "income-wellbeing-log",
+        "easterlin-paradox-relative-income",
+        "hedonic-adaptation",
+        "peak-end-rule",
+        "happiness-research-frontier"
+      ]
+    },
+    {
+      "concept": "spicy-food-health-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "spicy-food-health-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "malthusian-trap",
       "page": "logistic-growth",
       "taughtBy": [
@@ -18329,6 +18521,175 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "confirmation-bias",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "confirmation-bias",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "motivated-reasoning",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "motivated-reasoning",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "illusory-truth-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "illusory-truth-effect",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "hindsight-bias",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "hindsight-bias",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "dunning-kruger-effect",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "dunning-kruger-effect",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "backfire-effect",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "backfire-effect",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "misinformation-frontier",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "misinformation-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
       ]
     },
     {
@@ -18897,10 +19258,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3566602,
+  "sizeBytes": 3598797,
   "questionsBytes": 173006,
-  "combinedBytes": 3739608,
-  "indexBytes": 64860,
+  "combinedBytes": 3771803,
+  "indexBytes": 65563,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205946,
@@ -18915,13 +19276,13 @@
     "systems.edges": 120968,
     "systems.questions": 21577,
     "measurement.nodes": 56751,
-    "measurement.edges": 207232,
+    "measurement.edges": 211340,
     "measurement.questions": 30126,
-    "matter.nodes": 78839,
-    "matter.edges": 94514,
+    "matter.nodes": 83336,
+    "matter.edges": 98094,
     "matter.questions": 7898,
-    "life.nodes": 133327,
-    "life.edges": 116713,
+    "life.nodes": 138524,
+    "life.edges": 123357,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
@@ -18929,19 +19290,19 @@
     "computing.nodes": 510579,
     "computing.edges": 480606,
     "computing.questions": 2766,
-    "society.nodes": 328582,
-    "society.edges": 482637,
+    "society.nodes": 332938,
+    "society.edges": 486330,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61246,
-    "titles.en": 71817
+    "titles.zh": 61895,
+    "titles.en": 72599
   },
   "titleBytes": {
-    "zh": 61246,
-    "en": 71817
+    "zh": 61895,
+    "en": 72599
   },
-  "upfrontBytes": 136677
+  "upfrontBytes": 138162
 }

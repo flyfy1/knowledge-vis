@@ -128,6 +128,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p1",
    "to": "memory-attention",
    "anchor": "step0"
@@ -196,6 +201,11 @@
    "from": "ch7.limit",
    "to": "what-stress-does",
    "anchor": "ch10"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch9"
   },
   {
    "from": "ch8.d2",
@@ -284,6 +294,23 @@
     {
      "from": "ch9",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
     }
    ]
   },

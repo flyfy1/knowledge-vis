@@ -309,6 +309,7 @@ Molecules & atoms
 Particles & States · Temperature Is How Wildly They Move
 The pH scale
 Buffer solutions & buffer capacity
+Capsaicin and TRPV1: a false heat alarm
 Reaction rates & collision theory
 Twice as thick, four times as long: the diffusion time L²/α
 Chemical equilibrium · dynamic balance and Le Chatelier
@@ -321,17 +322,21 @@ Dough hydration and baker's percentage
 Endopeptidases and exopeptidases working together
 Koji: growing a batch of enzymes
 Eggs and meat: the temperatures at which proteins set
+The tingle of Sichuan pepper
 The 100 °C water wall: dry first, brown second
 pH and baking soda: freeing reactive amines
 Collagen into gelatin: why a braise takes hours
+The Scoville scale
 Why soy sauce uses wheat
 Umami and umami synergy
 How yeast makes dough rise
 The aroma window: why too much heat burns aroma
+Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
 The relay in brine: lactic bacteria then yeast
 Salt, water activity and what can grow
 Sourdough: the balance of yeast and lactic bacteria
+Building tolerance to spicy food
 Odour activity value: what you smell is not what is most abundant
 Oven spring
 Searing does not seal in juices; reverse searing
@@ -341,10 +346,12 @@ The frontier of browning science: asparaginase, PEF and vision control
 Century egg: alkali soaking into an egg
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Where soy sauce aroma comes from
+Spicy food and health: what the evidence shows
 Starch gelatinisation, crumb setting and staling
 Amino-acid nitrogen: the number on the bottle
 Open questions in bread science
 Do fermented foods work by the same principle?
+Spiciness: open questions
 Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed
 Why some people find it stinky
 Sodium, biogenic amines and lead: mechanisms and standards
@@ -393,6 +400,7 @@ Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
+Confirmation bias: testing only what will say yes
 Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
@@ -425,6 +433,7 @@ Informational and normative influence: two kinds of conformity
 Brain lesions and double dissociation: why it takes two patients
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
+Motivated reasoning: welcome evidence gets better marks
 Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
@@ -448,6 +457,7 @@ Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
 Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
+The illusory truth effect: repetition feels like truth
 Protection against infection vs severe disease
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
@@ -466,6 +476,7 @@ Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
+Hindsight bias: I knew it all along
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The optimal gap between study sessions
@@ -479,6 +490,7 @@ What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
+The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
@@ -498,6 +510,7 @@ The vaccinated share of cases
 The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
+The backfire effect: do corrections make it worse?
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
@@ -524,6 +537,7 @@ The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
+Prebunking, discernment and AI (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)
@@ -1201,6 +1215,7 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
@@ -1220,6 +1235,7 @@ Zipf's law: the second is half the first
 The level-payment (annuity) formula
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
+The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
@@ -1233,6 +1249,7 @@ The Wall Street crash of 1929
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
+Independent Origins of Agriculture
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
@@ -1251,6 +1268,7 @@ The Great Divergence: Britain and the Yangzi Delta
 The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
+The Health Cost of Early Farming
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
 r > g and the tail of the wealth distribution
@@ -1265,12 +1283,14 @@ The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Intergenerational income mobility
 Prepaying: shorten the term or lower the payment
+The Farming Ratchet
 How much pro-natal policies achieve
 The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 Epidemics and Scapegoats
+How Farming Spread
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
@@ -1282,6 +1302,7 @@ The population frontier (December 2026)
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
+Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks

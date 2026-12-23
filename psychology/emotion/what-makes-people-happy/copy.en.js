@@ -340,6 +340,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Psychology & Cognition",
   "site.crumb.sub": "Emotion & Well-being",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../food/flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../../food/flavor/why-spicy-is-not-a-taste/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",

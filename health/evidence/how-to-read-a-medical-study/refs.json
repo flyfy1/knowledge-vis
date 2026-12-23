@@ -43,6 +43,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch2.limit",
    "to": "what-sleep-does",
    "anchor": "ch9"
@@ -79,6 +84,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "what-sleep-does",
    "links": [

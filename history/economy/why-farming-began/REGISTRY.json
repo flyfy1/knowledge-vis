@@ -1,0 +1,228 @@
+{
+  "slug": "why-farming-began",
+  "path": "history/economy/why-farming-began/",
+  "category": "history",
+  "subtopic": "economy",
+  "subtopicName": {
+    "zh": "经济史",
+    "en": "Economic History"
+  },
+  "stage": "senior",
+  "title": {
+    "zh": "新石器革命：人类为什么开始种地",
+    "en": "The Neolithic Revolution: Why Did Humans Start Farming?"
+  },
+  "desc": {
+    "zh": "人类为什么开始种地，农业是怎么起源的，水稻起源于哪里？用五个可以动手的模型，把气候、人口、宴会等几种解释和谷粒、骨头、古 DNA 的证据放在一起看。",
+    "en": "Why did humans start farming, and was agriculture a mistake? Five hands-on models test the causes of the Neolithic Revolution against seeds, bones and DNA."
+  },
+  "tags": {
+    "zh": [
+      "新石器革命",
+      "农业起源",
+      "驯化",
+      "水稻",
+      "考古",
+      "古 DNA"
+    ],
+    "en": [
+      "Neolithic Revolution",
+      "origins of agriculture",
+      "domestication",
+      "rice",
+      "archaeology",
+      "ancient DNA"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "foraging-return-rates",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "采集一小时换多少",
+        "en": "Foraging Return Rates"
+      },
+      "desc": {
+        "zh": "一种食物每小时的收益高过全天平均，才值得停下来拿；好东西少了，菜单变长。",
+        "en": "A food is worth a stop only if it pays more per hour than the day's average; when good foods run short the menu grows longer."
+      },
+      "aliases": {
+        "zh": [
+          "采集和种地哪个更累",
+          "最优觅食",
+          "最优食谱模型"
+        ],
+        "en": [
+          "optimal foraging theory",
+          "optimal diet model",
+          "was farming easier than hunting and gathering"
+        ]
+      },
+      "relatedPages": [
+        "scarcity-moves"
+      ]
+    },
+    {
+      "id": "domestication-syndrome",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "野草怎么变成庄稼",
+        "en": "The Domestication Syndrome"
+      },
+      "desc": {
+        "zh": "收、留种、再种，让不落粒、籽粒大的植株在两千年以上的时间里占了多数。",
+        "en": "Harvesting, keeping seed and sowing again made plants with big grains that stay on the ear the majority, over 2,000 years or more."
+      },
+      "aliases": {
+        "zh": [
+          "驯化综合征",
+          "作物驯化",
+          "不落粒"
+        ],
+        "en": [
+          "domestication syndrome",
+          "crop domestication",
+          "non-shattering cereals"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "independent-origins-agriculture",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "农业的几个起点",
+        "en": "Independent Origins of Agriculture"
+      },
+      "desc": {
+        "zh": "至少十一个地区各自驯化了身边的动植物，中国有长江水稻和北方粟黍两个。",
+        "en": "People in at least eleven regions domesticated the plants or animals around them, among them rice and millet in China."
+      },
+      "aliases": {
+        "zh": [
+          "农业起源地",
+          "水稻起源于哪里",
+          "农业是怎么起源的"
+        ],
+        "en": [
+          "origins of agriculture",
+          "where did farming begin",
+          "where does rice come from"
+        ]
+      },
+      "relatedPages": [
+        "food-web"
+      ]
+    },
+    {
+      "id": "neolithic-health-cost",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "农业的健康代价",
+        "en": "The Health Cost of Early Farming"
+      },
+      "desc": {
+        "zh": "有些地方的早期农民更矮、更多病，别处看不出；墓地里的骨头还会误导人。",
+        "en": "In some places early farmers were shorter and sicker, in others not; and the bones in a cemetery can mislead."
+      },
+      "aliases": {
+        "zh": [
+          "农业是不是一个错误",
+          "骨学悖论",
+          "早期农民的健康"
+        ],
+        "en": [
+          "was agriculture a mistake",
+          "osteological paradox",
+          "neolithic health decline"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "public-health"
+      ]
+    },
+    {
+      "id": "population-ratchet-farming",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "种地的棘轮",
+        "en": "The Farming Ratchet"
+      },
+      "desc": {
+        "zh": "孩子更多，几代以后人口超过野地养得起的数目，就难以回到采集。",
+        "en": "More children push numbers past what wild land can feed within a few generations, so going back to foraging becomes hard."
+      },
+      "aliases": {
+        "zh": [
+          "新石器时代人口转变",
+          "农业陷阱",
+          "为什么回不到采集"
+        ],
+        "en": [
+          "neolithic demographic transition",
+          "agricultural trap",
+          "why didn't people go back to foraging"
+        ]
+      },
+      "relatedPages": [
+        "logistic-growth",
+        "why-the-industrial-revolution-started-in-britain"
+      ]
+    },
+    {
+      "id": "farming-spread-wave",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "农业怎么传开",
+        "en": "How Farming Spread"
+      },
+      "desc": {
+        "zh": "前沿每年推进约一千米；光看速度难分是人走还是主意传，古 DNA 说得更清楚。",
+        "en": "The front moved about a kilometre a year; speed alone hardly shows whether farmers or ideas travelled, but ancient DNA does."
+      },
+      "aliases": {
+        "zh": [
+          "农业的传播",
+          "人口扩散与文化扩散",
+          "新石器时代的扩散"
+        ],
+        "en": [
+          "spread of agriculture",
+          "demic diffusion",
+          "cultural diffusion of farming"
+        ]
+      },
+      "relatedPages": [
+        "random-walks"
+      ]
+    },
+    {
+      "id": "agriculture-origins-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "农业起源的前沿",
+        "en": "Open Questions on the Origins of Agriculture"
+      },
+      "desc": {
+        "zh": "头一批人为什么费这个劲、种植比驯化早多少，还没有定论。",
+        "en": "Why the first growers took the trouble, and how long cultivation came before domestication, are still unsettled."
+      },
+      "aliases": {
+        "zh": [
+          "农业起源的争论",
+          "作物古 DNA"
+        ],
+        "en": [
+          "open questions in agricultural origins",
+          "ancient DNA of crops"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    }
+  ]
+}

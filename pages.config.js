@@ -362,6 +362,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-arguments-work",
   "why-probability-fools-us",
   "what-sleep-does",
+  "why-spicy-is-not-a-taste",
+  "why-farming-began",
+  "why-we-believe-wrong-things",
   "scarcity-moves"
 ];
 
@@ -2795,6 +2798,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
   },
   {
+    slug: "why-spicy-is-not-a-taste",
+    title: { zh: "辣为什么不是一种味道", en: "Why Spicy Is Not a Taste" },
+    desc: { zh: "辣不是味道，是辣椒素骗了嘴里感觉烫的神经。从辣椒素、史高维尔辣度单位讲到花椒的麻、喝牛奶管不管用、能不能越吃越能吃，以及吃辣对身体好不好。", en: "Spicy is not a taste: capsaicin tricks nerves that sense heat. What Scoville units measure, whether milk helps, and if tolerance can be built." },
+    tags: [{ zh: "风味", en: "Flavor" }, { zh: "食品科学", en: "Food Science" }, { zh: "感觉", en: "Senses" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "flavor", stage: "senior", status: "live", path: "food/flavor/why-spicy-is-not-a-taste/", created: "2026-12-23"
+  },
+  {
     slug: "how-the-immune-system-decides",
     title: { zh: "免疫系统怎么分清敌我", en: "How the Immune System Works: Telling Friend from Foe" },
     desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
@@ -2856,6 +2866,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
     tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
+  },
+  {
+    slug: "why-farming-began",
+    title: { zh: "新石器革命：人类为什么开始种地", en: "The Neolithic Revolution: Why Did Humans Start Farming?" },
+    desc: { zh: "人类为什么开始种地，农业是怎么起源的，水稻起源于哪里？用五个可以动手的模型，把气候、人口、宴会等几种解释和谷粒、骨头、古 DNA 的证据放在一起看。", en: "Why did humans start farming, and was agriculture a mistake? Five hands-on models test the causes of the Neolithic Revolution against seeds, bones and DNA." },
+    tags: [{ zh: "新石器革命", en: "Neolithic Revolution" }, { zh: "农业起源", en: "origins of agriculture" }, { zh: "驯化", en: "domestication" }, { zh: "水稻", en: "rice" }, { zh: "考古", en: "archaeology" }, { zh: "古 DNA", en: "ancient DNA" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-farming-began/", created: "2026-12-23"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",
@@ -3052,6 +3069,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
     tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
+  },
+  {
+    slug: "why-we-believe-wrong-things",
+    title: { zh: "确认偏误和达克效应：聪明人为什么也会信错", en: "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things" },
+    desc: { zh: "确认偏误是什么？达克效应是真的吗，还是统计造成的？纠正错误信息会适得其反吗？亲手玩 2-4-6 游戏，拆开那张著名的图，再看什么办法有用、有多大用。", en: "What confirmation bias is, whether the Dunning–Kruger effect is real or a statistical artifact, if corrections backfire, and what helps, by how much." },
+    tags: [{ zh: "认知偏差", en: "Cognitive Bias" }, { zh: "信念与证据", en: "Beliefs and Evidence" }, { zh: "错误信息", en: "Misinformation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-believe-wrong-things/", created: "2026-12-23"
   },
   {
     slug: "why-we-forget",
