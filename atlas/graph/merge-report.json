@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1541,
-    "edges": 2718,
+    "nodes": 1548,
+    "edges": 2736,
     "trails": 14,
     "questions": 124,
-    "fragments": 323
+    "fragments": 324
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6703,6 +6703,206 @@
         "pg-wal-full-page-writes",
         "pg-aio-skipscan-pgvector-frontier",
         "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "hydrostatic-equilibrium-star",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "main-sequence-lifetime",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "main-sequence-lifetime",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "hertzsprung-russell-diagram",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "white-dwarf-degeneracy",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "white-dwarf-degeneracy",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "core-collapse-supernova",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "stellar-nucleosynthesis",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "stellar-frontier",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
       ]
     },
     {
@@ -17311,34 +17511,34 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3414412,
+  "sizeBytes": 3431793,
   "questionsBytes": 173006,
-  "combinedBytes": 3587418,
-  "indexBytes": 61794,
+  "combinedBytes": 3604799,
+  "indexBytes": 62080,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
     "math.questions": 36438,
     "waves.nodes": 80345,
-    "waves.edges": 163994,
+    "waves.edges": 164457,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 84376,
+    "circuits.edges": 87424,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 118178,
+    "systems.edges": 119068,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
     "measurement.edges": 187854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
-    "matter.edges": 89624,
+    "matter.edges": 90605,
     "matter.questions": 7898,
     "life.nodes": 117028,
     "life.edges": 101404,
     "life.questions": 2806,
-    "earth.nodes": 41408,
-    "earth.edges": 75386,
+    "earth.nodes": 47491,
+    "earth.edges": 84216,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 479109,
@@ -17350,12 +17550,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 58309,
-    "titles.en": 68280
+    "titles.zh": 58551,
+    "titles.en": 68612
   },
   "titleBytes": {
-    "zh": 58309,
-    "en": 68280
+    "zh": 58551,
+    "en": 68612
   },
-  "upfrontBytes": 130074
+  "upfrontBytes": 130692
 }

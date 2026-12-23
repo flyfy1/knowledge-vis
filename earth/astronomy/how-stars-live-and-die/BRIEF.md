@@ -162,3 +162,10 @@ Not verified: facts resting on Wikipedia or OpenStax alone (bright-star data, bo
 reopened; for ch5, SNR 0509-67.5, LAP1-B, the 2004 flare and M31-2014-DS1 only abstracts were read. No astronomer has read the page.
 
 Verified-By: Claude Code reviewer sub-agent (claude-opus-5-6, thinking unavailable); full text zh and en, five models, Figs. 3 and 10, ch10 sources
+
+## Status 2026-12-23 (registrar)
+
+Registered as earth/astronomy, stage senior. All 18 proposed edges added after checking each against its chapter. The aliases "type Ia supernova" and
+Ia型超新星 are not registered: a type Ia is not a core collapse, and white-dwarf-degeneracy opens at ch6, which does not mention it. Full-text search
+still finds ch8. Back-links added on what-is-a-black-hole (ch10), why-fusion-is-hard (ch1, ch3), blackbody-radiation (step 2), atomic-structure
+(step 2), how-a-reactor-stays-critical (ch5) and cosmology-expansion (step 1).

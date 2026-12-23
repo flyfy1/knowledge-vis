@@ -5178,6 +5178,21 @@
       "path": "language/change/how-languages-change/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-stars-live-and-die": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-stars-live-and-die-20261223",
+      "kind": "original",
+      "sourceRevision": "646440dcf26bad4a0f54f93106ab34962bdf61a9",
+      "previousSourceRevision": "646440dcf26bad4a0f54f93106ab34962bdf61a9",
+      "scope": {
+        "zh": "整篇长文从零编写：恒星是怎么形成的？一团撑不住自己的冷气体；恒星靠什么撑住自己？引力往里压，压强往外顶；为什么越重的恒星越短命？；赫罗图怎么看？一张恒星的人口普查；氢烧完了会怎样？红巨星；太阳最后会变成什么？白矮星；大质量恒星为什么烧到铁就停？；超新星是什么？一次塌缩变成的爆炸；你身上的元素从哪来？；关于恒星，还有哪些事不知道？（2026）；抬头看星星的颜色，能知道什么？",
+        "en": "Whole essay written from scratch: How are stars formed? A cold cloud that cannot hold itself up; What holds a star up? Gravity in, pressure out; Why do massive stars die young?; How do you read the Hertzsprung–Russell diagram?; What happens when a star runs out of hydrogen? The red giant; What will happen to the Sun? The white dwarf; Why do massive stars stop at iron?; What is a supernova? A collapse that turns into an explosion; Where do the elements in your body come from?; What do we still not know about stars? (2026); What can you tell from the colour of a star?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "earth/astronomy/how-stars-live-and-die/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -98,6 +98,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch8.p2",
    "to": "how-electricity-is-priced",
    "anchor": "ch2"
@@ -125,6 +130,19 @@
     {
      "from": "step7",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
     }
    ]
   },

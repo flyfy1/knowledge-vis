@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {

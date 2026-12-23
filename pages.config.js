@@ -344,6 +344,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-perspective-works",
   "why-dynasties-cycle",
   "how-languages-change",
+  "how-stars-live-and-die",
   "scarcity-moves"
 ];
 
@@ -2611,6 +2612,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同一段代码单独跑永远对，两个线程一起跑却偶尔出错。错误来自步骤的交错。这篇文章数清所有交错，再讲互斥锁、条件变量、死锁、CAS 与 ABA、线性一致性、消息传递和 async/await，六个模型都可以动手。", en: "Why code that works in one thread fails in two: race conditions, mutexes, condition variables, deadlock, the ABA problem and async/await, with six labs to run." },
     tags: [{ zh: "并发", en: "Concurrency" }, { zh: "操作系统", en: "Operating Systems" }, { zh: "锁与死锁", en: "Locks & Deadlock" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
+  },
+  {
+    slug: "how-stars-live-and-die",
+    title: { zh: "恒星的一生", en: "The Life Cycle of a Star: How Stars Live and Die" },
+    desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
+    tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "核聚变", en: "Nuclear Fusion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
   },
   {
     slug: "how-weather-is-forecast",

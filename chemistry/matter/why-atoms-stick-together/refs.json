@@ -148,6 +148,15 @@
    ]
   },
   {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-bridges-stand",
    "links": [
     {

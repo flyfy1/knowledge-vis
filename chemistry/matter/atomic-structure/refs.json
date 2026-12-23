@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "atomic-structure",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2model",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch6"
+  }
+ ],
  "backlinks": [
   {
    "from": "molecular-shapes",
@@ -57,6 +63,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
     }
    ]
   },

@@ -63,8 +63,8 @@
       "title": { "zh": "核心塌缩超新星与中子星", "en": "Core-collapse supernovae and neutron stars" },
       "desc": { "zh": "铁核不再放出能量，超过极限后不到一秒塌成中子星或黑洞，中微子帮忙把外层炸开；之后几个月的光来自镍-56 和钴-56 的衰变。", "en": "An iron core gives no energy; past its limit it collapses in under a second to a neutron star or black hole, and neutrinos help blow off the rest. Decaying nickel-56 and cobalt-56 light the months after." },
       "aliases": {
-        "zh": ["超新星", "超新星是什么", "中子星", "脉冲星", "超新星1987A", "大质量恒星的结局", "Ia型超新星"],
-        "en": ["supernova", "what is a supernova", "how do stars die", "neutron star", "pulsar", "SN 1987A", "type Ia supernova", "why do stars explode"]
+        "zh": ["超新星", "超新星是什么", "中子星", "脉冲星", "超新星1987A", "大质量恒星的结局"],
+        "en": ["supernova", "what is a supernova", "how do stars die", "neutron star", "pulsar", "SN 1987A", "why do stars explode"]
       },
       "relatedPages": ["what-is-a-black-hole", "why-fusion-is-hard", "how-a-reactor-stays-critical"]
     },

@@ -63,7 +63,7 @@ s2bridge: Pick Na or Cl, then press electron + / − once: the inner layer fills
 presetLab: Preset atoms (picking one also sets e = Z):
 eLab: Electrons e
 fillBtn: Replay the seating
-s2model: Two model notes: (1) The rings are only the electrons' **address zones** — a diagram convention. Electrons do not actually run along the rings; once seated, an electron only shifts a little within its own layer. (2) The 2 / 8 / 8 capacities are a **simplified arrangement rule for middle school**; the real rules are finer and come later. Within this page's range (Z and e up to 20), this rule reproduces the textbook arrangements.
+s2model: Two model notes: (1) The rings are only the electrons' **address zones** — a diagram convention. Electrons do not actually run along the rings; once seated, an electron only shifts a little within its own layer. (2) The 2 / 8 / 8 capacities are a **simplified arrangement rule for middle school**; the real rules are finer and come later. Within this page's range (Z and e up to 20), this rule reproduces the textbook arrangements. The same limit on places holds up a whole dead star; see [[how-stars-live-and-die#ch6|How Stars Live and Die, chapter 6]].
 :::
 
 ::: strings

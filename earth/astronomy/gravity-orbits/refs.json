@@ -10,6 +10,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "kepler-orbits",
    "links": [
     {

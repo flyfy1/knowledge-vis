@@ -500,28 +500,35 @@ Atmospheric circulation & monsoons
 The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
+Hydrostatic equilibrium: why stars are stable
 Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
 Black hole size and 'density'
 Greenhouse effect: one infrared-absorbing layer
+Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
+The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
 "Already saturated" and logarithmic forcing
 Innermost stable orbit and the photon sphere
 S−P location and earthquake early warning
+White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
+Core-collapse supernovae and neutron stars
 Tides and spaghettification
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Why the climate sensitivity range is so wide
+Stellar nucleosynthesis: where elements come from
 The black hole shadow
 Ocean lag and the time constant
 Omori's law and aftershock probability
+Open questions about stars (2026)
 Why earthquakes can't be predicted
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes

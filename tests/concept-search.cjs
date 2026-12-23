@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-stars-live-and-die (2026-12-23, earth/astronomy).
+const STARS = 'earth/astronomy/how-stars-live-and-die/';
+chapters.push(
+  ['流体静力平衡', 'hydrostatic equilibrium', STARS + '#ch2'],
+  ['主序星', 'main sequence star', STARS + '#ch3'],
+  ['赫罗图', 'HR diagram', STARS + '#ch4'],
+  ['白矮星', 'white dwarf', STARS + '#ch6'],
+  ['中子星', 'neutron star', STARS + '#ch8'],
+  ['元素是怎么来的', 'where do elements come from', STARS + '#ch9'],
+);
 // how-languages-change (2026-12-23, language/change).
 const LC = 'language/change/how-languages-change/';
 chapters.push(
