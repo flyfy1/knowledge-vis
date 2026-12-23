@@ -166,9 +166,9 @@ kindU: Uniform gaps
 waitAxis: time (s)
 legAll: all gaps: {n}
 legRem: remaining wait for gaps > {s} s: {n}
-s3ro: Waited {s} s: {n} samples survive ({frac} of all; theoretical survival chance {surv}); the remaining wait averages {m} s against 1/λ = {th} s.
+s3ro: Waited {s} s: {n} samples survive (share {frac}; theoretical survival chance {surv}); the remaining wait averages {m} s against 1/λ = {th} s.
 s3few: "Waited {s} s: only {n} of the 8000 samples are longer than that (theoretical share {surv}), too few for an average. The theory still says 1/λ = {th} s."
-s3ev: "Uniform gaps, waited {s} s: {n} samples survive ({frac} of all); the remaining wait averages {m} s against {th} s for a fresh start."
+s3ev: "Uniform gaps, waited {s} s: {n} samples survive (share {frac}); the remaining wait averages {m} s against {th} s for a fresh start."
 s3evNo: "Uniform gaps, waited {s} s: no gap is longer than 2/λ = {mx} s, so every wait is already over."
 :::
 
@@ -231,7 +231,7 @@ rowA: Stream A (λ₁ = {l})
 rowB: Stream B (λ₂ = {l})
 rowM: Merged
 rowT: Each kept with p = {p}
-s4ro: Theory: merged rate λ₁ + λ₂ = {sum}, thinned rate p·(λ₁ + λ₂) = {thin}; in a separate 300 s simulation the merged rate is {meas}, the thinned rate {tm} with dispersion ratio {tf} (near 1 for a Poisson process); the merge shows {n} events in the 30 s drawn.
+s4ro: Theory: merged rate λ₁ + λ₂ = {sum}, thinned rate p·(λ₁ + λ₂) = {thin}; in a separate 300 s simulation the measured merged rate is {meas}, the measured thinned rate {tm} with dispersion ratio {tf} (near 1 for a Poisson process); the merge shows {n} events in the 30 s drawn.
 :::
 
 ## Does this data look like a Poisson process? {#step5 h2=s5t pre=1}
