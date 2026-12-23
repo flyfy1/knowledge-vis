@@ -55,7 +55,7 @@ P and S speeds are from <a class="xlink" href="https://openstax.org/books/univer
 
 From the time gap to the distance {#sph .sub tag=h3 i18n=text}
 
-From one seismogram recorded at one station, can we tell how far away the source was? A quake sends out two kinds of body wave at once. The **P wave** (primary, compressional) squeezes and stretches rock along its direction of travel and is fast; the **S wave** (secondary, shear) shakes rock sideways, across its direction of travel, and is slower. A liquid cannot be sheared, so S waves cannot cross liquids. We use typical crustal speeds v_P = 6.0 km/s and v_S = 3.5 km/s. Over a distance d, P takes d/v_P seconds and S takes d/v_S, and the difference is the **S − P time**: d·(1/v_S − 1/v_P). Turned round, d = S − P × 8.4 km/s: each second of gap means about 8.4 km. It is the same idea as counting seconds between lightning and thunder ([[sound-waves#step4|Sound waves: distance from the lightning–thunder gap]]). {#s0e .explain}
+From one seismogram recorded at one station, can we tell how far away the source was? A quake sends out two kinds of body wave at once. The **P wave** (primary, compressional) squeezes and stretches rock along its direction of travel and is fast; the **S wave** (secondary, shear) shakes rock sideways, across its direction of travel, and is slower. A liquid cannot be sheared, so S waves cannot cross liquids. We use typical crustal speeds v_P = 6.0 km/s and v_S = 3.5 km/s. Over a distance d, P takes d/v_P seconds and S takes d/v_S, and the difference is the **S − P time**: d·(1/v_S − 1/v_P). Turned round, d = (S − P) × 8.4 km/s: each second of gap means about 8.4 km. It is the same idea as counting seconds between lightning and thunder ([[sound-waves#step4|Sound waves: distance from the lightning–thunder gap]]). {#s0e .explain}
 
 ::: html step0-2
 c0a: "Cross-section: P (fast) and S (slow) wavefronts"
@@ -143,7 +143,7 @@ nav4: "Magnitude"
 
 Magnitude and energy {#s7k .step-kicker i18n=text}
 
-Each whole unit of magnitude means **10 times** the amplitude on a seismogram and about **32 times** the energy (<a class="xlink" href="https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity" rel="noopener">the US Geological Survey</a>). Two units mean about 1000 times the energy. Magnitude is a logarithm, and energy is estimated with the empirical formula E ≈ 10^(1.5M + 4.8) joules, where 10^1.5 ≈ 31.6. {#s7e .explain}
+Each whole unit of magnitude means **10 times** the amplitude on a seismogram and about **32 times** the energy (<a class="xlink" href="https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity" rel="noopener">the US Geological Survey</a>). Two units mean about 1000 times the energy. Magnitude is a logarithm, and energy is estimated with the empirical formula E ≈ 10^(1.5M + 4.8) joules, where 10^1.5 ≈ 31.6. More on the scale: [[what-magnitude-means|what earthquake magnitude means]]. {#s7e .explain}
 
 ::: html step4-1
 mg0a: "Magnitude"
@@ -338,7 +338,7 @@ s5early: "{x}° before"
 s5late: "{x}° after"
 s5same: "only {x}° from"
 s5match: "That matches: the inferred core radius is about 3480 km, as seismology finds."
-s5more: "The core needs to be a little {dir}."
+s5more: "The core needs to be {dir}."
 s5bigger: "bigger"
 s5smaller: "smaller"
 :::

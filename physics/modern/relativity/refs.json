@@ -1,7 +1,38 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "relativity",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "velocity-vt",
+   "anchor": "step0"
+  },
+  {
+   "from": "s5e",
+   "to": "doppler-effect",
+   "anchor": "step1"
+  },
+  {
+   "from": "s6e",
+   "to": "mechanical-energy",
+   "anchor": "step5"
+  },
+  {
+   "from": "x9p6",
+   "to": "what-is-a-black-hole",
+   "anchor": null
+  },
+  {
+   "from": "x9p6",
+   "to": "gravitational-lensing",
+   "anchor": null
+  },
+  {
+   "from": "x9p8",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "what-is-a-black-hole",

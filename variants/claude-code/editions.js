@@ -31,11 +31,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "trigonometry",
-  "original": "trigonometry",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "monte-carlo",
   "original": "monte-carlo",
   "model": "claude-opus-5-5"
@@ -83,11 +78,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "modulation",
   "original": "modulation",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "kalman",
-  "original": "kalman",
   "model": "claude-opus-5-5"
  },
  {
@@ -191,11 +181,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "atomic-structure",
-  "original": "atomic-structure",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "lever-pulley",
   "original": "lever-pulley",
   "model": "claude-opus-5-5"
@@ -223,11 +208,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "photosynthesis",
   "original": "photosynthesis",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "logistic-growth",
-  "original": "logistic-growth",
   "model": "claude-opus-5-5"
  },
  {
@@ -278,11 +258,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "action-potential",
   "original": "action-potential",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "kepler-orbits",
-  "original": "kepler-orbits",
   "model": "claude-opus-5-5"
  },
  {
@@ -453,11 +428,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "energy-pyramid",
   "original": "energy-pyramid",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "equation-balancing",
-  "original": "equation-balancing",
   "model": "claude-opus-5-5"
  },
  {
@@ -676,11 +646,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "auction-basics",
-  "original": "auction-basics",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "binomial-normal",
   "original": "binomial-normal",
   "model": "claude-opus-5-5"
@@ -778,11 +743,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "regression-correlation",
   "original": "regression-correlation",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "relativity",
-  "original": "relativity",
   "model": "claude-opus-5-5"
  },
  {

@@ -33,7 +33,7 @@ const root = fs.mkdtempSync('/tmp/agent-tasks/visual-offline-test-');
 const write = (file, text) => { fs.mkdirSync(path.dirname(path.join(root, file)), {recursive: true}); fs.writeFileSync(path.join(root, file), text); };
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 try {
-  for (const f of ['sw.mjs', 'offline-sync.mjs', 'manifest.webmanifest', 'offline/index.html']) write(f, fs.readFileSync(path.join(REPO, f), 'utf8'));
+  for (const f of ['sw.mjs', 'offline-sync.mjs', 'offline-pack.mjs', 'manifest.webmanifest', 'offline/index.html']) write(f, fs.readFileSync(path.join(REPO, f), 'utf8'));
   for (const f of ['icons/icon-192.png', 'icons/icon-512.png', 'favicon.svg']) write(f, 'png');
   write('index.html', '<html><head><title>Home</title><script src="pages.config.js?v=7"></script><script defer src="/google-analytics.js?v=1" data-page="/"></script></head><body></body></html>');
   write('pages.config.js', 'x');
@@ -90,6 +90,15 @@ try {
   assert.ok(shell.includes('/site-nav.js') && shell.includes('/site-nav-data.js') && !shell.includes('/lesson-shell.js'), 'shared runtime files that exist');
   assert.ok(!shell.some(u => /google-analytics/.test(u)), 'GA loader never precached');
 
+  require('../scripts/build-offline-pack.cjs').build(root);
+  // The pack lists every file once, with the hash of what is really in the package.
+  const packList = JSON.parse(read('offline-pack.json')), packed = new Map(packList.files.map(f => [f[0], f]));
+  assert.equal(packList.schema, 1); assert.equal(packed.size, packList.files.length);
+  for (const f of ['/', '/offline/', '/offline-pack.mjs', '/physics/a/lesson/', '/physics/a/lesson/app.js', '/physics/a/lesson/figures/f1.html', '/shared/engine.js', '/pagefind/index/zh_1.pf_index', '/pagefind/fragment/en_a.pf_fragment', '/topic/']) assert.ok(packed.has(f), 'pack: ' + f);
+  assert.ok(![...packed.keys()].some(f => /google-analytics|sw\.mjs|BRIEF|\?/.test(f)));
+  const sha = f => require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root, f))).digest('hex').slice(0, 16);
+  assert.equal(packed.get('/physics/a/lesson/')[2], sha('physics/a/lesson/index.html'), 'hash of the final file, after the head block');
+
   const list = JSON.parse(read('offline-pages.json'));
   assert.equal(list.release, 'rel-2');
   const routes = list.pages.map(p => p.p);
@@ -143,16 +152,18 @@ function loadWorker(release) {
     match: async (r, o) => { if (o && o.cacheName) return stores.has(o.cacheName) ? store(o.cacheName).match(r, o) : undefined;
       for (const n of stores.keys()) { const hit = await store(n).match(r, o); if (hit) return hit; } },
   };
-  const res = body => ({status: 200, type: 'basic', redirected: false, body, clone() { return res(body); }});
+  // Pages of ours carry the offline block; `portal` plays a Wi-Fi that answers everything with its login page.
+  let portal = false;
+  const res = (body, type = 'text/javascript', text = String(body)) => ({status: 200, type: 'basic', redirected: false, body, headers: {get: () => type}, text: async () => text, json: async () => JSON.parse(text), clone() { return res(body, type, text); }});
   let online = true;
   const self = {
     location: {origin: 'https://knowledge.integ.life'}, addEventListener: (t, f) => { listeners[t] = f; },
     skipWaiting: async () => {}, clients: {claim: async () => { self.claimed = true; }},
   };
-  const fetch = async (r) => { const u = typeof r === 'string' ? r : r.url; fetched.push(u); if (!online) throw new TypeError('offline'); return res('net:' + u); };
+  const fetch = async (r) => { const u = typeof r === 'string' ? r : r.url; fetched.push(u); if (!online) throw new TypeError('offline'); if (portal) return res('LOGIN', 'text/html', '<html><head></head>Wi-Fi login'); return /\/$|\.html/.test(u.split('?')[0]) || /\/\?/.test(u) ? res('net:' + u, 'text/html', '<head><!-- offline --></head>') : res('net:' + u); };
   let code = fs.readFileSync(path.join(REPO, 'sw.mjs'), 'utf8');
   code = code.replace(/\/\*release\*\/[^\n]*?\/\*\/release\*\//, JSON.stringify(release));
-  vm.runInNewContext(code, {self, caches, fetch, URL, Response: class { constructor(b, i) { this.body = b; this.status = i && i.status; } static error() { return {error: true}; } static redirect(u, s) { return {redirect: u, status: s}; } }, Promise, JSON});
+  vm.runInNewContext(code, {self, caches, fetch, URL, Response: class { constructor(b, i) { this.body = b; this.status = i && i.status; } static error() { return {error: true}; } static redirect(u, s) { return {redirect: u, status: s}; } }, Promise, JSON, setTimeout, clearTimeout, AbortController});
   async function request(url, mode = 'no-cors') {
     let responded = null; const waits = [];
     listeners.fetch({request: {url, method: 'GET', mode, headers: {has: () => false}}, respondWith: p => { responded = p; }, waitUntil: p => waits.push(p)});
@@ -161,14 +172,17 @@ function loadWorker(release) {
     return out;
   }
   async function lifecycle(type) { let p; listeners[type]({waitUntil: x => { p = x; }}); await p; }
-  return {stores, fetched, request, lifecycle, setOnline: v => { online = v; }, self};
+  return {stores, fetched, request, lifecycle, setOnline: v => { online = v; }, setPortal: v => { portal = v; }, res, message: data => { let p; listeners.message({data, ports: [], waitUntil: x => { p = x; }}); return p; }, self};
 }
 (async () => {
   const w = loadWorker('r1');
   w.stores.set('visual-shell-r0', new Map()); w.stores.set('other-app', new Map());
   await w.lifecycle('install');
   await w.lifecycle('activate');
-  assert.ok(!w.stores.has('visual-shell-r0'), 'old release shell deleted on activate');
+  assert.deepEqual(w.fetched, ['/offline/'], 'installing asks for one page only');
+  assert.ok(w.stores.has('visual-shell-r0'), 'the old shell stays until the new one is complete');
+  await w.message({type: 'pack-changed'});
+  assert.ok(!w.stores.has('visual-shell-r0'), 'then it goes');
   assert.ok(w.stores.has('visual-shell-r1') && w.stores.has('other-app') && w.self.claimed);
   // Never intercepted: cross-origin GA / APIs, the same-origin GA loader, Cloudflare beacon, the worker.
   for (const u of ['https://www.googletagmanager.com/gtag/js?id=G-LPRZ9XLGWX', 'https://www.google-analytics.com/g/collect?v=2',
@@ -218,10 +232,43 @@ function loadWorker(release) {
   const w2 = loadWorker('r2');
   for (const [k, v] of w.stores) w2.stores.set(k, v);
   await w2.lifecycle('install'); await w2.lifecycle('activate');
-  assert.ok(!w2.stores.has('visual-shell-r1') && w2.stores.has('visual-shell-r2') && w2.stores.get('visual-pages-v1').size > 0);
+  assert.ok(w2.stores.has('visual-shell-r1') && w2.stores.has('visual-shell-r2') && w2.stores.get('visual-pages-v1').size > 0);
   assert.ok(!w2.stores.get('visual-assets-v1').has('https://knowledge.integ.life/offline-pages.json'), 'stale manifest copy dropped on activate');
   w2.setOnline(true);
   assert.equal((await w2.request('https://knowledge.integ.life/offline-pages.json')).body, 'net:https://knowledge.integ.life/offline-pages.json', 'no shell copy: network');
+
+  // --- the pack in the worker ---
+  const O = 'https://knowledge.integ.life', p = loadWorker('r3'), store = new Map();
+  store.set(O + '/__pack/active', p.res('', 'application/json', JSON.stringify({release: 'old', files: {'/a/': 'h1', '/a/app.js': 'h2', '/en/a/': 'h3', '/fig/f.html': 'h4', '/lost.js': 'h9'}})));
+  store.set(O + '/__pack/h1', {body: 'pack page'}); store.set(O + '/__pack/h2', {body: 'pack script'}); store.set(O + '/__pack/h3', {body: 'pack en'}); store.set(O + '/__pack/h4', {body: 'pack figure'});
+  p.stores.set('visual-pack-v1', store);
+  p.stores.set('visual-pages-v1', new Map([[O + '/a/', {body: 'other version'}]]));
+  await p.lifecycle('install'); await p.lifecycle('activate');
+  assert.ok(p.stores.has('visual-pack-v1'), 'a new release keeps the pack');
+  for (const on of [true, false]) {
+    p.setOnline(on); p.fetched.length = 0;
+    assert.equal((await p.request(O + '/a/?utm=1', 'navigate')).body, 'pack page', 'the saved version answers, never a mix');
+    assert.equal((await p.request(O + '/en/a/app.js?v=9')).body, 'pack script', 'any ?v=, and /en/ files as their original');
+    assert.equal((await p.request(O + '/a/index.html')).body, 'pack page');
+    assert.equal((await p.request(O + '/en/fig/f.html')).body, 'pack figure', 'a figure both languages share');
+    assert.deepEqual(await p.request(O + '/en/a?x=1', 'navigate'), {redirect: '/en/a/?x=1', status: 301});
+    assert.deepEqual(p.fetched, [], 'nothing asks the network');
+  }
+  assert.equal(await p.request(O + '/a/app.js?kgpack=h2'), null, 'the download itself passes the worker by');
+  p.setOnline(true);
+  assert.equal((await p.request(O + '/lost.js')).body, 'net:' + O + '/lost.js', 'one lost file comes from the network');
+  // A draft is used only when nothing else answers, and only what it has.
+  store.set(O + '/__pack/draft', p.res('', 'application/json', JSON.stringify({release: 'new', files: {'/a/': 'n1', '/b/': 'n2', '/c/': 'n3'}})));
+  store.set(O + '/__pack/n1', {body: 'new page'}); store.set(O + '/__pack/n2', {body: 'draft b'});
+  await p.message({type: 'pack-changed'});
+  assert.equal((await p.request(O + '/a/', 'navigate')).body, 'pack page', 'the complete version stays until the next is complete');
+  p.setOnline(false);
+  assert.equal((await p.request(O + '/b/', 'navigate')).body, 'draft b');
+  assert.equal((await p.request(O + '/c/', 'navigate')).body, 'net:/offline/');
+  // A Wi-Fi login page is shown if it must be, but never stored as a file of ours.
+  p.setOnline(true); p.setPortal(true);
+  await p.request(O + '/x/', 'navigate'); await p.request(O + '/x/s.js');
+  assert.ok(!p.stores.get('visual-pages-v1').has(O + '/x/') && !(p.stores.get('visual-assets-v1') || new Map()).has(O + '/x/s.js'));
 
   // --- offline-sync.mjs pure rules (tier 1/2) ---
   const win = {caches: {}, fetch: () => {}, localStorage: {getItem: () => null, setItem: () => {}}};

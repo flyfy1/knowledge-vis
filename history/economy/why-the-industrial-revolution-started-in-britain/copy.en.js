@@ -33,7 +33,7 @@ window.ESSAY_COPY.en = {
   "dg.loop.pop": "Population grows",
   "dg.loop.land": "Less land each",
   "dg.loop.back": "income pushed back",
-  "ch1.p3": "Here is that loop as a minimal model. Income per head y depends on technology A and land per head: y = A·(land/population)<sup>β</sup>, where β is land's share of output, set here to 0.4. Population growth follows income: above subsistence people marry earlier and more children survive, so population grows by η·ln(y/subsistence) a year; below subsistence it shrinks. The model has a biological ceiling: population can grow by at most 1.5% a year. (For population growth against limited resources in general, see <a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>.)",
+  "ch1.p3": "Here is that loop as a minimal model. Income per head y depends on technology A and land per head: y = A·(land/population)<sup>β</sup>, where β is land's share of output, set here to 0.4. Population growth follows income: above subsistence people marry earlier and more children survive, so population grows by η·ln(y/subsistence) a year; below subsistence it shrinks. The model has a biological ceiling: population can grow by at most 1.5% a year. (For population growth against limited resources in general, see <a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>.)",
   "ch1.model.title": "The Malthusian model: a one-off jump and steady progress",
   "ch1.model.how": "In year 20, technology jumps once (a new crop, say). Drag the size of the jump, the steady yearly progress of technology, and how fast population responds to income (η), and watch income per head (gold) and population (blue) over three hundred years. The vertical axis is logarithmic, with both starting at 1.",
   "ch1.ctl.j": "One-off jump",
@@ -317,7 +317,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../states/why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>: <a href=\"../../states/why-dynasties-cycle/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
+  "site.rel.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>"
 };

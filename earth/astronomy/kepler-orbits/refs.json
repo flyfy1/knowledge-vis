@@ -1,7 +1,43 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "kepler-orbits",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "conic-sections",
+   "anchor": "step2"
+  },
+  {
+   "from": "s0hint",
+   "to": "seasons-orbit",
+   "anchor": "step0"
+  },
+  {
+   "from": "s2e",
+   "to": "gravity-orbits",
+   "anchor": "step3"
+  },
+  {
+   "from": "s3e",
+   "to": "gravity-orbits",
+   "anchor": "step4"
+  },
+  {
+   "from": "x9p2",
+   "to": "gravity-orbits",
+   "anchor": null
+  },
+  {
+   "from": "x9p6",
+   "to": "conic-sections",
+   "anchor": null
+  },
+  {
+   "from": "x9p8",
+   "to": "what-is-a-black-hole",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "what-is-a-black-hole",

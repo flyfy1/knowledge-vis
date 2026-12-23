@@ -318,7 +318,7 @@ function draw7() {
   const A = panel(ctx, W, { top: 36, bottom: H - 28, left: 44, xMin: 0, xMax: N, yMin: 0, yMax: 1, yTicks: [0, 0.25, 0.5, 0.75, 1], yFmt: v => pct(v, 0), xTicks: [0, 2, 4, 6, 8, 10, 12, 14], title: t('c7t') });
   hline(ctx, A, pi, C.text, [5, 4]);
   [[R, C.cyan], [S, C.orange]].forEach(([d, col]) => { ctx.save(); ctx.strokeStyle = ctx.fillStyle = col; ctx.lineWidth = 2.2; ctx.beginPath(); d.forEach((v, k) => { const X = A.x(k), Y = A.y(v); if (!k) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }); ctx.stroke(); d.forEach((v, k) => { ctx.beginPath(); ctx.arc(A.x(k), A.y(v), 3, 0, 7); ctx.fill(); }); ctx.restore(); });
-  const kind = Math.abs(l) < 1e-9 ? t('s7inst') : Math.abs(l + 1) < 1e-9 ? t('s7flip') : t(l < 0 ? 's7osc' : 's7mono', { l: fmt(l, 2) });
+  const kind = Math.abs(l) < 1e-9 ? t('s7inst') : Math.abs(l + 1) < 1e-9 ? t('s7flip') : t(l < 0 ? 's7osc' : 's7mono', { l: fmt(l, 2).replace('-', '−') });
   $('r7').textContent = t('s7ro', { p1: pct(S[1], 1), p2: pct(S[2], 1), q1: pct(R[1], 1), q2: pct(R[2], 1), pi: pct(pi, 1), kind });
 }
 /* ---------- the gambler: absorbing ends ---------- */

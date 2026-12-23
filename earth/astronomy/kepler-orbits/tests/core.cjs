@@ -1,10 +1,10 @@
 'use strict';
-// Kepler orbits core checks (the Claude Code edition, canonical since 2026-11-17). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Kepler orbits core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => { assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`); checks++; };
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, s) => ['zh', 'en'].forEach(l => ok(STRINGS[l][key].includes(s), `${l}.${key} quotes ${s}`));
@@ -136,8 +136,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const b of M.BODIES) ok(STRINGS.zh['b_' + b.id] && STRINGS.en['b_' + b.id], 'body name ' + b.id);
 for (const id of ['e0', 'p0', 'e1', 'play1', 'all1', 'e2', 'q2', 'play2', 'a3', 'e3', 'play3', 'rp4', 'a4', 'x4', 'sweep4', 'i5', 'a5', 'many5', 'clear5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -148,7 +146,14 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(!html.includes('data-i18n="compare"') && STRINGS.zh.compare === undefined, 'canonical page has no compare link to itself');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked example and planet table added at this address ----
+{ const t8 = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step8-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...t8.matchAll(/<tr><td data-i18n="([^"]+)"><\/td>((?:<td>[\d.]+<\/td>){5})/g)]; ok(rows.length === 8, 'eight planets');
+  rows.forEach((r, i) => { const b = M.BODIES[i], v = [...r[2].matchAll(/<td>([\d.]+)</g)].map(m => +m[1]);
+    ok(STRINGS.en[r[1]] === STRINGS.en['b_' + b.id], 'planet name'); near(v[0], b.a, 1e-9, 'a'); near(v[1], b.e, 1e-9, 'e');
+    near(v[2] / (b.a * (1 - b.e)), 1, 1e-3, 'closest'); near(v[3] / (b.a * (1 + b.e)), 1, 1e-3, 'farthest'); near(v[4] / Math.sqrt(b.a ** 3), 1, 2e-3, 'period'); near(v[4] / b.T, 1, 0.002, 'period against the measured one'); });
+  near(Math.sqrt(1.524 ** 3) * 365.25, 687, 0.5, 'Mars in days'); near(1.093 / 0.907, 1.21, 0.006, 'Mars speed ratio'); }
 
 console.log(`PASS kepler-orbits core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

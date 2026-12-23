@@ -154,7 +154,7 @@ growBtn: "Grow one cloud droplet slowly"
 What to try: set the updraught to 0.5 m/s and press “Grow one cloud droplet slowly”. The bright dot climbs the curve, and once it crosses the yellow updraught line the drop starts to fall. Then make the updraught stronger (storm clouds reach several metres per second) and see how big a drop must grow to escape. The radius stops at 2 mm because bigger drops get torn apart as they fall. Fall speeds use the piecewise approximation from a cloud-physics textbook (Rogers and Yau). {#s3hint .hint i18n=text}
 
 ::: strings
-s3readout: "Radius {r}: falls at {v} m/s against a {w} m/s updraught → {verdict}. In still air it would take {time} to fall 1 km. Building it takes about {n} cloud droplets of 10 µm."
+s3readout: "Radius {r}: falls at {v} m/s against a {w} m/s updraught → {verdict}. In still air it would take {time} to fall 1 km. Cloud droplets of 10 µm it would take to build it: {n}."
 s3down: "it moves down at {d} m/s"
 s3up: "it is carried up at {d} m/s"
 s3hover: "it barely moves"
@@ -250,7 +250,7 @@ The books balance: the ocean gives off 40,000 more than falls back on it. Wind c
 ::: strings
 c5b: "Average time spent (each grid ×10)"
 s5journey: "This drop’s journey: {legs}. Total {total}."
-s5stats: "{n} drops simulated, {k} stays in all. Air: formula {air}, simulation {airSim} ({airN} stays). Every reservoir has inflow = outflow, so the amount in each one stays the same."
+s5stats: "Drops simulated: {n}; stays in all: {k}. Air: formula {air}, simulation {airSim} ({airN} stays). Every reservoir has inflow = outflow, so the amount in each one stays the same."
 s5empty: "No drops released yet. Press a button above to start."
 s5progress: "Travelling leg {k}/10…"
 :::
@@ -288,7 +288,7 @@ s0lgLife: "Inside living things"
 c0row0: "All of the water"
 c0row1: "Zoom into the {p}% that is not ocean"
 c0row2: "Zoom into the {p}% that is not ice or groundwater"
-s0readout: "If all the world’s water filled {c}: ocean {ocean}, glaciers {ice}, groundwater {ground}, lakes plus rivers {lr}, and the water vapour in the air just {air} (about {drops} drops, at 20 drops to a millilitre)."
+s0readout: "If all the world’s water filled {c}: ocean {ocean}, glaciers {ice}, groundwater {ground}, lakes plus rivers {lr}, and the water vapour in the air just {air} (drops: about {drops}, at 20 drops to a millilitre)."
 :::
 
 ## How does temperature affect the water cycle? {#step5 h2=s7t}

@@ -30,3 +30,12 @@
 
 ## 模拟与现实、模型失配
 全部按理想完全反应；不讨论能否发生、速率、可逆；只数原子，不含电荷与状态符号；提示由穷举到系数 12 得出。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (molecule pictures over the scales, a wrong subscript shown next to a coefficient, halves, one equation per element), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: iron and oxygen with the lowest common multiple, now a table. Dropped: the multiplier k (the buttons for doubling and reducing cover it) and three of its practice reactions.
+New: a direct answer, five steps, a table of balanced equations people look up, questions (mass against number, fractions, ionic equations).
+Anchors: 0 how to, 1 which element first, 2 odd counts, 3 algebra and lowest ratio, 4 practice, 5 summary, 6 coefficients only, 7 reference and questions. Shown in the order 0, 6, 1, 2, 3, 4, 7, 5 without step numbers.
+Source opened: OpenStax Chemistry 2e, 4.1 (definition, subscripts, ethane with 7/2). Every equation in the table is parsed and counted in tests/core.cjs.

@@ -68,7 +68,7 @@ function vguide(ctx, X, y0, y1, color = C.cyan) { ctx.save(); ctx.strokeStyle = 
 function clamp(ctx, X, yTop, yBot) { ctx.save(); ctx.fillStyle = '#3a4b60'; ctx.fillRect(X - 4, yTop, 8, yBot - yTop); ctx.strokeStyle = C.muted; ctx.lineWidth = 1; ctx.strokeRect(X - 4, yTop, 8, yBot - yTop); ctx.restore(); }
 
 /* ---------- clocks: one rAF loop, only for playing steps that are on screen ---------- */
-const anim = { on: [false, false, false, false, false], t: [0.6, 0.5, 0, 0, 0], visible: new Set(), raf: null, last: 0 };
+const anim = { on: [false, false, false, false, false], t: [0.6, 0.35, 0, 0, 0], visible: new Set(), raf: null, last: 0 };
 const DRAW = [];
 function anyActive() { return !document.hidden && anim.on.some((on, s) => on && anim.visible.has(s)); }
 function ensureLoop() { if (anim.raf === null && anyActive()) { anim.last = performance.now(); anim.raf = requestAnimationFrame(loop); } }

@@ -11,6 +11,10 @@
      "to": "step2"
     },
     {
+     "from": "step9",
+     "to": null
+    },
+    {
      "from": "step6",
      "to": "step1"
     }

@@ -30,15 +30,6 @@
  ],
  "backlinks": [
   {
-   "from": "logistic-growth",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step2"
-    }
-   ]
-  },
-  {
    "from": "activation-energy",
    "links": [
     {
@@ -60,7 +51,7 @@
    "from": "equation-balancing",
    "links": [
     {
-     "from": "step5",
+     "from": "step7",
      "to": "step0"
     }
    ]

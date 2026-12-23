@@ -18,3 +18,12 @@ Private value, bid, first-price, bid shading (0); second-price/Vickrey, dominant
 Single item, independent uniform values, symmetric risk-neutral bidders; no budgets, collusion, reserves or risk aversion; Dutch/English results follow from the theory rather than a simulated clock with strategic bidders; winner's-curse noise is uniform and the mean uses a fixed seed.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (bids tested against every rival bid, both clocks, seeded runs next to the formula), so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+
+Kept from the earlier lesson: the four formats side by side, now a table with one worked set of five values (75 against 72). Dropped: its separate step for the English clock (the Dutch and English clocks share one figure) and the first step of the new text (a rival's bid that is known), which the payoff table replaces.
+New: Vickrey first, because that is what people search; a payoff table for a value of 60; eBay, Google Ad Manager and the New Zealand spectrum sale; questions.
+Anchors: 0 first price, 1 second price, 2 revenue, 3 clocks, 4 four types, 5 winner's curse, 6 summary, 7 questions. Shown in the order 1, 4, 0, 2, 3, 5, 7, 6 without step numbers. Ids in app.js keep the numbers of the old edition.
+Sources opened: McAfee, Introduction to Economic Analysis 20.4 (dominant strategy, New Zealand 110 against 11 million), eBay help on automatic bidding, Google's 2019 post on first-price auctions. Not opened: a source for the reasons why Vickrey auctions are rare; the page gives the usual textbook arguments.

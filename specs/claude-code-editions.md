@@ -403,17 +403,19 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 一课退役时一起做：
 
 1. 通读两版，挑原版缺而且讲得更清楚的部分并进原版的 `content.zh.md` / `content.en.md`；借了什么、没借什么写进该页 `BRIEF.md`。
-2. `variants/claude-code/<slug>/` 只留一个 `index.html` 跳转页（meta refresh + `location.replace`，相对地址 `../../../<原版 path>`），
+2. 在 `scripts/lib/retired-editions.cjs` 加上这一课和它的「旧步骤 → 新步骤」表，再跑 `node scripts/retire-edition.cjs <slug>` 生成跳转页；不要手写。
+   `variants/claude-code/<slug>/` 只留这个 `index.html`（meta refresh + `location.replace`，相对地址 `../../../<原版 path>`），
    旧文件从仓库删掉，内容在 git 历史里。
    - 服务器是 Pi 上的 `python3 -m http.server`，发不了 301（见 [site-meta](site-meta.md)），所以用仓库已有的跳转页写法。
    - 一个文件管两种语言：目标是相对地址，`/en/variants/claude-code/<slug>/` 下的同一文件跳到 `/en/<原版 path>`。
-   - 保留查询串，丢掉 `#stepN`：两版的步骤编号对不上，带过去会停在错的步骤。
+   - 保留查询串和 `#锚点`（2026-12-23 起，之前的做法是丢掉锚点）。两版的步骤编号常常对不上，所以 `#stepN` 按上面的表换成讲同一件事的那一步；
+     表里没有的旧步骤打开页面顶部。没有脚本的读者走 meta refresh，带不了锚点。浏览器检查：`tests/retired-editions-browser.cjs`。
    - 目录必须留着：线上 `rsync` 不带 `--delete`，`build-lang-pages.cjs` 因此在 `/en/` 下给跳转页留真目录（见 site-meta）。
 3. 删掉原版的「对照 Claude Code 版 →」、`page.json` 的 `defaultEdition`（没有第二版可选，不需要钉住）、`page-provenance.json` 的 `cc-<slug>`、
    `variants/claude-code/editions.js` 的那一行（同时换 `index.html` 里它的 `?v=`）。
 4. 重新生成注册表、site-nav、页面、搜索索引、首页、pagefind。`scripts/lib/editions.cjs` 的 `detect()` 不把跳转页算作一个版本，
    所以各处默认链接自动回到原版。
-5. `tests/default-edition.cjs` 的退役名单加上这一课：检查目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
+5. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
 
 | 课 | 并进原版的内容 |
 | --- | --- |
@@ -450,3 +452,11 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | markov-chains | 整页换成 Claude 版（单车车队、进出平衡、第二特征值、失灵的两种情形、等图案）；原版的两状态天气（改成算例加交互）和赌徒破产重做并进来；锚点按原版主题：#step1 天气、#step2 n 步、#step3 稳态、#step4 快慢、#step5 赌徒；旧版第 4–6 步移到 #step6–#step8，新增 #step9 问答 |
 | water-cycle | 整页换成 Claude 版（晒干水坑、推空气上山、云滴长大、四种地面、五个水库里的一滴水）；锚点按原版主题：#step0 蒸发、#step1 成云、#step2 下雨、#step3 落地以后、#step4 整个循环、#step5 变暖以后（重写）；旧版「水在哪里」移到 #step6，小结在 #step8，新增 #step7 问答、步骤顺序表、每年流量表 |
 | seasons-orbit | 整页换成 Claude 版（两版步骤一一对应；它用天文年历公式、一个日期贯穿全页、有每日平均阳光）；新增二分二至表、纽约算例、各纬度昼长、行星倾角对比、#step6 问答；锚点不变 |
+| trigonometry | 整页换成 Claude 版（弧度、可拖动的单位圆、波形、正切、参考角、振幅频率相位、两波相加）；新增单位圆数值表（17 行）、象限符号表、度与弧度换算、摩天轮算例；锚点按原版主题：#step0 单位圆、#step1 坐标、#step2 正弦波、#step3 余弦、#step4 正切、#step5 转动与波、#step6 叠加，#step7 小结，旧版的弧度移到 #step8、参考角移到 #step9，新增 #step10 数值表、#step11 问答；原版的活塞和发声演示只留一段文字 |
+| relativity | 整页换成 Claude 版（光钟、时空图、同时性、缪子、双生子、速度相加、能量）；新增两条公设、飞船算例、γ 数值表（8 行，含尺缩）、客机钟差与 GPS 的引力部分；锚点按原版主题：#step0 光钟、#step1 时空图、#step2 同时性、#step3 缪子、#step4 速度相加、#step5 能量，旧版的双生子移到 #step6、小结 #step7，新增 #step8 数值表、#step9 问答 |
+| logistic-growth | 整页换成 Claude 版（细菌质量、个体平均增长率、K/2、从 K 上方出发、Carlson 酵母数据拟合、蛛网图）；新增 S 形与 J 形对照表、算例、阶段表；锚点按原版主题：#step0 翻倍、#step1 增长率、#step2 容纳量、#step3 K 是吸引子、#step4 r 过大、#step5 小结，旧版的 K/2 移到 #step6、真实数据移到 #step7，新增 #step8 对照（放在最前）、#step9 问答 |
+| auction-basics | 整页换成 Claude 版（先看懂报价只决定输赢，再压价、收入等价、喊价、赢家诅咒）；第二价格提到最前，配报价算例表；原版「四种拍卖并排」改成对照表加五人算例；锚点按原版主题：#step0 第一价格、#step1 第二价格、#step2 收入等价、#step3 英式荷式、#step4 四种对照、#step5 赢家诅咒、#step6 小结，新增 #step7 问答；旧版第 0 步（对手报价已知）删去 |
+| equation-balancing | 整页换成 Claude 版（分子图加每种元素一杆秤、只改系数、半个分子、列等式）；原版的 Fe + O₂ 最小公倍数例题改成表并进来；锚点按原版主题：#step0 怎么配平、#step1 先配谁、#step2 奇数、#step3 最简比与列等式、#step4 练习、#step5 小结，旧版「只改系数」移到 #step6，新增 #step7 常见方程式和问答 |
+| atomic-structure | 整页换成 Claude 版（按真实比例推近、加减质子中子、逐个放电子、最外层柱图、得失电子）；新增三种粒子对照表、同位素、前 20 号元素表、问答；原版第 5 步的四道测验改成例题表；锚点按原版主题：#step0 里面有什么、#step1 质子数、#step2 电子层、#step3 最外层、#step4 离子、#step5 例题、#step6 小结，新增 #step7 元素表、#step8 问答 |
+| kalman | 整页换成 Claude 版（加权合并、反复测量、预测与更新、调 Q、只测位置求速度、测量中断）；新增定义、数值算例、四步手算表、Q 与 R 怎么选；原版的「读数与平均」和「稳态等于指数平滑」合成 #step4 一节加对照表；锚点按原版主题：#step0 合并、#step1 反复测量、#step2 预测与更新、#step3 调参、#step4 与平均的区别、#step5 位置与速度、#step6 小结与公式，旧版的测量中断移到 #step7，新增 #step8 问答 |
+| kepler-orbits | 本地址自 2026-11-17 起就是 Claude 版，旧地址上是同一课的冻结副本，这次删去；新增三定律总述、火星算例、八大行星数据表、问答；#step0–#step6 不变，新增 #step7 三定律（放在最前）、#step8 行星数据、#step9 问答；不再需要 defaultEdition 固定 |

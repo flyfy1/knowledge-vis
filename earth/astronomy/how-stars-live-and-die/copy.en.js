@@ -386,14 +386,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Earth & Space",
   "site.crumb.sub": "Astronomy",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../chemistry/matter/atomic-structure/\">Atomic Structure · The Proton Count Decides What It Is</a>: <a href=\"../../../chemistry/matter/atomic-structure/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.2": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.3": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation · Why Hot Things Glow</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.5": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.1": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation · Why Hot Things Glow</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.4": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
-  "site.rel.3": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">Cosmic Expansion · Space Itself Gets Larger</a>"
+  "site.rel.3": "<a href=\"../../../chemistry/matter/atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>",
+  "site.rel.4": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
+  "site.rel.5": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">Cosmic Expansion · Space Itself Gets Larger</a>"
 };

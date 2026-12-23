@@ -5306,7 +5306,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 采样与混叠 / Sampling & aliasing | `signal/sampling/sampling/#step3` |
 
-### 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+### 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
 `math/geometry/trigonometry/` · lesson
 
@@ -5410,7 +5410,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 调制 · 把信号搬上载波 / Modulation · carrying a signal on a carrier | `signal/sampling/modulation/#step1` |
 
-### 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement
+### 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example
 
 `signal/control/kalman/` · lesson
 
@@ -5611,7 +5611,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move | `chemistry/matter/particles-states/#step1` |
 
-### 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+### 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 `chemistry/matter/atomic-structure/` · lesson
 
@@ -5668,7 +5668,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 光合作用 / Photosynthesis | `biology/cells/photosynthesis/#step1` |
 
-### 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+### 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 `biology/ecology/logistic-growth/` · lesson
 
@@ -5780,7 +5780,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | `biology/body/action-potential/#step1` |
 
-### 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+### 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
 
 `earth/astronomy/kepler-orbits/` · lesson
 
@@ -6136,7 +6136,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 酶：生物催化剂 / Enzymes: biological catalysts | `biology/cells/enzymes/#step1` |
 
-### 化学方程式配平 / Balancing Chemical Equations
+### 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples
 
 `chemistry/reactions/equation-balancing/` · lesson
 
@@ -6553,7 +6553,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 大气环流与季风 / Atmospheric circulation & monsoons | `earth/climate/atmospheric-circulation/#step2` |
 
-### 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+### 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
 `math/applied/auction-basics/` · lesson
 
@@ -6769,7 +6769,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 回归与相关 / Regression & Correlation | `probability/statistics/regression-correlation/#step1` |
 
-### 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
+### 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 `physics/modern/relativity/` · lesson
 

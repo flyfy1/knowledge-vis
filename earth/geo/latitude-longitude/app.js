@@ -281,7 +281,7 @@ function draw2() {
   title(ctx, t('c2b'), 8, 18, W - 16);
   const kl = fmt(M.kmPerDegLat(), 1);
   if (lat >= 90) { $('r2').textContent = t('s2pole', { kl }); return; }
-  $('r2').textContent = t('s2readout', { lat, r: km(M.parallelRadius(lat)), L: km(M.parallelLength(lat)), k: fmt(M.kmPerDegLon(lat), 1), pct: fmt(100 * Math.cos(lat * D2R), 0), kl });
+  $('r2').textContent = t('s2readout', { lat, at: lat === 0 ? t('fEq') : t('fN', { v: lat }), r: km(M.parallelRadius(lat)), L: km(M.parallelLength(lat)), k: fmt(M.kmPerDegLon(lat), 1), pct: fmt(100 * Math.cos(lat * D2R), 0), kl });
 }
 
 /* ---------- step 3: flatten the sphere ---------- */
@@ -305,7 +305,7 @@ function draw3() {
   title(ctx, t('c3b'), 8, 18, W - 16);
   const ms = M.measuredStretch(kind, lat, CIRC_R), f = M.stretchFormula(kind, lat);
   const note = lat === 0 ? t('s3note0') : t(kind === 'plate' ? 's3notePlate' : 's3noteMerc');
-  $('r3').textContent = t('s3readout', { proj: t(kind === 'plate' ? 'projPlate' : 'projMerc'), lat, ew: ms.ew.toFixed(2), few: f.ew.toFixed(2), ns: ms.ns.toFixed(2), fns: f.ns.toFixed(2), area: ms.area.toFixed(2), farea: f.area.toFixed(2), note });
+  $('r3').textContent = t('s3readout', { proj: t(kind === 'plate' ? 'projPlate' : 'projMerc'), at: lat === 0 ? t('fEq') : t('fN', { v: lat }), ew: ms.ew.toFixed(2), few: f.ew.toFixed(2), ns: ms.ns.toFixed(2), fns: f.ns.toFixed(2), area: ms.area.toFixed(2), farea: f.area.toFixed(2), note });
   $('h3').textContent = t('s3hint', { g: fmt(M.stretchFormula('mercator', 72).area, 1) });
 }
 

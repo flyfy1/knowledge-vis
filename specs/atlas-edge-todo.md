@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2540 linked page pairs · 1611 covered by an atlas edge · 14 with no concept on one side · **915 to do**.
+2559 linked page pairs · 1624 covered by an atlas edge · 14 with no concept on one side · **921 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -96,7 +96,7 @@ anchor; a link to the page top has no anchor).
 - `how-soy-sauce-gets-its-flavor#ch7` → `titration-curves`: amino-acid-nitrogen-label → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `titration-curves`
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-soy-sauce-gets-its-flavor#ch10` → `logistic-growth`
 
@@ -372,6 +372,10 @@ anchor; a link to the page top has no anchor).
 
 - `sampling#step6` → `convolution#step4`
 
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `trigonometry#step5` → `sound-waves`
+
 ## 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
 - `monte-carlo#step3` → `convolution#step3`: montecarlo → ?
@@ -385,7 +389,7 @@ anchor; a link to the page top has no anchor).
 
 - `laplace#step6` → `sampling#step4`
 
-## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
 - `z-transform#step6` → `trigonometry#step0`
 
@@ -411,7 +415,7 @@ anchor; a link to the page top has no anchor).
 - `eigenvectors#step4` → `gradient-descent#step2`
 - `eigenvectors#step6` → `gradient-descent#step2`
 
-## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement
+## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example
 
 - `eigenvectors#step5` → `kalman#step5`
 - `eigenvectors#step6` → `kalman#step5`
@@ -446,14 +450,15 @@ anchor; a link to the page top has no anchor).
 - `modulation#step3` → `frequency-response#step2`
 - `modulation#step6` → `frequency-response#step5`: ? → resonance
 
-## 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
+## 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
 - `kalman#step5` → `eigenvectors#step5`
 - `kalman#step6` → `eigenvectors#step5`
 
-## 卡尔曼滤波 · 在预测与测量之间称重 / Kalman Filter · Weighing Prediction Against Measurement → 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System
+## 卡尔曼滤波原理：预测、更新与算例，一步步看懂 / Kalman Filter Explained: Predict, Update and an Example → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
-- `kalman#step6` → `lti-systems#step3`: ? → lti
+- `kalman#step8` → `pid-control`
+- `kalman#step6` → `pid-control#step0`
 
 ## 排序与大 O · 增长的形状 / Sorting & Big O · The Shape of Growth → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -546,7 +551,7 @@ anchor; a link to the page top has no anchor).
 
 - `complex-numbers#step6` → `eigenvectors#step2`
 
-## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 三角函数 · 单位圆 / Trigonometric Functions · The Unit Circle
+## 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
 - `standing-wave#step0` → `trigonometry#step2`
 - `standing-wave#step6` → `trigonometry#step2`
@@ -568,6 +573,10 @@ anchor; a link to the page top has no anchor).
 ## 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `pinhole-camera#step5` → `reflection-refraction#step0`
+
+## 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells → 分子与原子 / Atoms and Molecules
+
+- `atomic-structure#step6` → `molecules-atoms#step4`
 
 ## 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides → 负数 · 0 以下的世界 / Negative Numbers · The World Below Zero
 
@@ -599,9 +608,14 @@ anchor; a link to the page top has no anchor).
 
 - `photosynthesis#step6` → `mass-conservation#step1`
 
-## 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
-- `logistic-growth#step5` → `chemical-equilibrium#step2`
+- `logistic-growth#step0` → `sequences-series#step2`
+- `logistic-growth#step5` → `sequences-series#step2`
+
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `logistic-growth#step9` → `why-fewer-babies`
 
 ## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
 
@@ -636,12 +650,12 @@ anchor; a link to the page top has no anchor).
 
 - `pid-control#step5` → `laplace#step4`: ? → poles
 
-## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
-## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
 
@@ -748,15 +762,19 @@ anchor; a link to the page top has no anchor).
 
 - `enzymes#step5` → `acid-base-equilibrium#step0`
 
-## 化学方程式配平 / Balancing Chemical Equations → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 活化能 · 反应要翻过的那座山 / Activation Energy · The Hill a Reaction Has to Climb
 
-- `equation-balancing#step5` → `chemical-equilibrium#step0`
+- `equation-balancing#step7` → `activation-energy`
+
+## 化学方程式配平：方法、步骤与例题 / How to Balance Chemical Equations: Steps and Examples → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+
+- `equation-balancing#step7` → `chemical-equilibrium#step0`
 
 ## 食物网 / Food Webs → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
 
 - `food-web#step5` → `photosynthesis#step1`: ? → photosynthesis
 
-## 食物网 / Food Webs → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 食物网 / Food Webs → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `food-web#step5` → `logistic-growth#step3`
 
@@ -780,11 +798,11 @@ anchor; a link to the page top has no anchor).
 
 - `meiosis#step5` → `cell-structure#step1`: ? → cell-structure
 
-## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `molecular-shapes#step5` → `atomic-structure#step3`: ? → electron-shells
 
-## 分子与原子 / Atoms and Molecules → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 分子与原子 / Atoms and Molecules → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `molecules-atoms#step0` → `atomic-structure#step0`
 - `molecules-atoms#step5` → `atomic-structure#step1`: ? → atomic-structure
@@ -830,7 +848,7 @@ anchor; a link to the page top has no anchor).
 
 - `photoelectric-effect#step7` → `double-slit#step2`: ? → double-slit
 
-## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `photoelectric-effect#step5` → `atomic-structure#step2`
 
@@ -1056,7 +1074,7 @@ anchor; a link to the page top has no anchor).
 
 - `similarity-scaling#step5` → `area-model#step0`
 
-## 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round → 原子结构 · 质子数定它是谁 / Atomic Structure · The Proton Count Decides What It Is
+## 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `simple-circuits#step5` → `atomic-structure#step4`
 
@@ -1126,9 +1144,10 @@ anchor; a link to the page top has no anchor).
 
 - `atmospheric-circulation#step5` → `latitude-longitude#step0`
 
-## 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+## 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 
-- `auction-basics#step5` → `probability-distribution#step1`
+- `auction-basics#step0` → `expected-value#step0`
+- `auction-basics#step6` → `expected-value#step0`
 
 ## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
@@ -1175,7 +1194,7 @@ anchor; a link to the page top has no anchor).
 
 - `cnn-feature-maps#step5` → `backpropagation#step0`
 
-## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `compound-interest#step6` → `logistic-growth#step0`
 
@@ -1250,7 +1269,7 @@ anchor; a link to the page top has no anchor).
 
 - `newton-method#step5` → `gradient-descent#step0`: ? → gradient-descent
 
-## 微分方程相图 · 捕食者与猎物的回路 / ODE Phase Portraits · Predators and Prey in a Loop → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 微分方程相图 · 捕食者与猎物的回路 / ODE Phase Portraits · Predators and Prey in a Loop → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `ode-phase-portraits#step5` → `logistic-growth#step2`: ? → logistic-growth
 
@@ -1275,7 +1294,7 @@ anchor; a link to the page top has no anchor).
 
 - `poisson-process#step5` → `central-limit-theorem#step3`: ? → variance
 
-## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `prisoners-dilemma#step5` → `logistic-growth#step2`: ? → logistic-growth
 
@@ -1303,17 +1322,28 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
 
-- `relativity#step5` → `doppler-effect#step0`
+- `relativity#step1` → `velocity-vt#step0`: relativity → ?
+- `relativity#step7` → `velocity-vt#step0`
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
 
-- `relativity#step5` → `photoelectric-effect#step0`
+- `relativity#step4` → `doppler-effect#step1`
+- `relativity#step7` → `doppler-effect#step1`
 
-## 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
-- `relativity#step5` → `newton-laws#step0`
+- `relativity#step5` → `mechanical-energy#step5`
+- `relativity#step7` → `mechanical-energy#step5`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `relativity#step9` → `gravitational-lensing`
+
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
+
+- `relativity#step7` → `projectile-circular#step5`
 
 ## 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1494,7 +1524,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch2` → `body-in-balance#ch8`: sources-of-genetic-variation → antibiotic-selection-window
 
-## 进化是怎么发生的 / How Evolution Works → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 进化是怎么发生的 / How Evolution Works → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
 
@@ -2541,7 +2571,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-online-ads-pay-a-page#ch9` → `how-chromium-renders-a-web-page#ch1`: ad-tracking-value → chromium-renderingng-pipeline
 
-## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
 - `when-buyers-cant-see-quality#ch5` → `auction-basics#step2`: deductible-screening → auctions
 
@@ -2566,7 +2596,7 @@ anchor; a link to the page top has no anchor).
 
 - `why-a-few-firms-win#ch13` → `externalities`
 
-## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
 - `why-a-few-firms-win#ch13` → `auction-basics`
 
@@ -2677,7 +2707,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
 
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
 
 - `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
 
@@ -3052,7 +3082,7 @@ anchor; a link to the page top has no anchor).
 - `why-the-industrial-revolution-started-in-britain#ch7` → `why-some-countries-got-rich#ch7`: steam-engine-duty-efficiency → wrights-law-cost-curve
 - `why-the-industrial-revolution-started-in-britain#ch8` → `why-some-countries-got-rich#ch10`
 
-## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `why-the-industrial-revolution-started-in-britain#ch1` → `logistic-growth`: malthusian-trap → ?
 
@@ -3428,7 +3458,7 @@ anchor; a link to the page top has no anchor).
 - `what-travels-through-empty-space#ch1` → `magnetic-force`: em-field-as-real-thing → ?
 - `what-travels-through-empty-space#ch13` → `magnetic-force`
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论 · 同时性的线倾斜了 / Special Relativity · The Lines of “Now” Tilt
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `what-travels-through-empty-space#ch3` → `relativity`: em-wave-equation → ?
 - `what-travels-through-empty-space#ch13` → `relativity`
@@ -3838,7 +3868,7 @@ anchor; a link to the page top has no anchor).
 - `why-fewer-babies#ch1` → `how-long-will-the-money-last#ch6`: ? → survival-curve-gompertz
 - `why-fewer-babies#ch8` → `how-long-will-the-money-last#ch7`: ? → longevity-risk-annuity
 
-## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `why-fewer-babies#ch5` → `logistic-growth#step2`: demographic-transition → logistic-growth
 

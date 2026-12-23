@@ -44,3 +44,7 @@ Recomputed: 500 m and 10% = 5.7 degrees, 134 m, 84 m / 40 m / 14 degrees at step
 
 Owner's decision: one edition per topic. Moved: the landform lab (summit, ridge, valley, saddle, basin on one map, with a 3-D view and a cut), now the second half of step 2, as landforms.js. The table in step 0 lists these patterns, but none of the four terrains here showed a valley, and nothing showed the ground along a cut.
 Not borrowed: flooding the hill (the slicing plane does the same), reading a height between two lines (example 3), the profile step (steps 1 and 4) and the raindrops (step 3).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+No error found. The five landforms were recomputed on a 1001 x 1001 grid from hillB() in landforms.js: summits 199 m and 134.5 m, each in its own 80 m ring; one 60 m ring around both; 140, 160 and 180 m rings only around the higher one; the basin floor at 54.9 m inside a closed inner 60 m ring. The readouts say the same in both languages.

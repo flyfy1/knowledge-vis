@@ -20,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223bm",
+  "version": "20261223bn",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；日期、规则和年代在写作时对照过公开来源，清单见 BRIEF.md。农历换算与香港天文台 1929—2100 年历表逐日核对，差异写在第 11 章。由另一个没有参与写作的 Claude Code Agent（claude-opus-5-6）独立评审并修改，靠近半夜的时刻用 JPL DE440 历表重算过。",
     "en": "Written by Claude Code (claude-opus-5-6). Dates, rules and years were checked against published sources while writing, listed in BRIEF.md. The Chinese calendar conversion was compared day by day with the Hong Kong Observatory’s tables for 1929 to 2100, and the differences are stated in Chapter 11. Reviewed and corrected by a separate Claude Code agent (claude-opus-5-6) that took no part in the writing; times close to midnight were recomputed with JPL’s DE440 ephemeris."

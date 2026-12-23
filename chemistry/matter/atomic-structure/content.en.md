@@ -3,163 +3,344 @@ lang: en
 ---
 
 ::: strings
-docTitle: Atomic Structure · One Interaction at a Time
-back: ← Knowledge Index
-pageTitle: Atomic Structure
-tagline: An atom is not a solid ball: a tiny nucleus at the centre holds almost all the mass, and electrons arrange themselves in layers outside it. The proton count decides what it is; the outermost electron count decides how reactive it is — change the numbers and watch everything recompute.
-foot: Atomic Structure · One Interaction at a Time
-navLabel: Step navigation
-nav0: 0 Zoom in
-nav1: 1 Protons fix identity
-nav2: 2 Electron layers
-nav3: 3 The outer layer
-nav4: 4 Ions
-nav5: 5 Quiz
-nav6: 6 Wrap-up
-lbProton: proton
-lbNeutron: neutron
-lbElectron: electron
-lbNucleus: nucleus
-lbShell: Layer {n}
-s0pick: the picked one (carbon)
+back: "← Knowledge Index"
+navLabel: "Atomic structure steps"
+pageTitle: "Atomic Structure"
+tagline: "Is an atom solid inside? What makes it carbon rather than oxygen? Why does sodium react violently with water while neon ignores almost everything? Zoom into an atom at true scale, then add and remove protons, neutrons and electrons to see what each number controls."
+foot: "Atomic Structure · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Atomic Structure: Protons, Neutrons, Electrons, Shells"
+category: "Chemistry"
+stage: "Junior High"
+langLabel: "Language"
+c0title: "True scale · carbon atom · view {view} wide"
+c0tiny: "The nucleus is at the cross: {d} px across, too small to draw"
+c0seen: "The orange disc is the nucleus: {d} px across"
+c0edge: "Edge of the pale cloud = atomic radius 77 pm"
+c0inside: "The whole frame is inside the atom"
+c1nuc: "Sketch: the nucleus (hugely enlarged)"
+c1p: "{Z} protons"
+c1n: "{N} neutrons"
+c1strip: "Element tiles: Z = 1 to 20 (outline = visited)"
+isoCommon: "This is the most common kind of {name} atom."
+isoMore: "That is {d} above the neutron count of the most common {name} atom: still {name} (written {name}-{A}), just heavier."
+isoLess: "That is {d} below the neutron count of the most common {name} atom: still {name} (written {name}-{A}), just lighter."
+zMax: "This page stops at calcium (Z = 20)."
+zMin: "The smallest proton count is 1 (hydrogen)."
+c2atom: "{sym} electron shells (sketch: rings are not orbits)"
+c2table: "Seats in each shell (filled = taken)"
+c2row: "Shell {L}  {n}/{cap}"
+c3chart: "Outer electrons (up) against atomic number Z (across)"
+c3atom: "{sym}: outer shell (bright ring) {c}/{cap}"
+c4atom: "{label}: {Z} protons, {e} electrons (sketch)"
+c4out: "Electrons taken away"
+fullYes: ", full, the same arrangement as {noble}."
+fullNo: ", not full."
+madeNone: "none yet."
+eLimit: "That is the limit here: at most 3 electrons either way, never past the neighbouring noble-gas arrangement (helium, neon and argon stay as they are)."
 :::
 
-## Zoom into one atom: a tiny nucleus, and a lot of empty space {#step0 h2=s0t h2part=1}
+## What is an atom made of? Is it solid? {#step0 h2=h0t pre=1}
+
+::: strings
+nav0: "Inside an atom"
+:::
 
 ::: html step0-1
-s0k: STEP 0 · ZOOM IN
-s0e: This step answers: is an atom solid inside? The previous page zoomed matter into a crowd of **particles** (the tiny units matter is made of). Here we pick out one of them — a carbon atom — and zoom further. Drag the slider to enlarge it: the small cluster in the middle is the **nucleus** (the tiny lump at the very centre that carries almost all the mass; it holds protons and neutrons), and the dots on the rings are **electrons** (tiny particles with negative charge). The rings only mark roughly which layer an electron lives in — they are not tracks (Step 2 explains). Use the highlight buttons to look at the two parts separately.
-canvasLabel: Diagram of the atomic structure for this step; controls are described above
-zoomLab: Zoom (arrow keys work)
-hlNuc: Highlight the nucleus
-hlElec: Highlight the electrons
-reset: Reset this step
+k0: "Inside an atom"
 :::
+
+An atom has two parts. At the centre is a positively charged **nucleus** made of **protons** and **neutrons**; around it are negatively charged **electrons**, arranged in shells. It is not solid: the nucleus is tens of thousands of times narrower than the atom (about 28,000 times for carbon), yet holds more than 99.9% of the mass. The rest is almost entirely empty. {#x0p1 .explain}
+
+::: html step0-2
+x0t2r0a: "Particle"
+x0t2r0b: "Where"
+x0t2r0c: "Charge"
+x0t2r0d: "Mass (proton = 1)"
+x0t2r0e: "What it decides"
+x0t2r1a: "Proton"
+x0t2r1b: "nucleus"
+x0t2r1e: "which element it is"
+x0t2r2a: "Neutron"
+x0t2r2b: "nucleus"
+x0t2r2e: "which isotope it is"
+x0t2r3a: "Electron"
+x0t2r3b: "shells"
+x0t2r3e: "chemistry and charge"
+:::
+
+Figures from <a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax Chemistry, section 2.3</a> and <a class="xlink" href="https://physics.nist.gov/cgi-bin/cuu/Value?mpsme" rel="noopener">NIST</a>. {#x0p3 .explain}
+
+Zoom into a carbon atom at true scale {#x0h4 .sub tag=h3 i18n=text}
+
+Every element has its own kind of atom ([[particles-states#step0|Particles and states: matter as a crowd of particles]]). The picture below is **to true scale**, with a pale cloud for the region where the electrons move: drag “field of view” and the camera closes in from 600 pm across to 20 fm across (1 pm = one picometre = 10⁻¹² m; 1 fm = one femtometre = 10⁻¹⁵ m, a thousandth of a pm). The carbon atom’s radius is the textbook 77 pm; the nucleus radius comes from the empirical rule R ≈ 1.2 fm × A^(1/3) (A is the number of particles in the nucleus, 12 for carbon; see <a href="#step1">the next section</a>). {#s0e .explain}
+
+::: html step0-3
+s0t: "Is an atom a solid little ball?"
+zoom: "Field of view (drag right = zoom in)"
+shareMass: "Mass"
+shareVol: "Volume"
+shareNuc: "Nucleus"
+shareEl: "Outside (electrons)"
+:::
+
+What to watch: with the slider far left the atom is a pale cloud and the nucleus is less than one pixel wide, so only a cross marks it. Drag slowly right: the cloud swells off the frame, and only past the halfway mark does the nucleus grow into a visible orange disc. Both are drawn to true scale throughout, which is why every later picture has to enlarge the nucleus to show it as a ball. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro: Measured on this canvas: the nucleus spans {nd} units across, the whole atom (out to its outermost electron ring) {ad} — the nucleus is only about {pct}% of the width; the rest is empty space. In a real atom the nucleus is about one hundred-thousandth of the atom's diameter; drawn to true scale it would be smaller than a single pixel. This diagram enlarges the nucleus by well over ten thousand times so it can be seen at all. Tiny as it is, the nucleus holds about 99.97% or more of the atom's mass (electrons weigh almost nothing in comparison).
+s0readout: "View {view} wide: the atom is about {atom} px across, the nucleus about {nuc} px. The atom is about {ratio} times wider than its nucleus."
+s0share: "Same carbon atom: the nucleus carries {mN} of the mass, the electrons only {mE}. Yet the nucleus fills just {vN} of the atom’s volume. An atom is almost entirely empty, with almost all its mass packed into the centre."
 :::
 
-## The proton count decides what it is {#step1 h2=s1t h2part=1}
+## What decides which element an atom is? {#step1 h2=h1t pre=1}
+
+::: strings
+nav1: "Protons"
+:::
 
 ::: html step1-1
-s1k: STEP 1 · IDENTITY
-s1e: This step answers: what makes carbon carbon, and oxygen oxygen? The nucleus holds two kinds of particle: **protons** (particles with positive charge) and **neutrons** (particles with no charge that only add weight). Count the protons and you get the **nuclear charge number** (each proton carries one unit of positive charge, so the nucleus's total positive charge is exactly the proton count). Use the − / + buttons to add or remove protons one at a time, and watch the element's name change.
-s1bridge: Press +1 once: adding one proton immediately changes the element. A neutron changes the mass, not the element’s identity.
-zLab: Protons Z (nuclear charge number)
-s1hint: This page stops at calcium: Z is clamped to 1…20. Names and symbols are data from a table, but the identity itself is not a table lookup — whatever Z is, that is the element with that number.
+k1: "Protons"
 :::
+
+The **number of protons**. Six protons make carbon and seven make nitrogen, however many neutrons or electrons there are. Atoms of one element with different numbers of neutrons are **isotopes**: carbon-12 has 6 neutrons and makes up about 98.9% of natural carbon, carbon-13 has 7 (about 1.1%), and carbon-14 has 8 and occurs only in traces (<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax</a>). {#x1p1 .explain}
+
+The nucleus holds two kinds of particle: **protons** carry one unit of positive charge, **neutrons** carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the **atomic number** Z; the nucleus carries Z units of positive charge (the **nuclear charge**). Protons plus neutrons is the **mass number** A. The top picture draws the nucleus as a cluster of balls, a sketch, trillions of times larger than a real nucleus. The 20 tiles below are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. {#s1e .explain}
+
+::: html step1-2
+s1t: "What separates a carbon atom from a nitrogen atom? What makes an atom “be” carbon?"
+s1lgP: "Proton (one + charge)"
+s1lgN: "Neutron (no charge)"
+s1lgNow: "Current element"
+s1lgSeen: "Visited"
+pMinus: "−1 proton"
+pPlus: "+1 proton"
+nMinus: "−1 neutron"
+nPlus: "+1 neutron"
+nReset: "Usual neutron count"
+:::
+
+What to watch: press “+1 proton” once, the lit tile jumps from carbon to nitrogen and the nucleus gains an orange ball. Then press “+1 neutron”: the lit tile stays put and only A goes up by 1. Neutrons can range from one below to two above the usual count; whether each combination is stable in nature is not judged here. {#s1hint .hint i18n=text}
 
 ::: strings
-s1ro: Protons Z = {z} → this is <b>{name}</b> (symbol {sym}). Neutrons N = {n} (the most common neutron count for this element); mass number A = Z + N = {a} (the mass number is just the total count of particles in the nucleus). For now the electrons match the protons: {e} (a neutral atom — Step 4 will change that). Neutrons only change the mass number A, never the identity: identity is decided by protons alone.
+s1readout: "Z = {Z} protons → this is {name} ({sym}). {N} neutrons, so mass number A = {Z} + {N} = {A}. For a neutral atom the electrons match the protons: {Z}. {iso}"
 :::
 
-## Electrons sit in layers — each layer has a fixed capacity {#step2 h2=s2t h2part=1}
+## How are the electrons arranged? {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "Shells"
+:::
 
 ::: html step2-1
-s2k: STEP 2 · ARRANGEMENT
-s2e: This step answers: how do the electrons arrange themselves outside the nucleus — in a lump, or by rules? Pick an atom first (a preset, or Z − / +); the electron count starts equal to the proton count. Then add or remove electrons one at a time with the e − / + buttons: the page seats the electrons **one by one into electron layers** (the concentric zones electrons roughly live in) — an inner layer fills completely before the next one starts. Watch where each electron lands, then check the arrangement formula below.
-s2bridge: Pick Na or Cl, then press electron + / − once: the inner layer fills first, and only then does the outer arrangement change.
-presetLab: Preset atoms (picking one also sets e = Z):
-eLab: Electrons e
-fillBtn: Replay the seating
-s2model: Two model notes: (1) The rings are only the electrons' **address zones** — a diagram convention. Electrons do not actually run along the rings; once seated, an electron only shifts a little within its own layer. (2) The 2 / 8 / 8 capacities are a **simplified arrangement rule for middle school**; the real rules are finer and come later. Within this page's range (Z and e up to 20), this rule reproduces the textbook arrangements. The same limit on places holds up a whole dead star; see [[how-stars-live-and-die#ch6|How Stars Live and Die, chapter 6]].
+k2: "Shells"
 :::
+
+A neutral atom has Z electrons. Electrons sit in **shells** by distance from the nucleus, shell 1 being the closest. The school rule is a simplification: shell 1 holds at most 2, shell 2 at most 8, shell 3 takes 8 first, and only then does shell 4 start; an inner shell fills before the next one opens. The count in each shell, listed in order, is the **electron arrangement**, sodium is 2, 8, 1. **Diagram convention**: the rings mark roughly which layer an electron belongs to, not a track it runs on, and their sizes are not to scale. Real arrangements are subtler and come later in chemistry; this page stops at calcium (Z = 20). {#s2e .explain}
+
+::: html step2-2
+s2t: "Do the electrons crowd around the nucleus anyhow, or do they follow a rule?"
+zSlider: "Atomic number Z (neutral atom: electrons = Z)"
+fillBtn: "Add them one by one"
+fillAll: "Place them all"
+quizPrompt: "Quick check: what is chlorine’s (Z = 17) arrangement?"
+quizA: "2, 8, 7"
+quizB: "2, 7, 8"
+quizC: "8, 8, 1"
+check: "Check"
+:::
+
+What to watch: pick sodium (Z = 11) and press “Add them one by one”: the first 2 go into shell 1, the next 8 into shell 2, and only the 11th opens shell 3. Then set Z to 10 and to 18 and look at an outer shell that is exactly full. {#s2hint .hint i18n=text}
 
 ::: strings
-s2ro: Element {sym} (Z = {z}), electrons e = {e}. Arrangement: <b>{cfg}</b> (electrons in each layer, innermost first; they add up to {e}). The fixed simplified capacities on this page: layer 1 holds at most 2, layer 2 at most 8, layer 3 at most 8; any more go to layer 4.
+pick: "Pick an answer first."
+correct: "Right: shell 1 (2) and shell 2 (8) fill first, leaving 7 in shell 3. Set Z to 17 to confirm."
+wrong: "Not quite: inner shells fill before outer ones. Shell 1 takes 2, shell 2 takes 8, so 17 − 10 = ?"
+s2progress: "{c}/{Z} placed."
+s2readout: "{name} ({sym}, Z = {Z}): electrons: {e} → arrangement {arr}. {prog}"
 :::
 
-## The outermost layer decides how reactive it is {#step3 h2=s3t h2part=1}
+## The first 20 elements: protons, neutrons, electrons, shells {#step7 h2=h7t pre=1}
+
+::: strings
+nav7: "First 20"
+:::
+
+::: html step7-1
+k7: "First 20"
+:::
+
+::: html step7-2
+x7t1r0a: "Element"
+x7t1r0b: "Protons = electrons (Z)"
+x7t1r0c: "Neutrons*"
+x7t1r0d: "Electron shells"
+x7t1r1a: "Hydrogen (H)"
+x7t1r2a: "Helium (He)"
+x7t1r3a: "Lithium (Li)"
+x7t1r4a: "Beryllium (Be)"
+x7t1r5a: "Boron (B)"
+x7t1r6a: "Carbon (C)"
+x7t1r7a: "Nitrogen (N)"
+x7t1r8a: "Oxygen (O)"
+x7t1r9a: "Fluorine (F)"
+x7t1r10a: "Neon (Ne)"
+x7t1r11a: "Sodium (Na)"
+x7t1r12a: "Magnesium (Mg)"
+x7t1r13a: "Aluminium (Al)"
+x7t1r14a: "Silicon (Si)"
+x7t1r15a: "Phosphorus (P)"
+x7t1r16a: "Sulfur (S)"
+x7t1r17a: "Chlorine (Cl)"
+x7t1r18a: "Argon (Ar)"
+x7t1r19a: "Potassium (K)"
+x7t1r20a: "Calcium (Ca)"
+:::
+
+* Neutrons in the most common isotope. Read the last number down the column: the outer shell goes 1, 2, then 1 to 8 again and again. That repetition is where the [[periodic-trends#step1|periodic trends]] come from. {#x7p2 .explain}
+
+## Why do the outer electrons decide how an atom reacts? {#step3 h2=h3t pre=1}
+
+::: strings
+nav3: "Outer shell"
+:::
 
 ::: html step3-1
-s3k: STEP 3 · TEMPERAMENT
-s3e: This step answers: which number in the arrangement runs the show — why is neon aloof while sodium flares up? Click through the comparison set. The readout reports only three things: the **outermost layer count** (the last number of the arrangement), whether that layer is full, and how many are missing; the outermost layer is highlighted on the diagram. The wording is deliberately 'tends to': this is a qualitative judgement from fullness, not a promise that a reaction will happen. [[periodic-trends#step0|Periodic trends]] gives the numbers for the main-group elements of the first four periods.
-s3bridge: Check the outer layer first: a full layer is more stable; a gap shows how many electrons are easier to gain or lose.
-cmpLab: Comparison set:
+k3: "Outer shell"
 :::
+
+The last number of the arrangement sets an atom’s “temperament”. The last shell in the arrangement is the **outer shell**, and its electrons are the outer electrons. An outer shell holds at most 8 (at most 2 if it is shell 1). A full outer shell makes an atom fairly **stable**: it neither gains nor loses electrons easily, which is why helium, neon and argon hardly react. Atoms with an unfilled outer shell tend to gain or lose electrons in reactions until the outer shell is full: as a rule of thumb, those with **fewer than 4** tend to **lose** them (sodium, magnesium), those with **more than 4** tend to **gain** the missing ones (oxygen, chlorine), and those with exactly 4 (carbon, silicon) do neither easily and usually share electrons instead. It is a rule of thumb about tendencies, not a promise that a reaction happens, and hydrogen and boron are exceptions. Top chart: atomic number Z across, outer-electron count up; bottom: the shells of the chosen atom. {#s3e .explain}
+
+::: html step3-2
+s3t: "Why does neon barely react with anything, while sodium reacts violently with water?"
+s3lgStable: "Full: stable"
+s3lgLose: "Fewer than 4: tends to lose"
+s3lgGain: "More than 4: tends to gain"
+s3lgShare: "Exactly 4: usually shares"
+:::
+
+What to watch: drag Z slowly from 1 to 20. The bars climb one step at a time, hit full, then drop back to 1, every drop is a new shell opening. The cyan (full) bars sit exactly at Z = 2, 10 and 18: helium, neon, argon. {#s3hint .hint i18n=text}
 
 ::: strings
-s3ro: {sym} ({name}): arrangement {cfg}. Outermost layer: {outer}, capacity {cap} — {full}. Verdict: <b>{verdict}</b>
-fullYes: full
-fullNo: {gap} short of full
-vStable: Stable — the outer layer is full, so it neither gains nor loses electrons easily
-vLose: Tends to lose electrons — only {outer} sit in the outer layer; shedding them is much closer than filling all {cap}
-vGain: Tends to gain electrons — just {gap} short of full; grabbing a few beats shedding {outer}
+vLoseH: "This is its only electron: losing it leaves a bare proton (H⁺), gaining one fills the shell; most often hydrogen shares electrons with another atom."
+vLoseB: "Not full, and fewer than 4; but losing 3 electrons costs boron too much energy, so it usually shares them."
+vStable: "Already full → stable; it does not gain or lose electrons easily."
+vLose: "Not full, and fewer than 4 → it usually loses its outer electrons ({n} of them), uncovering the full shell underneath."
+vGain: "More than 4, and only {n} short of full → it readily gains {n}, or shares electrons."
+vShare: "Exactly 4 → neither gaining nor losing comes easily; it usually shares electrons."
+s3readout: "{name} (arrangement {arr}): the outer shell is shell {L}, with {c} of its {cap} places filled. {verdict}"
 :::
 
-## After electrons come and go: ions {#step4 h2=s4t h2part=1}
+## What is an ion, and how do you find its charge? {#step4 h2=h4t pre=1}
+
+::: strings
+nav4: "Ions"
+:::
 
 ::: html step4-1
-s4k: STEP 4 · IONS
-s4e: This step answers: what does an atom become when it loses or gains electrons? Pick an atom, then drag the electron slider. The total charge is fixed by one formula: **charge = protons − electrons** (each proton counts +1, each electron −1). An atom carrying a net charge is an **ion**: positive ones are cations, negative ones are anions. Watch the arrangement on the diagram and the charge at the symbol's top-right corner change together.
-s4bridge: Compare He, Ne, Na and Cl in order: full outer layers are stable; the remaining gap makes the gain-or-loss direction easier to see.
-preset4Lab: Jump straight to an ion:
+k4: "Ions"
 :::
+
+**Charge = protons − electrons.** Sodium has 11 protons; after losing one electron it has 10, so 11 − 10 = +1, written Na⁺. It is still sodium, because the number of protons has not changed. {#x4p1 .explain}
+
+Gaining or losing electrons leaves Z unchanged, so it is still the same element, but the electrons no longer match the protons, so the particle carries a charge. A charged particle like this is an **ion**. Its **net charge** = protons − electrons: positive ions are cations, negative ones anions, and the charge goes top right of the symbol, Na⁺ (one unit of positive charge), Mg²⁺, Cl⁻, O²⁻. Pick an element, then use the buttons to take electrons away or add them: at most 3 either way, and never past the neighbouring noble-gas arrangement (helium, neon, argon). {#s4e .explain}
+
+::: html step4-2
+s4t: "After sodium loses one electron, is it still sodium? What charge does it carry?"
+s4lgKept: "Own electron"
+s4lgAdded: "Added electron"
+s4lgGone: "Removed electron"
+takeE: "Take 1 electron away"
+addE: "Add 1 electron"
+neutral: "Back to neutral"
+madeTitle: "Particles you have made with a full outer shell:"
+quiz2Prompt: "Quick check: magnesium (Z = 12, arrangement 2, 8, 2) usually forms which ion?"
+quiz2A: "Mg²⁺ (loses 2 electrons)"
+quiz2B: "Mg²⁻ (gains 2 electrons)"
+quiz2C: "Mg⁶⁻ (gains 6 electrons)"
+:::
+
+What to watch: pick sodium (Z = 11) and press “Take 1 electron away” once, the single shell-3 electron flies off, and shell 2, already full, becomes the outer shell. Then pick chlorine (Z = 17) and press “Add 1 electron” once. How many presses, and which button, for magnesium and for oxygen? Guess from the outer-shell rule before pressing. {#s4hint .hint i18n=text}
 
 ::: strings
-s4ro: {sym}: protons {z}, electrons {e}, arrangement {cfg} (an ion's arrangement = the electrons that remain, re-layered). Charge = {z} − {e} = <b>{q}</b>. {kind}
-kindNeutral: Charge 0: still a neutral atom, not an ion.
-kindCation: Positively charged: a cation, written {ion}.
-kindAnion: Negatively charged: an anion, written {ion}.
-kindBare: All electrons gone: only the bare nucleus remains — the protons are still there.
-s4explore: Exploration zone: this many electrons puts more than 8 in the fourth layer — beyond what the simplified 2 / 8 / 8 middle-school rule can express. Here the arrangement string only serves to count the electrons so the charge comes out right; do not read it as the real layering — the real rules are finer and come later.
+correct2: "Right: only 2 outer electrons; losing them uncovers the full shell 2. 12 protons, 10 electrons: net charge +2."
+wrong2: "Not quite: 2 outer electrons is fewer than 4. Which fills the outer shell more easily, losing 2 or gaining 6?"
+s4readout: "Protons: {Z} (still {name}), electrons: {e}, net charge {Z} − {e} = {q} → {label}. Arrangement {arr}, outer shell {c}/{cap}{full}"
 :::
 
-## Quiz: four questions, all marked by the same rules {#step5 h2=s5t h2part=1}
+## Worked examples: count the protons, neutrons and electrons {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Examples"
+:::
 
 ::: html step5-1
-s5k: STEP 5 · QUIZ
-s5e: Pick one option per question. A correct pick locks the question and reveals the worked analysis; a wrong pick earns only a hint — the analysis never appears early, and none of the answers are written anywhere on this page before you earn them.
-s5bridge: Use this chain while answering: protons set identity, electron arrangement sets the outer layer, and fullness hints at stability.
-q1t: Q1. An atom has proton count Z = 9. Which element is it?
-q2t: Q2. An atom has e = 12 electrons. What is its electron arrangement?
-q3t: Q3. A sodium atom (Na, Z = 11): how many electrons are in its outermost layer, and what is the verdict?
-q4t: Q4. An oxygen atom (O, Z = 8) currently has e = 10 electrons. What is it, and what is its charge?
-resetQuiz: Reset the quiz
+k5: "Examples"
 :::
+
+::: html step5-2
+x5t1r0a: "Atom or ion"
+x5t1r0b: "Protons"
+x5t1r0c: "Neutrons"
+x5t1r0d: "Electrons"
+x5t1r0e: "Arrangement"
+x5t1r1a: "Fluorine-19, Z = 9"
+x5t1r2a: "Magnesium-24, Z = 12"
+x5t1r3a: "Oxide ion O²⁻, A = 16, Z = 8"
+x5t1r4a: "Calcium ion Ca²⁺, A = 40, Z = 20"
+:::
+
+::: html step5-3
+x5l2i0: "Protons = atomic number Z, from the periodic table."
+x5l2i1: "Neutrons = mass number A − Z."
+x5l2i2: "Electrons = Z − charge: fewer for a positive ion, more for a negative one."
+x5l2i3: "Fill the shells from the inside: 2, 8, 8, and the rest in shell 4 (up to element 20)."
+:::
+
+## Common questions about atomic structure {#step8 h2=h8t pre=1}
 
 ::: strings
-q1an: Analysis: identity is decided by protons alone. Any atom with Z = 9 is fluorine (F) — its electron and neutron counts are irrelevant (Step 1). Bonus check: fluorine's arrangement is 2, 7.
-dg_q1_Ne: Neon is Z = 10. The question gives 9 protons — count carefully, then pick.
-dg_q1_Na: Sodium is Z = 11 — two more than 9.
-dg_q1_O: Oxygen is Z = 8, just one short — identity counts protons exactly, and one off is a different element.
-q2an: Analysis: fill layer by layer with capacities 2 / 8 / 8: layer 1 takes 2, layer 2 takes 8, the remaining 2 go to layer 3 → 2, 8, 2 (Step 2).
-dg_q2_2_2_8: Layer 2 was left with only 2 while layer 3 took the rest — the rule is to fill the inner layer completely first.
-dg_q2_8_2_2: Layer 1 holds at most 2; 8 cannot fit into it.
-dg_q2_2_8_1_1: Layer 3 got just 1 before layer 4 opened — finish the current layer first, or stop when you run out of electrons.
-q3o_lose1: 1 — tends to lose electrons
-q3o_gain7: 7 — tends to gain electrons
-q3o_stable8: 8 — stable
-q3o_lose8: 8 — tends to lose electrons
-q3an: Analysis: sodium's arrangement is 2, 8, 1, so the outermost layer is the last number: 1. With capacity 8 and only 1 seated (at most half), shedding that 1 is far closer than grabbing 7 to fill up → tends to lose electrons (Step 3).
-dg_q3_gain7: 7 is the 'how many short of full' number (8 − 1), not the count in the outer layer. In 2, 8, 1, the last number is the outer layer.
-dg_q3_stable8: 8 is layer 2's full capacity, not sodium's outer layer. The arrangement 2, 8, 1 ends in 1.
-dg_q3_lose8: Half right on direction (it does tend to lose), wrong on the count: it would lose the 1 outermost electron, not 8.
-q4o_an2: An anion, charge −2
-q4o_cat2: A cation, charge +2
-q4o_neu0: A neutral atom, charge 0
-q4o_an1: An anion, charge −1
-q4an: Analysis: charge = protons − electrons = 8 − 10 = −2. Two more electrons than protons → a negatively charged anion, O²⁻; its arrangement is 2, 8, with the outer layer exactly full (Step 4).
-dg_q4_cat2: The sign follows whoever has more: 10 electrons beat 8 protons, so the net charge is negative. Compute 8 − 10 before concluding.
-dg_q4_neu0: 8 protons and 10 electrons are not equal in number, so the charge is not 0.
-dg_q4_an1: Right direction (anion), wrong charge by one: 8 − 10 = −2, not −1.
-correct: Correct — locked.
-scoreQ: Quiz progress: {k}/4 correct.
-s5hint: All four correct. Take away four sentences: identity is protons alone; the arrangement is the electron count filled layer by layer at 2 / 8 / 8; temperament reads the outermost layer's fullness; charge = protons − electrons, and an atom with a net charge is an ion.
+nav8: "Q&A"
 :::
 
-## An atom's identity and temperament are both written in its numbers {#step6 h2=s6t h2part=1}
+::: html step8-1
+k8: "Questions"
+:::
+
+Do electrons orbit the nucleus like planets? {#x8h1 .sub tag=h3 i18n=text}
+
+No. An electron has no definite path; you can only say how likely it is to be found in each place, which is why it is better pictured as a cloud. The rings are a way to count how many are in each shell. {#x8p2 .explain}
+
+Can’t the third shell hold 18 electrons? {#x8h3 .sub tag=h3 i18n=text}
+
+Yes. The limits are 2n², that is 2, 8, 18 and 32. In potassium and calcium, though, the next electrons have lower energy in shell 4, so shell 3 pauses at 8 until element 20. From scandium (21) on, shell 3 starts filling again. {#x8p4 .explain}
+
+If atoms are mostly empty, why can’t my hand pass through a table? {#x8h5 .sub tag=h3 i18n=text}
+
+Because the electrons occupy that space. When atoms come close, their electrons repel, and no two electrons can share the same state (the Pauli exclusion principle), so the clouds cannot be pushed into each other. {#x8p6 .explain}
+
+Protons repel each other. Why doesn’t the nucleus fly apart? {#x8h7 .sub tag=h3 i18n=text}
+
+At very short range the strong force pulls protons and neutrons together more strongly than the charges push them apart. It only reaches a few femtometres, so very large nuclei are less stable; see [[how-a-reactor-stays-critical|how a reactor stays critical]]. {#x8p8 .explain}
+
+Who discovered the structure of the atom? {#x8h9 .sub tag=h3 i18n=text}
+
+J. J. Thomson found the electron with cathode rays in the late 1800s. Rutherford, with Geiger and Marsden, found the nucleus by firing particles at gold foil. Chadwick found evidence for the neutron in 1932 (<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory" rel="noopener">OpenStax, section 2.2</a>). {#x8p10 .explain}
+
+## Summary {#step6 h2=h6t pre=1}
+
+::: strings
+nav6: "Summary"
+:::
 
 ::: html step6-1
-s6k: STEP 6 · WRAP-UP
-s6e: This page reduced an atom to three numbers: **protons Z** fix the identity, **electrons e** fix the arrangement and the charge, and the **outermost count** fixes the temperament. All three come from one set of functions on this page — the canvas, the readouts and the quiz keep the same books, so changing a number in any step recomputes every conclusion that depends on it. That is as far as the inside of one atom goes here; what happens when atoms join into molecules, and who gains or loses electrons in a reaction, belongs to later pages.
-card1t: Model boundary 1: scale
-card1b: The nucleus and electron sizes are enlarged for the diagram: a real nucleus is about one hundred-thousandth of the atom's diameter, and this canvas enlarges it by well over ten thousand times (Step 0's measured figures).
-card2t: Model boundary 2: rings are not tracks
-card2b: The concentric rings are only the electrons' address zones — a diagram convention. Electrons do not actually run along the rings; their real picture of motion belongs to deeper models later on.
-card3t: Model boundary 3: simplified arrangement
-card3b: The 2 / 8 / 8 capacities are a simplified middle-school rule, and this page only computes Z = 1…20; heavier elements and finer sub-layer rules are outside its scope. Neutrons take the most common isotope's fixed count and only affect the mass number.
-linkParticles: → Back to Particles & States, Step 1: the temperature of a crowd of particles — temperature reads the particles' average kinetic energy (that page is about a crowd; this one is about a single atom)
-s6next: Coming later (placeholders for now, no links yet): how atoms join into molecules and chemical bonds, and why mass is conserved in a reaction — both will reuse this page's three numbers.
+k6: "Summary"
+:::
+
+::: html step6-2
+s5fin: "The <strong>atomic number Z</strong> decides which element it is; neutrons change only the mass number A. A neutral atom has Z electrons, filling shells from the inside out by the 2, 8, 8 rule. Whether the <strong>outer shell</strong> is full decides whether the atom is stable or tends to gain or lose electrons. Gaining or losing them makes an <strong>ion</strong>, charged, but with the same protons, so still the same element."
+formula: "A = Z + N\nnet charge = Z − electrons\nshells: 2 → 8 → 8 → …"
+boundary: "Where this model stops: the first picture is drawn to true scale; in all the others the nucleus is enlarged enormously and the ring sizes are only a sketch. The rings mark roughly which layer an electron belongs to, not a track it runs on. The 2, 8, 8 rule is a school simplification; real arrangements are subtler (and get more complicated beyond Z = 20). The gain-or-lose tendencies are a rule of thumb with exceptions, and do not mean a reaction must happen."
+linksTitle: "Where to next"
+lk1: "→ Particles and states: start from a crowd of particles and see where solid, liquid and gas come from"
+lk2: "→ Periodic trends: walk along a period and watch properties change tile by tile"
+lk3: "→ Molecules and atoms: when molecules regroup, can atoms appear or vanish?"
+lk4: "→ Conservation of mass: take a reaction apart and count the atoms"
 :::

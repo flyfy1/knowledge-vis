@@ -33,7 +33,7 @@ window.ESSAY_COPY.zh = {
   "dg.loop.pop": "人口增长",
   "dg.loop.land": "人均土地变少",
   "dg.loop.back": "压回收入",
-  "ch1.p3": "把这个循环写成一个最小的模型。人均收入 y 取决于技术 A 和人均土地：y = A·(土地/人口)<sup>β</sup>，β 是土地在产出里的份额，这里取 0.4。人口增长率跟着收入走：收入高于温饱线时，人们结婚早、孩子活下来的多，人口每年增长 η·ln(y/温饱线)；收入低于温饱线时人口减少。模型里有一个生理上限：人口每年最多增长 1.5%。（人口在有限资源下的增长曲线，见<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>。）",
+  "ch1.p3": "把这个循环写成一个最小的模型。人均收入 y 取决于技术 A 和人均土地：y = A·(土地/人口)<sup>β</sup>，β 是土地在产出里的份额，这里取 0.4。人口增长率跟着收入走：收入高于温饱线时，人们结婚早、孩子活下来的多，人口每年增长 η·ln(y/温饱线)；收入低于温饱线时人口减少。模型里有一个生理上限：人口每年最多增长 1.5%。（人口在有限资源下的增长曲线，见<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>。）",
   "ch1.model.title": "马尔萨斯模型：一次跃升和持续进步",
   "ch1.model.how": "第 20 年，技术一次性提高一截（比如一种新作物）。拖动跃升的大小、每年持续的技术进步，以及人口对收入的反应速度 η，看金线（人均收入）和蓝线（人口）三百年里怎么走。纵轴是对数刻度，都以起点为 1。",
   "ch1.ctl.j": "一次性跃升",
@@ -317,7 +317,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../states/why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../../states/why-dynasties-cycle/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
+  "site.rel.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>"
 };

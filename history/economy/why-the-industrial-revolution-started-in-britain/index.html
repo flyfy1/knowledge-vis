@@ -167,7 +167,7 @@
     <p data-i18n-html="ch1.p1">1798 年，英国牧师托马斯·马尔萨斯出版了《人口原理》。他的论证很短：人口如果不受限制，会按几何级数增长；食物的增长受土地限制，赶不上人口。于是总有某种力量把人口压回食物能养活的水平：晚婚、少育是“预防性抑制”，饥荒、疾病和战争是“积极抑制”。讽刺的是，他写这本书的时候，英国正好处在走出这个循环的门口；但在他之前的几千年里，他描述的大体是对的。</p>
     <p data-i18n-html="ch1.p2">最有名的自然实验是黑死病。1348 到 1350 年，这场瘟疫让英格兰失去了大约三分之一到一半的人口。土地还在，耕种它的人少了；按工资史学者的重建，接下来一个多世纪里，英格兰非熟练劳工的实际工资大约翻了一番（为什么能维持这么久，见<a href="../what-the-black-death-changed/#ch6">《黑死病是怎么传播、怎么结束的，改变了欧洲什么》第 6 章</a>）。然后人口慢慢恢复，到 16 世纪后期，实际工资又跌回了很低的水平。反过来的例子也一样：新作物（比如美洲来的玉米和番薯）让同样的土地多产粮食，结果主要表现为人口更多，而不是每个人吃得更好。经济史学家 Gregory Clark 在《告别施舍》（<em>A Farewell to Alms</em>，2007）里把这个规律推到极端：在 1800 年以前，世界上普通人的平均物质生活，和几千年前没有本质区别。</p>
     <figure class="dia" id="dg-loop"><svg viewBox="0 0 360 230" role="img" data-i18n-aria="dg.loop.aria" aria-label="示意图：技术进步、人均收入、人口、人均土地四个方框首尾相连成一个循环，人均土地减少把人均收入压回去"><defs><marker id="dgLoopA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab8"/></marker></defs><rect x="110" y="8" width="140" height="40" rx="8" fill="#1a1f2b" stroke="#e9b949"/><text x="180" y="33" font-size="13" text-anchor="middle" class="g" data-i18n="dg.loop.tech">技术或土地变多</text><rect x="214" y="92" width="140" height="40" rx="8" fill="#1a1f2b" stroke="#e9b949"/><text x="284" y="117" font-size="13" text-anchor="middle" data-i18n="dg.loop.inc">人均收入上升</text><rect x="110" y="176" width="140" height="40" rx="8" fill="#1a1f2b" stroke="#63c7e6"/><text x="180" y="201" font-size="13" text-anchor="middle" class="c" data-i18n="dg.loop.pop">人口增长</text><rect x="6" y="92" width="140" height="40" rx="8" fill="#1a1f2b" stroke="#f07a6d"/><text x="76" y="117" font-size="13" text-anchor="middle" class="r" data-i18n="dg.loop.land">人均土地变少</text><path d="M240,48 L276,88" stroke="#a3aab8" stroke-width="1.6" fill="none" marker-end="url(#dgLoopA)"/><path d="M276,134 L240,172" stroke="#a3aab8" stroke-width="1.6" fill="none" marker-end="url(#dgLoopA)"/><path d="M120,172 L84,136" stroke="#a3aab8" stroke-width="1.6" fill="none" marker-end="url(#dgLoopA)"/><path d="M150,112 L208,112" stroke="#f07a6d" stroke-width="1.6" fill="none" stroke-dasharray="4 3" marker-end="url(#dgLoopA)"/><text x="180" y="104" font-size="11" text-anchor="middle" class="r" data-i18n="dg.loop.back">压回收入</text></svg><figcaption data-i18n-html="dg.loop.cap">图 1　马尔萨斯的循环（示意）。技术让人均收入上升，收入上升让人口增长，人口增长让人均土地变少，人均收入又被压回去。</figcaption></figure>
-    <p data-i18n-html="ch1.p3">把这个循环写成一个最小的模型。人均收入 y 取决于技术 A 和人均土地：y = A·(土地/人口)<sup>β</sup>，β 是土地在产出里的份额，这里取 0.4。人口增长率跟着收入走：收入高于温饱线时，人们结婚早、孩子活下来的多，人口每年增长 η·ln(y/温饱线)；收入低于温饱线时人口减少。模型里有一个生理上限：人口每年最多增长 1.5%。（人口在有限资源下的增长曲线，见<a href="../../../variants/claude-code/logistic-growth/">种群增长 · S 形曲线从哪来</a>。）</p>
+    <p data-i18n-html="ch1.p3">把这个循环写成一个最小的模型。人均收入 y 取决于技术 A 和人均土地：y = A·(土地/人口)<sup>β</sup>，β 是土地在产出里的份额，这里取 0.4。人口增长率跟着收入走：收入高于温饱线时，人们结婚早、孩子活下来的多，人口每年增长 η·ln(y/温饱线)；收入低于温饱线时人口减少。模型里有一个生理上限：人口每年最多增长 1.5%。（人口在有限资源下的增长曲线，见<a href="../../../biology/ecology/logistic-growth/">种群增长曲线：S 形曲线和 J 形曲线的区别</a>。）</p>
   </div>
   <div class="wide"><figure class="lab" id="lab-ch1-model">
     <h3 data-i18n="ch1.model.title">马尔萨斯模型：一次跃升和持续进步</h3>
@@ -415,7 +415,7 @@
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/logistic-growth/">种群增长 · S 形曲线从哪来</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../biology/ecology/logistic-growth/">种群增长曲线：S 形曲线和 J 形曲线的区别</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../economics/growth/why-some-countries-got-rich/">为什么有的国家富</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
     </ul>
@@ -425,10 +425,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（凭写作者记忆列出，评审也只凭已有知识通读过一遍，没有逐条打开原文，见本页目录里的 BRIEF.md）。</strong>马尔萨斯，《人口原理》（1798）。Clark，<em>A Farewell to Alms</em>（2007）、<em>The Son Also Rises</em>（2014），以及 Clark（1996）对 1688 年前后私人资本回报的研究。Galor，统一增长理论。Pomeranz，<em>The Great Divergence</em>（2000）。Allen，<em>The British Industrial Revolution in Global Perspective</em>（2009）、“Engels' pause”（Explorations in Economic History，2009），以及 Allen 等人（2011）对中国工资的研究。Broadberry、Campbell、Klein、Overton 与 van Leeuwen，<em>British Economic Growth 1270–1870</em>（2015）。Broadberry、管汉晖与李稻葵（2018，Journal of Economic History）。李伯重与 van Zanden 对松江一带与荷兰的比较（2012）。Maddison，世界经济千年统计。North 与 Weingast（1989，Journal of Economic History）。Acemoglu、Johnson 与 Robinson（2005，American Economic Review）；Acemoglu 与 Robinson，<em>Why Nations Fail</em>（2012）。Sussman 与 Yafeh 对英国政府借款成本的研究。Brewer，<em>The Sinews of Power</em>（1989）。Boldrin 与 Levine 对瓦特专利的论述；Selgin 与 Turner 的反驳。Mokyr，<em>The Gifts of Athena</em>（2002）、<em>The Enlightened Economy</em>（2009）、<em>A Culture of Growth</em>（2016）。Meisenzahl 与 Mokyr（2012）；Kelly、Mokyr 与 Ó Gráda 的系列论文。Squicciarini 与 Voigtländer（2015，Quarterly Journal of Economics）。McCloskey，<em>Bourgeois Dignity</em>（2010）。Wrigley，<em>Energy and the English Industrial Revolution</em>（2010）。Hartwell 对北宋铁产量的估计。Eric Williams，<em>Capitalism and Slavery</em>（1944）；O'Brien 对殖民地利润的估计。黄宗智对江南“过密化”的研究；速水融的“勤勉革命”。王祯《农书》（1313）。Smeaton、Lean's Engine Reporter 与 Nuvolari 对康沃尔蒸汽机“集体发明”的研究。Carnot，《论火的动力》（1824）。Deane 与 Cole（1962）；Crafts（1985）；Crafts 与 Harley（1992）；Crafts（2004，Economic Journal）。Feinstein（1998，Journal of Economic History）；Humphries，<em>Childhood and Child Labour in the British Industrial Revolution</em>（2010）；Humphries 与 Schneider（2019，Economic History Review）；Voth 对工作时间的研究。Hanlon（2015，Econometrica）。Clark 与 Jacks（2007）对煤的研究。诺贝尔奖官网（2024、2025）。</p><p><strong>模型。</strong>第 1 章是土地份额固定、人口增长率随收入变化的马尔萨斯模型；第 3 章是按相对价格计算机器回报率的计算器（机器和三组价格都是示意）；第 7 章把取整的历史负荷量换算成热效率、耗煤量和卡诺上限；第 8 章是两部门的加权增长；第 9 章是工资、产出和劳动份额的会计关系。全部在 models.js 里，页面上的每个模型数字都由 tests/models.cjs 从模型重新算出。本文由 AI（Claude）撰写。</p></div></footer>
 
-<script src="models.js?v=20261223c"></script>
-<script src="copy.zh.js?v=20261223c"></script>
-<script src="copy.en.js?v=20261223c" onerror="void 0"></script>
-<script src="app.js?v=20261223c"></script>
+<script src="models.js?v=20261223d"></script>
+<script src="copy.zh.js?v=20261223d"></script>
+<script src="copy.en.js?v=20261223d" onerror="void 0"></script>
+<script src="app.js?v=20261223d"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

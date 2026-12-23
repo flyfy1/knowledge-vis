@@ -67,3 +67,9 @@ Kept from the earlier lesson: beats (redrawn in this page's style, model.js beat
 Anchors: 0 what travels, 1 wavelength and v = fλ, 2 beats, 3 timbre, 4 echo and thunder, 5 frequency and hearing, 6 summary, 7 loudness, 8 questions. Shown in the order 0, 5, 1, 7, 3, 2, 4, 8, 6 without step numbers.
 Dropped from the earlier lesson: the band quiz, the roll-off slider for harmonics (the edition has one slider per harmonic). Speed in steel is 5900 m/s (bulk) instead of 5000 m/s (thin rod); the page says so.
 Sources opened: OpenStax University Physics 17.1 (transverse and longitudinal in solids), US National Weather Service (thunder: seconds ÷ 5 = miles), Engineering Toolbox (water 1481 m/s at 20 °C). Not opened today: the 20–20,000 Hz range, 85 dB for 8 hours, 5900 m/s in steel (common reference values).
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected: the Chinese text had the compression lines run down to the right (they run up to the right, later = further right); a 17 m wavelength is five or six storeys, not "taller than a storey"; "1 components", "0 of a period" and "0.606 × −10" in readouts.
+Recomputed without a difference: wavelengths, beats, echo and lightning distances, speed against temperature.

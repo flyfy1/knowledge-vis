@@ -360,5 +360,5 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
   "site.rel.2": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/mechanism-design/\">Mechanism Design & Auctions · How Bids Change Outcomes</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>"
+  "site.rel.4": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>"
 };

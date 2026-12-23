@@ -26,4 +26,7 @@ assert(cfg.includes('genetics-probability')&&cfg.includes('category: "probabilit
 const bm=js.match(/const binom=(.*);\n/);assert(bm,'binomial model missing');const binom=new Function('return '+bm[1])();
 assert(Math.abs(binom(4,1)-27/64)<1e-12&&Math.abs(binom(4,0)-81/256)<1e-12,'4 offspring: 42.2% and 31.6%');
 for(let n=4;n<=12;n++){let s=0,m=0;for(let k=0;k<=n;k++){const p=binom(n,k);s+=p;m+=k*p;assert(p<=.5,'bar scale')}assert(Math.abs(s-1)<1e-12&&Math.abs(m-n/4)<1e-12,'binomial sums')}
+const om=js.match(/one=(p=>.*?);\n/);assert(om,'percentage format missing');const one=new Function('return '+om[1])();
+assert(one(binom(12,12))==='&lt;0.1%'&&one(binom(6,6))==='&lt;0.1%'&&one(.0005)==='0.1%'&&one(binom(4,1))==='42.2%','small chances never read 0.0%');
+for(let n=4;n<=12;n++)for(let k=0;k<=n;k++)assert(one(binom(n,k))!=='0.0%','0.0% at n='+n+', k='+k);
 console.log('genetics-probability core checks passed');
