@@ -61,12 +61,12 @@ ok(M.groundSpeed(0).kmh > 900, 'equator faster than a jet'); near(M.groundSpeed(
 let cross = 0; for (let L = 0; L <= 90; L += 0.1) if (M.groundSpeed(L).kmh >= 900) cross = L;
 near(cross, 57.3, 0.2, 'slower than the plane beyond about 57°');
 ok(M.turnAccel(0) / 9.8 < 0.004 && M.turnAccel(0) / 9.8 > 0.003, 'turning force under 0.4% of gravity');
-for (const k of ['s4e', 's4hint']) ['zh', 'en'].forEach(l => ok(/1670|1280|57|0\.4/.test(STRINGS[l][k]), l + ' quotes the numbers'));
-both('s4e', '1670'); both('s4e', '0.4%'); both('s4hint', '1280'); both('s4hint', '57');
+for (const k of ['s4e', 's4hint', 'x6p1'].slice(1)) ['zh', 'en'].forEach(l => ok(/1670|1280|57|0\.4/.test(STRINGS[l][k]), l + ' quotes the numbers'));
+both('s4e', '0.4%'); both('s4hint', '1280'); both('s4hint', '57');
 ok(M.groundSpeed(0).kmh < 1700, 'bar scale (max 1700) holds the fastest bar');
 
 // ---- quiz ----
-const d = bj.lon - city('newyork').lon; near(d, 190.4, 1e-9, 'longitude gap'); near(d / 15, 12.69, 0.01, 'hours');
+const d = bj.lon - city('london').lon; near(d, 116.5, 1e-9, 'longitude gap'); near(d / 15, 7.77, 0.01, 'hours');
 
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();

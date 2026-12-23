@@ -64,3 +64,17 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, why the Sun rises in the east, 24 h against 23 h 56 min, day lengths on other worlds, questions. The three-dimensional globe of the earlier lesson is gone; the flat figures cover the same points.
 Anchors: 0 answer, 4 direction and length of a day, 8 questions are new; the steps of the old edition are at 1, 2, 3, 7, 6 and 5. Shown in the order 0, 1, 2, 3, 4, 7, 6, 8, 5. Ids in app.js keep the numbers of the old edition.
 Sources opened: NASA planetary fact sheet; Wikipedia: Earth's rotation.
+app3d.js of the earlier lesson is removed. vendor/three stays in this folder because the atlas galaxy loads it.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| A globe the reader can turn | restored in step 2 as a light canvas figure without a 3D library; a button turns it into the view from above the pole |
+| Quiz on why the Sun rises in the east | restored |
+| Why the Moon is not the cause of night | restored in one sentence |
+| Quiz question worked out on the page | now London and Beijing |
+| Equator explained four steps late; repeated openings; sidereal day explained twice | corrected |
+| Speed sliders, separate view buttons, sky colours | left out: they show nothing the figures do not |

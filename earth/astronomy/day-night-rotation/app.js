@@ -98,6 +98,62 @@ function drawTop(canvas, titleKey, { kid = true, cities = null } = {}) {
   });
 }
 
+/* ---------- step 2: the same Earth from any side ---------- */
+// World axes: +x towards the Sun, +z out of the North Pole. The viewer is at elevation el above the equator plane and
+// walks round by az; at el = 90, az = 0 the picture is the view from above the pole used in the next figure.
+const G = { raf: 0 };
+function globeView(el, az) {
+  const e = rad(el), a = rad(az - 90), v = [Math.cos(e) * Math.cos(a), Math.cos(e) * Math.sin(a), Math.sin(e)], r = [-Math.sin(a), Math.cos(a), 0];
+  const u = [v[1] * r[2] - v[2] * r[1], v[2] * r[0] - v[0] * r[2], v[0] * r[1] - v[1] * r[0]], dot = (p, q) => p[0] * q[0] + p[1] * q[1] + p[2] * q[2];
+  return q => [dot(q, r), dot(q, u), dot(q, v)]; // right, up, towards the viewer
+}
+function drawGlobe() {
+  const el = num('el8'), az = num('az8');
+  $('t8').value = M.wrap24(S.t); $('t8v').textContent = M.clock(S.t); $('el8v').textContent = el + '°'; $('az8v').textContent = fmt(az, 0) + '°';
+  const { ctx, W, H } = fitCanvas($('c8')), T = globeView(el, az);
+  fitText(ctx, t('c8title'), 8, 16, W - 16);
+  const cx = W / 2, cy = 24 + (H - 24) / 2, Rr = Math.min((H - 24) / 2 - 30, W * 0.27), X = q => cx + q[0] * Rr, Y = q => cy - q[1] * Rr;
+  const s = T([1, 0, 0]), flat = Math.hypot(s[0], s[1]);
+  // parallel sunlight, foreshortened with the view; when the Sun is behind the viewer or behind the ball only its name is left
+  if (flat > 0.25) {
+    const d = [s[0] / flat, s[1] / flat], n = [-d[1], d[0]];
+    ctx.save(); ctx.strokeStyle = C.sun; ctx.globalAlpha = 0.75; ctx.lineWidth = 1.6;
+    for (let k = -2; k <= 2; k++) { const o = k * 0.42, a0 = Math.sqrt(1 - o * o) + 0.06, a1 = a0 + 0.62 * flat, P = m => [cx + (d[0] * m + n[0] * o) * Rr, cy - (d[1] * m + n[1] * o) * Rr], A = P(a1), B = P(a0); ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke(); arrowHead(ctx, B[0], B[1], Math.atan2(d[1], -d[0]), 7, C.sun); }
+    ctx.restore();
+  }
+  ctx.fillStyle = C.dark; ctx.beginPath(); ctx.arc(cx, cy, Rr, 0, 7); ctx.fill();
+  // visible part of the lit half: half of the rim plus the visible half of the terminator
+  const rim = flat > 1e-6 ? Math.atan2(s[1], s[0]) : 0, e1 = [-Math.sin(rim), Math.cos(rim), 0];
+  let e2 = [s[1] * e1[2] - s[2] * e1[1], s[2] * e1[0] - s[0] * e1[2], s[0] * e1[1] - s[1] * e1[0]]; if (e2[2] < 0) e2 = e2.map(q => -q);
+  const term = []; for (let i = 0; i <= 60; i++) { const a = Math.PI * i / 60; term.push([0, 1, 2].map(k => e1[k] * Math.cos(a) + e2[k] * Math.sin(a))); }
+  ctx.fillStyle = C.lit;
+  if (flat <= 1e-6) { if (s[2] > 0) { ctx.beginPath(); ctx.arc(cx, cy, Rr, 0, 7); ctx.fill(); } }
+  else {
+    ctx.beginPath(); for (let i = 0; i <= 60; i++) { const a = rim - Math.PI / 2 + Math.PI * i / 60; i ? ctx.lineTo(cx + Rr * Math.cos(a), cy - Rr * Math.sin(a)) : ctx.moveTo(cx + Rr * Math.cos(a), cy - Rr * Math.sin(a)); }
+    term.forEach(q => ctx.lineTo(X(q), Y(q))); ctx.closePath(); ctx.fill();
+  }
+  const path = (pts, col, lw, dash, al = 1) => { ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.globalAlpha = al; ctx.setLineDash(dash || []); ctx.beginPath(); let pen = false; pts.forEach(q => { if (q[2] < 0) { pen = false; return; } pen ? ctx.lineTo(X(q), Y(q)) : ctx.moveTo(X(q), Y(q)); pen = true; }); ctx.stroke(); ctx.restore(); };
+  const spin = M.spinAngle(S.t, S.dir);
+  for (let k = 0; k < 12; k++) { const a = rad(spin + k * 30), pts = []; for (let i = -18; i <= 18; i++) { const b = rad(i * 5); pts.push(T([Math.cos(b) * Math.cos(a), Math.cos(b) * Math.sin(a), Math.sin(b)])); } path(pts, '#ffffff', 1, null, 0.18); }
+  { const pts = []; for (let i = 0; i <= 72; i++) pts.push(T([Math.cos(rad(i * 5)), Math.sin(rad(i * 5)), 0])); path(pts, C.kid, 1.6, null, 0.8); }
+  if (flat > 1e-6) path(term, C.text, 1.6, [5, 4]);
+  ctx.strokeStyle = C.axis; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, cy, Rr, 0, 7); ctx.stroke();
+  // axis: the stub above the North Pole is always in front; the southern one starts at the rim or behind the ball
+  const N1 = T([0, 0, 1]), N2 = T([0, 0, 1.22]), S2 = T([0, 0, -1.22]), S1 = Math.hypot(S2[0], S2[1]) > 1 ? [0, -1] : null;
+  ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X(N1), Y(N1)); ctx.lineTo(X(N2), Y(N2)); if (S1) { ctx.moveTo(X(S1), Y(S1)); ctx.lineTo(X(S2), Y(S2)); } ctx.stroke(); ctx.fillStyle = C.text; ctx.beginPath(); ctx.arc(X(N1), Y(N1), 3.5, 0, 7); ctx.fill(); ctx.restore();
+  const k = T([Math.cos(rad(spin)), Math.sin(rad(spin)), 0]), kl = Math.hypot(k[0], k[1]);
+  if (k[2] >= -0.02) { if (kl > 0.7) figure(ctx, X(k), Y(k), Math.atan2(-k[1], k[0]), 15 * kl); else { ctx.save(); ctx.fillStyle = C.kid; ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(k), Y(k), 6, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore(); } }
+  const share = 50 * (1 + s[2]), near = share > 0 && share < 1 ? '<1' : share > 99 && share < 100 ? '>99' : String(Math.round(share));
+  $('r8').textContent = t('s8readout', { near, kid: t(k[2] >= -0.02 ? 'kidSeen' : 'kidHidden'), sun: s[2] > 0.97 ? gap() + t('sunBehindYou') : s[2] < -0.97 ? gap() + t('sunBehindBall') : '' });
+}
+function viewFromPole() {
+  cancelAnimationFrame(G.raf); const e0 = num('el8'), a0 = num('az8'), t0 = performance.now();
+  const set = q => { $('el8').value = e0 + (90 - e0) * q; $('az8').value = a0 * (1 - q); drawGlobe(); };
+  if (reduceMotion()) { set(1); return; }
+  const step = now => { const q = Math.max(0, Math.min(1, (now - t0) / 1500)); set(q); if (q < 1) G.raf = requestAnimationFrame(step); };
+  G.raf = requestAnimationFrame(step);
+}
+
 /* ---------- step 0: lamp and ball ---------- */
 const s0 = { on: true };
 function draw0() {
@@ -228,7 +284,7 @@ function startPlay() {
 }
 function togglePlay() { if (S.playing) { stopPlay(); draw12(); } else startPlay(); }
 function setTime(v) { stopPlay(); markRange(S.t, v); S.t = v; draw12(); }
-function draw12() { draw1(); draw2(); }
+function draw12() { draw1(); draw2(); drawGlobe(); }
 
 /* ---------- step 3: four cities ---------- */
 function draw3() {
@@ -286,32 +342,35 @@ function draw4() {
 
 /* ---------- step 5: quiz ---------- */
 function quizNumbers() {
-  const bj = M.CITIES[0], ny = M.CITIES[3], d = bj.lon - ny.lon, h = d / 15;
-  const round10 = v => Math.round(M.wrap24(v) * 6) / 6;
-  return { ny: M.clock(round10(12 - h)), wrong: M.clock(round10(12 + h)), d: Math.round(d), h: fmt(h, 1) };
+  const bj = M.CITIES[0], ld = M.CITIES[2], d = bj.lon - ld.lon, h = d / 15;
+  const quarter = v => Math.round(M.wrap24(v) * 4) / 4;
+  return { bj: M.clock(quarter(12 + h)), wrong: M.clock(quarter(12 - h)), d: Math.round(d), h: fmt(h, 1) };
 }
 function drawQuiz() {
   const q = quizNumbers();
   $('q3bText').textContent = t('q3b', q); $('q3cText').textContent = t('q3c', q);
 }
-const ANSWERS = { q1: 'b', q2: 'a', q3: 'b' };
-const FEED = { q1: { a: 'f1a', b: 'f1ok', c: 'f1c' }, q2: { a: 'f2ok', b: 'f2b', c: 'f2c' }, q3: { a: 'f3a', b: 'f3ok', c: 'f3c' } };
+const ANSWERS = { q1: 'b', q2: 'a', q3: 'b', q4: 'b' };
+const FEED = { q1: { a: 'f1a', b: 'f1ok', c: 'f1c' }, q2: { a: 'f2ok', b: 'f2b', c: 'f2c' }, q3: { a: 'f3a', b: 'f3ok', c: 'f3c' }, q4: { a: 'f4a', b: 'f4ok' } };
 function checkQuiz() {
   const q = quizNumbers();
-  ['q1', 'q2', 'q3'].forEach((name, i) => {
+  ['q1', 'q2', 'q3', 'q4'].forEach((name, i) => {
     const fb = $('fb' + (i + 1)), ch = document.querySelector(`input[name="${name}"]:checked`);
     if (!ch) { fb.textContent = t('unanswered'); fb.style.color = C.muted; fb.dataset.key = 'unanswered'; return; }
     const key = FEED[name][ch.value]; fb.textContent = t(key, q); fb.style.color = ch.value === ANSWERS[name] ? C.green : C.orange; fb.dataset.key = key;
   });
 }
 
-function refresh() { draw0(); draw12(); draw3(); draw4(); drawQuiz(); const q = quizNumbers(); [1, 2, 3].forEach(i => { const fb = $('fb' + i); if (fb.dataset.key) fb.textContent = t(fb.dataset.key, q); }); }
+function refresh() { draw0(); draw12(); draw3(); draw4(); drawQuiz(); const q = quizNumbers(); [1, 2, 3, 4].forEach(i => { const fb = $('fb' + i); if (fb.dataset.key) fb.textContent = t(fb.dataset.key, q); }); }
 
 function setup() {
   $('a0').addEventListener('input', draw0);
   $('lamp0').addEventListener('click', () => { s0.on = !s0.on; draw0(); });
   $('play1').addEventListener('click', togglePlay); $('play2').addEventListener('click', togglePlay);
   $('t1').addEventListener('input', () => setTime(num('t1'))); $('t2').addEventListener('input', () => setTime(num('t2')));
+  $('t8').addEventListener('input', () => setTime(num('t8')));
+  ['el8', 'az8'].forEach(id => $(id).addEventListener('input', () => { cancelAnimationFrame(G.raf); drawGlobe(); }));
+  $('pole8').addEventListener('click', viewFromPole);
   $('clear1').addEventListener('click', () => { stopPlay(); S.visited.fill(0); S.turned = 0; S.visited[M.cellOf(S.t)] = 1; draw12(); });
   $('rev2').addEventListener('click', () => { stopPlay(); S.dir = -S.dir; S.visited.fill(0); S.turned = 0; S.visited[M.cellOf(S.t)] = 1; draw12(); });
   $('b3').addEventListener('input', draw3);
