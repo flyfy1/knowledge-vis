@@ -3,6 +3,11 @@
  "page": "linear-transform",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-perspective-works",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3near",
    "to": "simultaneous-equations",
    "anchor": "step4"
@@ -29,6 +34,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step0"
     }
    ]

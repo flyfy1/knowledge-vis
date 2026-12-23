@@ -286,6 +286,15 @@
    ]
   },
   {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-habits-form",
    "links": [
     {

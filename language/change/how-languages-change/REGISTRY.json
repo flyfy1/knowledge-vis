@@ -1,0 +1,243 @@
+{
+  "slug": "how-languages-change",
+  "path": "language/change/how-languages-change/",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "title": {
+    "zh": "语言为什么会变",
+    "en": "Why Languages Change"
+  },
+  "desc": {
+    "zh": "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。",
+    "en": "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect."
+  },
+  "tags": [
+    {
+      "zh": "语言变化",
+      "en": "Language Change"
+    },
+    {
+      "zh": "历史语言学",
+      "en": "Historical Linguistics"
+    },
+    {
+      "zh": "方言",
+      "en": "Dialects"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "regular-sound-change",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "音变是成规律的：格林定律",
+        "en": "Regular sound change: Grimm’s law"
+      },
+      "desc": {
+        "zh": "音变通常挑音不挑词：某个音在某种环境里变了，含有它的词一起变，所以亲属语言之间的差别是成套的。",
+        "en": "Sound changes pick out sounds, not words: a sound changes in a setting and all words containing it change together, so related languages differ in regular sets."
+      },
+      "aliases": {
+        "zh": [
+          "格林定律",
+          "维尔纳定律",
+          "音变规律",
+          "唐诗为什么不押韵",
+          "语音对应规律",
+          "新语法学派"
+        ],
+        "en": [
+          "Grimm’s law",
+          "Verner’s law",
+          "sound change",
+          "sound shift",
+          "why old poems don’t rhyme",
+          "Neogrammarian hypothesis"
+        ]
+      },
+      "relatedPages": [
+        "phonemes",
+        "vowel-space"
+      ]
+    },
+    {
+      "id": "comparative-method",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "比较法：倒推祖先语言",
+        "en": "The comparative method: reconstructing an ancestor"
+      },
+      "desc": {
+        "zh": "把几种后代语言放在一起，找出能让每个后代都合规则地变成今天样子的祖先；证据是规律，不是多数票。",
+        "en": "Line up descendant languages and find the ancestor that could turn into each of them by regular steps; regularity counts, not a majority vote."
+      },
+      "aliases": {
+        "zh": [
+          "历史比较法",
+          "构拟",
+          "祖先语言",
+          "原始印欧语",
+          "古人怎么说话"
+        ],
+        "en": [
+          "comparative method",
+          "proto-language",
+          "linguistic reconstruction",
+          "Proto-Indo-European",
+          "how do we know how people spoke"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work"
+      ]
+    },
+    {
+      "id": "spread-of-linguistic-forms",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "新说法怎样普及：偏好与漂变",
+        "en": "How new forms spread: preference and drift"
+      },
+      "desc": {
+        "zh": "照着别人学的社区里，一点偏好让新说法沿 S 形普及；没有偏好时，也会有说法靠运气占满。",
+        "en": "In a community of copiers a small preference carries a new form along an S-shaped curve; without any preference, luck alone still replaces forms."
+      },
+      "aliases": {
+        "zh": [
+          "新词怎么流行",
+          "语言漂变",
+          "语言变化的 S 形曲线"
+        ],
+        "en": [
+          "how new words spread",
+          "linguistic drift",
+          "S-curve of language change",
+          "diffusion of linguistic innovation"
+        ]
+      },
+      "relatedPages": [
+        "logistic-growth",
+        "natural-selection",
+        "how-small-choices-become-big-patterns"
+      ]
+    },
+    {
+      "id": "tonogenesis",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "声调的产生",
+        "en": "Tonogenesis: where tones come from"
+      },
+      "desc": {
+        "zh": "辅音会顺便改变旁边元音的音高；辅音的差别消失后，音高独自区分词义，就成了声调。",
+        "en": "Consonants nudge the pitch of nearby vowels; when the consonant contrast disappears, pitch alone tells words apart and becomes a tone."
+      },
+      "aliases": {
+        "zh": [
+          "声调从哪里来",
+          "声调起源",
+          "阴平阳平的来历"
+        ],
+        "en": [
+          "origin of tones",
+          "how languages get tones",
+          "tone language"
+        ]
+      },
+      "relatedPages": [
+        "phonemes",
+        "vowel-space"
+      ]
+    },
+    {
+      "id": "dialect-continuum",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "方言连续体：语言和方言的界线",
+        "en": "Dialect continuum: language or dialect"
+      },
+      "desc": {
+        "zh": "话一村一村慢慢变，相邻听得懂，两头听不懂；几种语言取决于怎样数，画线的常常不是语言学。",
+        "en": "Speech shifts gradually from place to place; neighbours understand each other and the ends do not, so the number of languages depends on how you count."
+      },
+      "aliases": {
+        "zh": [
+          "方言和语言的区别",
+          "方言连续体",
+          "粤语是方言还是语言",
+          "互通度"
+        ],
+        "en": [
+          "language vs dialect",
+          "difference between a language and a dialect",
+          "mutual intelligibility",
+          "is Cantonese a language or a dialect"
+        ]
+      },
+      "relatedPages": [
+        "how-small-choices-become-big-patterns"
+      ]
+    },
+    {
+      "id": "glottochronology",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "语言年代学：词汇时钟为什么不准",
+        "en": "Glottochronology: why the word clock fails"
+      },
+      "desc": {
+        "zh": "假设核心词按固定速度替换，就能由共同词的比例算出分家时间；实际速度不固定，一百个词的运气误差也很大。",
+        "en": "If core words were replaced at a steady rate, the shared fraction would date a split; real rates vary, and a hundred words leave a wide margin of luck."
+      },
+      "aliases": {
+        "zh": [
+          "语言年代学",
+          "斯瓦迪士核心词表",
+          "语言分家时间"
+        ],
+        "en": [
+          "Swadesh list",
+          "dating language families",
+          "lexicostatistics",
+          "when did languages split"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "why-a-few-words-do-most-of-the-work"
+      ]
+    },
+    {
+      "id": "language-change-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "语言变化的前沿（2026）",
+        "en": "The frontier of language change (2026)"
+      },
+      "desc": {
+        "zh": "网络新词的传播路线、大语言模型对书面和口头用词的影响、机器构拟祖先语言，以及语系年代的争论。",
+        "en": "How new words travel online, whether AI changes writing and speech, machine reconstruction of ancestors, and disputed dates of language families."
+      },
+      "aliases": {
+        "zh": [
+          "网络语言",
+          "AI 会改变语言吗",
+          "网络用语会让语言退化吗"
+        ],
+        "en": [
+          "internet language",
+          "is AI changing language",
+          "is the internet ruining language"
+        ]
+      },
+      "relatedPages": [
+        "how-children-learn-to-talk"
+      ]
+    }
+  ]
+}

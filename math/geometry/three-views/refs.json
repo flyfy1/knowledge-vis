@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "three-views",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-perspective-works",
+   "anchor": "ch5"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "solid-geometry",
    "links": [

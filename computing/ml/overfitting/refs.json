@@ -6,6 +6,11 @@
    "from": "s1e",
    "to": "what-a-neural-network-is",
    "anchor": "ch1"
+  },
+  {
+   "from": "s3e",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -55,6 +60,15 @@
     {
      "from": "ch6",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

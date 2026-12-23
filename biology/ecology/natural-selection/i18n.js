@@ -14,7 +14,7 @@ const STR={
     notYet: "尚未捕食",
     s1t: "世代更替：存活的繁殖，颜色比例逐代改变",
     nav1: "1 几代之后",
-    s1e: "这一步要回答：捕食的差别怎样累积成种群的变化？每一代：先被捕食（按上面的存活概率），存活的蛾繁殖，子代保持父母的颜色（颜色可遗传），种群补回 200 只。深色比例 p 的变化：p′ = p·w深 / (p·w深 + (1 − p)·w浅)。点播放，每次一代，折线累积深色比例的变化；虚线是不考虑随机性的理论值（200 只的种群，随机性仍会让实线上下抖动）。",
+    s1e: "这一步要回答：捕食的差别怎样累积成种群的变化？每一代：先被捕食（按上面的存活概率），存活的蛾繁殖，子代保持父母的颜色（颜色可遗传），种群补回 200 只。深色比例 p 的变化：p′ = p·w深 / (p·w深 + (1 − p)·w浅)。点播放，每次一代，折线累积深色比例的变化；虚线是不考虑随机性的理论值（200 只的种群，随机性仍会让实线上下抖动）。一个新说法普及，也有“被偏好”和“碰巧”两种可能，见<a href=\"../../../language/change/how-languages-change/#ch5\">《语言为什么会变》第 5 章</a>。",
     s1o: "树皮深（b = 0.9）、起始深色蛾 10%：看深色比例几代内升到接近 100%；把树皮调浅（b = 0.1）重新播放：比例下降；b = 0.5 时双方一样，比例只随机晃动。",
     lP0: "起始时深色蛾的比例",
     bPlay: "播放 / 暂停",
@@ -63,7 +63,8 @@ const STR={
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
@@ -79,7 +80,7 @@ const STR={
     notYet: "not hunted yet",
     s1t: "Generation after generation: the survivors breed and the colour ratio shifts",
     nav1: "1 A few generations on",
-    s1e: "This step answers: how do survival differences add up to change in a population? Each generation: first predation (with the survival probabilities above), then the survivors breed and offspring keep their parents' colour (colour is heritable), and the population is topped back up to 200. The dark share p changes as p′ = p·w_dark / (p·w_dark + (1 − p)·w_light). Press play, one generation at a time; the line tallies the dark share, and the dashed line is the no-randomness theory (with 200 moths the solid line still wobbles).",
+    s1e: "This step answers: how do survival differences add up to change in a population? Each generation: first predation (with the survival probabilities above), then the survivors breed and offspring keep their parents' colour (colour is heritable), and the population is topped back up to 200. The dark share p changes as p′ = p·w_dark / (p·w_dark + (1 − p)·w_light). Press play, one generation at a time; the line tallies the dark share, and the dashed line is the no-randomness theory (with 200 moths the solid line still wobbles). A new word can also spread either because it is preferred or by luck; see <a href=\"../../../language/change/how-languages-change/#ch5\">Why Languages Change, chapter 5</a>.",
     s1o: "With dark bark (b = 0.9) and 10% dark moths to start, watch the dark share climb toward 100% in a few generations; set pale bark (b = 0.1) and replay: the share falls; at b = 0.5 both do equally well and the share just wanders at random.",
     lP0: "Starting share of dark moths",
     bPlay: "Play / Pause",
@@ -128,7 +129,8 @@ const STR={
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

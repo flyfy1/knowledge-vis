@@ -38,7 +38,7 @@ const STR = {
     nav3: "3 影子测高",
     s3step: "第 3 步 · ",
     s3k: "影子测高",
-    s3e: "这一步要回答：怎样用相似三角形测高？同一时刻太阳光线互相平行，竖立的木杆和树各与它的影子构成一个直角三角形，两个三角形<strong>相似</strong>，对应边成比例：树高 ÷ 树影 = 杆高 ÷ 杆影。木杆高 1.5 米；拖动两个影长，树高算出来。",
+    s3e: "这一步要回答：怎样用相似三角形测高？同一时刻太阳光线互相平行，竖立的木杆和树各与它的影子构成一个直角三角形，两个三角形<strong>相似</strong>，对应边成比例：树高 ÷ 树影 = 杆高 ÷ 杆影。木杆高 1.5 米；拖动两个影长，树高算出来。画家在画上安排远近，用的也是这一对相似三角形，见<a href=\"../../../arts/visual/how-perspective-works/#ch1\">《一张平的画，为什么看着有远近？》第 1 章</a>。",
     s3cv: "木杆、树和它们的影子",
     sh1: "木杆的影长（米）",
     sh2: "树的影长（米）",
@@ -78,10 +78,11 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -120,7 +121,7 @@ const STR = {
     nav3: "3 Shadow height",
     s3step: "STEP 3 · ",
     s3k: "SHADOW HEIGHT",
-    s3e: "This step answers: how do similar triangles help us measure height? At one moment sunlight rays are parallel, so a vertical stick and a tree each form a right triangle with their shadows, and the two triangles are <strong>similar</strong>: corresponding sides are in proportion, tree height ÷ tree shadow = stick height ÷ stick shadow. The stick is 1.5 m tall; drag the two shadow lengths and the tree height is worked out.",
+    s3e: "This step answers: how do similar triangles help us measure height? At one moment sunlight rays are parallel, so a vertical stick and a tree each form a right triangle with their shadows, and the two triangles are <strong>similar</strong>: corresponding sides are in proportion, tree height ÷ tree shadow = stick height ÷ stick shadow. The stick is 1.5 m tall; drag the two shadow lengths and the tree height is worked out. Painters place near and far things on a picture with the same pair of similar triangles; see <a href=\"../../../arts/visual/how-perspective-works/#ch1\">How Does Perspective Work?, chapter 1</a>.",
     s3cv: "The stick, the tree and their shadows",
     sh1: "Stick’s shadow (m)",
     sh2: "Tree’s shadow (m)",
@@ -160,10 +161,11 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

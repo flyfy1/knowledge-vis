@@ -2850,8 +2850,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2976,7 +2976,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-sky-is-blue-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
       "scope": {
         "zh": "整篇长文从零编写：瑞利散射与 1/λ⁴、天空光的光谱、眼睛为什么不认紫、落日与大气质量、天空的明暗分布、米氏散射与白云、火星的天空、多次散射与臭氧",
         "en": "Whole essay written from scratch: Rayleigh scattering and 1/λ⁴, the skylight spectrum, why the eye does not see violet, sunsets and air mass, the sky gradient, Mie scattering and white clouds, the Martian sky, multiple scattering and ozone"
@@ -2984,7 +2984,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "physics/optics/why-the-sky-is-blue/index.html",
       "originalSourceRevision": "e8ef5c4a120a6c00bc303ccf36d03c7e88e769b7",
-      "previousSourceRevision": "e8ef5c4a120a6c00bc303ccf36d03c7e88e769b7"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "where-a-mortgage-payment-goes": {
       "developer": "Claude Code",
@@ -3563,7 +3563,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-threejs-draws-a-scene-20261120",
       "kind": "original",
-      "sourceRevision": "168d2ce013c922cf8f7aef411b7f7c61651c9d50",
+      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
       "scope": {
         "zh": "整篇长文从零编写：renderer.render() 下面的各层、场景树与世界矩阵、BufferGeometry 的字节、相机投影与深度精度、剔除与排序、材质怎么变成着色器程序、一个像素的颜色与 BRDF、光栅化与深度测试、纹理与 mipmap、阴影贴图、draw call 与实例化和合批、拾取与四元数、WebGPU 与 TSL 前沿、收尾时问的问题",
         "en": "Whole essay written from scratch: the layers under renderer.render(), the scene graph and world matrices, the bytes of a BufferGeometry, camera, projection and depth precision, culling and sorting, how a material becomes a shader program, the colour of one pixel and the BRDF, rasterisation and the depth test, textures and mipmaps, shadow maps, draw calls, instancing and batching, picking and quaternions, the WebGPU and TSL frontier, closing questions"
@@ -3571,7 +3571,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) directly in the Markdown site template, against the three.js r187 source; English copy translated by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-20 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-threejs-draws-a-scene-review-20261120.md; cross-model review pending",
       "path": "computing/software/how-threejs-draws-a-scene/index.html",
       "originalSourceRevision": "f75ec1237f8d07ed5d32322825608431f8beeccc",
-      "previousSourceRevision": "f75ec1237f8d07ed5d32322825608431f8beeccc"
+      "previousSourceRevision": "168d2ce013c922cf8f7aef411b7f7c61651c9d50"
     },
     "how-git-stores-history": {
       "developer": "Antigravity",
@@ -3795,8 +3795,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-a-country-go-bankrupt-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：家庭账与国家账、赤字与债务、r − g 债务方程与稳住比例的基本盈余、本币债与外币债、希腊阿根廷斯里兰卡的违约与重组、现收现付养老金与抚养比、延迟退休、财政乘数、2026 年 11 月美国日本中国的债务读数、看到“某国要破产”时问的五个问题",
         "en": "Whole essay written from scratch: a household's books and a state's books, deficits and debt, the r − g debt equation and the debt-stabilising primary balance, domestic- and foreign-currency debt, the defaults and restructurings of Greece, Argentina and Sri Lanka, pay-as-you-go pensions and the dependency ratio, raising the retirement age, fiscal multipliers, US, Japanese and Chinese debt readings in November 2026, five questions to ask when a country is said to be going bankrupt"
@@ -4245,8 +4245,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "5dda07a49c65c29da4d0644ead57cd0b3d2779ea",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4275,8 +4275,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "4c7421b63b94c3458ca76e2c766b5e3d138ed672",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -4687,7 +4687,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4695,13 +4695,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
       "edition": "claude-code-how-chinese-characters-work-20261210",
       "kind": "original",
-      "sourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整篇长文从零编写：汉字是怎么造出来、又怎么被认出来的",
         "en": "Whole essay written from scratch: How Chinese Characters Are Built and Read"
@@ -4709,7 +4710,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "language/writing/how-chinese-characters-work/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "1ad445a3509af029c1b2f43e034085496b1b006c"
     },
     "what-exercise-changes": {
       "developer": "Claude Code",
@@ -4998,6 +5000,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
       "path": "computing/systems/how-data-is-found-on-disk/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-perspective-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-perspective-works-20261223",
+      "kind": "original",
+      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
+      "previousSourceRevision": "a0f369296e8f81dfa52bd095598a47d08908ef09",
+      "scope": {
+        "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
+        "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "arts/visual/how-perspective-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-dynasties-cycle": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-dynasties-cycle-20261223",
+      "kind": "original",
+      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "previousSourceRevision": "adf89497c5914cee2282e70e8fd9e86e5b7cfcc8",
+      "scope": {
+        "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
+        "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; the page says which sources were read in full, which as abstracts only and which through Wikipedia",
+      "path": "history/states/why-dynasties-cycle/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-languages-change": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-languages-change-20261223",
+      "kind": "original",
+      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
+      "previousSourceRevision": "c22656029301291d80839a45a2d9ff4ad4e05d97",
+      "scope": {
+        "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
+        "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "language/change/how-languages-change/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "pinhole-camera",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2hint",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "moon-phases",
    "links": [

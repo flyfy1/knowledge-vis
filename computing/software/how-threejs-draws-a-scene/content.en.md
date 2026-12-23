@@ -245,7 +245,7 @@ say: Gap {sep}, near plane {n}, far plane {f}: default depth {a}, logarithmic de
 
 three.js offers two remedies. **Logarithmic depth** (`new WebGLRenderer({ logarithmicDepthBuffer: true })`) rewrites the depth in the fragment shader as log₂(1 + w) divided by log₂(far + 1), so that each order of magnitude gets roughly the same number of slots. The cost: every fragment has to write `gl_FragDepth`, so the GPU's early depth test is lost, and scenes with heavy overdraw get slower. **Reversed depth** (`reversedDepthBuffer: true`, which needs the EXT_clip_control extension) maps near things to 1 and far things to 0, and pairs this with a 32-bit float depth buffer. Floats are densest near 0, which cancels the squeezing of distant depths by the projection. A widely cited 2015 article by N. Reed worked this out: the trick only helps with floating-point depth. With a 24-bit integer depth, reversed and not reversed are the same. The canvas's built-in depth buffer is normally a 24-bit integer; to get 32-bit floats you must render into a render target whose depth texture is of type FloatType.
 
-The model leaves out: the floating-point error in the projection arithmetic itself (which also degrades results a little far away), orthographic cameras, and the camera's zoom, filmOffset and view offsets. {.take}
+The model leaves out: the floating-point error in the projection arithmetic itself (which also degrades results a little far away), orthographic cameras, and the camera's zoom, filmOffset and view offsets. For how the same division makes parallel lines meet at one point in a picture, see [[how-perspective-works#ch2|How Does Perspective Work?, chapter 2]]. {.take}
 
 ## Inside one render: culling and queuing {#ch5}
 

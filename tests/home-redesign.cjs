@@ -56,8 +56,12 @@ const fakeConfig = (opts = {}) => {
   for (let i = 0; i < (opts.cats === false ? 0 : 4); i++) add.push(row('fake4-' + i, 'fakefour', '2026-01-0' + (i + 1)));
   for (let i = 0; i < (opts.cats === false ? 0 : 5); i++) add.push(row('fake5-' + i, 'fakefive', '2026-01-0' + (i + 1)));
   for (let i = opts.essays === false ? 100 : 100 - (opts.essays || 100); i < 100; i++) add.push(row('fake-essay-' + i, 'economics', '2099-12-31'));
-  // Threshold check: with two small domains taken out there is room in the top 12 for a 5-page domain.
-  if (opts.shrink) add.push('window.KNOWLEDGE_PAGES.forEach(function(p){ if (p.category === "tech" || p.category === "psychology") p.status = "planned"; });');
+  // Threshold check: only tech's and the smaller real domains' pages are taken out, so that the ten largest are left and the top 12 has room for a
+  // 5-page domain however many real domains have reached 5 pages (language did in December 2026).
+  if (opts.shrink) add.push('(function(){ var n = {}, P = window.KNOWLEDGE_PAGES.filter(function(p){ return !/^fake/.test(p.category); });'
+    + ' P.forEach(function(p){ if (p.status === "live" && p.category !== "tech") n[p.category] = (n[p.category] || 0) + 1; });'
+    + ' var keep = Object.keys(n).sort(function(a, b){ return n[b] - n[a]; }).slice(0, 10);'
+    + ' P.forEach(function(p){ if (keep.indexOf(p.category) < 0) p.status = "planned"; }); })();');
   return CONFIG + '\n' + add.join('\n') + '\n';
 };
 

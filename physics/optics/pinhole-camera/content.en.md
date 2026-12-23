@@ -74,7 +74,7 @@ s2vLab: Image distance v (or drag the screen in the diagram)
 s2peq: Object distance = image distance (u = v = 120, image same size)
 s2pu2: Object distance twice image distance (u = 160, v = 80, image half height)
 s2pv2: Image distance twice object distance (u = 80, v = 160, image double height)
-s2hint: Conclusion: **the ideal central-ray size ratio is h/H=v/u**, from proportional corresponding sides. A finite aperture spreads an object point into a spot; its outer extent is distinct from this central-ray image size and is studied next. Expand the mathematical connection to relate slopes, similar triangles and inversion.
+s2hint: Conclusion: **the ideal central-ray size ratio is h/H=v/u**, from proportional corresponding sides. A finite aperture spreads an object point into a spot; its outer extent is distinct from this central-ray image size and is studied next. Expand the mathematical connection to relate slopes, similar triangles and inversion. Put a pane of glass in front of the eye instead of the screen, and the same ratio gives perspective drawing; see [[how-perspective-works#ch1|How Does Perspective Work?, chapter 1]].
 geoSummary: Mathematical connection · how does slope give the inverted-image ratio?
 geoQuestion: Why do corresponding sides stay proportional along one ray?
 geoCoordinates: Put the origin O at the hole, X rightward and Y upward; coordinates and lengths use cm. A is the object’s top and B its bottom. This drawing keeps the hole aligned with the object midpoint, including when H changes. Thus A=(−u,H/2), B=(−u,−H/2). The screen is at X=v; A′ and B′ are their central-ray landing points.

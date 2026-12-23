@@ -1,0 +1,19 @@
+<figure class="lab" id="lab2">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch2.ctl.r"></span><input type="range" id="c2R" min="0.01" max="0.04" step="0.001" value="0.02"><output id="c2Ro" for="c2R"></output></label>
+    <label class="rng"><span data-i18n="ch2.ctl.beta"></span><input type="range" id="c2B" min="0.1" max="0.4" step="0.01" value="0.25"><output id="c2Bo" for="c2B"></output></label>
+    <label class="rng"><span data-i18n="ch2.ctl.shock"></span><input type="range" id="c2S" min="0" max="50" step="1" value="0"><output id="c2So" for="c2S"></output></label>
+    <label class="rng"><span data-i18n="ch2.ctl.when"></span><input type="range" id="c2W" min="10" max="300" step="10" value="160"><output id="c2Wo" for="c2W"></output></label>
+    <label class="chk"><input type="checkbox" id="c2X"><span data-i18n="ch2.ctl.restart"></span></label>
+  </div>
+  <canvas class="cv tall" id="c2Cv" role="img" data-i18n-aria="ch2.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch2.read.life"></span><b id="c2Life" class="r"></b></div>
+    <div><span data-i18n="ch2.read.st"></span><b id="c2St" class="g"></b></div>
+    <div><span data-i18n="ch2.read.nt"></span><b id="c2Nt" class="c"></b></div>
+    <div><span data-i18n="ch2.read.n"></span><b id="c2N"></b></div>
+  </div>
+  <p class="say" id="c2Say" aria-live="polite"></p>
+</figure>

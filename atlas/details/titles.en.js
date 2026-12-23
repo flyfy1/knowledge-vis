@@ -91,6 +91,7 @@ Superposition & interference
 Net force & Newton’s second law
 Newton’s Laws of Motion
 Harmonic motion
+Projection onto a picture plane: one window, one eye
 Projectiles & Circular Motion
 Seismic Waves Probing the Earth’s Core
 Skylight is sunlight scattered by air
@@ -99,19 +100,25 @@ Work & energy changes
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
+Vanishing points and the horizon: why parallel lines meet
 Additive and subtractive mixing: lights add up, inks multiply down
 Beats and roughness
+One-, two- and three-point perspective: one projection
 The skylight spectrum peaks in the ultraviolet
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
+Handscrolls and parallel projection: no single viewpoint
 Why the sky isn't violet: the eye's three cones
+Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Colour temperature and colour constancy: why one dress has two colours
 Pythagorean tuning and the comma
+Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Mie scattering: why clouds are white
+From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
@@ -1135,6 +1142,7 @@ Diversification · correlation sets the wobble
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
 Interest rates & bond prices · rates up, prices down
@@ -1143,6 +1151,7 @@ Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
+Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
@@ -1150,6 +1159,8 @@ Five counting rules
 Vowel space · formants F1 and F2
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
+The comparative method: reconstructing an ancestor
+The demographic-fiscal model (Turchin)
 The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
@@ -1164,17 +1175,23 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Small-world networks and six degrees
+How new forms spread: preference and drift
+The shrinking tax base: heavier loads, more flight
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
+Elite overproduction
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
 Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+Tonogenesis: where tones come from
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
+Dialect continuum: language or dialect
+Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Prepaying: shorten the term or lower the payment
@@ -1183,15 +1200,18 @@ Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 Floating rates: what a rate change does to the payment
+Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
 Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
+The frontier of language change (2026)
 Loan amortisation and extra payments
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

@@ -1,0 +1,38 @@
+{
+  "slug": "how-perspective-works",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "status": "live",
+  "path": "arts/visual/how-perspective-works/",
+  "tags": [
+    { "zh": "透视", "en": "Perspective" },
+    { "zh": "绘画", "en": "Drawing" },
+    { "zh": "摄影", "en": "Photography" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；史料、数字和论文在写作时逐条打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。由另一个没有参与写作的 Claude Code Agent 独立评审并修改。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the history, figures and papers were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Independently reviewed and corrected by another Claude Code agent that took no part in the writing."
+  },
+  "dynamicKeys": {
+    "u": ["m", "cm", "mm", "deg", "pct", "x", "tile", "f"],
+    "ch1.say": ["line", "high"],
+    "ch3.say": ["one", "two", "tilt", "three"],
+    "ch4.say": ["true", "fix", "over"],
+    "ch5.say": ["mid", "end", "par"],
+    "ch6.say": ["free", "lock"],
+    "ch9.say": ["on", "off"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}

@@ -35,7 +35,7 @@ const STR = {
     nav2: "2 三图对齐",
     s2step: "第 2 步 · ",
     s2k: "三图对齐",
-    s2e: "这一步要回答：三个视图怎样对上？画三视图有三条规则：<strong>长对正</strong>（主视图和俯视图的宽度对齐）、<strong>高平齐</strong>（主视图和左视图的高度对齐）、<strong>宽相等</strong>（俯视图的前后深度等于左视图的宽度）。拖动“高亮第几列”，虚线把这一列在三张图里的位置连起来。",
+    s2e: "这一步要回答：三个视图怎样对上？画三视图有三条规则：<strong>长对正</strong>（主视图和俯视图的宽度对齐）、<strong>高平齐</strong>（主视图和左视图的高度对齐）、<strong>宽相等</strong>（俯视图的前后深度等于左视图的宽度）。拖动“高亮第几列”，虚线把这一列在三张图里的位置连起来。想在一张图上同时看到几个面、又还能用尺子量，可以用平行画法，见<a href=\"../../../arts/visual/how-perspective-works/#ch5\">《一张平的画，为什么看着有远近？》第 5 章</a>。",
     s2cv: "主视图（左上）、左视图（右上）、俯视图（左下）对齐",
     col: "高亮的那一列",
     s2ro: "高亮第 {c} 列：主视图里这一列高 {fh}；俯视图里这一列有 {tn} 个格子有积木；左视图的最高排高 {lh}（三图的最大高度一致：主视图 {fm}，左视图 {lm}）。",
@@ -91,7 +91,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -127,7 +128,7 @@ const STR = {
     nav2: "2 Line up",
     s2step: "STEP 2 · ",
     s2k: "LINE UP",
-    s2e: "This step answers: how do the three views fit together? Three rules: <strong>length aligned</strong> (front and top views have the same width), <strong>height level</strong> (front and left views have the same height) and <strong>width equal</strong> (the top view’s depth equals the left view’s width). Drag “highlight column”: dashed lines link that column’s place in the three pictures.",
+    s2e: "This step answers: how do the three views fit together? Three rules: <strong>length aligned</strong> (front and top views have the same width), <strong>height level</strong> (front and left views have the same height) and <strong>width equal</strong> (the top view’s depth equals the left view’s width). Drag “highlight column”: dashed lines link that column’s place in the three pictures. To show several faces in one picture and still be able to measure it, use parallel projection; see <a href=\"../../../arts/visual/how-perspective-works/#ch5\">How Does Perspective Work?, chapter 5</a>.",
     s2cv: "Front view (top left), left view (top right), top view (bottom left) lined up",
     col: "Column to highlight",
     s2ro: "Column {c}: its stack is {fh} high in the front view; in the top view {tn} squares in this column have blocks; the tallest row in the left view is {lh} (the greatest height agrees: front {fm}, left {lm}).",
@@ -183,7 +184,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

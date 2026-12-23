@@ -13,6 +13,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-languages-change",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch7.p2",
    "to": "why-a-few-words-do-most-of-the-work",
    "anchor": "ch1"
@@ -43,7 +48,17 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "phonemes",
   "how-children-learn-to-talk",

@@ -169,7 +169,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "medicine", name: { zh: "药物", en: "Medicine" } }
   ],
   "history": [
-    { id: "economy", name: { zh: "经济史", en: "Economic History" } }
+    { id: "economy", name: { zh: "经济史", en: "Economic History" } },
+    { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -179,11 +180,13 @@ window.KNOWLEDGE_SUBTOPICS = {
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
-    { id: "writing", name: { zh: "文字", en: "Writing" } }
+    { id: "writing", name: { zh: "文字", en: "Writing" } },
+    { id: "change", name: { zh: "语言变化", en: "Language Change" } }
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
-    { id: "colour", name: { zh: "色彩", en: "Colour" } }
+    { id: "colour", name: { zh: "色彩", en: "Colour" } },
+    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
   ]
 };
 
@@ -338,6 +341,9 @@ window.KNOWLEDGE_ESSAYS = [
   "what-stress-does",
   "why-concurrent-programs-break",
   "how-data-is-found-on-disk",
+  "how-perspective-works",
+  "why-dynasties-cycle",
+  "how-languages-change",
   "scarcity-moves"
 ];
 
@@ -2316,6 +2322,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-notes-sound-good-together/", created: "2026-11-18"
   },
   {
+    slug: "how-perspective-works",
+    title: { zh: "一张平的画，为什么看着有远近？", en: "How Does Perspective Work?" },
+    desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
+    tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
+  },
+  {
     slug: "why-atoms-stick-together",
     title: { zh: "原子为什么会粘在一起", en: "Why Atoms Stick Together" },
     desc: { zh: "钻石硬、石墨滑、盐一敲就碎、铜能拉成丝、水到 100 °C 才开，原因都在同一件事里：电子在几个原子核之间怎么待着。这篇从盒子里的一个电子讲起，用真实的方程算出 H₂⁺ 的键、苯的能级、食盐的晶格能、能带和带隙、分子间力和一个会熔化会沸腾的小模拟，再到蛋白质折叠和 2026 年的前沿。", en: "Diamond is hard, graphite is slippery, salt shatters, copper draws into wire and water boils only at 100 °C, all for one reason: how electrons sit between atomic nuclei. This essay starts from one electron in a box and uses the real equations to compute the bond in H₂⁺, the levels of benzene, the lattice energy of table salt, bands and band gaps, the forces between molecules and a small simulation that melts and boils, then goes on to protein folding and the frontier as of 2026." },
@@ -2799,6 +2812,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
   },
   {
+    slug: "why-dynasties-cycle",
+    title: { zh: "王朝为什么兴衰：“周期”是真的吗", en: "Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle" },
+    desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
+    tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
     slug: "how-to-read-financial-statements",
     title: { zh: "三张财务报表是怎么连在一起的", en: "How to Read Financial Statements" },
     desc: { zh: "利润表、资产负债表、现金流量表分别怎么看，三张表怎样连在一起，为什么一家赚钱的公司账上会没钱。用一家虚构小公司的十笔交易讲清楚。", en: "How to read an income statement, balance sheet and cash flow statement, how the three connect, and why a profitable company can run out of cash." },
@@ -2881,6 +2901,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "把同一个借款人一年、两年……十年的利率连成一条线，新闻说它“倒挂了”“陡峭了”“预示衰退”。这篇从零息债券讲起，一步步拆出远期利率、预期和期限溢价，再讲久期、凸性、曲线的三种动法和倒挂的成因，接着走到公司债：违约概率、回收率、信用利差和垃圾债的违约为什么扎堆，最后是 2022–2026 年这条曲线的真实经历。十二个可以动手的模型，只讲机制，不是投资建议。", en: "Line up one borrower's one-, two- … ten-year interest rates and you get a curve the news calls “inverted”, “steepening” or “a recession signal”. Starting from zero-coupon bonds, this essay separates forward rates, expectations and the term premium, then covers duration, convexity, the three ways a curve moves and why it inverts, and moves on to corporate bonds: default probability, recovery, credit spreads and why junk-bond defaults cluster, ending with what the curve actually did in 2022–2026. Twelve hands-on models; mechanisms only, not investment advice." },
     tags: [{ zh: "收益率曲线", en: "Yield Curve" }, { zh: "债券", en: "Bonds" }, { zh: "信用利差", en: "Credit Spreads" }, { zh: "利率", en: "Interest Rates" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
+  },
+  {
+    slug: "how-languages-change",
+    title: { zh: "语言为什么会变", en: "Why Languages Change" },
+    desc: { zh: "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。", en: "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect." },
+    tags: [{ zh: "语言变化", en: "Language Change" }, { zh: "历史语言学", en: "Historical Linguistics" }, { zh: "方言", en: "Dialects" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",

@@ -36,7 +36,7 @@ const I18N = {
     s3t: "规则把同一个后缀，送到不同的表面位置",
     nav3: "3 语境变体",
     s3k: "第 3 步 · 语境变体",
-    s3e: "选择词根的末音，观察英语复数后缀的<strong>同化</strong>。底层后缀可记作 /s/ 或 /z/；在浊音后，声带状态会把它实现为 [z]，在清音后实现为 [s]。",
+    s3e: "选择词根的末音，观察英语复数后缀的<strong>同化</strong>。底层后缀可记作 /s/ 或 /z/；在浊音后，声带状态会把它实现为 [z]，在清音后实现为 [s]。相邻的音这样互相拉扯，时间长了会让整个语言的读音成规律地改变，见<a href=\"../../change/how-languages-change/#ch2\">《语言为什么会变》第 2 章</a>。",
     rootLabel: "词根最后一个音",
     root_cat: "cat /k/（清音）",
     root_dog: "dog /g/（浊音）",
@@ -133,9 +133,10 @@ const I18N = {
     "site.crumb.sub": "语音与音系",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">该文第 2 章</a>",
-    "site.bl.2": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../change/how-languages-change/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Speech Sounds & Phonemes · From Mouth to Contrast",
@@ -172,7 +173,7 @@ const I18N = {
     s3t: "A rule sends one suffix to different surface positions",
     nav3: "3 Context",
     s3k: "Step 3 · Contextual Variant",
-    s3e: "Choose the root-final sound and watch English plural suffix <strong>assimilation</strong>. The underlying suffix can be written /s/ or /z/; after a voiced sound, voicing spreads and it surfaces as [z], while after a voiceless sound it surfaces as [s].",
+    s3e: "Choose the root-final sound and watch English plural suffix <strong>assimilation</strong>. The underlying suffix can be written /s/ or /z/; after a voiced sound, voicing spreads and it surfaces as [z], while after a voiceless sound it surfaces as [s]. Over a long time, neighbouring sounds pulling on each other like this can change a whole language in a regular way; see <a href=\"../../change/how-languages-change/#ch2\">Why Languages Change, chapter 2</a>.",
     rootLabel: "Root-final sound",
     root_cat: "cat /k/ (voiceless)",
     root_dog: "dog /g/ (voiced)",
@@ -269,9 +270,10 @@ const I18N = {
     "site.crumb.sub": "Phonetics & Phonology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">its chapter 2</a>",
-    "site.bl.2": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../change/how-languages-change/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let lang=localStorage.getItem('knowledge-lang')||'zh';

@@ -93,7 +93,7 @@ prim: Primary deficit
 
 Interest is not something the government can change this year: it is left over from past debt and past rates. The primary deficit is this year's choice. So when people argue about whether the government should tighten, economists usually look at the primary balance, not the total deficit.
 
-These figures cover only the federal government, not state and local governments. The Monthly Treasury Statement is on a cash basis, and "net interest" has already netted out interest between government accounts and other interest income. Other definitions (for example the Congressional Budget Office's) differ by tens of billions of dollars. {.take}
+These figures cover only the federal government, not state and local governments. The Monthly Treasury Statement is on a cash basis, and "net interest" has already netted out interest between government accounts and other interest income. Other definitions (for example the Congressional Budget Office's) differ by tens of billions of dollars. For how revenue that lags behind spending could bring down a dynasty, see [[why-dynasties-cycle#ch2|Why Did Chinese Dynasties Rise and Fall?, chapter 2]]. {.take}
 
 ## r − g: one equation governs the debt ratio {#ch3}
 

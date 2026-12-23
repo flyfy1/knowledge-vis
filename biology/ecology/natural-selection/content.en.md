@@ -39,7 +39,7 @@ nav1: 1 A few generations on
 ::: html step1-1
 :::
 
-This step answers: how do survival differences add up to change in a population? Each generation: first predation (with the survival probabilities above), then the survivors breed and offspring keep their parents' colour (colour is heritable), and the population is topped back up to 200. The dark share p changes as p′ = p·w_dark / (p·w_dark + (1 − p)·w_light). Press play, one generation at a time; the line tallies the dark share, and the dashed line is the no-randomness theory (with 200 moths the solid line still wobbles). {#s1e .explain}
+This step answers: how do survival differences add up to change in a population? Each generation: first predation (with the survival probabilities above), then the survivors breed and offspring keep their parents' colour (colour is heritable), and the population is topped back up to 200. The dark share p changes as p′ = p·w_dark / (p·w_dark + (1 − p)·w_light). Press play, one generation at a time; the line tallies the dark share, and the dashed line is the no-randomness theory (with 200 moths the solid line still wobbles). A new word can also spread either because it is preferred or by luck; see [[how-languages-change#ch5|Why Languages Change, chapter 5]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: With dark bark (b = 0.9) and 10% dark moths to start, watch the dark share climb toward 100% in a few generations; set pale bark (b = 0.1) and replay: the share falls; at b = 0.5 both do equally well and the share just wanders at random.
