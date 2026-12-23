@@ -29,5 +29,9 @@
   "status": "live",
   "path": "biology/ecology/population-ecology/",
   "created": "2026-10-29",
-  "order": 1000
+  "order": 1000,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

@@ -75,6 +75,7 @@ form.write label{display:block;font-size:14px;margin:8px 0 4px}
 textarea,input[type=text]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--dim);border-radius:10px;padding:9px 11px}
 textarea{min-height:92px;resize:vertical;display:block}
 .seg.in{padding:4px 0;border:0}
+.write .seg label{display:flex;margin:0}
 form.write p{font-size:13px;color:var(--dim);margin:6px 0 0}
 form.write .row{margin-top:10px}
 @media (max-width:700px){.panel{top:auto;left:0;width:100%;height:min(64dvh,560px);border-left:0;border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.45);padding-bottom:env(safe-area-inset-bottom,0px)}.panel.tall{height:min(92dvh,720px)}}

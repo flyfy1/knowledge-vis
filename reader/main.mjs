@@ -107,6 +107,14 @@ export async function start(theBar) {
   };
   store.addEventListener('state', notes);
   await notes();
+  let rated = false;
+  const rating = async () => {
+    if (rated || !store.rating || !tracker || !notesHere(location.pathname)) return; // essays: pages with parts to read
+    rated = true;
+    await (await import('./rating.mjs' + v)).startRating(store);
+  };
+  store.addEventListener('state', rating);
+  await rating();
   store.watch();
   dispatchEvent(new Event('kg-reader'));
   return store;

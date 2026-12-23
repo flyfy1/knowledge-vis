@@ -13,7 +13,7 @@ const STR = {
     close: '关闭', cancel: '取消', save: '保存', del: '删除',
     loginTitle: '登录后可以做什么', login: '登录', loginLater: '以后再说',
     login1: '看到自己读到哪里、读完了哪些，换一台设备也接得上。',
-    login2: '不登录也能阅读全部内容。', loginNotes: '在正文的任何一段文字上高亮、写批注，只有你自己看得到。',
+    login2: '不登录也能阅读全部内容。', loginNotes: '在正文的任何一段文字上高亮、写批注，也能看到别的读者写的。',
     loginHow: '登录在 auth.integ.life 完成，之后回到你现在读的地方。',
     privacy: '存了什么、谁能看到、怎么删除', offlineLogin: '登录需要网络，现在没有连接。',
     loginFailed: '登录没有完成。你可以再试一次。', welcome: '已登录。读过的章节会记下来。',
@@ -31,7 +31,7 @@ const STR = {
     close: 'Close', cancel: 'Cancel', save: 'Save', del: 'Delete',
     loginTitle: 'What logging in gives you', login: 'Log in', loginLater: 'Not now',
     login1: 'See how far you have read and what you have finished, and pick up on another device.',
-    login2: 'You can read everything without logging in.', loginNotes: 'Highlight any text and comment on it. Only you see your notes.',
+    login2: 'You can read everything without logging in.', loginNotes: 'Highlight any text, comment on it, and see what other readers wrote.',
     loginHow: 'You log in at auth.integ.life and come back to where you are now.',
     privacy: 'What is stored, who sees it, how to delete it', offlineLogin: 'Logging in needs a connection, and there is none right now.',
     loginFailed: 'The login did not finish. You can try again.', welcome: 'You are logged in. The sections you read are now recorded.',
@@ -88,6 +88,19 @@ p{margin:0 0 10px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){.toast{animation:up .18s ease-out}@keyframes up{from{opacity:0;transform:translate(-50%,8px)}}}
 `;
+// A box of ours inside the page: same look, own shadow root.
+export function shadowBox(tag, css) {
+  const el = document.createElement(tag), root = el.attachShadow({mode: 'open'});
+  el.setAttribute('data-no-autolink', '');
+  root.adoptedStyleSheets = [CSS, css].map(c => { const s = new CSSStyleSheet(); s.replaceSync(c); return s; });
+  follow(el);
+  return {host: el, root};
+}
+function follow(el) {
+  const sync = () => { el.toggleAttribute('data-dark', isDark()); el.lang = lang() === 'zh' ? 'zh-CN' : 'en'; };
+  sync();
+  new MutationObserver(sync).observe(root, {attributes: true, attributeFilter: ['lang', 'data-integ-theme', 'data-lang-url']});
+}
 let shadow = null, host = null;
 export function addCss(css) { const s = new CSSStyleSheet(); s.replaceSync(css); layer().adoptedStyleSheets = [...layer().adoptedStyleSheets, s]; }
 export function layer() {
@@ -98,9 +111,7 @@ export function layer() {
   shadow = host.attachShadow({mode: 'open'});
   const sheet = new CSSStyleSheet(); sheet.replaceSync(CSS);
   shadow.adoptedStyleSheets = [sheet];
-  const sync = () => { host.toggleAttribute('data-dark', isDark()); host.lang = lang() === 'zh' ? 'zh-CN' : 'en'; };
-  sync();
-  new MutationObserver(sync).observe(root, {attributes: true, attributeFilter: ['lang', 'data-integ-theme', 'data-lang-url']});
+  follow(host);
   document.body.append(host);
   return shadow;
 }

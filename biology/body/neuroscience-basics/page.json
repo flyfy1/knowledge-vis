@@ -29,5 +29,9 @@
   "status": "live",
   "path": "biology/body/neuroscience-basics/",
   "created": "2026-10-29",
-  "order": 1250
+  "order": 1250,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

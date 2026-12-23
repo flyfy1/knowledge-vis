@@ -29,5 +29,9 @@
   "status": "live",
   "path": "math/applied/music-theory/",
   "created": "2026-10-29",
-  "order": 1300
+  "order": 1300,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

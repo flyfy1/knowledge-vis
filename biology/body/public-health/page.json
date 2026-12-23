@@ -29,5 +29,9 @@
   "status": "live",
   "path": "biology/body/public-health/",
   "created": "2026-10-29",
-  "order": 1350
+  "order": 1350,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

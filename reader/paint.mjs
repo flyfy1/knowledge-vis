@@ -7,7 +7,7 @@ const {layer, h} = await import('./ui.mjs' + v);
 
 // Not text of the page: controls and what they write, drawings, the site's own furniture, and us.
 const SKIP = 'script,style,noscript,template,textarea,input,select,button,canvas,svg,math,output,[aria-live]:not([aria-live=off]),[role=status],[role=alert],[role=slider],[role=button],[contenteditable],' +
-  'integ-family-bar,kg-reader,.site-chapter-rail,.site-chapter-fab,.site-chapter-backdrop,.site-search-fab,.site-search-modal,.kg-offline-pill,.kg-lang-hidden,.kg-continue,.kg-mark';
+  'integ-family-bar,kg-reader,kg-rate,.site-chapter-rail,.site-chapter-fab,.site-chapter-backdrop,.site-search-fab,.site-search-modal,.kg-offline-pill,.kg-lang-hidden,.kg-continue,.kg-mark';
 export const inSkipped = node => { const el = node && (node.nodeType === 1 ? node : node.parentElement); return !el || !!el.closest(SKIP); };
 
 function textNodes() {

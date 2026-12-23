@@ -29,5 +29,9 @@
   "status": "live",
   "path": "computing/graphics/computer-graphics/",
   "created": "2026-10-29",
-  "order": 1360
+  "order": 1360,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }

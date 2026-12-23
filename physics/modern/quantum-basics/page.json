@@ -29,5 +29,9 @@
   "status": "live",
   "path": "physics/modern/quantum-basics/",
   "created": "2026-10-29",
-  "order": 1210
+  "order": 1210,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
