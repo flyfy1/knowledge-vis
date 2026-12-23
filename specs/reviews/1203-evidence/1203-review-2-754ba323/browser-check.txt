@@ -1,0 +1,1 @@
+{"title":"#1203 · Sort Items by Groups Respecting Dependencies","feedback":"Correct. The answer is 5: 0→1→2→3 is a chain, not a cycle. Group 0 emits 0,1; group 1 emits 2,3; singleton group emits 4.","errors":[]}
