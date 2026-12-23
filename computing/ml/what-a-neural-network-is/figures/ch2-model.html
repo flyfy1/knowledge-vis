@@ -1,0 +1,25 @@
+<figure class="lab" id="lab2">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.set.aria">
+      <label><input type="radio" name="n2set" value="melon" checked><span data-i18n="ch2.set.melon"></span></label>
+      <label><input type="radio" name="n2set" value="xor"><span data-i18n="ch2.set.xor"></span></label>
+    </div>
+    <label class="rng"><span data-i18n="ch2.ctl.w1"></span><input type="range" id="n2w1" min="-1.5" max="1.5" step="0.01" value="1"><output id="n2w1o" for="n2w1"></output></label>
+    <label class="rng"><span data-i18n="ch2.ctl.w2"></span><input type="range" id="n2w2" min="-1.5" max="1.5" step="0.01" value="0"><output id="n2w2o" for="n2w2"></output></label>
+    <label class="rng"><span data-i18n="ch2.ctl.b"></span><input type="range" id="n2b" min="-12" max="12" step="0.1" value="-3"><output id="n2bo" for="n2b"></output></label>
+  </div>
+  <div class="btns">
+    <button type="button" class="btn" id="n2step" data-i18n="ch2.btn.step"></button>
+    <button type="button" class="btn" id="n2run" data-i18n="ch2.btn.run"></button>
+    <button type="button" class="btn" id="n2reset" data-i18n="ch2.btn.reset"></button>
+  </div>
+  <canvas class="cv tall" id="n2cv" role="img" data-i18n-aria="ch2.cv.aria"></canvas>
+  <p class="formula" id="n2f"></p>
+  <div class="read">
+    <div><span data-i18n="ch2.read.right"></span><b id="n2right" class="n"></b></div>
+    <div><span data-i18n="ch2.read.n"></span><b id="n2n" class="g"></b></div>
+  </div>
+  <p class="say" id="n2say" aria-live="polite"></p>
+</figure>

@@ -1,0 +1,247 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-a-neural-network-is",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "linear-functions",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "coordinate-plane",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "bayes-updating",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "decision-trees",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "entropy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "llm-sampling",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.m1",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.m2",
+   "to": "backpropagation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.m3",
+   "to": "overfitting",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.m4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "cnn-feature-maps",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "embeddings",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "neuroscience-basics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "action-potential",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "vectors",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-a-gpu-computes",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-a-gpu-computes",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.k1",
+   "to": "cnn-feature-maps",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.k2",
+   "to": "attention-mechanism",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.k2",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.k3",
+   "to": "decision-trees",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.e1",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p.next",
+   "to": "gradient-descent",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p.next",
+   "to": "backpropagation",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p.next",
+   "to": "attention-mechanism",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p.next",
+   "to": "how-a-chatbot-writes",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p.next",
+   "to": "how-pretraining-works",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "overfitting",
+  "decision-trees",
+  "regression-correlation",
+  "action-potential",
+  "linear-functions",
+  "switches-that-compute",
+  "linear-transform",
+  "backpropagation",
+  "taylor-series",
+  "gradient-descent",
+  "entropy",
+  "llm-sampling",
+  "how-a-chatbot-writes",
+  "cnn-feature-maps",
+  "embeddings",
+  "what-a-frontier-model-takes",
+  "how-pretraining-works"
+ ],
+ "bindings": [
+  "d.train",
+  "d.test",
+  "d.acc",
+  "d.wrong",
+  "d.start",
+  "d.n10",
+  "d.n100",
+  "d.n1000",
+  "d.tr10",
+  "d.linear",
+  "d.linErr",
+  "d.err",
+  "d.frozen",
+  "d.params",
+  "d.first",
+  "d.second",
+  "d.mults",
+  "d.steps",
+  "d.lossEnd",
+  "d.lossTrain",
+  "ch2.start",
+  "ch2.n",
+  "ch2.w1",
+  "ch2.w2",
+  "ch2.b",
+  "ch2.x1",
+  "ch2.x2",
+  "ch2.sum",
+  "ch3.rate",
+  "ch3.ln2",
+  "ch4.e2",
+  "ch4.e4",
+  "ch4.e8",
+  "ch4.e32",
+  "ch4.stair",
+  "ch5.p0",
+  "ch5.p1",
+  "ch5.p2",
+  "ch5.p3",
+  "ch5.l0",
+  "ch5.l3",
+  "ch5.half",
+  "ch5.one",
+  "ch5.cold",
+  "ch5.hot",
+  "ch5.r",
+  "ch7.odd",
+  "ch7.oddd",
+  "ch10.times"
+ ]
+}

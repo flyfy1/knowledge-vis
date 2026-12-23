@@ -1,0 +1,252 @@
+{
+  "slug": "what-a-neural-network-is",
+  "path": "computing/ml/what-a-neural-network-is/",
+  "category": "computing",
+  "subtopic": "ml",
+  "stage": "senior",
+  "title": {
+    "zh": "神经网络到底是什么",
+    "en": "What Is a Neural Network?"
+  },
+  "desc": {
+    "zh": "神经网络是一个带大量可调数字的公式：把输入相乘、相加、过一道门，再重复几层，数字由例子训练出来。这篇从一个神经元讲到隐藏层、训练、特征和大模型，每一步都能动手试。",
+    "en": "A neural network is a formula with many adjustable numbers, tuned from examples. See how neurons, hidden layers and training work, with live models to try."
+  },
+  "tags": [
+    {
+      "zh": "神经网络",
+      "en": "Neural Networks"
+    },
+    {
+      "zh": "机器学习",
+      "en": "Machine Learning"
+    },
+    {
+      "zh": "深度学习",
+      "en": "Deep Learning"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "learning-from-examples",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "机器学习：不写规则，给例子",
+        "en": "Machine learning: examples instead of rules"
+      },
+      "desc": {
+        "zh": "给机器例子和答案，让它调出一套规则；学没学会，要看没见过的题。",
+        "en": "Give a machine examples with answers and let it tune its own rule; whether it learned is judged on cases it has not seen."
+      },
+      "aliases": {
+        "zh": [
+          "机器学习是什么",
+          "机器学习",
+          "监督学习",
+          "训练数据",
+          "从例子中学习"
+        ],
+        "en": [
+          "what is machine learning",
+          "machine learning",
+          "supervised learning",
+          "training data",
+          "learning from examples"
+        ]
+      },
+      "relatedPages": [
+        "overfitting",
+        "decision-trees",
+        "regression-correlation"
+      ]
+    },
+    {
+      "id": "artificial-neuron-perceptron",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "人工神经元与感知机",
+        "en": "The artificial neuron and the perceptron"
+      },
+      "desc": {
+        "zh": "输入乘权重、相加、过一道门；一个神经元用一条直线把平面切成两半，感知机靠改错找到这条线。",
+        "en": "Multiply inputs by weights, add, pass a gate: one neuron splits the plane with a straight line, and the perceptron rule finds that line by correcting mistakes."
+      },
+      "aliases": {
+        "zh": [
+          "人工神经元",
+          "感知机",
+          "权重和偏置"
+        ],
+        "en": [
+          "artificial neuron",
+          "perceptron",
+          "weights and biases"
+        ]
+      },
+      "relatedPages": [
+        "regression-correlation",
+        "action-potential",
+        "linear-functions"
+      ]
+    },
+    {
+      "id": "hidden-layers-nonlinearity",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "隐藏层与激活函数",
+        "en": "Hidden layers and activation functions"
+      },
+      "desc": {
+        "zh": "一条直线分不开异或；隐藏层把点搬到好分的位置，激活函数让多层不塌成一层。",
+        "en": "A single line cannot separate XOR; a hidden layer moves the points to where one can, and the activation function keeps stacked layers from collapsing into one."
+      },
+      "aliases": {
+        "zh": [
+          "隐藏层",
+          "激活函数",
+          "ReLU",
+          "异或问题",
+          "为什么需要激活函数",
+          "多层感知机"
+        ],
+        "en": [
+          "hidden layer",
+          "activation function",
+          "rectified linear unit",
+          "XOR problem",
+          "why do neural networks need activation functions",
+          "multilayer perceptron"
+        ]
+      },
+      "relatedPages": [
+        "switches-that-compute",
+        "linear-transform",
+        "backpropagation"
+      ]
+    },
+    {
+      "id": "universal-approximation",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "万能近似定理",
+        "en": "The universal approximation theorem"
+      },
+      "desc": {
+        "zh": "足够宽的一层隐藏层能贴住任何连续曲线，但不保证训练找得到，也不保证例子之外还对。",
+        "en": "One wide enough hidden layer can match any continuous curve, but the theorem promises neither that training finds it nor that it holds beyond the examples."
+      },
+      "aliases": {
+        "zh": [
+          "万能近似定理",
+          "万能逼近定理",
+          "神经网络能拟合任何函数吗"
+        ],
+        "en": [
+          "universal approximation",
+          "universal approximation theorem",
+          "can a neural network learn anything"
+        ]
+      },
+      "relatedPages": [
+        "overfitting",
+        "taylor-series",
+        "gradient-descent"
+      ]
+    },
+    {
+      "id": "softmax-loss",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "softmax 与损失函数",
+        "en": "Softmax and the loss function"
+      },
+      "desc": {
+        "zh": "softmax 把分数变成加起来为 1 的概率，交叉熵把正确答案分到的概率变成一个“错多少”的数。",
+        "en": "Softmax turns scores into probabilities that add to 1; cross-entropy turns the probability given to the right answer into one number for how wrong it was."
+      },
+      "aliases": {
+        "zh": [
+          "softmax",
+          "softmax 是什么",
+          "神经网络怎么输出概率"
+        ],
+        "en": [
+          "softmax function",
+          "what is softmax",
+          "how neural networks output probabilities"
+        ]
+      },
+      "relatedPages": [
+        "entropy",
+        "llm-sampling",
+        "how-a-chatbot-writes"
+      ]
+    },
+    {
+      "id": "learned-features-representation",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "学出来的特征与表示",
+        "en": "Learned features and representations"
+      },
+      "desc": {
+        "zh": "隐藏层为了少错，自己长出对某种笔画、边缘或意思敏感的单元。",
+        "en": "To make fewer mistakes, hidden layers grow units that respond to particular strokes, edges or meanings, with nobody specifying them."
+      },
+      "aliases": {
+        "zh": [
+          "深度学习",
+          "深度学习是什么",
+          "特征学习",
+          "表示学习",
+          "隐藏层学到了什么"
+        ],
+        "en": [
+          "deep learning",
+          "what is deep learning",
+          "feature learning",
+          "representation learning",
+          "what do hidden layers learn"
+        ]
+      },
+      "relatedPages": [
+        "cnn-feature-maps",
+        "embeddings"
+      ]
+    },
+    {
+      "id": "neural-network-scale-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "神经网络的前沿（2026）：规模改变了什么",
+        "en": "The frontier of neural networks (2026): what scale changed"
+      },
+      "desc": {
+        "zh": "从感知机到大模型，零件没变，规模变了：规模定律、双重下降、对抗样本、内部特征的解读，以及泛化为什么成立的争论。",
+        "en": "From the perceptron to large models the parts stayed and the scale changed: scaling laws, double descent, adversarial examples, reading internal features, and why networks generalise."
+      },
+      "aliases": {
+        "zh": [
+          "神经网络的前沿",
+          "双重下降",
+          "对抗样本",
+          "神经网络可解释性"
+        ],
+        "en": [
+          "frontier of neural networks",
+          "double descent",
+          "adversarial examples",
+          "interpretability of neural networks"
+        ]
+      },
+      "relatedPages": [
+        "what-a-frontier-model-takes",
+        "how-pretraining-works"
+      ]
+    }
+  ]
+}
