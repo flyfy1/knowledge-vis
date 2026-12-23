@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1706 个概念 · 2990 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1713 个概念 · 3000 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3177,6 +3177,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
+| 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | ../childhood/learning/why-children-draw-that-way/#ch1 | why-children-draw-that-way |
 | 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | ../health/body/what-sleep-does/#ch1 | what-sleep-does |
 | 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
@@ -3202,6 +3203,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
+| 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
@@ -3220,6 +3222,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 真相错觉效应：听多了就觉得是真的 / The illusory truth effect: repetition feels like truth | ../psychology/cognition/why-we-believe-wrong-things/#ch5 | why-we-believe-wrong-things |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
+| 智力写实与视觉写实：画知道的，还是看到的 / Intellectual and visual realism: drawing what you know or what you see | ../childhood/learning/why-children-draw-that-way/#ch3 | why-children-draw-that-way |
 | 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
 | 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
@@ -3233,6 +3236,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | ../psychology/emotion/what-stress-does/#ch6 | what-stress-does |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
 | 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | ../health/body/why-weight-is-hard-to-lose/#ch6 | why-weight-is-hard-to-lose |
+| 双重表征：既是一样东西，又代表另一样 / Dual representation: being one thing and standing for another | ../childhood/learning/why-children-draw-that-way/#ch4 | why-children-draw-that-way |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
@@ -3257,6 +3261,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
+| 手和计划：画画时的精细动作 / Hand and planning: fine motor control in drawing | ../childhood/learning/why-children-draw-that-way/#ch5 | why-children-draw-that-way |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
 | 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | ../health/body/why-we-age/#ch8 | why-we-age |
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
@@ -3275,6 +3280,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | ../psychology/cognition/how-the-brain-divides-its-work/#ch9 | how-the-brain-divides-its-work |
+| 拿画当测验：看不准智力，看不出虐待 / Drawings as tests: weak for intelligence, no use for spotting abuse | ../childhood/learning/why-children-draw-that-way/#ch7 | why-children-draw-that-way |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
@@ -3293,6 +3299,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
+| 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
 | 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | ../biology/ecology/how-evolution-works/#ch10 | how-evolution-works |
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
@@ -4473,7 +4480,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-376 个页面拥有 1703 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+377 个页面拥有 1710 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -6969,6 +6976,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | `childhood/learning/how-children-learn-to-talk/#ch5` |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | `childhood/learning/how-children-learn-to-talk/#ch6` |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | `childhood/learning/how-children-learn-to-talk/#ch10` |
+
+### 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+`childhood/learning/why-children-draw-that-way/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | `childhood/learning/why-children-draw-that-way/#ch1` |
+| 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | `childhood/learning/why-children-draw-that-way/#ch2` |
+| 智力写实与视觉写实：画知道的，还是看到的 / Intellectual and visual realism: drawing what you know or what you see | `childhood/learning/why-children-draw-that-way/#ch3` |
+| 双重表征：既是一样东西，又代表另一样 / Dual representation: being one thing and standing for another | `childhood/learning/why-children-draw-that-way/#ch4` |
+| 手和计划：画画时的精细动作 / Hand and planning: fine motor control in drawing | `childhood/learning/why-children-draw-that-way/#ch5` |
+| 拿画当测验：看不准智力，看不出虐待 / Drawings as tests: weak for intelligence, no use for spotting abuse | `childhood/learning/why-children-draw-that-way/#ch7` |
+| 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | `childhood/learning/why-children-draw-that-way/#ch9` |
 
 ### 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 

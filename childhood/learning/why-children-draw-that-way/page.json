@@ -1,9 +1,21 @@
 {
   "slug": "why-children-draw-that-way",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "status": "live",
+  "path": "childhood/learning/why-children-draw-that-way/",
+  "tags": [
+    { "zh": "儿童画", "en": "Children's Drawings" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成。出处在写作时打开核对，许多较早的论文只读到摘要，逐条记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。文中的画都是为本页写的矢量示意图，不是孩子的作品。",
     "en": "Written by Claude Code (claude-opus-5-6). Sources were opened while writing; many older papers were read only as abstracts, and BRIEF.md says which. Every model number comes from the page's own code and is pinned by tests. All drawings are vector illustrations made for this page, not children's work."

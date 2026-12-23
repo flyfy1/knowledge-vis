@@ -314,11 +314,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Language, Drawing and Play",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch5\">its chapter 5</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.2": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../how-children-learn-to-talk/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../../../probability/statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../../probability/statistics/regression-correlation/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
-  "site.rel.5": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
-  "site.rel.6": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>"
 };

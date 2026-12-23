@@ -375,6 +375,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-the-keju-selected-officials",
   "how-search-engines-rank-pages",
   "is-the-golden-ratio-real",
+  "why-children-draw-that-way",
   "scarcity-moves"
 ];
 
@@ -2371,6 +2372,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
     tags: [{ zh: "儿童语言发展", en: "Child Language Development" }, { zh: "双语", en: "Bilingualism" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-talk/", created: "2026-12-10"
+  },
+  {
+    slug: "why-children-draw-that-way",
+    title: { zh: "孩子的画为什么是那个样子？", en: "Why Do Children Draw That Way?" },
+    desc: { zh: "四岁的孩子为什么把人画成一个大头长两条腿？这篇讲涂鸦、蝌蚪人到写实的大致年龄和出处，知道、看见、计划和手各起什么作用，画能不能看出智力和情绪，以及大人怎么说。", en: "Why do 4-year-olds draw people as a head with legs? Drawing stages by age, what children know and see, and what a drawing can't tell you about a child." },
+    tags: [{ zh: "儿童画", en: "Children's Drawings" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/why-children-draw-that-way/", created: "2026-12-23"
   },
   {
     slug: "why-children-melt-down",

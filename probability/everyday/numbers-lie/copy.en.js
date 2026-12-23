@@ -203,7 +203,7 @@ window.ESSAY_COPY.en = {
   "c6.title": "Positive, yet most are not sick",
   "c6.law": "What a test result means depends on how common the condition was before the test.",
   "c6.p1": "Suppose a disease affects 1% of a population. A test detects 90% of those who have it, and wrongly flags 5% of the healthy as positive. You test positive. How likely is it that you have the disease?",
-  "c6.p2": "Many people’s first instinct is 90%. Picture 10,000 people and count: among 100 sick people, 90 test positive; among 9,900 healthy people, 495 are wrongly flagged. That makes 585 positives in total, of whom only 90 are truly sick: about 15%.",
+  "c6.p2": "Many people’s first instinct is 90%. Picture 10,000 people and count: among 100 sick people, 90 test positive; among 9,900 healthy people, 495 are wrongly flagged. That makes 585 positives in total, of whom only 90 are truly sick: about 15%. Looking for “signs” in children’s drawings fails in the same place; see <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch8\">Why Do Children Draw That Way?, chapter 8</a>.",
   "c6.h": "10,000 people, one test",
   "c6.how": "Each small square is a person. Gold is a true positive, red a false positive, dark gold a sick person the test missed, and dark squares are correct negatives. Drag “Prevalence” to see the same test used on different populations. Watch what share of the positives are truly sick.",
   "c6.cv": "Grid of test results for 10,000 people",

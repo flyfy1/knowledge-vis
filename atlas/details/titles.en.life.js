@@ -25,6 +25,7 @@ Membrane transport · diffusion, osmosis and pumps
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
+From scribbles to shapes: the stages of drawing by age
 Sleep stages and the sleep cycle
 Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
@@ -50,6 +51,7 @@ Deep sleep and REM sleep
 Secondary response and memory cells
 The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
+The tadpole figure: a head with legs
 How long and how often tantrums usually are
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
@@ -68,6 +70,7 @@ Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
 Protection against infection vs severe disease
+Intellectual and visual realism: drawing what you know or what you see
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
 Sleep and memory consolidation
@@ -81,6 +84,7 @@ Co-regulation: the still face, mismatch and repair
 Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
 Low-fat versus low-carb: what the diet trials found
+Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
@@ -105,6 +109,7 @@ Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
 Context and habit discontinuity: change the setting and the habit loosens
+Hand and planning: fine motor control in drawing
 Language input: child-directed speech, conversational turns and the word gap
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
@@ -123,6 +128,7 @@ The backfire effect: do corrections make it worse?
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
+Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
 The frontier of exercise science (2026)
 Changing a habit: friction, substitution and if-then plans
@@ -141,6 +147,7 @@ The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
 The frontier of discipline research (2026)
+The frontier of research on children's drawing (2026)
 The frontier of research on young children's emotions (2026)
 The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)

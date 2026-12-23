@@ -4,6 +4,11 @@
  "refs": [
   {
    "from": "hero.note",
+   "to": "how-perspective-works",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
    "to": "how-children-learn-to-talk",
    "anchor": null
   },
@@ -11,6 +16,16 @@
    "from": "ch1.p3",
    "to": "how-children-learn-to-talk",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-perspective-works",
+   "anchor": "ch5"
   },
   {
    "from": "ch3.p6",
@@ -63,14 +78,56 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-children-learn-to-talk",
   "memory-attention",
-  "eye-vision",
-  "regression-correlation",
-  "signal-detection",
-  "numbers-lie"
+  "eye-vision"
  ],
  "bindings": [
   "ch2.h",

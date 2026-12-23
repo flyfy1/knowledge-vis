@@ -1354,6 +1354,14 @@ chapters.push(
   ['鹦鹉螺', 'golden spiral', PHI + '#ch7'],
   ['帕特农神庙黄金分割', 'golden ratio in architecture', PHI + '#ch8'],
 );
+// why-children-draw-that-way (2026-12-23, childhood/learning).
+const DRAW = 'childhood/learning/why-children-draw-that-way/';
+chapters.push(
+  ['涂鸦期', 'stages of drawing', DRAW + '#ch1'],
+  ['蝌蚪人', 'tadpole person', DRAW + '#ch2'],
+  ['视觉写实', 'intellectual realism', DRAW + '#ch3'],
+  ['绘人测验', 'draw-a-person test', DRAW + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

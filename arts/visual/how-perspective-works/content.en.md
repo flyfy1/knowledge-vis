@@ -278,7 +278,7 @@ Other places had their own solutions. Japanese narrative scrolls often leave off
 
 So the question is not who drew it “right”. Single-point perspective answers: standing here, now, what do I see? Parallel drawing answers: what are these things like, and where are they in relation to one another? Modern Chinese writing often calls the scroll painters’ approach “scattered perspective” (*sandian toushi*), and the Palace Museum uses the term for the Qingming scroll. That borrows the word “perspective” to describe it. Shen Kuo and Guo Xi spoke in their own terms, of seeing the small from the large and of the three distances.
 
-Real scrolls are far more flexible than the model. English Wikipedia describes the Qingming scroll as switching back and forth between parallel and converging drawing; I have not measured it section by section. Making far mountains small was a separate choice for the painter, and rocks and trees follow no single formula. The model compares only the two extremes. {.take}
+Real scrolls are far more flexible than the model. English Wikipedia describes the Qingming scroll as switching back and forth between parallel and converging drawing; I have not measured it section by section. Making far mountains small was a separate choice for the painter, and rocks and trees follow no single formula. The model compares only the two extremes. Young children also tend to draw things as they are; see [[why-children-draw-that-way#ch3|Why Do Children Draw That Way?, chapter 3]]. {.take}
 
 ## Does focal length change perspective? {#ch6}
 

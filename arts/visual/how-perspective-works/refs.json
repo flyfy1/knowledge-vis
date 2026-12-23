@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.limit",
    "to": "lens",
    "anchor": "step2"
@@ -49,6 +54,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": "ch1"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "how-threejs-draws-a-scene",
    "links": [
