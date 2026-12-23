@@ -23,6 +23,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.limit",
+   "to": "how-to-read-financial-statements",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p1",
    "to": "where-money-comes-from",
    "anchor": "ch3"
@@ -176,6 +181,15 @@
     {
      "from": "ch8",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-financial-statements",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
     }
    ]
   },

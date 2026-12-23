@@ -1211,10 +1211,12 @@ Solow Model: Steady State, Convergence and the Limits of Capital
 Supply & demand equilibrium
 Tariff incidence
 How a tax is shared: only elasticities matter
+How the three financial statements link
 Vertical spreads and collars: trading upside for cost
 Wages and marginal product
 The Wheel (sell puts, take assignment, sell calls)
 The accelerator principle
+Accrual accounting: revenue is not cash
 Bond duration and convexity
 Carbon tax or cap and trade: prices against quantities
 Cash-secured put
@@ -1249,6 +1251,7 @@ One-step binomial: replication and risk-neutral probability
 Is bitcoin money? The unit-of-account test
 Calendar and diagonal spreads: betting on time and term structure
 Shiller's cyclically adjusted P/E (CAPE)
+The cash conversion cycle and self-funded growth
 Oligopoly: Cournot, Bertrand and the HHI
 Covered call and short put: the same payoff
 CPI Weights, Owners' Equivalent Rent & Hedonic Adjustment
@@ -1281,6 +1284,7 @@ Currency crises and speculative attacks
 Deductible menus and screening
 Choosing a strike by delta
 Demographics and Growth: After the Working-Age Peak
+DuPont analysis: the three parts of ROE
 The equity risk premium
 ETF creation–redemption and the arbitrage band
 Free entry, sunk costs and contestable markets
@@ -1331,6 +1335,7 @@ Rebalancing and the diversification return
 Reserves, the corridor and the floor system
 The retirement-age lever
 Rho: how rates and dividends move option prices
+Share buybacks, dilution and EPS
 Signalling: diplomas, warranties, reputation and costly proof
 Depegs and runs: reserves, liquidity and the algorithmic spiral
 The volatility term structure and the roll of VIX futures
@@ -1343,6 +1348,7 @@ Carbon leakage and border carbon adjustment
 CBDC design: the e-CNY and the digital euro
 The credit cycle and the Minsky moment
 The disposition effect and overtrading
+Earnings quality and common accounting tricks
 The emergency fund as self-insurance
 Matching exposure before comparing: one contract against all-in
 Factor models and alpha
@@ -1370,6 +1376,7 @@ Credit rationing: why banks refuse rather than raise rates
 Credit spread: default probability × loss given default
 Efficient markets and excess volatility
 The electricity-market frontier (December 2026)
+The frontier of financial reporting (2026)
 The Greeks and delta hedging
 The housing frontier (December 2026)
 Decomposing the 2021–2026 inflations

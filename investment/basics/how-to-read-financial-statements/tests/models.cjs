@@ -155,7 +155,7 @@ function sweep(name, gen) {
   const used = [...app.matchAll(/t\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => k.includes('.') && !k.endsWith('.'));
   is('every literal key app.js uses exists', [...new Set(used)].filter(k => Z[k] == null).join(), '');
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k} exists`, Z[pre + '.' + k] != null);
-  ok('page.json has no status while a draft', PJ.layout === 'essay' && PJ.status == null);
+  ok('registered as live', PJ.layout === 'essay' && PJ.status === 'live');
   const raw = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   ok('at most 6 concepts plus the frontier', REG.concepts.length <= 7);

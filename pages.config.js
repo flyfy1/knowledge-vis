@@ -334,6 +334,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-a-neural-network-is",
   "from-truth-tables-to-an-alu",
   "how-the-immune-system-decides",
+  "how-to-read-financial-statements",
   "scarcity-moves"
 ];
 
@@ -2790,6 +2791,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "how-to-read-financial-statements",
+    title: { zh: "三张财务报表是怎么连在一起的", en: "How to Read Financial Statements" },
+    desc: { zh: "利润表、资产负债表、现金流量表分别怎么看，三张表怎样连在一起，为什么一家赚钱的公司账上会没钱。用一家虚构小公司的十笔交易讲清楚。", en: "How to read an income statement, balance sheet and cash flow statement, how the three connect, and why a profitable company can run out of cash." },
+    tags: [{ zh: "财务报表", en: "Financial Statements" }, { zh: "会计", en: "Accounting" }, { zh: "现金流", en: "Cash Flow" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/how-to-read-financial-statements/", created: "2026-12-23"
   },
   {
     slug: "index-or-active",

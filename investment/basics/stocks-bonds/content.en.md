@@ -155,7 +155,7 @@ s5step: "Step 5 · "
 s5k: Summary
 :::
 
-<b>This step answers: when you meet a stock or a bond, which three questions come first?</b> Ask: did you buy ownership or a claim as a lender? Where do you stand when things go wrong? Where does the return come from? Stock: ownership, paid last, from dividends and price rises. Bond: a lender claim, paid first, from coupons and principal repayment. A price rise itself creates no value; it is only a thermometer for buy and sell willingness. {#s5e .explain}
+<b>This step answers: when you meet a stock or a bond, which three questions come first?</b> Ask: did you buy ownership or a claim as a lender? Where do you stand when things go wrong? Where does the return come from? Stock: ownership, paid last, from dividends and price rises. Bond: a lender claim, paid first, from coupons and principal repayment. A price rise itself creates no value; it is only a thermometer for buy and sell willingness. What is left for shareholders once the debts are counted is on the company’s balance sheet; see [[how-to-read-financial-statements#ch2|How to Read Financial Statements, chapter 2]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Stocks against bonds: identity, repayment order, source of return

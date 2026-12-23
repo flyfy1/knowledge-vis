@@ -1168,6 +1168,14 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-to-read-financial-statements (2026-12-23, investment/basics).
+const FS = 'investment/basics/how-to-read-financial-statements/';
+chapters.push(
+  ['应计制', 'accrual accounting', FS + '#ch5'],
+  ['现金转换周期', 'cash conversion cycle', FS + '#ch6'],
+  ['杜邦分析', 'DuPont analysis', FS + '#ch7'],
+  ['利润质量', 'earnings quality', FS + '#ch9'],
+);
 // how-the-immune-system-decides (2026-12-23, health/body).
 const IM = 'health/body/how-the-immune-system-decides/';
 chapters.push(

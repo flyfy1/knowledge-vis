@@ -5064,6 +5064,21 @@
       "path": "health/body/how-the-immune-system-decides/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-to-read-financial-statements": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-to-read-financial-statements-20261223",
+      "kind": "original",
+      "sourceRevision": "167ab6165d6087bc082c6711b29bbfc870ae1a7a",
+      "previousSourceRevision": "167ab6165d6087bc082c6711b29bbfc870ae1a7a",
+      "scope": {
+        "zh": "整篇长文从零编写：一笔交易怎么同时记进三张表？；资产负债表怎么看？公司有什么，又欠谁的；利润表怎么看？这一年赚了多少；现金流量表怎么看？利润去了哪里；为什么收入不等于收款？；生意越做越大，为什么反而缺钱？；ROE 是什么？同样的 14%，来路可能完全不同；回购和股权激励：每股收益涨了，股东就赚了吗？；怎么判断利润的质量？；前沿：财务报表正在怎么变？；十分钟怎么读一份年报？",
+        "en": "Whole essay written from scratch: How are the three financial statements linked?; How do you read a balance sheet?; How do you read an income statement?; How do you read a cash flow statement?; What is accrual accounting, and why is revenue not cash?; Why do profitable, growing companies run out of cash?; What is a good ROE, and where does it come from?; Do share buybacks really make shareholders richer?; How can you tell if earnings are high quality?; What is changing in financial reporting?; How do you read an annual report in ten minutes?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 and 2026-12-23 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
+      "path": "investment/basics/how-to-read-financial-statements/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -28,13 +28,49 @@
    "anchor": "c9"
   }
  ],
- "backlinks": [],
- "related": [
-  "stocks-bonds",
-  "why-banks-run",
-  "what-a-stock-is-worth",
-  "numbers-lie"
+ "backlinks": [
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "stocks-bonds",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-a-stock-is-worth",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    },
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch9"
+    }
+   ]
+  }
  ],
+ "related": [],
  "bindings": [
   "ch1.ni",
   "ch1.cash",

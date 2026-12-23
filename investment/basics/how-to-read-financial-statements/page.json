@@ -1,9 +1,21 @@
 {
   "slug": "how-to-read-financial-statements",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "investment",
+  "subtopic": "basics",
+  "stage": "university",
+  "status": "live",
+  "path": "investment/basics/how-to-read-financial-statements/",
+  "tags": [
+    { "zh": "财务报表", "en": "Financial Statements" },
+    { "zh": "会计", "en": "Accounting" },
+    { "zh": "现金流", "en": "Cash Flow" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261222",
+  "version": "20261223a",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "provenanceNote": {
     "zh": "由 Claude Code（Claude Opus 5.6）凭模型知识写成；2026-12-23 由另一个 Claude Code（Claude Opus 5.6）会话独立复核（重算模型数字、核对事实来源、对照中英文）。",

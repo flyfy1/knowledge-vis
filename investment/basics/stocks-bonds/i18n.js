@@ -75,7 +75,7 @@ const STR = {
     nav5: "5 总结",
     s5step: "第 5 步 · ",
     s5k: "总结",
-    s5e: "<b>这一步回答：以后看到“股”和“债”，先问哪三个问题？</b>问：买到的是所有权还是债权？出事时排第几？回报从哪里来？股票：所有权、最后拿钱、靠分红和价格涨；债券：债权、先拿钱、靠票息和还本。价格涨跌本身不创造价值，它只是买卖意愿的温度计。",
+    s5e: "<b>这一步回答：以后看到“股”和“债”，先问哪三个问题？</b>问：买到的是所有权还是债权？出事时排第几？回报从哪里来？股票：所有权、最后拿钱、靠分红和价格涨；债券：债权、先拿钱、靠票息和还本。价格涨跌本身不创造价值，它只是买卖意愿的温度计。一家公司还清债以后还剩多少归股东，写在它的资产负债表上，见<a href=\"../how-to-read-financial-statements/#ch2\">《三张财务报表是怎么连在一起的》第 2 章</a>。",
     s5cv: "股票与债券对照：身份、清偿顺序、回报来源",
     recapTitle: "回顾",
     recap1: "股票 = 所有权凭证：按份当主人，分红、涨跌都按份来；出事时最后拿钱。",
@@ -118,7 +118,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch1\">该文第 1 章</a>",
     "site.bl.3": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>：<a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">该文第 13 章</a>",
     "site.bl.4": "<a href=\"../../atlas/\">投资知识地图</a>：→ <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.5": "<a href=\"../what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../what-a-stock-is-worth/#ch1\">该文第 1 章</a>；<a href=\"../what-a-stock-is-worth/#ch12\">该文第 12 章</a>"
+    "site.bl.5": "<a href=\"../how-to-read-financial-statements/\">三张财务报表是怎么连在一起的</a>：→ <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.6": "<a href=\"../what-a-stock-is-worth/\">一只股票值多少钱</a>：<a href=\"../what-a-stock-is-worth/#ch1\">该文第 1 章</a>；<a href=\"../what-a-stock-is-worth/#ch12\">该文第 12 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -194,7 +195,7 @@ const STR = {
     nav5: "5 Summary",
     s5step: "Step 5 · ",
     s5k: "Summary",
-    s5e: "<b>This step answers: when you meet a stock or a bond, which three questions come first?</b> Ask: did you buy ownership or a claim as a lender? Where do you stand when things go wrong? Where does the return come from? Stock: ownership, paid last, from dividends and price rises. Bond: a lender claim, paid first, from coupons and principal repayment. A price rise itself creates no value; it is only a thermometer for buy and sell willingness.",
+    s5e: "<b>This step answers: when you meet a stock or a bond, which three questions come first?</b> Ask: did you buy ownership or a claim as a lender? Where do you stand when things go wrong? Where does the return come from? Stock: ownership, paid last, from dividends and price rises. Bond: a lender claim, paid first, from coupons and principal repayment. A price rise itself creates no value; it is only a thermometer for buy and sell willingness. What is left for shareholders once the debts are counted is on the company’s balance sheet; see <a href=\"../how-to-read-financial-statements/#ch2\">How to Read Financial Statements, chapter 2</a>.",
     s5cv: "Stocks against bonds: identity, repayment order, source of return",
     recapTitle: "Recap",
     recap1: "Stock = an ownership certificate: you own by part, dividends and price moves follow your parts, and you are paid last when things go wrong.",
@@ -237,7 +238,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch1\">its chapter 1</a>",
     "site.bl.3": "<a href=\"../../../economics/money/why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>: <a href=\"../../../economics/money/why-one-rate-moves-everything/#ch13\">its chapter 13</a>",
     "site.bl.4": "<a href=\"../../atlas/\">Investment Atlas</a>: → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.5": "<a href=\"../what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../what-a-stock-is-worth/#ch1\">its chapter 1</a>; <a href=\"../what-a-stock-is-worth/#ch12\">its chapter 12</a>"
+    "site.bl.5": "<a href=\"../how-to-read-financial-statements/\">How to Read Financial Statements</a>: → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.6": "<a href=\"../what-a-stock-is-worth/\">What a Stock Is Worth</a>: <a href=\"../what-a-stock-is-worth/#ch1\">its chapter 1</a>; <a href=\"../what-a-stock-is-worth/#ch12\">its chapter 12</a>"
   }
 };
 

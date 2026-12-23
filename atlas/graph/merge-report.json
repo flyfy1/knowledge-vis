@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1494,
-    "edges": 2642,
+    "nodes": 1501,
+    "edges": 2651,
     "trails": 14,
     "questions": 124,
-    "fragments": 316
+    "fragments": 317
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6923,6 +6923,113 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "three-statement-articulation",
+      "page": "stocks-bonds",
+      "taughtBy": [
+        "stocks-bonds"
+      ]
+    },
+    {
+      "concept": "three-statement-articulation",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "accrual-accounting",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cash-conversion-cycle",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "dupont-roe",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "share-buybacks-eps",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "earnings-quality",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "financial-reporting-frontier",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
       ]
     },
     {
@@ -16436,10 +16543,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3325552,
+  "sizeBytes": 3337933,
   "questionsBytes": 173006,
-  "combinedBytes": 3498558,
-  "indexBytes": 60070,
+  "combinedBytes": 3510939,
+  "indexBytes": 60308,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 203587,
@@ -16454,7 +16561,7 @@
     "systems.edges": 117189,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 184878,
+    "measurement.edges": 185380,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
@@ -16468,19 +16575,19 @@
     "computing.nodes": 500055,
     "computing.edges": 461881,
     "computing.questions": 2766,
-    "society.nodes": 296574,
-    "society.edges": 455856,
+    "society.nodes": 302462,
+    "society.edges": 460612,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 56392,
-    "titles.en": 66001
+    "titles.zh": 56643,
+    "titles.en": 66292
   },
   "titleBytes": {
-    "zh": 56392,
-    "en": 66001
+    "zh": 56643,
+    "en": 66292
   },
-  "upfrontBytes": 126071
+  "upfrontBytes": 126600
 }

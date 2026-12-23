@@ -97,3 +97,9 @@ Corrected, zh and en together:
 - Charts: a legend that wraps now pushes the plot down; at 320 px it lay on the profit line. The English ch8 axis label was clipped at 320 px and is shorter.
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer in a separate session. Scope: both editions read in full and compared; two or more numbers per lab re-derived in Python without models.js; facts as in the table above; links and concept ids against site-registry.json; build, model test, browser test (1280, 390, 320, reduced motion), canvas sweep.
+
+## Status 2026-12-23 (registrar)
+
+Registered as investment/basics. All 9 proposed edges added (prerequisite, related, applies = foundation, connection, application). Back-links
+added on what-a-stock-is-worth (ch3, ch4), stocks-bonds (step 5), why-banks-run (ch2) and numbers-lie (c9). Not added: why-a-few-firms-win
+(no natural sentence).
