@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "natural-selection",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch6"
+  }
+ ],
  "backlinks": [
   {
    "from": "body-in-balance",
@@ -9,6 +15,19 @@
     {
      "from": "ch8",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    },
+    {
+     "from": "ch6",
+     "to": "step2"
     }
    ]
   },

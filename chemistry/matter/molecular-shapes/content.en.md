@@ -128,7 +128,7 @@ nav4: 4 Polarity
 ::: html step4-1
 :::
 
-This step answers: why is CO₂ non-polar but H₂O polar? Every bond has a **bond dipole** (an arrow pointing toward the more electronegative atom, with length equal to the electronegativity difference). The molecule's dipole is the **vector sum** of all bond dipoles (the lone pairs' contribution is ignored here): in a symmetric shape the arrows cancel to 0; in an asymmetric one they add up to a net dipole. Electronegativities are Pauling values (C 2.55, H 2.20, N 3.04, O 3.44, F 3.98, B 2.04, S 2.58, Xe 2.6). {#s4e .explain}
+This step answers: why is CO₂ non-polar but H₂O polar? Every bond has a **bond dipole** (an arrow pointing toward the more electronegative atom, with length equal to the [[periodic-trends#step0|electronegativity]] difference). The molecule's dipole is the **vector sum** of all bond dipoles (the lone pairs' contribution is ignored here): in a symmetric shape the arrows cancel to 0; in an asymmetric one they add up to a net dipole. Electronegativities are Pauling values (C 2.55, H 2.20, N 3.04, O 3.44, F 3.98, B 2.04, S 2.58, Xe 2.6). {#s4e .explain}
 
 ::: html step4-2
 s4o: Click CO₂, BF₃ and CH₄ (polar bonds, but the sum is 0) and then NH₃ and H₂O (a net dipole); rotate the view and see which way the resulting arrow (orange) points.

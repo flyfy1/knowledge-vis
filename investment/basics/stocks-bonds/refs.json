@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "stocks-bonds",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "how-to-read-financial-statements",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
   {
    "from": "where-money-comes-from",
@@ -32,6 +38,15 @@
   },
   {
    "from": "atlas-investment",
+   "links": [
+    {
+     "from": null,
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-financial-statements",
    "links": [
     {
      "from": null,

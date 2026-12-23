@@ -31,7 +31,7 @@ const STR = {
     nav2: "2 排列 nPr",
     s2step: "第 2 步 · ",
     s2k: "从 n 个里取 k 个排队",
-    s2e: "<b>这一步回答：只排其中 k 个时怎么数？</b>只填 k 个位置：第一个位置 n 种，第二个 n−1 种，……第 k 个 n−k+1 种，相乘得 nPr = n!/(n−k)!。方块里的数字就是每个位置可选的个数。右边的横条是 k 取不同值时 nPr 的对数大小，橙色是当前 k。",
+    s2e: "<b>这一步回答：只排其中 k 个时怎么数？</b>只填 k 个位置：第一个位置 n 种，第二个 n−1 种，……第 k 个 n−k+1 种，相乘得 nPr = n!/(n−k)!。方块里的数字就是每个位置可选的个数。右边的横条是 k 取不同值时 nPr 的对数大小，橙色是当前 k。“各步选法相乘”也解释了身体怎样用一百多段基因拼出上百万种抗体，见<a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">《免疫系统怎么分清敌我》第 3 章</a>。",
     s2cv: "k 个位置各自的选择数方块与它们的乘积",
     lblK: "取出个数 k",
     s3t: "只关心挑出哪几个、不管顺序，要除掉什么？",
@@ -97,7 +97,8 @@ const STR = {
     "site.crumb.cat": "概率与统计",
     "site.crumb.sub": "概率基础",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -129,7 +130,7 @@ const STR = {
     nav2: "2 Permutations",
     s2step: "Step 2 · ",
     s2k: "Pick k of n in order",
-    s2e: "<b>This step answers: how do you count when only k of the places are filled?</b> Fill just k places: n choices for the first, n−1 for the second, …, n−k+1 for the k-th; multiplying gives nPr = n!/(n−k)!. The numbers in the blocks are the choices available at each place. The horizontal bars show the logarithmic size of nPr for each k, with the current k in orange.",
+    s2e: "<b>This step answers: how do you count when only k of the places are filled?</b> Fill just k places: n choices for the first, n−1 for the second, …, n−k+1 for the k-th; multiplying gives nPr = n!/(n−k)!. The numbers in the blocks are the choices available at each place. The horizontal bars show the logarithmic size of nPr for each k, with the current k in orange. Multiplying the choices at each step also explains how the body makes more than a million kinds of antibody from a hundred-odd gene pieces; see <a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">How the Immune System Works: Telling Friend from Foe, chapter 3</a>.",
     s2cv: "Blocks showing the number of choices at each of k places and their product",
     lblK: "Number picked k",
     s3t: "If you only care which ones are picked and not the order, what do you divide out?",
@@ -195,7 +196,8 @@ const STR = {
     "site.crumb.cat": "Probability & Statistics",
     "site.crumb.sub": "Probability Basics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

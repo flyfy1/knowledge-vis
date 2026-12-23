@@ -133,8 +133,9 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.5": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Bayes Diagnostics · What a Positive Result Really Tells You",
@@ -265,8 +266,9 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.5": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

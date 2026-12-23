@@ -43,3 +43,9 @@ critical to total-reflection transition is visible as one parameter change.
 
 Step 4 now sequences one outgoing ray and its backward extension so the eye's shallower fish
 position follows directly from the ray path.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: 188 impressions, average position 15.5, no clicks. Searchers asked for the difference “in tabular form”, for examples, for the angle of reflection, and when the incident and reflected rays are perpendicular; the page now answers each.
+Title and description use the search terms (titleKey is docTitle). Step 0 opens with a definition and a comparison table; steps 5 (worked examples) and 6 (Q&A) are new. Missing spaces in the English text are fixed.
+Numbers recomputed: 40° gives 28.90°; Brewster 53.06° and 36.94°; 1.2/1.33 = 0.902; arcsin(1/1.5) = 41.81°; c/1.33 = 225,408 km/s; (0.33/2.33)² = 2.0%. Links in: what-colour-is#ch7.

@@ -373,6 +373,6 @@ window.ESSAY_COPY.en = {
   "site.rel.20": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.21": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
   "site.rel.22": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.23": "<a href=\"../../../variants/claude-code/poisson-process/\">The Poisson Process · The Pattern in Random Arrivals</a>",
+  "site.rel.23": "<a href=\"../../../variants/claude-code/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
   "site.rel.24": "<a href=\"../../../variants/claude-code/risk-pooling/\">Risk Pooling & Insurance · Ten Thousand People Each Chip In</a>"
 };

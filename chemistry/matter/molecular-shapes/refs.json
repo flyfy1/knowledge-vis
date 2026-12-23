@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "molecular-shapes",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "periodic-trends",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "isomers",
@@ -15,6 +21,10 @@
   {
    "from": "periodic-trends",
    "links": [
+    {
+     "from": "step7",
+     "to": "step4"
+    },
     {
      "from": "step5",
      "to": "step4"

@@ -63,7 +63,7 @@ s2step: "Step 2 · "
 s2k: Pick k of n in order
 :::
 
-<b>This step answers: how do you count when only k of the places are filled?</b> Fill just k places: n choices for the first, n−1 for the second, …, n−k+1 for the k-th; multiplying gives nPr = n!/(n−k)!. The numbers in the blocks are the choices available at each place. The horizontal bars show the logarithmic size of nPr for each k, with the current k in orange. {#s2e .explain}
+<b>This step answers: how do you count when only k of the places are filled?</b> Fill just k places: n choices for the first, n−1 for the second, …, n−k+1 for the k-th; multiplying gives nPr = n!/(n−k)!. The numbers in the blocks are the choices available at each place. The horizontal bars show the logarithmic size of nPr for each k, with the current k in orange. Multiplying the choices at each step also explains how the body makes more than a million kinds of antibody from a hundred-odd gene pieces; see [[how-the-immune-system-decides#ch3|How the Immune System Works: Telling Friend from Foe, chapter 3]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Blocks showing the number of choices at each of k places and their product

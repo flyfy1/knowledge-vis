@@ -1,13 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "counting-permutations",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "which-way-reactions-go",
    "links": [
     {
      "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step3"
     }
    ]

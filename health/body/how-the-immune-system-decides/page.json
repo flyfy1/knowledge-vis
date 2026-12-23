@@ -1,0 +1,31 @@
+{
+  "slug": "how-the-immune-system-decides",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/how-the-immune-system-decides/",
+  "tags": [
+    { "zh": "免疫学", "en": "Immunology" },
+    { "zh": "过敏与自身免疫", "en": "Allergy & Autoimmunity" },
+    { "zh": "健康", "en": "Health" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（Claude Opus 5.6）凭模型知识写成；2026-12-23 由另一个 Claude Code 会话（Claude Opus 5.6）复核模型、双语文字和主要事实，第 7 章参数值未能证实，未经医学专家审阅。",
+    "en": "Written by Claude Code (Claude Opus 5.6) from model knowledge; models, both languages and main facts reviewed on 2026-12-23 by a separate Claude Code session (Claude Opus 5.6). Chapter 7 parameter values not confirmed; no review by a medical expert."
+  },
+  "dynamicKeys": {
+    "u": ["day", "days", "x", "inv"],
+    "ch3.say": ["under", "over"],
+    "ch4.say": ["shy", "mid", "sticky"],
+    "ch5.say": ["early", "fight", "done"],
+    "ch6.say": ["up", "flat", "down"],
+    "ch7.say": ["win", "hold", "late", "weak", "none"]
+  }
+}

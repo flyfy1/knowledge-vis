@@ -3,11 +3,12 @@ lang: en
 ---
 
 ::: strings
+docTitle: "Periodic Trends: Atomic Radius, Ionization, Electronegativity"
 pageTitle: Periodic Trends · Gradients Across the Periodic Table
 tagline: Colour atomic radius, ionisation energy and electronegativity onto the table: they change in regular gradients along periods and groups, explained by nuclear charge and the number of shells, with a few exceptions.
 :::
 
-## Paint a property onto the periodic table: the colours change in order {#step0 h2=s0t pre=1}
+## What are periodic trends? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Heat map
@@ -15,6 +16,33 @@ nav0: 0 Heat map
 
 ::: html step0-1
 :::
+
+**Periodic trends** are the regular ways in which the properties of elements change across the periodic table. From left to right along a period, atoms get smaller, while ionisation energy (also spelled ionization energy) and electronegativity rise. From top to bottom of a group, atoms get larger, while ionisation energy and electronegativity fall. Two things drive this: how strongly the nucleus pulls on the outer electrons, and how many electron shells the atom has. {#s0a .explain}
+
+::: html step0-3
+foH1: "Property"
+foH2: "Left to right along a period"
+foH3: "Top to bottom down a group"
+fo1: "Atomic radius"
+fo1a: "Gets smaller<br>Li 128 → F 57 pm"
+fo1b: "Gets larger<br>Li 128 → K 203 pm"
+fo2: "First ionisation energy"
+fo2a: "Rises, with small dips<br>Li 520 → Ne 2081 kJ/mol"
+fo2b: "Falls<br>Li 520 → K 419 kJ/mol"
+fo3: "Electronega&shy;tivity"
+fo3a: "Rises<br>Li 0.98 → F 3.98"
+fo3b: "Falls<br>F 3.98 → Br 2.96"
+fo4: "Metallic character"
+fo4a: "Gets weaker"
+fo4b: "Gets stronger"
+fo5: "Electron shells"
+fo5a: "Same number"
+fo5b: "One more each period"
+:::
+
+These are general rules for the main-group elements. Step 1 shows the small dips, and step 7 lists the main exceptions. {#s0b .explain}
+
+Paint a property onto the periodic table {#s0h .sub tag=h3 i18n=text}
 
 This step answers: are element properties on the periodic table patternless? Below are the main-group elements of the first four periods (groups 1–2 and 13–18; transition metals are left out). Brighter means a larger value. Three properties: **atomic radius** r (covalent radius, how "big" the atom is, in pm = 10⁻¹² m); **first ionisation energy** IE₁ (the energy needed to remove one outermost electron from a gas-phase atom; larger means harder to lose an electron; kJ/mol); **electronegativity** χ (Pauling scale, an atom's ability to pull electrons in a bond, unitless; noble gases do not bond, so no value is given and they show grey). Click an element or drag the slider to read the numbers. {#s0e .explain}
 
@@ -66,10 +94,10 @@ nav1: 1 Along a period
 ::: html step1-1
 :::
 
-This step answers: how does the property change from left to right along a period? In the plot the horizontal axis is the element (ordered by group) and the vertical axis is the chosen property; the three lines are periods 2, 3 and 4 (the period picked by the slider is drawn thick). The overall trend: radius shrinks while ionisation energy and electronegativity grow. But ionisation energy has two small dips (such as Be→B and N→O), so it is not strictly monotonic; noble gases have no electronegativity. The readout counts changes between neighbouring elements in the selected period. {#s1e .explain}
+This step answers: how does the property change from left to right along a period? In the plot the horizontal axis is the element (ordered by group) and the vertical axis is the chosen property; the three lines are periods 2, 3 and 4 (the period picked by the slider is drawn thick). The overall trend: radius shrinks while ionisation energy and electronegativity grow. But ionisation energy dips twice in each of these periods (Be→B and N→O in period 2), so it is not strictly monotonic; noble gases have no electronegativity. The readout counts changes between neighbouring elements in the selected period. {#s1e .explain}
 
 ::: html step1-2
-s1o: Choose IE₁ and switch the period from 2 to 3 and 4: each line rises overall but with small dips; find between which two elements the dips happen; then choose r and check that it falls almost everywhere, with a tail upturn only at the noble gas.
+s1o: Choose IE₁ and switch the period from 2 to 3 and 4: each line rises overall but with small dips; find between which two elements the dips happen; then choose r and check that it falls through periods 2 and 3 until a small upturn at the noble gas, while in period 4 it levels off near 120 pm from Ga onwards.
 lPer: Period to highlight
 :::
 
@@ -178,3 +206,63 @@ lk3: Electric fields: the electrostatic attraction between nuclear charge and el
 ::: strings
 qwhy: F and O sit toward the right of period 2 with large Zeff and small radius, while Li is at the far left of the same period with the largest radius (step 1). Na, Mg, Al are in one period and their radii go Na > Mg > Al; K, Na, Li are one group and the radius shrinks upward, so the order should be Li < Na < K.
 :::
+
+## Worked examples: rank, explain and calculate {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Examples
+:::
+
+STEP 6 {#s6k .step-kicker i18n=text}
+
+Put Na, Mg, Cl and K in order of atomic radius {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Na, Mg and Cl are in period 3, so the radius falls from left to right: Cl < Mg < Na."
+ex2: "K is directly below Na and has one more shell, so K is larger than Na."
+ex3: "The order is <b>Cl &lt; Mg &lt; Na &lt; K</b>. The data agree: 102, 141, 166 and 203 pm."
+:::
+
+Why is oxygen easier to ionise than nitrogen? {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "The trend says oxygen should need more energy, yet the values are N 1402 and O 1314 kJ/mol."
+ex5: "Nitrogen has three 2p electrons, one in each orbital. Oxygen has a fourth, which must share an orbital with another electron. The two repel each other, so one of them is easier to remove."
+ex6: "The dip from Be (900) to B (801) has another cause: boron’s outermost electron is in 2p, which lies higher in energy than the 2s electrons of beryllium."
+:::
+
+How strongly does the nucleus pull? Na against Cl {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex7: "By Slater’s rules, sodium (Z = 11) has screening S = 8 × 0.85 + 2 × 1 = 8.8, so Zeff = 11 − 8.8 = <b>2.2</b>."
+ex8: "Chlorine (Z = 17) has S = 6 × 0.35 + 8 × 0.85 + 2 × 1 = 10.9, so Zeff = 17 − 10.9 = <b>6.1</b>."
+ex9: "Both have three shells, but chlorine’s outer electrons feel almost three times the pull. That is why its radius is 102 pm against 166 pm."
+:::
+
+## Common questions about periodic trends {#step7 h2=s7t}
+
+::: strings
+nav7: 7 Q&A
+:::
+
+STEP 7 {#s7k .step-kicker i18n=text}
+
+Why do atoms get smaller when they gain electrons along a period? {#fq1 .sub tag=h3 i18n=text}
+
+Each step to the right adds one proton and one electron. The new electron joins the same outer shell and screens the others only weakly, so every outer electron feels a stronger pull and the shell shrinks. [[atomic-structure#step2|Atomic structure, step 2]] shows how the shells fill. {#fa1 .explain}
+
+Which elements are at the extremes? {#fq2 .sub tag=h3 i18n=text}
+
+Fluorine has the highest electronegativity, 3.98 on the Pauling scale. Helium has the highest first ionisation energy, 2372 kJ/mol. The largest atoms are at the bottom left of the full table: caesium is about 244 pm and francium about 260 pm. Among the 26 elements on this page, potassium is the largest. {#fa2 .explain}
+
+What are the main exceptions? {#fq3 .sub tag=h3 i18n=text}
+
+Ionisation energy dips after groups 2 and 15 in each period, as in the oxygen example. Gallium barely differs from aluminium, 122 against 121 pm, and has the higher electronegativity. Ten 3d electrons come before gallium and screen the nucleus poorly, which offsets the extra shell. {#fa3 .explain}
+
+Are ions larger or smaller than their atoms? {#fq4 .sub tag=h3 i18n=text}
+
+Positive ions are smaller and negative ions are larger. Sodium loses its whole outer shell when it becomes Na⁺. Chlorine gains one electron with no extra proton, so the electrons spread out in Cl⁻. As ionic radii, Na⁺ is about 102 pm and Cl⁻ about 181 pm. {#fa4 .explain}
+
+What are the trends good for? {#fq5 .sub tag=h3 i18n=text}
+
+They predict how atoms bond. A large electronegativity difference, such as 2.23 between Na and Cl, points to an ionic bond; 1.24 between H and O gives a polar one; 0.35 between C and H gives one that is almost non-polar. [[why-atoms-stick-together#ch4|How bonds go from covalent to ionic]] continues from here, and [[molecular-shapes#step4|molecular shapes, step 4]] shows when polar bonds make a polar molecule. {#fa5 .explain}

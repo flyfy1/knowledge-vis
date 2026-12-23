@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "binomial-normal",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "poisson-process",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "which-way-reactions-go",
@@ -98,6 +104,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step2"
     }
    ]
   },
