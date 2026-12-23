@@ -126,32 +126,34 @@ function draw0() {
 }
 
 /* ---------- step 1: drop by drop near the end ---------- */
-const s1 = { visited: new Uint8Array(200), auto: false };
+const s1 = { visited: new Uint8Array(200), auto: false, kind: 'strong' };
+const pK1 = () => (s1.kind === 'weak' ? M.ACETIC : 0);
 const idx1 = V => Math.round((V - 20) / M.DROP);
 for (let q = 0; q <= idx1(24); q++) s1.visited[q] = 1; // start with 20–24 mL already walked
 function draw1() {
   const V = num('v1'), i = idx1(V);
   $('v1v').textContent = V.toFixed(2);
+  $('k1s').setAttribute('aria-pressed', String(s1.kind === 'strong')); $('k1w').setAttribute('aria-pressed', String(s1.kind === 'weak'));
   const { ctx, W } = fitCanvas($('c1'));
   const A = plot(ctx, W, { top: 30, bottom: 190, xMin: 20, xMax: 30, yMin: 0, yMax: 14, yTicks: [0, 7, 14], xTicks: [20, 22, 24, 25, 26, 28, 30], xTicksNarrow: [20, 22, 24, 26, 28, 30], title: t('c1a') });
   vdash(ctx, A, M.VEQ);
   clipTo(ctx, A); ctx.strokeStyle = C.text; ctx.lineWidth = 2.2;
   for (let q = 0; q < 200; q++) if (s1.visited[q]) {
     const v = 20 + q * M.DROP; ctx.beginPath();
-    for (let k = 0; k <= 10; k++) { const u = v + M.DROP * k / 10, X = A.x(u), Y = A.y(M.pH('strong', 0, 0.1, u)); if (!k) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
+    for (let k = 0; k <= 10; k++) { const u = v + M.DROP * k / 10, X = A.x(u), Y = A.y(M.pH(s1.kind, pK1(), 0.1, u)); if (!k) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
     ctx.stroke();
   }
   ctx.restore();
-  dot(ctx, A.x(V), A.y(M.pH('strong', 0, 0.1, V)), C.cyan, 5.5);
+  dot(ctx, A.x(V), A.y(M.pH(s1.kind, pK1(), 0.1, V)), C.cyan, 5.5);
   const B = plot(ctx, W, { top: 236, bottom: 370, xMin: 20, xMax: 30, yMin: 0, yMax: 3.2, yTicks: [0, 1, 2, 3], xTicks: [20, 22, 24, 25, 26, 28, 30], xTicksNarrow: [20, 22, 24, 26, 28, 30], title: t('c1b') });
   vdash(ctx, B, M.VEQ);
   const bw = Math.max(1.2, (B.x(20 + M.DROP) - B.x(20)) * 0.7);
   for (let q = 0; q < 200; q++) if (s1.visited[q] || q === i) {
-    const v = 20 + q * M.DROP, d = M.dropJump('strong', 0, 0.1, v);
+    const v = 20 + q * M.DROP, d = M.dropJump(s1.kind, pK1(), 0.1, v);
     ctx.fillStyle = q === i ? C.cyan : C.orange; const X = B.x(v + M.DROP / 2), Y = B.y(Math.min(3.2, d));
     ctx.fillRect(X - bw / 2, Y, bw, B.y(0) - Y);
   }
-  const p0 = M.pH('strong', 0, 0.1, V), p1 = M.pH('strong', 0, 0.1, V + M.DROP), inv = M.inventory(0.1, V);
+  const p0 = M.pH(s1.kind, pK1(), 0.1, V), p1 = M.pH(s1.kind, pK1(), 0.1, V + M.DROP), inv = M.inventory(0.1, V);
   const total = s1.visited.reduce((s, v) => s + v, 0);
   const prog = s1.auto ? t('s1progress', { k: total }) : '';
   const base = { prog, v: V.toFixed(2), p0: p0.toFixed(2), p1: p1.toFixed(2), d: (p1 - p0).toFixed(2) };
@@ -238,11 +240,7 @@ function draw4() {
   $('r4').textContent = t('s4readout', { ...base, v: e.V.toFixed(3), dir: t(e.err < 0 ? 'dirEarly' : 'dirLate'), dv: Math.abs(e.err).toFixed(3), rel: signedPct(e.rel) }) + ' ' + t(inside ? 's4ok' : 's4bad', { a: j.a.toFixed(2), b: j.b.toFixed(2) });
 }
 
-function quizText(ok) {
-  const j = M.jump('weak', M.ACETIC, 0.1), pp = M.endPoint('weak', M.ACETIC, 0.1, M.indicator('pp')), btb = M.endPoint('weak', M.ACETIC, 0.1, M.indicator('btb'));
-  return ok ? t('correct', { a: j.a.toFixed(2), b: j.b.toFixed(2), m: M.midOf(M.indicator('pp')).toFixed(2), e: signedPct(pp.rel) })
-    : t('wrong', { pe: M.pH('weak', M.ACETIC, 0.1, 25).toFixed(2), a: j.a.toFixed(2), b: j.b.toFixed(2), d: Math.abs(btb.err).toFixed(2) });
-}
+function quizText(ok) { return t(ok ? 'correct' : 'wrong'); }
 
 /* ---------- unknown concentration (rebuilt from the original page by claude-opus-5-6, 2026-12-24) ---------- */
 const s9 = { seed: 1, read: false };
@@ -262,12 +260,19 @@ function drawUnknown() {
   ctx.fillStyle = 'rgb(' + [214, 226, 236].map((c, i) => Math.round(c + ([222, 40, 140][i] - c) * (p >= pp.lo ? 0.25 + 0.75 * f : 0))).join() + ')'; ctx.globalAlpha = p >= pp.lo ? 0.9 : 0.35;
   ctx.beginPath(); ctx.moveTo(cx - half(lv), lv); ctx.lineTo(cx - w, fb); ctx.lineTo(cx + w, fb); ctx.lineTo(cx + half(lv), lv); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
   ctx.beginPath(); ctx.moveTo(cx - nw, nt); ctx.lineTo(cx - nw, sh); ctx.lineTo(cx - w, fb); ctx.lineTo(cx + w, fb); ctx.lineTo(cx + nw, sh); ctx.lineTo(cx + nw, nt); ctx.stroke(); ctx.restore();
+  // the curve measured so far; the rest appears after the reading
+  { const { ctx: x2, W: W2, H: H2 } = fitCanvas($('c9b'));
+    const A = plot(x2, W2, { top: 30, bottom: H2 - 28, xMin: 0, xMax: 50, yMin: 0, yMax: 14, yTicks: [0, 7, 14], xTicks: [0, 10, 20, 30, 40, 50], title: t('c9b') });
+    x2.save(); x2.strokeStyle = C.pink; x2.setLineDash([5, 4]); x2.lineWidth = 1.4; x2.beginPath(); x2.moveTo(A.x(0), A.y(pp.lo)); x2.lineTo(A.x(50), A.y(pp.lo)); x2.stroke(); x2.restore();
+    clipTo(x2, A); const part = (a, b, col, lw) => { x2.strokeStyle = col; x2.lineWidth = lw; x2.beginPath(); const N = Math.max(2, Math.ceil((b - a) / 0.02)); for (let i = 0; i <= N; i++) { const u = a + (b - a) * i / N, X = A.x(u), Y = A.y(M.pHUnknown(ca, u)); i ? x2.lineTo(X, Y) : x2.moveTo(X, Y); } x2.stroke(); };
+    if (s9.read) part(V, 50, C.ghost, 1.4); if (V > 0) part(0, V, C.text, 2.2); x2.restore();
+    dot(x2, A.x(V), A.y(p), C.cyan, 5.5); }
   if (s9.read) {
     const c = 0.1 * V / M.VA, e = (c - ca) / ca;
     $('r9').textContent = t('r9done', { v: V.toFixed(2), c: c.toFixed(4), ct: ca.toFixed(4), err: signedPct(e), note: t(Math.abs(e) <= 0.01 ? 'n9good' : 'n9bad') }); return;
   }
   const faint = V - M.unknownEnd(ca) < 0.1;
-  $('r9').textContent = t('r9', { v: V.toFixed(2), col: t(p < pp.lo ? 'colNone' : faint ? 'colFaint' : 'colPink'), note: t(p < pp.lo ? 'n9go' : faint ? 'n9near' : 'n9over') });
+  $('r9').textContent = t('r9', { v: V.toFixed(2), p: p.toFixed(2), col: t(p < pp.lo ? 'colNone' : faint ? 'colFaint' : 'colPink'), note: t(p < pp.lo ? 'n9go' : faint ? 'n9near' : 'n9over') });
 }
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawUnknown(); }
 
@@ -281,6 +286,7 @@ function setup() {
     animate('s0', 7000, p => { const V = Math.round(p * 500) / 10; $('v0').value = V; mark0(V); draw0(); }, () => { s0.auto = false; draw0(); });
   });
 
+  $('k1s').addEventListener('click', () => { s1.kind = 'strong'; draw1(); }); $('k1w').addEventListener('click', () => { s1.kind = 'weak'; draw1(); });
   $('v1').addEventListener('input', () => { stopAnim('s1'); s1.auto = false; s1.visited[idx1(num('v1'))] = 1; draw1(); });
   $('clear1').addEventListener('click', () => { stopAnim('s1'); s1.auto = false; s1.visited.fill(0); s1.visited[idx1(num('v1'))] = 1; draw1(); });
   $('walk1').addEventListener('click', () => {
@@ -299,11 +305,13 @@ function setup() {
   M.INDICATORS.forEach(d => $('i4_' + d.id).addEventListener('click', () => { s4.ind = d.id; draw4(); }));
 
   $('v9').addEventListener('input', () => { s9.read = false; drawUnknown(); }); $('b9read').addEventListener('click', () => { s9.read = true; drawUnknown(); });
+  const add9 = d => { s9.read = false; $('v9').value = Math.min(50, Math.round((num('v9') + d) * 100) / 100).toFixed(2); drawUnknown(); };
+  $('b9ml').addEventListener('click', () => add9(1)); $('b9drop').addEventListener('click', () => add9(M.DROP));
   $('b9new').addEventListener('click', () => { s9.seed++; s9.read = false; $('v9').value = 0; drawUnknown(); });
 
   $('checkQuiz').addEventListener('click', () => {
     const choice = document.querySelector('input[name="quiz"]:checked');
-    const ok = !!choice && choice.value === 'b';
+    const ok = !!choice && choice.value === 'a';
     $('quizFeedback').textContent = quizText(ok);
     $('quizFeedback').style.color = ok ? C.green : C.orange;
     $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
