@@ -11,9 +11,9 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1928 linked page pairs · 1163 covered by an atlas edge · 14 with no concept on one side · **751 to do**.
+1930 linked page pairs · 1164 covered by an atlas edge · 14 with no concept on one side · **752 to do**.
 
-## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `frozen-bubble#step2` → `reflection-refraction#step2`
 
@@ -547,7 +547,7 @@ anchor; a link to the page top has no anchor).
 
 - `negative-numbers#step5` → `division-remainder#step1`: ? → division-remainder
 
-## 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+## 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `pinhole-camera#step5` → `reflection-refraction#step0`
 
@@ -1372,6 +1372,10 @@ anchor; a link to the page top has no anchor).
 ## 颜色到底是什么 / What Colour Is → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 - `what-colour-is#ch1` → `why-notes-sound-good-together#ch1`: cone-response-trichromacy → harmonics-and-timbre
+
+## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+
+- `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
 

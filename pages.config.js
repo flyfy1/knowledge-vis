@@ -914,8 +914,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "reflection-refraction",
-    title: { zh: "光的反射与折射 · 拐弯的规矩", en: "Reflection & Refraction · How Light Bends" },
-    desc: { zh: "光撞上界面会拐弯，拐多少有规矩：反射角等于入射角、而且都从法线量起；进了水会偏向法线；从水里往外射、角度太陡还会全部反射回去；连鱼在水里的位置都是假的——眼睛看到的虚像比真身浅。", en: "Light bends at a boundary, and the bending follows rules: the angle of reflection equals the angle of incidence, and both are measured from the normal; entering water it bends toward the normal; leaving water too steeply, it reflects entirely back. Even a fish is not where it looks — the virtual image your eye sees sits shallower than the fish itself." },
+    title: { zh: "光的反射与折射：区别、定律和算例", en: "Reflection vs Refraction: Differences, Laws and Examples" },
+    desc: { zh: "反射是光弹回原来的介质，折射是光进入另一种介质时改变方向。本页用对照表讲清两者的区别，再用斯涅尔定律算例题，并在光路图上验证。", en: "Reflection sends light back; refraction bends it as it enters another material. Compare the two in a table, then work through examples with Snell’s law." },
     tags: [{ zh: "反射定律", en: "Law of Reflection" }, { zh: "折射与斯涅尔定律", en: "Snell's Law" }, { zh: "全反射", en: "Total Internal Reflection" }],
     category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/reflection-refraction/", created: "2026-10-20",
     editions: { "claude-code": "variants/claude-code/reflection-refraction/" }

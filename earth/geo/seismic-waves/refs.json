@@ -10,7 +10,7 @@
   {
    "from": "s2e",
    "to": "reflection-refraction",
-   "anchor": "step1"
+   "anchor": "step2"
   }
  ],
  "backlinks": [
@@ -37,6 +37,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "reflection-refraction",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
     }
    ]
   }

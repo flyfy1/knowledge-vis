@@ -5240,7 +5240,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 定积分与有符号累加 / Definite integral & signed accumulation | `math/calculus/integral/#step2` |
 
-### 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+### 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 `physics/optics/reflection-refraction/` · lesson
 

@@ -395,7 +395,7 @@
 <text x="282" y="262" font-size="14" text-anchor="end" data-i18n="dg.pigment.seen">看起来是橙色</text>
 <text x="330" y="292" font-size="14" text-anchor="end" class="m" data-i18n="dg.pigment.x">波长</text>
 <text x="30" y="292" font-size="14" class="m">400</text><text x="180" y="292" font-size="14" text-anchor="middle" class="m">550</text></svg><figcaption data-i18n-html="dg.pigment.cap">图 7　颜料的颜色是被拿走之后剩下的颜色。白光照在一种吸收蓝绿光的颜料上，吸收带里的光变成了分子的能量（最后变成热），其余的光被反射回来；剩下的光谱里红、橙、黄占多数，看起来是橙色。示意，不按比例。</figcaption></figure>
-    <p data-i18n-html="ch7.p2"><strong>结构色</strong>完全是另一回事。肥皂泡的膜本身是几乎无色透明的，可它闪着彩虹般的颜色。光照到膜上，一部分在前表面反射，一部分穿进去、在后表面反射再出来，两束光走过的路程差了两倍膜厚（再乘折射率）。路程差是半波长的奇数倍还是整数倍，决定两束光是加强还是抵消（见<a href="../../../physics/waves/interference/#step1">《波的干涉》第 1 步</a>）。还有一个细节：光从空气射向水时反射会翻转相位（相当于多走半个波长），从水射向空气时不会。所以一张极薄的膜，两束反射光正好抵消，看起来是黑的；泡泡快破的时候，顶部会出现一块黑斑。</p>
+    <p data-i18n-html="ch7.p2"><strong>结构色</strong>完全是另一回事。肥皂泡的膜本身是几乎无色透明的，可它闪着彩虹般的颜色。光照到膜上，一部分在前表面反射，一部分穿进去、在后表面反射再出来，两束光走过的路程差了两倍膜厚（再乘<a href="../../../physics/optics/reflection-refraction/#step2">折射率</a>）。路程差是半波长的奇数倍还是整数倍，决定两束光是加强还是抵消（见<a href="../../../physics/waves/interference/#step1">《波的干涉》第 1 步</a>）。还有一个细节：光从空气射向水时反射会翻转相位（相当于多走半个波长），从水射向空气时不会。所以一张极薄的膜，两束反射光正好抵消，看起来是黑的；泡泡快破的时候，顶部会出现一块黑斑。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab7">
     <h3 data-i18n="ch7.model.title">一张肥皂膜的颜色</h3>
@@ -466,10 +466,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>G. Wyszecki、W. S. Stiles，Color Science: Concepts and Methods, Quantitative Data and Formulae（第 2 版，Wiley，1982）：色度学、格拉斯曼定律、配色实验、麦克亚当椭圆。CIE 1931 2° 标准观察者配色函数和 Stockman、Sharpe（2000）2° 视锥基本函数，数值取自伦敦大学学院的色觉与视觉研究实验室数据库（CVRL，cvrl.org，2026 年 12 月 2 日下载）。C. Poynton，Digital Video and HD: Algorithms and Interfaces（第 2 版，Morgan Kaufmann，2012）：伽马、sRGB、亮度方程。IEC 61966-2-1:1999（sRGB）。ITU-R BT.2020。CIE 159:2004（CIECAM02 与 CAT02 矩阵）。C. S. McCamy，Correlated color temperature as an explicit function of chromaticity coordinates，Color Research & Application 17(2)，1992。R. Lafer-Sousa、K. L. Hermann、B. R. Conway，Striking individual differences in color perception uncovered by 'the dress' photograph，Current Biology 25(13)，R545–R546，2015。S. Kinoshita，Structural Colors in the Realm of Nature（World Scientific，2008）：薄膜干涉、多层膜、大闪蝶。L. T. Sharpe 等，Opsin genes, cone photopigments, color vision, and color blindness，载于 Color Vision: From Genes to Perception（Cambridge，1999）：红绿色觉缺陷各类型的比例（未逐条核对原文）。K. Mancuso 等，Gene therapy for red–green colour blindness in adult primates，Nature 461，784–787，2009（全文读自 PubMed Central）。P. Wallisch，Journal of Vision，2017（据维基百科，未读到原文）。J. Fong 等，Novel color via stimulation of individual photoreceptors at population scale，Science Advances 11(16)，eadu1052，2025。G. Jordan 等，The dimensionality of color vision in carriers of anomalous trichromacy，Journal of Vision，2010。L. Gómez-Robledo 等，Do EnChroma glasses improve color vision for colorblind subjects?，Optics Express 26(22)，2018（未读到全文）。维基百科：The dress；Olo (color)；Color blindness；Gene therapy for color blindness；EnChroma；Moungi Bawendi；sRGB color space；Rec. 2020；Quantum dot display；Tetrachromacy；CIE 1931 color space（2026 年 12 月 2 日读取）。</p><p><strong>模型。</strong>第 1 章：光谱在 380–730 纳米、每 5 纳米一个点上计算；三个数是光谱和 Stockman–Sharpe 视锥曲线的乘积之和，以每段一样多的白光为 100；“双胞胎”和三盏灯的强度是解一个 3×3 线性方程组得到的，三盏灯是 620、540、450 纳米、宽 6 纳米的高斯形窄带；男性红绿色觉缺陷取 L 型 2%、M 型 6%。第 2 章：CIE 1931 配色函数，两束单色光是宽 4 纳米的窄带；白点取等能白；主波长和补色波长按从白点出发的射线与光谱轨迹（380–700 纳米）的交点求得。第 3 章：三盏灯 610、545、465 纳米，宽 14 纳米，按三盏全开为白调过增益；三种墨的吸光度是峰值 1.6 的高斯带（青 625 纳米、品红 540 纳米、黄 445 纳米），透过率按比尔–朗伯定律相乘，照明为等能白。第 4 章：由原色和 D65 白点求 RGB→XYZ 矩阵；面积比按光谱轨迹的凸包计算，三角形先被凸包裁剪（Sutherland–Hodgman 算法）。第 5 章：sRGB 编码曲线（IEC 61966-2-1）与 CIE 1976 L*。第 6 章：黑体光谱按普朗克公式计算；冯·克里斯缩放在 CAT02 空间里进行，参考白为 6,504 K 黑体；猜的色温从 12,000 K 到 3,000 K 按倒数色温均匀变化，猜的亮度从 0.5 倍到 2.2 倍按对数均匀变化；“蓝、白、金、棕、黑、灰”按 CIELAB 的明度和色调划分，界线是为模型挑的。第 7 章：单层平膜，两侧空气，折射率 1.33，艾里公式对所有多次反射求和，两种偏振取平均。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261209a"></script>
-<script src="copy.zh.js?v=20261209a"></script>
-<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
-<script src="app.js?v=20261209a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>
