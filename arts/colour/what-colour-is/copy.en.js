@@ -320,7 +320,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
+  "site.rel.3": "<a href=\"../../../probability/basics/genetics-probability/\">Genetics & Probability · From Gametes to Phenotypes</a>",
   "site.rel.4": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>",
   "site.rel.6": "<a href=\"../../../math/linear-algebra/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>",

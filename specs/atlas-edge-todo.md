@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2151 linked page pairs · 1330 covered by an atlas edge · 14 with no concept on one side · **807 to do**.
+2153 linked page pairs · 1331 covered by an atlas edge · 14 with no concept on one side · **808 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -948,6 +948,10 @@ anchor; a link to the page top has no anchor).
 ## 间隔与植树 · 段数和点数差一 / Intervals & Fences · Gaps and Posts Differ by One → 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides
 
 - `intervals-fences#step5` → `equation-scale#step3`
+
+## 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
+
+- `inverse-proportion#step2` → `coordinate-plane#step4`: inverse-proportion → ?
 
 ## 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
 

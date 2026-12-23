@@ -7,6 +7,10 @@
    "from": "enzymes",
    "links": [
     {
+     "from": "step0",
+     "to": "step3"
+    },
+    {
      "from": "step5",
      "to": "step3"
     }

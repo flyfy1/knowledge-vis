@@ -317,5 +317,5 @@ window.ESSAY_COPY.en = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>",
   "site.rel.6": "<a href=\"../why-one-rate-moves-everything/\">Why One Central-Bank Rate Moves the Price of Everything</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>"
+  "site.rel.7": "<a href=\"../../../investment/rates/interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>"
 };

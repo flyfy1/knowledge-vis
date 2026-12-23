@@ -320,7 +320,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/genetics-probability/\">遗传与概率 · 从配子到表型</a>",
+  "site.rel.3": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>",
   "site.rel.4": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>",
   "site.rel.6": "<a href=\"../../../math/linear-algebra/linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>",

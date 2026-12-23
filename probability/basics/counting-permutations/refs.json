@@ -26,6 +26,15 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": null,
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],
