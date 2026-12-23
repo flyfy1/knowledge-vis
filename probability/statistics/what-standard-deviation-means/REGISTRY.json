@@ -1,0 +1,141 @@
+{
+  "slug": "what-standard-deviation-means",
+  "path": "probability/statistics/what-standard-deviation-means/",
+  "category": "probability",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "title": {
+    "zh": "标准差和方差的区别：数据散得有多开",
+    "en": "Standard Deviation vs Variance: What Spread Really Tells You"
+  },
+  "desc": {
+    "zh": "标准差是什么意思，怎么一步一步算出来，和方差有什么区别，为什么除以 n−1？可以输入自己的数，看每一步。还讲标准差和标准误、68–95–99.7 法则什么时候不成立。",
+    "en": "How to calculate standard deviation step by step, how it differs from variance, and why you divide by n − 1. Type in your own numbers and see every step."
+  },
+  "tags": [
+    { "zh": "标准差", "en": "Standard Deviation" },
+    { "zh": "方差", "en": "Variance" },
+    { "zh": "描述统计", "en": "Descriptive Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "calculate-standard-deviation",
+      "anchor": "#ch2",
+      "title": { "zh": "标准差怎么算：六步", "en": "How to calculate standard deviation" },
+      "desc": {
+        "zh": "求平均，求每个数离平均多远，平方，加起来，除以 n − 1 或 n，开平方。可以输入自己的数，看每一步。",
+        "en": "Find the mean, each distance from it, square, add up, divide by n − 1 or n, take the square root. Type in your own numbers and see each step."
+      },
+      "aliases": {
+        "zh": ["标准差怎么算", "标准差公式", "标准差计算器", "方差怎么算"],
+        "en": ["how to calculate standard deviation", "standard deviation formula", "standard deviation calculator", "how to find variance"]
+      },
+      "relatedPages": ["mean-median-mode", "how-a-cpu-does-math"]
+    },
+    {
+      "id": "bessel-correction",
+      "anchor": "#ch5",
+      "title": { "zh": "为什么除以 n−1：贝塞尔校正", "en": "Why divide by n − 1: Bessel's correction" },
+      "desc": {
+        "zh": "样本总是离它自己的平均数最近，除以 n 算出的方差平均下来只有真值的 (n−1)/n。除以 n−1 正好补回来。",
+        "en": "A sample sits closest to its own mean, so dividing by n gives on average only (n − 1)/n of the true variance. Dividing by n − 1 makes up for it."
+      },
+      "aliases": {
+        "zh": ["为什么除以n-1", "样本方差为什么除以n-1", "贝塞尔校正", "样本标准差和总体标准差的区别", "自由度 n-1", "STDEV.S 和 STDEV.P 的区别"],
+        "en": ["why n-1", "why divide by n-1", "Bessel's correction", "sample vs population standard deviation", "degrees of freedom n-1", "STDEV.S vs STDEV.P"]
+      },
+      "relatedPages": ["central-limit-theorem", "statistical-inference"]
+    },
+    {
+      "id": "empirical-rule-chebyshev",
+      "anchor": "#ch6",
+      "title": { "zh": "68–95–99.7 法则和切比雪夫不等式", "en": "The 68–95–99.7 rule and Chebyshev's inequality" },
+      "desc": {
+        "zh": "“95% 在两个标准差以内”只对钟形曲线成立。不知道形状时，只能保证 k 个标准差以内至少有 1 − 1/k²。",
+        "en": "“95% within two standard deviations” belongs to the bell curve. Without knowing the shape, all you can promise is at least 1 − 1/k² within k."
+      },
+      "aliases": {
+        "zh": ["68-95-99.7法则", "三西格玛法则", "3σ原则", "切比雪夫不等式", "经验法则 正态"],
+        "en": ["68-95-99.7 rule", "empirical rule", "three sigma rule", "Chebyshev's inequality", "how much data is within 2 standard deviations"]
+      },
+      "relatedPages": ["binomial-normal", "random-walks", "why-probability-fools-us"]
+    },
+    {
+      "id": "sd-vs-standard-error",
+      "anchor": "#ch8",
+      "title": { "zh": "标准差和标准误的区别", "en": "Standard deviation vs standard error" },
+      "desc": {
+        "zh": "标准差说一个个的对象有多不一样，标准误说平均数估得有多准。人数变多，只有标准误变小；两者都磨不掉系统误差。",
+        "en": "Standard deviation says how different individuals are; standard error says how well their average is known. More data shrinks only the second, and neither shows a systematic error."
+      },
+      "aliases": {
+        "zh": ["标准差和标准误的区别", "误差棒", "误差棒用标准差还是标准误", "SD 和 SEM"],
+        "en": ["standard deviation vs standard error", "SD vs SEM", "error bars", "error bars SD or SE"]
+      },
+      "relatedPages": ["statistical-inference", "central-limit-theorem", "how-science-decides", "hypothesis-testing"]
+    },
+    {
+      "id": "independent-errors-in-quadrature",
+      "anchor": "#ch9",
+      "title": { "zh": "两份误差合起来：互不相干时按平方相加", "en": "Combining two errors: squares add when they are unrelated" },
+      "desc": {
+        "zh": "互不相干的误差，3 和 4 合起来是 5。总往同一边偏就直接相加，总往相反方向偏就相减；同一份民调里两人差距的误差因此翻倍。",
+        "en": "Unrelated errors of 3 and 4 combine to 5. Errors that move together add in full and opposite ones cancel, which is why the lead in a poll has twice the margin."
+      },
+      "aliases": {
+        "zh": ["误差传递", "误差怎么合成", "标准差可以相加吗", "公差累积"],
+        "en": ["error propagation", "combining uncertainties", "can you add standard deviations", "tolerance stack-up", "root sum of squares"]
+      },
+      "relatedPages": ["random-walks", "regression-correlation", "risk-return"]
+    },
+    {
+      "id": "robust-spread-mad",
+      "anchor": "#ch10",
+      "title": { "zh": "异常值和稳健的散布量：MAD", "en": "Outliers and robust spread: the MAD" },
+      "desc": {
+        "zh": "一个离谱的数会把标准差拉大，再躲进去：十个数里，任何一个的 z 分数都超不过 2.85。用中位数量的 MAD 不会被拉走。",
+        "en": "An absurd value stretches the standard deviation and hides in it: among ten numbers no z-score can exceed 2.85. The MAD, measured from the median, does not stretch."
+      },
+      "aliases": {
+        "zh": ["异常值怎么判断", "离群值", "中位数绝对偏差", "稳健统计"],
+        "en": ["how to find outliers", "outlier detection", "median absolute deviation", "robust statistics", "modified z-score"]
+      },
+      "relatedPages": ["mean-median-mode", "numbers-lie"]
+    }
+  ],
+  "conceptMoves": [
+    {
+      "id": "variance",
+      "from": "central-limit-theorem#step3",
+      "to": "what-standard-deviation-means#ch4",
+      "coreJson": "Node variance in atlas/graph/core.json: set source to ../probability/statistics/what-standard-deviation-means/#ch4 and add an explicit lessons array, because build-atlas-data.cjs reads only #stepN from a source: [{\"slug\":\"what-standard-deviation-means\",\"step\":null,\"anchor\":\"ch4\",\"category\":\"probability\",\"stage\":\"senior\",\"primary\":true},{\"slug\":\"central-limit-theorem\",\"step\":3,\"category\":\"probability\",\"stage\":\"university\",\"primary\":false}], plus \"stage\":\"senior\" on the node.",
+      "keep": "Keep the id and its aliases (zh 标准差, 标准差是什么意思, 离散程度; en standard deviation, what does standard deviation mean, spread of data). central-limit-theorem stays attached as a second lesson of the node.",
+      "title": { "zh": "标准差和方差", "en": "Standard deviation and variance" },
+      "desc": {
+        "zh": "标准差说一组数典型地离平均数多远，单位和数据相同；方差是它的平方；来源互不相干时，方差可以相加，也可以拆分。",
+        "en": "Standard deviation says how far numbers typically lie from their mean, in the data's own units. Variance is its square, the one that adds, and splits, when the sources are unrelated."
+      },
+      "addAliases": {
+        "zh": ["标准差和方差的区别", "方差和标准差的区别", "变异系数"],
+        "en": ["variance vs standard deviation", "standard deviation vs variance", "coefficient of variation"]
+      },
+      "why": "Step 3 of central-limit-theorem is about the σ/√n law and uses variance without explaining it. This page defines it and compares it with standard deviation. probability-distribution#step2 keeps the variance of a random variable as a short lesson and links here."
+    }
+  ],
+  "proposedEdges": [
+    "calculate-standard-deviation>variance:foundation",
+    "calculate-standard-deviation>bessel-correction:foundation",
+    "variance>bessel-correction:foundation",
+    "variance>empirical-rule-chebyshev:foundation",
+    "binomial-normal>empirical-rule-chebyshev:foundation",
+    "variance>sd-vs-standard-error:foundation",
+    "sd-vs-standard-error>confidence-interval:foundation",
+    "variance>independent-errors-in-quadrature:foundation",
+    "independent-errors-in-quadrature>random-walk-sqrt-t:application",
+    "independent-errors-in-quadrature>mean-variance-efficient-frontier:application",
+    "empirical-rule-chebyshev>fat-tails-levy-stable:connection",
+    "mean-vs-median-long-tail>robust-spread-mad:connection",
+    "cancellation-summation>variance:connection"
+  ]
+}
