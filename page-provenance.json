@@ -45,15 +45,17 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
+      "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
+      "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "integral": {
       "developer": "Codex",

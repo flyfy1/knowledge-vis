@@ -401,7 +401,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Medical Imaging & Devices",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>",
+  "site.rel.2": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>",
   "site.rel.3": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/convolution/\">Convolution · One Interaction at a Time</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",

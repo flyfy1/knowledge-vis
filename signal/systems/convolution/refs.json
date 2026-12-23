@@ -53,6 +53,15 @@
    ]
   },
   {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step8",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "lti-systems",
    "links": [
     {

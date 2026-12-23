@@ -9,17 +9,17 @@
   <link rel="stylesheet" href="style.css?v=search-1">
   <link rel="stylesheet" href="galaxy/entry.css?v=1">
   <!-- Up-front index only; details/<region>.*.js load on demand (specs/atlas-search-index.md). data.js/questions.js are the complete graph for the galaxy and tools. -->
-  <script defer src="atlas-index.js?v=20261223-2b902434"></script>
+  <script defer src="atlas-index.js?v=20261223-2b9024342"></script>
   <!-- Concept titles in the reader's language only, ordered right after the index (format v4); the other language loads on demand. Hashes are written by scripts/build-atlas-data.cjs. Language precedence as app.js: ?lang=, then localStorage, then the browser. -->
   <script>(function(){var h=/*atlas-title-hashes*/{"zh":"0932e22abe","en":"9285307b7b"},l=null,p=null;try{p=new URLSearchParams(location.search).get('lang')}catch(e){}try{l=localStorage.getItem('knowledge-lang')}catch(e){}if(p==='zh'||p==='en')l=p;if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.write('<script defer src="details/titles.'+l+'.js?v='+h[l]+'"><\/script>')})();</script>
-  <script defer src="../search/concept-search.js?v=20261223-4afe29f3"></script>
+  <script defer src="../search/concept-search.js?v=20261223-4afe29f34"></script>
   <link rel="stylesheet" href="motion-bridge.css?v=work-1">
   <script defer src="motion-model.js?v=work-1"></script>
   <script defer src="motion-bridge.js?v=work-1"></script>
   <link rel="stylesheet" href="response-bridge.css?v=response-1">
   <script defer src="response-model.js?v=response-1"></script>
   <script defer src="response-bridge.js?v=response-1"></script>
-  <script defer src="app.js?v=20261223-e8a0e577"></script>
+  <script defer src="app.js?v=20261223-e8a0e5770"></script>
 <link rel="stylesheet" href="../page-provenance.css?v=a0991b31aabc">
 <link rel="stylesheet" href="../site-nav.css?v=sn-20261121a">
 </head>

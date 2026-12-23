@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>频率响应与滤波 · 按频率挑食的盒子</title>
-<link rel="stylesheet" href="style.css?v=signal-domain-20261026">
-<script src="i18n.js?v=20261209a"></script>
+<title>频率响应与滤波器：波特图、截止频率与算例</title>
+<link rel="stylesheet" href="style.css?v=20261223a">
+<script src="i18n.js?v=20261223a"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
   <link rel="stylesheet" href="../../../edition-compare.css">
@@ -21,11 +21,11 @@
     <h1 data-i18n="pageTitle">频率响应与滤波 · 挑食的盒子</h1>
     <p class="tagline" data-i18n="tagline">一个线性时不变的盒子，对正弦的回答永远是同频正弦——只被缩放、只被推迟。把「放行率」和「迟到量」随频率画出来，就是这个盒子的全部性格：频率响应。它既是系统的体检报告，也是滤波器的设计图。本页每条曲线都当场量、当场算给你看。</p>
 
-    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b">
+    <details class="page-provenance" data-developer="Codex" data-edition="codex-20261026" data-source-revision="88654398b17a6b4710849eac790c5da77d34a89c">
       <summary><span class="provenance-zh" lang="zh-CN">Codex 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Codex · Revised edition</span></summary>
       <p><span class="provenance-zh" lang="zh-CN">原页面的贡献保留；本版本的改进由 Codex 完成。</span><span class="provenance-en" lang="en">This edition includes Codex improvements and retains the original contributors’ work.</span></p>
       <p><span class="provenance-zh" lang="zh-CN">改进范围：共振、频率响应与稳态边界说明。</span><span class="provenance-en" lang="en">Scope: Resonance, frequency response and steady-state boundaries.</span></p>
-      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;70d9f2e1</a></p>
+      <p><span class="provenance-zh" lang="zh-CN">版本：</span><span class="provenance-en" lang="en">Edition: </span><code>codex-20261026</code> · <a href="https://github.com/flyfy1/knowledge-vis/commit/88654398b17a6b4710849eac790c5da77d34a89c"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span>&nbsp;88654398</a></p>
     </details>
 </div>
   <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
@@ -43,6 +43,8 @@
   <a href="#step4" class="nav-step" data-nav="4" data-i18n="nav4">4 相位毁波形</a>
   <a href="#step5" class="nav-step" data-nav="5" data-i18n="nav5">5 高通与带通</a>
   <a href="#step6" class="nav-step" data-nav="6" data-i18n="nav6">6 终章 · 设计台</a>
+  <a href="#step7" class="nav-step" data-nav="7" data-i18n="nav7">7 算例</a>
+  <a href="#step8" class="nav-step" data-nav="8" data-i18n="nav8">8 问答</a>
 </nav>
 
 <main>
@@ -51,8 +53,11 @@
 <section class="step" id="step0" data-step="0">
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s0k">第 0 步 · 钩子</p>
-    <h2 data-i18n="s0t">盒子在按频率挑食</h2>
-    <p class="explain" data-i18n-html="s0e">先看一个说不清原理的盒子。上图是一段波形：<strong>慢而干净的正弦</strong>，被一层<strong>快而细密的噪声</strong>糊住了。送进盒子之后再看输出——噪声大半消失，慢波几乎原样还在。盒子没见过这段波形，它凭什么知道哪部分该留、哪部分该扔？<a class="fourier-link" href="../../transforms/fourier/#step5">这些频率成分是谁拆出来的：傅里叶页的频谱步 →</a></p>
+    <h2 data-i18n="s0t">什么是频率响应？</h2>
+    <p class="explain" data-i18n-html="s0a"><strong>频率响应</strong>描述一个系统对每个频率的正弦波做了什么：把幅值缩放多少，即 |H(ω)|；在时间上推移多少，用相位 φ(ω) 表示。它适用于<strong>线性时不变（LTI）系统</strong>，这类系统对正弦的回答总是同频率的正弦。<strong>滤波器</strong>就是特意选定频率响应的系统：留下一些频率，拦下另一些。</p>
+    <table class="cmp"><thead><tr><th scope="col" data-i18n="ftH1">滤波器</th><th scope="col" data-i18n="ftH2">放行</th><th scope="col" data-i18n="ftH3">拦下</th><th scope="col" data-i18n="ftH4">在哪一步试</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="ft1">低通</th><td data-i18n-html="ft1a">慢变化</td><td data-i18n-html="ft1b">快变化，例如嘶嘶的噪声</td><td data-i18n-html="ft1c">第 1 步</td></tr><tr><th scope="row" data-i18n-html="ft2">高通</th><td data-i18n-html="ft2a">快变化</td><td data-i18n-html="ft2b">缓慢漂移和恒定偏移</td><td data-i18n-html="ft2c">第 5 步</td></tr><tr><th scope="row" data-i18n-html="ft3">带通</th><td data-i18n-html="ft3a">峰附近的一段频率</td><td data-i18n-html="ft3b">比这一段高得多或低得多的频率</td><td data-i18n-html="ft3c">第 5 步</td></tr><tr><th scope="row" data-i18n-html="ft4">移动平均</th><td data-i18n-html="ft4a">慢变化</td><td data-i18n-html="ft4b">零点频率完全拦下，其他快变化拦下一部分</td><td data-i18n-html="ft4c">第 3 步</td></tr></tbody></table>
+    <h3 class="sub" data-i18n="s0h">盒子在按频率挑食</h3>
+    <p class="explain" data-i18n-html="s0e">先看一个说不清原理的盒子。下图上半部分是一段波形：<strong>慢而干净的正弦</strong>，被一层<strong>快而细密的噪声</strong>糊住了。送进盒子之后再看输出——噪声大半消失，慢波几乎原样还在。盒子没见过这段波形，它凭什么知道哪部分该留、哪部分该扔？<a class="fourier-link" href="../../transforms/fourier/#step5">这些频率成分是谁拆出来的：傅里叶页的频谱步 →</a></p>
     <div class="stage"><canvas id="s0-wave" height="260" style="height:260px"></canvas></div>
     <p class="explain" data-i18n-html="s0e2">答案是它<strong>只按频率办案</strong>。下面逐档喂它纯正弦：频率拉高，输出一档比一档矮。每个频率都量一次，把「输出幅值 ÷ 输入幅值」记成一个点——扫完这一排点，盒子的食谱就显形了。</p>
     <div class="controls">
@@ -94,7 +99,7 @@
     </div>
     <p class="readout" id="s1-readout"></p>
     <div class="stage"><canvas id="s1-mag" height="250" style="height:250px"></canvas></div>
-    <p class="hint" data-i18n-html="s1hint">特别看一眼 ω = ωc = 1：|H| 恰好是 1/√2 ≈ 0.707，φ 恰好是 −45°——这个频率叫<strong>截止频率</strong>，下一页整张波特图都围着它转。还有一个口径要说清：所谓「实测」，测的是<strong>稳态</strong>——刚接通那一小段暂态不算数，本页仿真先让电路跑过 6τ + 若干周期再量，评审复核时用的也是同一口径（方法写在实测牌下方）。</p>
+    <p class="hint" data-i18n-html="s1hint">特别看一眼 ω = ωc = 1：|H| 恰好是 1/√2 ≈ 0.707，φ 恰好是 −45°——这个频率叫<strong>截止频率</strong>，下一页整张波特图都围着它转。还有一个口径要说清：所谓「实测」，测的是<strong>稳态</strong>——刚接通那一小段暂态不算数，本页仿真先让电路跑过 6τ + 若干周期再量（方法写在实测牌下方）。</p>
   </div>
 </section>
 
@@ -122,7 +127,9 @@
         <button class="btn" id="s2-quiz-next" data-i18n="s2quizNext">换一题</button>
       </div>
     </div>
-    <p class="hint" data-i18n-html="s2hint">读波特图的诀窍：低频段是平的 0 dB，过 ωc 后贴着 −20 dB/dec 的斜坡走——所以只要知道 ωc 在哪，整条曲线徒手就能画个八九不离十。两级这样的电路理想级联，斜坡变成 −40 dB/dec（第 6 步会用到；说「理想」是因为真实无源级联有负载效应，级间要加缓冲）。</p>
+    <h3 class="sub" data-i18n="s2h">一阶低通值得记住的几个值</h3>
+    <table class="cmp"><thead><tr><th scope="col" data-i18n="btH1">ω / ωc</th><th scope="col" data-i18n="btH2">|H|</th><th scope="col" data-i18n="btH3">分贝</th><th scope="col" data-i18n="btH4">相位 φ</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="bt1">0.1</th><td data-i18n-html="bt1a">0.995</td><td data-i18n-html="bt1b">−0.04 dB</td><td data-i18n-html="bt1c">−5.7°</td></tr><tr><th scope="row" data-i18n-html="bt2">0.5</th><td data-i18n-html="bt2a">0.894</td><td data-i18n-html="bt2b">−0.97 dB</td><td data-i18n-html="bt2c">−26.6°</td></tr><tr><th scope="row" data-i18n-html="bt3">1</th><td data-i18n-html="bt3a">0.707</td><td data-i18n-html="bt3b">−3.01 dB</td><td data-i18n-html="bt3c">−45.0°</td></tr><tr><th scope="row" data-i18n-html="bt4">2</th><td data-i18n-html="bt4a">0.447</td><td data-i18n-html="bt4b">−6.99 dB</td><td data-i18n-html="bt4c">−63.4°</td></tr><tr><th scope="row" data-i18n-html="bt5">10</th><td data-i18n-html="bt5a">0.100</td><td data-i18n-html="bt5b">−20.04 dB</td><td data-i18n-html="bt5c">−84.3°</td></tr></tbody></table>
+    <p class="hint" data-i18n-html="s2hint">读波特图的诀窍：低频段是平的 0 dB，过 ωc 后贴着 −20 dB/dec 的斜坡走——所以只要知道 ωc 在哪，用两条直线就能画出整条曲线的草图，误差最多约 3 dB，出现在 ωc 处。两级这样的电路理想级联，斜坡变成 −40 dB/dec（第 6 步会用到；说「理想」是因为真实无源级联有负载效应，级间要加缓冲）。</p>
   </div>
 </section>
 
@@ -156,7 +163,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s4k">第 4 步 · 相位</p>
     <h2 data-i18n="s4t">相位也是性格：波形会被迟到毁掉</h2>
-    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾——因为不同频率分量迟到的量不一样，排好的队形被拆散了。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，正是队形散掉的原因。</p>
+    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。</p>
     <div class="controls">
       <label><span><span data-i18n="s4sigLab">测试信号</span></span>
         <span class="btn-row" style="margin:0">
@@ -169,7 +176,7 @@
     <div class="stage"><canvas id="s4-wave" height="270" style="height:270px"></canvas></div>
     <div class="stage"><canvas id="s4-phase" height="230" style="height:230px"></canvas></div>
     <p class="readout" id="s4-readout"></p>
-    <p class="hint" data-i18n-html="s4hint">只看 |H| 会得出两个错觉：延迟「什么都没改」（它改了时间本身），RC「只是变安静」（它把波形弄散了）。音频里相位失真让声音发闷，图像里等价的效应让边缘发虚——<strong>幅值决定每个频率还在不在，相位决定它们回来时还认不认得彼此</strong>。还一句口径：上方 RC 波形是从零状态先<strong>预积分 8 s</strong>、暂态基本过去后取出的 0–8 s 稳态段，不是上电瞬间从零爬起的暂态全过程——要比的是稳态下「保形 vs 变形」，先把开关刚合上那一段排除在外。</p>
+    <p class="hint" data-i18n-html="s4hint">只看 |H| 会得出两个错觉：延迟「什么都没改」（它改了时间本身），RC「只是变安静」（它把波形弄散了）。音频里，丢了高频会让声音发闷，迟到不一则可能把鼓点这类短促的起音抹开。<strong>幅值决定每个频率还在不在，相位决定它们回来时还认不认得彼此</strong>。还一句口径：上方 RC 波形是从零状态先<strong>预积分 8 s</strong>、暂态基本过去后取出的 0–8 s 稳态段，不是上电瞬间从零爬起的暂态全过程——要比的是稳态下「保形 vs 变形」，先把开关刚合上那一段排除在外。</p>
   </div>
 </section>
 
@@ -255,6 +262,40 @@
   </div>
 </section>
 
+<section class="step" id="step7" data-step="7">
+  <div class="step-inner">
+    <p class="step-kicker" data-i18n="s7k">第 7 步 · 算例</p>
+    <h2 data-i18n="s7t">频率响应怎么算？</h2>
+    <h3 class="sub" data-i18n="s7h1">例 1：R = 1.6 kΩ、C = 1 µF 的 RC 低通，输入 50 Hz、幅值 2 V 的正弦</h3>
+    <ol class="calc"><li data-i18n-html="ex1">时间常数：τ = RC = 1600 × 0.000001 = 0.0016 s</li><li data-i18n-html="ex2">截止频率：fc = 1/(2πRC) ≈ 99.5 Hz</li><li data-i18n-html="ex3">50 Hz 的放行率：|H| = 1/√(1 + (50/99.5)²) ≈ 0.893，所以 2 V 输出约为 1.79 V</li><li data-i18n-html="ex4">50 Hz 的相位：−atan(50/99.5) ≈ −26.7°，相当于迟到 (26.7/360) × 20 ms ≈ 1.5 ms</li></ol>
+    <h3 class="sub" data-i18n="s7h2">例 2：为什么一级 RC 过不了第 6 步的验收</h3>
+    <ol class="calc"><li data-i18n-html="ex5">50 Hz 最多损失 1 dB：fc 至少要 98.3 Hz</li><li data-i18n-html="ex6">500 Hz 至少损失 20 dB：fc 最多 50.3 Hz</li><li data-i18n-html="ex7">没有 fc 能同时满足。取 fc = 100 Hz 时，损失是 0.97 dB 和仅仅 14.15 dB</li></ol>
+    <h3 class="sub" data-i18n="s7h3">例 3：两级带缓冲的 RC</h3>
+    <ol class="calc"><li data-i18n-html="ex8">取 fc = 150 Hz，每一级在 50 Hz 损失 0.46 dB，在 500 Hz 损失 10.83 dB</li><li data-i18n-html="ex9">两级共损失 0.92 dB 和 21.66 dB，两项都达标。fc 在约 143.2 到 166.6 Hz 之间都可以</li></ol>
+    <h3 class="sub" data-i18n="s7h4">例 4：每秒 4000 个样本，8 点移动平均</h3>
+    <ol class="calc"><li data-i18n-html="ex10">零点在 4000/8 = 500 Hz 的整数倍，所以干扰被完全去掉</li><li data-i18n-html="ex11">50 Hz 处只损失 0.14 dB</li></ol>
+  </div>
+</section>
+
+<section class="step" id="step8" data-step="8">
+  <div class="step-inner">
+    <p class="step-kicker" data-i18n="s8k">第 8 步 · 常见问题与误解</p>
+    <h2 data-i18n="s8t">关于频率响应的常见问题</h2>
+    <h3 class="sub" data-i18n="q1">截止频率是什么意思？</h3>
+    <p class="explain" data-i18n-html="a1">它是输出幅值降到通带值的 1/√2 ≈ 0.707（即 −3 dB）的频率。功率和幅值的平方成正比，所以这时通过的功率是一半。它不是一堵墙：略高于它的频率仍会通过，只是更弱。</p>
+    <h3 class="sub" data-i18n="q2">一阶滤波器为什么每十倍频下降 20 dB？</h3>
+    <p class="explain" data-i18n-html="a2">频率远高于截止频率时，|H| ≈ ωc/ω。频率变成十倍，幅值就变成十分之一，而 20·log₁₀(1/10) = −20 dB。每多一级理想的一阶滤波器，就再多 20 dB。</p>
+    <h3 class="sub" data-i18n="q3">传递函数和频率响应有什么区别？</h3>
+    <p class="explain" data-i18n-html="a3">传递函数 H(s) 对复数 s 有定义。对稳定的系统，频率响应就是它在虚轴 s = jω 上的取值；<a href="../../transforms/laplace/#step2">拉普拉斯变换第 2 步</a>画出了这一刀。数字滤波器改用单位圆，见 <a href="../../transforms/z-transform/#step6">Z 变换第 6 步</a>。</p>
+    <h3 class="sub" data-i18n="q4">它和冲激响应是什么关系？</h3>
+    <p class="explain" data-i18n-html="a4">两者包含同样的信息：频率响应是冲激响应的傅里叶变换。<a href="../lti-systems/#step2">冲激与 LTI 第 2 步</a>说明为什么有冲激响应就够了，<a href="../convolution/#step6">卷积第 6 步</a>说明为什么滤波在频率上就是相乘。</p>
+    <h3 class="sub" data-i18n="q5">每个系统都有频率响应吗？</h3>
+    <p class="explain" data-i18n-html="a5">按这里的意思，不是。会削顶的放大器把一个正弦变成好几个频率，每个频率配一个数就描述不了它。系统必须是线性的，而且不随时间改变。</p>
+    <h3 class="sub" data-i18n="q6">共振也是频率响应吗？</h3>
+    <p class="explain" data-i18n-html="a6">是。阻尼小的秋千或弹簧在某个频率附近反应最强。<a href="../../../physics/waves/resonance/#step3">共振第 3 步</a>画出了弹簧振子的这条曲线。</p>
+  </div>
+</section>
+
 </main>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="step-inner">
@@ -264,7 +305,7 @@
       <li data-i18n-html="site.bl.2"><a href="../../../atlas/">知识地图 · 概念与联系</a>：→ <a href="#step5">本页第 5 步</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a>：<a href="../../../computing/systems/how-pcie-works/#ch8">该文第 8 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../engineering/structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../../engineering/structures/why-bridges-stand/#ch6">该文第 6 章</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step3">该课第 3 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../physics/waves/resonance/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../sampling/modulation/">调制与频移 · 把信号搬上高频运走</a>：<a href="../../sampling/modulation/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../sampling/modulation/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.8"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>
@@ -274,7 +315,7 @@
 
 <footer class="site-foot" data-i18n="foot">knowledge.integ.life · 频率响应与滤波 Frequency Response &amp; Filters —— 一步一交互系列</footer>
 
-<script src="app.js?v=signal-domain-20261026"></script>
+<script src="app.js?v=20261223a"></script>
 <script src="../../../lesson-shell.js?v=20261116"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>

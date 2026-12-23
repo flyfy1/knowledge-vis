@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "resonance",
- "refs": [],
+ "refs": [
+  {
+   "from": "s3e",
+   "to": "frequency-response",
+   "anchor": "step5"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-notes-sound-good-together",
@@ -43,6 +49,15 @@
     },
     {
      "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step8",
      "to": "step3"
     }
    ]

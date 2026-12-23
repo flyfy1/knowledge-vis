@@ -6,8 +6,8 @@
     "en": "Frequency Response & Filters · A Box That Eats by Frequency"
   },
   "desc": {
-    "zh": "LTI 系统对正弦只做两件事：按 |H(ω)| 缩放、按 φ(ω) 迟到。把这两条曲线量出来，你就既会读波特图，也会按指标亲手设计一个滤波器——零点、相位、带通、验收，全是真算。",
-    "en": "An LTI system does only two things to a sine: scale it by |H(ω)| and delay it by φ(ω). Measure those two curves and you can both read a Bode plot and design a filter to spec — zeros, phase, bandpass, and a bench verdict, all computed for real."
+    "zh": "频率响应说明系统对每个频率的正弦波放大多少、推迟多少。本页教你读波特图、找截止频率，用算例设计滤波器，并在图上亲手验证。",
+    "en": "Frequency response is how much a system scales and delays each frequency. Read a Bode plot, find the cutoff, work through RC examples and design a filter."
   },
   "tags": [
     {
@@ -31,7 +31,7 @@
   "created": "2026-10-16",
   "order": 610,
   "layout": "lesson",
-  "version": "20261209a",
+  "version": "20261223a",
   "legacyLayout": {
     "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
     "mainGaps": [
@@ -42,6 +42,8 @@
       "\n\n<!-- ============ 步骤 4：相位毁波形 ============ -->\n",
       "\n\n<!-- ============ 步骤 5：高通与带通 ============ -->\n",
       "\n\n<!-- ============ 步骤 6：终章设计台 ============ -->\n",
+      "\n\n",
+      "\n\n",
       "\n\n"
     ],
     "stepNav": {
@@ -111,5 +113,6 @@
       "foot"
     ],
     "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\">\n      <summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">原页面的贡献保留；本版本的改进由 {{developer}} 完成。</span><span class=\"provenance-en\" lang=\"en\">This edition includes {{developer}} improvements and retains the original contributors’ work.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">改进范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">版本：</span><span class=\"provenance-en\" lang=\"en\">Edition: </span><code>{{edition}}</code> · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span>&nbsp;{{short}}</a></p>\n    </details>"
-  }
+  },
+  "titleKey": "docTitle"
 }

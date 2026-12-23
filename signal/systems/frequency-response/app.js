@@ -363,7 +363,7 @@ function plotFrame(cv, cfg) {
   const legH = legRows.length ? legRows.length * 16 + 8 : 0;
   const labH = cfg.yLabel ? 15 : 0;
   const padL = cfg.padL != null ? cfg.padL : 46, padR = cfg.padR != null ? cfg.padR : 12;
-  const padT = (cfg.padT != null ? cfg.padT : 8) + legH + labH, padB = cfg.padB != null ? cfg.padB : 24;
+  const padT = (cfg.padT != null ? cfg.padT : 8) + legH + labH, padB = (cfg.padB != null ? cfg.padB : 24) + (cfg.xLabel ? 15 : 0);
   const R = { x: padL, y: padT, w: W - padL - padR, h: H - padT - padB };
   if (legRows.length) drawLegendRows(ctx, legRows, 10, 12);
   if (cfg.yLabel) putText(ctx, cfg.yLabel, padL, padT - labH + 11, { color: '#7d8ca3', font: '11px system-ui, sans-serif' });
@@ -383,7 +383,7 @@ function plotFrame(cv, cfg) {
     ctx.beginPath(); ctx.moveTo(X(v), R.y); ctx.lineTo(X(v), R.y + R.h); ctx.stroke();
     putText(ctx, lab, X(v), R.y + R.h + 15, { align: 'center', font: '10.5px system-ui, sans-serif', color: '#5f7089' });
   }
-  if (cfg.xLabel) putText(ctx, cfg.xLabel, R.x + R.w - 2, R.y + R.h + 15, { align: 'right', color: '#7d8ca3', font: '11px system-ui, sans-serif' });
+  if (cfg.xLabel) putText(ctx, cfg.xLabel, R.x + R.w - 2, R.y + R.h + 31, { align: 'right', color: '#7d8ca3', font: '11px system-ui, sans-serif' });
   return { ctx, R, X, Y, legH };
 }
 function clipTo(ctx, R, fn) {
@@ -500,7 +500,7 @@ function drawS1Circuit() {
   drawDot(ctx, x0, yT, '#e8edf4', 3); drawDot(ctx, x0, yB, '#e8edf4', 3);
   drawDot(ctx, xOut, yT, '#e8edf4', 3); drawDot(ctx, xOut, yB, '#e8edf4', 3);
   putText(ctx, 'x(t) = cos(ωt)', x0, yT - 14, { color: '#9aa7b8', font: '13px Georgia, serif' });
-  putText(ctx, 'R', (xR1 + xR2) / 2, yT - 18, { align: 'center', color: '#ffb454', font: 'italic 14px Georgia, serif' });
+  putText(ctx, 'R', (xR1 + xR2) / 2, yT + 5, { align: 'center', color: '#ffb454', font: 'italic 14px Georgia, serif' });
   putText(ctx, 'C', xN + 24, 100, { color: '#6ee7ff', font: 'italic 14px Georgia, serif' });
   putText(ctx, 'y(t)', xOut, yT - 14, { align: 'right', color: '#e8edf4', font: '13px Georgia, serif' });
   putText(ctx, '+', xOut + 8, yT + 4, { color: '#e8edf4', font: '13px system-ui, sans-serif' });
@@ -984,7 +984,7 @@ function drawS6() {
     }
   });
   putText(ctx, t('cv6Spec1'), R.x + R.w - 4, Y(-1) - 5, { align: 'right', color: '#7ee2a8', font: '11px system-ui, sans-serif' });
-  putText(ctx, t('cv6Spec2'), R.x + R.w - 4, Y(-20) - 5, { align: 'right', color: '#ff7a93', font: '11px system-ui, sans-serif' });
+  putText(ctx, t('cv6Spec2'), R.x + R.w - 4, Y(-20) + 13, { align: 'right', color: '#ff7a93', font: '11px system-ui, sans-serif' });
   drawDot(ctx, X(DESIGN_F1), Y(-designAtt(s6.tool, prm, DESIGN_F1)), '#7ee2a8', 4.6, true);
   drawDot(ctx, X(DESIGN_F2), Y(-designAtt(s6.tool, prm, DESIGN_F2)), '#ff7a93', 4.6, true);
 }

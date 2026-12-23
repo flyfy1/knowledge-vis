@@ -510,5 +510,5 @@ window.ESSAY_COPY.en = {
   "site.rel.10": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>",
   "site.rel.11": "<a href=\"../../../biology/cells/photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>",
   "site.rel.12": "<a href=\"../../matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.13": "<a href=\"../../../variants/claude-code/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
+  "site.rel.13": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
 };
