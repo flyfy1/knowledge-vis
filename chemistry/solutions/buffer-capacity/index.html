@@ -9,7 +9,7 @@
   <title>缓冲溶液：原理、pH 计算公式和算例</title>
   <link rel="stylesheet" href="style.css?v=20261223s">
   <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261223t"></script>
+<script src="i18n.js?v=20261223u"></script>
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
@@ -108,9 +108,9 @@
         <h3 class="sub" data-i18n="s5h2">选哪一对酸碱？看 pKa</h3>
         <p class="explain" data-i18n-html="s5r">缓冲对的有效范围大约是 <strong>pKa ± 1</strong>，也就是比值在 0.1 到 10 之间。目标 pH 要落在这个范围里，越靠近 pKa 越好。</p>
         <table class="cmp"><thead><tr><th scope="col" data-i18n="pbH1">缓冲对</th><th scope="col" data-i18n="pbH2">pKa（25 °C）</th><th scope="col" data-i18n="pbH3">有效范围</th></tr></thead><tbody><tr><th scope="row" data-i18n="pb1">醋酸 / 醋酸根</th><td>4.76</td><td>3.8 – 5.8</td></tr><tr><th scope="row" data-i18n="pb2">磷酸二氢根 / 磷酸氢根</th><td>7.21</td><td>6.2 – 8.2</td></tr><tr><th scope="row" data-i18n="pb3">铵根 / 氨</th><td>9.25</td><td>8.3 – 10.3</td></tr></tbody></table>
-        <p class="explain" data-i18n-html="s5p">例如用磷酸盐配 pH 7.40 的缓冲液：比值 = 10^(7.40 − 7.21) ≈ <strong>1.5</strong>，即 HPO₄²⁻ 约为 H₂PO₄⁻ 的 1.5 倍。这是理想稀溶液的结果；实际的磷酸盐缓冲液含盐较多，有效 pKa 更低，约 6.8，所以配好后要用 pH 计校准。</p>
+        <p class="explain" data-i18n-html="s5p">例如用磷酸盐配 pH 7.40 的缓冲液：比值 = 10^(7.40 − 7.21) ≈ <strong>1.5</strong>，即 HPO₄²⁻ 约为 H₂PO₄⁻ 的 1.5 倍。这是理想稀溶液的结果。溶液里的离子会压低有效 pKa：极稀时是 7.20，磷酸盐总浓度为 0.1 mol/L 时约为 6.8（<a class="xlink" href="https://www.chem.fsu.edu/chemlab/Mastering/PhosphateBuffers.htm" rel="noopener">佛罗里达州立大学的数据表</a>，由 Green 1933 年的测量算出）。按 6.8 算，同样的 pH 需要约 4 倍的比值。所以要按浓度选 pKa，配好后再用 pH 计校准。</p>
         <h3 class="sub" data-i18n="s5h3">血液的 pH 为什么是 7.4？</h3>
-        <ol class="calc"><li data-i18n-html="ex4">血液靠溶解的 CO₂（碳酸）和碳酸氢根 HCO₃⁻ 缓冲，在体温下表观 pKa 约 6.1。</li><li data-i18n-html="ex5">正常动脉血里两者约为 1.2 和 24 mmol/L，比值是 20。</li><li data-i18n-html="ex6">pH = 6.1 + log 20 ≈ <b>7.40</b>。比值离 1 很远，它却很有效，因为肺会呼出多余的 CO₂，肾会调节 HCO₃⁻；本页的烧杯没有这种补给。</li></ol>
+        <ol class="calc"><li data-i18n-html="ex4">血液靠溶解的 CO₂（碳酸）和碳酸氢根 HCO₃⁻ 缓冲，在体温下表观 pKa 约 6.1。</li><li data-i18n-html="ex5">正常动脉血浆里，溶解的 CO₂ 约为 1.2 mmol/L，HCO₃⁻ 约为 24 mmol/L（参考范围约 22–28），比值是 20。<a class="xlink" href="https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood" rel="noopener">来源：Higgins，2008</a>。</li><li data-i18n-html="ex6">pH = 6.1 + log 20 ≈ <b>7.40</b>。比值离 1 很远，它却很有效，因为肺会呼出多余的 CO₂，肾会调节 HCO₃⁻；本页的烧杯没有这种补给。</li></ol>
       </div>
     </section>
     <section class="step" id="step6" data-step="6">
@@ -143,7 +143,7 @@
   </div>
 </section>
   <footer class="site-foot" data-i18n="foot">缓冲溶液 · 抵抗酸碱扰动</footer>
-  <script src="app.js?v=20261223t"></script>
+  <script src="app.js?v=20261223u"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223c"></script>
 </body>
 </html>

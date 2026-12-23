@@ -163,13 +163,13 @@ pb2: "Dihydrogen phosphate / hydrogen phosphate"
 pb3: "Ammonium / ammonia"
 :::
 
-For a phosphate buffer at pH 7.40, the ratio is 10^(7.40 − 7.21) ≈ **1.5**: about 1.5 times as much HPO₄²⁻ as H₂PO₄⁻. That is the ideal, dilute result. Real phosphate buffers contain more salt, which lowers the effective pKa to about 6.8, so the finished buffer is adjusted with a pH meter. {#s5p .explain}
+For a phosphate buffer at pH 7.40, the ratio is 10^(7.40 − 7.21) ≈ **1.5**: about 1.5 times as much HPO₄²⁻ as H₂PO₄⁻. That is the ideal, dilute result. Dissolved ions lower the effective pKa: from 7.20 at extreme dilution to about 6.8 when the phosphate totals 0.1 mol/L (<a class="xlink" href="https://www.chem.fsu.edu/chemlab/Mastering/PhosphateBuffers.htm" rel="noopener">Florida State University table</a>, calculated from Green's 1933 measurements). At 6.8 the same pH needs a ratio of about 4, so choose the pKa for your concentration and check the finished buffer with a pH meter. {#s5p .explain}
 
 Why is the pH of blood 7.4? {#s5h3 .sub tag=h3 i18n=text}
 
 ::: html step5-3
 ex4: "Blood is buffered by dissolved CO₂ (carbonic acid) and bicarbonate, HCO₃⁻, with an apparent pKa of about 6.1 at body temperature."
-ex5: "Normal arterial blood holds about 1.2 and 24 mmol/L of them, a ratio of 20."
+ex5: "Normal arterial plasma holds about 1.2 mmol/L of dissolved CO₂ and 24 mmol/L of HCO₃⁻ (reference range about 22–28), a ratio of 20. <a class=\"xlink\" href=\"https://acutecaretesting.org/en/articles/parameters-that-reflect-the-carbon-dioxide-content-of-blood\" rel=\"noopener\">Source: Higgins, 2008</a>."
 ex6: "pH = 6.1 + log 20 ≈ <b>7.40</b>. The ratio is far from 1, yet this buffer works well because the lungs breathe out extra CO₂ and the kidneys adjust HCO₃⁻. The beakers on this page have no such supply."
 :::
 

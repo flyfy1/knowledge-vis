@@ -48,3 +48,7 @@ Also new: worked examples, a Q&A step, and a title that says what the page answe
 
 Corrected: the dilution answer said that capacity shrinks by the same factor as the concentration, right after an example at 0.0001 mol/L. A charge-balance solver gives acid capacity / C = 0.41 at 0.1, 0.43 at 0.01, 0.57 at 0.001 and 1.47 at 0.0001 mol/L, so the rule now states its limit. The Chinese wrap-up now says, like the English, that buffering is strongest near pKa.
 Recomputed and unchanged: 4.62, 5.06, 5.00, 4.79, 4.96, 3.05, 0.41 C, 0.08 C, 7.40, ratio 1.5.
+
+## 2026-12-23 sources for the phosphate and blood numbers (Claude Code, claude-opus-5-6)
+
+Phosphate: Florida State University's table (from A. A. Green, J. Am. Chem. Soc. 55, 2331, 1933) gives an apparent pK2 of 7.20 at zero and 6.81 at 0.10 M total phosphate, so the page now says which concentration "about 6.8" belongs to. Blood: C. Higgins (acutecaretesting.org, 2008) gives about 1.2 mmol/L of dissolved CO2 in arterial plasma, a bicarbonate reference range of 22 to 28 mmol/L and an apparent pK of 6.1; 24 is the usual middle value.
