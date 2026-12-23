@@ -1,0 +1,76 @@
+{
+  "slug": "why-inventions-spread-slowly",
+  "path": "history/technology/why-inventions-spread-slowly/",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "title": { "zh": "创新扩散曲线：好发明为什么要几十年才普及", "en": "The Technology Adoption Curve: Why Good Inventions Spread Slowly" },
+  "desc": {
+    "zh": "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。",
+    "en": "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict."
+  },
+  "tags": [
+    { "zh": "技术史", "en": "History of Technology" },
+    { "zh": "创新", "en": "Innovation" },
+    { "zh": "扩散", "en": "Diffusion" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "bass-diffusion-model",
+      "anchor": "#ch2",
+      "title": { "zh": "巴斯扩散模型：自己来的和被带来的", "en": "The Bass diffusion model: arriving alone or brought along" },
+      "desc": { "zh": "每年一部分人被外面的消息打动（p），一部分被已经在用的人带动（q）。q 大于 p 时，累计曲线是 S 形；但 S 形不能证明有人互相带动。", "en": "Each year some people are moved by outside news (p) and some by those who already have it (q). When q exceeds p the curve is an S, though an S does not prove imitation." },
+      "aliases": { "zh": ["巴斯模型", "巴斯扩散模型", "创新扩散曲线", "技术采用曲线"], "en": ["Bass model", "Bass diffusion model", "technology adoption curve", "diffusion of innovations"] },
+      "relatedPages": ["logistic-growth", "how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "adoption-depends-on-payoff",
+      "anchor": "#ch3",
+      "title": { "zh": "对谁划算：杂交玉米和拖拉机", "en": "Who it pays for: hybrid corn and the tractor" },
+      "desc": { "zh": "同一项发明，对高产农场合算，对普通农场可能亏本。1930 年代初的杂交玉米种子多收 9.3%，按当时的玉米价抵不上种子钱。", "en": "The same invention can pay on one farm and lose money on another. In the early 1930s hybrid corn's extra 9.3% did not cover the cost of its seed." },
+      "aliases": { "zh": ["杂交玉米的扩散", "拖拉机的普及"], "en": ["hybrid corn diffusion", "tractor adoption"] },
+      "relatedPages": ["why-the-industrial-revolution-started-in-britain"]
+    },
+    {
+      "id": "woodblock-versus-movable-type",
+      "anchor": "#ch4",
+      "title": { "zh": "雕版与活字：两种不同的账", "en": "Woodblocks and movable type: two different sums" },
+      "desc": { "zh": "雕版本钱小、可以存起来随时加印；中文活字要先造几十万个字。中国书商选雕版，是算过账的。", "en": "Blocks cost little at a time and can be kept for reprints; Chinese type needs hundreds of thousands of pieces first. Choosing blocks was a reasoned choice." },
+      "aliases": { "zh": ["雕版印刷", "活字印刷", "中国为什么没有普及活字"], "en": ["woodblock printing", "movable type in China", "Bi Sheng"] },
+      "relatedPages": ["why-the-industrial-revolution-started-in-britain"]
+    },
+    {
+      "id": "factory-electrification-j-curve",
+      "anchor": "#ch7",
+      "title": { "zh": "工厂电气化与 J 曲线", "en": "Factory electrification and the J-curve" },
+      "desc": { "zh": "只换电动机好处很小；拆掉长轴、重排机器才有大好处，而重排的头几年往往更差。美国工厂等了约四十年；好处有多少该算给电力，仍有争论。", "en": "Swapping in a motor gains little. The large gain comes from rearranging the factory, and the first years of that are often worse. American factories took about forty years, and how much electricity itself added is disputed." },
+      "aliases": { "zh": ["J 曲线", "工厂电气化", "通用技术"], "en": ["factory electrification", "dynamo and the computer", "general-purpose technology"] },
+      "relatedPages": ["why-some-countries-got-rich"]
+    },
+    {
+      "id": "s-curve-ceiling-problem",
+      "anchor": "#ch9",
+      "title": { "zh": "S 形曲线猜不出顶", "en": "An S-curve cannot tell you its ceiling" },
+      "desc": { "zh": "只有前半段数据时，高低悬殊的顶都能拟合得差不多。站在 1939 年，美国杂交玉米最合适的顶约三成；后来接近 100%。", "en": "With only the early years, very different ceilings fit almost equally well. In 1939 the best ceiling for US hybrid corn was about 30%; it ended near 100%." },
+      "aliases": { "zh": ["S 曲线预测", "S 形曲线的顶"], "en": ["S-curve forecasting", "adoption ceiling", "logistic fit ceiling"] },
+      "relatedPages": ["logistic-growth"]
+    },
+    {
+      "id": "adoption-speed-right-censoring",
+      "anchor": "#ch10",
+      "title": { "zh": "“普及越来越快”里的错觉", "en": "The illusion in 'adoption is getting faster'" },
+      "desc": { "zh": "近年的发明里，慢的还没到，数不到，所以平均看上去更快。起点和分类也会改变答案。", "en": "Among recent inventions the slow ones have not arrived and are not counted, so the average looks quicker. Start dates and categories change the answer too." },
+      "aliases": { "zh": ["技术普及越来越快吗", "采用滞后", "右删失"], "en": ["adoption lag", "is technology adoption accelerating", "right censoring in adoption"] },
+      "relatedPages": ["numbers-lie"]
+    },
+    {
+      "id": "adoption-without-results",
+      "anchor": "#ch11",
+      "title": { "zh": "未解：用的人多了，为什么还看不见效果", "en": "Open: many users, few visible results" },
+      "desc": { "zh": "用的人很多，整体效果到 2026 年仍然小。是还在 J 曲线的低处，还是本来就只有这么多，现有数据分不开。", "en": "Many people use it, and up to 2026 the overall effect is small. Current figures cannot say whether this is the low part of a J-curve or all there is." },
+      "aliases": { "zh": ["生产率悖论", "电脑的生产率悖论"], "en": ["productivity paradox", "computer productivity paradox"] },
+      "relatedPages": ["why-some-countries-got-rich"]
+    }
+  ]
+}

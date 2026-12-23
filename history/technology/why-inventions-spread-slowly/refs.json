@@ -1,0 +1,92 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-inventions-spread-slowly",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p8",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.a4",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "logistic-growth",
+  "how-small-choices-become-big-patterns",
+  "why-the-industrial-revolution-started-in-britain",
+  "why-some-countries-got-rich",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch2.frpeak",
+  "ch2.tvpeak",
+  "ch2.half",
+  "ch2.alone",
+  "ch3.more",
+  "ch3.worth",
+  "ch4.blocks",
+  "ch4.cities",
+  "ch4.all",
+  "ch4.share",
+  "ch5.dbl",
+  "ch5.drop",
+  "ch5.rate",
+  "ch5.f20",
+  "ch5.f10",
+  "ch6.t0",
+  "ch6.t1",
+  "ch7.even",
+  "ch7.m99",
+  "ch7.m19",
+  "ch7.m29",
+  "ch9.b39",
+  "ch9.b42",
+  "ch9.lo39",
+  "ch9.hi39",
+  "ch9.lo42",
+  "ch9.hi42",
+  "ch9.log39",
+  "ch9.log42",
+  "ch9.ci39",
+  "ch9.ci42",
+  "ch9.io36",
+  "ch9.io39",
+  "ch9.sia",
+  "ch9.tia",
+  "ch10.s00"
+ ]
+}
