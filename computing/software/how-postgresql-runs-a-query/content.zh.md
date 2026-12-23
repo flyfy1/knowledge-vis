@@ -128,7 +128,7 @@ say.indexonly: 勾选 VM 全部可见后，<em>Index-Only Scan</em>（代价 {co
 
 还有一个常见踩坑：规划器默认各列条件相互独立。假设表里 `city = 'Shanghai'` 和 `country = 'CN'` 各占 `10%`，独立相乘只会估算 `1%`（{=ch2.corrEst} 行），而实际两个条件高度相关、命中了 {=ch2.corrAct} 行——足足低估了 **{=ch2.corrRatio} 倍**，足以诱使优化器误选 Nested Loop 或小表索引而把执行器拖慢几十倍。用 `CREATE STATISTICS` 建多列扩展统计才能修掉这个偏差。
 
-模型省掉了：多表连接基数、并行扫描工人分配（`max_parallel_workers_per_gather`）与物理聚簇度（`correlation`）对线性顺序读的折算。这里的代价单位是 `costsize.c` 的相对开销，而非具体毫秒数。 {.take}
+模型省掉了：多表连接基数、并行扫描工人分配（`max_parallel_workers_per_gather`）与物理聚簇度（`correlation`）对线性顺序读的折算。这里的代价单位是 `costsize.c` 的相对开销，而非具体毫秒数。索引为什么能省下这么多读盘，见[[how-data-is-found-on-disk#ch2|《数据库索引怎么从一亿行里找到一行》第 2 章]]。 {.take}
 
 ## 8 KiB 分槽页与 HOT 更新：为什么改一行不原地覆盖 {#ch3}
 
@@ -392,7 +392,7 @@ say.rand: 随机键不断击穿中间页引发 {splits} 次分裂，共占 {leav
 say.hop: 开启并发分裂时，读者带着旧父指针落到刚分裂完的页面上，比对 <code>P_HIKEY</code> 后顺着 <code>btpo_next</code> 安全向右跳了 <em>{hops} 步</em> 找到目标键。
 :::
 
-模型省掉了：页内相同键值去重（PostgreSQL 13+ deduplication）与 `VACUUM` 删空页时的 `BTP_HALF_DEAD` 两阶段摘除状态。生产上往索引里多 `INCLUDE` 一两个查询列组成覆盖索引，就能配合第 5 章的 VM 标志触发更快的 Index-Only Scan。 {.take}
+模型省掉了：页内相同键值去重（PostgreSQL 13+ deduplication）与 `VACUUM` 删空页时的 `BTP_HALF_DEAD` 两阶段摘除状态。生产上往索引里多 `INCLUDE` 一两个查询列组成覆盖索引，就能配合第 5 章的 VM 标志触发更快的 Index-Only Scan。B 树本身怎样插入和分裂，见[[how-data-is-found-on-disk#ch3|《数据库索引怎么从一亿行里找到一行》第 3 章]]。 {.take}
 
 ## 连接算法与工作内存：`work_mem` 溢出磁盘那一刻发生了什么 {#ch8}
 

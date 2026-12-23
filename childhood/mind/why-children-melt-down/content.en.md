@@ -238,7 +238,7 @@ The still-face effect has been seen in different populations. Mesman's review po
 
 Why does this matter for the tantrums of two- and three-year-olds? Because it shows, under the cleanest conditions, that an infant's state is regulated largely through the adult's responses. The adult's face works as the child's external regulator, like the controller in a feedback loop ([[concept:feedback]]): when the child's state drifts, the adult's response pulls it back. This is **co-regulation**. A minute or two without a response is enough to unsettle a baby, and when the adult comes back, the baby does not snap straight back to how it was.
 
-The model assumes each infant's change is normally distributed and the correlation is the same in every study; both are simplifications, and the meta-analytic effects varied a lot between studies (significant heterogeneity). The still face in the experiment is brief, deliberate and in a laboratory. It does not say that a parent who is sometimes distracted or busy harms a child, and chapter 5 is about exactly that. {.take}
+The model assumes each infant's change is normally distributed and the correlation is the same in every study; both are simplifications, and the meta-analytic effects varied a lot between studies (significant heterogeneity). The still face in the experiment is brief, deliberate and in a laboratory. It does not say that a parent who is sometimes distracted or busy harms a child, and chapter 5 is about exactly that. Adults are alike in this: with someone close nearby, the stress response is often smaller; see [[what-stress-does#ch9|What Stress Does to Your Body and Brain, chapter 9]]. {.take}
 
 ## Out of step is normal; what matters is getting back {#ch5}
 

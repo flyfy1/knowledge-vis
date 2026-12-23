@@ -1,0 +1,230 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-concurrent-programs-break",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-an-os-shares-a-cpu",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-cores-share-memory",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-cores-share-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "how-cores-share-memory",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "how-cores-share-memory",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "how-cores-share-memory",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "how-cores-share-memory",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-an-os-shares-a-cpu",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "graph-algorithms",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "markov-chains",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "how-cores-share-memory",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-cores-share-memory",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-machines-agree",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-nginx-handles-ten-thousand-connections",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-the-os-talks-to-hardware",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-v8-runs-javascript",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-compute-waits-for-memory",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-cpu-caches-work",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-cores-share-memory",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-an-os-shares-a-cpu",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": null
+  },
+  {
+   "from": "ch10.links",
+   "to": "how-machines-agree",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-redis-answers-in-microseconds",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-v8-runs-javascript",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-cores-share-memory",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "graph-algorithms",
+  "markov-chains"
+ ],
+ "bindings": [
+  "ch1.free3",
+  "ch1.free5",
+  "ch1.free9",
+  "ch1.free15",
+  "ch1.c1total",
+  "ch1.c1bad",
+  "ch1.c2total",
+  "ch1.c2bad",
+  "ch1.l1total",
+  "ch1.s.total",
+  "ch1.s.bad",
+  "ch1.ppm",
+  "ch1.runs",
+  "ch2.states",
+  "ch2.bypass",
+  "ch2.swapSteps",
+  "ch2.bufBoth",
+  "ch3.errSteps",
+  "ch4.x.total",
+  "ch4.x.jam",
+  "ch4.states",
+  "ch4.dead",
+  "ch4.half",
+  "ch4.halfLow",
+  "ch4.last",
+  "ch5.total",
+  "ch5.bad",
+  "ch5.uaf",
+  "ch7.t.total",
+  "ch7.t.bad",
+  "ch8.a5n16",
+  "ch8.a5n64",
+  "ch8.a1n64"
+ ]
+}

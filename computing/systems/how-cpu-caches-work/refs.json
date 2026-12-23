@@ -145,6 +145,15 @@
    ]
   },
   {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-memory-talks",
    "links": [
     {
@@ -206,6 +215,15 @@
     {
      "from": "ch2",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

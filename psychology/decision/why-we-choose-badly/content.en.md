@@ -456,7 +456,7 @@ This is exactly the debate of 2022 about whether nudges work at all. Mertens and
 
 So the question "can we trust the conclusions of behavioural economics?" cannot be answered with a single verdict. Effects that are large and whose mechanisms are direct (anchoring, defaults, loss aversion) have survived replication. Findings of the kind "a small tweak brings a striking change" are the ones most often shrunk or lost on re-testing. This matches the arithmetic in [[how-we-know-what-causes-what#ch6|Chapter 6 of *How Do We Know What Causes What?*]]: small studies, small effects and publication bias together make significant results the most likely to be inflated.
 
-The model assumes that all studies measure the same true effect and that publication depends only on significance. In real literatures, the effect itself varies across populations and contexts (heterogeneity), and publication bias takes more complicated forms. PET is just one of several correction methods; there are also selection models, Bayesian model averaging and others, and they often disagree. {.take}
+The model assumes that all studies measure the same true effect and that publication depends only on significance. In real literatures, the effect itself varies across populations and contexts (heterogeneity), and publication bias takes more complicated forms. PET is just one of several correction methods; there are also selection models, Bayesian model averaging and others, and they often disagree. For which findings of stress research held up and which did not, see [[what-stress-does#ch10|What Stress Does to Your Body and Brain, chapter 10]]. {.take}
 
 ## Where the frontier is {#ch8}
 

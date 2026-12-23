@@ -277,7 +277,7 @@ window.ESSAY_COPY.zh = {
   "ch5.say.atomic": "原子加法：读和写回不能被拆开，{n} 种顺序全都得到 <em>{k2}</em>。",
   "ch5.say.racebad": "b = {b}：count = <em>{final}</em>，丢了 {lost} 次加法，只剩应有的 {share}。",
   "ch5.p5": "b = 1 时两个线程严格交替：两边都读到同一个值、写回同一个值，正好丢一半，count = {rc1}。b = 64 时 count = {rc64}，b = 1024 时 {rc1024}，丢了 {rc1024lost} 次。b 从 4 拖到 1024，丢掉的始终占两百万的 {rcLo} 到 {rcHi}：步调差得越多，切换越少，可每次切换时如果有一个线程正停在读和写回之间，它写回时会把对方这一整段的成果全部抹掉，段越长抹得越多，两头大致抵消（这是本页这一组随机数的结果；b 越大，换一组随机数时晃得越多）。所以开头那个问题的答案是：两个线程各加一百万次，结果小于两百万，具体多少每次跑都不同；它和缓存一致性没有关系，一致性一直是对的。",
-  "ch5.limit": "调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。",
+  "ch5.limit": "调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。两个线程的步骤一共有多少种先后、为什么这类错误难复现，见<a href=\"../why-concurrent-programs-break/#ch1\">《两个线程为什么会把程序弄坏》第 1 章</a>。",
   "ch6.title": "原子指令",
   "toc.ch6": "原子指令",
   "ch6.law": "原子指令把读、改、写做成一个不能被插队的整体。缓存的做法是：先把这一行要成 M，做完之前不把它交给任何人。",
@@ -448,7 +448,7 @@ window.ESSAY_COPY.zh = {
   "ch10.say.mcs": "MCS，{n} 个核心：每次交接平均 <em>{per}</em> 次，和有多少人在等无关。",
   "ch10.p3": "4 个核心时，每次交接的总线请求：TAS {tas4} 次，TTAS {ttas4}，排号锁 {tk4}，MCS {mcs4}。16 个核心时：TAS {tas16}，TTAS {ttas16}，排号锁 {tk16}，MCS {mcs16}。64 个核心时：TAS {tas64}，TTAS {ttas64}，排号锁 {tk64}，MCS 还是 {mcs64}。TTAS 大约是核心数的三倍，排号锁大约等于核心数，MCS 是常数；TAS 不光随核心数涨，还随持锁时间涨：16 个核心时持锁 {lockH} 轮是 {tas16} 次，持锁时间翻倍就是 {tasH2} 次。也看得出 MCS 不是处处最好：核心少的时候，它挂队、链接、清标志这几步比排号锁还多。",
   "ch10.p4": "日常写程序用的是语言和系统提供的锁（互斥量），它们在等得久时会让线程睡下去，不是一直空转；但「锁所在的那一行在核心之间搬来搬去」的代价是一样的。更根本的办法还是第 7 章那句：别让太多核心抢同一样东西。",
-  "ch10.limit": "模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。",
+  "ch10.limit": "模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。用锁写程序时会遇到什么，比如死锁，见<a href=\"../why-concurrent-programs-break/#ch4\">《两个线程为什么会把程序弄坏》第 4 章</a>。",
   "ch11.title": "前沿在哪（2026 年 11 月）",
   "toc.ch11": "前沿在哪（2026 年 11 月）",
   "ch11.law": "一颗服务器 CPU 已经有两三百个核心共享一份一致的内存，两路就是五六百个。硬件靠层层的簇、侦听过滤器和目录撑着；软件那边，原子操作和内存模型的规矩已经写定，难处在把共享写的数据压到最少。",
@@ -492,5 +492,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../how-cpu-caches-work/\">CPU 的三级缓存是怎么工作的</a>：<a href=\"../how-cpu-caches-work/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../how-cpu-caches-work/#ch12\">该文第 12 章</a>",
   "site.bl.9": "<a href=\"../how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：→ <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../how-machines-agree/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.10": "<a href=\"../how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../how-the-os-talks-to-hardware/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../how-the-os-talks-to-hardware/#ch14\">该文第 14 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.11": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch13\">该文第 13 章</a>"
+  "site.bl.11": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch13\">该文第 13 章</a>",
+  "site.bl.12": "<a href=\"../why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../why-concurrent-programs-break/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch8\">本页第 8 章</a>；<a href=\"../why-concurrent-programs-break/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch10\">本页第 10 章</a>、<a href=\"#ch9\">本页第 9 章</a>；<a href=\"../why-concurrent-programs-break/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch7\">本页第 7 章</a>；<a href=\"../why-concurrent-programs-break/#ch10\">该文第 10 章</a>"
 };

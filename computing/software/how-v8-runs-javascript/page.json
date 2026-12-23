@@ -39,7 +39,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261121",
+  "version": "20261223a",
   "provenanceNote": {
     "zh": "本文由 Antigravity 从零编写，对照宿主机 V8 14.6.202.34-node.40（Node.js v26.12.1）的字节码、原生调试标记与公开规范编写；中英文同步完成并已运行模型、交叉验证、版式与画布扫描检查（独立评审待做）。",
     "en": "This essay was written from scratch with Antigravity against V8 14.6.202.34-node.40 (Node.js v26.12.1) bytecode, native debug prints, and public specifications; both Chinese and English were authored together and checked with model, crosscheck, layout, and canvas-sweep tests (independent review pending)."

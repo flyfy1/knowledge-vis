@@ -48,6 +48,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-stress-does",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p4",
    "to": "why-markets-go-mad",
    "anchor": "ch6"

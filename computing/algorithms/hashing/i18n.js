@@ -43,7 +43,7 @@ const STR = {
     s2t: "用指纹当地址：钥匙落进哪个格子？",
     nav2: "2 哈希表",
     s2k: "第 2 步 · 哈希表",
-    s2e: "这一步要回答：怎样用哈希把东西快速放进、找出来？<strong>哈希表</strong>有 m 个格子（桶），一个键放进第 h(键) mod m 号桶。下图把键 key-001、key-002…… 依次放进去：多个键落进同一个桶叫<strong>冲突</strong>，同桶的键排成一列（橙色）。拖动键的个数 n 和桶数 m，保持其中一个不变，看冲突怎样变化。<strong>装载因子</strong> α = n / m：α 越大，冲突越多。读数把「实际占用的桶数」与公式给出的期望值 m·(1 − (1 − 1/m)ⁿ) 对照（公式假设哈希均匀随机；本页是一组确定的键，两者不会完全相等）。",
+    s2e: "这一步要回答：怎样用哈希把东西快速放进、找出来？<strong>哈希表</strong>有 m 个格子（桶），一个键放进第 h(键) mod m 号桶。下图把键 key-001、key-002…… 依次放进去：多个键落进同一个桶叫<strong>冲突</strong>，同桶的键排成一列（橙色）。拖动键的个数 n 和桶数 m，保持其中一个不变，看冲突怎样变化。<strong>装载因子</strong> α = n / m：α 越大，冲突越多。读数把「实际占用的桶数」与公式给出的期望值 m·(1 − (1 − 1/m)ⁿ) 对照（公式假设哈希均匀随机；本页是一组确定的键，两者不会完全相等）。用几个哈希函数和一排比特，还能不读盘就知道一个键不在，见<a href=\"../../systems/how-data-is-found-on-disk/#ch6\">《数据库索引怎么从一亿行里找到一行》第 6 章</a>（布隆过滤器）。",
     cv2: "哈希表的桶与落入的键",
     s2nL: "键的个数 n",
     s2mL: "桶数 m",
@@ -112,10 +112,11 @@ const STR = {
     "site.bl.3": "<a href=\"../../software/how-web-login-works/\">点一下“登录”之后发生了什么</a>：<a href=\"../../software/how-web-login-works/#ch3\">该文第 3 章</a>；<a href=\"../../software/how-web-login-works/#ch11\">该文第 11 章</a>",
     "site.bl.4": "<a href=\"../../systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>：<a href=\"../../systems/a-secret-in-public/#ch6\">该文第 6 章</a>；<a href=\"../../systems/a-secret-in-public/#ch11\">该文第 11 章</a>",
     "site.bl.5": "<a href=\"../../systems/how-a-blockchain-agrees/\">没有人管账，账本怎么对得上</a>：<a href=\"../../systems/how-a-blockchain-agrees/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
-    "site.bl.8": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
-    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.6": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：<a href=\"../../systems/how-data-is-found-on-disk/#ch6\">该文第 6 章</a>",
+    "site.bl.7": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
+    "site.bl.9": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
+    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Hashing · Squeezing Any Input Into a Fixed Fingerprint",
@@ -160,7 +161,7 @@ const STR = {
     s2t: "Use the fingerprint as an address: which slot does a key land in?",
     nav2: "2 Hash table",
     s2k: "Step 2 · The hash table",
-    s2e: "This step answers: how do we use a hash to store and find things fast? A <strong>hash table</strong> has m slots (buckets) and puts a key into bucket number h(key) mod m. The picture drops keys key-001, key-002, … in one after another: several keys landing in the same bucket is a <strong>collision</strong>, and keys in one bucket are stacked in a column (orange). Drag the number of keys n and the number of buckets m, keeping one fixed, and see how collisions change. The <strong>load factor</strong> α = n / m: the larger α, the more collisions. The readout compares the actual number of occupied buckets with the expected value m·(1 − (1 − 1/m)ⁿ) (the formula assumes a uniformly random hash; this page uses one fixed set of keys, so the two will not match exactly).",
+    s2e: "This step answers: how do we use a hash to store and find things fast? A <strong>hash table</strong> has m slots (buckets) and puts a key into bucket number h(key) mod m. The picture drops keys key-001, key-002, … in one after another: several keys landing in the same bucket is a <strong>collision</strong>, and keys in one bucket are stacked in a column (orange). Drag the number of keys n and the number of buckets m, keeping one fixed, and see how collisions change. The <strong>load factor</strong> α = n / m: the larger α, the more collisions. The readout compares the actual number of occupied buckets with the expected value m·(1 − (1 − 1/m)ⁿ) (the formula assumes a uniformly random hash; this page uses one fixed set of keys, so the two will not match exactly). With several hash functions and a row of bits, you can even tell that a key is absent without reading the disk; see <a href=\"../../systems/how-data-is-found-on-disk/#ch6\">How Database Indexes Work, chapter 6</a> (Bloom filters).",
     cv2: "The buckets of a hash table and the keys that landed in them",
     s2nL: "Number of keys n",
     s2mL: "Number of buckets m",
@@ -229,10 +230,11 @@ const STR = {
     "site.bl.3": "<a href=\"../../software/how-web-login-works/\">What Happens When You Click Sign In</a>: <a href=\"../../software/how-web-login-works/#ch3\">its chapter 3</a>; <a href=\"../../software/how-web-login-works/#ch11\">its chapter 11</a>",
     "site.bl.4": "<a href=\"../../systems/a-secret-in-public/\">Agreeing on a Secret in Plain Sight</a>: <a href=\"../../systems/a-secret-in-public/#ch6\">its chapter 6</a>; <a href=\"../../systems/a-secret-in-public/#ch11\">its chapter 11</a>",
     "site.bl.5": "<a href=\"../../systems/how-a-blockchain-agrees/\">How a Blockchain Agrees</a>: <a href=\"../../systems/how-a-blockchain-agrees/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
-    "site.bl.8": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
-    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.6": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: <a href=\"../../systems/how-data-is-found-on-disk/#ch6\">its chapter 6</a>",
+    "site.bl.7": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
+    "site.bl.9": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
+    "site.bl.10": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

@@ -374,7 +374,7 @@ say.racebad: b = {b}: count = *{final}*, {lost} additions were lost, leaving onl
 
 At b = 1 the two threads strictly alternate: both read the same value and write back the same value, so exactly half is lost, and count = {rc1}. At b = 64, count = {rc64}; at b = 1024, {rc1024}, and {rc1024lost} additions are lost. Between b = 4 and b = 1024, the lost share stays between {rcLo} and {rcHi} of two million. The more the paces differ, the fewer the switches; but at each switch, if one thread has stopped between its read and its write-back, its write-back erases the whole stretch the other thread has done. The longer the stretch, the more is erased, and the two effects roughly cancel (this is for the page's fixed random seed; the larger b is, the more the result moves with a different seed). So the answer to the opening question is: two threads that each add a million times end with less than two million, by an amount that differs from run to run. This has nothing to do with cache coherence, which is always correct.
 
-The scheduler switches only between reads and writes. Real cores run at the same time, and a write-back can be delayed because the cache line is still on its way. Also, under the rules of C and C++ a data race has undefined behaviour, and the compiler may combine a million additions into one, so a real program does not even guarantee “less than two million”. {.take}
+The scheduler switches only between reads and writes. Real cores run at the same time, and a write-back can be delayed because the cache line is still on its way. Also, under the rules of C and C++ a data race has undefined behaviour, and the compiler may combine a million additions into one, so a real program does not even guarantee “less than two million”. For how many orders two threads can run in, and why such bugs are hard to reproduce, see [[why-concurrent-programs-break#ch1|Why Concurrent Programs Break, chapter 1]]. {.take}
 
 ## Atomic instructions {#ch6}
 
@@ -626,7 +626,7 @@ With 4 cores, bus requests per handoff are: TAS {tas4}, TTAS {ttas4}, ticket loc
 
 Everyday programs use the locks (mutexes) that the language and the operating system provide. These put a waiting thread to sleep when the wait is long, instead of spinning, but the cost of the lock's line moving between cores is the same. The more basic answer is still the one from Chapter 7: do not let many cores fight over the same thing.
 
-In the simulator each core makes one access per round, and each access completes in full. On a real machine a read hit is over a hundred times faster than a bus request, and the rhythm of lock contention is not regular. The hold time is a tuned parameter: it affects only TAS (in proportion), and has almost no effect on the other three. {.take}
+In the simulator each core makes one access per round, and each access completes in full. On a real machine a read hit is over a hundred times faster than a bus request, and the rhythm of lock contention is not regular. The hold time is a tuned parameter: it affects only TAS (in proportion), and has almost no effect on the other three. For what goes wrong when programs use locks, deadlock for one, see [[why-concurrent-programs-break#ch4|Why Concurrent Programs Break, chapter 4]]. {.take}
 
 ## Where the frontier is (November 2026) {#ch11}
 

@@ -118,7 +118,7 @@ nav4: 4 Takeaway
 
 Step 4 · Takeaway {#s4k .step-kicker i18n=text}
 
-Remember three lines: the array is **sorted**; boundaries stay correct; each comparison **rules out half**. Then search becomes O(log n) instead of trying items one by one. {#s4e .explain}
+Remember three lines: the array is **sorted**; boundaries stay correct; each comparison **rules out half**. Then search becomes O(log n) instead of trying items one by one. When the data is on a disk, what you need to save is no longer comparisons but disk reads; see [[how-data-is-found-on-disk#ch1|How Database Indexes Work, chapter 1]]. {#s4e .explain}
 
 ::: html step4-1
 finalRule: "Reusable rule: "

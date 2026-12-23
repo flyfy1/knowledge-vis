@@ -5,13 +5,13 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "d15b1720dcecfb0baeb100bbe93193bce157dc7d",
       "scope": {
         "zh": "并入供电与网卡两篇长文的 26 个章节概念与 38 条关系；并入 SIMD 与浮点一篇长文的 13 个章节概念与 21 条关系",
         "en": "adds 26 chapter concepts and 38 relations from the power and NIC essays; adds 13 chapter concepts and 21 relations from the SIMD and floating-point essay"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9"
     },
     "complex-numbers": {
       "developer": "Codex",
@@ -260,15 +260,15 @@
       "developer": "Claude Code",
       "edition": "claude-atlas-galaxy-knowledge-search-20261111",
       "kind": "revised",
-      "sourceRevision": "1ef6c3b980a6448434e5028248838f33efc7f1f9",
+      "sourceRevision": "0d9de521b301a80effad729b680778b7cb5c21a6",
       "scope": {
-        "zh": "保留既有三维知识星图；标题与说明改为通用知识地图；共享图谱并入另外 66 个课程页的概念，以及十三篇长文、存储系列五篇长文、总线系列五篇长文、体系结构系列十二篇长文与《稀缺会搬家》的章节概念",
-        "en": "Retains the 3D galaxy; title and descriptions reframed for the general knowledge atlas; its shared graph adds concepts for 66 more lesson pages and the chapter concepts of thirteen long-form essays, of the five storage-series essays, of the five bus-series essays, of the twelve architecture-series essays and of Scarcity Moves"
+        "zh": "分步载入：先显示各主题的星云，打开主题后再载入它的概念、页面与联系；位置改在构建时算好。保留 Codex 的三维星图、路径追踪、手势与列表",
+        "en": "Loads in steps: the subject nebulae first, then a subject's concepts, pages and connections when it is opened; positions are computed at build time. Keeps Codex's 3D galaxy, path tracing, gestures and lists"
       },
       "originalAuthorship": "existing atlas contributions retained; galaxy presentation developed with Codex",
       "path": "atlas/galaxy.html",
       "integrationRevision": "cb457b914170078cb61f96eb6377b35ab68fd0a1",
-      "previousSourceRevision": "3539c70a30ae329dc2b1af6855529299415cd133"
+      "previousSourceRevision": "712342775cee36e4a0bcf54e1e2e12fe2317eb58"
     },
     "leetcode/42": {
       "developer": "Codex",
@@ -2864,8 +2864,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "previousSourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -3092,7 +3092,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-drive-is-made-of-20261114",
       "kind": "original",
-      "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：编了号的扇区与 512e、寻道与转动、叠瓦记录、闪存单元的电压层、纠错码与寿命、闪存翻译层、接口分层地图、一次读取的时间、存储前沿",
         "en": "Whole essay written from scratch: numbered sectors and 512e, seek and rotation, shingled recording, voltage levels in a flash cell, error correction and lifetime, the flash translation layer, the layered interface map, where the time of one read goes, the storage frontier"
@@ -3100,7 +3100,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-14 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/what-a-drive-is-made-of/index.html",
       "originalSourceRevision": "745f535e962557f640b39422e4b9d9db7afe2f6f",
-      "previousSourceRevision": "9fcb9facbe7e6251b7e88154eec830a1f98f5ed1"
+      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39"
     },
     "how-sata-works": {
       "developer": "Claude Code",
@@ -3260,7 +3260,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cores-share-memory-20261115",
       "kind": "original",
-      "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：两份缓存一份旧了、一致性的两条规矩、MSI MESI MOESI 窥探协议、目录协议、两个线程各加一百万次、原子指令、核心之间搬一行要多久、顺序一致性与存储缓冲、x86 和 Arm 的栅栏与获取释放、自旋锁的扩展性、多核一致性前沿",
         "en": "Whole essay written from scratch: two caches and one stale copy, the two rules of coherence, MSI, MESI and MOESI snooping, directory protocols, two threads adding a million each, atomic instructions, how long a line takes to move between cores, sequential consistency and the store buffer, x86 and Arm fences, acquire and release, how spinlocks scale, the multicore coherence frontier"
@@ -3268,7 +3268,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/how-cores-share-memory/index.html",
       "originalSourceRevision": "445f4b67fe0e89ce0db93107837c39047054ebd2",
-      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
+      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39"
     },
     "how-memory-talks": {
       "developer": "Claude Code",
@@ -4170,8 +4170,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "70b690a88e027fb5819d69a0770e2896ad3e7328",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -4350,8 +4350,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "974417e30d4d36a0c8f621125c54641cf46a0b30",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -4410,8 +4410,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
-      "previousSourceRevision": "7469caaca20131739f220c17a6e1b31a06bde44d",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -4526,7 +4526,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-sqlite-fits-a-database-in-one-file-20261210",
       "kind": "original",
-      "sourceRevision": "c1b5295e7914e0ff4be22ddde359fad17d7af124",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：SQLite 怎么把一整个数据库装进一个文件",
         "en": "Whole essay written from scratch: How SQLite Fits a Whole Database in One File"
@@ -4534,13 +4534,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/software/how-sqlite-fits-a-database-in-one-file/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c1b5295e7914e0ff4be22ddde359fad17d7af124"
     },
     "how-kafka-stores-a-stream": {
       "developer": "Claude Code",
       "edition": "claude-code-how-kafka-stores-a-stream-20261210",
       "kind": "original",
-      "sourceRevision": "c20a5a640a5b21222c5e20572c6b3f9405e3be6e",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
       "scope": {
         "zh": "整篇长文从零编写：Kafka 怎么把消息流存成一本日志",
         "en": "Whole essay written from scratch: How Kafka Turns a Stream into a Log"
@@ -4548,7 +4549,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/software/how-kafka-stores-a-stream/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "c20a5a640a5b21222c5e20572c6b3f9405e3be6e"
     },
     "how-kubernetes-keeps-a-cluster-running": {
       "developer": "Claude Code",
@@ -4568,7 +4570,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-os-shares-a-cpu-20261210",
       "kind": "original",
-      "sourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序",
         "en": "Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once"
@@ -4576,13 +4578,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-an-os-shares-a-cpu/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8"
     },
     "how-a-database-keeps-its-promises": {
       "developer": "Claude Code",
       "edition": "claude-code-how-a-database-keeps-its-promises-20261210",
       "kind": "original",
-      "sourceRevision": "b74317acf2f496904d093e9bb3a285568d7e6b1f",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：数据库的事务到底保证了什么",
         "en": "Whole essay written from scratch: What a Database Transaction Actually Guarantees"
@@ -4590,7 +4593,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-a-database-keeps-its-promises/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "b74317acf2f496904d093e9bb3a285568d7e6b1f"
     },
     "how-everything-becomes-bits": {
       "developer": "Claude Code",
@@ -4654,7 +4658,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-people-happy-20261210",
       "kind": "original",
-      "sourceRevision": "a29fc7b1180e00b8428fa880efa71af5cb3b85a4",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：钱能买到多少快乐",
         "en": "Whole essay written from scratch: How Much Happiness Money Buys"
@@ -4662,7 +4666,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "psychology/emotion/what-makes-people-happy/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "a29fc7b1180e00b8428fa880efa71af5cb3b85a4"
     },
     "why-we-go-along": {
       "developer": "Claude Code",
@@ -4710,7 +4715,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "8c05b7eaea66b672d9c0eec123f483187cdaccde",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4718,7 +4723,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "8c05b7eaea66b672d9c0eec123f483187cdaccde"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
@@ -4766,7 +4772,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-machines-agree-20261210",
       "kind": "original",
-      "sourceRevision": "6ffd1f058edcead74dfa0dfb785abf7821e4e9fd",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：几台随时会坏的机器怎么说出同一个答案",
         "en": "Whole essay written from scratch: How Machines That Can Fail Agree on One Answer"
@@ -4774,7 +4780,8 @@
       "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-machines-agree/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "6ffd1f058edcead74dfa0dfb785abf7821e4e9fd"
     },
     "why-browning-tastes-good": {
       "developer": "Antigravity",
@@ -4946,6 +4953,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 and 2026-12-23 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
       "path": "investment/basics/how-to-read-financial-statements/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-stress-does": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-stress-does-20261223",
+      "kind": "original",
+      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "previousSourceRevision": "d26558f2409176e58d644aa0bb7721bab8a93542",
+      "scope": {
+        "zh": "整篇长文从零编写：人一紧张，身体里先后发生了什么？；皮质醇是怎么把自己关掉的？；有点压力，真的能发挥得更好吗？；长期压力对身体有什么影响？；压力会伤脑子吗？；为什么自己能控制的压力没那么伤人？；同一件事，为什么有人觉得是挑战，有人觉得是威胁？；职位越低，压力越大、身体越差吗？；运动、冥想和朋友，哪个真能减压？；关于压力，哪些说法站住了，哪些没有？；哪种压力该减，哪种可以留？",
+        "en": "Whole essay written from scratch: What Happens in Your Body When You're Stressed?; How Does Your Body Turn Cortisol Off?; Does a Little Stress Help You Perform Better?; What Does Chronic Stress Do to Your Body?; Does Stress Damage Your Brain?; Why Is Stress Easier to Bear When You Have Control?; Why Do Some People See a Challenge and Others a Threat?; Do People in Lower-Ranked Jobs Have More Stress and Worse Health?; What Actually Reduces Stress? Exercise, Meditation and Friends Compared; Which Famous Claims About Stress Turned Out to Be Wrong?; Which Stress Should You Cut, and Which Can You Keep?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and checked the main studies against the sources listed on the page and in BRIEF.md",
+      "path": "psychology/emotion/what-stress-does/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-concurrent-programs-break": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-concurrent-programs-break-20261223",
+      "kind": "original",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
+      "previousSourceRevision": "f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么并发的错误很难复现？；互斥锁怎么保证一次只进一个？；怎么等一件事发生：条件变量为什么要用 while？；死锁是怎么发生的？怎么避免？；不用锁行不行？CAS 和 ABA 问题；并发的对象怎样才算正确？线性一致性；不共享内存会更安全吗？通道、actor 和 async/await；锁的代价有多大？为什么一把大锁常常是对的；前沿在哪（2026 年 12 月）；写并发代码之前，先问七件事",
+        "en": "Whole essay written from scratch: Why are race conditions so hard to reproduce?; How does a mutex let only one thread in?; Why do you wait on a condition variable in a while loop?; What causes a deadlock, and how do you prevent it?; Can you do without locks? CAS and the ABA problem; When is a concurrent object correct? Linearizability; Is message passing safer than shared memory? Channels, actors and async/await; How much does a lock cost, and why is one big lock often right?; Where is the frontier? (December 2026); What should you check before writing concurrent code?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "computing/systems/why-concurrent-programs-break/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-data-is-found-on-disk": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-data-is-found-on-disk-20261223",
+      "kind": "original",
+      "sourceRevision": "4d545b64c76695423b98591df2daa6e9246d78d9",
+      "previousSourceRevision": "ed63383b72524f6692e5fc26d40d82b9605f0061",
+      "scope": {
+        "zh": "整篇长文从零编写：二分查找已经很快了，在磁盘上为什么还慢？；B 树是什么？为什么一亿行只有三四层？；一页写满了怎么办？页分裂与填充率；有了索引为什么还是慢？联合索引与覆盖索引；写入太多怎么办？LSM 树：先攒着，再成批写；布隆过滤器是什么？怎样不读盘就知道\"这里没有\"；写放大、读放大、空间放大：为什么不能三样都要？；缓冲池：哪些页值得留在内存里？；这些结论在哪里会失效？固态硬盘、哈希索引与列式存储；前沿在哪？学习型索引、向量索引与对象存储（2026 年 12 月）；怎么选引擎？该不该加索引？",
+        "en": "Whole essay written from scratch: Binary Search Is Already Fast. Why Is It Slow on Disk?; What Is a B-Tree, and Why Is It Only Three or Four Levels Deep?; What Is a Page Split, and How Full Are B-Tree Pages?; Why Is My Query Slow Even With an Index? Composite and Covering Indexes; What Is an LSM Tree? Save Up Writes, Then Write in Bulk; What Is a Bloom Filter? Knowing a Key Is Not There Without Looking; Read, Write and Space Amplification: Why Not All Three?; What Is a Buffer Pool? Which Pages Deserve to Stay in Memory; Where Do These Rules Break? SSDs, Hash Indexes and Column Stores; What Comes Next? Learned Indexes, Vector Indexes and Object Storage (December 2026); Should I Add an Index? B-Tree or LSM Tree?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "computing/systems/how-data-is-found-on-disk/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

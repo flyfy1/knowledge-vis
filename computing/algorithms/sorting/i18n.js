@@ -149,7 +149,8 @@ const STR = {
     "site.bl.1": "<a href=\"../recursion-divide/\">递归与分治 · 把大问题劈成小问题</a>：<a href=\"../recursion-divide/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../../foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：→ <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.4": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：→ <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../systems/how-data-is-found-on-disk/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Sorting & Big O · The Shape of Growth · One Interaction per Step",
@@ -292,7 +293,8 @@ const STR = {
     "site.bl.1": "<a href=\"../recursion-divide/\">Recursion and Divide-and-Conquer · Splitting a Big Problem Into Small Ones</a>: <a href=\"../recursion-divide/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../foundations/from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../../foundations/from-truth-tables-to-an-alu/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../../foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>: → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.4": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: → <a href=\"#step4\">this page step 4</a>; <a href=\"../../systems/how-data-is-found-on-disk/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

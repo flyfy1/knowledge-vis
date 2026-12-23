@@ -67,7 +67,7 @@ const STR={
     s4t: "把二分查找写成三个前提",
     nav4: "4 收束",
     s4k: "第 4 步 · 收束",
-    s4e: "记住三句话：数组<strong>有序</strong>；区间边界保持正确；每次比较后<strong>排除一半</strong>。满足它们，查找就从“逐个试”变成 O(log n)。",
+    s4e: "记住三句话：数组<strong>有序</strong>；区间边界保持正确；每次比较后<strong>排除一半</strong>。满足它们，查找就从“逐个试”变成 O(log n)。数据多到放在硬盘上时，要省的不再是比较次数，而是读盘次数，见<a href=\"../../systems/how-data-is-found-on-disk/#ch1\">《数据库索引怎么从一亿行里找到一行》第 1 章</a>。",
     finalRule: "可迁移规则：",
     finalText: "先问输入有没有顺序，再看一次比较能排除多少候选；算法的复杂度来自你敢删掉的那部分。",
     "site.crumb.aria": "页面位置",
@@ -80,8 +80,9 @@ const STR={
     "site.bl.3": "<a href=\"../../quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../quantum/what-quantum-computers-do/#ch6\">该文第 6 章</a>",
     "site.bl.4": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../../software/how-kafka-stores-a-stream/#ch2\">该文第 2 章</a>",
     "site.bl.5": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">SQLite 怎么把一整个数据库装进一个文件</a>：<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch2\">该文第 2 章</a>",
-    "site.bl.6": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch3\">该文第 3 章</a>",
-    "site.bl.7": "<a href=\"../../../math/calculus/newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../../../math/calculus/newton-method/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>",
+    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch3\">该文第 3 章</a>",
+    "site.bl.8": "<a href=\"../../../math/calculus/newton-method/\">牛顿法求根 · 沿切线一刀跳向零点</a>：<a href=\"../../../math/calculus/newton-method/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Binary Search · Halve the Candidates",
@@ -149,7 +150,7 @@ const STR={
     s4t: "Write binary search as three preconditions",
     nav4: "4 Takeaway",
     s4k: "Step 4 · Takeaway",
-    s4e: "Remember three lines: the array is <strong>sorted</strong>; boundaries stay correct; each comparison <strong>rules out half</strong>. Then search becomes O(log n) instead of trying items one by one.",
+    s4e: "Remember three lines: the array is <strong>sorted</strong>; boundaries stay correct; each comparison <strong>rules out half</strong>. Then search becomes O(log n) instead of trying items one by one. When the data is on a disk, what you need to save is no longer comparisons but disk reads; see <a href=\"../../systems/how-data-is-found-on-disk/#ch1\">How Database Indexes Work, chapter 1</a>.",
     finalRule: "Reusable rule: ",
     finalText: "First ask whether the input has order, then ask how many candidates one comparison can remove. Complexity comes from the part you dare to delete.",
     "site.crumb.aria": "Breadcrumb",
@@ -162,8 +163,9 @@ const STR={
     "site.bl.3": "<a href=\"../../quantum/what-quantum-computers-do/\">What Quantum Computers Can Actually Do</a>: <a href=\"../../quantum/what-quantum-computers-do/#ch6\">its chapter 6</a>",
     "site.bl.4": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>: <a href=\"../../software/how-kafka-stores-a-stream/#ch2\">its chapter 2</a>",
     "site.bl.5": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">How SQLite Fits a Whole Database in One File</a>: <a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch2\">its chapter 2</a>",
-    "site.bl.6": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch3\">its chapter 3</a>",
-    "site.bl.7": "<a href=\"../../../math/calculus/newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../../../math/calculus/newton-method/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>",
+    "site.bl.7": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch3\">its chapter 3</a>",
+    "site.bl.8": "<a href=\"../../../math/calculus/newton-method/\">Newton’s Method · Leap to the Root Along a Tangent</a>: <a href=\"../../../math/calculus/newton-method/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let LANG='zh';

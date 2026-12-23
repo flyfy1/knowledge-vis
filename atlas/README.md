@@ -48,7 +48,7 @@ Start with [WORKFLOW](../WORKFLOW.md), [UI/bilingual policy](../UI-I18N-SPEC.md)
 - **Runtime split and concept search (Claude Code, 2026-11-11):** the atlas page loads
   `atlas-index.js` (56 KB then; limit now 160 KB, enforced by the build) and fetches descriptions,
   relations and questions per region from `details/` on demand; `data.js`/`questions.js` stay
-  complete for the galaxy and tests. Search (atlas and homepage) uses titles, aliases and
+  complete for tools and tests. Search (atlas and homepage) uses titles, aliases and
   descriptions in both languages via `concept-search.js`; the homepage loads
   `search-index.js` lazily. Essay pages add one concept per chapter with
   `scripts/atlas-import-registry.cjs`. [Contract](../specs/atlas-search-index.md).

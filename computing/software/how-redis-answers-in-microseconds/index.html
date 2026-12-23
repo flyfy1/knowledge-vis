@@ -202,7 +202,7 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch1.p3">图里默认的 50% 热点竞争下，无锁单循环跑出 500 kops/s（按模型设定的单条命令 2 微秒预算），而 4 线程加锁模型反而掉到 313 kops/s；一旦勾上那条 2 毫秒的阻塞命令，后续 17 个请求被拖到 2.00 毫秒。这就是为什么 Redis 在内存操作上把锁全部砍掉，同时严禁在主循环里执行 O(N) 扫描。</p>
-    <p class="take" data-i18n-html="ch1.limit">模型的边界：这里用一个简化解析式表示互斥锁的缓存行抖动与串行关键区比例，真实服务器还受套接字收发（第 6 章）与操作系统调度器影响，绝对吞吐随 CPU 型号与网络环境变化。</p>
+    <p class="take" data-i18n-html="ch1.limit">模型的边界：这里用一个简化解析式表示互斥锁的缓存行抖动与串行关键区比例，真实服务器还受套接字收发（第 6 章）与操作系统调度器影响，绝对吞吐随 CPU 型号与网络环境变化。不用锁、一次只做一件事的写法还有哪些，见<a href="../../systems/why-concurrent-programs-break/#ch7">《两个线程为什么会把程序弄坏》第 7 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch2">
@@ -468,8 +468,10 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
       <li data-i18n-html="site.bl.2"><a href="../how-sqlite-fits-a-database-in-one-file/">SQLite 怎么把一整个数据库装进一个文件</a>：<a href="../how-sqlite-fits-a-database-in-one-file/#ch11">该文第 11 章</a> → <a href="#ch7">本页第 7 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../how-tmux-keeps-sessions-alive/">tmux 为什么断了线还在</a>：<a href="../how-tmux-keeps-sessions-alive/#ch9">该文第 9 章</a> → <a href="#ch1">本页第 1 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../systems/how-a-database-keeps-its-promises/">数据库的事务到底保证了什么</a>：<a href="../../systems/how-a-database-keeps-its-promises/#ch11">该文第 11 章</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../systems/how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a>：<a href="../../systems/how-machines-agree/#ch9">该文第 9 章</a> → <a href="#ch9">本页第 9 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../psychology/cognition/why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../../../psychology/cognition/why-we-forget/#ch2">该文第 2 章</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../systems/how-data-is-found-on-disk/">数据库索引怎么从一亿行里找到一行</a>：<a href="../../systems/how-data-is-found-on-disk/#ch2">该文第 2 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../systems/how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a>：<a href="../../systems/how-machines-agree/#ch9">该文第 9 章</a> → <a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../systems/why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href="../../systems/why-concurrent-programs-break/#ch7">该文第 7 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../psychology/cognition/why-we-forget/">背过的东西为什么会忘，怎样才记得住</a>：<a href="../../../psychology/cognition/why-we-forget/#ch2">该文第 2 章</a> → <a href="#ch8">本页第 8 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -484,10 +486,10 @@ ZRANGEBYSCORE rank 90 150 WITHSCORES
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>数据结构布局、常量与算法对照 <strong>Redis 8.0</strong>（2025 年 5 月 1 日 GA 发布，tag <code>8.0.0</code>）源码与官方规范：<code>src/ae.c</code>（事件循环）、<code>src/networking.c</code>（<code>readQueryFromClient</code>、RESP2/RESP3 解析与 <code>io-threads</code> 异步 I/O）、<code>src/object.c</code> 与 <code>src/sds.h</code>（<code>redisObject</code> 16 B、<code>sdshdr8</code> 3 B、<code>OBJ_ENCODING_EMBSTR_SIZE_LIMIT = 44</code>）、<code>src/listpack.c</code>（紧凑变长编码与 <code>backlen</code>）、<code>src/dict.c</code> 与 <code>src/siphash.c</code>（渐进式 <code>dictRehash</code>、<code>dictScan</code> 逆二进制游标、SipHash-1-2）、<code>src/t_zset.c</code>（<code>ZSKIPLIST_MAXLEVEL = 32</code>、<code>ZSKIPLIST_P = 0.25</code> 与 <code>span</code>）、<code>src/rdb.c</code> 与 <code>src/aof.c</code>（<code>BGSAVE</code> <code>fork()</code> 与 Multi-Part AOF）、<code>src/expire.c</code> 与 <code>src/evict.c</code>（<code>activeExpireCycle</code> 20 键采样与 10% 容忍率、<code>EVPOOL_SIZE = 16</code> 近似 LRU、<code>LFU_INIT_VAL = 5</code> Morris 计数器）、<code>src/cluster.c</code>（CRC16-CCITT/XMODEM 与 <code>{hash-tag}</code> 16,384 槽）。前沿一章另对照 Redis 官方发布日志（Redis 8.0 / 8.2 / 8.8 / 8.10）、antirez 关于 Vector Sets 的设计文章、Valkey 官方博客（Valkey 9.0 / 9.2）及 DragonflyDB 架构说明（均于 2026 年 11 月核对）。详细出处与未验证项见本页目录中的 <code>BRIEF.md</code>。</p><p><strong>模型与交叉验证。</strong>页面不连接后台 <code>redis-server</code>（本构建环境未安装本地 <code>redis-server</code> 二进制），全部 11 个模型由 <code>models.js</code> 以零依赖脚本重现，并由 <code>tools/crosscheck.cjs</code> 核对了 RESP2/RESP3 编解码往返、SipHash-2-4 官方测试向量、CRC16 <code>"123456789" -&gt; 0x31C3</code> 规范向量、扩缩容下的逆二进制 <code>SCAN</code> 零漏键数学性质、跳表 <code>p=1/4</code> 与跨度名次恒等式、以及 <code>LFULogIncr</code> 期望对数表。本文由 Antigravity（AI）从零编写。</p></div></footer>
 
-<script src="models.js?v=20261202a"></script>
-<script src="copy.zh.js?v=20261202a"></script>
-<script src="copy.en.js?v=20261202a" onerror="void 0"></script>
-<script src="app.js?v=20261202a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

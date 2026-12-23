@@ -48,6 +48,15 @@
    ]
   },
   {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-crisis-spreads",
    "links": [
     {

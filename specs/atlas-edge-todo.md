@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1957 linked page pairs · 1189 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
+2009 linked page pairs · 1226 covered by an atlas edge · 14 with no concept on one side · **769 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1495,6 +1495,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
 
+## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
 ## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
@@ -1846,6 +1850,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-kafka-stores-a-stream#ch4` → `tcp-congestion#step4`: kafka-page-cache-zero-copy → tcp-congestion-control
 
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+- `how-kafka-stores-a-stream#ch4` → `how-data-is-found-on-disk#ch5`: kafka-page-cache-zero-copy → lsm-tree-compaction
+
 ## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 隔着网线的硬盘 / Drives Across a Wire
 
 - `how-kafka-stores-a-stream#ch5` → `storage-over-a-network#ch9`: kafka-isr-high-watermark → replication-vs-erasure-coding
@@ -1959,6 +1967,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-sqlite-fits-a-database-in-one-file#ch2` → `binary-search`: sqlite-file-format-pages → ?
 
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+- `how-sqlite-fits-a-database-in-one-file#ch4` → `how-data-is-found-on-disk#ch2`: sqlite-btree-cells → b-tree-fanout
+
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript
 
 - `how-sqlite-fits-a-database-in-one-file#ch5` → `how-v8-runs-javascript#ch5`: sqlite-vdbe-bytecode → v8-ignition-bytecode
@@ -2065,6 +2077,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-database-keeps-its-promises#ch3` → `graph-algorithms`: serializability-conflict-graph → ?
 
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock
+
+- `how-a-database-keeps-its-promises#ch4` → `why-concurrent-programs-break#ch4`: ? → deadlock-four-conditions
+
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → Git 如何存下全部历史 / How Git Stores All History
 
 - `how-a-database-keeps-its-promises#ch5` → `how-git-stores-history#ch4`: snapshot-isolation-write-skew → git-commit-dag
@@ -2140,6 +2156,28 @@ anchor; a link to the page top has no anchor).
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
+
+- `how-data-is-found-on-disk` → `how-sqlite-fits-a-database-in-one-file`
+- `how-data-is-found-on-disk#ch2` → `how-sqlite-fits-a-database-in-one-file#ch4`: b-tree-fanout → sqlite-btree-cells
+- `how-data-is-found-on-disk#ch11` → `how-sqlite-fits-a-database-in-one-file#ch4`: ? → sqlite-btree-cells
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log
+
+- `how-data-is-found-on-disk#ch5` → `how-kafka-stores-a-stream#ch1`: lsm-tree-compaction → ?
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → 虚拟内存是怎么工作的 / How Virtual Memory Works
+
+- `how-data-is-found-on-disk#ch8` → `how-virtual-memory-works#ch8`: ? → page-replacement
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
+
+- `how-data-is-found-on-disk#ch8` → `how-cpu-caches-work#ch4`: ? → cache-replacement
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
+
+- `how-data-is-found-on-disk#ch10` → `embeddings`: storage-engine-frontier → ?
+
 ## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 
 - `how-machines-agree` → `distributed-systems#step0`: ? → quorum-replication
@@ -2179,6 +2217,12 @@ anchor; a link to the page top has no anchor).
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
+
+## 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock → 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees
+
+- `why-concurrent-programs-break#ch4` → `how-a-database-keeps-its-promises#ch4`: deadlock-four-conditions → ?
+- `why-concurrent-programs-break#ch6` → `how-a-database-keeps-its-promises#ch3`: ? → serializability-conflict-graph
+- `why-concurrent-programs-break#ch10` → `how-a-database-keeps-its-promises`
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
 
@@ -2521,6 +2565,10 @@ anchor; a link to the page top has no anchor).
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 神经动作电位 · 一次脉冲如何跑过神经元 / Action Potentials · How One Pulse Travels
 
 - `what-exercise-changes#ch5` → `action-potential#step1`: strength-neural-hypertrophy → action-potential
+
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-exercise-changes#ch8` → `what-stress-does#ch9`: exercise-dose-response → ?
 
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
@@ -3130,6 +3178,22 @@ anchor; a link to the page top has no anchor).
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
+
+- `what-stress-does#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `what-stress-does#ch9` → `why-children-melt-down#ch4`: ? → co-regulation-mismatch-repair
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `what-stress-does#ch9` → `how-to-read-a-medical-study#ch7`: ? → meta-analysis-forest-plot
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 

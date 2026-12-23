@@ -370,6 +370,7 @@ The basic reproduction number R₀ · epidemic curves
 The forgetting curve
 The Gompertz–Makeham law: mortality doubles every eight years
 Habits and goal-directed action: do you still act once the outcome is devalued?
+The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
@@ -384,6 +385,7 @@ Study designs and the healthy-user effect: why observational studies mislead
 The two parts of a tantrum: anger peaks first, distress lasts
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
+The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 The selection shadow: why natural selection fades with age
@@ -400,6 +402,7 @@ How long and how often tantrums usually are
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Zero-order elimination of alcohol
+Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
 Clonal selection: the virus picks the cells that fit
@@ -418,6 +421,7 @@ The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
 The bystander effect and diffusion of responsibility
 Co-regulation: the still face, mismatch and repair
+Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
 Low-fat versus low-carb: what the diet trials found
 Effect size: how much two distributions overlap
@@ -433,6 +437,7 @@ Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
+Appraisal: challenge or threat
 The dose curve of exercise and lifespan
 Fever as a raised set point
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
@@ -459,6 +464,7 @@ The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
 Review workload and target retention
 Immune tolerance and autoimmune disease
+The Whitehall studies: the gradient between rank and health
 The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
@@ -470,6 +476,7 @@ The frontier of research on young children's emotions (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
+Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)
 Waning protection and boosters
 Antibiotics and selection for resistance
@@ -523,18 +530,22 @@ Ensemble and probability forecasts: what '70% chance of rain' means
 A tropical cyclone is a heat engine: potential intensity
 The weather-forecasting frontier (2026): machine-learning and physics models
 Transactions and ACID: what each letter promises
+B-trees: a fan-out of hundreds, three or four levels
 A bit is one yes-or-no: n bits tell 2ⁿ things apart
 Boolean identities and De Morgan's laws
 Machine learning: examples instead of rules
 NMOS pulls down, PMOS pulls up: the transistor as a switch
 Processes, threads and the context switch
 Switches Make Logic Gates
+Thread interleavings: why race bugs are hard to reproduce
 Tokens and BPE tokenization
 The Turing machine: a tape, a head and a finite rule table
 The artificial neuron and the perceptron
 The CMOS inverter: one above, one below, one always off
+Composite indexes, the leftmost prefix and covering indexes
 Hexadecimal: one digit per four bits
 Isolation levels and the five concurrency anomalies
+Mutexes and critical sections
 NAND Is Universal
 Predicting the next token (bigram model)
 Two yardsticks for a scheduler: turnaround and response time
@@ -542,14 +553,18 @@ Sum of products: any truth table becomes a circuit
 The universal Turing machine and the Church–Turing thesis
 Counting in Binary
 Character encodings and mojibake: ASCII, GBK and garbled text
+Condition variables and semaphores
 The diagonal argument: programs are countable, functions are not
 Hidden layers and activation functions
 Karnaugh maps: circling neighbouring 1s
 Logic-level restoration: why digital circuits can chain billions of stages
+LSM trees: batch in memory, write in order, merge later
 The multilevel feedback queue: guessing the future from the past
 n-gram models and data sparsity
 Serializability, the conflict graph and two-phase locking
+Bloom filters: knowing a key is absent without looking
 Pull-up and pull-down networks: the dual structure of a CMOS gate
+Deadlock: four conditions and lock ordering
 Decoders and lookup tables: change the data, change the circuit
 The halting problem and the busy beaver
 Proportional share: lottery, stride and virtual runtime
@@ -562,8 +577,10 @@ How one attention head computes
 Bitmaps, channels and bit depth: pictures and sounds as numbers
 Carry-lookahead: working out the carry early
 Why a gate takes time: load capacitance, fan-out and the ring oscillator
+Lock-free programming, the CAS loop and the ABA problem
 Priority inversion and priority inheritance
 Rice's theorem: questions about program behaviour are undecidable
+Read, write and space amplification: you cannot have all three
 Softmax and the loss function
 Two's Complement and Overflow
 Write-ahead logging and crash recovery (the ARIES idea)
@@ -572,11 +589,14 @@ The frontier of logic transistors (December 2026)
 The computability frontier (December 2026)
 Latches and Metastability
 Learned features and representations
+Message passing: channels, actors and async/await
 The scheduling frontier: EEVDF, sched_ext and hybrid cores
 Shift and add: how circuits multiply
+Storage engine frontier: learned indexes, vector indexes, object storage
 Sampling temperature, top-k and top-p
 Transaction frontier: deterministic databases, synchronized clocks, distributed SQL
 Clocks, Flip-Flops and Counters
+The frontier of concurrent programming (2026)
 The frontier of encoding (December 2026)
 The frontier of logic synthesis and AI-designed circuits (December 2026)
 The frontier of neural networks (2026): what scale changed

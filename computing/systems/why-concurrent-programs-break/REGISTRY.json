@@ -1,0 +1,253 @@
+{
+  "slug": "why-concurrent-programs-break",
+  "path": "computing/systems/why-concurrent-programs-break/",
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "senior",
+  "title": {
+    "zh": "两个线程为什么会把程序弄坏：竞态、锁与死锁",
+    "en": "Why Concurrent Programs Break: Race Conditions, Locks and Deadlock"
+  },
+  "desc": {
+    "zh": "同一段代码单独跑永远对，两个线程一起跑却偶尔出错。错误来自步骤的交错。这篇文章数清所有交错，再讲互斥锁、条件变量、死锁、CAS 与 ABA、线性一致性、消息传递和 async/await，六个模型都可以动手。",
+    "en": "Why code that works in one thread fails in two: race conditions, mutexes, condition variables, deadlock, the ABA problem and async/await, with six labs to run."
+  },
+  "tags": [
+    {
+      "zh": "并发",
+      "en": "Concurrency"
+    },
+    {
+      "zh": "操作系统",
+      "en": "Operating Systems"
+    },
+    {
+      "zh": "锁与死锁",
+      "en": "Locks & Deadlock"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "thread-interleaving-count",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "线程交错：为什么并发的错误难复现",
+        "en": "Thread interleavings: why race bugs are hard to reproduce"
+      },
+      "desc": {
+        "zh": "两个各 n 步的线程有 C(2n, n) 种穿插；出错的种类很多，平时发生的机会极小。先检查后行动在每一步都原子时仍会出错。",
+        "en": "Two threads of n steps have C(2n, n) interleavings; many fail, yet an ordinary run rarely hits one. Check-then-act fails even when each step is atomic."
+      },
+      "aliases": {
+        "zh": [
+          "线程交错",
+          "先检查后行动",
+          "并发错误为什么难复现",
+          "并发 bug"
+        ],
+        "en": [
+          "thread interleaving",
+          "check-then-act",
+          "time-of-check to time-of-use",
+          "heisenbug",
+          "why are race conditions hard to reproduce"
+        ]
+      },
+      "relatedPages": [
+        "how-cores-share-memory",
+        "how-an-os-shares-a-cpu"
+      ]
+    },
+    {
+      "id": "mutex-critical-section",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "互斥锁与临界区",
+        "en": "Mutexes and critical sections"
+      },
+      "desc": {
+        "zh": "一次只进一个还不够：有人想进就得有人进得去，外面的人不能挡路。Peterson 算法只靠读写做到，换个次序或写迟到就坏。",
+        "en": "At most one inside is not enough: someone must get in, and outsiders must not block. Peterson's algorithm does it with plain reads and writes, until lines are swapped or writes arrive late."
+      },
+      "aliases": {
+        "zh": [
+          "互斥锁",
+          "临界区",
+          "互斥",
+          "Peterson 算法",
+          "线程安全"
+        ],
+        "en": [
+          "mutex",
+          "critical section",
+          "mutual exclusion",
+          "Peterson's algorithm",
+          "thread safety"
+        ]
+      },
+      "relatedPages": [
+        "how-cores-share-memory",
+        "how-an-os-shares-a-cpu"
+      ]
+    },
+    {
+      "id": "condition-variable-semaphore",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "条件变量与信号量",
+        "en": "Condition variables and semaphores"
+      },
+      "desc": {
+        "zh": "等待要一步完成“放锁并睡下”；信号只是提示，醒来必须用 while 重新检查，否则会按过期的消息行动。",
+        "en": "Waiting must release the lock and sleep in one step; a signal is only a hint, so recheck in a while loop or act on old news."
+      },
+      "aliases": {
+        "zh": [
+          "条件变量",
+          "信号量",
+          "虚假唤醒",
+          "生产者消费者"
+        ],
+        "en": [
+          "condition variable",
+          "semaphore",
+          "spurious wakeup",
+          "producer consumer problem",
+          "bounded buffer"
+        ]
+      },
+      "relatedPages": [
+        "how-an-os-shares-a-cpu"
+      ]
+    },
+    {
+      "id": "deadlock-four-conditions",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "死锁：四个必要条件与锁排序",
+        "en": "Deadlock: four conditions and lock ordering"
+      },
+      "desc": {
+        "zh": "互斥、占有并等待、不可抢占、循环等待同时成立才会死锁；给锁排次序就不可能成环。",
+        "en": "Deadlock needs mutual exclusion, hold and wait, no preemption and circular wait; ordering the locks makes a cycle impossible."
+      },
+      "aliases": {
+        "zh": [
+          "死锁",
+          "哲学家就餐",
+          "死锁的四个必要条件",
+          "活锁",
+          "锁排序"
+        ],
+        "en": [
+          "deadlock",
+          "dining philosophers",
+          "four conditions for deadlock",
+          "livelock",
+          "lock ordering"
+        ]
+      },
+      "relatedPages": [
+        "graph-algorithms",
+        "markov-chains",
+        "how-a-database-keeps-its-promises"
+      ]
+    },
+    {
+      "id": "lock-free-cas-aba",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "无锁编程、CAS 循环与 ABA 问题",
+        "en": "Lock-free programming, the CAS loop and the ABA problem"
+      },
+      "desc": {
+        "zh": "用比较并交换重试，总有线程在前进；但值没变不等于没人动过，而且没人知道何时可以释放内存。",
+        "en": "Retrying with compare-and-swap keeps some thread moving, but an unchanged value may have changed and returned, and nobody knows when memory is safe to free."
+      },
+      "aliases": {
+        "zh": [
+          "无锁",
+          "无锁编程",
+          "ABA 问题",
+          "CAS 循环",
+          "风险指针",
+          "CAS"
+        ],
+        "en": [
+          "lock-free",
+          "ABA problem",
+          "CAS loop",
+          "hazard pointers",
+          "wait-free",
+          "CAS"
+        ]
+      },
+      "relatedPages": [
+        "how-cores-share-memory"
+      ]
+    },
+    {
+      "id": "message-passing-csp-actors",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "消息传递：通道、actor 与 async/await",
+        "en": "Message passing: channels, actors and async/await"
+      },
+      "desc": {
+        "zh": "数据只有一个主人就没有数据竞争，但竞态和死锁会搬到消息次序和每个 await 上。",
+        "en": "One owner per piece of data removes data races, but race conditions and deadlocks move to message order and to every await."
+      },
+      "aliases": {
+        "zh": [
+          "消息传递并发",
+          "actor 模型",
+          "协程",
+          "async await",
+          "CSP 通道"
+        ],
+        "en": [
+          "message passing concurrency",
+          "actor model",
+          "coroutine",
+          "async await",
+          "communicating sequential processes"
+        ]
+      },
+      "relatedPages": [
+        "how-v8-runs-javascript",
+        "how-redis-answers-in-microseconds"
+      ]
+    },
+    {
+      "id": "concurrency-frontier",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "并发编程的前沿（2026）",
+        "en": "The frontier of concurrent programming (2026)"
+      },
+      "desc": {
+        "zh": "编译期排除数据竞争、结构化并发、系统化搜索穿插和确定性模拟。",
+        "en": "Data races ruled out at compile time, structured concurrency, systematic interleaving search and deterministic simulation."
+      },
+      "aliases": {
+        "zh": [
+          "结构化并发",
+          "确定性模拟测试",
+          "并发测试"
+        ],
+        "en": [
+          "structured concurrency",
+          "deterministic simulation testing",
+          "concurrency testing"
+        ]
+      },
+      "relatedPages": [
+        "how-machines-agree"
+      ]
+    }
+  ]
+}

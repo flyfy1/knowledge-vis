@@ -335,6 +335,9 @@ window.KNOWLEDGE_ESSAYS = [
   "from-truth-tables-to-an-alu",
   "how-the-immune-system-decides",
   "how-to-read-financial-statements",
+  "what-stress-does",
+  "why-concurrent-programs-break",
+  "how-data-is-found-on-disk",
   "scarcity-moves"
 ];
 
@@ -2558,6 +2561,13 @@ window.KNOWLEDGE_PAGES = [
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-an-os-shares-a-cpu/", created: "2026-12-10"
   },
   {
+    slug: "how-data-is-found-on-disk",
+    title: { zh: "数据库索引怎么从一亿行里找到一行", en: "How Database Indexes Work: B-Trees vs LSM Trees" },
+    desc: { zh: "数据库索引为什么能从一亿行里只读三四页就找到一行？从 B 树、页分裂、联合索引和覆盖索引，讲到 LSM 树、布隆过滤器、写放大与缓冲池，最后是怎么选引擎、该不该加索引。六个模型可以亲手试。", en: "How a database index finds one row in 100 million by reading three or four pages: B-trees, composite indexes, LSM trees, Bloom filters, and which to use." },
+    tags: [{ zh: "数据库", en: "Databases" }, { zh: "索引", en: "Indexes" }, { zh: "存储引擎", en: "Storage Engines" }, { zh: "计算机基础", en: "CS Fundamentals" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-data-is-found-on-disk/", created: "2026-12-23"
+  },
+  {
     slug: "how-machines-agree",
     title: { zh: "几台随时会坏的机器怎么说出同一个答案", en: "How Machines That Can Fail Agree on One Answer" },
     desc: { zh: "消息会丢会慢，机器会宕，谁也分不清对方是死了还是慢了。这篇讲两将军问题和 FLP 说明了什么做不到，多数派为什么必然相交，Paxos 和 Raft 怎样选主、复制日志、决定什么算“定了”；再讲线性一致与最终一致、CAP 和 PACELC 的准确说法，以及时钟和租约的危险。六个可动手的模型，包括一个可以宕机、断网、丢包的五台 Raft 集群。", en: "Messages drop or stall, machines crash, and nobody can tell dead from slow. This essay explains what Two Generals and FLP prove impossible, why majorities always intersect, how Paxos and Raft elect leaders, replicate logs and decide when a command is committed; then linearizability vs eventual consistency, what CAP and PACELC actually say, and the hazard of clocks and leases. Six hands-on models, including a five-node Raft cluster you can crash, partition and drop packets on." },
@@ -2570,6 +2580,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
     tags: [{ zh: "逆向工程", en: "Reverse Engineering" }, { zh: "密码学", en: "Cryptography" }, { zh: "ARM64", en: "ARM64" }, { zh: "系统与安全", en: "Systems & Security" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/", created: "2026-11-19"
+  },
+  {
+    slug: "why-concurrent-programs-break",
+    title: { zh: "两个线程为什么会把程序弄坏：竞态、锁与死锁", en: "Why Concurrent Programs Break: Race Conditions, Locks and Deadlock" },
+    desc: { zh: "同一段代码单独跑永远对，两个线程一起跑却偶尔出错。错误来自步骤的交错。这篇文章数清所有交错，再讲互斥锁、条件变量、死锁、CAS 与 ABA、线性一致性、消息传递和 async/await，六个模型都可以动手。", en: "Why code that works in one thread fails in two: race conditions, mutexes, condition variables, deadlock, the ABA problem and async/await, with six labs to run." },
+    tags: [{ zh: "并发", en: "Concurrency" }, { zh: "操作系统", en: "Operating Systems" }, { zh: "锁与死锁", en: "Locks & Deadlock" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
   },
   {
     slug: "how-weather-is-forecast",
@@ -2955,6 +2972,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "收入翻倍，人会快乐多少，能快乐多久？先分清“对生活的评价”和“当下的感受”两种量法，再看收入和快乐之间那条对数曲线、7.5 万美元封顶之争和它的和解、伊斯特林悖论、中奖者和事故幸存者的适应、适应不了的失业和通勤、和别人比、峰终规律，六个可以动手的模型，最后看哪些有名的结论站住了，以及钱和时间该往哪里花。", en: "If your income doubles, how much happier do you get, and for how long? Two ways of measuring happiness (how you rate your life and how you feel in the moment), the log curve between income and well-being, the $75,000 plateau dispute and how it was settled, the Easterlin paradox, adaptation in lottery winners and accident victims, what people never get used to (unemployment, commuting), comparison with others and the peak–end rule, with six hands-on models; then which famous findings held up, and where money and time are best spent." },
     tags: [{ zh: "幸福感", en: "Well-being" }, { zh: "行为经济学", en: "Behavioural Economics" }, { zh: "情绪", en: "Emotion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-makes-people-happy/", created: "2026-12-10"
+  },
+  {
+    slug: "what-stress-does",
+    title: { zh: "压力对身体和脑做了什么", en: "What Stress Does to Your Body and Brain" },
+    desc: { zh: "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。", en: "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed." },
+    tags: [{ zh: "压力", en: "Stress" }, { zh: "情绪", en: "Emotion" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
   },
   {
     slug: "why-we-go-along",

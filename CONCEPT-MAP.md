@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1501 个概念 · 2651 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1521 个概念 · 2693 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3111,6 +3111,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 冈珀茨—梅克姆定律：死亡率每八年翻倍 / The Gompertz–Makeham law: mortality doubles every eight years | ../health/body/why-we-age/#ch1 | why-we-age |
 | 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
+| HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | ../psychology/emotion/what-stress-does/#ch2 | what-stress-does |
 | 先天免疫和适应性免疫 / Innate and adaptive immunity | ../health/body/how-the-immune-system-decides/#ch1 | how-the-immune-system-decides |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
@@ -3125,6 +3126,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | ../childhood/mind/why-children-melt-down/#ch1 | why-children-melt-down |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
 | 激动剂、部分激动剂与效价效能 / Agonists, partial agonists, potency, and efficacy | ../health/medicine/how-drugs-work/#ch3 | how-drugs-work |
+| 倒 U 曲线：压力和表现，以及证据有多弱 / The inverted U: stress and performance, and how weak the evidence is | ../psychology/emotion/what-stress-does/#ch3 | what-stress-does |
 | 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
@@ -3141,6 +3143,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
+| 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | ../psychology/emotion/what-stress-does/#ch4 | what-stress-does |
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
@@ -3159,6 +3162,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
+| 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | ../psychology/emotion/what-stress-does/#ch6 | what-stress-does |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
 | 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | ../health/body/why-weight-is-hard-to-lose/#ch6 | why-weight-is-hard-to-lose |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
@@ -3174,6 +3178,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
+| 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
@@ -3200,6 +3205,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 免疫耐受与自身免疫 / Immune tolerance and autoimmune disease | ../health/body/how-the-immune-system-decides/#ch9 | how-the-immune-system-decides |
+| 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | ../psychology/emotion/what-stress-does/#ch8 | what-stress-does |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
@@ -3211,6 +3217,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
+| 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
 | 抗生素与耐药的筛选 / Antibiotics and selection for resistance | ../biology/body/body-in-balance/#ch8 | body-in-balance |
@@ -3274,18 +3281,22 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
 | 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | ../computing/systems/how-a-database-keeps-its-promises/#ch1 | how-a-database-keeps-its-promises |
+| B 树：扇出几百，一亿行三四层 / B-trees: a fan-out of hundreds, three or four levels | ../computing/systems/how-data-is-found-on-disk/#ch2 | how-data-is-found-on-disk |
 | 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | ../computing/foundations/how-everything-becomes-bits/#ch1 | how-everything-becomes-bits |
 | 布尔恒等式与德摩根律 / Boolean identities and De Morgan's laws | ../computing/foundations/from-truth-tables-to-an-alu/#ch1 | from-truth-tables-to-an-alu |
 | 机器学习：不写规则，给例子 / Machine learning: examples instead of rules | ../computing/ml/what-a-neural-network-is/#ch1 | what-a-neural-network-is |
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
+| 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | ../computing/systems/why-concurrent-programs-break/#ch1 | why-concurrent-programs-break |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
 | 人工神经元与感知机 / The artificial neuron and the perceptron | ../computing/ml/what-a-neural-network-is/#ch2 | what-a-neural-network-is |
 | CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch3 | how-a-transistor-becomes-a-gate |
+| 联合索引、最左前缀与覆盖索引 / Composite indexes, the leftmost prefix and covering indexes | ../computing/systems/how-data-is-found-on-disk/#ch4 | how-data-is-found-on-disk |
 | 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | ../computing/foundations/how-everything-becomes-bits/#ch2 | how-everything-becomes-bits |
 | 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | ../computing/systems/how-a-database-keeps-its-promises/#ch2 | how-a-database-keeps-its-promises |
+| 互斥锁与临界区 / Mutexes and critical sections | ../computing/systems/why-concurrent-programs-break/#ch2 | why-concurrent-programs-break |
 | 与非门的通用性 / NAND Is Universal | ../computing/systems/switches-that-compute/#ch2 | switches-that-compute |
 | 预测下一个 token（二元模型） / Predicting the next token (bigram model) | ../computing/ml/how-a-chatbot-writes/#ch2 | how-a-chatbot-writes |
 | 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
@@ -3293,14 +3304,18 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
+| 条件变量与信号量 / Condition variables and semaphores | ../computing/systems/why-concurrent-programs-break/#ch3 | why-concurrent-programs-break |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
 | 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
+| LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | ../computing/systems/how-data-is-found-on-disk/#ch5 | how-data-is-found-on-disk |
 | 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | ../computing/systems/how-an-os-shares-a-cpu/#ch4 | how-an-os-shares-a-cpu |
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
+| 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | ../computing/systems/how-data-is-found-on-disk/#ch6 | how-data-is-found-on-disk |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
+| 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | ../computing/systems/why-concurrent-programs-break/#ch4 | why-concurrent-programs-break |
 | 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
 | 停机问题与忙碌海狸 / The halting problem and the busy beaver | ../computing/foundations/what-computers-cannot-compute/#ch6 | what-computers-cannot-compute |
 | 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | ../computing/systems/how-an-os-shares-a-cpu/#ch5 | how-an-os-shares-a-cpu |
@@ -3313,8 +3328,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | ../computing/foundations/how-everything-becomes-bits/#ch6 | how-everything-becomes-bits |
 | 超前进位：让进位提前算出来 / Carry-lookahead: working out the carry early | ../computing/foundations/from-truth-tables-to-an-alu/#ch5 | from-truth-tables-to-an-alu |
 | 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch6 | how-a-transistor-becomes-a-gate |
+| 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | ../computing/systems/why-concurrent-programs-break/#ch5 | why-concurrent-programs-break |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
+| 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | ../computing/systems/how-data-is-found-on-disk/#ch7 | how-data-is-found-on-disk |
 | softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
 | 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
@@ -3323,11 +3340,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
 | 学出来的特征与表示 / Learned features and representations | ../computing/ml/what-a-neural-network-is/#ch7 | what-a-neural-network-is |
+| 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | ../computing/systems/why-concurrent-programs-break/#ch7 | why-concurrent-programs-break |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
 | 移位相加：电路怎么做乘法 / Shift and add: how circuits multiply | ../computing/foundations/from-truth-tables-to-an-alu/#ch6 | from-truth-tables-to-an-alu |
+| 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | ../computing/systems/how-data-is-found-on-disk/#ch10 | how-data-is-found-on-disk |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
+| 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | ../computing/systems/why-concurrent-programs-break/#ch9 | why-concurrent-programs-break |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
 | 逻辑综合与 AI 设计电路的前沿（2026 年 12 月） / The frontier of logic synthesis and AI-designed circuits (December 2026) | ../computing/foundations/from-truth-tables-to-an-alu/#ch9 | from-truth-tables-to-an-alu |
 | 神经网络的前沿（2026）：规模改变了什么 / The frontier of neural networks (2026): what scale changed | ../computing/ml/what-a-neural-network-is/#ch10 | what-a-neural-network-is |
@@ -4268,7 +4288,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-346 个页面拥有 1498 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+349 个页面拥有 1518 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7230,6 +7250,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | `computing/systems/how-an-os-shares-a-cpu/#ch6` |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | `computing/systems/how-an-os-shares-a-cpu/#ch9` |
 
+### 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+`computing/systems/how-data-is-found-on-disk/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| B 树：扇出几百，一亿行三四层 / B-trees: a fan-out of hundreds, three or four levels | `computing/systems/how-data-is-found-on-disk/#ch2` |
+| 联合索引、最左前缀与覆盖索引 / Composite indexes, the leftmost prefix and covering indexes | `computing/systems/how-data-is-found-on-disk/#ch4` |
+| LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | `computing/systems/how-data-is-found-on-disk/#ch5` |
+| 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | `computing/systems/how-data-is-found-on-disk/#ch6` |
+| 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | `computing/systems/how-data-is-found-on-disk/#ch7` |
+| 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | `computing/systems/how-data-is-found-on-disk/#ch10` |
+
 ### 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer
 
 `computing/systems/how-machines-agree/` · essay
@@ -7257,6 +7290,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | `computing/systems/how-to-crack-an-encrypted-image/#ch6` |
 | ARM64 ADRP 相对寻址与 ASLR / ARM64 ADRP Addressing & ASLR | `computing/systems/how-to-crack-an-encrypted-image/#ch7` |
 | sret 返回指针与 libc++ std::string 布局 / sret Return Pointer & libc++ std::string Layout | `computing/systems/how-to-crack-an-encrypted-image/#ch8` |
+
+### 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock
+
+`computing/systems/why-concurrent-programs-break/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | `computing/systems/why-concurrent-programs-break/#ch1` |
+| 互斥锁与临界区 / Mutexes and critical sections | `computing/systems/why-concurrent-programs-break/#ch2` |
+| 条件变量与信号量 / Condition variables and semaphores | `computing/systems/why-concurrent-programs-break/#ch3` |
+| 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | `computing/systems/why-concurrent-programs-break/#ch4` |
+| 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | `computing/systems/why-concurrent-programs-break/#ch5` |
+| 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | `computing/systems/why-concurrent-programs-break/#ch7` |
+| 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | `computing/systems/why-concurrent-programs-break/#ch9` |
 
 ### 天气预报是怎么算出来的 / How Weather Is Forecast
 
@@ -8056,6 +8103,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | `psychology/emotion/what-makes-people-happy/#ch5` |
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | `psychology/emotion/what-makes-people-happy/#ch8` |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | `psychology/emotion/what-makes-people-happy/#ch10` |
+
+### 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+`psychology/emotion/what-stress-does/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | `psychology/emotion/what-stress-does/#ch2` |
+| 倒 U 曲线：压力和表现，以及证据有多弱 / The inverted U: stress and performance, and how weak the evidence is | `psychology/emotion/what-stress-does/#ch3` |
+| 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | `psychology/emotion/what-stress-does/#ch4` |
+| 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | `psychology/emotion/what-stress-does/#ch6` |
+| 评估：挑战还是威胁 / Appraisal: challenge or threat | `psychology/emotion/what-stress-does/#ch7` |
+| 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | `psychology/emotion/what-stress-does/#ch8` |
+| 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | `psychology/emotion/what-stress-does/#ch10` |
 
 ### 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 

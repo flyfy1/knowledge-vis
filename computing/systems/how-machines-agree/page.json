@@ -35,7 +35,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261210c",
+  "version": "20261223a",
   "dynamicKeys": {
     "ch3.say": [
       "ok",

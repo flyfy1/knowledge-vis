@@ -34,6 +34,11 @@
   },
   {
    "from": "ch4.p5",
+   "to": "how-data-is-found-on-disk",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p5",
    "to": "how-postgresql-runs-a-query",
    "anchor": "ch7"
   },
@@ -88,7 +93,25 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "what-a-drive-is-made-of",
   "binary-search",

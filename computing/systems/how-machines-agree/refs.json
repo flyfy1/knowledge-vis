@@ -48,6 +48,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-concurrent-programs-break",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch7.p8",
    "to": "distributed-systems",
    "anchor": "step0"
@@ -78,7 +83,21 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "how-a-blockchain-agrees",
   "distributed-systems",

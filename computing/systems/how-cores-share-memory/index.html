@@ -213,7 +213,7 @@
     <p class="sub" data-i18n-html="hero.sub">八个核心各有自己的缓存，却要看到「同一块内存」。<br>一个核心改了一个数，别的核心怎么知道？</p>
     <p class="lead" data-i18n-html="hero.lead">跟着来的还有两个问题：为什么两个线程各加一百万次，结果却不是两百万？为什么有的 CPU 上程序对，换一种 CPU 就错？下面先看两份缓存怎样对不上，再看硬件立下的两条规矩、在总线上互相「偷听」的 MSI、MESI、MOESI，核心多了以后改用的目录；然后换到程序这一边：一次加法怎样丢掉，原子指令怎样把它补上又为什么贵，CPU 为什么会让你看到「乱序」的内存，栅栏和获取/释放怎样把顺序要回来，最后是锁。<strong>每个模型都是真的协议或真的规则在小尺寸上跑</strong>：一台按教科书写的窥探式一致性模拟器，按 Sewell 等人 2010 年论文实现的 x86-TSO 抽象机，Mellor-Crummey 与 Scott 1991 年论文里的四种自旋锁。</p>
     <p class="note" data-i18n-html="hero.note">这一页由一个 AI 写成。协议和内存模型取自原始资料（Sorin、Hill、Wood 与 Nagarajan 的《内存一致性与缓存一致性入门》第 2 版，x86-TSO 论文，Arm 的白皮书，RISC-V 的 RVWMO 规范，MCS 锁论文）；核心之间搬一行要多久取自公开实测（Chips and Cheese），每处写明来源和日期。<strong>标着「调出来的参数」的地方是为了让模型能算而选的，不是测出来的</strong>，正文会写明它变一倍时结论移动多少。这里只讲机制，<strong>不评价哪颗芯片值得买</strong>。</p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-cores-share-memory-20261115" data-source-revision="144500ef093832f77c48a0612075bee8c3048f39"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-15 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-15 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：两份缓存一份旧了、一致性的两条规矩、MSI MESI MOESI 窥探协议、目录协议、两个线程各加一百万次、原子指令、核心之间搬一行要多久、顺序一致性与存储缓冲、x86 和 Arm 的栅栏与获取释放、自旋锁的扩展性、多核一致性前沿。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: two caches and one stale copy, the two rules of coherence, MSI, MESI and MOESI snooping, directory protocols, two threads adding a million each, atomic instructions, how long a line takes to move between cores, sequential consistency and the store buffer, x86 and Arm fences, acquire and release, how spinlocks scale, the multicore coherence frontier.</span></p><p>claude-code-how-cores-share-memory-20261115 · <a href="https://github.com/flyfy1/knowledge-vis/commit/144500ef093832f77c48a0612075bee8c3048f39"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 144500ef</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-cores-share-memory-20261115" data-source-revision="bc96a74120b07ea5c755a1b9b8c4dc928d69f106"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-15 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-15 by a separate Claude Code session and revised accordingly (same model; cross-model review pending).</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：两份缓存一份旧了、一致性的两条规矩、MSI MESI MOESI 窥探协议、目录协议、两个线程各加一百万次、原子指令、核心之间搬一行要多久、顺序一致性与存储缓冲、x86 和 Arm 的栅栏与获取释放、自旋锁的扩展性、多核一致性前沿。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: two caches and one stale copy, the two rules of coherence, MSI, MESI and MOESI snooping, directory protocols, two threads adding a million each, atomic instructions, how long a line takes to move between cores, sequential consistency and the store buffer, x86 and Arm fences, acquire and release, how spinlocks scale, the multicore coherence frontier.</span></p><p>claude-code-how-cores-share-memory-20261115 · <a href="https://github.com/flyfy1/knowledge-vis/commit/bc96a74120b07ea5c755a1b9b8c4dc928d69f106"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · bc96a741</a></p></details>
   </div>
 </header>
 
@@ -318,7 +318,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch5.p5"></p>
-    <p class="take" data-i18n-html="ch5.limit">调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。</p>
+    <p class="take" data-i18n-html="ch5.limit">调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。两个线程的步骤一共有多少种先后、为什么这类错误难复现，见<a href="../why-concurrent-programs-break/#ch1">《两个线程为什么会把程序弄坏》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -405,7 +405,7 @@
   <div class="wrap">
     <p data-i18n-html="ch10.p3"></p>
     <p data-i18n-html="ch10.p4">日常写程序用的是语言和系统提供的锁（互斥量），它们在等得久时会让线程睡下去，不是一直空转；但「锁所在的那一行在核心之间搬来搬去」的代价是一样的。更根本的办法还是第 7 章那句：别让太多核心抢同一样东西。</p>
-    <p class="take" data-i18n-html="ch10.limit">模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。</p>
+    <p class="take" data-i18n-html="ch10.limit">模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。用锁写程序时会遇到什么，比如死锁，见<a href="../why-concurrent-programs-break/#ch4">《两个线程为什么会把程序弄坏》第 4 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch11">
@@ -439,6 +439,7 @@
       <li data-i18n-html="site.bl.9"><a href="../how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a>：→ <a href="#ch8">本页第 8 章</a>；<a href="../how-machines-agree/#ch6">该文第 6 章</a> → <a href="#ch8">本页第 8 章</a></li>
       <li data-i18n-html="site.bl.10"><a href="../how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a>：<a href="../how-the-os-talks-to-hardware/#ch7">该文第 7 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-the-os-talks-to-hardware/#ch14">该文第 14 章</a> → <a href="#ch9">本页第 9 章</a></li>
       <li data-i18n-html="site.bl.11"><a href="../how-virtual-memory-works/">虚拟内存是怎么工作的</a>：<a href="../how-virtual-memory-works/#ch13">该文第 13 章</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href="../why-concurrent-programs-break/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch8">本页第 8 章</a>；<a href="../why-concurrent-programs-break/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a>、<a href="#ch10">本页第 10 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../why-concurrent-programs-break/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a>、<a href="#ch7">本页第 7 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
     </ul>
   </div>
 </section>
@@ -446,10 +447,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer">多个核心怎么共用一块内存 · 一篇可以动手的长文。模型：窥探式 MSI / MESI / MOESI（Papamarcos 与 Patel 1984；Sorin、Hill、Wood 与 Nagarajan，《A Primer on Memory Consistency and Cache Coherence》第 2 版第 2、7、8 章），目录存储与消息数（同书第 8 章），全部交错的精确计数，CAS 与原子加法的随机调度，按 Chips and Cheese 实测的核心间交接时间，x86-TSO 抽象机（Sewell、Sarkar、Owens、Zappa Nardelli 与 Myreen，CACM 2010），Armv8 / RVWMO 风格的弱模型（Arm 白皮书《Synchronization Overview and Case Study on Arm Architecture》v1.2，2022；RISC-V 非特权规范 RVWMO 章），四种自旋锁（Mellor-Crummey 与 Scott，ACM TOCS 1991）。来源、日期和没有核实的地方见本目录的 BRIEF.md。</div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>
