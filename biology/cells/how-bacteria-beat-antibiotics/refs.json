@@ -8,6 +8,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "hero.note",
+   "to": "how-evolution-works",
+   "anchor": null
+  },
+  {
    "from": "ch1.p2",
    "to": "cell-structure",
    "anchor": "step1"
@@ -33,6 +38,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch3.p5",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p4",
    "to": "body-in-balance",
    "anchor": "ch9"
@@ -48,25 +58,87 @@
    "anchor": "step3"
   },
   {
+   "from": "ch9.p3",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch10.limit",
    "to": "how-to-read-a-medical-study",
    "anchor": null
+  },
+  {
+   "from": "ch11.q4",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-vaccines-work",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "cell-structure",
-  "how-drugs-work",
-  "natural-selection",
   "poisson-process",
   "enzymes",
   "membrane-transport",
   "public-health",
   "dna-replication",
-  "body-in-balance",
   "how-to-read-a-medical-study",
   "externalities",
-  "how-vaccines-work"
+  "why-strangers-cooperate"
  ],
  "bindings": [
   "ch3.ratio",

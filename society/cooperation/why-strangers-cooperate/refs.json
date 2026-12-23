@@ -85,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "scarcity-moves",
    "links": [
     {

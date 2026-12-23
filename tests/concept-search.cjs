@@ -1592,6 +1592,17 @@ chapters.push(
   ['宗教为什么会消失', 'leaving a religion', FAITH + '#ch10'],
   ['世俗化', 'secularization', FAITH + '#ch11'],
 );
+// how-bacteria-beat-antibiotics (2026-12-24, biology/cells).
+const BACTERIA = 'biology/cells/how-bacteria-beat-antibiotics/';
+chapters.push(
+  ['细菌和病毒有什么不同', 'bacteria vs virus', BACTERIA + '#ch1'],
+  ['彷徨实验', 'fluctuation test', BACTERIA + '#ch3'],
+  ['外排泵', 'efflux pump', BACTERIA + '#ch4'],
+  ['质粒', 'plasmid', BACTERIA + '#ch5'],
+  ['抗生素要吃完一个疗程吗', 'do you have to finish antibiotics', BACTERIA + '#ch7'],
+  ['新抗生素研发', 'new antibiotics pipeline', BACTERIA + '#ch9'],
+  ['噬菌体疗法', 'phage therapy', BACTERIA + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

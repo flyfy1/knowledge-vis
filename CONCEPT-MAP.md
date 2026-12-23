@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1872 个概念 · 3263 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1879 个概念 · 3274 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3174,6 +3174,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
 | 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | ../psychology/social/why-we-go-along/#ch1 | why-we-go-along |
 | 依恋行为系统：孩子为什么黏人 / The attachment behavioural system: why children cling | ../childhood/mind/how-attachment-works/#ch1 | how-attachment-works |
+| 细菌和病毒的区别 / Bacteria vs viruses: what is the difference? | ../biology/cells/how-bacteria-beat-antibiotics/#ch1 | how-bacteria-beat-antibiotics |
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
 | 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
 | 同样的 DNA，不同的细胞 / Same DNA, different cells | ../biology/cells/how-genes-become-traits/#ch2 | how-genes-become-traits |
@@ -3218,6 +3219,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
 | 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | ../psychology/cognition/how-the-brain-divides-its-work/#ch3 | how-the-brain-divides-its-work |
+| 卢里亚—德尔布吕克起伏实验 / The Luria–Delbrück fluctuation test | ../biology/cells/how-bacteria-beat-antibiotics/#ch3 | how-bacteria-beat-antibiotics |
 | 棉花糖实验的重做：预测力缩小了多少 / The marshmallow test replicated: how much prediction is left | ../childhood/mind/can-children-wait/#ch3 | can-children-wait |
 | 代谢适应：减重后消耗下降得比组织更多 / Metabolic adaptation: expenditure falls more than the lost tissue explains | ../health/body/why-weight-is-hard-to-lose/#ch3 | why-weight-is-hard-to-lose |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
@@ -3258,6 +3260,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
 | 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
 | 等还是不等：对时长的估计和对大人的信任 / To wait or not: expected delay and trust in the adult | ../childhood/mind/can-children-wait/#ch5 | can-children-wait |
+| 细菌的四类耐药机制 / Four ways bacteria resist antibiotics | ../biology/cells/how-bacteria-beat-antibiotics/#ch4 | how-bacteria-beat-antibiotics |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 陌生情境和四种依恋类型 / The Strange Situation and the four patterns | ../childhood/mind/how-attachment-works/#ch3 | how-attachment-works |
@@ -3281,6 +3284,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
 | 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
 | 后见之明偏差：我早就知道 / Hindsight bias: I knew it all along | ../psychology/cognition/why-we-believe-wrong-things/#ch6 | why-we-believe-wrong-things |
+| 质粒与基因的水平转移 / Plasmids and horizontal gene transfer | ../biology/cells/how-bacteria-beat-antibiotics/#ch5 | how-bacteria-beat-antibiotics |
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
@@ -3299,6 +3303,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大五人格：五个连续的刻度 / The Big Five: five continuous scales | ../psychology/individual/what-tests-measure/#ch8 | what-tests-measure |
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
+| 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | ../biology/cells/how-bacteria-beat-antibiotics/#ch7 | how-bacteria-beat-antibiotics |
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
@@ -3323,6 +3328,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
 | 轮着做的算术：为什么件件都晚 / The arithmetic of juggling: why everything finishes late | ../psychology/cognition/what-switching-tasks-costs/#ch7 | what-switching-tasks-costs |
 | 衰老研究的前沿（2026） / The frontier of ageing research (2026) | ../health/body/why-we-age/#ch10 | why-we-age |
+| 为什么新抗生素这么少 / Why are there so few new antibiotics? | ../biology/cells/how-bacteria-beat-antibiotics/#ch9 | how-bacteria-beat-antibiotics |
 | 依恋会跟一辈子吗：链条和树根 / Does attachment last? The chain and the root | ../childhood/mind/how-attachment-works/#ch7 | how-attachment-works |
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
@@ -3351,6 +3357,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
+| 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | ../biology/cells/how-bacteria-beat-antibiotics/#ch10 | how-bacteria-beat-antibiotics |
 | 依恋研究的前沿（2026） / The frontier of attachment research (2026) | ../childhood/mind/how-attachment-works/#ch10 | how-attachment-works |
 | 前沿：真实工作里的切换 / The frontier: switching in real work | ../psychology/cognition/what-switching-tasks-costs/#ch10 | what-switching-tasks-costs |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
@@ -4639,7 +4646,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-400 个页面拥有 1869 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+401 个页面拥有 1876 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7051,6 +7058,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | `arts/visual/how-perspective-works/#ch6` |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | `arts/visual/how-perspective-works/#ch9` |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | `arts/visual/how-perspective-works/#ch10` |
+
+### 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+`biology/cells/how-bacteria-beat-antibiotics/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 细菌和病毒的区别 / Bacteria vs viruses: what is the difference? | `biology/cells/how-bacteria-beat-antibiotics/#ch1` |
+| 卢里亚—德尔布吕克起伏实验 / The Luria–Delbrück fluctuation test | `biology/cells/how-bacteria-beat-antibiotics/#ch3` |
+| 细菌的四类耐药机制 / Four ways bacteria resist antibiotics | `biology/cells/how-bacteria-beat-antibiotics/#ch4` |
+| 质粒与基因的水平转移 / Plasmids and horizontal gene transfer | `biology/cells/how-bacteria-beat-antibiotics/#ch5` |
+| 抗生素疗程该多长：证据 / How long should an antibiotic course be? The evidence | `biology/cells/how-bacteria-beat-antibiotics/#ch7` |
+| 为什么新抗生素这么少 / Why are there so few new antibiotics? | `biology/cells/how-bacteria-beat-antibiotics/#ch9` |
+| 对付耐药菌的前沿（2026） / The frontier against resistant bacteria (2026) | `biology/cells/how-bacteria-beat-antibiotics/#ch10` |
 
 ### 基因是怎么决定性状的 / How Genes Become Traits
 

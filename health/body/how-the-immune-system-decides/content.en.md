@@ -59,7 +59,7 @@ The two lines do not fight separately. Besides buying time, innate immunity acts
 
 That leaves the puzzle with the second line. Evolution can slowly write receptors for broad categories into the genes. It cannot have written an entry for a virus that did not exist last year. So where does the receptor for it come from?
 
-“Two lines of defence” is a handy way to remember it, but the border is blurry. Some T cells behave much like innate cells, and innate cells respond more or less strongly for a while after they have been stimulated. {.take}
+“Two lines of defence” is a handy way to remember it, but the border is blurry. Some T cells behave much like innate cells, and innate cells respond more or less strongly for a while after they have been stimulated. For how the bacteria and viruses it faces differ, see [[how-bacteria-beat-antibiotics#ch1|How Antibiotic Resistance Works, chapter 1]]. {.take}
 
 ## How does the immune system recognise a new virus? {#ch2}
 

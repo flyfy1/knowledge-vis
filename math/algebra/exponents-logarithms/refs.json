@@ -32,6 +32,15 @@
    ]
   },
   {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "logistic-growth",
    "links": [
     {

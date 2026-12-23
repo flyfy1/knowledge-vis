@@ -407,6 +407,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-tap-water-reaches-you",
   "how-courts-decide",
   "how-religions-spread",
+  "how-bacteria-beat-antibiotics",
   "scarcity-moves"
 ];
 
@@ -2339,6 +2340,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "画面是平的，远近靠一条规则：离眼睛远一倍，画出来就小一半。这篇讲清消失点从哪来、一点两点三点透视有什么区别、长卷为什么不用一个视点、焦距改不改透视。", en: "Perspective works by one rule: twice as far from the eye, half the size. Where vanishing points come from, 1-, 2- and 3-point perspective, and focal length." },
     tags: [{ zh: "透视", en: "Perspective" }, { zh: "绘画", en: "Drawing" }, { zh: "摄影", en: "Photography" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
+  },
+  {
+    slug: "how-bacteria-beat-antibiotics",
+    title: { zh: "细菌耐药性是怎么产生的", en: "How Antibiotic Resistance Works" },
+    desc: { zh: "细菌耐药性是怎么产生的？超级细菌是什么？抗生素要不要吃完一个疗程？从细菌和病毒的区别讲到基因传抄、医院与农场、新药和噬菌体，配五个可以动手的模型。", en: "How do bacteria become resistant to antibiotics, and what is a superbug? Selection, shared genes, finishing the course, hospitals, farms and new drugs." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "细菌", en: "Bacteria" }, { zh: "抗生素", en: "Antibiotics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/how-bacteria-beat-antibiotics/", created: "2026-12-24"
   },
   {
     slug: "how-genes-become-traits",

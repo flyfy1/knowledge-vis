@@ -45,7 +45,7 @@
         "zh": ["彷徨实验", "波动实验", "耐药是用药前就有的吗", "突变先于选择"],
         "en": ["fluctuation test", "Luria-Delbruck experiment", "does resistance exist before antibiotics", "jackpot cultures"]
       },
-      "relatedPages": ["natural-selection", "poisson-process"]
+      "relatedPages": ["natural-selection", "poisson-process", "how-evolution-works"]
     },
     {
       "id": "resistance-mechanisms",
@@ -101,7 +101,7 @@
         "zh": ["新抗生素研发", "抗生素订阅付费", "抗生素为什么不赚钱"],
         "en": ["new antibiotics pipeline", "antibiotic subscription model", "why drug companies stopped making antibiotics"]
       },
-      "relatedPages": ["externalities"]
+      "relatedPages": ["externalities", "why-strangers-cooperate"]
     },
     {
       "id": "antimicrobial-resistance-frontier",
@@ -115,7 +115,7 @@
         "zh": ["噬菌体疗法", "噬菌体能代替抗生素吗", "超级细菌有办法治吗"],
         "en": ["phage therapy", "can phages replace antibiotics", "AI-discovered antibiotics"]
       },
-      "relatedPages": ["how-vaccines-work", "natural-selection"]
+      "relatedPages": ["how-vaccines-work", "natural-selection", "how-evolution-works"]
     }
   ]
 }

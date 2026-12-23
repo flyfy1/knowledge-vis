@@ -18,6 +18,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s3e",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch6"
+  },
+  {
    "from": "s4e",
    "to": "how-evolution-works",
    "anchor": "ch4"

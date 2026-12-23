@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p3",
    "to": "counting-permutations",
    "anchor": "step3"
@@ -73,6 +78,15 @@
     {
      "from": "ch2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch7"
     }
    ]
   },

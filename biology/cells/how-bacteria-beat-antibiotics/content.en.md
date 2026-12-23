@@ -28,7 +28,7 @@ The drug has not changed.<br>So why does it cure less and less? {.sub}
 
 Because the list of bacteria has changed. In a large crowd of bacteria there are often a very few that happen not to be harmed by a given drug. **The drug kills those it can harm, leaves the others, and the others multiply.** Next time you are facing a different crowd. Bacteria can also copy a resistance gene straight to a neighbour, even one of another species. The more a drug is used, the faster the list changes. No bacterium has “learned” to resist, and no human body has “got used to” the drug. What changed is who is still alive. A superbug is simply a bacterium that several drugs no longer harm. It is not necessarily nastier, only harder to treat. {.lead}
 
-An AI wrote this essay. It explains how things work and is not medical advice: whether to take an antibiotic, and for how long, is a question for whoever prescribes it. The models are small toys with rates and units I made up, and I say so where they appear. Real-world numbers were checked against sources, and the notes at the end say where I read only an abstract. Drug levels, doses and the “window” are covered in [[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]. The general story of variation and selection is in How Evolution Works. This page stays with bacteria. {.note}
+An AI wrote this essay. It explains how things work and is not medical advice: whether to take an antibiotic, and for how long, is a question for whoever prescribes it. The models are small toys with rates and units I made up, and I say so where they appear. Real-world numbers were checked against sources, and the notes at the end say where I read only an abstract. Drug levels, doses and the “window” are covered in [[body-in-balance#ch8|How the Body Keeps Things Steady, chapter 8]]. The general story of variation and selection is in [[how-evolution-works|How Evolution Works]]. This page stays with bacteria. {.note}
 
 ## What is the difference between bacteria and viruses? {#ch1}
 
@@ -142,7 +142,7 @@ say.real: The real counts: 11 dishes empty, the largest with 107, and a variance
 
 The real result sided with the second story. They ran several sets, and this is one of them: 20 batches were grown separately and an equal small sample of each was counted. The average was 11.35 survivors, yet 11 of them had none at all, and three had 107, 64 and 35. The variance was about {=ch3.ratio} times the average. To rule out sloppy handling, they also took 10 samples from a single tube. Those counts ran from 13 to 26, with a variance close to the average. In the model above, if errors come earlier, a whole experiment has a variance at least 4 times its average about {=ch3.wildB}% of the time. If contact forces it, I tried twenty thousand experiments and not one did.
 
-Nine years later Joshua and Esther Lederberg gave more visible evidence with a piece of velvet. How Evolution Works tells that story in chapter 2.
+Nine years later Joshua and Esther Lederberg gave more visible evidence with a piece of velvet. [[how-evolution-works#ch2|How Evolution Works]] tells that story in chapter 2.
 
 Resistance is also far older than medicine. Several resistance genes were found in ground frozen for 30,000 years. In a New Mexico cave cut off from the surface for more than four million years, some bacteria resist as many as 14 commercial antibiotics. This is less odd than it sounds. Many antibiotics were first made by moulds and bacteria in the soil, and microbes have been fighting this war for a very long time.
 
@@ -450,7 +450,7 @@ many: heavy use
 cost: cost 100
 :::
 
-Subscriptions are being tried. The UK's National Health Service pays a fixed sum each year based on a drug's value and not on how much is used. England's share comes in four bands, from £5 million to £20 million a year. It is too early to say whether this will bring more new drugs. The person who takes the drug gets the benefit, and the cost of blunting it is spread over everybody. Problems of that shape need someone to manage them, as [[externalities#step3|the lesson on externalities]] and Why Strangers Cooperate (chapter 8) explain.
+Subscriptions are being tried. The UK's National Health Service pays a fixed sum each year based on a drug's value and not on how much is used. England's share comes in four bands, from £5 million to £20 million a year. It is too early to say whether this will bring more new drugs. The person who takes the drug gets the benefit, and the cost of blunting it is spread over everybody. Problems of that shape need someone to manage them, as [[externalities#step3|the lesson on externalities]] and [[why-strangers-cooperate#ch8|Why Strangers Cooperate (chapter 8)]] explain.
 
 The WHO's 2025 count found 90 antibacterial medicines in clinical trials, down from 97 in 2023. Only 15 of them count as innovative, and only 5 work against at least one of the most urgent bacteria. Of the 17 approved since July 2017, only two belong to a new chemical class. Of the companies doing earlier research, nine in ten have fewer than 50 people.
 
@@ -498,7 +498,7 @@ Get three things clear: whether it is bacterial, how to take it and until which 
 - **“Is this a bacterial infection? Do I need a test?”** Sometimes it is obvious and sometimes the answer has to wait for a result. “Let's hold off and watch for two days” is a treatment plan as well, not a brush-off. {#q1}
 - **“How much, how often, and which day do I stop?”** Write it down. Ask what to do if you miss a dose. {#q2}
 - **“What should I do if I'm better very soon, or if it makes me feel bad?”** This one question can save you from stopping early on your own. {#q3}
-- **“What should make me come straight back?”** For example getting steadily worse, trouble breathing, confusion or a rash. Emergency signs are listed in How the Immune System Works, chapter 7. {#q4}
+- **“What should make me come straight back?”** For example getting steadily worse, trouble breathing, confusion or a rash. Emergency signs are listed in [[how-the-immune-system-decides#ch7|How the Immune System Works, chapter 7]]. {#q4}
 - **Tell them, without being asked,** about any drug allergy and any antibiotics you took recently. It affects which one they choose. {#q5}
 
 The question to leave out is “could I have some antibiotics just to be safe?” Against a virus they do not make you safer. They only put your residents through a round of selection. Do not keep leftovers for next time or give them to anyone else. Ask a pharmacy what to do with them.

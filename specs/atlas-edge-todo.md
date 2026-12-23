@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2882 linked page pairs · 1842 covered by an atlas edge · 14 with no concept on one side · **1026 to do**.
+2898 linked page pairs · 1851 covered by an atlas edge · 14 with no concept on one side · **1033 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -916,6 +916,10 @@ anchor; a link to the page top has no anchor).
 
 - `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
 
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
+
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
 - `natural-selection#step5` → `dna-replication#step4`
@@ -1636,6 +1640,26 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-bacteria-beat-antibiotics#ch1` → `exponents-logarithms#step2`: bacterial-cell-vs-virus → exp-log
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
+
+- `how-bacteria-beat-antibiotics#ch1` → `logistic-growth#step2`: bacterial-cell-vs-virus → logistic-growth
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
+
+- `how-bacteria-beat-antibiotics#ch8` → `how-vaccines-work`
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `how-bacteria-beat-antibiotics#ch10` → `how-to-read-a-medical-study`: antimicrobial-resistance-frontier → ?
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch7`
 
 ## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
 
@@ -3086,6 +3110,10 @@ anchor; a link to the page top has no anchor).
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `why-spicy-is-not-a-taste#ch11` → `how-soy-sauce-gets-its-flavor#ch6`: ? → soy-sauce-aroma-sources
+
+## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `how-the-immune-system-decides#ch1` → `how-bacteria-beat-antibiotics#ch1`: innate-vs-adaptive-immunity → bacterial-cell-vs-virus
 
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 药是怎么起作用的 / How Drugs Work
 

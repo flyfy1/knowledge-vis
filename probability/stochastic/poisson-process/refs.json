@@ -25,6 +25,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-a-blockchain-agrees",
    "links": [
     {

@@ -380,7 +380,7 @@ virT3: No target for antibiotics
 
 Viruses are not cells—just DNA or RNA wrapped in a protein coat (sometimes with a lipid envelope). Inside a host cell, a virus forces **human 80S ribosomes** to build viral copies. Standard antibiotics find neither peptidoglycan nor 70S ribosomes. Treating viruses requires vaccines ([[how-vaccines-work#ch1|How Vaccines Work, ch. 1]]) or dedicated antivirals aimed at rare viral enzymes (such as oseltamivir for influenza neuraminidase or nirmatrelvir for SARS-CoV-2 3CL protease). For how the body holds a virus back without any drug, see [[how-the-immune-system-decides#ch7|How the Immune System Works: Telling Friend from Foe, chapter 7]].
 
-Taking antibiotics "just in case" still carries a real cost: as Chapter 8 of *How the Body Keeps Balance* shows ([[body-in-balance#ch8|antibiotic selection window]]), broad-spectrum antibiotics wipe out sensitive gut and skin bacteria while leaving resistant mutants to multiply—plus risking diarrhoea and allergic reactions.
+Taking antibiotics "just in case" still carries a real cost: as Chapter 8 of *How the Body Keeps Balance* shows ([[body-in-balance#ch8|antibiotic selection window]]), broad-spectrum antibiotics wipe out sensitive gut and skin bacteria while leaving resistant mutants to multiply—plus risking diarrhoea and allergic reactions. For how bacteria and viruses differ, see [[how-bacteria-beat-antibiotics#ch1|How Antibiotic Resistance Works, chapter 1]].
 
 ## How We Know a Drug Works: Placebo, Regression to the Mean, and Blinding {#ch8}
 

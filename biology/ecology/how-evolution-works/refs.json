@@ -38,6 +38,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p1",
    "to": "natural-selection",
    "anchor": "step2"
@@ -79,6 +84,19 @@
    "links": [
     {
      "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
      "to": "ch2"
     }
    ]

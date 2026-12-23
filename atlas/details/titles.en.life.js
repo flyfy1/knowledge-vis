@@ -8,6 +8,7 @@ The action potential · an all-or-none nerve pulse
 Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
 The attachment behavioural system: why children cling
+Bacteria vs viruses: what is the difference?
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 Same DNA, different cells
@@ -52,6 +53,7 @@ The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
 Brain lesions and double dissociation: why it takes two patients
+The Luria–Delbrück fluctuation test
 The marshmallow test replicated: how much prediction is left
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
@@ -92,6 +94,7 @@ Interruptions and sequence errors: losing your place
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
 To wait or not: expected delay and trust in the adult
+Four ways bacteria resist antibiotics
 Sleep and memory consolidation
 The spacing effect
 The Strange Situation and the four patterns
@@ -115,6 +118,7 @@ The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
 Hindsight bias: I knew it all along
+Plasmids and horizontal gene transfer
 The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
@@ -133,6 +137,7 @@ How much attachment predicts
 The Big Five: five continuous scales
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
+How long should an antibiotic course be? The evidence
 The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
@@ -157,6 +162,7 @@ Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
 The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
+Why are there so few new antibiotics?
 Does attachment last? The chain and the root
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
@@ -185,6 +191,7 @@ The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
+The frontier against resistant bacteria (2026)
 The frontier of attachment research (2026)
 The frontier: switching in real work
 The replication record of behavioural science: what held up

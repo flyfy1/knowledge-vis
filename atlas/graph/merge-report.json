@@ -1,13 +1,20 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1872,
-    "edges": 3263,
+    "nodes": 1879,
+    "edges": 3274,
     "trails": 14,
     "questions": 124,
-    "fragments": 371
+    "fragments": 372
   },
-  "conflicts": [],
+  "conflicts": [
+    {
+      "kind": "edge",
+      "id": "natural-selection:antibiotic-selection-window",
+      "kept": "body-in-balance",
+      "dropped": "how-bacteria-beat-antibiotics"
+    }
+  ],
   "suspendedEdges": [],
   "suspendedQuestions": [],
   "reversePairs": [
@@ -3169,6 +3176,162 @@
         "temperament-goodness-of-fit",
         "emotion-coaching-evidence",
         "emotion-development-frontier"
+      ]
+    },
+    {
+      "concept": "bacterial-cell-vs-virus",
+      "page": "cell-structure",
+      "taughtBy": [
+        "cell-structure"
+      ]
+    },
+    {
+      "concept": "bacterial-cell-vs-virus",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "luria-delbruck-fluctuation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "luria-delbruck-fluctuation",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "luria-delbruck-fluctuation",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "resistance-mechanisms",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "resistance-mechanisms",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "horizontal-gene-transfer-plasmid",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "horizontal-gene-transfer-plasmid",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "course-length-evidence",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "course-length-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "antibiotic-pipeline-economics",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "antibiotic-pipeline-economics",
+      "page": "why-strangers-cooperate",
+      "taughtBy": [
+        "direct-reciprocity-tit-for-tat",
+        "reciprocity-with-errors",
+        "indirect-reciprocity",
+        "public-goods-game",
+        "costly-punishment",
+        "commons-governance",
+        "cooperation-frontier"
+      ]
+    },
+    {
+      "concept": "antimicrobial-resistance-frontier",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "antimicrobial-resistance-frontier",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "antimicrobial-resistance-frontier",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
       ]
     },
     {
@@ -23195,13 +23358,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4015762,
+  "sizeBytes": 4027836,
   "questionsBytes": 173006,
-  "combinedBytes": 4188768,
-  "indexBytes": 74702,
+  "combinedBytes": 4200842,
+  "indexBytes": 74992,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 215813,
+    "math.edges": 216270,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 175080,
@@ -23210,16 +23373,16 @@
     "circuits.edges": 91331,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 139213,
+    "systems.edges": 139621,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 259610,
+    "measurement.edges": 260124,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 100004,
     "matter.questions": 7898,
-    "life.nodes": 181483,
-    "life.edges": 174985,
+    "life.nodes": 186635,
+    "life.edges": 180008,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -23228,7 +23391,7 @@
     "computing.edges": 490228,
     "computing.questions": 2766,
     "society.nodes": 399965,
-    "society.edges": 560987,
+    "society.edges": 561427,
     "society.questions": 3743,
     "tech.nodes": 80221,
     "tech.edges": 135066,
@@ -23240,7 +23403,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 9291,
+    "titles.zh.life": 9515,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
@@ -23251,7 +23414,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 11207,
+    "titles.en.life": 11506,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
@@ -23264,7 +23427,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 9291,
+    "titles.zh.life": 9515,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
@@ -23275,7 +23438,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 11207,
+    "titles.en.life": 11506,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
@@ -23285,5 +23448,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 102157
+  "upfrontBytes": 102447
 }
