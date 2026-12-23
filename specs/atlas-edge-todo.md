@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2009 linked page pairs · 1226 covered by an atlas edge · 14 with no concept on one side · **769 to do**.
+2012 linked page pairs · 1227 covered by an atlas edge · 14 with no concept on one side · **771 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -929,11 +929,15 @@ anchor; a link to the page top has no anchor).
 
 - `intervals-fences#step5` → `equation-scale#step3`
 
-## 反比例函数 · 此消彼长 / Inverse Proportion · One Up, One Down → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+
+- `inverse-proportion#step6` → `ohms-law#step0`: ? → ohms-law
+
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `inverse-proportion#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 反比例函数 · 此消彼长 / Inverse Proportion · One Up, One Down → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
+## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
 - `inverse-proportion#step5` → `parabola#step0`
 
@@ -1360,6 +1364,10 @@ anchor; a link to the page top has no anchor).
 ## 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns → 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise
 
 - `fees-compounding#step5` → `interest-rates-bonds#step1`
+
+## 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise → 收益率曲线在说什么 / What the Yield Curve Says
+
+- `interest-rates-bonds#step6` → `what-the-yield-curve-says#ch3`: ? → curve-builder-observational-equivalence
 
 ## 利率与债券 · 利率升为什么债价跌 / Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
 
