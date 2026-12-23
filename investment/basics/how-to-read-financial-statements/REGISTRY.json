@@ -1,0 +1,264 @@
+{
+ "slug": "how-to-read-financial-statements",
+ "path": "investment/basics/how-to-read-financial-statements/",
+ "category": "investment",
+ "subtopic": "basics",
+ "stage": "university",
+ "title": {
+  "zh": "三张财务报表是怎么连在一起的",
+  "en": "How to Read Financial Statements"
+ },
+ "desc": {
+  "zh": "利润表、资产负债表、现金流量表分别怎么看，三张表怎样连在一起，为什么一家赚钱的公司账上会没钱。用一家虚构小公司的十笔交易讲清楚。",
+  "en": "How to read an income statement, balance sheet and cash flow statement, how the three connect, and why a profitable company can run out of cash."
+ },
+ "tags": [
+  {
+   "zh": "财务报表",
+   "en": "Financial Statements"
+  },
+  {
+   "zh": "会计",
+   "en": "Accounting"
+  },
+  {
+   "zh": "现金流",
+   "en": "Cash Flow"
+  },
+  {
+   "zh": "长文",
+   "en": "Long-form Essay"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "three-statement-articulation",
+   "anchor": "#ch1",
+   "title": {
+    "zh": "三张财务报表的勾稽关系",
+    "en": "How the three financial statements link"
+   },
+   "desc": {
+    "zh": "每笔交易用复式记账改动两处；净利润进入留存利润，现金流量表解释现金的变化，所以资产永远等于负债加权益。",
+    "en": "Double entry changes two places per transaction; net income flows into retained earnings and the cash flow statement explains the change in cash, so assets always equal liabilities plus equity."
+   },
+   "aliases": {
+    "zh": [
+     "三张报表",
+     "财务报表怎么看",
+     "财报怎么看",
+     "勾稽关系",
+     "复式记账",
+     "利润表",
+     "现金流量表",
+     "资产等于负债加所有者权益"
+    ],
+    "en": [
+     "how to read financial statements",
+     "three financial statements",
+     "how the three statements are linked",
+     "income statement",
+     "cash flow statement",
+     "double-entry bookkeeping",
+     "accounting equation"
+    ]
+   },
+   "relatedPages": [
+    "stocks-bonds",
+    "why-banks-run"
+   ]
+  },
+  {
+   "id": "accrual-accounting",
+   "anchor": "#ch5",
+   "title": {
+    "zh": "应计制：收入不等于收款",
+    "en": "Accrual accounting: revenue is not cash"
+   },
+   "desc": {
+    "zh": "按事情做完没有记账，而不是按钱到没有；它在年份之间搬动利润，不改变一辈子的合计，也不改变现金。",
+    "en": "Events are recorded when the work is done, not when cash arrives; accruals move profit between years without changing the lifetime total or the cash."
+   },
+   "aliases": {
+    "zh": [
+     "应计制",
+     "权责发生制",
+     "收入确认",
+     "合同负债",
+     "预收账款",
+     "折旧是什么",
+     "折旧年限"
+    ],
+    "en": [
+     "accrual accounting",
+     "accrual vs cash accounting",
+     "revenue recognition",
+     "deferred revenue",
+     "contract liability",
+     "what is depreciation",
+     "depreciation life"
+    ]
+   },
+   "relatedPages": [
+    "what-a-stock-is-worth"
+   ]
+  },
+  {
+   "id": "cash-conversion-cycle",
+   "anchor": "#ch6",
+   "title": {
+    "zh": "现金转换周期与自给增速",
+    "en": "The cash conversion cycle and self-funded growth"
+   },
+   "desc": {
+    "zh": "存货天数加应收天数减应付天数；增长要先垫营运资金和设备，超过净利率 ÷（垫款率 − 净利率）的增速就要靠外部资金。",
+    "en": "Inventory days plus receivable days minus payable days; growth must fund working capital and equipment first, and beyond margin ÷ (funding need − margin) it needs outside money."
+   },
+   "aliases": {
+    "zh": [
+     "现金转换周期",
+     "营运资金",
+     "为什么赚钱的公司会没钱",
+     "黑字倒闭",
+     "应收账款周转天数",
+     "存货周转天数",
+     "利润和现金流的区别"
+    ],
+    "en": [
+     "cash conversion cycle",
+     "working capital",
+     "why do profitable companies run out of cash",
+     "days sales outstanding",
+     "profit vs cash flow",
+     "self-funded growth rate"
+    ]
+   },
+   "relatedPages": [
+    "what-a-stock-is-worth"
+   ]
+  },
+  {
+   "id": "dupont-roe",
+   "anchor": "#ch7",
+   "title": {
+    "zh": "杜邦分解：净资产收益率的三块",
+    "en": "DuPont analysis: the three parts of ROE"
+   },
+   "desc": {
+    "zh": "ROE = 净利率 × 资产周转率 × 权益乘数；资产回报高于借款利率时杠杆抬高 ROE，低于时压低。",
+    "en": "ROE = net margin × asset turnover × equity multiplier; leverage raises ROE when assets earn more than the interest rate and lowers it when they earn less."
+   },
+   "aliases": {
+    "zh": [
+     "杜邦分析",
+     "净资产收益率",
+     "ROE",
+     "ROE 多少算好",
+     "权益乘数",
+     "资产周转率"
+    ],
+    "en": [
+     "DuPont analysis",
+     "return on equity",
+     "what is a good ROE",
+     "equity multiplier",
+     "asset turnover"
+    ]
+   },
+   "relatedPages": [
+    "why-banks-run"
+   ]
+  },
+  {
+   "id": "share-buybacks-eps",
+   "anchor": "#ch8",
+   "title": {
+    "zh": "股票回购、稀释与每股收益",
+    "en": "Share buybacks, dilution and EPS"
+   },
+   "desc": {
+    "zh": "回购几乎总会抬高每股收益，但只有低于真实价值买入才让留下的股东变富；股权激励不花现金却有代价。",
+    "en": "A buyback nearly always lifts EPS, but enriches remaining holders only when shares are bought below true value; stock pay uses no cash and still has a cost."
+   },
+   "aliases": {
+    "zh": [
+     "股票回购",
+     "回购为什么能提高每股收益",
+     "每股收益",
+     "EPS",
+     "股权激励",
+     "股权稀释",
+     "增发"
+    ],
+    "en": [
+     "share buybacks",
+     "do stock buybacks increase EPS",
+     "earnings per share",
+     "stock-based compensation",
+     "share dilution"
+    ]
+   },
+   "relatedPages": [
+    "what-a-stock-is-worth"
+   ]
+  },
+  {
+   "id": "earnings-quality",
+   "anchor": "#ch9",
+   "title": {
+    "zh": "利润质量与常见的美化手法",
+    "en": "Earnings quality and common accounting tricks"
+   },
+   "desc": {
+    "zh": "好的利润会变成现金，也会重复；把费用写成资产会同时美化利润和经营现金流，却不改变现金总额。",
+    "en": "Good earnings turn into cash and recur; recording an expense as an asset flatters both profit and operating cash flow without changing total cash."
+   },
+   "aliases": {
+    "zh": [
+     "利润质量",
+     "财务造假怎么看",
+     "财务粉饰",
+     "盈余管理",
+     "费用资本化"
+    ],
+    "en": [
+     "earnings quality",
+     "earnings management",
+     "how to spot accounting fraud",
+     "capitalizing expenses",
+     "accounting red flags"
+    ]
+   },
+   "relatedPages": [
+    "numbers-lie"
+   ]
+  },
+  {
+   "id": "financial-reporting-frontier",
+   "anchor": "#ch10",
+   "title": {
+    "zh": "财务报告的前沿（2026）",
+    "en": "The frontier of financial reporting (2026)"
+   },
+   "desc": {
+    "zh": "IFRS 18 的营业利润口径、无形资产记不记、服务器折旧年限之争，以及机器阅读报表。",
+    "en": "IFRS 18's operating profit subtotal, whether intangibles are recorded, the argument over server depreciation lives, and machine reading of filings."
+   },
+   "aliases": {
+    "zh": [
+     "IFRS 18",
+     "服务器折旧年限",
+     "无形资产入表"
+    ],
+    "en": [
+     "IFRS 18 operating profit",
+     "server depreciation life",
+     "intangible assets on the balance sheet"
+    ]
+   },
+   "relatedPages": [
+    "what-a-stock-is-worth"
+   ]
+  }
+ ]
+}

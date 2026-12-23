@@ -1,0 +1,22 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  <div class="btns">
+    <button type="button" class="btn" id="c1Prev" data-i18n="ch1.btn.prev"></button>
+    <button type="button" class="btn" id="c1Next" data-i18n="ch1.btn.next"></button>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch1.ctl.step"></span><input type="range" id="c1Step" min="0" max="10" step="1" value="10"><output id="c1Stepo" for="c1Step"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.credit"></span><input type="range" id="c1Credit" min="0" max="100" step="5" value="60"><output id="c1Credito" for="c1Credit"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.supplier"></span><input type="range" id="c1Supplier" min="0" max="100" step="5" value="40"><output id="c1Suppliero" for="c1Supplier"></output></label>
+  </div>
+  <p class="txn" id="c1Tx" aria-live="polite"></p>
+  <div class="stm">
+    <div><h4 data-i18n="ch1.stm.bs"></h4><dl id="c1Bs"></dl></div>
+    <div><h4 data-i18n="ch1.stm.is"></h4><dl id="c1Is"></dl></div>
+    <div><h4 data-i18n="ch1.stm.cf"></h4><dl id="c1Cf"></dl></div>
+  </div>
+  <canvas class="cv" id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+  <p class="chk" id="c1Chk"></p>
+</figure>

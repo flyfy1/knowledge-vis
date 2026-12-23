@@ -43,6 +43,16 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-to-read-financial-statements",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-to-read-financial-statements",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.p4",
    "to": "where-a-mortgage-payment-goes",
    "anchor": "ch8"
@@ -178,6 +188,19 @@
     },
     {
      "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-financial-statements",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
      "to": "ch4"
     }
    ]

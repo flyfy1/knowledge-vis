@@ -333,6 +333,8 @@ window.KNOWLEDGE_ESSAYS = [
   "why-planes-fly",
   "what-a-neural-network-is",
   "from-truth-tables-to-an-alu",
+  "how-the-immune-system-decides",
+  "how-to-read-financial-statements",
   "scarcity-moves"
 ];
 
@@ -2731,6 +2733,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
   },
   {
+    slug: "how-the-immune-system-decides",
+    title: { zh: "免疫系统怎么分清敌我", en: "How the Immune System Works: Telling Friend from Foe" },
+    desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
+    tags: [{ zh: "免疫学", en: "Immunology" }, { zh: "过敏与自身免疫", en: "Allergy & Autoimmunity" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-the-immune-system-decides/", created: "2026-12-23"
+  },
+  {
     slug: "what-exercise-changes",
     title: { zh: "运动到底改变了身体什么", en: "What Exercise Changes in the Body" },
     desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
@@ -2771,6 +2780,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千多年里，多出来的粮食几乎都变成了更多的人，普通人的收入原地不动；1760 年以后的英国第一次走出了这个循环。为什么是英国，为什么是那时？这篇文章从马尔萨斯陷阱和大分流的数据讲起，依次摆出几种主要解释：Allen 的高工资与廉价煤，North、Weingast 以及 Acemoglu、Robinson 的制度，Mokyr 的工业启蒙，Pomeranz 的煤与殖民地，Clark 的《告别施舍》，再拿江南做对照；然后看蒸汽机的效率怎样一点点磨出来、起步为什么那么慢、工人的日子是变好还是变坏，以及每种解释各自解释不了什么。四个可以动手的模型，七张示意图。", en: "For more than a thousand years, extra food mostly turned into extra people and ordinary incomes stayed where they were; after 1760 Britain became the first place to break out of that loop. Why Britain, and why then? Starting from the Malthusian trap and the data on the Great Divergence, this essay sets out the main explanations in turn: Allen's high wages and cheap coal, the institutions of North and Weingast and of Acemoglu and Robinson, Mokyr's Industrial Enlightenment, Pomeranz's coal and colonies, and Clark's A Farewell to Alms, with the Yangzi delta as the comparison. Then it looks at how the steam engine's efficiency was ground out step by step, why the take-off was so slow, whether workers' lives got better or worse, and what each explanation cannot explain. Four hands-on models and seven diagrams." },
     tags: [{ zh: "工业革命", en: "Industrial Revolution" }, { zh: "经济史", en: "Economic History" }, { zh: "大分流", en: "Great Divergence" }, { zh: "蒸汽机", en: "Steam Engine" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
+  },
+  {
+    slug: "how-to-read-financial-statements",
+    title: { zh: "三张财务报表是怎么连在一起的", en: "How to Read Financial Statements" },
+    desc: { zh: "利润表、资产负债表、现金流量表分别怎么看，三张表怎样连在一起，为什么一家赚钱的公司账上会没钱。用一家虚构小公司的十笔交易讲清楚。", en: "How to read an income statement, balance sheet and cash flow statement, how the three connect, and why a profitable company can run out of cash." },
+    tags: [{ zh: "财务报表", en: "Financial Statements" }, { zh: "会计", en: "Accounting" }, { zh: "现金流", en: "Cash Flow" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "investment", subtopic: "basics", stage: "university", status: "live", path: "investment/basics/how-to-read-financial-statements/", created: "2026-12-23"
   },
   {
     slug: "index-or-active",

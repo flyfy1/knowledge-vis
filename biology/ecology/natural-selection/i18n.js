@@ -22,7 +22,7 @@ const STR={
     r1: "第 {g} 代：深色蛾 {n} 只 / {N}，比例 {p}%；理论预测 {pt}%。",
     s2t: "选择有多强？每代的优势比决定快慢",
     nav2: "2 选择有多强",
-    s2e: "这一步要回答：颜色比例变化的快慢由什么决定？每代深色相对浅色的优势比 r = w深 / w浅。深色比例 p 的“对数几率” logit(p) = ln(p/(1 − p)) 每代恰好增加 ln r，所以从 p₀ 到 p 需要的代数 = [logit(p) − logit(p₀)] / ln r。优势比越大，变化越快。图中橙线是当前设置的深色比例曲线（从 1% 开始），读数给出升到 50% 和 90% 所需的代数。",
+    s2e: "这一步要回答：颜色比例变化的快慢由什么决定？每代深色相对浅色的优势比 r = w深 / w浅。深色比例 p 的“对数几率” logit(p) = ln(p/(1 − p)) 每代恰好增加 ln r，所以从 p₀ 到 p 需要的代数 = [logit(p) − logit(p₀)] / ln r。优势比越大，变化越快。图中橙线是当前设置的深色比例曲线（从 1% 开始），读数给出升到 50% 和 90% 所需的代数。同样的“随机变异加挑选”也在你身体里进行：抗体几个星期内就这样变得更准，见<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">《免疫系统怎么分清敌我》第 6 章</a>。",
     s2o: "把树皮从 0.5 调到 1：优势比从 1 增大，所需代数急剧缩短；把捕食强度 k 加大，同样效果；b = 0.5 时 r = 1，永远不变。",
     lK: "捕食强度 k（被看见的蛾被吃掉的最大概率）",
     r2: "w浅 = {wl}，w深 = {wd}，优势比 r = {r}：从 1% 升到 50% 需 {t50} 代，升到 90% 需 {t90} 代。",
@@ -61,8 +61,9 @@ const STR={
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
@@ -86,7 +87,7 @@ const STR={
     r1: "Generation {g}: {n} of {N} are dark, share {p}%; theory predicts {pt}%.",
     s2t: "How strong is the selection? The per-generation advantage sets the speed",
     nav2: "2 How strong",
-    s2e: "This step answers: what decides how fast the colour ratio changes? Each generation dark has an advantage ratio r = w_dark / w_light over light. The log-odds of the dark share, logit(p) = ln(p/(1 − p)), rises by exactly ln r per generation, so going from p₀ to p takes [logit(p) − logit(p₀)] / ln r generations. The bigger the ratio the faster the change. The orange line is the dark-share curve for the current settings (starting at 1%) and the readout gives the generations needed to reach 50% and 90%.",
+    s2e: "This step answers: what decides how fast the colour ratio changes? Each generation dark has an advantage ratio r = w_dark / w_light over light. The log-odds of the dark share, logit(p) = ln(p/(1 − p)), rises by exactly ln r per generation, so going from p₀ to p takes [logit(p) − logit(p₀)] / ln r generations. The bigger the ratio the faster the change. The orange line is the dark-share curve for the current settings (starting at 1%) and the readout gives the generations needed to reach 50% and 90%. The same mix of random change and selection runs inside your body, where antibodies improve this way within weeks; see <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">How the Immune System Works: Telling Friend from Foe, chapter 6</a>.",
     s2o: "Move the bark from 0.5 to 1: r grows from 1 and the generations needed fall sharply; raise the predation strength k for the same effect; at b = 0.5, r = 1 and nothing ever changes.",
     lK: "Predation strength k (largest chance that a fully visible moth is eaten)",
     r2: "w_light = {wl}, w_dark = {wd}, advantage ratio r = {r}: 1% to 50% takes {t50} generations and to 90% takes {t90}.",
@@ -125,8 +126,9 @@ const STR={
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 
