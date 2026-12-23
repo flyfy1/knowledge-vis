@@ -695,7 +695,7 @@
   }
   function normalizePfUrl(rawUrl) {
     if (!rawUrl) return '';
-    return String(rawUrl).replace(/^\/(\.\/)?/, '').replace(/^en\//, '');
+    return String(rawUrl).replace(/^(?:\.?\/|en\/)+/, '');
   }
   function schedulePagefind(q) {
     clearTimeout(pfTimer);

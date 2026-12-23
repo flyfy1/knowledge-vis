@@ -610,7 +610,7 @@
     }
 
     function normUrl(u) {
-      return String(u || '').replace(/^\/(\.\/)?/, '').replace(/^en\//, '');
+      return String(u || '').replace(/^(?:\.?\/|en\/)+/, '');
     }
 
     function resolveTarget(relUrl) {
