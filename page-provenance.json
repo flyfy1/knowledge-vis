@@ -3136,9 +3136,9 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fermented-tofu-tastes-good-20261112",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "originalSourceRevision": "5557dab515679e4e7fe8e3e321581334da8339ca",
-      "previousSourceRevision": "00a3ebc92d6d611e8c1df7dc4071d7eb9e954b11",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：蛋白质随机断链、内切酶与外切酶、鲜味协同、盐与水分活度、气味活度值、碱向蛋内扩散、腐乳与松花蛋的比较、稀释分析",
         "en": "Whole essay written from scratch: random scission of protein chains, endo- and exo-peptidases, umami synergy, salt and water activity, odour activity values, alkali diffusing into an egg, sufu compared with century egg, dilution analysis"
@@ -3150,7 +3150,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-soy-sauce-gets-its-flavor-20261112",
       "kind": "original",
-      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：曲床的发热与散热、黄豆与小麦的物料衡算、盐水里乳酸菌与酵母的接力、颜色与温度、香气来源、氨基酸态氮与等级、酿造与酸水解、钠",
         "en": "Whole essay written from scratch: heat balance of a koji bed, the soybean and wheat mass balance, the hand-over from lactic bacteria to yeast in brine, colour against temperature, sources of aroma, amino-acid nitrogen and grades, brewed versus acid-hydrolysed, sodium"
@@ -3158,7 +3158,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-12 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "food/flavor/how-soy-sauce-gets-its-flavor/index.html",
       "originalSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67"
     },
     "how-hybrid-attention-remembers": {
       "developer": "Antigravity",
@@ -4865,7 +4865,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4874,7 +4874,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "beda6f74b0a54467f691998db3f1092094ddece6"
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -5368,7 +5368,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-spicy-is-not-a-taste-20261223",
       "kind": "original",
-      "sourceRevision": "b809b32daa8c5977108c9deb5e8fd6888303cfc5",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "previousSourceRevision": "b809b32daa8c5977108c9deb5e8fd6888303cfc5",
       "scope": {
         "zh": "整篇长文从零编写：辣是味觉吗？；辣椒素是什么，为什么吃着会觉得烫？；花椒的麻、薄荷的凉、芥末的冲，也是辣吗？；辣度是怎么量的？史高维尔单位是什么；辣椒加倍，辣会加倍吗？；太辣了，喝什么解辣？牛奶真的有用吗；能吃辣是练出来的吗？；明明是疼，为什么有人爱吃辣？中国人又是怎么吃上辣的；吃辣对身体好不好？会不会得胃溃疡；关于辣，还有什么没弄清？；怎么看懂辣度标签，把一道菜调到刚好？",
