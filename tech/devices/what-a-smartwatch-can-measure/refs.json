@@ -1,0 +1,95 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-a-smartwatch-can-measure",
+ "refs": [
+  {
+   "from": "ch2.p3",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "what-exercise-changes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "what-exercise-changes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p8",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch9.p8",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "convolution",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "fourier",
+  "sampling",
+  "convolution",
+  "what-exercise-changes",
+  "how-to-read-a-medical-study",
+  "why-weight-is-hard-to-lose",
+  "bayes-diagnostics",
+  "numbers-lie",
+  "signal-detection"
+ ],
+ "bindings": [
+  "ch3.sit",
+  "ch3.stairs",
+  "ch3.lock",
+  "ch3.lockOne",
+  "ch3.stairsSub",
+  "ch3.walk",
+  "ch3.walkSub",
+  "ch4.h",
+  "ch4.h1",
+  "ch4.t",
+  "ch4.s1",
+  "ch4.f1",
+  "ch4.j46",
+  "ch4.j20",
+  "ch6.w",
+  "ch6.lo",
+  "ch6.hi",
+  "ch6.e",
+  "ch8.t",
+  "ch8.s",
+  "ch8.sd0",
+  "ch8.cuffLo",
+  "ch8.cuffHi",
+  "ch9.n30",
+  "ch9.n60",
+  "ch9.b30",
+  "ch9.b60",
+  "ch9.a60",
+  "ch9.a65",
+  "ch9.lo",
+  "ch9.hi",
+  "ch9.r6",
+  "ch11.one",
+  "ch11.week",
+  "ch11.month"
+ ]
+}

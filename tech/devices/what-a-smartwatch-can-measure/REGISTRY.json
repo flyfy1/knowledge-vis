@@ -1,0 +1,249 @@
+{
+  "slug": "what-a-smartwatch-can-measure",
+  "path": "tech/devices/what-a-smartwatch-can-measure/",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "title": {
+    "zh": "智能手表准吗：心率、血压、睡眠和卡路里是怎么测的",
+    "en": "How Accurate Are Smartwatches? What They Measure and What They Guess"
+  },
+  "desc": {
+    "zh": "手表上的数字，哪些是量出来的，哪些是猜出来的？从一束绿光讲起，看心率、心率变异性、血氧、卡路里、睡眠和血压各有多少证据，以及房颤提醒响了有几成是真的。",
+    "en": "How accurate are smartwatches for heart rate, HRV, blood oxygen, calories, sleep and blood pressure? What is measured, what is guessed, and what alerts mean."
+  },
+  "tags": [
+    {
+      "zh": "智能手表",
+      "en": "Smartwatches"
+    },
+    {
+      "zh": "心率",
+      "en": "Heart Rate"
+    },
+    {
+      "zh": "心率变异性",
+      "en": "Heart Rate Variability"
+    },
+    {
+      "zh": "测量误差",
+      "en": "Measurement Error"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "photoplethysmography",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "光电容积脉搏波：用光数心跳",
+        "en": "Photoplethysmography: counting heartbeats with light"
+      },
+      "desc": {
+        "zh": "血吸收绿光；每次心跳，皮肤下的血多一点，反射光就暗一下，找出最稳定的节奏就得到心率。",
+        "en": "Blood absorbs green light; at each heartbeat there is more of it under the skin and the reflection dims, so the steadiest rhythm gives the heart rate."
+      },
+      "aliases": {
+        "zh": [
+          "光电容积脉搏波",
+          "PPG",
+          "手表怎么测心率",
+          "手表背面的绿光",
+          "智能手表",
+          "智能手表准吗"
+        ],
+        "en": [
+          "photoplethysmography",
+          "PPG",
+          "how does a smartwatch measure heart rate",
+          "green light on watch",
+          "smartwatch",
+          "how accurate are smartwatches"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "sampling"
+      ]
+    },
+    {
+      "id": "motion-artefact-cadence-lock",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "运动伪影与节奏锁定",
+        "en": "Motion artefacts and cadence lock"
+      },
+      "desc": {
+        "zh": "手臂摆动也让反射光起伏；它比脉搏强时，软件会把步子当成心跳，两个节奏接近时最难分开。",
+        "en": "A swinging arm also makes reflected light ripple; when it is stronger than the pulse, steps are counted as heartbeats, and rhythms close together are hardest to separate."
+      },
+      "aliases": {
+        "zh": [
+          "运动伪影",
+          "节奏锁定",
+          "手表测心率准吗",
+          "运动时手表心率不准"
+        ],
+        "en": [
+          "cadence lock",
+          "motion artefact",
+          "motion artifact",
+          "smartwatch heart rate accuracy during exercise"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "convolution"
+      ]
+    },
+    {
+      "id": "heart-rate-variability-rmssd",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "心率变异性（RMSSD）与漏拍",
+        "en": "Heart rate variability (RMSSD) and missed beats"
+      },
+      "desc": {
+        "zh": "RMSSD 是相邻心跳间隔之差的均方根；五分钟里漏一拍，心率几乎不变，它却约翻一倍。",
+        "en": "RMSSD is the root mean square of differences between successive beat gaps; one missed beat in five minutes barely moves heart rate but about doubles it."
+      },
+      "aliases": {
+        "zh": [
+          "心率变异性",
+          "心率变异性是什么",
+          "HRV",
+          "RMSSD",
+          "心率变异性正常范围"
+        ],
+        "en": [
+          "heart rate variability",
+          "HRV",
+          "RMSSD",
+          "heart rate variability chart by age"
+        ]
+      },
+      "relatedPages": [
+        "what-exercise-changes"
+      ]
+    },
+    {
+      "id": "pulse-oximetry-two-colours",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "血氧仪：两种颜色的光与肤色证据",
+        "en": "Pulse oximetry: two colours of light, and the evidence on skin tone"
+      },
+      "desc": {
+        "zh": "比较红光和红外光随脉搏的起伏，再查校准曲线得到血氧；深色皮肤上医用血氧仪平均偏高，手腕心率的证据则不一致。",
+        "en": "Compares the pulsing part of red and infrared light and reads oxygen off a calibration curve; medical oximeters read high on darker skin on average, while evidence for wrist heart rate is mixed."
+      },
+      "aliases": {
+        "zh": [
+          "血氧仪原理",
+          "手表测血氧准吗",
+          "血氧饱和度",
+          "SpO2"
+        ],
+        "en": [
+          "pulse oximetry",
+          "pulse oximeter",
+          "SpO2",
+          "blood oxygen on a smartwatch",
+          "pulse oximeter skin tone"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "energy-expenditure-estimate-error",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "手表卡路里为什么误差大",
+        "en": "Why calories on a watch are far off"
+      },
+      "desc": {
+        "zh": "心率相同的人用氧可以差很多；即使心率全对，按平均人推算，误差的中位数也有一成多，实测设备更大。",
+        "en": "People at the same heart rate use very different amounts of oxygen; even with perfect heart rates, assuming an average person gives a median error above 10%, and real devices do worse."
+      },
+      "aliases": {
+        "zh": [
+          "手表卡路里准吗",
+          "卡路里消耗估算",
+          "能量消耗"
+        ],
+        "en": [
+          "calories burned accuracy",
+          "energy expenditure estimate",
+          "how accurate are smartwatches for calories burned"
+        ]
+      },
+      "relatedPages": [
+        "what-exercise-changes",
+        "why-weight-is-hard-to-lose"
+      ]
+    },
+    {
+      "id": "wearable-alert-predictive-value",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "手表的健康提醒有几成是真的",
+        "en": "How many smartwatch alerts are real"
+      },
+      "desc": {
+        "zh": "提醒的可信度取决于灵敏度、特异度和本来有多少人有病；同一种提醒，在年轻人身上误报占多数，在老年人身上多数是真的。",
+        "en": "How far to trust an alert depends on sensitivity, specificity and how common the condition is; the same alert is mostly false in the young and mostly real in the old."
+      },
+      "aliases": {
+        "zh": [
+          "手表房颤提醒",
+          "手表高血压提醒",
+          "手表心律提醒准吗"
+        ],
+        "en": [
+          "smartwatch AFib alert",
+          "smartwatch hypertension alert",
+          "AFib alert accuracy"
+        ]
+      },
+      "relatedPages": [
+        "bayes-diagnostics",
+        "numbers-lie",
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "wearable-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "可穿戴健康监测：未解的问题（2026）",
+        "en": "Wearable health monitoring: open questions (2026)"
+      },
+      "desc": {
+        "zh": "提醒能否改善健康、无袖带血压能否跟上变化、肤色影响多大、病人身上准不准，都还没有定论。",
+        "en": "Whether alerts improve health, whether cuffless devices follow real changes in blood pressure, how much skin tone matters and how well devices work in patients are all unsettled."
+      },
+      "aliases": {
+        "zh": [
+          "可穿戴设备",
+          "无袖带血压",
+          "手表测血压准吗",
+          "无创血糖手表"
+        ],
+        "en": [
+          "wearables",
+          "cuffless blood pressure",
+          "how does a smartwatch measure blood pressure",
+          "non-invasive blood glucose watch"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study"
+      ]
+    }
+  ]
+}
