@@ -1,3 +1,10 @@
-<div class="stage"><canvas class="cv" id="cv3" data-ratio="0.7" data-wide="0.42" role="img" data-i18n-aria="s3cv"></canvas></div>
-<div class="ctl"><label for="L3" data-i18n="lblAxial"></label><input type="range" id="L3" data-step="3" min="150" max="200" step="1" value="175"><output id="L3v">175</output></div><div class="ctl"><label for="P3" data-i18n="lblLensP"></label><input type="range" id="P3" data-step="3" min="-60" max="40" step="1" value="0"><output id="P3v">0</output></div>
-<p class="readout" id="ro3" aria-live="polite"></p>
+<div class="stage">
+<canvas id="c3" height="470" role="img" data-i18n-aria="c3eye"></canvas>
+<div class="view-row"><canvas class="view" id="v3" width="96" height="96" role="img" data-i18n-aria="viewCap"></canvas><p class="view-cap"><span data-i18n="viewCap"></span><br><strong id="v3s"></strong></p></div>
+</div>
+<p class="legend"><span class="lg"><span class="sw sw-cdot"></span><span data-i18n="s3lgOk"></span></span><span class="lg"><span class="sw sw-odot"></span><span data-i18n="s3lgStrain"></span></span><span class="lg"><span class="sw sw-gdot"></span><span data-i18n="s3lgBlur"></span></span><span class="lg"><span class="sw sw-gline"></span><span data-i18n="s3lgLine"></span></span></p>
+<div class="controls">
+<label><span data-i18n="lenLabel"></span><output id="L3v"></output><input id="L3" data-step="3" type="range" min="17" max="19" step="0.1" value="18"></label>
+<label><span data-i18n="glassLabel"></span><output id="g3v"></output><input id="g3" data-step="3" type="range" min="-8" max="4" step="0.25" value="0"></label>
+</div>
+<p class="readout" id="r3" aria-live="polite"></p>

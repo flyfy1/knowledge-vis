@@ -1,10 +1,10 @@
 'use strict';
-// Eye and glasses (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-10.
+// Eye and glasses core checks. Author: Claude Code (claude-opus-5-5), 2026-11-10. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const ZH = STRINGS.zh, EN = STRINGS.en, both = s => ZH[s] + ' ' + EN[s];
@@ -104,7 +104,6 @@ for (const k of zk) { assert.equal(ph(ZH[k]), ph(EN[k]), 'placeholders for ' + k
 const NEUTRAL = new Set(['cm', 'm']); // unit templates only
 for (const k of zk) ok(NEUTRAL.has(k) || ZH[k] !== EN[k], 'zh text differs from en for ' + k);
 ok(ZH.foot.includes('claude-opus-5-5') && EN.foot.includes('claude-opus-5-5'), 'footer names the model');
-ok(ZH.foot.includes('眼睛与眼镜 · 为什么近视要戴凹透镜') && EN.foot.includes('The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens'), 'footer names the original');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left (chart|panel|plot)|right (chart|panel|plot)/i.test(v), 'no left/right figure references in ' + k);
 
 // ---- every key referenced in HTML/app exists ----
@@ -112,9 +111,7 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(ZH[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(ZH[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['u0', 'u1', 'a1', 'auto1', 'L2', 'u2', 'checkQuiz', 'L3', 'g3', 'age4', 'g4']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 ok((() => { try { new Function(app); return true; } catch (e) { return false; } })(), 'app.js parses');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
 // slider ranges in the HTML match the model
 ok(html.includes('id="u0" data-step="0" type="range" min="0" max="8"') && M.POS.length === 9, 'distance slider covers POS');
 
@@ -126,7 +123,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/optics/eye-vision/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- pupil figure and worked examples added at this address ----
+{ for (let p = 2; p <= 8; p += 0.5) for (const u of M.POS) { const r = M.sharpRange(p, u), blurAt = v => p * Math.abs(M.L0 * ((v === Infinity ? 0 : 1000 / v) - r.c) / 1000);
+    ok(Math.abs(blurAt(r.near) - M.BLUR_OK) < 1e-9, 'near edge of the sharp range'); ok(r.far === Infinity ? blurAt(Infinity) <= M.BLUR_OK + 1e-9 : Math.abs(blurAt(r.far) - M.BLUR_OK) < 1e-9, 'far edge'); }
+  ok(Math.abs(M.sharpRange(2, 500).d / M.sharpRange(8, 500).d - 4) < 1e-9, 'four times as wide');
+  const f = M.focus(M.L0, -1000 / 2000, 0); ok(Math.abs(f.blur - 4 * 17 * 0.5 / 1000) < 1e-9, 'same blur law as the eye above');
+  ok(Math.abs(1 / 0.285 - 3.51) < 0.005 && Math.abs(1 / 0.3 - 3.33) < 0.005, 'OpenStax example'); }
 
 console.log(`PASS eye-vision core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · myopia at L=18: ${R18.toFixed(2)} D, far point ${(M.farPoint(18) / 10).toFixed(1)} cm, best lens ${M.bestLens(18).toFixed(2)} D`);

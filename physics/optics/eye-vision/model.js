@@ -1,5 +1,5 @@
 'use strict';
-// Eye and glasses lesson model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-10.
+// Eye and glasses lesson model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-10.
 // A "reduced eye": one thin lens (cornea + crystalline lens together) and a retina L mm behind it.
 // Lengths in mm, lens strengths in dioptres D (1 D = a lens with a 1 m focal length = "100 度" on a Chinese prescription).
 // Vergence bookkeeping: light spreading out from a point u mm away has vergence −1000/u D; a lens adds its power;
@@ -69,6 +69,13 @@
     return null;
   }
 
+  // Range of object distances that look sharp for an eye focused at u with this pupil (added by claude-opus-5-6,
+  // 2026-12-24): blur = pupil × L × |error in D| ÷ 1000, so the allowed error is ± BLUR_OK × 1000 ÷ (pupil × L).
+  function sharpRange(pupil, u) {
+    const c = u === Infinity ? 0 : 1000 / u, d = 1000 * BLUR_OK / (pupil * L0), lo = c - d;
+    return { d, c, near: 1000 / (c + d), far: lo <= 1e-12 ? Infinity : 1000 / lo };
+  }
+
   // Paraxial ray trace for drawing (and for the tests): a ray that crosses the eye's lens at height yEye.
   // Returns heights at the glasses plane (x = −d), the lens (x = 0) and the retina (x = L), plus slopes.
   function traceRay(o, yEye) {
@@ -89,7 +96,7 @@
     return { yG: r.yG, yE: r.yE, sIn: r.sIn, sMid: r.s, sAfter, yR: r.yE + sAfter * L, xFocus: sAfter !== 0 ? -r.yE / sAfter : Infinity };
   }
 
-  const API = { L0, P0, PUPIL, BLUR_OK, VERTEX, A_YOUNG, READ, POS, objV, eyeVergence, need, focus, autoFocus,
+  const API = { sharpRange, L0, P0, PUPIL, BLUR_OK, VERTEX, A_YOUNG, READ, POS, objV, eyeVergence, need, focus, autoFocus,
     refErr, degrees, objectFor, farPoint, nearPoint, bestLens, ampAtAge, readingLens, weakestFarLens, traceRay };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   if (root) root.EYE_MODEL = API;
