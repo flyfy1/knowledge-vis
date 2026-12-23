@@ -1,0 +1,116 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-perspective-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "pinhole-camera",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p6",
+   "to": "eye-vision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "how-threejs-draws-a-scene",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "three-views",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "lens",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-perspective-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-the-sky-is-blue",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "pinhole-camera",
+  "similarity-scaling",
+  "eye-vision",
+  "linear-transform",
+  "how-threejs-draws-a-scene",
+  "three-views",
+  "lens",
+  "what-colour-is",
+  "noise-into-pictures"
+ ],
+ "bindings": [
+  "ch1.near",
+  "ch1.far",
+  "ch1.ratio",
+  "ch1.near2",
+  "ch1.far2",
+  "ch1.ratio2",
+  "ch1.ratioB",
+  "ch2.g5",
+  "ch2.g50",
+  "ch2.g500",
+  "ch3.left",
+  "ch3.right",
+  "ch4.y1",
+  "ch4.y2",
+  "ch4.y4",
+  "ch4.s1",
+  "ch4.s8",
+  "ch4.lim",
+  "ch4.limD",
+  "ch4.s1far",
+  "ch5.angle",
+  "ch5.dist",
+  "ch5.end",
+  "ch5.mid",
+  "ch6.person",
+  "ch6.house",
+  "ch6.r",
+  "ch6.rStep",
+  "ch6.selfie",
+  "ch6.selfie5",
+  "ch6.edge",
+  "ch6.v50",
+  "ch6.v200",
+  "ch6.v24",
+  "ch7.fNear",
+  "ch7.fFar",
+  "ch7.hNear",
+  "ch7.hFar",
+  "ch7.times",
+  "ch7.fovNear",
+  "ch7.fovFar",
+  "ch8.c1",
+  "ch8.c3",
+  "ch8.c5",
+  "ch8.st2",
+  "ch8.st100",
+  "ch8.stR",
+  "ch9.len",
+  "ch9.wide",
+  "ch11.door",
+  "ch11.stand"
+ ]
+}
