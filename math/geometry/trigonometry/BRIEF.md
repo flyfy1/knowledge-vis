@@ -26,3 +26,16 @@ Not carried over: the earlier text said the piston lingers near the top of its s
 New: a direct answer, sin and cos of 150 degrees worked out, a chart of 17 angles, the signs by quadrant, degrees to radians, questions.
 Anchors: 0 unit circle, 1 coordinates, 2 sine wave, 3 cosine, 4 tangent, 5 amplitude, frequency and phase, 6 adding waves, 7 summary, 8 radians, 9 quadrants, 10 chart, 11 questions. Shown in the order 0, 1, 10, 9, 8, 2, 3, 4, 5, 6, 11, 7.
 Source opened: OpenStax Precalculus 2e, 5.2 (definition, reference angles, special values). The chart is checked row by row in tests/core.cjs.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| One point draws sine, cosine and tangent together | restored after step 4 (spin.js) |
+| Piston against a pure cosine | restored in step 5; the first edition said the piston lingers at the top, which its own formula contradicts, so the lab shows the share of the turn in the lower half |
+| Ferris wheel scene | covered by the circle and wave of step 5 and by the worked example |
+| Spin turned into sound | covered by the sound waves page, linked in step 5 |
+| Second circle on the first | covered by the Fourier page |
+| Link to refraction | restored in step 1 |
+| The chart had a radian column before radians were explained | the section on radians now stands before the chart; anchors unchanged |
+| Sine and cosine defined twice in a row | the second definition removed |

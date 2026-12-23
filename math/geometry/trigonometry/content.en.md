@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Trigonometry step navigation"
 pageTitle: "The Unit Circle and Trig Functions"
-tagline: "A point starts at (1, 0) and walks anticlockwise round a circle of radius 1. How far across it is gives cos, how high gives sin, and the slope of the line to it gives tan. You can read all three off one circle."
+tagline: "One point walks round a circle of radius 1, and you can read sin, cos and tan off it."
 foot: "The Unit Circle and Trig Functions · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
 docTitle: "Unit Circle Explained: Sin, Cos, Tan Chart and Graphs"
 category: "Mathematical Foundations"
@@ -55,7 +55,7 @@ nav1: "Sin and cos"
 k1: "Sin and cos"
 :::
 
-On the **unit circle**, start at (1, 0) and turn anticlockwise through θ (clockwise turns count as negative angles). You land at a point P. We define two functions as its coordinates: the horizontal one is **cos θ** (cosine) and the vertical one is **sin θ** (sine), so P = (cos θ, sin θ). The cyan segment is the horizontal coordinate, the orange one the vertical; together with the radius OP they form a right triangle with hypotenuse 1, so Pythagoras gives cos²θ + sin²θ = 1 straight away ([[pythagoras#step2|Pythagoras: the jigsaw proof]]). In the second, third and fourth quadrants a segment points the negative way and that coordinate is negative: the definition works for every angle, not just the acute angles of a triangle. {#s1e .explain}
+Clockwise turns count as negative angles. In the picture P is the point you land on. The cyan segment is the horizontal coordinate, the orange one the vertical; together with the radius OP they form a right triangle with hypotenuse 1, so Pythagoras gives cos²θ + sin²θ = 1 straight away ([[pythagoras#step2|Pythagoras: the jigsaw proof]]). In the second, third and fourth quadrants a segment points the negative way and that coordinate is negative: the definition works for every angle, not just the acute angles of a triangle. {#s1e .explain}
 
 ::: html step1-2
 c1aria: "Point P on the unit circle and its coordinates"
@@ -65,12 +65,42 @@ lgP: "Point P"
 thetaDeg: "Angle θ (degrees)"
 :::
 
-What to try: click 30°, 45° and 60° in turn. The readout gives the exact values 1/2, √2/2 and √3/2, and sin 30° equals cos 60°. Click 90°: the horizontal coordinate is 0. Then click 135°, 210° and 300° and see which coordinate turns negative. Finally drag P all the way round on the picture: cos²θ + sin²θ stays at 1. {#s1hint .hint i18n=text}
+What to try: click 30°, 45° and 60° in turn. The readout gives the exact values 1/2, √2/2 and √3/2, and sin 30° equals cos 60°. Click 90°: the horizontal coordinate is 0. Then click 135°, 210° and 300° and see which coordinate turns negative. Finally drag P all the way round on the picture: cos²θ + sin²θ stays at 1. Sine never leaves the range from −1 to 1; [[reflection-refraction#step3|refraction]] uses this to tell when light cannot get out of water. {#s1hint .hint}
 
 ::: strings
 quad: "quadrant {q}"
 onAxis: "on an axis"
 s1readout: "θ = {d} ({where}): cos θ = {c}, sin θ = {s}; cos²θ + sin²θ = {sum}."
+:::
+
+## What are radians, and how do you convert degrees? {#step8 h2=h8t pre=1}
+
+::: strings
+nav8: "Radians"
+:::
+
+::: html step8-1
+k8: "Radians"
+:::
+
+A full turn is 360° and also 2π radians, so **180° = π radians**. Multiply degrees by π/180 to get radians, and radians by 180/π to get degrees. For example, 60° = 60 × π/180 = π/3, and 3π/4 = 3 × 180°/4 = 135°. {#x8p1 .explain}
+
+Degrees split a turn into 360 parts by convention; radians need no such convention. Draw a circle of radius r centred on the corner of the angle; the angle cuts off an arc of length s. A bigger angle gives a longer arc, and so does a bigger circle. Divide the arc by the radius and s ÷ r depends only on the angle, not on the size of the circle. That ratio is the angle in **radians**: 1 radian is the angle whose arc is exactly one radius long. In the picture the orange arc changes colour after every radius; next to it the same arc is straightened out and measured in radii. {#s0e .explain}
+
+::: html step8-2
+c0aria: "Arc on the circle and the straightened arc length"
+lgArc: "Arc (each colour segment is one radius long)"
+lgRadius: "The two radii"
+lgUnit: "Reference circle of radius 1"
+thetaRad: "Angle θ (radians)"
+radius: "Circle radius r"
+play0: "Go once round"
+:::
+
+What to try: drag θ to 1. The arc is exactly one radius long, and the readout shows 1 radian is about 57.3°. Then change only the circle radius: the arc length s changes, but s ÷ r and the straightened length do not. Finally press "Go once round": six whole radii fit in one turn with about 0.283 of a radius to spare, so a full turn is 2π ≈ 6.283 radians = 360°. {#s0hint .hint i18n=text}
+
+::: strings
+s0readout: "θ = {th} rad = {deg}°. With radius r = {r} the arc is s = r·θ = {s}, and s ÷ r = {th}, which is θ itself; whole radii that fit along the arc: {n}."
 :::
 
 ## Unit circle chart: 0° to 360° {#step10 h2=h10t pre=1}
@@ -123,36 +153,6 @@ What to try: drag θ slowly from 0° to 360°. The four corners of the grey rect
 
 ::: strings
 s4readout: "θ = {d} ({where}), reference angle α = {a}. Sign of sin θ: {ss}; sign of cos θ: {cs}. sin θ = {s} (|sin α| = {sa}), cos θ = {c} (|cos α| = {ca})."
-:::
-
-## What are radians, and how do you convert degrees? {#step8 h2=h8t pre=1}
-
-::: strings
-nav8: "Radians"
-:::
-
-::: html step8-1
-k8: "Radians"
-:::
-
-A full turn is 360° and also 2π radians, so **180° = π radians**. Multiply degrees by π/180 to get radians, and radians by 180/π to get degrees. For example, 60° = 60 × π/180 = π/3, and 3π/4 = 3 × 180°/4 = 135°. {#x8p1 .explain}
-
-Degrees split a turn into 360 parts by convention; radians need no such convention. Draw a circle of radius r centred on the corner of the angle; the angle cuts off an arc of length s. A bigger angle gives a longer arc, and so does a bigger circle. Divide the arc by the radius and s ÷ r depends only on the angle, not on the size of the circle. That ratio is the angle in **radians**: 1 radian is the angle whose arc is exactly one radius long. In the picture the orange arc changes colour after every radius; next to it the same arc is straightened out and measured in radii. {#s0e .explain}
-
-::: html step8-2
-c0aria: "Arc on the circle and the straightened arc length"
-lgArc: "Arc (each colour segment is one radius long)"
-lgRadius: "The two radii"
-lgUnit: "Reference circle of radius 1"
-thetaRad: "Angle θ (radians)"
-radius: "Circle radius r"
-play0: "Go once round"
-:::
-
-What to try: drag θ to 1. The arc is exactly one radius long, and the readout shows 1 radian is about 57.3°. Then change only the circle radius: the arc length s changes, but s ÷ r and the straightened length do not. Finally press "Go once round": six whole radii fit in one turn with about 0.283 of a radius to spare, so a full turn is 2π ≈ 6.283 radians = 360°. {#s0hint .hint i18n=text}
-
-::: strings
-s0readout: "θ = {th} rad = {deg}°. With radius r = {r} the arc is s = r·θ = {s}, and s ÷ r = {th}, which is θ itself; whole radii that fit along the arc: {n}."
 :::
 
 ## How does the unit circle draw a sine wave? {#step2 h2=h2t pre=1}
@@ -228,6 +228,21 @@ s3undef: "θ = {d}: cos θ = {c}, sin θ = {s}. OP is vertical, parallel to x = 
 s3off: " The meeting point is off the picture (see the arrow); that only means it does not fit, not that it is undefined."
 :::
 
+One point, three curves {#tqh .sub tag=h3 i18n=text}
+
+Turn the point and watch all three curves being drawn from it. Before you start, guess: between which angles is sine positive while tangent is negative? {#tqb .explain}
+
+::: html step4-3
+tqAlt: "The point on the unit circle, and the sine, cosine and tangent curves drawn up to its angle"
+tqLab: "Angle θ"
+tqGo: "Go once round"
+:::
+
+::: strings
+tqRo: "θ = {t}: sin θ = {s}, cos θ = {c}, tan θ = {k}."
+tqUn: "undefined"
+:::
+
 ## Amplitude, frequency and phase: y = A·sin(ωt + φ) {#step5 h2=h5t pre=1}
 
 ::: strings
@@ -257,7 +272,22 @@ Worked example: height on a Ferris wheel {#x5h1 .sub tag=h3 i18n=text}
 
 A wheel has a radius of 60 m, its hub is 70 m above the ground, it turns once in 30 minutes, and you board at the bottom. After t minutes your height is 70 − 60·cos(2πt/30) metres. At 10 minutes you have turned 120°; cos 120° = −1/2, so you are at 70 + 30 = **100 m**. At 15 minutes you are at the top, 130 m. {#x5p2 .explain}
 
-An engine piston follows a sine only roughly. Because the connecting rod has a finite length, the piston spends a little longer near the bottom of its stroke than near the top; the longer the rod, the closer it gets to a sine. In sound, faster turning means a higher frequency and a higher pitch; see [[sound-waves|sound waves]]. {#x5p3 .explain}
+An engine piston follows a sine only roughly. Because the connecting rod has a finite length, the piston spends a little longer near the bottom of its stroke than near the top; the longer the rod, the closer it gets to a sine. In sound, faster turning means a higher frequency and a higher pitch: [[sound-vibration#step2|hear it in Sound and Vibration]], or see the wave itself in [[sound-waves|sound waves]]. {#x5p3 .explain}
+
+How far is a piston from a sine? {#psh .sub tag=h3 i18n=text}
+
+A crank turns in a circle of radius 1 and pushes the piston through a rod. The orange curve is the piston, measured from the middle of its stroke; the dashed one is cos θ. Turn the crank, then make the rod longer. Watch where the gap is largest and how it changes. {#psb .explain}
+
+::: html step5-3
+psAlt: "A crank with rod and piston, and the piston position over one turn compared with a cosine"
+psTh: "Crank angle θ"
+psL: "Rod length (in crank radii)"
+psY: "position: piston and cos θ"
+:::
+
+::: strings
+psRo: "Piston at {p}, cos θ = {c}, gap {d}. The gap is largest at 90° and 270°: {m}. The piston is in the lower half of its stroke for {u}% of the turn."
+:::
 
 ::: strings
 s5readout: "A = {A}, ω = {w}, φ = {phi}: period T = 2π ÷ ω = {T} ({Tpi}), highest point {A}; the first peak is at t = {pk}, and there are {n} peaks between 0 and 4π."
@@ -287,7 +317,7 @@ tSlider: "Time t (radians)"
 play6: "Turn the arrows once round"
 :::
 
-What to try: by default a = b = 1, so R = √2 ≈ 1.414 and φ = 45°. The sum peaks higher than either part but below 2, because the two parts peak at different times. Press "Turn the arrows once round" and watch the height of the white arrow tip trace the white curve along the dashed line. Then drag a to 0: only sin is left and φ = 0. Finally set a = 1, b = −1: φ = 135°: tan φ = a ÷ b = −1, but φ has to be read from the quadrant the point (b, a) actually lies in (the second), so it is not −45°. {#s6hint .hint i18n=text}
+What to try: by default a = b = 1, so R = √2 ≈ 1.414 and φ = 45°. The sum peaks higher than either part but below 2, because the two parts peak at different times. Press "Turn the arrows once round" and watch the height of the white arrow tip trace the white curve along the dashed line. Then drag a to 0: only sin is left and φ = 0. Finally set a = 1 and b = −1. Now φ = 135°. tan φ = a ÷ b = −1, but φ has to be read from the quadrant the point (b, a) actually lies in (the second), so it is not −45°. {#s6hint .hint i18n=text}
 
 ::: strings
 s6readout: "a = {a}, b = {b}: R = √(a² + b²) = {R}, φ = {phi}°. Numerically the sum is largest, {mx} (= R), near t = {at}. At the current t = {t}: a·cos t + b·sin t = {y}, R·sin(t + φ) = {yr}."
