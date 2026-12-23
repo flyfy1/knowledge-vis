@@ -117,7 +117,7 @@ What to try: put B at (1, 3) and drag β. The cyan grid closes and opens like sc
 
 ::: strings
 kindTime: "timelike: every observer agrees that B happens after the event at the origin."
-kindSpace: "spacelike: the order depends on the observer; change β and ct′ can turn negative."
+kindSpace: "spacelike: the order depends on the observer: the sign of ct′ changes with β."
 kindLight: "lightlike: B sits exactly on a light ray from the origin."
 s1readout: "Event B: ground coordinates (x, ct) = ({x}, {ct}); the moving observer (β = {b}, γ = {g}) writes (x′, ct′) = ({xp}, {ctp}). Interval s² = {s1} (ground) = {s2} (moving), {kind}"
 :::
@@ -138,6 +138,8 @@ A train car (L = 4 light-seconds long by its own measure) moves right at β, and
 s2t: "A lamp flashes in the middle of a train car. Does the light reach both ends at once?"
 lg2Car: "World lines of the rear and front"
 lg2Light: "The two flashes"
+lg2Arr: "Where the light arrived (ring in the strip)"
+lg2Lamp: "World line of the lamp (thin dots)"
 lg2Now: "Passengers’ “same moment” line (through A, B)"
 lg2Ground: "The ground’s “now” (horizontal)"
 sBeta2: "Car speed β"
@@ -207,7 +209,7 @@ showAll: "Show the whole trip"
 What to try: with the defaults β = 0.8, D = 4 press “Play the trip”. The tick marks on the ship’s bent line are spaced wider than on Earth’s vertical line; at the reunion the ship has 6 marks and Earth 10. Then look at the two cyan dashed lines: where they cross Earth’s line they are far apart, and that gap is the Earth time skipped at the turn. Then drag β: the closer to 1, the bigger the difference. {#s4hint .hint i18n=text}
 
 ::: strings
-s4readout: "On Earth {te} years pass; on the ship {tt} years, {diff} fewer. The books balance: on the way out the traveller ages {leg} years and reckons that Earth’s clock runs γ times slow, so only {earthLeg} years pass there, and the same on the way back; at the turn the “same moment” line jumps along Earth’s world line from year {nowOut} to year {nowIn}, skipping {jump} years. {earthLeg} × 2 + {jump} = {te} years, matching Earth’s own clock."
+s4readout: "On Earth {te} years pass; on the ship {tt} years, about {diff} fewer. The books balance: on the way out the traveller ages {leg} years and reckons that Earth’s clock runs γ times slow, so only {earthLeg} years pass there, and the same on the way back; at the turn the “same moment” line jumps along Earth’s world line from year {nowOut} to year {nowIn}, skipping {jump} years. {earthLeg} × 2 + {jump} ≈ {te} years, matching Earth’s own clock."
 s4progress: "Trip progress: Earth time {t} / {te} years."
 :::
 
