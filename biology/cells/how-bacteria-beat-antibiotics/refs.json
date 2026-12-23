@@ -1,0 +1,86 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-bacteria-beat-antibiotics",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "cell-structure",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-drugs-work",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "poisson-process",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-vaccines-work",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p3",
+   "to": "externalities",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-to-read-a-medical-study",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "cell-structure",
+  "how-drugs-work",
+  "natural-selection",
+  "poisson-process",
+  "enzymes",
+  "membrane-transport",
+  "public-health",
+  "dna-replication",
+  "body-in-balance",
+  "how-to-read-a-medical-study",
+  "externalities",
+  "how-vaccines-work"
+ ],
+ "bindings": [
+  "ch3.ratio",
+  "ch3.wildB",
+  "ch5.a",
+  "ch5.b",
+  "ch5.aOn",
+  "ch5.bOn",
+  "ch6.reach",
+  "ch6.peak",
+  "ch6.back",
+  "ch7.g5",
+  "ch7.g12",
+  "ch8.e0",
+  "ch8.e50"
+ ]
+}
