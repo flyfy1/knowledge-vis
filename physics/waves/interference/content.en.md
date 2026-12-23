@@ -243,3 +243,11 @@ Diffraction is a wave spreading out after it passes an edge or a gap. Interferen
 What if the two frequencies are slightly different? {#fq5 .sub tag=h3 i18n=text}
 
 Then the strong and still places move. At one fixed point the wave grows and fades in turn, which is heard as [[sound-waves#step2|beats]]. The number of beats each second equals the difference between the two frequencies. {#fa5 .explain}
+
+How can interference be used to measure a wavelength? {#fq6 .sub tag=h3 i18n=text}
+
+Measure the spacing of the pattern. Along a line at distance L from the sources, the first strong point beside the centre lies at about x₁ ≈ λL/d, where d is the distance between the sources. Turned round, **λ ≈ x₁d/L**. For two loudspeakers 2 m apart and a line 10 m away, the first loud spot beside the centre is 2.6 m out, which gives λ ≈ 0.52 m; the true value is 0.50 m. The estimate is good when L is much larger than d and the point is near the centre. The wavelength of light is measured this way [[double-slit#step0|with two slits]]. The formula also shows that a shorter wavelength, or sources farther apart, packs the bands more tightly. {#fa6 .explain}
+
+Why does a “still” point on real water still move a little? {#fq7 .sub tag=h3 i18n=text}
+
+Because waves weaken as they spread. A still point is at different distances from the two sources, so the waves arrive with different sizes and cancel only in part. The model on this page gives both waves the same size on arrival, so its still points do not move at all. {#fa7 .explain}

@@ -21,6 +21,11 @@
    "from": "fa5",
    "to": "sound-waves",
    "anchor": "step2"
+  },
+  {
+   "from": "fa6",
+   "to": "double-slit",
+   "anchor": "step0"
   }
  ],
  "backlinks": [
