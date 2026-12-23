@@ -22,3 +22,7 @@ Search Console, 2026-12-10 to 12-22: 182 impressions, average position 11.4, no 
 Title and description use the search terms (titleKey is docTitle; the shell now sets document.title from it). Step 0 opens with a definition and a summary table; steps 6 (worked examples) and 7 (Q&A) are new.
 Corrected: the task in step 1 said the radius turns up only at the noble gas, but in period 4 it levels off (122, 120, 119, 120, 120, 116 pm); ionisation energy dips twice in periods 3 and 4 as well (Mg→Al, P→S; Ca→Ga, As→Se).
 All values come from MODEL.EL; Slater Zeff for Na and Cl recomputed as 2.2 and 6.1. canvas-label-guard.js separates chart labels that collided on 320 px screens. Links in: molecular-shapes#step4, atomic-structure#step3.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: ionisation energy dips after groups 2 and 15 in periods 2 to 4, not in every period (In is not below Sr, nor Te below Sb); helium has two outer electrons, unlike the rest of its group. The link from atomic-structure goes to step 0, where the values are. Recomputed and unchanged: Slater values, radii order, electronegativity differences.

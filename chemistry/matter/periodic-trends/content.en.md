@@ -133,7 +133,7 @@ nav3: 3 Down a group
 ::: html step3-1
 :::
 
-This step answers: how does a property change from top to bottom of a group? Elements in a group have the same number of outer electrons, but each period down adds a shell, so the outer electron sits farther from the nucleus and is screened more by the inner electrons. Choose a group and a property; the bars below run from top to bottom through periods 2, 3 and 4 (the noble gases also include He from period 1). The overall trend: radius grows, ionisation energy falls and electronegativity falls. {#s3e .explain}
+This step answers: how does a property change from top to bottom of a group? Elements in a group have the same number of outer electrons (helium, with two instead of eight, is the exception), but each period down adds a shell, so the outer electron sits farther from the nucleus and is screened more by the inner electrons. Choose a group and a property; the bars below run from top to bottom through periods 2, 3 and 4 (the noble gases also include He from period 1). The overall trend: radius grows, ionisation energy falls and electronegativity falls. {#s3e .explain}
 
 ::: html step3-2
 s3o: Choose alkali metals with IE₁: the bars get shorter period by period, matching "easier to lose an electron the lower you go"; switch to halogens with χ: electronegativity falls from F downward; for noble gases with χ there are no values.
@@ -257,7 +257,7 @@ Fluorine has the highest electronegativity, 3.98 on the Pauling scale. Helium ha
 
 What are the main exceptions? {#fq3 .sub tag=h3 i18n=text}
 
-Ionisation energy dips after groups 2 and 15 in each period, as in the oxygen example. Gallium barely differs from aluminium, 122 against 121 pm, and has the higher electronegativity. Ten 3d electrons come before gallium and screen the nucleus poorly, which offsets the extra shell. {#fa3 .explain}
+In periods 2, 3 and 4, ionisation energy dips just after groups 2 and 15, as in the oxygen example. Gallium barely differs from aluminium, 122 against 121 pm, and has the higher electronegativity. Ten 3d electrons come before gallium and screen the nucleus poorly, which offsets the extra shell. {#fa3 .explain}
 
 Are ions larger or smaller than their atoms? {#fq4 .sub tag=h3 i18n=text}
 
