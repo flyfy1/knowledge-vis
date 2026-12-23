@@ -124,7 +124,7 @@ function draw0() {
   vline(ctx, B.x(b.K), B.P.t, B.P.b, C.orange, [5, 4], 1);
   dot(ctx, B.x(b.K), B.y(b.bestSd), C.orange, 4);
   dot(ctx, B.x(w), B.y(b.sd), C.cyan, 6); dot(ctx, B.x(w), B.y(b.sd), C.text, 2.5);
-  $('r0').textContent = t('s0readout', { w: w.toFixed(2), x: b.x.toFixed(2), sd: b.sd.toFixed(3), ex: (100 * b.excess).toFixed(1), K: b.K.toFixed(3), bx: b.bestX.toFixed(2), bsd: b.bestSd.toFixed(3), sp: sp.toFixed(1), sr: sr.toFixed(1) });
+  $('r0').textContent = t('s0readout', { w: w.toFixed(2), x: b.x.toFixed(2), sd: b.sd.toFixed(3), ex: b.excess > 0 && b.excess < 0.001 ? t('exTiny') : (100 * b.excess).toFixed(1), K: b.K.toFixed(3), bx: b.bestX.toFixed(2), bsd: b.bestSd.toFixed(3), sp: sp.toFixed(1), sr: sr.toFixed(1) });
 }
 
 /* ---------- step 1: measure the same spot again and again ---------- */
@@ -286,7 +286,8 @@ function draw5() {
   $('g5av').textContent = String(from); $('g5bv').textContent = String(len);
   const { ctx, W, H } = fitCanvas($('c5'));
   const sp = j => Math.sqrt(rows[j].P[0][0]);
-  const A = panel(ctx, W, { top: 26, bottom: 196, xMin: 0, xMax: N, yMin: -5, yMax: 5, yTicks: [-4, -2, 0, 2, 4], xTicks: true, xSteps: [5, 10, 25], title: t('c5a') });
+  let lim = 5; for (let j = 3; j <= N; j++) lim = Math.max(lim, Math.ceil(2.1 * sp(j)), Math.ceil(1.05 * Math.abs(rows[j].x[0] - run.pos[j])));
+  const A = panel(ctx, W, { top: 26, bottom: 196, xMin: 0, xMax: N, yMin: -lim, yMax: lim, yTicks: lim > 5 ? [-10, -5, 0, 5, 10].filter(v => Math.abs(v) < lim) : [-4, -2, 0, 2, 4], xTicks: true, xSteps: [5, 10, 25], title: t('c5a') });
   const shade = m => { if (len) { ctx.save(); ctx.fillStyle = C.gap; ctx.globalAlpha = 0.85; ctx.fillRect(m.x(from - 0.5), m.P.t, m.x(from + len - 0.5) - m.x(from - 0.5), m.P.b - m.P.t); ctx.restore(); } };
   shade(A);
   clip(ctx, A);

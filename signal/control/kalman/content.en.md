@@ -60,6 +60,7 @@ snapK: "Set w to the best K"
 What to try: keep both σ values fixed and drag only w. The white dot slides along the lower curve and bottoms out at the orange line (K). Then raise the measurement error and watch the orange line move left: the less trustworthy the laser, the less weight it gets. The bell curves on top show where each report places the robot; narrower means surer. {#s0hint .hint i18n=text}
 
 ::: strings
+exTiny: "less than 0.1"
 s0readout: "Your w = {w}: estimate {x} m, error σ = {sd} m, {ex}% worse than the best. Best K = P/(P+R) = {K}: estimate {bx} m, σ = {bsd} m. That beats both the prediction ({sp} m) and the measurement ({sr} m)."
 :::
 
