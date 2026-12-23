@@ -34,6 +34,7 @@ assert.equal(transform('<p>no head</p>', 'x.html'), null);
 
 // inject(): walks a package, refuses a checkout, needs the runtime files.
 const dir = fs.mkdtempSync(path.join(fs.mkdirSync('/tmp/agent-tasks', {recursive: true}) || '/tmp/agent-tasks', 'family-bar-test-'));
+process.on('exit', () => fs.rmSync(dir, {recursive: true, force: true})); // also when an assertion below fails
 const write = (rel, text) => { fs.mkdirSync(path.dirname(path.join(dir, rel)), {recursive: true}); fs.writeFileSync(path.join(dir, rel), text); };
 assert.throws(() => inject(dir), /Missing family-bar\.js/);
 for (const f of ['family-bar.js', 'family-bar.css', UI.slice(1) + 'static.js', UI.slice(1) + 'styles.css']) write(f, '');

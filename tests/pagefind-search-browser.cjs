@@ -97,6 +97,14 @@ const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
           ok(items[0].marks >= 1, `page ${lang}: modal highlights excerpt with <mark>`);
           ok(items.every(it => it.h >= 48), `page ${lang}: modal items >= 48px tall`);
 
+          if (lang === 'zh') {
+            // A page with the whole name goes before one with a fragment of it (条件 and 概率 apart, 蒙特 in 蒙特卡洛).
+            await page.locator('.site-search-input').fill('条件概率');
+            await page.waitForFunction(() => { const e = document.querySelector('.site-search-item-excerpt'); return e && !/范/.test(e.textContent) && /概率/.test(e.textContent); }, null, { timeout: 10000 });
+            const first = await page.locator('.site-search-item').first().getAttribute('href');
+            ok(/probability-frequency|bayes|genetics-probability/.test(first), `page zh: 条件概率 opens a lesson that uses the term (${first})`);
+          }
+
           // Close via Escape
           await page.keyboard.press('Escape');
           ok(await page.locator('.site-search-modal').isHidden(), `page ${lang}: Escape closes modal`);
