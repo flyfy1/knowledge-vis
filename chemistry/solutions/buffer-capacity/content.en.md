@@ -28,7 +28,7 @@ nav0: 0 See resistance
 
 STEP 0 · DYNAMIC BUFFER {#s0k .step-kicker i18n=text}
 
-A **buffer solution** is one whose pH changes very little when a small amount of acid or base is added. It contains a weak acid and its conjugate base, both in useful amounts, for example acetic acid and sodium acetate. {#s0a .explain}
+A **buffer solution** is one whose pH changes very little when a small amount of acid or base is added. It contains a weak acid and its conjugate base, both in useful amounts, for example acetic acid and sodium acetate. The **conjugate base** is what is left of the acid once it has given up its H⁺; here it is acetate. Below, HA stands for the acid and A⁻ for its conjugate base. {#s0a .explain}
 
 Compare it with plain water. Add 0.01 mol of strong acid to 1 L of pure water and the pH drops from 7 to 2. Add the same acid to the buffer below, with 0.05 mol/L each of HA and A⁻, and the pH only moves from 4.80 to 4.62. {#s0b .explain}
 
@@ -59,7 +59,7 @@ nav1: 1 Ratio sets pH
 
 STEP 1 · HENDERSON–HASSELBALCH {#s1k .step-kicker i18n=text}
 
-At fixed temperature, **pH = pKa + log([A⁻]/[HA])**. pKa is the acid identity; the ratio sets the current pH. Move both controls and see what changes. {#s1e .explain}
+At fixed temperature, **pH = pKa + log([A⁻]/[HA])**. The pKa is a fixed number for each acid, lower for a stronger one; the ratio sets the current pH. Move both controls and see what changes. {#s1e .explain}
 
 The formula comes from the weak-acid equilibrium Ka = [H⁺][A⁻]/[HA]: take −log of both sides and rearrange. At a ratio of 1, pH = pKa, and each tenfold increase in the ratio adds 1 to the pH. It needs both HA and A⁻ to be far more plentiful than the H⁺ and OH⁻ in the solution. {#s1d .explain}
 
@@ -115,6 +115,24 @@ concLab: total buffer concentration C (mol/L)
 s3ro: C = {c} mol/L · pH after {dose} mol/L acid {pH} · initial pH {initial} · ΔpH {delta}
 s3roBase: C = {c} mol/L · pH after {dose} mol/L base {pH} · initial pH {initial} · ΔpH {delta}
 s3feedback: Misconception check: capacity is not the pH number; it is the inventory that keeps pH from moving when acid/base arrives.
+:::
+
+At which pH is a buffer strongest? {#s3h2 .sub tag=h3 i18n=text}
+
+So far every buffer started at 1:1. Now change the ratio. The height of the curve is the **buffer index β**: how many moles of strong base per litre it would take to raise the pH by 1 if the titration curve of step 2 kept the slope it has at this pH. A flat titration curve means a large β. {#s3b .explain}
+
+::: html step3-2
+bxA: "Buffer index against pH, with the chosen buffer marked"
+bxR: "starting ratio [A⁻]/[HA]"
+bxC: "total concentration C (mol/L)"
+:::
+
+What to try: move the ratio away from 1 in both directions. The curve is highest at pH = pKa, and at a ratio of 10 or 0.1 only a third of that is left. Compare the acid and the base the buffer can take: each side has its own weak direction. Then set the ratio to 0.01 and lower C. The filled dot, the true pH, moves away from the hollow one, which marks the pH from the ratio formula, because H⁺ is no longer scarce beside A⁻. At low C the curve also climbs at the left edge: there the free H⁺ of the acid solution itself resists the change. {#s3bh .explain}
+
+::: strings
+bxP: "pKa"
+bxT: "buffer index β (mol/L)"
+bxRo: "Ratio {r}, C = {c} mol/L: true pH {ph}, ratio formula {hh}. β = {b} mol/L, {s}% of the value at pH = pKa. To move the pH down by 1 takes {a} mol/L of strong acid; to move it up by 1 takes {k} mol/L of strong base."
 :::
 
 ## Separate three ideas and buffers make sense {#step4 h2=s4t}
@@ -191,7 +209,7 @@ When HA or A⁻ is so scarce that it is comparable to the H⁺ or OH⁻ in the s
 
 Does a buffer resist acid and base equally well? {#fq3 .sub tag=h3 i18n=text}
 
-Only near a 1:1 ratio. At a ratio of 10 there is plenty of A⁻ and little HA: lowering the pH by 1 still takes about 0.41 × C of strong acid, but raising it by 1 takes only about 0.08 × C of strong base. {#fa3 .explain}
+Only near a 1:1 ratio. At a ratio of 10 there is plenty of A⁻ and little HA: lowering the pH by 1 still takes about 0.41 × C of strong acid, but raising it by 1 takes only about 0.08 × C of strong base. If you only need protection against acid, starting on the A⁻ side is a good choice; if either may come, 1:1 is the safe one. {#fa3 .explain}
 
 Can hydrochloric acid and sodium chloride make a buffer? {#fq4 .sub tag=h3 i18n=text}
 
