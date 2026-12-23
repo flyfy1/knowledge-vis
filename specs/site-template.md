@@ -329,6 +329,58 @@ credited to the step that names the partial, like a keyed paragraph (`scanLinks`
 review it was not: about 37 links in the 17 converted lessons' partials (mostly the step-6 "where next" cards) gave
 source-less rows (`《课名》：→ 本页第 N 步`), next to a credited row for the same target in kalman ↔ eigenvectors.
 
+### 3d. Framed pages (2026-12-23)
+
+`page.json` `"layout": "framed"` is for a hand-written page whose text moved to Markdown while its HTML stayed its own:
+its head, hero, sections, labs and footer differ from the shared layouts, and rebuilding it on one would have changed
+titles, descriptions, links or visible blocks. New pages use `essay` or `lesson`, not this.
+
+```
+<page>/
+  page.json        registry fields (title and desc stay here) plus "layout": "framed"                     (source)
+  layout.html      the page's HTML without its text, with {{prose:NAME}} slots                          (source)
+  content.zh.md    every string, in page order                                                          (source)
+  content.en.md    the same skeleton in English                                                         (source)
+  i18n.shell.js    lessons only: the i18n runtime with /*@i18n-table@*/ where the table goes            (source)
+  index.html, copy.zh.js + copy.en.js (or i18n.js)                                                      (GENERATED)
+```
+
+A content file has three kinds of blocks:
+
+```markdown
+## 四种东西，三类微生物 {#ch1.title}          ← a string whose element is in layout.html
+
+::: strings                                    ← strings for elements in layout.html or read only by app.js
+toc.ch1: 时间线
+ch3.data:= [1, 2]                              ← := a JSON value that is not a string
+:::
+
+::: prose ch1                                  ← fills {{prose:ch1}}: these lines make the elements
+酱油要过三关…… {#ch1.law .law}
+
+做法各地不同…… **第一步，制曲。**…… {#ch1.p1}
+
+### 从制曲到装瓶 {#ch1.model.title}
+
+- 第一条 {#ch1.c1}
+:::
+```
+
+- To add a paragraph, list item or subheading inside a prose block, add a line with a new `{#key}` to both languages.
+  Adding anything else (a section, a lab, a table) also needs `layout.html`.
+- Line attributes: `.class`, `tag=div`, `style="…"`, `i18n=text` (`data-i18n`, the text as written; the default is
+  `data-i18n-html`, with `**bold**`, `*em*`, `` `code` `` and `[[refs]]`). Headings default to `data-i18n`
+  (`i18n=html` for the other). A `{.class}` line before a list sets the list's class.
+- `{{provenance}}`, `{{siteNavCss}}` and `{{siteNavJs}}` render as on template pages.
+- No chrome, pre-fill or `data-template` is added, so `site-nav.js` treats the page as hand-written and link scans
+  read the generated copy tables, as before conversion.
+- Checks: the same prose structure and key set in both languages, every slot filled and every block placed, every
+  key `index.html` names defined, and drift under `--all --check`.
+- Conversion: `node scripts/convert-essay.cjs <page-dir> --framed` writes the sources and requires the rebuilt
+  `index.html` to be byte-identical apart from the GENERATED line and both tables deep-equal; then
+  `build-pages.cjs <page-dir>`. Copy-table comments are not carried over, except a file's opening comment.
+- `tests/markdown-sources.cjs` fails when a registered lesson or essay has no content files.
+
 ## 4. Content format
 
 ```markdown
