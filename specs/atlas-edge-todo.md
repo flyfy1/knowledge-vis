@@ -11,9 +11,9 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1940 linked page pairs · 1178 covered by an atlas edge · 14 with no concept on one side · **748 to do**.
+1953 linked page pairs · 1185 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
 
-## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `frozen-bubble#step2` → `reflection-refraction#step2`
 
@@ -298,6 +298,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-os-talks-to-hardware#ch4` → `how-cpu-caches-work`: mmio → ?
 
+## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `how-the-os-talks-to-hardware#ch7` → `poisson-process#step0`: descriptor-ring → ?
+
 ## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → 芯片之间怎么共用内存 / How Chips Share Memory
 
 - `how-the-os-talks-to-hardware#ch14` → `coherent-interconnects#ch3`: io-troubleshooting → cxl-protocols
@@ -513,6 +517,10 @@ anchor; a link to the page top has no anchor).
 
 - `lens#step5` → `gravitational-lensing#step0`
 
+## 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
+
+- `interference#step7` → `sound-waves#step2`
+
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
 - `exponents-logarithms#step0` → `linear-functions#step0`
@@ -539,7 +547,7 @@ anchor; a link to the page top has no anchor).
 
 - `negative-numbers#step5` → `division-remainder#step1`: ? → division-remainder
 
-## 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
+## 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `pinhole-camera#step5` → `reflection-refraction#step0`
 
@@ -682,11 +690,11 @@ anchor; a link to the page top has no anchor).
 
 - `doppler-effect#step5` → `standing-wave#step0`
 
-## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `doppler-effect#step5` → `interference#step0`
 
-## 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 电场 · 看不见的力画成图 / Electric Fields · Drawing an Invisible Force → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `electric-fields#step5` → `interference#step1`: ? → interference
 
@@ -813,7 +821,7 @@ anchor; a link to the page top has no anchor).
 
 - `pressure#step5` → `particles-states#step1`: ? → particles-states
 
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `resonance#step5` → `interference#step3`
 
@@ -1025,7 +1033,7 @@ anchor; a link to the page top has no anchor).
 
 - `sound-vibration#step5` → `standing-wave#step0`
 
-## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `sound-vibration#step5` → `interference#step0`
 
@@ -1072,6 +1080,10 @@ anchor; a link to the page top has no anchor).
 ## 拍卖 · 报价与真话 / Auctions · Bidding and Telling the Truth → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `auction-basics#step5` → `probability-distribution#step1`
+
+## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
+
+- `binomial-normal#step4` → `poisson-process#step2`: ? → poisson-process
 
 ## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1205,12 +1217,16 @@ anchor; a link to the page top has no anchor).
 
 - `ohms-law#step5` → `electric-fields#step3`
 
-## 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `poisson-process#step2` → `probability-distribution#step2`: poisson-process → ?
 - `poisson-process#step5` → `probability-distribution#step2`
 
-## 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `poisson-process#step7` → `binomial-normal#step2`
+
+## 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `poisson-process#step5` → `central-limit-theorem#step3`: ? → variance
 
@@ -1266,7 +1282,7 @@ anchor; a link to the page top has no anchor).
 
 - `rsa-encryption#step5` → `division-remainder#step3`
 
-## 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 地震波探地心 · 地核是被波“照”出来的 / Seismic Waves · The Core Was “Lit Up” by Waves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `seismic-waves#step5` → `interference#step0`
 
@@ -1303,6 +1319,10 @@ anchor; a link to the page top has no anchor).
 
 - `sound-waves#step2` → `standing-wave#step0`
 - `sound-waves#step5` → `standing-wave#step0`
+
+## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+
+- `sound-waves#step2` → `interference#step1`: ? → interference
 
 ## 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
 
@@ -1352,6 +1372,10 @@ anchor; a link to the page top has no anchor).
 ## 颜色到底是什么 / What Colour Is → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 - `what-colour-is#ch1` → `why-notes-sound-good-together#ch1`: cone-response-trichromacy → harmonics-and-timbre
+
+## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+
+- `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
 
@@ -1739,7 +1763,7 @@ anchor; a link to the page top has no anchor).
 - `what-quantum-computers-do#ch2` → `linear-transform`: mach-zehnder-interference → ?
 - `what-quantum-computers-do#ch12` → `linear-transform`: reading-quantum-news → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `what-quantum-computers-do#ch2` → `interference`: mach-zehnder-interference → ?
 
@@ -2112,7 +2136,7 @@ anchor; a link to the page top has no anchor).
 - `how-an-os-shares-a-cpu#ch7` → `why-compute-waits-for-memory#ch5`: ? → amdahl-gustafson-bus-cap
 - `how-an-os-shares-a-cpu#ch8` → `why-compute-waits-for-memory#ch4`: ? → memory-wall-littles-law
 
-## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
+## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程：定义、公式和算例 / Poisson Process: Definition, Formulas and Worked Examples
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 
@@ -3249,7 +3273,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch3` → `sound-waves#step1`: ultrasound-echo-doppler → sound-waves
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉 · 闹与静的图样 / Interference · A Pattern of Loud and Still
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
 

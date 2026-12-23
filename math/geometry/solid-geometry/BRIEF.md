@@ -63,3 +63,9 @@
 Title and description start with the search term (titleKey is docTitle); step 0 opens with a definition and a formula table; step 6 (worked examples) and step 7 (Q&A) are new.
 Numbers recomputed: 3×2×2 box S = 32, V = 12, k = 2 gives 128 and 96; pyramid 6×6×4 gives 48, slant 5, 96; r = 3, h = 6 gives 54π, 36π, 18π. The (1,1,1) section turns from triangle to hexagon at positions 1/3 and 2/3 (app.js `section`).
 Links in: similarity-scaling#step2.
+
+## 2026-12-23 second review (Claude Code, claude-opus-5-6; reviewer did not write the page)
+
+Corrected: step 3 called the pentagon the hardest section to find; on the slider grid the hexagon is rarest (28,611 positions: 10,248 triangles, 10,483 quadrilaterals, 5,480 pentagons, 2,400 hexagons) and needs both tilts and a position near the middle. The hexagon area is given as 3√3/4 ≈ 1.30, matching the readout. The first-view angles match the sliders (35°, 30°).
+Recomputed and unchanged: formula table, the three worked examples, all seven nets, slice volumes.
+On 320 px screens the four side-count boxes now fit the drawing, and the pyramid label sits below its base line.

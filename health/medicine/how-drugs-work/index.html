@@ -114,6 +114,13 @@
     .ch { padding-top:76px; } .read { grid-template-columns:repeat(2,minmax(0,1fr)); } .read b { font-size:15px; }
     .ctl label.rng { flex-basis:100%; }
   }
+  /* Long slider labels wrap above their track on narrow screens (2026-12-23: English labels ran past 320 and 390 px). */
+  .ctl label.rng > span { flex:0 1 auto; min-width:0; white-space:normal; line-height:1.45; }
+  @media (max-width:1040px) {
+    .ctl label.rng { flex-wrap:wrap; gap:0 10px; justify-content:space-between; min-width:0; }
+    .ctl label.rng output { margin-left:auto; }
+    .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
+  }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">

@@ -13,7 +13,7 @@ pageTitle: The Poisson Process · The Pattern in Random Arrivals
 tagline: Radioactive counts, people joining a queue: arrivals are random yet follow exact statistics — gaps are exponential, counts per window are Poisson.
 :::
 
-## Every moment is random, yet the long-run rate is steady {#step0 h2=s0t pre=1}
+## What is a Poisson process? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Random arrivals
@@ -23,6 +23,31 @@ nav0: 0 Random arrivals
 s0step: "STEP 0 · "
 s0k: A steady average rate
 :::
+
+A **Poisson process** is a model of events that happen at random moments but at a steady average rate: calls reaching a help desk, clicks of a Geiger counter, raindrops landing on a tile. It rests on three conditions. What happens in one stretch of time does not affect any other stretch; the average rate **λ** stays the same; and two events never happen at the same instant. Every formula in the table follows from these three. {#s0a .explain}
+
+::: html step0-3
+foH1: "Question"
+foH2: "Distribution"
+foH3: "Mean or rate"
+fo1: "How many events in a time t?"
+fo1a: "Poisson:<br>P(k) = e<sup>−λt</sup>(λt)<sup>k</sup>/k!<br>P(none) = e<sup>−λt</sup>"
+fo1b: "mean λt"
+fo2: "How long until the next event?"
+fo2a: "Exponential: density λe<sup>−λt</sup>"
+fo2b: "mean 1/λ"
+fo3: "How long until the n-th event?"
+fo3a: "Gamma (also called Erlang)"
+fo3b: "mean n/λ"
+fo4: "What if two independent streams merge?"
+fo4a: "Again a Poisson process"
+fo4b: "rate λ₁ + λ₂"
+fo5: "What if each event is kept with probability p?"
+fo5a: "Again a Poisson process"
+fo5b: "rate pλ"
+:::
+
+Every moment is random, yet the long-run rate is steady {#s0h .sub tag=h3 i18n=text}
 
 This step asks: what does “events arriving randomly at a constant average rate” look like? Let the **rate λ** be the average number of arrivals per second (λ = 2 means 2 per second on average). Each arrival is a vertical line on the timeline, and the staircase below counts the running total N(t); the violet dashed line is the expected λt. A **Poisson process** means arrivals are independent, and the chance of an arrival in any short stretch depends only on λ and the length of that stretch. **What to do:** press Replay to watch the count build up, then change λ; the staircase wobbles around the dashed line but never hugs it. This is a pseudo-random simulation, not measured data. {#s0e .explain}
 
@@ -178,12 +203,72 @@ link2: → Monte Carlo: how frequencies approach probabilities
 link3: → Central limit theorem: why Poisson looks like a bell when the mean is large
 :::
 
-Page complete. {#done .readout .success i18n=text}
-
 ::: strings
 first30: arrivals in the first 30 s
 s5ro: Data set {idx}: window count mean {mu}, variance {va}, dispersion ratio {fano}. Pick a kind, then check.
 s5roOk: Correct: this is {kind}, dispersion ratio {fano}.
 s5roNo: Not quite: you picked {guess}, but it is actually {kind} (dispersion ratio {fano}).
-docTitle: The Poisson Process · The Pattern in Random Arrivals
+docTitle: "Poisson Process: Definition, Formulas and Worked Examples"
 :::
+
+## Worked examples: calls, visitors and a list of counts {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Examples
+:::
+
+STEP 6 · Do the sums {#s6k .step-kicker i18n=text}
+
+A help desk gets 6 calls an hour on average {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Exactly 4 calls in 30 minutes: the mean is λt = 6 × 0.5 = 3, so P(4) = e<sup>−3</sup> × 3⁴/4! = 0.0498 × 81/24 ≈ <b>0.168</b>."
+ex2: "No call for the next 20 minutes: λt = 6 × 1/3 = 2, so the chance is e<sup>−2</sup> ≈ <b>0.135</b>."
+ex3: "The average gap between calls is 1/λ = 1/6 hour = <b>10 minutes</b>. If you have already waited 20 minutes, the average wait still ahead of you is 10 minutes, as step 3 shows."
+:::
+
+A shop has two doors: 2 and 3 visitors a minute {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "If the two streams are independent, visitors arrive at 2 + 3 = <b>5 a minute</b>."
+ex5: "Nobody comes in for 30 seconds: λt = 5 × 0.5 = 2.5, so the chance is e<sup>−2.5</sup> ≈ <b>0.082</b>."
+ex6: "Each visitor independently buys something with probability 1/5. Arrivals of buyers form a Poisson process with rate 1 a minute, and the chance that no buyer arrives in 3 minutes is e<sup>−3</sup> ≈ <b>0.050</b>."
+:::
+
+Could these counts come from a Poisson process? {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex7: "Ten one-minute counts: 2, 0, 3, 1, 4, 2, 1, 3, 0, 4. They add up to 20, so the mean is <b>2</b>."
+ex8: "The squared distances from 2 add up to 20 as well, so the variance is 20/10 = <b>2</b> and the dispersion ratio is 1."
+ex9: "That agrees with a Poisson process but does not prove it. With only ten windows and a mean of 2, true Poisson data give a ratio anywhere from about 0.35 to 1.7 nine times out of ten."
+:::
+
+## Common questions about the Poisson process {#step7 h2=s7t}
+
+::: strings
+nav7: 7 Q&A
+:::
+
+STEP 7 · Questions {#s7k .step-kicker i18n=text}
+
+What is the difference between a Poisson process and a Poisson distribution? {#fq1 .sub tag=h3 i18n=text}
+
+The process describes **when** events happen along a time line. The distribution describes **how many** of them fall in one window. Count the events of a Poisson process in a window of length t and the count follows a Poisson distribution with mean λt. {#fa1 .explain}
+
+Is Poisson sampling the same thing? {#fq2 .sub tag=h3 i18n=text}
+
+No. In survey statistics, **Poisson sampling** means going through a list and deciding for each item separately, with its own probability, whether it joins the sample. The sample size is therefore random. If 1,000 people are each included with probability 0.02, the sample has 20 people on average, with a standard deviation of about 4.4. In engineering, the same words can mean taking measurements at the times of a Poisson process. {#fa2 .explain}
+
+Why does the wait for a bus feel longer than the average gap? {#fq3 .sub tag=h3 i18n=text}
+
+If buses came as a Poisson process, one every 10 minutes on average, you would wait 10 minutes on average, not 5. You are more likely to turn up during a long gap than a short one, and the gap you land in averages 20 minutes. Buses that keep to a regular timetable do better. {#fa3 .explain}
+
+What if the rate changes during the day? {#fq4 .sub tag=h3 i18n=text}
+
+Then it is a non-homogeneous Poisson process, with a rate λ(t) that depends on time. The count in a stretch of time is still Poisson, and its mean is the area under λ(t) over that stretch. The gaps no longer follow one exponential distribution. {#fa4 .explain}
+
+How is it related to flipping coins? {#fq5 .sub tag=h3 i18n=text}
+
+Cut the time t into n tiny slots and let each slot hold an event with probability λt/n. The number of events is then [[binomial-normal#step2|binomial]], and as n grows it approaches the Poisson distribution. Its variance np(1 − p) approaches its mean np, which is why a Poisson count has variance equal to its mean. {#fa5 .explain}
+
+Page complete. {#done .readout .success i18n=text}

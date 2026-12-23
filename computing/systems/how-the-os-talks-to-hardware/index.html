@@ -357,7 +357,7 @@
     <canvas class="cv" id="rgCv" role="img" data-i18n-aria="ch7.model.aria" aria-label="接收环里积压的包数随时间变化的曲线，带环的容量线"></canvas><div class="ctl"><label class="rng"><span data-i18n="ch7.ctl.n">环的大小</span><input type="range" id="rgN" min="0" max="6" step="1" value="2"><output id="rgNo"></output></label></div><div class="ctl"><label class="rng"><span data-i18n="ch7.ctl.rate">平均每秒到达</span><input type="range" id="rgR" min="0" max="6" step="1" value="4"><output id="rgRo"></output></label></div><div class="ctl"><label class="rng"><span data-i18n="ch7.ctl.stall">核心被占住</span><input type="range" id="rgS" min="0" max="7" step="1" value="4"><output id="rgSo"></output></label></div><div class="read"><div><b class="" id="rgDrop"></b><span data-i18n-html="ch7.read.drop">丢包</span></div><div><b class="g" id="rgMax"></b><span data-i18n-html="ch7.read.max">最多积压</span></div><div><b class="" id="rgMean"></b><span data-i18n-html="ch7.read.mean">平均等待</span></div><div><b class="c" id="rgNeed"></b><span data-i18n-html="ch7.read.need">撑过一次占住要的格数</span></div><div><b class="" id="rgCtr"></b><span data-i18n-html="ch7.read.ctr">生产 / 消费计数器（十六进制）</span></div><div><b class="" id="rgIdx"></b><span data-i18n-html="ch7.read.idx">它们在环里的下标</span></div><div><b class="" id="rgBell"></b><span data-i18n-html="ch7.read.bell">每个包分摊的门铃</span></div></div><p class="say" id="rgSay" aria-live="polite"></p><p class="small" data-i18n-html="ch7.tuned"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch7.p4"></p><p data-i18n-html="ch7.p5">同一种结构到处都是：NVMe 的提交队列和完成队列（见<a href='../why-nvme-is-fast/#ch4'>《NVMe 为什么这么快》第 4 章</a>）、GPU 的命令队列、第 11 章的 io_uring。生产者和消费者在两个不同的处理器上（一个是 CPU，一个是网卡），写描述符和推计数器的先后顺序必须对，所以驱动在写门铃之前要加一道内存屏障，保证描述符先到；屏障为什么必要，见<a href='../how-cores-share-memory/#ch9'>《多个核心怎么共用一块内存》第 9 章</a>。</p><p class="take" data-i18n-html="ch7.limit">模型里只有一个接收环、一个核心，包的大小不变，包按泊松过程到达；真实的流量更突发，网卡还会把一个大包拆进几块缓冲区。描述符的格式每家网卡不同，这里只画了它的作用；网卡那一侧怎么提前取描述符、怎么写回，见<a href='../how-a-nic-moves-packets/#ch3'>《网卡是怎么搬运数据包的》第 3 章</a>。</p>
+    <p data-i18n-html="ch7.p4"></p><p data-i18n-html="ch7.p5">同一种结构到处都是：NVMe 的提交队列和完成队列（见<a href='../why-nvme-is-fast/#ch4'>《NVMe 为什么这么快》第 4 章</a>）、GPU 的命令队列、第 11 章的 io_uring。生产者和消费者在两个不同的处理器上（一个是 CPU，一个是网卡），写描述符和推计数器的先后顺序必须对，所以驱动在写门铃之前要加一道内存屏障，保证描述符先到；屏障为什么必要，见<a href='../how-cores-share-memory/#ch9'>《多个核心怎么共用一块内存》第 9 章</a>。</p><p class="take" data-i18n-html="ch7.limit">模型里只有一个接收环、一个核心，包的大小不变，包按<a href="../../../probability/stochastic/poisson-process/#step0">泊松过程</a>到达；真实的流量更突发，网卡还会把一个大包拆进几块缓冲区。描述符的格式每家网卡不同，这里只画了它的作用；网卡那一侧怎么提前取描述符、怎么写回，见<a href='../how-a-nic-moves-packets/#ch3'>《网卡是怎么搬运数据包的》第 3 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -467,10 +467,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer">操作系统是怎么和硬件说话的 · 一篇可以动手的长文。规则：Intel《64 与 IA-32 架构软件开发者手册》（SYSCALL、IN、HLT 的操作描述），Arm 可信固件设计文档，syscall(2) 手册页与 Linux 7.4-rc2 的系统调用表，Linux 内核文档（驱动模型、设备 I/O、NAPI、sysctl、e1000/e1000e、io_uring 零拷贝接收、ublk），内核源码 pci_match_one_id()、__of_device_is_compatible()、driver_bound()；OSTEP 第 36 章《I/O 设备》。测量：Soares 与 Stumm，FlexSC，OSDI 2010；Peter 等，Arrakis，OSDI 2014；Neugebauer 等，SIGCOMM 2018；Ren 等，SOSP 2019；Lee 等，USENIX ATC 2019；Haas 与 Leis，VLDB 2023；Axboe《Efficient IO with io_uring》v0.4，2019。模型：接收活锁与 NAPI（Mogul 与 Ramakrishnan 1997；内核 NAPI 文档）。来源、日期和没有核实的地方见本目录的 BRIEF.md。</div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

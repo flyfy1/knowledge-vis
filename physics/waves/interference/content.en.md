@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: Wave Interference · One Interaction per Step
+docTitle: "Wave Interference: Constructive vs Destructive, with Examples"
 back: ← Knowledge Index
 pageTitle: Wave Interference
 tagline: Two waves meet: some points get livelier, others go completely still — and the pattern of loud and quiet never moves. Starting from one wave's vibration, verify for yourself that the path difference decides reinforcement and cancellation.
@@ -18,10 +18,34 @@ nav4: 4 Self-check
 nav5: 5 Wrap-up
 :::
 
-## Read one wave first: every point just vibrates in place {#step0 h2=s0t h2part=1}
+## What is wave interference? {#step0 h2=s0t h2part=1}
 
 ::: html step0-1
 s0k: Step 0
+:::
+
+**Wave interference** is what happens when waves of the same kind meet: at every point, the displacement is the sum of the displacements each wave would cause alone. Where the waves arrive in step they reinforce each other, which is **constructive interference**. Where they arrive exactly out of step they cancel, which is **destructive interference**. If the sources share one frequency and keep a fixed phase difference, the strong and still places stay put and form an **interference pattern**. {#s0a .explain}
+
+::: html step0-3
+foH1: "Interference"
+foH2: "Path difference (sources in step)"
+foH3: "Result for two equal waves of amplitude A"
+fo1: "Constructive<br>(waves arrive in step)"
+fo1a: "0, λ, 2λ, 3λ …"
+fo1b: "Amplitude 2A: the strongest motion"
+fo2: "Destructive<br>(crest meets trough)"
+fo2a: "½λ, 1½λ, 2½λ …"
+fo2b: "Amplitude 0: a still point"
+fo3: "In between"
+fo3a: "Any other value"
+fo3b: "Amplitude between 0 and 2A"
+:::
+
+Here λ is the wavelength, and the **path difference** is how much farther one wave has travelled than the other. Steps 1 and 2 let you test each row. {#s0b .explain}
+
+Read one wave first: every point just vibrates in place {#s0h .sub tag=h3 i18n=text}
+
+::: html step0-2
 s0e: This step answers: when a wave passes, how exactly does one point on the water move? Above is the top view: a **wave source** (the point emitting the wave) ripples the surface, concentric rings spread outward; bright rings are crests (the surface at its highest), dim rings are troughs. P is a small wood chip floating on the surface. Below left is the side profile: the horizontal axis is distance r from the source, the vertical axis is the **displacement y** of the surface above its rest level; the distance between two neighbouring crests is the **wavelength λ** (marked on the plot). The **amplitude A** is the largest displacement; the period T is the time P takes for one full vibration — here T = 4 s. Drag P (or use the sliders) and watch the bottom-right curve of P's displacement over time: P only bobs up and down, it does not drift away with the rings — a wave carries vibration, not the water itself. This page treats simple harmonic waves only: each point's displacement varies sinusoidally in time.
 canvasLabel: Interactive diagram for this step; see the text above for how to operate it
 lamLab: Wavelength λ (length units)
@@ -96,7 +120,7 @@ Predict: keep P equidistant and compare φ=0, 0.5π, π, 2π. The cycle amplitud
 phiLab: Phase difference φ:
 phi0: φ = 0 (in-phase start)
 phiPi: φ = π (opposite start)
-phaseReset: Reset Step3 & pause
+phaseReset: Reset step 3 & pause
 :::
 
 Model: linear sinusoidal waves of the same frequency, equal received amplitudes and fixed phase difference (coherence). A=1 is normalized displacement and T=4s is a teaching setting. Spreading, attenuation, reflection and dispersion are omitted. Rings illustrate crest positions, not a fluid solution. Still points use only floating-point-scale tolerance; near cancellation remains nonzero and tiny amplitudes are not rounded to an exact zero. {#phaseScope .hint i18n=text}
@@ -104,9 +128,9 @@ Model: linear sinusoidal waves of the same frequency, equal received amplitudes 
 ::: html step3-4
 phaseEnergyTitle: Amplitude is not intensity
 phaseEnergy: Amplitude is maximum displacement; intensity is average energy flow per area. Only under the appropriate same-medium, same-frequency traveling-wave assumptions does average intensity scale with amplitude squared. Do not call 2A “twice the intensity”. This page calculates neither energy flux in the 2D field nor source power, and cancellation at one point does not mean energy is destroyed.
-phaseEnergySource: OpenStax16.4 · wave energy and power ↗
+phaseEnergySource: OpenStax 16.4 · wave energy and power ↗
 phaseMap: Back to the atlas: superposition & interference →
-phaseSource: OpenStax16.5 · add waves at the same point ↗
+phaseSource: OpenStax 16.5 · add waves at the same point ↗
 :::
 
 ::: strings
@@ -155,7 +179,67 @@ card2t: 2 · The path difference decides
 card2: In-phase sources: Δr = kλ reinforces, Δr = (k+½)λ cancels. With a phase difference φ, convert φ into cycles and combine it with Δr/λ: a whole number reinforces, a half number cancels.
 card3t: 3 · Geometry fixes the pattern
 card3: Reinforcement points trace one family of hyperbolas, still points another, and neither drifts with time; the smaller λ, the denser both families. The premise: same frequency, constant phase difference.
-slitNote: Light is a wave too: double-slit interference keeps the same ledger — fringe positions on the screen are likewise set by path differences. The quantitative fringe-spacing formula waits for the optics line; this page settles the ledger itself.
+slitNote: Light is a wave too: double-slit interference keeps the same ledger — fringe positions on the screen are likewise set by path differences. The fringe-spacing formula is worked out on the double-slit page, linked from step 7.
 linkFourier: Adding waveforms: a complex waveform = simple waves added — the superposition principle on the Fourier page →
 linkTrig: Where a sine wave comes from: a circle's projection, unrolled, is a sine wave →
 :::
+
+## Worked examples: will this point be loud or quiet? {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Examples
+:::
+
+Step 6 {#s6k .step-kicker i18n=text}
+
+Two loudspeakers playing the same note {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Two loudspeakers play 680 Hz in step. Sound travels at about 340 m/s, so the wavelength is λ = 340/680 = 0.50 m."
+ex2: "You stand 3.00 m from one and 4.25 m from the other. The path difference is 1.25 m = 2.5λ."
+ex3: "That is a half-integer number of wavelengths, so the interference is <b>destructive</b> and you are at a quiet spot. In a real room the sound rarely vanishes, because echoes arrive too and the two waves are not equally strong."
+:::
+
+A point on this page {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "In step 1 the sources stand at (−3, 0) and (3, 0), and λ = 2 at first. Take P at (1.5, 1.5)."
+ex5: "The distances are r₁ = √(4.5² + 1.5²) ≈ 4.74 and r₂ = √(1.5² + 1.5²) ≈ 2.12, so Δr ≈ 2.62 ≈ 1.31λ."
+ex6: "The amplitude is 2A × |cos(π × 1.31)| ≈ <b>1.12A</b>: neither reinforcement nor cancellation. Drag P there to compare the readout."
+:::
+
+How many still points lie between the two sources? {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex7: "On the line joining the sources, Δr runs from 0 in the middle to just under 6, the distance between them, on either side."
+ex8: "With λ = 2, still points need Δr = 1, 3 or 5. Each value occurs once on the left and once on the right: <b>6 still points</b>."
+ex9: "Reinforcement needs Δr = 0, 2 or 4: one point in the middle and two on each side, <b>5 in all</b>. Neighbouring still points are half a wavelength apart, just as in a standing wave."
+:::
+
+## Common questions about interference {#step7 h2=s7t}
+
+::: strings
+nav7: 7 Q&A
+:::
+
+Step 7 {#s7k .step-kicker i18n=text}
+
+Does destructive interference destroy energy? {#fq1 .sub tag=h3 i18n=text}
+
+No. The energy is spread differently: still points receive none and strong points receive more. For two equal waves, intensity goes with amplitude squared, so a strong point has four times the intensity of one wave alone and a still point has none. Averaged over many strong and still places, the result is twice one wave, which is what two waves should carry. {#fa1 .explain}
+
+What is needed for a steady interference pattern? {#fq2 .sub tag=h3 i18n=text}
+
+The waves must be of the same kind, overlap, share one frequency and keep a constant phase difference. Such waves are called **coherent**. Two separate lamps do not show fringes because the phase of ordinary light changes at random, far faster than the eye can follow. {#fa2 .explain}
+
+Where can you see or hear interference? {#fq3 .sub tag=h3 i18n=text}
+
+The colours of a [[what-colour-is#ch7|soap bubble]] come from light reflected by the two sides of the film. Noise-cancelling headphones play a wave opposite to the outside sound. On a guitar string, a wave and its reflection add up to a [[standing-wave#step1|standing wave]] with nodes that never move. {#fa3 .explain}
+
+What is the difference between interference and diffraction? {#fq4 .sub tag=h3 i18n=text}
+
+Diffraction is a wave spreading out after it passes an edge or a gap. Interference is the adding of waves that overlap. The [[double-slit#step0|double-slit experiment]] needs both: light spreads from each slit, and the two spreading waves then interfere to make fringes. {#fa4 .explain}
+
+What if the two frequencies are slightly different? {#fq5 .sub tag=h3 i18n=text}
+
+Then the strong and still places move. At one fixed point the wave grows and fades in turn, which is heard as [[sound-waves#step2|beats]]. The number of beats each second equals the difference between the two frequencies. {#fa5 .explain}

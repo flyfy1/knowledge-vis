@@ -14,7 +14,8 @@ base: 碱
 cvBuffer: 缓冲液
 cvWater: 水
 cvRatio: 比值 → pH
-cvDelta: 加入 0.01 mol/L 酸后的 ΔpH
+cvDelta: 加入 {dose} mol/L 酸后的 ΔpH
+cvDeltaBase: 加入 {dose} mol/L 碱后的 ΔpH
 cvDilute: 稀
 cvConc: 浓
 :::
@@ -27,7 +28,7 @@ nav0: 0 看见抵抗
 
 第 0 步 · 动态缓冲 {#s0k .step-kicker i18n=text}
 
-缓冲液含有 **HA ⇌ H⁺ + A⁻**。加入少量酸时，A⁻ 先接住 H⁺ 变回 HA；加入少量碱时，HA 先把 H⁺ 给出去。按钮每次加入 0.01 mol/L，观察 pH 与两种形态的变化。 {#s0e .explain}
+缓冲液含有 **HA ⇌ H⁺ + A⁻**。加入少量酸时，A⁻ 先接住 H⁺ 变回 HA；加入少量碱时，HA 先把 H⁺ 给出去。按钮每次加入 0.01 mol/L，观察 pH 与两种形态的变化。同一个按钮连按五次，缓冲就用完了。 {#s0e .explain}
 
 ::: html step0-1
 canvasLabel: 缓冲溶液粒子和 pH 可视化
@@ -40,6 +41,10 @@ reset: 重置本步
 s0ro: pH {pH} · HA {ha}% · A⁻ {a}% · 已中和酸 {acid} · 已中和碱 {base}
 s0acid: 酸被 A⁻ 接住；pH 只移动了一点。
 s0base: 碱被 HA 接住；pH 只移动了一点。
+s0acidOut: A⁻ 用完了，再来的酸没有东西接住，pH 会很快下降。
+s0baseOut: HA 用完了，再来的碱没有东西接住，pH 会很快上升。
+s0acidXs: 这份酸只中和了之前剩下的强碱，缓冲对还没有恢复。
+s0baseXs: 这份碱只中和了之前剩下的强酸，缓冲对还没有恢复。
 :::
 
 ## pH 看的是比值，不是“酸有多强” {#step1 h2=s1t}
@@ -86,12 +91,12 @@ s2feedback: 误解反馈：缓冲液不是把 pH 锁死；当 HA 或 A⁻ 快耗
 ## 同样的比值，浓度越高越能“扛” {#step3 h2=s3t}
 
 ::: strings
-nav3: 3 容量不是浓度
+nav3: 3 容量看储备
 :::
 
 第 3 步 · 缓冲容量 {#s3k .step-kicker i18n=text}
 
-把总浓度 C 从稀到浓。两杯的 pKa 和初始比值相同，因此初始 pH 相同；浓的那杯有更多 HA / A⁻ 储备，面对同一扰动，pH 改变更小。 {#s3e .explain}
+把总浓度 C 从稀拖到浓。每个点是一杯缓冲液，pKa 和初始比值都相同，因此初始 pH 相同；橙色的是你选的那杯。越浓的缓冲液有越多 HA / A⁻ 储备，面对同一扰动，pH 改变越小。 {#s3e .explain}
 
 ::: html step3-1
 capacityLabel: 缓冲容量对比

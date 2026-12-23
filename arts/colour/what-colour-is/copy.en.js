@@ -272,7 +272,7 @@ window.ESSAY_COPY.en = {
   "dg.pigment.left": "Reflected light",
   "dg.pigment.seen": "Looks orange",
   "dg.pigment.x": "Wavelength",
-  "ch7.p2": "<strong>Structural colour</strong> is quite different. The film of a soap bubble is almost colourless and transparent, yet it shimmers with rainbow colours. Light striking the film is partly reflected at the front surface, and part enters, reflects at the back surface and emerges again. The two beams differ in path length by twice the film thickness (times the refractive index). Whether this path difference is an odd or whole multiple of half a wavelength determines whether the two beams reinforce or cancel (see <a href=\"../../../physics/waves/interference/#step1\">Step 1 of \"Interference\"</a>). There is one further detail: when light goes from air into water, the reflection reverses phase (equivalent to an extra half wavelength), but from water into air it does not. So a very thin film, where the two reflected beams exactly cancel, looks black. As a bubble is about to burst, a black patch appears at its top.",
+  "ch7.p2": "<strong>Structural colour</strong> is quite different. The film of a soap bubble is almost colourless and transparent, yet it shimmers with rainbow colours. Light striking the film is partly reflected at the front surface, and part enters, reflects at the back surface and emerges again. The two beams differ in path length by twice the film thickness (times the <a href=\"../../../physics/optics/reflection-refraction/#step2\">refractive index</a>). Whether this path difference is an odd or whole multiple of half a wavelength determines whether the two beams reinforce or cancel (see <a href=\"../../../physics/waves/interference/#step1\">Step 1 of \"Interference\"</a>). There is one further detail: when light goes from air into water, the reflection reverses phase (equivalent to an extra half wavelength), but from water into air it does not. So a very thin film, where the two reflected beams exactly cancel, looks black. As a bubble is about to burst, a black patch appears at its top.",
   "ch7.model.title": "The colour of a soap film",
   "ch7.model.how": "Drag the film thickness and the viewing angle. The upper graph is the reflectance of the film at each wavelength (refractive index 1.33). The band below shows the colour for every thickness from 0 to 1,500 nm; the gold vertical line marks the current thickness.",
   "ch7.ctl.d": "Film thickness",
@@ -315,6 +315,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Colour",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../../../physics/waves/interference/#step7\">its step 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
   "site.rel.2": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
@@ -328,7 +330,6 @@ window.ESSAY_COPY.en = {
   "site.rel.10": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>",
   "site.rel.11": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/blackbody-radiation/\">Blackbody Radiation · Why Hot Things Glow</a>",
-  "site.rel.13": "<a href=\"../../../variants/claude-code/interference/\">Interference · A Pattern of Loud and Still</a>",
-  "site.rel.14": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.15": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>"
+  "site.rel.13": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
+  "site.rel.14": "<a href=\"../../../variants/claude-code/frozen-bubble/\">Frozen Soap Bubbles · Ice in a Thin Film</a>"
 };

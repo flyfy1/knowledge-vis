@@ -37,7 +37,7 @@ const STR = {
     nav2: "2 波线在地球里拐弯",
     s2step: "第 2 步 · ",
     s2k: "波在地球里拐弯",
-    s2e: "这一步要回答：地球内部的波线为什么是弯曲的？地球内部越深，P 波速度通常越快；像光从空气进入水一样，速度变化使波线折射（<a href=\"../../../physics/optics/reflection-refraction/#step1\">折射定律</a>）。球层中的折射有个守恒量：射线参数 p = r·sinθ/v，沿着射线保持不变。因此波线向速度更快的深处走时，会逐渐<strong>向上弯曲</strong>，最后回到地面。从震源（红点）以不同出射角射出的波线，到达地表的位置（小点）沿弧线散开；而那些深到<strong>核幔边界</strong>（深度 2891 km）的射线，会进入速度突然变慢的外核，被大幅折射。<strong>观察：</strong>拖动出射角，白色粗线是那条波线，读数给出它的落点角距、走时和最深深度；注意地表小点之间出现的空缺，也就是“影区”。这里是简化的 P 波速度模型，只追踪透射波。",
+    s2e: "这一步要回答：地球内部的波线为什么是弯曲的？地球内部越深，P 波速度通常越快；像光从空气进入水一样，速度变化使波线折射（<a href=\"../../../physics/optics/reflection-refraction/#step2\">折射定律</a>）。球层中的折射有个守恒量：射线参数 p = r·sinθ/v，沿着射线保持不变。因此波线向速度更快的深处走时，会逐渐<strong>向上弯曲</strong>，最后回到地面。从震源（红点）以不同出射角射出的波线，到达地表的位置（小点）沿弧线散开；而那些深到<strong>核幔边界</strong>（深度 2891 km）的射线，会进入速度突然变慢的外核，被大幅折射。<strong>观察：</strong>拖动出射角，白色粗线是那条波线，读数给出它的落点角距、走时和最深深度；注意地表小点之间出现的空缺，也就是“影区”。这里是简化的 P 波速度模型，只追踪透射波。",
     s2cv: "地球剖面：射线扇（青：只穿过地幔，橙：穿过地核），白线是你选的一条",
     i0L: "出射角 θ（°，相对竖直方向）",
     legMantle: "只穿过地幔的射线",
@@ -107,7 +107,8 @@ const STR = {
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>"
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
+    "site.bl.3": "<a href=\"../../../physics/optics/reflection-refraction/\">光的反射与折射：区别、定律和算例</a>：<a href=\"../../../physics/optics/reflection-refraction/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -145,7 +146,7 @@ const STR = {
     nav2: "2 Rays bend in the Earth",
     s2step: "STEP 2 · ",
     s2k: "Waves bend in the Earth",
-    s2e: "This step asks: why are ray paths inside the Earth curved? Deeper in the Earth P waves generally travel faster; like light going from air to water, a change in speed refracts the ray (see the <a href=\"../../../physics/optics/reflection-refraction/#step1\">law of refraction</a>). In a sphere of shells something is conserved along a ray: the ray parameter p = r·sinθ/v. So a ray heading into faster deeper material gradually <strong>curves upward</strong> and returns to the surface. Rays leaving the source (red dot) at different angles land along the surface (small dots) in a spreading arc; rays that reach the <strong>core–mantle boundary</strong> (depth 2891 km) enter the outer core, where speed suddenly drops, and are strongly refracted. <strong>What to do:</strong> drag the take-off angle: the thick white line is that ray and the readout gives its landing angular distance, travel time and deepest depth; notice the gap among the surface dots — the “shadow zone”. This is a simplified P-wave velocity model tracing transmitted rays only.",
+    s2e: "This step asks: why are ray paths inside the Earth curved? Deeper in the Earth P waves generally travel faster; like light going from air to water, a change in speed refracts the ray (see the <a href=\"../../../physics/optics/reflection-refraction/#step2\">law of refraction</a>). In a sphere of shells something is conserved along a ray: the ray parameter p = r·sinθ/v. So a ray heading into faster deeper material gradually <strong>curves upward</strong> and returns to the surface. Rays leaving the source (red dot) at different angles land along the surface (small dots) in a spreading arc; rays that reach the <strong>core–mantle boundary</strong> (depth 2891 km) enter the outer core, where speed suddenly drops, and are strongly refracted. <strong>What to do:</strong> drag the take-off angle: the thick white line is that ray and the readout gives its landing angular distance, travel time and deepest depth; notice the gap among the surface dots — the “shadow zone”. This is a simplified P-wave velocity model tracing transmitted rays only.",
     s2cv: "Cross-section of the Earth: a fan of rays (cyan: mantle only, orange: through the core), the white one is your chosen ray",
     i0L: "Take-off angle θ (°, from vertical)",
     legMantle: "rays through the mantle only",
@@ -215,7 +216,8 @@ const STR = {
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>"
+    "site.bl.2": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
+    "site.bl.3": "<a href=\"../../../physics/optics/reflection-refraction/\">Reflection vs Refraction: Differences, Laws and Examples</a>: <a href=\"../../../physics/optics/reflection-refraction/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

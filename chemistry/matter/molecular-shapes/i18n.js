@@ -61,7 +61,7 @@ const STR={
     mXef2n: "二氟化氙",
     s4t: "形状决定极性：键有极性，分子不一定有",
     nav4: "4 极性",
-    s4e: "这一步要回答：为什么 CO₂ 不极性而 H₂O 极性？每个键有一个<strong>键偶极</strong>（箭头指向电负性更大的原子，长度 = 电负性之差）。分子的偶极是所有键偶极的<strong>矢量和</strong>（孤对电子的贡献本页忽略）：形状对称时箭头互相抵消，和为 0；不对称时合成一个净偶极。电负性取鲍林值（C 2.55、H 2.20、N 3.04、O 3.44、F 3.98、B 2.04、S 2.58、Xe 2.6）。",
+    s4e: "这一步要回答：为什么 CO₂ 不极性而 H₂O 极性？每个键有一个<strong>键偶极</strong>（箭头指向电负性更大的原子，长度 = <a href=\"../periodic-trends/#step0\">电负性</a>之差）。分子的偶极是所有键偶极的<strong>矢量和</strong>（孤对电子的贡献本页忽略）：形状对称时箭头互相抵消，和为 0；不对称时合成一个净偶极。电负性取鲍林值（C 2.55、H 2.20、N 3.04、O 3.44、F 3.98、B 2.04、S 2.58、Xe 2.6）。",
     s4o: "依次点 CO₂、BF₃、CH₄（键有极性，但和为 0）与 NH₃、H₂O（有净偶极）；转动视角，看合成箭头（橙色）朝哪个方向。",
     r4: "{mol}：{nb} 个极性键，键偶极之和的大小 = {dip}（电负性差单位）：{res}。",
     polar: "极性分子（有净偶极）",
@@ -84,7 +84,7 @@ const STR={
     "site.crumb.sub": "物质构成",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../isomers/\">同分异构体 · 同一组原子，不同的拼法</a>：<a href=\"../isomers/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../periodic-trends/\">元素周期律 · 周期表上的渐变</a>：<a href=\"../periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../periodic-trends/\">元素周期律：原子半径、电离能、电负性的变化规律</a>：<a href=\"../periodic-trends/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch6\">该文第 6 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
   },
   en: {
@@ -148,7 +148,7 @@ const STR={
     mXef2n: "xenon difluoride",
     s4t: "Shape decides polarity: bonds can be polar without the molecule being polar",
     nav4: "4 Polarity",
-    s4e: "This step answers: why is CO₂ non-polar but H₂O polar? Every bond has a <strong>bond dipole</strong> (an arrow pointing toward the more electronegative atom, with length equal to the electronegativity difference). The molecule's dipole is the <strong>vector sum</strong> of all bond dipoles (the lone pairs' contribution is ignored here): in a symmetric shape the arrows cancel to 0; in an asymmetric one they add up to a net dipole. Electronegativities are Pauling values (C 2.55, H 2.20, N 3.04, O 3.44, F 3.98, B 2.04, S 2.58, Xe 2.6).",
+    s4e: "This step answers: why is CO₂ non-polar but H₂O polar? Every bond has a <strong>bond dipole</strong> (an arrow pointing toward the more electronegative atom, with length equal to the <a href=\"../periodic-trends/#step0\">electronegativity</a> difference). The molecule's dipole is the <strong>vector sum</strong> of all bond dipoles (the lone pairs' contribution is ignored here): in a symmetric shape the arrows cancel to 0; in an asymmetric one they add up to a net dipole. Electronegativities are Pauling values (C 2.55, H 2.20, N 3.04, O 3.44, F 3.98, B 2.04, S 2.58, Xe 2.6).",
     s4o: "Click CO₂, BF₃ and CH₄ (polar bonds, but the sum is 0) and then NH₃ and H₂O (a net dipole); rotate the view and see which way the resulting arrow (orange) points.",
     r4: "{mol}: {nb} polar bonds, magnitude of the sum of bond dipoles = {dip} (electronegativity-difference units): {res}.",
     polar: "polar molecule (net dipole)",
@@ -171,7 +171,7 @@ const STR={
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../isomers/\">Isomers · The Same Atoms, Put Together Differently</a>: <a href=\"../isomers/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../periodic-trends/\">Periodic Trends · Gradients Across the Periodic Table</a>: <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../periodic-trends/\">Periodic Trends: Atomic Radius, Ionization, Electronegativity</a>: <a href=\"../periodic-trends/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch6\">its chapter 6</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
   }
 };

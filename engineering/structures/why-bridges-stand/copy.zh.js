@@ -373,6 +373,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.20": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.21": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
   "site.rel.22": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.23": "<a href=\"../../../variants/claude-code/poisson-process/\">泊松过程 · 随机到达的规律</a>",
+  "site.rel.23": "<a href=\"../../../variants/claude-code/poisson-process/\">泊松过程：定义、公式和算例</a>",
   "site.rel.24": "<a href=\"../../../variants/claude-code/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>"
 };
