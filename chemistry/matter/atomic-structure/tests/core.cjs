@@ -1,10 +1,10 @@
 'use strict';
-// Atomic structure (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Atomic structure core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
@@ -104,7 +104,7 @@ const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['quizA', 'quizB', 'quizC']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes('Atomic Structure') === (l === 'en'), 'footer names the model and the original');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left chart|right chart|left panel|right panel/i.test(v), 'no left/right figure references: ' + k);
 
 // ---- every key referenced in HTML/app exists ----
@@ -113,8 +113,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const m of app.matchAll(/'(v[A-Z][a-z]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'verdict key ' + m[1]);
 for (const id of ['z0', 'pPlus', 'pMinus', 'nPlus', 'nMinus', 'nReset', 'z2', 'fill2', 'all2', 'checkQuiz', 'z3', 'z4', 'take4', 'add4', 'neutral4', 'checkQuiz2']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder + css');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -124,7 +122,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/matter/atomic-structure/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- tables and worked examples added at this address ----
+eq([M.shells(9), M.shells(12), M.shells(10), M.shells(18)].map(a => a.join(', ')), ['2, 7', '2, 8, 2', '2, 8', '2, 8, 8'], 'worked examples');
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step7-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f.matchAll(/<tr><td data-i18n="([^"]+)"><\/td><td>(\d+)<\/td><td>(\d+)<\/td><td>([\d, ]+)<\/td><\/tr>/g)];
+  ok(rows.length === 20, 'twenty elements'); rows.forEach((r, i) => { const Z = i + 1; ok(+r[2] === Z && +r[3] === A_COMMON[i] - Z && r[4] === M.shells(Z).join(', ') && STRINGS.en[r[1]].includes('(' + SYMS[i] + ')'), 'row ' + Z); }); }
+near(M.MASS.n / M.MASS.p, 1.001, 5e-4, 'neutron/proton mass');
 
 console.log(`PASS atomic-structure core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · atom/nucleus ≈ ${Math.round(q.ratio)}`);

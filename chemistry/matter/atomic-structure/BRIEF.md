@@ -55,3 +55,13 @@ stability and gain/loss tendency.
 ## Codex quiz bridge — 2026-10-28
 
 Step 5 now gives a bilingual reminder of the identity → arrangement → outer-layer chain before the quiz.
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (a zoom at true scale, tiles of the elements, electrons placed one by one, a chart of outer electrons), so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+Kept from the earlier lesson: its quiz at #step5, now a table of worked examples.
+New: a direct answer, the three particles compared, isotopes of carbon, the first 20 elements, questions (clouds and rings, 18 in the third shell, the strong force, who found what).
+Size: the page says the nucleus is about 28,000 times narrower than a carbon atom, from a radius of 77 pm and R = 1.2 fm x A^(1/3). OpenStax gives the order of magnitude 100,000.
+Anchors: 0 inside, 1 protons, 2 shells, 3 outer shell, 4 ions, 5 examples, 6 summary, 7 first 20, 8 questions. Shown in the order 0, 1, 2, 7, 3, 4, 5, 8, 6.
+Sources opened: OpenStax Chemistry 2e 2.2 (Thomson, Rutherford, Chadwick) and 2.3 (particles, carbon isotopes, charge), NIST CODATA (1836.15). Not opened: a source for the answers on the strong force and the Pauli principle.

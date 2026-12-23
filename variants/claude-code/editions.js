@@ -186,11 +186,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "atomic-structure",
-  "original": "atomic-structure",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "lever-pulley",
   "original": "lever-pulley",
   "model": "claude-opus-5-5"
