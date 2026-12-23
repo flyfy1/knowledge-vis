@@ -45,11 +45,11 @@ k0: "Colour"
 
 A **blackbody** is an ideal object that absorbs all the electromagnetic radiation falling on it (<a class="xlink" href="https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation" rel="noopener">OpenStax</a>). **Blackbody radiation** is what it gives off because it is warm: the spectrum depends only on temperature, not on material or shape. A hotter body is brighter at every wavelength, and its strongest part moves to shorter waves, so the colour goes from dull red through orange and white to bluish white. {#x0p1 .explain}
 
-**Worked example:** the Sun’s surface is at about 5772 K. Its peak wavelength is 2.898 × 10⁻³ ÷ 5772 ≈ 5.02 × 10⁻⁷ m = **502 nm**, in the visible range, and each square metre radiates 5.67 × 10⁻⁸ × 5772⁴ ≈ **6.3 × 10⁷ W**, about 63 MW. {#x0p2 .explain}
+**Worked example:** the Sun’s surface is at about 5772 K. The wavelength it emits most strongly (the peak wavelength) is Wien’s constant ÷ temperature: 2.898 × 10⁻³ ÷ 5772 ≈ 5.02 × 10⁻⁷ m = **502 nm**, in the visible range. The power from each square metre is Stefan’s constant × temperature to the fourth: 5.67 × 10⁻⁸ × 5772⁴ ≈ **6.3 × 10⁷ W**, about 63 MW. The two formulas are explained under <a href="#step2">the peak</a> and <a href="#step3">total power</a>. {#x0p2 .explain}
 
 Drag the temperature and watch colour and spectrum {#x0h3 .sub tag=h3 i18n=text}
 
-Every object constantly radiates electromagnetic waves. **Visible light** is just the band our eyes detect, wavelengths of about 380–750 nm (1 nm is a billionth of a metre); longer waves are **infrared**, shorter ones **ultraviolet**. A **blackbody** is an ideal object that absorbs every bit of light falling on it and reflects none, so the light it gives off depends only on its own temperature. The surface of a star and hot iron come fairly close to one; a tungsten filament less so. Temperature is in kelvin (K = °C + 273.15). Iron melts at about 1811 K (1538 °C), so higher temperatures belong to filaments and stars. The top row shows the colour your eye would see (brightness equalised, so only colour is compared), with a strip lining up the colours from 500 to 10 000 K. The bottom row is the **spectrum**: wavelength across (log scale, each major division is ×10), and up the side the strength at that wavelength as a fraction of the highest point. The white dashed line marks the wavelength of strongest emission, the **peak wavelength** λpeak. {#s0e .explain}
+Every object constantly radiates electromagnetic waves. **Visible light** is just the band our eyes detect, wavelengths of about 380–750 nm (1 nm is a billionth of a metre); longer waves are **infrared**, shorter ones **ultraviolet**. The surface of a star and hot iron come fairly close to a blackbody; a tungsten filament less so. Temperature is in kelvin (K = °C + 273.15). Iron melts at about 1811 K (1538 °C), so higher temperatures belong to filaments and stars. The top row shows the colour your eye would see (brightness equalised, so only colour is compared), with a strip lining up the colours from 500 to 10 000 K. The bottom row is the **spectrum**: wavelength across (log scale, each major division is ×10), and up the side the strength at that wavelength as a fraction of the highest point. The white dashed line marks the wavelength of strongest emission, the **peak wavelength** λpeak. {#s0e .explain}
 
 ::: html step0-2
 s0t: "Why does iron go from dull red to white as it heats up?"
@@ -60,7 +60,7 @@ tempLabel: "Temperature T"
 heat: "Heat it: 500 K → 10 000 K"
 :::
 
-What to watch: press “Heat it” or drag the temperature slowly to the right, and keep an eye on the white dashed line in the bottom row as it marches left, towards short waves. Now watch the coloured visible band. When it is cold, the band is a thin tail on the left of the curve and the eye only gets the red end, so the iron looks dull red. As it heats, the peak moves into the visible band, every colour is present and the glow looks white; hotter still, the blue-violet side wins and it turns bluish white. Finally compare the visible share in the readout at 1000 K and at 5772 K. {#s0hint .hint i18n=text}
+What to watch: press “Heat it” or drag the temperature slowly to the right, and keep an eye on the white dashed line in the bottom row as it marches left, towards short waves. Now watch the coloured visible band. When it is cold, the band is a thin tail on the left of the curve and the eye only gets the red end, so the iron looks dull red. As it heats, the peak moves into the visible band, every colour is present and the glow looks white; hotter still, the blue-violet side wins and it turns bluish white. Finally compare the visible share in the readout at 1000 K and at 5772 K. The visible power differs far more: it grows tens of millions of times. The figure equalises brightness; real iron is much dimmer when it is cooler. {#s0hint .hint i18n=text}
 
 ::: strings
 s0readout: "T = {T} K ({C} °C): the strongest emission is at λpeak = {peak}, {where}. Visible light (380–750 nm) carries only {share} of all the radiation, or {vis}."
@@ -76,7 +76,7 @@ nav1: "The curve"
 k1: "The curve"
 :::
 
-The figure above showed only the shape. To see actual amounts, the vertical axis is now **spectral exitance** M(λ, T): the energy leaving one square metre of surface each second within a 1 nm slice of wavelength, in kW/(m²·nm). Wavelength λ runs across in nm, on an ordinary linear scale that stops at 3000 nm. The curve is **Planck’s law**: M = 2πhc²/λ⁵ · 1/(e^(hc/λkT) − 1), where h is Planck’s constant, c the speed of light and k Boltzmann’s constant; where it comes from is shown under <a href="#step5">energy in lumps</a>. The area under the curve adds up all wavelengths, so it is the total energy radiated per square metre per second. {#s1e .explain}
+The figure above showed only the shape. To see actual amounts, the vertical axis is now **spectral exitance** M(λ, T): the energy leaving one square metre of surface each second within a 1 nm slice of wavelength, in kW/(m²·nm). Wavelength λ runs across in nm, on an ordinary linear scale that stops at 3000 nm. The curve is **Planck’s law**: M = 2πhc²/λ⁵ · 1/(e^(hc/λkT) − 1), where h is Planck’s constant, c the speed of light and k Boltzmann’s constant; where it comes from is shown under <a href="#step5">energy in lumps</a>. The area under the curve adds up all wavelengths, so it is the total energy radiated per square metre per second. The curve is continuous: it has no gaps and no sudden cut-off at the red or the violet end. {#s1e .explain}
 
 ::: html step1-2
 s1t: "How much energy does a blackbody radiate at each wavelength?"
@@ -114,14 +114,17 @@ s2lgHist: "Temperatures you tried"
 s2lgCurve: "Wien’s formula b/T"
 s2lgDot: "Peak found numerically"
 clearTrail: "Clear record"
+check: "Check"
+:::
+
+What to watch: click the five presets in turn. Each click adds a grey curve on top and a white dot below. Top: the five curves are identical, only shifted. Bottom: every dot lands on the orange line, and of the five presets only the Sun’s dot falls inside the coloured stripe. {#s2hint .hint i18n=text}
+
+::: html step2-3
 quizPrompt: "Quick check: human skin is about 310 K (37 °C). Roughly where is its strongest emission?"
 quizA: "About 0.5 μm — visible, just too dim to notice"
 quizB: "About 9 μm — mid-infrared, exactly what thermal cameras see"
 quizC: "About 0.3 mm — already microwaves"
-check: "Check"
 :::
-
-What to watch: click the five presets in turn. Each click adds a grey curve on top and a white dot below. Top: the five curves are identical, only shifted. Bottom: every dot lands on the orange line, and of the five presets only the Sun’s dot falls inside the coloured stripe. The body’s peak is near 10 μm, more than 12 times the longest visible wavelength (0.75 μm) — which is why thermal cameras have to work in the infrared. {#s2hint .hint i18n=text}
 
 ::: strings
 correct: "Right. b/T = 2.898 mm·K ÷ 310 K ≈ 9.3 μm, more than 12 times the longest visible wavelength."
@@ -174,7 +177,7 @@ nav3: "Total power"
 k3: "Total power"
 :::
 
-It becomes 2⁴ = **16 times** as large. For the net loss, subtract what comes back from the surroundings: a surface at 310 K radiates 524 W per square metre and a room at 293 K (20 °C) sends back 418 W, so it loses about **106 W** on balance. {#x3p1 .explain}
+It becomes 2⁴ = **16 times** as large. {#x3p1 .explain}
 
 The total radiated per square metre per second, M_tot, is the area under the <a href="#step1">radiation curve</a>. Adding it up over every wavelength gives the **Stefan–Boltzmann law**: M_tot = σT⁴ with σ ≈ 5.67 × 10⁻⁸ W/(m²·K⁴). Why the fourth power? Double the temperature and the peak gets 2⁵ = 32 times taller while the curve becomes half as wide (it bunches up towards short waves); area ≈ height × width grows 32 ÷ 2 = 16 = 2⁴ times. The top panel uses log scales on both axes (neighbouring power lines are ×100 apart), which turns σT⁴ into a straight line: multiply the temperature by 10 and the power goes up by 10⁴. The white dots are areas found by chopping the spectrum into thousands of thin slices and adding them up (**numerical integration**), without using the formula. Below, cyan is the spectrum at T and pink the spectrum at 2T, scaled so the pink peak is 1. {#s3e .explain}
 
@@ -188,6 +191,8 @@ sweep3: "Sweep 200 K → 5000 K"
 :::
 
 What to watch: press “Sweep 200 K → 5000 K” and watch the white dots land one by one on the orange line, with progress in the readout. Then drag the temperature yourself: in the top panel the pink path runs across from T to 2T and then straight up, climbing exactly 16 times. In the bottom panel the cyan curve looks tiny because its area is just 1/16 of the pink one. {#s3hint .hint i18n=text}
+
+A warm object also absorbs radiation from its surroundings, and the net loss is the difference: a surface at 310 K radiates 524 W per square metre and a room at 293 K (20 °C) sends back 418 W, so it loses about **106 W** on balance. {#x3p2 .explain}
 
 ::: strings
 s3readout: "{prog}T = {T} K: formula σT⁴ = {law}; numerical integration = {num}, relative difference {err}. At {T2} K the total becomes {law2}, {ratio} times as much (= 2⁴)."
@@ -292,6 +297,7 @@ s6fin: "Everything here used one ideal object, the <strong>blackbody</strong>, w
 formula: "λpeak = b/T, b ≈ 2.898 mm·K\nM_tot = σT⁴, σ ≈ 5.67 × 10⁻⁸ W/(m²·K⁴)\nM(λ, T) = (2πc/λ⁴) · kT · x/(eˣ − 1), x = hc/(λkT)"
 boundary: "Where this holds: the page models an ideal blackbody with emissivity 1. Real objects have emissivity below 1 that also changes with wavelength (polished metals and tungsten filaments both do), and stellar spectra carry absorption lines on top. Display colours are computed from a fitted form of the CIE 1931 colour-matching functions with brightness equalised; a screen cannot show the real brightness differences anyway. Exitance is summed over all directions and given per unit wavelength; per unit frequency the peak lands somewhere else."
 linksTitle: "Where to go next"
+lk5: "→ Quantum basics: probability amplitudes and measurement"
 lk1: "→ Photoelectric effect: the energy ledger when one photon gives hν to one electron"
 lk2: "→ Kinetic theory: temperature as a reading of average kinetic energy — where kT comes from"
 lk3: "→ Climate energy balance: how much heat Earth sheds to space sets its balance temperature"
