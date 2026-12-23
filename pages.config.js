@@ -2617,7 +2617,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "how-stars-live-and-die",
     title: { zh: "恒星的一生", en: "The Life Cycle of a Star: How Stars Live and Die" },
     desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
-    tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "核聚变", en: "Nuclear Fusion" }, { zh: "长文", en: "Long-form Essay" }],
+    tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "恒星演化", en: "Stellar Evolution" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
   },
   {

@@ -169,3 +169,4 @@ Registered as earth/astronomy, stage senior. All 18 proposed edges added after c
 Ia型超新星 are not registered: a type Ia is not a core collapse, and white-dwarf-degeneracy opens at ch6, which does not mention it. Full-text search
 still finds ch8. Back-links added on what-is-a-black-hole (ch10), why-fusion-is-hard (ch1, ch3), blackbody-radiation (step 2), atomic-structure
 (step 2), how-a-reactor-stays-critical (ch5) and cosmology-expansion (step 1).
+The tag 核聚变 / Nuclear Fusion became 恒星演化 / Stellar Evolution: with it, a search for 核聚变 opened this page before why-fusion-is-hard.

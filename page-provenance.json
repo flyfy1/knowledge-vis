@@ -3066,7 +3066,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-a-black-hole-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
       "scope": {
         "zh": "整篇长文从零编写：逃逸速度与史瓦西半径、黑洞的大小与密度、黑洞不会“吸”、相对论轨道、潮汐、引力时间膨胀、黑洞的影子、恒星 S2 与引力波",
         "en": "Whole essay written from scratch: escape speed and the Schwarzschild radius, size and density, why black holes don’t suck, relativistic orbits, tides, gravitational time dilation, the shadow, the star S2 and gravitational waves"
@@ -3074,7 +3074,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/astronomy/what-is-a-black-hole/index.html",
       "originalSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18",
-      "previousSourceRevision": "6a6fe6c16a3fa04ada5ed612182206f61da32a18"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "how-vaccines-work": {
       "developer": "Claude Code",
@@ -3627,13 +3627,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fusion-is-hard-20261118",
       "kind": "original",
-      "sourceRevision": "25ab7a91e9bdd23db7f4c82f29881c41fd9b7f34",
+      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
       "scope": {
         "zh": "整篇长文从零编写：质量亏损、库仑势垒、隧穿与反应率、劳森判据、磁约束、装置尺寸与 SPARC / ITER 的零维估算、惯性约束、几种 Q、氚与中子等工程难关、截至 2026 年的前沿、为什么总是“还要三十年”",
         "en": "Whole essay written from scratch: the mass defect, the Coulomb barrier, tunnelling and reaction rates, the Lawson criterion, magnetic confinement, machine size and a 0-D estimate of SPARC and ITER, inertial confinement, the several kinds of Q, tritium, neutrons and other engineering hurdles, the frontier as of 2026, why it is always “thirty years away”"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished by Claude Code (claude-fable-5-2); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2) and revised accordingly, with the review completed by a third session. See the page BRIEF.md and specs/reviews/why-fusion-is-hard-review-20261118.md.",
-      "path": "physics/modern/why-fusion-is-hard/index.html"
+      "path": "physics/modern/why-fusion-is-hard/index.html",
+      "previousSourceRevision": "25ab7a91e9bdd23db7f4c82f29881c41fd9b7f34"
     },
     "why-batteries-hold-so-little": {
       "developer": "Claude Code",
@@ -4332,8 +4333,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-reactor-stays-critical-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "2dae9c901a5b1497d63b94a0d6f867762366f614",
+      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：不稳定的原子核：衰变与半衰期；一个中子换两三个：链式反应和 k；中子要先慢下来：慢化与截面；不到百分之一的缓发中子，是全部的操作余地；温度升高，反应自己变弱；停堆之后还在发热；乏燃料和废料的时间尺度；前沿在哪（2026 年 12 月）：小型堆、第四代堆、建设成本；收尾：看到核电新闻，问三件事",
         "en": "Whole essay written from scratch: Unstable Nuclei: Decay and Half-Life; One Neutron In, Two or Three Out: The Chain Reaction and k; Neutrons Must Slow Down: Moderation and Cross Sections; Less Than One Per Cent of Neutrons Are Delayed, and They Give All the Room to Operate; Rising Temperature Weakens the Reaction by Itself; Still Hot After Shutdown; Spent Fuel and Waste: Time Scales; Where the Frontier Is (December 2026): SMRs, Generation IV and Construction Cost; Closing: Three Questions to Ask About Any Nuclear News"
@@ -5183,7 +5184,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-stars-live-and-die-20261223",
       "kind": "original",
-      "sourceRevision": "646440dcf26bad4a0f54f93106ab34962bdf61a9",
+      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
       "previousSourceRevision": "646440dcf26bad4a0f54f93106ab34962bdf61a9",
       "scope": {
         "zh": "整篇长文从零编写：恒星是怎么形成的？一团撑不住自己的冷气体；恒星靠什么撑住自己？引力往里压，压强往外顶；为什么越重的恒星越短命？；赫罗图怎么看？一张恒星的人口普查；氢烧完了会怎样？红巨星；太阳最后会变成什么？白矮星；大质量恒星为什么烧到铁就停？；超新星是什么？一次塌缩变成的爆炸；你身上的元素从哪来？；关于恒星，还有哪些事不知道？（2026）；抬头看星星的颜色，能知道什么？",
