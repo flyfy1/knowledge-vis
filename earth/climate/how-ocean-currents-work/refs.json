@@ -1,0 +1,92 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-ocean-currents-work",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "atmospheric-circulation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "atmospheric-circulation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "density",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "carbon-cycle",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-the-planet-warms",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "climate-feedback",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "resonance",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.q1",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-weather-is-forecast",
+  "atmospheric-circulation",
+  "density",
+  "carbon-cycle",
+  "why-the-planet-warms",
+  "climate-feedback"
+ ],
+ "bindings": [
+  "ch1.acc",
+  "ch1.per",
+  "ch1.v0",
+  "ch1.rev",
+  "ch2.hill",
+  "ch3.west",
+  "ch3.sv",
+  "ch3.flat",
+  "ch4.np",
+  "ch4.deep",
+  "ch5.flush",
+  "ch7.drho",
+  "ch7.tilt",
+  "ch8.per",
+  "ch8.leadM",
+  "ch8.leadO",
+  "ch8.r",
+  "ch9.fold",
+  "ch11.po",
+  "ch11.pr",
+  "ch11.ow",
+  "ch11.oc",
+  "ch11.rw",
+  "ch11.rc",
+  "ch11.bw"
+ ]
+}

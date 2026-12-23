@@ -1,0 +1,121 @@
+{
+  "slug": "how-ocean-currents-work",
+  "path": "earth/climate/how-ocean-currents-work/",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "title": {
+    "zh": "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别",
+    "en": "What Causes Ocean Currents? And How El Niño and La Niña Differ"
+  },
+  "desc": {
+    "zh": "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。",
+    "en": "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try."
+  },
+  "tags": [
+    { "zh": "洋流", "en": "Ocean Currents" },
+    { "zh": "厄尔尼诺", "en": "El Niño" },
+    { "zh": "海洋", "en": "Oceans" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "ekman-transport",
+      "anchor": "#ch1",
+      "title": { "zh": "埃克曼输送：风推水，水往旁边走", "en": "Ekman transport: wind pushes, water goes sideways" },
+      "desc": {
+        "zh": "风拖动海面，偏向力让整层水往风的右侧（南半球为左侧）90° 走。流量等于风的拖力除以海水密度和科里奥利参数。",
+        "en": "Wind drags the surface, and the Coriolis effect carries the layer as a whole 90° to the right of the wind (left in the south). The flow is the wind stress divided by density and the Coriolis parameter."
+      },
+      "aliases": {
+        "zh": ["洋流是怎么形成的", "洋流的成因", "埃克曼螺旋", "埃克曼输送", "风海流"],
+        "en": ["what causes ocean currents", "how do ocean currents form", "Ekman spiral", "Ekman transport", "wind-driven currents"]
+      },
+      "relatedPages": ["how-weather-is-forecast", "atmospheric-circulation"]
+    },
+    {
+      "id": "ocean-gyres-western-boundary",
+      "anchor": "#ch3",
+      "title": { "zh": "副热带环流与西边界急流：黑潮和湾流", "en": "Ocean gyres and western jets: the Gulf Stream and the Kuroshio" },
+      "desc": {
+        "zh": "信风和西风把水堆在大洋中间，水绕着水丘转成大圈。偏向力随纬度变化，把圈心挤到西边，回程的水在西岸又窄又急。",
+        "en": "Trades and westerlies heap water in mid-ocean and it circles the heap. Because the Coriolis effect changes with latitude, the centre is squeezed west and the return flow is narrow and fast."
+      },
+      "aliases": {
+        "zh": ["黑潮", "墨西哥湾流", "副热带环流", "西边界流", "大洋环流", "暖流和寒流"],
+        "en": ["Gulf Stream", "Kuroshio", "ocean gyre", "subtropical gyre", "western boundary current", "western intensification"]
+      },
+      "relatedPages": ["atmospheric-circulation"]
+    },
+    {
+      "id": "thermohaline-circulation",
+      "anchor": "#ch4",
+      "title": { "zh": "温盐环流：冷而咸的水沉进深海", "en": "Thermohaline circulation: cold, salty water sinks" },
+      "desc": {
+        "zh": "又冷又咸的表层水在北大西洋和南极周围下沉，流遍深海，再靠风和搅拌回到上层，走一圈约一千年。",
+        "en": "Cold, salty surface water sinks in the North Atlantic and around Antarctica, spreads through the deep sea, and returns with the help of wind and mixing. One trip takes about a thousand years."
+      },
+      "aliases": {
+        "zh": ["温盐环流", "大洋传送带", "深层水", "湾流让欧洲变暖吗"],
+        "en": ["thermohaline circulation", "global conveyor belt", "ocean conveyor belt", "deep water formation", "does the Gulf Stream warm Europe"]
+      },
+      "relatedPages": ["density", "carbon-cycle", "why-the-planet-warms"]
+    },
+    {
+      "id": "coastal-upwelling",
+      "anchor": "#ch6",
+      "title": { "zh": "上升流与渔场", "en": "Upwelling and fishing grounds" },
+      "desc": {
+        "zh": "沿岸的风把表层水带离岸边，深处冷而富含养分的水上来补充，养出大渔场。",
+        "en": "Wind along a coast carries surface water offshore, and cold, nutrient-rich water rises to replace it, feeding great fisheries."
+      },
+      "aliases": {
+        "zh": ["上升流", "涌升流", "秘鲁渔场", "琼东上升流"],
+        "en": ["upwelling", "coastal upwelling", "why does upwelling help fish", "Peruvian anchoveta"]
+      },
+      "relatedPages": ["atmospheric-circulation"]
+    },
+    {
+      "id": "el-nino-bjerknes-feedback",
+      "anchor": "#ch8",
+      "title": { "zh": "厄尔尼诺和拉尼娜", "en": "El Niño and La Niña" },
+      "desc": {
+        "zh": "厄尔尼诺是赤道中东太平洋持续偏暖，拉尼娜是持续偏冷。信风和东西温差互相放大，赤道暖水的充放电让它回头。",
+        "en": "El Niño is a lasting warm spell in the central and eastern tropical Pacific, La Niña a lasting cold one. Trade winds and the east-west contrast amplify each other; the store of warm water turns it round."
+      },
+      "aliases": {
+        "zh": ["厄尔尼诺", "拉尼娜", "厄尔尼诺是什么意思", "拉尼娜和厄尔尼诺的区别", "厄尔尼诺现象", "拉尼娜现象", "南方涛动", "皮耶克尼斯反馈"],
+        "en": ["El Niño", "La Niña", "what is El Niño", "El Niño vs La Niña", "difference between El Niño and La Niña", "ENSO", "Bjerknes feedback"]
+      },
+      "relatedPages": ["climate-feedback", "how-weather-is-forecast", "atmospheric-circulation"]
+    },
+    {
+      "id": "overturning-tipping-point",
+      "anchor": "#ch9",
+      "title": { "zh": "大西洋翻转环流会不会突然停下", "en": "Could the Atlantic overturning suddenly stop?" },
+      "desc": {
+        "zh": "环流自己运来下沉所需的盐，淡水太多时可能滑到弱的状态。IPCC 认为本世纪很可能减弱，2100 年前不会突然崩溃的信心为中等。",
+        "en": "The circulation brings its own salt, so too much fresh water could tip it into a weak state. The IPCC finds weakening this century very likely, with medium confidence in no abrupt collapse before 2100."
+      },
+      "aliases": {
+        "zh": ["大西洋经向翻转环流", "大西洋环流崩溃", "湾流会停吗"],
+        "en": ["AMOC", "Atlantic meridional overturning circulation", "AMOC collapse", "will the Gulf Stream stop"]
+      },
+      "relatedPages": ["climate-feedback", "why-the-planet-warms"]
+    },
+    {
+      "id": "ocean-circulation-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "洋流与厄尔尼诺研究的前沿（2026）", "en": "The frontier of ocean circulation and El Niño (2026)" },
+      "desc": {
+        "zh": "厄尔尼诺的新指数、变暖会不会让它更强、大西洋环流有没有临界点，以及黑潮大蛇行。",
+        "en": "A new index for El Niño, whether warming will strengthen it, whether the Atlantic circulation has a tipping point, and the Kuroshio’s large meander."
+      },
+      "aliases": {
+        "zh": ["黑潮大蛇行", "相对尼诺指数", "怎么看懂厄尔尼诺新闻"],
+        "en": ["Kuroshio large meander", "Relative Oceanic Niño Index", "RONI"]
+      },
+      "relatedPages": ["climate-feedback"]
+    }
+  ]
+}
