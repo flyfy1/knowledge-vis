@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-cities-grow",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch9.p3",
    "to": "random-walks",
    "anchor": "ch3"
@@ -125,6 +130,15 @@
     {
      "from": "ch3",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
     }
    ]
   },

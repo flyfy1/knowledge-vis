@@ -83,21 +83,70 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-housing-costs-so-much",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "externalities",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "prisoners-dilemma",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "why-a-few-firms-win",
   "how-we-know-what-causes-what",
-  "why-farming-began",
   "numbers-lie",
-  "why-a-few-words-do-most-of-the-work",
   "how-small-choices-become-big-patterns",
   "random-walks",
-  "prisoners-dilemma",
   "supply-demand",
-  "externalities",
   "where-taxes-fall",
-  "why-projects-run-late",
-  "why-housing-costs-so-much",
   "why-fewer-babies"
  ],
  "bindings": [

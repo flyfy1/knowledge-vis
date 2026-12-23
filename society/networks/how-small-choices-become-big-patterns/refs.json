@@ -249,6 +249,19 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    },
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-strangers-cooperate",
    "links": [
     {

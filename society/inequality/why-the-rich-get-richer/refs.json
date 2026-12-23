@@ -124,6 +124,15 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

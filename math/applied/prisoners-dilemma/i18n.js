@@ -68,7 +68,7 @@ const STR = {
     nav3: "3 未来的影子",
     s3step: "第 3 步 · ",
     s3k: "未来的影子",
-    s3e: "这一步要回答：什么时候放弃一次背叛的甜头、坚持合作才划算？设每轮之后“还有下一轮”的概率为 δ，则预期还会打 1/(1−δ) 轮。对一个与“以牙还牙”或“冷酷”打交道的对手，持续合作每轮得 3，总价值 3/(1−δ)；如果这一轮背叛，立刻得 5，但之后对方报复，每轮只得 1，总价值 5 + δ·1/(1−δ)。两条线的交点是 δ* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5。<strong>观察：</strong>拖动 δ：左于 0.5，背叛的价值更高（红线在上）；右于 0.5，合作更值。这个结论只对“背叛后永远被报复”的对手成立。",
+    s3e: "这一步要回答：什么时候放弃一次背叛的甜头、坚持合作才划算？设每轮之后“还有下一轮”的概率为 δ，则预期还会打 1/(1−δ) 轮。对一个与“以牙还牙”或“冷酷”打交道的对手，持续合作每轮得 3，总价值 3/(1−δ)；如果这一轮背叛，立刻得 5，但之后对方报复，每轮只得 1，总价值 5 + δ·1/(1−δ)。两条线的交点是 δ* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5。<strong>观察：</strong>拖动 δ：左于 0.5，背叛的价值更高（红线在上）；右于 0.5，合作更值。这个结论只对“背叛后永远被报复”的对手成立。每个人都挑对自己最快的路，结果大家都更慢，见<a href=\"../../../society/cities/why-cities-grow/#ch7\">《城市为什么越来越大，为什么会莫名堵车》第 7 章</a>。",
     s3cv: "合作的总价值（绿）与背叛一次的总价值（红）随 δ 变化",
     deltaL: "继续下一轮的概率 δ",
     deltaAxis: "继续概率 δ",
@@ -127,10 +127,11 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.9": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
-    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.12": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
+    "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>：<a href=\"../../../society/cities/why-cities-grow/#ch7\">该文第 7 章</a>",
+    "site.bl.10": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.13": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -199,7 +200,7 @@ const STR = {
     nav3: "3 Shadow of the future",
     s3step: "STEP 3 · ",
     s3k: "The shadow of the future",
-    s3e: "This step asks: when is giving up the sweet temptation to defect worth it? Let δ be the chance that another round follows each round, so you expect 1/(1−δ) more rounds. Against a tit-for-tat or grim opponent, cooperating gives 3 each round, a total value of 3/(1−δ); defecting now gives 5 at once, but afterwards the opponent retaliates and you only get 1 per round, a total of 5 + δ·1/(1−δ). The lines cross at δ* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5. <strong>What to do:</strong> drag δ: below 0.5 defecting is worth more (red above); above 0.5 cooperating is worth more. This holds only against opponents who retaliate for ever after a defection.",
+    s3e: "This step asks: when is giving up the sweet temptation to defect worth it? Let δ be the chance that another round follows each round, so you expect 1/(1−δ) more rounds. Against a tit-for-tat or grim opponent, cooperating gives 3 each round, a total value of 3/(1−δ); defecting now gives 5 at once, but afterwards the opponent retaliates and you only get 1 per round, a total of 5 + δ·1/(1−δ). The lines cross at δ* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5. <strong>What to do:</strong> drag δ: below 0.5 defecting is worth more (red above); above 0.5 cooperating is worth more. This holds only against opponents who retaliate for ever after a defection. Drivers who each pick their own fastest road can all end up slower; see <a href=\"../../../society/cities/why-cities-grow/#ch7\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?, chapter 7</a>.",
     s3cv: "Total value of cooperating (green) and of defecting once (red) against δ",
     deltaL: "Chance of another round δ",
     deltaAxis: "continuation probability δ",
@@ -258,10 +259,11 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.9": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
-    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.12": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
+    "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../../society/cities/why-cities-grow/#ch7\">its chapter 7</a>",
+    "site.bl.10": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.13": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

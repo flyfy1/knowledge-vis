@@ -627,6 +627,15 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-the-rich-get-richer",
    "links": [
     {

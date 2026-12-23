@@ -5663,6 +5663,21 @@
       "path": "physics/mechanics/how-fluids-flow/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-cities-grow": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-cities-grow-20261224",
+      "kind": "original",
+      "sourceRevision": "fe1b8ded853f754198b0bd886d14f6785ba85984",
+      "previousSourceRevision": "fe1b8ded853f754198b0bd886d14f6785ba85984",
+      "scope": {
+        "zh": "整篇长文从零编写：多大才算城市？；人为什么要挤在一起？；大城市的人为什么挣得多？；城市大一倍，产出多不止一倍？；为什么总有一座最大、许多很小？；好处这么多，为什么不都搬进一座城？；多修路，为什么还是堵？；收拥堵费有用吗？；为什么会莫名其妙地堵车？；城市会缩小吗？在家上班以后呢？（2026）；读一条关于城市的新闻：六个问题",
+        "en": "Whole essay written from scratch: How big does a place have to be to count as a city?; Why do people crowd together at all?; Why do people in big cities earn more?; If a city doubles, does its output more than double?; Why is there one giant city and so many small ones?; With so many gains, why don't we all live in one city?; Why are roads still jammed after we build more?; Do congestion charges work?; Why do traffic jams happen for no reason?; Do cities shrink, and what about working from home? (2026); How to read news about a city: six questions"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cities/why-cities-grow/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

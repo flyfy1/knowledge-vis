@@ -37,7 +37,7 @@ const STR = {
     nav3: "3 庇古税",
     s3step: "第 3 步 · ",
     s3k: "庇古税",
-    s3e: "<b>这一步回答：税应该定多高？</b>向企业征每件 t 的税，供给线上移 t（绿线），产量降到 Q = (a − c − t)/(b + d)。社会福利 = 总剩余 + 税收 − 外部损害，是 t 的一条抛物线，最高点恰在 t = e——税等于边际外部损害。下面的曲线就是福利随税率的变化；税太低没治够，太高又过头。",
+    s3e: "<b>这一步回答：税应该定多高？</b>向企业征每件 t 的税，供给线上移 t（绿线），产量降到 Q = (a − c − t)/(b + d)。社会福利 = 总剩余 + 税收 − 外部损害，是 t 的一条抛物线，最高点恰在 t = e——税等于边际外部损害。下面的曲线就是福利随税率的变化；税太低没治够，太高又过头。向开车进城的人收费，用的也是这个思路，见<a href=\"../../../society/cities/why-cities-grow/#ch8\">《城市为什么越来越大，为什么会莫名堵车》第 8 章</a>。",
     s3cv: "上：加税后的供给线与产量；下：社会福利随税率变化，最高点在 t = e",
     lblTax: "每件税 t",
     s4t: "人人都能免费用的牧场，会被放牧到什么程度？",
@@ -120,8 +120,9 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">房价为什么这么贵</a>：<a href=\"../../../economics/markets/why-housing-costs-so-much/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>：<a href=\"../../../society/cities/why-cities-grow/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -159,7 +160,7 @@ const STR = {
     nav3: "3 Pigouvian tax",
     s3step: "Step 3 · ",
     s3k: "The Pigouvian tax",
-    s3e: "<b>This step answers: how high should the tax be?</b> A per-unit tax t on the firm lifts the supply line by t (green line) and cuts output to Q = (a − c − t)/(b + d). Social welfare = total surplus + tax revenue − external damage is a parabola in t whose peak is exactly at t = e: the tax equals the marginal external damage. The lower plot is welfare against the tax rate; too low does not cure enough and too high overshoots.",
+    s3e: "<b>This step answers: how high should the tax be?</b> A per-unit tax t on the firm lifts the supply line by t (green line) and cuts output to Q = (a − c − t)/(b + d). Social welfare = total surplus + tax revenue − external damage is a parabola in t whose peak is exactly at t = e: the tax equals the marginal external damage. The lower plot is welfare against the tax rate; too low does not cure enough and too high overshoots. Charging people to drive into a city centre uses the same idea; see <a href=\"../../../society/cities/why-cities-grow/#ch8\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?, chapter 8</a>.",
     s3cv: "Top: the supply line with the tax and the new quantity; bottom: welfare against the tax rate, peaking at t = e",
     lblTax: "Tax per unit t",
     s4t: "How far will a pasture that anyone can use for free be grazed?",
@@ -242,8 +243,9 @@ const STR = {
     "site.bl.6": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">Why Housing Costs So Much</a>: <a href=\"../../../economics/markets/why-housing-costs-so-much/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.9": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../../society/cities/why-cities-grow/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

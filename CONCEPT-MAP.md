@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1900 个概念 · 3310 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1907 个概念 · 3322 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4106,6 +4106,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 分散投资 · 相关性决定波动 / Diversification · correlation sets the wobble | ../investment/basics/diversification/#step1 | diversification#step1 |
 | 风险与回报 · 风险溢价 / Risk & return · the risk premium | ../investment/basics/risk-return/#step3 | risk-return#step3 |
 | 股票与债券 · 所有权与债权 / Stocks & bonds · ownership vs lending | ../investment/basics/stocks-bonds/#step5 | stocks-bonds#step5 |
+| 集聚经济：挤在一起的好处有多大 / Agglomeration economies: how much crowding together pays | ../society/cities/why-cities-grow/#ch3 | why-cities-grow |
 | 拍卖：报价与真话 / Auctions: bidding and telling the truth | ../math/applied/auction-basics/#step2 | auction-basics#step2 |
 | BATNA 和底线：谈不成时的退路 / BATNA and reservation price: your fallback and your limit | ../society/work/how-negotiation-works/#ch1 | how-negotiation-works |
 | 分支过程：平均传不开，偶尔也会爆 / Branching processes: fizzling on average, exploding now and then | ../society/networks/why-some-things-go-viral/#ch3 | why-some-things-go-viral |
@@ -4165,11 +4166,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 证明标准：排除合理怀疑和高度盖然性 / Standard of proof: beyond a reasonable doubt | ../society/law/how-courts-decide/#ch3 | how-courts-decide |
 | 结构性传播度：广播还是接力 / Structural virality: broadcast or relay | ../society/networks/why-some-things-go-viral/#ch4 | why-some-things-go-viral |
 | 阈值模型：多少人先动我才跟 / Threshold models: how many must go first | ../society/networks/how-small-choices-become-big-patterns/#ch2 | how-small-choices-become-big-patterns |
+| 城市标度律和它的批评者 / Urban scaling laws and their critics | ../society/cities/why-cities-grow/#ch4 | why-cities-grow |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
+| 城市大小的位序规则 / The rank-size rule for cities | ../society/cities/why-cities-grow/#ch5 | why-cities-grow |
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
@@ -4207,6 +4210,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
 | 劣币驱逐良币（格雷欣法则） / Gresham's Law | ../history/economy/how-money-changed-shape/#ch5 | how-money-changed-shape |
+| 诱导需求与布雷斯悖论 / Induced demand and Braess's paradox | ../society/cities/why-cities-grow/#ch7 | why-cities-grow |
 | 三代人之间，语言丢掉多少 / Language shift across three generations | ../language/change/how-a-home-language-gets-lost/#ch7 | how-a-home-language-gets-lost |
 | 两次大战之间的金本位 / The gold standard between the wars | ../history/economy/what-caused-the-great-depression/#ch5 | what-caused-the-great-depression |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
@@ -4226,6 +4230,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | ../history/economy/how-money-changed-shape/#ch6 | how-money-changed-shape |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
+| 拥堵费的实测效果 / What congestion charges have achieved | ../society/cities/why-cities-grow/#ch8 | why-cities-grow |
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
@@ -4267,6 +4272,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
+| 幽灵堵车 / Phantom traffic jams | ../society/cities/why-cities-grow/#ch9 | why-cities-grow |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
 | 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | ../history/economy/how-money-changed-shape/#ch9 | how-money-changed-shape |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
@@ -4278,6 +4284,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 农业起源的前沿 / Open Questions on the Origins of Agriculture | ../history/economy/why-farming-began/#ch11 | why-farming-began |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
+| 在家上班以后的城市（2026） / Cities after working from home (2026) | ../society/cities/why-cities-grow/#ch10 | why-cities-grow |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | ../society/cooperation/why-strangers-cooperate/#ch10 | why-strangers-cooperate |
 | 错判率和法院研究的前沿 / Wrongful conviction rates and what is not known | ../society/law/how-courts-decide/#ch11 | how-courts-decide |
@@ -4667,7 +4674,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-404 个页面拥有 1897 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+405 个页面拥有 1904 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9092,6 +9099,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | `psychology/social/why-we-go-along/#ch5` |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | `psychology/social/why-we-go-along/#ch6` |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | `psychology/social/why-we-go-along/#ch10` |
+
+### 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?
+
+`society/cities/why-cities-grow/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 集聚经济：挤在一起的好处有多大 / Agglomeration economies: how much crowding together pays | `society/cities/why-cities-grow/#ch3` |
+| 城市标度律和它的批评者 / Urban scaling laws and their critics | `society/cities/why-cities-grow/#ch4` |
+| 城市大小的位序规则 / The rank-size rule for cities | `society/cities/why-cities-grow/#ch5` |
+| 诱导需求与布雷斯悖论 / Induced demand and Braess's paradox | `society/cities/why-cities-grow/#ch7` |
+| 拥堵费的实测效果 / What congestion charges have achieved | `society/cities/why-cities-grow/#ch8` |
+| 幽灵堵车 / Phantom traffic jams | `society/cities/why-cities-grow/#ch9` |
+| 在家上班以后的城市（2026） / Cities after working from home (2026) | `society/cities/why-cities-grow/#ch10` |
 
 ### 陌生人为什么能合作 / Why Strangers Cooperate
 

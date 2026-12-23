@@ -120,7 +120,7 @@ s3step: "STEP 3 · "
 s3k: The shadow of the future
 :::
 
-This step asks: when is giving up the sweet temptation to defect worth it? Let δ be the chance that another round follows each round, so you expect 1/(1−δ) more rounds. Against a tit-for-tat or grim opponent, cooperating gives 3 each round, a total value of 3/(1−δ); defecting now gives 5 at once, but afterwards the opponent retaliates and you only get 1 per round, a total of 5 + δ·1/(1−δ). The lines cross at δ\* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5. **What to do:** drag δ: below 0.5 defecting is worth more (red above); above 0.5 cooperating is worth more. This holds only against opponents who retaliate for ever after a defection. {#s3e .explain}
+This step asks: when is giving up the sweet temptation to defect worth it? Let δ be the chance that another round follows each round, so you expect 1/(1−δ) more rounds. Against a tit-for-tat or grim opponent, cooperating gives 3 each round, a total value of 3/(1−δ); defecting now gives 5 at once, but afterwards the opponent retaliates and you only get 1 per round, a total of 5 + δ·1/(1−δ). The lines cross at δ\* = (T−R)/(T−P) = (5−3)/(5−1) = 0.5. **What to do:** drag δ: below 0.5 defecting is worth more (red above); above 0.5 cooperating is worth more. This holds only against opponents who retaliate for ever after a defection. Drivers who each pick their own fastest road can all end up slower; see [[why-cities-grow#ch7|Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?, chapter 7]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Total value of cooperating (green) and of defecting once (red) against δ

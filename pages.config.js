@@ -150,7 +150,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "work", name: { zh: "工作", en: "Work" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } },
     { id: "religion", name: { zh: "宗教", en: "Religion" } },
-    { id: "law", name: { zh: "法律", en: "Law" } }
+    { id: "law", name: { zh: "法律", en: "Law" } },
+    { id: "cities", name: { zh: "城市", en: "Cities" } }
   ],
   "earth": [
     { id: "astronomy", name: { zh: "天文", en: "Astronomy" } },
@@ -411,6 +412,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-the-solar-system-formed",
   "how-rocks-form",
   "how-fluids-flow",
+  "why-cities-grow",
   "scarcity-moves"
 ];
 
@@ -3302,6 +3304,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-cities-grow",
+    title: { zh: "城市为什么越来越大，为什么会莫名堵车", en: "Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?" },
+    desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
+    tags: [{ zh: "城市", en: "Cities" }, { zh: "堵车", en: "Traffic Jams" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
   },
   {
     slug: "why-strangers-cooperate",

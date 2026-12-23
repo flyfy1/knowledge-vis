@@ -183,6 +183,15 @@
    ]
   },
   {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

@@ -3,6 +3,11 @@
  "page": "externalities",
  "refs": [
   {
+   "from": "s3e",
+   "to": "why-cities-grow",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "why-strangers-cooperate",
    "anchor": "ch8"
@@ -77,6 +82,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step3"
     }
    ]

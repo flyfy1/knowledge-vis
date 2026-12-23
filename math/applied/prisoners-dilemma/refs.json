@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s3e",
+   "to": "why-cities-grow",
+   "anchor": "ch7"
+  },
+  {
    "from": "s5e",
    "to": "why-strangers-cooperate",
    "anchor": "ch3"
@@ -92,6 +97,15 @@
     {
      "from": "ch10",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

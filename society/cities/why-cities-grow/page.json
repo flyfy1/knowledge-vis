@@ -1,9 +1,21 @@
 {
   "slug": "why-cities-grow",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "society",
+  "subtopic": "cities",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/cities/why-cities-grow/",
+  "tags": [
+    { "zh": "城市", "en": "Cities" },
+    { "zh": "堵车", "en": "Traffic Jams" },
+    { "zh": "城市经济学", "en": "Urban Economics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-24 写成。数字对照联合国、各国统计机构和论文写作；部分论文只读了摘要，逐条见 BRIEF.md。",
     "en": "Written by Claude on 2026-12-24. Figures were written against the United Nations, national statistical offices and the papers themselves; some papers were read only as abstracts, itemised in BRIEF.md."

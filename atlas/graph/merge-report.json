@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1900,
-    "edges": 3310,
+    "nodes": 1907,
+    "edges": 3322,
     "trails": 14,
     "questions": 124,
-    "fragments": 375
+    "fragments": 376
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -19818,6 +19818,194 @@
       ]
     },
     {
+      "concept": "agglomeration-economies",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "agglomeration-economies",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "agglomeration-economies",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "urban-scaling-laws",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "city-size-rank-rule",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "city-size-rank-rule",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "city-size-rank-rule",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "induced-traffic-demand",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "induced-traffic-demand",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "congestion-pricing",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "congestion-pricing",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "congestion-pricing",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "phantom-traffic-jams",
+      "page": "why-projects-run-late",
+      "taughtBy": [
+        "critical-path-method",
+        "planning-fallacy",
+        "work-handoff-queues",
+        "cost-overrun-long-tail",
+        "brooks-law",
+        "reference-class-forecasting",
+        "project-forecasting-frontier"
+      ]
+    },
+    {
+      "concept": "phantom-traffic-jams",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "cities-after-remote-work-frontier",
+      "page": "why-housing-costs-so-much",
+      "taughtBy": [
+        "land-value-location-rent",
+        "housing-supply-elasticity",
+        "user-cost-price-to-rent",
+        "mortgage-credit-house-prices",
+        "housing-demand-demographics",
+        "housing-wealth-collateral",
+        "housing-frontier"
+      ]
+    },
+    {
+      "concept": "cities-after-remote-work-frontier",
+      "page": "why-fewer-babies",
+      "taughtBy": [
+        "total-fertility-replacement",
+        "fertility-tempo-effect",
+        "population-momentum",
+        "demographic-transition",
+        "pronatal-policy-effects",
+        "population-frontier-2026"
+      ]
+    },
+    {
       "concept": "pipeline-memory-stall",
       "page": "switches-that-compute",
       "taughtBy": [
@@ -23705,13 +23893,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4065781,
+  "sizeBytes": 4078318,
   "questionsBytes": 173006,
-  "combinedBytes": 4238787,
-  "indexBytes": 75738,
+  "combinedBytes": 4251324,
+  "indexBytes": 75985,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 216655,
+    "math.edges": 217082,
     "math.questions": 36438,
     "waves.nodes": 86427,
     "waves.edges": 180343,
@@ -23720,10 +23908,10 @@
     "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 142208,
+    "systems.edges": 142637,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 260124,
+    "measurement.edges": 260598,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 100838,
@@ -23737,8 +23925,8 @@
     "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 399965,
-    "society.edges": 561427,
+    "society.nodes": 405460,
+    "society.edges": 566564,
     "society.questions": 3743,
     "tech.nodes": 80221,
     "tech.edges": 135066,
@@ -23753,7 +23941,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17623,
+    "titles.zh.society": 17838,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -23764,7 +23952,7 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 20484,
+    "titles.en.society": 20741,
     "titles.en.tech": 4616
   },
   "titleBytes": {
@@ -23777,7 +23965,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17623,
+    "titles.zh.society": 17838,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -23788,12 +23976,12 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 20484,
+    "titles.en.society": 20741,
     "titles.en.tech": 4616
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 103193
+  "upfrontBytes": 103440
 }

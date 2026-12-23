@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2958 linked page pairs · 1880 covered by an atlas edge · 14 with no concept on one side · **1064 to do**.
+2977 linked page pairs · 1895 covered by an atlas edge · 14 with no concept on one side · **1068 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -4313,6 +4313,22 @@ anchor; a link to the page top has no anchor).
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
 
 - `why-we-go-along#ch9` → `what-couples-arguments-predict#ch3`: ? → divorce-prediction-crossvalidation
+
+## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
+
+- `why-cities-grow#ch5` → `why-the-rich-get-richer#ch5`: city-size-rank-rule → yard-sale-wealth-condensation
+
+## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
+
+- `why-cities-grow#ch8` → `supply-demand`: congestion-pricing → ?
+
+## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `why-cities-grow#ch10` → `why-fewer-babies`: cities-after-remote-work-frontier → ?
+
+## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `why-cities-grow#ch10` → `what-the-black-death-changed#ch6`: cities-after-remote-work-frontier → labour-scarcity-real-wages
 
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 

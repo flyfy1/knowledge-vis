@@ -1636,6 +1636,17 @@ chapters.push(
   ['高尔夫球为什么有小坑', 'what is a boundary layer', FLUIDS + '#ch9'],
   ['纳维斯托克斯方程', 'Navier-Stokes Millennium Prize', FLUIDS + '#ch10'],
 );
+// why-cities-grow (2026-12-24, society/cities).
+const CITIES = 'society/cities/why-cities-grow/';
+chapters.push(
+  ['集聚经济', 'urban wage premium', CITIES + '#ch3'],
+  ['城市标度律', 'urban scaling', CITIES + '#ch4'],
+  ['位序规模法则', 'rank-size rule', CITIES + '#ch5'],
+  ['诱导需求', 'induced demand', CITIES + '#ch7'],
+  ['拥堵费', 'congestion pricing', CITIES + '#ch8'],
+  ['幽灵堵车', 'phantom traffic jam', CITIES + '#ch9'],
+  ['甜甜圈效应', 'donut effect', CITIES + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

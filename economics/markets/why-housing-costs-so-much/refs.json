@@ -18,6 +18,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-cities-grow",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p2",
    "to": "where-taxes-fall",
    "anchor": "ch2"
@@ -139,6 +144,19 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-cities-grow",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "why-the-rich-get-richer",
    "links": [

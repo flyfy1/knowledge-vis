@@ -3,6 +3,7 @@
 (A => { const T = `Diversification · correlation sets the wobble
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
+Agglomeration economies: how much crowding together pays
 Auctions: bidding and telling the truth
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
@@ -62,11 +63,13 @@ The spoiler effect and independence of irrelevant alternatives
 Standard of proof: beyond a reasonable doubt
 Structural virality: broadcast or relay
 Threshold models: how many must go first
+Urban scaling laws and their critics
 The Wall Street crash of 1929
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Why bundling can earn more
+The rank-size rule for cities
 Debasement: More Coins from the Same Silver
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
@@ -104,6 +107,7 @@ Equal-principal versus equal-payment repayment
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
 Gresham's Law
+Induced demand and Braess's paradox
 Language shift across three generations
 The gold standard between the wars
 Redundancy and entropy rate of language
@@ -123,6 +127,7 @@ China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 Paper Money in Song, Yuan and Ming China
 The Condorcet paradox (majority cycles)
+What congestion charges have achieved
 Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
@@ -164,6 +169,7 @@ Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
+Phantom traffic jams
 The population frontier (December 2026)
 Price–Specie Flow and the Classical Gold Standard
 Reference class forecasting: how similar projects turned out
@@ -175,6 +181,7 @@ Auto-renewal and hard-to-cancel subscriptions
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
+Cities after working from home (2026)
 Frontier: large-scale experiments on real social networks
 The frontier of cooperation research (2026)
 Wrongful conviction rates and what is not known
