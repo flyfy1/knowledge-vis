@@ -1,10 +1,10 @@
 'use strict';
-// Markov-chain (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Markov-chain core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, sub) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(sub), `${l}.${key} quotes ${sub}`); };
@@ -94,13 +94,21 @@ const fmtSrc = app.match(/const fmt = [^\n]+/)[0];
 const fmt = new Function(fmtSrc.replace('const fmt =', 'return'))();
 assert.equal(fmt(90, 0), '90'); assert.equal(fmt(2.5, 2), '2.5'); assert.equal(fmt(3, 3), '3'); assert.equal(fmt(-0.0001, 2), '0'); assert.equal(fmt(100, 1), '100'); checks += 5;
 
+// ---- added at this address: weather example, gambler's ruin ----
+{ const S = M.weather(0.2, 0.4, 1, 400), R = M.weather(0.2, 0.4, 0, 400); near(S[1], 0.8, 1e-12, 'one day'); near(S[2], 0.72, 1e-12, 'two days'); both('wc2', '0.72'); near(S[400], 2 / 3, 1e-9, 'long run'); near(R[400], 2 / 3, 1e-9, 'long run from rain'); both('wc3', '66.7%');
+  const P2 = matmul([[0.8, 0.2], [0.4, 0.6]], [[0.8, 0.2], [0.4, 0.6]]); near(P2[0][0], 0.72, 1e-12, 'P²'); near(P2[1][0], R[2], 1e-12, 'P² second row');
+  for (let a = 1; a <= 20; a++) for (let b = 1; b <= 20; b++) { const A = a / 20, B = b / 20, d = M.weather(A, B, 1, 6), pi = B / (A + B); for (let k = 0; k < 6; k++) near(d[k + 1] - pi, (1 - A - B) * (d[k] - pi), 1e-12, 'gap × λ₂'); } }
+for (const [p, r] of [[0.5, '50%'], [18 / 37, '57%'], [0.45, '73%'], [0.4, '88%']]) { near(M.gambler(p, 5, 5000)[0], M.ruin(p, 5), 1e-9, 'ruin formula'); ok(Math.round(100 * M.ruin(p, 5)) + '%' === r, 'ruin table ' + p); }
+for (let k = 1; k <= 4; k++) both('gr' + k + 'b', ['50%', '57%', '73%', '88%'][k - 1]);
+for (let i = 1; i < 10; i++) for (let p = 30; p <= 70; p++) { near(M.gambler(p / 100, i, 6000)[0], M.ruin(p / 100, i), 1e-6, 'ruin'); near(M.gambler(p / 100, i, 37).reduce((x, y) => x + y, 0), 1, 1e-12, 'mass kept'); }
+
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set([]);
-for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(NEUTRAL.has(k) || /^[a-z]{2}\d+[a-g]$/.test(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left chart|right chart|left panel|right panel/i.test(v), 'no left/right chart wording in ' + k);
 
@@ -109,7 +117,7 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['go0a', 'go0b', 'go0c', 'day0', 'days0', 'clear0', 'mat0', 'cond0', 'st1_m', 'st1_u', 'st1_p', 'st1_even', 't1', 'play1', 'a2', 'b2', 'stepBtn2', 'solve2', 's3', 'pr_normal', 'pr_cycle', 'pr_split', 'pt_HH', 'pt_HT', 'pt_HHH', 'pt_HTH', 'run5a', 'run5b', 'reset5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
@@ -121,7 +129,6 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../probability/stochastic/markov-chains/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS markov-chains core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

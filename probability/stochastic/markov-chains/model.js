@@ -1,5 +1,5 @@
 'use strict';
-// Markov-chain lesson model. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Markov-chain lesson model. Author: Claude Code (claude-opus-5-5), 2026-11-09; weather and gambler added 2026-12-23 (claude-opus-5-6).
 // Convention: P[i][j] = P(tomorrow at j | today at i); rows sum to 1; a distribution is a row vector.
 (function (root) {
   // Bike-share stations: 0 metro, 1 campus, 2 park (made-up teaching numbers).
@@ -93,7 +93,17 @@
   }
   function waitSample(pattern, rnd) { const tr = automaton(pattern), L = pattern.length; let s = 0, t = 0; while (s < L && t < 100000) { s = tr[s][rnd() < 0.5 ? 'H' : 'T']; t++; } return t; }
 
-  const api = { P0, PRESETS, step, evolve, tv, unit, solve, stationary, flows, det3, eigOthers, sticky, mixDays, rng, next, walk, conditional, automaton, expectedWait, waitPmf, waitSample };
+  // Two-state weather (sun → rain a, rain → sun b): P(sun after 0..n days) from a start with P(sun) = x0.
+  function weather(a, b, x0, n) { const out = [x0]; for (let k = 0; k < n; k++) { const x = out[k]; out.push(x * (1 - a) + (1 - x) * b); } return out; }
+  // Gambler on 0..N, both ends absorbing: distribution after n rounds, and the chance of ending at 0.
+  function gambler(p, i, n, N = 10) {
+    let d = new Array(N + 1).fill(0); d[i] = 1;
+    for (let k = 0; k < n; k++) { const e = new Array(N + 1).fill(0); e[0] = d[0]; e[N] = d[N]; for (let x = 1; x < N; x++) { e[x + 1] += p * d[x]; e[x - 1] += (1 - p) * d[x]; } d = e; }
+    return d;
+  }
+  function ruin(p, i, N = 10) { const r = (1 - p) / p; return Math.abs(p - 0.5) < 1e-9 ? 1 - i / N : (r ** i - r ** N) / (1 - r ** N); }
+
+  const api = { weather, gambler, ruin, P0, PRESETS, step, evolve, tv, unit, solve, stationary, flows, det3, eigOthers, sticky, mixDays, rng, next, walk, conditional, automaton, expectedWait, waitPmf, waitSample };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.MC_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

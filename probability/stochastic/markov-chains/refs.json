@@ -3,9 +3,24 @@
  "page": "markov-chains",
  "refs": [
   {
+   "from": "exp",
+   "to": "pagerank",
+   "anchor": "step1"
+  },
+  {
+   "from": "s1e",
+   "to": "eigenvectors",
+   "anchor": "step3"
+  },
+  {
    "from": "s3e",
-   "to": "what-sleep-does",
-   "anchor": "ch1"
+   "to": "eigenvectors",
+   "anchor": "step6"
+  },
+  {
+   "from": "s8q",
+   "to": "random-walks",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
