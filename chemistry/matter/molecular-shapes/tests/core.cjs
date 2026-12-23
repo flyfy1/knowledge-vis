@@ -1,10 +1,10 @@
 'use strict';
-// Molecular shapes (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Molecular shapes core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..'), root = path.resolve(dir, '../../..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
 
@@ -82,8 +82,9 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 Object.values(M.SHAPE).forEach(s => ok(('shape_' + s) in zh, 'shape name ' + s));
 const links = [...html.matchAll(/href="\.\.\/\.\.\/\.\.\/([^"#]*)(#step(\d+))?"/g)].concat(...Object.values(zh).concat(Object.values(en)).map(s => [...s.matchAll(/href="\.\.\/\.\.\/\.\.\/([^"#]*)(#step(\d+))?"/g)]));
 links.filter(m => m[1] === "" || m[1].endsWith("/")).forEach(m => { const f = path.join(root, m[1], 'index.html'); ok(fs.existsSync(f), 'link target ' + m[1]); if (m[3]) ok(fs.readFileSync(f, 'utf8').includes(`id="step${m[3]}"`), 'anchor ' + m[1] + m[2]); });
-ok(html.includes('href="../../../chemistry/matter/molecular-shapes/"') && html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'compare link, provenance slot, css');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
+// ---- numbers in the text added at this address ----
+{ const s = M.arrange(5, 1, 1.25), eq = M.distinct(s.bondAngles, 1.5).map(g => g.deg); ok(eq.some(d => Math.abs(d - 124) < 0.6), 'SF4 model waist angle about 124°'); ok(M.shapeKey(5, 1) === 'seesaw' && M.shapeKey(5, 3) === 'linear' && M.shapeKey(6, 1) === 'squarePyramidal' && M.shapeKey(6, 2) === 'squarePlanar', 'chart shape names'); }
+
 console.log(`molecular-shapes core: ${checks} checks passed`);
 // display orientation is a pure rotation (all angles kept) and puts the lone pairs' mean direction up
 M.MOLECULES.forEach(m => { const q = M.molecule(m.id), Q = M.orient(q.arr.P, q.L), a = M.pairAngles(q.arr.P), b = M.pairAngles(Q); a.forEach((v, i) => ok(Math.abs(v - b[i]) < 1e-5, 'orient keeps angles ' + m.id)); });

@@ -53,6 +53,7 @@ module.exports = {
     'markov-chains': { 0: 0, 1: 2, 2: 3, 3: 4, 4: 6, 5: 7, 6: 8 },
     'mass-conservation': SAME,
     meiosis: { 0: 0, 1: 1, 2: 2, 3: 3, 4: 6, 5: 7, 6: 5 },
+    'molecular-shapes': SAME,
     'molecules-atoms': { 0: 0, 1: 6, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5 },
     'moon-phases': { 0: 0, 1: 1, 2: 2, 3: 6, 4: 3, 5: 5, 6: 9 },
     'patterns-sequences': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 6, 5: 4, 6: 5 },

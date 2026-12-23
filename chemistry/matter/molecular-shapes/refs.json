@@ -3,8 +3,23 @@
  "page": "molecular-shapes",
  "refs": [
   {
+   "from": "s0e",
+   "to": "electric-fields",
+   "anchor": "step0"
+  },
+  {
+   "from": "s3e",
+   "to": "atomic-structure",
+   "anchor": "step3"
+  },
+  {
    "from": "s4e",
    "to": "periodic-trends",
+   "anchor": "step0"
+  },
+  {
+   "from": "x8p14",
+   "to": "isomers",
    "anchor": "step0"
   }
  ],
@@ -13,8 +28,12 @@
    "from": "isomers",
    "links": [
     {
-     "from": "step5",
+     "from": "step9",
      "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
     }
    ]
   },

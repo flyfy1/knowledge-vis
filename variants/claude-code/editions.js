@@ -386,11 +386,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "molecular-shapes",
-  "original": "molecular-shapes",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "natural-selection",
   "original": "natural-selection",
   "model": "claude-opus-5-5"
