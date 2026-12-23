@@ -1989,8 +1989,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "卡诺循环 · 热机的效率上限", en: "The Carnot Cycle · The Ceiling on Heat-Engine Efficiency" },
     desc: { zh: "卡诺循环给出两个温度之间热机效率的上限。本页在 p–V 图上走完等温与绝热四个过程，推出效率公式 1 − Tc/Th，并用例题算出热量、功和效率，附常见错误。", en: "No heat engine between two temperatures can beat the Carnot cycle. See its four steps on a P–V diagram, use the formula 1 − Tc/Th, and follow worked examples." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carnot-cycle/" }, defaultEdition: "original"
+    category: "physics", subtopic: "thermal", stage: "university", status: "live", path: "physics/thermal/carnot-cycle/", created: "2026-10-30"
   },
   {
     slug: "chaos-threebody",

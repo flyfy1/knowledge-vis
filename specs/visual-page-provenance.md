@@ -150,6 +150,9 @@ bayes-diagnostics, photosynthesis; reasons in [reviews/lesson-version-choice-202
 How the lineage is recorded, so later promotions do the same:
 
 - The variant directory and its `cc-<slug>` entry stay as they are (frozen audit trail).
+  Exception: an edition retired by an explicit owner decision (2026-12-23) is replaced by a redirect page and its
+  `cc-<slug>` entry is removed, since there is no labelled page left; see
+  [claude-code-editions](claude-code-editions.md)「2026-12-23：退役」. Its files and record stay in git history.
 - The canonical entry is keyed by the short slug and describes the promoted edition: `developer` and `kind` of the
   edition's author (here Claude Code · original), a new `edition` id, `sourceRevision` = the promotion commit, which
   carries that developer's `Built-By`. If the URL had a label (photosynthesis: Codex · revised), its `sourceRevision`

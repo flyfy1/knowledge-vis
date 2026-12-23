@@ -326,6 +326,7 @@ function build(root) {
   const reg = registry(root);
   const result = {pages: 0, paired: [], single: [], residual: []};
   const outputs = []; // {rel, zh, en}
+  const redirects = []; // meta-refresh pages: one file for both languages (their targets are relative)
 
   (function walk(dir) {
     for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
@@ -334,9 +335,10 @@ function build(root) {
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html') || entry.name === 'layout.html' || entry.name === '404.html') continue;
       const html = fs.readFileSync(file, 'utf8');
-      if (!/<head\b/i.test(html) || html.includes('{{title}}') || /<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) continue;
-      if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
+      if (!/<head\b/i.test(html) || html.includes('{{title}}')) continue;
       const rel = path.relative(root, file).split(path.sep).join('/');
+      if (/<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) { redirects.push(rel); continue; }
+      if (/<meta\b[^>]*name=["']robots["'][^>]*noindex/i.test(html)) continue;
       if (!/^[a-zA-Z0-9/_\.\-]+$/.test(rel)) throw new Error('Unsupported public path: ' + rel);
       const route = routeOf(rel);
       result.pages++;
@@ -383,6 +385,10 @@ function build(root) {
     fs.writeFileSync(target, o.en);
     for (let d = path.posix.dirname(o.rel); d !== '.'; d = path.posix.dirname(d)) realDirs.add(d);
   }
+  // A page that became a redirect keeps a real directory under /en/ holding a link to the redirect page: the live
+  // server still has the old page's real directory there, and rsync without --delete cannot replace a directory
+  // with a symlink.
+  for (const rel of redirects) for (let d = path.posix.dirname(rel); d !== '.'; d = path.posix.dirname(d)) realDirs.add(d);
   // Everything else under /en/ is a relative symlink to the same path in the root tree.
   let links = 0;
   (function mirror(rel) {

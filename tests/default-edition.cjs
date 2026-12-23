@@ -91,6 +91,14 @@ try {
     const R = json(root, 'site-registry.json').pages['fixture-target'];
     ok(R.href === 'variants/claude-code/fixture-target/' && R.editions['claude-code'] && !R.pinnedBy, 'site-registry.json: editions and where page links go');
 
+    // a retired edition: its index.html is a redirect page, so the page has no edition and links stay canonical
+    const lesson = read(root, VARIANT);
+    write(root, VARIANT, '<!DOCTYPE html>\n<html><head><meta http-equiv="refresh" content="0; url=../../../demo/basics/fixture-target/"></head></html>\n');
+    eq(ED.redirectTarget(path.join(root, VARIANT)), '../../../demo/basics/fixture-target/', 'the redirect target is read from the page');
+    ok(reg(root).code === 0 && !('editions' in rowsOf(root)['fixture-target']) && json(root, 'site-registry.json').pages['fixture-target'].href === 'demo/basics/fixture-target/', 'a retired edition is not an edition');
+    write(root, VARIANT, lesson);
+    reg(root);
+
     // 3. the template build of the essay on this site
     const T = require(path.join(repo, 'scripts', 'lib', 'template.cjs'));
     const S = T.createSite(root);
@@ -176,11 +184,26 @@ try {
 /* 5. The real registry. */
 {
   const entries = REG.loadRegistry(repo).entries;
-  const variants = fs.readdirSync(path.join(repo, 'variants', 'claude-code')).filter(d => fs.existsSync(path.join(repo, 'variants', 'claude-code', d, 'index.html')));
+  const dir = path.join(repo, 'variants', 'claude-code'), stub = d => ED.redirectTarget(path.join(dir, d, 'index.html'));
+  const variants = fs.readdirSync(dir).filter(d => fs.existsSync(path.join(dir, d, 'index.html')));
   const withEd = entries.filter(e => e.row.editions);
-  eq(withEd.map(e => e.row.slug).sort(), variants.sort(), 'every variant directory is the edition of a registered page, and only those pages have editions');
+  eq(withEd.map(e => e.row.slug).sort(), variants.filter(d => !stub(d)).sort(), 'every variant directory that holds a lesson is the edition of a registered page, and only those pages have editions');
+  // Retired editions (specs/claude-code-editions.md「退役」): only a redirect page is left, to the page of the same slug.
+  const retired = variants.filter(stub).sort();
+  eq(retired, ['carnot-cycle'], 'the retired editions');
+  for (const d of retired) {
+    const e = entries.find(x => x.row.slug === d);
+    eq(fs.readdirSync(path.join(dir, d)), ['index.html'], d + ': nothing but the redirect page is left');
+    ok(e && e.row.status === 'live' && stub(d) === '../../../' + e.row.path, d + ': redirects to its original');
+    ok(read(repo, 'variants/claude-code/' + d + '/index.html').includes('location.replace("../../../' + e.row.path + '"'), d + ': the script goes to the same address');
+    ok(!e.row.defaultEdition && !e.meta.defaultEdition, d + ': no pin without an edition');
+    ok(!read(repo, e.row.path + 'index.html').includes('variants/claude-code/' + d), d + ': the original no longer links to it');
+  }
+  const listed = { window: {} };
+  vm.runInNewContext(read(repo, 'variants/claude-code/editions.js'), listed);
+  eq(JSON.parse(JSON.stringify(listed.window.CLAUDE_EDITIONS)).map(e => e.slug).sort(), variants.filter(d => !stub(d)).sort(), 'the editions index page lists exactly the editions that exist');
   const pinned = Object.fromEntries(withEd.filter(e => e.row.defaultEdition === 'original').map(e => [e.row.slug, e.pin]));
-  eq(pinned, { 'power-converters': 'page.json', 'kepler-orbits': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', 'molecules-atoms': 'page.json', 'carnot-cycle': 'page.json', 'plate-tectonics': 'page.json', 'photoelectric-effect': 'page.json', 'atmospheric-circulation': 'page.json', 'chemical-equilibrium': 'page.json', 'gravitational-lensing': 'page.json', 'carbon-cycle': 'page.json' }, 'the thirteen pinned pages');
+  eq(pinned, { 'power-converters': 'page.json', 'kepler-orbits': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', 'molecules-atoms': 'page.json', 'plate-tectonics': 'page.json', 'photoelectric-effect': 'page.json', 'atmospheric-circulation': 'page.json', 'chemical-equilibrium': 'page.json', 'gravitational-lensing': 'page.json', 'carbon-cycle': 'page.json' }, 'the pinned pages');
   for (const s of ['kepler-orbits', 'acid-base-equilibrium', 'bayes-diagnostics', 'photosynthesis']) {
     const e = entries.find(x => x.row.slug === s), meta = Object.assign({}, e.meta);
     delete meta.defaultEdition;
