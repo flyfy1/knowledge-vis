@@ -359,20 +359,6 @@
       "source": "../biology/cells/how-bacteria-beat-antibiotics/#ch5"
     },
     {
-      "from": "natural-selection",
-      "to": "antibiotic-selection-window",
-      "type": "foundation",
-      "label": {
-        "zh": "药把不怕它的留了下来",
-        "en": "The drug leaves those it can’t kill"
-      },
-      "reason": {
-        "zh": "第 6 章：用药时耐药菌占便宜，停药后只吃一点亏，所以上去快、下来慢。",
-        "en": "Chapter 6: resistant bacteria gain a lot while a drug is used and lose a little without it, so they rise fast and fall slowly."
-      },
-      "source": "../biology/cells/how-bacteria-beat-antibiotics/#ch6"
-    },
-    {
       "from": "epidemic-r0",
       "to": "horizontal-gene-transfer-plasmid",
       "type": "connection",

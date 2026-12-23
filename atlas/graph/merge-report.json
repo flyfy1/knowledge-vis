@@ -7,14 +7,7 @@
     "questions": 124,
     "fragments": 374
   },
-  "conflicts": [
-    {
-      "kind": "edge",
-      "id": "natural-selection:antibiotic-selection-window",
-      "kept": "body-in-balance",
-      "dropped": "how-bacteria-beat-antibiotics"
-    }
-  ],
+  "conflicts": [],
   "suspendedEdges": [],
   "suspendedQuestions": [],
   "reversePairs": [
