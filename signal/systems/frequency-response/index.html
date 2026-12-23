@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>频率响应与滤波器：波特图、截止频率与算例</title>
 <link rel="stylesheet" href="style.css?v=20261223a">
-<script src="i18n.js?v=20261223d"></script>
+<script src="i18n.js?v=20261223e"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
 
@@ -192,7 +192,7 @@
     </div>
     <div class="stage"><canvas id="s5-hp" height="240" style="height:240px"></canvas></div>
     <p class="readout" id="s5-hp-ro"></p>
-    <p class="explain" data-i18n-html="s5e2">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。两个半功率点还满足 f₁·f₂ = f₀²：f₀ = 100 Hz、Q = 1 时，它们在约 61.8 Hz 和 161.8 Hz，按赫兹数离峰并不一样远；换到第 2 步的对数轴上，才左右对称。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a></p>
+    <p class="explain" data-i18n-html="s5e2">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。两个半功率点还满足 f₁·f₂ = f₀²：f₀ = 100 Hz、Q = 1 时，它们在约 61.8 Hz 和 161.8 Hz，按赫兹数算，离峰并不一样远。下图看上去左右对称，是因为横轴用了对数刻度。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a></p>
     <div class="controls">
       <label><span><span data-i18n="s5f0Lab">带通峰频 f₀</span> <span class="val" id="s5-f0-val">100 Hz</span></span>
         <input type="range" id="s5-f0" min="1.3" max="2.7" step="0.01" value="2"></label>
@@ -315,7 +315,7 @@
 
 <footer class="site-foot" data-i18n="foot">knowledge.integ.life · 频率响应与滤波 Frequency Response &amp; Filters —— 一步一交互系列</footer>
 
-<script src="app.js?v=20261223d"></script>
+<script src="app.js?v=20261223e"></script>
 <script src="../../../lesson-shell.js?v=20261116"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
