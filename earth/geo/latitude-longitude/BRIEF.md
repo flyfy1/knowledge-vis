@@ -41,3 +41,9 @@ Kept from the earlier lesson: great-circle distance against a straight line on t
 New: a direct answer (latitude first), examples with signs, special latitudes, degrees-minutes-seconds worked out, length of a degree at seven latitudes, questions (people search 'negative latitude', 'which way is latitude', 'angle of latitude').
 Anchors: 0 two angles, 1 length of a degree, 2 flattening, 3 shortest route, 4 time, 5 summary, 6 reading coordinates, 7 questions. Shown in the order 0, 6, 1, 2, 3, 4, 7, 5 without step numbers.
 Sources opened: NOAA facts on latitude and longitude, Google Maps help (order and format).
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected: "Quito (on the equator)" while the readout says 0.2° S; "0° N"; the Chinese text put every parallel's centre above the Earth's centre and made parallels shorter "towards the north" (both only true of the northern half); the heading asks what time it is in London and New York at noon in Beijing but only solar time was given (clock times added).
+Recomputed without a difference: all four city pairs, seven degree lengths, 40.689° and 74.044°.

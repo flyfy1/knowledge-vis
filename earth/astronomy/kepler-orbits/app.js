@@ -1,18 +1,19 @@
 'use strict';
-// Kepler orbits lesson (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Kepler orbits lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Every point, curve and readout comes from window.KEPLER_MODEL (model.js). Canvas labels go through a small
 // collision-aware placer (each label tries a few anchor offsets and is dropped rather than drawn on top of another).
 (function () {
 
 const $ = id => document.getElementById(id);
 const M = window.KEPLER_MODEL;
-const t = (...a) => window.LESSON_I18N.t(...a);
+const t = (...a) => window.t(...a);
 const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', star: '#ffd76a', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#55657a' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
 const FONT = 'system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
 // fixed decimals; trailing zeros are trimmed only after a decimal point
-const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return d > 0 ? s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') : s; };
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return d > 0 ? s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') : s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
 const sig = v => (v >= 10 ? v.toFixed(1) : v >= 1 ? v.toFixed(2) : v.toFixed(3));
 const depthStr = d => (d < 1e-3 ? Math.round(d * 1e6) + ' ppm' : (d * 100).toFixed(2) + '%');
 
@@ -326,7 +327,6 @@ function draw5() {
   }
   const sim = n ? t('s5sim', { n, h: hits, f: (hits / n * 100).toFixed(1) }) : t('s5nosim');
   $('r5').textContent = t('s5readout', { a: sig(a), i: iDeg.toFixed(2), b: tr.b.toFixed(2), verdict: t(tr.hits ? 's5yes' : 's5no'), imin: tr.iMin.toFixed(2), p: (tr.prob * 100).toFixed(2), sim });
-  $('h5').textContent = t('s5hint', { imin0: M.transit(RP5, 0.05, 90).iMin.toFixed(1) });
 }
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
@@ -379,7 +379,10 @@ function setup() {
   let rz = null;
   window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
-  window.refreshLesson = () => { if ($('play3').dataset.i18n) $('play3').textContent = t($('play3').dataset.i18n); refresh(); };
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  const relabel = () => { if ($('play3').dataset.i18n) $('play3').textContent = t($('play3').dataset.i18n); refresh(); };
+  window.addEventListener('langchange', relabel);
   refresh();
 }
 

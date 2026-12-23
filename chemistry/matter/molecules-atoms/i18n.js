@@ -201,9 +201,10 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "物质构成",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../isomers/\">同分异构体 · 同一组原子，不同的拼法</a>：<a href=\"../isomers/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../particles-states/\">粒子与物态 · 热闹程度即温度</a>：<a href=\"../particles-states/#step4\">该课第 4 步</a>",
-    "site.bl.3": "<a href=\"../../reactions/equation-balancing/\">化学方程式配平</a>：<a href=\"../../reactions/equation-balancing/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../reactions/equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>：<a href=\"../atomic-structure/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../isomers/\">同分异构体 · 同一组原子，不同的拼法</a>：<a href=\"../isomers/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../particles-states/\">粒子与物态 · 热闹程度即温度</a>：<a href=\"../particles-states/#step4\">该课第 4 步</a>",
+    "site.bl.4": "<a href=\"../../reactions/equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../../reactions/equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -405,9 +406,10 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../isomers/\">Isomers · The Same Atoms, Put Together Differently</a>: <a href=\"../isomers/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>: <a href=\"../particles-states/#step4\">its step 4</a>",
-    "site.bl.3": "<a href=\"../../reactions/equation-balancing/\">Balancing Chemical Equations</a>: <a href=\"../../reactions/equation-balancing/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../reactions/equation-balancing/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>: <a href=\"../atomic-structure/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../isomers/\">Isomers · The Same Atoms, Put Together Differently</a>: <a href=\"../isomers/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>: <a href=\"../particles-states/#step4\">its step 4</a>",
+    "site.bl.4": "<a href=\"../../reactions/equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../../reactions/equation-balancing/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = null;

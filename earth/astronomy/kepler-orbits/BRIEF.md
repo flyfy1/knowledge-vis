@@ -1,7 +1,7 @@
 # BRIEF：开普勒轨道 · 椭圆、扫面积与凌日（Claude Code 版本）
 
 - **作者 Agent**：Claude Code（`claude-opus-5-5`），2026-11-09 从零独立编写。
-- **与原版的关系**：2026-11-09 作为《轨道运动 · 椭圆、速度与凌日》的平行版本写在 `variants/claude-code/kepler-orbits/`（只读了原版的 `BRIEF.md` 和 `pages.config.js` 条目，没有读原版代码）。2026-11-17 按 Yangyu「多 agent 写同一篇的话，默认用更好的那个版本」的要求，对比后替换了 `earth/astronomy/kepler-orbits` 上的原版，见下方「Change 2026-11-17」。`variants/claude-code/kepler-orbits/` 原样保留（冻结，作审计记录）。
+- **与原版的关系**：2026-11-09 作为《轨道运动 · 椭圆、速度与凌日》的平行版本写在 `variants/claude-code/kepler-orbits/`（只读了原版的 `BRIEF.md` 和 `pages.config.js` 条目，没有读原版代码）。2026-11-17 按站长「多 agent 写同一篇的话，默认用更好的那个版本」的要求，对比后替换了 `earth/astronomy/kepler-orbits` 上的原版，见下方「Change 2026-11-17」。`variants/claude-code/kepler-orbits/` 原样保留（冻结，作审计记录）。
 - **署名标签**：本地址的标签在 `page-provenance.json` 的 `kepler-orbits` 条目（Claude Code · 原创版本）；变体目录的标签仍在 `cc-kepler-orbits`。
 - **评审状态**：只做了自查（self-check），未经独立评审。
 
@@ -72,3 +72,11 @@
 - **搬过来时改了什么**：页头去掉指向本页自己的「对照另一版本」链接和 `compare` 键；页脚不再写「是《…》的平行版本」；`index.html` 加上站点导航（`site-nav.css` / `site-nav.js`）；`tests/core.cjs` 的对照链接检查改为检查本页没有指向自己的对照链接。教学内容、模型、数值结论没有改。
 - **缓存键**：同一个地址上的 `app.js`、`model.js`、`style.css` 换成了另一份代码，而 Cloudflare 会把 JS 缓存 4 小时；没有缓存键的话，拿到新 `index.html` 的读者可能配上旧的 `app.js`。所以这三个文件从 2026-11-17 起带 `?v=20261117`（`i18n.js` 的键由转换后的 `page.json` `version` 生成）。以后改这三个文件要同时改键。
 - **以后改这一页**：改本目录，不改 `variants/claude-code/kepler-orbits/`。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The address had held the Claude Code lesson since 2026-11-17; the copy under variants/claude-code/ was the same lesson, kept as a record, and now forwards here. The text on this page was rebuilt from that copy.
+
+New: the three laws in one list, Mars worked out (687 days, 1.382 and 1.666 AU), a table of the eight planets, questions (satellites, why planets do not fall, other paths, limits, the Kepler telescope). References to step numbers became links.
+Anchors: 0 to 6 as before, 7 the three laws, 8 the planets, 9 questions. Shown in the order 7, 0, 1, 2, 3, 8, 4, 5, 9, 6.
+Sources opened: NASA, Orbits and Kepler's Laws (laws, 1609 and 1619); JPL, Approximate Positions of the Planets (a and e); NASA planetary fact sheet (periods, compared); NASA on the Kepler telescope. The table is checked against the model in tests/core.cjs.

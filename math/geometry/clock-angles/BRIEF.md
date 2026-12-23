@@ -29,3 +29,7 @@ The added passage on hour angle is right (15 degrees an hour), and its link targ
 ## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
 
 Owner's decision: one edition per topic. Borrowed as text only: the hour hand's creep and the error from forgetting it (3:30, 9:45), why the hands meet 11 times, and why an angle comes up 22 times with only one right angle from 2 to 3 and from 8 to 9 o'clock. Every interaction there has its counterpart here (dial with arcs, angle reader, angle over time, race to the overlaps, times for a given angle, quiz).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+No error found. Recomputed: 75 degrees at 3:30, 22.5 degrees at 9:45, overlaps every 65 min 27 s, 22 right angles in 12 hours, with a single one from 2 to 3 (2:27) and from 8 to 9 (8:27), because the second falls on 3:00 and on 9:00.

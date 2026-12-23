@@ -81,7 +81,7 @@ For web ranking see [[pagerank#step1|PageRank]]. In most of these, "only the pre
 
 ::: strings
 c0strip: "The bike’s last {n} positions (oldest left, newest right)"
-s0readout: "{days} days walked; the bike is now at {s}. Tomorrow’s probabilities come from this row alone: {row}."
+s0readout: "Days walked: {days}. The bike is now at {s}. Tomorrow’s probabilities come from this row alone: {row}."
 :::
 
 ## How do you use a transition matrix? A weather example {#step1 h2=s7t}
@@ -246,9 +246,9 @@ What to try: start with the original network, where solid and dashed lines merge
 ::: strings
 c4a: "Transition diagram (thicker arrow, higher probability)"
 c4b: "Share at each station, day by day"
-s4readout_normal: "Day 30: starting at Metro {a}; starting at Park {b}. The lines coincide and the start is forgotten (|λ₂| = {lam})."
+s4readout_normal: "Day 30, starting at Metro: {a}. Starting at Park: {b}. The lines coincide and the start is forgotten (|λ₂| = {lam})."
 s4readout_cycle: "Starting at Metro, day 29 is {a1} and day 30 is {a}: the whole fleet moves on one station every day, so the distribution cycles forever and never converges (the other two eigenvalues have modulus {lam}). One third each is a steady state, but you never reach it from a single station."
-s4readout_split: "Day 30: starting at Metro {a}; starting at Park {b}. Bikes at Park stay at Park forever, so the destination depends on the start: the steady state is not unique (eigenvalue 1 appears twice, |λ₂| = {lam})."
+s4readout_split: "Day 30, starting at Metro: {a}. Starting at Park: {b}. Bikes at Park stay at Park forever, so the destination depends on the start: the steady state is not unique (eigenvalue 1 appears twice, |λ₂| = {lam})."
 :::
 
 ## What happens to a gambler? States you can enter but never leave {#step5 h2=s8t}

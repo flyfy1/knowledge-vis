@@ -187,6 +187,19 @@
    ]
   },
   {
+   "from": "kalman",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-performance-ratings-go-wrong",
    "links": [
     {

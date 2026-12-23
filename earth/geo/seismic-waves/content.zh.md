@@ -55,7 +55,7 @@ P、S 波速取自<a class="xlink" href="https://openstax.org/books/university-p
 
 用时间差算距离 {#sph .sub tag=h3 i18n=text}
 
-一个地震台只记下一条地震图，能不能算出震源离它多远？地震同时发出两种体波。**P 波**（纵波）让岩石沿传播方向一压一松，跑得快；**S 波**（横波）让岩石垂直于传播方向来回错动，跑得慢，而且液体不能被「错动」，所以 S 波穿不过液体。本页取地壳里的典型速度 v_P = 6.0 km/s、v_S = 3.5 km/s。距离 d 时 P 波用 d/v_P 秒，S 波用 d/v_S 秒，两者之差叫 **S − P 时间**：d·(1/v_S − 1/v_P)。反过来 d = S − P × 8.4 km/s：差 1 秒，大约远 8.4 km。这和看到闪电后数秒算雷声多远是同一个道理（[[sound-waves#step4|声波页：由闪电和雷声的时间差算距离]]）。 {#s0e .explain}
+一个地震台只记下一条地震图，能不能算出震源离它多远？地震同时发出两种体波。**P 波**（纵波）让岩石沿传播方向一压一松，跑得快；**S 波**（横波）让岩石垂直于传播方向来回错动，跑得慢，而且液体不能被「错动」，所以 S 波穿不过液体。本页取地壳里的典型速度 v_P = 6.0 km/s、v_S = 3.5 km/s。距离 d 时 P 波用 d/v_P 秒，S 波用 d/v_S 秒，两者之差叫 **S − P 时间**：d·(1/v_S − 1/v_P)。反过来 d = (S − P) × 8.4 km/s：差 1 秒，大约远 8.4 km。这和看到闪电后数秒算雷声多远是同一个道理（[[sound-waves#step4|声波页：由闪电和雷声的时间差算距离]]）。 {#s0e .explain}
 
 ::: html step0-2
 c0a: "剖面：P 波（快）与 S 波（慢）的波前"
@@ -143,7 +143,7 @@ nav4: "震级"
 
 震级与能量 {#s7k .step-kicker i18n=text}
 
-震级每大 1 级，地震图上的振幅大 **10 倍**，释放的能量大约 **32 倍**（<a class="xlink" href="https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity" rel="noopener">美国地质调查局</a>）。差 2 级，能量差约 1000 倍。原因是震级是对数，能量用经验公式 E ≈ 10^(1.5M + 4.8) 焦耳估算，10^1.5 ≈ 31.6。 {#s7e .explain}
+震级每大 1 级，地震图上的振幅大 **10 倍**，释放的能量大约 **32 倍**（<a class="xlink" href="https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity" rel="noopener">美国地质调查局</a>）。差 2 级，能量差约 1000 倍。原因是震级是对数，能量用经验公式 E ≈ 10^(1.5M + 4.8) 焦耳估算，10^1.5 ≈ 31.6。震级的更多说明见[[what-magnitude-means|《震级是什么意思》]]。 {#s7e .explain}
 
 ::: html step4-1
 mg0a: "震级"
@@ -338,7 +338,7 @@ s5early: "早 {x}°"
 s5late: "晚 {x}°"
 s5same: "只差 {x}°"
 s5match: "与观测吻合：反推出的地核半径约 3480 km，与地震学给出的数值一致。"
-s5more: "地核还要{dir}一些。"
+s5more: "地核还要更{dir}。"
 s5bigger: "大"
 s5smaller: "小"
 :::

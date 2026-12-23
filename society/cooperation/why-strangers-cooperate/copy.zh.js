@@ -361,5 +361,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
   "site.rel.2": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/mechanism-design/\">机制设计与拍卖 · 报价如何改变结果</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>"
+  "site.rel.4": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>"
 };

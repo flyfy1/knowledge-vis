@@ -23,15 +23,6 @@
    ]
   },
   {
-   "from": "kalman",
-   "links": [
-    {
-     "from": "step6",
-     "to": "step3"
-    }
-   ]
-  },
-  {
    "from": "convolution",
    "links": [
     {

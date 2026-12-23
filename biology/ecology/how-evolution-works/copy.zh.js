@@ -345,7 +345,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
+  "site.rel.1": "<a href=\"../logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>"
 };

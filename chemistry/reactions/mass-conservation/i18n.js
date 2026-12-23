@@ -116,11 +116,12 @@ const STR = {
     "site.crumb.sub": "化学反应",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/cells/photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../../../biology/cells/photosynthesis/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../matter/molecules-atoms/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../chemical-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../combustion-triangle/\">燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理</a>：<a href=\"../combustion-triangle/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../equation-balancing/\">化学方程式配平</a>：<a href=\"../equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/matter/density/\">密度</a>：<a href=\"../../../physics/matter/density/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../../matter/atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>：<a href=\"../../matter/atomic-structure/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../matter/molecules-atoms/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../chemical-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../combustion-triangle/\">燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理</a>：<a href=\"../combustion-triangle/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../equation-balancing/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../equation-balancing/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/matter/density/\">密度</a>：<a href=\"../../../physics/matter/density/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Mass Conservation · Not a Single Atom Lost",
@@ -237,11 +238,12 @@ const STR = {
     "site.crumb.sub": "Reactions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/cells/photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../../../biology/cells/photosynthesis/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../matter/molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../../matter/molecules-atoms/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../chemical-equilibrium/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../combustion-triangle/\">The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It</a>: <a href=\"../combustion-triangle/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../equation-balancing/\">Balancing Chemical Equations</a>: <a href=\"../equation-balancing/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../physics/matter/density/\">Density</a>: <a href=\"../../../physics/matter/density/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../../matter/atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>: <a href=\"../../matter/atomic-structure/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../matter/molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../../matter/molecules-atoms/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../chemical-equilibrium/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../combustion-triangle/\">The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It</a>: <a href=\"../combustion-triangle/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../equation-balancing/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../equation-balancing/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../equation-balancing/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../physics/matter/density/\">Density</a>: <a href=\"../../../physics/matter/density/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let lang;

@@ -160,18 +160,18 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
     },
     "trigonometry": {
-      "developer": "Codex",
-      "edition": "codex-20261026",
-      "kind": "revised",
-      "sourceRevision": "3a6596f3db8dc8e5636df00b7e56383ec9e978c5",
+      "developer": "Claude Code",
+      "edition": "claude-code-trigonometry-20261223",
+      "kind": "original",
+      "sourceRevision": "573c3f7fb27fe9847df163c72cee746ce77f7108",
       "scope": {
-        "zh": "正切定义域、渐近线与键盘操作",
-        "en": "Tangent domain, asymptotes and keyboard operation"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；单位圆数值表、象限符号表、弧度换算、摩天轮算例和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the unit circle chart, the table of signs, the conversion of degrees, the Ferris wheel example and the questions are new, by claude-opus-5-6"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (e683043f1fc57bec5d5f30587d2434d491aa883c, variants/claude-code/trigonometry/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put the unit circle and a full chart of values first and added a table of signs, conversions, a Ferris wheel example and questions; self-checked, no independent review yet",
       "path": "math/geometry/trigonometry/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
-      "provenanceEvidence": "specs/reviews/lesson-string-table-fixes-20261116.md"
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     },
     "velocity-vt": {
       "developer": "Codex",
@@ -351,7 +351,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-standing-wave-20261223",
       "kind": "original",
-      "sourceRevision": "151521aa44d8e63684b596dfe892db8b4c24d900",
+      "sourceRevision": "6a9019f46a9aad4a22f526312a53700cbec59011",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
@@ -359,7 +359,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (c498ba083dc71a84a0561246d41423eecbf9d828, variants/claude-code/standing-wave/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added examples, an equation table, pipes, a worked guitar string and questions; the earlier lesson at this address was by Muse, its steps 1 and 2 revised by Codex (last revision 70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b); self-checked, no independent review yet",
       "path": "physics/waves/standing-wave/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "151521aa44d8e63684b596dfe892db8b4c24d900"
     },
     "convolution": {
       "developer": "Codex",
@@ -841,20 +842,6 @@
       "originalSourceRevision": "e683043f1fc57bec5d5f30587d2434d491aa883c",
       "previousSourceRevision": "e683043f1fc57bec5d5f30587d2434d491aa883c"
     },
-    "cc-trigonometry": {
-      "developer": "Claude Code",
-      "edition": "claude-code-trigonometry-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《三角函数 · 单位圆》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Trigonometric Functions · The Unit Circle"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/trigonometry/index.html",
-      "originalSourceRevision": "e683043f1fc57bec5d5f30587d2434d491aa883c",
-      "previousSourceRevision": "e683043f1fc57bec5d5f30587d2434d491aa883c"
-    },
     "cc-eigenvectors": {
       "developer": "Claude Code",
       "edition": "claude-code-eigenvectors-20261109",
@@ -1036,20 +1023,6 @@
       "path": "variants/claude-code/sequences-series/index.html",
       "originalSourceRevision": "832b461c389b0439895fccb6064fb4dabd9e1e39",
       "previousSourceRevision": "832b461c389b0439895fccb6064fb4dabd9e1e39"
-    },
-    "cc-auction-basics": {
-      "developer": "Claude Code",
-      "edition": "claude-code-auction-basics-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《拍卖 · 报价与真话》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Auctions · Bidding and Telling the Truth"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/auction-basics/index.html",
-      "originalSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309",
-      "previousSourceRevision": "2e03726da1c7878ba3fc4a6e1914e6df0f8e4309"
     },
     "cc-externalities": {
       "developer": "Claude Code",
@@ -1543,18 +1516,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/quantum-tunneling/index.html"
     },
-    "cc-relativity": {
-      "developer": "Claude Code",
-      "edition": "claude-code-relativity-20261109",
-      "kind": "original",
-      "sourceRevision": "8d16569c70fa08dc1f47c90fa8ea38f265f32346",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《狭义相对论 · 同时性的线倾斜了》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Special Relativity · The Lines of “Now” Tilt"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/relativity/index.html"
-    },
     "cc-series-parallel": {
       "developer": "Claude Code",
       "edition": "claude-code-series-parallel-20261109",
@@ -1614,18 +1575,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/modulation/index.html"
-    },
-    "cc-kalman": {
-      "developer": "Claude Code",
-      "edition": "claude-code-kalman-20261109",
-      "kind": "original",
-      "sourceRevision": "4d8b26a5aed677171b6b623ccc1aa3c68bfa89cc",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《卡尔曼滤波 · 在预测与测量之间称重》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Kalman Filter · Weighing Prediction Against Measurement"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/kalman/index.html"
     },
     "cc-wavelets": {
       "developer": "Claude Code",
@@ -1975,18 +1924,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/pagerank/index.html"
     },
-    "cc-atomic-structure": {
-      "developer": "Claude Code",
-      "edition": "claude-code-atomic-structure-20261109",
-      "kind": "original",
-      "sourceRevision": "8ad591fc900164db571776b7e1112108512c538b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《原子结构 · 质子数定它是谁》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Atomic Structure · The Proton Count Decides What It Is"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/atomic-structure/index.html"
-    },
     "cc-mass-conservation": {
       "developer": "Claude Code",
       "edition": "claude-code-mass-conservation-20261109",
@@ -2070,18 +2007,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/electrochemistry/index.html"
-    },
-    "cc-equation-balancing": {
-      "developer": "Claude Code",
-      "edition": "claude-code-equation-balancing-20261109",
-      "kind": "original",
-      "sourceRevision": "ccac836c4c51383da3fc972d07307bcc6f7e2d5c",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《化学方程式配平》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Balancing Chemical Equations"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/equation-balancing/index.html"
     },
     "cc-isomers": {
       "developer": "Claude Code",
@@ -2203,18 +2128,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/day-night-rotation/index.html"
     },
-    "cc-kepler-orbits": {
-      "developer": "Claude Code",
-      "edition": "claude-code-kepler-orbits-20261109",
-      "kind": "original",
-      "sourceRevision": "51e9f8bf8f92b58cc94540bfc552913d3b6d9192",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《轨道运动 · 椭圆、速度与凌日》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Orbital Motion · Ellipses, Speed & Transits"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/kepler-orbits/index.html"
-    },
     "cc-climate-energy": {
       "developer": "Claude Code",
       "edition": "claude-code-climate-energy-20261109",
@@ -2322,18 +2235,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/photosynthesis/index.html"
-    },
-    "cc-logistic-growth": {
-      "developer": "Claude Code",
-      "edition": "claude-code-logistic-growth-20261109",
-      "kind": "original",
-      "sourceRevision": "95a55055eef9d8e068707f4bf168f877296f74e6",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《种群增长 · S 形曲线从哪来》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Population Growth · Where the S-Curve Comes From"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/logistic-growth/index.html"
     },
     "cc-population-ecology": {
       "developer": "Claude Code",
@@ -3129,14 +3030,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-kepler-orbits-20261117",
       "kind": "original",
-      "sourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b",
+      "sourceRevision": "ced3fff1cb9d3b955141a09b23680c9a92fb7ced",
       "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/kepler-orbits/），2026-11-17 起取代本地址上的原版",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/kepler-orbits/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
+        "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-11-17 起取代本地址上的原版；2026-12-23 由 claude-opus-5-6 修订：新增三定律总述、火星算例、八大行星数据表和问答，标题和小标题重写",
+        "en": "Whole lesson written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address; revised on 2026-12-23 by claude-opus-5-6: the statement of the three laws, the example for Mars, the table of eight planets and the questions are new, title and headings rewritten"
       },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 51e9f8bf8f92b58cc94540bfc552913d3b6d9192 (variants/claude-code/kepler-orbits/); promoted to this address in 408201ac6ddbe3007df7b669cbeaf4cbb4a3601c after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet; revised 2026-12-23 by Claude Code (claude-opus-5-6), self-checked, that revision has had no independent review yet",
       "path": "earth/astronomy/kepler-orbits/index.html",
-      "previousSourceRevision": "408201ac6ddbe3007df7b669cbeaf4cbb4a3601c"
+      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
     },
     "acid-base-equilibrium": {
       "developer": "Claude Code",
@@ -4479,7 +4380,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
+      "sourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4488,7 +4389,7 @@
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "16619ab17fef4ba36c779d0dd1addffc45a33aa6"
+      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
@@ -4982,7 +4883,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-combustion-triangle-20261223",
       "kind": "original",
-      "sourceRevision": "58320a892cc5b085b09bbd1cb06cbb06f815a2cd",
+      "sourceRevision": "29292ae468e9a5bf911c380a7356495d36358556",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三要素开关、着火点对照和分火种灭火三处的想法来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the three-switch triangle, the ignition-point comparison and the kinds-of-fire comparison follow ideas from the earlier lesson (Claude Sonnet)"
@@ -4990,13 +4891,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (a5630b65c4c99e4db34ef987d417f63cd1912570, variants/claude-code/combustion-triangle/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which kept the anchors of the earlier lesson by Claude Sonnet, took over three of its ideas and added a worked example, tables and questions; self-checked, no independent review yet",
       "path": "chemistry/reactions/combustion-triangle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "58320a892cc5b085b09bbd1cb06cbb06f815a2cd"
     },
     "sound-waves": {
       "developer": "Claude Code",
       "edition": "claude-code-sound-waves-20261223",
       "kind": "original",
-      "sourceRevision": "61e2a296f7142519f4d35f1bcfd904fb279f935b",
+      "sourceRevision": "45e29090013cc01f581b27e1d5f467edb03e998b",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；拍、听觉频段和雷声测距三部分来自原版（Claude Sonnet）的内容",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the beats, hearing-range and thunder parts follow the earlier lesson (Claude Sonnet)"
@@ -5004,13 +4906,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (55c508012dbbe2a21fea8ee3f9b2814241442d26, variants/claude-code/sound-waves/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which took over beats, the hearing range and thunder from the earlier lesson by Claude Sonnet, kept its anchors and added a worked example, tables and questions; self-checked, no independent review yet",
       "path": "physics/waves/sound-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "61e2a296f7142519f4d35f1bcfd904fb279f935b"
     },
     "seismic-waves": {
       "developer": "Claude Code",
       "edition": "claude-code-seismic-waves-20261223",
       "kind": "original",
-      "sourceRevision": "c11bcb651eade93033ad009c7d5ab7c3c1f26d6e",
+      "sourceRevision": "cc105f71de5e0f1c85fb3edc9c58dafe17e89e19",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -5018,13 +4921,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (b671cf3df6062cd1c087e9497080adf9119b484e, variants/claude-code/seismic-waves/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which rewrote the magnitude section and the seismogram exercise of the earlier lesson by Claude Sonnet and added surface waves, tables, a worked trace and questions; self-checked, no independent review yet",
       "path": "earth/geo/seismic-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "c11bcb651eade93033ad009c7d5ab7c3c1f26d6e"
     },
     "latitude-longitude": {
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "521eee65202a6c8a1bd38d161462206bbfd337a9",
+      "sourceRevision": "c9961ccdcc2c8dc21eee845ceb5a24ab692a70ba",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -5032,13 +4936,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (d0975172308850ef2b6317e2fa0ad44200e0d8f8, variants/claude-code/latitude-longitude/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added example coordinates, signs, degrees-minutes-seconds, degree lengths, city distances and questions; the city comparison follows the earlier lesson by Claude Sonnet; self-checked, no independent review yet",
       "path": "earth/geo/latitude-longitude/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "521eee65202a6c8a1bd38d161462206bbfd337a9"
     },
     "markov-chains": {
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "a2ee14b1cb8b4acbb7570f525cccbcabadbe4202",
+      "sourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -5046,13 +4951,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (aaa0edb57b8006ba9826d918f07f9b88cc3966ff, variants/claude-code/markov-chains/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which rewrote the two-state weather and the gambler's ruin of the earlier lesson by Claude Sonnet and added a worked matrix, tables of examples and questions; self-checked, no independent review yet",
       "path": "probability/stochastic/markov-chains/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "a2ee14b1cb8b4acbb7570f525cccbcabadbe4202"
     },
     "water-cycle": {
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "3f4491b21ebdfe4ad3890f6c080f9da52aa3cf68",
+      "sourceRevision": "d02d258434690a62697c59d398ea7edd59b7417e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -5060,13 +4966,14 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (9adce07a6094aa2469473ea0fc77a4727b8dc23b, variants/claude-code/water-cycle/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added the steps in order, the yearly flows, a worked residence time, a rewritten section on temperature (a subject of the earlier lesson by Claude Sonnet) and questions; self-checked, no independent review yet",
       "path": "earth/climate/water-cycle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "3f4491b21ebdfe4ad3890f6c080f9da52aa3cf68"
     },
     "seasons-orbit": {
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "0b868fb41124857635000dd9f90cbab15d675925",
+      "sourceRevision": "ee9fbae1cd08533ab74092bcb407632b7db7997f",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；这个地址上原来的一课由 Claude Sonnet 编写，步骤相同",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the earlier lesson at this address, by Claude Sonnet, had the same steps"
@@ -5074,7 +4981,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (d0975172308850ef2b6317e2fa0ad44200e0d8f8, variants/claude-code/seasons-orbit/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added the solstice and equinox dates, a worked noon Sun, day lengths by latitude, the tilts of other planets and questions; the earlier lesson by Claude Sonnet had the same steps; self-checked, no independent review yet",
       "path": "earth/astronomy/seasons-orbit/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "0b868fb41124857635000dd9f90cbab15d675925"
     },
     "why-spicy-is-not-a-taste": {
       "developer": "Claude Code",
@@ -5140,8 +5048,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-noise-cancelling-works-20261223",
       "kind": "original",
-      "sourceRevision": "8de1e78a7ac101604e20e5afc41a06ba6f28508d",
-      "previousSourceRevision": "0ea10c68b4cb32c179746257fd40cb3116c127a4",
+      "sourceRevision": "56fc915d494c9e6d2e21cfadaf2a39551062af77",
+      "previousSourceRevision": "8de1e78a7ac101604e20e5afc41a06ba6f28508d",
       "scope": {
         "zh": "整篇长文从零编写：声音是怎么被另一个声音抵消的？；反相声要多准，噪声才会消失？；为什么降噪只对低沉的声音管用？；能量去哪了？两个声音加起来怎么会更少；耳机怎么提前知道噪声要来？；耳朵边的麦克风怎么纠错？又为什么会啸叫？；为什么稳定的嗡嗡声好消，突然的响声难消？；为什么开了降噪还听得见人声？；通透模式是怎么工作的？；耳压感从哪来？降噪耳机能保护听力吗？；降噪的前沿在哪里？怎么读懂一条降噪曲线？",
         "en": "Whole essay written from scratch: How can one sound cancel another?; How exact must the opposite sound be?; Why does noise cancelling only work on low sounds?; Where does the energy go?; How do the headphones know the noise is coming?; Why do some headphones squeal? The microphone at your ear; Why is a steady hum easy and a sudden noise hard?; Why can I still hear voices with noise cancelling on?; How does transparency mode work?; Why does noise cancelling cause ear pressure, and does it protect your hearing?; What comes next, and how do you read a noise-cancelling graph?"
@@ -5435,6 +5343,90 @@
       "path": "society/work/how-negotiation-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "relativity": {
+      "developer": "Claude Code",
+      "edition": "claude-code-relativity-20261223",
+      "kind": "original",
+      "sourceRevision": "d0dfa96caa21dcabbe3f0cde164ce54c25d31b8e",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；两条公设、飞船算例、γ 数值表、双生子和速度相加的直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the two postulates, the spaceship example, the table of γ, the direct answers on the twins and on adding speeds and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8d16569c70fa08dc1f47c90fa8ea38f265f32346, variants/claude-code/relativity/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added the two postulates, a worked example, a table of the Lorentz factor, direct answers and questions; self-checked, no independent review yet",
+      "path": "physics/modern/relativity/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "logistic-growth": {
+      "developer": "Claude Code",
+      "edition": "claude-code-logistic-growth-20261223",
+      "kind": "original",
+      "sourceRevision": "e0135caff3c5e4b9c9693358370bbe743ce1b8bb",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (95a55055eef9d8e068707f4bf168f877296f74e6, variants/claude-code/logistic-growth/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a comparison of the S-curve and the J-curve, a worked example, a table of phases and questions; self-checked, no independent review yet",
+      "path": "biology/ecology/logistic-growth/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "auction-basics": {
+      "developer": "Claude Code",
+      "edition": "claude-code-auction-basics-20261223",
+      "kind": "original",
+      "sourceRevision": "d17178a2a017dbf09ba15727f1ea088603711987",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种拍卖对照表、五人算例、现实例子和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of four auction types, the five-bidder example, the real cases and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (2e03726da1c7878ba3fc4a6e1914e6df0f8e4309, variants/claude-code/auction-basics/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which put second price first, dropped its opening step with a known rival bid, and added a payoff table, a table of the four types, real cases and questions; self-checked, no independent review yet",
+      "path": "math/applied/auction-basics/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "equation-balancing": {
+      "developer": "Claude Code",
+      "edition": "claude-code-equation-balancing-20261223",
+      "kind": "original",
+      "sourceRevision": "6de8c136bd3e2f18164418096227c29d3a693ed4",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；铁生锈的最小公倍数例题取自原版（Claude Sonnet）并改写，五步法、常见方程式表和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the rust example with the lowest common multiple follows the earlier lesson (Claude Sonnet) and was rewritten; the five steps, the table of common equations and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ccac836c4c51383da3fc972d07307bcc6f7e2d5c, variants/claude-code/equation-balancing/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added five steps, the rust example of the earlier lesson by Claude Sonnet, a table of common equations and questions; self-checked, no independent review yet",
+      "path": "chemistry/reactions/equation-balancing/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "atomic-structure": {
+      "developer": "Claude Code",
+      "edition": "claude-code-atomic-structure-20261223",
+      "kind": "original",
+      "sourceRevision": "59dc3b1db5fb648b99a6ffd42cc0bf28c10b9ae3",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三种粒子对照表、前 20 号元素表、同位素、例题和问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the three particles, the table of the first 20 elements, isotopes, the worked examples and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8ad591fc900164db571776b7e1112108512c538b, variants/claude-code/atomic-structure/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a table of the three particles, isotopes, the first 20 elements, worked examples in place of the quiz of the earlier lesson, and questions; self-checked, no independent review yet",
+      "path": "chemistry/matter/atomic-structure/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "kalman": {
+      "developer": "Claude Code",
+      "edition": "claude-code-kalman-20261223",
+      "kind": "original",
+      "sourceRevision": "f4f27045b4fdc58426098faee1db35ef332d7ef5",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、数值算例、四步手算表、与移动平均和指数平滑的对比（取自原版的内容，重新计算）、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the worked example, the four steps by hand, the comparison with averaging (a subject of the earlier lesson, computed again) and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (4d8b26a5aed677171b6b623ccc1aa3c68bfa89cc, variants/claude-code/kalman/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a definition, a worked example, four steps by hand, a comparison with moving averages and exponential smoothing after the earlier lesson, and questions; self-checked, no independent review yet",
+      "path": "signal/control/kalman/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     }
   },
   "exceptions": {

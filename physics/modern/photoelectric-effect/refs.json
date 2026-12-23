@@ -64,15 +64,6 @@
    ]
   },
   {
-   "from": "relativity",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "how-a-solar-cell-works",
    "links": [
     {

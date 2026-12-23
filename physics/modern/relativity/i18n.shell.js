@@ -1,4 +1,4 @@
-/* relativity: one dictionary, zh/en keys identical. All page text goes through t(). */
+/* markov-chains: one dictionary, zh/en keys identical. All page text goes through t(). */
 const STR = /*@i18n-table@*/;
 let currentLang = 'en';
 let memLang = null;

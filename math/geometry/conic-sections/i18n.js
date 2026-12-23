@@ -103,7 +103,7 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step9\">该课第 9 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
@@ -208,7 +208,7 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step9\">its step 9</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };

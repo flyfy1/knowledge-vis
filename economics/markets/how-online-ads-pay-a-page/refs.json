@@ -109,7 +109,7 @@
    "from": "auction-basics",
    "links": [
     {
-     "from": "step5",
+     "from": "step0",
      "to": "ch4"
     }
    ]

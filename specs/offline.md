@@ -263,3 +263,37 @@ OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-
   freeze a file.
 - Offline search needs the search pack (automatic after 3 reads, or any download button); results are the stored
   pages. The concept atlas works offline only for detail shards already opened or saved with a download.
+
+## The pack: "save everything" (2026-12-23)
+
+For reading on a plane: the whole site on the device, on purpose, checked file by file. It sits above the tiers; once a
+pack exists or is wanted, tier 1 and 2 collect nothing more.
+
+- **List**: `/offline-pack.json` (`scripts/build-offline-pack.cjs`, the last step of `build_package`, after the internal
+  files are pruned): path, size and the first 16 hex digits of SHA-256 of every published file a browser can use. New
+  essays and new folders are in it without extra steps. Nothing may change a file of the package after this step. The deploy copies `sw.mjs` and
+  this list in a third pass, when all files they describe are live.
+- **Same bytes**: hashes hold only if nothing on the way changes a file. Cloudflare did on pages with `name@version`
+  (e-mail hiding), so `inject-offline.cjs` puts `<!--email_off-->` around the body of every page with an `@`. Do not
+  switch on other rewriting (minifying, Rocket Loader, automatic beacon) for this host.
+- **Store**: cache `visual-pack-v1`, one entry `/__pack/<hash>` per file, plus `active` (the complete, checked version:
+  release, time of the check, path → hash) and `draft` (a download under way). A file is stored only if its bytes have
+  the listed hash, so a Wi-Fi login page can never take its place. Requests carry `?kgpack=<hash>` and pass the worker by.
+- **Switch**: `active` is written once, when every file of the new version is there. Until then the last complete
+  version answers. With no complete version yet, the draft answers whenever the network does not. Unused hashes are
+  deleted after the switch. A missing file never blocks the others.
+- **Moving target**: a download stays with its list. It takes a newer one only if a file of its own version no longer
+  exists on the server, or at the next start of the app. An update fetches only hashes that are not stored.
+- **Worker**: a saved file answers first, online too, so pages and scripts of two versions never meet. Consequence: with
+  a pack, a new essay appears after the pack has updated (automatic when the app opens online, usually seconds).
+- **Install** asks for one page (none with a pack); the shell follows with the first requests. Browsers can leave a new
+  worker waiting for good when the reader leaves a page during a long install, and then that tab may hang.
+- **When it runs** (`offline-pack.mjs`): by itself in the installed app; elsewhere after the button on `/offline/`. On
+  mobile data or with Save-Data it asks first. Six requests at a time, 25 s each; without a connection it waits and goes
+  on. Pausable. The page must stay open: Android stops background pages, so `/offline/` keeps the screen on.
+- **"Everything is saved"** appears only after a check against the list: every byte is read back after the first download
+  and with "Check again"; at each start and after updates the names (= hashes) are compared.
+- **Not done**: updating while the app is closed; choosing parts of the site; resuming inside a single file.
+
+Tests: `tests/offline.cjs` (rules), `tests/publish-package.py` (hashes, completeness, copy order),
+`tests/offline-pack-browser.cjs` (interruptions, login page, new version half way, restart without network, notes).

@@ -102,7 +102,15 @@
    "links": [
     {
      "from": "step6",
-     "to": "step4"
+     "to": "step2"
+    },
+    {
+     "from": "step7",
+     "to": "step3"
+    },
+    {
+     "from": "step7",
+     "to": "step2"
     }
    ]
   },

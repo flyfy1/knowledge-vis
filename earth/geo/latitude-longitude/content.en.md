@@ -61,7 +61,7 @@ s0lgRef: "equator and prime meridian"
 pBeijing: "Beijing"
 pLondon: "London"
 pSydney: "Sydney"
-pQuito: "Quito (on the equator)"
+pQuito: "Quito (just south of the equator)"
 pPole: "North Pole"
 latS: "Latitude φ"
 lonS: "Longitude λ"
@@ -132,7 +132,7 @@ s0lonE: "its meridian is {v}° east of the prime meridian."
 s0lonW: "its meridian is {v}° west of the prime meridian."
 s0lon0: "it sits on the prime meridian (longitude 0°)."
 s0lon180: "it is on the 180° meridian — 180° whether you count east or west."
-s0pole: "At a pole every meridian meets, so any longitude names the same point; a pole needs only its latitude."
+s0pole: "at a pole every meridian meets, so any longitude names the same point; a pole needs only its latitude."
 s0back: " (The point has turned to the far side of the globe and shows as a dim dot. Drag \"Turn the globe\" to bring it back.)"
 :::
 
@@ -244,7 +244,7 @@ dg7d: "111.2 km"
 These treat the Earth as a perfect sphere. One minute of latitude is about 1.85 km, which is where the nautical mile comes from, and one second is about 31 m. NOAA gives the same figures: about 111 km per degree, and about 56 km for a degree of longitude at 60° (<a class="xlink" href="https://oceanservice.noaa.gov/facts/latitude.html" rel="noopener">latitude</a>, <a class="xlink" href="https://oceanservice.noaa.gov/facts/longitude.html" rel="noopener">longitude</a>). {#dgp .explain}
 
 ::: strings
-s2readout: "{lat}° N: parallel radius = 6371 × cos {lat}° ≈ {r} km, once round ≈ {L} km. Going 1° of longitude east along it ≈ {k} km, {pct}% of the equator value; going 1° of latitude north along a meridian is still ≈ {kl} km."
+s2readout: "{at}: parallel radius = 6371 × cos {lat}° ≈ {r} km, once round ≈ {L} km. Going 1° of longitude east along it ≈ {k} km, {pct}% of the equator value; going 1° of latitude north along a meridian is still ≈ {kl} km."
 s2pole: "90° N is the North Pole: the parallel shrinks to a point with radius 0, so 1° of longitude has length 0 — every meridian meets here. 1° of latitude along a meridian is still ≈ {kl} km."
 :::
 
@@ -272,7 +272,7 @@ lat3: "Latitude of the orange circle"
 :::
 
 ::: strings
-s3readout: "{proj}, orange circle at {lat}° N: east–west stretch ×{ew} (formula 1/cos φ = {few}), north–south ×{ns} (formula {fns}), area ×{area} (formula {farea}). {note}"
+s3readout: "{proj}, orange circle at {at}: east–west stretch ×{ew} (formula 1/cos φ = {few}), north–south ×{ns} (formula {fns}), area ×{area} (formula {farea}). {note}"
 s3notePlate: "Only the width is stretched, so high-latitude circles become flat ellipses."
 s3noteMerc: "Width and height stretch equally, so circles stay round — but their area grows even faster."
 s3note0: "At the equator neither map distorts."
@@ -367,7 +367,7 @@ s5readout: "Universal time {utc}: the noon meridian is at {noon}. {prog}"
 s5prog: "Longitudes that have had noon this round: {deg}°/360° (that is {h} hours of turning)."
 s5progNone: "Press \"Play one day\" to start recording which longitudes have had noon."
 s5row: "{n}. {city} ({lon}): local solar time {time}, {dn}"
-s5hint: "What to watch: press \"Play one day\" — the orange noon line sweeps from right to left and the orange bar on top records which longitudes have already had noon; the cities' clocks all run together, but the gaps between them never change. Beijing is at 116.4° E and London near 0°: 116.4 ÷ 15 ≈ 7.8 hours apart. Everyday \"Beijing time\" is the local solar time of 120° E, fixed by the time zone; Beijing itself sits at 116.4° E, so its local solar time runs about {lag} minutes behind Beijing time."
+s5hint: "What to watch: press \"Play one day\" — the orange noon line sweeps from right to left and the orange bar on top records which longitudes have already had noon; the cities' clocks all run together, but the gaps between them never change. Beijing is at 116.4° E and London near 0°: 116.4 ÷ 15 ≈ 7.8 hours apart. Everyday \"Beijing time\" is the local solar time of 120° E, fixed by the time zone; Beijing itself sits at 116.4° E, so its local solar time runs about {lag} minutes behind Beijing time. By the clock, noon in Beijing is 4:00 in London and 23:00 the day before in New York; in their summer time it is 5:00 and midnight."
 :::
 
 ## Common questions about latitude and longitude {#step7 h2=s7t}

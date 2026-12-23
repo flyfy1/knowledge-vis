@@ -3,9 +3,19 @@
  "page": "auction-basics",
  "refs": [
   {
-   "from": "s5e",
+   "from": "s1e",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "x0p1",
    "to": "how-online-ads-pay-a-page",
    "anchor": "ch4"
+  },
+  {
+   "from": "x7p8",
+   "to": "mechanism-design",
+   "anchor": null
   }
  ],
  "backlinks": [

@@ -1,167 +1,325 @@
-/* auctions: pure model -> state -> render. Numbers shown are computed from the model at runtime. */
-const COL = { cyan: '#67d7f9', orange: '#f6a45b', green: '#74dfaa', red: '#e0644e', violet: '#b79cff', ink: '#eaf4f8', muted: '#a8bac4', grid: '#294052', dim: '#1b2d3c' };
+'use strict';
+// Auctions lesson. Author: Claude Code (claude-opus-5-5), 2026-11-09, as a parallel edition; at this address since 2026-12-23
+// (claude-opus-5-6). Ids keep the numbers of that edition: 1 is #step0, 2 #step1, 3 #step2, 4 #step3, 5 #step5; its step 0 is gone.
+// Every curve, dot and readout comes from window.AUCTION_MODEL (model.js). Canvas text is limited to
+// panel titles (own row, shrunk to fit) and axis ticks; legends and numbers live in the DOM.
+(function () {
+
 const $ = id => document.getElementById(id);
+const M = window.AUCTION_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#55657a', xs: '#9fb4cc' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function setup(c) {
-  const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
-  const w = Math.max(200, Math.round(c.getBoundingClientRect().width || 300));
-  const ratio = (w >= 560 && c.dataset.wide) ? +c.dataset.wide : +c.dataset.ratio;
-  const h = Math.round(w * ratio);
-  c.style.height = h + 'px';
-  const bw = Math.round(w * dpr), bh = Math.round(h * dpr);
-  if (c.width !== bw) c.width = bw;
-  if (c.height !== bh) c.height = bh;
-  const ctx = c.getContext('2d');
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); c._dpr = dpr; c._labels = [];
-  ctx.clearRect(0, 0, w, h);
-  return { ctx, w, h, wide: w >= 560 };
-}
-// Canvas labels (2026-11-09 canvas text survey): within one drawing pass a label that would overlap one already
-// drawn on the same canvas moves a line down or up, and every label is kept inside the canvas. o.mw caps the width
-// (fillText maxWidth); o.free draws exactly at (x, y). Rotated or scaled text is drawn as given.
-let labelTurn = 0, labelTick = false;
-function text(ctx, s, x, y, o) {
-  o = o || {}; ctx.fillStyle = o.color || COL.muted; ctx.font = (o.bold ? '600 ' : '') + (o.size || 13) + 'px system-ui,sans-serif'; ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'alphabetic';
-  const c = ctx.canvas, T = ctx.getTransform(), d = c._dpr || 1;
-  if (!o.free && String(s).trim() && T.b === 0 && T.c === 0 && Math.abs(T.a - d) < 1e-6 && Math.abs(T.d - d) < 1e-6) {
-    if (!labelTick) { labelTick = true; queueMicrotask(() => { labelTurn++; labelTick = false; }); }
-    if (c._labelTurn !== labelTurn) { c._labelTurn = labelTurn; c._labels = []; }
-    const m = ctx.measureText(s), sq = o.mw && m.width > o.mw ? o.mw / m.width : 1, W = c.width / d, H = c.height / d, ox = T.e / d, oy = T.f / d;
-    const b = { l: x - m.actualBoundingBoxLeft * sq + ox, r: x + m.actualBoundingBoxRight * sq + ox, t: y - m.actualBoundingBoxAscent + oy, b: y + m.actualBoundingBoxDescent + oy };
-    const dx = b.l < 2 ? 2 - b.l : b.r > W - 2 ? Math.max(2 - b.l, W - 2 - b.r) : 0, dy = b.t < 2 ? 2 - b.t : b.b > H - 2 ? Math.max(2 - b.t, H - 2 - b.b) : 0;
-    x += dx; y += dy; b.l += dx; b.r += dx; b.t += dy; b.b += dy;
-    const lh = b.b - b.t + 3, hit = (q, e) => q.s !== s || Math.abs(q.l - b.l) > 1 || Math.abs(q.t - b.t) > 1 ? Math.min(q.r, b.r) - Math.max(q.l, b.l) > 2 && Math.min(q.b, b.b + e) - Math.max(q.t, b.t + e) > 2 : false;
-    const e = [0, lh, -lh, 2 * lh, -2 * lh, 3 * lh, -3 * lh].find(e => b.t + e >= 2 && b.b + e <= H - 2 && !c._labels.some(q => hit(q, e))) || 0;
-    y += e; c._labels.push({ s, l: b.l, r: b.r, t: b.t + e, b: b.b + e });
+const num = id => Number($(id).value);
+// Trim trailing zeros after the decimal point only; show −0 as 0.
+const fmtRaw = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return d > 0 ? s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') : s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
+const pct = v => (v * 100).toFixed(1) + '%';
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
   }
-  if (o.mw) ctx.fillText(s, x, y, o.mw); else ctx.fillText(s, x, y);
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function line(ctx, x1, y1, x2, y2, col, lw, dash) { ctx.strokeStyle = col; ctx.lineWidth = lw || 1; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
-function dot(ctx, x, y, r, col) { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
-function slider(id, fn) { const e = $(id); e.addEventListener('input', () => { fn(+e.value); const o = $(id + 'v'); if (o) o.textContent = e.value; }); }
-const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-function arrow(ctx, x1, y1, x2, y2, col, lw) { line(ctx, x1, y1, x2, y2, col, lw || 2); const a = Math.atan2(y2 - y1, x2 - x1), s = 6 + (lw || 2) * 1.6; ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - s * Math.cos(a - 0.4), y2 - s * Math.sin(a - 0.4)); ctx.lineTo(x2 - s * Math.cos(a + 0.4), y2 - s * Math.sin(a + 0.4)); ctx.closePath(); ctx.fill(); }
-function curve(ctx, pts, col, lw) { if (!pts.length) return; ctx.strokeStyle = col; ctx.lineWidth = lw || 2; ctx.beginPath(); pts.forEach((p, i) => { i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.stroke(); }
-function axes(ctx, L, col) { line(ctx, L.x, L.y, L.x, L.y + L.h, col || COL.grid, 1); line(ctx, L.x, L.y + L.h, L.x + L.w, L.y + L.h, col || COL.grid, 1); }
-/* deterministic RNG so every run of a demo is repeatable */
-function rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let x = s; x = Math.imul(x ^ (x >>> 15), x | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
-const TICKERS = [];
-/* ticker(fn): fn(dtSeconds) returns false to stop. Stops when the tab is hidden. */
-function ticker(fn) { let id = 0, last = 0, on = false; const o = { get running() { return on; }, start() { if (on) return; on = true; last = 0; const loop = ts => { if (!on) return; const dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016; last = ts; if (fn(dt) === false) { on = false; return; } id = requestAnimationFrame(loop); }; id = requestAnimationFrame(loop); }, stop() { on = false; cancelAnimationFrame(id); } }; TICKERS.push(o); return o; }
-function onHide() { TICKERS.forEach(x => x.stop()); }
-function pointerXY(c, ev) { const r = c.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; }
+function title(ctx, text, X, Y, maxW) {
+  let size = 12;
+  ctx.save(); ctx.fillStyle = C.text; ctx.textAlign = 'left';
+  do { ctx.font = `600 ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 7.5);
+  ctx.fillText(text, X, Y); ctx.restore();
+}
+function niceStep(span, px, minPx, steps) { for (const s of steps) if (s / span * px >= minPx) return s; return steps[steps.length - 1]; }
+// Plot panel: title row above, y ticks left, x ticks below.
+function panel(ctx, W, o) {
+  const P = { l: o.left || 40, r: W - (o.right || 12), t: o.top, b: o.bottom };
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+  const yf = o.yFmt || (v => fmt(v, 2));
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  ctx.strokeStyle = C.grid; ctx.strokeRect(P.l, P.t, P.r - P.l, P.b - P.t);
+  for (const v of o.yTicks) {
+    ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillText(yf(v), P.l - 6, y(v) + 4);
+  }
+  if (o.xTicks !== false) {
+    const step = o.xStep || niceStep(o.xMax - o.xMin, P.r - P.l, o.minPx || 30, o.xSteps || [1, 2, 5, 10, 20, 25, 50, 100, 200, 500, 1000]);
+    const first = Math.ceil((o.xMin - 1e-9) / step) * step;
+    ctx.textAlign = 'center';
+    for (let v = first; v <= o.xMax + 1e-9; v += step) {
+      ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.b); ctx.lineTo(x(v), P.b + 4); ctx.stroke();
+      const lab = fmt(v, 2), hw = ctx.measureText(lab).width / 2; // keep edge labels inside the canvas
+      ctx.fillText(lab, Math.max(hw + 2, Math.min(W - hw - 2, x(v))), P.b + 15);
+    }
+  }
+  ctx.restore();
+  if (o.title) title(ctx, o.title, 8, P.t - 9, W - 16);
+  return { x, y, P };
+}
+function clipTo(ctx, m) { ctx.beginPath(); ctx.rect(m.P.l, m.P.t, m.P.r - m.P.l, m.P.b - m.P.t); ctx.clip(); }
+function vline(ctx, m, X, color, dash = [5, 4], lw = 1.5) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.setLineDash(dash);
+  ctx.beginPath(); ctx.moveTo(m.x(X), m.P.t); ctx.lineTo(m.x(X), m.P.b); ctx.stroke(); ctx.restore();
+}
+function hline(ctx, m, Y, color, dash = [5, 4], lw = 1.5) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.setLineDash(dash);
+  ctx.beginPath(); ctx.moveTo(m.P.l, m.y(Y)); ctx.lineTo(m.P.r, m.y(Y)); ctx.stroke(); ctx.restore();
+}
+function dot(ctx, X, Y, r, fill, stroke = C.bg) { ctx.save(); ctx.fillStyle = fill; ctx.strokeStyle = stroke; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore(); }
+function ring(ctx, X, Y, r, color) { ctx.save(); ctx.fillStyle = C.bg; ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore(); }
+function curve(ctx, m, f, x0, x1, color, lw = 2.2, dash = null, n = 240) {
+  ctx.save(); clipTo(ctx, m); ctx.strokeStyle = color; ctx.lineWidth = lw; if (dash) ctx.setLineDash(dash); ctx.beginPath();
+  for (let i = 0; i <= n; i++) { const v = x0 + (x1 - x0) * i / n, X = m.x(v), Y = m.y(f(v)); if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
+  ctx.stroke(); ctx.restore();
+}
 
-/* Model: one item, private values uniform on [0,100], risk-neutral bidders. All functions are pure. */
-const clampN = (v, a, b) => Math.max(a, Math.min(b, v));
-const winProbFirst = b => clampN(b / 50, 0, 1);                        // rival bids half her value, so her bid is uniform on [0,50]
-const expectedFirst = (v, b) => (v - b) * winProbFirst(b);
-const bestBidFirst = v => v / 2;                                      // maximises (v-b)*b/50 when v/2 <= 50
-const payoffSecond = (v, b, r) => (b > r ? v - r : 0);                // win if strictly higher, pay the rival bid
-function maxGainOverTruth(v, b) { let g = -Infinity; for (let r = 0; r <= 100; r += 0.5) g = Math.max(g, payoffSecond(v, b, r) - payoffSecond(v, v, r)); return g; }
-function draw(seed, n) { const R = rng(seed), a = []; for (let i = 0; i < n; i++) a.push(Math.round(R() * 1000) / 10); return a; }
-const sortDesc = a => a.slice().sort((x, y) => y - x);
-const priceFirst = vals => sortDesc(vals)[0] * (vals.length - 1) / vals.length;   // symmetric equilibrium bid of the top value
-const priceSecond = vals => sortDesc(vals)[1];
-const priceEnglish = vals => sortDesc(vals)[1];                       // clock stops when the runner-up drops out
-const priceDutch = vals => priceFirst(vals);                          // first to shout pays own bid, same equilibrium bid as sealed first-price
-const theoryRevenue = n => 100 * (n - 1) / (n + 1);
-/* Winner's curse: common value V ~ U[0,100], signal = V + e, e ~ U[-sigma, sigma]; winner = highest bid; bid = signal - shade. */
-function curseMean(n, sigma, shade, seed) { const R = rng(seed); let tot = 0; const M = 4000; for (let k = 0; k < M; k++) { const V = R() * 100; let top = -Infinity; for (let i = 0; i < n; i++) { const e = (R() * 2 - 1) * sigma; top = Math.max(top, V + e - shade); } tot += V - top; } return tot / M; }
-const curseTheory = (n, sigma, shade) => shade - sigma * (n - 1) / (n + 1);
-const f1 = v => (Math.round(v * 10) / 10).toFixed(1), f2 = v => (Math.round(v * 100) / 100).toFixed(2);
-const S = { v0: 80, b0: 70, v1: 60, b1: 80, r1: 70, n2: 4, runs: [], sum1: 0, sum2: 0, hist: [], seed2: 11, price3: 0, seed3: 3, seed4: 5, n4: 5, acc4: [0, 0, 0, 0], cnt4: 0, n5: 6, sig5: 20, shade5: 0 };
-function addRun() { const vals = draw(S.seed2++, S.n2); S.sum1 += priceFirst(vals); S.sum2 += priceSecond(vals); S.cnt2 = (S.cnt2 || 0) + 1; if (S.cnt2 % 5 === 0 || S.cnt2 < 20) S.hist.push([S.cnt2, S.sum1 / S.cnt2, S.sum2 / S.cnt2]); }
-const tick2 = ticker(() => { for (let i = 0; i < 5; i++) addRun(); render2(); if (S.cnt2 >= 1000) { return false; } });
-function resetRuns() { tick2.stop(); S.sum1 = 0; S.sum2 = 0; S.cnt2 = 0; S.hist = []; S.seed2 = 11; }
-const tick3 = ticker(dt => { const vals = draw(S.seed3, 5), v2 = priceEnglish(vals); S.price3 = Math.min(v2, S.price3 + 12 * dt); render3(); if (S.price3 >= v2) return false; });
+/* ---------- animation runner (reduced motion → final frame; hidden page → finish) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - start) / ms);
+    frame(p);
+    if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done };
+    else { delete anims[name]; if (done) done(); }
+  };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
 
-function render0() {
-  const { ctx, w, h } = setup($('cv0')), v = S.v0, b = S.b0, L = { x: 38, y: 14, w: w - 54, h: h - 46 };
-  const ymax = Math.max(10, v * v / 200 * 1.2), X = x => L.x + x / 100 * L.w, Y = y => L.y + L.h - y / ymax * L.h;
-  axes(ctx, L); const pts = []; for (let x = 0; x <= 100; x += 2) pts.push([X(x), Y(Math.max(0, expectedFirst(v, x)))]); curve(ctx, pts, COL.orange, 2.5);
-  const pw = []; for (let x = 0; x <= 100; x += 2) pw.push([X(x), L.y + L.h - winProbFirst(x) * L.h * 0.35]); curve(ctx, pw, '#35566b', 1.5);
-  text(ctx, t('axBid'), L.x + L.w, L.y + L.h + 16, { align: 'right', size: 11 }); text(ctx, t('axExp'), L.x + 4, L.y + 10, { size: 11, color: COL.orange }); text(ctx, t('axWin'), L.x + L.w - 4, L.y + L.h - 0.35 * L.h - 6, { align: 'right', size: 10, color: '#6f93a8' });
-  line(ctx, X(v), L.y, X(v), L.y + L.h, COL.muted, 1, [3, 3]); text(ctx, t('lblValue'), X(v), L.y + L.h + 28, { align: 'center', size: 10 });
-  const bb = bestBidFirst(v); dot(ctx, X(bb), Y(expectedFirst(v, bb)), 6, COL.green); text(ctx, t('lblBest'), X(bb), Y(expectedFirst(v, bb)) - 10, { align: 'center', size: 11, color: COL.green });
-  line(ctx, X(b), L.y, X(b), L.y + L.h, COL.cyan, 2); dot(ctx, X(b), Y(Math.max(0, expectedFirst(v, b))), 6, COL.cyan);
-  $('ro0').textContent = t('s0ro', { v: v, b: b, p: Math.round(winProbFirst(b) * 100), g: f1(v - b), e: f2(expectedFirst(v, b)), bb: f1(bb), eb: f2(expectedFirst(v, bb)) });
-}
-function render1() {
-  const { ctx, w, h } = setup($('cv1')), v = S.v1, b = S.b1, r = S.r1, L = { x: 38, y: 14, w: w - 54, h: h - 46 };
-  const X = x => L.x + x / 100 * L.w, Y = y => L.y + (100 - y) / 160 * L.h;
-  axes(ctx, L); line(ctx, L.x, Y(0), L.x + L.w, Y(0), COL.muted, 1);
-  // shaded region where deviating differs from truth
-  const lo = Math.min(v, b), hi = Math.max(v, b); ctx.fillStyle = 'rgba(224,100,78,.18)'; if (hi > lo) ctx.fillRect(X(lo), L.y, X(hi) - X(lo), L.h);
-  const pt = [], py = []; for (let x = 0; x <= 100; x += 1) { pt.push([X(x), Y(payoffSecond(v, v, x))]); py.push([X(x), Y(payoffSecond(v, b, x))]); }
-  curve(ctx, pt, COL.green, 3); curve(ctx, py, COL.orange, 2, ); 
-  text(ctx, t('axRival'), L.x + L.w, L.y + L.h + 16, { align: 'right', size: 11 }); text(ctx, t('axPay'), L.x + 4, L.y + 10, { size: 11 });
-  text(ctx, t('lblTruth'), X(Math.min(98, v)), Y(Math.max(0, v - Math.min(v, 98))) - 4, { align: 'center', size: 10, color: COL.green });
-  line(ctx, X(r), L.y, X(r), L.y + L.h, COL.cyan, 1.5, [4, 3]); dot(ctx, X(r), Y(payoffSecond(v, b, r)), 6, COL.cyan);
-  const g = maxGainOverTruth(v, b), me = payoffSecond(v, b, r), tr = payoffSecond(v, v, r);
-  $('ro1').textContent = t('s1ro', { v: v, b: b, r: r, me: f1(me), tr: f1(tr), g: f1(g), verdict: g <= 0 ? t('vNever') : t('vBetter') });
-}
-function render2() {
-  const { ctx, w, h } = setup($('cv2')), n = S.n2, th = theoryRevenue(n), L = { x: 38, y: 14, w: w - 54, h: h - 46 }, N = Math.max(60, S.cnt2 || 0), X = x => L.x + x / N * L.w, Y = y => L.y + L.h - y / 100 * L.h;
-  axes(ctx, L); line(ctx, L.x, Y(th), L.x + L.w, Y(th), COL.muted, 1.5, [5, 4]); text(ctx, t('lblTheory', { th: f1(th) }), L.x + L.w - 2, Y(th) - 5, { align: 'right', size: 11 });
-  curve(ctx, S.hist.map(p => [X(p[0]), Y(p[1])]), COL.orange, 2.2); curve(ctx, S.hist.map(p => [X(p[0]), Y(p[2])]), COL.cyan, 2.2);
-  text(ctx, t('axCount'), L.x + L.w, L.y + L.h + 16, { align: 'right', size: 11 }); text(ctx, t('axRev'), L.x + 4, L.y + 10, { size: 11 });
-  text(ctx, t('rule1'), L.x + 6, L.y + L.h - 22, { size: 11, color: COL.orange, bold: true }); text(ctx, t('rule2'), L.x + 6, L.y + L.h - 8, { size: 11, color: COL.cyan, bold: true });
-  const c = S.cnt2 || 0; $('run2').textContent = tick2.running ? t('pause') : t('run');
-  $('ro2').textContent = c ? t('s2ro', { n: n, c: c, a1: f1(S.sum1 / c), a2: f1(S.sum2 / c), th: f1(th) }) : t('s2ro0', { n: n, th: f1(th) });
-}
-function render3() {
-  const { ctx, w, h } = setup($('cv3')), vals = draw(S.seed3, 5), v2 = priceEnglish(vals), p = S.price3, L = { x: 34, y: 12, w: w - 84, h: h - 40 }, bw = L.h / 5, X = x => L.x + x / 100 * L.w;
-  const order = vals.map((v, i) => [v, i]).sort((a, b) => b[0] - a[0]);
-  vals.forEach((v, i) => { const y = L.y + i * bw, active = v > p, top = v === order[0][0]; ctx.fillStyle = active ? (p >= v2 && top ? COL.green : COL.cyan) : '#1e2f3d'; ctx.fillRect(L.x, y + 4, X(v) - L.x, bw - 8); text(ctx, t('bidder', { i: i + 1 }), L.x - 4, y + bw / 2 + 4, { align: 'right', size: 11 }); text(ctx, f1(v), X(v) + 4, y + bw / 2 + 4, { size: 11, color: active ? COL.ink : COL.muted }); });
-  line(ctx, X(p), L.y, X(p), L.y + L.h, COL.orange, 2.5); text(ctx, t('lblPrice', { p: f1(p) }), X(p), L.y + L.h + 14, { align: 'center', size: 11, color: COL.orange, bold: true });
-  const left = vals.filter(v => v > p).length, done = p >= v2;
-  $('auto3').textContent = tick3.running ? t('pause') : t('auto');
-  $('ro3').textContent = done ? t('s3roDone', { w: order[0][1] + 1, pay: f1(v2), v1: f1(order[0][0]) }) : t('s3ro', { p: f1(p), k: left });
-}
-function render4() {
-  const { ctx, w, h } = setup($('cv4')), n = S.n4, vals = draw(S.cnt4 ? S.seed4 - 1 : S.seed4, n), pr = [priceFirst(vals), priceSecond(vals), priceEnglish(vals), priceDutch(vals)], names = ['fmt1', 'fmt2', 'fmt3', 'fmt4'], cols = [COL.orange, COL.cyan, COL.green, COL.violet];
-  const L = { x: 12, y: 12, w: w - 24, h: h - 56 }, bw = L.w / 4; axes(ctx, L);
-  pr.forEach((p, i) => { const hh = p / 100 * L.h; ctx.fillStyle = cols[i]; ctx.fillRect(L.x + i * bw + 8, L.y + L.h - hh, bw - 16, hh); text(ctx, f1(p), L.x + i * bw + bw / 2, L.y + L.h - hh - 5, { align: 'center', size: 12, color: COL.ink, bold: true }); text(ctx, t(names[i]), L.x + i * bw + bw / 2, L.y + L.h + 16, { align: 'center', size: 11 }); });
-  const c = S.cnt4, th = theoryRevenue(n); $('ro4').textContent = t('s4ro', { vals: sortDesc(vals).map(f1).join(', '), n: n }) + ' ' + (c ? t('s4avg', { c: c, a: S.acc4.map(x => f1(x / c)).join(' / '), th: f1(th) }) : t('s4none', { th: f1(th) }));
-}
-function render5() {
-  const { ctx, w, h } = setup($('cv5')), sg = S.sig5, sh = S.shade5, L = { x: 40, y: 16, w: w - 56, h: h - 48 }, ns = [2, 3, 4, 5, 6, 7, 8, 9, 10], bw = L.w / ns.length;
-  const ymax = 30, Y = y => L.y + L.h / 2 - y / ymax * (L.h / 2);
-  axes(ctx, { x: L.x, y: L.y, w: L.w, h: L.h }); line(ctx, L.x, Y(0), L.x + L.w, Y(0), COL.muted, 1.5);
-  ns.forEach((n, i) => { const m = curseMean(n, sg, sh, 99), y = Y(m), y0 = Y(0); ctx.fillStyle = m >= 0 ? COL.green : COL.red; ctx.globalAlpha = n === S.n5 ? 1 : 0.55; ctx.fillRect(L.x + i * bw + 6, Math.min(y, y0), bw - 12, Math.abs(y - y0)); ctx.globalAlpha = 1; text(ctx, String(n), L.x + i * bw + bw / 2, L.y + L.h + 14, { align: 'center', size: 11 }); });
-  text(ctx, t('axN'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axProfit'), L.x + 4, L.y + 10, { size: 11 });
-  const m = curseMean(S.n5, sg, sh, 99); $('ro5').textContent = t('s5ro', { n: S.n5, s: sg, sh: sh, m: f2(m), th: f2(curseTheory(S.n5, sg, sh)), verdict: m < 0 ? t('vLose') : t('vWin') });
-}
-function wire() {
-  slider('v0', v => { S.v0 = v; render0(); }); slider('b0', v => { S.b0 = v; render0(); });
-  slider('v1', v => { S.v1 = v; render1(); }); slider('b1', v => { S.b1 = v; render1(); }); slider('r1', v => { S.r1 = v; render1(); });
-  slider('n2', v => { S.n2 = v; resetRuns(); render2(); });
-  $('run2').addEventListener('click', () => { if (tick2.running) tick2.stop(); else if (reduceMotion()) { for (let i = 0; i < 200; i++) addRun(); } else tick2.start(); render2(); });
-  $('reset2').addEventListener('click', () => { resetRuns(); render2(); });
-  $('up3').addEventListener('click', () => { const v2 = priceEnglish(draw(S.seed3, 5)); S.price3 = Math.min(v2, Math.floor(S.price3 / 5) * 5 + 5); render3(); });
-  $('auto3').addEventListener('click', () => { if (tick3.running) tick3.stop(); else if (reduceMotion()) { S.price3 = priceEnglish(draw(S.seed3, 5)); } else tick3.start(); render3(); });
-  $('new3').addEventListener('click', () => { tick3.stop(); S.seed3++; S.price3 = 0; render3(); });
-  $('reset3').addEventListener('click', () => { tick3.stop(); S.price3 = 0; render3(); });
-  $('new4').addEventListener('click', () => { addDraw4(1); render4(); }); $('more4').addEventListener('click', () => { addDraw4(50); render4(); });
-  $('reset4').addEventListener('click', () => { S.seed4 = 5; S.acc4 = [0, 0, 0, 0]; S.cnt4 = 0; render4(); });
-  slider('n5', v => { S.n5 = v; render5(); }); slider('sg5', v => { S.sig5 = v; render5(); }); slider('sh5', v => { S.shade5 = v; render5(); });
-}
-function addDraw4(k) { for (let i = 0; i < k; i++) { const vals = draw(S.seed4++, S.n4); [priceFirst(vals), priceSecond(vals), priceEnglish(vals), priceDutch(vals)].forEach((p, j) => { S.acc4[j] += p; }); S.cnt4++; } }
+/* ---------- step 0: first price, rival bid known ---------- */
 
-/* boot */
-const RENDERS = [render0, render1, render2, render3, render4, render5];
-function renderAll() { RENDERS.forEach(f => f()); }
-function boot() {
+/* ---------- step 1: first price, rival bid unknown ---------- */
+const s1 = { tried: new Map() };
+function draw1() {
+  const v = num('v1'), b = num('b1');
+  $('v1v').textContent = v; $('b1v').textContent = b;
+  const sim = M.fpSimulated(v, b); s1.tried.set(b, sim.mean);
+  const { ctx, W, H } = fitCanvas($('c1'));
+  const A = panel(ctx, W, { top: 26, bottom: 120, xMin: 0, xMax: 100, yMin: 0, yMax: 1, yTicks: [], title: t('c1a') });
+  ctx.save();
+  M.RIVALS.forEach((r, i) => { const jy = ((i * 0.6180339887) % 1); ctx.fillStyle = r < b ? 'rgba(255,180,84,0.75)' : 'rgba(85,101,122,0.75)'; ctx.fillRect(A.x(r) - 1, A.y(0.06 + 0.88 * jy) - 1, 2, 2); });
+  ctx.restore();
+  vline(ctx, A, b, C.text, [], 1.6);
+  const yMax = 26, yMin = -12;
+  const B = panel(ctx, W, { top: 164, bottom: H - 26, xMin: 0, xMax: 100, yMin, yMax, yTicks: [-10, 0, 10, 20], title: t('c1b', { v }) });
+  vline(ctx, B, M.fpBest(v), C.green);
+  curve(ctx, B, x => M.fpExpected(v, x), 0, 100, C.cyan);
+  ring(ctx, B.x(b), B.y(Math.max(yMin, M.fpExpected(v, b))), 7, C.cyan);
+  for (const [bb, mean] of s1.tried) if (mean >= yMin && mean <= yMax) dot(ctx, B.x(bb), B.y(mean), 3.6, C.text);
+  const E = M.fpExpected(v, b);
+  $('out1').textContent = t('s1readout', { b, w: pct(sim.winRate), wt: pct(M.winProb(b)), g: fmt(v - b), e: fmt(sim.mean, 2), et: fmt(E, 2), best: fmt(M.fpBest(v)), bv: fmt(M.fpBestValue(v), 2) });
+}
+
+/* ---------- step 2: second price ---------- */
+function draw2() {
+  const v = num('v2'), b = num('b2'), r = num('r2');
+  $('v2v').textContent = v; $('b2v').textContent = b; $('r2v').textContent = r;
+  const { ctx, W, H } = fitCanvas($('c2'));
+  const m = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 100, yMin: -100, yMax: 100, yTicks: [-100, -50, 0, 50, 100], title: t('c2') });
+  const lo = Math.min(b, v), hi = Math.max(b, v);
+  if (hi > lo) { // rival bids where your bid and the truthful bid lead to different outcomes
+    ctx.save(); ctx.fillStyle = 'rgba(255,122,147,0.38)'; ctx.beginPath();
+    ctx.moveTo(m.x(lo), m.y(0)); ctx.lineTo(m.x(lo), m.y(v - lo)); ctx.lineTo(m.x(hi), m.y(v - hi)); ctx.lineTo(m.x(hi), m.y(0)); ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  // truthful: v − r for r < v, else 0
+  ctx.save(); clipTo(ctx, m); ctx.strokeStyle = C.text; ctx.lineWidth = 1.8; ctx.setLineDash([6, 5]);
+  ctx.beginPath(); ctx.moveTo(m.x(0), m.y(v)); ctx.lineTo(m.x(v), m.y(0)); ctx.lineTo(m.x(100), m.y(0)); ctx.stroke(); ctx.restore();
+  ctx.save(); clipTo(ctx, m); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2.6;
+  ctx.beginPath(); ctx.moveTo(m.x(0), m.y(v)); ctx.lineTo(m.x(b), m.y(v - b)); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(m.x(b), m.y(0)); ctx.lineTo(m.x(100), m.y(0)); ctx.stroke(); ctx.restore();
+  const you = M.spPayoff(v, b, r), truth = M.spPayoff(v, v, r);
+  ring(ctx, m.x(r), m.y(truth), 6, C.text); dot(ctx, m.x(r), m.y(you), 4.5, C.text);
+  const cmp = M.spCompare(v, b);
+  const here = b > r ? t('s2win', { r, u: fmt(you) }) : t('s2lose', { r });
+  const tr = v > r ? t('s2truthWin', { u: fmt(truth) }) : t('s2truthLose');
+  const over = b === v ? t('s2same') : t(b < v ? 's2under' : 's2over', { lo, hi, gap: fmt(Math.abs(b - v)), el: fmt(M.spExpectedLoss(v, b), 2) });
+  $('out2').textContent = here + ' ' + tr + ' ' + t('s2all', { g: fmt(Math.max(0, cmp.maxGain)) }) + ' ' + over;
+}
+
+/* ---------- step 3: revenue of the two sealed-bid rules ---------- */
+const CAP3 = 400;
+const s3 = { n: 3, rounds: M.revenueRun(3, CAP3), count: 1 };
+function draw3() {
+  const n = s3.n, k = s3.count, R = s3.rounds.slice(0, k);
+  $('n3v').textContent = n;
+  const { ctx, W, H } = fitCanvas($('c3'));
+  const cur = k ? R[k - 1] : null;
+  const A = panel(ctx, W, { top: 26, bottom: 170, xMin: 0.4, xMax: n + 0.6, yMin: 0, yMax: 100, yTicks: [0, 50, 100], xStep: 1, title: cur ? t('c3a', { k }) : t('c3a0') });
+  if (cur) {
+    const bw = Math.min(46, (A.x(1) - A.x(0)) * 0.55);
+    cur.values.forEach((val, i) => {
+      ctx.fillStyle = i === cur.winner ? C.xs : C.raw; ctx.fillRect(A.x(i + 1) - bw / 2, A.y(val), bw, A.y(0) - A.y(val));
+      const bid = val * M.eqBidFactor(n); ctx.fillStyle = C.orange; ctx.fillRect(A.x(i + 1) - bw / 2 - 3, A.y(bid) - 1.5, bw + 6, 3);
+    });
+    hline(ctx, A, cur.first, C.orange, [6, 4], 1.4); hline(ctx, A, cur.second, C.cyan, [6, 4], 1.4);
+  }
+  const xMax = Math.max(20, k);
+  const B = panel(ctx, W, { top: 214, bottom: H - 26, xMin: 0, xMax, yMin: 0, yMax: 100, yTicks: [0, 25, 50, 75, 100], title: t('c3b') });
+  hline(ctx, B, M.theoryRevenue(n), C.text, [6, 5], 1.4);
+  ctx.save();
+  R.forEach((q, i) => { ctx.fillStyle = 'rgba(255,180,84,0.45)'; ctx.fillRect(B.x(i + 1) - 1.5, B.y(q.first) - 1.5, 3, 3); ctx.fillStyle = 'rgba(103,215,249,0.45)'; ctx.fillRect(B.x(i + 1) - 1.5, B.y(q.second) - 1.5, 3, 3); });
+  for (const [key, col] of [['first', C.orange], ['second', C.cyan]]) {
+    ctx.strokeStyle = col; ctx.lineWidth = 2.4; ctx.beginPath(); let s = 0;
+    R.forEach((q, i) => { s += q[key]; const X = B.x(i + 1), Y = B.y(s / (i + 1)); if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); });
+    ctx.stroke();
+  }
+  ctx.restore();
+  $('one3').disabled = $('run3').disabled = k >= CAP3;
+  const th = fmt(M.theoryRevenue(n), 2);
+  if (!k) { $('out3').textContent = t('s3empty', { n, th, f: fmt(M.eqBidFactor(n), 3) }); return; }
+  const F = M.meanSd(R.map(q => q.first)), S = M.meanSd(R.map(q => q.second));
+  const last = t('s3last', { w: cur.winner + 1, hv: fmt(cur.high), p1: fmt(cur.first, 2), p2: fmt(cur.second) });
+  $('out3').textContent = last + ' ' + t('s3readout', { k, cap: CAP3, a1: fmt(F.m, 2), a2: fmt(S.m, 2), th, d1: fmt(F.sd, 1), d2: fmt(S.sd, 1), t1: fmt(M.sdFirst(n), 1), t2: fmt(M.sdSecond(n), 1) });
+}
+
+/* ---------- step 4: rising and falling clocks ---------- */
+const s4 = { set: 0, mode: 'eng' };
+function draw4() {
+  const vals = M.clockValues(s4.set), p = num('p4'), n = vals.length;
+  $('p4v').textContent = fmt(p);
+  $('eng4').setAttribute('aria-pressed', s4.mode === 'eng'); $('dut4').setAttribute('aria-pressed', s4.mode === 'dut');
+  const { ctx, W, H } = fitCanvas($('c4'));
+  const m = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0.4, xMax: n + 0.6, yMin: 0, yMax: 100, yTicks: [0, 25, 50, 75, 100], xStep: 1, title: t(s4.mode === 'eng' ? 'c4eng' : 'c4dut') });
+  const bw = Math.min(56, (m.x(1) - m.x(0)) * 0.55);
+  if (s4.mode === 'eng') {
+    const st = M.english(vals, p);
+    vals.forEach((v, i) => {
+      const inGame = st.active.includes(i);
+      ctx.fillStyle = st.ended && i === st.winner ? C.orange : inGame ? C.cyan : C.raw;
+      ctx.globalAlpha = inGame ? 0.9 : 0.55; ctx.fillRect(m.x(i + 1) - bw / 2, m.y(v), bw, m.y(0) - m.y(v)); ctx.globalAlpha = 1;
+    });
+    hline(ctx, m, Math.min(p, st.price), C.text, [], 2.2);
+    $('lg4').innerHTML = legend([['sw-cyan', 'lgIn'], ['sw-grey', 'lgOut'], ['sw-orange', 'lgWinner'], ['sw-white', 'lgClock']]);
+    const left = st.active.length; if (st.ended) $('p4v').textContent = fmt(st.price);
+    $('out4').textContent = st.ended
+      ? t('s4engEnd', { w: st.winner + 1, p: fmt(st.price), hv: fmt(vals[st.winner]) })
+      : t('s4engRun', { p: fmt(p), k: left, n, out: n - left });
+  } else {
+    const st = M.dutch(vals, p);
+    vals.forEach((v, i) => {
+      ctx.fillStyle = st.ended && i === st.winner ? C.orange : C.cyan; ctx.globalAlpha = 0.85;
+      ctx.fillRect(m.x(i + 1) - bw / 2, m.y(v), bw, m.y(0) - m.y(v)); ctx.globalAlpha = 1;
+      ctx.fillStyle = C.pink; ctx.fillRect(m.x(i + 1) - bw / 2 - 4, m.y(st.plans[i]) - 1.5, bw + 8, 3);
+    });
+    hline(ctx, m, Math.max(p, st.price), C.text, [], 2.2);
+    $('lg4').innerHTML = legend([['sw-cyan', 'lgVal'], ['sw-pink', 'lgPlan'], ['sw-orange', 'lgWinner'], ['sw-white', 'lgClock']]);
+    if (st.ended) $('p4v').textContent = fmt(st.price, 2);
+    $('out4').textContent = st.ended
+      ? t('s4dutEnd', { w: st.winner + 1, p: fmt(st.price, 2), hv: fmt(vals[st.winner]) })
+      : t('s4dutRun', { p: fmt(p), top: fmt(st.price, 2) });
+  }
+}
+const legend = items => items.map(([cls, key]) => `<span class="lg"><span class="sw ${cls}"></span><span>${t(key)}</span></span>`).join('');
+function resetClock() { stopAnim('s4'); $('p4').value = s4.mode === 'eng' ? 0 : 100; draw4(); }
+
+/* ---------- step 5: common value, winner's curse ---------- */
+const CAP5 = 5000;
+const s5 = { list: [], r: M.rng(77) };
+function reset5() { stopAnim('s5'); s5.list = []; s5.r = M.rng(77); }
+function add5(count) { const n = num('n5'), g = num('g5'), sh = num('h5'); for (let i = 0; i < count && s5.list.length < CAP5; i++) s5.list.push(M.commonAuction(s5.r, n, g, sh)); }
+function draw5() {
+  const n = num('n5'), g = num('g5'), sh = num('h5'), L = s5.list, k = L.length, V = M.TRUE_VALUE;
+  $('n5v').textContent = n; $('g5v').textContent = '±' + g; $('h5v').textContent = sh;
+  const { ctx, W, H } = fitCanvas($('c5'));
+  const A = panel(ctx, W, { top: 26, bottom: 120, xMin: 15, xMax: 85, yMin: 0, yMax: 1, yTicks: [], xStep: 10, title: k ? t('c5a', { k }) : t('c5a0') });
+  vline(ctx, A, V, C.text, [6, 5], 1.5);
+  ctx.save(); ctx.fillStyle = 'rgba(159,180,204,0.12)'; ctx.fillRect(A.x(V - g), A.P.t + 6, A.x(V + g) - A.x(V - g), A.P.b - A.P.t - 12); ctx.restore();
+  if (k) {
+    const last = L[k - 1];
+    last.est.forEach((e, i) => { if (i !== last.winner) dot(ctx, A.x(e), A.y(0.5), 5, C.xs); });
+    const we = last.est[last.winner];
+    ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(A.x(we), A.y(0.5)); ctx.lineTo(A.x(last.pay), A.y(0.5)); ctx.stroke(); ctx.restore();
+    if (sh > 0) ring(ctx, A.x(last.pay), A.y(0.5), 5.5, C.orange);
+    dot(ctx, A.x(we), A.y(0.5), 6.5, C.orange);
+  }
+  // histogram of the winner's profit
+  const lo = -35, hi = 65, bw = 2.5, bins = new Array(Math.round((hi - lo) / bw)).fill(0);
+  L.forEach(a => { const j = Math.floor((a.profit - lo) / bw); if (j >= 0 && j < bins.length) bins[j]++; });
+  const top = k ? Math.max(...bins) / k : 0, yMax = Math.max(0.1, Math.ceil(top * 20) / 20);
+  const ticks = []; for (let v = 0; v <= yMax + 1e-9; v += yMax > 0.2 ? 0.1 : 0.05) ticks.push(+v.toFixed(2));
+  const B = panel(ctx, W, { top: 164, bottom: H - 26, xMin: lo, xMax: hi, yMin: 0, yMax, yTicks: ticks, xStep: 10, yFmt: v => Math.round(v * 100) + '%', left: 44, title: t('c5b') });
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.75)';
+  bins.forEach((c, j) => { if (!c) return; const x0 = B.x(lo + j * bw), x1 = B.x(lo + (j + 1) * bw); ctx.fillRect(x0 + 0.5, B.y(c / k), Math.max(1, x1 - x0 - 1), B.y(0) - B.y(c / k)); });
+  ctx.restore();
+  vline(ctx, B, 0, C.axis, [], 1.5);
+  const th = M.curseTheory(n, g, sh);
+  vline(ctx, B, th, C.orange, [6, 4], 2);
+  const be = fmt(M.expectedMaxError(n, g), 2);
+  $('one5').disabled = $('run5').disabled = k >= CAP5;
+  if (!k) { $('out5').textContent = t('s5empty', { th: fmt(th, 2), be }); return; }
+  const ms = M.meanSd(L.map(a => a.profit)), lossShare = L.filter(a => a.profit < 0).length / k;
+  const last = L[k - 1];
+  $('out5').textContent = t('s5last', { we: fmt(last.est[last.winner], 2), pay: fmt(last.pay, 2), u: fmt(last.profit, 2) }) + ' ' +
+    t('s5readout', { k, m: fmt(ms.m, 2), th: fmt(th, 2), loss: pct(lossShare), be });
+}
+
+function refresh() { const fb = $('quizFeedback'); if (fb.dataset.state) fb.textContent = t(fb.dataset.state);
+  draw1(); draw2(); draw3(); draw4(); draw5(); }
+
+function setup() {
+  $('v1').addEventListener('input', () => { s1.tried.clear(); draw1(); });
+  $('b1').addEventListener('input', draw1);
+  $('clear1').addEventListener('click', () => { s1.tried.clear(); draw1(); });
+  ['v2', 'b2', 'r2'].forEach(id => $(id).addEventListener('input', draw2));
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked');
+    const ok = !!choice && choice.value === 'b';
+    const fb = $('quizFeedback'); fb.textContent = t(ok ? 'correct' : 'wrong'); fb.style.color = ok ? C.green : C.orange; fb.dataset.state = ok ? 'correct' : 'wrong';
+  });
+
+  $('n3').addEventListener('input', () => { stopAnim('s3'); s3.n = num('n3'); s3.rounds = M.revenueRun(s3.n, CAP3); s3.count = 0; draw3(); });
+  $('one3').addEventListener('click', () => { stopAnim('s3'); s3.count = Math.min(CAP3, s3.count + 1); draw3(); });
+  $('run3').addEventListener('click', () => {
+    const from = s3.count, to = Math.min(CAP3, from + 100);
+    animate('s3', 3200, p => { s3.count = from + Math.round((to - from) * p); draw3(); });
+  });
+  $('clear3').addEventListener('click', () => { stopAnim('s3'); s3.count = 0; draw3(); });
+
+  $('p4').addEventListener('input', () => { stopAnim('s4'); draw4(); });
+  $('eng4').addEventListener('click', () => { s4.mode = 'eng'; resetClock(); });
+  $('dut4').addEventListener('click', () => { s4.mode = 'dut'; resetClock(); });
+  $('new4').addEventListener('click', () => { s4.set = (s4.set + 1) % 50; resetClock(); });
+  $('play4').addEventListener('click', () => {
+    const vals = M.clockValues(s4.set), eng = s4.mode === 'eng';
+    const from = eng ? 0 : 100, to = eng ? M.english(vals, 0).price : M.dutch(vals, 100).price;
+    animate('s4', Math.abs(to - from) * 45, p => { $('p4').value = (from + (to - from) * p).toFixed(1); draw4(); });
+  });
+
+  ['n5', 'g5', 'h5'].forEach(id => $(id).addEventListener('input', () => { reset5(); draw5(); }));
+  $('one5').addEventListener('click', () => { stopAnim('s5'); add5(1); draw5(); });
+  $('run5').addEventListener('click', () => {
+    const from = s5.list.length;
+    animate('s5', 2500, p => { const want = from + Math.round(500 * p); add5(want - s5.list.length); draw5(); });
+  });
+  $('clear5').addEventListener('click', () => { reset5(); draw5(); });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target)));
+    }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  add5(1); // one auction on screen so the top panel is not empty on first view
   initLang();
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-  wire();
-  window.addEventListener('langchange', renderAll);
-  let raf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(renderAll); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) onHide(); });
-  const links = [...document.querySelectorAll('.step-nav a')], steps = [...document.querySelectorAll('.step')];
-  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60%' }); steps.forEach(s => io.observe(s)); }
-  renderAll();
+  window.addEventListener('langchange', refresh);
+  refresh();
 }
-if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { winProbFirst, expectedFirst, bestBidFirst, payoffSecond, maxGainOverTruth, draw, priceFirst, priceSecond, priceEnglish, priceDutch, theoryRevenue, curseMean, curseTheory };
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

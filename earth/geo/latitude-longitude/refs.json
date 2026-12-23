@@ -43,6 +43,15 @@
    ]
   },
   {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step3",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-a-solar-cell-works",
    "links": [
     {

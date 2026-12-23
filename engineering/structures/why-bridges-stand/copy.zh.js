@@ -354,7 +354,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/trigonometry/\">三角函数 · 单位圆</a>",
+  "site.rel.3": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/integral/\">定积分 · 把小条加回整体</a>",

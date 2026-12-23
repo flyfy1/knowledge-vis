@@ -24,3 +24,10 @@
 .sw-pink{background:#ff7a93}.sw-violet{background:#b79cff}.sw-slice{background:linear-gradient(90deg,rgba(103,215,249,.55) 50%,rgba(255,180,84,.55) 50%)}
 .sw-star{background:#ffd76a;border-radius:50%;width:11px;height:11px}.sw-band{background:rgba(255,180,84,.35);border:1px solid #ffb454}
 .btn-row .btn[data-preset]{min-height:40px;padding:6px 12px;font-size:14px}
+
+/* parts of the site template and additions at this address (claude-opus-5-6, 2026-12-23) */
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.badge{font-size:.78rem;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.step-nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}.step-nav a:hover{border-color:var(--cyan);color:var(--text)}.step-nav a.active{background:var(--cyan);border-color:var(--cyan);color:#061118;font-weight:700}
+.sub{font-size:19px;line-height:1.4;margin:30px 0 8px}.calc{color:#c9d5e3;font-size:16px;margin:10px 0 18px;padding-left:1.4em}.calc li{margin:4px 0}.hint{margin-bottom:12px}
+.tbl{overflow-x:auto;margin:10px 0 18px}.tbl table{border-collapse:collapse;width:100%;font-size:15px;color:#c9d5e3}.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.tbl th{background:var(--panel2);color:var(--text)}
+@media(max-width:640px){.tbl table{font-size:13.5px}.tbl th,.tbl td{padding:6px 7px}}

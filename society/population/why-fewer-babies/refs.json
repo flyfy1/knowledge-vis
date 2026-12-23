@@ -48,12 +48,21 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step9",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "how-long-will-the-money-last",
   "why-some-countries-got-rich",
   "can-a-country-go-bankrupt",
-  "logistic-growth",
   "population-ecology"
  ],
  "bindings": [

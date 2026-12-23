@@ -67,7 +67,7 @@
    "from": "logistic-growth",
    "links": [
     {
-     "from": "step0",
+     "from": "step9",
      "to": "ch4"
     }
    ]

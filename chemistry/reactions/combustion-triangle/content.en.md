@@ -21,13 +21,13 @@ nmUnder: "White phosphorus under water"
 nmCopper: "The copper plate itself"
 burnLine: "{name}: burns."
 noHeat: "{name}: does not burn — {T} °C is below its ignition point of {ign} °C."
-noFuel: "{name}: does not burn — it is hot and in air, but copper is not a fuel."
+noFuel: "{name}: does not burn. It is in air, but copper is not a fuel, however hot the water makes it."
 barMatch: "Heat from the match"
 barBurn: "Heat from burning"
 barLoss: "Heat lost to the air"
 ignLabel: "Ignition point {T} °C"
 minLabel: "Extinction line {p}%"
-correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger."
+correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Leave the lid on until the pan is cold, or the oil can catch fire again. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger."
 wrong: "Think again: cold water sinks under hot oil, flashes into steam and throws burning oil about; fanning blows in more oxygen. Which choice removes a side without creating a new danger?"
 gasAir: "air"
 gasPure: "pure oxygen"
@@ -223,12 +223,12 @@ ft1b: "Water"
 ft1c: "Heat"
 ft1d: "Rely on CO₂: embers can reignite once it clears"
 ft2a: "Oil in a pan"
-ft2b: "Turn off the burner, slide on a lid, let it cool"
+ft2b: "Slide on a lid, turn off the burner, leave the lid on until the pan is cold"
 ft2c: "Oxygen, then heat"
 ft2d: "Throw water; carry the pan"
 ft3a: "Gasoline and other flammable liquids"
 ft3b: "Class B extinguisher (dry chemical, foam, CO₂)"
-ft3c: "Mostly oxygen"
+ft3c: "Oxygen; dry chemical also breaks the chain reaction"
 ft3d: "Water: the fuel floats on it and spreads"
 ft4a: "Burning gas leak"
 ft4b: "Shut the valve, if you can do so safely"
@@ -244,14 +244,32 @@ ft6c: "Fuel, heat"
 ft6d: "Try to fight it yourself"
 :::
 
-The extinguisher advice follows <a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" rel="noopener">the US workplace safety agency (OSHA)</a>; covering a burning pan follows <a class="xlink" href="https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/" rel="noopener">the US Fire Administration</a>. The class letters differ by country: a cooking-oil fire is Class K in the United States and Class F in Europe and China. If the fire is bigger than a wastebasket, the room is smoky or you have no clear way out, do not fight it. Leave, then call the emergency number. {#ftp .explain}
+The extinguisher advice follows <a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" rel="noopener">the US workplace safety agency (OSHA)</a>; sliding a lid over a small pan fire and turning off the burner follows <a class="xlink" href="https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html" rel="noopener">the US Fire Administration</a>. Fire services do not all agree that you should try: <a class="xlink" href="https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires" rel="noopener">the London Fire Brigade</a> says not to tackle a pan fire yourself, only to turn off the heat if that is safe, then leave, close the door and call. If the fire has spread beyond where it started, smoke is filling the room or your way out could be blocked, do not fight it (<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/eap/fight-or-flee" rel="noopener">OSHA</a>). Leave, then call the emergency number. {#ftp .explain}
+
+Fire classes: the same letter means different things {#fch .sub tag=h3 i18n=text}
+
+::: html step3-5
+fc0a: "What is burning"
+fc0b: "United States"
+fc0c: "UK and Europe"
+fc0d: "China"
+fc1a: "Solids: wood, paper, cloth"
+fc2a: "Flammable liquids"
+fc3a: "Burning gas"
+fc4a: "Live electrical equipment"
+fc4c: "no letter; a symbol on the extinguisher"
+fc5a: "Metals"
+fc6a: "Cooking oil and fat"
+:::
+
+The letter that matters most is C: electrical in the United States, gas in Europe and China. Read the label of the country you are in. Burning gas is normally stopped by shutting the valve, not with an extinguisher. Sources: OSHA for the US, <a class="xlink" href="https://northwalesfire.gov.wales/keeping-you-safe/at-your-business/guidance-documents/choosing-the-correct-fire-extinguisher" rel="noopener">North Wales Fire and Rescue</a> for the UK, and <a class="xlink" href="https://www2.scut.edu.cn/_upload/article/files/8e/26/fbb3245d4ee794ae075e73165597/9bb46ea3-8f3e-483a-a498-84387cd0aa30.doc" rel="noopener">the extinguisher design code GB 50140-2005</a> for China; Class F was added to the Chinese classification in 2008. {#fcp .explain}
 
 ::: strings
 c3top: "The fire triangle right now"
 c3bot: "Stick temperature (°C) over time (s)"
 s3progress: "{t} s. "
 s3fuel: "{prog}Removing the fuel: from 4 s there is nothing to burn, burning stops at once and the stick cools to room temperature. The side removed is fuel."
-s3lid: "{prog}Covering it: the oxygen under the lid is used up quickly, the heat from burning shrinks with it, and at {to} s the temperature drops below the ignition point — the fire is out. The side removed is oxygen."
+s3lid: "{prog}Covering it: the share of oxygen under the lid falls quickly, the heat from burning shrinks with it, and at {to} s the temperature drops below the ignition point — the fire is out. The side removed is oxygen."
 s3waterOut: "{prog}{w} g of water: the temperature bottoms out at {Tm} °C, below the {Ti} °C ignition point, so burning stops; with no heat from burning the temperature never climbs back — the fire is out. The side removed is heat."
 s3waterNo: "{prog}{w} g of water: the temperature only dips to {Tm} °C, still above the {Ti} °C ignition point, so burning never stops and the temperature climbs back once the water has boiled off — the fire is still going. This model needs at least about {wmin} g."
 :::
@@ -287,7 +305,7 @@ Powdered wood, flour, sugar and coal can all explode, but the fire triangle alon
 ::: strings
 c4top: "Cut into {n}×{n}×{n} pieces, each {s} across"
 c4bot: "Burn-out time (s) vs slices per edge n"
-s4readout: "{n} slices per edge: {pieces} pieces, each {size} across, with {n} times the surface of the whole cube. In {gas} it burns out in about {time}, with a heat output {pw} times that of the whole cube in air. {note}"
+s4readout: "Slices per edge: {n}. Pieces: {pieces}, each {size} across, with {n} times the surface of the whole cube. In {gas} it burns out in about {time}, with a heat output {pw} times that of the whole cube in air. {note}"
 :::
 
 ## Common questions about the fire triangle {#step6 h2=s6t}

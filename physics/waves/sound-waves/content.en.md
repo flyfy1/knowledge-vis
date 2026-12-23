@@ -171,10 +171,10 @@ Air carries sound about 0.6 m/s faster for each extra 1 °C, so wavelengths grow
 
 ::: strings
 s2line: "{name} {lam} m"
-s2readout: "f = {f} Hz, T = {T} ms. Wavelength λ = v ÷ f: {lines}. {p} of a period run so far: the three orange dots have moved {da}, {dw} and {ds} m. {out}"
+s2readout: "f = {f} Hz, T = {T} ms. Wavelength λ = v ÷ f: {lines}. Periods run so far: {p}. The three orange dots have moved {da}, {dw} and {ds} m. {out}"
 s2out: "In water and steel the wavelength is longer than the strip, so the orange dot runs off the edge."
 s2outSteel: "In steel the wavelength is longer than the strip, so the orange dot runs off the edge."
-s2range: "People hear roughly 20 Hz to 20,000 Hz (it varies, and high notes fade with age). In air at 20 °C that means wavelengths from {l1} m down to {l2} cm: one squeeze-and-stretch of a deep note is taller than a storey of a house, of a high one less than two centimetres."
+s2range: "People hear roughly 20 Hz to 20,000 Hz (it varies, and high notes fade with age). In air at 20 °C that means wavelengths from {l1} m down to {l2} cm: one squeeze-and-stretch of the deepest note is as tall as a five-storey building, and of the highest less than two centimetres."
 :::
 
 ## How much quieter is sound at twice the distance? {#step7 h2=s3t pre=1}
@@ -237,7 +237,7 @@ What to watch: click “Pure tone”, “Odd harmonics” and “All harmonics�
 ::: strings
 c4a: "Summed waveform (across: time in ms)"
 c4b: "Spectrum (across: frequency in Hz; up: amplitude)"
-s4readout: "{k} components; the waveform repeats every {T} ms, a repetition rate of {fr} Hz — that is the pitch you hear. {missing}"
+s4readout: "Components: {k}. The waveform repeats every {T} ms, a repetition rate of {fr} Hz — that is the pitch you hear. {missing}"
 s4missing: "The fundamental is switched off: the remaining harmonics share a greatest common factor of {g} × 220 Hz, and the waveform repeats at that rate."
 s4silent: "Every component is switched off: silence."
 :::
@@ -309,7 +309,7 @@ The <a class="xlink" href="https://www.weather.gov/safety/lightning-science-thun
 ::: strings
 c5a: "You and the wall (across: distance in m)"
 c5b: "How far the sound’s front is from you (across: time in s; up: m)"
-s5readout: "At {T} °C: v = 331.3 + 0.606 × {T} = {v} m/s; wall at {d} m → Δt = 2 × {d} ÷ {v} = {dt} s. {sep}"
+s5readout: "At {T} °C: v = 331.3 + 0.606 × {Tp} = {v} m/s; wall at {d} m → Δt = 2 × {d} ÷ {v} = {dt} s. {sep}"
 s5sep: "More than 0.1 s, so you hear a separate echo."
 s5merge: "Under 0.1 s: the echo blends into the clap and you cannot pick it out (at this temperature the wall must be at least {dmin} m away)."
 :::

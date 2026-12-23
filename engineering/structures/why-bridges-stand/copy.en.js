@@ -354,7 +354,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/trigonometry/\">Trigonometric Functions · The Unit Circle</a>",
+  "site.rel.3": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/integral/\">The Definite Integral · Adding the Strips Back Up</a>",

@@ -1,3 +1,8 @@
-<div class="stage"><canvas class="cv" id="cv0" data-ratio="0.6" data-wide="0.4" role="img" data-i18n-aria="s0cv"></canvas></div>
-<div class="ctl"><label for="v0" data-i18n="lblV"></label><input type="range" id="v0" data-step="0" min="10" max="100" step="1" value="80"><output id="v0v">80</output></div><div class="ctl"><label for="b0" data-i18n="lblB"></label><input type="range" id="b0" data-step="0" min="0" max="100" step="1" value="70"><output id="b0v">70</output></div>
-<p class="readout" id="ro0" aria-live="polite"></p>
+<div class="stage"><canvas id="c1" height="400" role="img" data-i18n-aria="c1"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgBeat"></span></span><span class="lg"><span class="sw sw-grey"></span><span data-i18n="s1lgLose"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgCurve"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s1lgDot"></span></span><span class="lg"><span class="sw sw-dashG"></span><span data-i18n="s1lgBest"></span></span></p>
+<div class="controls">
+<label><span data-i18n="valueV"></span><output id="v1v"></output><input id="v1" data-step="1" type="range" min="10" max="100" step="5" value="80"></label>
+<label><span data-i18n="bidB"></span><output id="b1v"></output><input id="b1" data-step="1" type="range" min="0" max="100" step="1" value="70"></label>
+</div>
+<div class="btn-row"><button class="btn" id="clear1" type="button" data-step="1" data-i18n="clearDots"></button></div>
+<p class="readout" id="out1" aria-live="polite"></p>

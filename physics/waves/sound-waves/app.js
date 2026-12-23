@@ -296,7 +296,7 @@ function draw5() {
   ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.arc(B.x(0), B.y(0), 5, 0, 7); ctx.fill();
   ctx.restore();
   const sep = dt >= M.ECHO_GAP ? t('s5sep') : t('s5merge', { dmin: fmt(M.minEchoDistance(Tc), 1) });
-  $('r5').textContent = t('s5readout', { T: fmt(Tc, 0), v: fmt(v, 1), d, dt: fmt(dt, 3), sep });
+  $('r5').textContent = t('s5readout', { T: fmt(Tc, 0), Tp: Tc < 0 ? '(' + fmt(Tc, 0) + ')' : fmt(Tc, 0), v: fmt(v, 1), d, dt: fmt(dt, 3), sep });
   const qd = M.distanceFromDelay(M.QUIZ.dt, M.QUIZ.Tc);
   $('qa').textContent = t('quizA', { a: fmt(2 * qd, 0) }); $('qb').textContent = t('quizB', { b: fmt(qd / 2, 0) }); $('qc').textContent = t('quizC', { c: fmt(qd, 0) });
   if ($('quizFeedback').dataset.state) showQuiz();

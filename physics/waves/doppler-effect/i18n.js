@@ -63,7 +63,7 @@ const STR={
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../modern/relativity/\">狭义相对论 · 同时性的线倾斜了</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
@@ -130,7 +130,7 @@ const STR={
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../modern/relativity/\">Special Relativity · The Lines of “Now” Tilt</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }

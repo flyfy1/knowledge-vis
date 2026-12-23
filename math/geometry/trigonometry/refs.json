@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "trigonometry",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "pythagoras",
+   "anchor": "step2"
+  },
+  {
+   "from": "x3p3",
+   "to": "latitude-longitude",
+   "anchor": null
+  },
+  {
+   "from": "x5p3",
+   "to": "sound-waves",
+   "anchor": null
+  },
+  {
+   "from": "s6e",
+   "to": "fourier",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [
   {
    "from": "atlas",

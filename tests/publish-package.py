@@ -2,11 +2,13 @@
 """The publication package never contains internal files (BRIEF.md, REGISTRY.json, *.cjs, tests/, ...), nothing in it
 links to one, and the offline manifest lists only files that are in it. Rules: scripts/publish_filter.py.
 Every registered page (site-registry.json) went through every publication step: canonical, GA tag, sitemap, offline.
-The deploy copies in two passes (deploy-pi.py copy_passes): what announces new addresses arrives last.
+The deploy copies in three passes (deploy-pi.py copy_passes): what announces new addresses arrives after everything
+else, and the worker with the list of "save everything" last.
 
     python3 tests/publish-package.py              # builds the package of HEAD (deploy-pi.py --package) in a temp dir
     python3 tests/publish-package.py DIR          # checks an already built package
 """
+import hashlib
 import importlib.util
 import json
 import os
@@ -51,28 +53,31 @@ def copy_order():
     spec = importlib.util.spec_from_file_location('deploy_pi', ROOT / 'scripts' / 'deploy-pi.py')
     deploy = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(deploy)
-    last = ['index.html', 'x/new/index.html', 'en/x/new/index.html', 'sitemap.xml', 'sw.mjs', 'offline-pages.json',
+    last = ['index.html', 'x/new/index.html', 'en/x/new/index.html', 'sitemap.xml', 'offline-pages.json',
             'pages.config.js', 'home-data.js', 'site-nav-data.js', 'llms.txt', 'pagefind/pagefind-entry.json',
             'analytics-release.json']
+    end = ['sw.mjs', 'offline-pack.json']
     first = ['x/new/app.js', 'x/new/style.css', 'x/new/page.json', 'x/new/sw.mjs', 'x/new/sitemap.xml',
              'pagefind/fragment/a.pf_fragment', 'offline-sync.mjs']
     tasks = pathlib.Path('/tmp/agent-tasks')
     tasks.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='publish-order-test-', dir=tasks) as temporary:
         source, target = pathlib.Path(temporary, 'package'), pathlib.Path(temporary, 'live')
-        for name in first + last:
+        for name in first + last + end:
             (source / name).parent.mkdir(parents=True, exist_ok=True)
             (source / name).write_text(name)
         target.mkdir()
         (target / 'kept.txt').write_text('not in the package')
         arrived = lambda: {p.relative_to(target).as_posix() for p in target.rglob('*') if p.is_file()}
         passes = deploy.copy_passes(str(source), str(target))
-        check(len(passes) == 2, 'copy order: expected two passes')
+        check(len(passes) == 3, 'copy order: expected three passes')
         check(not any('--delete' in arg for command in passes for arg in command), 'copy order: a pass deletes')
         subprocess.run(passes[0], check=True)
         check(arrived() == set(first) | {'kept.txt'}, 'copy order: first pass copied %s' % sorted(arrived()))
-        subprocess.run(passes[-1], check=True)
-        check(arrived() == set(first + last) | {'kept.txt'}, 'copy order: after both passes %s' % sorted(arrived()))
+        subprocess.run(passes[1], check=True)
+        check(arrived() == set(first + last) | {'kept.txt'}, 'copy order: after two passes %s' % sorted(arrived()))
+        subprocess.run(passes[2], check=True)
+        check(arrived() == set(first + last + end) | {'kept.txt'}, 'copy order: after all passes %s' % sorted(arrived()))
 
 
 LINK = re.compile(r'''(?:href|src|action|data-src|download)\s*=\s*["']([^"'#?]+)|(?:fetch|import)\(\s*["']([^"'#?]+)''', re.I)
@@ -118,6 +123,16 @@ def package(directory):
                  *('atlas/details/%s.%s.js' % (n, kind) for n in subjects for kind in ('nodes', 'edges'))]:
         check(name in saved, 'the offline copy of the galaxy lacks %s' % name)
     check(len(listed) > 1000, 'offline-pages.json lists only %d files' % len(listed))
+    # "Save everything": each hash is that of the finished file, and nothing a page may load is left out.
+    pack = {name: digest for name, _, digest in json.loads((root / 'offline-pack.json').read_text())['files']}
+    for name, digest in pack.items():
+        file = root / (urllib.parse.unquote(name).lstrip('/') + ('index.html' if name.endswith('/') else ''))
+        check(file.is_file() and hashlib.sha256(file.read_bytes()).hexdigest()[:16] == digest, 'offline-pack.json: %s differs' % name)
+    saved |= {'atlas/data.js', 'my-reading/', 'reader/main.mjs', 'reader/notes.mjs'}
+    saved |= {p.relative_to(root).as_posix() for folder in ('thumbs', 'search', 'atlas') for p in (root / folder).rglob('*.*') if p.suffix in ('.js', '.mjs', '.jpg', '.css')}
+    for name in saved:
+        key = '/' + re.sub(r'(^|/)index\.html$', r'\1', name)
+        check(key in pack or urllib.parse.quote(key) in pack or re.search(r'pagefind-(ui|modular-ui|component-ui)|google-analytics|integ-gtm|\.patch$', key), 'offline-pack.json lacks %s' % name)
     registered_pages(root)
 
 

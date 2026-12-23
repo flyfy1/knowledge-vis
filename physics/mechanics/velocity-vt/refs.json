@@ -87,6 +87,19 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step0"
+    },
+    {
+     "from": "step7",
+     "to": "step0"
+    }
+   ]
   }
  ],
  "related": [],

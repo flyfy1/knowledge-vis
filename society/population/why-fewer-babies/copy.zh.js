@@ -357,10 +357,11 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "社会与公共选择",
   "site.crumb.sub": "人口与家庭",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>",
   "site.rel.3": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/population-ecology/\">种群生态学 · 增长如何被反馈改变</a>"
+  "site.rel.4": "<a href=\"../../../variants/claude-code/population-ecology/\">种群生态学 · 增长如何被反馈改变</a>"
 };

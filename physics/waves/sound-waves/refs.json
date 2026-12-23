@@ -97,6 +97,15 @@
    ]
   },
   {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step5",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "interference",
    "links": [
     {

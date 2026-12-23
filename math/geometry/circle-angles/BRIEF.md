@@ -65,3 +65,7 @@ Recomputed: 70 degrees, 7.3 cm, 62 degrees, chord 5. Corrected a wrong statement
 
 Owner's decision: one edition per topic. Moved: finding the centre of a round board with a set square, now the last example in step 7. The Q&A only described it.
 Not borrowed: the chart of angle against position (the ledger in step 1 does the same), the staged proof (step 2 has one) and the cyclic quadrilateral with two free points (step 4's shadow point shows it).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+No error found. The set-square construction was run for every corner position (0 to 359 degrees) and tilt (-40 to 40): the corner is always 90 degrees and XY always 2 radii. The Chinese and English texts agree.

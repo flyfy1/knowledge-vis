@@ -371,7 +371,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/auction-basics/\">Auctions · Bidding and Telling the Truth</a>",
+  "site.rel.3": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/mechanism-design/\">Mechanism Design & Auctions · How Bids Change Outcomes</a>",
   "site.rel.5": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",
   "site.rel.6": "<a href=\"../why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>",

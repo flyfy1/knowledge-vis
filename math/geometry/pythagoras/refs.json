@@ -106,6 +106,19 @@
    ]
   },
   {
+   "from": "trigonometry",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step2"
+    },
+    {
+     "from": "step7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-much-is-in-a-table",
    "links": [
     {

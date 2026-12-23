@@ -18,7 +18,7 @@ const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|l
 const SCHEMA = 2;
 const MAX_NEIGHBOURS = 12;
 const AUTO_PAGE_MAX = 3 * 1024 * 1024; // pages above this (the atlas, 11 MB) are never prefetched automatically
-const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
+const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/offline-pack.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
 const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-provenance.css', '/lesson-shell.js', '/lesson-shell.css', '/canvas-label-guard.js', '/edition-compare.css',
   // Family bar (inject-family-bar.cjs, specs/family-bar.md): the modules static.js imports are not in any page's markup.
   '/family-bar.js', '/family-bar.css', '/vendor/integ-ui-0.8.2/static.js', '/vendor/integ-ui-0.8.2/labels.js',
@@ -31,6 +31,15 @@ const LOADER = "<script>(function(){var n=navigator,l=location;if(!('serviceWork
   ".then(function(r){var u=[l.href.split('#')[0]];(performance.getEntriesByType?performance.getEntriesByType('resource'):[]).forEach(function(e){u.push(e.name)});" +
   "var w=n.serviceWorker.controller||r.active;if(w)w.postMessage({type:'cache-urls',urls:u});" +
   "if(!window.KGOffline){var s=document.createElement('script');s.src='/offline-sync.mjs';s.async=true;document.head.appendChild(s)}})['catch'](function(){})})})();</script>";
+// Cloudflare rewrites what looks like an e-mail address in HTML: react@19.3.1 became "[email protected]", and the page no
+// longer matched its hash in offline-pack.json. Its documented switch is this comment around the text.
+const OFF = '<!--email_off-->', ON = '<!--/email_off-->';
+function keepAt(html) {
+  const body = html.match(/<body\b[^>]*>/i);
+  if (!body || html.includes(OFF) || !html.slice(body.index + body[0].length).includes('@')) return html;
+  const from = body.index + body[0].length, to = html.search(/<\/body\s*>(?![\s\S]*<\/body\s*>)/i);
+  return html.slice(0, from) + OFF + (to < from ? html.slice(from) : html.slice(from, to) + ON + html.slice(to));
+}
 const BLOCK = START + '\n<link rel="manifest" href="/manifest.webmanifest">\n<meta name="theme-color" content="#0a0e14">\n' + LOADER + '\n' + END + '\n';
 
 function stripBlock(html) {
@@ -186,7 +195,7 @@ function inject(root, release) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   if (!release || !/^[a-zA-Z0-9._-]+$/.test(release)) throw new Error('Release id required');
-  for (const f of ['sw.mjs', 'offline-sync.mjs', 'manifest.webmanifest', 'offline/index.html', 'icons/icon-192.png', 'icons/icon-512.png']) {
+  for (const f of ['sw.mjs', 'offline-sync.mjs', 'offline-pack.mjs', 'manifest.webmanifest', 'offline/index.html', 'icons/icon-192.png', 'icons/icon-512.png']) {
     if (!fs.existsSync(path.join(root, f))) throw new Error('Missing ' + f);
   }
   const htmlFiles = [], allFiles = [];
@@ -220,6 +229,7 @@ function inject(root, release) {
     }
     html = stripBlock(html).replace(/<\/head\s*>/i, BLOCK + '</head>');
     if (!html.includes(BLOCK)) throw new Error('Missing head end: ' + relative);
+    html = keepAt(html);
     fs.writeFileSync(file, html);
     stats.pages++;
     const template = /(^|\/)(layout|404)\.html$/.test(relative) || html.includes('{{title}}');
@@ -321,7 +331,7 @@ function inject(root, release) {
   }, 0);
   return stats;
 }
-module.exports = {inject, references, BLOCK};
+module.exports = {inject, references, BLOCK, keepAt};
 if (require.main === module) {
   if (process.argv.length !== 4) throw new Error('Usage: node scripts/inject-offline.cjs <exported-site-directory> <release-id>');
   const s = inject(process.argv[2], process.argv[3]);
