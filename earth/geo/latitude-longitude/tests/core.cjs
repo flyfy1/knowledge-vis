@@ -1,10 +1,10 @@
 'use strict';
-// Latitude & longitude (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Latitude & longitude core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const D2R = Math.PI / 180;
@@ -115,12 +115,20 @@ for (const k of M.TIME_CITIES) ok(M.CITIES[k], 'time city ' + k);
 // ---- coastline data sanity (orientation only) ----
 for (const ring of M.LAND) { ok(ring[0][0] === ring[ring.length - 1][0] && ring[0][1] === ring[ring.length - 1][1], 'closed ring'); ring.forEach(([lo, la]) => ok(Math.abs(lo) <= 180 && Math.abs(la) <= 90, 'coastline in range')); }
 
+// ---- added at this address: examples, degree table, city distances ----
+{ const Z = STRINGS.zh, E = STRINGS.en, n = s => Number(s.replace(/[^\d.]/g, ''));
+  [['beijing', 1], ['newyork', 2], ['sydney', 3], ['rio', 4], ['singapore', 5]].forEach(([k, r]) => { const c = M.CITIES[k]; ok(E['ex' + r + 'b'] === `${Math.abs(c.lat).toFixed(1)}° ${c.lat < 0 ? 'S' : 'N'}` && E['ex' + r + 'c'] === `${Math.abs(c.lon).toFixed(1)}° ${c.lon < 0 ? 'W' : 'E'}`, 'example ' + k); ok(E['ex' + r + 'd'] === [c.lat, c.lon].map(v => v.toFixed(1).replace('-', '−')).join(', '), 'signed ' + k); });
+  [0, 15, 30, 45, 60, 75, 90].forEach((l, i) => { near(n(E['dg' + (i + 1) + 'b']), M.kmPerDegLon(l), 0.051, 'degree at ' + l); near(n(E['dg' + (i + 1) + 'c']), 100 * Math.cos(l * D2R), 0.51, 'share at ' + l); });
+  near(40 + 41 / 60 + 21 / 3600, 40.689, 5e-4, 'DMS latitude'); near(74 + 2 / 60 + 40 / 3600, 74.044, 5e-4, 'DMS longitude'); near(M.KM_PER_DEG / 60, 1.85, 0.005, 'minute'); near(M.KM_PER_DEG * 1000 / 3600, 31, 0.2, 'second');
+  [['london', 'newyork'], ['beijing', 'newyork'], ['singapore', 'sydney'], ['capetown', 'rio']].forEach(([a, b], i) => { const p = M.CITIES[a], q = M.CITIES[b], g = M.distance(p.lat, p.lon, q.lat, q.lon), f = Math.hypot(p.lat - q.lat, p.lon - q.lon) * M.KM_PER_DEG, r = 'ds' + (i + 1); for (const S of [Z, E]) { near(n(S[r + 'b']), g, 0.51, a + b); near(n(S[r + 'c']), f, 0.51, a + b + ' flat'); near(n(S[r + 'd']), 100 * (f / g - 1), 0.51, a + b + ' excess'); } });
+  ok(Math.max(...M.greatCirclePoints(39.9, 116.4, 40.7, -74, 200).map(q => q.lat)) > 80, 'Beijing–New York passes near the pole'); }
+
 // ---- bilingual keys and placeholders ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek); checks++;
 const ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) if (!/^(f[A-Z0-9]|s2lgCurve)/.test(k)) ok(STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
+for (const k of zk) if (!/^(f[A-Z0-9]|s2lgCurve)/.test(k) && !/^[a-z]{2}\d+[a-g]$/.test(k)) if (!/^[a-z]{2}\d+[a-g]$/.test(k) && /[a-z一-鿿]/i.test(STRINGS.zh[k].replace(/\{\w+\}/g, ''))) ok(STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) ok(!/[左右]图|left panel|right panel|left chart|right chart/i.test(v), 'no left/right figure references');
 ok(STRINGS.zh.foot.includes('claude-opus-5-5') && STRINGS.en.foot.includes('claude-opus-5-5'), 'footer names the model');
 
@@ -137,9 +145,8 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${a}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../earth/geo/latitude-longitude/index.html')), 'comparison link target exists');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 ok(!html.includes('canvas-label-guard'), 'no label guard');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS latitude-longitude core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

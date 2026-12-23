@@ -476,11 +476,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "latitude-longitude",
-  "original": "latitude-longitude",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "magnetic-force",
   "original": "magnetic-force",
   "model": "claude-opus-5-5"

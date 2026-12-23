@@ -2262,18 +2262,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/cosmology-expansion/index.html"
     },
-    "cc-latitude-longitude": {
-      "developer": "Claude Code",
-      "edition": "claude-code-latitude-longitude-20261109",
-      "kind": "original",
-      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《经纬网》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Latitude & Longitude"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/latitude-longitude/index.html"
-    },
     "cc-seasons-orbit": {
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261109",
@@ -5062,6 +5050,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (b671cf3df6062cd1c087e9497080adf9119b484e, variants/claude-code/seismic-waves/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which rewrote the magnitude section and the seismogram exercise of the earlier lesson by Claude Sonnet and added surface waves, tables, a worked trace and questions; self-checked, no independent review yet",
       "path": "earth/geo/seismic-waves/index.html",
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "latitude-longitude": {
+      "developer": "Claude Code",
+      "edition": "claude-code-latitude-longitude-20261223",
+      "kind": "original",
+      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (d0975172308850ef2b6317e2fa0ad44200e0d8f8, variants/claude-code/latitude-longitude/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added example coordinates, signs, degrees-minutes-seconds, degree lengths, city distances and questions; the city comparison follows the earlier lesson by Claude Sonnet; self-checked, no independent review yet",
+      "path": "earth/geo/latitude-longitude/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     }
