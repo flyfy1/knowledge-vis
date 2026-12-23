@@ -1,0 +1,22 @@
+{
+  "slug": "how-languages-change",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["words-data.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；读音、年代和研究结论逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），数字有测试钉住；2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并改正。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; readings, dates and findings were checked against sources (some only in abstract or summary, see BRIEF.md) and the numbers are pinned by tests; independently reviewed and corrected on 2026-12-23 in a separate Claude Code (claude-opus-5-6) session."
+  },
+  "dynamicKeys": {
+    "ch2.say": ["gfull", "ggrimm", "grev", "gpart", "hfull", "hrev", "hpart"],
+    "ch2.w": ["foot", "three", "ten", "brother", "guest", "father", "hound", "cold", "sweet", "field", "same", "bean", "white", "hundred", "heart", "metal", "urgent", "bridge", "dog", "palace", "sky", "iron"],
+    "ch3.ctl": ["bj", "gz", "sh"],
+    "ch3.say": ["zero", "many", "one"],
+    "ch4.say": ["win", "lose", "mid", "neutral"],
+    "ch5.say": ["neutral", "up", "down", "downz"],
+    "ch8.say": ["gap", "same"],
+    "ch9.say": ["ok", "off", "zero"],
+    "u": ["pct", "rounds", "people", "ky", "words"]
+  }
+}
