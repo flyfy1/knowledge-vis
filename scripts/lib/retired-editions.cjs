@@ -17,6 +17,7 @@ module.exports = {
     'auction-basics': { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 5, 6: 6 },
     'blackbody-radiation': SAME,
     'buffer-capacity': { 0: 0, 1: 0, 2: 1, 3: 3, 4: 2, 5: 4 },
+    'buoyancy-archimedes': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 4, 5: 6, 6: 5 },
     'carbon-cycle': { 0: 0, 1: 4, 2: 2, 3: 3, 4: 4, 5: 7 },
     'carnot-cycle': { 0: 0, 1: 1, 2: 2, 3: 4, 4: 6, 5: 5 },
     'chemical-equilibrium': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5 },

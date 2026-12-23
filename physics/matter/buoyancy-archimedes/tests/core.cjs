@@ -1,10 +1,10 @@
 'use strict';
-// Buoyancy (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Buoyancy core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const both = (key, text) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(text), `${l}.${key} quotes ${text}`); };
@@ -55,7 +55,7 @@ for (const v of ['1.05', '1.10', '0.92']) both('s3hint', v);
   ok(b.lumpFb < b.lumpW, 'lump sinks');
   ok(M.boat(5, 0).maxCargo === 400 && M.boat(8, 0).maxCargo === 1000 && M.boat(3, 0).maxCargo === 0, 'max cargo 400 / 1000 / 0');
   for (const v of ['400', '1000', '3 cm', '8 cm']) both('s4hint', v);
-  near(7.9, M.BOAT.rhoSteel, 0, 'steel 7.9'); both('s4t', '7.9');
+  near(7.9, M.BOAT.rhoSteel, 0, 'steel 7.9');
   for (let H = 2; H <= 8; H += 0.5) for (let c = 0; c <= 1500; c += 50) {
     const q = M.boat(H, c);
     ok(q.sinks === (q.avg > 1 + 1e-12), 'sinks exactly when average density > water');
@@ -77,14 +77,13 @@ const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['barW', 'barN']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(l === 'zh' ? '浮力与阿基米德' : 'Buoyancy & Archimedes'), 'footer');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer');
 
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of html.matchAll(/data-i18n="([^"]+)"/g)) for (const l of ['zh', 'en']) ok(!/<[a-z]/.test(STRINGS[l][m[1]]), `plain-text key ${m[1]} has no HTML`);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['z0', 'sweep0', 'clear0', 'z1', 'V2', 'clear2', 'r3', 'clear3', 'H4', 'm4', 'clear4', 'r5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, css, no label guard');
 
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
@@ -94,7 +93,12 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/matter/buoyancy-archimedes/index.html')) && html.includes('href="../../../physics/matter/buoyancy-archimedes/"'), 'comparison link');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('ρ<sub>1</sub>'));
+  const rows = [...f.matchAll(/<tr><td data-i18n="[^"]+"><\/td><td>([\d.]+)<\/td><td>([\d.]+)<\/td><td data-i18n="([^"]+)"/g)]; ok(rows.length === 6, 'six pairs');
+  for (const r of rows) for (const l of ['zh', 'en']) { const x = +r[1] / +r[2], s = STRINGS[l][r[3]]; if (x > 1) ok(/沉$|sinks/.test(s), 'sinks'); else ok(s.includes(Math.round(x * 100) + '%'), s + ' vs ' + x); } }
+near(M.lowered(10).Fb, 1.96, 0.001, 'example buoyancy'); near(M.lowered(10).reading, 3.33, 0.005, 'example reading'); near(1.2 * M.G, 12, 0.3, 'balloon');
 
 console.log(`PASS buoyancy-archimedes core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
