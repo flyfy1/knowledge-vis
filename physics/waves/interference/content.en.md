@@ -46,7 +46,7 @@ Here λ is the wavelength, and the **path difference** is how much farther one w
 Read one wave first: every point just vibrates in place {#s0h .sub tag=h3 i18n=text}
 
 ::: html step0-2
-s0e: This step answers: when a wave passes, how exactly does one point on the water move? Above is the top view: a **wave source** (the point emitting the wave) ripples the surface, concentric rings spread outward; bright rings are crests (the surface at its highest), dim rings are troughs. P is a small wood chip floating on the surface. Below left is the side profile: the horizontal axis is distance r from the source, the vertical axis is the **displacement y** of the surface above its rest level; the distance between two neighbouring crests is the **wavelength λ** (marked on the plot). The **amplitude A** is the largest displacement; the period T is the time P takes for one full vibration — here T = 4 s. Drag P (or use the sliders) and watch the bottom-right curve of P's displacement over time: P only bobs up and down, it does not drift away with the rings — a wave carries vibration, not the water itself. This page treats simple harmonic waves only: each point's displacement varies sinusoidally in time.
+s0e: This step answers: when a wave passes, how exactly does one point on the water move? The upper picture is the top view: a **wave source** (the point emitting the wave) ripples the surface, concentric rings spread outward; bright rings are crests (the surface at its highest), dim rings are troughs. P is a small wood chip floating on the surface. The left half of the lower picture is the side profile: the horizontal axis is distance r from the source, the vertical axis is the **displacement y** of the surface above its rest level; the distance between two neighbouring crests is the **wavelength λ** (marked on the plot). The **amplitude A** is the largest displacement; the period T is the time P takes for one full vibration — here T = 4 s. Drag P (or use the sliders) and watch the bottom-right curve of P's displacement over time: P only bobs up and down, it does not drift away with the rings — a wave carries vibration, not the water itself. (Real water also sways a little back and forth as a wave passes; this page keeps only the up-and-down part.) This page treats simple harmonic waves only: each point's displacement varies sinusoidally in time.
 canvasLabel: Interactive diagram for this step; see the text above for how to operate it
 lamLab: Wavelength λ (length units)
 pxLab: P's x position (arrow keys work)
@@ -203,7 +203,7 @@ ex3: "That is a half-integer number of wavelengths, so the interference is <b>de
 A point on this page {#s6h2 .sub tag=h3 i18n=text}
 
 ::: html step6-2
-ex4: "In step 1 the sources stand at (−3, 0) and (3, 0), and λ = 2 at first. Take P at (1.5, 1.5)."
+ex4: "In step 1 the sources stand at (−3, 0) and (3, 0), and λ = 2. Take P at (1.5, 1.5)."
 ex5: "The distances are r₁ = √(4.5² + 1.5²) ≈ 4.74 and r₂ = √(1.5² + 1.5²) ≈ 2.12, so Δr ≈ 2.62 ≈ 1.31λ."
 ex6: "The amplitude is 2A × |cos(π × 1.31)| ≈ <b>1.12A</b>: neither reinforcement nor cancellation. Drag P there to compare the readout."
 :::
