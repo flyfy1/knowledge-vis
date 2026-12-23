@@ -107,6 +107,7 @@ const eq = (name, key, want) => ok(name, B[key] === want, `${key} = ${JSON.strin
     ok(`en copy ${k} has no CJK`, !/[\u4e00-\u9fff]/.test(E[k]), E[k]);
   }
   const html = unprefill(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'), Z)
+    .replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '') // the authorship label is bilingual by design
     .replace(/<title>[\s\S]*?<\/title>/, '')
     .replace(/<meta name="description"[^>]*>/, '');
   ok('index.html has no hardcoded CJK after unprefill', !/[\u4e00-\u9fff]/.test(html.replace(/中 \| EN|>中<\/button>|知识图谱/g, '')));
