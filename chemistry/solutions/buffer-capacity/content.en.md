@@ -14,7 +14,8 @@ base: base
 cvBuffer: buffer
 cvWater: water
 cvRatio: ratio → pH
-cvDelta: ΔpH after adding 0.01 mol/L acid
+cvDelta: ΔpH after adding {dose} mol/L acid
+cvDeltaBase: ΔpH after adding {dose} mol/L base
 cvDilute: dilute
 cvConc: concentrated
 :::
@@ -27,7 +28,7 @@ nav0: 0 See resistance
 
 STEP 0 · DYNAMIC BUFFER {#s0k .step-kicker i18n=text}
 
-A buffer contains **HA ⇌ H⁺ + A⁻**. Add acid and A⁻ catches H⁺ to become HA; add base and HA gives up H⁺. Each button adds 0.01 mol/L—watch pH and the two inventories change. {#s0e .explain}
+A buffer contains **HA ⇌ H⁺ + A⁻**. Add acid and A⁻ catches H⁺ to become HA; add base and HA gives up H⁺. Each button adds 0.01 mol/L—watch pH and the two inventories change. Press the same button five times and the buffer runs out. {#s0e .explain}
 
 ::: html step0-1
 canvasLabel: Buffer particle and pH visual
@@ -40,6 +41,10 @@ reset: Reset this step
 s0ro: pH {pH} · HA {ha}% · A⁻ {a}% · acid neutralized {acid} · base neutralized {base}
 s0acid: A⁻ catches the acid; pH moves a little.
 s0base: HA catches the base; pH moves a little.
+s0acidOut: The A⁻ is used up. Nothing is left to catch the acid, so pH drops fast.
+s0baseOut: The HA is used up. Nothing is left to catch the base, so pH climbs fast.
+s0acidXs: This acid only neutralizes strong base left over from before. The buffer has not recovered yet.
+s0baseXs: This base only neutralizes strong acid left over from before. The buffer has not recovered yet.
 :::
 
 ## pH reads a ratio, not “how strong” the acid is {#step1 h2=s1t}
@@ -91,7 +96,7 @@ nav3: 3 Capacity is inventory
 
 STEP 3 · BUFFER CAPACITY {#s3k .step-kicker i18n=text}
 
-Move total concentration C. Both cups have the same pKa and starting ratio, so their initial pH matches; the concentrated cup has more HA/A⁻ inventory, so the same push changes pH less. {#s3e .explain}
+Move total concentration C. Every dot is a buffer with the same pKa and starting ratio, so all of them start at the same pH; the orange one is yours. A more concentrated buffer has more HA/A⁻ inventory, so the same push changes pH less. {#s3e .explain}
 
 ::: html step3-1
 capacityLabel: Buffer-capacity comparison
