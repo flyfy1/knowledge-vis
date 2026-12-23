@@ -1,0 +1,97 @@
+{
+  "slug": "how-rockets-reach-orbit",
+  "path": "engineering/flight/how-rockets-reach-orbit/",
+  "category": "engineering",
+  "subtopic": "flight",
+  "stage": "senior",
+  "title": { "zh": "火箭原理：在太空怎么加速，为什么要分级", "en": "How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit" },
+  "desc": {
+    "zh": "火箭在太空没有空气可推，靠的是把自己带的东西往后扔。这篇从动量推出火箭方程，讲清为什么要分级、第一宇宙速度是什么、怎么回收，并用阿波罗 11 号的飞行数据检验模型。",
+    "en": "Rockets need no air to push on: they throw their own gas backwards. The rocket equation step by step, why rockets have stages, and how they reach orbit."
+  },
+  "tags": [
+    { "zh": "火箭", "en": "Rockets" },
+    { "zh": "航天", "en": "Spaceflight" },
+    { "zh": "轨道", "en": "Orbits" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "rocket-equation-delta-v",
+      "anchor": "#ch2",
+      "title": { "zh": "火箭方程与速度增量", "en": "The rocket equation and delta-v" },
+      "desc": { "zh": "速度增量等于喷出速度乘以质量比的自然对数：速度按加法涨，质量按乘法缩，所以入轨的火箭九成是推进剂。", "en": "Delta-v equals exhaust speed times the natural log of the mass ratio. Speed adds while mass multiplies, so a rocket bound for orbit is about nine-tenths propellant." },
+      "aliases": {
+        "zh": ["火箭方程", "齐奥尔科夫斯基公式", "火箭在太空怎么加速", "质量比", "火箭原理"],
+        "en": ["rocket equation", "Tsiolkovsky equation", "delta-v", "how do rockets work in space", "rocket mass ratio"]
+      },
+      "relatedPages": ["momentum-collision", "exponents-logarithms", "newton-laws"]
+    },
+    {
+      "id": "staging-mass-ratio",
+      "anchor": "#ch4",
+      "title": { "zh": "火箭分级", "en": "Rocket staging" },
+      "desc": { "zh": "扔掉空储箱和用不着的发动机，剩下的就是一枚新的小火箭；级数越多好处越小，多数火箭用两到三级。", "en": "Dropping empty tanks and spare engines leaves a fresh, smaller rocket. The gain shrinks with each extra stage, so most rockets have two or three." },
+      "aliases": {
+        "zh": ["火箭为什么要分级", "多级火箭", "单级入轨", "助推器分离"],
+        "en": ["why do rockets have stages", "multistage rocket", "single stage to orbit", "stage separation"]
+      },
+      "relatedPages": ["momentum-collision", "exponents-logarithms"]
+    },
+    {
+      "id": "gravity-turn-ascent-losses",
+      "anchor": "#ch5",
+      "title": { "zh": "重力转弯与上升损失", "en": "Gravity turn and ascent losses" },
+      "desc": { "zh": "入轨途中大部分浪费来自引力，不是空气。火箭先微微倾斜，再让重量把路线拉弯，尽早转向横飞。", "en": "Most of the speed wasted on the way to orbit goes to gravity, not air. A rocket leans slightly, lets its weight bend the path and turns level as early as it safely can." },
+      "aliases": {
+        "zh": ["重力转弯", "引力损失", "火箭入轨过程", "最大动压"],
+        "en": ["gravity turn", "gravity loss", "how rockets get into orbit", "max q", "ascent trajectory"]
+      },
+      "relatedPages": ["gravity-orbits", "newton-laws"]
+    },
+    {
+      "id": "specific-impulse-nozzle",
+      "anchor": "#ch6",
+      "title": { "zh": "喷管与比冲", "en": "Nozzles and specific impulse" },
+      "desc": { "zh": "喷管把热气的乱动变成整齐的气流；最合适的面积比随高度变，比冲乘以 9.8 就是喷出速度。", "en": "A nozzle turns the disorderly motion of hot gas into an orderly jet. The best area ratio depends on height, and specific impulse times 9.8 is the exhaust speed." },
+      "aliases": {
+        "zh": ["比冲", "火箭喷管", "拉瓦尔喷管", "面积比"],
+        "en": ["specific impulse", "Isp", "rocket nozzle", "nozzle expansion ratio", "de Laval nozzle"]
+      },
+      "relatedPages": ["thermodynamics", "kinetic-theory"]
+    },
+    {
+      "id": "reentry-heating",
+      "anchor": "#ch8",
+      "title": { "zh": "再入加热与钝头", "en": "Re-entry heating and blunt bodies" },
+      "desc": { "zh": "返回时的热主要来自被激波压缩的空气；钝头把激波推开，让绝大部分热留在空气里。", "en": "Re-entry heat comes mainly from air squeezed by a shock wave. A blunt front holds the shock away and leaves most of the heat in the air." },
+      "aliases": {
+        "zh": ["再入大气层", "返回舱为什么会发热", "防热大底", "钝头体"],
+        "en": ["re-entry heating", "atmospheric reentry", "blunt body", "heat shield"]
+      },
+      "relatedPages": ["thermodynamics", "mechanical-energy", "blackbody-radiation"]
+    },
+    {
+      "id": "booster-reuse-economics",
+      "anchor": "#ch9",
+      "title": { "zh": "火箭回收的经济账", "en": "The economics of reusable rockets" },
+      "desc": { "zh": "重复使用把造价摊薄，代价是少带载荷和检修；前几次省得最多，之后由仍被扔掉的部分决定下限。", "en": "Reuse spreads the cost of a stage but gives up payload and adds refurbishing. The first few flights save most, and then the parts still thrown away set a floor." },
+      "aliases": {
+        "zh": ["火箭回收原理", "可回收火箭", "火箭重复使用", "火箭回收为什么省钱"],
+        "en": ["reusable rockets", "how do reusable rockets land", "booster landing", "rocket reuse cost"]
+      },
+      "relatedPages": ["why-some-countries-got-rich", "inverted-pendulum"]
+    },
+    {
+      "id": "spaceflight-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "航天前沿（2026）", "en": "The spaceflight frontier (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月，第一级反复使用已成日常，整枚火箭刚刚第一次全部收回，在轨加注和载人登月仍是计划。", "en": "As of December 2026, reused first stages are routine, a whole orbital rocket has just been recovered for the first time, and refuelling in orbit and new crewed landings are still plans." },
+      "aliases": {
+        "zh": ["在轨加注", "载人登月计划", "整箭重复使用"],
+        "en": ["orbital refuelling", "orbital refueling", "crewed Moon landing plans", "fully reusable rocket"]
+      },
+      "relatedPages": ["gravity-orbits"]
+    }
+  ]
+}
