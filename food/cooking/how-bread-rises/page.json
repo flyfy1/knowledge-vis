@@ -1,0 +1,19 @@
+{
+  "slug": "how-bread-rises",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的测量检验过；2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并改正：重算模型数字，核对来源，中英文对照。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract or second-hand, see BRIEF.md) and the models were tested against published measurements; independently reviewed and corrected on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session, which re-derived model numbers, checked sources and compared the two languages."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "g", "c", "f", "min", "h", "mm", "cm", "x", "rate", "ml"],
+    "ch3.say": ["stiff", "mid", "wet"],
+    "ch5.say": ["slow", "ok", "fast"],
+    "ch5.w.say": ["ok", "hot", "ice"],
+    "ch6.say": ["cold", "even", "lab", "hot"],
+    "ch9.say": ["raw", "oven", "steam", "over"]
+  }
+}

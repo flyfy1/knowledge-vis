@@ -1,0 +1,237 @@
+{
+  "slug": "how-bread-rises",
+  "path": "food/cooking/how-bread-rises/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "面团是怎么变成面包和馒头的",
+    "en": "How Dough Becomes Bread"
+  },
+  "desc": {
+    "zh": "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。",
+    "en": "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed."
+  },
+  "tags": [
+    {
+      "zh": "烘焙",
+      "en": "Baking"
+    },
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "发酵",
+      "en": "Fermentation"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "gluten-network",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "面筋：兜住气的网",
+        "en": "Gluten: the net that holds the gas"
+      },
+      "desc": {
+        "zh": "麦谷蛋白给弹性，麦醇溶蛋白让面团能拉长；加水后靠揉或靠时间连成网。",
+        "en": "Glutenin gives dough spring and gliadin lets it stretch; once wetted they link into a net through kneading or time."
+      },
+      "aliases": {
+        "zh": [
+          "面筋是什么",
+          "面筋网络",
+          "麦谷蛋白和麦醇溶蛋白",
+          "为什么要揉面",
+          "免揉面包原理"
+        ],
+        "en": [
+          "what is gluten",
+          "gluten development",
+          "glutenin and gliadin",
+          "why knead dough",
+          "windowpane test"
+        ]
+      },
+      "relatedPages": [
+        "enzymes"
+      ]
+    },
+    {
+      "id": "bakers-percentage-hydration",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "含水量与烘焙百分比",
+        "en": "Dough hydration and baker's percentage"
+      },
+      "desc": {
+        "zh": "以面粉为 100%，其余材料除以面粉；面种要先拆成面粉和水。",
+        "en": "Flour counts as 100% and everything else is divided by it; a starter must first be split into flour and water."
+      },
+      "aliases": {
+        "zh": [
+          "面团含水量",
+          "烘焙百分比怎么算",
+          "酸面包含水量计算",
+          "馒头面粉和水的比例"
+        ],
+        "en": [
+          "dough hydration",
+          "baker's percentage",
+          "sourdough hydration calculator",
+          "bread hydration percentage"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "yeast-dough-fermentation",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "酵母发面：糖变成气",
+        "en": "How yeast makes dough rise"
+      },
+      "desc": {
+        "zh": "酵母把糖变成二氧化碳和酒精；气先溶进水里，再吹大揉面时裹进去的气泡，快慢主要看温度。",
+        "en": "Yeast turns sugar into carbon dioxide and alcohol; the gas dissolves first, then inflates bubbles folded in by kneading, at a pace set mostly by temperature."
+      },
+      "aliases": {
+        "zh": [
+          "面团发酵原理",
+          "为什么面团发不起来",
+          "酵母发面的原理",
+          "面团发酵温度"
+        ],
+        "en": [
+          "how does yeast make bread rise",
+          "why is my dough not rising",
+          "bread proofing temperature",
+          "over-proofed dough"
+        ]
+      },
+      "relatedPages": [
+        "logistic-growth",
+        "enzymes"
+      ]
+    },
+    {
+      "id": "sourdough-yeast-lab-balance",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "酸面种：酵母和乳酸菌谁长得快",
+        "en": "Sourdough: the balance of yeast and lactic bacteria"
+      },
+      "desc": {
+        "zh": "酵母产气、乳酸菌产酸；面种酵母在约 27 °C 最快，乳酸菌约 33 °C，所以温度改变酸度和力气。",
+        "en": "Yeast makes gas and lactic bacteria make acid; the sourdough yeast grows fastest near 27 °C and the bacteria near 33 °C, so temperature shifts sourness and lift."
+      },
+      "aliases": {
+        "zh": [
+          "酸面种",
+          "老面馒头",
+          "老面为什么要放碱",
+          "天然酵种温度"
+        ],
+        "en": [
+          "sourdough starter temperature",
+          "how sourdough works",
+          "wild yeast starter",
+          "is sourdough gluten free"
+        ]
+      },
+      "relatedPages": [
+        "how-soy-sauce-gets-its-flavor",
+        "ph-scale"
+      ]
+    },
+    {
+      "id": "oven-spring",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "炉内膨胀：进炉后的最后一胀",
+        "en": "Oven spring"
+      },
+      "desc": {
+        "zh": "气体受热、水汽进入气泡、二氧化碳从水里跑出，三样一起把面团再撑大一截。",
+        "en": "Heated gas, water vapour entering the bubbles and carbon dioxide leaving the water swell the dough once more."
+      },
+      "aliases": {
+        "zh": [
+          "炉内膨胀",
+          "面包进烤箱为什么会膨胀",
+          "烘焙急胀"
+        ],
+        "en": [
+          "oven spring",
+          "why does bread rise in the oven",
+          "oven rise"
+        ]
+      },
+      "relatedPages": [
+        "kinetic-theory",
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "starch-gelatinisation-crumb-set",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "淀粉糊化与面包定型、回生",
+        "en": "Starch gelatinisation, crumb setting and staling"
+      },
+      "desc": {
+        "zh": "加热时淀粉吸水胀开，封闭的泡沫变成连通的海绵；放凉后淀粉重新结晶，面包变硬，冷藏时最快。",
+        "en": "Heated starch takes up water and swells, turning a closed foam into an open sponge; on cooling it recrystallises and bread stales, fastest in a fridge."
+      },
+      "aliases": {
+        "zh": [
+          "淀粉糊化",
+          "淀粉回生",
+          "面包为什么会变硬",
+          "面包中心温度多少算熟"
+        ],
+        "en": [
+          "starch gelatinization",
+          "starch retrogradation",
+          "why does bread go stale",
+          "internal temperature of bread"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary"
+      ]
+    },
+    {
+      "id": "bread-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "面包科学的前沿与争议",
+        "en": "Open questions in bread science"
+      },
+      "desc": {
+        "zh": "耐热酵母、面粉脂质、免碱老面馒头，以及炉内膨胀究竟靠什么。",
+        "en": "Heat-tolerant yeast, flour lipids, old-dough buns without alkali, and what really drives oven spring."
+      },
+      "aliases": {
+        "zh": [
+          "面包科学前沿",
+          "耐热酵母",
+          "冷水蒸馒头还是开水"
+        ],
+        "en": [
+          "bread science research",
+          "thermotolerant baker's yeast",
+          "Kluyveromyces marxianus bread"
+        ]
+      },
+      "relatedPages": [
+        "why-browning-tastes-good"
+      ]
+    }
+  ]
+}

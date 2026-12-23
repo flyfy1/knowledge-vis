@@ -1,0 +1,19 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch3.ctl.f"></span><input type="range" id="c3F" min="100" max="1000" step="10" value="500"><output id="c3Fo" for="c3F"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.w"></span><input type="range" id="c3W" min="50" max="900" step="5" value="300"><output id="c3Wo" for="c3W"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.s"></span><input type="range" id="c3S" min="0" max="400" step="10" value="100"><output id="c3So" for="c3S"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.n"></span><input type="range" id="c3N" min="0" max="25" step="1" value="10"><output id="c3No" for="c3N"></output></label>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch3.hyd.l"><span class="lbl" data-i18n="ch3.hyd.l"></span><label><input type="radio" name="c3h" value="50"><span data-i18n="ch3.hyd.50"></span></label><label><input type="radio" name="c3h" value="100" checked><span data-i18n="ch3.hyd.100"></span></label><label><input type="radio" name="c3h" value="125"><span data-i18n="ch3.hyd.125"></span></label></div>
+  </div>
+  <canvas class="cv short" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch3.read.hyd"></span><b id="c3Hyd" class="g"></b></div>
+    <div><span data-i18n="ch3.read.naive"></span><b id="c3Naive" class="n"></b></div>
+    <div><span data-i18n="ch3.read.salt"></span><b id="c3Salt" class="c"></b></div>
+    <div><span data-i18n="ch3.read.tot"></span><b id="c3Tot" class="v"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>
