@@ -109,9 +109,8 @@ const expected = [
   ['共振', 'resonance', 'physics/waves/resonance/'],
   ['正态分布', 'bell curve', 'probability/'],
   ['导数', 'derivative', 'math/calculus/derivative/'],
-  // 2026-11-11 gap audit: CNN kernels was a false hit for "neural network"; the backpropagation
-  // page opens on the smallest network (forward pass and loss), tagged in pages.config.js.
-  ['神经网络', 'neural network', 'computing/ml/backpropagation/'],
+  // The entry page of computing/ml, live since 2026-12-23. The words are in its title and tags, not in a concept alias.
+  ['神经网络', 'neural network', 'computing/ml/what-a-neural-network-is/'],
 ];
 const landed = {};
 for (const [zh, en, prefix] of expected) for (const q of [zh, en]) {
@@ -1169,6 +1168,17 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-a-neural-network-is (2026-12-23, computing/ml).
+const NN = 'computing/ml/what-a-neural-network-is/';
+chapters.push(
+  ['机器学习', 'machine learning', NN + '#ch1'],
+  ['感知机', 'perceptron', NN + '#ch2'],
+  ['激活函数', 'hidden layer', NN + '#ch3'],
+  ['万能近似定理', 'universal approximation theorem', NN + '#ch4'],
+  ['softmax 是什么', 'what is softmax', NN + '#ch5'],
+  ['深度学习', 'deep learning', NN + '#ch7'],
+  ['双重下降', 'adversarial examples', NN + '#ch10'],
+);
 // why-planes-fly (2026-12-22, engineering/flight). The whole question opens the page, each part its chapter.
 const FLY = 'engineering/flight/why-planes-fly/';
 chapters.push(

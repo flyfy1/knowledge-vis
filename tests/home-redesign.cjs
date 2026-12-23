@@ -134,7 +134,9 @@ const fakeConfig = (opts = {}) => {
       ok(m.cards === 0 && m.tiles <= 12 && m.latest === 4 && m.linkP === 0 && m.pills === 0, `${tag} A5–A7 hold`);
       ok(m.links <= 38 + m.moreDomains, `${tag} A8 links ${m.links}`);
       ok(m.viewports <= (vn === 'phone' ? 3.5 : 2.5), `${tag} A9 ${m.viewports.toFixed(2)}`);
-      ok(Math.abs(m.docH - baseline[vn + '-en'].docH) <= 44, `${tag} height ${baseline[vn + '-en'].docH} → ${m.docH}`);
+      // 48 px (44 until 2026-12-23) allows one wrapped line in Latest on top of the longer "Also" line: whether a meta line
+      // wraps depends on the newest pages (17 px when "Engineering & Control · Dec 22" fitted on one line), not on the page count.
+      ok(Math.abs(m.docH - baseline[vn + '-en'].docH) <= 48, `${tag} height ${baseline[vn + '-en'].docH} → ${m.docH}`);
       ok(await page.locator('p.more-domains a[data-cat="fakefour"]').count() === 1 && await page.locator('p.more-domains a[data-cat="fakefive"]').count() === 1, `${tag} both new small domains are in the "Also" line (the top 12 are full)`);
       eq(await page.$$eval('a.latest-item', els => els.map(a => !!a.querySelector('.pic-fallback'))), [true, true, true, true], `${tag} fake essays show the fallback picture in Latest`);
       await ctx.close();

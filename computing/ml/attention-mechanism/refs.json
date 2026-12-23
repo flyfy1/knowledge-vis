@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "attention-mechanism",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "what-a-neural-network-is",
+   "anchor": "ch5"
+  }
+ ],
  "backlinks": [
   {
    "from": "backpropagation",
@@ -80,6 +86,19 @@
     {
      "from": "ch13",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step2"
+    },
+    {
+     "from": "ch11",
+     "to": null
     }
    ]
   },

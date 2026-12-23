@@ -15,8 +15,8 @@
       "en": "Computing & AI"
     },
     {
-      "zh": "神经网络",
-      "en": "Neural Network"
+      "zh": "神经网络训练",
+      "en": "Training Neural Networks"
     },
     {
       "zh": "损失函数",
@@ -61,5 +61,5 @@
       "end": ""
     }
   },
-  "version": "20261210a"
+  "version": "20261223a"
 }

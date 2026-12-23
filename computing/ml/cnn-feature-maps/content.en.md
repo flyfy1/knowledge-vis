@@ -140,7 +140,7 @@ s5step: "Step 5 · "
 s5k: Finale · learning the kernel
 :::
 
-<b>This step answers: where do the kernels in a CNN come from?</b> Instead of hand-writing a kernel we start from the “do nothing” kernel, give the machine an image and a target feature map, and use gradient descent to adjust the nine weights so the mean squared error between output and target keeps shrinking. The result ends up almost identical to the hand-made vertical-edge kernel: compare the learned kernel with the target cell by cell. Press Train, change the learning rate and watch the error curve (log scale). A learning rate that is too large diverges. {#s5e .explain}
+<b>This step answers: where do the kernels in a CNN come from?</b> Instead of hand-writing a kernel we start from the “do nothing” kernel, give the machine an image and a target feature map, and use gradient descent to adjust the nine weights so the mean squared error between output and target keeps shrinking. The result ends up almost identical to the hand-made vertical-edge kernel: compare the learned kernel with the target cell by cell. Press Train, change the learning rate and watch the error curve (log scale). A learning rate that is too large diverges. Ordinary hidden layers grow stroke detectors in the same way; see [[what-a-neural-network-is#ch7|What Is a Neural Network?, chapter 7]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Learned kernel versus target kernel and the training error falling with steps

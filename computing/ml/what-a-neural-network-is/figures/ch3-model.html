@@ -1,0 +1,24 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch3.gate.aria">
+      <label><input type="radio" name="x3gate" value="on" checked><span data-i18n="ch3.gate.on"></span></label>
+      <label><input type="radio" name="x3gate" value="off"><span data-i18n="ch3.gate.off"></span></label>
+    </div>
+    <label class="rng"><span data-i18n="ch3.ctl.step"></span><input type="range" id="x3t" min="0" max="60" step="1" value="60"><output id="x3to" for="x3t"></output></label>
+    <label class="rng"><span data-i18n="ch3.ctl.seed"></span><input type="range" id="x3s" min="1" max="20" step="1" value="6"><output id="x3so" for="x3s"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="x3play" data-i18n="ch3.btn.play"></button></div>
+  <div class="duo">
+    <div><h4 data-i18n="ch3.cv.left"></h4><canvas class="cv sq" id="x3a" role="img" data-i18n-aria="ch3.cv.ariaL"></canvas></div>
+    <div><h4 data-i18n="ch3.cv.right"></h4><canvas class="cv sq" id="x3b" role="img" data-i18n-aria="ch3.cv.ariaR"></canvas></div>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch3.read.right"></span><b id="x3right" class="n"></b></div>
+    <div><span data-i18n="ch3.read.loss"></span><b id="x3loss" class="r"></b></div>
+    <div><span data-i18n="ch3.read.same"></span><b id="x3same" class="c"></b></div>
+    <div><span data-i18n="ch3.read.diff"></span><b id="x3diff" class="g"></b></div>
+  </div>
+  <p class="say" id="x3say" aria-live="polite"></p>
+</figure>

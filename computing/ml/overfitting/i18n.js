@@ -27,7 +27,7 @@ const STR = {
     s1t: "贴得越紧就越好吗？",
     nav1: "1 训练 vs 测试",
     s1k: "第 1 步 · 训练误差与测试误差",
-    s1e: "这一步要回答：在训练点上误差越小，在没见过的点上也越小吗？页面另外准备了 300 个没参与拟合的<strong>测试点</strong>（同一条真实曲线、同样大小的噪声）。青线是各次数的训练 RMSE，橙线是测试 RMSE，绿色虚线是噪声本身的标准差：即使完全知道真实曲线，测试误差也只能降到这条线附近。拖动「次数 d」看竖线移动：训练误差一路下降（d = 11 时几乎为 0），测试误差却先降后升，最低点就是「刚好」的复杂度。再拖「噪声」：噪声变大，最佳次数怎样变化？",
+    s1e: "这一步要回答：在训练点上误差越小，在没见过的点上也越小吗？页面另外准备了 300 个没参与拟合的<strong>测试点</strong>（同一条真实曲线、同样大小的噪声）。青线是各次数的训练 RMSE，橙线是测试 RMSE，绿色虚线是噪声本身的标准差：即使完全知道真实曲线，测试误差也只能降到这条线附近。拖动「次数 d」看竖线移动：训练误差一路下降（d = 11 时几乎为 0），测试误差却先降后升，最低点就是「刚好」的复杂度。再拖「噪声」：噪声变大，最佳次数怎样变化？神经网络也一样：只看过 10 张图的数字识别器能把这 10 张全部背对，遇到新图却错得多（见<a href=\"../what-a-neural-network-is/#ch1\">《神经网络到底是什么》第 1 章</a>）。",
     cv1: "训练与测试 RMSE 随次数的变化",
     s1dL: "多项式次数 d",
     s1zL: "噪声标准差",
@@ -106,8 +106,9 @@ const STR = {
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>：<a href=\"../how-a-chatbot-writes/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
+    "site.bl.5": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-a-neural-network-is/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch1\">该文第 1 章</a>；<a href=\"../../../psychology/cognition/why-we-forget/#ch10\">该文第 10 章</a>"
   },
   en: {
     docTitle: "Overfitting · Training Error Keeps Falling, Test Error Turns Back",
@@ -136,7 +137,7 @@ const STR = {
     s1t: "Is a tighter fit always better?",
     nav1: "1 Train vs test",
     s1k: "Step 1 · Training error and test error",
-    s1e: "This step answers: if the error on the training points is smaller, is the error on unseen points smaller too? The page keeps 300 extra <strong>test points</strong> that never took part in the fit (the same true curve, the same noise size). The cyan line is the training RMSE at each degree, the orange line the test RMSE, and the green dashed line is the noise’s own standard deviation: even knowing the true curve exactly, the test error can only fall to about this line. Drag “degree d” and watch the vertical line move: training error falls all the way (almost 0 at d = 11) while test error falls and then rises; its lowest point is the “just right” complexity. Then drag “noise”: how does the best degree change as the noise grows?",
+    s1e: "This step answers: if the error on the training points is smaller, is the error on unseen points smaller too? The page keeps 300 extra <strong>test points</strong> that never took part in the fit (the same true curve, the same noise size). The cyan line is the training RMSE at each degree, the orange line the test RMSE, and the green dashed line is the noise’s own standard deviation: even knowing the true curve exactly, the test error can only fall to about this line. Drag “degree d” and watch the vertical line move: training error falls all the way (almost 0 at d = 11) while test error falls and then rises; its lowest point is the “just right” complexity. Then drag “noise”: how does the best degree change as the noise grows? Neural networks do the same: a digit reader shown only 10 pictures gets all 10 right and does far worse on new ones (see <a href=\"../what-a-neural-network-is/#ch1\">What Is a Neural Network?, chapter 1</a>).",
     cv1: "Training and test RMSE against degree",
     s1dL: "Polynomial degree d",
     s1zL: "Noise standard deviation",
@@ -215,8 +216,9 @@ const STR = {
     "site.bl.2": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../how-a-chatbot-writes/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
+    "site.bl.5": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-a-neural-network-is/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch1\">its chapter 1</a>; <a href=\"../../../psychology/cognition/why-we-forget/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

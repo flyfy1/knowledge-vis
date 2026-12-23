@@ -113,7 +113,17 @@
    "anchor": "ch10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "how-a-chatbot-writes",
   "what-a-frontier-model-takes",

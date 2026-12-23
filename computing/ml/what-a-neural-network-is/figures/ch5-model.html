@@ -1,0 +1,28 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n="ch5.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.name.0"></span><input type="range" id="s5z0" min="-4" max="8" step="0.1" value="3"><output id="s5z0o" for="s5z0"></output></label>
+    <label class="rng"><span data-i18n="ch5.name.1"></span><input type="range" id="s5z1" min="-4" max="8" step="0.1" value="1.5"><output id="s5z1o" for="s5z1"></output></label>
+    <label class="rng"><span data-i18n="ch5.name.2"></span><input type="range" id="s5z2" min="-4" max="8" step="0.1" value="0.5"><output id="s5z2o" for="s5z2"></output></label>
+    <label class="rng"><span data-i18n="ch5.name.3"></span><input type="range" id="s5z3" min="-4" max="8" step="0.1" value="-1"><output id="s5z3o" for="s5z3"></output></label>
+    <label class="rng"><span data-i18n="ch5.ctl.t"></span><input type="range" id="s5t" min="0.2" max="5" step="0.1" value="1"><output id="s5to" for="s5t"></output></label>
+    <div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.truth"><span class="lbl" data-i18n="ch5.ctl.truth"></span>
+      <label><input type="radio" name="s5k" value="0" checked><span data-i18n="ch5.name.0"></span></label>
+      <label><input type="radio" name="s5k" value="1"><span data-i18n="ch5.name.1"></span></label>
+      <label><input type="radio" name="s5k" value="2"><span data-i18n="ch5.name.2"></span></label>
+      <label><input type="radio" name="s5k" value="3"><span data-i18n="ch5.name.3"></span></label>
+    </div>
+  </div>
+  <div class="btns">
+    <button type="button" class="btn" id="s5step" data-i18n="ch5.btn.step"></button>
+    <button type="button" class="btn" id="s5reset" data-i18n="ch5.btn.reset"></button>
+  </div>
+  <canvas class="cv" id="s5cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.p"></span><b id="s5p" class="g"></b></div>
+    <div><span data-i18n="ch5.read.loss"></span><b id="s5loss" class="r"></b></div>
+    <div><span data-i18n="ch5.read.n"></span><b id="s5n" class="c"></b></div>
+  </div>
+  <p class="say" id="s5say" aria-live="polite"></p>
+</figure>

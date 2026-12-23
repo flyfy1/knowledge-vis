@@ -27,7 +27,7 @@ const STR = {
     s1t: "怎样把分数变成「看多少」？",
     nav1: "1 分数变权重",
     s1k: "第 1 步 · 分数变权重",
-    s1e: "这一步要回答：分数有正有负，怎样变成加起来等于 1 的「注意力权重」？<strong>softmax</strong> 先把每个分数 s 变成 e^(β·s)（恒为正，β 是锐度），再除以总和。上图是「sat」对各词的原始分数（步骤 0 的默认查询），下图是权重。拖动「锐度 β」，查询和键保持不变：β 变大，最高分的词几乎独占权重；β 趋向 0，权重趋于平均（每词 1/6）。β = 0.71 就是标准做法 1/√d_k（本页 d_k = 2，第 4 步解释为什么要除以 √d_k）。",
+    s1e: "这一步要回答：分数有正有负，怎样变成加起来等于 1 的「注意力权重」？<strong>softmax</strong> 先把每个分数 s 变成 e^(β·s)（恒为正，β 是锐度），再除以总和。上图是「sat」对各词的原始分数（步骤 0 的默认查询），下图是权重。拖动「锐度 β」，查询和键保持不变：β 变大，最高分的词几乎独占权重；β 趋向 0，权重趋于平均（每词 1/6）。β = 0.71 就是标准做法 1/√d_k（本页 d_k = 2，第 4 步解释为什么要除以 √d_k）。同一个 softmax 也在分类网络的最后一层把分数变成概率，见<a href=\"../what-a-neural-network-is/#ch5\">《神经网络到底是什么》第 5 章</a>。",
     cv1: "原始分数与 softmax 权重的柱图",
     s1bL: "锐度 β（标准值 0.71）",
     s1reset: "重置锐度",
@@ -117,7 +117,8 @@ const STR = {
     "site.bl.6": "<a href=\"../llm-sampling/\">大语言模型如何逐词生成</a>：<a href=\"../llm-sampling/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.7": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../noise-into-pictures/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.9": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-a-neural-network-is/#ch11\">该文第 11 章</a>",
+    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Attention · Every Word Decides Where to Look",
@@ -146,7 +147,7 @@ const STR = {
     s1t: "How do scores become “how much to look”?",
     nav1: "1 Scores to weights",
     s1k: "Step 1 · Scores to weights",
-    s1e: "This step answers: scores can be positive or negative, so how do they become attention weights that add up to 1? <strong>Softmax</strong> turns each score s into e^(β·s) (always positive; β is the sharpness) and divides by the total. The top chart shows the raw scores of “sat” against every word (the default query from step 0); the bottom chart shows the weights. Drag “sharpness β” with query and keys fixed: as β grows, the top-scoring word takes almost all the weight; as β → 0, the weights approach an even split (1/6 each). β = 0.71 is the standard choice 1/√d_k (here d_k = 2; step 4 explains why we divide by √d_k).",
+    s1e: "This step answers: scores can be positive or negative, so how do they become attention weights that add up to 1? <strong>Softmax</strong> turns each score s into e^(β·s) (always positive; β is the sharpness) and divides by the total. The top chart shows the raw scores of “sat” against every word (the default query from step 0); the bottom chart shows the weights. Drag “sharpness β” with query and keys fixed: as β grows, the top-scoring word takes almost all the weight; as β → 0, the weights approach an even split (1/6 each). β = 0.71 is the standard choice 1/√d_k (here d_k = 2; step 4 explains why we divide by √d_k). The same softmax turns scores into probabilities in the last layer of a classifier; see <a href=\"../what-a-neural-network-is/#ch5\">What Is a Neural Network?, chapter 5</a>.",
     cv1: "Bar charts of raw scores and softmax weights",
     s1bL: "Sharpness β (standard value 0.71)",
     s1reset: "Reset sharpness",
@@ -236,7 +237,8 @@ const STR = {
     "site.bl.6": "<a href=\"../llm-sampling/\">How an LLM Writes Word by Word</a>: <a href=\"../llm-sampling/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.7": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../noise-into-pictures/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.9": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-a-neural-network-is/#ch11\">its chapter 11</a>",
+    "site.bl.10": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

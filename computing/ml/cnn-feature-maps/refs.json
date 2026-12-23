@@ -1,13 +1,32 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "cnn-feature-maps",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "what-a-neural-network-is",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
   {
    "from": "noise-into-pictures",
    "links": [
     {
      "from": "ch4",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step4"
+    },
+    {
+     "from": "ch9",
      "to": "step0"
     }
    ]

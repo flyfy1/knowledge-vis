@@ -22,7 +22,7 @@ nav0: 0 Forward & loss
 
 Step 0 · Forward pass and loss {#s0k .step-kicker i18n=text}
 
-This step answers: given two weights, how far is this tiny network’s output from the target? The network is one chain: input x = 1, multiplied by weight w1 gives a, passed through σ (the sigmoid, which squeezes any number into 0 to 1) gives h, multiplied by weight w2 gives the output ŷ. The **loss** L = ½(ŷ − 1.2)² measures the gap between the output and the target 1.2; smaller is better. Drag the two weights (or click the loss map below): watch the numbers along the chain change one by one, and whether your position lands on a bright part of the map (small loss) or a dark part (large loss). {#s0e .explain}
+This step answers: given two weights, how far is this tiny network’s output from the target? The network is one chain: input x = 1, multiplied by weight w1 gives a, passed through σ (the sigmoid, which squeezes any number into 0 to 1) gives h, multiplied by weight w2 gives the output ŷ. The **loss** L = ½(ŷ − 1.2)² measures the gap between the output and the target 1.2; smaller is better. Drag the two weights (or click the loss map below): watch the numbers along the chain change one by one, and whether your position lands on a bright part of the map (small loss) or a dark part (large loss). The step “multiply by a weight, pass through σ” is one artificial neuron; for what a single one can and cannot do, see [[what-a-neural-network-is#ch2|What Is a Neural Network?, chapter 2]]. {#s0e .explain}
 
 ::: html step0-1
 cv0: The network chain and the w1–w2 loss map

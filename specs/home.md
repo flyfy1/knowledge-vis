@@ -88,6 +88,6 @@ deploy warning.
 `tests/home-redesign.cjs` (browser): the acceptance numbers (pictures above the fold, picture area, first-picture top,
 fold text, picture links, no `a.card`/`a p`/pills on home, link count, height ≤ 3.5 phone / 2.5 desktop viewports,
 ≤ 9 type styles, fold controls, no horizontal overflow at 320–1440), the scale test (100 fake essays and two new
-categories: height unchanged, a 5-page category becomes a tile, a 4-page one goes to "Also"), missing thumbnails,
+categories: height unchanged within 48 px (one wrapped line in Latest plus the "Also" line), a 5-page category becomes a tile, a 4-page one goes to "Also"), missing thumbnails,
 `?view=featured|essays`, unknown `view`, in-place tile links with Back, and the no-JS hero.
 `scripts/test_index_pagination.cjs` pins the source contract (band order, hooks, no Chinese outside the dictionary).

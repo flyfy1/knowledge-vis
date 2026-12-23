@@ -331,6 +331,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-option-strategies-pay",
   "why-fewer-babies",
   "why-planes-fly",
+  "what-a-neural-network-is",
   "scarcity-moves"
 ];
 
@@ -1690,7 +1691,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "backpropagation",
     title: { zh: "反向传播 · 误差沿网络回流", en: "Backpropagation · Error Flows Back Through the Network" },
     desc: { zh: "输出错了，每个权重该负多少责任？用最小的网络，从「推一下看变化」走到链式法则、梯度下降，再看深层网络里梯度为什么会消失。", en: "When the output is wrong, how much blame does each weight carry? Use the smallest network to go from “nudge and see” to the chain rule and gradient descent, then see why gradients vanish in deep networks." },
-    tags: [{ zh: "计算与智能", en: "Computing & AI" }, { zh: "神经网络", en: "Neural Network" }, { zh: "损失函数", en: "Loss Function" }],
+    tags: [{ zh: "计算与智能", en: "Computing & AI" }, { zh: "神经网络训练", en: "Training Neural Networks" }, { zh: "损失函数", en: "Loss Function" }],
     category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/backpropagation/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/backpropagation/" }
   },
@@ -2401,6 +2402,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从一个当场能拆开的小 Transformer 出发：参数和算力怎么数、规模定律怎么分配算力、训练和推理的账单怎么算、KV 缓存、量化、专家混合，以及 2026 年前沿的真实数字。", en: "Starting from a small Transformer you can take apart on the spot: how to count parameters and compute, how scaling laws divide up compute, how to work out the bills for training and inference, the KV cache, quantisation, mixture of experts, and the real numbers at the 2026 frontier." },
     tags: [{ zh: "大语言模型", en: "Large Language Models" }, { zh: "Transformer", en: "Transformers" }, { zh: "AI 算力", en: "AI Compute" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/what-a-frontier-model-takes/", created: "2026-11-18"
+  },
+  {
+    slug: "what-a-neural-network-is",
+    title: { zh: "神经网络到底是什么", en: "What Is a Neural Network?" },
+    desc: { zh: "神经网络是一个带大量可调数字的公式：把输入相乘、相加、过一道门，再重复几层，数字由例子训练出来。这篇从一个神经元讲到隐藏层、训练、特征和大模型，每一步都能动手试。", en: "A neural network is a formula with many adjustable numbers, tuned from examples. See how neurons, hidden layers and training work, with live models to try." },
+    tags: [{ zh: "神经网络", en: "Neural Networks" }, { zh: "机器学习", en: "Machine Learning" }, { zh: "深度学习", en: "Deep Learning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "ml", stage: "senior", status: "live", path: "computing/ml/what-a-neural-network-is/", created: "2026-12-23"
   },
   {
     slug: "what-quantum-computers-do",

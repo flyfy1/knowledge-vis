@@ -1,0 +1,21 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch4.model.title"></h3>
+  <p class="how" data-i18n="ch4.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch4.ctl.n"></span><input type="range" id="f4n" min="0" max="5" step="1" value="3"><output id="f4no" for="f4n"></output></label>
+  </div>
+  <div class="btns">
+    <button type="button" class="btn" data-f4="wave" data-i18n="ch4.btn.wave"></button>
+    <button type="button" class="btn" data-f4="step" data-i18n="ch4.btn.step"></button>
+    <button type="button" class="btn" data-f4="bump" data-i18n="ch4.btn.bump"></button>
+    <button type="button" class="btn" id="f4seed" data-i18n="ch4.btn.seed"></button>
+  </div>
+  <canvas class="cv tall pen" id="f4cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch4.read.err"></span><b id="f4err" class="r"></b></div>
+    <div><span data-i18n="ch4.read.folds"></span><b id="f4folds" class="g"></b></div>
+    <div><span data-i18n="ch4.read.params"></span><b id="f4params" class="c"></b></div>
+    <div><span data-i18n="ch4.read.step"></span><b id="f4step"></b></div>
+  </div>
+  <p class="say" id="f4say" aria-live="polite"></p>
+</figure>

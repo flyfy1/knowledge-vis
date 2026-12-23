@@ -96,9 +96,10 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "线性代数",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a>",
-    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
-    "site.bl.3": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../../../computing/ml/what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a>",
+    "site.bl.3": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
+    "site.bl.4": "<a href=\"../linear-transform/\">二维线性变换 · 矩阵如何挪动平面</a>：<a href=\"../linear-transform/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -195,9 +196,10 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Linear Algebra",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a>",
-    "site.bl.2": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
-    "site.bl.3": "<a href=\"../linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../linear-transform/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../../../computing/ml/what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a>",
+    "site.bl.3": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
+    "site.bl.4": "<a href=\"../linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>: <a href=\"../linear-transform/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';
