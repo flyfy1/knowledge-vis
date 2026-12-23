@@ -1208,6 +1208,16 @@ chapters.push(
   ['炉内膨胀', 'oven spring', BREAD + '#ch7'],
   ['面包为什么会变硬', 'why does bread go stale', BREAD + '#ch8'],
 );
+// how-arguments-work (2026-12-23, philosophy/reasoning, the first page of its category).
+const ARGS = 'philosophy/reasoning/how-arguments-work/';
+chapters.push(
+  ['什么是有效论证', 'valid vs sound argument', ARGS + '#ch2'],
+  ['肯定后件', 'affirming the consequent', ARGS + '#ch3'],
+  ['三段论', 'syllogism', ARGS + '#ch4'],
+  ['逻辑谬误', 'logical fallacies', ARGS + '#ch6'],
+  ['稻草人谬误', 'straw man fallacy', ARGS + '#ch7'],
+  ['滑坡谬误', 'slippery slope fallacy', ARGS + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -58,7 +58,7 @@ nav1: 1 The Prior
 s1k: Step1 · Measurement direction and posterior
 :::
 
-This section applies the same update to a **hypothetical card reader**. H means “the card has a star”; E means “the lamp lights”. Draw one card randomly from a batch. Its marked fraction p, before this reading, is the prior P(H). Assume P(E|H)=90% and P(E|not H)=9%. After seeing the lamp, the question is the reverse P(H|E), not the original 90%. {#s1e .explain}
+This section applies the same update to a **hypothetical card reader**. H means “the card has a star”; E means “the lamp lights”. Draw one card randomly from a batch. Its marked fraction p, before this reading, is the prior P(H). Assume P(E|H)=90% and P(E|not H)=9%. After seeing the lamp, the question is the reverse P(H|E), not the original 90%. In everyday arguments the weight of a reason is worked out the same way; see [[how-arguments-work#ch5|Logical Fallacies and Valid vs Sound Arguments, chapter 5]]. {#s1e .explain}
 
 ::: html step1-2
 s1priorLab: Marked fraction before the reading: p=P(H) (original log slider)

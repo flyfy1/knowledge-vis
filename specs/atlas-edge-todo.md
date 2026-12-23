@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2168 linked page pairs · 1351 covered by an atlas edge · 14 with no concept on one side · **803 to do**.
+2181 linked page pairs · 1362 covered by an atlas edge · 14 with no concept on one side · **805 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1539,6 +1539,10 @@ anchor; a link to the page top has no anchor).
 ## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
 
 - `from-truth-tables-to-an-alu` → `how-everything-becomes-bits`
+
+## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `from-truth-tables-to-an-alu#ch2` → `how-arguments-work#ch3`: sum-of-products → conditional-reasoning-forms
 
 ## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
 
@@ -3085,6 +3089,10 @@ anchor; a link to the page top has no anchor).
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
+
+- `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 

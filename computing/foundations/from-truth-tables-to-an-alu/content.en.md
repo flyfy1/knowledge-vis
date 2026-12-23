@@ -118,7 +118,7 @@ This matters far more than a few gates. In 1937 Claude Shannon, aged 21, pointed
 
 The recipe's weakness is size. Every extra input doubles the table. Adding two 32-bit numbers has 64 inputs, so its table has 2⁶⁴ rows, about {=c2.rows}, which nobody can write out. The recipe guarantees that a circuit exists, not that it is a bargain. For a function with a pattern, such as addition, we should use the pattern instead of the table. That is chapter 5.
 
-The circuits in this model have no memory: the output depends only on the inputs of this moment. Such circuits are called **combinational logic**. Remembering what happened a moment ago takes more than a truth table; an output has to be fed back into an input, which is the next rung. {.take}
+The circuits in this model have no memory: the output depends only on the inputs of this moment. Such circuits are called **combinational logic**. Remembering what happened a moment ago takes more than a truth table; an output has to be fed back into an input, which is the next rung. The same table can also test an “if … then” argument; see [[how-arguments-work#ch3|Logical Fallacies and Valid vs Sound Arguments, chapter 3]]. {.take}
 
 ## How Do You Simplify Logic? Karnaugh Maps, Explained {#ch3}
 

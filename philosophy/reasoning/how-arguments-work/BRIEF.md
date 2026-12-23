@@ -119,3 +119,11 @@ paper (judge errors) and the unspoken premise in the chapter 11 lab. Not opened:
 Dennett's book, ctext.org (bot check; Wikisource and SEP used). Not registered, not committed.
 
 Verified-By: Claude Code (claude-opus-5-6), separate review session: prose, sources, models, browser tests and canvas sweep; no human expert
+
+## Status 2026-12-23 (registrar)
+
+Registered as the first page of the new category philosophy (哲学与思辨 / Philosophy & Reasoning), subtopic reasoning (推理与论证 / Reasoning), stage senior;
+atlas region measurement; home colour family amber (People). All 14 proposed edges added after checking each against its chapter. The raw link in ch3 is
+now [[from-truth-tables-to-an-alu]]. The tag Argument became Philosophy, and "argument" / 论证 became search names of valid-vs-sound-argument, so that the
+single words open this page. Back-links added on bayes-updating (step 1), numbers-lie (c10), switches-that-compute (ch1), from-truth-tables-to-an-alu
+(ch2), how-we-know-what-causes-what (ch1), ethics-decisions (step 0) and how-a-chatbot-writes (ch9).

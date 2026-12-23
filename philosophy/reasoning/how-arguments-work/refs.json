@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.p3",
+   "to": "from-truth-tables-to-an-alu",
+   "anchor": null
+  },
+  {
    "from": "ch3.limit",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -43,16 +48,66 @@
    "anchor": "c10"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "from-truth-tables-to-an-alu",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-a-chatbot-writes",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "switches-that-compute",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "switches-that-compute",
-  "how-we-know-what-causes-what",
-  "bayes-updating",
-  "numbers-lie",
   "why-we-go-along",
   "ethics-decisions",
-  "probability-frequency",
-  "how-a-chatbot-writes"
+  "probability-frequency"
  ],
  "bindings": [
   "ch4.strict",

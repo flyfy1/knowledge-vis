@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1603,
-    "edges": 2816,
+    "nodes": 1610,
+    "edges": 2830,
     "trails": 14,
     "questions": 124,
-    "fragments": 332
+    "fragments": 333
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2717,6 +2717,147 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "valid-vs-sound-argument",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "conditional-reasoning-forms",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "conditional-reasoning-forms",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "syllogism-venn-check",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "informal-fallacies",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "steelman-straw-man",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "slippery-slope-probability",
+      "page": "ethics-decisions",
+      "taughtBy": [
+        "ethical-frameworks"
+      ]
+    },
+    {
+      "concept": "slippery-slope-probability",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "argumentation-frontier",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
       ]
     },
     {
@@ -18498,10 +18639,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3529846,
+  "sizeBytes": 3544223,
   "questionsBytes": 173006,
-  "combinedBytes": 3702852,
-  "indexBytes": 64125,
+  "combinedBytes": 3717229,
+  "indexBytes": 64384,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205519,
@@ -18515,8 +18656,8 @@
     "systems.nodes": 36301,
     "systems.edges": 120968,
     "systems.questions": 21577,
-    "measurement.nodes": 46300,
-    "measurement.edges": 194021,
+    "measurement.nodes": 51784,
+    "measurement.edges": 200681,
     "measurement.questions": 30126,
     "matter.nodes": 78839,
     "matter.edges": 94514,
@@ -18528,21 +18669,21 @@
     "earth.edges": 90490,
     "earth.questions": 6822,
     "computing.nodes": 510579,
-    "computing.edges": 479109,
+    "computing.edges": 480159,
     "computing.questions": 2766,
     "society.nodes": 328582,
-    "society.edges": 482187,
+    "society.edges": 482637,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 60463,
-    "titles.en": 70932
+    "titles.zh": 60773,
+    "titles.en": 71277
   },
   "titleBytes": {
-    "zh": 60463,
-    "en": 70932
+    "zh": 60773,
+    "en": 71277
   },
-  "upfrontBytes": 135057
+  "upfrontBytes": 135661
 }

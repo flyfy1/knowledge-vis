@@ -9,11 +9,11 @@
     "zh": "结论是真的，论证也可能是错的。用真值表和三个圆圈亲手检查一个论证，分清有效与可靠、演绎与归纳，看懂稻草人、滑坡、诉诸权威等常见逻辑谬误，以及它们什么时候其实不算错。",
     "en": "What makes an argument valid or sound? Test one with a truth table and circles, then see common logical fallacies and when they are not mistakes."
   },
-  "tags": [ { "zh": "逻辑", "en": "Logic" }, { "zh": "论证", "en": "Argument" }, { "zh": "谬误", "en": "Fallacies" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "tags": [ { "zh": "逻辑", "en": "Logic" }, { "zh": "哲学", "en": "Philosophy" }, { "zh": "谬误", "en": "Fallacies" }, { "zh": "长文", "en": "Long-form Essay" } ],
   "concepts": [
     { "id": "valid-vs-sound-argument", "anchor": "#ch2", "title": { "zh": "有效与可靠：真的是句子，有效的是关系", "en": "Valid vs sound arguments: truth is about statements, validity about the link" },
       "desc": { "zh": "前提全真时结论不可能假，叫有效；有效而且前提全真，叫可靠。结论为真不能说明论证有效。", "en": "An argument is valid if its premises cannot all be true while its conclusion is false, and sound if it is also built on true premises. A true conclusion does not show that an argument is valid." },
-      "aliases": { "zh": ["有效论证", "什么是有效论证", "可靠论证", "有效性和真"], "en": ["valid vs sound argument", "valid argument", "sound argument", "logical validity"] }, "relatedPages": ["switches-that-compute"] },
+      "aliases": { "zh": ["论证", "有效论证", "什么是有效论证", "可靠论证", "有效性和真"], "en": ["argument", "valid vs sound argument", "valid argument", "sound argument", "logical validity"] }, "relatedPages": ["switches-that-compute"] },
     { "id": "conditional-reasoning-forms", "anchor": "#ch3", "title": { "zh": "“如果……那么”的四种推理：两种有效，两种无效", "en": "Four conditional inferences: two valid, two invalid" },
       "desc": { "zh": "由前件推后件、由否定后件推否定前件有效；肯定后件和否定前件无效，除非“如果”其实是“当且仅当”。用真值表找反例。", "en": "Modus ponens and modus tollens are valid. Affirming the consequent and denying the antecedent are not, unless “if” really means “if and only if”. A truth table finds the counterexample." },
       "aliases": { "zh": ["肯定后件", "否定前件", "充分条件和必要条件", "反例"], "en": ["modus ponens", "modus tollens", "affirming the consequent", "denying the antecedent", "counterexample"] }, "relatedPages": ["switches-that-compute", "how-we-know-what-causes-what"] },

@@ -130,7 +130,7 @@ why: or half-price day
 
 The bottom two fail for the same reason. The “if” says that good shops have queues. It does not say that **only** good shops do. A bad shop with a half-price offer has a queue as well. That shop does not break the “if”, yet it defeats both inferences. It is a **counterexample**: a case where the premises are all true and the conclusion is false.
 
-You do not need inspiration to find one. Each statement can be true or false, so two statements give four combinations and three give eight. List them all and go through them row by row. Is there a row where every premise is true and the conclusion is false? If so, the form is invalid. If not, it is valid. The list is called a **truth table**. [[switches-that-compute#ch1|Circuits made of switches]] use the same table, with 1 and 0 for on and off, and another essay shows how to <a href="../../../computing/foundations/from-truth-tables-to-an-alu/">turn any truth table into a circuit</a>.
+You do not need inspiration to find one. Each statement can be true or false, so two statements give four combinations and three give eight. List them all and go through them row by row. Is there a row where every premise is true and the conclusion is false? If so, the form is invalid. If not, it is valid. The list is called a **truth table**. [[switches-that-compute#ch1|Circuits made of switches]] use the same table, with 1 and 0 for on and off, and another essay shows how to [[from-truth-tables-to-an-alu|turn any truth table into a circuit]].
 
 ::: lab ch3-model
 model.title: Truth-table checker: find the counterexample

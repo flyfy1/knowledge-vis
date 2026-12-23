@@ -246,11 +246,18 @@ Probability Distributions · Randomness Has a Shape
 Regression & Correlation
 Regression to the mean
 Titration curves and indicators
+Valid vs sound arguments: truth is about statements, validity about the link
+Four conditional inferences: two valid, two invalid
 Small samples swing more
 Survivorship bias
+Testing a syllogism with a Venn diagram
+Common logical fallacies, and when they are not mistakes
 Many comparisons
 Simpson's paradox and confounding
+Straw man and steelman
 Base-rate neglect
+Slippery slope: the probability of a chain
+Machines and arguments: the frontier (December 2026)
 Relative versus absolute risk
 Mean versus median in a long tail
 Goodhart's law

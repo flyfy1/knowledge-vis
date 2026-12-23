@@ -37,6 +37,7 @@ window.KNOWLEDGE_CATEGORIES = [
   { id: "psychology",  name: { zh: "心理与认知", en: "Psychology & Cognition" } },
   { id: "childhood",   name: { zh: "儿童成长与养育", en: "Childhood & Parenting" } },
   { id: "history",     name: { zh: "历史", en: "History" } },
+  { id: "philosophy",  name: { zh: "哲学与思辨", en: "Philosophy & Reasoning" } },
   { id: "society",     name: { zh: "社会与公共选择", en: "Society & Collective Choice" } },
   { id: "language",    name: { zh: "语言与语言学", en: "Language & Linguistics" } },
   { id: "arts",        name: { zh: "艺术", en: "Arts" } },
@@ -173,6 +174,9 @@ window.KNOWLEDGE_SUBTOPICS = {
   "history": [
     { id: "economy", name: { zh: "经济史", en: "Economic History" } },
     { id: "states", name: { zh: "国家与王朝", en: "States and Dynasties" } }
+  ],
+  "philosophy": [
+    { id: "reasoning", name: { zh: "推理与论证", en: "Reasoning" } }
   ],
   "childhood": [
     { id: "mind", name: { zh: "孩子的心智", en: "How Children Think and Feel" } },
@@ -355,6 +359,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-the-rich-get-richer",
   "what-causes-tides",
   "how-bread-rises",
+  "how-arguments-work",
   "scarcity-moves"
 ];
 
@@ -3000,6 +3005,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "how-arguments-work",
+    title: { zh: "逻辑谬误有哪些：一个论证怎样才算成立", en: "Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself" },
+    desc: { zh: "结论是真的，论证也可能是错的。用真值表和三个圆圈亲手检查一个论证，分清有效与可靠、演绎与归纳，看懂稻草人、滑坡、诉诸权威等常见逻辑谬误，以及它们什么时候其实不算错。", en: "What makes an argument valid or sound? Test one with a truth table and circles, then see common logical fallacies and when they are not mistakes." },
+    tags: [{ zh: "逻辑", en: "Logic" }, { zh: "哲学", en: "Philosophy" }, { zh: "谬误", en: "Fallacies" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-arguments-work/", created: "2026-12-23"
   },
   {
     slug: "what-travels-through-empty-space",
