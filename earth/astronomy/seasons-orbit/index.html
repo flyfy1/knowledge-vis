@@ -74,7 +74,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s3k">第 3 步 · 白天的长度</p>
     <h2 data-i18n="s3t">为什么夏天白天长、冬天白天短？</h2>
-    <p class="explain" data-i18n-html="s3e">一天里有多少小时太阳在地平线上？任何时刻地球都只有一半被照亮，亮暗分界叫<strong>晨昏线</strong>（<a href="../day-night-rotation/#step1">→ 昼夜交替第 1 步：亮的一半与晨昏线</a>）。地球自转时，你所在的纬线圈被晨昏线切成亮、暗两段，亮段占的比例就是<strong>昼长</strong>（白天的小时数）。地轴斜着时，晨昏线不再穿过两极，北半球夏天时纬线圈的亮段长于一半。用模型算：昼长 = 2 × arccos(−tan φ · tan δ) ÷ 15°（小时）。当 |φ| 足够大、括号里超出 −1…1 时，太阳整天不落叫<strong>极昼</strong>，整天不出叫<strong>极夜</strong>。日出、日落用地方太阳时表示（太阳最高时为 12:00）。</p>
+    <p class="explain" data-i18n-html="s3e">一天里有多少小时太阳在地平线上？任何时刻地球都只有一半被照亮，亮暗分界叫<strong>晨昏线</strong>（<a href="../day-night-rotation/#step1">→ 昼夜交替：亮的一半与晨昏线</a>）。地球自转时，你所在的纬线圈被晨昏线切成亮、暗两段，亮段占的比例就是<strong>昼长</strong>（白天的小时数）。地轴斜着时，晨昏线不再穿过两极，北半球夏天时纬线圈的亮段长于一半。用模型算：昼长 = 2 × arccos(−tan φ · tan δ) ÷ 15°（小时）。当 |φ| 足够大、括号里超出 −1…1 时，太阳整天不落叫<strong>极昼</strong>，整天不出叫<strong>极夜</strong>。日出、日落用地方太阳时表示（太阳最高时为 12:00）。</p>
     <div class="stage twin narrow1"><canvas id="c3" role="img" data-i18n-aria="c3a" aria-label="24 小时表盘：黄色是白天"></canvas><canvas id="c3b" role="img" data-i18n-aria="c3b" aria-label="这个纬度全年的昼长（小时）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-yellow-bar"></span><span data-i18n="s3lgDay">白天</span></span><span class="lg"><span class="sw sw-night"></span><span data-i18n="s3lgNight">夜里</span></span><span class="lg"><span class="sw sw-faint"></span><span data-i18n="s3lgCurve">全年昼长</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgSeen">已经走过的日期</span></span><span class="lg"><span class="sw sw-dashW"></span><span data-i18n="s3lgRef">12 小时</span></span></p>
 <div class="presets"><button class="btn" type="button" data-lat3="40" data-step="3" data-i18n="pBeijing">北京 40°N</button><button class="btn" type="button" data-lat3="0" data-step="3" data-i18n="pEquator">赤道 0°</button><button class="btn" type="button" data-lat3="70" data-step="3" data-i18n="pArctic">北纬 70°（极圈内）</button></div>
@@ -158,15 +158,16 @@
   <div class="step-inner">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../gravity-orbits/">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href="../gravity-orbits/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../how-calendars-keep-time/">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href="#step1">本页第 1 步</a>；<a href="../how-calendars-keep-time/#ch8">该文第 8 章</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../kepler-orbits/">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href="../kepler-orbits/#step0">该课第 0 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../kepler-orbits/#step6">该课第 6 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../climate/atmospheric-circulation/">大气环流与季风 · 风从哪里来</a>：<a href="../../climate/atmospheric-circulation/#step7">该课第 7 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../climate/atmospheric-circulation/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../climate/how-weather-is-forecast/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a>：<a href="../../climate/why-the-planet-warms/#ch1">该文第 1 章</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../geo/latitude-longitude/">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href="../../geo/latitude-longitude/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../geo/latitude-longitude/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../physics/mechanics/projectile-circular/">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href="../../../physics/mechanics/projectile-circular/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../tech/energy/how-a-solar-cell-works/">一块硅片怎么把阳光变成电</a>：<a href="../../../tech/energy/how-a-solar-cell-works/#ch5">该文第 5 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../day-night-rotation/">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href="../day-night-rotation/#step0">该课第 0 步</a>；<a href="../day-night-rotation/#step8">该课第 8 步</a> → <a href="#step3">本页第 3 步</a>；<a href="../day-night-rotation/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../gravity-orbits/">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>：<a href="../gravity-orbits/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../how-calendars-keep-time/">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href="#step1">本页第 1 步</a>；<a href="../how-calendars-keep-time/#ch8">该文第 8 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../kepler-orbits/">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href="../kepler-orbits/#step0">该课第 0 步</a> → <a href="#step0">本页第 0 步</a>；<a href="../kepler-orbits/#step6">该课第 6 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../climate/atmospheric-circulation/">大气环流与季风 · 风从哪里来</a>：<a href="../../climate/atmospheric-circulation/#step7">该课第 7 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../climate/atmospheric-circulation/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../climate/how-weather-is-forecast/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a>：<a href="../../climate/why-the-planet-warms/#ch1">该文第 1 章</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../geo/latitude-longitude/">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href="../../geo/latitude-longitude/#step0">该课第 0 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../../geo/latitude-longitude/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../physics/mechanics/projectile-circular/">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href="../../../physics/mechanics/projectile-circular/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../tech/energy/how-a-solar-cell-works/">一块硅片怎么把阳光变成电</a>：<a href="../../../tech/energy/how-a-solar-cell-works/#ch5">该文第 5 章</a> → <a href="#step2">本页第 2 步</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">地轴倾斜与四季 · 由 Claude Code 制作（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261223t"></script><script src="app.js?v=20261223x"></script><script defer src="../../../site-nav.js?v=sn-20261223d"></script>

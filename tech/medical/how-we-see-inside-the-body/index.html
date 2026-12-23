@@ -325,7 +325,7 @@
 <text x="10" y="284" font-size="14" class="g" data-i18n="dg.doppler.eq">Δf = 2 f₀ v cosθ / c</text>
 </svg><figcaption data-i18n-html="dg.doppler.cap">图 4　多普勒测血流：声束斜着射向血管，和血流方向成 θ 角。迎着声束流来的血细胞把回声的频率抬高，背着流走的压低；θ 越接近 90°，测到的变化越小，垂直时为零。示意，不按比例。</figcaption></figure>
     <p data-i18n-html="ch4.p3">算一个数：5 MHz 的探头，血流每秒 0.5 米，夹角 60°，频率变化是 1,623 赫兹。这恰好落在人耳听得见的范围里，所以 B 超机能把它直接放出来：检查时听到的“呼呼”声，就是血流的多普勒频移。夹角是 90° 时，频移是 0：垂直于血管看，什么也测不到。所以医生要把声束斜着打，并在机器上标出夹角来校正；夹角估错几度，算出的速度就会差一截。</p>
-    <p data-i18n-html="ch4.p4">脉冲多普勒还有一个限制，来自第 3 章的回声时间。它每发一个脉冲，只在回声回来的那一刻对血流“看一眼”，所以它其实是在采样：每秒采样的次数（脉冲重复频率）不能超过回声时间允许的上限。在 8 厘米深处，这个上限是每秒 9,625 次。按采样定理，能正确读出的频移不能超过采样率的一半（见<a href="../../../signal/sampling/sampling/#step3">《采样与混叠》第 3 步</a>），超过了就会“混叠”，像电影里倒着转的车轮。换算成速度，5 MHz、60° 时，8 厘米深处最多只能测到每秒 1.5 米。</p>
+    <p data-i18n-html="ch4.p4">脉冲多普勒还有一个限制，来自第 3 章的回声时间。它每发一个脉冲，只在回声回来的那一刻对血流“看一眼”，所以它其实是在采样：每秒采样的次数（脉冲重复频率）不能超过回声时间允许的上限。在 8 厘米深处，这个上限是每秒 9,625 次。按采样定理，能正确读出的频移不能超过采样率的一半（见<a href="../../../signal/sampling/sampling/#step3">《采样与混叠》</a>），超过了就会“混叠”，像电影里倒着转的车轮。换算成速度，5 MHz、60° 时，8 厘米深处最多只能测到每秒 1.5 米。</p>
     <p data-i18n-html="ch4.p5">狭窄的心脏瓣膜后面，血流可以快到每秒四五米。用 2 MHz 的探头正对着测，频移是 10,390 赫兹，超过了采样率；机器读到的只是折回去的 765 赫兹，速度完全错了：2 MHz 正对着测，8 厘米深处能读的上限也只有每秒 1.9 米。这时候换用连续波多普勒：一块晶体一直发、另一块一直收，不再分辨深度，但没有采样的上限。</p>
     <p data-i18n-html="ch4.p6">同一个公式在机器上有三种用法。<strong>频谱多普勒</strong>在一个小取样框里，把收到的频移按时间画成一条起伏的谱，横轴是时间，纵轴是速度，每一次心跳是一个峰，医生从峰的高低、形状读出血管有没有变窄。<strong>彩色多普勒</strong>对图上成百上千个位置各估一个平均频移，朝探头来的涂红、离开的涂蓝，越快越亮；它要在每个位置多发几次脉冲才能估出频移，所以彩色框开得越大，帧率越低。<strong>能量多普勒</strong>不管方向和速度，只看“这里有没有在动的血”，对很慢、很细的血流更敏感，常用来看一个结节里面有没有血管长进去。</p>
     <p class="take" data-i18n-html="ch4.limit">这里的多普勒公式假设声束很细、血流方向单一；真实的血管里中间快、边上慢，机器收到的是一个频率分布，所以频谱图是一片“刷子”而不是一条线。正文里的速度、深度和频率是举例。</p>
@@ -556,8 +556,9 @@
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href="../../../physics/waves/sound-waves/#step5">该课第 5 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../physics/waves/doppler-effect/">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href="../../../physics/waves/doppler-effect/#step2">该课第 2 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href="../../../physics/waves/sound-waves/#step5">该课第 5 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../psychology/cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../../psychology/cognition/how-the-brain-divides-its-work/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -566,13 +567,12 @@
       <li data-i18n-html="site.rel.3"><a href="../../../physics/optics/why-the-sky-is-blue/">天为什么是蓝的</a></li>
       <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/convolution/">卷积 · 一步一交互</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/fourier/">傅里叶变换 · 一步一交互</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/doppler-effect/">多普勒效应 · 驶近变尖，驶远变沉</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a></li>
-      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/resonance/">共振 · 踩中节拍，小推也能荡高</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/electromagnetic-induction/">电磁感应 · 磁通量一变，电压就来</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../physics/electromagnetism/magnetic-force/">洛伦兹力：公式、左手定则、圆周运动半径与周期</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a></li>
+      <li data-i18n-html="site.rel.6"><a href="../../../variants/claude-code/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/resonance/">共振 · 踩中节拍，小推也能荡高</a></li>
+      <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/electromagnetic-induction/">电磁感应 · 磁通量一变，电压就来</a></li>
+      <li data-i18n-html="site.rel.10"><a href="../../../physics/electromagnetism/magnetic-force/">洛伦兹力：公式、左手定则、圆周运动半径与周期</a></li>
+      <li data-i18n-html="site.rel.11"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a></li>
     </ul>
   </div>
 </section>

@@ -147,7 +147,7 @@
     <h2 data-i18n="ch1.title">风为什么绕着低压转</h2>
     <p class="law" data-i18n-html="ch1.law">空气从高压往低压流，可地球在转，空气一动就被偏向一边，北半球往右。大范围的风最后几乎是沿着等压线吹的，低压在它的左手边：往低压推的气压差和往外拉的偏向力正好抵消。</p>
     <p data-i18n-html="ch1.p1">空气为什么会动？哪里的气压高，哪里低，空气就从高处往低处挤（压强是什么，见<a href="../../../physics/matter/pressure/#step0">《压强》</a>）。按牛顿第二定律（<a href="../../../physics/mechanics/newton-laws/#step2">《牛顿运动定律》第 2 步</a>），这股推力给空气一个加速度。如果地球不转，故事到这里就结束了：风直直吹进低压，几小时就把气压差填平。</p>
-    <p data-i18n-html="ch1.p2">可是地球每天自转一圈（<a href="../../astronomy/day-night-rotation/#step2">《昼夜交替》第 2 步</a>）。站在转动的地面上看，一个直线运动的物体会“自己”拐弯，北半球往右，南半球往左；这个看起来凭空出现的力叫<strong>地转偏向力</strong>（科里奥利力）。它的大小是 f·v，v 是风速，f = 2Ω·sin φ 叫科里奥利参数，Ω 是地球自转的角速度，φ 是纬度（<a href="../../geo/latitude-longitude/#step1">《经纬网》</a>）。赤道上 sin φ = 0，偏向力为零；越往两极越大。<a href="../atmospheric-circulation/#step2">《大气环流与季风》第 2 步</a>用它解释了吹向赤道的风为什么不是直直往南吹，而是偏成了东北信风；这一章接着问：偏向力最后把风定在哪个方向，定成多大？</p>
+    <p data-i18n-html="ch1.p2">可是地球每天自转一圈（<a href="../../astronomy/day-night-rotation/#step2">《昼夜交替》</a>）。站在转动的地面上看，一个直线运动的物体会“自己”拐弯，北半球往右，南半球往左；这个看起来凭空出现的力叫<strong>地转偏向力</strong>（科里奥利力）。它的大小是 f·v，v 是风速，f = 2Ω·sin φ 叫科里奥利参数，Ω 是地球自转的角速度，φ 是纬度（<a href="../../geo/latitude-longitude/#step1">《经纬网》</a>）。赤道上 sin φ = 0，偏向力为零；越往两极越大。<a href="../atmospheric-circulation/#step2">《大气环流与季风》第 2 步</a>用它解释了吹向赤道的风为什么不是直直往南吹，而是偏成了东北信风；这一章接着问：偏向力最后把风定在哪个方向，定成多大？</p>
     <figure class="dia" id="dg-balance" data-dg="balance"><svg viewBox="0 0 360 250" role="img" data-i18n-aria="dg.balance.aria" aria-label="示意图：上方是低压、下方是高压的几条水平等压线；一支沿等压线向右吹的风，金色箭头指向低压，青色箭头指向高压，二者等长">
 <defs><marker id="dbA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ebe8e0"/></marker><marker id="dbG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e9b949"/></marker><marker id="dbC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#63c7e6"/></marker></defs>
 <path d="M20,52 Q180,40 340,52" fill="none" stroke="#a3aab8" stroke-width="1.2"/>
@@ -256,7 +256,7 @@
 <text x="350" y="168" font-size="14" text-anchor="end" class="m" data-i18n="dg.grid.cloud">比格子小的云：参数化</text>
 <text x="20" y="258" font-size="14" class="c" data-i18n="dg.grid.dx">水平间距约 9 千米</text>
 </svg><figcaption data-i18n-html="dg.grid.cap">图 3　把大气切成格子。地球表面铺上水平间距约 9 千米的格子，每一格再竖着分成一百多层；每个格点记下风、温度、气压、水汽等几个数。比格子小的过程，比如一朵积雨云，只能用“参数化”估计它对整个格子的平均作用。示意，不按比例。</figcaption></figure>
-    <p data-i18n-html="ch3.p3">切多细？以欧洲中期天气预报中心（ECMWF）的全球模型为例，水平间距约 9 千米、垂直 137 层。地球表面积约 5.1 亿平方千米，按 9 千米一格就是 630 万 根格柱，乘上 137 层是 8.6 亿 个格点，每个格点还有好几个变量。格子再细也有限：一列格点能画出的最短的波，波长是两个格距（同<a href="../../../signal/sampling/sampling/#step3">《采样与混叠》第 3 步</a>里采样率和最高频率的关系），实际上要五六个格距以上的东西才算得准。所以一朵几百米宽的积雨云在模型里是看不见的，只能用“参数化”方案估计它们的总效果，这是模型误差的主要来源之一。</p>
+    <p data-i18n-html="ch3.p3">切多细？以欧洲中期天气预报中心（ECMWF）的全球模型为例，水平间距约 9 千米、垂直 137 层。地球表面积约 5.1 亿平方千米，按 9 千米一格就是 630 万 根格柱，乘上 137 层是 8.6 亿 个格点，每个格点还有好几个变量。格子再细也有限：一列格点能画出的最短的波，波长是两个格距（同<a href="../../../signal/sampling/sampling/#step3">《采样与混叠》</a>里采样率和最高频率的关系），实际上要五六个格距以上的东西才算得准。所以一朵几百米宽的积雨云在模型里是看不见的，只能用“参数化”方案估计它们的总效果，这是模型误差的主要来源之一。</p>
     <p data-i18n-html="ch3.p4">最简单的一种运动是风把一团东西吹着走，叫<strong>平流</strong>。下面的模型只有这一种运动：一条首尾相接的格子线，风速不变，一团“湿空气”被吹着绕圈。每一步，每个格子按上风方向邻居的值更新自己，这叫迎风格式。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab3">
@@ -487,35 +487,35 @@
       <li data-i18n-html="site.bl.1"><a href="../../astronomy/what-causes-tides/">潮汐是怎么形成的，为什么一天涨两次</a>：<a href="../../astronomy/what-causes-tides/#ch5">该文第 5 章</a> → <a href="#ch1">本页第 1 章</a></li>
       <li data-i18n-html="site.bl.2"><a href="../atmospheric-circulation/">大气环流与季风 · 风从哪里来</a>：<a href="../atmospheric-circulation/#step7">该课第 7 步</a> → <a href="#ch1">本页第 1 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../how-ocean-currents-work/">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href="../how-ocean-currents-work/#ch1">该文第 1 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../how-ocean-currents-work/#ch8">该文第 8 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../how-ocean-currents-work/#ch11">该文第 11 章</a> → <a href="#ch6">本页第 6 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step8">该课第 8 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../physics/waves/doppler-effect/">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href="../../../physics/waves/doppler-effect/#step2">该课第 2 步</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step8">该课第 8 步</a> → <a href="#ch4">本页第 4 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/pressure/">压强</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/newton-laws/">牛顿运动定律 · F = ma 是调出来的</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/day-night-rotation/">昼夜交替 · 地球自己在转</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/day-night-rotation/">为什么有白天和黑夜？地球自转与昼夜交替的原因</a></li>
       <li data-i18n-html="site.rel.4"><a href="../../geo/latitude-longitude/">经度和纬度：怎么读、怎么写，一度有多少千米</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/kinetic-theory/">气体压强的微观图景 · 撞墙的账本</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../astronomy/seasons-orbit/">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a></li>
       <li data-i18n-html="site.rel.7"><a href="../../../physics/matter/buoyancy-archimedes/">浮力与阿基米德原理：公式、算例与浮沉条件</a></li>
       <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/ode-phase-portraits/">微分方程相图 · 捕食者与猎物的回路</a></li>
       <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
-      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a></li>
+      <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a></li>
       <li data-i18n-html="site.rel.11"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
-      <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/doppler-effect/">多普勒效应 · 驶近变尖，驶远变沉</a></li>
-      <li data-i18n-html="site.rel.13"><a href="../../../variants/claude-code/chaos-threebody/">混沌与三体 · 初始差一丝，结果天壤</a></li>
-      <li data-i18n-html="site.rel.14"><a href="../why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a></li>
-      <li data-i18n-html="site.rel.15"><a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛 · 撒豆子算 π</a></li>
-      <li data-i18n-html="site.rel.16"><a href="../../../variants/claude-code/probability-frequency/">概率与频率 · 转得越多，越贴近概率</a></li>
-      <li data-i18n-html="site.rel.17"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
-      <li data-i18n-html="site.rel.18"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
-      <li data-i18n-html="site.rel.19"><a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断 · 阳性结果说明什么？</a></li>
-      <li data-i18n-html="site.rel.20"><a href="../../../economics/macro/why-recessions-happen/">经济为什么会突然少生产一截</a></li>
-      <li data-i18n-html="site.rel.21"><a href="../../../physics/thermal/carnot-cycle/">卡诺循环 · 热机的效率上限</a></li>
-      <li data-i18n-html="site.rel.22"><a href="../water-cycle/">水循环：蒸发、凝结、降水、径流的过程和顺序</a></li>
-      <li data-i18n-html="site.rel.23"><a href="../../../variants/claude-code/attention-mechanism/">注意力机制 · 每个词决定看谁</a></li>
-      <li data-i18n-html="site.rel.24"><a href="../../../computing/systems/how-a-gpu-computes/">GPU 是怎么算的</a></li>
-      <li data-i18n-html="site.rel.25"><a href="../../../computing/ml/what-a-frontier-model-takes/">造出并运行一个最前沿的大语言模型，需要什么</a></li>
+      <li data-i18n-html="site.rel.12"><a href="../../../variants/claude-code/chaos-threebody/">混沌与三体 · 初始差一丝，结果天壤</a></li>
+      <li data-i18n-html="site.rel.13"><a href="../why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a></li>
+      <li data-i18n-html="site.rel.14"><a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛 · 撒豆子算 π</a></li>
+      <li data-i18n-html="site.rel.15"><a href="../../../variants/claude-code/probability-frequency/">概率与频率 · 转得越多，越贴近概率</a></li>
+      <li data-i18n-html="site.rel.16"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
+      <li data-i18n-html="site.rel.17"><a href="../../../psychology/cognition/signal-detection/">信号检测论 · 分得清，和愿意说“有”，是两回事</a></li>
+      <li data-i18n-html="site.rel.18"><a href="../../../probability/inference/bayes-diagnostics/">贝叶斯诊断 · 阳性结果说明什么？</a></li>
+      <li data-i18n-html="site.rel.19"><a href="../../../economics/macro/why-recessions-happen/">经济为什么会突然少生产一截</a></li>
+      <li data-i18n-html="site.rel.20"><a href="../../../physics/thermal/carnot-cycle/">卡诺循环 · 热机的效率上限</a></li>
+      <li data-i18n-html="site.rel.21"><a href="../water-cycle/">水循环：蒸发、凝结、降水、径流的过程和顺序</a></li>
+      <li data-i18n-html="site.rel.22"><a href="../../../variants/claude-code/attention-mechanism/">注意力机制 · 每个词决定看谁</a></li>
+      <li data-i18n-html="site.rel.23"><a href="../../../computing/systems/how-a-gpu-computes/">GPU 是怎么算的</a></li>
+      <li data-i18n-html="site.rel.24"><a href="../../../computing/ml/what-a-frontier-model-takes/">造出并运行一个最前沿的大语言模型，需要什么</a></li>
     </ul>
   </div>
 </section>
