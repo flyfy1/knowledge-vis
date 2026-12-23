@@ -1084,8 +1084,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "化学平衡 · 人数不变，人还在跑", en: "Chemical Equilibrium · Still Moving at Balance" },
     desc: { zh: "化学平衡是正、逆反应速率相等的状态。本页用粒子模拟看平衡怎样建立，用平衡常数 K 和反应商 Q 做算例，再看浓度、压强、温度和催化剂各有什么影响。", en: "Chemical equilibrium is when forward and reverse reactions run at equal rates. Watch it form, calculate with K and Q, and see what shifts it and what does not." },
     tags: [{ zh: "动态平衡", en: "Dynamic Equilibrium" }, { zh: "勒夏特列", en: "Le Chatelier" }, { zh: "速率相等", en: "Equal Rates" }],
-    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/chemical-equilibrium/" }, defaultEdition: "original"
+    category: "chemistry", subtopic: "reactions", stage: "senior", status: "live", path: "chemistry/reactions/chemical-equilibrium/", created: "2026-10-21"
   },
   {
     slug: "acid-base-equilibrium",
@@ -1247,7 +1246,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "linear-transform",
     title: { zh: "二维线性变换 · 矩阵如何挪动平面", en: "2D Linear Transformations · How Matrices Move the Plane" },
-    desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear transformation keeps vector sums and multiples intact. Drag a 2 × 2 matrix, see the grid move, and work through determinants, inverses and order." },
+    desc: { zh: "线性变换保持向量的加法和数乘，在平面上等于乘一个 2 × 2 矩阵。拖动矩阵看网格变形，并用算例学会求像、行列式、逆矩阵和复合。", en: "A linear map, or linear transformation, keeps vector sums and multiples intact. Drag a 2 × 2 matrix, watch the grid move, and work out images and inverses." },
     tags: [{ zh: "矩阵", en: "Matrices" }, { zh: "行列式", en: "Determinants" }, { zh: "基向量", en: "Basis Vectors" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/linear-transform/", created: "2026-10-29",
     editions: { "claude-code": "variants/claude-code/linear-transform/" }
@@ -2059,8 +2058,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "引力透镜 · 宇宙里的凸透镜", en: "Gravitational Lensing · A Cosmic Convex Lens" },
     desc: { zh: "引力透镜是把背后天体的光弯折过来的大质量天体。本页用可拖动的图看双像、弧和爱因斯坦环怎样形成，并用算例求偏折角、环的大小和透镜质量。", en: "A gravitational lens is a mass that bends light from something behind it. Watch double images, arcs and rings form, then calculate ring size and lens mass." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/gravitational-lensing/" }, defaultEdition: "original"
+    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/gravitational-lensing/", created: "2026-10-30"
   },
   {
     slug: "gravity-orbits",

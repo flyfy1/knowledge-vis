@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "chemical-equilibrium",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "electrochemistry",
    "links": [
     {

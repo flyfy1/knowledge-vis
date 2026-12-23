@@ -448,7 +448,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "sourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -456,7 +456,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
@@ -2174,18 +2174,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/mass-conservation/index.html"
     },
-    "cc-chemical-equilibrium": {
-      "developer": "Claude Code",
-      "edition": "claude-code-chemical-equilibrium-20261109",
-      "kind": "original",
-      "sourceRevision": "8ad591fc900164db571776b7e1112108512c538b",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《化学平衡 · 人数不变，人还在跑》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Chemical Equilibrium · Still Moving at Balance"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/chemical-equilibrium/index.html"
-    },
     "cc-recursion-divide": {
       "developer": "Claude Code",
       "edition": "claude-code-recursion-divide-20261109",
@@ -2545,18 +2533,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/carbon-cycle/index.html"
-    },
-    "cc-gravitational-lensing": {
-      "developer": "Claude Code",
-      "edition": "claude-code-gravitational-lensing-20261109",
-      "kind": "original",
-      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《引力透镜 · 宇宙里的凸透镜》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Gravitational Lensing · A Cosmic Convex Lens"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/gravitational-lensing/index.html"
     },
     "cc-gravity-orbits": {
       "developer": "Claude Code",
