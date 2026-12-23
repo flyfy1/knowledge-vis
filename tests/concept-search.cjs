@@ -1168,6 +1168,15 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// what-stress-does (2026-12-23, psychology/emotion).
+const ST = 'psychology/emotion/what-stress-does/';
+chapters.push(
+  ['皮质醇', 'cortisol', ST + '#ch2'],
+  ['耶基斯多德森定律', 'Yerkes-Dodson law', ST + '#ch3'],
+  ['慢性压力', 'chronic stress effects', ST + '#ch4'],
+  ['习得性无助', 'learned helplessness', ST + '#ch6'],
+  ['白厅研究', 'Whitehall study', ST + '#ch8'],
+);
 // how-to-read-financial-statements (2026-12-23, investment/basics).
 const FS = 'investment/basics/how-to-read-financial-statements/';
 chapters.push(

@@ -44,6 +44,15 @@
    ]
   },
   {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

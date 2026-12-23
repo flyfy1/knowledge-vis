@@ -335,6 +335,7 @@ window.KNOWLEDGE_ESSAYS = [
   "from-truth-tables-to-an-alu",
   "how-the-immune-system-decides",
   "how-to-read-financial-statements",
+  "what-stress-does",
   "scarcity-moves"
 ];
 
@@ -2966,6 +2967,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "收入翻倍，人会快乐多少，能快乐多久？先分清“对生活的评价”和“当下的感受”两种量法，再看收入和快乐之间那条对数曲线、7.5 万美元封顶之争和它的和解、伊斯特林悖论、中奖者和事故幸存者的适应、适应不了的失业和通勤、和别人比、峰终规律，六个可以动手的模型，最后看哪些有名的结论站住了，以及钱和时间该往哪里花。", en: "If your income doubles, how much happier do you get, and for how long? Two ways of measuring happiness (how you rate your life and how you feel in the moment), the log curve between income and well-being, the $75,000 plateau dispute and how it was settled, the Easterlin paradox, adaptation in lottery winners and accident victims, what people never get used to (unemployment, commuting), comparison with others and the peak–end rule, with six hands-on models; then which famous findings held up, and where money and time are best spent." },
     tags: [{ zh: "幸福感", en: "Well-being" }, { zh: "行为经济学", en: "Behavioural Economics" }, { zh: "情绪", en: "Emotion" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-makes-people-happy/", created: "2026-12-10"
+  },
+  {
+    slug: "what-stress-does",
+    title: { zh: "压力对身体和脑做了什么", en: "What Stress Does to Your Body and Brain" },
+    desc: { zh: "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。", en: "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed." },
+    tags: [{ zh: "压力", en: "Stress" }, { zh: "情绪", en: "Emotion" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
   },
   {
     slug: "why-we-go-along",

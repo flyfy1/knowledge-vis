@@ -345,12 +345,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Psychology & Cognition",
   "site.crumb.sub": "Emotion & Well-being",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../../biology/body/body-in-balance/#ch4\">its chapter 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../childhood/mind/why-children-melt-down/\">Why Small Children Melt Down, and What an Adult Can Do</a>: <a href=\"../../../childhood/mind/why-children-melt-down/#ch4\">its chapter 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: <a href=\"../../../health/body/what-exercise-changes/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">its chapter 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch7\">its chapter 7</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.6": "<a href=\"../what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../what-makes-people-happy/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.5": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>",
-  "site.rel.6": "<a href=\"../what-makes-people-happy/\">How Much Happiness Money Buys</a>",
-  "site.rel.7": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
+  "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
 };

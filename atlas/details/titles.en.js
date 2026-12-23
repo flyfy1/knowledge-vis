@@ -370,6 +370,7 @@ The basic reproduction number R₀ · epidemic curves
 The forgetting curve
 The Gompertz–Makeham law: mortality doubles every eight years
 Habits and goal-directed action: do you still act once the outcome is devalued?
+The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
 Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
@@ -384,6 +385,7 @@ Study designs and the healthy-user effect: why observational studies mislead
 The two parts of a tantrum: anger peaks first, distress lasts
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
+The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 The selection shadow: why natural selection fades with age
@@ -400,6 +402,7 @@ How long and how often tantrums usually are
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Zero-order elimination of alcohol
+Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
 Clonal selection: the virus picks the cells that fit
@@ -418,6 +421,7 @@ The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
 The bystander effect and diffusion of responsibility
 Co-regulation: the still face, mismatch and repair
+Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
 Low-fat versus low-carb: what the diet trials found
 Effect size: how much two distributions overlap
@@ -433,6 +437,7 @@ Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
+Appraisal: challenge or threat
 The dose curve of exercise and lifespan
 Fever as a raised set point
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
@@ -459,6 +464,7 @@ The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
 Review workload and target retention
 Immune tolerance and autoimmune disease
+The Whitehall studies: the gradient between rank and health
 The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
@@ -470,6 +476,7 @@ The frontier of research on young children's emotions (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
+Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)
 Waning protection and boosters
 Antibiotics and selection for resistance

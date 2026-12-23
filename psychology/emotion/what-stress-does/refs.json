@@ -53,14 +53,65 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-people-happy",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "body-in-balance",
   "inverted-pendulum",
   "pid-control",
-  "how-we-know-what-causes-what",
-  "why-we-choose-badly",
-  "what-makes-people-happy",
   "how-to-read-a-medical-study"
  ],
  "bindings": [

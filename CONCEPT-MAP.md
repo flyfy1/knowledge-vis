@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1501 个概念 · 2651 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1508 个概念 · 2658 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3111,6 +3111,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 冈珀茨—梅克姆定律：死亡率每八年翻倍 / The Gompertz–Makeham law: mortality doubles every eight years | ../health/body/why-we-age/#ch1 | why-we-age |
 | 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
+| HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | ../psychology/emotion/what-stress-does/#ch2 | what-stress-does |
 | 先天免疫和适应性免疫 / Innate and adaptive immunity | ../health/body/how-the-immune-system-decides/#ch1 | how-the-immune-system-decides |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
@@ -3125,6 +3126,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 发脾气的两个成分：愤怒先到顶，难过拖到最后 / The two parts of a tantrum: anger peaks first, distress lasts | ../childhood/mind/why-children-melt-down/#ch1 | why-children-melt-down |
 | 工作记忆与注意 / Working memory & attention | ../psychology/cognition/memory-attention/#step0 | memory-attention#step0 |
 | 激动剂、部分激动剂与效价效能 / Agonists, partial agonists, potency, and efficacy | ../health/medicine/how-drugs-work/#ch3 | how-drugs-work |
+| 倒 U 曲线：压力和表现，以及证据有多弱 / The inverted U: stress and performance, and how weak the evidence is | ../psychology/emotion/what-stress-does/#ch3 | what-stress-does |
 | 强制循环：大人和孩子互相训练 / The coercion cycle: parent and child train each other | ../childhood/parenting/discipline-that-works/#ch3 | discipline-that-works |
 | 半衰期与给药平台 / Half-life and the dosing plateau | ../biology/body/body-in-balance/#ch2 | body-in-balance |
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
@@ -3141,6 +3143,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
+| 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | ../psychology/emotion/what-stress-does/#ch4 | what-stress-does |
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
@@ -3159,6 +3162,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
+| 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | ../psychology/emotion/what-stress-does/#ch6 | what-stress-does |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
 | 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | ../health/body/why-weight-is-hard-to-lose/#ch6 | why-weight-is-hard-to-lose |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
@@ -3174,6 +3178,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
+| 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
@@ -3200,6 +3205,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
 | 免疫耐受与自身免疫 / Immune tolerance and autoimmune disease | ../health/body/how-the-immune-system-decides/#ch9 | how-the-immune-system-decides |
+| 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | ../psychology/emotion/what-stress-does/#ch8 | what-stress-does |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
@@ -3211,6 +3217,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
+| 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
 | 抗生素与耐药的筛选 / Antibiotics and selection for resistance | ../biology/body/body-in-balance/#ch8 | body-in-balance |
@@ -4268,7 +4275,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-346 个页面拥有 1498 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+347 个页面拥有 1505 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -8056,6 +8063,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | `psychology/emotion/what-makes-people-happy/#ch5` |
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | `psychology/emotion/what-makes-people-happy/#ch8` |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | `psychology/emotion/what-makes-people-happy/#ch10` |
+
+### 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+`psychology/emotion/what-stress-does/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| HPA 轴：皮质醇怎样关掉自己 / The HPA axis: how cortisol switches itself off | `psychology/emotion/what-stress-does/#ch2` |
+| 倒 U 曲线：压力和表现，以及证据有多弱 / The inverted U: stress and performance, and how weak the evidence is | `psychology/emotion/what-stress-does/#ch3` |
+| 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | `psychology/emotion/what-stress-does/#ch4` |
+| 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | `psychology/emotion/what-stress-does/#ch6` |
+| 评估：挑战还是威胁 / Appraisal: challenge or threat | `psychology/emotion/what-stress-does/#ch7` |
+| 白厅研究：职位与健康的梯度 / The Whitehall studies: the gradient between rank and health | `psychology/emotion/what-stress-does/#ch8` |
+| 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | `psychology/emotion/what-stress-does/#ch10` |
 
 ### 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 

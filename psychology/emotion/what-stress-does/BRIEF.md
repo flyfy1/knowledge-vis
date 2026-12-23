@@ -74,3 +74,7 @@ Addendum 2026-12-23 (reviewer): ch. 11 help-seeking guidance rewritten from NHS,
 emergency and crisis paragraphs first and the sources named on the page. Liston and Fleming sourcing flagged on the page; 42 and 200
 confirmed in Ranehill 2015 (full text). Ch. 1-2 physiology spot-checked (sources in the footer): cortisol peak now 20-40 minutes,
 adrenaline half-life "a few minutes".
+
+Status 2026-12-23 (registrar): registered as psychology/emotion, stage senior. All 7 proposed links added, with atlas types and directions
+chosen from the chapters (ref/seeAlso are not atlas edge types). Back-links added on body-in-balance (ch4), what-makes-people-happy (ch6),
+why-we-choose-badly (ch7), how-we-know-what-causes-what (ch1), what-exercise-changes (ch8) and why-children-melt-down (ch4).

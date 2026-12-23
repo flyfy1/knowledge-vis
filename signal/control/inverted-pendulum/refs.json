@@ -107,6 +107,19 @@
    ]
   },
   {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "kalman",
    "links": [
     {

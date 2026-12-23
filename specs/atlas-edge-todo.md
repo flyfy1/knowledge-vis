@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1939 linked page pairs · 1177 covered by an atlas edge · 14 with no concept on one side · **748 to do**.
+1953 linked page pairs · 1185 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1471,6 +1471,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
 
+## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
 ## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
@@ -2498,6 +2502,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch5` → `action-potential#step1`: strength-neural-hypertrophy → action-potential
 
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-exercise-changes#ch8` → `what-stress-does#ch9`: exercise-dose-response → ?
+
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
@@ -3106,6 +3114,22 @@ anchor; a link to the page top has no anchor).
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
+
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
+
+- `what-stress-does#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `what-stress-does#ch9` → `why-children-melt-down#ch4`: ? → co-regulation-mismatch-repair
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `what-stress-does#ch9` → `how-to-read-a-medical-study#ch7`: ? → meta-analysis-forest-plot
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 

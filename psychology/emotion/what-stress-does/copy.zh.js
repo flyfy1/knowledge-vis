@@ -345,12 +345,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "心理与认知",
   "site.crumb.sub": "情绪与幸福",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../../biology/body/body-in-balance/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../childhood/mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../../childhood/mind/why-children-melt-down/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.3": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：<a href=\"../../../health/body/what-exercise-changes/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">该文第 1 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch7\">该文第 7 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.6": "<a href=\"../what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../what-makes-people-happy/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.5": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
-  "site.rel.6": "<a href=\"../what-makes-people-happy/\">钱能买到多少快乐</a>",
-  "site.rel.7": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
+  "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
 };
