@@ -18,7 +18,7 @@ const STR={
     kNear: "形状接近",
     kMiss: "形状不合",
     s0h2: "到底快多少倍？",
-    s0x: "酶降低反应的活化能，而速率随活化能按指数变化：活化能降低 ΔEₐ，速率就乘以 e^(ΔEₐ/RT)。在 37 °C，每降低约 6 kJ/mol，速率就再乘以 10；降低 40 kJ/mol，大约快五百万倍。反应放出的热量不变（<a href=\"../../../chemistry/reactions/activation-energy/#step3\">活化能第 3 步</a>）。",
+    s0x: "酶降低反应的活化能，而速率随活化能按指数变化：活化能降低 ΔEₐ，速率就乘以 e^(ΔEₐ/RT)。在 37 °C，每降低约 6 kJ/mol，速率就再乘以 10；降低 40 kJ/mol，大约快五百万倍。反应放出的热量不变（<a href=\"../../../chemistry/reactions/activation-energy/#step3\">活化能与催化剂</a>）。",
     s1t: "饱和：酶都忙不过来时，加底物也不再变快",
     nav1: "1 饱和",
     s1e: "这一步要回答：底物越多反应越快吗？底物浓度 [S] 低时，酶大多空着，底物一多就更多结合，速率随 [S] 增加；但每个酶一次只能处理一个底物，当所有酶都被占满（<strong>饱和</strong>）后速率到顶，叫<strong>最大速率</strong> Vmax（与酶的量成正比）。米氏方程：v = Vmax·[S]/(Kₘ + [S])。Kₘ 是速率达到 Vmax 一半时的底物浓度，Kₘ 越小说明酶越容易结合底物。下方的 10 个酶图标按被占据比例 [S]/(Kₘ + [S]) 着色。",
@@ -92,11 +92,12 @@ const STR={
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../body/body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../../../chemistry/reactions/activation-energy/#step3\">该课第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.7": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Enzymes: How They Work, What Affects Them, Enzyme Units",
@@ -116,7 +117,7 @@ const STR={
     kNear: "similar shape",
     kMiss: "wrong shape",
     s0h2: "How many times faster?",
-    s0x: "An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change (<a href=\"../../../chemistry/reactions/activation-energy/#step3\">Activation energy, step 3</a>).",
+    s0x: "An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change (<a href=\"../../../chemistry/reactions/activation-energy/#step3\">Activation energy</a>).",
     s1t: "Saturation: when every enzyme is busy, more substrate does not speed things up",
     nav1: "1 Saturation",
     s1e: "This step answers: does more substrate always mean a faster reaction? At low substrate concentration [S] most enzymes are empty, and more substrate means more binding, so the rate rises with [S]; but each enzyme handles one substrate at a time, and once all enzymes are occupied (<strong>saturation</strong>) the rate tops out at the <strong>maximum rate</strong> Vmax (proportional to the amount of enzyme). Michaelis–Menten equation: v = Vmax·[S]/(Kₘ + [S]). Kₘ is the substrate concentration at which the rate is half of Vmax; a smaller Kₘ means the enzyme binds its substrate more readily. The 10 enzyme icons below are shaded by the occupied fraction [S]/(Kₘ + [S]).",
@@ -190,11 +191,12 @@ const STR={
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../body/body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
-    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../../../chemistry/reactions/activation-energy/#step3\">its step 3</a>",
+    "site.bl.3": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
+    "site.bl.4": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.7": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

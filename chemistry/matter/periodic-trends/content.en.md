@@ -251,7 +251,7 @@ STEP 7 {#s7k .step-kicker i18n=text}
 
 Why do atoms get smaller when they gain electrons along a period? {#fq1 .sub tag=h3 i18n=text}
 
-Each step to the right adds one proton and one electron. The new electron joins the same outer shell and screens the others only weakly (0.35 by Slater’s rules, so Zeff gains about 0.65 per step), so every outer electron feels a stronger pull and the shell shrinks. [[atomic-structure#step2|Atomic structure, step 2]] shows how the shells fill. {#fa1 .explain}
+Each step to the right adds one proton and one electron. The new electron joins the same outer shell and screens the others only weakly (0.35 by Slater’s rules, so Zeff gains about 0.65 per step), so every outer electron feels a stronger pull and the shell shrinks. [[atomic-structure#step2|Atomic structure]] shows how the shells fill. {#fa1 .explain}
 
 Which elements are at the extremes? {#fq2 .sub tag=h3 i18n=text}
 

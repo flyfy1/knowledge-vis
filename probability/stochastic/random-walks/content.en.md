@@ -310,7 +310,7 @@ A fair random walk sooner or later hits any wall; caught between two walls each 
 
 A gambler walks into a casino with ¥50, bets ¥1 a round, and plans to leave on reaching ¥100 or when broke. Their bankroll is a random walk with a wall at each end. Questions about "the first time a line is touched" are called **first passage** problems. A knock-out option, a company defaulting and an insurer's reserves being wiped out by claims (see [[risk-pooling]]) and an arbitrage fund forced out by losses before a mispricing corrects (see [[why-markets-go-mad#ch3|How Long Can a Price Stay Wrong?, chapter 3]]) are all problems of this kind.
 
-[[markov-chains#step5|Step 5 of "Markov Chains"]] derived the gambler's-ruin formula with a transition matrix. Here is another angle: play the same game in two ways, "¥1 a round" and "bold play" (each time stake exactly enough to reach the target, or everything you have, whichever is less), and compare the chance of success and the number of rounds.
+[[markov-chains#step5|"Markov Chains"]] derived the gambler's-ruin formula with a transition matrix. Here is another angle: play the same game in two ways, "¥1 a round" and "bold play" (each time stake exactly enough to reach the target, or everything you have, whichever is less), and compare the chance of success and the number of rounds.
 
 ::: diagram dg-ruin keys=dg.ruin
 cap: Figure 6. The gambler's bankroll does a random walk between 0 and the target N and stops on touching either end (the "absorbing barriers"). Starting from i, the chance of touching the top first is the chance of success (schematic).

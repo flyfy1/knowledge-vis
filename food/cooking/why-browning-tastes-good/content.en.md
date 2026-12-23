@@ -170,7 +170,7 @@ toc: Speed per ten degrees
 
 "Every 10 °C doubles or triples the reaction rate" holds only loosely near room temperature; the real multiplier depends on activation energy divided by absolute temperature squared, so Q₁₀ shrinks as it gets hotter even while the absolute rate explodes. {.law}
 
-Once the crust dries past 100 °C, why is 120 °C sluggish, 150 °C golden in a minute, and 200 °C brown in seconds? The law behind it is the **Arrhenius equation**: rate is proportional to exp(−Eₐ / (R T)), where Eₐ is the **activation energy** (see [[activation-energy#step2|Activation Energy, step 2]]), R is the gas constant, and T is absolute temperature in kelvin.
+Once the crust dries past 100 °C, why is 120 °C sluggish, 150 °C golden in a minute, and 200 °C brown in seconds? The law behind it is the **Arrhenius equation**: rate is proportional to exp(−Eₐ / (R T)), where Eₐ is the **activation energy** (see [[activation-energy#step2|Activation Energy]]), R is the gas constant, and T is absolute temperature in kelvin.
 
 At the molecular scale (see [[reaction-rates#step0|Reaction Rates, step 0]]), higher temperature nudges average kinetic energy up linearly, but the high-energy tail of collisions exceeding Eₐ grows exponentially.
 

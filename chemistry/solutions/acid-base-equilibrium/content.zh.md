@@ -133,7 +133,7 @@ bufLink: → 缓冲溶液页第 1 步：A⁻ 与 HA 的比值决定 pH
 
 第 4 步 · 终点与快慢 {#s4k .step-kicker i18n=text}
 
-这一步要回答：Ka 管的是「停在哪」，还是「走多快」？模拟里有两个机会参数：**kf** 是每个 HA 每秒拆开的机会，**kr** 决定 H⁺ 与 A⁻ 每秒重新结合的机会。平衡时两方向次数相等：kf·[HA] = kr·[H⁺][A⁻]，移项得 [H⁺][A⁻]/[HA] = kf/kr，所以 **Ka = kf / kr**，只是一个比值。下面 A、B 两组各 400 个分子同时从全是 HA 出发。A 组固定（与第 0 步相同）；B 组可以只改快慢（kf、kr 乘同一个倍数，比值即 Ka 不变），也可以只改 Ka（kf 不变、只改 kr）。反应为什么有快有慢，另有专页（<a class="xlink" href="../../../chemistry/reactions/reaction-rates/#step0">→ 反应速率页第 0 步：数成功碰撞</a>）；催化剂让正逆两个方向同时加快，正是「只改快慢」这一种（<a class="xlink" href="../../../chemistry/reactions/activation-energy/#step3">→ 活化能页第 3 步：催化剂</a>）。 {#s4e .explain}
+这一步要回答：Ka 管的是「停在哪」，还是「走多快」？模拟里有两个机会参数：**kf** 是每个 HA 每秒拆开的机会，**kr** 决定 H⁺ 与 A⁻ 每秒重新结合的机会。平衡时两方向次数相等：kf·[HA] = kr·[H⁺][A⁻]，移项得 [H⁺][A⁻]/[HA] = kf/kr，所以 **Ka = kf / kr**，只是一个比值。下面 A、B 两组各 400 个分子同时从全是 HA 出发。A 组固定（与第 0 步相同）；B 组可以只改快慢（kf、kr 乘同一个倍数，比值即 Ka 不变），也可以只改 Ka（kf 不变、只改 kr）。反应为什么有快有慢，另有专页（<a class="xlink" href="../../../chemistry/reactions/reaction-rates/#step0">→ 反应速率页第 0 步：数成功碰撞</a>）；催化剂让正逆两个方向同时加快，正是「只改快慢」这一种（<a class="xlink" href="../../../chemistry/reactions/activation-energy/#step3">→ 活化能：催化剂</a>）。 {#s4e .explain}
 
 ::: html step4-1
 lgA: A 组（固定）
