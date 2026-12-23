@@ -33,6 +33,10 @@
    "from": "activation-energy",
    "links": [
     {
+     "from": "step4",
+     "to": "step3"
+    },
+    {
      "from": "step5",
      "to": "step3"
     }
