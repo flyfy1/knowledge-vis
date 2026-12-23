@@ -3392,7 +3392,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cores-share-memory-20261115",
       "kind": "original",
-      "sourceRevision": "144500ef093832f77c48a0612075bee8c3048f39",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：两份缓存一份旧了、一致性的两条规矩、MSI MESI MOESI 窥探协议、目录协议、两个线程各加一百万次、原子指令、核心之间搬一行要多久、顺序一致性与存储缓冲、x86 和 Arm 的栅栏与获取释放、自旋锁的扩展性、多核一致性前沿",
         "en": "Whole essay written from scratch: two caches and one stale copy, the two rules of coherence, MSI, MESI and MOESI snooping, directory protocols, two threads adding a million each, atomic instructions, how long a line takes to move between cores, sequential consistency and the store buffer, x86 and Arm fences, acquire and release, how spinlocks scale, the multicore coherence frontier"
@@ -3400,7 +3400,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/how-cores-share-memory/index.html",
       "originalSourceRevision": "445f4b67fe0e89ce0db93107837c39047054ebd2",
-      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
+      "previousSourceRevision": "144500ef093832f77c48a0612075bee8c3048f39"
     },
     "how-memory-talks": {
       "developer": "Claude Code",
@@ -4700,7 +4700,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-os-shares-a-cpu-20261210",
       "kind": "original",
-      "sourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：一颗 CPU 怎么同时跑一百个程序",
         "en": "Whole essay written from scratch: How One CPU Runs a Hundred Programs at Once"
@@ -4708,13 +4708,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-an-os-shares-a-cpu/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "b09e5cb2d0541f876d16d386dcb11e3533f75ec8"
     },
     "how-a-database-keeps-its-promises": {
       "developer": "Claude Code",
       "edition": "claude-code-how-a-database-keeps-its-promises-20261210",
       "kind": "original",
-      "sourceRevision": "b74317acf2f496904d093e9bb3a285568d7e6b1f",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：数据库的事务到底保证了什么",
         "en": "Whole essay written from scratch: What a Database Transaction Actually Guarantees"
@@ -4722,7 +4723,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-a-database-keeps-its-promises/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "b74317acf2f496904d093e9bb3a285568d7e6b1f"
     },
     "how-everything-becomes-bits": {
       "developer": "Claude Code",
@@ -4899,7 +4901,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-machines-agree-20261210",
       "kind": "original",
-      "sourceRevision": "6ffd1f058edcead74dfa0dfb785abf7821e4e9fd",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "scope": {
         "zh": "整篇长文从零编写：几台随时会坏的机器怎么说出同一个答案",
         "en": "Whole essay written from scratch: How Machines That Can Fail Agree on One Answer"
@@ -4907,7 +4909,8 @@
       "originalAuthorship": "written in zh and en (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "computing/systems/how-machines-agree/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "6ffd1f058edcead74dfa0dfb785abf7821e4e9fd"
     },
     "why-browning-tastes-good": {
       "developer": "Antigravity",
@@ -5101,7 +5104,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-concurrent-programs-break-20261223",
       "kind": "original",
-      "sourceRevision": "f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8",
+      "sourceRevision": "bc96a74120b07ea5c755a1b9b8c4dc928d69f106",
       "previousSourceRevision": "f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8",
       "scope": {
         "zh": "整篇长文从零编写：为什么并发的错误很难复现？；互斥锁怎么保证一次只进一个？；怎么等一件事发生：条件变量为什么要用 while？；死锁是怎么发生的？怎么避免？；不用锁行不行？CAS 和 ABA 问题；并发的对象怎样才算正确？线性一致性；不共享内存会更安全吗？通道、actor 和 async/await；锁的代价有多大？为什么一把大锁常常是对的；前沿在哪（2026 年 12 月）；写并发代码之前，先问七件事",
