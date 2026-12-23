@@ -1,0 +1,121 @@
+{
+  "slug": "how-coffee-and-tea-extract",
+  "path": "food/drinks/how-coffee-and-tea-extract/",
+  "category": "food",
+  "subtopic": "drinks",
+  "stage": "senior",
+  "title": {
+    "zh": "咖啡和茶是怎么泡出味道的",
+    "en": "How Coffee and Tea Give Up Their Flavour"
+  },
+  "desc": {
+    "zh": "同一包豆子，为什么有时酸、有时苦、有时刚好？从萃取率和浓度讲到研磨、水温、意式和冷萃，再到六大茶类、茶的涩和咖啡因，最后告诉你一杯不好喝时先调哪个。",
+    "en": "Why is the same coffee sour one day and bitter the next? Extraction yield, strength, grind, water, espresso, cold brew, tea and caffeine, explained."
+  },
+  "tags": [
+    { "zh": "咖啡", "en": "Coffee" },
+    { "zh": "茶", "en": "Tea" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "coffee-extraction-yield-strength",
+      "anchor": "#ch1",
+      "title": { "zh": "萃取率和浓度：一杯咖啡的两个数", "en": "Extraction yield and strength: the two numbers of a cup" },
+      "desc": {
+        "zh": "浓度是杯里溶解物的百分比，萃取率是咖啡粉被带走的百分比；滴滤和浸泡的算法不同。",
+        "en": "Strength is the dissolved share of the drink; yield is the share of the coffee that was carried off. Drip and steeped brews are counted differently."
+      },
+      "aliases": {
+        "zh": ["咖啡萃取率", "咖啡粉水比", "咖啡浓度 TDS", "萃取率怎么算", "咖啡为什么酸", "咖啡黄金萃取"],
+        "en": ["coffee extraction yield", "coffee to water ratio", "coffee TDS", "coffee brewing control chart", "why is my coffee sour", "under-extracted coffee"]
+      },
+      "relatedPages": ["dissolution-saturation"]
+    },
+    {
+      "id": "coffee-extraction-kinetics",
+      "anchor": "#ch2",
+      "title": { "zh": "快冲洗、慢扩散：咖啡是怎么溶出来的", "en": "Fast rinse, slow diffusion: how coffee dissolves" },
+      "desc": {
+        "zh": "破开的表面一碰水就溶，颗粒里面的靠扩散慢慢出来；先酸后甜再苦的说法没有得到测量支持。",
+        "en": "Broken surfaces dissolve on contact and the inside follows by diffusion; the sour-then-sweet-then-bitter order is not what tasting tests found."
+      },
+      "aliases": {
+        "zh": ["咖啡先酸后苦", "研磨度和萃取", "咖啡磨多细", "咖啡冲煮时间", "冷萃要泡多久"],
+        "en": ["coffee grind size", "coffee extraction order", "coffee brewing time", "how long to steep cold brew", "coffee extraction kinetics"]
+      },
+      "relatedPages": ["random-walks", "why-cooking-times-vary"]
+    },
+    {
+      "id": "espresso-channelling",
+      "anchor": "#ch5",
+      "title": { "zh": "意式咖啡的通道效应", "en": "Channelling in espresso" },
+      "desc": {
+        "zh": "水走好走的路，那条路溶得更快、更松，水就更多；磨得太细，平均萃取率反而下降。",
+        "en": "Water takes the easy path, which dissolves faster, opens up and draws more water; grind too fine and the average yield falls."
+      },
+      "aliases": {
+        "zh": ["通道效应", "意式萃取", "意式咖啡又酸又苦", "意式研磨度", "九个大气压"],
+        "en": ["espresso channeling", "espresso channelling", "sour and bitter espresso", "espresso grind size", "9 bar espresso"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "six-tea-types-processing",
+      "anchor": "#ch7",
+      "title": { "zh": "六大茶类：差在哪一步", "en": "The six types of tea, by deciding step" },
+      "desc": {
+        "zh": "绿、白、乌龙、红茶看茶自己的酶氧化到哪里；黄茶靠湿热，黑茶靠渥堆里的微生物和湿热。",
+        "en": "Green, white, oolong and black differ in how far the leaf's enzymes oxidise it; yellow tea relies on damp heat, dark tea on microbes and heat in a pile."
+      },
+      "aliases": {
+        "zh": ["六大茶类", "红茶和绿茶的区别", "黑茶和红茶的区别", "普洱茶渥堆", "茶叶发酵", "杀青"],
+        "en": ["types of tea", "difference between green and black tea", "dark tea", "ripened pu-erh fermentation", "tea oxidation"]
+      },
+      "relatedPages": ["enzymes", "how-soy-sauce-gets-its-flavor"]
+    },
+    {
+      "id": "tea-astringency",
+      "anchor": "#ch8",
+      "title": { "zh": "茶为什么会涩", "en": "Why tea is astringent" },
+      "desc": {
+        "zh": "茶多酚抓住唾液里负责润滑的蛋白质，嘴里就又干又糙；水越烫、泡得越久，出来得越多。",
+        "en": "Polyphenols bind the proteins that keep saliva slippery, so the mouth feels dry and rough; hotter water and longer steeping bring out more."
+      },
+      "aliases": {
+        "zh": ["茶为什么会涩", "茶多酚", "绿茶用多少度的水", "茶为什么苦", "洗茶能去咖啡因吗"],
+        "en": ["why is tea bitter", "tea astringency", "tannins in tea", "green tea water temperature", "does rinsing tea remove caffeine"]
+      },
+      "relatedPages": ["why-spicy-is-not-a-taste"]
+    },
+    {
+      "id": "caffeine-half-life",
+      "anchor": "#ch9",
+      "title": { "zh": "咖啡因：一杯有多少，留多久", "en": "Caffeine: how much is in a cup and how long it stays" },
+      "desc": {
+        "zh": "同样一杯能差一倍以上；健康成年人的半衰期平均约 4 小时，范围 2 到 8 小时，怀孕时更长。",
+        "en": "Cups differ more than twofold; the half-life averages about 4 hours in healthy adults, ranges from 2 to 8, and is longer in pregnancy."
+      },
+      "aliases": {
+        "zh": ["咖啡因半衰期", "一杯咖啡有多少咖啡因", "咖啡因几个小时代谢完", "咖啡因影响睡眠", "孕期咖啡因"],
+        "en": ["caffeine half-life", "how much caffeine in coffee", "how long does caffeine last", "caffeine and sleep", "caffeine in tea vs coffee"]
+      },
+      "relatedPages": ["body-in-balance", "how-drugs-work", "what-sleep-does"]
+    },
+    {
+      "id": "coffee-tea-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "咖啡和茶的前沿与争议", "en": "Open questions about coffee and tea" },
+      "desc": {
+        "zh": "甜味从哪来、尝到的是哪种酸、冷萃改变了什么、黑茶堆里谁出力更多。",
+        "en": "Where coffee's sweetness comes from, which acids we taste, what cold brewing changes, and what works hardest in a pile of dark tea."
+      },
+      "aliases": {
+        "zh": ["咖啡科学前沿", "冷萃咖啡酸不酸", "咖啡的甜味从哪来"],
+        "en": ["coffee science research", "is cold brew less acidic", "why does coffee taste sweet"]
+      },
+      "relatedPages": ["ph-scale"]
+    }
+  ]
+}

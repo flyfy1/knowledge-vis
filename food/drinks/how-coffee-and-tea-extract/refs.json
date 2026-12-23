@@ -1,0 +1,103 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-coffee-and-tea-extract",
+ "refs": [
+  {
+   "from": "ch2.p6",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "reaction-rates",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "why-browning-tastes-good",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.i2",
+   "to": "how-soy-sauce-gets-its-flavor",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p1",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p3",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-drugs-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "what-sleep-does",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "dissolution-saturation",
+  "random-walks",
+  "why-cooking-times-vary",
+  "enzymes",
+  "how-soy-sauce-gets-its-flavor",
+  "why-spicy-is-not-a-taste",
+  "body-in-balance",
+  "how-drugs-work",
+  "what-sleep-does",
+  "ph-scale"
+ ],
+ "bindings": [
+  "ch1.drip",
+  "ch1.soak",
+  "ch2.k94",
+  "ch2.t94",
+  "ch2.t22",
+  "ch2.t4",
+  "ch2.e94",
+  "ch2.e22",
+  "ch2.e4",
+  "ch2.m15",
+  "ch3.depth",
+  "ch3.k360",
+  "ch3.k1160",
+  "ch3.k1319",
+  "ch3.eq",
+  "ch6.kx",
+  "ch8.rinse",
+  "ch8.rlow",
+  "ch8.rhigh",
+  "ch9.h2",
+  "ch9.h4",
+  "ch9.h8"
+ ]
+}
