@@ -4,7 +4,22 @@
  "refs": [
   {
    "from": "s0e",
-   "to": "molecules-atoms",
+   "to": "mass-conservation",
+   "anchor": "step1"
+  },
+  {
+   "from": "x7p4",
+   "to": "mass-conservation",
+   "anchor": "step2"
+  },
+  {
+   "from": "x7p12",
+   "to": "activation-energy",
+   "anchor": null
+  },
+  {
+   "from": "x7p12",
+   "to": "chemical-equilibrium",
    "anchor": "step0"
   }
  ],

@@ -446,11 +446,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "equation-balancing",
-  "original": "equation-balancing",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "food-web",
   "original": "food-web",
   "model": "claude-opus-5-5"

@@ -23,6 +23,7 @@ module.exports = {
     'compound-interest': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 4, 5: 5, 6: 6 },
     'contour-lines': { 0: 0, 1: 6, 2: 1, 3: 2, 4: 2, 5: 3, 6: 5 },
     enzymes: { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5 },
+    'equation-balancing': { 0: 0, 1: 6, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5 },
     'frequency-response': { 0: 1, 1: 2, 2: 4, 3: 6, 4: 5, 5: 6 },
     'frozen-bubble': { 0: 0, 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 },
     'genetics-probability': { 0: 0, 1: 1, 2: 1, 3: 2, 4: 2, 5: 3, 6: 4 },

@@ -1,14 +1,13 @@
 'use strict';
-// Equation-balancing (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Equation-balancing core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
 const both = (key, frag) => { for (const l of ['zh', 'en']) { const f = l === 'zh' ? frag.replace(/(\d), /g, '$1、') : frag; ok(STRINGS[l][key].includes(f), `${l}.${key} quotes ${f}`); } };
-const ORIGINAL = { zh: '化学方程式配平', en: 'Balancing Chemical Equations' };
 
 // ---- parser ----
 eq(M.parse('H2O'), { H: 2, O: 1 }, 'H2O'); eq(M.parse('Ca(OH)2'), { Ca: 1, O: 2, H: 2 }, 'Ca(OH)2');
@@ -69,7 +68,7 @@ const ph = s => [...new Set(s.match(/\{[a-zA-Z0-9]+\}/g) || [])].sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set([]);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(ORIGINAL[l]), 'footer names model and original');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|left panel|right panel|left chart|right chart/i.test(v), 'no left/right figure references: ' + k);
 
 // ---- every key referenced in HTML/app exists ----
@@ -78,8 +77,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'(?!\s*\+)/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const k of ['r1coef', 'r1sub', 'fb1ok', 'fb1no', 'solveA', 'solveC', 'solveD', 'solveB']) ok(STRINGS.zh[k] !== undefined, 'dynamic key ' + k);
 for (const rx of M.PRACTICE) ok(STRINGS.zh['rx_' + rx] && STRINGS.en['rx_' + rx], 'practice name ' + rx);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -90,7 +87,16 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/reactions/equation-balancing/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- equations quoted in the added text (table, examples, ionic FAQ) ----
+{
+  const plain = f => f.replace(/[₀-₉]/g, d => '₀₁₂₃₄₅₆₇₈₉'.indexOf(d));
+  const side = s => { const out = {}; s.split(' + ').forEach(p => { const m = p.match(/^(\d*)(.+)$/), a = M.parse(plain(m[2])); for (const k in a) out[k] = (out[k] || 0) + a[k] * Number(m[1] || 1); }); return out; };
+  const quoted = Object.values(STRINGS.en).concat(fs.readdirSync(path.join(dir, 'figures')).map(f => fs.readFileSync(path.join(dir, 'figures', f), 'utf8'))).join('\n').match(/>(\d*[A-Z][^<]*→[^<]*)</g).map(s => s.slice(1, -1));
+  let n = 0;
+  for (const q of quoted) { if (['Fe + O₂ → Fe₂O₃', 'Fe + 3O₂ → 2Fe₂O₃', 'Cu + 2Ag⁺ → Cu²⁺ + 2Ag'].includes(q)) continue; const [L, R] = q.split(' → '); eq(side(L), side(R), 'balanced: ' + q); n++; }
+  ok(n >= 7, 'the table equations were found: ' + n);
+}
 
 console.log(`PASS equation-balancing core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

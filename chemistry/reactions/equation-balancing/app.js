@@ -1,153 +1,326 @@
 'use strict';
-/* ---------- pure model ---------- */
-const SP = { H2: ['H₂', { H: 2 }], O2: ['O₂', { O: 2 }], H2O: ['H₂O', { H: 2, O: 1 }], CH4: ['CH₄', { C: 1, H: 4 }], CO2: ['CO₂', { C: 1, O: 2 }], Fe: ['Fe', { Fe: 1 }], Fe2O3: ['Fe₂O₃', { Fe: 2, O: 3 }],
-  N2: ['N₂', { N: 2 }], NH3: ['NH₃', { N: 1, H: 3 }], C3H8: ['C₃H₈', { C: 3, H: 8 }], KClO3: ['KClO₃', { K: 1, Cl: 1, O: 3 }], KCl: ['KCl', { K: 1, Cl: 1 }],
-  Al: ['Al', { Al: 1 }], HCl: ['HCl', { H: 1, Cl: 1 }], AlCl3: ['AlCl₃', { Al: 1, Cl: 3 }], Mg: ['Mg', { Mg: 1 }], MgO: ['MgO', { Mg: 1, O: 1 }] };
-const RX = {
-  r0: { l: ['H2', 'O2'], r: ['H2O'] }, r1: { l: ['CH4', 'O2'], r: ['CO2', 'H2O'] }, r2: { l: ['Fe', 'O2'], r: ['Fe2O3'] },
-  r3: { l: ['N2', 'H2'], r: ['NH3'] }, r4: { l: ['C3H8', 'O2'], r: ['CO2', 'H2O'] }, r5: { l: ['KClO3'], r: ['KCl', 'O2'] },
-  r6: { l: ['Al', 'HCl'], r: ['AlCl3', 'H2'] }, r7: { l: ['Mg', 'O2'], r: ['MgO'] }
-};
-const EL_ORDER = ['C', 'H', 'N', 'O', 'K', 'Cl', 'Al', 'Fe', 'Mg'];
-const STAGES = [[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 2], [1, 2, 1, 2]];
-const PRACTICE = ['r3', 'r4', 'r5', 'r6', 'r7'];
-const species = rx => RX[rx].l.concat(RX[rx].r);
-function tally(rx, co) {
-  const r = RX[rx], out = {};
-  r.l.forEach((s, i) => { for (const el in SP[s][1]) (out[el] = out[el] || { l: 0, r: 0 }).l += co[i] * SP[s][1][el]; });
-  r.r.forEach((s, j) => { for (const el in SP[s][1]) (out[el] = out[el] || { l: 0, r: 0 }).r += co[r.l.length + j] * SP[s][1][el]; });
-  return EL_ORDER.filter(e => out[e]).map(e => ({ el: e, l: out[e].l, r: out[e].r }));
-}
-const isBalanced = (rx, co) => tally(rx, co).every(x => x.l === x.r);
-const gcd2 = (a, b) => b ? gcd2(b, a % b) : a;
-const gcdAll = co => co.reduce(gcd2, 0);
-function solve(rx) {
-  const n = species(rx).length; let best = null;
-  const rec = (i, co) => { if (i === n) { if (isBalanced(rx, co) && (!best || co.reduce((a, b) => a + b, 0) < best.reduce((a, b) => a + b, 0))) best = co.slice(); return; } for (let v = 1; v <= 12; v++) { co.push(v); rec(i + 1, co); co.pop(); } };
-  rec(0, []); return best;
-}
-function eqString(rx, co) {
-  const r = RX[rx], f = (s, i) => (co[i] === 1 ? '' : co[i] + ' ') + SP[s][0];
-  return r.l.map((s, i) => f(s, i)).join(' + ') + ' → ' + r.r.map((s, j) => f(s, r.l.length + j)).join(' + ');
-}
-const tallyString = (rx, co) => tally(rx, co).map(x => x.el + ' ' + x.l + (x.l === x.r ? '=' : '≠') + x.r).join(' · ');
-const hintFor = (rx, co) => { const sol = solve(rx); for (let i = 0; i < sol.length; i++) if (co[i] !== sol[i]) return { i: i + 1, v: sol[i] }; return null; };
-/*KIT-BEGIN*/
-const $ = id => document.getElementById(id);
-const C = { cyan: '#6ee7ff', orange: '#ffb454', pink: '#ff7a93', green: '#7ee2a8', muted: '#9aa7b8', text: '#e8edf4', line: '#2b3547', panel: '#1c2330' };
-const reduced = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-function fit(id) {
-  const cv = $(id), dpr = Math.min(window.devicePixelRatio || 1, 3);
-  if (cv.dataset.h === undefined) cv.dataset.h = cv.getAttribute('height') || '280';
-  cv.style.height = cv.dataset.h + 'px';
-  const w = cv.clientWidth, h = Number(cv.dataset.h);
-  const bw = Math.max(2, Math.round(w * dpr)), bh = Math.max(2, Math.round(h * dpr));
-  if (cv.width !== bw) cv.width = bw;
-  if (cv.height !== bh) cv.height = bh;
-  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h); ctx.W = w; ctx.H = h; return ctx;
-}
-function ln(c, x1, y1, x2, y2, col, w, dash) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.strokeStyle = col; c.lineWidth = w || 2; c.setLineDash(dash || []); c.stroke(); c.setLineDash([]); }
-function dt(c, x, y, r, col) { c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fillStyle = col; c.fill(); }
-function tx(c, s, x, y, col, size, al) { c.font = (size || 13) + 'px system-ui,sans-serif'; c.fillStyle = col || C.muted; c.textAlign = al || 'center'; c.textBaseline = 'middle'; c.fillText(s, x, y); }
-function rect(c, x, y, w, h, fill, stroke) { c.beginPath(); c.rect(x, y, w, h); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = 1.5; c.stroke(); } }
-function fmt(x, n) { return Number(x).toFixed(n === undefined ? 1 : n); }
-const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-function arrow(c, x1, y1, x2, y2, col, w) { ln(c, x1, y1, x2, y2, col, w); const a = Math.atan2(y2 - y1, x2 - x1), s = 9; c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - s * Math.cos(a - 0.45), y2 - s * Math.sin(a - 0.45)); c.lineTo(x2 - s * Math.cos(a + 0.45), y2 - s * Math.sin(a + 0.45)); c.closePath(); c.fillStyle = col; c.fill(); }
-function bindLang() {
-  document.querySelectorAll('#langToggle button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
-}
-function bindSpy() {
-  const links = document.querySelectorAll('.nav-step');
-  const mark = i => links.forEach(a => a.classList.toggle('active', a.dataset.nav === String(i)));
-  mark(0);
-  if (!('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) mark(e.target.dataset.step); }); }, { rootMargin: '-35% 0px -55% 0px' });
-  document.querySelectorAll('.step').forEach(s => io.observe(s));
-}
-/* eased values: name -> {cur, tgt}; a single rAF loop runs only while something is moving */
-const Anim = { v: {}, on: false, redraw: null,
-  get(n, d) { return this.v[n] ? this.v[n].cur : d; },
-  set(n, tgt, snap) { const o = this.v[n] || (this.v[n] = { cur: tgt, tgt }); o.tgt = tgt; if (snap || reduced()) o.cur = tgt; this.kick(); },
-  kick() { if (this.on) return; this.on = true; requestAnimationFrame(() => this.tick()); },
-  tick() {
-    let moving = false;
-    for (const n in this.v) { const o = this.v[n], d = o.tgt - o.cur; if (Math.abs(d) > 0.004 * (1 + Math.abs(o.tgt))) { o.cur += d * 0.16; moving = true; } else o.cur = o.tgt; }
-    if (this.redraw) this.redraw();
-    if (moving && !document.hidden) requestAnimationFrame(() => this.tick()); else this.on = false;
-  } };
-/*KIT-END*/
+// Equation-balancing lesson (moved here from a parallel edition on 2026-12-23 by claude-opus-5-6). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every count, verdict and hint comes from window.EB_MODEL (model.js). Canvas text is limited to the
+// element symbol and the two counts under each scale, in one fixed row that shrinks to fit.
+(function () {
 
-const S = { c0: [1, 1, 1], st: 0, c2: [1, 1, 1], hint: null, k: 1, rx4: 'r3', c4: [1, 1, 1, 1], done: [] };
-const SOL0 = solve('r0');
-function fillRx() {
-  const el = $('s4-rx'); el.innerHTML = '';
-  PRACTICE.forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = t('rx' + k.slice(1)); if (k === S.rx4) o.selected = true; el.appendChild(o); });
+const $ = id => document.getElementById(id);
+const M = window.EB_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621' };
+const EL = { H: '#e8edf4', O: '#ff5c5c', C: '#7d8a9c', N: '#5b8cff', Fe: '#d08a4a', Mg: '#f0b8ff', K: '#b79cff', Cl: '#7ee2a8', Ca: '#ffd75e', Al: '#9fd8e8' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cf = v => (Number.isInteger(v) ? String(v) : v.toFixed(1));
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function tilt(key, target) { const o = Anim.v[key] || (Anim.v[key] = { cur: target, tgt: target }); o.tgt = target; if (reduced()) o.cur = target; if (Math.abs(o.cur - o.tgt) > 0.003) Anim.kick(); return o.cur; }
-function drawRx(id, rx, co, tag) {
-  const c = fit(id), W = c.W, H = c.H, tl = tally(rx, co), n = tl.length;
-  let fs = 17, s = eqString(rx, co); c.font = fs + 'px system-ui'; while (c.measureText(s).width > W - 16 && fs > 10) { fs--; c.font = fs + 'px system-ui'; }
-  tx(c, s, W / 2, 22, C.text, fs);
-  const cell = (W - 16) / n, py = 140, len = Math.min(cell * 0.28, 62);
-  tl.forEach((x, i) => {
-    const cx = 8 + cell * (i + 0.5), a = tilt(tag + i, clamp((x.l - x.r) / Math.max(x.l, x.r, 1), -1, 1) * 0.3), ok = x.l === x.r, col = ok ? C.green : C.pink;
-    ln(c, cx, py, cx, py + 70, C.line, 5); ln(c, cx - 22, py + 72, cx + 22, py + 72, C.line, 6);
-    const lx = cx - len * Math.cos(a), ly = py + len * Math.sin(a), rx2 = cx + len * Math.cos(a), ry = py - len * Math.sin(a);
-    ln(c, lx, ly, rx2, ry, col, 4); dt(c, cx, py, 5, C.orange);
-    [[lx, ly, x.l], [rx2, ry, x.r]].forEach(p => {
-      ln(c, p[0], p[1], p[0] - 16, p[1] + 26, C.muted, 1); ln(c, p[0], p[1], p[0] + 16, p[1] + 26, C.muted, 1); ln(c, p[0] - 18, p[1] + 26, p[0] + 18, p[1] + 26, C.muted, 3);
-      const m = Math.min(p[2], 12); for (let d = 0; d < m; d++) dt(c, p[0] - 12 + (d % 4) * 8, p[1] + 20 - Math.floor(d / 4) * 8, 3.2, col);
-      tx(c, String(p[2]), p[0], p[1] - 12 - 0, C.text, 13);
+function label(ctx, text, X, Y, maxW, { size = 12, color = C.text, align = 'center', weight = 400 } = {}) {
+  ctx.save(); ctx.fillStyle = color; ctx.textAlign = align;
+  let s = size;
+  do { ctx.font = `${weight} ${s}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; s -= 0.5; } while (s > 7);
+  ctx.fillText(text, X, Y); ctx.restore();
+}
+
+/* ---------- molecule clusters ---------- */
+// Atom positions in units of the atom radius r, centred on (0, 0).
+const clusterCache = {};
+function cluster(formula) {
+  if (clusterCache[formula]) return clusterCache[formula];
+  const cnt = M.parse(formula), els = Object.keys(cnt), atoms = [];
+  const total = els.reduce((s, e) => s + cnt[e], 0);
+  if (els.length === 1) {
+    for (let i = 0; i < total; i++) atoms.push({ el: els[0], x: (i - (total - 1) / 2) * 1.8, y: 0 });
+  } else {
+    const nonH = els.filter(e => e !== 'H');
+    const centre = nonH.slice().sort((a, b) => cnt[a] - cnt[b] || els.indexOf(a) - els.indexOf(b))[0];
+    const nc = cnt[centre];
+    for (let i = 0; i < nc; i++) atoms.push({ el: centre, x: (i - (nc - 1) / 2) * 2.1, y: 0 });
+    const ring = []; els.forEach(e => { if (e !== centre) for (let i = 0; i < cnt[e]; i++) ring.push(e); });
+    const a = (nc - 1) * 1.05 + 2.15, b = n0 => (n0 > 4 ? 2.3 : 1.95), n = ring.length;
+    ring.forEach((e, i) => {
+      if (n <= 2) { atoms.push({ el: e, x: i === 0 && n === 2 ? -a : a, y: 0 }); return; }
+      const th = -Math.PI / 2 + 2 * Math.PI * i / n; atoms.push({ el: e, x: a * Math.cos(th), y: b(n) * Math.sin(th) });
     });
-    tx(c, x.el + (ok ? ' · ' + t('lblBal') : ' · ' + t('lblOff')), cx, py + 92, col, 14);
+  }
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  atoms.forEach(p => { x0 = Math.min(x0, p.x - 1); x1 = Math.max(x1, p.x + 1); y0 = Math.min(y0, p.y - 1); y1 = Math.max(y1, p.y + 1); });
+  return (clusterCache[formula] = { atoms, w: x1 - x0, h: y1 - y0, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2 });
+}
+function drawCluster(ctx, formula, X, Y, r, { half = false } = {}) {
+  const cl = cluster(formula);
+  ctx.save();
+  if (half) {
+    ctx.globalAlpha = 0.35;
+    ctx.setLineDash([3, 3]); ctx.strokeStyle = C.orange; ctx.lineWidth = 1.2;
+    ctx.strokeRect(X - cl.w * r / 2 - 3, Y - cl.h * r / 2 - 3, cl.w * r + 6, cl.h * r + 6); ctx.setLineDash([]);
+  }
+  cl.atoms.forEach(p => { ctx.fillStyle = EL[p.el] || C.muted; ctx.beginPath(); ctx.arc(X + (p.x - cl.cx) * r, Y + (p.y - cl.cy) * r, r, 0, 7); ctx.fill(); ctx.strokeStyle = C.bg; ctx.lineWidth = 1; ctx.stroke(); });
+  ctx.restore();
+}
+// Lay out one side's molecules (species groups separated by a gap) inside a box; shrink r until it fits.
+function layoutSide(list, coefs, box) {
+  for (let r = 13; r >= 2.4; r -= 0.4) {
+    const items = []; let x = 0, y = 0, rowH = 0, ok = true;
+    list.forEach((f, si) => {
+      const n = Math.ceil(coefs[si] - 1e-9), cl = cluster(f), w = cl.w * r + 6, h = cl.h * r + 8;
+      for (let k = 0; k < n; k++) {
+        if (x + w > box.w + 0.1 && x > 0) { x = 0; y += rowH; rowH = 0; }
+        items.push({ f, x: x + w / 2, y: y + h / 2, half: k === n - 1 && !Number.isInteger(coefs[si]), rowY: y });
+        x += w; rowH = Math.max(rowH, h);
+      }
+      x += 3.2 * r; // gap between substances
+    });
+    const height = y + rowH;
+    if (height > box.h) ok = false;
+    if (ok || r < 2.6) return { r, items, height };
+  }
+}
+
+/* ---------- a whole reaction: molecules on top, one scale per element below ---------- */
+function drawReaction(canvas, rx, coefs) {
+  const { ctx, W, H } = fitCanvas(canvas);
+  const R = M.REACTIONS[rx], nL = R.L.length;
+  const molH = H - 150, gap = 30, sw = (W - gap - 16) / 2;
+  [[R.L, coefs.slice(0, nL), 8], [R.R, coefs.slice(nL), 8 + sw + gap]].forEach(([list, cs, x0]) => {
+    const L = layoutSide(list, cs, { w: sw, h: molH - 16 });
+    const oy = 8 + (molH - 16 - L.height) / 2;
+    // centre each row horizontally
+    const rows = {}; L.items.forEach(it => { (rows[it.rowY] = rows[it.rowY] || []).push(it); });
+    Object.values(rows).forEach(row => {
+      const last = row[row.length - 1], cl = cluster(last.f), right = last.x + (cl.w * L.r + 6) / 2, shift = (sw - right) / 2;
+      row.forEach(it => drawCluster(ctx, it.f, x0 + shift + it.x, oy + it.y, L.r, { half: it.half }));
+    });
   });
-  tx(c, t('lblL'), 10, H - 10, C.muted, 11, 'left'); tx(c, t('lblR'), W - 10, H - 10, C.muted, 11, 'right');
+  // arrow between the sides
+  const ax = 8 + sw + gap / 2, ay = molH / 2;
+  ctx.save(); ctx.strokeStyle = C.muted; ctx.fillStyle = C.muted; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(ax - 10, ay); ctx.lineTo(ax + 6, ay); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(ax + 11, ay); ctx.lineTo(ax + 4, ay - 5); ctx.lineTo(ax + 4, ay + 5); ctx.closePath(); ctx.fill(); ctx.restore();
+  ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(8, molH); ctx.lineTo(W - 8, molH); ctx.stroke();
+  // scales
+  const tl = M.tally(rx, coefs), k = tl.length, slot = (W - 16) / k;
+  tl.forEach((q, i) => {
+    const cx = 8 + slot * (i + 0.5), py = molH + 46, hl = Math.min(slot * 0.3, 72), col = q.ok ? C.green : C.orange;
+    const diff = q.R - q.L, ang = Math.max(-0.32, Math.min(0.32, 0.32 * diff / Math.max(q.L, q.R, 1) * 2.2));
+    const dx = Math.cos(ang) * hl, dy = Math.sin(ang) * hl;
+    // pillar and base
+    ctx.strokeStyle = C.axis; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, py); ctx.lineTo(cx, H - 34); ctx.moveTo(cx - 16, H - 34); ctx.lineTo(cx + 16, H - 34); ctx.stroke();
+    // beam
+    ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx - dx, py - dy); ctx.lineTo(cx + dx, py + dy); ctx.stroke();
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(cx, py, 3.5, 0, 7); ctx.fill();
+    // pans with atoms
+    [[cx - dx, py - dy, q.L], [cx + dx, py + dy, q.R]].forEach(([X, Y, n]) => {
+      const panY = Y + 34, pw = Math.min(hl * 0.9, 40);
+      ctx.strokeStyle = C.muted; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X - pw / 2, panY); ctx.moveTo(X, Y); ctx.lineTo(X + pw / 2, panY); ctx.stroke();
+      ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X - pw / 2, panY); ctx.lineTo(X + pw / 2, panY); ctx.stroke();
+      const per = Math.max(1, Math.floor(pw / 7)), shown = Math.min(Math.round(n * 2) / 2, 12, per * 3), rr = 2.8;
+      for (let a = 0; a < Math.ceil(shown); a++) {
+        const row = Math.floor(a / per), colI = a % per, inRow = Math.min(per, Math.ceil(shown) - row * per);
+        ctx.globalAlpha = a + 1 > shown ? 0.35 : 1;
+        ctx.fillStyle = EL[q.el] || C.muted; ctx.beginPath(); ctx.arc(X + (colI - (inRow - 1) / 2) * 6.4, panY - 4 - row * 6.2, rr, 0, 7); ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+    });
+    // one text row: left count · symbol · right count
+    const y = H - 12, lim = slot / 3 - 4;
+    label(ctx, cf(q.L), cx - hl * 0.8, y, lim, { color: col, weight: 600 });
+    label(ctx, q.el, cx, y, lim, { color: C.text, weight: 700, size: 13 });
+    label(ctx, cf(q.R), cx + hl * 0.8, y, lim, { color: col, weight: 600 });
+  });
 }
-const verdictBasic = (rx, co) => isBalanced(rx, co) ? t('s0ok') : t('s0no');
-function ro(rx, co, verdict) { return { eq: eqString(rx, co), tally: tallyString(rx, co), verdict }; }
-function roS0() { ['s0-c0', 's0-c1', 's0-c2'].forEach((id, i) => { $(id + '-o').textContent = SP[species('r0')[i]][0] + ' × ' + S.c0[i]; }); $('s0-ro').textContent = t('s0ro', ro('r0', S.c0, verdictBasic('r0', S.c0))); }
-function roS1() {
-  const co = STAGES[S.st]; $('s1-st-o').textContent = String(S.st);
-  $('s1-ro').textContent = t('s1ro', { st: S.st, note: t('st' + S.st), eq: eqString('r1', co), tally: tallyString('r1', co) });
+
+function legend(el, rx, extraHalf) {
+  el.innerHTML = M.elements(rx).map(e => `<span class="lg"><span class="sw" style="background:${EL[e]};border-radius:50%;width:10px;height:10px"></span><span>${e}</span></span>`).join('') + (extraHalf ? `<span class="lg"><span class="sw sw-half"></span><span>${t('lgHalf')}</span></span>` : '');
 }
-function roS2() {
-  const co = S.c2, g = gcdAll(co); ['s2-c0', 's2-c1', 's2-c2'].forEach((id, i) => { $(id + '-o').textContent = SP[species('r2')[i]][0] + ' × ' + co[i]; });
-  const bal = isBalanced('r2', co);
-  let v = bal ? (g === 1 ? t('s2solved') : t('s2solvedBig', { g })) : t('s0no');
-  if (S.hint && !bal) { const h = hintFor('r2', co); if (h) v += ' ' + t('s2hintMsg', { i: h.i, v: h.v }); }
-  $('s2-ro').textContent = t('s2ro', ro('r2', co, v));
+
+/* ---------- equation with − / + steppers ---------- */
+function buildEq(box, rx, st, opts, onChange) {
+  box.innerHTML = '';
+  const R = M.REACTIONS[rx], sp = M.species(rx);
+  sp.forEach((f, i) => {
+    if (i === R.L.length) box.insertAdjacentHTML('beforeend', '<span class="op">→</span>');
+    else if (i > 0) box.insertAdjacentHTML('beforeend', '<span class="op">+</span>');
+    const term = document.createElement('span'); term.className = 'term';
+    term.innerHTML = `<button type="button" class="step-btn" data-step="${opts.step}" data-dir="-1">−</button><span class="coef"></span><button type="button" class="step-btn" data-step="${opts.step}" data-dir="1">+</button><span class="formula-txt">${M.pretty(f)}</span>`;
+    term.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      const v = Math.round((st.coefs[i] + Number(b.dataset.dir) * opts.inc) * 2) / 2;
+      if (v < opts.min || v > opts.max) return;
+      st.coefs[i] = v; onChange(i, v);
+    }));
+    box.appendChild(term);
+  });
 }
-function roS3() {
-  const co = SOL0.map(x => x * S.k), g = gcdAll(co); $('s3-k-o').textContent = '× ' + S.k;
-  $('s3-ro').textContent = t('s3ro', ro('r0', co, g === 1 ? t('s3simple') : t('s3notSimple', { g })));
+function syncEq(box, rx, st, opts) {
+  const sp = M.species(rx);
+  box.querySelectorAll('.term').forEach((term, i) => {
+    term.querySelector('.coef').textContent = cf(st.coefs[i]);
+    const [mi, pl] = term.querySelectorAll('button');
+    mi.disabled = st.coefs[i] - opts.inc < opts.min - 1e-9; pl.disabled = st.coefs[i] + opts.inc > opts.max + 1e-9;
+    mi.setAttribute('aria-label', t('minus', { f: M.pretty(sp[i]) })); pl.setAttribute('aria-label', t('plusA', { f: M.pretty(sp[i]) }));
+  });
 }
-function checkDone() { const co = S.c4.slice(0, species(S.rx4).length); if (isBalanced(S.rx4, co) && gcdAll(co) === 1 && !S.done.includes(S.rx4)) S.done.push(S.rx4); }
-function roS4() {
-  const sp = species(S.rx4), co = S.c4.slice(0, sp.length), g = gcdAll(co); checkDone();
-  for (let i = 0; i < 4; i++) { const el = $('s4-c' + i); el.parentElement.hidden = i >= sp.length; if (i < sp.length) $('s4-c' + i + '-o').textContent = SP[sp[i]][0] + ' × ' + S.c4[i]; }
-  const bal = isBalanced(S.rx4, co), v = bal ? (g === 1 ? t('s4done') + '.' : t('s3notSimple', { g })) : t('s0no');
-  const list = S.done.length ? S.done.map(k => t('rx' + k.slice(1))).join(', ') : t('s4list0');
-  $('s4-ro').textContent = t('s4ro', { eq: eqString(S.rx4, co), tally: tallyString(S.rx4, co), verdict: v, n: S.done.length, tot: PRACTICE.length, list });
+// Equation text in normal chemical notation (coefficient 1 omitted).
+function eqText(rx, coefs) {
+  const R = M.REACTIONS[rx], sp = M.species(rx), term = i => (coefs[i] === 1 ? '' : cf(coefs[i])) + M.pretty(sp[i]);
+  return sp.map((_, i) => i).slice(0, R.L.length).map(term).join(' + ') + ' → ' + sp.map((_, i) => i).slice(R.L.length).map(term).join(' + ');
 }
-function redraw() {
-  drawRx('s0-cv', 'r0', S.c0, 'a'); drawRx('s1-cv', 'r1', STAGES[S.st], 'b'); drawRx('s2-cv', 'r2', S.c2, 'c');
-  drawRx('s3-cv', 'r0', SOL0.map(x => x * S.k), 'd'); drawRx('s4-cv', S.rx4, S.c4.slice(0, species(S.rx4).length), 'e');
-  roS0(); roS1(); roS2(); roS3(); roS4();
+function status(rx, coefs) {
+  const tl = M.tally(rx, coefs), bad = tl.filter(q => !q.ok);
+  if (bad.length) return t('stBad', { n: bad.length, list: bad.map(q => t('cntItem', { el: q.el, L: cf(q.L), R: cf(q.R) })).join(SEP()) });
+  if (M.hasHalf(coefs)) return t('stOkHalf');
+  const g = M.gcdAll(coefs); return g > 1 ? t('stOkNotMin', { g }) : t('stOk');
 }
-function boot() {
-  Anim.redraw = redraw; window.onLang = () => { fillRx(); redraw(); };
-  bindLang(); bindSpy();
-  const on = (id, ev, fn) => $(id).addEventListener(ev, fn);
-  [0, 1, 2].forEach(i => { on('s0-c' + i, 'input', e => { S.c0[i] = Number(e.target.value); redraw(); }); on('s2-c' + i, 'input', e => { S.c2[i] = Number(e.target.value); S.hint = null; redraw(); }); });
-  [0, 1, 2, 3].forEach(i => on('s4-c' + i, 'input', e => { S.c4[i] = Number(e.target.value); redraw(); }));
-  on('s1-st', 'input', e => { S.st = Number(e.target.value); redraw(); });
-  on('s2-hint', 'click', () => { S.hint = true; redraw(); });
-  on('s2-reset', 'click', () => { S.c2 = [1, 1, 1]; S.hint = null; [0, 1, 2].forEach(i => { $('s2-c' + i).value = 1; }); redraw(); });
-  on('s3-k', 'input', e => { S.k = Number(e.target.value); redraw(); });
-  on('s4-rx', 'change', e => { S.rx4 = e.target.value; S.c4 = [1, 1, 1, 1]; [0, 1, 2, 3].forEach(i => { $('s4-c' + i).value = 1; }); redraw(); });
-  on('s4-reset', 'click', () => { S.c4 = [1, 1, 1, 1]; [0, 1, 2, 3].forEach(i => { $('s4-c' + i).value = 1; }); redraw(); });
-  let rt = 0; window.addEventListener('resize', () => { cancelAnimationFrame(rt); rt = requestAnimationFrame(redraw); });
-  applyLang(getLang());
+function countsText(rx, coefs) { return M.tally(rx, coefs).map(q => t('cntItem', { el: q.el, L: cf(q.L), R: cf(q.R) })).join(SEP()); }
+const INT = { inc: 1, min: 1, max: 12 };
+function SEP() { return document.documentElement.lang.startsWith('zh') ? '；' : '; '; }
+
+/* ---------- step 0 ---------- */
+const s0 = { coefs: [1, 1, 1] };
+function draw0() {
+  syncEq($('eq0'), 'water', s0, { ...INT, step: 0 });
+  drawReaction($('c0'), 'water', s0.coefs); legend($('lg0'), 'water');
+  $('r0').textContent = `${eqText('water', s0.coefs)}　｜　${countsText('water', s0.coefs)}　→ ${status('water', s0.coefs)}`;
 }
-if (typeof document !== 'undefined' && document.getElementById('langToggle')) boot();
-if (typeof module !== 'undefined') module.exports = { RX, SP, tally, isBalanced, gcdAll, solve, eqString, tallyString, hintFor, species };
+
+/* ---------- step 1 ---------- */
+const s1 = { mode: 'coef' };
+function draw1() {
+  $('fixCoef').setAttribute('aria-pressed', String(s1.mode === 'coef')); $('fixSub').setAttribute('aria-pressed', String(s1.mode === 'sub'));
+  const rx = s1.mode === 'coef' ? 'water' : 'peroxide', coefs = s1.mode === 'coef' ? [1, 1, 2] : [1, 1, 1];
+  drawReaction($('c1'), rx, coefs); legend($('lg1'), rx);
+  $('eq1').textContent = eqText(rx, coefs);
+  $('r1').textContent = t(s1.mode === 'coef' ? 'r1coef' : 'r1sub');
+}
+
+/* ---------- step 2 ---------- */
+const s2 = { coefs: [1, 1, 1, 1], log: [], hint: '' };
+function draw2() {
+  syncEq($('eq2'), 'methane', s2, { ...INT, step: 2 });
+  drawReaction($('c2'), 'methane', s2.coefs); legend($('lg2'), 'methane');
+  $('r2').textContent = `${eqText('methane', s2.coefs)}　｜　${countsText('methane', s2.coefs)}　→ ${status('methane', s2.coefs)}${s2.hint ? '　' + s2.hint : ''}`;
+  $('log2').textContent = s2.log.length ? t('log', { n: s2.log.length, list: s2.log.join(' · ') }) : t('logEmpty');
+}
+function hintText(rx, coefs) {
+  const h = M.hint(rx, coefs), sp = M.species(rx);
+  if (!h) return t('hintDone');
+  if (h.idx >= 0) return t('hintFix', { el: h.el, L: cf(h.L), R: cf(h.R), f: M.pretty(sp[h.idx]), to: h.to });
+  const per = [...new Set(sp.filter(f => M.parse(f)[h.el]).map(f => M.parse(f)[h.el]))].join(document.documentElement.lang.startsWith('zh') ? '、' : ', ');
+  return t('hintLcm', { el: h.el, L: cf(h.L), R: cf(h.R), per, lcm: h.lcm });
+}
+
+/* ---------- step 3 ---------- */
+const s3 = { coefs: [1, 1, 1, 1] };
+const HALF = { inc: 0.5, min: 0.5, max: 12 };
+function draw3() {
+  syncEq($('eq3'), 'ethane', s3, { ...HALF, step: 3 });
+  $('double3').disabled = s3.coefs.some(v => v * 2 > 12);
+  drawReaction($('c3'), 'ethane', s3.coefs); legend($('lg3'), 'ethane', M.hasHalf(s3.coefs));
+  $('r3').textContent = `${eqText('ethane', s3.coefs)}　｜　${countsText('ethane', s3.coefs)}　→ ${status('ethane', s3.coefs)}`;
+}
+
+/* ---------- step 4 ---------- */
+const s4 = { coefs: [1, 1, 1, 1], stage: 0 };
+function draw4() {
+  syncEq($('eq4'), 'propane', s4, { ...INT, step: 4 });
+  $('times4').disabled = s4.coefs.some(v => v * 2 > 12);
+  const g = M.gcdAll(s4.coefs); $('reduce4').disabled = g <= 1;
+  drawReaction($('c4'), 'propane', s4.coefs); legend($('lg4'), 'propane');
+  const [a, b, c, d] = s4.coefs, tl = M.tally('propane', s4.coefs);
+  $('eqns4').innerHTML = M.equations('propane').map((e, i) => `<li class="${tl[i].ok ? 'ok' : 'bad'}">${t('eqLine', { el: e.el, text: e.text, lhs: cf(tl[i].L), rhs: cf(tl[i].R), mark: tl[i].ok ? '✓' : '✗' })}</li>`).join('');
+  const stageTxt = s4.stage > 0 ? ' ' + t('solving', { k: s4.stage, what: t(['solveA', 'solveC', 'solveD', 'solveB'][s4.stage - 1]) }) : '';
+  $('r4').textContent = t('r4', { a, b, c, d, g, status: status('propane', s4.coefs) }) + stageTxt;
+}
+
+/* ---------- step 5 ---------- */
+const s5 = { rx: 'ammonia', coefs: [1, 1, 1], done: [], hint: '' };
+function buildPick5() {
+  const row = $('pick5');
+  M.PRACTICE.forEach(rx => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn toggle'; b.id = 'rx_' + rx; b.dataset.step = '5';
+    b.addEventListener('click', () => { if (s5.rx === rx) return; s5.rx = rx; s5.coefs = M.species(rx).map(() => 1); s5.hint = ''; buildEq($('eq5'), rx, s5, { ...INT, step: 5 }, change5); draw5(); });
+    row.appendChild(b);
+  });
+}
+function change5() { s5.hint = ''; if (M.balanced(s5.rx, s5.coefs) && M.simplest(s5.coefs) && !s5.done.includes(s5.rx)) s5.done.push(s5.rx); draw5(); }
+function draw5() {
+  M.PRACTICE.forEach(rx => { const b = $('rx_' + rx); b.textContent = (s5.done.includes(rx) ? '✓ ' : '') + t('rx_' + rx); b.setAttribute('aria-pressed', String(s5.rx === rx)); });
+  syncEq($('eq5'), s5.rx, s5, { ...INT, step: 5 });
+  drawReaction($('c5'), s5.rx, s5.coefs); legend($('lg5'), s5.rx);
+  $('r5').textContent = `${eqText(s5.rx, s5.coefs)}　｜　${countsText(s5.rx, s5.coefs)}　→ ${status(s5.rx, s5.coefs)}${s5.hint ? '　' + s5.hint : ''}`;
+  $('done5').textContent = s5.done.length ? t('done', { k: s5.done.length, list: s5.done.map(r => t('rx_' + r)).join(' · ') }) : t('doneNone');
+}
+
+/* ---------- animation (step 4 solve) ---------- */
+let solveTimer = null;
+function stopSolve() { if (solveTimer) { clearTimeout(solveTimer); solveTimer = null; } }
+function solve4() {
+  stopSolve();
+  const seq = [[0, 1], [2, 3], [3, 4], [1, 5]]; // a, c, d, b
+  let k = 0;
+  const next = () => {
+    const [i, v] = seq[k]; s4.coefs[i] = v; k++; s4.stage = k; draw4();
+    if (k < seq.length) solveTimer = setTimeout(next, 900); else solveTimer = null;
+  };
+  if (reduceMotion()) { seq.forEach(([i, v]) => { s4.coefs[i] = v; }); s4.stage = 4; draw4(); return; }
+  s4.coefs = [1, 1, 1, 1]; next();
+}
+
+function refresh() { const fb = $('fb1'); if (fb.dataset.state) fb.textContent = t(fb.dataset.state === 'correct' ? 'fb1ok' : 'fb1no');
+  draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+
+function setup() {
+  buildEq($('eq0'), 'water', s0, { ...INT, step: 0 }, draw0);
+  $('reset0').addEventListener('click', () => { s0.coefs = [1, 1, 1]; draw0(); });
+
+  $('fixCoef').addEventListener('click', () => { s1.mode = 'coef'; draw1(); });
+  $('fixSub').addEventListener('click', () => { s1.mode = 'sub'; draw1(); });
+  $('check1').addEventListener('click', () => {
+    const c = document.querySelector('input[name="q1"]:checked'), good = !!c && c.value === 'b';
+    $('fb1').textContent = t(good ? 'fb1ok' : 'fb1no'); $('fb1').style.color = good ? C.green : C.orange; $('fb1').dataset.state = good ? 'correct' : 'wrong';
+  });
+
+  buildEq($('eq2'), 'methane', s2, { ...INT, step: 2 }, (i, v) => { s2.log.push(`${M.pretty(M.species('methane')[i])} → ${v}`); s2.hint = ''; draw2(); });
+  $('hint2').addEventListener('click', () => { s2.hint = hintText('methane', s2.coefs); draw2(); });
+  $('reset2').addEventListener('click', () => { s2.coefs = [1, 1, 1, 1]; s2.log = []; s2.hint = ''; draw2(); });
+
+  buildEq($('eq3'), 'ethane', s3, { ...HALF, step: 3 }, draw3);
+  $('double3').addEventListener('click', () => { if (s3.coefs.every(v => v * 2 <= 12)) { s3.coefs = s3.coefs.map(v => v * 2); draw3(); } });
+  $('reset3').addEventListener('click', () => { s3.coefs = [1, 1, 1, 1]; draw3(); });
+
+  buildEq($('eq4'), 'propane', s4, { ...INT, step: 4 }, () => { stopSolve(); s4.stage = 0; draw4(); });
+  $('solve4').addEventListener('click', solve4);
+  $('times4').addEventListener('click', () => { stopSolve(); if (s4.coefs.every(v => v * 2 <= 12)) { s4.coefs = s4.coefs.map(v => v * 2); s4.stage = 0; draw4(); } });
+  $('reduce4').addEventListener('click', () => { stopSolve(); const g = M.gcdAll(s4.coefs); s4.coefs = s4.coefs.map(v => v / g); s4.stage = 0; draw4(); });
+  $('reset4').addEventListener('click', () => { stopSolve(); s4.coefs = [1, 1, 1, 1]; s4.stage = 0; draw4(); });
+
+  buildPick5(); buildEq($('eq5'), s5.rx, s5, { ...INT, step: 5 }, change5);
+  $('hint5').addEventListener('click', () => { s5.hint = hintText(s5.rx, s5.coefs); draw5(); });
+  $('reset5').addEventListener('click', () => { s5.coefs = M.species(s5.rx).map(() => 1); s5.hint = ''; draw5(); });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && solveTimer) { stopSolve(); [[0, 1], [2, 3], [3, 4], [1, 5]].forEach(([i, v]) => { s4.coefs[i] = v; }); s4.stage = 4; draw4(); }
+  });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();
