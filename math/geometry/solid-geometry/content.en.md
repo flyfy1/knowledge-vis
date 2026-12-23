@@ -109,7 +109,7 @@ s2step: "STEP 2 · "
 s2k: Slicing a cube with a plane
 :::
 
-This step asks: what shapes can a plane cut out of a cube? A **cross-section** is the flat figure where a plane meets a solid. Three ways to cut: parallel to a face (always a square), slanting through along an edge (a rectangle), and perpendicular to a space diagonal (a small triangle at a corner, growing larger and becoming a **regular hexagon** in the middle, then shrinking back to a small triangle at the far end). The orange region is the section and the “position” slider pushes the plane along its normal from one end to the other. **What to do:** pick the space-diagonal cut and move the position slowly: the number of sides goes 3 → 6 → 3, changing one third and two thirds of the way along, and the area peaks at the midpoint (about 1.299). {#s2e .explain}
+This step asks: what shapes can a plane cut out of a cube? A **cross-section** is the flat figure where a plane meets a solid. Three ways to cut: parallel to a face (always a square), slanting through along an edge (a rectangle), and perpendicular to a space diagonal (a small triangle at a corner, growing larger and becoming a **regular hexagon** in the middle, then shrinking back to a small triangle at the far end). The orange region is the section and the “position” slider pushes the plane along its normal from one end to the other. **What to do:** pick the space-diagonal cut and move the position slowly: the number of sides goes 3 → 6 → 3, changing one third and two thirds of the way along, and the area peaks at the midpoint (3√3/4 ≈ 1.30). {#s2e .explain}
 
 ::: html step2-2
 s2cv: The cube and the section made by a plane (orange): drag the position and the shape changes
@@ -145,7 +145,7 @@ s3step: "STEP 3 · "
 s3k: More ways to cut
 :::
 
-This step asks: how many sides can a plane section of a cube have? A cube has 6 faces and each face contributes at most one edge to the section, so at most 6 sides. Two sliders turn the plane’s direction (normal (x, y, 1)) and a third pushes its position. **What to do:** try to find a **triangle, quadrilateral, pentagon and hexagon**: the four boxes at the bottom light up as you find each (only positions away from the two ends count). The pentagon is the hardest to meet: the plane must be tilted but not too near any corner. “Clear” starts the search again. {#s3e .explain}
+This step asks: how many sides can a plane section of a cube have? A cube has 6 faces and each face contributes at most one edge to the section, so at most 6 sides. Two sliders turn the plane’s direction (normal (x, y, 1)) and a third pushes its position. **What to do:** try to find a **triangle, quadrilateral, pentagon and hexagon**: the four boxes at the bottom light up as you find each (only positions away from the two ends count). The hexagon is the hardest to meet: tilt the plane in both directions (x = 1 and y = 1 works best) and keep the position near the middle. “Clear” starts the search again. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Cutting a cube with a tilted plane: the four boxes below record the side counts you have found
