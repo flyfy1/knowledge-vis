@@ -55,3 +55,8 @@ Integration cold-reader correction: English storyboard directions must use the e
 冻结前沿，再回到热与液体运动的解释；不提前引入潜热、表面张力或马兰戈尼流等术语，
 也不改变论文条件、动画模型、滚动布局或物理边界。教学回归断言提示在中英文、移动端
 与桌面端都位于研究卡和比较控件之间。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Search Console, 2026-12-10 to 12-22: "how to make frozen soap bubbles" 53 impressions, average position 5.6; the page did not say how.
+New step 3 with five steps and two questions. The mixture (79% water, 20% glycerol, 1% dish soap; melting near -6.5 C) and the -18 C setting are those of the study already cited in step 2. The page says the steps were not tried by this site. 160+40+2 mL gives 79.2%, 19.8% and 1.0%.
