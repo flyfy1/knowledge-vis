@@ -14,6 +14,7 @@ stage: "Junior High"
 langLabel: "Language"
 c0title: "True scale · carbon atom · view {view} wide"
 c0tiny: "The nucleus is at the cross: {d} px across, too small to draw"
+c0balls: " (inside, as a sketch: 6 protons, 6 neutrons)"
 c0seen: "The orange disc is the nucleus: {d} px across"
 c0edge: "Edge of the pale cloud = atomic radius 77 pm"
 c0inside: "The whole frame is inside the atom"
@@ -102,7 +103,7 @@ k1: "Protons"
 
 The **number of protons**. Six protons make carbon and seven make nitrogen, however many neutrons or electrons there are. Atoms of one element with different numbers of neutrons are **isotopes**: carbon-12 has 6 neutrons and makes up about 98.9% of natural carbon, carbon-13 has 7 (about 1.1%), and carbon-14 has 8 and occurs only in traces (<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax</a>). {#x1p1 .explain}
 
-The nucleus holds two kinds of particle: **protons** carry one unit of positive charge, **neutrons** carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the **atomic number** Z; the nucleus carries Z units of positive charge (the **nuclear charge**). Protons plus neutrons is the **mass number** A. The top picture draws the nucleus as a cluster of balls, a sketch, trillions of times larger than a real nucleus. The 20 tiles below are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. {#s1e .explain}
+The nucleus holds two kinds of particle: **protons** carry one unit of positive charge, **neutrons** carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the **atomic number** Z; the nucleus carries Z units of positive charge (the **nuclear charge**). Protons plus neutrons is the **mass number** A. The upper part of the picture below draws the nucleus as a cluster of balls: a sketch, trillions of times larger than a real nucleus. The 20 tiles under it are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. {#s1e .explain}
 
 ::: html step1-2
 s1t: "What separates a carbon atom from a nitrogen atom? What makes an atom “be” carbon?"

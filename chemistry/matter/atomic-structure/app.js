@@ -122,7 +122,7 @@ function draw0() {
   const top = 8;
   let y = textRow(ctx, t('c0title', { view: lengthText(view) }), 10, top + 14, W - 20, { size: 13 });
   const tiny = px.nucleus < 2;
-  y = textRow(ctx, t(tiny ? 'c0tiny' : 'c0seen', { d: sig(px.nucleus, 2) }), 10, y + 2, W - 20, { size: 12, weight: 400, color: C.orange });
+  y = textRow(ctx, t(tiny ? 'c0tiny' : 'c0seen', { d: sig(px.nucleus, 2) }) + (px.nucleus / 2 > 22 ? t('c0balls') : ''), 10, y + 2, W - 20, { size: 12, weight: 400, color: C.orange });
   const atomFits = px.atom < Math.max(W, H) * 1.6;
   y = textRow(ctx, t(atomFits ? 'c0edge' : 'c0inside'), 10, y + 2, W - 20, { size: 12, weight: 400, color: '#9fc3e0' });
   const cx = W / 2, area0 = y + 4, area1 = H - 34, cy = (area0 + area1) / 2;
@@ -143,8 +143,8 @@ function draw0() {
   } else {
     dot(ctx, cx, cy, rN, C.orange);
     if (rN > 22) { // sketch of the 12 nucleons inside (6 protons, 6 neutrons)
-      const rb = rN * 0.3;
-      for (let i = 0; i < 12; i++) { const r = rb * 1.05 * Math.sqrt(i + 0.5), a = i * 2.39996; dot(ctx, cx + r * Math.cos(a), cy + r * Math.sin(a), rb * 0.95, i % 2 ? C.neutron : C.proton); }
+      const rb = rN * 0.2;
+      for (let i = 0; i < 12; i++) { const r = (rN - rb) * Math.sqrt((i + 0.5) / 11.5), a = i * 2.39996; dot(ctx, cx + r * Math.cos(a), cy + r * Math.sin(a), rb, i % 2 ? C.neutron : C.proton); }
     }
   }
   ctx.restore();
