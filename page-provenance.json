@@ -3721,8 +3721,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3781,8 +3781,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
         "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
@@ -3811,8 +3811,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-who-pays-a-tariff-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
         "en": "Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news"
@@ -3841,8 +3841,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-crisis-spreads-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
         "en": "Whole essay written from scratch: banks without deposits, repo and haircuts, the run on repo and the haircut spiral, leverage targets and procyclicality, common holdings and fire-sale contagion, the 2022 UK pensions crisis, the Eisenberg–Noe debt network, Minsky and the credit cycle, securitisation and shadow banking, the March 2020 Treasury sell-off, the non-bank frontier in December 2026, five questions to ask when told the risk is under control"
@@ -3856,7 +3856,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-taxes-fall-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：楔子：税插在买家和卖家之间；谁写在税单上不重要；损失随税率的平方增长；税收的驼峰；边际税率、平均税率与断崖；增值税：同一道楔子放在不同位置；补贴是反方向的楔子；限价：短缺、排队、质量；十年以后；对走不了的东西征税：土地；前沿在哪（2026 年 12 月）；读到税和限价的新闻时，问四件事",
         "en": "Whole essay written from scratch: The wedge: a tax sits between buyer and seller; Who is named on the tax bill does not matter; Loss grows with the square of the rate; The revenue hump; Marginal and average tax rates, and the cliff; VAT: the same wedge in different places; A subsidy is a wedge in reverse; Price caps: shortages, queues, quality; Ten years later; Taxing what cannot move: land; Where the frontier is (December 2026); Four questions for any story about tax or price caps"
@@ -3865,13 +3865,13 @@
       "path": "economics/public-finance/where-taxes-fall/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "a536a42e264922342bd5863a43e6e502c8a68ad1"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "where-wages-come-from": {
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -3880,13 +3880,13 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "f57a214e436bcac89c528b8fbccfc5bcb2ef6583"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-banks-run": {
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -3895,13 +3895,13 @@
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
+      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
       "edition": "claude-code-why-recessions-happen-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：一个人省钱是美德，所有人一起省是衰退；加速数：投资跟着销售的变化走；两样合起来，经济会自己摆；库存：零售少卖一成，工厂为什么少产三成；冲击从哪里来；信贷：好的时候借得多，坏的时候一起还；谁在踩刹车，踩得准不准；周期能预测吗；前沿在哪：2020 年以来该来没来、来了很短；听到“衰退风险上升”时问的五件事",
         "en": "Whole essay written from scratch: Saving is a virtue for one person; if everyone does it, it is a recession; The accelerator: investment follows changes in sales; Two together: the economy oscillates on its own; Inventories: why a 10% drop in retail sales can cut factory output 30%; Where shocks come from; Credit: borrow a lot in good times, repay together in bad; Who is on the brakes, and how well they time it; Can cycles be predicted?; Where the frontier is: since 2020, recessions that were due but did not come, and one that came and went quickly; Five questions to ask when you hear \"recession risk is rising\""
@@ -3910,7 +3910,7 @@
       "path": "economics/macro/why-recessions-happen/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "5676c53edf56fe33a092c035ab793e017e07a57f"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-a-few-firms-win": {
       "developer": "Claude Code",
@@ -4186,8 +4186,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4628,7 +4628,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4637,7 +4637,7 @@
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff"
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -5032,6 +5032,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
       "path": "tech/vehicles/how-an-engine-moves-a-car/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-the-black-death-changed": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-the-black-death-changed-20261223",
+      "kind": "original",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "previousSourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
+      "scope": {
+        "zh": "整篇长文从零编写：黑死病是什么，从哪里来？；黑死病是怎么传播的：老鼠、跳蚤还是人？；黑死病传播得有多快？；黑死病到底死了多少人？；黑死病是怎么结束的？；为什么黑死病以后工资会上涨？；国王能用法律把工资压回去吗？；黑死病终结了封建制度吗？；黑死病时，为什么犹太人被当成替罪羊？；黑死病让欧洲变富了吗？西欧以外呢？；古 DNA 说清了什么，今天的疫情像它吗？",
+        "en": "Whole essay written from scratch: What Was the Black Death, and Where Did It Start?; How Did the Black Death Spread: Rats, Fleas or People?; How Fast Did the Black Death Spread Across Europe?; How Many People Died in the Black Death?; How Did the Black Death End?; Why Did Wages Rise After the Black Death?; Could a King Push Wages Back Down by Law?; Did the Black Death End Feudalism?; Why Were Jews Blamed for the Black Death?; Did the Black Death Make Europe Rich? And Beyond Europe?; What Has Ancient DNA Settled, and Is a Modern Pandemic Like This?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/what-the-black-death-changed/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-evolution-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-evolution-works-20261223",
+      "kind": "original",
+      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "previousSourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
+      "scope": {
+        "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
+        "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/ecology/how-evolution-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "what-caused-the-great-depression": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-caused-the-great-depression-20261223",
+      "kind": "original",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "a7eda4fbb91a5af6cded14c42127dfa9e5a45792",
+      "scope": {
+        "zh": "整篇长文从零编写：大萧条有多严重，持续了多少年；1929 年股市崩盘是大萧条的原因吗？；银行为什么成批倒闭，倒闭为什么这么要命；东西更便宜了，人们为什么买得更少？；金本位是什么，它怎么把麻烦传到全世界？；1931 年：危机怎么从维也纳传到纽约？；哪些国家先离开金本位，先离开的恢复得更快吗？；中国用的是银子，为什么没有一起跌下去？；关税和紧缩预算让大萧条更严重了吗？；大萧条是怎么结束的，为什么用了十年？；几种解释，各自解释了哪一部分？；大萧条和 2008 年的大衰退有什么不同？",
+        "en": "Whole essay written from scratch: How Bad Was the Great Depression, and How Long Did It Last?; Did the 1929 Stock Market Crash Cause the Great Depression?; Why Did So Many Banks Fail, and Why Did It Matter So Much?; If Everything Got Cheaper, Why Did People Buy Less?; What Was the Gold Standard, and How Did It Spread the Depression?; 1931: How Did a Bank in Vienna Shake New York?; Which Countries Left the Gold Standard First, and Did They Recover Faster?; China Was on Silver. Did It Escape the Great Depression?; Did the Smoot-Hawley Tariff and Tight Budgets Make It Worse?; What Ended the Great Depression, and Why Did It Take Ten Years?; So What Really Caused the Great Depression?; Great Depression vs Great Recession: What Was Different in 2008?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/what-caused-the-great-depression/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

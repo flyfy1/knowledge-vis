@@ -123,6 +123,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.e7",
    "to": "who-pays-a-tariff",
    "anchor": "ch9"
@@ -175,6 +180,15 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
     }
    ]
   },

@@ -176,7 +176,7 @@ This also explains why "six" is not a surprising number. In a random network, th
 
 In 1973, sociologist Granovetter also proposed a related idea: finding a job or hearing news often depends not on close friends but on "weak ties", acquaintances you do not know well. The reason lies in this chapter's structure. Close friends know each other, so they hear much the same news. Weak ties are often shortcuts to another circle.
 
-The model gives everyone about the same number of friends, which real networks do not do. The next chapter addresses this. Milgram's experiment is open to many criticisms. Most chains broke along the way, and those that arrived may have been biased toward short ones. Large-scale measurements on email and social platforms came later; see chapter 7. {.take}
+The model gives everyone about the same number of friends, which real networks do not do. The next chapter addresses this. Milgram's experiment is open to many criticisms. Most chains broke along the way, and those that arrived may have been biased toward short ones. Large-scale measurements on email and social platforms came later; see chapter 7. For how a few long sea routes carried plague across Europe, see [[what-the-black-death-changed#ch3|The Black Death, chapter 3]]. {.take}
 
 ## A few nodes link to most: where hubs come from {#ch4}
 

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2103 linked page pairs · 1299 covered by an atlas edge · 14 with no concept on one side · **790 to do**.
+2151 linked page pairs · 1330 covered by an atlas edge · 14 with no concept on one side · **807 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -690,6 +690,10 @@ anchor; a link to the page top has no anchor).
 
 - `dissolution-saturation#step5` → `reaction-rates#step0`: ? → collision-theory
 
+## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 进化是怎么发生的 / How Evolution Works
+
+- `dna-replication#step4` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
+
 ## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
 - `dna-replication#step5` → `genetics-probability#step0`
@@ -753,6 +757,10 @@ anchor; a link to the page top has no anchor).
 ## 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
 - `magnetic-force#step5` → `momentum-collision#step1`
+
+## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 进化是怎么发生的 / How Evolution Works
+
+- `meiosis#step2` → `how-evolution-works#ch2`: meiosis → sources-of-genetic-variation
 
 ## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
 
@@ -1445,6 +1453,31 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
+## 进化是怎么发生的 / How Evolution Works → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
+
+- `how-evolution-works` → `dna-replication#step1`
+- `how-evolution-works#ch2` → `dna-replication#step4`: sources-of-genetic-variation → ?
+
+## 进化是怎么发生的 / How Evolution Works → 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes
+
+- `how-evolution-works#ch2` → `meiosis#step2`: sources-of-genetic-variation → meiosis
+
+## 进化是怎么发生的 / How Evolution Works → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-evolution-works#ch2` → `body-in-balance#ch8`: sources-of-genetic-variation → antibiotic-selection-window
+
+## 进化是怎么发生的 / How Evolution Works → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+
+- `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
+
+## 进化是怎么发生的 / How Evolution Works → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
+
+## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
+
+- `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
@@ -2394,6 +2427,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-crisis-spreads#ch6` → `a-fair-price-for-a-bet#ch9`: ? → heston-stochastic-volatility, margin-leverage-central-clearing
 
+## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
+
+- `how-a-crisis-spreads#ch7` → `what-caused-the-great-depression#ch6`: contagion-financial-network → ?
+
 ## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `what-makes-a-stablecoin-stable#ch3` → `a-secret-in-public`: bitcoin-unit-of-account → ?
@@ -2632,6 +2669,10 @@ anchor; a link to the page top has no anchor).
 - `why-we-age` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 - `why-we-age#ch10` → `how-we-know-what-causes-what#ch1`: ageing-frontier → confounding-causal-diagram
 
+## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
+
+- `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
+
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `why-weight-is-hard-to-lose` → `body-in-balance#ch1`: ? → steady-state-set-point
@@ -2714,6 +2755,34 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 经济是怎样被计量的 / How an Economy Is Measured
+
+- `what-caused-the-great-depression#ch1` → `how-an-economy-is-measured`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
+
+- `what-caused-the-great-depression#ch2` → `why-one-rate-moves-everything`: wall-street-crash-1929 → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-caused-the-great-depression#ch3` → `how-we-know-what-causes-what`: us-banking-panics-1930s → ?
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 工资是怎么定出来的，AI 会改什么 / Where Wages Come From, and What AI Changes
+
+- `what-caused-the-great-depression#ch4` → `where-wages-come-from`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
+
+- `what-caused-the-great-depression#ch6` → `how-a-crisis-spreads`
+
+## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 国家会破产吗 / Can a Country Go Bankrupt?
+
+- `what-caused-the-great-depression#ch9` → `can-a-country-go-bankrupt#ch8`: smoot-hawley-tariff → fiscal-multiplier
+
+## 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
 
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 

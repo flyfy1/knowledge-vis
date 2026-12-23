@@ -37,7 +37,7 @@ const STR={
     cnt1: "当前每个细胞的染色体数：{c}；染色单体数：{ch}。",
     s2t: "随机取向：n 对染色体能搭配出 2ⁿ 种配子",
     nav2: "2 随机组合",
-    s2e: "这一步要回答：为什么同一对父母的孩子互不相同？在中期 I，每对同源染色体朝哪个极是<strong>独立随机</strong>的，所以 n 对染色体的搭配共有 2ⁿ 种（不考虑交换）。人类 n = 23，2²³ = 8,388,608 种，已经很多。点“做 10 次减数分裂”：每次随机取向并产生 4 个配子；下面的柱状图累积每种搭配出现的次数。次数越多，各柱越接近相等。条形下方的编码里 R 表示某对染色体取母方（红），B 表示父方（蓝）。",
+    s2e: "这一步要回答：为什么同一对父母的孩子互不相同？在中期 I，每对同源染色体朝哪个极是<strong>独立随机</strong>的，所以 n 对染色体的搭配共有 2ⁿ 种（不考虑交换）。人类 n = 23，2²³ = 8,388,608 种，已经很多。点“做 10 次减数分裂”：每次随机取向并产生 4 个配子；下面的柱状图累积每种搭配出现的次数。次数越多，各柱越接近相等。条形下方的编码里 R 表示某对染色体取母方（红），B 表示父方（蓝）。重新组合只是洗牌，新的字母从哪里来，见<a href=\"../../ecology/how-evolution-works/#ch2\">《进化是怎么发生的》第 2 章</a>。",
     s2o: "把 n 设为 3（8 种搭配），连续点几次：先看柱子参差不齐，再看累积到几百个配子后是否趋于均匀；读数里“最高/期望”应逐渐接近 1。",
     bMake10: "做 10 次减数分裂（得到 40 个配子）",
     bReset2: "重置：清空统计",
@@ -78,7 +78,9 @@ const STR={
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "生物",
-    "site.crumb.sub": "细胞与分子"
+    "site.crumb.sub": "细胞与分子",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Meiosis · Shuffle, Halve, Make Gametes",
@@ -117,7 +119,7 @@ const STR={
     cnt1: "Chromosomes per cell now: {c}; chromatids per cell: {ch}.",
     s2t: "Random assortment: n pairs can make 2ⁿ kinds of gamete",
     nav2: "2 Random assortment",
-    s2e: "This step answers: why do children of the same parents differ from one another? In metaphase I, which pole each homologous pair goes to is <strong>independent and random</strong>, so n pairs combine in 2ⁿ ways (ignoring crossing over). Humans have n = 23 and 2²³ = 8,388,608, which is already a lot. Press \"do 10 meioses\": each one picks orientations at random and produces 4 gametes; the bars below tally how often each combination occurs. The more draws, the closer the bars are to equal. In the code under each bar, R means the pair's maternal (red) chromosome and B the paternal (blue) one.",
+    s2e: "This step answers: why do children of the same parents differ from one another? In metaphase I, which pole each homologous pair goes to is <strong>independent and random</strong>, so n pairs combine in 2ⁿ ways (ignoring crossing over). Humans have n = 23 and 2²³ = 8,388,608, which is already a lot. Press \"do 10 meioses\": each one picks orientations at random and produces 4 gametes; the bars below tally how often each combination occurs. The more draws, the closer the bars are to equal. In the code under each bar, R means the pair's maternal (red) chromosome and B the paternal (blue) one. Recombining only shuffles; for where new variants come from, see <a href=\"../../ecology/how-evolution-works/#ch2\">How Evolution Works, chapter 2</a>.",
     s2o: "Set n to 3 (8 combinations) and press several times: first the bars are uneven, then after a few hundred gametes see whether they level out; the readout's \"highest / expected\" should approach 1.",
     bMake10: "Do 10 meioses (gives 40 gametes)",
     bReset2: "Reset: clear the tally",
@@ -158,7 +160,9 @@ const STR={
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Biology",
-    "site.crumb.sub": "Cells & Molecules"
+    "site.crumb.sub": "Cells & Molecules",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

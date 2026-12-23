@@ -286,6 +286,24 @@
    ]
   },
   {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-dynasties-cycle",
    "links": [
     {

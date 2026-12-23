@@ -88,6 +88,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch8.d2",
    "to": "what-makes-a-stablecoin-stable",
    "anchor": "ch5"
@@ -181,6 +186,19 @@
     {
      "from": "ch8",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-great-depression",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    },
+    {
+     "from": "ch12",
+     "to": "ch6"
     }
    ]
   },

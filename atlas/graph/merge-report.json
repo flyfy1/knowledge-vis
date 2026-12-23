@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1562,
-    "edges": 2760,
+    "nodes": 1583,
+    "edges": 2788,
     "trails": 14,
     "questions": 124,
-    "fragments": 326
+    "fragments": 329
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3877,6 +3877,120 @@
         "latency-throughput-frequency",
         "sve-sme-amx",
         "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "sources-of-genetic-variation",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "sources-of-genetic-variation",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "selection-coefficient-fixation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "selection-coefficient-fixation",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "speciation-reproductive-isolation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "speciation-reproductive-isolation",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "common-ancestry-phylogeny",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "common-ancestry-phylogeny",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "complex-trait-stepwise-evolution",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "complex-trait-stepwise-evolution",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "evolution-frontier",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "evolution-frontier",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
       ]
     },
     {
@@ -10646,6 +10760,147 @@
       ]
     },
     {
+      "concept": "great-depression-causes",
+      "page": "why-recessions-happen",
+      "taughtBy": [
+        "paradox-of-thrift",
+        "accelerator-principle",
+        "multiplier-accelerator-cycle",
+        "inventory-bullwhip-cycle",
+        "balance-sheet-recession",
+        "automatic-stabilisers-countercyclical-policy",
+        "leading-indicators-forecasting-record",
+        "recession-calls-2020s"
+      ]
+    },
+    {
+      "concept": "great-depression-causes",
+      "page": "what-makes-prices-rise",
+      "taughtBy": [
+        "aggregate-demand-supply-shocks",
+        "phillips-curve-slope-evidence",
+        "inflation-expectations-anchoring",
+        "wage-price-spiral-disinflation",
+        "deflation-debt-deflation",
+        "hyperinflation-seigniorage",
+        "inflation-decomposition-2021-2026"
+      ]
+    },
+    {
+      "concept": "wall-street-crash-1929",
+      "page": "how-a-crisis-spreads",
+      "taughtBy": [
+        "collateral-haircut-repo",
+        "fire-sales-liquidity-spiral",
+        "procyclical-leverage",
+        "common-holdings-contagion",
+        "contagion-financial-network",
+        "credit-cycle-minsky",
+        "securitisation-shadow-banking",
+        "dash-for-cash-2020",
+        "non-bank-intermediation-leverage"
+      ]
+    },
+    {
+      "concept": "us-banking-panics-1930s",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "us-banking-panics-1930s",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "interwar-gold-standard",
+      "page": "what-sets-an-exchange-rate",
+      "taughtBy": [
+        "balance-of-payments",
+        "exchange-rate-overshooting",
+        "trilemma-exchange-rate-regimes",
+        "currency-crisis-speculative-attack",
+        "foreign-currency-debt-balance-sheet",
+        "rmb-fixing-managed-float",
+        "reserve-currency-dollar",
+        "dollar-rmb-dedollarisation-2026"
+      ]
+    },
+    {
+      "concept": "interwar-gold-standard",
+      "page": "why-one-rate-moves-everything",
+      "taughtBy": [
+        "present-value-discounting",
+        "bond-duration-convexity",
+        "yield-curve-bootstrapping",
+        "term-premium-curve-inversion",
+        "reserves-floor-system",
+        "taylor-rule-neutral-rate",
+        "new-keynesian-model",
+        "equity-duration-house-affordability",
+        "interest-parity-carry-trade",
+        "zero-lower-bound-qe",
+        "debt-dynamics-r-minus-g",
+        "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "china-silver-standard-1930s",
+      "page": "what-sets-an-exchange-rate",
+      "taughtBy": [
+        "balance-of-payments",
+        "exchange-rate-overshooting",
+        "trilemma-exchange-rate-regimes",
+        "currency-crisis-speculative-attack",
+        "foreign-currency-debt-balance-sheet",
+        "rmb-fixing-managed-float",
+        "reserve-currency-dollar",
+        "dollar-rmb-dedollarisation-2026"
+      ]
+    },
+    {
+      "concept": "smoot-hawley-tariff",
+      "page": "who-pays-a-tariff",
+      "taughtBy": [
+        "tariff-incidence-pass-through",
+        "tariff-welfare-accounting",
+        "saving-investment-current-account",
+        "tariff-offsets-currency-retaliation-diversion",
+        "export-controls-chokepoints",
+        "measuring-tariff-pass-through",
+        "tariff-evidence-frontier-2026"
+      ]
+    },
+    {
+      "concept": "great-depression-frontier-2026",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "cone-response-trichromacy",
       "page": "eye-vision",
       "taughtBy": [
@@ -12126,6 +12381,125 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "plague-transmission-routes",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "medieval-mortality-estimates",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "labour-scarcity-real-wages",
+      "page": "where-wages-come-from",
+      "taughtBy": [
+        "wage-marginal-product",
+        "monopsony-minimum-wage",
+        "skill-premium-education-race",
+        "task-displacement-reinstatement",
+        "baumol-cost-disease",
+        "ai-labour-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "statute-of-labourers",
+      "page": "where-taxes-fall",
+      "taughtBy": [
+        "tax-incidence-elasticity-shares",
+        "deadweight-loss-revenue-hump",
+        "marginal-average-tax-rate",
+        "vat-value-added-chain",
+        "price-controls-shortage",
+        "land-tax-inelastic-base",
+        "tax-frontier-2026"
+      ]
+    },
+    {
+      "concept": "second-serfdom-divergence",
+      "page": "why-some-countries-got-rich",
+      "taughtBy": [
+        "solow-steady-state-convergence",
+        "ideas-nonrival-increasing-returns",
+        "wrights-law-cost-curve",
+        "demographics-dependency-growth",
+        "institutions-growth-evidence",
+        "ai-productivity-frontier"
+      ]
+    },
+    {
+      "concept": "second-serfdom-divergence",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "epidemic-scapegoating",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "plague-history-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -17730,10 +18104,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3459205,
+  "sizeBytes": 3495664,
   "questionsBytes": 173006,
-  "combinedBytes": 3632211,
-  "indexBytes": 62620,
+  "combinedBytes": 3668670,
+  "indexBytes": 63418,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205061,
@@ -17747,14 +18121,14 @@
     "systems.nodes": 36301,
     "systems.edges": 119960,
     "systems.questions": 21577,
-    "measurement.nodes": 46144,
-    "measurement.edges": 188854,
+    "measurement.nodes": 46300,
+    "measurement.edges": 192459,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 91105,
     "matter.questions": 7898,
-    "life.nodes": 122512,
-    "life.edges": 106315,
+    "life.nodes": 128267,
+    "life.edges": 111990,
     "life.questions": 2806,
     "earth.nodes": 47491,
     "earth.edges": 84216,
@@ -17762,19 +18136,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 312661,
-    "society.edges": 468273,
+    "society.nodes": 323491,
+    "society.edges": 478065,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 59152,
-    "titles.en": 69313
+    "titles.zh": 59857,
+    "titles.en": 70167
   },
   "titleBytes": {
-    "zh": 59152,
-    "en": 69313
+    "zh": 59857,
+    "en": 70167
   },
-  "upfrontBytes": 131933
+  "upfrontBytes": 133585
 }

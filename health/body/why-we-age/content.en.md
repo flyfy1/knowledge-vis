@@ -187,7 +187,7 @@ Real biology matches this ledger. Experimental evolution in fruit flies—breedi
 
 Evolution explains *why* selection permits ageing. It does not yet explain why physical breakdown takes the specific mathematical form of an exponential curve—and why mortality can flatten at extreme old age.
 
-This toy model tracks a single dominant locus with discrete generations and constant adult fecundity; real life-history traits are polygenic and shaped by age-varying fertility. {.take}
+This toy model tracks a single dominant locus with discrete generations and constant adult fecundity; real life-history traits are polygenic and shaped by age-varying fertility. For how likely a useful new gene is to spread at all, see [[how-evolution-works#ch3|How Evolution Works, chapter 3]]. {.take}
 
 ## Reliability Theory: Machines That Run Out of Redundancy {#ch4}
 

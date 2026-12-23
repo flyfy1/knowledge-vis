@@ -240,7 +240,7 @@ Confidence intervals & standard error
 Estimation & uncertainty
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
-Natural selection and genetic drift
+Natural selection
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
 Regression & Correlation
@@ -387,6 +387,7 @@ Membrane transport · diffusion, osmosis and pumps
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
+Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
@@ -406,6 +407,7 @@ Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
 Secondary response and memory cells
+The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
 How long and how often tantrums usually are
 V(D)J recombination: billions of receptors from a few parts
@@ -421,6 +423,7 @@ The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
 Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
+Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 Protection against infection vs severe disease
 Milgram's obedience studies and their rereading
@@ -443,12 +446,14 @@ Mental accounting: money in separate mental jars
 The optimal gap between study sessions
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
+How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 Appraisal: challenge or threat
+The tree of life: did humans evolve from monkeys?
 The dose curve of exercise and lifespan
 Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
@@ -468,6 +473,7 @@ The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
+How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
 How adults respond to children's emotions: the evidence on emotion coaching
 The frontier of exercise science (2026)
@@ -487,6 +493,7 @@ The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
 The frontier of discipline research (2026)
 The frontier of research on young children's emotions (2026)
+The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
@@ -1159,12 +1166,14 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
+How Plague Spreads: Rats, Fleas and Lungs
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
@@ -1179,29 +1188,36 @@ The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
+How Many People Died in the Black Death
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Threshold models: how many must go first
+The Wall Street crash of 1929
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
+Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
+The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
 Elite overproduction
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
+The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
+China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
 Dialect continuum: language or dialect
@@ -1210,9 +1226,11 @@ The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Prepaying: shorten the term or lower the payment
 How much pro-natal policies achieve
+The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
+Epidemics and Scapegoats
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
@@ -1220,13 +1238,16 @@ Interest as the price of time
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
+What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+Ancient DNA and the Black Death: Open Questions (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

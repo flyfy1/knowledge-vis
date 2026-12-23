@@ -348,6 +348,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-stars-live-and-die",
   "how-the-brain-divides-its-work",
   "how-an-engine-moves-a-car",
+  "what-the-black-death-changed",
+  "how-evolution-works",
+  "what-caused-the-great-depression",
   "scarcity-moves"
 ];
 
@@ -2328,6 +2331,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-perspective-works/", created: "2026-12-23"
   },
   {
+    slug: "how-evolution-works",
+    title: { zh: "进化是怎么发生的", en: "How Evolution Works" },
+    desc: { zh: "没有设计者也没有目标，新物种是怎么冒出来的？人是猴子变的吗？从变异、选择、遗传漂变讲到物种形成、生命树、眼睛的来历和证据，配六个可以动手的模型。", en: "How does evolution work with no designer and no goal? Mutation, natural selection, genetic drift, new species, and whether humans evolved from monkeys." },
+    tags: [{ zh: "生物", en: "Biology" }, { zh: "进化", en: "Evolution" }, { zh: "物种形成", en: "Speciation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/how-evolution-works/", created: "2026-12-23"
+  },
+  {
     slug: "why-atoms-stick-together",
     title: { zh: "原子为什么会粘在一起", en: "Why Atoms Stick Together" },
     desc: { zh: "钻石硬、石墨滑、盐一敲就碎、铜能拉成丝、水到 100 °C 才开，原因都在同一件事里：电子在几个原子核之间怎么待着。这篇从盒子里的一个电子讲起，用真实的方程算出 H₂⁺ 的键、苯的能级、食盐的晶格能、能带和带隙、分子间力和一个会熔化会沸腾的小模拟，再到蛋白质折叠和 2026 年的前沿。", en: "Diamond is hard, graphite is slippery, salt shatters, copper draws into wire and water boils only at 100 °C, all for one reason: how electrons sit between atomic nuclei. This essay starts from one electron in a box and uses the real equations to compute the bond in H₂⁺, the levels of benzene, the lattice energy of table salt, bands and band gaps, the forces between molecules and a small simulation that melts and boils, then goes on to protein folding and the frontier as of 2026." },
@@ -2786,7 +2796,7 @@ window.KNOWLEDGE_PAGES = [
     slug: "why-we-age",
     title: { zh: "人为什么会变老", en: "Why We Age" },
     desc: { zh: "身体每天都在修自己，为什么修着修着就修不动了？从成年后死亡率每八年翻一倍的冈珀茨曲线讲起，沿着演化上的“选择阴影”和拮抗多效性、把生物当成冗余机器的可靠性理论、端粒与细胞衰老、少吃能不能延寿、预期寿命和最长寿命为什么分开走，直到健康寿命与衰老前沿。", en: "The body repairs itself every day—so why does the repair eventually fall behind? Starting from the Gompertz curve where adult mortality doubles every eight years, through the evolutionary selection shadow and antagonistic pleiotropy, reliability theory of redundant machines, telomeres and cellular senescence, caloric restriction across species, why life expectancy rose while maximum lifespan barely moved, healthspan vs lifespan, and the frontier of ageing research." },
-    tags: [{ zh: "衰老生物学", en: "Biology of Ageing" }, { zh: "演化", en: "Evolution" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    tags: [{ zh: "衰老生物学", en: "Biology of Ageing" }, { zh: "演化生物学", en: "Evolutionary Biology" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-we-age/", created: "2026-12-10"
   },
   {
@@ -2809,6 +2819,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
+  },
+  {
+    slug: "what-caused-the-great-depression",
+    title: { zh: "1929 年大萧条的原因：银行、黄金和物价", en: "What Caused the Great Depression? Bank Runs, Gold and Falling Prices" },
+    desc: { zh: "1929 年股市崩盘只是开头。银行成批倒闭、钱变少、物价下跌，金本位又把麻烦传到全世界，才把一次衰退变成十年的失业。六个可以动手的模型，逐个检验几种主要解释和它们的反对意见，并看中国的银本位和各国离开黄金的先后。", en: "The 1929 crash alone did not cause the Great Depression. How bank failures, falling prices and the gold standard deepened it, and who disagrees." },
+    tags: [{ zh: "经济史", en: "Economic History" }, { zh: "大萧条", en: "Great Depression" }, { zh: "金融危机", en: "Financial Crises" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-caused-the-great-depression/", created: "2026-12-23"
+  },
+  {
+    slug: "what-the-black-death-changed",
+    title: { zh: "黑死病是怎么传播、怎么结束的，改变了欧洲什么", en: "The Black Death: How It Spread, How It Ended and What It Changed" },
+    desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
+    tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",

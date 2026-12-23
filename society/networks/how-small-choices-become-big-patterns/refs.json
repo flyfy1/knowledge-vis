@@ -73,6 +73,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p2",
    "to": "numbers-lie",
    "anchor": "c8"
@@ -139,6 +144,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-the-black-death-changed",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "why-dynasties-cycle",
    "links": [

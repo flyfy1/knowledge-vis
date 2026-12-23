@@ -386,7 +386,7 @@ say.none: The ceiling is not below 100, so it has no effect: the market still cl
 
 In the short run the main effect of a cap is a **transfer**. A tenant who gets a flat pays {=ch8.gap} less rent each year, and that money moves from landlords to tenants. For those already living there this is a real gain, which is why such policies are popular. Quality is the other channel: landlords cannot raise rents, so they maintain less and "raise the price" by cutting quality. This chapter looks only at the first year; the next chapter looks at ten years on.
 
-The model has every flat the same and every tenant the same, and it gives the shortage to whoever would pay most. Real allocation is often not like this, and the shadow price is only an upper estimate of queue and search costs. The model also has no black market, sublets or deposits that get round the cap. {.take}
+The model has every flat the same and every tenant the same, and it gives the shortage to whoever would pay most. Real allocation is often not like this, and the shadow price is only an upper estimate of queue and search costs. The model also has no black market, sublets or deposits that get round the cap. Wages can be capped too: for what happened when England tried it in 1351, see [[what-the-black-death-changed#ch7|The Black Death, chapter 7]]. {.take}
 
 ## Ten years later {#ch9}
 
