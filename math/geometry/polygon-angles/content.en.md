@@ -48,6 +48,7 @@ What to watch: keep “Cut from one corner”, press “Make the cuts one by one
 
 ::: strings
 s2prog: "{k}/{K} cuts made · "
+s2list: "Each angle: {list}. "
 s2rV: "Diagonals from corner 1: {d}. Triangles: {t}. {t} × 180° = {f}°. The {n} angles measured from the coordinates add up to {m}°."
 s2rC: "An inside point cuts it into {n} triangles: {n} × 180° = {big}°. The {o}° turn around the middle is not a polygon angle; take it off and {f}° is left. The {n} angles measured from the coordinates add up to {m}°."
 :::
@@ -62,7 +63,7 @@ nav5: "Angle table"
 k5: "Angle table"
 :::
 
-In a regular n-gon **each interior angle is (n − 2) × 180° ÷ n** and each exterior angle is 360° ÷ n. The two add up to 180°. {#x5p1 .explain}
+A **regular polygon** has all its sides equal and all its interior angles equal. An **exterior angle** is the angle between one side extended and the next side; with the interior angle it makes a straight line (<a href="#step3">all the exterior angles add up to 360°</a>). In a regular n-gon **each interior angle is (n − 2) × 180° ÷ n** and each exterior angle is 360° ÷ n. The two add up to 180°. {#x5p1 .explain}
 
 ::: html step5-2
 x5t2r0a: "Regular polygon"
@@ -83,10 +84,32 @@ x5t2r9a: "Dodecagon"
 
 Find the number of sides from an angle {#x5h3 .sub tag=h3 i18n=text}
 
+Find the exterior angle first: 180° − interior. The exterior angles add up to 360°, so **n = 360 ÷ (180 − interior)**, with the angle in degrees. If that is not a whole number, no such regular polygon exists. {#x5p6 .explain}
+
 ::: html step5-3
 x5l4i0: "<strong>Each interior angle is 156°:</strong> exterior = 180° − 156° = 24°, so the number of sides is 360 ÷ 24 = <strong>15</strong>."
 x5l4i1: "<strong>The interior angles add up to 1440°:</strong> n − 2 = 1440 ÷ 180 = 8, so n = <strong>10</strong>."
 x5l4i2: "<strong>Can each interior angle be 100°?</strong> The exterior angle is 80° and 360 ÷ 80 = 4.5, not a whole number, so <strong>no regular polygon has this angle</strong>."
+:::
+
+::: html step5-4
+c7a: "Equal angles all the way round: does the walk meet its start?"
+a7l: "Each interior angle"
+:::
+
+::: strings
+s7yes: "Interior angle {a}°, exterior angle {e}°: 360 ÷ {e} = {q}, a regular polygon with {k} sides."
+s7no: "Interior angle {a}°, exterior angle {e}°: 360 ÷ {e} ≈ {q}, not a whole number. After {k} sides you are not back at the start (orange dot), and one more side (dashed pink) goes past it. No such regular polygon exists."
+:::
+
+What to watch: drag right from 100° and see which angles meet the start exactly. 60°, 90°, 108°, 120°, 135°, 140°, 144° and 150° do; most of those between do not. Then go to 178°: each turn is only 2°, so it takes 180 sides to get round. {#x5p7 .hint i18n=text}
+
+::: html step5-5
+quizPrompt: "Think: each interior angle of a regular polygon is 162°. How many sides does it have?"
+quizA: "18"
+quizB: "20"
+quizC: "24"
+check: "Check"
 :::
 
 A regular pentagon also hides the golden ratio, between its diagonal and its side; see [[is-the-golden-ratio-real#ch4|the golden ratio]]. {#x5p5 .explain}
@@ -191,10 +214,11 @@ c3a: "Dashes: side extended · wedges: exterior angles"
 c3b: "Each turn laid after the last"
 walkOne: "Walk one side"
 walkAll: "Walk the whole lap"
+regular3b: "Regular polygon"
 walkReset: "Back to the start"
 :::
 
-What to watch: press “Walk one side” a few times. The arrow walks to the next corner and turns; that corner’s exterior angle appears, and a piece of the same colour joins the disc. Then press “Walk the whole lap” and watch the disc close up. Try “New shape” or another n and walk again: the exterior angles all differ, the disc always closes exactly once. {#s3hint .hint i18n=text}
+What to watch: press “Walk one side” a few times. The arrow walks to the next corner and turns; that corner’s exterior angle appears, and a piece of the same colour joins the disc. Then press “Walk the whole lap” and watch the disc close up. Try “New shape” or another n and walk again: the exterior angles all differ, the disc always closes exactly once. Last, press “Regular polygon” and walk again: all the exterior angles are the same, 360° ÷ n each. {#s3hint .hint i18n=text}
 
 ::: strings
 start: "start"
@@ -249,23 +273,18 @@ k7: "Tiling"
 
 With one kind of regular polygon, **only triangles, squares and hexagons** can. The angles that meet at a point must make exactly 360°. 60°, 90° and 120° divide 360° evenly; the pentagon’s 108° does not. {#x7p1 .explain}
 
-A **regular polygon** has all its sides equal and all its interior angles equal. Each interior angle of a regular n-gon is the angle sum ÷ n = (n − 2) × 180° ÷ n. For tiles meeting at one point to close up, “360° ÷ one interior angle” has to be a whole number. The picture puts tile after tile round the middle point until one more would overlap; the pink wedge is the gap that is left, and the dashed outline is the next tile that does not fit. {#s5e .explain}
+For tiles meeting at one point to close up, “360° ÷ one interior angle” has to be a whole number. The picture puts tile after tile round the middle point until one more would overlap; the pink wedge is the gap that is left, and the dashed outline is the next tile that does not fit. {#s5e .explain}
 
 ::: html step7-2
 s5t: "Can tiles of one regular polygon cover a floor without gaps?"
 nRegular: "n of the regular n-gon"
 place: "Place the tiles one by one"
-quizPrompt: "Think: a regular-polygon tile has interior angles of 150°. How many sides does it have?"
-quizA: "10"
-quizB: "12"
-quizC: "15"
-check: "Check"
 :::
 
 What to watch: drag n from 3 to 12 and notice when the pink gap disappears. Only n = 3, 4 and 6 close up: six triangles, four squares or three hexagons (the cells of a honeycomb are hexagons). From n = 7 on, each angle is over 120°, so two tiles fall short of a full turn and three overshoot — it never closes again. {#s5hint .hint i18n=text}
 
 ::: strings
-correct: "Right. An interior angle of 150° means an exterior angle of 180° − 150° = 30°. The exterior angles add up to one full turn, 360°, so there are 360° ÷ 30° = 12 corners and 12 sides. Drag n to 12 to check: each angle is exactly 150°."
+correct: "Right. Exterior angle = 180° − 162° = 18°, and 360° ÷ 18° = 20, so it has 20 sides."
 wrong: "Not quite. Work out one exterior angle first (180° − interior), then remember that, walking once round, the exterior angles add up to exactly 360°."
 gapLbl: "gap {g}°"
 c5a: "Regular {n}-gons sharing one corner"

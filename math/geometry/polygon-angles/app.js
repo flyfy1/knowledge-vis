@@ -269,7 +269,7 @@ function draw2() {
   draw2b(n);
   const m = M.sum(ints), f = M.formulaSum(n);
   const prog = k < K ? t('s2prog', { k, K }) : '';
-  $('r2').textContent = prog + (s2.mode === 'v'
+  $('r2').textContent = prog + (n <= 5 ? t('s2list', { list: ints.map(v => fmt(v) + '°').join(t('sep')) }) : '') + (s2.mode === 'v'
     ? t('s2rV', { d: M.diagonalsFromOneVertex(n), t: n - 2, f: fmt(f), n, m: fmt(m) })
     : t('s2rC', { n, big: fmt(n * 180), o: fmt(cut.around), f: fmt(n * 180 - cut.around), m: fmt(m) }));
 }
@@ -455,8 +455,24 @@ function draw5() {
   $('r5').textContent = prog + t('s5readout', { n, a: fmt(a), q: fmt(info.q, 2), fit: info.fit }) + (info.exact ? t('s5fit') : t('s5gap', { g: fmt(info.gap), o: fmt(a - info.gap) }));
 }
 
+/* ---------- step 5: from an interior angle to the number of sides ---------- */
+function draw7() {
+  const a = num('a7'), e = 180 - a, q = M.sidesFromInterior(a), whole = Math.abs(q - Math.round(q)) < 1e-9, K = whole ? Math.round(q) : Math.floor(q);
+  $('a7v').textContent = a + '°';
+  const { ctx, W, H } = fitCanvas($('c7'), wideH), L = labeler(ctx, W, H);
+  title(ctx, L, t('c7a'), W);
+  const cx = W / 2, cy = 30 + (H - 30) / 2, r = Math.min(W / 2, (H - 30) / 2) - 22;
+  const pt = j => { const d = (-90 - e / 2 + j * e) * DEG; return { x: cx + r * Math.cos(d), y: cy - r * Math.sin(d) }; };
+  const pts = []; for (let j = 0; j <= K; j++) pts.push(pt(j));
+  if (whole) path(ctx, pts.slice(0, K), { fill: '#18263a', stroke: C.green, w: 2.4, close: true });
+  else { path(ctx, pts, { stroke: C.cyan, w: 2.4 }); path(ctx, [pt(K), pt(K + 1)], { stroke: C.pink, w: 2, dash: [6, 5] }); }
+  if (K <= 40) pts.forEach(z => dot(ctx, z, 2.6, C.text));
+  dot(ctx, pts[0], 4.5, C.orange);
+  $('r7').textContent = t(whole ? 's7yes' : 's7no', { a, e, q: whole ? String(K) : fmt(q, 2), k: K });
+}
+
 /* ---------- wiring ---------- */
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw7(); }
 
 function setup() {
   ['cx0', 'cy0'].forEach(id => {
@@ -502,6 +518,8 @@ function setup() {
     const K = M.aroundPoint(num('n5')).fit; s5.k = 0; draw5();
     animate('s5', K * 550 + 400, p => { s5.k = p >= 1 ? Infinity : Math.floor(p * (K + 0.6)); draw5(); });
   });
+  $('a7').addEventListener('input', draw7);
+  $('regular3').addEventListener('click', () => { stopAnim('s3'); s3.seed = 0; s3.pos = 0; draw3(); });
   $('checkQuiz').addEventListener('click', () => {
     const choice = document.querySelector('input[name="quiz"]:checked');
     const ok = !!choice && choice.value === 'b';

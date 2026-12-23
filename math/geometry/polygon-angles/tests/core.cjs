@@ -80,9 +80,11 @@ for (let n = 3; n <= 1000; n++) {
 assert.deepEqual(exact, [3, 4, 6]); checks++;
 ok(M.aroundPoint(3).fit === 6 && M.aroundPoint(4).fit === 4 && M.aroundPoint(6).fit === 3, '6 triangles, 4 squares, 3 hexagons');
 near(M.aroundPoint(5).gap, 36, 1e-9, 'pentagon leaves a 36° gap');
-near(M.sidesFromInterior(150), 12, 1e-9, 'quiz: 150° → 12 sides');
+near(M.sidesFromInterior(162), 20, 1e-9, 'quiz: 162° → 20 sides');
+ok([60, 90, 108, 120, 135, 140, 144, 150].every(a => Math.abs(M.sidesFromInterior(a) - Math.round(M.sidesFromInterior(a))) < 1e-9), 'angles named in the hint'); near(M.sidesFromInterior(178), 180, 1e-9, '178° → 180 sides');
+{ let c = 0; for (let a = 60; a <= 178; a++) { const q = M.sidesFromInterior(a); if (Math.abs(q - Math.round(q)) < 1e-9) c++; } ok(c === 21, 'whole numbers on the slider: ' + c); }
 near(M.aroundPoint(12).a, 150, 1e-9, 'quiz check: the regular 12-gon has 150° angles');
-ok(Math.abs(M.sidesFromInterior(150) - 10) > 0.5 && Math.abs(M.sidesFromInterior(150) - 15) > 0.5, 'distractors are wrong');
+ok(Math.abs(M.sidesFromInterior(162) - 18) > 0.5 && Math.abs(M.sidesFromInterior(162) - 24) > 0.5, 'distractors are wrong');
 
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
