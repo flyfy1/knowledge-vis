@@ -47,6 +47,9 @@ try {
   write('physics/a/lesson/BRIEF.md', 'brief');
   write('physics/a/lesson/page.json', '{}');
   write('physics/a/lesson/figures/f1.html', '<div>fig</div>');
+  write('physics/a/lesson/tool.html', '<html><head><title>Tool</title><meta name="offline-files" content="../../../shared/engine.js"><link rel="stylesheet" href="../../../site-nav.css"></head><body>t</body></html>');
+  write('shared/engine.js', 'engine');
+  write('site-nav.css', 'css');
   write('physics/a/lesson/huge.bin', Buffer.alloc(5 * 1024 * 1024 + 1));
   write('physics/a/lesson/deeper/index.html', '<html><head><title>Deeper</title></head><body>d</body></html>');
   write('physics/a/lesson/deeper/d.js', 'd');
@@ -113,6 +116,7 @@ try {
   const files = lesson.f.map(f => f[0]);
   assert.ok(files.includes('app.js?v=3') && !files.includes('app.js'), 'versioned reference wins over the bare file');
   assert.ok(files.includes('/site-nav.js?v=9') && files.includes('copy.en.js') && files.includes('figures/f1.html'));
+  assert.ok(files.includes('tool.html') && files.includes('/shared/engine.js') && files.includes('/site-nav.css'), 'a page without its own route brings its references and offline-files');
   assert.ok(!files.some(f => /BRIEF|page\.json|deeper|layout|huge/.test(f)), files.join());
   assert.deepEqual(list.skipped, ['/physics/a/lesson/huge.bin']);
   assert.ok(stats.bytes > 0 && stats.routes === 6);

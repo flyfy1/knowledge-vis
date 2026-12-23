@@ -3,7 +3,7 @@
 Feature route: `/atlas/galaxy.html`. Edition `codex-galaxy-20261026-v1`.
 Base: `93346e21`. This is a presentation of the existing Mathematics & Physics atlas,
 not a replacement curriculum, whole-site graph, separate service or new knowledge source.
-Implementation lives in `atlas/galaxy/`; `atlas/data.js` remains authoritative.
+Implementation lives in `atlas/galaxy/`; `atlas/graph/` remains the only source.
 
 ## Learning / discovery brief
 
@@ -22,26 +22,70 @@ region, line = documented relation, hop = one graph connection. Decorative backg
 are explicitly distinguished from concepts. No orbit, mass, size, speed or glow measures
 importance, mastery, scientific similarity or physical motion.
 
+## Staged loading (2026-12-23)
+
+Owner's direction: load the big nebulae first and a subject's content after a click. This section replaces
+every older statement below that assumes the whole graph is loaded, laid out or drawn at once.
+
+**Why.** Until 2026-12-23 the page computed the layout in the browser: one breadth-first search for each of the
+1.09 million concept pairs and then 360 passes over all pairs, in one task of 42 to 44 s on an M6 Mac (167 s with
+4x CPU throttling). The task ran at the top of `app.mjs`, so the list, the picture, every click and the load
+event all waited for it. The first view then needed 5,542 draw calls.
+
+**Files**, written by `node scripts/build-atlas-data.cjs` (`scripts/lib/galaxy-data.cjs`), checked by its `--check`
+and by `atlas/galaxy/tests/core.cjs`; both run in `deploy-pi.py`. All are in `atlas/galaxy/data/`:
+
+| File | Loaded | Holds |
+| --- | --- | --- |
+| `overview.json` | with the page (preload) | subjects: name, concept/relation/page counts, place, radius; links between subjects with counts; content hashes of the other files; the signal-route stations |
+| `<subject>.json` | when the subject is opened | its concepts (titles, places, page), relations inside it, relations to other subjects as stubs with the other concept's titles, its live pages |
+| `map.json` | on a `?node=` link or a traced path | subject of every concept, every relation |
+| `search.json` | on the first focus of the search field | titles and aliases of every concept |
+| `../details/<subject>.nodes.js`, `.edges.js` | when a concept is read | explanations and reasons, shared with the atlas page |
+
+- A subject is a region of `atlas/graph/groups.json`. A new essay's concepts appear after the usual
+  `build-atlas-data.cjs` run; nothing is registered by hand. A subject file over 200 kB fails `core.cjs`: split it.
+- The build also writes the `GENERATED:galaxy-files` block of `atlas/galaxy.html`: content hashes for the overview,
+  the style and the modules (through the import map). Do not edit it or add `?v=` by hand; run the build after
+  changing a file in `atlas/galaxy/`.
+- `window.GalaxyDiagnostics.loaded()` lists the subjects in memory.
+
+**Order.** The overview is drawn first as a flat SVG map with the same camera (`flat.mjs`), together with the subject
+buttons; it is fully usable. Then Three.js loads and the 3D view replaces the flat map in place. Low-power mode,
+Save-Data, two or fewer processors, no WebGL and context loss keep the flat map, in which subjects and concepts
+open the same way; Three.js is not downloaded in the first three cases.
+
+**Opening a subject** (click, tap, Enter on a button, the subject menu, a stub, a search result): the status line
+and the panel say what is opening, the picture dims, and a failed file gives a message with a retry. "← All
+subjects", Escape in the picture and Back return; focus goes to the subject's button. Files stay in memory, so a
+second visit makes no request. Address: `?group=<subject>`, `?node=<concept>` (its subject wins over `group`).
+A stub stands at the edge in the direction of its subject in the first view and shows the number of relations.
+
+**Ahead of time.** On hover or focus, and in idle time for the most connected subject, a subject file is fetched
+early; the site's worker then stores the remaining files so that a visited galaxy opens every subject offline.
+None of this happens with Save-Data, on 2g or on a mobile network (the rule of `offline-sync.mjs`). The saved copy
+of `/atlas/` holds the galaxy page, all its files and Three.js (`offline-files` meta, [offline.md](offline.md)).
+
+**Budgets.** First view and an opened subject: at most 12 draw calls each (4 on 2026-12-23, including the subject
+with 589 concepts): one instanced mesh, one point cloud, one line set, one path, a ring and the sky. Label sizes
+are read once per scene, never per frame. No task over 200 ms at 4x CPU throttling.
+
 ## Layout semantics and determinism
 
-`layout.mjs` sorts IDs, initializes positions from stable ID hashes around topic anchors,
-and runs exactly 360 bounded stress-relaxation iterations. All real relation types have
-unit length and are treated as **undirected for layout and path finding only**. The detail
-panel preserves each original relation's directed statement, type, reason and source.
-No `foundation` relation is reclassified as a prerequisite.
+Places are computed at build time from the sorted ids, a hash of each id and the relations; input order, reloads
+and language do not change them, and they are rounded to 0.1.
 
-For a connected pair with shortest path h, the target Euclidean distance is
-`11 + 9 × (min(h, 6) − 1)` in arbitrary view units; pair stress weight is
-`1 / min(h, 6)^2`. Disconnected pairs target 65 units with weight .009. Topic anchors apply
-weak .012 attraction and do not invent graph edges. Targets are approximate and constrained
-by 3D embedding, grouping and finite iterations; individual pairs need not respect hop order.
-The six-hop cap deliberately limits map extent. Exact shortest paths in the panel are not
-capped. No universal distance units or literal prerequisites are claimed.
-
-Node ordering, input edge ordering, reload and language changes must preserve the layout.
-Camera operations never rerun the layout. All spheres have equal world radius 1.25; perspective
-changes apparent size. Topic colors repeat only if the source supplies more than five regions.
-Unknown-endpoint edges are ignored defensively; no ghost node is invented.
+- **Inside a subject:** stress layout over the relations of that subject, all types equal and undirected. Wanted
+  distance `11 + 9 x (min(h, 6) - 1)` for h steps, weight `1/min(h, 6)^2`; unconnected pairs want 65 with weight .009;
+  360 passes. Paths through other subjects do not count. All bodies have radius 1.25; a shade marks concepts of the
+  same page.
+- **Subjects:** strongly linked subjects sit closer (links divided by the geometric mean of their sizes); no two
+  nebulae overlap seen from the front. Radius grows with the cube root of the concept count, one speck per concept.
+  Lines: the two strongest links of each subject and every pair with at least 20 relations; the panel of an opened
+  subject lists all of them.
+- Path tracing uses the whole graph (`map.json`) and is exact; steps in other subjects lead to their stub in the
+  picture and are buttons in the panel.
+- Distances are approximate. No importance, prerequisite order or physical meaning is claimed.
 
 ## Interaction and state
 
@@ -68,14 +112,13 @@ Unknown-endpoint edges are ignored defensively; no ghost node is invented.
 
 Reuse the repository's vendored Three.js/OrbitControls from `earth/astronomy/day-night-rotation/vendor/three`.
 No CDN, dependency installation, external API, key, remote request or runtime graph service.
-The data remains 38 nodes / 47 edges at this source base; this is intentionally a small graph
-renderer, not a benchmark claim for thousands of concepts.
+The graph had 38 concepts when this was written; for its present size see "Staged loading".
 
 - Render on demand; no perpetual frame loop while idle. Optional rotation stops rendering when
   document hidden or scene offscreen. Intersection/resize observers and event listeners are disposed.
 - Mobile DPR ≤1.25; desktop DPR ≤1.7; 280/620 decorative points, shared sphere geometry,
-  no postprocessing, no shadows, no texture downloads. Acceptance target: ≤160 draw calls and
-  ≤60 geometries for this source graph, one shared glow texture, stable across four remounts.
+  no postprocessing, no shadows, no textures. At most 12 draw calls per scene; GPU resources stay
+  stable across remounts and opened subjects.
   Real hardware frame rate/battery behavior must not be inferred from emulated browser tests.
 - Manual low-power mode fully unmounts WebGL, retains all list/detail/navigation functionality.
   Save-Data or ≤2 logical processors default to list; users can opt into 3D. No forced GPU loop.
