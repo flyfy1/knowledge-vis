@@ -1,0 +1,17 @@
+<figure class="lab" id="lab10">
+  <h3 data-i18n="ch10.model.title"></h3>
+  <p class="how" data-i18n="ch10.model.how"></p>
+  <div class="ctl">
+    <div class="seg"><span class="lbl" data-i18n="ch10.ctl.loss"></span><label><input type="radio" name="c10loss" value="exp" checked><span data-i18n="ch10.opt.exp"></span></label><label><input type="radio" name="c10loss" value="fps"><span data-i18n="ch10.opt.fps"></span></label></div>
+    <label class="rng"><span data-i18n="ch10.ctl.share"></span><input type="range" id="c10A" min="0" max="100" step="1" value="41"><output id="c10Ao" for="c10A"></output></label>
+    <label class="rng"><span data-i18n="ch10.ctl.pos"></span><input type="range" id="c10P" min="1" max="10" step="1" value="1"><output id="c10Po" for="c10P"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c10Pew" data-i18n="ch10.btn.pew"></button><button type="button" class="btn" id="c10Exp" data-i18n="ch10.btn.exp"></button><button type="button" class="btn" id="c10Fps" data-i18n="ch10.btn.fps"></button></div>
+  <canvas class="cv" id="c10Cv" role="img" data-i18n-aria="ch10.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch10.read.base"></span><b id="c10Base" class="c"></b></div>
+    <div><span data-i18n="ch10.read.now"></span><b id="c10Now" class="g"></b></div>
+    <div><span data-i18n="ch10.read.drop"></span><b id="c10Drop" class="r"></b></div>
+  </div>
+  <p class="say" id="c10Say" aria-live="polite"></p>
+</figure>

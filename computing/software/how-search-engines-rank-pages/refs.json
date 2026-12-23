@@ -1,0 +1,110 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-search-engines-rank-pages",
+ "refs": [
+  {
+   "from": "ch2.p5",
+   "to": "how-chromium-renders-a-web-page",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "hashing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p9",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "embeddings",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "embeddings",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "pagerank",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "numbers-lie",
+   "anchor": "c5"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-a-frontier-model-takes",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.o2",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "pagerank",
+  "how-chromium-renders-a-web-page",
+  "hashing",
+  "why-a-few-words-do-most-of-the-work",
+  "embeddings",
+  "numbers-lie",
+  "how-we-know-what-causes-what",
+  "what-a-frontier-model-takes",
+  "why-a-few-firms-win"
+ ],
+ "bindings": [
+  "ch1.indexed",
+  "ch1.shown",
+  "ch1.visits",
+  "ch1.upCrawl",
+  "ch1.upClick",
+  "ch2.oldMed",
+  "ch2.homeMed",
+  "ch4.nBike",
+  "ch4.nBrake",
+  "ch4.both",
+  "ch5.N",
+  "ch5.idf",
+  "ch5.len1",
+  "ch5.avg",
+  "ch5.K1",
+  "ch5.g1",
+  "ch5.s1",
+  "ch5.g2",
+  "ch5.s2",
+  "ch5.total1",
+  "ch5.nHow",
+  "ch5.idfHow",
+  "ch5.idfSq",
+  "ch5.idfHow0",
+  "ch5.q1top",
+  "ch5.q1second",
+  "ch5.stuff",
+  "ch5.q2top",
+  "ch6.p1k4",
+  "ch6.p1k12",
+  "ch6.p10k4",
+  "ch6.p2k4",
+  "ch10.blend",
+  "ch10.implied",
+  "ch10.expAll"
+ ]
+}

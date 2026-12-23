@@ -1,0 +1,17 @@
+{
+  "slug": "how-search-engines-rank-pages",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["corpus.zh.js", "corpus.en.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；事实逐条查过来源（少数只读到摘要或转述，见 BRIEF.md），点击率照抄各家公布的数字，模型有测试钉住。另一个 Claude Code（claude-opus-5-6）会话做过独立评审，打开原始文件核对并改正了多处；没有人类专家审阅。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; facts were checked against sources (a few only in abstract or second-hand, see BRIEF.md), click-through rates are copied from the published studies, and the models are pinned by tests. A separate Claude Code session (claude-opus-5-6) reviewed it independently, checked it against the primary documents and corrected a number of points; no human expert has reviewed it."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["pct", "days", "pos", "page", "dirs"],
+    "ch1.bar": ["crawl", "index", "shown", "click"],
+    "ch6.say": ["zero", "blur", "mid"]
+  }
+}
