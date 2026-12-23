@@ -187,7 +187,7 @@ toc: One gene, one trait: the exception
 
 Traits set by a single gene exist, but there are not many of them. The favourite school examples, tongue rolling, earlobes and eye colour, all turn out not to be. {.law}
 
-Here is one where a single gene does decide: whether your earwax is wet or dry. In 2006 researchers in Japan traced it to one letter in the *ABCC11* gene. Two copies of A give dry wax, and even one G makes it wet. Many inherited diseases also come mainly from one gene. A 2021 count listed more than 6,800 conditions whose molecular cause was known, most of them rare. Where the 3 : 1 ratio in such cases comes from is drawn out in [[genetics-probability#step1|step 1 of Genetics & Probability]].
+Here is one where a single gene does decide: whether your earwax is wet or dry. In 2006 researchers in Japan traced it to one letter in the *ABCC11* gene. Two copies of A give dry wax, and even one G makes it wet. Many inherited diseases also come mainly from one gene. A 2021 count listed more than 6,800 conditions whose molecular cause was known, most of them rare. Where the 3 : 1 ratio in such cases comes from is drawn out in [[genetics-probability#step1|Genetics & Probability: the Punnett square]].
 
 These are the examples that keep being taught and are wrong.
 
