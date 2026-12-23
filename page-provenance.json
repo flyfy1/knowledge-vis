@@ -3558,14 +3558,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-diagnostics-20261117",
       "kind": "original",
-      "sourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写（2026-11-09 写在 variants/claude-code/bayes-diagnostics/），2026-11-17 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by claude-opus-5-5 (in variants/claude-code/bayes-diagnostics/ on 2026-11-09); since 2026-11-17 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition in 185f4c6a52e867c5f0cc3231501f4e24a6b861cc (variants/claude-code/bayes-diagnostics/); promoted to this address in a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea after the comparison in specs/reviews/lesson-version-choice-20261117.md; self-checked, then independently reviewed 2026-11-17 by a separate Claude Code session (same model), specs/reviews/site-template-phase3c-review-20261117.md; no human or cross-model review yet",
       "path": "probability/inference/bayes-diagnostics/index.html",
-      "previousSourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea"
+      "previousSourceRevision": "2afe5d0c47eda14c131a09b974e93b58bd2e058b"
     },
     "how-a-chatbot-writes": {
       "developer": "Claude Code",
@@ -4258,8 +4258,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "1ef059be0612cd175422065be81cb93dc975ef37",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
         "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
@@ -4776,7 +4776,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4785,7 +4785,7 @@
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec"
+      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
@@ -4865,7 +4865,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "beda6f74b0a54467f691998db3f1092094ddece6",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4873,7 +4873,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "beda6f74b0a54467f691998db3f1092094ddece6"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4957,7 +4958,7 @@
         "zh": "整篇长文从零编写：人为什么会变老",
         "en": "Whole essay written from scratch: Why We Age"
       },
-      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources",
+      "originalAuthorship": "written in zh and en (gemini-4-hydrogen) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md; on 2026-12-23 Claude Code (claude-opus-5-6) corrected one clause on sleep and inflammation in chapter 11 and added two sources (commit d99954710)",
       "path": "health/body/why-we-age/index.html",
       "model": "gemini-4-hydrogen",
       "thinking": "thinking medium"
@@ -5097,8 +5098,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-stress-does-20261223",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
-      "previousSourceRevision": "d26558f2409176e58d644aa0bb7721bab8a93542",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：人一紧张，身体里先后发生了什么？；皮质醇是怎么把自己关掉的？；有点压力，真的能发挥得更好吗？；长期压力对身体有什么影响？；压力会伤脑子吗？；为什么自己能控制的压力没那么伤人？；同一件事，为什么有人觉得是挑战，有人觉得是威胁？；职位越低，压力越大、身体越差吗？；运动、冥想和朋友，哪个真能减压？；关于压力，哪些说法站住了，哪些没有？；哪种压力该减，哪种可以留？",
         "en": "Whole essay written from scratch: What Happens in Your Body When You're Stressed?; How Does Your Body Turn Cortisol Off?; Does a Little Stress Help You Perform Better?; What Does Chronic Stress Do to Your Body?; Does Stress Damage Your Brain?; Why Is Stress Easier to Bear When You Have Control?; Why Do Some People See a Challenge and Others a Threat?; Do People in Lower-Ranked Jobs Have More Stress and Worse Health?; What Actually Reduces Stress? Exercise, Meditation and Friends Compared; Which Famous Claims About Stress Turned Out to Be Wrong?; Which Stress Should You Cut, and Which Can You Keep?"
@@ -5352,7 +5353,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sleep-does-20261223",
       "kind": "original",
-      "sourceRevision": "1d9cdc7d98a592baf6c47230f05584eec0f2d368",
+      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "previousSourceRevision": "1d9cdc7d98a592baf6c47230f05584eec0f2d368",
       "scope": {
         "zh": "整篇长文从零编写：睡眠分哪几个阶段？；一个睡眠周期是 90 分钟吗？；深度睡眠和快速眼动睡眠有什么区别？；手表测的深度睡眠准吗？；睡觉真的能帮助记忆吗？；睡觉时大脑真的在“洗澡”吗？；每晚只睡六小时，两周后会怎样？；一天睡几个小时最好？深度睡眠要多久才够？；睡得少真的会让人生病、短命吗？；人为什么要睡觉？；睡不好怎么办，什么时候该看医生？",
