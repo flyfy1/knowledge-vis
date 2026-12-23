@@ -52,3 +52,11 @@ Accepted Codex S1 implementation source: b3ed3863bb03d41a20078418eb047da8d36e44a
 ## Codex phase-landmark probe — 2026-10-29
 
 Step 1 now reports P's exact distance to the nearest node and antinode beside the live phase readout. The positions use the same analytic families as the canvas (`x_node = λ/4 + mλ/2`, `x_antinode = mλ/2`), so dragging P or changing λ updates the numeric probe without introducing a second visual model. It also states the invariant λ/2 spacing to make the node/antinode ladder testable at arbitrary positions. The probe is an explanatory measurement only; it does not change the standing-wave state, clock, history snapshot, or quiz.
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. Both editions have the same seven steps in the same order; the one written on 2026-11-09 is the better lesson (a space-time strip that shows stripes turning into columns, a real guitar string, a resonance curve computed from a damping ratio), so its text, figures and model are now the page, and every anchor keeps its subject. Everything above this section describes the earlier lesson, by Muse with Codex revisions; its tests (boundary, phase) went with it.
+
+Kept from the earlier lesson: two points both at zero at one instant need not be in phase (now a question; the edition shows the phase against the antinode at x = 0). The exact fixed-end condition, not 'near enough', is in the edition's own model and tests.
+New: direct answer, examples table, equation table, worked guitar A string (110 and 330 Hz), pipes open and closed, questions (step 7).
+Sources opened: OpenStax University Physics 16.6 and 17.4 (equations, modes, pipes), a search summary of the TU Delft microwave demonstration and of a 2018 Chem 13 News letter (6.1 cm in free space, spacing varies in the oven).

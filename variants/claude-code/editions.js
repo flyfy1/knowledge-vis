@@ -166,11 +166,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "standing-wave",
-  "original": "standing-wave",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "negative-numbers",
   "original": "negative-numbers",
   "model": "claude-opus-5-5"

@@ -2,12 +2,12 @@
   "slug": "standing-wave",
   "kind": "lesson",
   "title": {
-    "zh": "驻波 · 原地起伏的波",
-    "en": "Standing Waves · The Wave That Stays in Place"
+    "zh": "驻波：形成、波节与波腹、公式和常见例子",
+    "en": "Standing Waves: Nodes, Antinodes, Equations and Examples"
   },
   "desc": {
-    "zh": "两列相同的波迎面相遇，波形不再前进，只在原地起伏：有些点永远不动（波节），有些点振幅翻倍（波腹）。两端固定的弦只放行 L=nλ/2 的台阶，驱动频率踩中台阶，就会共振。",
-    "en": "Two identical waves travelling towards each other lock into a pattern that no longer travels — it only rises and falls in place: some points never move (nodes), others swing with double amplitude (antinodes). A string fixed at both ends admits only L = nλ/2, and driving it on one of those steps is resonance."
+    "zh": "驻波是两列相同的波迎面叠加形成的、只在原地起伏的波。看清波节、波腹怎样形成，附驻波公式表、弦和管的谐波频率、吉他弦算例、生活例子和共振。",
+    "en": "A standing wave forms when two identical waves meet head-on. See why nodes stay still, with the equations, harmonics of strings and pipes, a worked guitar example and everyday cases."
   },
   "tags": [
     {
@@ -31,29 +31,6 @@
   "created": "2026-10-20",
   "order": 820,
   "layout": "lesson",
-  "titleKey": "pageTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\">\n<div class=\"step-inner\">",
-      "close": "\n</div>\n</section>"
-    },
-    "indent": "\n",
-    "leads": {
-      "step2-4": ""
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": false,
-    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\"><summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary><p><span class=\"provenance-zh\" lang=\"zh-CN\">保留原课程与贡献；原版提交署名 Muse/Alberto。{{developer}} 修订第1步的{{scope.zh}}，并保留第2步固定端判定、精确吸附与阅读恢复。</span><span class=\"provenance-en\" lang=\"en\">Original course and contributors retained; its original commit credits Muse/Alberto. {{developer}} revised Step1 {{scope.en}}, retaining accepted Step2 fixed-end compatibility, snapping and paused recovery.</span></p><p>{{edition}} · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span> · {{short}}</a></p></details>"
-  },
-  "version": "20261223b"
+  "version": "20261223t",
+  "titleKey": "docTitle"
 }

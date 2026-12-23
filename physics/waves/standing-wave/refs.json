@@ -1,7 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "standing-wave",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "trigonometry",
+   "anchor": "step2"
+  },
+  {
+   "from": "s0e",
+   "to": "interference",
+   "anchor": "step1"
+  },
+  {
+   "from": "s3e",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "s3e",
+   "to": "sound-waves",
+   "anchor": "step3"
+  },
+  {
+   "from": "s4e",
+   "to": "resonance",
+   "anchor": "step3"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-notes-sound-good-together",
@@ -78,8 +104,8 @@
      "to": "step0"
     },
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step6",
+     "to": "step3"
     }
    ]
   }

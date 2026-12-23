@@ -347,20 +347,18 @@
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
     "standing-wave": {
-      "developer": "Codex",
-      "edition": "codex-standing-phase-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
-      "originalSourceRevision": "119205cc3fd08046893b40b0617832dd99f3172d",
+      "developer": "Claude Code",
+      "edition": "claude-code-standing-wave-20261223",
+      "kind": "original",
+      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
       "scope": {
-        "zh": "双点相位、精确波节与解析预测",
-        "en": "two-point phase, precise nodes and analytic prediction"
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
       },
-      "retainedContributions": "Original794f6825 Muse/Alberto course, wave functions and unrelated chapters retained; no original Codex authorship asserted",
-      "previousRevision": "19873a1aa6d006f6b74e94bc8ceefb27fbda5f3a",
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (c498ba083dc71a84a0561246d41423eecbf9d828, variants/claude-code/standing-wave/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added examples, an equation table, pipes, a worked guitar string and questions; the earlier lesson at this address was by Muse, its steps 1 and 2 revised by Codex (last revision 70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b); self-checked, no independent review yet",
       "path": "physics/waves/standing-wave/index.html",
-      "previousSourceRevision": "f46b0f9eaf7bac95cbe789592c9b9b8ee75bfcdb",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
+      "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
     },
     "convolution": {
       "developer": "Codex",
@@ -1255,18 +1253,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/pinhole-camera/index.html"
-    },
-    "cc-standing-wave": {
-      "developer": "Claude Code",
-      "edition": "claude-code-standing-wave-20261109",
-      "kind": "original",
-      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《驻波 · 原地起伏的波》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Standing Waves · The Wave That Stays in Place"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/standing-wave/index.html"
     },
     "cc-buoyancy-archimedes": {
       "developer": "Claude Code",

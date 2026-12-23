@@ -1,10 +1,10 @@
 'use strict';
-// Standing waves (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Standing waves core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => { assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`); checks++; };
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (k, s) => ['zh', 'en'].forEach(l => ok(STRINGS[l][k].includes(s), `${l}.${k} quotes "${s}"`));
@@ -121,13 +121,18 @@ ok(html.includes('name="q1" value="node"') && html.includes('name="q2" value="12
 both('s4e', '110'); both('s4e', '440'); both('s3e', '0.65'); both('s3e', '143'); both('s3hint', '0.325'); both('s3hint', '220'); both('s4hint', '0.5%'); both('s4hint', '0.05');
 both('s1e', 'λ/2'); both('s1e', 'λ/4');
 
+// ---- added at this address: worked example, pipes, microwave ----
+near(143 / 1.3, 110, 1e-9, 'f1 of the guitar string'); near(1.3 / 3, 0.433, 5e-4, 'λ3'); near(0.65 / 3, 0.217, 5e-4, 'node spacing at n = 3'); both('ws2', '110 Hz'); both('ws3', '330 Hz'); both('ws3', '0.433'); both('ws3', '0.217');
+near(343 / (2 * 0.5), 343, 1e-9, 'open pipe'); near(343 / (4 * 0.5), 171.5, 1e-9, 'closed pipe'); both('pip', '172 Hz');
+near(3e8 / 2.45e9 * 100, 12.2, 0.05, 'microwave wavelength'); both('exp', '12.2 cm'); both('exp', '6 cm');
+
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['modeN', 'q2a', 'q2b', 'q2c']);
-for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(NEUTRAL.has(k) || /^[a-z]{2}\d+[a-g]$/.test(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 
 // ---- every key referenced in HTML/app exists; controls present ----
@@ -136,7 +141,7 @@ for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !==
 for (const q of ['q1', 'q2', 'q3', 'q4']) for (const s of ['ok', 'no']) ok(STRINGS.zh[q + s] !== undefined, 'quiz key ' + q + s);
 for (const id of ['viewRight', 'viewLeft', 'viewBoth', 't0', 'lam1', 'p1', 'toNode', 'toAnti', 'env1', 'L2', 'lam2', 'snap2', 'clear2', 'modeBtns', 'L3', 'ghost3', 'f4', 'z4', 'sweep4', 'clear4', 'play0', 'play1', 'play2', 'play3', 'play4']) ok(html.includes(`id="${id}"`), 'control ' + id);
 ok(!/canvas-label-guard/.test(html), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -147,7 +152,6 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/waves/standing-wave/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS standing-wave core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · identity diff ${maxDiff.toExponential(1)} · A(x) vs curve max ${(worst * 100).toFixed(3)}%`);
