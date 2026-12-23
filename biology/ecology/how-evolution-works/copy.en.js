@@ -342,6 +342,7 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: <a href=\"../../../health/body/why-we-age/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.5": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.7": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",

@@ -3,6 +3,16 @@
  "page": "atmospheric-circulation",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s3b",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch8"
+  },
+  {
    "from": "a2",
    "to": "seasons-orbit",
    "anchor": "step2"
@@ -29,6 +39,19 @@
     {
      "from": "step0",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

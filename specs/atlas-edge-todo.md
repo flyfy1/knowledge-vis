@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2350 linked page pairs · 1477 covered by an atlas edge · 14 with no concept on one side · **859 to do**.
+2397 linked page pairs · 1508 covered by an atlas edge · 14 with no concept on one side · **875 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -360,6 +360,10 @@ anchor; a link to the page top has no anchor).
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
 - `inverted-pendulum#step6` → `lti-systems#step3`: ? → lti
 
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `inverted-pendulum#step6` → `how-rockets-reach-orbit#ch9`: ? → booster-reuse-economics
+
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan
 
 - `inverted-pendulum#step6` → `laplace#step4`: ? → poles
@@ -634,7 +638,7 @@ anchor; a link to the page top has no anchor).
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
-- `kepler-orbits#step0` → `seasons-orbit#step0`
+- `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
@@ -1196,7 +1200,7 @@ anchor; a link to the page top has no anchor).
 
 - `expected-value#step5` → `bandit-arms#step0`
 
-## 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+## 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `externalities#step5` → `climate-feedback#step0`
 
@@ -2336,6 +2340,15 @@ anchor; a link to the page top has no anchor).
 
 - `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
 
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `what-causes-tides#ch5` → `how-ocean-currents-work#ch8`: amphidromic-rotating-tides → el-nino-bjerknes-feedback
+
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `how-ocean-currents-work` → `what-causes-tides`
+- `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
+
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
@@ -2458,7 +2471,7 @@ anchor; a link to the page top has no anchor).
 - `why-a-few-firms-win#ch3` → `prisoners-dilemma`: cournot-bertrand-hhi → ?
 - `why-a-few-firms-win#ch13` → `prisoners-dilemma`
 
-## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `why-a-few-firms-win#ch13` → `externalities`
 
@@ -2554,7 +2567,7 @@ anchor; a link to the page top has no anchor).
 
 - `where-taxes-fall#ch5` → `why-the-rich-get-richer#ch9`: marginal-average-tax-rate → ?
 
-## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `where-taxes-fall#ch7` → `externalities#step3`: ? → externalities
 
@@ -2563,6 +2576,32 @@ anchor; a link to the page top has no anchor).
 - `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
 - `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 飞机为什么能飞 / How Do Planes Fly?
+
+- `how-rockets-reach-orbit#ch1` → `why-planes-fly#ch8`
+- `how-rockets-reach-orbit#ch2` → `why-planes-fly#ch9`: rocket-equation-delta-v → breguet-range
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
+
+- `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits
+
+- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+
+- `how-rockets-reach-orbit#ch8` → `blackbody-radiation#step0`: reentry-heating → ?
+
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-rockets-reach-orbit#ch9` → `inverted-pendulum#step6`: booster-reuse-economics → ?
+
+## 飞机为什么能飞 / How Do Planes Fly? → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
+
+- `why-planes-fly#ch8` → `how-rockets-reach-orbit#ch1`
+- `why-planes-fly#ch9` → `how-rockets-reach-orbit#ch2`: breguet-range → rocket-equation-delta-v
 
 ## 飞机为什么能飞 / How Do Planes Fly? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
@@ -3575,9 +3614,37 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
 
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `why-we-go-along#ch6` → `why-strangers-cooperate#ch6`: pluralistic-ignorance → public-goods-game
+
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `why-strangers-cooperate#ch1` → `game-theory`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 进化是怎么发生的 / How Evolution Works
+
+- `why-strangers-cooperate#ch4` → `how-evolution-works`: reciprocity-with-errors → ?
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `why-strangers-cooperate#ch6` → `why-we-go-along#ch6`: public-goods-game → pluralistic-ignorance
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+- `why-strangers-cooperate#ch7` → `how-small-choices-become-big-patterns#ch2`: costly-punishment → threshold-cascade
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-strangers-cooperate#ch9` → `how-to-read-a-medical-study`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
+
+- `why-strangers-cooperate#ch11` → `mechanism-design`
 
 ## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 房价为什么这么贵 / Why Housing Costs So Much
 

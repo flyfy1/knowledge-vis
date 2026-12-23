@@ -1,7 +1,8 @@
 'use strict';
 /* Floating controls on phones (specs/site-navigation.md "Floating chapter rail"): at 320, 360 and 390 px, zh and en,
    the contents button, the search button and the offline message never cover each other, never stay on top of a lab's
-   controls, and keep a 48 px target. Needs a built package: FLOAT_SITE (default http://127.0.0.1:18951). */
+   controls, and keep a 48 px target. Needs a built package: FLOAT_SITE (default http://127.0.0.1:18951).
+   FLOAT_LOGIN=1 looks again with a reader logged in, whose notes button floats too (local servers of reader-lib.cjs). */
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const SITE = (process.env.FLOAT_SITE || 'http://127.0.0.1:18951').replace(/\/$/, '');
@@ -9,12 +10,13 @@ const PAGES = (process.env.FLOAT_PAGES || '/computing/systems/how-a-computer-is-
 
 // Runs in the page. Looks at every chapter (the label changes with it) and at the very end of the page.
 async function look() {
-  const wait = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 30))));
+  const wait = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, document.querySelector('kg-reader') ? 260 : 30))));
   const FLOAT = '.site-chapter-fab,.site-search-fab,.kg-offline-pill,[data-offline-pill]';
   const shown = el => { const r = el.getBoundingClientRect(), s = getComputedStyle(el); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
   const name = el => el.className && typeof el.className === 'string' ? '.' + el.className.split(' ')[0] : el.tagName.toLowerCase() + (el.id ? '#' + el.id : '');
   const meet = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 0.5 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 0.5;
-  const floats = () => [...document.querySelectorAll(FLOAT)].filter(shown);
+  const notes = document.querySelector('kg-reader');
+  const floats = () => [...document.querySelectorAll(FLOAT), ...(notes ? notes.shadowRoot.querySelectorAll('.open') : [])].filter(shown);
   const controls = [...document.querySelectorAll('button,input,select,textarea,[role=slider],[role=button]')].filter(el => !el.closest('integ-family-bar,.site-chapter-rail,.site-search-modal') && !el.matches(FLOAT));
   const bad = new Set(), sizes = {};
   const pairs = () => {
@@ -50,16 +52,22 @@ async function look() {
 (async () => {
   // With a visible scrollbar, as on a small desktop window: 100vw is then wider than the room there is.
   const browser = await chromium.launch({ignoreDefaultArgs: ['--hide-scrollbars']});
-  let failed = 0, checked = 0;
+  let failed = 0, checked = 0, storageState;
+  if (process.env.FLOAT_LOGIN) {
+    const lib = require('./reader-lib.cjs'), one = await browser.newContext(), page = await one.newPage();
+    await page.goto(SITE + '/', {waitUntil: 'load'}); await lib.login(page, 'floats' + Date.now() + '@example.test');
+    storageState = await one.storageState(); await one.close();
+  }
   try {
     for (const [width, mode] of [320, 360, 390].flatMap(w => [[w, 'phone'], [w, 'scrollbar'], [w, 'large text']])) {
-      const ctx = await browser.newContext({viewport: {width, height: 700}, hasTouch: true, isMobile: mode !== 'scrollbar', serviceWorkers: 'block'});
+      const ctx = await browser.newContext({viewport: {width, height: 700}, hasTouch: true, isMobile: mode !== 'scrollbar', serviceWorkers: 'block', storageState});
       await ctx.route(/google|cloudflareinsights/, r => r.abort());
       const page = await ctx.newPage();
       for (const lang of ['', '/en']) for (const p of PAGES) {
         await page.goto(SITE + lang + p, {waitUntil: 'load'});
         if (mode === 'large text') await page.addStyleTag({content: '.site-chapter-fab,.site-search-fab{font-size:20px!important}'});
-        await page.waitForTimeout(300);
+        if (process.env.FLOAT_LOGIN) { await page.waitForFunction(() => window.KGReader && window.KGReader.notes); await page.evaluate(() => { for (const t of document.querySelector('kg-reader').shadowRoot.querySelectorAll('.toast')) t.remove(); }); }
+        await page.waitForTimeout(process.env.FLOAT_LOGIN ? 900 : 300);
         const out = await page.evaluate(look);
         checked++;
         if (out.bad.length) { failed++; console.log(width + ' ' + mode + ' ' + lang + p + ' ' + JSON.stringify(out.sizes) + '\n  ' + out.bad.join('\n  ')); }

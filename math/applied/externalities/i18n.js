@@ -8,9 +8,9 @@ const STR = {
     langLabel: "语言",
     navLabel: "步骤导航",
     foot: "由 Claude Sonnet（Mini Claude Code）构建 · Built with Claude Sonnet via Mini Claude Code",
-    pageTitle: "外部性与公地悲剧 · 账记在谁头上",
+    pageTitle: "外部性与庇古税 · 账记在谁头上",
     tagline: "工厂排污的代价落在别人身上，市场就会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。",
-    docTitle: "外部性与公地悲剧 · 账记在谁头上",
+    docTitle: "外部性与庇古税 · 账记在谁头上",
     s0t: "如果所有成本和好处都由买卖双方自己承担，市场会停在哪里？",
     nav0: "0 私人市场",
     s0step: "第 0 步 · ",
@@ -44,7 +44,7 @@ const STR = {
     nav4: "4 公地悲剧",
     s4step: "第 4 步 · ",
     s4k: "公地悲剧",
-    s4e: "<b>这一步回答：谁都能用的资源为什么被过度使用？</b>牧场上共 N 头牛，每头牛的收入是 100 − N，成本 20，总利润 N(80 − N)，在 N = 40 最大。m 个牧民各自决定养多少头（每人把别人的数量当作已定）时，总数是 N = 80·m/(m + 1)：m = 1 恰好是最优 40，m 越大越逼近 80，此时总利润降为 0。每多养一头，别人的牛都变瘦，这笔代价他自己不付。拖动牧民人数。",
+    s4e: "<b>这一步回答：谁都能用的资源为什么被过度使用？</b>牧场上共 N 头牛，每头牛的收入是 100 − N，成本 20，总利润 N(80 − N)，在 N = 40 最大。m 个牧民各自决定养多少头（每人把别人的数量当作已定）时，总数是 N = 80·m/(m + 1)：m = 1 恰好是最优 40，m 越大越逼近 80，此时总利润降为 0。每多养一头，别人的牛都变瘦，这笔代价他自己不付。拖动牧民人数。“公地悲剧”是什么意思、什么样的公地能长久，见<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">《陌生人为什么能合作》第 8 章</a>。",
     s4cv: "上：总利润随牛数的曲线与均衡点；下：均衡牛数随牧民数增加",
     lblHerders: "牧民人数 m",
     s5t: "不用税，当事人自己谈判能解决外部性吗？",
@@ -119,7 +119,8 @@ const STR = {
     "site.bl.5": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">房价为什么这么贵</a>：<a href=\"../../../economics/markets/why-housing-costs-so-much/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.8": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -128,9 +129,9 @@ const STR = {
     langLabel: "Language",
     navLabel: "Step navigation",
     foot: "Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建",
-    pageTitle: "Externalities & the Tragedy of the Commons · Who Pays the Bill",
+    pageTitle: "Externalities and Pigouvian Taxes · Who Pays the Bill",
     tagline: "When a factory’s pollution costs fall on others, the market produces too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price.",
-    docTitle: "Externalities & the Tragedy of the Commons · Who Pays the Bill",
+    docTitle: "Externalities and Pigouvian Taxes · Who Pays the Bill",
     s0t: "If buyers and sellers bear all the costs and benefits themselves, where does the market settle?",
     nav0: "0 Private market",
     s0step: "Step 0 · ",
@@ -164,7 +165,7 @@ const STR = {
     nav4: "4 Commons",
     s4step: "Step 4 · ",
     s4k: "The tragedy of the commons",
-    s4e: "<b>This step answers: why is a resource anyone can use overused?</b> There are N cows on the pasture; each earns 100 − N at a cost of 20, so total profit is N(80 − N), maximal at N = 40. When m herders each choose their own number taking the others as given, the total is N = 80·m/(m + 1): m = 1 is exactly the optimal 40 and larger m approaches 80, where total profit falls to 0. Each extra cow makes everyone else’s cows thinner, a cost the owner does not pay. Drag the number of herders.",
+    s4e: "<b>This step answers: why is a resource anyone can use overused?</b> There are N cows on the pasture; each earns 100 − N at a cost of 20, so total profit is N(80 − N), maximal at N = 40. When m herders each choose their own number taking the others as given, the total is N = 80·m/(m + 1): m = 1 is exactly the optimal 40 and larger m approaches 80, where total profit falls to 0. Each extra cow makes everyone else’s cows thinner, a cost the owner does not pay. Drag the number of herders. For what “the tragedy of the commons” means, and when a commons survives, see <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">Why Strangers Cooperate, chapter 8</a>.",
     s4cv: "Top: total profit against the number of cows with the equilibrium marked; bottom: the equilibrium herd growing with the number of herders",
     lblHerders: "Number of herders m",
     s5t: "Without a tax, can the parties solve the externality by bargaining?",
@@ -239,7 +240,8 @@ const STR = {
     "site.bl.5": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">Why Housing Costs So Much</a>: <a href=\"../../../economics/markets/why-housing-costs-so-much/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.7": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.8": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.8": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

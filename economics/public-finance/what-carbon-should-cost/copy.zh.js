@@ -318,7 +318,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">外部性与公地悲剧 · 账记在谁头上</a>",
+  "site.rel.1": "<a href=\"../../../variants/claude-code/externalities/\">外部性与庇古税 · 账记在谁头上</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
   "site.rel.3": "<a href=\"../where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>",
   "site.rel.4": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",

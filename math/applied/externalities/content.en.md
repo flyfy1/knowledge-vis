@@ -9,9 +9,9 @@ stage: University
 langLabel: Language
 navLabel: Step navigation
 foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
-pageTitle: Externalities & the Tragedy of the Commons · Who Pays the Bill
+pageTitle: Externalities and Pigouvian Taxes · Who Pays the Bill
 tagline: When a factory’s pollution costs fall on others, the market produces too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price.
-docTitle: Externalities & the Tragedy of the Commons · Who Pays the Bill
+docTitle: Externalities and Pigouvian Taxes · Who Pays the Bill
 :::
 
 ## If buyers and sellers bear all the costs and benefits themselves, where does the market settle? {#step0 h2=s0t pre=1}
@@ -98,7 +98,7 @@ s4step: "Step 4 · "
 s4k: The tragedy of the commons
 :::
 
-<b>This step answers: why is a resource anyone can use overused?</b> There are N cows on the pasture; each earns 100 − N at a cost of 20, so total profit is N(80 − N), maximal at N = 40. When m herders each choose their own number taking the others as given, the total is N = 80·m/(m + 1): m = 1 is exactly the optimal 40 and larger m approaches 80, where total profit falls to 0. Each extra cow makes everyone else’s cows thinner, a cost the owner does not pay. Drag the number of herders. {#s4e .explain}
+<b>This step answers: why is a resource anyone can use overused?</b> There are N cows on the pasture; each earns 100 − N at a cost of 20, so total profit is N(80 − N), maximal at N = 40. When m herders each choose their own number taking the others as given, the total is N = 80·m/(m + 1): m = 1 is exactly the optimal 40 and larger m approaches 80, where total profit falls to 0. Each extra cow makes everyone else’s cows thinner, a cost the owner does not pay. Drag the number of herders. For what “the tragedy of the commons” means, and when a commons survives, see [[why-strangers-cooperate#ch8|Why Strangers Cooperate, chapter 8]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Top: total profit against the number of cows with the equilibrium marked; bottom: the equilibrium herd growing with the number of herders

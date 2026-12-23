@@ -4,7 +4,7 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>气候反馈 · 能量账本</title>
   <link rel="stylesheet" href="style.css"><script src="../../../canvas-label-guard.js"></script>
-<script src="app.js?v=20261223b" defer></script>
+<script src="app.js?v=20261223c" defer></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
@@ -49,7 +49,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s2k">第 2 步 · 反馈回路</p>
     <h2 data-i18n="s2t">初始扰动很小，回路会把它放大或削弱</h2>
-    <p class="explain" data-i18n-html="s2e">把 CO₂ 造成的初始升温想成第一张多米诺骨牌。温度升高会减少冰雪、增加水汽；它们又改变反照率和红外吸收。点击回路节点，检查“变化 → 机制 → 下一步变化”是否连得上。</p>
+    <p class="explain" data-i18n-html="s2e">把 CO₂ 造成的初始升温想成第一张多米诺骨牌。温度升高会减少冰雪、增加水汽；它们又改变反照率和红外吸收。点击回路节点，检查“变化 → 机制 → 下一步变化”是否连得上。海洋里也有这样的圈：厄尔尼诺见<a href="../how-ocean-currents-work/#ch8">《洋流是怎么形成的》第 8 章</a>，大西洋环流见<a href="../how-ocean-currents-work/#ch9">第 9 章</a>。</p>
     <div class="stage"><canvas id="loopCanvas" height="330" aria-label="climate feedback loop visualization"></canvas></div>
     <div class="feedback-grid"><button class="feedback-card active" data-feedback="ice"><span>❄️</span><strong data-i18n="ice">冰雪反照率</strong><small data-i18n="iceDesc">少冰 → 少反射 → 吸收更多太阳能</small></button><button class="feedback-card active" data-feedback="water"><span>💧</span><strong data-i18n="waterVapor">水汽</strong><small data-i18n="waterDesc">更暖 → 更多水汽 → 红外吸收增强</small></button><button class="feedback-card" data-feedback="cloud"><span>☁️</span><strong data-i18n="cloud">云</strong><small data-i18n="cloudDesc">方向取决于高度、厚度和时间尺度</small></button></div>
     <p class="readout" id="loopReadout" aria-live="polite"></p>

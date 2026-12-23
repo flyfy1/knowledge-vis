@@ -133,7 +133,7 @@ window.ESSAY_COPY.en = {
   "ch6.law": "When one person's choice pushes costs onto others, prices start telling lies. Then you need property rights, rules or negotiation.",
   "ch6.p1": "The price mechanism rests on one assumption: the person making the decision bears all the costs and keeps all the benefits. Where that assumption fails, markets go systematically wrong.",
   "ch6.li1": "<strong>Externalities</strong>: a factory pollutes and the people downstream bear the cost, so there is too much pollution.",
-  "ch6.li2": "<strong>Public goods</strong>: lighthouses, basic research. Everyone can use them, so no one wants to pay for them, and there is too little.",
+  "ch6.li2": "<strong>Public goods</strong>: lighthouses, basic research. Everyone can use them, so no one wants to pay for them, and there is too little (experiments show it happening; see <a href=\"../../society/cooperation/why-strangers-cooperate/#ch6\">Why Strangers Cooperate, chapter 6</a>).",
   "ch6.li3": "<strong>Asymmetric information</strong>: the person selling a used car knows its condition better than you do. You will only offer an average price, so owners of good cars won't sell, and only lemons are left on the market.",
   "ch6.li4": "<strong>Monopoly</strong>: with only one seller, he deliberately sells less and pushes the price up.",
   "ch6.lab.title": "A shared lake",
@@ -151,7 +151,7 @@ window.ESSAY_COPY.en = {
   "ch6.cv.empty": "The lake has no fish left",
   "ch6.cv.yield": "Long-run total catch per year",
   "ch6.cv.boats": "Boats →",
-  "ch6.p2": "The curve below is the key. Add boats beyond 12 and the long-run total catch for the whole lake falls, and at 25 boats the fish are all caught. No fisher has done anything wrong; each is doing what makes sense for them. There are several fixes: divide the lake into private property (property rights), set a catch quota (regulation), charge per unit caught (so prices tell the truth again), or let the fishers sit down together and make their own rules.",
+  "ch6.p2": "The curve below is the key. Add boats beyond 12 and the long-run total catch for the whole lake falls, and at 25 boats the fish are all caught. No fisher has done anything wrong; each is doing what makes sense for them. There are several fixes: divide the lake into private property (property rights), set a catch quota (regulation), charge per unit caught (so prices tell the truth again), or let the fishers sit down together and make their own rules (for which rules last, see <a href=\"../../society/cooperation/why-strangers-cooperate/#ch8\">Why Strangers Cooperate, chapter 8</a>).",
   "ch6.p3": "But governments fail too. Officials respond to incentives, and they lack information too. So the real question is never “market or government?” It is which arrangement gets this specific problem wrong less.",
 
   /* ───── 07 ───── */

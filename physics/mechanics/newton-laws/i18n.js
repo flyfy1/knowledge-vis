@@ -69,7 +69,7 @@ const STR = {
     nav5: "5 电梯里的秤",
     s5step: "第 5 步 · ",
     s5k: "用 F = ma 解释“超重”",
-    s5e: "这一步要回答：秤读的是什么？秤读的是它对你的支持力 N。电梯向上加速度为 a（向下为负）时，人受重力 mg 向下、支持力 N 向上，合力 N − mg = ma，所以 N = m(g + a)。<strong>观察：</strong>固定体重，拖动电梯加速度：向上加速 → 读数大于体重线；向下加速 → 小于；加速度 −9.8 m/s²（自由落体）→ 读数为 0。控件改变的是电梯运动，不是体重。",
+    s5e: "这一步要回答：秤读的是什么？秤读的是它对你的支持力 N。电梯向上加速度为 a（向下为负）时，人受重力 mg 向下、支持力 N 向上，合力 N − mg = ma，所以 N = m(g + a)。<strong>观察：</strong>固定体重，拖动电梯加速度：向上加速 → 读数大于体重线；向下加速 → 小于；加速度 −9.8 m/s²（自由落体）→ 读数为 0。控件改变的是电梯运动，不是体重。空间站里的人会飘起来，也是这个道理，见<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">《火箭原理》第 3 章</a>。",
     s5cv: "电梯与体重秤：加速度箭头与秤读数柱对比体重线",
     massP: "体重 m（kg）",
     liftA: "电梯加速度 a（m/s²，向上为正）",
@@ -98,12 +98,13 @@ const STR = {
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../modern/relativity/\">狭义相对论 · 同时性的线倾斜了</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../modern/relativity/\">狭义相对论 · 同时性的线倾斜了</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -173,7 +174,7 @@ const STR = {
     nav5: "5 Scale in a lift",
     s5step: "STEP 5 · ",
     s5k: "F = ma explains “feeling heavy”",
-    s5e: "This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). <strong>What to do:</strong> fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass.",
+    s5e: "This step asks: what does the scale actually read? It reads the support force N it exerts on you. If the lift accelerates upward at a (negative for downward), you feel gravity mg down and N up, so the net force is N − mg = ma and N = m(g + a). <strong>What to do:</strong> fix your mass and drag the lift’s acceleration: upward → reading above the weight line; downward → below it; a = −9.8 m/s² (free fall) → reading 0. The slider changes the lift’s motion, not your mass. Astronauts float in a space station for the same reason; see <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">How Do Rockets Work in Space?, chapter 3</a>.",
     s5cv: "Lift and scale: acceleration arrow and a reading bar against the weight line",
     massP: "Body mass m (kg)",
     liftA: "Lift acceleration a (m/s², up positive)",
@@ -202,12 +203,13 @@ const STR = {
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../modern/relativity/\">Special Relativity · The Lines of “Now” Tilt</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.2": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../modern/relativity/\">Special Relativity · The Lines of “Now” Tilt</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

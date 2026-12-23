@@ -5,6 +5,7 @@ const q = await version();
 const {hint, api} = await import('./store.mjs' + q);
 const {t, h, lang, dialog, toast, addStrings} = await import('./ui.mjs' + q);
 const {bySlug, slugOf, pageHref} = await import('./core.mjs' + q);
+const {bodyNodes} = await import('./text.mjs' + q);
 const {openAt, unfinished} = await import('./marks.mjs' + q);
 
 // The page loads this file without a key; the modules must be the very ones the top bar loads.
@@ -19,15 +20,15 @@ addStrings({
     title: '我的阅读', out1: '登录后，这里会显示你在读什么、读完了什么。', none: '还没有记录。打开一篇读几分钟，回来就能看到。', toHome: '去首页挑一篇',
     going: '在读', done: '读完了', subjects: '按学科', of: (a, b) => a + ' / ' + b + ' 篇', account: '账户', finishedOn: d => d + ' 读完',
     nameLabel: '显示的名字', nameHelp: '别的读者看到的名字，40 个字以内。不要用邮箱。', nameSaved: '名字已保存。', bad_name: '名字要有 1 到 40 个字。', name_is_email: '这看起来是邮箱地址，请换一个名字。',
-    wipe: '删除我的账户和数据', wipeTitle: '删除账户和数据？', wipeText: '服务器和这台设备上的阅读进度会全部删除，不能恢复。你在 auth.integ.life 的登录账户不受影响。', wipeGo: '全部删除', wiped: '已经删除。', wipeOffline: '删除需要网络。现在没有连接，或服务器没有回应。',
-    synced: d => '已同步（' + d + '）', never: '还没有同步过', syncing: '正在同步…', idle: '', failed: '没有成功，请稍后再试。', someTitle: '这个页面', logoutNow: '退出登录在右上角的菜单里。'
+    wipe: '删除我的账户和数据', wipeTitle: '删除账户和数据？', wipeText: '服务器和这台设备上的阅读进度和笔记会全部删除，不能恢复。你在 auth.integ.life 的登录账户不受影响。', wipeGo: '全部删除', wiped: '已经删除。', wipeOffline: '删除需要网络。现在没有连接，或服务器没有回应。',
+    synced: d => '已同步（' + d + '）', never: '还没有同步过', syncing: '正在同步…', idle: '', failed: '没有成功，请稍后再试。', someTitle: '这个页面', myNotes: '我的笔记', noNotes: '还没有笔记。在文章里选中一段文字，就能高亮或写批注。', aReply: '一条回复', seenByReaders: '登录的读者都能看到', seenByMe: '只有我能看到', waitingOne: '等待发送', logoutNow: '退出登录在右上角的菜单里。'
   },
   en: {
     title: 'My reading', out1: 'Log in to see here what you are reading and what you have finished.', none: 'Nothing recorded yet. Open a page, read for a few minutes, and come back.', toHome: 'Pick something on the home page',
     going: 'In progress', done: 'Finished', subjects: 'By subject', of: (a, b) => a + ' of ' + b, account: 'Account', finishedOn: d => 'finished ' + d,
     nameLabel: 'Display name', nameHelp: 'The name other readers see, up to 40 characters. Please do not use your email address.', nameSaved: 'Name saved.', bad_name: 'A name needs 1 to 40 characters.', name_is_email: 'That looks like an email address. Please choose another name.',
-    wipe: 'Delete my account and data', wipeTitle: 'Delete account and data?', wipeText: 'All your reading progress is deleted from the server and from this device, and cannot be brought back. Your login account at auth.integ.life is not affected.', wipeGo: 'Delete everything', wiped: 'Deleted.', wipeOffline: 'Deleting needs a connection. There is none, or the server did not answer.',
-    synced: d => 'Synced (' + d + ')', never: 'Not synced yet', syncing: 'Syncing…', idle: '', failed: 'That did not work. Please try again later.', someTitle: 'This page', logoutNow: 'You log out in the menu at the top right.'
+    wipe: 'Delete my account and data', wipeTitle: 'Delete account and data?', wipeText: 'All your reading progress and notes are deleted from the server and from this device, and cannot be brought back. Your login account at auth.integ.life is not affected.', wipeGo: 'Delete everything', wiped: 'Deleted.', wipeOffline: 'Deleting needs a connection. There is none, or the server did not answer.',
+    synced: d => 'Synced (' + d + ')', never: 'Not synced yet', syncing: 'Syncing…', idle: '', failed: 'That did not work. Please try again later.', someTitle: 'This page', myNotes: 'My notes', noNotes: 'No notes yet. Select some text in an essay to highlight it or to comment.', aReply: 'A reply', seenByReaders: 'Logged-in readers can see this', seenByMe: 'Only I can see this', waitingOne: 'waiting to be sent', logoutNow: 'You log out in the menu at the top right.'
   }
 });
 
@@ -39,8 +40,6 @@ export const titleOf = page => name((rows.get(slugOf(page)) || {}).title) || (/^
 const day = (ms, time) => new Intl.DateTimeFormat(lang() === 'zh' ? 'zh-CN' : 'en-GB', time ? {dateStyle: 'medium', timeStyle: 'short'} : {dateStyle: 'medium'}).format(ms);
 
 let store = null;
-const extras = []; // other parts of the page (notes) add themselves here: async store => nodes
-export function addPart(fn) { extras.push(fn); draw(); }
 
 function frame() {
   document.title = t('title') + ' · ' + (lang() === 'zh' ? '知识图谱' : 'Knowledge Graph');
@@ -71,10 +70,19 @@ function accountPart() {
     await store.forget();
     location.reload();
   };
-  // A name is only of use once notes are.
-  return section(t('account'), store.mode === 'off' ? null : h('form', {class: 'panel', onsubmit: save}, h('label', {for: 'readerName'}, t('nameLabel')), h('p', {class: 'dim', id: 'nameHelp'}, t('nameHelp')),
+  // A name is only of use once others see notes.
+  return section(t('account'), store.mode !== 'shared' ? null : h('form', {class: 'panel', onsubmit: save}, h('label', {for: 'readerName'}, t('nameLabel')), h('p', {class: 'dim', id: 'nameHelp'}, t('nameHelp')),
     h('div', {class: 'row'}, input, h('button', {type: 'submit'}, t('save')))),
   h('p', {class: 'dim'}, t('logoutNow')), h('button', {type: 'button', class: 'hot', id: 'wipe', onclick: wipe}, t('wipe')));
+}
+
+async function notesPart() {
+  if (store.mode === 'off') return [];
+  const mine = (await store.notes()).filter(n => n.mine && n.dirty !== 'del').sort((a, b) => b.edited - a.edited), pages = new Map();
+  for (const n of mine) { if (!pages.has(n.page)) pages.set(n.page, []); pages.get(n.page).push(n); }
+  const item = n => h('li', {class: 'mynote'}, h('a', {href: pageHref(n.page, n.lang) + '#kg-note=' + (n.parent || n.id)}, n.sel ? n.sel.quote : t('aReply')), n.body ? h('p', null, bodyNodes(n.body)) : null,
+    h('span', {class: 'num'}, day(n.edited) + (store.mode === 'shared' && !n.parent ? ' · ' + (n.visibility === 'public' ? t('seenByReaders') : t('seenByMe')) : '') + (n.dirty ? ' · ⏳ ' + t('waitingOne') : '')));
+  return [section(t('myNotes'), mine.length ? [...pages].map(([page, list], i) => h('details', {open: i < 3}, h('summary', null, titleOf(page) + ' (' + list.length + ')'), h('ul', {class: 'list'}, list.map(item)))) : h('p', {class: 'dim'}, t('noNotes')))];
 }
 
 let drawing = 0;
@@ -89,8 +97,7 @@ async function draw() {
   status();
   const all = await store.allProgress(), best = bySlug(all), going = unfinished([...best.values()]);
   const finished = [...best.values()].filter(r => r.finished).sort((a, b) => b.finished - a.finished);
-  const parts = [];
-  for (const fn of extras) parts.push(...await fn(store));
+  const parts = await notesPart();
   if (turn !== drawing) return;
   if (box.contains(document.activeElement) && document.activeElement.matches('input,textarea')) return; // do not take a field away from under the typing
   const totals = new Map();

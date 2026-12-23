@@ -13,7 +13,7 @@ const STR = {
     close: '关闭', cancel: '取消', save: '保存', del: '删除',
     loginTitle: '登录后可以做什么', login: '登录', loginLater: '以后再说',
     login1: '看到自己读到哪里、读完了哪些，换一台设备也接得上。',
-    login2: '不登录也能阅读全部内容。',
+    login2: '不登录也能阅读全部内容。', loginNotes: '在正文的任何一段文字上高亮、写批注，只有你自己看得到。',
     loginHow: '登录在 auth.integ.life 完成，之后回到你现在读的地方。',
     privacy: '存了什么、谁能看到、怎么删除', offlineLogin: '登录需要网络，现在没有连接。',
     loginFailed: '登录没有完成。你可以再试一次。', welcome: '已登录。读过的章节会记下来。',
@@ -31,7 +31,7 @@ const STR = {
     close: 'Close', cancel: 'Cancel', save: 'Save', del: 'Delete',
     loginTitle: 'What logging in gives you', login: 'Log in', loginLater: 'Not now',
     login1: 'See how far you have read and what you have finished, and pick up on another device.',
-    login2: 'You can read everything without logging in.',
+    login2: 'You can read everything without logging in.', loginNotes: 'Highlight any text and comment on it. Only you see your notes.',
     loginHow: 'You log in at auth.integ.life and come back to where you are now.',
     privacy: 'What is stored, who sees it, how to delete it', offlineLogin: 'Logging in needs a connection, and there is none right now.',
     loginFailed: 'The login did not finish. You can try again.', welcome: 'You are logged in. The sections you read are now recorded.',
@@ -82,7 +82,7 @@ p{margin:0 0 10px}
 .dim{color:var(--dim);font-size:14px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
 .toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2147483100;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);width:max-content;padding:6px 8px 6px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:0 10px 30px rgba(0,0,0,.4)}
-@media (max-width:860px){.toast{bottom:calc(114px + env(safe-area-inset-bottom,0px))}} /* above the page buttons and the offline message */
+@media (max-width:860px){.toast{bottom:calc(130px + env(safe-area-inset-bottom,0px))}} /* above the page buttons and the offline message */
 .toast span{padding:6px 8px 6px 0;overflow-wrap:anywhere}
 .toast button{flex:0 0 auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

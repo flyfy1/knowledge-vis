@@ -210,7 +210,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "化学",
-    "site.crumb.sub": "化学反应"
+    "site.crumb.sub": "化学反应",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -421,7 +423,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Chemistry",
-    "site.crumb.sub": "Reactions"
+    "site.crumb.sub": "Reactions",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

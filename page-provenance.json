@@ -2690,7 +2690,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-planet-warms-20261111",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
       "scope": {
         "zh": "整篇长文从零编写：能量平衡、单层与多层大气、排放高度、二氧化碳“饱和”与对数强迫、气候反馈、敏感度区间与海洋的拖延",
         "en": "Whole essay written from scratch: energy balance, one and many atmospheric layers, emission height, CO₂ “saturation” and logarithmic forcing, climate feedbacks, the sensitivity range and the ocean’s lag"
@@ -2698,7 +2698,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/climate/why-the-planet-warms/index.html",
       "originalSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb",
-      "previousSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "why-the-sky-is-blue": {
       "developer": "Claude Code",
@@ -3494,8 +3494,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3704,8 +3704,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07e86f37c2368ac834f9e7381a771947d06b548b",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -4019,8 +4019,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-blockchain-agrees-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "932b131bc231ddfda50761cbe814c5c7f575aa1c",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：把每一页的指纹写进下一页；用一条路径证明一笔交易在账里；花电来投票：工作量证明与难度；等几个确认才算数：追上来的概率；押钱来投票：权益证明与拜占庭容错；矿工为什么守规矩：激励与攻击成本；账本上的程序；前沿在哪（2026 年 12 月）：吞吐量、最终性和能耗",
         "en": "Whole essay written from scratch: Writing Each Page's Fingerprint Into the Next; Proving a Transaction Is in the Ledger With One Path; Voting With Electricity: Proof of Work and Difficulty; Wait for Confirmations: The Odds of Catching Up; Voting With Staked Money: Proof of Stake and Byzantine Fault Tolerance; Why Miners Follow the Rules: Incentives and the Cost of Attack; Programs on the Ledger; Where the Frontier Is (December 2026): Throughput, Finality and Energy"
@@ -4034,8 +4034,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-weather-is-forecast-20261202",
       "kind": "original",
-      "sourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
-      "previousSourceRevision": "b9db69fc76156df509e689cea43011392fc09447",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
       "scope": {
         "zh": "整篇长文从零编写：风为什么绕着低压转；冷暖空气相遇的地方；把大气切成格子往前算；今天的天气到底是什么样：把观测揉进模型；差之毫厘：可预报的期限；算五十遍：集合预报与「降水概率 70%」；台风的能量从哪来；前沿在哪（2026 年 12 月）：机器学习预报模型和传统模型",
         "en": "Whole essay written from scratch: Why wind circles a low; Where warm and cold air meet; Cutting the atmosphere into grid cells and stepping it forward; What the weather is right now: blending observations into the model; Small errors, large differences: the predictability limit; Running fifty times: ensemble forecasts and “70% chance of rain”; Where a typhoon gets its energy; Where the frontier is (December 2026): machine-learning weather models and traditional ones"
@@ -4402,7 +4402,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4411,7 +4411,7 @@
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "91049c6c6858a7226f584d838e50d8ece881e219"
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
@@ -4620,8 +4620,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-planes-fly-20261222",
       "kind": "original",
-      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
-      "previousSourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
+      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
       "scope": {
         "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
         "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
@@ -4890,8 +4890,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-tides-20261223",
       "kind": "original",
-      "sourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
-      "previousSourceRevision": "329170ff91d7d9b299a4e660d44022c26843910f",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "previousSourceRevision": "994212df1d755dca419970ad2cf67548d7c1d30d",
       "scope": {
         "zh": "整篇长文从零编写：潮汐是什么力引起的？不是拉力，是拉力的差；背着月亮的那一面，为什么也涨潮？；为什么一天有两次涨潮，每天还晚五十分钟？；大潮和小潮有什么区别？；海里真的有两个水包吗？；为什么有的地方一天只涨一次潮？；为什么芬迪湾潮差那么大，钱塘江会有涌潮？；潮汐表是怎么算出来的？；月亮正在远离地球吗，一天会变长吗？；前沿：潮汐能，还有哪些没弄清楚？；去海边之前，怎么读潮汐表？",
         "en": "Whole essay written from scratch: What force causes tides? Not the pull, but the difference in pull; Why is there a high tide on the side facing away from the Moon?; Why are there two high tides a day, and why 50 minutes later each day?; Spring tide vs neap tide: what is the difference?; Are there really two tidal bulges in the ocean?; Why do some places have only one high tide a day?; Why are the Bay of Fundy tides so high, and what makes a tidal bore?; How do tide tables work?; Is the Moon moving away, and are days getting longer?; Tidal energy and open questions: what is still being worked out?; How do you read a tide table before going to the beach?"
@@ -5161,6 +5161,51 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "earth/astronomy/how-calendars-keep-time/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-ocean-currents-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-ocean-currents-work-20261223",
+      "kind": "original",
+      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "previousSourceRevision": "fa5193b26c135abe7e0aa97437ccb605bf94ec22",
+      "scope": {
+        "zh": "整篇长文从零编写：洋流是怎么形成的？风往前推，水却往旁边走；大洋里为什么有五个大圈？；黑潮和湾流为什么又窄又急？；冷而咸的水为什么会往下沉？；海水走一圈要多久？湾流让欧洲变暖了吗？；上升流为什么能养出大渔场？；正常年份的太平洋是什么样？；厄尔尼诺是什么意思，和拉尼娜有什么区别？；北大西洋的环流会不会突然停下？；前沿：洋流和厄尔尼诺，还有哪些没弄清？；怎么看懂“今年有厄尔尼诺”的新闻？",
+        "en": "Whole essay written from scratch: What causes ocean currents? The wind pushes, and the water goes sideways; Why does the ocean have five great circles?; Why are the Gulf Stream and the Kuroshio so narrow and fast?; Why does cold, salty water sink?; How long does the ocean conveyor take, and does the Gulf Stream warm Europe?; Why does upwelling make great fishing grounds?; What does the Pacific look like in a normal year?; What is El Niño, and how is it different from La Niña?; Could the Atlantic circulation suddenly stop?; The frontier: what is still unknown about currents and El Niño?; How do you read a headline that says “El Niño is here”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/climate/how-ocean-currents-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-rockets-reach-orbit": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-rockets-reach-orbit-20261223",
+      "kind": "original",
+      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
+      "previousSourceRevision": "348f0038893400b64a316c7ce151b8cdcbb84c1a",
+      "scope": {
+        "zh": "整篇长文从零编写：太空里没有空气，火箭推的是什么？；火箭方程是怎么推出来的？；轨道是高度的事，还是速度的事？；火箭为什么要分级？；入轨途中，速度都损失在哪里？；火箭喷管为什么是钟形的？；怎么换到更高的轨道，怎么去月球？；返回地球时，为什么会那么热？；火箭回收为什么能省钱？；现在走到哪一步了？（2026 年 12 月）；怎么看懂一场火箭发射直播？",
+        "en": "Whole essay written from scratch: How do rockets work in space with no air to push on?; What is the rocket equation, and where does it come from?; Is getting to orbit about height or speed?; Why do rockets have stages?; How does a rocket get to orbit, and what slows it down?; Why are rocket nozzles bell-shaped?; How do rockets reach higher orbits and the Moon?; Why do spacecraft get so hot on re-entry?; How do reusable rockets land, and do they save money?; Where are rockets now? (December 2026); What should you watch for in a rocket launch?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/flight/how-rockets-reach-orbit/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-strangers-cooperate": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-strangers-cooperate-20261223",
+      "kind": "original",
+      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
+      "previousSourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "scope": {
+        "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
+        "en": "Whole essay written from scratch: Why do people cooperate when cheating pays better?; What changes if you will meet again?; What is the tit for tat strategy, and why did it win?; What happens to tit for tat when someone makes a mistake?; Why would someone who has never met me help me?; Why does giving fade in public goods games?; Does punishment keep cooperation going?; What is the tragedy of the commons, and is it inevitable?; Which cooperation experiments held up?; What are researchers still arguing about?; How do you design rules people want to follow?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cooperation/why-strangers-cooperate/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

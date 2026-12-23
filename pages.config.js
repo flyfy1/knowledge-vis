@@ -144,6 +144,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
+    { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -368,6 +369,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-science-decides",
   "how-noise-cancelling-works",
   "how-calendars-keep-time",
+  "how-ocean-currents-work",
+  "how-rockets-reach-orbit",
+  "why-strangers-cooperate",
   "scarcity-moves"
 ];
 
@@ -2055,8 +2059,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "externalities",
-    title: { zh: "外部性与公地悲剧 · 账记在谁头上", en: "Externalities & the Tragedy of the Commons · Who Pays the Bill" },
-    desc: { zh: "工厂排污的代价落在别人身上，市场就会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution costs fall on others, the market produces too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
+    title: { zh: "外部性与庇古税 · 账记在谁头上", en: "Externalities and Pigouvian Taxes · Who Pays the Bill" },
+    desc: { zh: "工厂排污的代价落在别人身上，这叫外部成本，市场因此会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution falls on others, that external cost makes the market produce too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "applied", stage: "university", status: "live", path: "math/applied/externalities/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/externalities/" }
@@ -2632,6 +2636,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
   },
   {
+    slug: "how-ocean-currents-work",
+    title: { zh: "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别", en: "What Causes Ocean Currents? And How El Niño and La Niña Differ" },
+    desc: { zh: "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。", en: "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try." },
+    tags: [{ zh: "洋流", en: "Ocean Currents" }, { zh: "厄尔尼诺", en: "El Niño" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-ocean-currents-work/", created: "2026-12-23"
+  },
+  {
     slug: "how-weather-is-forecast",
     title: { zh: "天气预报是怎么算出来的", en: "How Weather Is Forecast" },
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
@@ -2763,6 +2774,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "关税的钱由进口商交给海关，最后却不一定是他出。这篇从需求弹性讲起，用可以拖动的模型讲关税负担怎么在买卖双方之间分、国家的账本上谁得谁失、比较优势为什么让双方都得利、贸易逆差为什么等于储蓄减投资，再讲汇率抵消、报复、贸易改道和出口管制，最后整理 2018 年以来关于“谁付了关税”的实证研究，截至 2026 年 11 月。九个可以动手的模型，只讲模型和证据，不替任何一方表态。", en: "A tariff is paid to customs by the importer, but that is not who ends up bearing it. Nine hands-on models, from elasticity and tariff incidence to comparative advantage, S − I = CA, exchange-rate offsets, retaliation, trade diversion and export controls, ending with the evidence on who paid the 2018–19 and 2025 US tariffs, as of November 2026. Models and evidence only; no position on any policy." },
     tags: [{ zh: "国际贸易", en: "International Trade" }, { zh: "关税", en: "Tariffs" }, { zh: "弹性", en: "Elasticity" }, { zh: "比较优势", en: "Comparative Advantage" }, { zh: "出口管制", en: "Export Controls" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "trade", stage: "university", status: "live", path: "economics/trade/who-pays-a-tariff/", created: "2026-11-25"
+  },
+  {
+    slug: "how-rockets-reach-orbit",
+    title: { zh: "火箭原理：在太空怎么加速，为什么要分级", en: "How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit" },
+    desc: { zh: "火箭在太空没有空气可推，靠的是把自己带的东西往后扔。这篇从动量推出火箭方程，讲清为什么要分级、第一宇宙速度是什么、怎么回收，并用阿波罗 11 号的飞行数据检验模型。", en: "Rockets need no air to push on: they throw their own gas backwards. The rocket equation step by step, why rockets have stages, and how they reach orbit." },
+    tags: [{ zh: "火箭", en: "Rockets" }, { zh: "航天", en: "Spaceflight" }, { zh: "入轨", en: "Reaching Orbit" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "flight", stage: "senior", status: "live", path: "engineering/flight/how-rockets-reach-orbit/", created: "2026-12-23"
   },
   {
     slug: "why-planes-fly",
@@ -3120,6 +3138,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-strangers-cooperate",
+    title: { zh: "陌生人为什么能合作", en: "Why Strangers Cooperate" },
+    desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
+    tags: [{ zh: "社会", en: "Society" }, { zh: "合作", en: "Cooperation" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-strangers-cooperate/", created: "2026-12-23"
   },
   {
     slug: "why-the-rich-get-richer",

@@ -43,7 +43,7 @@ s1step: "Step 1 · "
 s1k: Launching sideways
 :::
 
-<b>This step answers: how does the launch speed decide the orbit?</b> Take units with GM = 1 and launch tangentially at r = 1. Below the circular speed 1: an ellipse (or a crash into the central body if too slow); exactly 1: a circle; between 1 and √2 ≈ 1.414: a more elongated ellipse; at the escape speed √2: a parabola that never returns; faster: a hyperbola. The path is computed by step-by-step integration (velocity Verlet). Press Play or Draw all. {#s1e .explain}
+<b>This step answers: how does the launch speed decide the orbit?</b> Take units with GM = 1 and launch tangentially at r = 1. Below the circular speed 1: an ellipse (or a crash into the central body if too slow); exactly 1: a circle; between 1 and √2 ≈ 1.414: a more elongated ellipse; at the escape speed √2: a parabola that never returns; faster: a hyperbola. The path is computed by step-by-step integration (velocity Verlet). Press Play or Draw all. For why reaching orbit takes sideways speed and not height, see [[how-rockets-reach-orbit#ch3|How Do Rockets Work in Space?, chapter 3]]. {#s1e .explain}
 
 ::: html step1-2
 s1cv: The central body and the orbit starting from the launch point on the right
@@ -160,7 +160,7 @@ s5step: "Step 5 · "
 s5k: Finale · real satellites
 :::
 
-<b>This step answers: using the laws on real satellites.</b> For a circular orbit T = 2π√(a³/GM) with a = R⊕ + altitude and the Earth’s GM = 3.986×10¹⁴ m³/s². The International Space Station at about 400 km takes about 92 minutes; GPS at about 20,200 km takes about 12 hours; at about 35,786 km the period equals the Earth’s rotation period and a satellite seems to hang motionless over the equator: a geostationary orbit. The Moon, much farther, takes about 27 days. Drag the altitude (log scale) to find the green line. {#s5e .explain}
+<b>This step answers: using the laws on real satellites.</b> For a circular orbit T = 2π√(a³/GM) with a = R⊕ + altitude and the Earth’s GM = 3.986×10¹⁴ m³/s². The International Space Station at about 400 km takes about 92 minutes; GPS at about 20,200 km takes about 12 hours; at about 35,786 km the period equals the Earth’s rotation period and a satellite seems to hang motionless over the equator: a geostationary orbit. The Moon, much farther, takes about 27 days. Drag the altitude (log scale) to find the green line. For how a craft moves from a low orbit to a geostationary one or to the Moon, see [[how-rockets-reach-orbit#ch7|How Do Rockets Work in Space?, chapter 7]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Period against orbital altitude (log scale) with a few real reference points

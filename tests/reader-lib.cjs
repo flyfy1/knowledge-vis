@@ -51,6 +51,11 @@ async function sent(page, ms = 10000) {
   }
   throw new Error('still waiting: ' + JSON.stringify(w) + ' ' + await page.evaluate(() => window.KGReader.store.state));
 }
+// Asks again until the answer is true. For anything asynchronous in the page.
+async function until(what, ask, ms = 8000) {
+  for (const end = Date.now() + ms; Date.now() < end; await new Promise(r => setTimeout(r, 100))) { const out = await ask(); if (out) return out; }
+  throw new Error('waited in vain: ' + what);
+}
 const progress = (page, key) => page.evaluate(k => window.KGReader.store.progress(k), key);
 const overflow = page => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-module.exports = {SITE, API, AUTH, assert, chromium, open, prepare, login, ready, sync, sent, progress, overflow};
+module.exports = {SITE, API, AUTH, assert, chromium, open, prepare, login, ready, sync, sent, until, progress, overflow};

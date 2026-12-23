@@ -28,6 +28,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.p4",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch2.p1",
    "to": "kinetic-theory",
    "anchor": "step0"
@@ -101,6 +106,11 @@
    "from": "ch5.p6",
    "to": "why-the-planet-warms",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch8"
   },
   {
    "from": "ch6.p1",
@@ -184,6 +194,23 @@
     {
      "from": "step7",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
     }
    ]
   }

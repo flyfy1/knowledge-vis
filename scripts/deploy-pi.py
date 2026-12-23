@@ -139,7 +139,7 @@ def main():
                  ('scripts/build-pagefind-index.cjs', '--check'),
                  ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
                  ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
-                 ('tests/reader-core.cjs',)]:
+                 ('tests/reader-core.cjs',), ('tests/reader-anchor.cjs',)]:
         run('node', *args)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.

@@ -1,0 +1,259 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-rockets-reach-orbit",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "momentum-collision",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "gravity-orbits",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p1",
+   "to": "newton-laws",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "why-planes-fly",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "combustion-triangle",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "exponents-logarithms",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "exponents-logarithms",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-planes-fly",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "gravity-orbits",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "newton-laws",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "gravity-orbits",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "thermodynamics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "kinetic-theory",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "kepler-orbits",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "mechanical-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "thermodynamics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "blackbody-radiation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "inverted-pendulum",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    },
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-planes-fly",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "newton-laws",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "momentum-collision",
+  "thermodynamics",
+  "kinetic-theory",
+  "mechanical-energy",
+  "blackbody-radiation",
+  "why-some-countries-got-rich"
+ ],
+ "bindings": [
+  "ch1.v1",
+  "ch1.v5",
+  "ch1.v100",
+  "ch1.lim",
+  "ch2.k2",
+  "ch2.k10",
+  "ch2.ln2",
+  "ch2.ln10",
+  "ch2.r",
+  "ch2.p",
+  "ch2.rh",
+  "ch2.ph",
+  "ch2.d2",
+  "ch3.v1",
+  "ch3.fall",
+  "ch3.v400",
+  "ch3.kmh",
+  "ch3.hop",
+  "ch3.eh",
+  "ch3.eo",
+  "ch3.sh",
+  "ch3.g",
+  "ch3.min",
+  "ch3.esc",
+  "ch3.eq",
+  "ch4.p1",
+  "ch4.l1",
+  "ch4.d1",
+  "ch4.p2a",
+  "ch4.d2a",
+  "ch4.l2a",
+  "ch4.pay2",
+  "ch4.pay3",
+  "ch4.pay4",
+  "ch4.h1",
+  "ch5.t",
+  "ch5.id",
+  "ch5.gr",
+  "ch5.dr",
+  "ch5.st",
+  "ch5.pr",
+  "ch5.v",
+  "ch5.vi",
+  "ch5.rot",
+  "ch5.m",
+  "ch5.xo",
+  "ch5.v1",
+  "ch5.x1",
+  "ch5.z2",
+  "ch5.v2",
+  "ch5.v3",
+  "ch5.z3",
+  "ch5.q",
+  "ch5.tq",
+  "ch5.upg",
+  "ch5.upz",
+  "ch5.tw",
+  "ch6.f1",
+  "ch6.rs",
+  "ch6.b0",
+  "ch6.b10",
+  "ch6.b20",
+  "ch6.jet",
+  "ch7.d1",
+  "ch7.d2",
+  "ch7.sum",
+  "ch7.hr",
+  "ch7.v1",
+  "ch7.v2",
+  "ch7.fuel",
+  "ch7.tli",
+  "ch7.half",
+  "ch7.esc",
+  "ch7.mday",
+  "ch8.deo",
+  "ch8.leo",
+  "ch8.moon",
+  "ch8.tnt",
+  "ch8.v",
+  "ch8.stop",
+  "ch8.bst",
+  "ch9.r1",
+  "ch9.r2",
+  "ch9.r10",
+  "ch9.r40",
+  "ch9.fl",
+  "ch9.e40",
+  "ch9.up"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "how-ocean-currents-work",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "earth",
+  "subtopic": "climate",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/climate/how-ocean-currents-work/",
+  "tags": [
+    { "zh": "洋流", "en": "Ocean Currents" },
+    { "zh": "厄尔尼诺", "en": "El Ni\u00f1o" },
+    { "zh": "海洋", "en": "Oceans" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "enso.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；流量、温度、日期等数值在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住，厄尔尼诺的判定与 NOAA 自己的标注对照过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审（重算模型、对照 NOAA 数据、核对第 9 章的论文，其中多数只读到摘要，抽查其他来源和中英文），评审者也是 AI。",
+    "en": "Written by Claude Code (claude-opus-5-6). Transports, temperatures, dates and other values were checked against published sources while writing, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests, and the El Niño classification is compared with NOAA’s own. Independently reviewed on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session (models recomputed, NOAA data compared, the papers behind chapter 9 checked, most of them as abstracts only, other sources spot-checked, English against Chinese); the reviewer is also an AI."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": ["ms", "cms", "m", "km", "sv", "m3", "pct", "deg", "degN", "degS", "x", "yr", "mon", "c", "mix", "per"],
+    "ch1.say": ["n", "s"],
+    "ch3.say": ["sym", "west"],
+    "ch6.dir": ["off", "on", "no"],
+    "ch6.res": ["up", "down", "no"],
+    "ch6.say": ["up", "down", "no"],
+    "ch8.st": ["grow", "edge", "die"],
+    "ch8.say": ["die", "edge", "reg", "noise"],
+    "ch9.st": ["on", "off"],
+    "ch9.say": ["on1", "on", "fall", "stuck"],
+    "ch11.v": ["warm", "cold", "none"],
+    "ch11.say": ["warm", "cold", "none"]
+  }
+}

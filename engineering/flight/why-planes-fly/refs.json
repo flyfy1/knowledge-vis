@@ -43,6 +43,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch8.p2",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch8.p5",
    "to": "carnot-cycle",
    "anchor": "step4"
@@ -51,6 +56,11 @@
    "from": "ch9.p2",
    "to": "exponents-logarithms",
    "anchor": null
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-rockets-reach-orbit",
+   "anchor": "ch2"
   },
   {
    "from": "ch9.limit",
@@ -64,6 +74,19 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-rockets-reach-orbit",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    },
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [

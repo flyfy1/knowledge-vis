@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "externalities",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch8"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-a-blockchain-agrees",
@@ -63,6 +69,15 @@
     {
      "from": "ch7",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step4"
     }
    ]
   },

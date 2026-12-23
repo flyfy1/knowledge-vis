@@ -267,7 +267,7 @@ n: north
 
 A tidal wave enters a sea, reaches the end and comes back. Where the incoming and returning waves meet, they add up in some places and cancel in others. On an Earth that did not turn, the places of cancelling would form a line, with the water tipping like a seesaw on either side.
 
-On a turning Earth, moving water is deflected, to the right in the northern hemisphere and to the left in the southern. This is [[how-weather-is-forecast#ch1|the Coriolis effect]]. So each wave leans on the shore to its right (in the north), and such a wave is called a **Kelvin wave**. The incoming wave is high along one shore and the returning wave along the other, and the seesaw turns into a circling motion. All that is left of the line is one point with no rise and fall, the **amphidromic point**. High water sweeps round it like the hand of a clock.
+On a turning Earth, moving water is deflected, to the right in the northern hemisphere and to the left in the southern. This is [[how-weather-is-forecast#ch1|the Coriolis effect]]. So each wave leans on the shore to its right (in the north), and such a wave is called a **Kelvin wave**. The incoming wave is high along one shore and the returning wave along the other, and the seesaw turns into a circling motion. All that is left of the line is one point with no rise and fall, the **amphidromic point**. High water sweeps round it like the hand of a clock. Kelvin waves also run along the equator, where they play a part in El Niño; see [[how-ocean-currents-work#ch8|What Causes Ocean Currents?, chapter 8]].
 
 ::: lab ch5-model
 model.title: Build a sea whose tide goes round
