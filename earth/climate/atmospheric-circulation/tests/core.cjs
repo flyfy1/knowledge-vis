@@ -14,6 +14,6 @@ for (const D of [0, .3, .6, 1.2]) {
 }
 // 500 hPa height per degree, and the Held-Hou width
 near(287 / 9.81 * Math.log(2), 20, .5, 'metres per degree');
-const hh = hours => Math.sqrt(5 * 9.81 * 1e4 * (115 / 300) / (3 * (7.292e-5 * 24 / hours) ** 2 * 6.371e6 ** 2)) / rad;
-near(hh(24), 31, .5, 'Hadley width'); near(hh(12), 15.5, .5, 'Hadley width, 12-hour day');
+const hh = hours => Math.sqrt(5 * 9.81 * 1e4 * (120 / 300) / (3 * (7.292e-5 * 24 / hours) ** 2 * 6.371e6 ** 2)) / rad;
+near(gap(0), 120, 2, 'the gap the estimate uses is the one step 1 shows'); near(hh(24), 32, .5, 'Hadley width'); near(hh(12), 16, .5, 'Hadley width, 12-hour day');
 console.log('atmospheric-circulation core: PASS');
