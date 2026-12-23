@@ -45,14 +45,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
+      "sourceRevision": "05f444eddbda110e2b4dacac7b80a40db0a3fb3b",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
+      "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -452,7 +452,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
+      "sourceRevision": "648f262bacac94aac38448797d0c332d1eb4a03f",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -460,7 +460,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "previousSourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
