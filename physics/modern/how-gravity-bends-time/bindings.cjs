@@ -1,0 +1,51 @@
+// Prose numbers computed from models.js ({=name} in content.*.md). Language-neutral.
+module.exports = M => {
+  const f = M.fmt, C2 = M.C ** 2, Y80 = 80 * M.YEAR;
+  const iss = M.orbit(420e3), gps = M.orbit(26559.8e3 - M.AE), best = M.bestThrow(2, 9.8), R = M.room({ d: 100, t: 10 }), r1 = M.room({ d: 1, t: 10 });
+  const light = M.pass(), me = M.precess('mercury'), F = M.flights();
+  return {
+    'ch1.up': f(60 * (9.8 + 2) / 9.8, 0),
+    'ch1.iss': f((M.RMEAN / (M.RMEAN + 420e3)) ** 2 * 100, 0),
+    'ch2.ball': f(M.lift({ v: 5 }).drop, 2),
+    'ch2.bullet': f(M.lift({ v: 800 }).drop * 1000, 2),
+    'ch2.light': M.sci(M.lift({ v: M.C }).drop, 1),
+    'ch3.m1e16': f(M.weak(1) * 1e16, 2),
+    'ch3.m1': M.sci(M.weak(1), 2),
+    'ch3.y1': f(M.weak(1) * Y80 * 1e6, 2),
+    'ch3.y4000': f(M.still(4000) * Y80 * 1e3, 1),
+    'ch3.gps': f(M.still(20.2e6) * M.DAY * 1e6, 1),
+    'ch3.far': M.sci(M.GME / C2 / M.AE, 1),
+    'ch3.farms': f(M.GME / C2 / M.AE * M.YEAR * 1e3, 0),
+    'ch3.iss': f(-iss.net * M.YEAR * 1e3, 0),
+    'ch3.net': f(gps.net * M.DAY * 1e6, 1),
+    'ch3.centre': f(M.centreYears(), 1),
+    'ch4.plane': M.sci(M.speedLoss(250), 1),
+    'ch4.plane10': f(M.speedLoss(250) * 36000 * 1e9, 1),
+    'ch5.tri': f(M.shapeGain({ H: 4.9, p: 1 }).net * C2, 1),
+    'ch5.h15': f(M.bestTop(1.5, 2, 9.8), 1),
+    'ch5.h3': f(M.bestTop(3, 2, 9.8), 1),
+    'ch5.best': M.sci(best.net, 1),
+    'ch5.ly': f(M.curveRadius(9.8) / M.LY, 2),
+    'ch6.up': f(R.up * 100, 1),
+    'ch6.side': f(-R.side * 100, 2),
+    'ch6.small': f(r1.up * 1000, 2),
+    'ch7.rho': f(Math.round(M.RHO_EARTH / 10) * 10, 0),
+    'ch7.rate': M.sci(4 * Math.PI * M.G * M.RHO_EARTH, 2),
+    'ch7.shrink': f(M.shrink(M.RHO_EARTH, 100) * 100, 1),
+    'ch7.tunnel': f(M.tunnel(M.RHO_EARTH) / 60, 0),
+    'ch7.kappa': M.sci(8 * Math.PI * M.G / C2 / C2, 2),
+    'ch8.half': f(light.time * M.ARC, 2),
+    'ch8.full': f(light.all * M.ARC, 2),
+    'ch8.ball': f((20 / M.C) ** 2 * 1e15, 1),
+    'ch9.lap': f(me.arc, 4),
+    'ch9.laps': f(me.orbits, 1),
+    'ch9.century': f(me.century, 2),
+    'ch10.pound': M.sci(4.67e-15, 2),
+    'ch10.hand': M.sci(2 * M.weak(21), 1),
+    'ch10.east': f(F.east, 0),
+    'ch10.west': f(F.west, 0),
+    'ch10.mm': M.sci(M.weak(0.001), 1),
+    'ch11.gap': f(73.5 - 67.4, 1),
+    'ch11.sigma': f((73.5 - 67.4) / Math.hypot(0.81, 0.5), 1)
+  };
+};

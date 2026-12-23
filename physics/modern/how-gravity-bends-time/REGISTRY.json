@@ -1,0 +1,76 @@
+{
+  "slug": "how-gravity-bends-time",
+  "path": "physics/modern/how-gravity-bends-time/",
+  "category": "physics",
+  "subtopic": "modern",
+  "stage": "senior",
+  "title": { "zh": "广义相对论：质量怎么让时间变慢、让空间弯曲", "en": "General Relativity Explained: How Mass Bends Space and Time" },
+  "desc": {
+    "zh": "广义相对论的通俗解释：高处的钟为什么走得快、快多少，为什么这一点点时间差就足以让苹果落地，时空弯曲是什么意思，爱因斯坦方程说了什么，以及水星、1919 年日食和原子钟怎样检验它。",
+    "en": "General relativity explained simply. How much faster clocks run higher up, why slow time makes an apple fall, what curved spacetime means, and how it was tested."
+  },
+  "tags": [
+    { "zh": "广义相对论", "en": "General Relativity" },
+    { "zh": "引力", "en": "Gravity" },
+    { "zh": "时间膨胀", "en": "Time Dilation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "equivalence-principle",
+      "anchor": "#ch2",
+      "title": { "zh": "等效原理", "en": "The equivalence principle" },
+      "desc": { "zh": "在足够小的房间里，停在引力中和被推着加速分不出来；所以光必须弯，低处的钟必须慢。", "en": "In a small enough room, resting in gravity and being pushed so that you speed up are the same. So light must bend and low clocks must run slow." },
+      "aliases": { "zh": ["爱因斯坦电梯", "失重的原因", "自由下落为什么失重"], "en": ["Einstein elevator", "Einstein lift", "why are you weightless in free fall"] },
+      "relatedPages": ["relativity", "gravity-orbits"]
+    },
+    {
+      "id": "free-fall-longest-own-time",
+      "anchor": "#ch5",
+      "title": { "zh": "下落是自己的钟走得最多的路", "en": "Free fall as the path of most own time" },
+      "desc": { "zh": "高处钟快、赶路钟慢，两样折中得最好的路正是抛物线；不受力的东西走的就是它。", "en": "Clocks gain by being high and lose by moving. The path with the best balance is the curve of a thrown ball, and a force-free thing takes it." },
+      "aliases": { "zh": ["测地线", "最大固有时", "时间变慢为什么会产生引力", "没有引力为什么会下落"], "en": ["geodesic", "maximal aging", "principle of maximal proper time", "how does time dilation cause gravity"] },
+      "relatedPages": ["relativity", "gravity-orbits"]
+    },
+    {
+      "id": "spacetime-curvature",
+      "anchor": "#ch6",
+      "title": { "zh": "时空弯曲", "en": "Curved spacetime" },
+      "desc": { "zh": "相邻的东西自由下落时间距会自己改变，这个差别换什么视角都去不掉，它就是弯曲。", "en": "Neighbouring things in free fall drift together or apart. No choice of view removes that difference, and it is what curvature means." },
+      "aliases": { "zh": ["弯曲时空", "时空弯曲是什么意思", "橡皮膜比喻", "测地线偏离"], "en": ["spacetime curvature", "what is curved spacetime", "rubber sheet analogy", "geodesic deviation"] },
+      "relatedPages": ["what-causes-tides", "what-is-a-black-hole"]
+    },
+    {
+      "id": "einstein-field-equation",
+      "anchor": "#ch7",
+      "title": { "zh": "爱因斯坦场方程", "en": "Einstein’s field equation" },
+      "desc": { "zh": "一小团静止的灰尘自由下落时，体积缩小的加速度由里面的密度和压强决定：4πG(ρ + 3p/c²)。", "en": "Let a small ball of resting dust fall freely. Its volume starts to shrink at a rate set by the density and pressure inside: 4πG(ρ + 3p/c²)." },
+      "aliases": { "zh": ["爱因斯坦方程", "引力场方程", "场方程"], "en": ["Einstein field equations", "Einstein equation explained", "matter tells spacetime how to curve"] },
+      "relatedPages": ["cosmology-expansion", "what-is-a-black-hole"]
+    },
+    {
+      "id": "light-bending-two-halves",
+      "anchor": "#ch8",
+      "title": { "zh": "光线偏折的两半", "en": "The two halves of light bending" },
+      "desc": { "zh": "太阳边缘的星光弯 1.75 角秒，一半来自时间变慢，一半来自空间弯曲；慢的东西几乎只有前一半。", "en": "Starlight at the Sun’s edge bends by 1.75 arcseconds, half from slowed time and half from bent space. Slow things get almost only the first half." },
+      "aliases": { "zh": ["光线偏折", "太阳使光线弯曲", "为什么光会被引力弯曲"], "en": ["light deflection by the Sun", "why does gravity bend light", "1.75 arcseconds"] },
+      "relatedPages": ["gravitational-lensing", "how-science-decides"]
+    },
+    {
+      "id": "mercury-perihelion-43",
+      "anchor": "#ch9",
+      "title": { "zh": "水星多转的 43 角秒", "en": "Mercury’s extra 43 arcseconds" },
+      "desc": { "zh": "水星的椭圆每世纪多转 43 角秒，广义相对论只用太阳质量、光速和轨道就算了出来。", "en": "Mercury’s ellipse turns by an extra 43 arcseconds a century. General relativity gets it from the Sun’s mass, the speed of light and the orbit alone." },
+      "aliases": { "zh": ["水星近日点进动", "水星进动", "43 角秒"], "en": ["perihelion precession of Mercury", "Mercury precession", "43 arcseconds per century"] },
+      "relatedPages": ["kepler-orbits", "how-science-decides"]
+    },
+    {
+      "id": "general-relativity-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "广义相对论的边界（2026）", "en": "The limits of general relativity (2026)" },
+      "desc": { "zh": "截至 2026 年 12 月，它与量子理论仍合不到一起；宇宙膨胀和暗能量上的出入还不能归因于引力。", "en": "As of December 2026 it still can’t be joined to quantum theory. The mismatches over cosmic expansion and dark energy can’t yet be blamed on gravity." },
+      "aliases": { "zh": ["量子引力", "广义相对论的局限"], "en": ["quantum gravity", "problems with general relativity"] },
+      "relatedPages": ["cosmology-expansion", "what-is-a-black-hole"]
+    }
+  ]
+}
