@@ -57,7 +57,8 @@ function drawBoundary(){
 function drawSink(){
   const a=+$('ageA').value,b=+$('ageB').value,win=M.whoSinks(a,b),m10=v=>Math.round(M.seaDepth(v)/10)*10,da=m10(a),db=m10(b);
   $('ageAVal').textContent=a;$('ageBVal').textContent=b;
-  say('sinkRo',win==='tie'?fill('sinkTie',{a,b}):fill('sinkRo',{s:win==='a'?'A':'B',o:win==='a'?a:b,d:win==='a'?da:db,y:win==='a'?b:a,e:win==='a'?db:da}));
+  const age=v=>tr('sinkZh')!=='1'?String(v):v>=100?String(v/100)+' 亿年':v?v*100+' 万年':'0 年'; // Chinese counts years in 万 and 亿
+  say('sinkRo',win==='tie'?fill('sinkTie',{a:age(a),b:age(b)}):fill('sinkRo',{s:win==='a'?'A':'B',o:age(win==='a'?a:b),d:win==='a'?da:db,y:age(win==='a'?b:a),e:win==='a'?db:da}));
   once($('sink'),a+','+b,([x,w,h])=>{
     x.fillStyle='#08121d';x.fillRect(0,0,w,h);const L=50,R=w-14,T=30,B=h*.5-6,X=v=>L+v/160*(R-L),Y=d=>T+(d-2000)/4600*(B-T);
     lab(x,tr('sinkAx'),8,18);for(const d of[2000,4000,6000]){seg(x,L,Y(d),R,Y(d),'#1c3348',1);lab(x,String(d),L-6,Y(d)+4,undefined,'right')}

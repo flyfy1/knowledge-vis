@@ -22,7 +22,7 @@ Step 0 · What it is {#s0k .step-kicker i18n=text}
 
 A plate is a piece of the **lithosphere**, which is the crust together with the stiff top of the mantle, typically about 100 km thick. It rests on the **asthenosphere**, mantle rock that is still solid but hot enough to flow very slowly. There are seven very large plates (Pacific, North American, South American, Eurasian, African, Antarctic and Indo-Australian) and a number of smaller ones, such as the Nazca, Arabian and Philippine Sea plates. {#s0b .explain}
 
-Plates travel only a few centimetres a year, about as fast as fingernails grow, yet over millions of years that opens oceans and raises mountains. Drag time forward and watch an ocean open between two continents at a steady 4 cm a year. {#s0e .explain}
+Plates travel only a few centimetres a year, about as fast as fingernails grow, yet over millions of years that opens oceans and raises mountains. Drag time forward and watch an ocean open between two continents at a steady 4 cm a year. The orange line is the ridge, where new sea floor forms. {#s0e .explain}
 
 ::: html step0-1
 time: Geologic time
@@ -107,6 +107,7 @@ sinkAx: depth of the sea floor (m)
 ageAx: age (million years)
 plA: plate A
 plB: plate B
+sinkZh: "0"
 sinkRo: "Plate {s} sinks: it is {o} million years old and its floor lies at about {d} m. The other is {y} million years old, at about {e} m."
 sinkTie: "{a} and {b} million years: too close in age to call. Small differences, such as an island chain on one plate, could decide."
 :::
