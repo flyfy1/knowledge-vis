@@ -42,6 +42,19 @@
    ]
   },
   {
+   "from": "relativity",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step5"
+    },
+    {
+     "from": "step7",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

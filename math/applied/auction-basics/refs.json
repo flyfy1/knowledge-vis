@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "auction-basics",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "x7p8",
+   "to": "mechanism-design",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "how-electricity-is-priced",

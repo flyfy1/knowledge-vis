@@ -3,220 +3,312 @@ lang: en
 ---
 
 ::: strings
-docTitle: Kalman Filter · Combining Predictions and Measurements · One Interaction per Step
-back: ← Knowledge Index
-pageTitle: Kalman Filter · Correcting Predictions with Measurements
-tagline: A phone reports a jittery location. How can we estimate where its user actually is? A Kalman filter predicts a position using a motion model, then corrects it with a new sensor reading. The model is a simplified description of how motion works. The correction depends on how uncertain the prediction and the reading are. This page uses reproducible simulated data.
-foot: knowledge.integ.life · Kalman Filter — one interaction per step
-lgTruth: True position
-lgMeas: Measurements (crosses)
-lgEst: Kalman estimate
-lgMa: Moving average
-lgRaw: Raw measurements
+back: "← Knowledge Index"
+navLabel: "Kalman filter steps"
+pageTitle: "Kalman Filter: One Better Estimate from Two Uncertain Ones"
+tagline: "A small robot moves along a straight corridor, and nobody can see exactly where it is. You have two reports, both somewhat wrong: a prediction from how it moves, and a laser reading. How do you blend them every second into one better estimate, and know how far off it may be?"
+foot: "Kalman Filter · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Kalman Filter Explained: Predict, Update and an Example"
+category: "Signals & Control"
+stage: "University"
+langLabel: "Language"
+c0a: "Where the robot could be (x-axis: position, m)"
+c0b: "Error σ of the blend as the weight w changes (x-axis: w)"
+c1a: "Estimate after k readings (y-axis: position, m)"
+c1b: "Weight K given to each reading (y-axis: K)"
+c2a: "Sawtooth of the error σ = √P (y: m; x: second k)"
+c2b: "Gain K each second (y-axis: K)"
+verdictOver: "too low: the filter is overconfident"
+verdictUnder: "too high: the filter is overcautious"
+verdictOk: "within 20% of the measured value"
+c4a: "Position (y-axis: m)"
+c4b: "Velocity (y-axis: m/s)"
+c5a: "Estimate error: estimate − true position (y-axis: m)"
+c5b: "Position error σ_p (y-axis: m)"
 :::
 
-## The readings jitter. Where is the object? {#step0 h2=s0t}
+## What is a Kalman filter? How to blend two uncertain numbers {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Estimate a Position
+nav0: "Blend"
 :::
-
-Step 0 · Estimate a Position {#s0k .step-kicker i18n=text}
-
-The question: **can noisy readings give us a better estimate of position?** An object moves along a straight line. The horizontal axis shows time steps; the vertical axis shows position. Each cross is a sensor reading. Readings differ randomly from the true position; this random error is called noise. Guess how the position changes, then press “Run the Kalman filter”. Reveal the true position to check the estimate. Phone navigation faces a similar, more complex problem. {#s0e .explain}
 
 ::: html step0-1
-s0run: Run the Kalman filter
-s0reveal: Reveal the true position
-s0reset: Reset
+kick0: "Blend"
 :::
 
-For this scene, each true position is the previous one plus a random change (σ = 0.25): a random walk. At step 45, an extra +3 jump is added. Each measurement is truth plus Gaussian noise (σ = 1.0): small errors are more common than large ones, with positive and negative errors equally likely. Seed 7 fixes the random generator’s starting point so the data can be reproduced. The step-0 filter uses Q = 0.0625 and R = 1. Q is the variance of the change the model cannot predict; R is the measurement-error variance. Variance is standard deviation squared. These settings match the random noise, but do not anticipate the jump. Step 3 uses a different scene to explore tuning. {#s0hint .hint}
+A **Kalman filter** estimates something as the readings come in. Each step does two things: **predict** the next state with a model of the motion, then **update** it with the new measurement. How much each counts depends on how uncertain it is, and that share is the **Kalman gain K**. {#x0p1 .explain}
+
+**Worked example:** the prediction is 10.0 m (error σₚ = 1.0 m) and the laser reads 11.2 m (error σᵣ = 0.6 m). K = 1.0² ÷ (1.0² + 0.6²) = 1 ÷ 1.36 ≈ **0.735**, so the estimate is 10.0 + 0.735 × (11.2 − 10.0) ≈ **10.88 m**. Its error falls to √(0.265 × 1.0²) ≈ **0.51 m**, smaller than either report’s. {#x0p2 .explain}
+
+Why K is the best weight {#x0h3 .sub tag=h3 i18n=text}
+
+Two independent position reports, each with its own error. In what proportion should you mix them so that the blend is as accurate as possible? Describe the typical size of an error by its **standard deviation σ** (in metres): σₚ for the prediction, σᵣ for the measurement. Their squares are **variances**: P = σₚ² for the prediction, R = σᵣ² for the measurement. The blend is estimate = (1 − w)·prediction + w·measurement, where w is the weight on the measurement. With independent errors, the blend has variance **(1 − w)²P + w²R**. That is smallest at **w = K = P / (P + R)**, and this K is the **Kalman gain**: whichever report has the smaller variance gets the bigger say. {#s0e .explain}
 
 ::: html step0-2
-start: Start exploring ↓
+s0t: "The prediction says 10.0 m, the laser says 11.2 m. Which number do you use?"
+s0lgP: "Prediction 10.0 m ± σₚ"
+s0lgZ: "Measurement 11.2 m ± σᵣ"
+s0lgB: "Blend at your w"
+s0lgK: "Best point w = K"
+sp0: "Prediction error σₚ (m)"
+sr0: "Measurement error σᵣ (m)"
+w0: "Weight on the measurement w"
+snapK: "Set w to the best K"
 :::
+
+What to try: keep both σ values fixed and drag only w. The white dot slides along the lower curve and bottoms out at the orange line (K). Then raise the measurement error and watch the orange line move left: the less trustworthy the laser, the less weight it gets. The bell curves on top show where each report places the robot; narrower means surer. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro0: Not run yet. The crosses are position readings; the true positions are hidden. Noise σ = 1.0. Here σ is the standard deviation: a measure of typical error size, not a maximum error.
-s0roRun: The cyan estimate is ready. Reveal the true position to compare RMSE (root mean square error): square each error, average the squares, then take the square root. It has the same units as position; smaller is better.
-s0roDone: RMSE over the same 90 points: raw readings = <span>{rm}</span> · Kalman estimate = <span>{rk}</span>. The estimate has about {pct}% of the raw readings’ RMSE. This result applies to this dataset. Step 2 shows how the estimate is calculated.
+s0readout: "Your w = {w}: estimate {x} m, error σ = {sd} m, {ex}% worse than the best. Best K = P/(P+R) = {K}: estimate {bx} m, σ = {bsd} m. That beats both the prediction ({sp} m) and the measurement ({sr} m)."
 :::
 
-## Why can an average lag behind? {#step1 h2=s1t}
+## Measure the same spot 30 times: is averaging enough? {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Readings vs. Averages
+nav1: "Repeat"
 :::
-
-Step 1 · Compare Two Simple Methods {#s1k .step-kicker i18n=text}
-
-The question: **what do we gain and lose by averaging the readings?** Use the same data as before. A raw reading responds immediately to a change, but includes all the sensor noise. A moving average takes the mean of the latest W readings. Some random errors cancel, but older positions remain in the result. After the jump at step 45, it takes W steps for the window to contain only readings from after the jump. Once the window is full, each reading has weight 1/W; at the start, we average the readings available. {#s1e .explain}
 
 ::: html step1-1
-s1wLab: W · number of recent readings to average
-s1showRaw: Raw measurements (connected)
-s1showMa: Moving average
-s1showKf: Kalman estimate
+kick1: "Repeat"
 :::
 
-Increase W and look for less jitter and a slower response after step 45. Then reduce W and compare the RMSE values. Judge smoothness and accuracy separately; changing W can change which method ranks best. A Kalman filter calculates the new reading’s weight from prediction and measurement uncertainty. We unpack that calculation next. The weight can also settle to a constant. {#s1hint .hint}
+The robot is parked, and the laser keeps measuring its position (σᵣ = 0.5 m each time, independent errors). Each new reading is blended in with the rule <a href="#step0">above</a>. What happens to the weight K? The result of one blend is the “prediction” for the next, and its variance P shrinks with every blend: P_new = (1 − K)·P. So K = P/(P + R) keeps falling. The more evidence you already have, the less any one new reading can move you. It all starts from a **prior** guess of 3.0 m, with an error σ₀ that you choose. (The true position is 5.00 m; the page knows this, the filter does not.) With a huge σ₀ the gains run 1, 1/2, 1/3, …, the estimate is exactly the **running average** of the readings, and its error shrinks like σᵣ/√k ([[central-limit-theorem#step3|Central limit theorem: why an average’s error goes as σ/√n]]). With a tiny σ₀ the filter trusts the wrong 3.0 m far too much ([[bayes-updating#step5|Bayesian updating: how much data it takes to wash out a prior]]). {#s1e .explain}
+
+::: html step1-2
+s1t: "Measure the same spot 30 times. How much weight should reading k still get?"
+s1lgZ: "Readings"
+s1lgX: "Kalman estimate ±2σ"
+s1lgM: "Running average"
+s1lgT: "True position 5.00 m"
+s1lgR: "1/k (reference)"
+s01: "Error σ₀ of the 3.0 m prior (m)"
+next1: "One more reading"
+play1: "Run to 30 readings"
+reset1: "Start over"
+reroll1: "New measurement noise"
+:::
+
+What to try: set σ₀ to 10 m and run to 30. The bars on the lower plot hug the grey 1/k curve, and the cyan line almost coincides with the dashed white average. Then set σ₀ to 0.1 m and start over: the bars are short from the start, and the cyan line takes ages to climb towards 5 m. The grey band is the filter’s own ±2σ claim; with σ₀ too small the truth sits outside it. The filter is too sure of itself. {#s1hint .hint i18n=text}
 
 ::: strings
-s1ro: Position RMSE (root mean square error: square each error, average them, then take the square root — same units as position, smaller is better) on the same data: raw readings = <span>{rr}</span> · moving average (W = {w}) = <span>{rm}</span> · Kalman estimate = <span>{rk}</span>
+s1none: "No readings yet (k = 0/30): the estimate is the 3.0 m prior with σ = {s0} m. Press “One more reading” to begin."
+s1readout: "{k}/30 readings. This one got K = {K}. Estimate {x} m (truth 5.00 m, off by {err} m); the filter rates its own error at σ = {sd} m. The plain average of the same {k} readings is {mean} m."
 :::
 
-## How much should a new reading change the prediction? {#step2 h2=s2t}
+## Predict and update: how does the Kalman filter loop work? {#step2 h2=h2t pre=1}
 
 ::: strings
-nav2: 2 Predict–Update
+nav2: "Predict, update"
 :::
-
-Step 2 · Predict–Update {#s2k .step-kicker i18n=text}
-
-The question: **how much should a new reading change our position estimate?** The filter stores an estimate x̂ and an error variance P. A larger P means the filter considers its estimate less certain. Each Gaussian curve is bell-shaped: its horizontal axis is possible position, and a higher curve means nearby positions are more likely. Its centre is x̂ and its width is set by the standard deviation √P. **Predict:** this model assumes no average change in position, so x̂⁻ stays at x̂ while P grows by the disturbance variance Q. The superscript ⁻ means “before using the new reading”. **Update:** z is the new reading and R its error variance. The Kalman gain K is the fraction of the gap to z that we correct. The updated estimate, called the posterior, feeds the next prediction — the same rhythm as Bayesian updating: <a class="fourier-link" href="../../../probability/inference/bayes-updating/#step3">yesterday’s posterior is today’s prior →</a>. We use Q = 0.0625 and R = 1, as in step 0. The formulas give the prediction, the correction fraction, and the updated result, in that order. {#s2e .explain}
-
-Predict: x̂⁻ = x̂ , P⁻ = P + Q ｜ Gain: K = P⁻ / (P⁻ + R) ｜ Update: x̂ = x̂⁻ + K·(z − x̂⁻) , P = (1 − K)·P⁻ {#s2formula .formula}
 
 ::: html step2-1
-s2trajTitle: Accumulated trajectory: one more point below for every reading processed (x-axis = step k, y-axis = position)
-s2nextPred: Predict one step →
-s2play: Play 10 steps
-s2reset: Reset
+kick2: "Predict, update"
 :::
 
-Order to try: press “Predict one step” — the curve above widens, and the end of the trajectory band below flares open (that is P growing). Then press “Update with the measurement” — the band narrows and the new estimate point lands on the trajectory. For the long-run effect, press “Play 10 steps”: the filter swallows ten readings at once, and the thing to watch is the trajectory below — estimate points appear one after another, the band keeps narrowing, and once P reaches its steady state it barely falls further. Note that P is uncertainty computed from the model, not a live measurement of the actual error: when the true position jumps at step 45, P does not grow on its own — the estimate has to catch up through the readings that follow. With R fixed, a larger P⁻ gives a larger K; with P⁻ fixed, a larger R gives a smaller K. Next, adjust Q and R to see how the settings affect the result. {#s2hint .hint}
+Four steps by hand. The robot gets a random push of about 0.3 m each second (Q = 0.3² = 0.09) and the laser error is 1 m (R = 1). Start from the estimate x = 10.0 with variance P = 1. In each row, first P⁻ = P + Q, then K = P⁻ ÷ (P⁻ + R), then correct x and P. {#x2p1 .explain}
+
+::: html step2-2
+x2t2r0a: "Second"
+x2t2r0b: "Reading z (m)"
+x2t2r0c: "Predicted variance P⁻"
+x2t2r0d: "Gain K"
+x2t2r0e: "New estimate x (m)"
+x2t2r0f: "New variance P"
+:::
+
+K falls from 0.52 towards about 0.26 but never to 0, because every prediction adds some uncertainty back. With R = 1, P happens to equal K in this table. {#x2p3 .explain}
+
+How the error rises and falls {#x2h4 .sub tag=h3 i18n=text}
+
+Every second, unseen bumps shove the robot by a small random amount. How does the estimate’s error evolve? Each second has two halves. **Predict**: push the estimate forward one second using the motion model. The robot may have been bumped by an unknown amount, so the variance grows by the **process noise** Q = σ_q² (σ_q is the typical random shift per second): P⁻ = P + Q. **Update**: blend in a reading of variance R = σᵣ² with K = P⁻/(P⁻ + R), giving P = (1 − K)·P⁻, a smaller error. Between the rise and the fall, P settles at a **steady state** where each rise exactly cancels each fall. Notice that the readings themselves never appear in this recursion: how the error evolves can be worked out before a single reading arrives. {#s2e .explain}
+
+::: html step2-3
+s2t: "Once the robot moves, why does the error stop shrinking?"
+s2lgUp: "Predict: error rises"
+s2lgDown: "Update: error falls"
+s2lgSS: "Steady-state values"
+sq2: "Process noise σ_q (m per second)"
+sr2: "Measurement error σᵣ (m)"
+play2: "Play 25 seconds, half-step by half-step"
+all2: "Show all"
+:::
+
+What to try: press play and watch each second draw one stroke up (predict) and one stroke down (update). The top and bottom edges of the sawtooth each close in on an orange dashed line. Then drag only the process noise: the whole sawtooth lifts and K∞ grows. The more the robot wanders, the less an old estimate is worth, and the more the filter listens to the laser. The starting error is fixed at 2 m. {#s2hint .hint i18n=text}
 
 ::: strings
-s2nextUpd: Update with the measurement →
-s2stop: Stop
-s2roInit: Start with the first reading as the position estimate: x̂ = z[0] = <span>{x0}</span>. The initial error variance is P₀ = 1; the subscript ₀ marks the starting value. Press “Predict one step” to begin step 1.
-s2roPred: Prediction for step {k}: the position estimate stays at x̂⁻ = <span>{xp}</span>. Error variance grows to P⁻ = P + Q = <span>{pp}</span>, giving standard deviation √P⁻ = {sp}. Cyan is the prediction; grey is the previous updated estimate. Press “Update with the measurement” to use z[{k}].
-s2roUpd: How far do we correct? K = P⁻ / (P⁻ + R) = <span>{K}</span>. The measurement minus the prediction, called the innovation, is z − x̂⁻ = <span>{res}</span>. The corrected estimate is x̂ = <span>{x}</span>. Error variance falls to P = (1 − K)·P⁻ = <span>{p}</span>. Green is the updated distribution. The estimate moves about {kpct}% of the gap from prediction to reading. Orange is centred on the reading z = {z}: it shows how well each possible position explains this reading, with width set by R.
-s2roDone: Last step reached (k = {k}). Press “Reset” to inspect prediction and update again.
-cvPost: Previous updated estimate
-cvPred: Predicted distribution
-cvMeasBell: Measurement likelihood (R)
-cvPostNew: Updated estimate
-s2tjBand: Uncertainty band x̂ ± √P
-s2tjPred: Prediction: band widens first
-s2tjWiden: Band widens: √P → √P⁻
-s2tjExagg: Scale pair exaggerated, same scale
-s2tjSqrtP: √P = {v}
-s2tjSqrtPm: √P⁻ = {v}
-s2prog: Progress: <span>{done}</span> / {total} readings processed (the 1st reading serves as the starting estimate) · error variance P: {p0} → <span>{p}</span> (steady state ≈ {ps}; once close, P barely falls further)
+s2progress: "{c}/25 seconds played. "
+s2readout: "{prog}Steady state: σ⁻ = {pm} m after predicting, σ = {pp} m after updating, K∞ = {K} (K is within 1% of K∞ from second {n} on). σ_q/σᵣ = {ratio}."
 :::
 
-## How do Q and R change the correction? {#step3 h2=s3t}
+## Kalman filter vs moving average and exponential smoothing {#step4 h2=h4t pre=1}
 
 ::: strings
-nav3: 3 Adjust Q and R
+nav4: "vs averaging"
 :::
-
-Step 3 · Adjust Q and R {#s3k .step-kicker i18n=text}
-
-The question: **how can we follow a change without following every bit of noise?** This is a new simulated scene. The true position drifts slowly (per-step disturbance σ = 0.05), then jumps by +4 at step 40, marked by the grey dashed line. Measurement noise is σ = 1. The sliders leave the data unchanged; they change the filter’s assumptions. **Q** is the variance of changes the model cannot predict; **R** is the measurement-error variance. Alongside RMSE, compare two recovery measures. **Entry steps** counts elapsed steps from the jump until the estimate first lies within ±0.5 of the truth. **In-band share** is the fraction of steps, starting with the jump itself, that stay in that range. A smaller entry count means a faster response; a larger share means more time close to the truth. {#s3e .explain}
-
-::: html step3-1
-s3qLab: Q · variance of unpredicted changes
-s3rLab: R · measurement-error variance
-s3kLab: Steady-state gain K: the fraction of the gap from prediction to new reading that the estimate moves.<br>With Q and R fixed, this fraction settles over time: its steady state. This run starts at P₀ = 1, so its early gains differ slightly from the steady value shown here. Step 4 explains why.
-s3pModel: Favour the prediction
-s3pBalanced: Middle setting
-s3pMeas: Favour new readings
-:::
-
-Select each preset and compare the fixed examples below. The left setting has a small K and corrects slowly; on these data, its RMSE exceeds the raw readings’ RMSE. The right setting enters the error band in 1 step but stays there only about half the time: it responds quickly and follows more sensor noise. The middle setting enters more slowly, but spends the most time in the band and has the lowest RMSE. Now change only Q or only R and watch the main plot and K. **This ranking belongs to this scene.** Estimate the parameters from unmodelled motion and sensor errors, then check them against data. {#s3hint .hint}
-
-::: strings
-s3ro: Results for the current Q and R: position RMSE (root mean square error, smaller is better) = <span>{rk}</span> · entry steps = <span>{entry}</span> · in-band share = <span>{share}</span> · raw-reading RMSE = <span>{rr}</span>
-s3roNever: never entered
-s3miniK: steady K = {K}
-s3roFmt: entry steps: {entry} · in-band {share}
-s3miniRo: Q = {q}, R = {r} · steady K = <b>{k}</b> · position RMSE <b>{rmse}</b> · entry steps <b>{entry}</b> · in-band share <b>{share}</b>
-cvJump: Position jump (step 40)
-:::
-
-## Why does the correction fraction settle? {#step4 h2=s4t}
-
-::: strings
-nav4: 4 When Weights Settle
-:::
-
-Step 4 · Steady State {#s4k .step-kicker i18n=text}
-
-The question: **what happens to K when Q and R stay fixed?** Run this example for 300 steps with Q = 0.04 and R = 2. The upper plot compares different initial variances P₀. Both approach the same value: they converge to a fixed point. In this model, each P is calculated from the previous P, Q and R, without using the reading itself. At the fixed point, P = (P + Q)·R / (P + Q + R): another update leaves P unchanged. This is the algebraic Riccati equation for this example; the dashed line marks its solution. The vertical axis uses a logarithmic scale: equal distances represent equal ratios, not equal differences. {#s4e .explain}
 
 ::: html step4-1
+kick4: "vs averaging"
 :::
 
-Compare the plots. Above, P and K settle; below, updating position with a fixed K is exponential smoothing. Q and R determine the settled α. This equivalence applies to the one-dimensional random-walk model on this page; other motion models need not reduce to this smoother. **A sudden change in real motion does not automatically change P or K here.** Those change when the model, Q, R or available measurements change. Next we use a model that predicts both position and velocity. {#s4hint .hint}
+A moving average gives the last few readings equal weight. A longer window is smoother but lags more: after a sudden change, the old readings must all leave the window first. A Kalman filter needs no window. It works out the weight from the errors, can look ahead with a model, and reports its own uncertainty. {#x4p1 .explain}
+
+In the simplest case they nearly meet. If you track one randomly drifting number with fixed Q and R, K settles, and every step becomes x ← x + K(z − x). That is **exponential smoothing** with smoothing factor α = K (<a class="xlink" href="https://faculty.nps.edu/awashburn/Files/Notes/KalmanIntro.pdf" rel="noopener">Washburn’s notes</a>). The settled K depends only on the ratio of σ_q to σᵣ: {#x4p2 .explain}
+
+::: html step4-2
+x4t3r0b: "Settled K"
+x4t3r0c: "Estimate error ÷ σᵣ"
+x4t3r0d: "Like averaging the last"
+x4t3r1d: "40 readings"
+x4t3r2d: "20 readings"
+x4t3r3d: "6.7 readings"
+x4t3r4d: "2.2 readings"
+x4t3r5d: "1.2 readings"
+:::
+
+The last column is the window that would suppress measurement noise equally well, 2 ÷ K − 1. A sudden change in the real motion does not raise K by itself; to keep up you must change the model or raise Q, as the <a href="#step3">next section</a> shows. {#x4p4 .explain}
+
+## How to tune Q and R: what if the process noise is wrong? {#step3 h2=h3t pre=1}
 
 ::: strings
-s4ro1: Steady values (\* marks steady state): P\* = <span>{pss}</span>, K\* = <span>{kss}</span>. After 300 steps, P₀ = 10 gives <span>{p1}</span> and P₀ = 0.01 gives <span>{p2}</span>; the difference is <span>{dp}</span>. Substituting P\* into the equation leaves a difference of <span>{res}</span> between the two sides. Tiny differences reflect finite computer precision.
-s4ro2: The lower plot asks: can a fixed correction fraction reproduce the settled Kalman estimate? Exponential smoothing always corrects by the same fraction α: y ← y + α(z − y), where y is the smoothed estimate. At step 250, start it from the Kalman estimate and set α = K\*. The largest pointwise difference over the next 50 steps is <span>{md}</span>. Both methods start together and receive the same readings. In this run, K has settled to K\* at computer precision, so the curves overlap. This does not make the methods identical from arbitrary starting points.
-cvP10: P[k] (P₀ = 10)
-cvP001: P[k] (P₀ = 0.01)
-cvPss: Steady error variance P\*
-cvEqK: Kalman (recursion continues)
-cvEqS: Exponential smoother (α = K\*)
+nav3: "Tune Q and R"
 :::
 
-## How can we estimate velocity from position readings alone? {#step5 h2=s5t}
+::: html step3-1
+kick3: "Tune Q and R"
+:::
+
+R can be measured: keep the object still, read the sensor many times and take the variance. Q covers whatever the model leaves out. It is harder to measure and is usually tuned on recorded data. A larger Q trusts the readings more, so the estimate reacts fast but jitters; a smaller Q trusts the model more, so it is smooth but late. {#x3p1 .explain}
+
+The filter has to be told how big the process noise σ_q is. When that assumption is off, how does the estimate suffer? This is a **simulation**: the robot random-walks for 120 seconds with a true σ_q of 0.3 m per second, and readings have σᵣ = 1.0 m (the filter knows σᵣ). The slider changes only the filter’s **assumed** σ_q, never the data. The yardstick is the **root-mean-square error (RMSE)**: over seconds 20–119, square each “estimate − true position”, average, take the square root. It is in metres, and smaller is better. The filter also reports its own error (its steady-state σ). With σ_q assumed too small, it understates its error several times over; with σ_q near the truth, it lands within 20% of the measured RMSE (the measured value itself wobbles with the particular run). {#s3e .explain}
+
+::: html step3-2
+c3a: "The 120-second run (y-axis: position, m)"
+c3b: "Error vs assumed σ_q (log x-axis)"
+s3lgT: "True position"
+s3lgZ: "Readings"
+s3lgX: "Estimate"
+s3lgR: "Measured RMSE"
+s3lgC: "Filter’s own σ"
+s3lgM: "RMSE of raw readings"
+s3lgQ: "True σ_q = 0.3"
+q3: "Filter’s assumed σ_q (m per second, log scale)"
+reroll3: "New simulated run"
+:::
+
+What to try: drag the assumed σ_q all the way left (0.01). In “The 120-second run” the cyan line is sluggish and always takes corners late; in “Error vs assumed σ_q” the cyan dot (measured RMSE) is high while the orange dot (its own σ) is low: it thinks it is doing well. Drag it all the way right (3): the cyan line jitters along with every reading. Then come back to the vertical line. Use “New simulated run” to see whether the minimum stays near the truth. In this page’s 5 runs it always lands on the grid point 0.28 or 0.35. {#s3hint .hint i18n=text}
 
 ::: strings
-nav5: 5 Position and Velocity
+s3readout: "Assumed σ_q = {q} m/s (true 0.3): measured RMSE = {rmse} m, filter’s own σ = {cl} m, {verdict}. Using the raw readings gives RMSE = {mr} m. In this run the lowest RMSE comes at an assumed σ_q of {bq} (RMSE {br} m)."
 :::
 
-Step 5 · Estimate Position and Velocity {#s5k .step-kicker i18n=text}
+## 2-D Kalman filter: how can it find velocity from position alone? {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Velocity"
+:::
 
 ::: html step5-1
-s5e: The question: **can we estimate velocity when the sensor measures only position?** The cart still moves along a straight line. “Two-dimensional” means a state with two components, [position, velocity], rather than motion across a plane. A state is the set of quantities we want to track. The sensor **measures position only** (crosses; noise standard deviation σ = 1.2). The model predicts constant velocity: next position is current position plus velocity times elapsed time. Successive position readings constrain velocity, so a position correction can also correct the velocity estimate. Here dt = 1 is the time between steps. The cart starts at constant velocity, reverses at step 60, then speeds up later. The shading marks the changed-motion interval. The matrices below are tables that encode the prediction and measurement rules; you can follow the plots without knowing matrix arithmetic; to read the principal directions of the covariance matrix P, see <a class="fourier-link" href="../../../math/linear-algebra/eigenvectors/#step5">step 5 of the eigenvalues page: the direction of largest variance</a>.
-s5manOn: Velocity changes: on (reverse + speed up)
-s5manOff: Velocity changes: off (constant velocity)
-s5qLab: q · strength of unmodelled disturbances
-s5pSmall: q = 0.0005 · expect little velocity change
-s5pMid: q = 0.02 · moderate disturbance strength
-s5pBig: q = 0.2 · allow more velocity change
-s5hint: Compare the three q presets, then turn velocity changes off and check whether their ranking changes. With changes on in this dataset, a small q makes velocity corrections slow; after the reversal, position error can exceed 2. A large q makes the estimate respond more strongly to sensor noise. The middle preset has lower overall error. q does not change the cart’s motion. It changes how much error the filter allows in its motion model. Estimate it from departures from constant velocity, then check against data.
+kick5: "Velocity"
 :::
+
+The robot drives at about 1.2 m/s (its speed drifts by about 0.02 m/s each second), and the laser measures position only (σᵣ = 1.5 m). Can the filter recover the velocity too? Write the **state** as two numbers: position p and velocity v. Predict: p ← p + v·(1 s); v stays put. The key is the **covariance matrix P**. Its diagonal holds the variances of p and v; its off-diagonal says how their errors move together, summed up by the **correlation ρ** (from −1 to 1). After one prediction, a velocity that is too high also leaves the position too high, so ρ turns positive. When a reading then says “further along than predicted”, the two parts of the gain, K_p and K_v, push position and velocity up together. The “2σ error ellipse” plot shows exactly that **2σ ellipse**: the true (p, v) lies inside it about 86% of the time, and a tilted ellipse means ρ ≠ 0 ([[eigenvectors#step5|Eigenvectors: the ellipse’s axes are the covariance’s eigenvectors]]). {#s4e .explain}
+
+::: html step5-2
+s4t: "You only measure position. How can you possibly estimate velocity?"
+c4c: "2σ error ellipse (x: position m, y: velocity m/s)"
+s4lgT: "Truth"
+s4lgZ: "Readings (position only)"
+s4lgX: "Estimate ±2σ"
+s4lgE: "Current ellipse"
+s4lgH: "Ellipses of earlier seconds"
+k4: "Time k (s)"
+play4: "Play from 0 to 40 s"
+reroll4: "New noise"
+zoom4: "Zoom ellipse ×5 (display only)"
+:::
+
+What to try: press play and watch the “Velocity” plot first. The velocity estimate starts at 0 and climbs to about 1.2 within a few seconds while the grey band narrows, even though velocity is never measured. Meanwhile, in the “2σ error ellipse” plot, the ellipse tilts sharply in seconds 1–2 (ρ turns positive) and then shrinks. It gets small later on; switch on “Zoom ×5” to see that the tilt is still there. {#s4hint .hint i18n=text}
 
 ::: strings
-s5matNote: Reading the matrices: F predicts the next state from position and velocity. H selects position, matching the sensor. Q describes disturbances the model cannot predict, with strength set by q; R is the position-reading error variance. P is now a covariance matrix: its diagonal entries are the position- and velocity-error variances, and its off-diagonal entries describe how those errors vary together.
-s5symNote: Implementation note: after each update, P is replaced by (P + Pᵀ)/2 to remove asymmetry from computer rounding; Pᵀ swaps rows and columns. Before this correction, the asymmetry stays at or below 1.7e-16 throughout the run. This tiny numerical discrepancy is not an error in position or velocity.
-s5eOff: The question: **can we estimate velocity from position readings alone?** The cart moves along a line. Its state [position, velocity] contains the two quantities we track; this is the sense of “two-dimensional” here. The sensor **measures position only** (noise standard deviation σ = 1.2). The constant-velocity model predicts next position as current position plus velocity times elapsed time. Successive position readings also constrain velocity. **Velocity changes are off:** the cart travels at 0.35 throughout, matching the model’s assumption. Sensor noise is the same seeded sequence used with changes on; only the true motion differs. Toggle the buttons to compare when the model fits the motion and when it does not. The matrices below encode prediction and measurement; dt = 1 is the time between steps.
-s5roOff: Position RMSE (root mean square error, smaller is better) over the full run = <span>{rp}</span> · velocity RMSE = <span>{rv}</span> (velocity is inferred from position readings). Final error covariance P = \[[{p00}, {p01}], [{p01}, {p11}]]. It describes uncertainty calculated by the model. All matrices are symmetric with positive diagonal entries; step-by-step values are available via window.KALMAN.
-s5hintOff: With constant velocity throughout, the small-q preset is the most accurate here because its assumption fits the motion. Turn velocity changes back on: the true velocity changes at steps 60 and 110. The constant-velocity model cannot anticipate these changes and must catch up using later position readings. Both modes use the same noise, making them a useful comparison of model mismatch: the gap between assumed and actual motion.
-s5ro: Position RMSE (root mean square error, smaller is better) over the full run = <span>{rp}</span> · velocity RMSE = <span>{rv}</span> (velocity is inferred from position readings). Largest position error during steps 60–80 = <span>{mx}</span>. Final error covariance P = \[[{p00}, {p01}], [{p01}, {p11}]]. It describes uncertainty calculated by the model, rather than the actual errors above. All matrices are symmetric with positive diagonal entries; step-by-step values are available via window.KALMAN.
-cvPos: Position
-cvVel: Velocity
-lgPosTrue: True position
-lgPosEst: Estimated position
-cvMan: Changed-motion interval (steps 60–110)
-lgVelTrue: True velocity
-lgVelEst: Estimated velocity
+zoomOn: " (ellipse zoomed ×5)"
+s4readout: "Second {k}/40: velocity estimate {v} ± {sv} m/s (truth {vt}), position error σ = {sp} m, ρ = {rho}, gains K_p = {kp}, K_v = {kv}. Seconds so far with the true velocity inside the ±2σ band: {cov}/{k}."
+s4start: "Second 0: no readings yet. Prior p = 0 ± {sp0} m, v = 0 ± {sv0} m/s, ρ = 0 (the ellipse is upright)."
 :::
 
-## Why does this update work, and where is it useful? {#step6 h2=s6t}
+## What happens when the sensor drops out for a few seconds? {#step7 h2=h7t pre=1}
 
 ::: strings
-nav6: 6 Principles and Uses
+nav7: "Dropout"
 :::
 
-Step 6 · Finale {#s6k .step-kicker i18n=text}
+::: html step7-1
+kick7: "Dropout"
+:::
 
-The question: **what justifies this weighting, and how does it connect to real applications?** Bayesian updating means revising an existing judgment using new evidence. The prediction distribution is the prior. The likelihood describes how well each possible true position explains the reading. Combining them gives the posterior. With a Gaussian prior and independent Gaussian measurement error, the updated mean in step 2 is a precision-weighted average. Precision is 1/variance, so a smaller variance gives more weight. The site’s Bayes page illustrates the same idea with discrete, binary hypotheses; no prior reading is needed here. For control, imagine using estimated cart position and velocity to decide when to accelerate or brake. With a linear model, quadratic costs and Gaussian noise, among other conditions, Kalman estimation can be combined with optimal control as LQG: linear-quadratic-Gaussian control. A quadratic cost penalises squared errors and control effort. {#s6e .explain}
+The robot passes a stretch the laser cannot see (grey shading), so there are no readings for several seconds. How fast does the error grow, and how long does it take to recover once readings return? With no reading, only the **predict** half-step runs: the estimate coasts forward at its current velocity, and the variance only rises. The position error keeps climbing, and the larger the velocity uncertainty (σ_v), the faster it climbs: a slightly wrong velocity adds fresh position error every second, so after t seconds that term alone contributes σ_v·t. The top plot shows **estimate − true position** (in m) with the filter’s own ±2σ band; the bottom plot is the sawtooth of the position error σ_p. The model is the one from the <a href="#step5">previous section</a>, with one fixed set of noise. {#s5e .explain}
+
+::: html step7-2
+s5t: "The laser is blocked for a few seconds. What happens to the estimate?"
+s5lgE: "Estimate − truth"
+s5lgB: "Own ±2σ band"
+s5lgG: "Seconds without readings"
+g5a: "Dropout starts at second"
+g5b: "Dropout length (s)"
+:::
+
+What to try: leave the start alone and step the length from 0 up to 15. Inside the shading the bottom curve climbs without a single tooth (no reading pulls it down), and the grey band on top opens up with it. Then look just right of the shading: a few readings pull the error back down. Finally move the start all the way left (second 5). The velocity is not pinned down yet (σ_v in the readout is several times larger), so a dropout of the same length lets the error grow much faster. {#s5hint .hint i18n=text}
+
+::: strings
+s5readout: "Just before the dropout: σ_p = {before} m, velocity error σ_v = {sv} m/s. In the dropout’s last second σ_p = {peak} m, {ratio}× the value before. {rec}The largest “estimate − truth” during the dropout is {maxerr} m."
+s5rec: "After readings return, reading number {n} brings σ_p back within 1.1× its pre-dropout value. "
+s5norec: "By second 50, σ_p has not yet come back within 1.1× its pre-dropout value. "
+s5none: "No dropout (length 0 s): σ_p holds at about {ss} m. Drag the dropout length to the right."
+:::
+
+## Common questions about the Kalman filter {#step8 h2=h8t pre=1}
+
+::: strings
+nav8: "Q&A"
+:::
+
+::: html step8-1
+kick8: "Questions"
+:::
+
+What is a Kalman filter used for? {#x8h1 .sub tag=h3 i18n=text}
+
+Navigation of aircraft, spacecraft and ships, robot motion planning, sensor fusion, target tracking, and also signal processing and econometrics. It was built into the Apollo navigation computer (<a class="xlink" href="https://en.wikipedia.org/wiki/Kalman_filter" rel="noopener">Wikipedia</a>). See [[inside-a-phone|inside a phone]] for one in your pocket, and [[how-weather-is-forecast#ch4|weather forecasting]] for how observations and forecasts are combined. {#x8p2 .explain}
+
+How is it related to Bayesian updating? {#x8h3 .sub tag=h3 i18n=text}
+
+The update is Bayesian updating: the prediction is the prior, the measurement supplies the likelihood, and the blend is the posterior. With normally distributed errors the posterior is normal too, so a mean and a variance are all you need to store. See [[bayes-updating|Bayesian updating]]. {#x8p4 .explain}
+
+What if the motion is not linear? {#x8h5 .sub tag=h3 i18n=text}
+
+A common choice is the extended Kalman filter (EKF), which replaces the model with a straight-line approximation around the current estimate and then uses the same equations. The unscented version (UKF) sends a few sample points through the real model instead. Both are approximations, so neither is guaranteed to be optimal. {#x8p6 .explain}
+
+What happens after the estimate? {#x8h7 .sub tag=h3 i18n=text}
+
+Often it goes to a controller: estimate position and velocity first, then decide how hard to push, as in the [[inverted-pendulum|inverted pendulum]] and [[pid-control|PID control]]. {#x8p8 .explain}
+
+## Summary: the five Kalman filter equations {#step6 h2=h6t pre=1}
+
+::: strings
+nav6: "Equations"
+:::
 
 ::: html step6-1
-s6card1T: Apollo navigation
-s6card1: In Apollo navigation in the 1960s, an extended form of Kalman filtering helped estimate spacecraft motion. The idea is the one explored here: predict position and velocity with a motion model, then correct the estimate with noisy observations. Spacecraft motion requires a more detailed model.
-s6card2T: Phones & sensor fusion
-s6card2: Phone navigation can combine GPS positions with inertial sensors: accelerometers measure acceleration, and gyroscopes measure rotation. Combining information from different sensors is called sensor fusion. Kalman-based methods can predict motion, correct it with position readings, and weight the information by its uncertainty. A map dot may also be adjusted to match nearby roads. Its smoothness alone does not reveal which algorithm produced it.
-s6card3T: The nonlinear world
-s6card3: A turning vehicle may need more than the simple linear relationships used here. A linear relationship expresses an output as a weighted sum of inputs; a curved relationship may be nonlinear. Common extensions include the extended Kalman filter (EKF), which uses a local linear approximation; the unscented Kalman filter (UKF), which passes representative points through the nonlinear model; and particle filters, which approximate a distribution with many candidate states and adjust their weights using observations. Each has approximation errors and computational costs. For a linear Gaussian system with correct model and noise assumptions, the standard Kalman filter gives the minimum mean-square-error estimate. Bad readings or a wrong model can still produce poor practical results.
-s6fin: Return to the location problem: **predict a position, correct it with a reading according to uncertainty, and repeat.** Here, simulated truth lets us check accuracy. Real navigation rarely offers that answer key. P reports uncertainty calculated from the model; a poor model or poor parameters can make it overconfident. A phone location jumping between tall buildings may involve signal reflections or other problems. It does not tell us that P is growing. When reading an estimate, ask what it says, what it assumes, and how its error can be checked.
-s6lkB: Bayesian updating: revise an estimate with evidence →
-s6lkC: Feedback and control: act on an estimate →
-s6lkE: Eigenvalues: the principal directions of covariance →
-s6lkL: Impulse and LTI: linear time-invariant systems →
+kick6: "Equations"
+:::
+
+::: html step6-2
+s6fin: "Every second runs the same two halves. <strong>Predict</strong> pushes the estimate forward with the model and adds Q to the variance. <strong>Update</strong> blends in the reading with K = P⁻/(P⁻ + R) and multiplies the variance by (1 − K). K is not a knob tuned by feel. It is the solution to “make the blend’s variance as small as possible” (<a href=\"#step0\">blend</a>). It falls as evidence piles up (<a href=\"#step1\">repeated measurement</a>), and in a moving problem it settles where the predict rise balances the update fall (<a href=\"#step2\">predict and update</a>). With several state components, the covariance ties them together, so measuring one corrects another (<a href=\"#step5\">velocity</a>). With no readings, the error grows as the model dictates (<a href=\"#step7\">dropout</a>)."
+formula: "Predict: x⁻ = F·x,  P⁻ = F·P·Fᵀ + Q\nUpdate: K = P⁻Hᵀ(H·P⁻Hᵀ + R)⁻¹,  x = x⁻ + K(z − H·x⁻),  P = (I − K·H)·P⁻"
+boundary: "Here F is the motion model (for velocity, p ← p + v·1 s), H picks out the measured part (there, position only), and z is the reading. When this holds: the model is linear (F and H are matrices), the noise is zero-mean, independent and Gaussian, and Q and R are known. Then the Kalman filter has the lowest mean-square error of any estimator; with non-Gaussian noise it is still the best linear one. If Q or R is wrong, its self-reported error cannot be trusted (see “Tune Q and R”). For nonlinear models you need variants such as the extended Kalman filter (EKF, which linearises locally) or the unscented Kalman filter (UKF, which pushes a few sample points through the model). Every data set on this page is simulated, not measured."
+linksTitle: "Where to go next"
+lk1: "→ Bayesian updating: posterior = prior × likelihood ratio; the Kalman update is its Gaussian version"
+lk2: "→ PID control: once the state is estimated, how a controller uses the error to push it"
+lk3: "→ Eigenvectors: the principal directions of a covariance ellipse"
+lk4: "→ Central limit theorem: σ/√n is an iron law"
 :::

@@ -60,3 +60,9 @@ Owner's decision: one edition per topic. Both editions have the same seven steps
 Kept from the earlier lesson: two points both at zero at one instant need not be in phase (now a question; the edition shows the phase against the antinode at x = 0). The exact fixed-end condition, not 'near enough', is in the edition's own model and tests.
 New: direct answer, examples table, equation table, worked guitar A string (110 and 330 Hz), pipes open and closed, questions (step 7).
 Sources opened: OpenStax University Physics 16.6 and 17.4 (equations, modes, pipes), a search summary of the TU Delft microwave demonstration and of a 2018 Chem 13 News letter (6.1 cm in free space, spacing varies in the oven).
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected: "the further from a peak, the smaller the vibration" is not true between two peaks (the model gives 1.01 at 90 Hz and 0.80 at 50 Hz from the nearest one); at the starting instant both waves happened to be 0 at a node, while the quiz says the readout shows them not to be 0 (the page now starts at 0.35 s, ±0.45 cm).
+Recomputed without a difference: nodes, string harmonics, guitar frequencies.

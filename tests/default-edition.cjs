@@ -190,7 +190,9 @@ try {
   eq(withEd.map(e => e.row.slug).sort(), variants.filter(d => !stub(d)).sort(), 'every variant directory that holds a lesson is the edition of a registered page, and only those pages have editions');
   // Retired editions (specs/claude-code-editions.md「退役」): only a redirect page is left, to the page of the same slug.
   const retired = variants.filter(stub).sort();
-  eq(retired, ['atmospheric-circulation', 'buffer-capacity', 'carbon-cycle', 'carnot-cycle', 'chemical-equilibrium', 'circle-angles', 'clock-angles', 'combustion-triangle', 'compound-interest', 'contour-lines', 'enzymes', 'frequency-response', 'frozen-bubble', 'genetics-probability', 'gravitational-lensing', 'interest-rates-bonds', 'interference', 'inverse-proportion', 'latitude-longitude', 'linear-transform', 'markov-chains', 'molecules-atoms', 'periodic-trends', 'photoelectric-effect', 'plate-tectonics', 'poisson-process', 'reflection-refraction', 'seasons-orbit', 'seismic-waves', 'solid-geometry', 'sound-waves', 'standing-wave', 'water-cycle'], 'the retired editions');
+  const { RETIRED } = require(path.join(repo, 'scripts', 'lib', 'retired-editions.cjs')), FWD = require(path.join(repo, 'scripts', 'retire-edition.cjs'));
+  eq(retired, Object.keys(RETIRED).sort(), 'the retired editions are those with a step map in scripts/lib/retired-editions.cjs');
+  eq(retired.flatMap(d => FWD.problems(d, FWD.livePages())), [], 'every forwarding page is what scripts/retire-edition.cjs writes, and every mapped step exists');
   for (const d of retired) {
     const e = entries.find(x => x.row.slug === d);
     eq(fs.readdirSync(path.join(dir, d)), ['index.html'], d + ': nothing but the redirect page is left');
@@ -203,8 +205,8 @@ try {
   vm.runInNewContext(read(repo, 'variants/claude-code/editions.js'), listed);
   eq(JSON.parse(JSON.stringify(listed.window.CLAUDE_EDITIONS)).map(e => e.slug).sort(), variants.filter(d => !stub(d)).sort(), 'the editions index page lists exactly the editions that exist');
   const pinned = Object.fromEntries(withEd.filter(e => e.row.defaultEdition === 'original').map(e => [e.row.slug, e.pin]));
-  eq(pinned, { 'power-converters': 'page.json', 'kepler-orbits': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', }, 'the pinned pages');
-  for (const s of ['kepler-orbits', 'acid-base-equilibrium', 'bayes-diagnostics', 'photosynthesis']) {
+  eq(pinned, { 'power-converters': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', }, 'the pinned pages');
+  for (const s of ['acid-base-equilibrium', 'bayes-diagnostics', 'photosynthesis']) {
     const e = entries.find(x => x.row.slug === s), meta = Object.assign({}, e.meta);
     delete meta.defaultEdition;
     eq(ED.pinOf(repo, meta, e.dir, e.row.editions), 'page-provenance.json', s + ': pinned by its provenance even without the page.json field');

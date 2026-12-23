@@ -39,3 +39,9 @@ Owner's decision: one edition per topic. Both editions have the same six steps; 
 
 New: a direct answer that leads with the tilt (people search 'how many degrees does the earth tilt', 'earth's axis'), solstices and equinoxes, New York worked out (72.7°, 25.9°, 2.2 and 3.2 times), day length at seven latitudes, tilts of other planets and the 41,000-year cycle, questions (step 6).
 Sources opened: NASA on Milankovitch cycles (22.1° to 24.5°, 41,000 years, perihelion about 3 January), the NASA planetary fact sheet (tilts), NASA Space Place (cause of the tilt).
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected: the 2026 aphelion is on July 6 (17:30 UTC, EarthSky and others citing the US Naval Observatory), not July 5 as the low-precision model gives; text and scope note say so.
+Recomputed without a difference: solstice and equinox dates, 72.7° and 25.9°, 2.2 and 3.2 times, day length at eight latitudes, planet tilts and season lengths.

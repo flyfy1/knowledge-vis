@@ -93,6 +93,19 @@
    ]
   },
   {
+   "from": "auction-basics",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step0"
+    },
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-probability-fools-us",
    "links": [
     {

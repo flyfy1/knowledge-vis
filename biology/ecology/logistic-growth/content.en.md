@@ -3,147 +3,355 @@ lang: en
 ---
 
 ::: strings
-docTitle: Population Growth · Where the S-Curve Comes From — One Interaction per Step
-back: ← Knowledge Index
-pageTitle: Population Growth · Where the S-Curve Comes From
-tagline: With no ceiling, a population multiplies wildly; with a carrying capacity K, growth slows as N nears K and the curve bends into an S. Every count, growth rate and doubling time on this page is computed live by iteration and formula — no curve is hand-drawn. The bacteria scenario is illustrative; all numbers are simulated.
-navLabel: Step navigation
-foot: knowledge.integ.life · Population Growth — one interaction per step
+back: "← Knowledge Index"
+navLabel: "Population growth lesson steps"
+pageTitle: "Population Growth: S-Curve and J-Curve"
+tagline: "A bacterium that divides every 20 minutes would, in under two days, leave descendants heavier than the Earth. That never happens. What puts the brakes on, and bends the J-curve into an S?"
+foot: "Population Growth: S-Curve and J-Curve · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)"
+category: "Biology"
+stage: "Senior High"
+langLabel: "Language"
+c0lin: "Bacteria (linear axis) · across: generation"
+c0log: "Bacteria (log axis: equal steps = equal factors) · across: generation"
+c1title: "Population N · across: time (hours)"
+c1btitle: "Per-capita growth rate (per hour) · across: N"
+c2title: "Population N · across: time (hours)"
+c2btitle: "Per-capita growth rate (per hour) · across: N"
+c3title: "Population N · across: time (hours)"
+c3btitle: "Newcomers per hour dN/dt · across: N"
+c4title: "Population N · across: time (hours)"
+c4btitle: "Direction: dN/dt · across: N"
+c5title: "Yeast (relative units) · across: time (hours)"
+c6title: "N / K · across: generation"
+c6btitle: "Cobweb · across Nₜ/K, up Nₜ₊₁/K"
 :::
 
-## Doubling every generation: guess first, then count {#step0 h2=s0t}
+## S-curve or J-curve: what is the difference? {#step8 h2=h8t pre=1}
 
 ::: strings
-nav0: 0 Doubling
+nav8: "S and J"
 :::
 
-Step 0 · The Doubling Sprint {#s0k .step-kicker i18n=text}
+::: html step8-1
+k8: "S and J"
+:::
 
-One question only: **how fast is “times two every generation”?** Start from 1 bacterium, doubling each generation. Place a mental bet: how many at generation 10? — then click “Next generation” and let the number grow itself. Yeast in dough has no time for many doublings; see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s0e .explain}
+A **J-curve** is exponential growth: resources are unlimited, each individual keeps adding at the same rate, and the more there are, the faster the total climbs, without end. An **S-curve** is logistic growth: resources are limited, crowding slows growth, and the population levels off near the **carrying capacity K**. {#x8p1 .explain}
+
+::: html step8-2
+x8t2r0b: "J-curve (exponential)"
+x8t2r0c: "S-curve (logistic)"
+x8t2r1a: "Resources"
+x8t2r1b: "unlimited"
+x8t2r1c: "limited"
+x8t2r2a: "Equation"
+x8t2r3a: "Growth rate per individual"
+x8t2r3b: "always r"
+x8t2r3c: "falls from r to 0"
+x8t2r4a: "Fastest growth"
+x8t2r4b: "later is always faster"
+x8t2r4c: "at N = K/2"
+x8t2r5a: "In the end"
+x8t2r5b: "grows without limit (never lasts)"
+x8t2r5c: "settles near K"
+x8t2r6a: "Examples"
+x8t2r6b: "freshly seeded bacteria, a newly arrived species"
+x8t2r6c: "yeast in a test tube"
+:::
+
+Worked example: both start at 10. How many after 6 hours? {#x8h3 .sub tag=h3 i18n=text}
+
+Take r = 0.5 per hour and K = 600. J-curve: N = 10·e^(0.5 × 6) = 10 × 20.09 ≈ **201**. S-curve: N = 600 ÷ (1 + 59·e⁻³) = 600 ÷ 3.94 ≈ **152**. Not far apart yet. By 12 hours the J-curve is at 4034 and the S-curve at 523, already close to its ceiling. {#x8p4 .explain}
+
+The phases of an S-curve {#x8h5 .sub tag=h3 i18n=text}
+
+::: html step8-3
+x8t6r0a: "N as a share of K"
+x8t6r0b: "Rate per individual, share of r"
+x8t6r0c: "Total growth, share of its maximum"
+x8t6r0d: "Phase"
+x8t6r1d: "nearly exponential"
+x8t6r2d: "speeding up"
+x8t6r3d: "fastest (inflection point)"
+x8t6r4d: "slowing down"
+x8t6r5d: "near the plateau"
+x8t6r6d: "balance"
+:::
+
+Definitions and examples follow <a class="xlink" href="https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth" rel="noopener">OpenStax Biology, section 45.3</a>; the percentages come from 1 − N/K and 4(N/K)(1 − N/K). Wild populations usually fluctuate around K rather than stopping dead on it. {#x8p7 .explain}
+
+## How fast is growth with no limits? Doubling bacteria {#step0 h2=h0t pre=1}
+
+::: strings
+nav0: "Doubling"
+:::
 
 ::: html step0-1
-s0next: Next generation →
-s0reset: Reset
+k0: "Doubling"
 :::
 
-Takeaway: **the signature of exponential growth is multiplying by the same factor each step**. It looks tame only while the base is small. {#s0conc .readout}
+In warm, nutrient-rich broth E. coli divides about every 20 minutes, one cell becoming two. Each round of division is a **generation**, so generation g holds 2<sup>g</sup> cells: 1, 2, 4, 8, … a [[sequences-series#step2|geometric sequence with ratio 2 (→ Sequences & Series)]]. One E. coli cell weighs about 1 picogram (10<sup>−12</sup> g). Place a bet, then drag the generations slider below. {#s0e .explain}
+
+::: html step0-2
+q0: "Your bet: starting from one bacterium, about how much do its descendants weigh after one day (72 generations)?"
+q0a: "about 1 gram"
+q0b: "about 1 tonne"
+q0c: "about 5000 tonnes"
+check: "Check"
+c0a: "Bar chart of bacteria count by generation"
+gens: "Generations g (20 minutes each)"
+logScale: "Switch to a log axis"
+play0: "Play from generation 0 to 144"
+:::
+
+What to try: drag the slider on the linear axis first. Whichever generation you pick, only the last few bars are visible and the rest hug the floor, because each bar is twice the one before. Then switch to the log axis, where equal heights mean equal factors (every gap between neighbouring ticks is the same factor), so bars that ×2 every generation line up along a straight slope. The mass comparison in the readout passes a person, a blue whale and a pyramid, and overtakes the Earth at generation 133 (about 44.3 hours). Real populations must therefore be braked somewhere. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro: Generation <b>{g}</b>: <b>{n}</b> (= 2<sup>{g}</sup>, computed).
-s0ro10: Generation 10 revealed: <b>{n}</b>. If you bet on 20 or 100, you were far off. The bacteria are not special; “multiply by 2 every step” is simply that violent.
-s0gen: gen
-s0count: count
+fb0right: "Right. 2⁷² ≈ {N} cells; at 1 picogram each that is about {mass}."
+fb0wrong: "Far heavier than your bet: 2⁷² ≈ {N} cells; at 1 picogram each that is about {mass}."
+fb0none: "Choose an answer first."
+cmpObj: "Already heavier than {obj}."
+cmpEarth: "Already {x} times the mass of the Earth."
+o_human: "an adult human (about 60 kg)"
+o_whale: "a blue whale (about 150 t)"
+o_pyramid: "the Great Pyramid (about 6 million t)"
+o_earth: "the Earth"
+unit_g: "{v} g"
+unit_kg: "{v} kg"
+unit_t: "{v} t"
+s0readout: "Generation {g} ({h} h): number of bacteria {N}, total mass about {mass}. {cmp}"
 :::
 
-## Not just doubling: r sets the steepness {#step1 h2=s1t}
+## The growth rate r and the doubling time {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Growth Rate r
+nav1: "Rate r"
 :::
-
-Step 1 · Growth Rate r {#s1k .step-kicker i18n=text}
-
-Real populations need not double; growth may be much slower. Generalise the factor into a continuous **growth rate r**: N(t) = N₀·e<sup>rt</sup>. Drag r and watch the curve and the **doubling time** (= ln2 / r) change. The same goes for people: the first farmers grew in number only a little each year, and after some generations going back was hard; see [[why-farming-began#ch8|The Neolithic Revolution, chapter 8]]. {#s1e .explain}
 
 ::: html step1-1
-s1rLab: Growth rate r (per time unit)
+k1: "Rate r"
 :::
 
-Takeaway: r need not match a whole multiple — even with r = 0.2, as long as growth stays proportional, the shape is exponential; only the speed changes. {#s1conc .readout}
+Most populations do not double in neat generations; births and deaths happen all the time. What describes growth then is the **intrinsic growth rate r**: with unlimited resources, the average net number of newcomers each individual adds per hour (birth rate minus death rate). The whole population then gains r·N per hour, written dN/dt = rN, whose solution N(t) = N₀e<sup>rt</sup> is called **exponential growth**. The time to double is always ln2 ÷ r, however many individuals there are ([[exponents-logarithms#step2|Exponents & Logarithms: logarithms give the doubling time]]). The key quantity for this whole page is the **per-capita growth rate** (dN/dt) ÷ N, the average number of newcomers per individual per hour; in the exponential model it always equals r. In the two charts below, the one titled "Population N" shows growth from N₀ = 10, and the one titled "Per-capita growth rate" plots that quantity against N. {#s1e .explain}
 
 ::: html step1-2
-s1lk: Foundation: the Exponentials & Logarithms page works out e<sup>x</sup> and ln in full →
+c1a: "Exponential growth curve"
+c1b: "Per-capita growth rate against population size"
+lgExp: "exponential growth N₀e^(rt)"
+lgDoubling: "each doubling"
+lgPrevR: "r values you tried before"
+rSlider: "Intrinsic growth rate r (per hour)"
 :::
+
+What to try: drag r and watch the spacing of the white dots (each doubling) in the chart titled "Population N": doubling r halves the spacing, and the spacing is the same all along the curve. Then look at the "Per-capita growth rate" chart: whatever N is, it is a flat line, which is exactly why exponential growth never stops. The grey dashed curves keep the r values you tried earlier, for comparison. {#s1hint .hint i18n=text}
 
 ::: strings
-s1ro: r = {r}: doubling time = ln2 / r ≈ <b>{td}</b> time units; at t = {T}, N = 10·e<sup>{r}×{T}</sup> ≈ <b>{n}</b>.
+s1readout: "r = {r}: doubling time ln2 ÷ r = {td} h; growing from 10 to 1000 (×100) takes ln100 ÷ r = {t100} h. Whether N is 10 or 1000, the per-capita growth rate is {r}."
 :::
 
-## Enter carrying capacity K: the curve bends {#step2 h2=s2t}
+## Logistic growth: how does the carrying capacity K make an S? {#step2 h2=h2t pre=1}
 
 ::: strings
-nav2: 2 A Finite World
+nav2: "Capacity K"
 :::
-
-Step 2 · A Finite World {#s2k .step-kicker i18n=text}
-
-The dish is only so big, the food only so much. Introduce **carrying capacity K**: each generation’s effective rate becomes r·(1 − N/K) — as N nears K this term nears 0 and growth stalls. Same parameters, two lines: teal ignores K (exponential), orange obeys K (logistic). Watch where they part ways. A new way of saying something spreads through a population along the same S-curve; see [[how-languages-change#ch4|Why Languages Change, chapter 4]]. {#s2e .explain}
 
 ::: html step2-1
-s2rLab: Growth rate r
-s2kLab: Carrying capacity K
+k2: "Capacity K"
 :::
 
-Takeaway: **the S is not drawn — it falls out of “the fuller it gets, the harder to grow”, iterated**: exponential-like early, steepest midway, flattened by (1 − N/K) late. {#s2conc .readout}
+When food and space run short, the simplest assumption is that the more crowded it gets, the less each individual adds: the per-capita growth rate starts at r when N is small and falls in a straight line, reaching 0 at N = **K**. K is the **carrying capacity**, the largest population the environment can sustain in the long run. As a formula, per-capita growth rate = r(1 − N/K), so dN/dt = rN(1 − N/K), the **logistic equation**. The chart titled "Population N" draws it alongside exponential growth with the same r and the same start N₀ = 10; the chart titled "Per-capita growth rate" shows the brake itself: a straight line falling from r to 0. {#s2e .explain}
+
+::: html step2-2
+c2a: "Logistic and exponential growth compared"
+c2b: "Per-capita growth rate of both models against N"
+lgLog: "logistic growth"
+lgExpSame: "exponential growth, same r and start"
+lgK: "carrying capacity K"
+kSlider: "Carrying capacity K"
+tSlider: "Time t (hours)"
+play2: "Play from t = 0 to 24 hours"
+:::
+
+What to try: press "Play" and watch both charts together. Early on N is far below K, the dot in the per-capita chart sits almost at height r, and the two growth curves coincide. When N reaches half of K the per-capita rate is down to half, and the cyan curve falls visibly below the orange dashed one. Near K the per-capita rate approaches 0 and the curve levels off. So the S shape is not drawn on separately; it follows directly from the per-capita rate sinking to 0. Then drag K: it only changes where the curve finally levels off, while the early stretch barely moves. {#s2hint .hint i18n=text}
 
 ::: strings
-s2ro: Generation {g}: exponential N ≈ <b>{ne}</b>; logistic N = <b>{nl}</b>, effective rate now = r·(1 − N/K) = <b>{eff}</b> (it started near r = {r}).
-s2exp: Exponential (no K)
-s2log: Logistic (with K)
+s2readout: "t = {t} h: logistic model N = {nl}; exponential model with the same r N = {ne}. Per-capita growth rate now r(1 − N/K) = {pc}, only {pct}% of r."
 :::
 
-## Start above K — it still comes back {#step3 h2=s3t}
+## Why is growth fastest at K/2? {#step6 h2=h6t pre=1}
 
 ::: strings
-nav3: 3 K the Attractor
+nav6: "Fastest at K/2"
 :::
 
-Step 3 · K the Attractor {#s3k .step-kicker i18n=text}
+::: html step6-1
+k6: "Fastest at K/2"
+:::
 
-What if the population starts overloaded (N₀ &gt; K)? Drag N₀ above K and step generations: the count falls back toward K on its own. Both directions aim at K — **K is an attractor, not a wall you crash into**. Note this is a discrete model that jumps a whole generation at a time: if N₀ is far above K, one step brakes too hard and lands below K, then N climbs back from below; start even more overloaded and that single step would compute a negative number, so N₀ is capped here. If the carrying capacity itself moves, say with the state of a treasury, the curve rises and then falls; see [[why-dynasties-cycle#ch2|Why Did Chinese Dynasties Rise and Fall?, chapter 2]]. {#s3e .explain}
+Keep two quantities apart. The per-capita rate r(1 − N/K) is largest at the start, but the whole population's gain per hour, dN/dt = rN(1 − N/K), multiplies it by N. When N is small each individual adds a lot but there are few of them; near K there are many, but each adds almost nothing. Both ends are slow. As a function of N, dN/dt is a downward parabola with its peak at **N = K/2** and maximum rK/4; that is where the S-curve is steepest, a point called the **inflection point**. The charts below fix r = 0.5 per hour, K = 600, N₀ = 10. {#s3e .explain}
+
+::: html step6-2
+c3a: "S-curve with its tangent"
+c3b: "Growth speed dN/dt against N (a parabola)"
+lgTangent: "tangent now (slope = dN/dt)"
+lgParab: "dN/dt = rN(1 − N/K)"
+play3: "Play along the curve"
+:::
+
+What to try: press "Play along the curve" and watch the orange tangent in the chart titled "Population N" steepen and then flatten, while the dot in the other chart climbs the parabola to its top and slides back down. The two dots reach "steepest" and "highest" at the same moment, marked by the vertical dashed line. Application: the fisheries idea of "maximum sustainable yield" keeps a fish stock near K/2 and takes at most rK/4 a year. But r and K are hard to estimate and conditions change, and fisheries managed along these lines have still collapsed; Canada's Newfoundland cod fishery, for example, was shut down in 1992. {#s3hint .hint i18n=text}
+
+::: strings
+s3readout: "t = {t} h: N = {n}, newcomers per hour dN/dt = {g} (the tangent's slope). Fastest at N = K/2 = {half}, t ≈ {ts} h, with rK/4 = {pk} newcomers per hour."
+:::
+
+## What happens if a population is above K? {#step3 h2=h3t pre=1}
+
+::: strings
+nav3: "Above K"
+:::
 
 ::: html step3-1
-s3n0Lab: Starting count N₀
-s3kLab: Carrying capacity K
-s3next: Next generation →
-s3reset: Reset
+k3: "Above K"
 :::
 
-Takeaway: below K the effective rate is positive and N climbs; above K it turns negative and N falls. The forces on both sides point at K itself. {#s3conc .readout}
+Suppose the population starts above K, say a herd of deer moved onto a smaller range. When N > K, 1 − N/K is negative, so the per-capita growth rate is negative and the population shrinks. So K is not a wall that blocks growth but an **equilibrium** (a value where dN/dt = 0), and one that pulls the population back from either side: a **stable equilibrium**, or attractor. N = 0 is also an equilibrium, but an **unstable** one: a single individual is enough for the population to move away from 0. The chart titled "Direction" plots dN/dt against N: where the curve is above the axis N increases (arrows point right); where it is below, N decreases (arrows point left). The charts below keep r = 0.5 and K = 600. {#s4e .explain}
+
+::: html step3-2
+c4a: "Growth paths from different starting sizes"
+c4b: "dN/dt against N with the direction of change"
+lgBelow: "path starting below K"
+lgAbove: "path starting above K"
+lgStart: "current start"
+lgStable: "stable equilibrium K"
+lgUnstable: "unstable equilibrium 0"
+n0Slider: "Starting size N₀"
+add4: "Start from here"
+clear4: "Clear all paths"
+:::
+
+What to try: one path already starts at 1000 (above K). Drag the start to 50, 300, 600 and 900 and press "Start from here" each time. Every path heads for K = 600: those below rise, those above fall, and the one starting exactly at 600 is a flat line. Then try a start of 0: it does not move. In the "Direction" chart each path's start corresponds to a point on the axis, and the arrows tell you which way it will go. {#s4hint .hint i18n=text}
+
+K itself can move. When food, climate or taxes change, the ceiling rises or falls with them, and a population can climb and then drop; see [[why-dynasties-cycle#ch2|why dynasties rise and fall]]. {#x3p1 .explain}
 
 ::: strings
-s3ro: Generation <b>{g}</b>: N = <b>{n}</b>, distance to K is <b>{d}</b> (effective rate {eff}, sign included).
-s3cap: N₀ cap = 2.5K = {m}: once N₀ &gt; K(1 + 1/r) ≈ {thr}, the very first step of this discrete model computes a negative population (the model breaks), so the slider is clamped to {m}.
+s4readout: "{list}."
+s4empty: "No paths yet: pick a start and press “Start from here”."
+s4item: "start {n0} → {n} after 24 h"
+s4sep: "; "
+s4zero: "start 0 → stays 0 (no individuals, no growth)"
 :::
 
-## Models have a range of validity {#step4 h2=s4t}
+## Do real populations grow in an S? Yeast data {#step7 h2=h7t pre=1}
 
 ::: strings
-nav4: 4 r Too Far
+nav7: "Real data"
 :::
 
-Step 4 · r Too Far (Out-of-Bounds Lab) {#s4k .step-kicker i18n=text}
+::: html step7-1
+k7: "Real data"
+:::
 
-In the discrete iterations so far r never exceeded 1 (Step 2 slider max 1.0, Step 3 fixed at 0.6). The true thresholds of N ← N + rN(1 − N/K) are: **r ≤ 1 approaches K monotonically; 1 &lt; r &lt; 2 overshoots K and then settles back in damped oscillations; r &gt; 2 never settles** — first period-2, period-4… cycles, then past r ≈ 2.57 **chaos** (never repeating; a tiny change in the start gives a completely different path); past r = 3 it even computes negative numbers — a “crash”. This panel is the **out-of-bounds lab**, slider from 1 to 3.1. Caveat: for populations with overlapping generations and continuous breeding, this generation-to-generation jerkiness is mostly an artefact of the discrete model; but species with non-overlapping generations (many temperate insects) really can show such overshoot cycles and even chaos (May 1976), and real oscillations can have other causes too (e.g. the developmental time lag in Nicholson’s blowfly experiments). **Seeing a model fail is part of understanding it.** {#s4e .explain}
+The white dots below are a yeast culture experiment published by Carlson in 1913 and tabulated by Pearl in 1927: the amount of yeast in the culture, measured every hour for 18 hours (in the original's relative units). The curve's starting value is fixed at the first measurement, 9.6; you set r and K. Fit quality is judged by the **residuals** (measurement minus model, the pink vertical lines). Squaring all the residuals and adding them up gives the **sum of squared residuals**, and smaller is better; the r and K that make it smallest are the **least-squares** estimates. {#s5e .explain}
+
+::: html step7-2
+c5a: "Yeast data with a logistic fit"
+lgData: "Carlson's measurements"
+lgModel: "your logistic curve"
+lgResid: "residual"
+lgExpFit: "exponential fitted to the first 7 hours"
+fit5: "Fit automatically (least squares)"
+exp5: "Compare: exponential model"
+:::
+
+What to try: drag only K first, so the level where the curve flattens matches the last few dots; then drag r to line up the steep middle stretch. Watch the pink lines shrink and the sum of squares drop. Then press "Fit automatically" and compare with your attempt. Finally switch on "Compare: exponential model": it tracks the first few hours well, then shoots off the chart. A good fit only shows that this curve describes these data; why the yeast stopped growing (nutrients used up, alcohol building up) is not in the model. {#s5hint .hint i18n=text}
+
+::: strings
+s5readout: "r = {r} per hour, K = {K}: sum of squared residuals {sse}, root-mean-square error {rms} (roughly how far a typical point is off). {best}"
+s5best: "This is the slider setting closest to the least-squares optimum."
+s5notbest: "The least-squares optimum is r ≈ {rb}, K ≈ {kb}, with RMS error {rmsb}."
+s5exp: " Fitted to the first 7 hours, the exponential gives r = {re} and predicts {pe} at hour 18, against {obs} measured."
+:::
+
+## What if the growth rate is too high? Cycles and chaos {#step4 h2=h4t pre=1}
+
+::: strings
+nav4: "High r"
+:::
 
 ::: html step4-1
-s4rLab: Growth rate r (r > 2 is out of bounds)
+k4: "High r"
 :::
 
-Takeaway: every model has a validity range. The stable zone here comes from a stability condition (this discrete form returns to K only for r ≤ 2, with r = 2 the borderline); beyond it, oscillation, chaos and negative counts force the question: is it the discretisation talking, or does the population really behave this way? {#s4conc .readout}
+Above, everything changed smoothly; if a population breeds only once a year (as many insects do), the model works generation by generation: N<sub>t+1</sub> = N<sub>t</sub> + rN<sub>t</sub>(1 − N<sub>t</sub>/K). The difference is a **lag**: each generation's increase is set by how crowded the previous one was, and it is added all at once, so it can jump straight past K. Below, N is measured in units of K (1 on the vertical axis means K), starting at 0.05K. The chart titled "Cobweb" has this generation across and the next one up: the green parabola is the rule, and bouncing from the diagonal to the parabola and back to the diagonal steps through the generations one by one. In 1976 the ecologist Robert May showed that this simple rule turns [[chaos-threebody#step0|chaotic (→ Chaos and the Three-Body Problem: tiny differences, huge outcomes)]] once r is large enough. {#s6e .explain}
+
+::: html step4-2
+c6a: "Population computed generation by generation"
+c6b: "Cobweb: this generation → next"
+lgSeries: "N/K each generation"
+lgMap: "the rule"
+lgDiag: "diagonal Nₜ₊₁ = Nₜ"
+lgCobweb: "generation-by-generation path"
+rDisc: "Growth rate per generation r"
+p6a: "r = 0.8"
+p6b: "r = 1.8"
+p6c: "r = 2.2"
+p6d: "r = 2.8"
+:::
+
+What to try: press the four buttons r = 0.8, 1.8, 2.2 and 2.8 in turn, then drag slowly yourself. In the cobweb, for r ≤ 1 the path climbs like a staircase to the crossing point; between 1 and 2 it spirals around the crossing and closes in; beyond 2 the spiral no longer closes, first hopping between 2 values, from about 2.45 between 4, and beyond about 2.57 turning chaotic. The classification in the readout is computed from the tail of the run after 3000 generations. This shows that "a generation-by-generation model with large r" can produce wild swings all by itself; real population swings may also come from predators or weather, and this page cannot tell those apart. {#s6hint .hint i18n=text}
 
 ::: strings
-s4mono: Status: <b>monotone approach</b> — climbs toward K from below and never crosses it (the r ≤ 1 case).
-s4damp: Status: <b>damped oscillation, then settles</b> — overshoots K, falls back, the wiggles shrink and N settles at K (still inside the stable zone r ≤ 2; r = 2 is the borderline case and settles very slowly).
-s4osc: Status: <b>period-{p} oscillation</b> — in the long run N cycles among {p} values and never settles at K (last-6-generation spread {spread}).
-s4oscLong: Status: <b>oscillating</b> — never settles at K; the cycle is longer than 64 generations (last-6-generation spread {spread}).
-s4chaos: Status: <b>chaos</b> — neither settles nor cycles, never repeats; Lyapunov exponent λ ≈ {lam} &gt; 0, so tiny differences in the start grow every generation (last-6-generation spread {spread}).
-s4crash: Status: <b>crashed</b> — generation {g} produced N ≤ 0; the model has left its valid range (real populations do not go negative; this is an artefact of the discrete iteration).
+k_monotone: "it approaches K steadily without overshooting (true for all r ≤ 1)."
+k_damped: "it overshoots K, then swings back and forth with shrinking swings and settles at K (1 < r ≤ 2)."
+k_cycle: "it no longer settles at K but cycles among {p} values."
+k_chaos: "it jumps irregularly and never repeats: this is chaos. Start a hair's breadth away and within a few dozen generations the path is completely different."
+s6readout: "r = {r}: {kind}"
 :::
 
-## The page in three sentences {#step5 h2=s5t}
+## Common questions about population growth {#step9 h2=h9t pre=1}
 
 ::: strings
-nav5: 5 Finale
+nav9: "Q&A"
 :::
 
-Step 5 · Finale {#s5k .step-kicker i18n=text}
+::: html step9-1
+k9: "Questions"
+:::
 
-One: unconstrained proportional growth is exponential, with doubling time set by r. Two: with carrying capacity K, the effective rate r·(1 − N/K) shrinks as N approaches K, and iterating it produces the S (logistic) curve; K attracts from both sides. Three: for r &gt; 2 the discrete iteration no longer settles (oscillation, chaos, and for r &gt; 3 negative counts) — model boundaries must be stated, not hidden. {#s5e .explain}
+Is K the maximum a population can ever reach? {#x9h1 .sub tag=h3 i18n=text}
+
+No. K is the number the environment can support in the long run. A population can overshoot it for a while and then fall back through hunger or disease. {#x9p2 .explain}
+
+If the growth rate falls, is the population shrinking? {#x9h3 .sub tag=h3 i18n=text}
+
+No. As long as the rate is positive the population is still growing, only more slowly. It shrinks when the rate turns negative. {#x9p4 .explain}
+
+Is world population a J-curve or an S-curve? {#x9h5 .sub tag=h3 i18n=text}
+
+It looked like a J for the first half of the 20th century; since the 1960s the growth rate has been falling. That is not from hitting a fixed K, but mainly from people having fewer children; see [[why-fewer-babies|why people have fewer babies]]. So do not use the logistic formula to predict a ceiling for humanity. {#x9p6 .explain}
+
+Where else do S-curves appear? {#x9h7 .sub tag=h3 i18n=text}
+
+Wherever things spread faster the more there are, and slower the less is left: a new word catching on ([[how-languages-change#ch4|why languages change]]), yeast in dough ([[how-bread-rises#ch4|how dough becomes bread]]), a new product being adopted. {#x9p8 .explain}
+
+## Summary {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Summary"
+:::
 
 ::: html step5-1
-s5lkExp: Upstream: Exponentials & Logarithms (the foundation) →
-s5lkEq: Side link: Chemical Equilibrium — another self-braking system →
+k5: "Summary"
 :::
 
-Notation: in Step 1, r is a continuous rate (e<sup>rt</sup>; doubling time ln2/r applies only to it); in Steps 2–4, r is a per-generation discrete rate (multiply by 1 + r each generation). Same letter, different quantity. Model boundary: this page uses the discrete iteration N ← N + rN(1 − N/K) and the continuous exponential as teaching models. The bacteria scenario is illustrative; real populations also depend on age structure, migration, time lags and random fluctuations, and parameters must be fitted to data — never read simulated values as measurements. {#s5bound .hint}
+::: html step5-2
+s7fin: "<strong>J-curve</strong>: with no limits the per-capita growth rate stays at r, and the doubling time ln2 ÷ r never changes. <strong>S-curve</strong>: with limited resources the per-capita rate falls in a straight line to 0, so dN/dt = rN(1 − N/K). <strong>Fastest</strong>: the population as a whole grows fastest at N = K/2, adding rK/4 per hour. <strong>K</strong> is a stable equilibrium that pulls the population back from both sides. <strong>Real data</strong>: yeast is described well with r ≈ 0.54 per hour and K ≈ 664. <strong>Bred generation by generation</strong>, r above 1 overshoots K, above 2 keeps oscillating, and larger still turns chaotic."
+formula: "dN/dt = rN(1 − N/K)\nN(t) = K / (1 + ((K − N₀)/N₀)·e^(−rt))"
+boundary: "Model limits: the logistic equation assumes the per-capita rate falls in a straight line with N, reacts to crowding instantly, keeps r and K fixed over time, and involves a single species. Real populations have age structure, predators and competitors, seasons and random swings, and K itself shifts with the environment. The doubling bacteria are an idealised calculation; the yeast fit shows only that the curve describes these data, not why growth stopped; the oscillations at high r come from the lag built into the generation-by-generation model."
+linksTitle: "Where to go next"
+lk1: "→ Exponents & Logarithms: why the doubling time is ln2 ÷ r"
+lk2: "→ Sequences & Series: geometric sequences, the discrete form of doubling"
+lk3: "→ Population Ecology: add a predator and the curves start to swing"
+lk4: "→ Chaos and the Three-Body Problem: tiny differences, huge outcomes"
+:::

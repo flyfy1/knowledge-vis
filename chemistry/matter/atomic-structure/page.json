@@ -2,25 +2,25 @@
   "slug": "atomic-structure",
   "kind": "lesson",
   "title": {
-    "zh": "原子结构 · 质子数定它是谁",
-    "en": "Atomic Structure · The Proton Count Decides What It Is"
+    "zh": "原子结构：质子、中子、电子和电子层排布",
+    "en": "Atomic Structure: Protons, Neutrons, Electrons, Shells"
   },
   "desc": {
-    "zh": "原子不是实心球：中间一个极小的核几乎占了全部质量，电子在外面按层排布。质子数定它是谁，最外层电子数定它活泼不活泼——改数字、当场算，全部账都摆在明处。",
-    "en": "An atom is not a solid ball: a tiny nucleus at the centre holds almost all the mass, and electrons arrange themselves in layers outside it. The proton count decides what it is; the outermost electron count decides how reactive it is — change the numbers and watch everything recompute."
+    "zh": "原子由带正电的原子核和核外电子构成，核里有质子和中子。看懂质子数、质量数、电子层排布和离子电荷怎么算，附 1 到 20 号元素的排布表和例题。",
+    "en": "An atom is a tiny nucleus of protons and neutrons with electrons in shells around it. See what each part does, how to count them, and the electron arrangement of the first 20 elements."
   },
   "tags": [
     {
-      "zh": "质子数与元素",
-      "en": "Protons & Elements"
+      "zh": "原子结构",
+      "en": "Atomic Structure"
     },
     {
-      "zh": "电子层排布",
-      "en": "Electron Layers"
+      "zh": "电子层",
+      "en": "Electron Shells"
     },
     {
-      "zh": "离子与电荷",
-      "en": "Ions & Charge"
+      "zh": "离子",
+      "en": "Ions"
     }
   ],
   "category": "chemistry",
@@ -31,25 +31,6 @@
   "created": "2026-10-20",
   "order": 880,
   "layout": "lesson",
-  "titleKey": "pageTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\">\n<div class=\"step-inner\">",
-      "close": "\n</div>\n</section>"
-    },
-    "indent": "\n",
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": false
-  },
-  "version": "20261223d"
+  "titleKey": "docTitle",
+  "version": "20261223v"
 }

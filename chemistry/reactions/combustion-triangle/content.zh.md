@@ -21,13 +21,13 @@ nmUnder: "水中的白磷"
 nmCopper: "铜片本身"
 burnLine: "{name}：燃烧。"
 noHeat: "{name}：不燃烧——{T} °C 没达到着火点 {ign} °C。"
-noFuel: "{name}：不燃烧——温度够、也接触空气，但铜不是可燃物。"
+noFuel: "{name}：不燃烧。它接触空气，但铜不是可燃物，热水把它加热到多少度都点不着。"
 barMatch: "火柴供热"
 barBurn: "燃烧放热"
 barLoss: "向空气散热"
 ignLabel: "着火点 {T} °C"
 minLabel: "熄灭线 {p}%"
-correct: "对。锅盖隔绝氧气，关火不再加热。油比水轻，冷水会沉到热油下面瞬间沸腾，把燃着的油溅出来，火反而更大。"
+correct: "对。锅盖隔绝氧气，关火不再加热。锅冷透之前不要掀盖，否则油可能复燃。油比水轻，冷水会沉到热油下面瞬间沸腾，把燃着的油溅出来，火反而更大。"
 wrong: "再想想：冷水会沉到热油下面瞬间变成水蒸气，把燃着的油溅出来；扇风会送进更多氧气。哪种做法拆掉了一条边，又不制造新的危险？"
 gasAir: "空气"
 gasPure: "纯氧"
@@ -223,12 +223,12 @@ ft1b: "浇水"
 ft1c: "热量"
 ft1d: "只用二氧化碳：余烬会复燃"
 ft2a: "油锅"
-ft2b: "关火，盖上锅盖，等它冷透"
+ft2b: "盖上锅盖，关火，冷透之前不掀盖"
 ft2c: "氧气，然后是热量"
 ft2d: "泼水；端着锅走"
 ft3a: "汽油等可燃液体"
 ft3b: "B 类灭火器（干粉、泡沫、二氧化碳）"
-ft3c: "多为氧气"
+ft3c: "氧气；干粉还会打断链式反应"
 ft3d: "用水：油浮在水上，越流越开"
 ft4a: "燃气泄漏着火"
 ft4b: "能安全关阀就先关阀"
@@ -244,14 +244,32 @@ ft6c: "可燃物、热量"
 ft6d: "自己去扑救"
 :::
 
-灭火器的用法依据<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" rel="noopener">美国职业安全与健康管理局</a>的说明，油锅盖盖子的做法依据<a class="xlink" href="https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/" rel="noopener">美国消防局</a>。字母分类各国不同：油锅在美国属 K 类，在中国和欧洲属 F 类；中国的 C 类指气体火灾，带电火灾是 E 类。火比废纸篓大、烟大或没有退路时，不要自己灭火：先撤离，再报警。 {#ftp .explain}
+灭火器的用法依据<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about" rel="noopener">美国职业安全与健康管理局</a>的说明，小的油锅火盖上锅盖、关掉火源，依据<a class="xlink" href="https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html" rel="noopener">美国消防局</a>。各地消防部门的建议并不一致：<a class="xlink" href="https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires" rel="noopener">伦敦消防队</a>要求不要自己扑救油锅火，只在安全时关火，然后离开、关上门、报警。火已经蔓延到别处、烟正在充满房间，或者退路可能被挡住时，不要自己灭火（<a class="xlink" href="https://www.osha.gov/etools/evacuation-plans-procedures/eap/fight-or-flee" rel="noopener">美国职业安全与健康管理局</a>）：先撤离，再报警。 {#ftp .explain}
+
+火灾分类：同一个字母，各国意思不同 {#fch .sub tag=h3 i18n=text}
+
+::: html step3-5
+fc0a: "着火的东西"
+fc0b: "美国"
+fc0c: "英国和欧洲"
+fc0d: "中国"
+fc1a: "固体：木头、纸、布"
+fc2a: "可燃液体"
+fc3a: "燃烧的气体"
+fc4a: "带电的设备"
+fc4c: "没有字母，灭火器上用图标表示"
+fc5a: "金属"
+fc6a: "食用油脂"
+:::
+
+最容易弄错的是 C：在美国指带电火灾，在中国和欧洲指气体火灾。买灭火器要看当地的标签。气体着火通常靠关阀门，而不是靠灭火器。来源：美国见上面的职业安全与健康管理局，英国见<a class="xlink" href="https://northwalesfire.gov.wales/keeping-you-safe/at-your-business/guidance-documents/choosing-the-correct-fire-extinguisher" rel="noopener">北威尔士消防救援局</a>，中国见<a class="xlink" href="https://www2.scut.edu.cn/_upload/article/files/8e/26/fbb3245d4ee794ae075e73165597/9bb46ea3-8f3e-483a-a498-84387cd0aa30.doc" rel="noopener">《建筑灭火器配置设计规范》GB 50140-2005</a>；F 类是 2008 年才加进中国火灾分类的。 {#fcp .explain}
 
 ::: strings
 c3top: "燃烧三角形（此刻）"
 c3bot: "木条温度（°C）随时间（秒）"
 s3progress: "第 {t} 秒。"
 s3fuel: "{prog}移走可燃物：第 4 秒起没有东西可烧，燃烧立刻停止，温度降回室温。拆掉的是「可燃物」这条边。"
-s3lid: "{prog}盖上盖子：罩内氧气很快耗尽，燃烧放热跟着变少，第 {to} 秒温度跌破着火点，火灭。拆掉的是「氧气」这条边。"
+s3lid: "{prog}盖上盖子：罩内氧气比例很快下降，燃烧放热跟着变少，第 {to} 秒温度跌破着火点，火灭。拆掉的是「氧气」这条边。"
 s3waterOut: "{prog}浇水 {w} 克：温度最低降到 {Tm} °C，低于着火点 {Ti} °C，燃烧停止；之后没有燃烧放热，温度不会再回升——火灭了。拆掉的是「热量」这条边。"
 s3waterNo: "{prog}浇水 {w} 克：温度只降到 {Tm} °C，仍高于着火点 {Ti} °C，燃烧没停，水蒸发完温度又升回去——火没灭。按这个模型至少要约 {wmin} 克。"
 :::
@@ -266,7 +284,7 @@ nav4: "切碎"
 s4k: "切碎"
 :::
 
-燃烧发生在可燃物与氧气接触的**表面**。把一块边长 4 cm 的木块每条边切成 n 段，得到 n³ 小块；每块的表面积缩成原来的 1/n²，块数却多了 n³ 倍，所以总**表面积**变成原来的 n 倍。本页模型假设烧完的时间与表面积、氧气比例都成反比，整块木头在空气中烧 600 秒（教学取值）。木头总共能放出的热不变，烧得越快，每秒放出的热（**放热功率**）越大。下图横轴是每条边切的段数 n，纵轴是烧完所需时间（秒），两轴都是对数刻度。同样的道理在[[reaction-rates#step3|反应速率：整块还是粉末]]里有更细的说明。 {#s4e .explain}
+燃烧发生在可燃物与氧气接触的**表面**。把一块边长 4 cm 的木块每条边切成 n 段，得到 n³ 小块；每块的表面积缩成原来的 1/n²，块数却是原来的 n³ 倍，所以总**表面积**变成原来的 n 倍。本页模型假设烧完的时间与表面积、氧气比例都成反比，整块木头在空气中烧 600 秒（教学取值）。木头总共能放出的热不变，烧得越快，每秒放出的热（**放热功率**）越大。下图横轴是每条边切的段数 n，纵轴是烧完所需时间（秒），两轴都是对数刻度。同样的道理在[[reaction-rates#step3|反应速率：整块还是粉末]]里有更细的说明。 {#s4e .explain}
 
 ::: html step4-2
 s4lgAir: "在空气中"

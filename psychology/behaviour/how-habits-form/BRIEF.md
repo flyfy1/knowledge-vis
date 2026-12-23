@@ -177,3 +177,7 @@ Table rows 2, 4, 5, 11 to 13, 20, 21, 23, 25 to 27, 30, 32, 34, 35, 37 to 39 wer
 - Verplanken and Roy 2016: 800 recruited; the intervention worked better among recent movers. Not a few hundred households.
 - Rozin 2011: 8 to 16%, not "a tenth". Kaushal and Rhodes 2015: at least four visits a week for six weeks. Milkman 2021: 8% still measurable afterwards.
 Not confirmed: the devaluation method of Adams 1982 (lithium chloride) was seen only in search summaries.
+
+## 2026-12-23 independent review of the corrected study figures (Claude Code, claude-opus-5-6; reviewer did not make the corrections)
+
+Written afterwards from commit 357b8905d. The shares in the diary studies (35% and 43%, Wood, Quinn and Kashy 2002) were confirmed in the text of the paper; the other corrected figures agree with abstracts and summaries, not with the full papers. One sentence in the note at the top was repaired. tests/models.cjs passed 227 of 227.

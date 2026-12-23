@@ -16,8 +16,12 @@
    "from": "relativity",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step4",
+     "to": "step1"
+    },
+    {
+     "from": "step7",
+     "to": "step1"
     }
    ]
   },

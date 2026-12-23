@@ -87,15 +87,6 @@
    ]
   },
   {
-   "from": "relativity",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "inside-a-phone",
    "links": [
     {

@@ -206,7 +206,7 @@ const lg = Math.log10;
       const P = st(), r = M.echo(P), { c, w, h } = fit(cv);
       const last = r.echoes[r.echoes.length - 1], tmax = Math.max(60, last.t * 1.35 + 10);
       // top band: the layers at the times their far boundaries echo
-      const bandH = Math.min(70, h * 0.2), f = frame(0, bandH + 8, w, h - bandH - 8, [24, 14, 44, 48], 0, tmax, -90, 0);
+      const bandH = Math.min(70, h * 0.2), f = frame(0, bandH + 8, w, h - bandH - 8, [24, 14, 48, 48], 0, tmax, -90, 0);
       const X = f.X; let t0 = 0;
       const layers = [['fat', r.echoes[0].t], [P.organ, last.t], [P.back, tmax]];
       for (const [k, t1] of layers) { c.fillStyle = TCOL[k]; c.fillRect(X(t0), 8, Math.max(1, X(Math.min(t1, tmax)) - X(t0)), bandH - 8); t0 = t1; }

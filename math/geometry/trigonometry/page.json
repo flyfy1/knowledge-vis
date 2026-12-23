@@ -2,12 +2,12 @@
   "slug": "trigonometry",
   "kind": "lesson",
   "title": {
-    "zh": "三角函数 · 单位圆",
-    "en": "Trigonometric Functions · The Unit Circle"
+    "zh": "单位圆：sin、cos、tan 的定义、数值表与图像",
+    "en": "Unit Circle Explained: Sin, Cos, Tan Chart and Graphs"
   },
   "desc": {
-    "zh": "sin 是身高、cos 是站位、tan 是斜率——三个函数是同一个圆的三个投影。拖着点绕一圈，看正弦波从圆的侧影里长出来；这一页是傅里叶变换的前传。",
-    "en": "Sine is a height, cosine a position, tangent a slope — three functions that are three projections of one circle. Drag the point around and watch the sine wave grow out of the circle's silhouette; this page is the prequel to the Fourier transform."
+    "zh": "单位圆上，角 θ 对应的点坐标就是 (cos θ, sin θ)。附 0° 到 360° 的弧度与 sin、cos、tan 精确值表，可拖动的单位圆，以及正弦波、参考角和象限符号的讲解。",
+    "en": "On the unit circle, the point at angle θ is (cos θ, sin θ). Drag the point, read the full chart of radians and exact sin, cos and tan values, and see how the circle draws a sine wave."
   },
   "tags": [
     {
@@ -15,8 +15,8 @@
       "en": "Unit Circle"
     },
     {
-      "zh": "正弦与余弦",
-      "en": "Sine & Cosine"
+      "zh": "三角函数",
+      "en": "Trigonometry"
     },
     {
       "zh": "弧度",
@@ -31,78 +31,6 @@
   "created": "2026-10-16",
   "order": 510,
   "layout": "lesson",
-  "version": "20261223am",
-  "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "mainGaps": [
-      "\n\n<!-- ============ 步骤 0：钩子（造波机） ============ -->\n",
-      "\n\n<!-- ============ 步骤 1：点的坐标 ============ -->\n",
-      "\n\n<!-- ============ 步骤 2：sin 是身高 ============ -->\n",
-      "\n\n<!-- ============ 步骤 3：cos 是站位 ============ -->\n",
-      "\n\n<!-- ============ 步骤 4：tan 是斜率 ============ -->\n",
-      "\n\n<!-- ============ 步骤 5：旋转 ⇄ 往复 ============ -->\n",
-      "\n\n<!-- ============ 步骤 6：终章总览台 ============ -->\n",
-      "\n\n"
-    ],
-    "stepNav": {
-      "item": "\n  <a href=\"#{id}\" class=\"nav-step\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": "\n"
-    },
-    "filled": [
-      "back",
-      "pageTitle",
-      "tagline",
-      "nav0",
-      "nav1",
-      "nav2",
-      "nav3",
-      "nav4",
-      "nav5",
-      "nav6",
-      "s0k",
-      "s0t",
-      "s0speed",
-      "pause",
-      "stepOnce",
-      "start",
-      "s1k",
-      "s1t",
-      "s1deg",
-      "s1rad",
-      "s1snap",
-      "s1exactT",
-      "s1exactNone",
-      "s2k",
-      "s2t",
-      "s2amp",
-      "s2mark",
-      "s2pause",
-      "s3k",
-      "s3t",
-      "s3watchSin",
-      "s3watchCos",
-      "s3watchBoth",
-      "pause#2",
-      "s4k",
-      "s4t",
-      "s4th",
-      "s4near",
-      "s5k",
-      "s5t",
-      "s5speed",
-      "s5wheelT",
-      "s5pistonT",
-      "s5soundT",
-      "s5play",
-      "s6k",
-      "s6t",
-      "s6play",
-      "s6chain",
-      "s6clear",
-      "s6linkF",
-      "foot"
-    ],
-    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\">\n      <summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">原页面的贡献保留；本版本的改进由 {{developer}} 完成。</span><span class=\"provenance-en\" lang=\"en\">This edition includes {{developer}} improvements and retains the original contributors’ work.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">改进范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">版本：</span><span class=\"provenance-en\" lang=\"en\">Edition: </span><code>{{edition}}</code> · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span>&nbsp;{{short}}</a></p>\n    </details>"
-  }
+  "version": "20261223v",
+  "titleKey": "docTitle"
 }

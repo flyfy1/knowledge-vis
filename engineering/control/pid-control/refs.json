@@ -59,6 +59,19 @@
    ]
   },
   {
+   "from": "kalman",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    },
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

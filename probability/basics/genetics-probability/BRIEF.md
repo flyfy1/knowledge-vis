@@ -40,3 +40,7 @@ The added list of gametes is right (2, 4, 4 and 8 kinds). Corrected in the older
 
 Owner's decision: one edition per topic. Moved: the small batch of offspring (binomial bars and a simulation), now at the end of step 1. It answers the most common misreading of 3:1, and this page had nothing on scatter.
 Not borrowed: the gamete-by-gamete draw, the 16-cell square and the linkage step (step 2 here), the test-cross simulation, the probability tree for the next generation.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Recomputed: exactly 1/4 aa 42.2%, 31.1% and 25.8% at n = 4, 8 and 12; none at all 31.6%, 10.0% and 3.2%. Corrected: chances below 0.05% were shown as "0.0%" (for example 6 aa of 6, and 8 or more of 12); they now read "<0.1%". The readout already says that exactly a quarter is impossible when n is not a multiple of 4.

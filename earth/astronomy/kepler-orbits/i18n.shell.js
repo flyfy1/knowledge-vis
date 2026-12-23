@@ -1,33 +1,28 @@
-'use strict';
-// Kepler orbits lesson strings. Author: Claude Code (claude-opus-5-5), 2026-11-09.
-// Keys are identical in zh and en (tests/core.cjs checks keys and placeholders).
-
-const STRINGS = /*@i18n-table@*/;
-
-let lang = 'zh';
-if (typeof window !== 'undefined') try { lang = window.localStorage.getItem('knowledge-lang') || ((navigator.language || '').startsWith('zh') ? 'zh' : 'en'); } catch (_) { try { lang = (navigator.language || '').startsWith('zh') ? 'zh' : 'en'; } catch (__) { lang = 'zh'; } }
-if (lang !== 'en') lang = 'zh';
-function t(key, params = {}) {
-  let text = (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.en[key] || key;
-  Object.keys(params).forEach(name => { text = text.split(`{${name}}`).join(String(params[name])); });
-  return text;
+/* markov-chains: one dictionary, zh/en keys identical. All page text goes through t(). */
+const STR = /*@i18n-table@*/;
+let currentLang = 'en';
+let memLang = null;
+function t(key, vars) {
+  const d = STR[currentLang] || {};
+  const s = Object.prototype.hasOwnProperty.call(d, key) ? d[key] : key;
+  return String(s).replace(/\{(\w+)\}/g, (_, k) => (vars && vars[k] !== undefined ? vars[k] : ''));
 }
-function setLang(next) {
-  lang = next === 'en' ? 'en' : 'zh';
-  try { localStorage.setItem('knowledge-lang', lang); } catch (_) { /* storage denied: keep the in-memory value */ }
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.title = t('pageTitle');
-  document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = t(node.dataset.i18n); });
-  document.querySelectorAll('[data-i18n-html]').forEach(node => { node.innerHTML = t(node.dataset.i18nHtml); });
-  document.querySelectorAll('[data-i18n-aria]').forEach(node => { node.setAttribute('aria-label', t(node.dataset.i18nAria)); });
-  document.querySelectorAll('[data-lang]').forEach(button => { const on = button.dataset.lang === lang; button.classList.toggle('active', on); button.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-  if (typeof window.refreshLesson === 'function') window.refreshLesson();
+function setLang(lang) {
+  currentLang = lang === 'zh' ? 'zh' : 'en';
+  memLang = currentLang;
+  try { localStorage.setItem('knowledge-lang', currentLang); } catch (e) { /* memory fallback */ }
+  if (typeof document === 'undefined') return;
+  document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
+  document.title = t('docTitle');
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
+  document.querySelectorAll('[data-lang]').forEach(b => { const on = b.dataset.lang === currentLang; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  window.dispatchEvent(new CustomEvent('langchange'));
 }
-if (typeof module !== 'undefined' && module.exports) module.exports = { STRINGS };
-if (typeof window !== 'undefined') window.LESSON_I18N = { t, setLang, getLang: () => lang };
-if (typeof document !== 'undefined') {
-  document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLang(button.dataset.lang)));
-    setLang(lang);
-  });
+function initLang() {
+  let saved = null;
+  try { saved = localStorage.getItem('knowledge-lang'); } catch (e) { saved = memLang; }
+  setLang(saved === 'zh' || saved === 'en' ? saved : ((typeof navigator !== 'undefined' && navigator.language) || '').toLowerCase().startsWith('zh') ? 'zh' : 'en');
 }
+if (typeof module !== 'undefined') module.exports = { STR, t, setLang };

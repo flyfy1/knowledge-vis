@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "equation-balancing",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-rockets-reach-orbit",
    "links": [
     {

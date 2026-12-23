@@ -357,10 +357,11 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Population & Family",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
   "site.rel.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>",
   "site.rel.3": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/population-ecology/\">Population Ecology · Growth Reshaped by Feedback</a>"
+  "site.rel.4": "<a href=\"../../../variants/claude-code/population-ecology/\">Population Ecology · Growth Reshaped by Feedback</a>"
 };

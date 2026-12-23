@@ -464,5 +464,5 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: <a href=\"../what-causes-tides/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>"
+  "site.rel.1": "<a href=\"../kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>"
 };

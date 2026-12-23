@@ -116,7 +116,7 @@ function draw0() {
   const sh = M.shares(s0.litres), by = id => sh.find(s => s.id === id).ml;
   const ckey = s0.litres === 1 ? 'bottle' : s0.litres === 10 ? 'bucket' : 'tub';
   [['cBottle', 1], ['cBucket', 10], ['cTub', 150]].forEach(([id, v]) => $(id).setAttribute('aria-pressed', String(s0.litres === v)));
-  $('r0').textContent = t('s0readout', { c: t(ckey), ocean: vol(by('ocean')), ice: vol(by('ice')), ground: vol(by('ground')), lr: vol(by('lakes') + by('rivers')), air: vol(by('air')), drops: sig(by('air') / M.DROP_ML) });
+  $('r0').textContent = t('s0readout', { c: t(ckey).replace(/^A /, 'a '), ocean: vol(by('ocean')), ice: vol(by('ice')), ground: vol(by('ground')), lr: vol(by('lakes') + by('rivers')), air: vol(by('air')), drops: sig(by('air') / M.DROP_ML) });
 }
 
 /* ---------- step 1: a drying puddle ---------- */
@@ -235,7 +235,7 @@ function draw3() {
   dot(ctx, X(r), Y(v), 6, v > w ? C.cyan : C.yellow); dot(ctx, X(r), Y(v), 2.5, C.bg);
   const d = v - w, verdict = Math.abs(d) < 0.005 ? t('s3hover') : d > 0 ? t('s3down', { d: fmt(d, d < 0.1 ? 3 : 2) }) : t('s3up', { d: fmt(-d, 2) });
   const mins = 1000 / v / 60;
-  $('r3').textContent = t('s3readout', { r: rText(r), v: fmt(v, v < 0.1 ? 3 : 2), w: fmt(w, 1), verdict, time: mins < 120 ? t('minutes', { v: fmt(mins, mins < 10 ? 1 : 0) }) : hoursText(mins / 60), n: M.dropletsPerDrop(r) < 1 ? '< 1' : group(String(round2(M.dropletsPerDrop(r)))) });
+  $('r3').textContent = t('s3readout', { r: rText(r), v: fmt(v, v < 0.1 ? 3 : 2), w: fmt(w, 1), verdict, time: mins < 120 ? t('minutes', { v: fmt(mins, mins < 10 ? 1 : 0) }) : hoursText(mins / 60), n: M.dropletsPerDrop(r) < 0.995 ? '< 1' : group(String(round2(M.dropletsPerDrop(r)))) });
 }
 
 /* ---------- step 4: rain on the ground ---------- */

@@ -765,11 +765,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "trigonometry",
-    title: { zh: "三角函数 · 单位圆", en: "Trigonometric Functions · The Unit Circle" },
-    desc: { zh: "sin 是身高、cos 是站位、tan 是斜率——三个函数是同一个圆的三个投影。拖着点绕一圈，看正弦波从圆的侧影里长出来；这一页是傅里叶变换的前传。", en: "Sine is a height, cosine a position, tangent a slope — three functions that are three projections of one circle. Drag the point around and watch the sine wave grow out of the circle's silhouette; this page is the prequel to the Fourier transform." },
-    tags: [{ zh: "单位圆", en: "Unit Circle" }, { zh: "正弦与余弦", en: "Sine & Cosine" }, { zh: "弧度", en: "Radians" }],
-    category: "math", subtopic: "geometry", stage: "university", status: "live", path: "math/geometry/trigonometry/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/trigonometry/" }
+    title: { zh: "单位圆：sin、cos、tan 的定义、数值表与图像", en: "Unit Circle Explained: Sin, Cos, Tan Chart and Graphs" },
+    desc: { zh: "单位圆上，角 θ 对应的点坐标就是 (cos θ, sin θ)。附 0° 到 360° 的弧度与 sin、cos、tan 精确值表，可拖动的单位圆，以及正弦波、参考角和象限符号的讲解。", en: "On the unit circle, the point at angle θ is (cos θ, sin θ). Drag the point, read the full chart of radians and exact sin, cos and tan values, and see how the circle draws a sine wave." },
+    tags: [{ zh: "单位圆", en: "Unit Circle" }, { zh: "三角函数", en: "Trigonometry" }, { zh: "弧度", en: "Radians" }],
+    category: "math", subtopic: "geometry", stage: "university", status: "live", path: "math/geometry/trigonometry/", created: "2026-10-16"
   },
   {
     slug: "monte-carlo",
@@ -860,11 +859,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "kalman",
-    title: { zh: "卡尔曼滤波 · 在预测与测量之间称重", en: "Kalman Filter · Weighing Prediction Against Measurement" },
-    desc: { zh: "真实状态永远看不见：模型预测一份、带噪测量一份，卡尔曼按各自的不确定度当场算出该信谁几成。增益 K 如何自己定下来、如何从位置估出没测过的速度——全是递推真算。", en: "The true state is never visible: a model predicts, a noisy sensor measures, and the Kalman filter weighs the two by their uncertainties, live. How gain K settles itself, and how velocity gets estimated from position alone — every step from the real recursion." },
-    tags: [{ zh: "卡尔曼滤波", en: "Kalman Filter" }, { zh: "状态估计", en: "State Estimation" }, { zh: "预测与更新", en: "Predict–Update" }],
-    category: "signal", subtopic: "control", stage: "university", status: "live", path: "signal/control/kalman/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/kalman/" }
+    title: { zh: "卡尔曼滤波原理：预测、更新与算例，一步步看懂", en: "Kalman Filter Explained: Predict, Update and an Example" },
+    desc: { zh: "卡尔曼滤波先用运动模型预测，再用测量值修正，权重由两者的误差决定。含逐步数值算例、五个公式、Q 和 R 怎么选，以及它与移动平均的区别，图都可以动手调。", en: "A Kalman filter predicts, then corrects the prediction with a measurement, weighting each by its uncertainty. With a worked example, the equations, tuning Q and R, and interactive plots." },
+    tags: [{ zh: "卡尔曼滤波", en: "Kalman Filter" }, { zh: "状态估计", en: "State Estimation" }, { zh: "传感器融合", en: "Sensor Fusion" }],
+    category: "signal", subtopic: "control", stage: "university", status: "live", path: "signal/control/kalman/", created: "2026-10-16"
   },
   {
     slug: "sorting",
@@ -1056,11 +1054,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "atomic-structure",
-    title: { zh: "原子结构 · 质子数定它是谁", en: "Atomic Structure · The Proton Count Decides What It Is" },
-    desc: { zh: "原子不是实心球：中间一个极小的核几乎占了全部质量，电子在外面按层排布。质子数定它是谁，最外层电子数定它活泼不活泼——改数字、当场算，全部账都摆在明处。", en: "An atom is not a solid ball: a tiny nucleus at the centre holds almost all the mass, and electrons arrange themselves in layers outside it. The proton count decides what it is; the outermost electron count decides how reactive it is — change the numbers and watch everything recompute." },
-    tags: [{ zh: "质子数与元素", en: "Protons & Elements" }, { zh: "电子层排布", en: "Electron Layers" }, { zh: "离子与电荷", en: "Ions & Charge" }],
-    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/atomic-structure/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/atomic-structure/" }
+    title: { zh: "原子结构：质子、中子、电子和电子层排布", en: "Atomic Structure: Protons, Neutrons, Electrons, Shells" },
+    desc: { zh: "原子由带正电的原子核和核外电子构成，核里有质子和中子。看懂质子数、质量数、电子层排布和离子电荷怎么算，附 1 到 20 号元素的排布表和例题。", en: "An atom is a tiny nucleus of protons and neutrons with electrons in shells around it. See what each part does, how to count them, and the electron arrangement of the first 20 elements." },
+    tags: [{ zh: "原子结构", en: "Atomic Structure" }, { zh: "电子层", en: "Electron Shells" }, { zh: "离子", en: "Ions" }],
+    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/atomic-structure/", created: "2026-10-20"
   },
   {
     slug: "lever-pulley",
@@ -1112,11 +1109,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "logistic-growth",
-    title: { zh: "种群增长 · S 形曲线从哪来", en: "Population Growth · Where the S-Curve Comes From" },
-    desc: { zh: "没有天花板时种群按倍数狂奔，有了容纳量 K 就被压成 S 形：每一代的实际增长率由 r(1−N/K) 当场实算；把 r 推过安全区，还能亲眼看到离散模型振荡失效。", en: "With no ceiling a population multiplies wildly; with carrying capacity K it bends into an S. The effective rate r(1−N/K) is computed generation by generation — and if you push r past the safe zone, you can watch the discrete model oscillate and break." },
-    tags: [{ zh: "指数增长", en: "Exponential Growth" }, { zh: "逻辑斯蒂", en: "Logistic" }, { zh: "容纳量 K", en: "Carrying Capacity" }],
-    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/logistic-growth/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/logistic-growth/" }
+    title: { zh: "种群增长曲线：S 形曲线和 J 形曲线的区别", en: "S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)" },
+    desc: { zh: "资源不限时种群按 J 形曲线指数增长；资源有限时增长变慢，停在环境容纳量 K 附近，形成 S 形曲线。附对比表、公式算例、K/2 增长最快的原因和酵母实测数据。", en: "With no limits a population follows a J-shaped curve; with limited resources growth slows and levels off at the carrying capacity K, giving an S-curve. Formula, example and real yeast data." },
+    tags: [{ zh: "S 形曲线", en: "S-Curve" }, { zh: "逻辑斯蒂增长", en: "Logistic Growth" }, { zh: "环境容纳量", en: "Carrying Capacity" }],
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/logistic-growth/", created: "2026-10-21"
   },
   {
     slug: "chemical-equilibrium",
@@ -1221,11 +1217,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "kepler-orbits",
-    title: { zh: "轨道运动 · 椭圆、速度与凌日", en: "Orbital Motion · Ellipses, Speed & Transits" },
-    desc: { zh: "从恒星所在的焦点出发，用同一个两体引力模型推出开普勒三定律：扫过相等面积、近日点更快、周期随半长轴的 3/2 次方增长；再算行星凌日让星光暗多少、持续多久、为什么很少能看到。", en: "Start from the star at one focus and use one two-body gravity model to derive Kepler’s three laws: equal areas, a faster perihelion and a period that grows as the 3/2 power of the orbit; then work out how much a transit dims the star, how long it lasts and why most systems never show one." },
+    title: { zh: "开普勒三定律：椭圆轨道、面积、周期公式与算例", en: "Kepler Orbits: Kepler’s Three Laws with Worked Examples" },
+    desc: { zh: "开普勒三定律：轨道是椭圆，相等时间扫过相等面积，周期平方与半长轴立方成正比。附公式、火星算例和八大行星数据表，图可以拖动，还能看行星凌日。", en: "Kepler’s three laws in plain words: orbits are ellipses, equal areas in equal times, T² = a³. With formulas, a worked example for Mars, a table of all eight planets and interactive orbits." },
     tags: [{ zh: "开普勒定律", en: "Kepler's Laws" }, { zh: "轨道速度", en: "Orbital Speed" }, { zh: "凌日", en: "Transits" }],
-    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/kepler-orbits/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/kepler-orbits/" }, defaultEdition: "original"
+    category: "earth", subtopic: "astronomy", stage: "university", status: "live", path: "earth/astronomy/kepler-orbits/", created: "2026-10-29"
   },
   {
     slug: "plate-tectonics",
@@ -1564,11 +1559,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "equation-balancing",
-    title: { zh: "化学方程式配平", en: "Balancing Chemical Equations" },
-    desc: { zh: "化学反应不会凭空多出或消失原子，所以方程式两边每种原子数必须相等——配平就是调系数，把每杆小天平都调平。", en: "Reactions never create or destroy atoms, so every element must have equal counts on both sides — balancing means adjusting coefficients until every little scale is level." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/equation-balancing/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/equation-balancing/" }
+    title: { zh: "化学方程式配平：方法、步骤与例题", en: "How to Balance Chemical Equations: Steps and Examples" },
+    desc: { zh: "化学方程式配平的步骤：数原子、只改系数、氧留到最后、奇数先用半个再乘 2，也可以列等式直接算。附甲烷、乙烷、丙烷、铁生锈例题和六道练习。", en: "Balance a chemical equation step by step: count atoms, change only coefficients, leave oxygen for last, and clear halves by doubling. Worked examples and six practice reactions." },
+    tags: [{ zh: "化学方程式配平", en: "Balancing Equations" }, { zh: "系数", en: "Coefficients" }, { zh: "原子守恒", en: "Conservation of Atoms" }],
+    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/equation-balancing/", created: "2026-10-30"
   },
   {
     slug: "food-web",
@@ -1979,11 +1973,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "auction-basics",
-    title: { zh: "拍卖 · 报价与真话", en: "Auctions · Bidding and Telling the Truth" },
-    desc: { zh: "同一件东西，四种拍法：为什么第二价格拍卖里说真话最划算，而第一价格拍卖里要“压价”？", en: "One item, four auction rules: why is telling the truth best in a second-price auction, while a first-price auction makes you shade your bid?" },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "applied", stage: "senior", status: "live", path: "math/applied/auction-basics/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/auction-basics/" }
+    title: { zh: "维克里拍卖（第二价格拍卖）：为什么报真实价格最划算", en: "Vickrey Auction Explained: Second-Price vs First-Price Bids" },
+    desc: { zh: "维克里拍卖里，报价最高者赢，只付第二高的报价，所以报真实估值不会吃亏。用算例和图看懂原因，再比较第一价格、英式、荷式拍卖与赢家诅咒。", en: "In a Vickrey auction the highest bidder wins but pays the second-highest bid, so bidding your true value is never worse. See why, with worked examples of all four auction types." },
+    tags: [{ zh: "维克里拍卖", en: "Vickrey Auction" }, { zh: "第二价格拍卖", en: "Second-Price Auction" }, { zh: "博弈论", en: "Game Theory" }],
+    category: "math", subtopic: "applied", stage: "senior", status: "live", path: "math/applied/auction-basics/", created: "2026-10-30"
   },
   {
     slug: "binomial-normal",
@@ -2189,11 +2182,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "relativity",
-    title: { zh: "狭义相对论 · 同时性的线倾斜了", en: "Special Relativity · The Lines of “Now” Tilt" },
-    desc: { zh: "光速对谁都一样，于是时间会变慢、长度会缩短、“同时”变得因人而异——时空图把这些画给你看。", en: "The speed of light is the same for everyone, so clocks run slow, lengths shrink and “at the same time” depends on who is looking — a spacetime diagram draws it all." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/relativity/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/relativity/" }
+    title: { zh: "狭义相对论：时间膨胀、同时性与双生子悖论", en: "Special Relativity and Time Dilation, Explained Visually" },
+    desc: { zh: "狭义相对论说：光速对谁都一样，所以运动的钟走慢 γ 倍。用光钟、时空图、缪子和双生子看懂时间膨胀，附 γ 数值表、算例，以及 GPS 为什么要校正时钟。", en: "Special relativity: light has the same speed for everyone, so moving clocks run slow. See time dilation with a light clock, muons and the twin paradox, with a table of γ and worked examples." },
+    tags: [{ zh: "狭义相对论", en: "Special Relativity" }, { zh: "时间膨胀", en: "Time Dilation" }, { zh: "双生子悖论", en: "Twin Paradox" }],
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/relativity/", created: "2026-10-30"
   },
   {
     slug: "risk-pooling",

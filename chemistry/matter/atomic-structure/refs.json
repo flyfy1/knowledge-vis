@@ -3,14 +3,19 @@
  "page": "atomic-structure",
  "refs": [
   {
-   "from": "s2model",
-   "to": "how-stars-live-and-die",
-   "anchor": "ch6"
+   "from": "s0e",
+   "to": "particles-states",
+   "anchor": "step0"
   },
   {
-   "from": "s3e",
+   "from": "x7p2",
    "to": "periodic-trends",
-   "anchor": "step0"
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p8",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": null
   }
  ],
  "backlinks": [

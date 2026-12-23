@@ -27,3 +27,9 @@ Kept from the earlier lesson: sun and rain (now the worked example, with an inte
 New: a direct answer, a table of uses, P and two-day probabilities worked out, ruin for four win rates, questions (including how an analysis is done and rows against columns).
 Anchors: 0 what it is, 1 weather, 2 n steps, 3 steady state (most links into the page land here), 4 speed, 5 gambler, 6 conditions, 7 waiting times, 8 summary, 9 questions. Shown in the order 0, 1, 2, 3, 4, 6, 5, 7, 9, 8 without step numbers.
 Source opened: Pishro-Nik, Introduction to Probability, 11.2.1 and 11.2.6 (definition, convergence theorem). All other numbers are computed by the model and pinned in tests/core.cjs.
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+Corrected: the Chinese text called every example a simplification, but snakes and ladders is exactly a Markov chain; "starting at Metro Metro 31%"; "1 days walked"; a hyphen for a minus sign.
+Recomputed without a difference: 13/42, 17/42, 12/42; eigenvalues 0.4 and 0.3; 0.72 and 2/3; ruin 50, 57, 73 and 88%; waits 6, 4, 14 and 10.

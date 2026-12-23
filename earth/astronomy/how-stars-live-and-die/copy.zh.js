@@ -386,14 +386,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "地球与太空",
   "site.crumb.sub": "天文",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../chemistry/matter/atomic-structure/\">原子结构 · 质子数定它是谁</a>：<a href=\"../../../chemistry/matter/atomic-structure/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.2": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.3": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.1": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射 · 热的物体为什么发光</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
-  "site.rel.3": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">宇宙膨胀 · 空间本身在变大</a>"
+  "site.rel.3": "<a href=\"../../../chemistry/matter/atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>",
+  "site.rel.4": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
+  "site.rel.5": "<a href=\"../../../variants/claude-code/cosmology-expansion/\">宇宙膨胀 · 空间本身在变大</a>"
 };
