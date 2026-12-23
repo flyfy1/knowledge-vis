@@ -218,6 +218,15 @@
    ]
   },
   {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "what-exercise-changes",
    "links": [
     {
@@ -354,6 +363,15 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
     }
    ]
   },

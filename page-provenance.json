@@ -350,7 +350,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-standing-wave-20261223",
       "kind": "original",
-      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
+      "sourceRevision": "151521aa44d8e63684b596dfe892db8b4c24d900",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
@@ -394,7 +394,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -402,7 +402,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "3c0ba3f9f0525e832bb2ec380c3f8bb8800e0c1a"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2578,8 +2578,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
-      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2732,9 +2732,9 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fermented-tofu-tastes-good-20261112",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "originalSourceRevision": "5557dab515679e4e7fe8e3e321581334da8339ca",
-      "previousSourceRevision": "00a3ebc92d6d611e8c1df7dc4071d7eb9e954b11",
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
       "scope": {
         "zh": "整篇长文从零编写：蛋白质随机断链、内切酶与外切酶、鲜味协同、盐与水分活度、气味活度值、碱向蛋内扩散、腐乳与松花蛋的比较、稀释分析",
         "en": "Whole essay written from scratch: random scission of protein chains, endo- and exo-peptidases, umami synergy, salt and water activity, odour activity values, alkali diffusing into an egg, sufu compared with century egg, dilution analysis"
@@ -2746,7 +2746,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-soy-sauce-gets-its-flavor-20261112",
       "kind": "original",
-      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：曲床的发热与散热、黄豆与小麦的物料衡算、盐水里乳酸菌与酵母的接力、颜色与温度、香气来源、氨基酸态氮与等级、酿造与酸水解、钠",
         "en": "Whole essay written from scratch: heat balance of a koji bed, the soybean and wheat mass balance, the hand-over from lactic bacteria to yeast in brine, colour against temperature, sources of aroma, amino-acid nitrogen and grades, brewed versus acid-hydrolysed, sodium"
@@ -2754,7 +2754,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-12 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "food/flavor/how-soy-sauce-gets-its-flavor/index.html",
       "originalSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67"
     },
     "how-hybrid-attention-remembers": {
       "developer": "Antigravity",
@@ -3509,8 +3509,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
-      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "previousSourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3854,8 +3854,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-forget-20261202",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
-      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
       "scope": {
         "zh": "整篇长文从零编写：遗忘的形状；一条条都是指数，平均起来却不是；同样复习四次，分开比挤在一起好；隔多久最好，看你要记多久；越复习，间隔越长；记得越牢，复习越多；考自己，比再读一遍有用；觉得会了，不等于记住了；这些结论各有多可靠；下次要记住什么，先问三个问题",
         "en": "Whole essay written from scratch: The Shape of Forgetting; Each Memory Decays Exponentially, but the Average Does Not; Four Reviews Spaced Out Beat Four Crammed Together; How Long to Wait Depends on How Long You Need to Remember; Reviews Get Spaced Further Apart; The More You Remember, the More You Review; Testing Yourself Works Better Than Rereading; Feeling That You Know It Is Not the Same as Remembering It; How Reliable Each Conclusion Is; Before You Study Next Time, Ask Three Questions"
@@ -4079,8 +4079,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "previousSourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -4402,7 +4402,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-go-along-20261210",
       "kind": "original",
-      "sourceRevision": "91049c6c6858a7226f584d838e50d8ece881e219",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：明明看得出别人错了，为什么还是跟着说",
         "en": "Whole essay written from scratch: Why We Go Along with Others"
@@ -4410,13 +4410,14 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "psychology/social/why-we-go-along/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "91049c6c6858a7226f584d838e50d8ece881e219"
     },
     "why-the-industrial-revolution-started-in-britain": {
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4425,7 +4426,7 @@
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2"
+      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -4461,7 +4462,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4470,7 +4471,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "beda6f74b0a54467f691998db3f1092094ddece6"
+      "previousSourceRevision": "d999547106b14e69fd0b2d1847661837d80ff7dc"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4754,8 +4755,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
-      "previousSourceRevision": "adf89497c5914cee2282e70e8fd9e86e5b7cfcc8",
+      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
         "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
@@ -4844,8 +4845,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
-      "previousSourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
+      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "previousSourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4919,8 +4920,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
-      "previousSourceRevision": "e394dc39c9d7c74260f5db6dd2adfcbadf222ba8",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4979,7 +4980,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-combustion-triangle-20261223",
       "kind": "original",
-      "sourceRevision": "a5630b65c4c99e4db34ef987d417f63cd1912570",
+      "sourceRevision": "58320a892cc5b085b09bbd1cb06cbb06f815a2cd",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三要素开关、着火点对照和分火种灭火三处的想法来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the three-switch triangle, the ignition-point comparison and the kinds-of-fire comparison follow ideas from the earlier lesson (Claude Sonnet)"
@@ -4993,7 +4994,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sound-waves-20261223",
       "kind": "original",
-      "sourceRevision": "55c508012dbbe2a21fea8ee3f9b2814241442d26",
+      "sourceRevision": "61e2a296f7142519f4d35f1bcfd904fb279f935b",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；拍、听觉频段和雷声测距三部分来自原版（Claude Sonnet）的内容",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the beats, hearing-range and thunder parts follow the earlier lesson (Claude Sonnet)"
@@ -5007,7 +5008,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seismic-waves-20261223",
       "kind": "original",
-      "sourceRevision": "b671cf3df6062cd1c087e9497080adf9119b484e",
+      "sourceRevision": "c11bcb651eade93033ad009c7d5ab7c3c1f26d6e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；震级一节和读地震图练习取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the magnitude section and the seismogram exercise follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -5021,7 +5022,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-latitude-longitude-20261223",
       "kind": "original",
-      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
+      "sourceRevision": "521eee65202a6c8a1bd38d161462206bbfd337a9",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；城市间大圆距离与地图直线的对比取自原版（Claude Sonnet）的内容，重新计算",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of real and flat-map distances between cities follows the earlier lesson (Claude Sonnet) and was recomputed"
@@ -5035,7 +5036,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "aaa0edb57b8006ba9826d918f07f9b88cc3966ff",
+      "sourceRevision": "a2ee14b1cb8b4acbb7570f525cccbcabadbe4202",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -5049,7 +5050,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "9adce07a6094aa2469473ea0fc77a4727b8dc23b",
+      "sourceRevision": "3f4491b21ebdfe4ad3890f6c080f9da52aa3cf68",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -5063,7 +5064,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-seasons-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "d0975172308850ef2b6317e2fa0ad44200e0d8f8",
+      "sourceRevision": "0b868fb41124857635000dd9f90cbab15d675925",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；这个地址上原来的一课由 Claude Sonnet 编写，步骤相同",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the earlier lesson at this address, by Claude Sonnet, had the same steps"
@@ -5072,6 +5073,51 @@
       "path": "earth/astronomy/seasons-orbit/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+    },
+    "why-spicy-is-not-a-taste": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-spicy-is-not-a-taste-20261223",
+      "kind": "original",
+      "sourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b",
+      "previousSourceRevision": "b809b32daa8c5977108c9deb5e8fd6888303cfc5",
+      "scope": {
+        "zh": "整篇长文从零编写：辣是味觉吗？；辣椒素是什么，为什么吃着会觉得烫？；花椒的麻、薄荷的凉、芥末的冲，也是辣吗？；辣度是怎么量的？史高维尔单位是什么；辣椒加倍，辣会加倍吗？；太辣了，喝什么解辣？牛奶真的有用吗；能吃辣是练出来的吗？；明明是疼，为什么有人爱吃辣？中国人又是怎么吃上辣的；吃辣对身体好不好？会不会得胃溃疡；关于辣，还有什么没弄清？；怎么看懂辣度标签，把一道菜调到刚好？",
+        "en": "Whole essay written from scratch: Is spicy a taste?; What is capsaicin, and why does it feel hot?; Are Sichuan pepper, mint and mustard spicy too?; What does the Scoville scale measure?; Does twice the chilli burn twice as much?; Does milk help with spicy food, or water, or sugar?; Can you build up a tolerance to spicy food?; Why do people like spicy food, and how did chillies reach China?; Is spicy food bad for you, or good?; What don't we know yet about spiciness?; How do you read a heat label and get a dish just right?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected the models and both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/flavor/why-spicy-is-not-a-taste/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-farming-began": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-farming-began-20261223",
+      "kind": "original",
+      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "previousSourceRevision": "6446f1ae724b3086f38ce77bd402bea25854413f",
+      "scope": {
+        "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
+        "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/why-farming-began/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "why-we-believe-wrong-things": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-believe-wrong-things-20261223",
+      "kind": "original",
+      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "previousSourceRevision": "8c175badc9f9f08ce5722bf96b604e448c216653",
+      "scope": {
+        "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
+        "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/cognition/why-we-believe-wrong-things/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

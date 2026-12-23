@@ -31,8 +31,12 @@
    "from": "markov-chains",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step0",
+     "to": "step1"
+    },
+    {
+     "from": "step8",
+     "to": "step1"
     }
    ]
   },

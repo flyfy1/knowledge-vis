@@ -279,7 +279,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.9": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
   "site.rel.10": "<a href=\"../../phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>",
   "site.rel.11": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
+  "site.rel.12": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>",
   "site.rel.13": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
   "site.rel.14": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>"
 };

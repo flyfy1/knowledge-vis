@@ -23,12 +23,8 @@
    "from": "seismic-waves",
    "links": [
     {
-     "from": "step1",
-     "to": "step1"
-    },
-    {
-     "from": "step5",
-     "to": "step3"
+     "from": "step8",
+     "to": "step0"
     }
    ]
   },

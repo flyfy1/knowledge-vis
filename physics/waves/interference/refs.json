@@ -61,15 +61,6 @@
    ]
   },
   {
-   "from": "seismic-waves",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "electric-fields",
    "links": [
     {
@@ -184,16 +175,12 @@
    "from": "standing-wave",
    "links": [
     {
-     "from": "step2",
-     "to": "step3"
-    },
-    {
-     "from": "step6",
+     "from": "step0",
      "to": "step1"
     },
     {
      "from": "step6",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },

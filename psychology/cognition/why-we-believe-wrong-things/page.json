@@ -1,0 +1,36 @@
+{
+  "slug": "why-we-believe-wrong-things",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "psychology",
+  "subtopic": "cognition",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/cognition/why-we-believe-wrong-things/",
+  "tags": [
+    { "zh": "认知偏差", "en": "Cognitive Bias" },
+    { "zh": "信念与证据", "en": "Beliefs and Evidence" },
+    { "zh": "错误信息", "en": "Misinformation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；研究结果在写作时对照过公开来源，清单见 BRIEF.md，其中不少只读到摘要；模型的数字在测试里用枚举、另写的模拟和论文公布的数字核对过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。",
+    "en": "Written by Claude Code (claude-opus-5-6). Findings were checked against published sources while writing, listed in BRIEF.md; for many only the abstract was read. The models are tested against enumeration, separately written simulations and published figures. Independently reviewed and revised on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session; the reviewer is also an AI."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["pct", "of"],
+    "ch1.r": ["up", "up2", "evenup", "ap", "mult", "even", "sum", "last", "diff", "any"],
+    "ch1.say": ["start", "yy", "yn", "ny", "nn", "switch", "bad", "right", "wrong", "dead", "fresh"],
+    "ch2.c": ["p", "np", "q", "nq"],
+    "ch2.why": ["p", "np", "q", "nq"],
+    "ch2.say": ["start", "ready", "right", "miss", "extra", "both"],
+    "ch3.say": ["same", "join", "apart", "slow"],
+    "ch8.q": ["1", "2", "3", "4"],
+    "ch8.say": ["plain", "nolift", "none", "wild", "guess"],
+    "ch10.say": ["base", "sus", "gull", "eye", "dull", "blind"]
+  }
+}

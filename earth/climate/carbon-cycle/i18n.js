@@ -176,7 +176,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -353,7 +354,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

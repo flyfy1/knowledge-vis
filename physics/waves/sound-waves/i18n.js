@@ -191,7 +191,7 @@ const STR = {
     fq1: "声波是什么原因引起的？",
     fa1: "某样东西在振动：声带、琴弦、鼓面、喇叭的纸盆。它推一下，旁边的空气被挤紧；往回一缩，旁边的空气被拉松。挤紧的空气再去推外面一层，图样就传开了。",
     fq2: "声波是横波还是纵波？",
-    fa2: "在空气和水里是纵波，振动方向与传播方向平行。图上常把它画成上下起伏的曲线，那是压强（或位移）的图像，不是空气在上下动。固体能抵抗侧向的错动，所以里面还能有横波，<a href=\"../../../variants/claude-code/seismic-waves/\">地震的 S 波</a>就是一例。",
+    fa2: "在空气和水里是纵波，振动方向与传播方向平行。图上常把它画成上下起伏的曲线，那是压强（或位移）的图像，不是空气在上下动。固体能抵抗侧向的错动，所以里面还能有横波，<a href=\"../../../earth/geo/seismic-waves/\">地震的 S 波</a>就是一例。",
     fq3: "声音能在真空里传播吗？",
     fa3: "不能。没有可以挤紧、拉松的物质，就没有声波。太空里的电台信号是电磁波，不需要介质。",
     fq4: "频率变高，声音会传得更快吗？",
@@ -215,9 +215,11 @@ const STR = {
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
-    "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step0\">该课第 0 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../earth/geo/seismic-waves/#step9\">该课第 9 步</a>；<a href=\"../../../earth/geo/seismic-waves/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../standing-wave/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -409,7 +411,7 @@ const STR = {
     fq1: "What are sound waves caused by?",
     fa1: "Something vibrating: vocal cords, a string, a drumhead, the cone of a loudspeaker. Each push squeezes the air next to it and each retreat lets that air spread out. The squeezed air pushes the next layer, and so the pattern travels.",
     fq2: "What kind of wave is sound, transverse or longitudinal?",
-    fa2: "In air and water it is longitudinal: the motion is parallel to the direction of travel. The familiar up-and-down curve is a graph of pressure, not a picture of air moving up and down. Solids resist sideways shearing, so they can carry transverse waves too; the <a href=\"../../../variants/claude-code/seismic-waves/\">S waves of an earthquake</a> are an example.",
+    fa2: "In air and water it is longitudinal: the motion is parallel to the direction of travel. The familiar up-and-down curve is a graph of pressure, not a picture of air moving up and down. Solids resist sideways shearing, so they can carry transverse waves too; the <a href=\"../../../earth/geo/seismic-waves/\">S waves of an earthquake</a> are an example.",
     fq3: "Can sound travel through a vacuum?",
     fa3: "No. With nothing to squeeze and stretch there is no sound wave. Radio signals cross space because they are electromagnetic waves, which need no material.",
     fq4: "Does a higher frequency travel faster?",
@@ -433,9 +435,11 @@ const STR = {
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
-    "site.bl.2": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../../../earth/geo/seismic-waves/#step0\">its step 0</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../earth/geo/seismic-waves/#step9\">its step 9</a>; <a href=\"../../../earth/geo/seismic-waves/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../standing-wave/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

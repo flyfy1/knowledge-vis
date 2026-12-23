@@ -37,6 +37,19 @@
    ]
   },
   {
+   "from": "water-cycle",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {

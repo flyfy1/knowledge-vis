@@ -105,10 +105,11 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">血液循环</a>：<a href=\"../../../biology/body/blood-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.3": "<a href=\"../../../earth/climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../../../earth/climate/water-cycle/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/water-cycle/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -214,10 +215,11 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">Blood Circulation</a>: <a href=\"../../../biology/body/blood-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.3": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/water-cycle/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = null;

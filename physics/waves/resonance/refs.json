@@ -72,6 +72,28 @@
    ]
   },
   {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "standing-wave",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "frequency-response",
    "links": [
     {

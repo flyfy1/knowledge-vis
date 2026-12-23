@@ -62,9 +62,11 @@ const STR={
     "site.bl.3": "<a href=\"../../../engineering/control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../../engineering/control/step-response/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/control/step-response/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a>",
     "site.bl.5": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../../language/phonology/vowel-space/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../language/phonology/vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../standing-wave/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Resonance · Push in Time and a Small Force Goes a Long Way",
@@ -128,9 +130,11 @@ const STR={
     "site.bl.3": "<a href=\"../../../engineering/control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../../engineering/control/step-response/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/control/step-response/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a>",
     "site.bl.5": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../../language/phonology/vowel-space/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../language/phonology/vowel-space/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../standing-wave/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.8": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

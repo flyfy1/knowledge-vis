@@ -347,5 +347,5 @@ window.ESSAY_COPY.en = {
   "site.rel.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
   "site.rel.5": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>"
+  "site.rel.6": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>"
 };

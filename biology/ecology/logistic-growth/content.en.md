@@ -43,7 +43,7 @@ nav1: 1 Growth Rate r
 
 Step 1 · Growth Rate r {#s1k .step-kicker i18n=text}
 
-Real populations need not double; growth may be much slower. Generalise the factor into a continuous **growth rate r**: N(t) = N₀·e<sup>rt</sup>. Drag r and watch the curve and the **doubling time** (= ln2 / r) change. {#s1e .explain}
+Real populations need not double; growth may be much slower. Generalise the factor into a continuous **growth rate r**: N(t) = N₀·e<sup>rt</sup>. Drag r and watch the curve and the **doubling time** (= ln2 / r) change. The same goes for people: the first farmers grew in number only a little each year, and after some generations going back was hard; see [[why-farming-began#ch8|The Neolithic Revolution, chapter 8]]. {#s1e .explain}
 
 ::: html step1-1
 s1rLab: Growth rate r (per time unit)

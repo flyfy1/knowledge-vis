@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.limit",
+   "to": "why-farming-began",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -205,6 +210,15 @@
    ]
   },
   {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {
@@ -335,6 +349,15 @@
    ]
   },
   {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {
@@ -356,7 +379,6 @@
  "related": [
   "binomial-normal",
   "central-limit-theorem",
-  "markov-chains",
   "risk-return",
   "membrane-transport",
   "kinetic-theory",

@@ -279,7 +279,7 @@ window.ESSAY_COPY.en = {
   "site.rel.9": "<a href=\"../../../variants/claude-code/phonemes/\">Speech Sounds & Phonemes · From Mouth to Contrast</a>",
   "site.rel.10": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>",
   "site.rel.11": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>",
+  "site.rel.12": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>",
   "site.rel.13": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
   "site.rel.14": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>"
 };

@@ -170,7 +170,7 @@ window.ESSAY_COPY.zh = {
   "dg.repair.slip": "滑开：平均 1.2 秒后",
   "dg.repair.fix": "修复：平均 2.7 秒后",
   "dg.repair.f": "超过七成时间在“对不上”，大约每 3 到 5 秒修复一次",
-  "ch5.p3": "这件事可以写成一个最简单的随机模型。互动在任何一刻处于两种状态之一：对上了，或者对不上。对上了的时候，每一瞬间都有一定的可能滑开；对不上的时候，每一瞬间都有一定的可能被修好。下一刻会怎样只看现在处于哪种状态，这种模型叫<strong>马尔可夫链</strong>（<a href=\"../../../variants/claude-code/markov-chains/\">《马尔可夫链》</a>）。两个“每秒的可能”定下来，长期看有多少时间对上、多久修复一次，都可以精确算出：长期比例是“流进”和“流出”两个速度的平衡，和进出平衡的水桶是同一个道理（<a href=\"../../../biology/body/body-in-balance/#ch1\">进出平衡与设定点</a>）。用论文的两个数（对上的时间约三成，修复约每 3.8 秒一次，取 3 到 5 秒的中间），正好解出这两个可能：对不上的状态平均持续 2.7 秒，对上的状态平均持续 1.2 秒。",
+  "ch5.p3": "这件事可以写成一个最简单的随机模型。互动在任何一刻处于两种状态之一：对上了，或者对不上。对上了的时候，每一瞬间都有一定的可能滑开；对不上的时候，每一瞬间都有一定的可能被修好。下一刻会怎样只看现在处于哪种状态，这种模型叫<strong>马尔可夫链</strong>（<a href=\"../../../probability/stochastic/markov-chains/\">《马尔可夫链》</a>）。两个“每秒的可能”定下来，长期看有多少时间对上、多久修复一次，都可以精确算出：长期比例是“流进”和“流出”两个速度的平衡，和进出平衡的水桶是同一个道理（<a href=\"../../../biology/body/body-in-balance/#ch1\">进出平衡与设定点</a>）。用论文的两个数（对上的时间约三成，修复约每 3.8 秒一次，取 3 到 5 秒的中间），正好解出这两个可能：对不上的状态平均持续 2.7 秒，对上的状态平均持续 1.2 秒。",
   "ch5.model.title": "两分钟的面对面",
   "ch5.model.how": "色带是一次模拟的两分钟互动，金色是“对上了”，灰色是“对不上”。拖动“一次对不上平均多久被修好”（修复的快慢）和“一次对上平均能维持多久”，看长期同步的比例和修复的次数；按“再来一次”换一段随机的两分钟。",
   "ch5.ctl.a": "一次对不上平均多久被修好",
@@ -377,7 +377,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
+  "site.rel.4": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>",
   "site.rel.5": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>"

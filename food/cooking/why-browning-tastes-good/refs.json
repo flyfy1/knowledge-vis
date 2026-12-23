@@ -56,6 +56,15 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [

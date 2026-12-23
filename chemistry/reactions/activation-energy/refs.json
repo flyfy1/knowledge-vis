@@ -35,6 +35,19 @@
    ]
   },
   {
+   "from": "combustion-triangle",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "electrochemistry",
    "links": [
     {

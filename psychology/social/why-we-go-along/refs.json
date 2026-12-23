@@ -38,6 +38,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch9.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -53,7 +58,21 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
  "related": [
   "same-votes-different-winner",
   "why-markets-go-mad",

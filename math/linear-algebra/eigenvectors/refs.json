@@ -163,6 +163,27 @@
    ]
   },
   {
+   "from": "markov-chains",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step3"
+    },
+    {
+     "from": "step4",
+     "to": "step6"
+    },
+    {
+     "from": "step8",
+     "to": "step6"
+    },
+    {
+     "from": "step8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "kalman",
    "links": [
     {

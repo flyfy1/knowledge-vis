@@ -1,0 +1,33 @@
+{
+  "slug": "why-spicy-is-not-a-taste",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "food",
+  "subtopic": "flavor",
+  "stage": "senior",
+  "status": "live",
+  "path": "food/flavor/why-spicy-is-not-a-taste/",
+  "tags": [
+    { "zh": "风味", "en": "Flavor" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "感觉", "en": "Senses" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿已发表的测量检验过，对不上的地方写在正文里。另一轮独立评审核对了来源并修正了模型和文字。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract or second-hand, see BRIEF.md), and the models were tested against published measurements, with mismatches stated in the text. A separate review session checked sources and corrected models and text."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "c", "um", "g", "mg", "ppm", "mgkg", "shu", "pt", "min", "n", "x"],
+    "ch2.say": ["none", "low", "high"],
+    "ch4.say": ["near", "far"],
+    "ch5.say": ["in", "edge", "low", "high"],
+    "ch5.word": ["weak", "moderate", "strong", "very"],
+    "ch6.cv": ["skim", "whole"],
+    "ch6.say": ["skim", "mid", "whole"],
+    "ch7.say": ["numb", "hot"]
+  }
+}

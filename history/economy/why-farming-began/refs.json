@@ -1,0 +1,150 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-farming-began",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "scarcity-moves",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "carbon-cycle",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-evolution-works",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "energy-pyramid",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "logistic-growth",
+   "anchor": null
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "random-walks",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "scarcity-moves",
+  "food-web",
+  "public-health",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch7.e0",
+  "ch7.mean",
+  "ch8.over",
+  "ch8.even",
+  "ch8.r",
+  "ch9.twenty"
+ ]
+}

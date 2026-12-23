@@ -362,6 +362,9 @@ window.KNOWLEDGE_ESSAYS = [
   "how-arguments-work",
   "why-probability-fools-us",
   "what-sleep-does",
+  "why-spicy-is-not-a-taste",
+  "why-farming-began",
+  "why-we-believe-wrong-things",
   "scarcity-moves"
 ];
 
@@ -994,11 +997,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "standing-wave",
-    title: { zh: "驻波 · 原地起伏的波", en: "Standing Waves · The Wave That Stays in Place" },
-    desc: { zh: "两列相同的波迎面相遇，波形不再前进，只在原地起伏：有些点永远不动（波节），有些点振幅翻倍（波腹）。两端固定的弦只放行 L=nλ/2 的台阶，驱动频率踩中台阶，就会共振。", en: "Two identical waves travelling towards each other lock into a pattern that no longer travels — it only rises and falls in place: some points never move (nodes), others swing with double amplitude (antinodes). A string fixed at both ends admits only L = nλ/2, and driving it on one of those steps is resonance." },
+    title: { zh: "驻波：形成、波节与波腹、公式和常见例子", en: "Standing Waves: Nodes, Antinodes, Equations and Examples" },
+    desc: { zh: "驻波是两列相同的波迎面叠加形成的、只在原地起伏的波。看清波节、波腹怎样形成，附驻波公式表、弦和管的谐波频率、吉他弦算例、生活例子和共振。", en: "A standing wave forms when two identical waves meet head-on. See why nodes stay still, with the equations, harmonics of strings and pipes, a worked guitar example and everyday cases." },
     tags: [{ zh: "驻波", en: "Standing Wave" }, { zh: "波节与波腹", en: "Nodes & Antinodes" }, { zh: "共振", en: "Resonance" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/standing-wave/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/standing-wave/" }
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/standing-wave/", created: "2026-10-20"
   },
   {
     slug: "negative-numbers",
@@ -1457,11 +1459,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "combustion-triangle",
-    title: { zh: "燃烧三要素", en: "The Fire Triangle" },
-    desc: { zh: "可燃物、氧气、够高的温度——三条腿缺一不可。灭火不是把火「打」死，而是把其中一条腿抽掉。", en: "Fuel, oxygen and enough heat: you need all three. Putting a fire out does not mean beating it — it means taking one leg away." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/combustion-triangle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/combustion-triangle/" }
+    title: { zh: "燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理", en: "The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It" },
+    desc: { zh: "燃烧三要素是可燃物、氧气和达到着火点的温度，缺一不可。动手看火怎样自己维持下去、罩住的蜡烛为什么灭，附常见物质着火点表和各类火灾的灭火方法。", en: "The fire triangle is fuel, oxygen and heat: take one away and the fire goes out. Try it in working models, with ignition points, which side to remove for each kind of fire, and FAQs." },
+    tags: [{ zh: "燃烧三要素", en: "Fire Triangle" }, { zh: "火灾与安全", en: "Fire Safety" }, { zh: "化学", en: "Chemistry" }],
+    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/combustion-triangle/", created: "2026-10-30"
   },
   {
     slug: "conic-sections",
@@ -1583,11 +1584,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "latitude-longitude",
-    title: { zh: "经纬网", en: "Latitude & Longitude" },
-    desc: { zh: "地球是个球，没有「上下左右」的格子——但只要说「北纬多少度、东经多少度」，就能在地球表面上定位任意一点。", en: "Earth is a sphere with no built-in grid — yet “so many degrees north, so many east” pins down any point on its surface." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/latitude-longitude/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/latitude-longitude/" }
+    title: { zh: "经度和纬度：怎么读、怎么写，一度有多少千米", en: "Latitude and Longitude: How to Read and Write Coordinates" },
+    desc: { zh: "纬度说南北，经度说东西，坐标先写纬度。转动地球仪学会读经纬度，附城市坐标例子、负数坐标、度分秒换算、每度多少千米的表、地图变形和时差。", en: "Latitude is north–south, longitude is east–west, and latitude comes first. Learn to read coordinates on a globe, with examples, negative values, degree lengths and time zones." },
+    tags: [{ zh: "经纬度", en: "Latitude & Longitude" }, { zh: "地图", en: "Maps" }, { zh: "地理", en: "Geography" }],
+    category: "earth", subtopic: "geo", stage: "junior", status: "live", path: "earth/geo/latitude-longitude/", created: "2026-10-30"
   },
   {
     slug: "magnetic-force",
@@ -1676,11 +1676,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "seasons-orbit",
-    title: { zh: "地球公转与四季", en: "Earth’s Orbit & the Seasons" },
-    desc: { zh: "夏天不是因为地球离太阳近，而是因为地轴斜着——绕太阳一圈，南北半球轮流把「脸」朝向太阳，昼夜长短也跟着轮流占上风。", en: "Summer is not because Earth is closer to the Sun, but because its axis is tilted: around the orbit the hemispheres take turns facing the Sun, and day length swings with them." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "junior", status: "live", path: "earth/astronomy/seasons-orbit/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/seasons-orbit/" }
+    title: { zh: "地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度", en: "Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons" },
+    desc: { zh: "四季来自地轴倾斜约 23.4°，不是离太阳远近。拖动日期看地球公转、直射点、正午太阳高度和昼长，附二分二至表、各纬度昼长、算例和行星倾角对比。", en: "Earth is tilted about 23.4°, and that tilt, not distance, causes the seasons. See the orbit, noon Sun and day length by date, with solstice dates, a worked example and planet tilts." },
+    tags: [{ zh: "四季", en: "Seasons" }, { zh: "地轴倾斜", en: "Axial Tilt" }, { zh: "地球公转", en: "Earth’s Orbit" }],
+    category: "earth", subtopic: "astronomy", stage: "junior", status: "live", path: "earth/astronomy/seasons-orbit/", created: "2026-10-30"
   },
   {
     slug: "titration-curves",
@@ -1930,11 +1929,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "water-cycle",
-    title: { zh: "水的循环 · 一滴水的旅行", en: "The Water Cycle · One Drop’s Journey" },
-    desc: { zh: "太阳晒海、水汽上升成云、雨落回山、河流入海：水在海洋、空气和陆地之间不断流动，但总量不变。", en: "The Sun warms the sea, vapour rises into cloud, rain falls on the hills and rivers run to the sea: water moves between ocean, air and land, but the total stays the same." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "primary", status: "live", path: "earth/climate/water-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/water-cycle/" }
+    title: { zh: "水循环：蒸发、凝结、降水、径流的过程和顺序", en: "The Water Cycle: Steps in Order, From Evaporation to Runoff" },
+    desc: { zh: "水循环按顺序是蒸发、凝结、降水、径流和下渗。每一步都能动手试：晒干一滩水、造一朵云、长成雨滴，附步骤表、每年流量、温度的影响和常见问题。", en: "The water cycle in order: evaporation, condensation, precipitation, runoff and infiltration. Try each step yourself, with a table of steps, yearly amounts and the effect of temperature." },
+    tags: [{ zh: "水循环", en: "Water Cycle" }, { zh: "天气", en: "Weather" }, { zh: "地球科学", en: "Earth Science" }],
+    category: "earth", subtopic: "climate", stage: "primary", status: "live", path: "earth/climate/water-cycle/", created: "2026-10-30"
   },
   {
     slug: "wavelets",
@@ -2093,11 +2091,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "markov-chains",
-    title: { zh: "马尔可夫链 · 下一步只看现在", en: "Markov Chains · The Next Step Depends Only on Now" },
-    desc: { zh: "天气、网页浏览、赌徒的本金：只要“明天只取决于今天”，转移矩阵的幂次里就会浮现一个稳态。", en: "Weather, web browsing, a gambler’s fortune: whenever “tomorrow depends only on today”, a steady state emerges from the powers of the transition matrix." },
-    tags: [{ zh: "概率与统计", en: "Probability & Statistics" }],
-    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/markov-chains/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/markov-chains/" }
+    title: { zh: "马尔可夫链：转移矩阵、稳态分布和例子", en: "Markov Chains Explained: Transition Matrix, Steady State, Examples" },
+    desc: { zh: "马尔可夫链的下一步只取决于现在。用天气例子学会转移矩阵和两步概率，求稳态分布，看收敛快慢、不收敛的情形、赌徒破产和等待时间，附常见应用。", en: "In a Markov chain the next step depends only on the present. Learn the transition matrix with a worked weather example, find the steady state, and see gambler’s ruin and waiting times." },
+    tags: [{ zh: "马尔可夫链", en: "Markov Chain" }, { zh: "转移矩阵", en: "Transition Matrix" }, { zh: "概率", en: "Probability" }],
+    category: "probability", subtopic: "stochastic", stage: "university", status: "live", path: "probability/stochastic/markov-chains/", created: "2026-10-30"
   },
   {
     slug: "mechanical-energy",
@@ -2204,11 +2201,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "seismic-waves",
-    title: { zh: "地震波探地心 · 地核是被波“照”出来的", en: "Seismic Waves · The Core Was “Lit Up” by Waves" },
-    desc: { zh: "地震发出的 P 波和 S 波一前一后到达；它们在地球里拐弯、被挡住的方式，让人从没去过的地核有了名字、大小和状态。", en: "An earthquake sends out P and S waves that arrive one after the other; how they bend and get blocked inside the Earth gave the core — which nobody has visited — a size, a name and a state." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/seismic-waves/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/seismic-waves/" }
+    title: { zh: "地震波：P 波、S 波、面波（L 波）和地核影区", en: "Seismic Waves: P, S and L Waves, and What They Reveal" },
+    desc: { zh: "地震波分 P 波、S 波和面波（L 波）。看它们怎样到达、怎样拐弯，用 S − P 时间差算震中距离，读地震图，比较震级与能量，并由影区量出液态外核。", en: "Seismic waves are P, S and surface (L) waves. Compare their motion and speed, use the S − P gap to find an epicentre, read a seismogram, and see how shadow zones reveal the core." },
+    tags: [{ zh: "地震波", en: "Seismic Waves" }, { zh: "地球内部", en: "Earth’s Interior" }, { zh: "地震", en: "Earthquakes" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/seismic-waves/", created: "2026-10-30"
   },
   {
     slug: "sequences-series",
@@ -2243,11 +2239,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "sound-waves",
-    title: { zh: "声音是波 · 看见自己的声音", en: "Sound Is a Wave · Seeing Your Own Voice" },
-    desc: { zh: "声音是空气一疏一密的传播：音调管波形的疏密，响度管振幅，音色管波形的形状；速度、波长、频率用 v = fλ 连在一起。本页不播放声音，只画波。", en: "Sound is a pattern of squeezing and loosening carried through air: frequency sets how close the pattern is, amplitude the loudness, and the wave’s shape the timbre; v = fλ ties speed, wavelength and frequency together. This page plays no sound, it only draws the waves." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "waves", stage: "junior", status: "live", path: "physics/waves/sound-waves/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/sound-waves/" }
+    title: { zh: "声波是什么？声音的频率、波长、声速、响度和音色", en: "What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness" },
+    desc: { zh: "声波是一疏一密向外传播的图样，空气本身不跟着走。动手看频率、波长、声速和 v = fλ，算 440 Hz 的波长，附常见频率波长表、分贝、音色、拍和回声测距。", en: "A sound wave is a travelling pattern of squeezes and stretches; the air itself stays put. See frequency, wavelength, speed, loudness, timbre and beats, with v = fλ worked out." },
+    tags: [{ zh: "声波", en: "Sound Waves" }, { zh: "波", en: "Waves" }, { zh: "物理", en: "Physics" }],
+    category: "physics", subtopic: "waves", stage: "junior", status: "live", path: "physics/waves/sound-waves/", created: "2026-10-30"
   },
   {
     slug: "taylor-series",
@@ -2795,6 +2790,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
   },
   {
+    slug: "why-spicy-is-not-a-taste",
+    title: { zh: "辣为什么不是一种味道", en: "Why Spicy Is Not a Taste" },
+    desc: { zh: "辣不是味道，是辣椒素骗了嘴里感觉烫的神经。从辣椒素、史高维尔辣度单位讲到花椒的麻、喝牛奶管不管用、能不能越吃越能吃，以及吃辣对身体好不好。", en: "Spicy is not a taste: capsaicin tricks nerves that sense heat. What Scoville units measure, whether milk helps, and if tolerance can be built." },
+    tags: [{ zh: "风味", en: "Flavor" }, { zh: "食品科学", en: "Food Science" }, { zh: "感觉", en: "Senses" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "flavor", stage: "senior", status: "live", path: "food/flavor/why-spicy-is-not-a-taste/", created: "2026-12-23"
+  },
+  {
     slug: "how-the-immune-system-decides",
     title: { zh: "免疫系统怎么分清敌我", en: "How the Immune System Works: Telling Friend from Foe" },
     desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
@@ -2856,6 +2858,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
     tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
+  },
+  {
+    slug: "why-farming-began",
+    title: { zh: "新石器革命：人类为什么开始种地", en: "The Neolithic Revolution: Why Did Humans Start Farming?" },
+    desc: { zh: "人类为什么开始种地，农业是怎么起源的，水稻起源于哪里？用五个可以动手的模型，把气候、人口、宴会等几种解释和谷粒、骨头、古 DNA 的证据放在一起看。", en: "Why did humans start farming, and was agriculture a mistake? Five hands-on models test the causes of the Neolithic Revolution against seeds, bones and DNA." },
+    tags: [{ zh: "新石器革命", en: "Neolithic Revolution" }, { zh: "农业起源", en: "origins of agriculture" }, { zh: "驯化", en: "domestication" }, { zh: "水稻", en: "rice" }, { zh: "考古", en: "archaeology" }, { zh: "古 DNA", en: "ancient DNA" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-farming-began/", created: "2026-12-23"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",
@@ -3052,6 +3061,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。", en: "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures." },
     tags: [{ zh: "脑科学", en: "Neuroscience" }, { zh: "左脑右脑", en: "Left & Right Brain" }, { zh: "脑成像", en: "Brain Imaging" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/how-the-brain-divides-its-work/", created: "2026-12-23"
+  },
+  {
+    slug: "why-we-believe-wrong-things",
+    title: { zh: "确认偏误和达克效应：聪明人为什么也会信错", en: "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things" },
+    desc: { zh: "确认偏误是什么？达克效应是真的吗，还是统计造成的？纠正错误信息会适得其反吗？亲手玩 2-4-6 游戏，拆开那张著名的图，再看什么办法有用、有多大用。", en: "What confirmation bias is, whether the Dunning–Kruger effect is real or a statistical artifact, if corrections backfire, and what helps, by how much." },
+    tags: [{ zh: "认知偏差", en: "Cognitive Bias" }, { zh: "信念与证据", en: "Beliefs and Evidence" }, { zh: "错误信息", en: "Misinformation" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "cognition", stage: "senior", status: "live", path: "psychology/cognition/why-we-believe-wrong-things/", created: "2026-12-23"
   },
   {
     slug: "why-we-forget",

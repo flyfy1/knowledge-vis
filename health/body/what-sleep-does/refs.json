@@ -102,15 +102,6 @@
    ]
   },
   {
-   "from": "markov-chains",
-   "links": [
-    {
-     "from": "step3",
-     "to": "ch1"
-    }
-   ]
-  },
-  {
    "from": "how-habits-form",
    "links": [
     {
@@ -139,6 +130,7 @@
   }
  ],
  "related": [
+  "markov-chains",
   "action-potential",
   "neuroscience-basics",
   "body-in-balance",
