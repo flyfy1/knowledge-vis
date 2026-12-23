@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var en=/^\/en\//.test(location.pathname),d=document.documentElement;d.lang=en?'en':'zh-CN';d.setAttribute('data-lang-url',en?'en':'zh');try{localStorage.setItem('knowledge-lang',en?'en':'zh')}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>我的阅读 · My reading</title>
+<meta name="description" content="自己的阅读进度，登录后可见。">
+<style>
+  :root{--bg:#0a0e14;--panel:#111826;--line:#1f2c42;--text:#e6edf6;--dim:#a5b4c8;--cyan:#67d7f9;--amber:#f5b04c;--green:#4ade80;--hot:#f7a072}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 10px}
+  h2{font-size:19px;margin:32px 0 8px}
+  p{margin:0 0 12px}
+  .dim{color:var(--dim)}
+  a{color:var(--cyan);text-underline-offset:3px}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  html[lang="en"] [data-l="zh"],html[lang="zh-CN"] [data-l="en"]{display:none}
+  ul.list{list-style:none;margin:0;padding:0}
+  ul.list>li{border-top:1px solid var(--line)}
+  .item{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 0;color:var(--text);text-decoration:none}
+  .item>span:first-child{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+  .item:hover>span:first-child{text-decoration:underline;text-underline-offset:3px}
+  .num{flex:0 0 auto;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+  .bar{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:4px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--green)}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+  button,input{font:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);padding:6px 16px}
+  button{cursor:pointer}
+  button.main{background:var(--cyan);border-color:var(--cyan);color:#08131a;font-weight:650}
+  button.hot{color:var(--hot)}
+  input{background:var(--bg);border-color:var(--dim);max-width:100%}
+  details>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--dim)}
+  details>summary::before{content:"▸";margin-right:8px} details[open]>summary::before{content:"▾"}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 id="title"></h1>
+  <p id="status" class="dim" role="status"></p>
+  <div id="content"></div>
+  <p class="dim" style="margin-top:36px"><a id="privacy" href="/reader-privacy/"></a></p>
+  <noscript><p>这个页面需要 JavaScript。 This page needs JavaScript.</p></noscript>
+</main>
+<script src="/site-nav-data.js"></script>
+<script type="module" src="/reader/my-reading.mjs"></script>
+</body>
+</html>
