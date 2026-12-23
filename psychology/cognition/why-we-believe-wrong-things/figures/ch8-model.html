@@ -1,0 +1,26 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch8.model.title"></h3>
+  <p class="how" data-i18n="ch8.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch8.ctl.by">
+      <label><input type="radio" name="c8by" value="score" checked><span data-i18n="ch8.by.score"></span></label>
+      <label><input type="radio" name="c8by" value="guess"><span data-i18n="ch8.by.guess"></span></label>
+    </div>
+    <label class="rng"><span data-i18n="ch8.ctl.l"></span><input type="range" id="c8L" min="0" max="30" step="1" value="16"><output id="c8Lo" for="c8L"></output></label>
+    <label class="rng"><span data-i18n="ch8.ctl.f"></span><input type="range" id="c8F" min="0" max="10" step="0.5" value="2.5"><output id="c8Fo" for="c8F"></output></label>
+    <label class="rng"><span data-i18n="ch8.ctl.n"></span><input type="range" id="c8N" min="0" max="25" step="1" value="17"><output id="c8No" for="c8N"></output></label>
+    <label class="chk"><input type="checkbox" id="c8W"><span data-i18n="ch8.ctl.w"></span></label>
+  </div>
+  <canvas class="cv dk" id="c8Cv" role="img" data-i18n-aria="ch8.cv.aria"></canvas>
+  <div class="legend"><span><i class="sq" style="background:#4d6572"></i><span data-i18n="ch8.lg.dot"></span></span><span><i style="background:#63c7e6"></i><span data-i18n="ch8.lg.guess"></span></span><span><i style="background:#e9b949"></i><span data-i18n="ch8.lg.real"></span></span></div>
+  <div class="btns"><button type="button" class="btn" id="c8Pub" data-i18n="ch8.btn.pub"></button><button type="button" class="btn" id="c8No" data-i18n="ch8.btn.no"></button><button type="button" class="btn" id="c8Know" data-i18n="ch8.btn.know"></button></div>
+  <div class="read">
+    <div><span data-i18n="ch8.read.bs"></span><b id="c8Bs" class="g"></b></div>
+    <div><span data-i18n="ch8.read.bg"></span><b id="c8Bg" class="c"></b></div>
+    <div><span data-i18n="ch8.read.ts"></span><b id="c8Ts" class="g"></b></div>
+    <div><span data-i18n="ch8.read.tg"></span><b id="c8Tg" class="c"></b></div>
+    <div><span data-i18n="ch8.read.sb"></span><b id="c8Sb" class="v"></b></div>
+    <div><span data-i18n="ch8.read.st"></span><b id="c8St" class="v"></b></div>
+  </div>
+  <p class="say" id="c8Say" aria-live="polite"></p>
+</figure>

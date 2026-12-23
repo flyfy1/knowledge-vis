@@ -1,0 +1,144 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-we-believe-wrong-things",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-we-go-along",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "bayes-updating",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-we-forget",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "how-vaccines-work",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p3",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "why-we-go-along",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "hypothesis-testing",
+  "bayes-updating",
+  "why-we-go-along",
+  "why-we-choose-badly",
+  "why-we-forget",
+  "numbers-lie",
+  "how-vaccines-work",
+  "how-to-read-a-medical-study",
+  "signal-detection",
+  "how-a-chatbot-writes"
+ ],
+ "bindings": [
+  "ch1.all",
+  "ch1.fit",
+  "ch1.not",
+  "ch1.expose",
+  "ch1.exposePct",
+  "ch1.bfit",
+  "ch1.bexpose",
+  "ch1.bpct",
+  "ch1.bnot",
+  "ch1.left",
+  "ch3.fa",
+  "ch3.fb",
+  "ch3.ha",
+  "ch3.hb",
+  "ch3.sixb",
+  "ch3.need",
+  "ch4.used",
+  "ch4.none",
+  "ch4.usedPct",
+  "ch4.nonePct",
+  "ch5.beats",
+  "ch5.miss",
+  "ch6.beats",
+  "ch8.sd",
+  "ch8.scatter",
+  "ch8.pred",
+  "ch8.b",
+  "ch8.t",
+  "ch8.b0",
+  "ch8.gap",
+  "ch8.gap0",
+  "ch8.gg",
+  "ch8.gs",
+  "ch8.iq1",
+  "ch8.iq2",
+  "ch8.iq3",
+  "ch8.iq4",
+  "ch8.iqmiss",
+  "ch10.c",
+  "ch10.w",
+  "ch10.sc",
+  "ch10.sw",
+  "ch10.sr",
+  "ch10.ec",
+  "ch10.ew",
+  "ch11.hart",
+  "ch11.read",
+  "ch9.fact"
+ ]
+}

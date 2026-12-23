@@ -1,0 +1,121 @@
+{
+  "slug": "why-we-believe-wrong-things",
+  "path": "psychology/cognition/why-we-believe-wrong-things/",
+  "category": "psychology",
+  "subtopic": "cognition",
+  "stage": "senior",
+  "title": {
+    "zh": "确认偏误和达克效应：聪明人为什么也会信错",
+    "en": "Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things"
+  },
+  "desc": {
+    "zh": "确认偏误是什么？达克效应是真的吗，还是统计造成的？纠正错误信息会适得其反吗？亲手玩 2-4-6 游戏，拆开那张著名的图，再看什么办法有用、有多大用。",
+    "en": "What confirmation bias is, whether the Dunning–Kruger effect is real or a statistical artifact, if corrections backfire, and what helps, by how much."
+  },
+  "tags": [
+    { "zh": "认知偏差", "en": "Cognitive Bias" },
+    { "zh": "信念与证据", "en": "Beliefs and Evidence" },
+    { "zh": "错误信息", "en": "Misinformation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "confirmation-bias",
+      "anchor": "#ch1",
+      "title": { "zh": "确认偏误：只试会说“对”的", "en": "Confirmation bias: testing only what will say yes" },
+      "desc": {
+        "zh": "偏向寻找、相信和记住符合自己想法的证据。2-4-6 游戏里，猜得太窄时，符合猜想的测试永远不会失败。",
+        "en": "Favouring evidence that fits what we already think. In the 2-4-6 game, when a guess is too narrow, tests that fit it can never fail."
+      },
+      "aliases": {
+        "zh": ["确认偏误", "确认偏差", "证实偏差", "2-4-6 任务"],
+        "en": ["confirmation bias", "what is confirmation bias", "confirmation bias examples", "Wason 2-4-6 task", "positive test strategy"]
+      },
+      "relatedPages": ["hypothesis-testing", "bayes-updating"]
+    },
+    {
+      "id": "motivated-reasoning",
+      "anchor": "#ch3",
+      "title": { "zh": "动机性推理：合心意的证据评得更高", "en": "Motivated reasoning: welcome evidence gets better marks" },
+      "desc": {
+        "zh": "同样的研究，合自己立场时评价更高；但读完同一份证据，两边通常朝同一方向移动。数字能力高的人并没有更偏心。",
+        "en": "The same study is rated higher when it suits our side, yet both sides usually move the same way after reading the same evidence. People good with numbers are not more biased."
+      },
+      "aliases": {
+        "zh": ["动机性推理", "有偏同化", "聪明人为什么会信错"],
+        "en": ["motivated reasoning", "biased assimilation", "motivated numeracy", "why smart people believe wrong things"]
+      },
+      "relatedPages": ["bayes-updating", "why-we-go-along"]
+    },
+    {
+      "id": "illusory-truth-effect",
+      "anchor": "#ch5",
+      "title": { "zh": "真相错觉效应：听多了就觉得是真的", "en": "The illusory truth effect: repetition feels like truth" },
+      "desc": {
+        "zh": "重复让一句话显得更真，第二次听到时涨得最多；修正发表偏差后的效应约 0.37。",
+        "en": "Repetition makes a statement seem truer, most of all at the second encounter. The effect is about 0.37 after correcting for publication bias."
+      },
+      "aliases": {
+        "zh": ["真相错觉效应", "虚幻真相效应", "谎言重复一千遍"],
+        "en": ["illusory truth effect", "illusion of truth", "does repetition make things seem true"]
+      },
+      "relatedPages": ["why-we-choose-badly", "why-we-forget"]
+    },
+    {
+      "id": "hindsight-bias",
+      "anchor": "#ch6",
+      "title": { "zh": "后见之明偏差：我早就知道", "en": "Hindsight bias: I knew it all along" },
+      "desc": {
+        "zh": "知道结果以后，会高估它当初有多好猜，于是不记得自己猜错过。最好的办法是事先写下预测。",
+        "en": "Knowing how things turned out makes them seem to have been easy to predict, so we forget our misses. Writing predictions down beforehand is the safest guard."
+      },
+      "aliases": {
+        "zh": ["后见之明偏差", "后见之明", "事后诸葛亮"],
+        "en": ["hindsight bias", "knew it all along effect"]
+      },
+      "relatedPages": ["why-we-choose-badly", "why-we-forget"]
+    },
+    {
+      "id": "dunning-kruger-effect",
+      "anchor": "#ch7",
+      "title": { "zh": "达克效应：那张图有多少是统计", "en": "The Dunning–Kruger effect: how much of the chart is statistics" },
+      "desc": {
+        "zh": "成绩最低的四分之一平均高估自己。向均值回归加上“我比一般人强”就能画出那张图的大部分；“愚昧之山”不在原论文里。",
+        "en": "The lowest quarter overestimates itself on average. Regression to the mean plus a better-than-average effect draws most of the chart. “Mount Stupid” is not in the paper."
+      },
+      "aliases": {
+        "zh": ["达克效应", "邓宁-克鲁格效应", "达克效应是真的吗", "愚昧之山"],
+        "en": ["Dunning-Kruger effect", "is the Dunning-Kruger effect real", "Dunning-Kruger graph", "Mount Stupid", "Dunning-Kruger statistical artifact"]
+      },
+      "relatedPages": ["numbers-lie", "why-we-choose-badly"]
+    },
+    {
+      "id": "backfire-effect",
+      "anchor": "#ch9",
+      "title": { "zh": "逆火效应：纠正会适得其反吗", "en": "The backfire effect: do corrections make it worse?" },
+      "desc": {
+        "zh": "大规模重做几乎找不到逆火。更正通常有用，只是会淡去，也擦不干净。",
+        "en": "Large replications found almost no backfire. Corrections usually help, though they fade and do not erase everything."
+      },
+      "aliases": {
+        "zh": ["逆火效应", "回火效应", "辟谣有用吗"],
+        "en": ["backfire effect", "does fact-checking work", "continued influence effect"]
+      },
+      "relatedPages": ["how-vaccines-work", "how-to-read-a-medical-study"]
+    },
+    {
+      "id": "misinformation-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "预防针、眼力与 AI（2026）", "en": "Prebunking, discernment and AI (2026)" },
+      "desc": {
+        "zh": "接种提高的是眼力还是疑心仍有争论，作用会褪色；和 AI 用事实对话能减少误信，这个著名结果 2026 年经勘误后仍成立；爱附和的模型则让人更确信自己。",
+        "en": "Whether prebunking sharpens the eye or only adds suspicion is debated, and it fades. A well-known result that fact-based AI dialogue reduces false beliefs stood after a 2026 correction, while flattering models make people surer."
+      },
+      "aliases": {
+        "zh": ["心理接种 错误信息", "预先辟谣", "AI 谄媚"],
+        "en": ["prebunking", "inoculation theory misinformation", "sycophantic AI", "how to spot misinformation"]
+      },
+      "relatedPages": ["signal-detection", "how-a-chatbot-writes"]
+    }
+  ]
+}
