@@ -90,7 +90,8 @@ r2: T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {f
 ::: strings
 cool0: "Fresh tube: not treated yet."
 cool1: "Heated to {t} °C at most, then cooled: at 37 °C it works at {p}% of the speed of a fresh tube."
-cool2: "Never above {t} °C, then brought to 37 °C: it works as fast as a fresh tube. Cold slowed it but destroyed nothing."
+cool2: "Never above {t} °C, then brought to 37 °C: it works as fast as a fresh tube. The lower temperature slowed it but destroyed nothing."
+cool3: "Kept at 37 °C, the temperature we measure at: in this model nothing is lost, and it works as fast as a fresh tube."
 :::
 
 ## pH: each enzyme has its own optimum {#step3 h2=s3t pre=1}
