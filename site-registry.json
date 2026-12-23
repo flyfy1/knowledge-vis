@@ -3568,7 +3568,7 @@
 {"type":"ref","from":"what-colour-is#ch7","to":"why-atoms-stick-together#ch3"},
 {"type":"ref","from":"what-colour-is#ch7","to":"reflection-refraction#step2"},
 {"type":"ref","from":"what-colour-is#ch7","to":"interference#step1"},
-{"type":"ref","from":"what-colour-is#ch7","to":"frozen-bubble#step0"},
+{"type":"ref","from":"what-colour-is#ch7","to":"frozen-bubble#step2"},
 {"type":"ref","from":"why-notes-sound-good-together","to":"sampling#step3"},
 {"type":"ref","from":"why-notes-sound-good-together#ch1","to":"sound-vibration#step2"},
 {"type":"ref","from":"why-notes-sound-good-together#ch1","to":"sound-waves#step1"},
@@ -5727,7 +5727,7 @@
 {"type":"ref","from":"how-electricity-reaches-you#ch11","to":"how-power-reaches-the-cpu"},
 {"type":"ref","from":"how-electricity-reaches-you#ch11","to":"carnot-cycle"},
 {"type":"ref","from":"how-electricity-reaches-you#ch11","to":"inside-a-phone"},
-{"type":"ref","from":"how-a-heat-pump-moves-heat#ch1","to":"frozen-bubble#step0"},
+{"type":"ref","from":"how-a-heat-pump-moves-heat#ch1","to":"frozen-bubble#step1"},
 {"type":"ref","from":"how-a-heat-pump-moves-heat#ch1","to":"why-atoms-stick-together#ch7"},
 {"type":"ref","from":"how-a-heat-pump-moves-heat#ch1","to":"particles-states#step1"},
 {"type":"ref","from":"how-a-heat-pump-moves-heat#ch1","to":"pressure#step0"},
@@ -7511,7 +7511,7 @@
 {"type":"seeAlso","from":"car-powertrain-frontier-2026","to":"why-batteries-hold-so-little"}
 ],
 "backlinks": {
-"frozen-bubble": [{"from":"what-colour-is","links":[{"from":"ch7","to":"step0"}]},{"from":"how-a-heat-pump-moves-heat","links":[{"from":"ch1","to":"step0"}]}],
+"frozen-bubble": [{"from":"what-colour-is","links":[{"from":"ch7","to":"step2"}]},{"from":"how-a-heat-pump-moves-heat","links":[{"from":"ch1","to":"step1"}]}],
 "power-converters": [{"from":"how-a-transistor-becomes-a-gate","links":[{"from":null,"to":"step2"},{"from":"ch6","to":"step2"}]},{"from":"how-power-reaches-the-cpu","links":[{"from":"ch4","to":null},{"from":"ch12","to":null}]},{"from":"how-electricity-is-priced","links":[{"from":"ch1","to":"step0"}]},{"from":"what-travels-through-empty-space","links":[{"from":"ch1","to":"step2"},{"from":"ch1","to":"step1"}]},{"from":"how-a-solar-cell-works","links":[{"from":"ch4","to":"step3"},{"from":"ch4","to":"step4"},{"from":"ch4","to":"step5"},{"from":"ch4","to":"step0"}]},{"from":"how-electricity-reaches-you","links":[{"from":"ch4","to":"step0"},{"from":"ch5","to":"step1"},{"from":"ch5","to":"step4"},{"from":"ch5","to":"step5"},{"from":"ch11","to":null}]},{"from":"how-a-heat-pump-moves-heat","links":[{"from":"ch3","to":"step0"}]}],
 "fable-flight": [{"from":"how-threejs-draws-a-scene","links":[{"from":null,"to":null},{"from":"ch3","to":null},{"from":"ch10","to":null},{"from":"ch11","to":null},{"from":"ch14","to":null}]}],
 "scarcity-moves": [{"from":"how-a-blockchain-agrees","links":[{"from":"ch6","to":"c5"}]},{"from":"why-some-countries-got-rich","links":[{"from":null,"to":null},{"from":"ch6","to":"c6"},{"from":"ch6","to":"c7"},{"from":"ch8","to":"c10"},{"from":"ch9","to":"c11"},{"from":"ch9","to":"c13"},{"from":"ch9","to":"c12"}]},{"from":"where-wages-come-from","links":[{"from":"ch1","to":"c2"},{"from":"ch1","to":"c9"},{"from":"ch5","to":"c12"},{"from":"ch7","to":"c11"},{"from":"ch8","to":"c13"},{"from":"ch10","to":"c14"}]},{"from":"how-an-economy-is-measured","links":[{"from":"ch5","to":"c9"},{"from":"ch11","to":null}]},{"from":"why-recessions-happen","links":[{"from":null,"to":"c8"},{"from":"ch1","to":"c8"}]},{"from":"how-electricity-is-priced","links":[{"from":"ch2","to":"c2"},{"from":"ch4","to":"c4"}]},{"from":"when-buyers-cant-see-quality","links":[{"from":"ch3","to":"c6"},{"from":"ch7","to":"c5"}]},{"from":"why-a-few-firms-win","links":[{"from":"ch1","to":"c2"},{"from":"ch13","to":null}]},{"from":"why-housing-costs-so-much","links":[{"from":"ch1","to":"c9"}]},{"from":"where-money-comes-from","links":[{"from":null,"to":"c3"},{"from":null,"to":"c8"},{"from":null,"to":"c4"},{"from":null,"to":null}]},{"from":"can-a-country-go-bankrupt","links":[{"from":"ch8","to":"c8"}]},{"from":"what-carbon-should-cost","links":[{"from":"ch1","to":"c4"},{"from":"ch1","to":"c6"},{"from":"ch1","to":"c5"}]},{"from":"where-taxes-fall","links":[{"from":"ch5","to":"c5"},{"from":"ch8","to":"c4"}]},{"from":"who-pays-a-tariff","links":[{"from":null,"to":"c3"},{"from":"ch4","to":"c3"},{"from":"ch4","to":"c1"}]},{"from":"why-dynasties-cycle","links":[{"from":"ch6","to":"c10"}]},{"from":"the-best-under-constraints","links":[{"from":"ch2","to":"c2"},{"from":"ch5","to":"c1"}]},{"from":"why-we-choose-badly","links":[{"from":null,"to":"c2"},{"from":"ch3","to":"c5"},{"from":"ch4","to":"c1"},{"from":"ch4","to":"c2"}]},{"from":"what-makes-people-happy","links":[{"from":"ch2","to":"c2"}]},{"from":"why-the-rich-get-richer","links":[{"from":"ch5","to":"c9"}]}],
