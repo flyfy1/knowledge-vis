@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s4e",
+   "to": "sound-waves",
+   "anchor": "step2"
+  },
+  {
    "from": "x2p3",
    "to": "how-we-see-inside-the-body",
    "anchor": "ch4"
@@ -16,11 +21,6 @@
    "from": "x2p3",
    "to": "how-weather-is-forecast",
    "anchor": "ch4"
-  },
-  {
-   "from": "s4e",
-   "to": "sound-waves",
-   "anchor": "step2"
   },
   {
    "from": "x9p6",

@@ -36,7 +36,7 @@ nav0: "What it is"
 k0: "What it is"
 :::
 
-The **Doppler effect** is a change in the frequency you observe because the source or the observer is moving (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect" rel="noopener">OpenStax</a>). **Moving closer raises it; moving apart lowers it.** The source itself has not changed. What changes is how many wave crests reach you each second. Light and other waves do it too. {#x0p1 .explain}
+The **Doppler effect** is a change in the frequency you observe because the source or the observer is moving (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect" rel="noopener">OpenStax</a>). **Moving closer raises it; moving apart lowers it.** The source itself has not changed. What changes is how many wave crests, the points where the air is squeezed most, reach you each second. Light and other waves do it too. {#x0p1 .explain}
 
 **Example:** an ambulance drives at 20 m/s (72 km/h) with a 700 Hz siren; sound travels at 340 m/s. Coming towards you it sounds at 700 × 340 ÷ (340 − 20) ≈ **744 Hz**, going away at 700 × 340 ÷ (340 + 20) ≈ **661 Hz**, about a whole tone lower. {#x0p2 .explain}
 
@@ -146,6 +146,48 @@ What to try: drag s to +100 m/s and compare the lanes. In the top lane the crest
 s2readout: "Source moving: crests {la} m apart, measured {ma} Hz (formula {fa} Hz). You moving: {lb} m apart, measured {mb} Hz (formula {fb} Hz). Difference: {diff} Hz."
 :::
 
+## What if the motion is at an angle? Only the part along the line counts {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "At an angle"
+:::
+
+::: html step2-1
+k2: "At an angle"
+:::
+
+Multiply the speed by cos θ and use the same formula: **f′ = f ÷ (1 − (v/c) · cos θ)**. θ is the angle, at the moment the sound leaves, between the source’s motion and the line from the source to the listener. Only the part of the velocity along that line changes the crest spacing: in one period T the source gets v·cosθ·T closer to you. {#x2p1 .explain}
+
+::: html step2-3
+cA1: "White circle: the crest reaching you now, sent from the grey dot"
+cA2: "f′ ÷ f against the angle θ"
+sAlgS: "where the source is now (moving right)"
+sAlgL: "you"
+sAlgC: "crests sent later"
+sAth: "Angle θ"
+sAbe: "Speed of the source v"
+:::
+
+Drag θ slowly from 0° to 180°: you walk half way round the source, the crests go from crowded to stretched, and the pitch falls all the way. Only at 90° is it unchanged. Then raise v: the whole curve gets steeper, but the point at 90° stays put. {#sAhint .hint i18n=text}
+
+::: strings
+sAro: "θ = {th}°, v = {be}c: f′ ÷ f = 1 ÷ (1 − {be} × {co}) = {r}, {kind}."
+sAhigh: "higher than what was sent"
+sAlow: "lower than what was sent"
+sAsame: "the same as what was sent"
+:::
+
+::: html step2-2
+x2t2r0a: "Angle θ"
+x2t2r0b: "Where the listener is"
+x2t2r0c: "f′ ÷ f for v = 0.1c"
+x2t2r1b: "straight ahead"
+x2t2r2b: "ahead, to the side"
+x2t2r3b: "directly to the side"
+x2t2r4b: "behind, to the side"
+x2t2r5b: "straight behind"
+:::
+
 ## How does the pitch change as a car passes? {#step3 h2=h3t pre=1}
 
 ::: strings
@@ -158,7 +200,7 @@ k3: "A car passes"
 
 It slides from a steady high note to a steady low one. While the car is still far off the pitch barely changes; most of the change happens in the moment it goes by. The closer you stand to the road, the faster the slide. {#x3p1 .explain}
 
-The car passes along a straight road d metres away from you. Only the part of the velocity **along the line between you and the source** changes the crest spacing. If the car’s velocity makes an angle θ with that line, in one period it gets v·cosθ·T closer to you, so **f′ = f/(1 − v·cosθ/c)**. With θ near 0 (far away, heading in) this is the f·c/(c − v) of a car <a href="#step1">coming straight at you</a>; at θ = 90° (car right beside you) there is no approach at all and f′ = f. One fact is easy to miss: the sound you hear **now** left the car **a little earlier**, from further back, because sound takes time to travel. So it is the position and angle at the **moment of emission** that count. The horn plays 440 Hz. {#s3e .explain}
+The car passes along a straight road d metres away from you. The formula is the one from the <a href="#step2">last section</a>, f′ = f/(1 − v·cosθ/c), but now θ keeps changing. With θ near 0 (far away, heading in) this is the f·c/(c − v) of a car <a href="#step1">coming straight at you</a>; at θ = 90° (car right beside you) there is no approach at all and f′ = f. One fact is easy to miss: the sound you hear **now** left the car **a little earlier**, from further back, because sound takes time to travel. So it is the position and angle at the **moment of emission** that count. The horn plays 440 Hz. {#s3e .explain}
 
 ::: html step3-2
 s3t: "As a car passes, does the pitch jump down, or slide?"
@@ -178,31 +220,6 @@ What to try: press “Drive the car past” and watch the graph trace an S: a fl
 ::: strings
 s3readout: "t = {t} s: the car is at x = {xc} m. The sound reaching you now left it at t = {te} s from x = {xe} m ({lag} s in flight), when its velocity made θ = {th}° with the line to you, so f′ = 440/(1 − v·cosθ/c) = {f} Hz. Far off it tends to {fmax} Hz on the way in and {fmin} Hz on the way out; you hear exactly 440 Hz at t = d/c = {tz} s, not at t = 0 when the car is in front of you."
 :::
-
-## What if the motion is at an angle? Only the part along the line counts {#step2 h2=h2t pre=1}
-
-::: strings
-nav2: "At an angle"
-:::
-
-::: html step2-1
-k2: "At an angle"
-:::
-
-Multiply the speed by cos θ and use the same formula: **f′ = f ÷ (1 − (v/c) · cos θ)**. θ is the angle, at the moment the sound leaves, between the source’s motion and the line from the source to the listener. {#x2p1 .explain}
-
-::: html step2-2
-x2t2r0a: "Angle θ"
-x2t2r0b: "Where the listener is"
-x2t2r0c: "f′ ÷ f for v = 0.1c"
-x2t2r1b: "straight ahead"
-x2t2r2b: "ahead, to the side"
-x2t2r3b: "directly to the side"
-x2t2r4b: "behind, to the side"
-x2t2r5b: "straight behind"
-:::
-
-**Doctors measure blood flow this way.** A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ **1620 Hz**, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See [[how-we-see-inside-the-body#ch4|how we see inside the body]]; weather radar finds [[how-weather-is-forecast#ch4|the speed of raindrops]] the same way. {#x2p3 .explain}
 
 ## How do radar and ultrasound measure speed? {#step7 h2=h7t pre=1}
 
@@ -234,6 +251,8 @@ What to try: start with u at 0, where the two tick rows match and Δf = 0. Raise
 s4readout: "Echo {fe} Hz, Δf = {beat} Hz above what was sent; the approximation 2uf/c = {ap} Hz is {err}% low. Back from Δf: u = c·Δf/(2f + Δf) = {uback} m/s. At the same speed a traffic radar (24.15 GHz microwaves, wave speed now the speed of light, 3×10⁸ m/s) sees Δf = {rb} Hz, and the approximation is off by only {rerr}."
 :::
 
+**Doctors measure blood flow this way.** A probe sends 5 MHz ultrasound, blood flows at 0.5 m/s at 60° to the beam, and sound travels at about 1540 m/s in tissue. The echo makes a round trip, so the shift doubles: 2 × 5,000,000 × 0.5 × cos 60° ÷ 1540 ≈ **1620 Hz**, a sound you can hear. At right angles to the flow, cos 90° = 0 and nothing is measured. See [[how-we-see-inside-the-body#ch4|how we see inside the body]]; weather radar finds [[how-weather-is-forecast#ch4|the speed of raindrops]] the same way. {#x2p3 .explain}
+
 ## What if the source is faster than sound? Mach cones and sonic booms {#step4 h2=h4t pre=1}
 
 ::: strings
@@ -246,7 +265,7 @@ k4: "Faster than sound"
 
 The source leaves its own sound behind. The crests pile up into a **Mach cone**, and you hear a **sonic boom** as the cone sweeps past. Its half-angle obeys sin α = c ÷ v, so at twice the speed of sound α = **30°**. {#x4p1 .explain}
 
-Speed is measured as a **Mach number**, M = v/c, so M = 1 means exactly the speed of sound. The crests ahead are (c − v)·T = (1 − M)·λ apart, with λ the wavelength of a still source. The closer M gets to 1, the tighter they pack; at M = 1 every crest piles up right at the nose; above 1 the source runs ahead of all of them, and someone in front hears nothing until it arrives. The circles then share a pair of tangent lines forming a cone, the **Mach cone**. A time t after a crest leaves, its radius is c·t while the source has gone v·t, so the cone’s half-angle α obeys **sin α = c/v = 1/M**. When the cone sweeps over you, a great many crests arrive almost together: that is the **sonic boom**. {#s5e .explain}
+Speed is measured as a **Mach number**, M = v/c, so M = 1 means exactly the speed of sound. The crests ahead are (c − v)·T = (1 − M)·λ apart, with λ the wavelength of a still source. The closer M gets to 1, the tighter they pack; at M = 1 every crest piles up right at the nose; above 1 the source runs ahead of all of them, and someone in front hears nothing until it arrives. The circles then share a pair of tangent lines that form the Mach cone. A time t after a crest leaves, its radius is c·t while the source has gone v·t, so the cone’s half-angle α obeys **sin α = c/v = 1/M**. When the cone sweeps over you, a great many crests arrive almost together. {#s5e .explain}
 
 ::: html step4-2
 c5a: "Top view: source drives right"
@@ -305,11 +324,15 @@ k5: "Summary and quiz"
 ::: html step5-2
 s6fin: "<strong>The frequency you hear is the number of crests reaching your ear each second.</strong> A moving source changes how far apart the crests sit in the air; a moving listener changes how quickly it meets them. Put both together:"
 formula: "f′ = f·(c + u_L)/(c − v_S)"
-formulaNote: "u_L: the listener’s speed toward the source; v_S: the source’s speed toward the listener (both relative to the air, components along the line between them)."
+formulaNote: "u_L: the listener’s speed toward the source; v_S: the source’s speed toward the listener (both relative to the air, components along the line between them). This is the formula with ± from before: when they move apart, count the speed as negative."
 boundary: "Where this holds: the speed of sound c is set by still air (in wind, measure speeds relative to the air); the source is slower than sound (v < c); use only the velocity components along the line of sight, taken at the moment of emission. Light has no air-like medium, so its Doppler effect needs relativity, but at speeds far below light the answers agree to many digits."
-quizPrompt: "Think: a car sounding 500 Hz drives toward you at 34 m/s and you hear about 555.6 Hz. If instead the car is parked and you run toward it at 34 m/s, what do you hear?"
-quizA: "Still 555.6 Hz: the relative speed is the same"
-quizB: "550 Hz: the wavelength in the air is unchanged, you just meet crests faster"
+q2prompt: "A source drives towards you at half the speed of sound. How many times the original frequency do you hear?"
+q2a: "1.5 times"
+q2b: "2 times"
+q2c: "0.5 times"
+quizPrompt: "Think: a car sounding 500 Hz drives toward you at 68 m/s and you hear about 625 Hz. If instead the car is parked and you move toward it at 68 m/s, what do you hear?"
+quizA: "Still 625 Hz: the relative speed is the same"
+quizB: "600 Hz: the wavelength in the air is unchanged, you just meet crests faster"
 quizC: "500 Hz: the source is not moving, so nothing changes"
 check: "Check"
 linksTitle: "Where to go next"
@@ -319,6 +342,8 @@ lk3: "→ Interference: every point of a wave just vibrates in place"
 :::
 
 ::: strings
-correct: "Right. With the car parked, crests sit c/f = 0.68 m apart in the air; running in at 34 m/s you close at 374 m/s and meet 374 ÷ 0.68 = 550 crests a second. A moving source shortens the spacing itself, which is why that case comes out higher."
+correct: "Right. With the car parked, crests sit c/f = 0.68 m apart in the air; moving in at 68 m/s you close at 408 m/s and meet 408 ÷ 0.68 = 600 crests a second. A moving source shortens the spacing itself, which is why that case comes out higher."
+q2right: "Right. c ÷ (c − 0.5c) = 2: the crests ahead are only half as far apart."
+q2wrong: "Think again: by the time the next crest leaves, the source has followed the last one for half a wavelength. How much spacing is left ahead?"
 wrong: "Think again: when the listener moves, does the crest spacing in the air change? What does change?"
 :::

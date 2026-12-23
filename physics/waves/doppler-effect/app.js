@@ -302,7 +302,28 @@ function draw5() {
   $('r5').textContent = Math.abs(Mn - 1) < 1e-9 ? t('s5sonic', { v }) : Mn < 1 ? t('s5sub', { M: Mn.toFixed(2), v, sp: fx(M.aheadSpacing(Mn), 2) }) : t('s5super', { M: Mn.toFixed(2), v, a: fx(a * 180 / Math.PI, 1) });
 }
 
-function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+/* ---------- the listener at any angle: rings as they stand when one crest reaches the listener ---------- */
+function drawAng() {
+  const th = num('thA'), be = num('beA'), R6 = 6, rad = th * Math.PI / 180, co = Math.abs(th - 90) < 1e-9 ? 0 : Math.cos(rad), ratio = M.angleRatio(be, rad);
+  $('thAv').textContent = th + '°'; $('beAv').textContent = fmt(be, 2) + 'c';
+  let { ctx, W, H } = fitCanvas($('cA1'));
+  title(ctx, t('cA1'), 8, 20, W - 16);
+  const box = { x: 8, y: 30, w: W - 16, h: H - 38 }, s = Math.min(box.w, box.h) / 2 / (R6 + 1.4), X0 = box.x + box.w / 2, Y0 = box.y + box.h / 2;
+  ctx.save(); ctx.strokeStyle = C.grid; ctx.strokeRect(box.x, box.y, box.w, box.h); ctx.beginPath(); ctx.rect(box.x, box.y, box.w, box.h); ctx.clip();
+  for (let j = R6 - 1; j >= -1; j--) { ctx.strokeStyle = j ? C.cyan : C.text; ctx.lineWidth = j ? 1.4 : 2.4; ctx.globalAlpha = j ? 0.75 : 1; ctx.beginPath(); ctx.arc(X0 + be * j * s, Y0, (R6 - j) * s, 0, 7); ctx.stroke(); } // crest j left j periods after the marked one
+  ctx.globalAlpha = 1; ctx.strokeStyle = C.ghost; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5;
+  const XL = X0 + R6 * Math.cos(rad) * s, YL = Y0 - R6 * Math.sin(rad) * s;
+  ctx.beginPath(); ctx.moveTo(XL, YL); ctx.lineTo(X0, Y0); ctx.lineTo(X0 + (R6 + 1) * s, Y0); ctx.stroke(); ctx.setLineDash([]);
+  if (th > 0) { ctx.strokeStyle = C.green; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X0, Y0, 1.5 * s, -rad, 0); ctx.stroke(); }
+  ctx.restore();
+  dot(ctx, X0, Y0, 4, C.ghost); if (be > 0) dot(ctx, X0 + be * R6 * s, Y0, 6, C.orange); dot(ctx, XL, YL, 7, C.green);
+  ({ ctx, W, H } = fitCanvas($('cA2')));
+  const B = panel(ctx, W, { top: 30, bottom: H - 26, xMin: 0, xMax: 180, yMin: 0.5, yMax: 2.5, yTicks: [0.5, 1, 1.5, 2, 2.5], xTicks: true, xSteps: [30, 45, 60, 90], minPx: 34, xFmt: v => Math.round(v) + '°', title: t('cA2') });
+  ctx.save(); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2; ctx.beginPath(); for (let a = 0; a <= 180; a += 2) { const X = B.x(a), Y = B.y(M.angleRatio(be, a * Math.PI / 180)); a ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); } ctx.stroke(); ctx.restore();
+  dot(ctx, B.x(th), B.y(ratio), 6, C.green);
+  $('rA').textContent = t('sAro', { th, be: fmt(be, 2), co: fmt(co, 3), r: fx(ratio, 3), kind: t(Math.abs(ratio - 1) < 5e-4 ? 'sAsame' : ratio > 1 ? 'sAhigh' : 'sAlow') });
+}
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); drawAng(); }
 
 function setup() {
   $('f0').addEventListener('input', () => { stopAnim('s0'); S0.tt = S0.win; draw0(); });
@@ -322,6 +343,11 @@ function setup() {
   playButton('play4', 's4', 8000, p => { S4.p = p; draw4(); });
   $('m5').addEventListener('input', () => { stopAnim('s5'); S5.p = 1; draw5(); });
   playButton('play5', 's5', 6000, p => { S5.p = p; draw5(); });
+  ['thA', 'beA'].forEach(id => $(id).addEventListener('input', drawAng));
+  $('checkQ2').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz2"]:checked'), ok = !!choice && choice.value === 'b', fb = $('q2Feedback');
+    fb.textContent = t(ok ? 'q2right' : 'q2wrong'); fb.style.color = ok ? C.green : C.orange; fb.dataset.state = ok ? 'q2right' : 'q2wrong';
+  });
   $('checkQuiz').addEventListener('click', () => {
     const choice = document.querySelector('input[name="quiz"]:checked');
     const ok = !!choice && choice.value === 'b';
