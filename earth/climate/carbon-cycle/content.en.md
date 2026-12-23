@@ -30,7 +30,7 @@ The **carbon cycle** is the movement of carbon among the air, living things, soi
 ::: html step0-3
 flH1: Process
 flH2: Carbon moves
-flH3: Rough flow, GtC per year
+flH3: Rough flow, billion tonnes of carbon (GtC) per year
 fl1: Photosynthesis
 fl1a: Air → plants
 fl1b: "120"
@@ -113,7 +113,7 @@ s2step: "Step 2 · "
 s2k: Emissions accumulate
 :::
 
-<b>This step answers: how does the concentration climb under steady emissions?</b> The model includes exchange among air, land and ocean: emissions E (GtC per year) enter the air, part is taken up by land plants (helped by CO₂ fertilisation) and the ocean, and the rest stays. The share that stays is the “airborne fraction”. Drag the emissions and the year; the readout gives ppm and the airborne fraction. {#s2e .explain}
+<b>This step answers: how does the concentration climb under steady emissions?</b> The model includes exchange among air, land and ocean: emissions E (GtC per year) enter the air, part is taken up by land plants (which grow a little faster when there is more CO₂, called CO₂ fertilisation) and the ocean, and the rest stays. The share that stays is the “airborne fraction”. Drag the emissions and the year; the readout gives ppm and the airborne fraction. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Atmospheric CO₂ (ppm) rising under constant emissions with the pre-industrial level dashed
@@ -139,6 +139,24 @@ s3cv: A stacked bar splitting cumulative emissions into air, land and ocean
 :::
 
 **Why can the ocean not just take it all?** Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the **buffer factor**, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. One trip through the deep sea takes about a thousand years; see [[how-ocean-currents-work#ch5|What Causes Ocean Currents?, chapter 5]]. {#s3b .explain}
+
+What if the ocean or the plants behaved differently? {#skh .sub tag=h3 i18n=text}
+
+Set the buffer factor to 1 and the sea takes up carbon as if it had no chemical limit; at 15 it resists harder than today. The second slider says how much faster plants grow when CO₂ rises: at 0 they do not respond at all. Each bar shows where 1,000 GtC, emitted over 100 years, ends up. {#skb .explain}
+
+::: html step3-3
+skAlt: "Two bars that split 1,000 GtC of emissions into air, land and ocean: the page's usual model, and your settings"
+skRev: "Buffer factor of sea water"
+skFert: "Extra plant growth (β)"
+sk0: "Usual model: buffer factor 10, β = 0.15"
+sk1: "Your settings"
+:::
+
+::: strings
+skRo: "With your settings the air keeps {a}%, the land takes {l}% and the ocean {o}%."
+:::
+
+The same chemistry, on the scale of a beaker, is in [[buffer-capacity#step0|buffer solutions]]; how much gas or salt water can hold is in [[dissolution-saturation#step2|dissolving and saturation]]. {#skc .explain}
 
 ## If emissions stopped suddenly, would CO₂ fall back right away? {#step4 h2=s4t pre=1}
 
@@ -175,6 +193,8 @@ s4rob: "Year {t} after the addition: {tag}% of the marked atoms are still in the
 :::
 
 The marked atoms leave fast because the air trades so much carbon with plants and the sea surface every year. But each one that leaves is usually replaced by an unmarked one coming back. Only a net outflow lowers the total. {#s4c .explain}
+
+What finally removes the rest? Carbonate on the sea floor dissolves, and rocks on land weather. Both use up CO₂, over thousands to hundreds of thousands of years. This model leaves them out. {#s4w .explain}
 
 ::: strings
 s2ro0: E = 0: at year {yr} the air is at {ppm} ppm, the pre-industrial level.
@@ -248,6 +268,23 @@ scKeep: Keep emitting 10
 scHalve: Halve at year 30
 scNetZero: Fall to zero over 50 years
 scStop: Stop immediately
+:::
+
+Hold the air at one level {#hdh .sub tag=h3 i18n=text}
+
+Emissions stay at 10 GtC a year until the air reaches the level you choose. From then on the model emits only what land and sea take up in that year, so the level stays put. Compare a low and a high target: does either allow steady emissions? {#hdb .explain}
+
+::: html step5-3
+hdAlt: "Emissions over time: flat at 10, then a drop when the chosen level is reached, then a slow decline"
+hdLab: "Level to hold (ppm)"
+hdAx: "emissions (GtC per year)"
+:::
+
+::: strings
+hdRo: "{p} ppm is reached in year {y}. To hold it, emissions drop to {a} GtC a year at once, to {b} after 50 years and to {c} after 200."
+:::
+
+::: html step5-4
 recapTitle: Recap
 recap1: Carbon flows in vast amounts among air, land and ocean, and in the natural state inflow and outflow cancel.
 recap2: Human emissions are a small addition to huge flows but accumulate every year; roughly half stays in the air and the rest is gradually taken up by land and ocean.
@@ -282,7 +319,7 @@ Because nature also takes that amount back. In step 0 the natural flows into and
 
 A carbon atom stays in the air only a few years, so why does the excess last for centuries? {#q4 .sub tag=h3 i18n=text}
 
-Because these are two different times: how soon one atom is swapped, and how soon the total comes down. The second chart in step 4 shows both. After 100 years only about 6% of the marked atoms are left, but about a third of the extra carbon is. The total keeps falling only as carbon is stored in the deep ocean, which mixes slowly. {#a4 .explain}
+Because these are two different times: how soon one atom is swapped, and how soon the total comes down. In step 4, after 100 years, only about 6% of the marked atoms are left in the air, but about a third of the extra carbon is. {#a4 .explain}
 
 Does our breathing add CO₂ to the air? {#q5 .sub tag=h3 i18n=text}
 
