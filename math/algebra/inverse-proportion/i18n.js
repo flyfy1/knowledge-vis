@@ -118,7 +118,7 @@ const STR = {
     s5roAsk: "已知 ({x0}, {y0})，求 x = {x1} 时的 y。先算 k = {x0} × {y0}。",
     s5roOk: "正确：k = {k}，y = {k} ÷ {x1} = {y1}。",
     s5roNo: "不对：k = {x0} × {y0} = {k}，所以 y = {k} ÷ {x1} = {y1}。你填的是 {g}。",
-    docTitle: "反比例：什么是成反比，公式 y = k/x、图像和例题",
+    docTitle: "反比例函数：什么是成反比，公式 y = k/x、图像和例题",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
