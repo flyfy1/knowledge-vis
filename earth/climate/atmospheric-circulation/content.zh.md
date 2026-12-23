@@ -203,7 +203,7 @@ summerMon: 夏季风
 winterMon: 冬季风
 calmMon: 陆地和海洋差不多暖
 axAnom: 与自身全年平均的差（°C）
-s4ro: {m}：陆地比全年平均 {l} °C，海洋 {s} °C；陆地减海洋 {d} °C → {wind}（{mon}）。全年里陆地在平均值上下各变化约 {la} °C，{lp}最热；海洋上下各变化约 {sa} °C，{sp}最热。
+s4ro: {m}：陆地比全年平均 {l} °C，海洋 {s} °C；陆地减海洋 {d} °C → {wind}（{mon}）。一年里陆地最冷和最热时相差约 {la} °C，{lp}最热；海洋相差约 {sa} °C，{sp}最热。
 wet: 湿
 dry: 干
 k_wet: 多雨

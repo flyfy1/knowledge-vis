@@ -38,7 +38,7 @@ function text(ctx, s, x, y, o) {
 }
 function line(ctx, x1, y1, x2, y2, col, lw, dash) { ctx.strokeStyle = col; ctx.lineWidth = lw || 1; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
 function dot(ctx, x, y, r, col) { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
-function slider(id, fn) { const e = $(id); e.addEventListener('input', () => { fn(+e.value); const o = $(id + 'v'); if (o) o.textContent = e.value; }); }
+function slider(id, fn) { const e = $(id); e.addEventListener('input', () => { fn(+e.value); const o = $(id + 'v'); if (o) o.textContent = e.value.replace('-', '−'); }); }
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 function arrow(ctx, x1, y1, x2, y2, col, lw) { line(ctx, x1, y1, x2, y2, col, lw || 2); const a = Math.atan2(y2 - y1, x2 - x1), s = 6 + (lw || 2) * 1.6; ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - s * Math.cos(a - 0.4), y2 - s * Math.sin(a - 0.4)); ctx.lineTo(x2 - s * Math.cos(a + 0.4), y2 - s * Math.sin(a + 0.4)); ctx.closePath(); ctx.fill(); }
 function curve(ctx, pts, col, lw) { if (!pts.length) return; ctx.strokeStyle = col; ctx.lineWidth = lw || 2; ctx.beginPath(); pts.forEach((p, i) => { i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.stroke(); }
@@ -97,20 +97,20 @@ function wetIndex(lat, shift) { return Math.round((0.5 + 0.5 * Math.cos(6 * (lat
 const fmt1 = v => (Math.round(v * 10) / 10).toFixed(1), fmt2 = v => (Math.round(v * 100) / 100).toFixed(2);
 const fmtF = v => Number.isFinite(v) ? fmt2(v) : '∞';
 const fmtE = v => { const [m, x] = v.toExponential(2).split('e'); return m.replace('-', '−') + '×10' + x.replace(/[-\d]/g, c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]); };
-const S = { lat0: 60, dT: 30, parcel: 0, lat2: 20, lat3: 15, month: 7, depth: 50, lat5: 30, shift: 0, D6: 0.6, dT7: 10, day8: 24, gap8: 120 };
+const S = { lat0: 60, dT: 30, parcel: 0, lat2: 20, lat3: 20, month: 7, depth: 50, lat5: 30, shift: 0, D6: 0.6, dT7: 10, day8: 24, gap8: 120 };
 const minus = v => String(v).replace('-', '−'), signed = v => (Math.abs(v) < 0.05 ? '0.0' : (v > 0 ? '+' : '−') + fmt1(Math.abs(v)));
 const monthName = m => currentLang === 'zh' ? m + ' 月' : ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1];
 const loop1 = ticker(dt => { S.parcel = (S.parcel + dt * loopSpeed(S.dT) * 0.6) % 1; render1(); });
 
 /* ---- Step 0: heating vs latitude ---- */
 function render0() {
-  const { ctx, w, h } = setup($('cv0')), lat = S.lat0, L = { x: 36, y: 16, w: w - 52, h: h * 0.52 };
+  const { ctx, w, h } = setup($('cv0')), lat = S.lat0, L = { x: 36, y: 16, w: w - 52, h: h - 122 };
   axes(ctx, L);
   const X = a => L.x + (a + 90) / 180 * L.w, Y = v => L.y + L.h - v * L.h;
   const pts = []; for (let a = -90; a <= 90; a += 3) pts.push([X(a), Y(insolation(a))]);
   curve(ctx, pts, COL.orange, 2.5);
   text(ctx, t('axLat'), L.x + L.w, L.y + L.h + 16, { align: 'right', size: 11 }); text(ctx, t('axHeat'), L.x + 4, L.y + 10, { size: 11 });
-  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 28, { align: 'center', size: 10 }));
+  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, minus(a) + '°', X(a), L.y + L.h + 28, { align: 'center', size: 10 }));
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.cyan, 1.5, [4, 3]); dot(ctx, X(lat), Y(insolation(lat)), 6, COL.cyan);
   /* beam footprint: a fixed-width beam lands on a tilted surface and spreads over 1/cos(lat) */
   const by = L.y + L.h + 44, bw = Math.min(70, w * 0.2), fp = footprint(lat), fw = Math.min(L.w * 0.9, bw * fp);
@@ -118,7 +118,7 @@ function render0() {
   for (let i = 0; i < 5; i++) arrow(ctx, cx - bw / 2 + bw * i / 4, by - 4 - 0, cx - fw / 2 + fw * i / 4, by + 22, COL.orange, 1.5);
   ctx.fillStyle = COL.cyan; ctx.fillRect(cx - fw / 2, by + 22, fw, 4);
   text(ctx, t('beamNote', { f: fmtF(fp) }), cx, by + 44, { align: 'center', size: 11 });
-  $('ro0').textContent = t('s0ro', { lat: lat, i: fmt2(insolation(lat)), f: fmtF(fp), pct: Math.round(insolation(lat) * 100) });
+  $('ro0').textContent = t('s0ro', { lat: minus(lat), i: fmt2(insolation(lat)), f: fmtF(fp), pct: Math.round(insolation(lat) * 100) });
 }
 /* ---- Step 1: single cell ---- */
 function render1() {
@@ -155,14 +155,14 @@ function render2() {
   ctx.strokeStyle = COL.grid; ctx.lineWidth = 1; for (let i = 1; i < 6; i++) { line(ctx, 0, h * i / 6, w, h * i / 6, '#16283a', 1); }
   text(ctx, t('north'), cx, 14, { align: 'center', size: 11 }); text(ctx, t('south'), cx, h - 6, { align: 'center', size: 11 });
   text(ctx, t('west'), 8, cy, { size: 11 }); text(ctx, t('east'), w - 8, cy, { align: 'right', size: 11 });
-  if (Math.abs(lat) === 30 || Math.abs(lat) === 60) { dot(ctx, cx, cy, 5, COL.ink); $('ro2').textContent = t('s2roB', { lat: lat, f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL') }); return; } // edge of two cells: no steady push, as step 3 says
+  if (Math.abs(lat) === 30 || Math.abs(lat) === 60) { dot(ctx, cx, cy, 5, COL.ink); $('ro2').textContent = t('s2roB', { lat: minus(lat), f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL') }); return; } // edge of two cells: no steady push, as step 3 says
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), len = Math.min(w, h) * 0.3;
   // raw push (toward the equator) in cyan, deflected resultant in orange
   const dy = -mv * len * 0.9, dx = zs * len * Math.min(1, Math.abs(f) / (2 * OMEGA) * 1.4);
   arrow(ctx, cx, cy, cx, cy + dy, COL.cyan, 3); arrow(ctx, cx, cy, cx + dx, cy + dy, COL.orange, 3.5);
   dot(ctx, cx, cy, 5, COL.ink);
   text(ctx, t('pushLbl'), cx + 8, cy + dy * 0.5, { size: 11, color: COL.cyan }); text(ctx, t('windLbl'), cx + dx + (dx >= 0 ? 8 : -8), cy + dy + (dy < 0 ? -6 : 14), { size: 11, color: COL.orange, align: dx >= 0 ? 'left' : 'right' });
-  $('ro2').textContent = lat === 0 ? t('s2ro0') : t('s2ro', { lat: lat, f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL'), mer: mv > 0 ? t('toNorth') : t('toSouth'), res: zs < 0 ? t('easterly') : t('westerly') });
+  $('ro2').textContent = lat === 0 ? t('s2ro0') : t('s2ro', { lat: minus(lat), f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL'), mer: mv > 0 ? t('toNorth') : t('toSouth'), res: zs < 0 ? t('easterly') : t('westerly') });
 }
 /* ---- Step 3: three cells ---- */
 function render3() {
@@ -172,11 +172,11 @@ function render3() {
   [-60, -30, 0, 30, 60].forEach(a => line(ctx, X(a), L.y, X(a), L.y + L.h, COL.grid, 1));
   bands.forEach(b => { const a = (b[0] + b[1]) / 2, mv = surfaceMeridional(a), zs = zonalSign(a); const x = X(a), y = L.y + L.h * 0.55, wl = (X(b[1]) - X(b[0])) * 0.3; arrow(ctx, x, y - 6 + mv * 13, x, y - 6 - mv * 13, COL.cyan, 2); arrow(ctx, x - zs * wl * 0.5, y + 34, x + zs * wl * 0.5, y + 34, COL.orange, 2.5); });
   [['rise', 0], ['sink', 30], ['rise', 60], ['sink', 90], ['sink', -30], ['rise', -60], ['sink', -90]].forEach(([k, a]) => text(ctx, k === 'rise' ? '↑' : '↓', X(a), L.y + 14, { align: 'center', size: 16, color: k === 'rise' ? COL.red : COL.green, bold: true }));
-  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 16, { align: 'center', size: 10 }));
+  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, minus(a) + '°', X(a), L.y + L.h + 16, { align: 'center', size: 10 }));
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.ink, 2, [5, 3]);
   
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), v = verticalAt(lat);
-  $('ro3').textContent = lat === 0 ? t('s3ro0') : Math.abs(lat) === 30 ? t('s3ro30', { lat: lat }) : Math.abs(lat) === 60 ? t('s3ro60', { lat: lat }) : t('s3ro', { lat: lat, belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
+  $('ro3').textContent = lat === 0 ? t('s3ro0') : Math.abs(lat) === 30 ? t('s3ro30', { lat: minus(lat) }) : Math.abs(lat) === 60 ? t('s3ro60', { lat: minus(lat) }) : t('s3ro', { lat: minus(lat), belt: t('belt_' + beltName(lat)), mer: mv > 0 ? t('toNorth') : t('toSouth'), zon: zs < 0 ? t('easterly') : t('westerly'), vert: t('vert_' + v) });
 }
 /* ---- Step 4: monsoon ---- */
 let monRun = null, monDepth = 0;
@@ -202,7 +202,7 @@ function render4() {
   line(ctx, X(day), L.y, X(day), L.y + L.h, COL.ink, 1.5, [4, 3]);
   const pts = a => a.map((v, i) => [X(i), Y(v)]); curve(ctx, pts(r.land), COL.red, 2.5); curve(ctx, pts(r.sea), COL.violet, 2.5);
   dot(ctx, X(day), Y(r.land[day]), 5, COL.red); dot(ctx, X(day), Y(r.sea[day]), 5, COL.violet);
-  $('ro4').textContent = t('s4ro', { m: monthName(m), l: signed(r.land[day]), s: signed(r.sea[day]), d: signed(d), wind: t('w_' + wind), mon: t(wind === 'onshore' ? 'summerMon' : wind === 'offshore' ? 'winterMon' : 'calmMon'), la: fmt1(r.landSwing), sa: fmt1(r.seaSwing), lp: monthName(monthOf(r.landPeak)), sp: monthName(monthOf(r.seaPeak)) });
+  $('ro4').textContent = t('s4ro', { m: monthName(m), l: signed(r.land[day]), s: signed(r.sea[day]), d: signed(d), wind: t('w_' + wind), mon: t(wind === 'onshore' ? 'summerMon' : wind === 'offshore' ? 'winterMon' : 'calmMon'), la: fmt1(2 * r.landSwing), sa: fmt1(2 * r.seaSwing), lp: monthName(monthOf(r.landPeak)), sp: monthName(monthOf(r.seaPeak)) });
 }
 /* ---- Step 5: where is it wet? ---- */
 function render5() {
@@ -211,15 +211,15 @@ function render5() {
   const pts = []; for (let a = -90; a <= 90; a += 2) pts.push([X(a), Y(wetIndex(a, sft))]);
   curve(ctx, pts, COL.cyan, 2.5);
   const pts0 = []; for (let a = -90; a <= 90; a += 2) pts0.push([X(a), Y(wetIndex(a, 0))]); if (sft !== 0) curve(ctx, pts0, '#2b4a5c', 1.5);
-  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 16, { align: 'center', size: 10 }));
+  [-90, -60, -30, 0, 30, 60, 90].forEach(a => text(ctx, minus(a) + '°', X(a), L.y + L.h + 16, { align: 'center', size: 10 }));
   text(ctx, t('wet'), L.x + 4, L.y + 10, { size: 11 }); text(ctx, t('dry'), L.x - 4, L.y + L.h - 4, { align: 'right', size: 11 });
   line(ctx, X(lat), L.y, X(lat), L.y + L.h, COL.ink, 1.5, [4, 3]); dot(ctx, X(lat), Y(wetIndex(lat, sft)), 6, COL.orange);
-  const wi = wetIndex(lat, sft); $('ro5').textContent = t('s5ro', { lat: lat, s: sft, wi: fmt2(wi), kind: t(wi > 0.75 ? 'k_wet' : wi < 0.25 ? 'k_dry' : 'k_mid') });
+  const wi = wetIndex(lat, sft); $('ro5').textContent = t('s5ro', { lat: minus(lat), s: minus(sft), wi: fmt2(wi), kind: t(wi > 0.75 ? 'k_wet' : wi < 0.25 ? 'k_dry' : 'k_mid') });
 }
 function render6() {
   const { ctx, w, h } = setup($('cv6')), D = S.D6, L = { x: 44, y: 26, w: w - 60, h: h - 62 }, lo = -80, hi = 60, X = a => L.x + a / 90 * L.w, Y = v => L.y + L.h - (v - lo) / (hi - lo) * L.h;
   axes(ctx, L); [-80, -40, 0, 40].forEach(v => { line(ctx, L.x, Y(v), L.x + L.w, Y(v), '#1d3040', 1); text(ctx, String(v).replace('-', '−'), L.x - 4, Y(v) + 3, { align: 'right', size: 10 }); });
-  [0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axLat'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axTemp'), 8, 14, { size: 11 });
+  [0, 30, 60, 90].forEach(a => text(ctx, minus(a) + '°', X(a), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axLat'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axTemp'), 8, 14, { size: 11 });
   const pts = d => { const o = []; for (let a = 0; a <= 90; a += 2) o.push([X(a), Y(tempAt(a, d))]); return o; };
   ctx.setLineDash([5, 4]); curve(ctx, pts(0), COL.muted, 1.5); ctx.setLineDash([]); text(ctx, t('noTr'), X(66), Y(tempAt(66, 0)) + 18, { align: 'right', size: 11 });
   if (D > 0) curve(ctx, pts(D), COL.orange, 3); dot(ctx, X(0), Y(tempAt(0, D)), 5, COL.orange); dot(ctx, X(90), Y(tempAt(90, D)), 5, COL.orange);
@@ -252,7 +252,7 @@ function render8() {
   const { ctx, w, h } = setup($('cv8')), e = hadleyEdge(S.day8, S.gap8), sure = Math.round(e) <= 45, end = Math.min(90, e), L = { x: 16, y: 30, w: w - 32, h: h - 74 }, X = a => L.x + a / 90 * L.w;
   if (end < 90) { ctx.fillStyle = 'rgba(103,215,249,.10)'; ctx.fillRect(X(end), L.y, X(90) - X(end), L.h); }
   line(ctx, L.x, L.y + L.h, L.x + L.w, L.y + L.h, COL.grid, 2);
-  [0, 30, 60, 90].forEach(a => text(ctx, a + '°', X(a), L.y + L.h + 16, { align: 'center', size: 11 }));
+  [0, 30, 60, 90].forEach(a => text(ctx, minus(a) + '°', X(a), L.y + L.h + 16, { align: 'center', size: 11 }));
   text(ctx, t('eqLabel'), L.x, L.y + L.h + 34, { size: 11 }); text(ctx, t('pole1'), L.x + L.w, L.y + L.h + 34, { align: 'right', size: 11 });
   line(ctx, X(30), L.y - 6, X(30), L.y + L.h, COL.green, 1.5, [5, 4]); text(ctx, t('realEdge'), X(30), 16, { align: 'center', size: 11, color: COL.green });
   /* the loop: up at the equator, poleward aloft, down at the edge, back along the ground */

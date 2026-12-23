@@ -203,7 +203,7 @@ summerMon: summer monsoon
 winterMon: winter monsoon
 calmMon: land and sea are about equally warm
 axAnom: difference from its own yearly average (°C)
-s4ro: "{m}: land {l} °C, sea {s} °C from their yearly averages; land minus sea {d} °C → {wind} ({mon}). Over the year the land swings by ±{la} °C and is warmest in {lp}; the sea swings by ±{sa} °C and is warmest in {sp}."
+s4ro: "{m}: land {l} °C, sea {s} °C from their yearly averages; land minus sea {d} °C → {wind} ({mon}). Over the year the land's coldest and warmest times differ by {la} °C, and it is warmest in {lp}; the sea's differ by {sa} °C, and it is warmest in {sp}."
 wet: wet
 dry: dry
 k_wet: rainy
