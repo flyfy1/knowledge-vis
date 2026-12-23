@@ -1,5 +1,5 @@
 'use strict';
-// Taylor series (Claude Code edition) — pure model shared by the page and tests/core.cjs.
+// Taylor series, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6 — pure model shared by the page and tests/core.cjs.
 // Author: Claude Code (claude-opus-5-5), 2026-11-09. No DOM access here.
 (function (root) {
 

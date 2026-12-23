@@ -1,10 +1,10 @@
 'use strict';
-// Taylor series (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Taylor series core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, s) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(s), `${l}.${key} quotes ${s}`); };
@@ -125,8 +125,7 @@ const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['fn_exp', 'fn_sin', 'fn_cos', 'fn_ln1p', 'fn_geo', 'lgF0', 'lgSin', 'lgLor']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(l === 'zh' ? '泰勒级数 · 把曲线一项项贴上去' : 'Taylor Series · Patch the Curve Term by Term'), 'footer names model and original');
-for (const l of ['zh', 'en']) ok(STRINGS[l].compare.includes(l === 'zh' ? '对照另一版本：泰勒级数 · 把曲线一项项贴上去' : 'Taylor Series · Patch the Curve Term by Term'), 'compare link text');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names model and original');
 
 // ---- every key referenced in HTML/app exists ----
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
@@ -134,8 +133,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'(?! \+)/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const f of ['exp', 'sin', 'cos', 'ln1p', 'geo']) ok(STRINGS.zh['fn_' + f] && html.includes(`data-fn="${f}"`), 'function ' + f);
 for (const id of ['q0', 'q1', 'q2', 'match0', 'k1', 'n2', 'play2', 'clear2', 'x3', 'a4', 'n4', 'checkQuiz', 'x5', 'sweep5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -146,7 +143,14 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/calculus/taylor-series/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked examples and tables added at this address ----
+near(0.5 - 0.020833 + 0.000260, 0.479427, 1e-9, 'sum'); near(M.taylor('sin', 5, 0.5), 0.479427, 5e-7, 'three terms'); near(Math.sin(0.5), 0.479426, 5e-7, 'sin 0.5');
+near(M.sinBound(4, 0.5), 0.00026, 5e-6, 'bound'); near(M.sinError(3, 0.5), 0.00026, 5e-6, 'actual'); ok(M.sinError(3, 0.5) <= M.sinBound(4, 0.5), 'bound holds');
+near(M.lorTaylor(0, 10, 2), -819, 1e-9, 'Taylor at 2'); near(M.lorError(0, 10, 0.5), 0.0002, 5e-5, 'Taylor at 0.5');
+near((0.1 - Math.sin(0.1)) / Math.sin(0.1), 0.0017, 5e-5, 'small angle 0.1'); near((0.5 - Math.sin(0.5)) / Math.sin(0.5), 0.043, 0.001, 'small angle 0.5');
+{ const at = (g, x) => { let s = 0; for (let k = 0; k < 400; k++) s += g(k) * Math.pow(x, k); return s; };
+  near(at(k => (k % 2 ? ((k - 1) / 2 % 2 ? -1 : 1) / k : 0), 0.7), Math.atan(0.7), 1e-12, 'arctan'); near(at((r => k => { let c = 1; for (let i = 0; i < k; i++) c *= (r - i) / (i + 1); return c; })(0.5), 0.7), Math.sqrt(1.7), 1e-12, 'binomial'); }
 
 console.log(`PASS taylor-series core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
