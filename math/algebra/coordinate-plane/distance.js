@@ -17,7 +17,7 @@
   const tr = (key, params) => (typeof t === 'function' ? t(key, params) : key);
   function canvasMap(cv) {
     const dpr = Math.min(window.devicePixelRatio || 1, 3);
-    const cssH = Number(cv.getAttribute('height') || 420);
+    const cssH = Number((cv.dataset.cssH || (cv.dataset.cssH = cv.getAttribute('height') || '')) || 420);
     cv.style.height = cssH + 'px';
     const w = cv.clientWidth || 720, h = cssH;
     const bw = Math.max(2, Math.round(w * dpr)), bh = Math.max(2, Math.round(h * dpr));
