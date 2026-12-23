@@ -90,6 +90,17 @@
     return { kf, kr, K: kf / kr, gainF: kf / rate(Ea, T0), gainR: kr / rate(Ea - dH, T0), EaRev: Ea - dH };
   }
 
+  // Step 7 (added by claude-opus-5-6, 2026-12-24): rate constants 'measured' with up to ±5% error, and the straight-line
+  // fit of ln k against 1/T. UNKNOWN holds the hidden activation energies of the three practice reactions, kJ/mol.
+  const UNKNOWN = [52, 78, 104], ERR = 0.05;
+  const measure = (Ea, T, u) => rate(Ea, T) * (1 + ERR * (2 * u - 1)); // u in [0, 1)
+  function arrFit(pts) { // pts: [{ T, k }] → { Ea (kJ/mol), lnA, slope (K) } or null when one temperature only
+    const n = pts.length; if (new Set(pts.map(p => p.T)).size < 2) return null;
+    const xs = pts.map(p => 1 / p.T), ys = pts.map(p => Math.log(p.k)), mx = xs.reduce((s, v) => s + v, 0) / n, my = ys.reduce((s, v) => s + v, 0) / n;
+    const slope = xs.reduce((s, v, i) => s + (v - mx) * (ys[i] - my), 0) / xs.reduce((s, v) => s + (v - mx) ** 2, 0);
+    return { slope, Ea: -slope * R, lnA: my - slope * mx };
+  }
+
   // Scientific notation with Unicode superscripts: 2.0×10⁻⁹.
   const SUP = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
   function sci(v, d = 1) {
@@ -103,7 +114,7 @@
   function trim(s) { return s.indexOf('.') < 0 ? s : s.replace(/0+$/, '').replace(/\.$/, ''); }
   const fix = (v, d) => { const s = v.toFixed(d); return Number(s) === 0 ? (0).toFixed(d) : s; };
 
-  const api = { R, T0, Z, A, YEAR, UNIVERSE, RT, fraction, density, rate, knotCurve, pathKnots, catKnots, profile, catProfile, atoms, rng, sampleEnergy, sample, histogram, successes, wait, decadeStep, humanTime, heatRatio, meanRatio, doublingEa, relax, speedUp, twoWay, sci, trim, fix };
+  const api = { R, T0, Z, A, YEAR, UNIVERSE, RT, fraction, density, rate, knotCurve, pathKnots, catKnots, profile, catProfile, atoms, rng, sampleEnergy, sample, histogram, successes, wait, decadeStep, humanTime, heatRatio, meanRatio, doublingEa, UNKNOWN, ERR, measure, arrFit, relax, speedUp, twoWay, sci, trim, fix };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.AE_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);
