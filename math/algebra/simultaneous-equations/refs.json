@@ -24,6 +24,15 @@
      "to": "step4"
     }
    ]
+  },
+  {
+   "from": "linear-transform",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step4"
+    }
+   ]
   }
  ],
  "related": [],

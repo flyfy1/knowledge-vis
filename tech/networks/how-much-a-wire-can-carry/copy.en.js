@@ -628,5 +628,5 @@ window.ESSAY_COPY.en = {
   "site.rel.16": "<a href=\"../../../variants/claude-code/modulation/\">Modulation · Shipping Signals on a Carrier</a>",
   "site.rel.17": "<a href=\"../../devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
   "site.rel.18": "<a href=\"../../../variants/claude-code/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>",
-  "site.rel.19": "<a href=\"../../../variants/claude-code/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>"
+  "site.rel.19": "<a href=\"../../../math/linear-algebra/linear-transform/\">2D Linear Transformations · How Matrices Move the Plane</a>"
 };

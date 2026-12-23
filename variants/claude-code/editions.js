@@ -341,11 +341,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "linear-transform",
-  "original": "linear-transform",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "probability-distribution",
   "original": "probability-distribution",
   "model": "claude-opus-5-5"
