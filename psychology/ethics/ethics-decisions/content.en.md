@@ -60,6 +60,7 @@ Expected value multiplies “how good” by “how likely”: **E = p·benefit �
 expectedLabel: expected score
 harmLabel: risk weight
 uncertaintyLabel: uncertainty
+s1hint: Move benefit, harm and certainty above and watch the score change. A high score does not mean anyone agreed to bear the harm.
 :::
 
 ::: prose step2

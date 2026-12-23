@@ -312,7 +312,8 @@ const show = async (page, sel, ms = 0) => { await page.$eval(sel, e => e.scrollI
     const tag = `keyboard ${lang}`;
     await page.keyboard.press('Tab'); // keyboard modality, so :focus-visible applies from here on
     ok(await page.evaluate(() => document.activeElement && document.activeElement !== document.body), `${tag}: Tab moves focus into the page`);
-    const ids = await page.evaluate(() => [...document.querySelectorAll('input, button')].map((e, i) => { e.dataset.kb = i; return { i, type: e.type, tag: e.tagName, name: e.id || e.name || e.dataset.lang || '', off: e.disabled || e.tabIndex < 0 }; }));
+    const ids = await page.evaluate(() => [...document.querySelectorAll('input, button')].filter(e => !/^site-(chapter|search)-/.test(e.className)).map((e, i) => { e.dataset.kb = i; return { i, type: e.type, tag: e.tagName, name: e.id || e.name || e.dataset.lang || '', off: e.disabled || e.tabIndex < 0 }; }));
+    // the essay's own controls; the chapter list and search that site-nav.js adds to every page have their own tests
     ok(ids.length === 49, `${tag}: 49 controls, got ${ids.length}`);
     ok(!ids.some(c => c.off), `${tag}: controls not reachable by Tab: ${ids.filter(c => c.off).map(c => c.name).join(', ')}`);
     const sel = c => `[data-kb="${c.i}"]`;

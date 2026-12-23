@@ -386,7 +386,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "社会与公共选择",
   "site.crumb.sub": "贫富与机会",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>：<a href=\"../../../demos/scarcity-moves/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.1": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>：<a href=\"../../../demos/scarcity-moves/#c9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../../economics/labour/where-wages-come-from/\">工资是怎么定出来的，AI 会改什么</a>：<a href=\"../../../economics/labour/where-wages-come-from/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../../../economics/markets/why-housing-costs-so-much/\">房价为什么这么贵</a>：<a href=\"../../../economics/markets/why-housing-costs-so-much/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",

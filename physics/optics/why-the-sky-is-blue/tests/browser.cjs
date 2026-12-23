@@ -24,9 +24,9 @@ async function open(browser, width, opts = {}) {
   const errors = [];
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('pageerror', e => errors.push('page error: ' + e.message));
-  page.on('response', r => { if (r.status() >= 400 && !/copy\.en\.js$/.test(r.url())) errors.push(r.status() + ' ' + r.url()); });
-  if (opts.fakeEn) await page.route('**/copy.en.js', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: FAKE_EN }));
-  if (opts.noEn) await page.route('**/copy.en.js', r => r.fulfill({ status: 404, contentType: 'text/plain', body: 'not found' }));
+  page.on('response', r => { if (r.status() >= 400 && !/copy\.en\.js(\?|$)/.test(r.url())) errors.push(r.status() + ' ' + r.url()); });
+  if (opts.fakeEn) await page.route('**/copy.en.js*', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: FAKE_EN }));
+  if (opts.noEn) await page.route('**/copy.en.js*', r => r.fulfill({ status: 404, contentType: 'text/plain', body: 'not found' }));
   await page.addInitScript(l => { try { localStorage.setItem('knowledge-lang', l); } catch (e) {} }, opts.lang || 'zh');
   await page.addInitScript(() => { const f = CanvasRenderingContext2D.prototype.fillText; window.__canvasStrings = new Set();
     CanvasRenderingContext2D.prototype.fillText = function (s, ...a) { window.__canvasStrings.add(String(s)); return f.call(this, s, ...a); }; });

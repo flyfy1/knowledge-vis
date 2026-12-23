@@ -16,7 +16,7 @@ async function open(browser, width, opts = {}) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: opts.reduce ? 'reduce' : 'no-preference' });
   const errors = [];
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  page.on('response', r => { if (r.status() >= 400 && !/copy\.en\.js$/.test(r.url())) errors.push(r.status() + ' ' + r.url()); });
+  page.on('response', r => { if (r.status() >= 400 && !/copy\.en\.js(\?|$)/.test(r.url())) errors.push(r.status() + ' ' + r.url()); });
   page.on('pageerror', e => errors.push('page error: ' + e.message));
   await page.addInitScript(l => { try { localStorage.setItem('knowledge-lang', l); } catch (e) {} }, opts.lang || 'zh');
   await page.addInitScript(() => { const f = CanvasRenderingContext2D.prototype.fillText; window.__canvasStrings = new Set();
@@ -254,7 +254,7 @@ function diagramCheck() {
     const stub = 'window.ESSAY_COPY = window.ESSAY_COPY || {}; window.ESSAY_COPY.en = ' + JSON.stringify(E) + ';';
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     const errors = []; page.on('pageerror', e => errors.push(e.message));
-    await page.route('**/copy.en.js', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: stub }));
+    await page.route('**/copy.en.js*', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: stub }));
     await page.addInitScript(() => { try { localStorage.setItem('knowledge-lang', 'en'); } catch (e) {} });
     await page.addInitScript(() => { const f = CanvasRenderingContext2D.prototype.fillText; window.__canvasStrings = new Set();
       CanvasRenderingContext2D.prototype.fillText = function (s, ...a) { window.__canvasStrings.add(String(s)); return f.call(this, s, ...a); }; });

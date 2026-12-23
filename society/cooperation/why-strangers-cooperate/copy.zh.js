@@ -352,7 +352,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "合作与规则",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>：<a href=\"../../../demos/scarcity-moves/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>：<a href=\"../../../demos/scarcity-moves/#c6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../../../math/applied/externalities/\">外部性与庇古税 · 账记在谁头上</a>：<a href=\"../../../math/applied/externalities/#step4\">该课第 4 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.5": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>、<a href=\"#ch4\">本页第 4 章</a>",

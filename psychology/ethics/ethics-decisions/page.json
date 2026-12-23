@@ -33,8 +33,5 @@
   "layout": "framed",
   "table": {
     "type": "i18n"
-  },
-  "missingKeys": [
-    "s1hint"
-  ]
+  }
 }

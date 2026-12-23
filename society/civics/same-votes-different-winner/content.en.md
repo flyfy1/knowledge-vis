@@ -5,7 +5,7 @@ lang: en
 ::: strings
 doc.title: Same Ballots, Different Winner · Voting Rules and Fairness
 doc.desc: Hold the voters' preferences fixed and change the counting method, and you can change the winner. Eleven small models you can play with: the spoiler, the median voter, majority cycles, strategic voting, Arrow's theorem, the Alabama paradox in seat allocation, drawing districts, and Condorcet's jury theorem.
-nav.back: ← Knowledge index
+nav.back: ← Knowledge Graph
 lang.group: Language
 :::
 

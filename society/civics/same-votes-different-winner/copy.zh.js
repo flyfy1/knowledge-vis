@@ -3,7 +3,7 @@ window.ESSAY_COPY = window.ESSAY_COPY || {};
 window.ESSAY_COPY.zh = {
   "doc.title": "同一批选票，不同的赢家 · 投票规则与公平",
   "doc.desc": "同一批选民的偏好，换一种数票的方法就换一个赢家。十一个可以动手的小模型：搅局者、中位选民、多数循环、策略投票、阿罗定理、分席位的阿拉巴马悖论、画选区、陪审团定理。",
-  "nav.back": "← 知识索引",
+  "nav.back": "← 知识图谱",
   "lang.group": "语言",
   "hero.kicker": "社会与公共选择 · 一篇可以动手的长文",
   "hero.title": "同一批选票，不同的赢家",
