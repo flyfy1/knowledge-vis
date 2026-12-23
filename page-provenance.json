@@ -1171,18 +1171,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lever-pulley/index.html"
     },
-    "cc-doppler-effect": {
-      "developer": "Claude Code",
-      "edition": "claude-code-doppler-effect-20261109",
-      "kind": "original",
-      "sourceRevision": "12c2becad8e15d9b7748f9cc3b5673cf34adbc24",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《多普勒效应 · 驶近变尖，驶远变沉》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Doppler Effect · Higher as It Approaches, Lower as It Leaves"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/doppler-effect/index.html"
-    },
     "cc-electric-fields": {
       "developer": "Claude Code",
       "edition": "claude-code-electric-fields-20261109",
@@ -5261,6 +5249,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (6596778d136cbf25058bc1fcb223f4110fe65b95, variants/claude-code/polygon-angles/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the formula as a direct answer, the quadrilateral, a table of regular polygons with finding the number of sides, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/geometry/polygon-angles/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "doppler-effect": {
+      "developer": "Claude Code",
+      "edition": "claude-code-doppler-effect-20261224",
+      "kind": "original",
+      "sourceRevision": "4f2e95fa4293b034529771d224964eb6047f4197",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；直接答案、斜向运动与血流测速算例、公式表与例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer, motion at an angle with the blood-flow example, the table of formulas with examples, and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (12c2becad8e15d9b7748f9cc3b5673cf34adbc24, variants/claude-code/doppler-effect/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, motion at an angle with a blood-flow example, a table of formulas with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "physics/waves/doppler-effect/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }

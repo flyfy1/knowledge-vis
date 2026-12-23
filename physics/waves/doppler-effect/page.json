@@ -2,17 +2,25 @@
   "slug": "doppler-effect",
   "kind": "lesson",
   "title": {
-    "zh": "多普勒效应 · 驶近变尖，驶远变沉",
-    "en": "The Doppler Effect · Higher as It Approaches, Lower as It Leaves"
+    "zh": "多普勒效应：公式、原理、例题与救护车警笛",
+    "en": "Doppler Effect: Formula, Examples and Why Sirens Drop"
   },
   "desc": {
-    "zh": "一个发声的源在运动，波前被挤密或拉疏；从波前的间距算出听到的频率，再到掠过时的音调曲线和超音速的马赫锥。",
-    "en": "A sound source moves, and its wavefronts bunch up or stretch out; from the wavefront spacing work out the heard frequency, then the pitch curve of a pass-by and the Mach cone."
+    "zh": "声源和听者彼此靠近时听到的频率变高，远离时变低：f′ = f(c ± u)/(c ∓ v)。用动画数波峰，附警笛例题、四种情况对照表、斜向运动、回声测速、马赫锥和常见问题。",
+    "en": "Moving closer raises the frequency you hear, moving apart lowers it: f′ = f(c ± u)/(c ∓ v). See why by counting wave crests, with a siren worked out, a table of cases, radar and sonic booms."
   },
   "tags": [
     {
-      "zh": "物理与电路",
-      "en": "Physics & Circuits"
+      "zh": "多普勒效应",
+      "en": "Doppler Effect"
+    },
+    {
+      "zh": "声波",
+      "en": "Sound Waves"
+    },
+    {
+      "zh": "马赫锥",
+      "en": "Mach Cone"
     }
   ],
   "category": "physics",
@@ -23,39 +31,6 @@
   "created": "2026-10-30",
   "order": 1470,
   "layout": "lesson",
-  "runtimeKeys": [
-    "stepWord",
-    "obsLab",
-    "quizT",
-    "modelT",
-    "linksT",
-    "back",
-    "cat_physics",
-    "stage_senior",
-    "langLabel",
-    "navLabel",
-    "foot"
-  ],
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a href=\"#{id}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261209an"
+  "version": "20261224za",
+  "titleKey": "docTitle"
 }

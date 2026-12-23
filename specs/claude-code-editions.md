@@ -472,3 +472,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | sampling | 整页换成 Claude 版；重新制作原版的听混叠、看摩尔纹演示；新增采样率选择与数值表、问答；锚点 0–6 沿用，新增 #step7 听与看、#step8 选采样率、#step9 问答 |
 | day-night-rotation | 整页换成 Claude 版；新增直接答案、自转方向与两种「一天」、其他行星昼夜长度表、问答；原版的三维地球不再保留；锚点按原版主题重排，见 BRIEF |
 | polygon-angles | 整页换成 Claude 版；新增公式直接答案、四边形、正多边形角度表与反求边数、问答；锚点按原版主题：#step1 四边形、#step5 正多边形，其余见 BRIEF |
+| doppler-effect | 整页换成 Claude 版；新增直接答案、斜向运动（含血流测速）、公式表与例题、问答；锚点按原版主题：#step2 斜向运动，其余见 BRIEF |

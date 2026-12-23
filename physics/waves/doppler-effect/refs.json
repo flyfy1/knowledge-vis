@@ -1,7 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "doppler-effect",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "sound-waves",
+   "anchor": "step1"
+  },
+  {
+   "from": "x2p3",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch4"
+  },
+  {
+   "from": "x2p3",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch4"
+  },
+  {
+   "from": "s4e",
+   "to": "sound-waves",
+   "anchor": "step2"
+  },
+  {
+   "from": "x9p6",
+   "to": "relativity",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "how-weather-is-forecast",

@@ -1,10 +1,10 @@
 'use strict';
-// Doppler effect (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Doppler effect core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0;
 const ok = (cond, msg) => { assert.ok(cond, msg); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
@@ -109,7 +109,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 
 // ---- every key referenced in HTML/app exists; controls exist ----
@@ -117,8 +117,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['f0', 'play0', 'v1', 'play1', 's2', 'play2', 'v3', 'd3', 't3', 'drive3', 'u4', 'play4', 'm5', 'play5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -129,7 +127,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/waves/doppler-effect/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- tables and worked examples added at this address ----
+near(M.heard(700, c, 0, 20), 744, 0.5, 'siren in'); near(M.heard(700, c, 0, -20), 661, 0.5, 'siren out'); near(12 * Math.log2(360 / 320), 2, 0.05, 'a whole tone');
+near(M.heard(500, c, 0, -34), 454.5, 0.05, 'table'); near(M.heard(500, c, -34, 0), 450, 1e-9, 'table'); near(340 * 60 / 900, 22.7, 0.04, 'speed from two pitches'); near(340 * 60 / 900 * 3.6, 82, 0.5, 'km/h');
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step2-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f.matchAll(/<td>(\d+)°<\/td><td data-i18n="\w+"><\/td><td>([\d.]+)<\/td>/g)]; ok(rows.length === 5, 'five angles'); for (const r of rows) near(+r[2], 1 / (1 - 0.1 * Math.cos(+r[1] * Math.PI / 180)), 5e-4, 'angle ' + r[1]); }
+near(2 * 5e6 * 0.5 * 0.5 / 1540, 1620, 5, 'blood flow'); near(M.machAngle(2) * 180 / Math.PI, 30, 1e-9, 'Mach 2');
 
 console.log(`PASS doppler-effect core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

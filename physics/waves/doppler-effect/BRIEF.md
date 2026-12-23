@@ -15,3 +15,11 @@ Wavefront / wavelength λ (0); source frame (1); f_ahead / f_behind (1); retarde
 
 ## Simulation vs reality
 Source moves, listener at rest; still medium, constant c; 2D rings; no attenuation, wind or relativistic corrections; shock waves are far more complex than the geometric cone; animation is slow-motion.
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, motion at an angle with a table and ultrasound of blood flow, the formulas in one table with a siren worked out and the speed found from two pitches, questions.
+Anchors: 2 motion at an angle, 8 formulas and examples, 9 questions are new; the steps of the old edition are at 0, 1, 6, 3, 7, 4 and 5. Shown in the order 0, 8, 1, 6, 3, 2, 7, 4, 9, 5. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax University Physics 1, 17.7; Wikipedia: Doppler effect.
