@@ -132,6 +132,7 @@ function render2() {
   ctx.strokeStyle = COL.grid; ctx.lineWidth = 1; for (let i = 1; i < 6; i++) { line(ctx, 0, h * i / 6, w, h * i / 6, '#16283a', 1); }
   text(ctx, t('north'), cx, 14, { align: 'center', size: 11 }); text(ctx, t('south'), cx, h - 6, { align: 'center', size: 11 });
   text(ctx, t('west'), 8, cy, { size: 11 }); text(ctx, t('east'), w - 8, cy, { align: 'right', size: 11 });
+  if (Math.abs(lat) === 30 || Math.abs(lat) === 60) { dot(ctx, cx, cy, 5, COL.ink); $('ro2').textContent = t('s2roB', { lat: lat, f: fmtE(f), dir: f > 0 ? t('deflR') : t('deflL') }); return; } // edge of two cells: no steady push, as step 3 says
   const mv = surfaceMeridional(lat), zs = zonalSign(lat), len = Math.min(w, h) * 0.3;
   // raw push (toward the equator) in cyan, deflected resultant in orange
   const dy = -mv * len * 0.9, dx = zs * len * Math.min(1, Math.abs(f) / (2 * OMEGA) * 1.4);

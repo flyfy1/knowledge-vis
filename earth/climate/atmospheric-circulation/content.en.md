@@ -102,6 +102,7 @@ easterly: an easterly wind (blowing toward the west)
 westerly: a westerly wind (blowing toward the east)
 s2ro: "Latitude {lat}°: f = {f} s⁻¹, {dir}; surface air flowing {mer} therefore becomes {res}."
 s2ro0: "Latitude 0°: f = 0, so there is no deflection and the wind simply follows the pressure push."
+s2roB: "Latitude {lat}°: f = {f} s⁻¹, {dir}. This is the edge between two wind belts: on average there is no steady push along the ground, so no arrows are drawn (see step 3)."
 :::
 
 ## Why isn’t a wind blowing toward the equator a straight north–south wind? {#step2 h2=s2t pre=1}
