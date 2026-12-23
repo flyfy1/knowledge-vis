@@ -53,10 +53,16 @@
   // The colour-change point lies inside the ±0.1 % jump ⇔ the end-point error is within ±0.1 % (pH rises monotonically).
   function inJump(kind, pKa, c, ind) { const j = jump(kind, pKa, c), m = midOf(ind); return m >= j.a && m <= j.b; }
 
+  // Unknown hydrochloric acid (added by claude-opus-5-6, 2026-12-24): 25.00 mL at ca mol/L, titrated with 0.100 mol/L NaOH, phenolphthalein.
+  const unknownAcid = seed => { const s = Math.sin(seed * 12.9898) * 43758.5453; return Math.round((0.05 + 0.1 * (s - Math.floor(s))) * 1e4) / 1e4; };
+  function pHUnknown(ca, V) { const d = (ca * VA - 0.1 * V) / (VA + V), r = Math.sqrt(d * d / 4 + KW); return -Math.log10(d >= 0 ? d / 2 + r : KW / (-d / 2 + r)); }
+  // volume at which phenolphthalein first turns pink (pH 8.2)
+  function unknownEnd(ca) { let lo = 0, hi = 50; for (let i = 0; i < 60; i++) { const q = (lo + hi) / 2; if (pHUnknown(ca, q) >= indicator('pp').lo) hi = q; else lo = q; } return hi; }
+
   const ACETIC = 4.76; // acetic acid pKa at 25 °C
   const CONCS = [0.1, 0.01, 0.001];
 
-  const api = { KW, VA, VEQ, DROP, pH, curve, dropJump, inventory, jump, volumeAt, INDICATORS, indicator, midOf, indColor, endPoint, inJump, ACETIC, CONCS };
+  const api = { KW, VA, VEQ, DROP, pH, curve, dropJump, inventory, jump, volumeAt, INDICATORS, indicator, midOf, indColor, endPoint, inJump, unknownAcid, pHUnknown, unknownEnd, ACETIC, CONCS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.TITR_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

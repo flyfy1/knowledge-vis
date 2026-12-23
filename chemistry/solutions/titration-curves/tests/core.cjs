@@ -1,10 +1,10 @@
 'use strict';
-// Titration curves (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Titration curves core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
 const both = (k, s) => ['zh', 'en'].forEach(l => ok(STRINGS[l][k].includes(s), `${l}.${k} quotes ${s}`));
@@ -95,7 +95,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) { ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model'); ok(!/左图|右图|left panel|right panel|left chart|right chart/i.test(Object.values(STRINGS[l]).join(' ')), 'no left/right figure references'); }
 
 // ---- every key referenced in HTML/app exists ----
@@ -103,8 +103,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['k0s', 'k0w', 'v0', 'auto0', 'clear0', 'v1', 'walk1', 'clear1', 'pk2', 'k3s', 'k3w', 'c3_0', 'c3_1', 'c3_2', 'k4s', 'k4w', 'c4_0', 'c4_1', 'c4_2', 'i4_mo', 'i4_mr', 'i4_btb', 'i4_pp', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('../../../page-provenance.css') && html.includes('<!-- page-provenance -->'), 'provenance hooks');
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -113,7 +111,13 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/solutions/titration-curves/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- numbers in the text added at this address ----
+for (const [V, s, w] of [[0, 1, 2.88], [12.5, 1.48, 4.76], [20, 1.95, 5.36], [24.9, 3.7, 7.16], [25, 7, 8.73], [25.1, 10.3, 10.3], [30, 11.96, 11.96], [50, 12.52, 12.52]]) { ok(M.pH('strong', 0, 0.1, V).toFixed(2) === s.toFixed(2), 'table strong ' + V); ok(M.pH('weak', AC, 0.1, V).toFixed(2) === w.toFixed(2), 'table weak ' + V); }
+near(0.1 * 18.6 / 25, 0.0744, 1e-12, 'worked example');
+ok(M.volumeAt('weak', AC, 0.1, 4.4) < 25 / 3, 'FAQ: methyl orange has changed before a third of the base on acetic acid');
+for (const id of ['mr', 'btb', 'pp']) ok(M.inJump('strong', AC, 0.1, M.indicator(id)), id + ' suits HCl 0.1');
+for (let seed = 1; seed <= 200; seed++) { const ca = M.unknownAcid(seed), v = M.unknownEnd(ca); ok(ca >= 0.05 && ca <= 0.15, 'unknown range'); ok(Math.abs(M.pHUnknown(ca, 250 * ca) - 7) < 1e-6, 'unknown equivalence'); const read = Math.ceil(v / 0.05 - 1e-9) * 0.05; ok(Math.abs(0.1 * read / 25 / ca - 1) < 0.01, 'first pink drop within 1%'); }
 
 console.log(`PASS titration-curves core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

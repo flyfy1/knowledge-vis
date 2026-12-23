@@ -481,3 +481,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | decision-trees | 整页换成 Claude 版；重新制作给新学生分类的图；新增打网球数据集完整算例、问答；锚点按原版主题，新增 #step6、#step7、#step8 算例、#step9 问答 |
 | patterns-sequences | 整页换成 Claude 版；重新制作点阵台阶图；新增找规律步骤、火柴棒例题、常见规律表、问答；锚点按原版主题，新增 #step6 至 #step9 |
 | moon-phases | 整页换成 Claude 版；新增八种月相表、问答；同一面朝地球为原版主题，新图；锚点按原版主题，新增 #step6 升落、#step7 月相表、#step8 问答、#step9 小结 |
+| titration-curves | 整页换成 Claude 版；重新制作未知浓度练习；新增 pH 数据表、指示剂表、四种滴定对比、问答；锚点按原版主题，新增 #step6 浓度、#step7 四种类型、#step8 问答 |
