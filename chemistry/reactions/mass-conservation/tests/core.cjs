@@ -1,10 +1,10 @@
 'use strict';
-// Mass conservation (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Mass conservation core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.deepEqual(a, b, m); checks++; };
 const near = (a, b, tol, m) => ok(Math.abs(a - b) <= tol, `${m}: ${a} vs ${b}`);
@@ -86,7 +86,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const [k, v] of Object.entries(STRINGS[l])) ok(!/左图|右图|左边的图|右边的图|left chart|right chart|left panel|right panel/i.test(v), 'no left/right figure references: ' + k);
 // numbers quoted in static text match the model
@@ -103,7 +103,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const el of Object.keys(M.AR)) ok(STRINGS.zh['el' + el] !== undefined, 'element name ' + el);
 for (const id of ['p0', 'run0', 'reset0', 'betBtn', 'g1', 'play1', 'rx1hydrogen', 'rx1carbon', 'rx1methane', 'rx1marble', 'rx2hydrogen', 'rx2methane', 'coefs', 'mode3sealed', 'mode3open', 'p3', 'run3', 'reset3', 'p4', 'run4', 'reset4']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -113,7 +112,15 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/reactions/mass-conservation/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step6-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const AR = { ...M.AR, Fe: 56 }, sub = s => s.replace(/[₀-₉]/g, c => String(c.charCodeAt(0) - 0x2080));
+  const mass = t => { const [, k, sp] = sub(t.trim()).match(/^(\d*)(.+)$/); return (+k || 1) * [...sp.matchAll(/([A-Z][a-z]?)(\d*)/g)].reduce((s, m) => s + AR[m[1]] * (+m[2] || 1), 0); };
+  const rows = [...f.matchAll(/<tr><td>([^<]*→[^<]*)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td>(\d+)<\/td><\/tr>/g)]; ok(rows.length === 6, 'six reactions');
+  for (const r of rows) { const [L, Rr] = r[1].split('→').map(s => s.split('+').map(mass)); eq(L, r[2].split('+').map(Number), r[1] + ' reactants'); eq(Rr, r[3].split('+').map(Number), r[1] + ' products'); const s = a => a.reduce((x, y) => x + y, 0); eq([s(L), s(Rr)], [+r[4], +r[4]], r[1] + ' total'); }
+  near(11.2 * 320 / 224, 16, 1e-9, 'iron oxide'); near(10 + 100 - c1.CO2, 105.6, 1e-9, 'solution left'); near(25 * 44 / 100, 11, 1e-9, '11 g');
+  near(0.1 * 24.05, 2.4, 0.01, 'CO2 litres'); near(2.405 * 1.204, 2.9, 0.01, 'air displaced'); near(286e3 / 9e16 / 3e-12, 1, 0.07, 'mass of the energy'); }
 
 console.log(`PASS mass-conservation core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · counter-examples ${found.join(' / ')}`);

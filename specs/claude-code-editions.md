@@ -468,3 +468,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | taylor-series | 整页换成 Claude 版（误差的阶、系数、sin 逐项、误差上界、收敛半径、算 eˣ）；新增定义、算例、七个常用展开式表、与傅里叶对比表（原版主题）、问答；锚点按原版主题：#step0 逐项、#step1 常用函数、#step2 收敛半径、#step3 系数、#step4 算 eˣ、#step5 与傅里叶比较，误差上界 #step6、误差的阶 #step7，新增 #step8 问答、#step9 小结 |
 | meiosis | 整页换成 Claude 版（为什么减半、两次分裂、独立分配、交叉互换、兄弟姐妹、不分离）；新增定义与算例、人体细胞各时期染色体与 DNA 数目表、与有丝分裂对比表（原版主题）、问答；锚点按原版主题：#step4 与有丝分裂比较、#step5 小结，兄弟姐妹移到 #step6、不分离 #step7，新增 #step8 问答 |
 | velocity-vt | 整页换成 Claude 版（匀速、x-t 图、v-t 图、面积、切条、公交车、自测）；新增斜率即加速度、例题、图线形状对照表、公交车例题表、问答；锚点按原版主题：#step0 x-t 图、#step1 v-t 图、#step2 切条、#step3 公交车、#step4 自测、#step5 小结，面积 #step6、匀速 #step7，新增 #step8 图线形状、#step9 问答 |
+| mass-conservation | 整页换成 Claude 版；新增定律内容、计算题与数据表、问答；锚点 0–5 不变，新增 #step6 计算、#step7 问答 |

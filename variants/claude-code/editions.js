@@ -191,11 +191,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "mass-conservation",
-  "original": "mass-conservation",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "cell-structure",
   "original": "cell-structure",
   "model": "claude-opus-5-5"

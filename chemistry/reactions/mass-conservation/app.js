@@ -1,71 +1,360 @@
 'use strict';
-const $=id=>document.getElementById(id); const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-const COLORS={cyan:'#6ee7ff',orange:'#ffb454',pink:'#ff7a93',green:'#7ee2a8',violet:'#c4a7ff',muted:'#9aa7b8',ink:'#e8edf4',dark:'#0b1018',line:'#2b3547',panel:'#1c2330',bad:'#ff7a93',accent:'#6ee7ff',accent2:'#ffb454',good:'#7ee2a8'};
-const ELEMENT_COLORS={C:COLORS.orange,O:COLORS.pink,H:COLORS.cyan,Cl:COLORS.green,Ca:COLORS.violet,Fe:'#c9d1dc',Mg:'#e9e3a0'};
-/* ================= PURE-BEGIN ================= */
-const ATOMIC_MASS={H:1,C:12,O:16,Ca:40,Cl:35.5,Fe:56,Mg:24};
-const ELEMENT_KEYS={C:'elC',O:'elO',Ca:'elCa',Cl:'elCl',H:'elH'};
-const REACTIONS={
- burn:{nameKey:'reactionBurn',reactants:[{formula:'C',atoms:{C:1},coeff:1},{formula:'O₂',atoms:{O:2},coeff:1}],products:[{formula:'CO₂',atoms:{C:1,O:2},coeff:1}],gas:'CO₂'},
- lime:{nameKey:'reactionLimestone',reactants:[{formula:'CaCO₃',atoms:{Ca:1,C:1,O:3},coeff:1},{formula:'HCl',atoms:{H:1,Cl:1},coeff:2}],products:[{formula:'CaCl₂',atoms:{Ca:1,Cl:2},coeff:1},{formula:'H₂O',atoms:{H:2,O:1},coeff:1},{formula:'CO₂',atoms:{C:1,O:2},coeff:1}],gas:'CO₂'}
-};
-/* reactants[0] = the starting solid, reactants[1] = O₂ from air; masses are derived, never stored */
-const REDOX={iron:{nameKey:'iron',reactants:[{formula:'Fe',atoms:{Fe:1},coeff:4},{formula:'O₂',atoms:{O:2},coeff:3}],products:[{formula:'Fe₂O₃',atoms:{Fe:2,O:3},coeff:2}]},mag:{nameKey:'magnesium',reactants:[{formula:'Mg',atoms:{Mg:1},coeff:2},{formula:'O₂',atoms:{O:2},coeff:1}],products:[{formula:'MgO',atoms:{Mg:1,O:1},coeff:2}]}};
-function cloneSide(side, coeffs){return side.map((m,i)=>({...m,coeff:coeffs&&coeffs[i]!==undefined?coeffs[i]:m.coeff}));}
-function countAtoms(side){const out={}; for(const m of side) for(const [el,n] of Object.entries(m.atoms)) out[el]=(out[el]||0)+m.coeff*n; return out;}
-function massOfSide(side){return Object.entries(countAtoms(side)).reduce((sum,[el,n])=>sum+(ATOMIC_MASS[el]||0)*n,0);}
-function compareCounts(left,right){const keys=[...new Set([...Object.keys(left),...Object.keys(right)])]; const byElement={}; let balanced=true; for(const el of keys){const l=left[el]||0,r=right[el]||0; byElement[el]={left:l,right:r,diff:l-r}; if(l!==r) balanced=false;} return {balanced,byElement};}
-function reactionLedger(rxn,reactantCoeffs,productCoeffs){const left=cloneSide(rxn.reactants,reactantCoeffs),right=cloneSide(rxn.products,productCoeffs),counts=compareCounts(countAtoms(left),countAtoms(right)),lm=massOfSide(left),rm=massOfSide(right); return {left,right,leftCounts:countAtoms(left),rightCounts:countAtoms(right),counts,lm,rm,massBalanced:Math.abs(lm-rm)<1e-9,delta:lm-rm,tilt:counts.balanced?0:clamp((lm-rm)*1.8,-30,30)};}
-function escapeMass(rxn,coeffs){const product=rxn.products.find(m=>m.formula===rxn.gas); return product?((coeffs&&coeffs[rxn.products.indexOf(product)])||product.coeff)*massOfSide([product]):0;}
-function systemMass(total,escaped,open,balloon){return open&&!balloon?total-escaped:total;}
-/* air off → no oxygen, no reaction, no product: the solid is still the starting metal */
-function redoxResult(kind,air){const r=REDOX[kind],base=massOfSide([r.reactants[0]]),o2=massOfSide([r.reactants[1]]),oxygen=air?o2:0,product=air?massOfSide(r.products):0,solidAfter=air?product:base,systemBefore=base+oxygen; return {base,oxygen,product,reacted:air,solidAfter,gain:solidAfter-base,systemBefore,systemAfter:solidAfter,balanced:Math.abs(systemBefore-solidAfter)<1e-9,scaleMax:base+o2};}
-/* step-0 animation: i-th atom of each element on the left travels to the i-th atom of that element on the right */
-function atomLayout(side,cx,cy,gap=24,molGap=40){const mols=[];side.forEach(m=>{for(let k=0;k<m.coeff;k++){const els=[];Object.entries(m.atoms).forEach(([el,n])=>{for(let i=0;i<n;i++)els.push(el);});mols.push(els);}});const widths=mols.map(e=>(e.length-1)*gap),total=widths.reduce((a,b)=>a+b,0)+molGap*(mols.length-1);let x=cx-total/2;const out=[];mols.forEach((els,j)=>{els.forEach((el,i)=>out.push({el,x:x+i*gap,y:cy}));x+=widths[j]+molGap;});return out;}
-function morphAtoms(from,to,p){const used={},pos={};to.forEach(a=>{(pos[a.el]=pos[a.el]||[]).push(a);});return from.map(a=>{const k=used[a.el]=(used[a.el]||0)+1,b=pos[a.el][k-1],q=clamp(p,0,1);return {el:a.el,x:a.x+(b.x-a.x)*q,y:a.y+(b.y-a.y)*q-Math.sin(Math.PI*q)*30};});}
-function betVerdict(pick){return pick?(pick==='same'?'right':'wrong'):'none';}
-/* ================= PURE-END ================= */
-if(typeof module!=='undefined'&&module.exports) module.exports={ATOMIC_MASS,REACTIONS,REDOX,countAtoms,massOfSide,compareCounts,reactionLedger,escapeMass,systemMass,redoxResult,atomLayout,morphAtoms,betVerdict};
-if(typeof document!=='undefined'){
-function fitCanvas(cv){const dpr=Math.min(window.devicePixelRatio||1,3);if(!cv.dataset.cssH)cv.dataset.cssH=cv.getAttribute('height')||'280';cv.style.height=cv.dataset.cssH+'px';const w=cv.clientWidth,h=Number(cv.dataset.cssH),bw=Math.max(2,Math.round(w*dpr)),bh=Math.max(2,Math.round(h*dpr));if(cv.width!==bw)cv.width=bw;if(cv.height!==bh)cv.height=bh;const ctx=cv.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);cv._w=w;cv._h=h;return ctx;}
-function scene(id,w=560,h=250){const cv=$(id),ctx=fitCanvas(cv);ctx.clearRect(0,0,cv._w,cv._h);const scale=Math.min(cv._w/w,cv._h/h),ox=(cv._w-w*scale)/2,oy=(cv._h-h*scale)/2;ctx.save();ctx.translate(ox,oy);ctx.scale(scale,scale);return ctx;}
-function txt(ctx,s,x,y,color=COLORS.muted,size=14,align='center'){ctx.font=`${size}px system-ui,sans-serif`;ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(s,x,y);}
-function bar(ctx,x,y,w,h,ratio,color,label,value){ctx.fillStyle=COLORS.line;ctx.fillRect(x,y,w,h);ctx.fillStyle=color;ctx.fillRect(x,y,w*clamp(ratio,0,1),h);txt(ctx,label,x,y+h+18,COLORS.muted,13,'left');txt(ctx,value,x+w,y+h+18,color,14,'right');}
-function atomDot(ctx,x,y,color,r=11){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();}
-function elAtom(ctx,el,x,y,r=10){atomDot(ctx,x,y,ELEMENT_COLORS[el]||COLORS.cyan,r);txt(ctx,el,x,y,COLORS.dark,Math.max(9,r*1.1));}
-function drawMolecule(ctx,x,y,m,scale=1,showLabel=true){let atoms=[];Object.entries(m.atoms).forEach(([el,n])=>{for(let i=0;i<n;i++)atoms.push(el);});const gap=24*scale,start=x-(atoms.length-1)*gap/2;atoms.forEach((el,i)=>elAtom(ctx,el,start+i*gap,y,10*scale));if(showLabel)txt(ctx,(m.coeff>1?m.coeff+' ':'')+m.formula,x,y+34*scale,COLORS.ink,15*scale);}
-/* one column per species: copies stacked (no per-copy label), one "n formula" label under the column; balance beam tilts by ledger.tilt */
-function drawReaction(ctx,ledger){txt(ctx,t('before'),140,18,COLORS.accent,15);txt(ctx,t('after'),430,18,COLORS.accent2,15);const col=(side,xs)=>side.forEach((m,i)=>{for(let k=0;k<m.coeff;k++)drawMolecule(ctx,xs[i],46+k*24,m,.72,false);txt(ctx,m.coeff+' '+m.formula,xs[i],145,COLORS.ink,15);});col(ledger.left,[85,195]);txt(ctx,'→',280,82,COLORS.accent2,28);col(ledger.right,[430]);
- const cx=280,cy=225,half=100,a=-ledger.tilt*Math.PI/180,ends=[-1,1].map(s=>({x:cx+s*half*Math.cos(a),y:cy+s*half*Math.sin(a)}));ctx.fillStyle=COLORS.line;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx-16,cy+60);ctx.lineTo(cx+16,cy+60);ctx.closePath();ctx.fill();ctx.strokeStyle=ledger.counts.balanced?COLORS.good:COLORS.bad;ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(ends[0].x,ends[0].y);ctx.lineTo(ends[1].x,ends[1].y);ctx.stroke();ctx.lineWidth=1;
- ends.forEach((e,i)=>{ctx.fillStyle=i?COLORS.accent2:COLORS.accent;ctx.fillRect(e.x-28,e.y+4,56,6);txt(ctx,formatMass(i?ledger.rm:ledger.lm),e.x,e.y-12,i?COLORS.accent2:COLORS.accent,14);});}
-const S={s0:{pick:null,started:false,progress:0},s1:{rxn:'burn'},s2:{r:[1,1],p:[1]},s3:{open:false,balloon:false},s4:{kind:'iron',air:true}};
-function formatMass(n){return Number.isInteger(n)?String(n):n.toFixed(1);}
-function pickText(p){return t(p==='heavy'?'s0pickHeavy':p==='light'?'s0pickLight':'s0pickSame');}
-function render0(){const rx=REACTIONS.burn,l=reactionLedger(rx),ctx=scene('s0-canvas',560,250),done=S.s0.started&&S.s0.progress>=1,max=Math.max(l.lm,l.rm)*1.25;txt(ctx,t('sealed'),280,22,COLORS.accent,16);ctx.strokeStyle=COLORS.line;ctx.strokeRect(150,40,260,110);const from=atomLayout(l.left,280,95),to=atomLayout(l.right,280,95);morphAtoms(from,to,S.s0.started?S.s0.progress:0).forEach(a=>elAtom(ctx,a.el,a.x,a.y,11));txt(ctx,S.s0.started?(done?rx.products.map(m=>m.formula).join(' + '):'…'):rx.reactants.map(m=>m.formula).join(' + '),280,138,COLORS.ink,14);
- bar(ctx,40,180,190,20,l.lm/max,COLORS.accent,t('before'),formatMass(l.lm)+' g');bar(ctx,330,180,190,20,done?l.rm/max:0,COLORS.accent2,t('after'),done?formatMass(l.rm)+' g':'?');
- document.querySelectorAll('[data-pick]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.pick===S.s0.pick));b.disabled=S.s0.started;});$('s0-start').disabled=!S.s0.pick||S.s0.started;
- const result=!S.s0.pick?t('s0noPick'):!done?t('s0pending'):(S.s0.pick==='same'?t('s0same'):t('s0wrong')+' '+t('s0same'));$('s0-ro').innerHTML=t('s0ro',{pick:S.s0.pick?pickText(S.s0.pick):'—',before:formatMass(l.lm),after:done?formatMass(l.rm):'?',delta:done?formatMass(l.rm-l.lm):'?',result});}
-function runIgnite(){S.s0.started=true;S.s0.progress=0;const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduce||typeof requestAnimationFrame!=='function'){S.s0.progress=1;render0();return;}const t0=performance.now(),dur=1400;const tick=now=>{if(!S.s0.started)return;S.s0.progress=clamp((now-t0)/dur,0,1);render0();if(S.s0.progress<1)requestAnimationFrame(tick);};requestAnimationFrame(tick);}
-function elementLabel(el){return t(ELEMENT_KEYS[el]||el);}
-function render1(){const rx=REACTIONS[S.s1.rxn],l=reactionLedger(rx),ctx=scene('s1-canvas');txt(ctx,t('left'),145,25,COLORS.accent,15);txt(ctx,t('right'),415,25,COLORS.accent2,15);let x=80;l.left.forEach(m=>{drawMolecule(ctx,x,100,m,.78);x+=70;});txt(ctx,'→',280,100,COLORS.orange,26);x=350;l.right.forEach(m=>{drawMolecule(ctx,x,100,m,.78);x+=70;});const left=Object.entries(l.leftCounts).map(([e,n])=>`<p class="count">${elementLabel(e)} <b>${n}</b></p>`).join(''),right=Object.entries(l.rightCounts).map(([e,n])=>`<p class="count">${elementLabel(e)} <b>${n}</b></p>`).join('');$('s1-left').innerHTML=left;$('s1-right').innerHTML=right;const status=l.counts.balanced?`<b>${t('balanced')}</b>`:`<b class="bad">${t('unbalanced')}</b>`;$('s1-ro').innerHTML=t('s1ro',{name:t(rx.nameKey),status});document.querySelectorAll('[data-rxn]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.rxn===S.s1.rxn)));}
-const S2_FORMULAS=['C','O₂','CO₂'];
-function buildS2Controls(){const box=$('s2-controls');if(box.dataset.built)return;box.dataset.built='1';box.innerHTML=S2_FORMULAS.map((f,i)=>`<div class="coeff-item"><span class="formula" data-formula="${i}"></span><button class="btn" data-coeff="${i}" data-dir="-1">−</button><span class="value" data-value="${i}"></span><button class="btn" data-coeff="${i}" data-dir="1">+</button></div>`).join('');box.querySelectorAll('[data-coeff]').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.coeff),d=Number(b.dataset.dir);if(i<2)S.s2.r[i]=clamp(S.s2.r[i]+d,1,4);else S.s2.p[i-2]=clamp(S.s2.p[i-2]+d,1,4);render2();});}
-function render2(){const rx=REACTIONS.burn,l=reactionLedger(rx,S.s2.r,S.s2.p),ctx=scene('s2-canvas',560,300);drawReaction(ctx,l);buildS2Controls();const vals=[...S.s2.r,...S.s2.p];S2_FORMULAS.forEach((f,i)=>{document.querySelector(`[data-formula="${i}"]`).textContent=f+' · '+t('coeff');document.querySelector(`[data-value="${i}"]`).textContent=vals[i];});
- const status=l.counts.balanced?t('balancedMass'):`<b class="bad">${t('alarm')}</b>`;const tilt=l.counts.balanced?`<span>${t('tiltLabel')}: 0°</span>`:`<span class="bad">${t('tiltLabel')}: ${l.tilt.toFixed(1)}°</span>`;const counts=Object.entries(l.counts.byElement).map(([el,c])=>{const s=t('countLine',{el:elementLabel(el),left:c.left,right:c.right});return c.diff?`<span class="bad">⚠ ${s}</span>`:`<span>✓ ${s}</span>`;}).join('<br>');$('s2-ro').innerHTML=t('s2ro',{lm:formatMass(l.lm),rm:formatMass(l.rm),status,tilt,counts});}
-function render3(){const rx=REACTIONS.lime,total=massOfSide(rx.reactants),esc=escapeMass(rx),escaping=S.s3.open&&!S.s3.balloon,mass=systemMass(total,esc,S.s3.open,S.s3.balloon),ctx=scene('s3-canvas');txt(ctx,(S.s3.open?t('open'):t('closed'))+' · '+t(rx.nameKey),280,20,S.s3.open?COLORS.orange:COLORS.accent,14);
- ctx.strokeStyle=COLORS.muted;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(180,70);ctx.lineTo(190,150);ctx.lineTo(370,150);ctx.lineTo(380,70);ctx.stroke();if(!S.s3.open){ctx.beginPath();ctx.moveTo(174,70);ctx.lineTo(386,70);ctx.stroke();}ctx.lineWidth=1;
- const prods=rx.products.filter(m=>m.formula!==rx.gas),gas=rx.products.find(m=>m.formula===rx.gas);prods.forEach((m,i)=>drawMolecule(ctx,235+i*95,118,m,.7));
- if(!S.s3.open)drawMolecule(ctx,280,86,gas,.6,false);else if(S.s3.balloon){ctx.strokeStyle=COLORS.violet;ctx.beginPath();ctx.ellipse(280,42,48,26,0,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.moveTo(268,68);ctx.lineTo(292,68);ctx.stroke();drawMolecule(ctx,280,42,gas,.6,false);}else{drawMolecule(ctx,450,52,gas,.6,false);txt(ctx,'↗ '+t('escaped')+' '+formatMass(esc)+' g',450,80,COLORS.pink,13);}
- bar(ctx,80,185,400,20,mass/total,COLORS.accent2,t('systemMass'),formatMass(mass)+' g');const balloon=S.s3.balloon?t('balloonOn'):t('balloonOff');const result=!S.s3.open?t('s3closed'):S.s3.balloon?t('s3balloon'):t('s3open');$('s3-ro').innerHTML=t('s3ro',{state:S.s3.open?t('open'):t('closed'),balloon,mass:formatMass(mass),total:formatMass(total),escape:formatMass(escaping?esc:0),result});$('s3-closed').classList.toggle('active',!S.s3.open);$('s3-open').classList.toggle('active',S.s3.open);$('s3-balloon').classList.toggle('active',S.s3.balloon);$('s3-balloon').disabled=!S.s3.open;$('s3-balloon').textContent=S.s3.balloon?t('balloonOff'):t('balloonOn');}
-function render4(){const rd=REDOX[S.s4.kind],r=redoxResult(S.s4.kind,S.s4.air),ctx=scene('s4-canvas'),metal=rd.reactants[0],o2=rd.reactants[1],prod=rd.products[0],name=t(rd.nameKey);txt(ctx,name,280,20,COLORS.accent,16);
- for(let i=0;i<metal.coeff;i++)elAtom(ctx,metal.formula,60+i*34,115,11);txt(ctx,metal.coeff+' '+metal.formula,60+(metal.coeff-1)*17,145,COLORS.ink,14);
- if(S.s4.air){for(let i=0;i<o2.coeff;i++)drawMolecule(ctx,90+i*50,62,o2,.6,false);txt(ctx,t('addedOxygen')+' · '+o2.coeff+' '+o2.formula+' ↓',90+(o2.coeff-1)*25,38,COLORS.pink,13);txt(ctx,'→',280,115,COLORS.orange,26);for(let i=0;i<prod.coeff;i++)drawMolecule(ctx,370+i*100,115,prod,.7,false);txt(ctx,prod.coeff+' '+prod.formula,420,145,COLORS.ink,14);}else txt(ctx,t('s4noReaction'),420,115,COLORS.muted,14);
- bar(ctx,40,180,200,20,r.base/r.scaleMax,COLORS.accent,t('solidMass'),formatMass(r.base)+' g');bar(ctx,320,180,200,20,r.solidAfter/r.scaleMax,COLORS.green,t('solidAfter'),formatMass(r.solidAfter)+' g');
- $('s4-ro').innerHTML=t('s4ro',{name,base:formatMass(r.base),oxygen:formatMass(r.oxygen),after:formatMass(r.solidAfter),gain:formatMass(r.gain),sysBefore:formatMass(r.systemBefore),sysAfter:formatMass(r.systemAfter),result:S.s4.air?t('s4on'):t('s4off',{base:formatMass(r.base)})})+(S.s4.kind==='iron'?' '+t('rustNote'):'');
- const v=betVerdict(S.s0.pick);$('s4-bet').innerHTML=v==='none'?t('s4betNone'):t(v==='right'?'s4betRight':'s4betWrong',{pick:pickText(S.s0.pick)});
- $('s4-iron').classList.toggle('active',S.s4.kind==='iron');$('s4-mag').classList.toggle('active',S.s4.kind==='mag');$('s4-air').classList.toggle('active',S.s4.air);$('s4-air').textContent=t(S.s4.air?'airOn':'airOff');}
-function badges(){for(const [id,arr,key] of [['categoryBadge',window.KNOWLEDGE_CATEGORIES,'chemistry'],['stageBadge',window.KNOWLEDGE_STAGES,'junior']]){const item=(arr||[]).find(x=>x.id===key);if(item)$(id).textContent=item.name[getLang()];}}
-function renderAll(){badges();render0();render1();render2();render3();render4();}
-function bind(){document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{if(S.s0.started)return;S.s0.pick=b.dataset.pick;render0();render4();});$('s0-start').onclick=()=>{if(!S.s0.pick||S.s0.started)return;runIgnite();};$('s0-reset').onclick=()=>{S.s0={pick:null,started:false,progress:0};render0();render4();};document.querySelectorAll('[data-rxn]').forEach(b=>b.onclick=()=>{S.s1.rxn=b.dataset.rxn;render1();});$('s3-closed').onclick=()=>{S.s3.open=false;S.s3.balloon=false;render3();};$('s3-open').onclick=()=>{S.s3.open=true;render3();};$('s3-balloon').onclick=()=>{if(!S.s3.open)return;S.s3.balloon=!S.s3.balloon;render3();};$('s4-iron').onclick=()=>{S.s4.kind='iron';render4();};$('s4-mag').onclick=()=>{S.s4.kind='mag';render4();};$('s4-air').onclick=()=>{S.s4.air=!S.s4.air;render4();};if(typeof IntersectionObserver==='function'){const observer=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll('.nav-step').forEach(a=>{const on=a.dataset.nav===en.target.dataset.step;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});}),{rootMargin:'-25% 0px -50% 0px'});document.querySelectorAll('.step').forEach(el=>observer.observe(el));}let queued=false;window.addEventListener('resize',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;renderAll();});}});}
-onLangRefresh(renderAll);bind();applyLang(getLang());window.MASS_CONSERVATION={ATOMIC_MASS,REACTIONS,REDOX,countAtoms,massOfSide,compareCounts,reactionLedger,escapeMass,systemMass,redoxResult,atomLayout,morphAtoms,betVerdict,state:S};
+// Mass conservation lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every count, mass and reading comes from window.MASS_MODEL (model.js). Canvas text sits in fixed rows
+// (titles, balance displays, axis ticks, pan labels); legends and long numbers live in the DOM.
+(function () {
+
+const $ = id => document.getElementById(id);
+const M = window.MASS_MODEL;
+const I = { t: (...a) => window.t(...a), getLang: () => (document.documentElement.lang.startsWith('zh') ? 'zh' : 'en') };
+const t = (...a) => I.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', glass: '#9fc3e0', liquid: 'rgba(47,111,159,0.55)' };
+const SUB = { CaCO3: '#8f9db0', HCl: '#ffd166', water: '#2f6f9f', CaCl2: '#7ee2a8', CO2: '#67d7f9' };
+const EL = { H: '#e8edf4', C: '#6b7a8c', O: '#ff6b6b', Ca: '#7ee2a8', Cl: '#c6e86b', Mg: '#b79cff' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+const FONT = 'system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+// Trim trailing zeros only when there is a decimal point (so 90 stays 90); show −0 as 0.
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
+const g1 = v => (Math.abs(v) < 0.05 ? 0 : v).toFixed(1); // balance displays: one fixed decimal, like a real scale
+
+function fitCanvas(canvas, heightFor) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  const height = heightFor ? heightFor(width) : Number(canvas.getAttribute('height')) || 300;
+  if (canvas.style.height !== height + 'px') canvas.style.height = height + 'px';
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+  }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
+// A text line that never leaves maxW: shrinks to 10px, then wraps. Returns the y of the next free row.
+function textRow(ctx, text, x, y, maxW, { size = 12, weight = 600, color = C.text, lh = 1.35 } = {}) {
+  ctx.save(); ctx.fillStyle = color; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  let s = size; const font = v => `${weight} ${v}px ${FONT}`; ctx.font = font(s);
+  while (ctx.measureText(text).width > maxW && s > 10) { s -= 0.5; ctx.font = font(s); }
+  const lines = [];
+  if (ctx.measureText(text).width <= maxW) lines.push(text);
+  else {
+    const tokens = /\s/.test(text) ? text.split(/(\s+)/) : [...text]; let cur = '';
+    for (const tok of tokens) { const next = cur + tok; if (cur && ctx.measureText(next.trimEnd()).width > maxW) { lines.push(cur.trimEnd()); cur = tok.trimStart(); } else cur = next; }
+    if (cur.trim()) lines.push(cur.trimEnd());
+  }
+  lines.forEach((line, i) => ctx.fillText(line, x, y + i * s * lh));
+  ctx.restore();
+  return y + lines.length * s * lh;
+}
+function label(ctx, text, x, y, { size = 11, color = C.muted, align = 'left', weight = 400, base = 'alphabetic', mono = false } = {}) {
+  ctx.save(); ctx.font = `${weight} ${size}px ${mono ? 'ui-monospace,SFMono-Regular,Menlo,monospace' : FONT}`; ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = base; ctx.fillText(text, x, y); ctx.restore();
+}
+function dot(ctx, x, y, r, color, { alpha = 1, stroke = null } = {}) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill();
+  if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 1; ctx.stroke(); } ctx.restore();
+}
+// Plot frame with y ticks on the left and x ticks (labels given) below. Returns scale functions.
+function frame(ctx, P, o) {
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+  ctx.save(); ctx.font = `400 11px ${FONT}`; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
+  for (const v of o.yTicks) { ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(o.yFmt ? o.yFmt(v) : String(v), P.l - 6, y(v) + 4); }
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(P.l, P.t); ctx.lineTo(P.l, P.b); ctx.lineTo(P.r, P.b); ctx.stroke();
+  for (const v of o.xTicks || []) { ctx.textAlign = v === o.xMin ? 'left' : v === o.xMax ? 'right' : 'center'; ctx.fillText(o.xFmt ? o.xFmt(v) : String(v), x(v), P.b + 15); }
+  ctx.restore();
+  return { x, y };
+}
+// Seeded positions so the pictures do not jitter between redraws.
+function rand(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+// Drive a 0–100 slider from 0 to 100, recording every integer it passes (reduced motion: record all at once).
+function sweep(name, sliderId, ms, onStep) {
+  $(sliderId).value = 0; onStep(0, true);
+  animate(name, ms, p => { const v = Math.round(p * 100); const from = Number($(sliderId).value); $(sliderId).value = v; for (let k = from; k <= v; k++) onStep(k, k === v); });
+}
+
+/* ---------- shared scene: balance + flask / crucible ---------- */
+function drawScale(ctx, cx, top, w, reading) {
+  ctx.save(); ctx.fillStyle = '#1c2a3a'; ctx.strokeStyle = '#3b5068'; ctx.lineWidth = 1.2;
+  ctx.fillRect(cx - w / 2, top, w, 8); ctx.strokeRect(cx - w / 2, top, w, 8);
+  ctx.fillRect(cx - w / 2 + 8, top + 8, w - 16, 40); ctx.strokeRect(cx - w / 2 + 8, top + 8, w - 16, 40);
+  ctx.fillStyle = '#07131a'; ctx.fillRect(cx - 50, top + 16, 100, 24); ctx.restore();
+  label(ctx, reading + ' g', cx, top + 33, { size: 15, color: C.green, align: 'center', weight: 700, mono: true });
+}
+// Conical flask standing on y = base, height h. CO₂ dots: sealed → trapped in the flask; open → rising away above it.
+function drawFlask(ctx, cx, base, h, p, open) {
+  const neckW = h * 0.24, bodyW = h * 0.86, neckH = h * 0.26, mouthY = base - h;
+  const shape = () => { ctx.beginPath(); ctx.moveTo(cx - neckW / 2, mouthY); ctx.lineTo(cx - neckW / 2, mouthY + neckH); ctx.lineTo(cx - bodyW / 2, base); ctx.lineTo(cx + bodyW / 2, base); ctx.lineTo(cx + neckW / 2, mouthY + neckH); ctx.lineTo(cx + neckW / 2, mouthY); };
+  // liquid: bottom 42% of the height
+  const lq = base - h * 0.42, half = y => neckW / 2 + (bodyW - neckW) / 2 * (y - (mouthY + neckH)) / (base - (mouthY + neckH));
+  ctx.save(); ctx.fillStyle = C.liquid; ctx.beginPath(); ctx.moveTo(cx - half(lq), lq); ctx.lineTo(cx + half(lq), lq); ctx.lineTo(cx + bodyW / 2, base); ctx.lineTo(cx - bodyW / 2, base); ctx.closePath(); ctx.fill(); ctx.restore();
+  // marble chips: one per gram of CaCO₃ left
+  const chips = Math.ceil(M.marbleContents(p).CaCO3 - 1e-9), r = rand(7);
+  for (let k = 0; k < 10; k++) { const x = cx - bodyW * 0.36 + r() * bodyW * 0.72, y = base - 6 - r() * 8; if (k < chips) { ctx.save(); ctx.fillStyle = SUB.CaCO3; ctx.beginPath(); ctx.ellipse(x, y, 7, 4.5, r() * 3, 0, 7); ctx.fill(); ctx.restore(); } else r(); }
+  // CO₂: 20 dots at 100 %
+  const n = Math.round(p * 20), q = rand(11);
+  for (let k = 0; k < n; k++) {
+    const u = q(), v = q();
+    if (open) dot(ctx, cx + (u - 0.5) * (neckW + k * 5), mouthY - 10 - v * Math.min(70, mouthY - 30) * (0.3 + k / 20), 3, C.cyan, { alpha: 0.8 });
+    else { const y = mouthY + 8 + v * (lq - mouthY - 16); dot(ctx, cx + (u - 0.5) * 1.6 * (half(Math.max(y, mouthY + neckH)) - 4), y, 3, C.cyan, { alpha: 0.85 }); }
+  }
+  ctx.save(); ctx.strokeStyle = C.glass; ctx.lineWidth = 2; shape(); ctx.stroke(); ctx.restore();
+  if (!open) { ctx.save(); ctx.fillStyle = '#a8763e'; ctx.fillRect(cx - neckW / 2 - 2, mouthY - 10, neckW + 4, 12); ctx.restore(); }
+}
+
+/* ---------- step 0: sealed flask + stacked bar ---------- */
+const s0 = { bet: null };
+const BET_KEYS = { up: 'betUp', down: 'betDown', same: 'betSame' };
+function sceneLayout(W, H, titleBottom) {
+  const wide = W >= 600, sceneW = wide ? W * 0.56 : W, sceneH = wide ? H : 230;
+  return { wide, sceneW, sceneH, cx: sceneW / 2, scaleTop: (wide ? H : sceneH) - 56, sideX: wide ? sceneW : 0, sideY: wide ? titleBottom : sceneH + 6 };
+}
+function draw0() {
+  const p = num('p0') / 100, c = M.marbleContents(p), reading = M.marbleReading(p, false), r0 = M.marbleReading(0, false);
+  $('p0v').textContent = num('p0') + '%';
+  const { ctx, W, H } = fitCanvas($('c0'), w => (w >= 600 ? 340 : 470));
+  const y0 = textRow(ctx, t('c0scene', { p: num('p0') }), 10, 20, (W >= 600 ? W * 0.56 : W) - 20, { size: 13 });
+  const L = sceneLayout(W, H, 0);
+  const fh = Math.min(170, L.scaleTop - y0 - 24);
+  drawFlask(ctx, L.cx, L.scaleTop - 2, fh, p, false);
+  drawScale(ctx, L.cx, L.scaleTop, Math.min(220, L.sceneW - 30), g1(reading));
+  // stacked bar of contents
+  const bx = L.wide ? L.sideX + 10 : 10, bw = L.wide ? W - L.sideX - 20 : W - 20, by = L.wide ? 20 : L.sideY + 14;
+  const yb = textRow(ctx, t('c0bar'), bx, by, bw, { size: 13 });
+  const P = { l: bx + 38, r: bx + Math.min(bw, 260), t: yb + 8, b: H - 22 };
+  const f = frame(ctx, P, { xMin: 0, xMax: 1, yMin: 0, yMax: 120, yTicks: [0, 40, 80, 120] });
+  const order = [['water', c.water], ['HCl', c.HCl], ['CaCO3', c.CaCO3], ['CaCl2', c.CaCl2], ['CO2', c.CO2]];
+  let acc = 0; const barL = f.x(0.12), barW = f.x(0.62) - f.x(0.12);
+  for (const [k, v] of order) { if (v <= 0) continue; ctx.fillStyle = SUB[k]; ctx.fillRect(barL, f.y(acc + v), barW, f.y(acc) - f.y(acc + v)); acc += v; }
+  ctx.save(); ctx.strokeStyle = C.text; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(barL - 6, f.y(acc)); ctx.lineTo(barL + barW + 6, f.y(acc)); ctx.stroke(); ctx.restore();
+  label(ctx, fmt(acc) + ' g', barL + barW + 10, f.y(acc) + 4, { size: 12, color: C.text, weight: 600 });
+  $('r0').textContent = t('s0readout', { p: num('p0'), caco3: fmt(c.CaCO3), hcl: fmt(c.HCl), water: fmt(c.water), cacl2: fmt(c.CaCl2), co2: fmt(c.CO2), sum: fmt(M.sum(c)), reading: g1(reading), r0: g1(r0) });
+  $('v0').textContent = num('p0') === 100 ? t('s0verdict', { bet: s0.bet ? t(BET_KEYS[s0.bet]) : t('betNone'), r0: g1(r0) }) : '';
+  const fb = $('betFeedback'); fb.textContent = s0.bet ? t('betDone', { bet: t(BET_KEYS[s0.bet]) }) : fb.dataset.pick ? t('betPick') : '';
+}
+
+/* ---------- step 1: atoms regroup ---------- */
+const s1 = { rx: 'hydrogen' };
+const eqText = terms => terms.map(([sp, k]) => (k > 1 ? k : '') + M.SPECIES[sp].f).join(' + ');
+function layoutRow(terms, W, r, cy) {
+  // molecules left to right with gaps; '+' between species groups. Returns atom positions and plus marks.
+  const groups = []; let width = 0;
+  terms.forEach(([sp, k], gi) => {
+    const xs = M.SPECIES[sp].atoms.map(([el, x]) => [x - M.RADIUS[el], x + M.RADIUS[el]]), lo = Math.min(...xs.map(a => a[0])), hi = Math.max(...xs.map(a => a[1]));
+    for (let i = 0; i < k; i++) { groups.push({ sp, lo, hi }); width += hi - lo; if (i < k - 1) width += 0.9; }
+    if (gi < terms.length - 1) width += 3;
+  });
+  const scale = Math.min(r, (W - 24) / width), out = [], plus = [];
+  let x = (W - width * scale) / 2, idx = 0;
+  terms.forEach(([sp, k], gi) => {
+    for (let i = 0; i < k; i++) {
+      const g = groups[idx++], cx = x - g.lo * scale;
+      M.SPECIES[sp].atoms.forEach(([el, ax, ay]) => out.push({ el, x: cx + ax * scale, y: cy + ay * scale, r: M.RADIUS[el] * scale * 0.95 }));
+      x += (g.hi - g.lo) * scale; if (i < k - 1) x += 0.9 * scale;
+    }
+    if (gi < terms.length - 1) { plus.push(x + 1.5 * scale); x += 3 * scale; }
+  });
+  return { atoms: out, plus, scale };
+}
+function draw1() {
+  const rx = M.REACTIONS[s1.rx], g = num('g1') / 100, e = g < 0.5 ? 2 * g * g : 1 - Math.pow(-2 * g + 2, 2) / 2;
+  $('g1v').textContent = num('g1') + '%';
+  document.querySelectorAll('[data-rx][data-step="1"]').forEach(b => b.setAttribute('aria-pressed', b.dataset.rx === s1.rx ? 'true' : 'false'));
+  const { ctx, W, H } = fitCanvas($('c1'), w => (w >= 600 ? 320 : 300));
+  const yA = textRow(ctx, t('c1top', { eq: eqText(rx.left) }), 10, 20, W - 20, { size: 13 });
+  // titles sit at the very top and bottom so atoms in transit never cross them
+  ctx.save(); ctx.font = `600 13px ${FONT}`; const botLines = ctx.measureText(t('c1bot', { eq: eqText(rx.right) })).width > W - 20 ? 2 : 1; ctx.restore();
+  const botTitleY = H - 12 - (botLines - 1) * 17;
+  textRow(ctx, t('c1bot', { eq: eqText(rx.right) }), 10, botTitleY, W - 20, { size: 13 });
+  const span = botTitleY - 18 - yA;
+  const topRow = layoutRow(rx.left, W, 18, yA + span * 0.27);
+  const botRow = layoutRow(rx.right, W, 18, yA + span * 0.8);
+  // ghosts at both rows
+  [topRow, botRow].forEach(row => row.atoms.forEach(a => dot(ctx, a.x, a.y, a.r, EL[a.el], { alpha: 0.14 })));
+  [topRow, botRow].forEach(row => row.plus.forEach(x => label(ctx, '+', x, row.atoms[0].y + 5, { size: 16, color: C.muted, align: 'center' })));
+  const pair = M.pairing(rx);
+  topRow.atoms.forEach((a, i) => { const b = botRow.atoms[pair[i]]; dot(ctx, a.x + (b.x - a.x) * e, a.y + (b.y - a.y) * e, a.r + (b.r - a.r) * e, EL[a.el], { stroke: '#0d1621' }); });
+  const L = M.count(rx.left), R = M.count(rx.right), els = M.elementsOf(rx);
+  $('lg1').innerHTML = els.map(el => `<span class="lg"><span class="sw sw-atom" style="background:${EL[el]}"></span><span>${t('el' + el)}</span></span>`).join('');
+  const rows = els.map(el => t('row', { el: t('el' + el), l: L[el], r: R[el], mark: L[el] === R[el] ? ' ✓' : ' ✗' })).join(I.getLang() === 'zh' ? '；' : '; ');
+  $('r1').textContent = t('s1readout', { eq: eqText(rx.left) + ' → ' + eqText(rx.right), rows });
+}
+
+/* ---------- step 2: coefficients, atom bars and the balance ---------- */
+const S2RX = { hydrogen: { left: ['H2', 'O2'], right: ['H2O'] }, methane: { left: ['CH4', 'O2'], right: ['CO2', 'H2O'] } };
+const s2 = { rx: 'hydrogen', k: [1, 1, 1, 1] };
+function buildCoefs() {
+  const def = S2RX[s2.rx], all = [...def.left, ...def.right], box = $('coefs'); box.innerHTML = '';
+  all.forEach((sp, i) => {
+    const lab = document.createElement('label');
+    lab.innerHTML = `<span class="coef-name"></span><output id="k${i}v"></output><input id="k${i}" data-step="2" type="range" min="1" max="4" step="1" value="${s2.k[i]}">`;
+    box.appendChild(lab);
+    lab.querySelector('input').addEventListener('input', ev => { s2.k[i] = Number(ev.target.value); draw2(); });
+  });
+}
+function terms2() { const def = S2RX[s2.rx]; return { left: def.left.map((sp, i) => [sp, s2.k[i]]), right: def.right.map((sp, i) => [sp, s2.k[def.left.length + i]]) }; }
+function draw2() {
+  const def = S2RX[s2.rx], all = [...def.left, ...def.right];
+  document.querySelectorAll('[data-rx][data-step="2"]').forEach(b => b.setAttribute('aria-pressed', b.dataset.rx === s2.rx ? 'true' : 'false'));
+  all.forEach((sp, i) => { $('k' + i + 'v').textContent = String(s2.k[i]); $('k' + i).closest('label').querySelector('.coef-name').textContent = t('coef', { sp: M.SPECIES[sp].f }); });
+  const { left, right } = terms2(), Ld = M.ledger(left, right);
+  const { ctx, W, H } = fitCanvas($('c2'), w => (w >= 600 ? 400 : 430));
+  // bars
+  const yT = textRow(ctx, t('c2bars'), 10, 20, W - 20, { size: 13 });
+  const maxC = Math.max(4, ...Ld.rows.map(r => Math.max(r.left, r.right))), yMax = Math.ceil(maxC / 4) * 4;
+  const P = { l: 34, r: W - 12, t: yT + 18, b: H * 0.5 };
+  const f = frame(ctx, P, { xMin: 0, xMax: Ld.rows.length, yMin: 0, yMax, yTicks: [0, yMax / 2, yMax] });
+  const slot = (P.r - P.l) / Ld.rows.length, bw = Math.min(34, slot * 0.28);
+  Ld.rows.forEach((row, i) => {
+    const mid = P.l + slot * (i + 0.5);
+    [[row.left, C.cyan, -1], [row.right, C.orange, 1]].forEach(([v, col, sgn]) => {
+      const x = mid + sgn * (bw / 2 + 3) - bw / 2;
+      ctx.fillStyle = col; ctx.fillRect(x, f.y(v), bw, P.b - f.y(v));
+      label(ctx, String(v), x + bw / 2, f.y(v) - 4, { size: 11, color: C.text, align: 'center' });
+    });
+    label(ctx, row.el + (row.ok ? ' ✓' : ' ✗'), mid, P.b + 15, { size: 12, color: row.ok ? C.green : C.pink, align: 'center', weight: 700 });
+  });
+  // balance beam
+  const yB = textRow(ctx, t('c2beam'), 10, P.b + 42, W - 20, { size: 13 });
+  const cx = W / 2, pivot = yB + 40, Lh = Math.min(W * 0.3, 180), th = M.tilt(Ld.mL, Ld.mR);
+  const ex = Lh * Math.cos(th), ey = Lh * Math.sin(th);
+  ctx.save(); ctx.fillStyle = '#3b5068'; ctx.beginPath(); ctx.moveTo(cx, pivot); ctx.lineTo(cx - 14, pivot + 56); ctx.lineTo(cx + 14, pivot + 56); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = C.text; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx - ex, pivot - ey); ctx.lineTo(cx + ex, pivot + ey); ctx.stroke();
+  const pan = (x, y, col) => { ctx.strokeStyle = '#8696aa'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 18, y + 26); ctx.moveTo(x, y); ctx.lineTo(x + 18, y + 26); ctx.stroke(); ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x - 24, y + 26); ctx.lineTo(x + 24, y + 26); ctx.stroke(); };
+  pan(cx - ex, pivot - ey, C.cyan); pan(cx + ex, pivot + ey, C.orange); ctx.restore();
+  label(ctx, t('panL', { m: fmt(Ld.mL) }), cx - ex, pivot - ey + 42, { size: 12, color: C.cyan, align: 'center', weight: 600 });
+  label(ctx, t('panR', { m: fmt(Ld.mR) }), cx + ex, pivot + ey + 42, { size: 12, color: C.orange, align: 'center', weight: 600 });
+  const sep = I.getLang() === 'zh' ? '；' : '; ';
+  const rows = Ld.rows.map(r => t('row', { el: t('el' + r.el), l: r.left, r: r.right, mark: r.ok ? ' ✓' : ' ✗' })).join(sep);
+  const bad = Ld.rows.filter(r => !r.ok).map(r => r.el).join(I.getLang() === 'zh' ? '、' : ', ');
+  const verdict = Ld.balanced ? t('vBalanced') : Ld.massEqual ? t('vMassOnly', { bad }) : t('vNot', { bad });
+  $('r2').textContent = t('s2readout', { eq: eqText(left) + ' → ' + eqText(right), rows, mL: fmt(Ld.mL), mR: fmt(Ld.mR), verdict });
+}
+
+/* ---------- step 3: sealed vs open ---------- */
+const s3 = { mode: 'open', trail: { sealed: new Map(), open: new Map() } };
+function draw3() {
+  const p = num('p3') / 100, open = s3.mode === 'open', reading = M.marbleReading(p, open), r0 = M.marbleReading(0, false), co2 = M.marbleContents(p).CO2;
+  s3.trail[s3.mode].set(num('p3'), reading);
+  $('p3v').textContent = num('p3') + '%';
+  ['sealed', 'open'].forEach(m => $('mode3' + m).setAttribute('aria-pressed', s3.mode === m ? 'true' : 'false'));
+  const { ctx, W, H } = fitCanvas($('c3'), w => (w >= 600 ? 340 : 480));
+  const wide = W >= 600, sceneW = wide ? W * 0.45 : W;
+  const y0 = textRow(ctx, t('c3scene', { mode: t(open ? 'modeOpen' : 'modeSealed'), p: num('p3') }), 10, 20, sceneW - 20, { size: 13 });
+  const scaleTop = (wide ? H : 240) - 56, fh = Math.min(160, scaleTop - y0 - 50);
+  drawFlask(ctx, sceneW / 2, scaleTop - 2, fh, p, open);
+  drawScale(ctx, sceneW / 2, scaleTop, Math.min(220, sceneW - 30), g1(reading));
+  const px = wide ? sceneW + 10 : 10, pw = wide ? W - sceneW - 20 : W - 20, py = wide ? 20 : 262;
+  const yp = textRow(ctx, t('c3plot'), px, py, pw, { size: 13 });
+  const P = { l: px + 40, r: px + pw - 8, t: yp + 10, b: H - 24 };
+  const f = frame(ctx, P, { xMin: 0, xMax: 100, yMin: 254, yMax: 261, yTicks: [255, 257, 259, 261], xTicks: [0, 50, 100], xFmt: v => v + '%' });
+  for (const [m, col] of [['sealed', C.cyan], ['open', C.orange]]) {
+    const pts = [...s3.trail[m].entries()].sort((a, b) => a[0] - b[0]);
+    ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = 2.4; ctx.beginPath();
+    pts.forEach(([x, v], i) => { const X = f.x(x), Y = f.y(v); if (i && x - pts[i - 1][0] > 1) ctx.moveTo(X, Y); else if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); });
+    ctx.stroke(); ctx.restore();
+  }
+  dot(ctx, f.x(num('p3')), f.y(reading), 5, open ? C.orange : C.cyan, { stroke: C.text });
+  $('r3').textContent = open ? t('s3readoutOpen', { p: num('p3'), r: fmt(reading), drop: fmt(r0 - reading), co2: fmt(co2), r0: fmt(r0) }) : t('s3readoutSealed', { p: num('p3'), r: fmt(reading), co2: fmt(co2) });
+}
+
+/* ---------- step 4: magnesium burns ---------- */
+const s4 = { trail: new Map() };
+function draw4() {
+  const p = num('p4') / 100, q = M.magnesium(p), q1 = M.magnesium(1), q0 = M.magnesium(0);
+  s4.trail.set(num('p4'), q.solid);
+  $('p4v').textContent = num('p4') + '%';
+  const { ctx, W, H } = fitCanvas($('c4'), w => (w >= 600 ? 340 : 480));
+  const wide = W >= 600, sceneW = wide ? W * 0.45 : W;
+  const y0 = textRow(ctx, t('c4scene', { p: num('p4') }), 10, 20, sceneW - 20, { size: 13 });
+  const scaleTop = (wide ? H : 240) - 56, cx = sceneW / 2;
+  // crucible
+  const cw = 92, ch = 44, cTop = scaleTop - ch;
+  ctx.save(); ctx.fillStyle = '#2a3646'; ctx.strokeStyle = C.glass; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(cx - cw / 2, cTop); ctx.lineTo(cx - cw / 2 + 12, scaleTop); ctx.lineTo(cx + cw / 2 - 12, scaleTop); ctx.lineTo(cx + cw / 2, cTop); ctx.stroke(); ctx.restore();
+  // white MgO powder pile grows, grey ribbon zig-zag shrinks
+  const pile = q.MgO / q1.MgO;
+  if (pile > 0) { ctx.save(); ctx.fillStyle = '#f2f4f7'; ctx.beginPath(); ctx.ellipse(cx, scaleTop - 4, 34 * Math.sqrt(pile) + 2, 16 * pile + 2, 0, Math.PI, 0); ctx.fill(); ctx.restore(); }
+  const segs = Math.round(8 * (1 - p));
+  ctx.save(); ctx.strokeStyle = '#b8c2cc'; ctx.lineWidth = 3; ctx.beginPath();
+  for (let k = 0; k <= segs; k++) { const x = cx - 30 + k * 7.5, y = cTop - 8 - (k % 2) * 14; if (k) ctx.lineTo(x, y); else ctx.moveTo(x, y); }
+  if (segs > 0) ctx.stroke(); ctx.restore();
+  // O₂ molecules still in the air that will react (8 pairs at the start), drifting toward the crucible
+  const left = Math.round(8 * (1 - p)), r = rand(5), skyTop = y0 + 8, skyBot = cTop - 30;
+  for (let k = 0; k < 8; k++) { const x = cx - sceneW * 0.38 + r() * sceneW * 0.76, y = skyTop + r() * Math.max(10, skyBot - skyTop); if (k < left) { dot(ctx, x - 4, y, 4, '#ff6b6b'); dot(ctx, x + 4, y, 4, '#ff6b6b'); } }
+  drawScale(ctx, cx, scaleTop, Math.min(220, sceneW - 30), g1(q.reading));
+  // plot
+  const px = wide ? sceneW + 10 : 10, pw = wide ? W - sceneW - 20 : W - 20, py = wide ? 20 : 262;
+  const yp = textRow(ctx, t('c4plot'), px, py, pw, { size: 13 });
+  const P = { l: px + 34, r: px + pw - 8, t: yp + 10, b: H - 24 };
+  const f = frame(ctx, P, { xMin: 0, xMax: 100, yMin: 2, yMax: 4.5, yTicks: [2, 3, 4], xTicks: [0, 50, 100], xFmt: v => v + '%' });
+  // gap = oxygen not yet in
+  ctx.save(); ctx.fillStyle = 'rgba(255,107,107,0.18)'; ctx.beginPath(); ctx.moveTo(f.x(num('p4')), f.y(q.solid)); ctx.lineTo(f.x(num('p4')), f.y(q.solid + (q.O2total - q.O2in))); ctx.lineWidth = 6; ctx.strokeStyle = 'rgba(255,107,107,0.55)'; ctx.stroke(); ctx.restore();
+  ctx.save(); ctx.strokeStyle = C.cyan; ctx.setLineDash([6, 5]); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(f.x(0), f.y(q0.solid + q0.O2total)); ctx.lineTo(f.x(100), f.y(q1.solid)); ctx.stroke(); ctx.restore();
+  const pts = [...s4.trail.entries()].sort((a, b) => a[0] - b[0]);
+  ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2.4; ctx.beginPath();
+  pts.forEach(([x, v], i) => { const X = f.x(x), Y = f.y(v); if (i && x - pts[i - 1][0] > 1) ctx.moveTo(X, Y); else if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); });
+  ctx.stroke(); ctx.restore();
+  dot(ctx, f.x(num('p4')), f.y(q.solid), 5, C.orange, { stroke: C.text });
+  $('r4').textContent = t('s4readout', { p: num('p4'), solid: fmt(q.solid), mg: fmt(q.Mg), mgo: fmt(q.MgO), o2: fmt(q.O2in), reading: g1(q.reading), mg0: fmt(q.solid - q.O2in) });
+  const r0 = M.marbleReading(0, false);
+  $('v4').textContent = num('p4') === 100 ? t('s4bet', { bet: s0.bet ? t(BET_KEYS[s0.bet]) : t('betNone'), r0: g1(r0), drop: fmt(r0 - M.marbleReading(1, true)), gain: fmt(q1.solid - q0.solid) }) : '';
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); }
+
+function setup() {
+  $('p0').addEventListener('input', () => { stopAnim('s0'); draw0(); });
+  $('run0').addEventListener('click', () => sweep('s0', 'p0', 3000, (k, last) => { if (last) draw0(); }));
+  $('reset0').addEventListener('click', () => { stopAnim('s0'); $('p0').value = 0; draw0(); });
+  $('betBtn').addEventListener('click', () => {
+    const c = document.querySelector('input[name="bet"]:checked');
+    if (!c) { $('betFeedback').dataset.pick = '1'; s0.bet = null; } else { delete $('betFeedback').dataset.pick; s0.bet = c.value; }
+    draw0(); draw4();
+  });
+
+  document.querySelectorAll('[data-rx][data-step="1"]').forEach(b => b.addEventListener('click', () => { stopAnim('s1'); s1.rx = b.dataset.rx; $('g1').value = 0; draw1(); }));
+  $('g1').addEventListener('input', () => { stopAnim('s1'); draw1(); });
+  $('play1').addEventListener('click', () => { $('g1').value = 0; animate('s1', 2400, p => { $('g1').value = Math.round(p * 100); draw1(); }); });
+
+  document.querySelectorAll('[data-rx][data-step="2"]').forEach(b => b.addEventListener('click', () => { s2.rx = b.dataset.rx; s2.k = [1, 1, 1, 1]; buildCoefs(); draw2(); }));
+  buildCoefs();
+
+  ['sealed', 'open'].forEach(m => $('mode3' + m).addEventListener('click', () => { stopAnim('s3'); s3.mode = m; draw3(); }));
+  $('p3').addEventListener('input', () => { stopAnim('s3'); draw3(); });
+  $('run3').addEventListener('click', () => { s3.trail[s3.mode].clear(); sweep('s3', 'p3', 3000, (k, last) => { s3.trail[s3.mode].set(k, M.marbleReading(k / 100, s3.mode === 'open')); if (last) draw3(); }); });
+  $('reset3').addEventListener('click', () => { stopAnim('s3'); s3.trail.sealed.clear(); s3.trail.open.clear(); $('p3').value = 0; draw3(); });
+
+  $('p4').addEventListener('input', () => { stopAnim('s4'); draw4(); });
+  $('run4').addEventListener('click', () => { s4.trail.clear(); sweep('s4', 'p4', 3000, (k, last) => { s4.trail.set(k, M.magnesium(k / 100).solid); if (last) draw4(); }); });
+  $('reset4').addEventListener('click', () => { stopAnim('s4'); s4.trail.clear(); $('p4').value = 0; draw4(); });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();
