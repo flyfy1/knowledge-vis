@@ -185,6 +185,7 @@ nyL: 法线的 y 分量
 
 ::: strings
 sidesK: {k} 边形
+s3none: 法线 ({nx}, {ny}, 1)，位置 {pos}：平面刚好擦过立方体，没有截面；已找到 {got}/{tot} 种：{list}。
 s3ro: 法线 ({nx}, {ny}, 1)，位置 {pos}：{sides} 边形（{name}）；已找到 {got}/{tot} 种：{list}。
 :::
 
@@ -215,7 +216,7 @@ areaAxis: 截面积
 heightAxis: 高度
 pyrLab: 底 1×1，高 H
 s4small: 不到 0.001
-s4ro: k = {k} 层，H = {H}：估计体积 {est}；精确值 H/3 = {exact}；误差 {err}；同底同高柱体体积 {box}，估计是它的 {ratio} 倍。
+s4ro: k = {k} 层，H = {H}：估计体积 {est}；精确值 H/3 = {exact}；误差{err}；同底同高柱体体积 {box}，估计是它的 {ratio} 倍。
 :::
 
 不用求和，把立方体分成三块 {#s4h .sub tag=h3 i18n=text}

@@ -99,7 +99,7 @@ kL: Scale factor k
 
 ::: strings
 boxTitle: length {l} × width {w} × height {h}
-s1ro: {l}×{w}×{h}: S = {A0}, V = {V0}; scaled by k = {k}, S′ = {A} ({ra} times, k² = {k2}) and V′ = {V} ({rv} times, k³ = {k3}).
+s1ro: {l}×{w}×{h}: S = {A0}, V = {V0}; scaled by k = {k}, S′ = {A} (×{ra}, k² = {k2}) and V′ = {V} (×{rv}, k³ = {k3}).
 :::
 
 Paint a cube, then cut it up: which pieces have paint? {#s1paintH .sub tag=h3 i18n=text}
@@ -185,6 +185,7 @@ nyL: y component of the normal
 
 ::: strings
 sidesK: {k} sides
+s3none: "Normal ({nx}, {ny}, 1), position {pos}: the plane just grazes the cube, so there is no section; found {got}/{tot}: {list}."
 s3ro: Normal ({nx}, {ny}, 1), position {pos}: {sides} sides ({name}); found {got}/{tot}: {list}.
 :::
 
