@@ -29,5 +29,9 @@
   "status": "live",
   "path": "probability/inference/statistical-inference/",
   "created": "2026-10-29",
-  "order": 1330
+  "order": 1330,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  }
 }
