@@ -516,11 +516,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "seasons-orbit",
-  "original": "seasons-orbit",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "titration-curves",
   "original": "titration-curves",
   "model": "claude-opus-5-5"

@@ -2,17 +2,25 @@
   "slug": "seasons-orbit",
   "kind": "lesson",
   "title": {
-    "zh": "地球公转与四季",
-    "en": "Earth’s Orbit & the Seasons"
+    "zh": "地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度",
+    "en": "Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons"
   },
   "desc": {
-    "zh": "夏天不是因为地球离太阳近，而是因为地轴斜着——绕太阳一圈，南北半球轮流把「脸」朝向太阳，昼夜长短也跟着轮流占上风。",
-    "en": "Summer is not because Earth is closer to the Sun, but because its axis is tilted: around the orbit the hemispheres take turns facing the Sun, and day length swings with them."
+    "zh": "四季来自地轴倾斜约 23.4°，不是离太阳远近。拖动日期看地球公转、直射点、正午太阳高度和昼长，附二分二至表、各纬度昼长、算例和行星倾角对比。",
+    "en": "Earth is tilted about 23.4°, and that tilt, not distance, causes the seasons. See the orbit, noon Sun and day length by date, with solstice dates, a worked example and planet tilts."
   },
   "tags": [
     {
-      "zh": "地球与太空",
-      "en": "Earth & Space"
+      "zh": "四季",
+      "en": "Seasons"
+    },
+    {
+      "zh": "地轴倾斜",
+      "en": "Axial Tilt"
+    },
+    {
+      "zh": "地球公转",
+      "en": "Earth’s Orbit"
     }
   ],
   "category": "earth",
@@ -23,46 +31,6 @@
   "created": "2026-10-30",
   "order": 1690,
   "layout": "lesson",
-  "titleKey": "pageTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": [
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "</div></section>"
-      ]
-    },
-    "indent": "",
-    "leads": {
-      "s0k": "\n",
-      "step0-1": "\n",
-      "s1k": "\n",
-      "step1-1": "\n",
-      "s2k": "\n",
-      "step2-1": "\n",
-      "s3k": "\n",
-      "step3-1": "\n",
-      "s4k": "\n",
-      "step4-1": "\n"
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a class=\"nav-step\" href=\"#{id}\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223a"
+  "version": "20261223t",
+  "titleKey": "docTitle"
 }

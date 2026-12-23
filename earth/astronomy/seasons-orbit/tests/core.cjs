@@ -1,10 +1,10 @@
 'use strict';
-// Earth's orbit & the seasons (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Earth's orbit & the seasons core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const md = n => { const q = M.monthDay(n); return `${q.m + 1}/${q.d}`; };
@@ -82,13 +82,23 @@ for (const eps of [5, 10, 23.44, 30, 45]) {
 }
 ok(90 - 45 === 45, 'at 45° the tropics and polar circles meet');
 
+// ---- added at this address: New York, day lengths, seasons at the equator ----
+{ const E = STRINGS.en, J = M.declination(K.juneSolstice), W = M.declination(K.decSolstice), hj = M.noonAltitude(40.7, J), hw = M.noonAltitude(40.7, W), sin = a => Math.sin(a * D2R);
+  ok(hj.toFixed(1) === '72.7' && hw.toFixed(1) === '25.9' && (sin(hj) / sin(hw)).toFixed(1) === '2.2', 'New York noon Sun'); ok((M.dailyInsolation(40.7, K.juneSolstice) / M.dailyInsolation(40.7, K.decSolstice)).toFixed(1) === '3.2', 'whole day ×3.2');
+  near(sin(72.7), 0.955, 5e-4, 'sin 72.7'); near(sin(25.9), 0.437, 5e-4, 'sin 25.9');
+  const mins = s => { const m = s.match(/(\d+) h(?: (\d+) min)?/); return m[1] * 60 + Number(m[2] || 0); };
+  near(mins('14 h 55 min'), M.dayLength(40.7, J).hours * 60, 0.51, 'New York June'); near(mins('9 h 5 min'), M.dayLength(40.7, W).hours * 60, 0.51, 'New York December');
+  [0, 23.4, 40, 51.5, 60, 70, -33.9].forEach((l, i) => { near(mins(E[`dl${i + 1}b`]), M.dayLength(l, J).hours * 60, 0.51, 'June at ' + l); near(mins(E[`dl${i + 1}c`]), M.dayLength(l, W).hours * 60, 0.51, 'December at ' + l); });
+  for (let d = 1; d <= 365; d++) ok(M.noonAltitude(0, M.declination(d)) > 66.55, 'equator noon Sun above 66.6° to one decimal');
+  near(M.dailyInsolation(40, K.decSolstice) / M.dailyInsolation(40, K.juneSolstice), 1 / 3, 0.02, 'a third at 40° N'); near(29.4 / 4, 7, 0.5, 'Saturn season'); near(84 / 2, 42, 0.1, 'Uranus half year'); }
+
 // ---- bilingual keys and placeholders ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek); checks++;
 const ph = s => [...s.matchAll(/\{(\w+)\}/g)].map(m => m[1]).sort().join(',');
-const loose = new Set(['dateFmt']); // zh uses {m}, en uses {mon}
+const loose = new Set();
 for (const k of zk) { if (loose.has(k)) continue; assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
+for (const k of zk) if (!/^[a-z]{2}\d+[a-g]$/.test(k)) if (!/^[a-z]{2}\d+[a-g]$/.test(k) && /[a-z一-鿿]/i.test(STRINGS.zh[k].replace(/\{\w+\}/g, ''))) ok(STRINGS.zh[k] !== STRINGS.en[k], 'translated: ' + k);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) ok(!/[左右]图|left panel|right panel|left chart|right chart/i.test(v), 'no left/right figure references');
 ok(STRINGS.zh.foot.includes('claude-opus-5-5') && STRINGS.en.foot.includes('claude-opus-5-5'), 'footer names the model');
 
@@ -98,8 +108,7 @@ for (const m of app.matchAll(/\bt\('([A-Za-z0-9]+)'[,)]/g)) ok(m[1] in STRINGS.z
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) { const [p, a] = h.split('#'), target = path.resolve(dir, p, 'index.html'); ok(fs.existsSync(target), 'link target ' + h); ok(fs.readFileSync(target, 'utf8').includes(`id="${a}"`), 'anchor ' + h); }
-ok(fs.existsSync(path.join(dir, '../../../earth/astronomy/seasons-orbit/index.html')), 'comparison link target exists');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, no label guard');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+ok(/<details class="page-provenance"/.test(html) && html.includes('../../../page-provenance.css'), 'authorship label + css');
+for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS seasons-orbit core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

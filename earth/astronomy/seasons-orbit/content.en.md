@@ -3,196 +3,354 @@ lang: en
 ---
 
 ::: strings
-languageLabel: Language
-back: ← Knowledge Index
-navLabel: Step navigation
-catBadge: Earth & Space
-stageBadge: Junior High
-foot: Earth's Orbit & the Seasons · Built by Claude Sonnet via Mini Claude Code · static bilingual page
-docTitle: Earth’s Orbit & the Seasons · The Axis Is Tilted
-pageTitle: Earth’s Orbit & the Seasons
-tagline: Summer is not because Earth is closer to the Sun, but because its axis is tilted: around the orbit the hemispheres take turns facing the Sun, and day length swings with them.
+back: "← Knowledge Index"
+navLabel: "Seasons lesson steps"
+pageTitle: "Earth’s Tilt and the Seasons"
+tagline: "Earth’s axis leans about 23.4° and keeps pointing the same way all year, so the two hemispheres take turns leaning toward the Sun. That is what makes the seasons. Drag one date and watch the orbit, the axis, the noon Sun and the length of the day, then turn the tilt down to zero and see the seasons vanish."
+foot: "Earth’s Tilt and the Seasons · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons"
+category: "Earth & Space"
+stage: "Junior High"
+langLabel: "Language"
+dateFmt: "{mon} {d}"
+m6: "Jul"
+m7: "Aug"
+m8: "Sep"
+m9: "Oct"
+pause: "Pause"
+spring: "spring"
+summer: "summer"
+autumn: "autumn"
+winter: "winter"
+subN: "{v}° N"
+subS: "{v}° S"
+leanN: "The northern end of the axis leans towards the Sun; more than half of the northern hemisphere is lit."
+leanS: "The southern end leans towards the Sun; more than half of the southern hemisphere is lit."
+dirS: "south"
+dirN: "north"
+dirZ: "overhead"
+hm: "{h} h {m} min"
+boundary: "Honest model notes: the Sun's position comes from the Astronomical Almanac low-precision formulas at 12:00 UT on each day of 2026, so equinox and solstice dates may be off by a day; heights and day lengths are geometric — no atmospheric refraction (real sunrise is a few minutes earlier, sunset later) and no allowance for the Sun's disc; the slanted orbit in step 1 is squashed vertically with Earth and Sun drawn far too large, while the orbit in step 0 is to scale; step 4 changes only the tilt, not the orbit; real warmth also depends on land and sea, currents and seasonal lag (the warmest weeks usually come a month or two after the June solstice) — this page covers only the geometry of sunlight. One more detail: southern summer coincides with perihelion, so top-of-atmosphere sunlight then is about {extra}% more than in northern summer, but the larger, slower-warming southern oceans blunt the difference."
+fN: "{v}° N"
+fS: "{v}° S"
+fEq: "Equator 0°"
 :::
 
-## Is Earth closest to the Sun in the northern summer? {#step0 h2=s0t}
+## What causes the seasons? Not the distance to the Sun {#step0 h2=s0t pre=1}
 
 ::: strings
-nav0: 0 Closer = hotter?
+nav0: "0 Closer = hotter?"
 :::
-
-Step 0 · Closer = hotter? {#s0k .step-kicker i18n=text}
-
-This step asks: is summer hot because Earth is nearer the Sun then? Earth’s trip once around the Sun is its **revolution** (orbit), about 365 days, along a slightly squashed ellipse. The **astronomical unit (AU)** is the average Earth–Sun distance (about 150 million km). Drag the date, watch how the distance changes, and check what season it is in the north at that time. {#s0e .explain}
 
 ::: html step0-1
-s0stage: Top: the orbit to true scale (almost a circle), the orange dot is Earth; bottom: Earth–Sun distance through the year (the vertical axis is stretched a lot to make the change visible)
-s0canvas: Earth’s orbit and the Earth–Sun distance curve: the distance varies only about 3% and is smallest in early January
-s0day: Date
-s0play: Run a whole year
+s0k: "Step 0 · Rule one answer out"
 :::
 
-Takeaway: the Earth–Sun distance changes only about ±1.7% over the year, smallest in early January (northern winter) and largest in early July (northern summer) — distance is not the cause of the seasons. Uses the approximation r = 1 − 0.0167 cos(2π(N − 2)/365.25) AU, N counting days from January 1. {#s0result .readout i18n=text}
+The seasons come from the **tilt of Earth’s axis**. The axis leans about **23.4°** from the perpendicular to Earth’s orbit and keeps the same direction all the way round the Sun. In June the northern hemisphere leans toward the Sun, the Sun climbs high and the days are long: summer. In December it leans away, the Sun stays low and the days are short: winter. The southern hemisphere has the opposite. Distance is not the cause: Earth is closest to the Sun in early January, in the middle of northern winter. {#s0a .explain}
+
+Can the Earth–Sun distance explain the seasons? Earth goes round the Sun once a year — its **orbit**. The orbit is an ellipse, but very nearly a circle: the closest point is called **perihelion**, the farthest **aphelion**. The closer Earth is, the more sunlight each square metre receives per second; that amount falls off with the square of the distance. "Sunlight strength" below always means the value at the top of the atmosphere (before air weakens it), compared with the value at the average distance. Drag the date or press "Play one year" to watch Earth's place on the orbit and the distance curve; then look at the readout's daily-average sunlight at 40° N and 40° S on the same day — two places exactly as far from the Sun. {#s0e .explain}
+
+::: html step0-2
+c0a: "Orbit seen from above (true proportions)"
+c0b: "Earth–Sun distance (million km; axis does not start at 0)"
+s0lgEarth: "Earth (on this date)"
+s0lgSun: "Sun (at one focus of the ellipse)"
+s0lgCircle: "a perfect circle round the Sun, for comparison"
+s0lgTrail: "dates already visited"
+s0lgPeri: "perihelion"
+s0lgAph: "aphelion"
+date: "Date (2026, shared by the whole page)"
+playYear: "Play one year"
+:::
 
 ::: strings
-s0pause: Pause
-s0ro: {date}: Earth–Sun distance {au} AU ({mkm} million km); {note}
-s0near: Earth is relatively close to the Sun now, yet the north is in its cold season — so distance does not set the seasons.
-s0far: Earth is relatively far from the Sun now, yet the north is in its warm season — again showing distance does not set the seasons.
-s0mid: the Earth–Sun distance is near its average now.
+m0: "Jan"
+s0readout: "{date}: Earth–Sun distance {dist} million km; sunlight is {pct}% of its value at the average distance. The northern hemisphere is in {sn}, the southern in {ss}. Daily-average sunlight today: 40° N gets {qn} W/m², 40° S gets {qs} W/m²."
+s0prog: "{k}/365 days visited. "
+s0hint: "What to watch: first the orbit — at true proportions it almost sits on the dashed circle. Then go to Jan 3 (perihelion): the distance is smallest, yet it is northern winter, and 40° N receives only about a third of what 40° S gets. Jul 5 (aphelion) is the mirror image. Over the year the distance changes by only about {span} million km (about {spanPct}%), and sunlight strength stays between {lo}% and {hi}%; yet on any one day the two hemispheres have opposite seasons, so distance is not the cause."
+sub0: "the equator (0°)"
+lean0: "Neither pole leans towards the Sun; the day–night line runs through both poles and the hemispheres are lit equally."
 :::
 
-## With a tilted axis, what happens as Earth goes round the Sun? {#step1 h2=s1t}
+## How many degrees is Earth tilted, and what does the tilt do? {#step1 h2=s1t pre=1}
 
 ::: strings
-nav1: 1 The tilted axis
+nav1: "1 The tilted axis"
 :::
-
-Step 1 · The tilted axis {#s1k .step-kicker i18n=text}
-
-This step asks: what is special about Earth’s axis direction during the orbit, and how does it make the overhead-Sun point swing back and forth? The **axis** is the imaginary line Earth spins about; it makes an angle of about 23.4° with the perpendicular to the orbit plane and keeps pointing the same way all year (almost at the North Star). So at different points of the orbit the northern hemisphere sometimes leans toward the Sun and sometimes away. The **subsolar latitude** (also called declination δ) is the latitude where the Sun is exactly overhead. Drag the date or press play. {#s1e .explain}
 
 ::: html step1-1
-s1stage: Oblique view: the ellipse is the orbit (squashed vertically), the Sun in the middle; each Earth’s bright side faces the Sun, the line is the axis (its direction never changes), N is the north pole
-s1canvas: Oblique view of Earth’s orbit: the axis direction stays fixed while the northern hemisphere leans toward or away from the Sun
-s1day: Date
-s1play: Run a whole year
+s1k: "Step 1 · The real cause"
 :::
 
-Takeaway: over a year the overhead point moves between 23.4° N and 23.4° S and back once; the tilt plus the fixed direction is the cause. Uses δ = ε·sin(2π(N − 79.5)/365.25) with ε = 23.44°; slow precession of the axis is ignored. {#s1result .readout i18n=text}
+If not distance, what makes the hemispheres take turns at summer? Earth spins about an imaginary line through the poles, its **axis**. The axis is not perpendicular to the plane of the orbit but leans about 23.44°, and throughout the orbit it keeps pointing the same way in space (the North Pole points roughly at the Pole Star). So for half the year the northern end leans towards the Sun and for half the year away. The latitude where the noon Sun stands straight overhead is the **subsolar latitude** (astronomers call it the Sun's declination δ, north positive): it reaches 23.44° N around June 21 (the June solstice), 23.44° S around December 21 (the December solstice), and the equator around March 20 and September 23 (the equinoxes). {#s1e .explain}
+
+::: html step1-2
+c1a: "Orbit seen at a slant: the axis never changes direction"
+c1b: "Earth from the side on this date (sunlight from the right)"
+s1lgAxis: "axis (north end)"
+s1lgLit: "lit hemisphere"
+s1lgEq: "equator"
+s1lgTrop: "tropics (±23.44°)"
+s1lgPolar: "polar circles (±66.56°)"
+s1lgSub: "subsolar point"
+:::
+
+What to watch: drag the date and look at the four grey Earths on the slanted orbit — the axis never changes direction; what changes is which side of Earth the Sun is on. Then the side view: in late June the north end leans into the sunlight and the yellow subsolar point climbs to the Tropic of Cancer; in late December it leans the other way and the point drops to the Tropic of Capricorn. The side view shows only the part of the tilt towards or away from the Sun. {#s1hint .hint i18n=text}
+
+Solstices and equinoxes: the four key dates {#dth .sub tag=h3 i18n=text}
+
+::: html step1-3
+dt0a: "2026"
+dt0b: "Name"
+dt0c: "Sun overhead at"
+dt0d: "Northern hemisphere"
+dt0e: "Southern hemisphere"
+dt1a: "about Mar 20"
+dt1b: "March equinox"
+dt1c: "the equator"
+dt1d: "spring begins"
+dt1e: "autumn begins"
+dt2a: "about Jun 21"
+dt2b: "June solstice"
+dt2c: "23.4° N"
+dt2d: "summer begins, longest day"
+dt2e: "winter begins, shortest day"
+dt3a: "about Sep 23"
+dt3b: "September equinox"
+dt3c: "the equator"
+dt3d: "autumn begins"
+dt3e: "spring begins"
+dt4a: "about Dec 21"
+dt4b: "December solstice"
+dt4c: "23.4° S"
+dt4d: "winter begins, shortest day"
+dt4e: "summer begins, longest day"
+:::
+
+These are astronomical seasons, counted from the solstices and equinoxes. Weather services often use whole months instead: June, July and August for northern summer. {#dtp .explain}
 
 ::: strings
-s1pause: Pause
-s1ro: {date}: the Sun is overhead at latitude {dec}°{ns}; {tilt}
-s1toN: the northern hemisphere leans toward the Sun.
-s1toS: the southern hemisphere leans toward the Sun.
-s1eq: both hemispheres are lit about equally (near an equinox).
+m1: "Feb"
+m10: "Nov"
+m11: "Dec"
+s1readout: "{date}: the Sun is overhead at {sub}. {lean}"
+north1: "N"
+south1: "S"
 :::
 
-## Is the noon Sun as high in summer as in winter, in the same place? {#step2 h2=s2t}
+## Why is the noon Sun higher in summer than in winter? {#step2 h2=s2t pre=1}
 
 ::: strings
-nav2: 2 Noon Sun height
+nav2: "2 Noon Sun height"
 :::
-
-Step 2 · Noon Sun height {#s2k .step-kicker i18n=text}
-
-This step asks: how high is the Sun at noon, how does that change with the seasons, and why does that decide how warm it is? Noon Sun altitude h = 90° − |latitude − subsolar latitude|. The higher the Sun, the smaller the ground area one beam is spread over, so each square metre gets more heat: relative intensity ∝ sin h. Pick a latitude, drag the date and watch the altitude and the curve. The tropical rain belt follows the same yearly swing: see [[atmospheric-circulation#step5|Atmospheric Circulation, step 5]]. {#s2e .explain}
 
 ::: html step2-1
-s2stage: Top: the noon Sun as seen from the chosen latitude (dashed line is the horizon); bottom: noon Sun altitude through the year, the orange dot is the chosen date
-s2canvas: A sketch of the noon Sun’s height and the yearly altitude curve: high in summer, low in winter
-s2lat: Observer’s latitude (north positive)
-s2day: Date
+s2k: "Step 2 · How high the Sun climbs"
 :::
 
-Takeaway: a higher Sun gives more sunlight per square metre, hence summer warmth; in winter a low Sun spreads the same beam thin. Holds for the noon geometry only, ignoring atmosphere, clouds and the thermal lag of ground and sea (the hottest days come after the solstice). {#s2result .readout i18n=text}
+As the subsolar latitude moves north and south, what does it mean for one fixed place? The **noon Sun height** h is the Sun's angle above the horizon at noon; 90° means straight overhead. It equals 90° minus the gap between your latitude φ and the subsolar latitude δ: h = 90° − |φ − δ|. The lower the Sun, the more a beam of sunlight is smeared along the ground: the patch it lights is longer and each square metre gets less. The patch is 1/sin h times as long as with the Sun overhead, and each square metre gets sin h of the overhead amount (sin h = beam width ÷ patch length) ([[climate-energy#step0|→ Climate energy budget, step 0: angle of incidence and energy]]). {#s2e .explain}
+
+::: html step2-2
+c2a: "Noon sunlight: how long a patch one beam lights"
+c2b: "Noon Sun height through the year at this latitude"
+s2lgBeam: "a beam of fixed width"
+s2lgSpot: "lit patch on the ground"
+s2lgOver: "patch length with the Sun overhead"
+s2lgCurve: "noon height over the year"
+s2lgNow: "this date"
+pBeijing: "Beijing 40° N"
+pGuangzhou: "Guangzhou 23° N"
+pSydney: "Sydney 34° S"
+lat2: "Latitude φ (north +, south −)"
+:::
+
+What to watch: pick "Beijing 40° N" and drag the date from December to June — the Sun climbs, the patch shrinks, and the dot on the curve reaches its top. Then pick "Sydney 34° S": on the same dates it is the other way round. Guangzhou sits near the Tropic of Cancer, so around the June solstice the Sun is almost overhead. {#s2hint .hint i18n=text}
+
+Worked example: New York (40.7° N) {#wnh .sub tag=h3 i18n=text}
+
+::: html step2-3
+wn1: "June solstice, Sun overhead at 23.4° N: h = 90° − (40.7° − 23.4°) = <b>72.7°</b>."
+wn2: "December solstice, Sun overhead at 23.4° S: h = 90° − (40.7° + 23.4°) = <b>25.9°</b>."
+wn3: "Noon sunlight on each square metre of ground: sin 72.7° ÷ sin 25.9° ≈ 0.955 ÷ 0.437 ≈ <b>2.2 times</b> as much in June."
+wn4: "Add the longer day (about 14 h 55 min against 9 h 5 min) and the whole day brings about <b>3.2 times</b> as much, measured at the top of the atmosphere."
+:::
 
 ::: strings
-s2ro: Latitude {lat}°, {date}: overhead point {dec}°, noon altitude h = {h}°, Sun toward the {dir}; relative intensity sin h = {s}.
+m2: "Mar"
+s2readout: "{date}, {lat}: noon Sun height h = 90° − |{phi}° − ({dec}°)| = {h}°, due {dir}. The patch is {stretch}× its overhead length; each square metre gets {pct}% of the overhead amount."
+s2below: "{date}, {lat}: h = 90° − |{phi}° − ({dec}°)| = {h}°, so even at noon the Sun is below the horizon — a day of polar night."
 :::
 
-## Why are summer days longer, and why does the Sun never set near the poles? {#step3 h2=s3t}
+## Why are days longer in summer and shorter in winter? {#step3 h2=s3t pre=1}
 
 ::: strings
-nav3: 3 Day length
+nav3: "3 Day length"
 :::
-
-Step 3 · Day length {#s3k .step-kicker i18n=text}
-
-This step asks: how does day length change with latitude and date? When the overhead point is in the northern hemisphere, more of each northern latitude circle lies in the lit half of Earth, so days are long. Day length = 2 × arccos(−tanφ·tanδ) ÷ 15° (in hours, φ latitude, δ subsolar latitude). The ring on the right is a 24-hour clock with daylight in yellow; press play and the year’s day-length curve is drawn bit by bit. {#s3e .explain}
 
 ::: html step3-1
-s3stage: Top: the day-length curve, the orange dot is the chosen date (dashed line is the 12 h equator reference); bottom: a 24-hour ring, the yellow arc is daylight
-s3canvas: Yearly day-length curve and 24-hour ring: long in summer, short in winter, with polar day and night inside the polar circles
-s3lat: Latitude (north positive)
-s3day: Date
-s3play: Run a whole year
+s3k: "Step 3 · Length of the day"
 :::
 
-Takeaway: the hemisphere where the Sun is overhead has long days and short nights; the nearer the poles, the larger the swing; the equator stays near 12 h all year. Holds for geometric day length, ignoring refraction (real days are a few minutes longer) and terrain. {#s3result .readout i18n=text}
+For how many hours is the Sun above the horizon? At any moment only half of Earth is lit; the boundary is the **day–night line** ([[day-night-rotation#step1|→ Day and night, step 1: the lit half and its boundary]]). As Earth spins, your circle of latitude is cut by that line into a lit and a dark part; the lit share is the **day length** (hours of daylight). With a tilted axis the line no longer passes through the poles, so in northern summer the lit part of a northern circle is more than half. In the model: day length = 2 × arccos(−tan φ · tan δ) ÷ 15° (hours). When |φ| is large enough that the bracket leaves −1…1, the Sun never sets (**polar day**) or never rises (**polar night**). Sunrise and sunset are given in local solar time (Sun highest at 12:00). {#s3e .explain}
+
+::: html step3-2
+c3a: "24-hour dial: yellow is daylight"
+c3b: "Day length through the year at this latitude (hours)"
+s3lgDay: "day"
+s3lgNight: "night"
+s3lgCurve: "day length over the year"
+s3lgSeen: "dates already visited"
+s3lgRef: "12 hours"
+pEquator: "Equator 0°"
+pArctic: "70° N (inside the Arctic Circle)"
+lat3: "Latitude φ (north +, south −)"
+:::
+
+What to watch: pick "Beijing 40° N" and press "Play one year" — the yellow arc on the dial stretches and shrinks while the curve is traced day by day. Pick "Equator 0°": about 12 hours all year. Pick "70° N": a 24-hour polar day in summer and a 0-hour polar night in winter. On the two equinoxes every latitude gets about 12 hours. {#s3hint .hint i18n=text}
+
+Day length by latitude {#dlh .sub tag=h3 i18n=text}
+
+::: html step3-3
+dl0a: "Latitude"
+dl0b: "June solstice"
+dl0c: "December solstice"
+dl1a: "0° (equator)"
+dl1b: "12 h"
+dl1c: "12 h"
+dl2a: "23.4° N (Tropic of Cancer)"
+dl2b: "13 h 27 min"
+dl2c: "10 h 33 min"
+dl3a: "40° N (near New York, Beijing)"
+dl3b: "14 h 51 min"
+dl3c: "9 h 9 min"
+dl4a: "51.5° N (London)"
+dl4b: "16 h 24 min"
+dl4c: "7 h 36 min"
+dl5a: "60° N (near Helsinki)"
+dl5b: "18 h 29 min"
+dl5c: "5 h 31 min"
+dl6a: "70° N (inside the Arctic Circle)"
+dl6b: "24 h"
+dl6c: "0 h"
+dl7a: "33.9° S (Sydney)"
+dl7b: "9 h 44 min"
+dl7c: "14 h 16 min"
+:::
+
+These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. {#dlp .explain}
 
 ::: strings
-s3pause: Pause
-s3ro: Latitude {lat}°, {date}: day length {len} h (night {night} h). {pol}
-s3polDay: This is polar day: the Sun does not set all day.
-s3polNight: This is polar night: the Sun does not rise all day.
-s3polNone: ""
+m3: "Apr"
+s3readout: "{date}, {lat}: day length {len}; sunrise {rise}, sunset {set} (local solar time)."
+s3polarDay: "{date}, {lat}: polar day — the Sun stays above the horizon for all 24 hours."
+s3polarNight: "{date}, {lat}: polar night — the Sun never rises."
+s3range: "Over the year, day length here runs from {min} to {max}."
 :::
 
-## Without a tilt would there be seasons? And with a bigger one? {#step4 h2=s4t}
+## What if Earth had no tilt? {#step4 h2=s4t pre=1}
 
 ::: strings
-nav4: 4 No tilt?
+nav4: "4 Turn the tilt"
 :::
-
-Step 4 · No tilt? {#s4k .step-kicker i18n=text}
-
-This step asks: treat the axis tilt ε as an adjustable variable — how does the strength of the seasons follow? A “what if” experiment: at ε = 0° the axis is upright and the overhead point stays on the equator; the larger ε is, the farther it swings and the stronger the seasons. The two lines are noon Sun altitude at 40° N and 40° S: see how they are opposite seasons. {#s4e .explain}
 
 ::: html step4-1
-s4stage: Noon Sun altitude through the year: cyan = 40° N, orange = 40° S, the vertical line is the chosen date; a larger ε makes both swing more
-s4canvas: Noon Sun altitude at 40° N and 40° S for different axis tilts: flat lines when the tilt is zero
-s4eps: Imagined axis tilt ε
-s4day: Date
+s4k: "Step 4 · Turn the tilt"
 :::
 
-Takeaway: with zero tilt there are no seasons, and the larger the tilt the stronger they are; the hemispheres have opposite seasons because when the Sun is overhead on one side it is low on the other. Holds with only the tilt changed and the orbit unchanged; extreme tilts (like Uranus at about 98°) are a different story. {#s4result .readout i18n=text}
+Do all the changes so far come from the tilt? Here the **tilt** ε (how far the axis leans from perpendicular to the orbit) is a what-if setting; the orbit and distances stay the same. The subsolar latitude swings between −ε and +ε, and those two parallels are the **tropics**; places beyond 90° − ε get at least one day of polar day and one of polar night each year, and that parallel is the **polar circle**. Two charts: the noon Sun height through the year at 40° N and 40° S, and the band of latitudes the subsolar point sweeps over the year. {#s4e .explain}
 
-::: strings
-s4ro: ε = {eps}°: noon Sun altitude at 40° N ranges {nmin}°–{nmax}° and at 40° S {smin}°–{smax}°; day length at 40° N {lmin}–{lmax} h. {now}
-s4now: {date}: right now 40° N has {nh}° and 40° S has {sh}°.
+::: html step4-2
+c4a: "Noon Sun height: 40° N and 40° S"
+c4b: "Latitudes the subsolar point visits during the year"
+s4lgN: "40° N"
+s4lgS: "40° S"
+s4lgSub: "subsolar latitude"
+s4lgTrop: "between the tropics"
+s4lgPolar: "inside the polar circles"
+tilt4: "What-if axial tilt ε"
+real4: "Back to the real tilt 23.44°"
 :::
 
-## Explain the seasons to a friend {#step5 h2=s5t h2part=1}
+What to watch: drag the tilt to 0° first — both noon-height curves collapse onto one flat line and the subsolar point parks on the equator. Then increase it slowly: both curves swing more, always in opposite directions; the band swept by the subsolar point widens with the tropics, and the polar circles creep towards the equator. At 45° the tropics and the polar zones meet at ±45°. {#s4hint .hint i18n=text}
+
+How much are other planets tilted? {#plh .sub tag=h3 i18n=text}
+
+::: html step4-3
+pl0a: "Planet"
+pl0b: "Tilt"
+pl0c: "Seasons"
+pl1a: "Jupiter"
+pl1b: "3.1°"
+pl1c: "almost none"
+pl2a: "Earth"
+pl2b: "23.4°"
+pl2c: "clear"
+pl3a: "Mars"
+pl3b: "25.2°"
+pl3c: "like Earth’s, about twice as long"
+pl4a: "Saturn"
+pl4b: "26.7°"
+pl4c: "yes, about 7 years each"
+pl5a: "Uranus"
+pl5b: "97.8°"
+pl5c: "spins on its side; about 42 years of daylight at a pole"
+:::
+
+Tilts are from <a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">the NASA planetary fact sheet</a>. Earth’s own tilt changes slowly too: it swings between 22.1° and 24.5° about every 41,000 years and is now decreasing (<a class="xlink" href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/" rel="noopener">NASA</a>). {#plp .explain}
 
 ::: strings
-nav5: 5 Recap
+m4: "May"
+s4readout: "Tilt {eps}°: at 40° N the noon Sun height runs from {hmin}° to {hmax}° (a swing of {swing}°) and day length from {dmin} to {dmax}; 40° S swings just as much, with the seasons reversed. Tropics at ±{eps}°, polar circles at ±{polar}°."
+s4zero: "Tilt 0°: the subsolar point stays on the equator all year; at 40° N the noon Sun height is {h}° and the day is 12 hours long every day — no more seasons. (With no tilt there are no tropics or polar circles.)"
+:::
+
+## Common questions about Earth’s tilt and the seasons {#step6 h2=s6t}
+
+::: strings
+nav6: "6 Q&A"
+:::
+
+Questions {#s6k .step-kicker i18n=text}
+
+What is Earth’s axis? {#fq1 .sub tag=h3 i18n=text}
+
+An imaginary line through the centre of the Earth from pole to pole. The planet spins around it once a day. Its northern end points roughly at the North Star. {#fa1 .explain}
+
+Why is Earth tilted? {#fq2 .sub tag=h3 i18n=text}
+
+Scientists think something big hit Earth when it was very young and knocked the axis over (<a class="xlink" href="https://spaceplace.nasa.gov/seasons/en/" rel="noopener">NASA Space Place</a>). The Moon probably formed from the debris of the same collision. {#fa2 .explain}
+
+If Earth is closest to the Sun in January, why is it cold in the north? {#fq3 .sub tag=h3 i18n=text}
+
+Earth is only about 3% closer in January than in July, which makes sunlight about 7% stronger. The low Sun and short day matter far more: at 40° N a winter day brings only about a third of the sunlight of a summer day. {#fa3 .explain}
+
+Why isn’t the longest day the hottest? {#fq4 .sub tag=h3 i18n=text}
+
+For weeks after the solstice each day still brings in more heat than is lost, so land and sea keep warming. The hottest weeks usually come one to two months later. {#fa4 .explain}
+
+Are there seasons at the equator? {#fq5 .sub tag=h3 i18n=text}
+
+Not warm and cold ones: the day is always about 12 hours long and the noon Sun never drops below 66.6°. Many tropical places have wet and dry seasons instead, as the rain belt follows the overhead Sun north and south; see [[atmospheric-circulation#step5|atmospheric circulation]]. {#fa5 .explain}
+
+## Summary {#step5 h2=s5t pre=1}
+
+::: strings
+nav5: "5 Summary"
 :::
 
 ::: html step5-1
-s5k: Step 5 · Recap
-s5e: The seasons are not about being close to the Sun but about the tilted axis: around the orbit the overhead point moves back and forth between the tropics, and the Sun’s height and day length cycle with it.
-f1t: Not distance
-f1b: The Earth–Sun distance changes only about 3% a year, and it is smallest in the northern winter (step 0).
-f2t: Tilt + orbit
-f2b: A tilt of about 23.4° with a fixed direction sends the overhead point back and forth once a year (step 1).
-f3t: Height and length
-f3b: A higher Sun and longer day give more heat per square metre, so summer is warm (steps 2–4).
-modelT: Honest model notes
-model1: Declination and distance use approximate formulas, so dates can differ from the true solstices and equinoxes by a day or two.
-model2: The geometry ignores the thermal inertia of air and ocean, so real hottest and coldest times lag the solstices by about a month.
-model3: The oblique orbit picture is a teaching sketch (squashed vertically); the orbit in step 0 is to true scale and almost circular.
-nextT: Keep going (on this site)
-l1: Day & Night · step 4: spin direction, and the hint that orbit plus a tilted axis makes the seasons
-l2: Climate Energy Ledger · step 0: how sunlight spreads into different amounts of heat by latitude
-l3: Day & Night · step 2: one turn is one day, and how day and night sweep past
+s5k: "Step 5 · Summary"
+:::
+
+::: html step5-2
+s5fin: "The Earth–Sun distance changes by only about 3% over the year, and Earth is closest in early January during northern winter, so <strong>distance is not the cause of the seasons</strong>. The cause is <strong>an axis tilted about 23.44° that keeps its direction</strong>: the orbit carries the subsolar point back and forth between the tropics, so at any one place the <strong>noon Sun height</strong> and the <strong>day length</strong> rise and fall together — a higher Sun and a longer day bring more sunlight per day, and that is summer; the two hemispheres are always opposite. With zero tilt all of it disappears."
+formula: "noon Sun height h = 90° − |φ − δ|\nday length = 2 · arccos(−tan φ · tan δ) ÷ 15° hours\nsubsolar latitude δ stays within −23.44° … +23.44°"
+linksTitle: "Keep going"
+lk1: "Day and night · step 1: the lit half and the day–night line →"
+lk2: "Day and night · step 2: one turn is one day →"
+lk3: "Climate energy budget · step 0: the slanter the light, the more spread out the energy →"
 :::
 
 ::: strings
-mon0: Jan
-mon1: Feb
-mon2: Mar
-mon3: Apr
-mon4: May
-mon5: Jun
-mon6: Jul
-mon7: Aug
-mon8: Sep
-mon9: Oct
-mon10: Nov
-mon11: Dec
-dateFmt: {m} {d}
-unitDeg: °
-unitH: h
-unitAu: AU
-unitMkm: million km
-s0orbit: orbit (true scale, almost circular)
-s2yl: Noon Sun altitude (°)
-lblDay: Date
-lblLat: Latitude
-lblEps: Axis tilt ε
-play: Run a whole year
-pause: Pause
-north: N
-south: S
+m5: "Jun"
 :::
