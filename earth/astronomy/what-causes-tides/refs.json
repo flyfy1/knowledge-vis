@@ -43,6 +43,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch5.p6",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p3",
    "to": "resonance",
    "anchor": "step3"
@@ -100,6 +105,19 @@
     {
      "from": "ch5",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
     }
    ]
   },

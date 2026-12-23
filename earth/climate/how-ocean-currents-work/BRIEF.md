@@ -155,3 +155,12 @@ Not verified: IPCC assessments later than 2021 (none found); the Australian thre
 the Florida Current page (abstract of the paper read). FAO and Xinhua pages and the JMA press release on the large meander were not reopened; the JMA page with speed, width and transport was, and agrees. 1.2 PW agrees with 1.22 PW in the RAPID preprint, whose mean transport is 17.1 Sv against 16.9 here (longer record).
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: models recomputed, NOAA data refetched, chapter 9 papers (Portmann, Bonan and the RAPID preprint in the text itself, the others as abstracts), selected other sources, zh against en, browser at 1280, 390 and 320 px
+
+## Status 2026-12-23 (registrar)
+
+Registered as earth/climate, stage senior. All 14 proposed edges added after checking each against its chapter; the two proposed from `feedback` start at
+`climate-feedback` instead, because `feedback` in the graph is feedback control (measure, compare, act). The two plain mentions of tides are links now
+([[what-causes-tides]] and its #ch5); page.json status is live and the matching model check changed with it. Search names added: "el nino" and "la nina"
+without the tilde, 海洋, "ocean"; 信风 and "trade winds" on atmospheric-circulation.
+Back-links added on atmospheric-circulation (step 3, twice), how-weather-is-forecast (ch1, ch5), why-the-planet-warms (ch7), carbon-cycle (step 3),
+climate-feedback (step 2) and what-causes-tides (ch5).

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2339 linked page pairs · 1467 covered by an atlas edge · 14 with no concept on one side · **858 to do**.
+2353 linked page pairs · 1479 covered by an atlas edge · 14 with no concept on one side · **860 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2324,6 +2324,15 @@ anchor; a link to the page top has no anchor).
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
 
 - `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
+
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `what-causes-tides#ch5` → `how-ocean-currents-work#ch8`: amphidromic-rotating-tides → el-nino-bjerknes-feedback
+
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `how-ocean-currents-work` → `what-causes-tides`
+- `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
 

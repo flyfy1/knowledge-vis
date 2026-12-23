@@ -368,6 +368,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-science-decides",
   "how-noise-cancelling-works",
   "how-calendars-keep-time",
+  "how-ocean-currents-work",
   "scarcity-moves"
 ];
 
@@ -2640,6 +2641,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
     tags: [{ zh: "潮汐", en: "Tides" }, { zh: "月球", en: "The Moon" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
+  },
+  {
+    slug: "how-ocean-currents-work",
+    title: { zh: "洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别", en: "What Causes Ocean Currents? And How El Niño and La Niña Differ" },
+    desc: { zh: "风拖着海面走，地球自转让水偏到一旁，冷而咸的水沉进深海。从黑潮、温盐环流讲到厄尔尼诺和拉尼娜的区别，配六个能动手的模型。", en: "What causes ocean currents? Wind, the Earth’s spin, and cold salty water that sinks. Then how El Niño and La Niña differ, with six models you can try." },
+    tags: [{ zh: "洋流", en: "Ocean Currents" }, { zh: "厄尔尼诺", en: "El Niño" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/how-ocean-currents-work/", created: "2026-12-23"
   },
   {
     slug: "how-weather-is-forecast",

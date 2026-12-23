@@ -23,6 +23,10 @@
     "zh": ["干涉", "相长干涉", "相消干涉"],
     "en": ["interference", "constructive interference", "destructive interference"]
   },
+  "atmospheric-circulation": {
+    "zh": ["信风", "西风带"],
+    "en": ["trade winds", "westerlies"]
+  },
   "moon-phases": {
     "zh": ["月亮", "月亮为什么有圆缺", "月有阴晴圆缺", "月亮圆缺", "上弦月 下弦月"],
     "en": ["why does the moon change shape", "phases of the moon", "half moon", "crescent moon"]

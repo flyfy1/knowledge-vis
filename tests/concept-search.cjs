@@ -1298,6 +1298,16 @@ chapters.push(
   ['二十四节气', '24 solar terms', CAL + '#ch8'],
   ['为什么有闰月', 'Chinese leap month', CAL + '#ch9'],
 );
+// how-ocean-currents-work (2026-12-23, earth/climate).
+const SEA = 'earth/climate/how-ocean-currents-work/';
+chapters.push(
+  ['洋流是怎么形成的', 'what causes ocean currents', SEA + '#ch1'],
+  ['黑潮', 'Gulf Stream', SEA + '#ch3'],
+  ['温盐环流', 'ocean conveyor belt', SEA + '#ch4'],
+  ['上升流', 'upwelling', SEA + '#ch6'],
+  ['厄尔尼诺和拉尼娜的区别', 'El Niño vs La Niña', SEA + '#ch8'],
+  ['大西洋环流崩溃', 'AMOC collapse', SEA + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

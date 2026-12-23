@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1666,
-    "edges": 2919,
+    "nodes": 1673,
+    "edges": 2933,
     "trails": 14,
     "questions": 124,
-    "fragments": 341
+    "fragments": 342
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5863,6 +5863,123 @@
       "page": "interference",
       "taughtBy": [
         "interference"
+      ]
+    },
+    {
+      "concept": "ekman-transport",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "ekman-transport",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "ocean-gyres-western-boundary",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "thermohaline-circulation",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "thermohaline-circulation",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "thermohaline-circulation",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "coastal-upwelling",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "el-nino-bjerknes-feedback",
+      "page": "climate-feedback",
+      "taughtBy": [
+        "climate-feedback"
+      ]
+    },
+    {
+      "concept": "el-nino-bjerknes-feedback",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "el-nino-bjerknes-feedback",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "overturning-tipping-point",
+      "page": "climate-feedback",
+      "taughtBy": [
+        "climate-feedback"
+      ]
+    },
+    {
+      "concept": "overturning-tipping-point",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "ocean-circulation-frontier",
+      "page": "climate-feedback",
+      "taughtBy": [
+        "climate-feedback"
       ]
     },
     {
@@ -19504,16 +19621,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3638307,
+  "sizeBytes": 3652522,
   "questionsBytes": 173006,
-  "combinedBytes": 3811313,
-  "indexBytes": 66318,
+  "combinedBytes": 3825528,
+  "indexBytes": 66588,
   "chunkBytes": {
     "math.nodes": 67039,
     "math.edges": 205946,
     "math.questions": 36438,
     "waves.nodes": 80480,
-    "waves.edges": 168702,
+    "waves.edges": 169151,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 89941,
@@ -19522,7 +19639,7 @@
     "systems.edges": 123941,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 216687,
+    "measurement.edges": 217146,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
@@ -19530,8 +19647,8 @@
     "life.nodes": 138524,
     "life.edges": 123794,
     "life.questions": 2806,
-    "earth.nodes": 58600,
-    "earth.edges": 96632,
+    "earth.nodes": 64361,
+    "earth.edges": 102959,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 480606,
@@ -19543,12 +19660,12 @@
     "tech.edges": 118222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 62659,
-    "titles.en": 73487
+    "titles.zh": 62934,
+    "titles.en": 73802
   },
   "titleBytes": {
-    "zh": 62659,
-    "en": 73487
+    "zh": 62934,
+    "en": 73802
   },
-  "upfrontBytes": 139805
+  "upfrontBytes": 140390
 }

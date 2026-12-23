@@ -3,6 +3,11 @@
  "page": "how-ocean-currents-work",
  "refs": [
   {
+   "from": "hero.note",
+   "to": "what-causes-tides",
+   "anchor": null
+  },
+  {
    "from": "ch1.p4",
    "to": "how-weather-is-forecast",
    "anchor": "ch1"
@@ -38,6 +43,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch8.p2",
+   "to": "what-causes-tides",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch8.p5",
    "to": "resonance",
    "anchor": "step3"
@@ -53,14 +63,76 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "atmospheric-circulation",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    },
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "climate-feedback",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    },
+    {
+     "from": null,
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-weather-is-forecast",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-weather-is-forecast",
-  "atmospheric-circulation",
-  "density",
-  "carbon-cycle",
-  "why-the-planet-warms",
-  "climate-feedback"
+  "density"
  ],
  "bindings": [
   "ch1.acc",

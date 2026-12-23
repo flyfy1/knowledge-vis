@@ -3,6 +3,11 @@
  "page": "carbon-cycle",
  "refs": [
   {
+   "from": "s3b",
+   "to": "how-ocean-currents-work",
+   "anchor": "ch5"
+  },
+  {
    "from": "a5",
    "to": "photosynthesis",
    "anchor": "step2"
@@ -47,6 +52,15 @@
     {
      "from": "step2",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-ocean-currents-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
     }
    ]
   },
