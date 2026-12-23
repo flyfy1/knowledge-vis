@@ -1,0 +1,121 @@
+{
+  "slug": "what-sleep-does",
+  "path": "health/body/what-sleep-does/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么",
+    "en": "Stages of Sleep: What Deep Sleep and REM Do"
+  },
+  "desc": {
+    "zh": "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。",
+    "en": "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost."
+  },
+  "tags": [
+    { "zh": "睡眠", "en": "Sleep" },
+    { "zh": "健康", "en": "Health" },
+    { "zh": "脑电波", "en": "Brain Waves" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "sleep-stages-cycle",
+      "anchor": "#ch1",
+      "title": { "zh": "睡眠阶段与睡眠周期", "en": "Sleep stages and the sleep cycle" },
+      "desc": {
+        "zh": "一夜在 N1、N2、N3 和快速眼动睡眠之间轮换几遍；周期平均约 90 到 100 分钟，但长短差别很大。",
+        "en": "A night runs through N1, N2, N3 and REM several times; cycles average about 90 to 100 minutes but vary widely."
+      },
+      "aliases": {
+        "zh": ["睡眠阶段", "睡眠周期", "睡眠周期90分钟", "睡眠分几个阶段", "睡眠图", "浅睡眠"],
+        "en": ["stages of sleep", "sleep cycle", "how long is a sleep cycle", "sleep stages and brain waves", "90 minute sleep cycle", "hypnogram", "light sleep"]
+      },
+      "relatedPages": ["markov-chains", "action-potential"]
+    },
+    {
+      "id": "rem-vs-deep-sleep",
+      "anchor": "#ch3",
+      "title": { "zh": "深度睡眠与快速眼动睡眠", "en": "Deep sleep and REM sleep" },
+      "desc": {
+        "zh": "深度睡眠脑波又大又慢，多在前半夜；快速眼动睡眠脑很活跃、肌肉松弛，多在后半夜。",
+        "en": "Deep sleep has large slow waves and comes early in the night; in REM the brain is active, the muscles are limp, and it comes late."
+      },
+      "aliases": {
+        "zh": ["深度睡眠", "慢波睡眠", "快速眼动睡眠", "快速眼动睡眠是什么", "REM睡眠", "做梦", "梦"],
+        "en": ["deep sleep", "slow wave sleep", "REM sleep", "deep sleep vs REM", "what is REM sleep", "why do we dream", "dream", "dreams"]
+      },
+      "relatedPages": ["neuroscience-basics", "body-in-balance"]
+    },
+    {
+      "id": "sleep-memory-consolidation",
+      "anchor": "#ch5",
+      "title": { "zh": "睡眠与记忆巩固", "en": "Sleep and memory consolidation" },
+      "desc": {
+        "zh": "睡眠帮助记忆，平均效果不大；学习前缺觉的损失比学习后更大；有失败的重复和发表偏倚。",
+        "en": "Sleep helps memory by a modest amount on average; losing sleep before learning costs more than after; there are failed replications and publication bias."
+      },
+      "aliases": {
+        "zh": ["睡眠和记忆", "睡觉能增强记忆吗", "记忆巩固 睡眠", "海马体重放"],
+        "en": ["sleep and memory", "does sleep help memory", "memory consolidation during sleep", "hippocampal replay", "targeted memory reactivation"]
+      },
+      "relatedPages": ["why-we-forget", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "chronic-sleep-restriction",
+      "anchor": "#ch7",
+      "title": { "zh": "连续少睡的代价", "en": "The cost of chronic short sleep" },
+      "desc": {
+        "zh": "实验室里每晚少睡，走神逐日增加而自我感觉很快走平；另一项实验看到的是变差后稳定。",
+        "en": "In the laboratory, nightly short sleep adds lapses day after day while felt sleepiness levels off; another experiment saw a decline that then stabilised."
+      },
+      "aliases": {
+        "zh": ["长期睡眠不足", "每天睡6小时够吗", "睡眠不足的影响", "睡眠不足 注意力"],
+        "en": ["chronic sleep restriction", "is 6 hours of sleep enough", "what happens if you don't sleep enough", "sleep deprivation effects"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "sleep-duration-need",
+      "anchor": "#ch8",
+      "title": { "zh": "该睡多久，深度睡眠要多久", "en": "How much sleep and deep sleep you need" },
+      "desc": {
+        "zh": "多数成年人的建议是每晚 7 小时左右或以上；深度睡眠只有常见范围，没有必须达到的线。",
+        "en": "Most adults are advised to sleep about 7 hours or more; deep sleep has a usual range, not a target."
+      },
+      "aliases": {
+        "zh": ["一天睡几个小时最好", "成年人睡多久", "深度睡眠多久才够", "必须睡够8小时吗"],
+        "en": ["how much sleep do you need", "how much deep sleep do you need", "do you need 8 hours of sleep"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "how-to-read-a-medical-study", "bayes-diagnostics", "what-stress-does", "how-the-immune-system-decides"]
+    },
+    {
+      "id": "insomnia-cbt-evidence",
+      "anchor": "#ch11",
+      "title": { "zh": "失眠：指南怎么说，何时看医生", "en": "Insomnia: what guidelines say and when to see a doctor" },
+      "desc": {
+        "zh": "慢性失眠的指南把失眠认知行为疗法放在首位；列出英国国民保健署和美国疾控中心建议就医的情形。",
+        "en": "Guidelines for chronic insomnia put cognitive behavioural therapy first; lists when the NHS and CDC advise seeing a doctor."
+      },
+      "aliases": {
+        "zh": ["失眠", "失眠认知行为疗法", "睡不着怎么办", "睡眠呼吸暂停", "睡眠卫生"],
+        "en": ["insomnia", "CBT-I", "cognitive behavioural therapy for insomnia", "sleep apnoea signs", "sleep hygiene"]
+      },
+      "relatedPages": ["how-habits-form"]
+    },
+    {
+      "id": "sleep-function-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "人为什么要睡觉：已知、争议和未知（2026）", "en": "Why we sleep: known, disputed and open (2026)" },
+      "desc": {
+        "zh": "注意力最确定，记忆有支持，突触缩小来自小鼠，脑的废物清除自 2024 年起有公开争论。",
+        "en": "Attention is the surest, memory has support, synapse shrinking comes from mice, and brain waste clearance has been openly disputed since 2024."
+      },
+      "aliases": {
+        "zh": ["人为什么要睡觉", "睡眠的作用", "类淋巴系统", "睡觉时大脑排毒", "突触稳态假说"],
+        "en": ["why do we sleep", "function of sleep", "glymphatic system", "does the brain clean itself during sleep", "synaptic homeostasis hypothesis"]
+      },
+      "relatedPages": ["neuroscience-basics"]
+    }
+  ]
+}

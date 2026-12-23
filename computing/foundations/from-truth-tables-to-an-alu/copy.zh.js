@@ -75,7 +75,7 @@ window.ESSAY_COPY.zh = {
   "ch2.p4": "默认的例子就是三人投票：配方要 14 个门（按两输入的门算，一个三输入的“与”要拼 2 个，四行共 8 个；把四行“或”起来 3 个；A、B、C 各取反一次 3 个），化简后只要 5 个，式子变成 AB + AC + BC，也就是“随便哪两位都同意”。换成“1 的个数是奇数”，两边都是 14 个，一个也省不掉。为什么有的能省、有的不能，是下一章的事。",
   "ch2.p5": "这件事的意义比省几个门大得多。1937 年，21 岁的香农在硕士论文里指出，继电器电路和布尔代数是同一回事。从此设计电路不再靠巧手和经验，而是可以先写清楚“要什么”，再机械地变成“怎么做”。",
   "ch2.p6": "配方的弱点是大小。每多一个输入，表就翻一倍。两个 32 位的数相加，有 64 个输入，表有 2⁶⁴ 行，约 1.8 × 10¹⁹ 行，写都写不完。所以配方保证“存在”，不保证“划算”；遇到加法这样有规律的函数，要靠规律而不是靠表，那是第 5 章。",
-  "ch2.limit": "模型里的电路没有记忆：输出只由此刻的输入决定，这类电路叫<strong>组合逻辑</strong>。要记住刚才发生过什么，光有真值表不够，得把输出接回输入，那是下一层的内容。",
+  "ch2.limit": "模型里的电路没有记忆：输出只由此刻的输入决定，这类电路叫<strong>组合逻辑</strong>。要记住刚才发生过什么，光有真值表不够，得把输出接回输入，那是下一层的内容。同一张真值表也能检查一句“如果……那么”站不站得住，见<a href=\"../../../philosophy/reasoning/how-arguments-work/#ch3\">《逻辑谬误有哪些》第 3 章</a>。",
   "ch3.title": "怎样化简电路？卡诺图：把相邻的 1 圈在一起",
   "toc.ch3": "卡诺图：圈出相邻的 1",
   "ch3.law": "两行只差一个输入，而输出都是 1，说明那个输入不用看，两个“与”可以并成一个。卡诺图把真值表折成一张方格，让只差一位的行正好挨着，化简就变成了“用最少、最大的圈盖住所有的 1”。",
@@ -338,5 +338,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>：<a href=\"../../systems/how-a-cpu-does-math/#ch14\">该文第 14 章</a>",
   "site.bl.4": "<a href=\"../../systems/how-a-cpu-runs-a-program/\">CPU 是怎么运行一个程序的</a>：<a href=\"../../systems/how-a-cpu-runs-a-program/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../systems/switches-that-compute/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../systems/switches-that-compute/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../math/arithmetic/area-model/\">乘法是面积 · 点阵铺成一块地</a>：<a href=\"../../../math/arithmetic/area-model/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>"
+  "site.bl.6": "<a href=\"../../../math/arithmetic/area-model/\">乘法是面积 · 点阵铺成一块地</a>：<a href=\"../../../math/arithmetic/area-model/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../../../philosophy/reasoning/how-arguments-work/#ch3\">该文第 3 章</a>"
 };

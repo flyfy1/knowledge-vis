@@ -1210,6 +1210,35 @@ chapters.push(
   ['炉内膨胀', 'oven spring', BREAD + '#ch7'],
   ['面包为什么会变硬', 'why does bread go stale', BREAD + '#ch8'],
 );
+// how-arguments-work (2026-12-23, philosophy/reasoning, the first page of its category).
+const ARGS = 'philosophy/reasoning/how-arguments-work/';
+chapters.push(
+  ['什么是有效论证', 'valid vs sound argument', ARGS + '#ch2'],
+  ['肯定后件', 'affirming the consequent', ARGS + '#ch3'],
+  ['三段论', 'syllogism', ARGS + '#ch4'],
+  ['逻辑谬误', 'logical fallacies', ARGS + '#ch6'],
+  ['稻草人谬误', 'straw man fallacy', ARGS + '#ch7'],
+  ['滑坡谬误', 'slippery slope fallacy', ARGS + '#ch8'],
+);
+// why-probability-fools-us (2026-12-23, probability/basics).
+const FOOLS = 'probability/basics/why-probability-fools-us/';
+chapters.push(
+  ['三门问题', 'monty hall problem', FOOLS + '#ch1'],
+  ['伯特兰箱子悖论', "bertrand's box paradox", FOOLS + '#ch4'],
+  ['男孩女孩悖论', 'boy or girl paradox', FOOLS + '#ch5'],
+  ['生日悖论', 'birthday paradox', FOOLS + '#ch6'],
+  ['极大数定律', 'law of truly large numbers', FOOLS + '#ch8'],
+);
+// what-sleep-does (2026-12-23, health/body).
+const SLEEP = 'health/body/what-sleep-does/';
+chapters.push(
+  ['睡眠周期', 'sleep cycle', SLEEP + '#ch1'],
+  ['快速眼动睡眠', 'REM sleep', SLEEP + '#ch3'],
+  ['睡眠和记忆', 'sleep and memory', SLEEP + '#ch5'],
+  ['长期睡眠不足', 'chronic sleep restriction', SLEEP + '#ch7'],
+  ['人为什么要睡觉', 'why do we sleep', SLEEP + '#ch10'],
+  ['失眠', 'insomnia', SLEEP + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

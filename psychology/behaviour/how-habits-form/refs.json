@@ -73,6 +73,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch8.p3",
+   "to": "what-sleep-does",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch8.p6",
    "to": "why-children-melt-down",
    "anchor": "ch7"
@@ -94,6 +99,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "how-the-brain-divides-its-work",
    "links": [

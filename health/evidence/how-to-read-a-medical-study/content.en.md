@@ -134,7 +134,7 @@ Now set “already ill at the start” to 5%. These people have stopped the supp
 
 Beta-carotene is another case. Observational studies found again and again that people who ate more fruit and vegetables, and had more beta-carotene in their blood, got less lung cancer. In 1994 a Finnish trial randomised 29,133 male smokers, and the beta-carotene group got about 18% more lung cancer; in 1996 an American trial was stopped early because the supplement group had about 28% more lung cancer. Eating more fruit and vegetables and swallowing carotene pills turned out to be different things. <span class="g g1">Established</span>
 
-The model has a single unseen confounder and one kind of reverse causation, and their sizes were chosen to make the point. Real studies have many confounders, some pushing toward benefit and some toward harm; residual confounding can be large or small, and not every observational finding is overturned by a trial (chapter 9). {.take}
+The model has a single unseen confounder and one kind of reverse causation, and their sizes were chosen to make the point. Real studies have many confounders, some pushing toward benefit and some toward harm; residual confounding can be large or small, and not every observational finding is overturned by a trial (chapter 9). Higher death rates among long sleepers are a common case of reverse causation; see [[what-sleep-does#ch9|Stages of Sleep, chapter 9]]. {.take}
 
 ## “30% lower”: how many must be treated for one to benefit {#ch3}
 

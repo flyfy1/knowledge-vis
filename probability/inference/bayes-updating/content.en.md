@@ -58,7 +58,7 @@ nav1: 1 The Prior
 s1k: Step1 · Measurement direction and posterior
 :::
 
-This section applies the same update to a **hypothetical card reader**. H means “the card has a star”; E means “the lamp lights”. Draw one card randomly from a batch. Its marked fraction p, before this reading, is the prior P(H). Assume P(E|H)=90% and P(E|not H)=9%. After seeing the lamp, the question is the reverse P(H|E), not the original 90%. {#s1e .explain}
+This section applies the same update to a **hypothetical card reader**. H means “the card has a star”; E means “the lamp lights”. Draw one card randomly from a batch. Its marked fraction p, before this reading, is the prior P(H). Assume P(E|H)=90% and P(E|not H)=9%. After seeing the lamp, the question is the reverse P(H|E), not the original 90%. In everyday arguments the weight of a reason is worked out the same way; see [[how-arguments-work#ch5|Logical Fallacies and Valid vs Sound Arguments, chapter 5]]. {#s1e .explain}
 
 ::: html step1-2
 s1priorLab: Marked fraction before the reading: p=P(H) (original log slider)
@@ -96,7 +96,7 @@ nav2: 2 Evidence Multiplies
 
 Step 2 · Evidence Is One Multiplication {#s2k .step-kicker i18n=text}
 
-Probabilities are squeezed between 0 and 1, where multiplication has no room to breathe. Switch to **odds** (probability ÷ its complement): a 1% prior is odds of 1 : 99. Evidence strength is the **likelihood ratio**, LR = P(evidence | sick) / P(evidence | healthy) — the vertical bar reads "given": P(evidence | sick) is the probability that this evidence shows up, given that the person truly is sick (and likewise for healthy). For this test a positive has LR+ = 0.90 / 0.09 = **10**, a negative LR− = 0.10 / 0.91 ≈ **0.11**. Posterior odds = prior odds × LR — one multiplication and you are done. On a log₁₀ odds axis, multiplication becomes a **shift**: the weight of the evidence is exactly how far it pushes you, right or left. {#s2e .explain}
+Probabilities are squeezed between 0 and 1, where multiplication has no room to breathe. Switch to **odds** (probability ÷ its complement): a 1% prior is odds of 1 : 99. Evidence strength is the **likelihood ratio**, LR = P(evidence | sick) / P(evidence | healthy) — the vertical bar reads "given": P(evidence | sick) is the probability that this evidence shows up, given that the person truly is sick (and likewise for healthy). For this test a positive has LR+ = 0.90 / 0.09 = **10**, a negative LR− = 0.10 / 0.91 ≈ **0.11**. Posterior odds = prior odds × LR — one multiplication and you are done. On a log₁₀ odds axis, multiplication becomes a **shift**: the weight of the evidence is exactly how far it pushes you, right or left. In the Monty Hall problem, whether the host knows where the car is changes exactly this ratio; see [[why-probability-fools-us#ch2|Monty Hall Problem and Birthday Paradox, chapter 2]]. {#s2e .explain}
 
 ::: html step2-1
 s2priorLab: Prior probability (log scale)

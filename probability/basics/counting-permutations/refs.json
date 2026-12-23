@@ -6,6 +6,16 @@
    "from": "s2e",
    "to": "how-the-immune-system-decides",
    "anchor": "ch3"
+  },
+  {
+   "from": "s5e",
+   "to": "why-probability-fools-us",
+   "anchor": "ch6"
+  },
+  {
+   "from": "s5e",
+   "to": "why-probability-fools-us",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -24,6 +34,15 @@
     {
      "from": "ch3",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step5"
     }
    ]
   }
