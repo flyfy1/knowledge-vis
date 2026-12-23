@@ -933,15 +933,15 @@ anchor; a link to the page top has no anchor).
 
 - `intervals-fences#step5` → `equation-scale#step3`
 
-## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+## 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
 
 - `inverse-proportion#step6` → `ohms-law#step0`: ? → ohms-law
 
-## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+## 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `inverse-proportion#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
+## 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
 - `inverse-proportion#step5` → `parabola#step0`
 

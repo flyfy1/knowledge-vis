@@ -6144,7 +6144,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 间隔与植树 · 段数和点数差一 / Intervals & Fences · Gaps and Posts Differ by One | `math/arithmetic/intervals-fences/#step2` |
 
-### 反比例：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
+### 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
 
 `math/algebra/inverse-proportion/` · lesson
 

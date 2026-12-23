@@ -79,7 +79,7 @@ const STR = {
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch6\">该文第 6 章</a>",
-    "site.bl.2": "<a href=\"../../algebra/inverse-proportion/\">反比例：什么是成反比，公式 y = k/x、图像和例题</a>：<a href=\"../../algebra/inverse-proportion/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../algebra/inverse-proportion/\">反比例函数：什么是成反比，公式 y = k/x、图像和例题</a>：<a href=\"../../algebra/inverse-proportion/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../algebra/patterns-sequences/\">找规律 · 不画也能报出第 100 个</a>：<a href=\"../../algebra/patterns-sequences/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",

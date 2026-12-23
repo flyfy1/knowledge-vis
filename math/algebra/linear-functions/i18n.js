@@ -114,7 +114,7 @@ const STR = {
     "site.bl.3": "<a href=\"../equation-scale/\">方程天平 · 两边同做一件事</a>：<a href=\"../equation-scale/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>：<a href=\"../exponents-logarithms/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../exponents-logarithms/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../inequalities/\">不等式 · 天平倾斜，答案是一整段</a>：<a href=\"../inequalities/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../inverse-proportion/\">反比例：什么是成反比，公式 y = k/x、图像和例题</a>：<a href=\"../inverse-proportion/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../inverse-proportion/\">反比例函数：什么是成反比，公式 y = k/x、图像和例题</a>：<a href=\"../inverse-proportion/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.7": "<a href=\"../parabola/\">抛物线 · 投篮的弧线</a>：<a href=\"../parabola/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../patterns-sequences/\">找规律 · 不画也能报出第 100 个</a>：<a href=\"../patterns-sequences/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
