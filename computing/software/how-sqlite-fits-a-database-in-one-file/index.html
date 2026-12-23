@@ -288,7 +288,7 @@ $ ls -l shop.db
     <figure class="dia" id="dg-tree" data-dg="tree"><svg viewBox="0 0 360 230" role="img" data-i18n-aria="dg.tree.aria" aria-label="示意图：上方是第 2 页的根内部页，左边指向第 3 页（rowid 1 到 30，满），右边指向第 4 页（rowid 31，几乎全空）"><defs><marker id="ar-tree-63c7e6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#63c7e6"/></marker><marker id="ar-tree-7ad6a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7ad6a0"/></marker></defs><rect x="70" y="10" width="220" height="52" rx="5" fill="rgba(233,185,73,0.16)" stroke="#e9b949" stroke-width="1.3"/><text x="180" y="27" font-size="13" text-anchor="middle" dominant-baseline="central" font-weight="600" data-i18n="dg.tree.root">第 2 页 · 内部页</text><text x="180" y="47" font-size="12" text-anchor="middle" dominant-baseline="central" class="m" data-i18n="dg.tree.rootc">[左子 3 · 键 30] + 最右子 4</text><line x1="130" y1="63" x2="95" y2="128" stroke="#63c7e6" stroke-width="1.4" marker-end="url(#ar-tree-63c7e6)"/><line x1="230" y1="63" x2="265" y2="128" stroke="#7ad6a0" stroke-width="1.4" marker-end="url(#ar-tree-7ad6a0)"/><text x="98" y="92" font-size="12" text-anchor="end" dominant-baseline="central" class="c" data-i18n="dg.tree.q1">键 ≤ 30 往左</text><text x="262" y="92" font-size="12" text-anchor="start" dominant-baseline="central" class="n" data-i18n="dg.tree.q2">键 &gt; 30 往右</text><rect x="10" y="130" width="165" height="58" rx="5" fill="rgba(99,199,230,0.16)" stroke="#63c7e6" stroke-width="1.3"/><text x="92" y="149" font-size="13" text-anchor="middle" dominant-baseline="central" font-weight="600" data-i18n="dg.tree.l3">第 3 页 · 叶子</text><text x="92" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" class="m" data-i18n="dg.tree.l3s">rowid 1–30，满</text><rect x="185" y="130" width="165" height="58" rx="5" fill="rgba(122,214,160,0.16)" stroke="#7ad6a0" stroke-width="1.3"/><text x="267" y="149" font-size="13" text-anchor="middle" dominant-baseline="central" font-weight="600" data-i18n="dg.tree.l4">第 4 页 · 叶子</text><text x="267" y="170" font-size="12" text-anchor="middle" dominant-baseline="central" class="m" data-i18n="dg.tree.l4s">rowid 31</text><rect x="20" y="198" width="145" height="10" rx="2" fill="rgba(58,66,84,0.3)" stroke="#2b3242" stroke-width="1"/><rect x="20" y="198" width="142" height="10" rx="2" fill="rgba(99,199,230,0.6)" stroke="#63c7e6" stroke-width="0.5"/><rect x="195" y="198" width="145" height="10" rx="2" fill="rgba(58,66,84,0.3)" stroke="#2b3242" stroke-width="1"/><rect x="195" y="198" width="5" height="10" rx="2" fill="rgba(122,214,160,0.6)" stroke="#7ad6a0" stroke-width="0.5"/></svg><figcaption data-i18n-html="dg.tree.cap">图 5　第 31 行插入后，本机 sqlite3 写出的树：根（第 2 页）是内部页，一个 cell 写着"左子 = 第 3 页，键 ≤ 30"，页头里的最右子指针指向第 4 页。第 3 页装着第 1–30 行，原封不动；第 4 页只有第 31 行。</figcaption></figure>
     <p data-i18n-html="ch4.p3">把页检查器拖到 40 行看第 2 页：页头第一个字节变成 <code>05</code>（表的内部页），唯一的 cell 是左子页号 <code>00 00 00 03</code> 加 varint <code>1e</code>（30），页头多出的 4 字节是最右子页号。第 3 页还是那 30 行，只剩 9 字节空隙；第 4 页装着第 31 到 40 行，与 SQLite 自己的 dbstat 虚拟表报告的一致。</p>
     <p data-i18n-html="ch4.p4">这个快速路径解释了一个经验：<strong>按自增主键顺序写入的表几乎没有浪费</strong>，每个叶子填满才开下一页。按随机键（比如 UUID）插入时，新行落进树中间的满叶子，走通用的 balance_nonroot()：把相邻最多三个兄弟页的 cell 拿出来重新分到几个页里，分裂后的页都留着明显的空隙，同样的行数要占更多的页。本页模型只实现了追加路径，balance_nonroot() 只描述效果。</p>
-    <p data-i18n-html="ch4.p5">内部页的 cell 只有"左子页号 + 键"，所以一个内部页能指向几百个子页：这就是表用 <strong>B+ 树</strong>的意思，数据只在叶子，内部页只是路标，扇出（fanout）大，树就矮。<strong>索引</strong>的键是"索引列的值 + rowid"，用普通 B 树，内部页的 cell 里也带着完整的键（0x02 页）。按索引列查一行，就是先在索引树上找到 rowid，再去表树上找整行（下一章的字节码里能看到这两步）。扇出和树高的一般关系属于计算机基础系列讲磁盘查找的那一篇；PostgreSQL 的 B 树为并发多了右链和高键（<a href="../how-postgresql-runs-a-query/#ch7">nbtree 的并发分裂</a>），SQLite 不需要，因为它只有一个写者（第 8 章）。</p>
+    <p data-i18n-html="ch4.p5">内部页的 cell 只有"左子页号 + 键"，所以一个内部页能指向几百个子页：这就是表用 <strong>B+ 树</strong>的意思，数据只在叶子，内部页只是路标，扇出（fanout）大，树就矮。<strong>索引</strong>的键是"索引列的值 + rowid"，用普通 B 树，内部页的 cell 里也带着完整的键（0x02 页）。按索引列查一行，就是先在索引树上找到 rowid，再去表树上找整行（下一章的字节码里能看到这两步）。扇出和树高详见<a href="../../systems/how-data-is-found-on-disk/#ch2">数据库索引怎么从一亿行里找到一行</a>；PostgreSQL 的 B 树为并发多了右链和高键（<a href="../how-postgresql-runs-a-query/#ch7">nbtree 的并发分裂</a>），SQLite 不需要，因为它只有一个写者（第 8 章）。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab-ch4-model">
     <h3 data-i18n="ch4.model.title">树有多高：行数、页大小和每行大小</h3>
@@ -386,7 +386,7 @@ t|t_qty|40 1</pre>
     <p data-i18n-html="ch6.p4">把"断电时刻"从左拖到右。在回滚日志模式下，不管停在哪两步之间，所有可能的磁盘状态恢复出来都只有两种结果：完整的旧版本或完整的新版本，<strong>撕裂的数量始终是 0</strong>。危险的时刻是"写数据库页 A"和"写数据库页 B"之间：数据库页 A 可能已经落盘、B 还没有，但日志是完整且已刷盘的，恢复时 A 被抄回旧值。</p>
     <p data-i18n-html="ch6.p5">拖到最后一格会看到一个细节：删除文件是一次目录修改，断电时它也可能还没落盘；日志"复活"的话，一笔已经报告成功的事务会被回滚：数据没坏，但提交丢了。这是模型的保守假设，是否发生取决于文件系统；<code>synchronous=EXTRA</code> 会在删除日志后再同步一次目录。</p>
     <p data-i18n-html="ch6.p6">现在勾上"硬盘谎报 fsync"。一些消费级硬盘和虚拟化层会在数据只进了自己的缓存时就报告"写好了"，于是所有写都可能以任意顺序、任意组合落盘。再拖一遍：从"写数据库页 A"之后开始出现撕裂（最多的一格有 14 种）：日志还没真落盘，数据库页却先落了，恢复程序找不到日志。howtocorrupt.html 把这一条列在"怎么弄坏 SQLite 数据库"的清单里：<strong>所有保证都建立在 fsync 说真话之上</strong>，软件弥补不了。</p>
-    <p class="take" data-i18n-html="ch6.limit">真实事务可能改几千页，论证相同：提交点之前，每个改过的页都有一份已落盘的原件。模型把页当作原子写入单位，没有模拟一个页只写了一半；SQLite 的日志里每页带一个校验和，用来识别没写完的日志记录。PostgreSQL 写的是"新内容"的日志（redo），并用全页写防撕裂（<a href="../how-postgresql-runs-a-query/#ch9">全页写</a>）；SQLite 的回滚日志写"旧内容"（undo）。两者都是"先写日志再动数据"这个通用思想的实例，那个思想属于计算机基础系列讲事务的那一篇。</p>
+    <p class="take" data-i18n-html="ch6.limit">真实事务可能改几千页，论证相同：提交点之前，每个改过的页都有一份已落盘的原件。模型把页当作原子写入单位，没有模拟一个页只写了一半；SQLite 的日志里每页带一个校验和，用来识别没写完的日志记录。PostgreSQL 写的是"新内容"的日志（redo），并用全页写防撕裂（<a href="../how-postgresql-runs-a-query/#ch9">全页写</a>）；SQLite 的回滚日志写"旧内容"（undo）。两者都是"先写日志再动数据"这一思想的实例，通用讲法在讲事务的那一篇。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -517,6 +517,10 @@ t|t_qty|40 1</pre>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../systems/how-data-is-found-on-disk/">数据库索引怎么从一亿行里找到一行</a>：<a href="../../systems/how-data-is-found-on-disk/#ch2">该文第 2 章</a> → <a href="#ch4">本页第 4 章</a>；<a href="../../systems/how-data-is-found-on-disk/#ch11">该文第 11 章</a> → <a href="#ch4">本页第 4 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../systems/what-a-drive-is-made-of/">硬盘里到底是什么</a></li>
@@ -532,10 +536,10 @@ t|t_qty|40 1</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>sqlite.org 的 fileformat2.html、atomiccommit.html、wal.html、lockingv3.html、howtocorrupt.html、testing.html、arch.html、opcode.html、queryplanner-ng.html。代码只引到文件和函数（btree.c 的 <code>balance_deeper</code> / <code>balance_quick</code> / <code>balance_nonroot</code>、pager.c、wal.c、vdbe.c、where.c、os_unix.c），没有在某个发布标签上逐行核对。字节、EXPLAIN 输出和默认值取自本机 macOS 自带的 sqlite3 3.54.0（2026-04-09 构建，每页保留 12 字节）。未核对项见 <code>BRIEF.md</code>。</p><p><strong>模型与交叉验证。</strong>五个模型由 <code>models.js</code> 重写；<code>tools/crosscheck.cjs</code> 调用本机 sqlite3，逐字节比对 0 到 120 行（含溢出页）的整个文件、20 万行表的叶子页数和树高、四段 EXPLAIN 清单与查询结果，并验证一个真实 WAL 文件的校验和。本文由 Claude（AI）撰写。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

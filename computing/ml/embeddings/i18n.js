@@ -148,8 +148,9 @@ const STR = {
     "site.bl.4": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：<a href=\"../../systems/how-data-is-found-on-disk/#ch10\">该文第 10 章</a>",
+    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Word Embeddings · Words as a Map",
@@ -299,8 +300,9 @@ const STR = {
     "site.bl.4": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: <a href=\"../../systems/how-data-is-found-on-disk/#ch10\">its chapter 10</a>",
+    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

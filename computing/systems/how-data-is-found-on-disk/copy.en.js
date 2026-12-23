@@ -380,13 +380,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Systems & Security",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../algorithms/binary-search/\">Binary Search · Halve the Candidates</a>: <a href=\"../../algorithms/binary-search/#step4\">its step 4</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../algorithms/hashing/\">Hashing · Squeezing Any Input Into a Fixed Fingerprint</a>: <a href=\"../../algorithms/hashing/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>: <a href=\"../../software/how-kafka-stores-a-stream/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../software/how-postgresql-runs-a-query/\">How PostgreSQL Runs a Query</a>: <a href=\"../../software/how-postgresql-runs-a-query/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../software/how-postgresql-runs-a-query/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">How SQLite Fits a Whole Database in One File</a>: <a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch4\">its chapter 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.6": "<a href=\"../what-a-drive-is-made-of/\">What a Drive Is Made Of</a>: <a href=\"../what-a-drive-is-made-of/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/binary-search/\">Binary Search · Halve the Candidates</a>",
-  "site.rel.2": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">How SQLite Fits a Whole Database in One File</a>",
-  "site.rel.3": "<a href=\"../../software/how-postgresql-runs-a-query/\">How PostgreSQL Runs a Query</a>",
-  "site.rel.4": "<a href=\"../../software/how-kafka-stores-a-stream/\">How Kafka Turns a Stream into a Log</a>",
-  "site.rel.5": "<a href=\"../what-a-drive-is-made-of/\">What a Drive Is Made Of</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/hashing/\">Hashing · Squeezing Any Input Into a Fixed Fingerprint</a>",
-  "site.rel.7": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/embeddings/\">Word Embeddings · Words as a Map</a>"
+  "site.rel.1": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/embeddings/\">Word Embeddings · Words as a Map</a>"
 };

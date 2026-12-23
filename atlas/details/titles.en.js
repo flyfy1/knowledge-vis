@@ -530,6 +530,7 @@ Ensemble and probability forecasts: what '70% chance of rain' means
 A tropical cyclone is a heat engine: potential intensity
 The weather-forecasting frontier (2026): machine-learning and physics models
 Transactions and ACID: what each letter promises
+B-trees: a fan-out of hundreds, three or four levels
 A bit is one yes-or-no: n bits tell 2ⁿ things apart
 Boolean identities and De Morgan's laws
 Machine learning: examples instead of rules
@@ -541,6 +542,7 @@ Tokens and BPE tokenization
 The Turing machine: a tape, a head and a finite rule table
 The artificial neuron and the perceptron
 The CMOS inverter: one above, one below, one always off
+Composite indexes, the leftmost prefix and covering indexes
 Hexadecimal: one digit per four bits
 Isolation levels and the five concurrency anomalies
 Mutexes and critical sections
@@ -556,9 +558,11 @@ The diagonal argument: programs are countable, functions are not
 Hidden layers and activation functions
 Karnaugh maps: circling neighbouring 1s
 Logic-level restoration: why digital circuits can chain billions of stages
+LSM trees: batch in memory, write in order, merge later
 The multilevel feedback queue: guessing the future from the past
 n-gram models and data sparsity
 Serializability, the conflict graph and two-phase locking
+Bloom filters: knowing a key is absent without looking
 Pull-up and pull-down networks: the dual structure of a CMOS gate
 Deadlock: four conditions and lock ordering
 Decoders and lookup tables: change the data, change the circuit
@@ -576,6 +580,7 @@ Why a gate takes time: load capacitance, fan-out and the ring oscillator
 Lock-free programming, the CAS loop and the ABA problem
 Priority inversion and priority inheritance
 Rice's theorem: questions about program behaviour are undecidable
+Read, write and space amplification: you cannot have all three
 Softmax and the loss function
 Two's Complement and Overflow
 Write-ahead logging and crash recovery (the ARIES idea)
@@ -587,6 +592,7 @@ Learned features and representations
 Message passing: channels, actors and async/await
 The scheduling frontier: EEVDF, sched_ext and hybrid cores
 Shift and add: how circuits multiply
+Storage engine frontier: learned indexes, vector indexes, object storage
 Sampling temperature, top-k and top-p
 Transaction frontier: deterministic databases, synchronized clocks, distributed SQL
 Clocks, Flip-Flops and Counters

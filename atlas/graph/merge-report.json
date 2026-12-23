@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1515,
-    "edges": 2679,
+    "nodes": 1521,
+    "edges": 2693,
     "trails": 14,
     "questions": 124,
-    "fragments": 319
+    "fragments": 320
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3064,6 +3064,99 @@
         "kernel-bypass",
         "os-hardware-frontier",
         "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "b-tree-fanout",
+      "page": "binary-search",
+      "taughtBy": [
+        "binary-search"
+      ]
+    },
+    {
+      "concept": "b-tree-fanout",
+      "page": "how-sqlite-fits-a-database-in-one-file",
+      "taughtBy": [
+        "sqlite-file-format-pages",
+        "sqlite-btree-cells",
+        "sqlite-vdbe-bytecode",
+        "sqlite-rollback-journal-atomic-commit",
+        "sqlite-wal-checkpoint",
+        "sqlite-locking-single-writer",
+        "sqlite-frontier"
+      ]
+    },
+    {
+      "concept": "composite-covering-index",
+      "page": "how-postgresql-runs-a-query",
+      "taughtBy": [
+        "pg-query-pipeline",
+        "pg-cost-planner",
+        "pg-slotted-page-hot",
+        "pg-mvcc-snapshot",
+        "pg-vacuum-xid-wraparound",
+        "pg-shared-buffers-clock",
+        "pg-nbtree-lehman-yao",
+        "pg-hash-join-work-mem",
+        "pg-wal-full-page-writes",
+        "pg-aio-skipscan-pgvector-frontier",
+        "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "lsm-tree-compaction",
+      "page": "how-kafka-stores-a-stream",
+      "taughtBy": [
+        "kafka-partitioned-log-segments",
+        "kafka-record-batch-producer",
+        "kafka-page-cache-zero-copy",
+        "kafka-isr-high-watermark",
+        "kafka-consumer-groups-rebalance",
+        "kafka-idempotence-transactions",
+        "kafka-frontier"
+      ]
+    },
+    {
+      "concept": "lsm-tree-compaction",
+      "page": "what-a-drive-is-made-of",
+      "taughtBy": [
+        "block-device-lba-sectors",
+        "hdd-seek-rotation-latency",
+        "smr-shingled-recording-hamr",
+        "nand-cell-levels-slc-qlc",
+        "flash-endurance-ecc-tbw",
+        "flash-translation-layer-gc",
+        "storage-interface-layer-map",
+        "ssd-vs-hdd-latency-bandwidth",
+        "storage-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bloom-filter",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "rum-amplification-tradeoff",
+      "page": "why-nvme-is-fast",
+      "taughtBy": [
+        "nvme-protocol-overhead",
+        "nvme-pcie-lanes-littles-law",
+        "nvme-64k-queues",
+        "nvme-ring-doorbell-dma",
+        "ssd-nand-channel-parallelism",
+        "ssd-write-amplification-trim",
+        "nvme-polling-vs-interrupts",
+        "nvme-pcie6-zns-gpudirect"
+      ]
+    },
+    {
+      "concept": "storage-engine-frontier",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
       ]
     },
     {
@@ -16841,13 +16934,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3366616,
+  "sizeBytes": 3380945,
   "questionsBytes": 173006,
-  "combinedBytes": 3539622,
-  "indexBytes": 60868,
+  "combinedBytes": 3553951,
+  "indexBytes": 61093,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 203587,
+    "math.edges": 204039,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16870,8 +16963,8 @@
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 505127,
-    "computing.edges": 472300,
+    "computing.nodes": 510579,
+    "computing.edges": 479109,
     "computing.questions": 2766,
     "society.nodes": 302462,
     "society.edges": 460612,
@@ -16880,12 +16973,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 57215,
-    "titles.en": 66993
+    "titles.zh": 57527,
+    "titles.en": 67353
   },
   "titleBytes": {
-    "zh": 57215,
-    "en": 66993
+    "zh": 57527,
+    "en": 67353
   },
-  "upfrontBytes": 127861
+  "upfrontBytes": 128446
 }

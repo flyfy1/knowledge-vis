@@ -98,3 +98,10 @@ the space figures; table addresses in InnoDB and SQLite; skip scan is not new; g
 (ch9 to ch11), limit notes (ch10, ch11) and Figure 12. Not opened: Yao 1978 and the 1972 B-tree paper (citations checked with Crossref). Sources 3 to 5, 11,
 12, 14, 19, 20, 23 to 28 were not reopened by the reviewer.
 Verified-By: independent reviewer (claude-opus-5-6): cold read zh and en, ch7 formulas against the papers, lab numbers re-derived with a separate script, build, model and browser tests
+
+## Status 2026-12-23 (registrar)
+
+Registered as computing/systems, stage senior. All 14 proposed edges added after checking each against its chapter (contrast and analogy
+become the atlas type connection). Back-links added on binary-search, hashing, how-postgresql-runs-a-query (ch2, ch7),
+how-sqlite-fits-a-database-in-one-file (ch4), how-kafka-stores-a-stream (ch4) and what-a-drive-is-made-of (ch6).
+Still open: links to and from the file-systems essay (E3) once that one is live.

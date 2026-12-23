@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-data-is-found-on-disk (2026-12-23, computing/systems).
+const DI = 'computing/systems/how-data-is-found-on-disk/';
+chapters.push(
+  ['数据库索引', 'database index', DI + '#ch2'],
+  ['联合索引', 'composite index', DI + '#ch4'],
+  ['LSM 树', 'LSM tree', DI + '#ch5'],
+  ['布隆过滤器', 'Bloom filter', DI + '#ch6'],
+  ['写放大', 'write amplification', DI + '#ch7'],
+  ['向量索引', 'vector index', DI + '#ch10'],
+);
 // why-concurrent-programs-break (2026-12-23, computing/systems).
 const CP = 'computing/systems/why-concurrent-programs-break/';
 chapters.push(

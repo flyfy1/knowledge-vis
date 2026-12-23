@@ -232,7 +232,7 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
 </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch2.p4">还有一个常见踩坑：规划器默认各列条件相互独立。假设表里 <code>city = 'Shanghai'</code> 和 <code>country = 'CN'</code> 各占 <code>10%</code>，独立相乘只会估算 <code>1%</code>（4,000 行），而实际两个条件高度相关、命中了 38,000 行——足足低估了 <strong>9.5 倍</strong>，足以诱使优化器误选 Nested Loop 或小表索引而把执行器拖慢几十倍。用 <code>CREATE STATISTICS</code> 建多列扩展统计才能修掉这个偏差。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型省掉了：多表连接基数、并行扫描工人分配（<code>max_parallel_workers_per_gather</code>）与物理聚簇度（<code>correlation</code>）对线性顺序读的折算。这里的代价单位是 <code>costsize.c</code> 的相对开销，而非具体毫秒数。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型省掉了：多表连接基数、并行扫描工人分配（<code>max_parallel_workers_per_gather</code>）与物理聚簇度（<code>correlation</code>）对线性顺序读的折算。这里的代价单位是 <code>costsize.c</code> 的相对开销，而非具体毫秒数。索引为什么能省下这么多读盘，见<a href="../../systems/how-data-is-found-on-disk/#ch2">《数据库索引怎么从一亿行里找到一行》第 2 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -417,7 +417,7 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
   <p class="say" id="c7Say" aria-live="polite"></p>
 </figure></div>
   <div class="wrap">
-    <p class="take" data-i18n-html="ch7.limit">模型省掉了：页内相同键值去重（PostgreSQL 13+ deduplication）与 <code>VACUUM</code> 删空页时的 <code>BTP_HALF_DEAD</code> 两阶段摘除状态。生产上往索引里多 <code>INCLUDE</code> 一两个查询列组成覆盖索引，就能配合第 5 章的 VM 标志触发更快的 Index-Only Scan。</p>
+    <p class="take" data-i18n-html="ch7.limit">模型省掉了：页内相同键值去重（PostgreSQL 13+ deduplication）与 <code>VACUUM</code> 删空页时的 <code>BTP_HALF_DEAD</code> 两阶段摘除状态。生产上往索引里多 <code>INCLUDE</code> 一两个查询列组成覆盖索引，就能配合第 5 章的 VM 标志触发更快的 Index-Only Scan。B 树本身怎样插入和分裂，见<a href="../../systems/how-data-is-found-on-disk/#ch3">《数据库索引怎么从一亿行里找到一行》第 3 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -534,7 +534,8 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
       <li data-i18n-html="site.bl.1"><a href="../how-kafka-stores-a-stream/">Kafka 怎么把消息流存成一本日志</a>：<a href="../how-kafka-stores-a-stream/#ch1">该文第 1 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-kafka-stores-a-stream/#ch4">该文第 4 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-kafka-stores-a-stream/#ch11">该文第 11 章</a></li>
       <li data-i18n-html="site.bl.2"><a href="../how-sqlite-fits-a-database-in-one-file/">SQLite 怎么把一整个数据库装进一个文件</a>：<a href="../how-sqlite-fits-a-database-in-one-file/#ch1">该文第 1 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../how-sqlite-fits-a-database-in-one-file/#ch4">该文第 4 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../how-sqlite-fits-a-database-in-one-file/#ch5">该文第 5 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../how-sqlite-fits-a-database-in-one-file/#ch6">该文第 6 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-sqlite-fits-a-database-in-one-file/#ch7">该文第 7 章</a> → <a href="#ch4">本页第 4 章</a>；<a href="../how-sqlite-fits-a-database-in-one-file/#ch11">该文第 11 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../systems/how-a-database-keeps-its-promises/">数据库的事务到底保证了什么</a>：<a href="../../systems/how-a-database-keeps-its-promises/#ch5">该文第 5 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch4">本页第 4 章</a>；<a href="../../systems/how-a-database-keeps-its-promises/#ch6">该文第 6 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../../systems/how-a-database-keeps-its-promises/#ch11">该文第 11 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch4">该文第 4 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch7">该文第 7 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../systems/how-data-is-found-on-disk/">数据库索引怎么从一亿行里找到一行</a>：<a href="../../systems/how-data-is-found-on-disk/#ch3">该文第 3 章</a> → <a href="#ch7">本页第 7 章</a>；<a href="../../systems/how-data-is-found-on-disk/#ch8">该文第 8 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../../systems/how-data-is-found-on-disk/#ch11">该文第 11 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../math/calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../../math/calculus/the-best-under-constraints/#ch4">该文第 4 章</a> → <a href="#ch2">本页第 2 章</a>；<a href="../../../math/calculus/the-best-under-constraints/#ch7">该文第 7 章</a> → <a href="#ch2">本页第 2 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -549,10 +550,10 @@ UPDATE accounts SET balance = balance - 100 WHERE id = 42;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源与版本说明。</strong>本文内部数据结构、位域宽度与默认常数对照 <strong>PostgreSQL 17.6</strong>（2025-08-14 发布）与 <strong>PostgreSQL 18.0</strong>（2025-09-25 发布）源码头文件及实现文件：<code>src/include/pg_config_manual.h</code>（<code>BLCKSZ = 8192</code>）、<code>src/include/storage/bufpage.h</code>（24 B <code>PageHeaderData</code>）、<code>src/include/storage/itemid.h</code>（4 B <code>ItemIdData</code>）、<code>src/include/access/htup_details.h</code>（23 B 固定头与 <code>t_hoff</code> 8 B 对齐）、<code>src/backend/optimizer/path/costsize.c</code>（<code>seq_page_cost = 1.0</code>、<code>random_page_cost = 4.0</code>、<code>cpu_tuple_cost = 0.01</code>、<code>cpu_index_tuple_cost = 0.005</code>、<code>cpu_operator_cost = 0.0025</code> 与 <code>index_pages_fetched</code> Mackert–Lohman 估算）、<code>src/backend/storage/ipc/procarray.c</code> 与 <code>heapam_visibility.c</code>（<code>SnapshotData</code> 与 <code>HeapTupleSatisfiesMVCC</code>）、<code>src/backend/access/transam/varsup.c</code> / <code>transam.c</code>（32 位 XID 模 2³² 比较、<code>autovacuum_freeze_max_age = 200M</code>）、<code>src/backend/storage/buffer/freelist.c</code>（<code>usage_count</code> 0..5 时钟扫描与 <code>BAS_BULKREAD</code> 256 KiB 环形缓冲区）、<code>src/backend/access/nbtree/</code>（Lehman &amp; Yao 16 B <code>BTPageOpaqueData</code>、<code>P_HIKEY</code> 与最右分裂）、<code>src/backend/executor/nodeHash.c</code>（Grace 多批哈希落盘）、<code>src/backend/access/transam/xlog.c</code> 与 <code>src/port/pg_crc32c_sb8.c</code>（16 MiB WAL 段、FPW 全页写与反射多项式 <code>0x82F63B78</code> Castagnoli CRC-32C）。前沿章节发布时间按 PostgreSQL 官方发布公告（17.6、18.0–18.3、19.0 于 2026-11-19）及 pgvector 官方变更日志（v0.8.0 于 2024-10-30、v0.8.1 于 2025-09-04）核实。逐项源码映射与限制记于本页目录 <code>BRIEF.md</code>。</p><p><strong>模型与核对声明。</strong>本机未安装 <code>postgres</code> 或 <code>psql</code> 二进制，页面也不加载外部数据库；<code>models.js</code> 按上述源码定义重写全部八个模型，目录内 <code>tools/crosscheck.cjs</code> 已独立验证 8,192 字节页头与 <code>ItemIdData</code> 位域打包、Castagnoli CRC-32C 测试向量（<code>"123456789"</code> → <code>0xE3069283</code>）、MVCC 快照真值矩阵、32 位模运算回卷边界、<code>costsize.c</code> 代价公式、时钟扫描与多批哈希连接算法。本文由 Antigravity AI 从零编写。</p></div></footer>
 
-<script src="models.js?v=20261209a"></script>
-<script src="copy.zh.js?v=20261209a"></script>
-<script src="copy.en.js?v=20261209a" onerror="void 0"></script>
-<script src="app.js?v=20261209a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

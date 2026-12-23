@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1971 linked page pairs · 1201 covered by an atlas edge · 14 with no concept on one side · **756 to do**.
+1991 linked page pairs · 1214 covered by an atlas edge · 14 with no concept on one side · **763 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1826,6 +1826,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-kafka-stores-a-stream#ch4` → `tcp-congestion#step4`: kafka-page-cache-zero-copy → tcp-congestion-control
 
+## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+- `how-kafka-stores-a-stream#ch4` → `how-data-is-found-on-disk#ch5`: kafka-page-cache-zero-copy → lsm-tree-compaction
+
 ## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 隔着网线的硬盘 / Drives Across a Wire
 
 - `how-kafka-stores-a-stream#ch5` → `storage-over-a-network#ch9`: kafka-isr-high-watermark → replication-vs-erasure-coding
@@ -1938,6 +1942,10 @@ anchor; a link to the page top has no anchor).
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
 
 - `how-sqlite-fits-a-database-in-one-file#ch2` → `binary-search`: sqlite-file-format-pages → ?
+
+## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+- `how-sqlite-fits-a-database-in-one-file#ch4` → `how-data-is-found-on-disk#ch2`: sqlite-btree-cells → b-tree-fanout
 
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript
 
@@ -2123,6 +2131,28 @@ anchor; a link to the page top has no anchor).
 ## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 泊松过程 · 随机到达的规律 / The Poisson Process · The Pattern in Random Arrivals
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
+
+- `how-data-is-found-on-disk` → `how-sqlite-fits-a-database-in-one-file`
+- `how-data-is-found-on-disk#ch2` → `how-sqlite-fits-a-database-in-one-file#ch4`: b-tree-fanout → sqlite-btree-cells
+- `how-data-is-found-on-disk#ch11` → `how-sqlite-fits-a-database-in-one-file#ch4`: ? → sqlite-btree-cells
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log
+
+- `how-data-is-found-on-disk#ch5` → `how-kafka-stores-a-stream#ch1`: lsm-tree-compaction → ?
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → 虚拟内存是怎么工作的 / How Virtual Memory Works
+
+- `how-data-is-found-on-disk#ch8` → `how-virtual-memory-works#ch8`: ? → page-replacement
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
+
+- `how-data-is-found-on-disk#ch8` → `how-cpu-caches-work#ch4`: ? → cache-replacement
+
+## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
+
+- `how-data-is-found-on-disk#ch10` → `embeddings`: storage-engine-frontier → ?
 
 ## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 

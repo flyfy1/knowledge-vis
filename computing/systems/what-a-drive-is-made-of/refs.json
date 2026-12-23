@@ -48,6 +48,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-data-is-found-on-disk",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.p4",
    "to": "how-sata-works",
    "anchor": null
@@ -187,6 +192,23 @@
   {
    "from": "how-a-database-keeps-its-promises",
    "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch6"
+    },
     {
      "from": "ch11",
      "to": null

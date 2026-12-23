@@ -184,6 +184,15 @@
    ]
   },
   {
+   "from": "how-data-is-found-on-disk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-the-os-talks-to-hardware",
    "links": [
     {

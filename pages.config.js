@@ -337,6 +337,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-to-read-financial-statements",
   "what-stress-does",
   "why-concurrent-programs-break",
+  "how-data-is-found-on-disk",
   "scarcity-moves"
 ];
 
@@ -2569,6 +2570,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "机器只有几颗核，却有几百个程序都觉得自己在独占 CPU。谁决定下一个轮到谁，凭什么？从进程、线程和把 CPU 抢回来的时钟中断讲起，到先来先服务、最短作业优先、时间片轮转、多级反馈队列、按份额分配、优先级反转和多核。六个可以动手的玩具调度器，最后是代价、前沿和一张判断机器为什么卡的清单。", en: "A machine has a few cores, yet hundreds of programs each behave as if the CPU were theirs. Who decides which one runs next, and by what rule? From processes, threads and the timer interrupt that takes the CPU back, through first-come-first-served, shortest job first, round robin, the multilevel feedback queue, proportional share, priority inversion and multicore. Six toy schedulers you can run, then the costs, the frontier and a checklist for telling why a machine feels slow." },
     tags: [{ zh: "操作系统", en: "Operating Systems" }, { zh: "调度", en: "Scheduling" }, { zh: "进程与线程", en: "Processes & Threads" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-an-os-shares-a-cpu/", created: "2026-12-10"
+  },
+  {
+    slug: "how-data-is-found-on-disk",
+    title: { zh: "数据库索引怎么从一亿行里找到一行", en: "How Database Indexes Work: B-Trees vs LSM Trees" },
+    desc: { zh: "数据库索引为什么能从一亿行里只读三四页就找到一行？从 B 树、页分裂、联合索引和覆盖索引，讲到 LSM 树、布隆过滤器、写放大与缓冲池，最后是怎么选引擎、该不该加索引。六个模型可以亲手试。", en: "How a database index finds one row in 100 million by reading three or four pages: B-trees, composite indexes, LSM trees, Bloom filters, and which to use." },
+    tags: [{ zh: "数据库", en: "Databases" }, { zh: "索引", en: "Indexes" }, { zh: "存储引擎", en: "Storage Engines" }, { zh: "计算机基础", en: "CS Fundamentals" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/how-data-is-found-on-disk/", created: "2026-12-23"
   },
   {
     slug: "how-machines-agree",

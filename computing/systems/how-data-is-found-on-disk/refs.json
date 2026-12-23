@@ -123,14 +123,67 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "binary-search",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "hashing",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-kafka-stores-a-stream",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-postgresql-runs-a-query",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-sqlite-fits-a-database-in-one-file",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-a-drive-is-made-of",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "binary-search",
-  "how-sqlite-fits-a-database-in-one-file",
-  "how-postgresql-runs-a-query",
-  "how-kafka-stores-a-stream",
-  "what-a-drive-is-made-of",
-  "hashing",
   "why-nvme-is-fast",
   "embeddings"
  ],

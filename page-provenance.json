@@ -5114,6 +5114,21 @@
       "path": "computing/systems/why-concurrent-programs-break/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-data-is-found-on-disk": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-data-is-found-on-disk-20261223",
+      "kind": "original",
+      "sourceRevision": "ed63383b72524f6692e5fc26d40d82b9605f0061",
+      "previousSourceRevision": "ed63383b72524f6692e5fc26d40d82b9605f0061",
+      "scope": {
+        "zh": "整篇长文从零编写：二分查找已经很快了，在磁盘上为什么还慢？；B 树是什么？为什么一亿行只有三四层？；一页写满了怎么办？页分裂与填充率；有了索引为什么还是慢？联合索引与覆盖索引；写入太多怎么办？LSM 树：先攒着，再成批写；布隆过滤器是什么？怎样不读盘就知道\"这里没有\"；写放大、读放大、空间放大：为什么不能三样都要？；缓冲池：哪些页值得留在内存里？；这些结论在哪里会失效？固态硬盘、哈希索引与列式存储；前沿在哪？学习型索引、向量索引与对象存储（2026 年 12 月）；怎么选引擎？该不该加索引？",
+        "en": "Whole essay written from scratch: Binary Search Is Already Fast. Why Is It Slow on Disk?; What Is a B-Tree, and Why Is It Only Three or Four Levels Deep?; What Is a Page Split, and How Full Are B-Tree Pages?; Why Is My Query Slow Even With an Index? Composite and Covering Indexes; What Is an LSM Tree? Save Up Writes, Then Write in Bulk; What Is a Bloom Filter? Knowing a Key Is Not There Without Looking; Read, Write and Space Amplification: Why Not All Three?; What Is a Buffer Pool? Which Pages Deserve to Stay in Memory; Where Do These Rules Break? SSDs, Hash Indexes and Column Stores; What Comes Next? Learned Indexes, Vector Indexes and Object Storage (December 2026); Should I Add an Index? B-Tree or LSM Tree?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "computing/systems/how-data-is-found-on-disk/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

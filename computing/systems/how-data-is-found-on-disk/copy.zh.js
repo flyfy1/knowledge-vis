@@ -380,13 +380,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "系统与安全",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../algorithms/binary-search/\">二分查找 · 每次砍掉一半</a>：<a href=\"../../algorithms/binary-search/#step4\">该课第 4 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../algorithms/hashing/\">哈希 · 把任意输入压成固定指纹</a>：<a href=\"../../algorithms/hashing/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>：<a href=\"../../software/how-kafka-stores-a-stream/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../software/how-postgresql-runs-a-query/\">PostgreSQL 如何执行一条查询</a>：<a href=\"../../software/how-postgresql-runs-a-query/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../software/how-postgresql-runs-a-query/#ch7\">该文第 7 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">SQLite 怎么把一整个数据库装进一个文件</a>：<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>：<a href=\"../what-a-drive-is-made-of/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/binary-search/\">二分查找 · 每次砍掉一半</a>",
-  "site.rel.2": "<a href=\"../../software/how-sqlite-fits-a-database-in-one-file/\">SQLite 怎么把一整个数据库装进一个文件</a>",
-  "site.rel.3": "<a href=\"../../software/how-postgresql-runs-a-query/\">PostgreSQL 如何执行一条查询</a>",
-  "site.rel.4": "<a href=\"../../software/how-kafka-stores-a-stream/\">Kafka 怎么把消息流存成一本日志</a>",
-  "site.rel.5": "<a href=\"../what-a-drive-is-made-of/\">硬盘里到底是什么</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/hashing/\">哈希 · 把任意输入压成固定指纹</a>",
-  "site.rel.7": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/embeddings/\">词向量 · 把词摆成地图</a>"
+  "site.rel.1": "<a href=\"../why-nvme-is-fast/\">NVMe 为什么这么快</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/embeddings/\">词向量 · 把词摆成地图</a>"
 };

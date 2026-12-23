@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1515 个概念 · 2679 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1521 个概念 · 2693 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3281,6 +3281,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 来源 | 课程 |
 | --- | --- | --- |
 | 事务与 ACID：四个字母各管什么 / Transactions and ACID: what each letter promises | ../computing/systems/how-a-database-keeps-its-promises/#ch1 | how-a-database-keeps-its-promises |
+| B 树：扇出几百，一亿行三四层 / B-trees: a fan-out of hundreds, three or four levels | ../computing/systems/how-data-is-found-on-disk/#ch2 | how-data-is-found-on-disk |
 | 一个比特是一次二选一：n 位能分出 2ⁿ 种东西 / A bit is one yes-or-no: n bits tell 2ⁿ things apart | ../computing/foundations/how-everything-becomes-bits/#ch1 | how-everything-becomes-bits |
 | 布尔恒等式与德摩根律 / Boolean identities and De Morgan's laws | ../computing/foundations/from-truth-tables-to-an-alu/#ch1 | from-truth-tables-to-an-alu |
 | 机器学习：不写规则，给例子 / Machine learning: examples instead of rules | ../computing/ml/what-a-neural-network-is/#ch1 | what-a-neural-network-is |
@@ -3292,6 +3293,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
 | 人工神经元与感知机 / The artificial neuron and the perceptron | ../computing/ml/what-a-neural-network-is/#ch2 | what-a-neural-network-is |
 | CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch3 | how-a-transistor-becomes-a-gate |
+| 联合索引、最左前缀与覆盖索引 / Composite indexes, the leftmost prefix and covering indexes | ../computing/systems/how-data-is-found-on-disk/#ch4 | how-data-is-found-on-disk |
 | 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | ../computing/foundations/how-everything-becomes-bits/#ch2 | how-everything-becomes-bits |
 | 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | ../computing/systems/how-a-database-keeps-its-promises/#ch2 | how-a-database-keeps-its-promises |
 | 互斥锁与临界区 / Mutexes and critical sections | ../computing/systems/why-concurrent-programs-break/#ch2 | why-concurrent-programs-break |
@@ -3307,9 +3309,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
 | 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
+| LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | ../computing/systems/how-data-is-found-on-disk/#ch5 | how-data-is-found-on-disk |
 | 多级反馈队列：用过去猜未来 / The multilevel feedback queue: guessing the future from the past | ../computing/systems/how-an-os-shares-a-cpu/#ch4 | how-an-os-shares-a-cpu |
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
+| 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | ../computing/systems/how-data-is-found-on-disk/#ch6 | how-data-is-found-on-disk |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
 | 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | ../computing/systems/why-concurrent-programs-break/#ch4 | why-concurrent-programs-break |
 | 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
@@ -3327,6 +3331,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | ../computing/systems/why-concurrent-programs-break/#ch5 | why-concurrent-programs-break |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
+| 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | ../computing/systems/how-data-is-found-on-disk/#ch7 | how-data-is-found-on-disk |
 | softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
 | 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
@@ -3338,6 +3343,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | ../computing/systems/why-concurrent-programs-break/#ch7 | why-concurrent-programs-break |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
 | 移位相加：电路怎么做乘法 / Shift and add: how circuits multiply | ../computing/foundations/from-truth-tables-to-an-alu/#ch6 | from-truth-tables-to-an-alu |
+| 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | ../computing/systems/how-data-is-found-on-disk/#ch10 | how-data-is-found-on-disk |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
@@ -4282,7 +4288,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-348 个页面拥有 1512 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+349 个页面拥有 1518 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7243,6 +7249,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | `computing/systems/how-an-os-shares-a-cpu/#ch5` |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | `computing/systems/how-an-os-shares-a-cpu/#ch6` |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | `computing/systems/how-an-os-shares-a-cpu/#ch9` |
+
+### 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
+
+`computing/systems/how-data-is-found-on-disk/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| B 树：扇出几百，一亿行三四层 / B-trees: a fan-out of hundreds, three or four levels | `computing/systems/how-data-is-found-on-disk/#ch2` |
+| 联合索引、最左前缀与覆盖索引 / Composite indexes, the leftmost prefix and covering indexes | `computing/systems/how-data-is-found-on-disk/#ch4` |
+| LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | `computing/systems/how-data-is-found-on-disk/#ch5` |
+| 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | `computing/systems/how-data-is-found-on-disk/#ch6` |
+| 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | `computing/systems/how-data-is-found-on-disk/#ch7` |
+| 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | `computing/systems/how-data-is-found-on-disk/#ch10` |
 
 ### 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer
 
