@@ -1,0 +1,232 @@
+{
+  "slug": "can-children-wait",
+  "path": "childhood/mind/can-children-wait/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "棉花糖之后：孩子的自控力从哪来",
+    "en": "The Marshmallow Test and Self-Control: Can Children Learn to Wait?"
+  },
+  "desc": {
+    "zh": "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。",
+    "en": "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models."
+  },
+  "tags": [
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "自控力",
+      "en": "Self-Control"
+    },
+    {
+      "zh": "养育",
+      "en": "Parenting"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "delay-of-gratification-task",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "棉花糖实验：延迟满足怎么测",
+        "en": "The marshmallow test: how delay of gratification is measured"
+      },
+      "desc": {
+        "zh": "孩子独自面对奖励，等大人回来就能多得一份。奖励看不看得见、心里想什么，能让等待差出几分钟。",
+        "en": "A child is left alone with a treat and gets more for waiting until the adult returns. Whether the treat is in view and what the child thinks about change the wait by minutes."
+      },
+      "aliases": {
+        "zh": [
+          "延迟满足",
+          "棉花糖实验",
+          "棉花糖测试",
+          "忍住不吃"
+        ],
+        "en": [
+          "delay of gratification",
+          "delayed gratification",
+          "marshmallow test",
+          "marshmallow experiment"
+        ]
+      },
+      "relatedPages": [
+        "why-children-melt-down"
+      ]
+    },
+    {
+      "id": "marshmallow-replication",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "棉花糖实验的重做：预测力缩小了多少",
+        "en": "The marshmallow test replicated: how much prediction is left"
+      },
+      "desc": {
+        "zh": "552 个孩子里，等待和 15 岁成绩的联系约 0.24；只固定家庭背景是 0.14，再固定早期能力是 0.08，后一步该不该做还在争论。到 26 岁只剩微弱的联系。",
+        "en": "In 552 children a standard deviation of waiting went with 0.24 more achievement at 15: 0.14 with family background held fixed, 0.08 with early ability too, a step still disputed. By 26 only weak links remain."
+      },
+      "aliases": {
+        "zh": [
+          "棉花糖实验重复",
+          "能等的孩子更成功吗",
+          "棉花糖实验被推翻了吗"
+        ],
+        "en": [
+          "marshmallow test replication",
+          "marshmallow test debunked",
+          "does the marshmallow test predict success"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "regression-correlation"
+      ]
+    },
+    {
+      "id": "rational-waiting-trust",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "等还是不等：对时长的估计和对大人的信任",
+        "en": "To wait or not: expected delay and trust in the adult"
+      },
+      "desc": {
+        "zh": "不知道要等多久时，越等估计越长，放弃可以合理；大人失信在小实验里让等待缩短到四分之一，后来更大的两项研究里影响较小或看不出。",
+        "en": "When the length is unknown, the expected wait grows and giving up can be sensible; broken promises cut waiting to a quarter in a small experiment, with a smaller effect or none overall in two larger ones."
+      },
+      "aliases": {
+        "zh": [
+          "说话不算数",
+          "孩子为什么不愿意等",
+          "失信对孩子的影响"
+        ],
+        "en": [
+          "keeping promises to children",
+          "environmental reliability",
+          "why children give up waiting"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "expected-value"
+      ]
+    },
+    {
+      "id": "executive-function-components",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "执行功能：抑制、工作记忆、灵活转换",
+        "en": "Executive function: inhibition, working memory, flexibility"
+      },
+      "desc": {
+        "zh": "忍住第一反应、记住规则、规则变了跟着变。三到五岁长得很快：约一半的四岁孩子能在分卡片时换规则。",
+        "en": "Holding back an impulse, keeping a rule in mind and switching when it changes. It grows fast from three to five: about half of four-year-olds can switch rules in a card sort."
+      },
+      "aliases": {
+        "zh": [
+          "自控力",
+          "执行功能",
+          "专注力",
+          "孩子坐不住",
+          "意志力",
+          "孩子的意志力"
+        ],
+        "en": [
+          "self-control",
+          "self control in children",
+          "executive function",
+          "inhibition",
+          "inhibitory control",
+          "card sorting task"
+        ]
+      },
+      "relatedPages": [
+        "memory-attention"
+      ]
+    },
+    {
+      "id": "self-control-culture",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "文化教孩子等什么",
+        "en": "What a culture teaches children to wait for"
+      },
+      "desc": {
+        "zh": "日本孩子等食物比等礼物久，美国孩子正好相反；恩索孩子等满的比例远高于德国孩子。作者认为，能等什么和平时练过等什么有关。",
+        "en": "Japanese children waited longer for food than for gifts and American children the reverse; far more Nso than German children waited to the end. The authors think children can wait for what they have practised waiting for."
+      },
+      "aliases": {
+        "zh": [
+          "等人到齐再吃饭",
+          "文化与自控力"
+        ],
+        "en": [
+          "culture and self-control",
+          "cultural differences in delaying gratification"
+        ]
+      },
+      "relatedPages": [
+        "how-habits-form",
+        "why-we-go-along"
+      ]
+    },
+    {
+      "id": "executive-function-training-transfer",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "专注力训练有用吗：近迁移和远迁移",
+        "en": "Does attention training work? Near and far transfer"
+      },
+      "desc": {
+        "zh": "练过的那种能力平均提高 0.44 个标准差，没练过的 0.11，和零分不清；没有令人信服的证据说明能留住。",
+        "en": "The trained skill improves by 0.44 standard deviations on average and untrained ones by 0.11, not distinguishable from zero; there is no convincing evidence that gains last."
+      },
+      "aliases": {
+        "zh": [
+          "专注力训练",
+          "远迁移",
+          "近迁移"
+        ],
+        "en": [
+          "executive function training",
+          "attention training for kids",
+          "far transfer",
+          "near transfer",
+          "brain training for children"
+        ]
+      },
+      "relatedPages": [
+        "discipline-that-works",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "self-control-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "儿童自控力研究的前沿（2026）",
+        "en": "The frontier of research on children's self-control (2026)"
+      },
+      "desc": {
+        "zh": "习惯和信任怎样让等待更省力，任务的元分析，以及至今没有人做过的长期训练试验。",
+        "en": "How habit and trust make waiting less work, a meta-analysis of the task itself, and the long-term training trial nobody has run."
+      },
+      "aliases": {
+        "zh": [
+          "自控力研究前沿"
+        ],
+        "en": [
+          "self-control research frontier"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly"
+      ]
+    }
+  ]
+}

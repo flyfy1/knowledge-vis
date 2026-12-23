@@ -1,0 +1,175 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "can-children-wait",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "hero.note",
+   "to": "why-children-melt-down",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "discipline-that-works",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-habits-form",
+   "anchor": null
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-we-choose-badly",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "expected-value",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "scarcity-moves",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-children-melt-down",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "how-habits-form",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p10",
+   "to": "why-we-go-along",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p3",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.m4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.m4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.m5",
+   "to": "how-habits-form",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.q1",
+   "to": "why-we-choose-badly",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch11.q3",
+   "to": "discipline-that-works",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.q6",
+   "to": "how-habits-form",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-children-melt-down",
+  "how-we-know-what-causes-what",
+  "regression-correlation",
+  "bayes-updating",
+  "expected-value",
+  "memory-attention",
+  "how-habits-form",
+  "why-we-go-along",
+  "discipline-that-works",
+  "why-we-choose-badly"
+ ],
+ "bindings": [
+  "ch1.c60",
+  "ch1.c80",
+  "ch1.c00",
+  "ch2.shLo",
+  "ch2.shHi",
+  "ch2.lo",
+  "ch2.hi",
+  "ch2.bLo",
+  "ch2.bHi",
+  "ch2.p42",
+  "ch2.p57",
+  "ch2.ciLo",
+  "ch2.ciHi",
+  "ch3.raw",
+  "ch3.bg",
+  "ch3.within",
+  "ch3.falk",
+  "ch3.all",
+  "ch3.e1",
+  "ch3.e2",
+  "ch3.bmi",
+  "ch3.math",
+  "ch3.mRaw",
+  "ch3.mAdj",
+  "ch3.mShare",
+  "ch3.cap",
+  "ch3.uncap",
+  "ch4.b5",
+  "ch4.b10",
+  "ch4.r5",
+  "ch4.r10",
+  "ch4.lim",
+  "ch4.quit",
+  "ch4.quit2",
+  "ch4.quitk",
+  "ch6.a42",
+  "ch6.a54",
+  "ch6.p48",
+  "ch6.l48",
+  "ch6.months",
+  "ch7.nso",
+  "ch7.ger",
+  "ch8.s",
+  "ch8.psFar",
+  "ch8.ovl",
+  "ch8.nNear",
+  "ch8.nFar",
+  "ch8.ciLo",
+  "ch8.ciHi"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "can-children-wait",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223a",
+  "dynamicKeys": {
+    "ch3.say": [
+      "back",
+      "path"
+    ],
+    "ch4.q": [
+      "never",
+      "zero"
+    ],
+    "ch4.say": [
+      "quit",
+      "never",
+      "zero"
+    ],
+    "ch6.rule": [
+      "idle",
+      "colour",
+      "shape",
+      "done"
+    ]
+  }
+}
