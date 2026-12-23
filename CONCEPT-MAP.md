@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1810 个概念 · 3159 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1817 个概念 · 3170 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4091,6 +4091,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
 | 五种计票规则 / Five counting rules | ../society/civics/same-votes-different-winner/#ch1 | same-votes-different-winner |
 | 元音空间 · 共振峰 F1 与 F2 / Vowel space · formants F1 and F2 | ../language/phonology/vowel-space/#step1 | vowel-space#step1 |
+| 支付意愿：每个人心里的最高价 / Willingness to pay | ../economics/markets/how-prices-are-chosen/#ch1 | how-prices-are-chosen |
 | 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
 | 糊名与誊录（匿名阅卷） / Anonymous marking | ../history/states/how-the-keju-selected-officials/#ch4 | how-the-keju-selected-officials |
@@ -4106,6 +4107,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 贷款创造存款 / Loans create deposits | ../economics/money/where-money-comes-from/#ch2 | where-money-comes-from |
 | 黑死病死了多少人 / How Many People Died in the Black Death | ../history/economy/what-the-black-death-changed/#ch4 | what-the-black-death-changed |
 | 规划谬误：知道以前拖，还是照顺利的样子估 / The planning fallacy: planning for the best case again | ../society/work/why-projects-run-late/#ch4 | why-projects-run-late |
+| 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | ../economics/markets/how-prices-are-chosen/#ch3 | how-prices-are-chosen |
 | 听得懂却不肯说：接受型双语 / Receptive bilingualism: understands but does not speak | ../language/change/how-a-home-language-gets-lost/#ch2 | how-a-home-language-gets-lost |
 | 有失误时要宽容：宽容版以牙还牙 / Forgiving mistakes: generous tit for tat | ../society/cooperation/why-strangers-cooperate/#ch4 | why-strangers-cooperate |
 | 六书与三书：汉字怎样分类 / The six categories and the three: how characters are classified | ../language/writing/how-chinese-characters-work/#ch2 | how-chinese-characters-work |
@@ -4115,6 +4117,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
+| 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 一上学，家里的语言为什么变少 / Heritage language loss after school starts | ../language/change/how-a-home-language-gets-lost/#ch3 | how-a-home-language-gets-lost |
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
@@ -4153,6 +4156,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 公共品实验：贡献为什么越来越少 / The public goods game: why contributions decline | ../society/cooperation/why-strangers-cooperate/#ch6 | why-strangers-cooperate |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
+| 浮动价与最后几个座位 / Dynamic pricing and the last seats | ../economics/markets/how-prices-are-chosen/#ch7 | how-prices-are-chosen |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | ../society/work/why-projects-run-late/#ch8 | why-projects-run-late |
@@ -4167,6 +4171,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 多议题交换：几件事一起谈，两边都多得 / Trading across issues: how both sides gain | ../society/work/how-negotiation-works/#ch6 | how-negotiation-works |
 | 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
+| 9.99 元：第一个数字的重量 / Charm pricing: the weight of the first digit | ../economics/markets/how-prices-are-chosen/#ch8 | how-prices-are-chosen |
 | 科举与社会流动之争 / The keju and social mobility debate | ../history/states/how-the-keju-selected-officials/#ch9 | how-the-keju-selected-officials |
 | 语言竞争模型：一定有一种会赢吗 / Language competition model: must one language win? | ../language/change/how-a-home-language-gets-lost/#ch9 | how-a-home-language-gets-lost |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
@@ -4197,6 +4202,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
+| 自动续费与难取消 / Auto-renewal and hard-to-cancel subscriptions | ../economics/markets/how-prices-are-chosen/#ch9 | how-prices-are-chosen |
 | 农业起源的前沿 / Open Questions on the Origins of Agriculture | ../history/economy/why-farming-began/#ch11 | why-farming-began |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
@@ -4209,6 +4215,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 网络广告的未解问题（2026） / Open questions about online ads (2026) | ../economics/markets/how-online-ads-pay-a-page/#ch10 | how-online-ads-pay-a-page |
 | 绩效评估的前沿：还不知道什么 / The frontier of performance appraisal: what is not known | ../society/work/why-performance-ratings-go-wrong/#ch11 | why-performance-ratings-go-wrong |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | ../history/economy/what-the-black-death-changed/#ch11 | what-the-black-death-changed |
+| 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | ../economics/markets/how-prices-are-chosen/#ch10 | how-prices-are-chosen |
 | 项目预测的前沿：还不知道什么 / The frontier of project forecasting: what is not known | ../society/work/why-projects-run-late/#ch10 | why-projects-run-late |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
@@ -4577,7 +4584,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-391 个页面拥有 1807 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+392 个页面拥有 1814 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7847,6 +7854,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | `economics/markets/how-online-ads-pay-a-page/#ch7` |
 | 跟踪值多少钱，谁付代价 / What ad tracking is worth, and who pays | `economics/markets/how-online-ads-pay-a-page/#ch9` |
 | 网络广告的未解问题（2026） / Open questions about online ads (2026) | `economics/markets/how-online-ads-pay-a-page/#ch10` |
+
+### 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99
+
+`economics/markets/how-prices-are-chosen/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 支付意愿：每个人心里的最高价 / Willingness to pay | `economics/markets/how-prices-are-chosen/#ch1` |
+| 分档卖：基础版、标准版、专业版 / Versioning: basic, standard and pro | `economics/markets/how-prices-are-chosen/#ch3` |
+| 打包为什么能多赚 / Why bundling can earn more | `economics/markets/how-prices-are-chosen/#ch5` |
+| 浮动价与最后几个座位 / Dynamic pricing and the last seats | `economics/markets/how-prices-are-chosen/#ch7` |
+| 9.99 元：第一个数字的重量 / Charm pricing: the weight of the first digit | `economics/markets/how-prices-are-chosen/#ch8` |
+| 自动续费与难取消 / Auto-renewal and hard-to-cancel subscriptions | `economics/markets/how-prices-are-chosen/#ch9` |
+| 个人定价：量到了什么（2026） / Personalized pricing: what has been measured (2026) | `economics/markets/how-prices-are-chosen/#ch10` |
 
 ### 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
 

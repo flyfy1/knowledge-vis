@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p1",
    "to": "why-one-rate-moves-everything",
    "anchor": "ch1"
@@ -86,6 +91,11 @@
    "from": "ch3.p7",
    "to": "ethics-decisions",
    "anchor": "step0"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch9"
   },
   {
    "from": "ch4.p2",
@@ -266,6 +276,23 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
     }
    ]
   },

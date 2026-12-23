@@ -70,7 +70,7 @@ You will meet these labels as you read: {#tagp}
 - <span class="ev c">estimated</span> Worked out from real sales with a model, so it leans on the model. {#t3}
 - <span class="ev d">field experiment</span> Different people were shown different prices or pages at random, and their purchases were counted. {#t4}
 
-Cost still matters. Selling below it makes no sense, so it is a floor. Nor do surveys prove that companies get it wrong: a margin picked from long experience may already reflect how many customers would leave. {.take}
+Cost still matters. Selling below it makes no sense, so it is a floor. Nor do surveys prove that companies get it wrong: a margin picked from long experience may already reflect how many customers would leave. For prices that are bargained over, see [[how-negotiation-works#ch2|How Negotiation Works, chapter 2]]. {.take}
 
 ## How many customers can you lose if you raise the price 10%? {#ch2}
 
@@ -301,7 +301,7 @@ Small sellers are further still from theory. On Airbnb in San Francisco, most ho
 
 Electricity prices also shoot up when supply is tight, in a market where demand hardly moves: see [[how-electricity-is-priced#ch4|chapter 4 of “How Electricity Is Priced”]].
 
-The airline studies cover selected routes, and the internal data come from one company. They can't tell you whether next week's ticket will go up or down. {.take}
+The airline studies cover selected routes, and the internal data come from one company. They can't tell you whether next week's ticket will go up or down. Ad space on a web page has no price tag at all: it is auctioned each time the page opens, see [[how-online-ads-pay-a-page#ch1|How Ad Auctions Work, chapter 1]]. {.take}
 
 ## How should the last few seats be priced? {#ch7}
 
@@ -441,7 +441,7 @@ What are the rules now? These were read on 23 December 2026, main points only: {
 - **China**: article 18 of the online trading measures, in force since 1 May 2021. Five days before an automatic renewal, the seller must give a conspicuous reminder; during the service there must be a simple way to cancel at any time. {#r1}
 - **US, federal**: an appeals court threw out the Federal Trade Commission's “click to cancel” rule on procedural grounds on 8 July 2025. On 13 March 2026 the Commission began again by asking for comments; its page on the rule shows no new draft since. An older law on online shopping is still in use: on 25 September 2025 Amazon settled charges about its Prime membership with a $1 billion penalty and $1.5 billion in refunds. {#r2}
 - **US, California**: what was ordered online must be cancellable online, a rule that is several years old. Contracts made or renewed since 1 July 2025 come with more duties, such as a yearly reminder. {#r3}
-- **UK**: new rules take effect on 1 January 2027, for contracts made from that day on. They require reminders before renewals and before a trial ends, a way to leave online if you joined online, and a 14-day change of mind after a trial turns into a paid contract or a contract renews for a year or more. {#r4}
+- **UK**: a new set of rules covers contracts made on or after 1 January 2027. They require reminders before renewals and before a trial ends, a way to leave online if you joined online, and a 14-day change of mind after a trial turns into a paid contract or a contract renews for a year or more. {#r4}
 - **EU**: since 19 June 2026, online contracts need a “withdraw” button. It is for the legal change-of-mind period, not for ending a subscription that is running. A cancel button, and a second yes at the end of a trial, are in the Digital Fairness Act proposed on 11 November 2026, which is not yet law. {#r5}
 - **Germany**: since 1 July 2022, long-running contracts made online must come with a cancel button. {#r6}
 

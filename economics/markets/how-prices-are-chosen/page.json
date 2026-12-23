@@ -1,6 +1,18 @@
 {
   "slug": "how-prices-are-chosen",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "senior",
+  "status": "live",
+  "path": "economics/markets/how-prices-are-chosen/",
+  "tags": [
+    { "zh": "定价", "en": "Pricing" },
+    { "zh": "消费", "en": "Shopping" },
+    { "zh": "市场", "en": "Markets" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；事实在 2026 年 12 月 23 日查过来源，并由另一个 Claude 会话独立审校；有些论文只读了摘要（逐条见 BRIEF.md），模型有测试钉住。没有人类专家审阅。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; facts were checked against sources on 23 December 2026 and reviewed by a separate Claude session, for some papers from the abstract only (listed in BRIEF.md), and the models are pinned by tests. No human expert has reviewed it."

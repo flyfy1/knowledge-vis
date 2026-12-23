@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "elasticity"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-firms-win",
    "links": [
     {

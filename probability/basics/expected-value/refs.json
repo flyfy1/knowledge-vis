@@ -36,6 +36,15 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

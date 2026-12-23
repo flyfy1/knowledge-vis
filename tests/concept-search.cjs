@@ -1498,6 +1498,17 @@ chapters.push(
   ['身心问题', 'mind-body problem', CONSCIOUS + '#ch9'],
   ['AI 有意识吗', 'can AI be conscious', CONSCIOUS + '#ch11'],
 );
+// how-prices-are-chosen (2026-12-23, economics/markets).
+const PRICES = 'economics/markets/how-prices-are-chosen/';
+chapters.push(
+  ['支付意愿', 'willingness to pay', PRICES + '#ch1'],
+  ['三档套餐', 'three-tier pricing', PRICES + '#ch3'],
+  ['打包定价', 'bundle pricing', PRICES + '#ch5'],
+  ['动态定价', 'dynamic pricing', PRICES + '#ch7'],
+  ['9.9 元定价', 'charm pricing', PRICES + '#ch8'],
+  ['自动续费', 'subscription trap', PRICES + '#ch9'],
+  ['千人千价', 'surveillance pricing', PRICES + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1810,
-    "edges": 3159,
+    "nodes": 1817,
+    "edges": 3170,
     "trails": 14,
     "questions": 124,
-    "fragments": 362
+    "fragments": 363
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -7477,6 +7477,152 @@
         "interpretability-ablation",
         "frontier-2026",
         "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "willingness-to-pay-distribution",
+      "page": "supply-demand",
+      "taughtBy": [
+        "supply-demand"
+      ]
+    },
+    {
+      "concept": "willingness-to-pay-distribution",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "product-versioning-menu",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "product-versioning-menu",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "bundling-taste-correlation",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "revenue-management-seats",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "revenue-management-seats",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "just-below-pricing",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "subscription-inertia",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "pricing-frontier",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "pricing-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -21995,13 +22141,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3907194,
+  "sizeBytes": 3918989,
   "questionsBytes": 173006,
-  "combinedBytes": 4080200,
-  "indexBytes": 72473,
+  "combinedBytes": 4091995,
+  "indexBytes": 72727,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 214436,
+    "math.edges": 214894,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 174640,
@@ -22013,13 +22159,13 @@
     "systems.edges": 138299,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 246235,
+    "measurement.edges": 246682,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
     "life.nodes": 171584,
-    "life.edges": 160497,
+    "life.edges": 161450,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -22027,8 +22173,8 @@
     "computing.nodes": 515751,
     "computing.edges": 489744,
     "computing.questions": 2766,
-    "society.nodes": 372013,
-    "society.edges": 528559,
+    "society.nodes": 376681,
+    "society.edges": 533770,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -22043,7 +22189,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16190,
+    "titles.zh.society": 16437,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22054,7 +22200,7 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18948,
+    "titles.en.society": 19208,
     "titles.en.tech": 4306
   },
   "titleBytes": {
@@ -22067,7 +22213,7 @@
     "titles.zh.life": 8795,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16190,
+    "titles.zh.society": 16437,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22078,12 +22224,12 @@
     "titles.en.life": 10624,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 18948,
+    "titles.en.society": 19208,
     "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 99928
+  "upfrontBytes": 100182
 }

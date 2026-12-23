@@ -3,6 +3,11 @@
  "page": "how-prices-are-chosen",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "how-negotiation-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p3",
    "to": "who-pays-a-tariff",
    "anchor": "elasticity"
@@ -36,6 +41,11 @@
    "from": "ch6.p6",
    "to": "how-electricity-is-priced",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "how-online-ads-pay-a-page",
+   "anchor": "ch1"
   },
   {
    "from": "ch7.p2",
@@ -83,14 +93,68 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    },
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "supply-demand",
-  "why-a-few-firms-win",
-  "when-buyers-cant-see-quality",
-  "poisson-process",
   "expected-value",
-  "why-we-choose-badly",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

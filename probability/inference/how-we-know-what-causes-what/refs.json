@@ -293,6 +293,19 @@
    ]
   },
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-carbon-should-cost",
    "links": [
     {

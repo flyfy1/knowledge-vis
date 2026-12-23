@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch7"
+  },
+  {
    "from": "s5e",
    "to": "why-projects-run-late",
    "anchor": "ch5"
@@ -61,6 +66,15 @@
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

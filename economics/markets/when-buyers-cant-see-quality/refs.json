@@ -63,6 +63,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.p3",
    "to": "bayes-updating",
    "anchor": "step1"
@@ -133,6 +138,11 @@
    "anchor": "c9"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-prices-are-chosen",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch10.e3",
    "to": "why-a-few-firms-win",
    "anchor": "ch1"
@@ -145,6 +155,19 @@
     {
      "from": "ch4",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    },
+    {
+     "from": "ch10",
+     "to": "ch10"
     }
    ]
   },

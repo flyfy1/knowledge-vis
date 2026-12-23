@@ -394,6 +394,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-gps-finds-you",
   "how-a-home-language-gets-lost",
   "what-consciousness-is",
+  "how-prices-are-chosen",
   "scarcity-moves"
 ];
 
@@ -2739,6 +2740,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "打开网页的一瞬间，广告位怎样被拍卖？谁在出价，底价和中间商各起什么作用，网站能分到多少，一千次浏览的收入为什么差得很远。", en: "How does a web page earn from ads? How ad auctions work, how much AdSense pays per 1,000 views, who takes a cut on the way, and why earnings vary so widely." },
     tags: [{ zh: "网络广告", en: "Online Advertising" }, { zh: "拍卖", en: "Auctions" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
     category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-online-ads-pay-a-page/", created: "2026-12-23"
+  },
+  {
+    slug: "how-prices-are-chosen",
+    title: { zh: "商家是怎么定价的：分档、捆绑、浮动价和 9.9 元", en: "How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99" },
+    desc: { zh: "同一件东西，为什么是这个价，为什么你和别人付的不一样？分三档、打包卖、机票浮动价、9.9 元、自动续费和个人定价，各有多少证据，附五个可以动手的模型。", en: "How do companies set prices? What tests show about three-tier plans, bundles, plane tickets, $9.99, free trials and personal prices, with five models to try." },
+    tags: [{ zh: "定价", en: "Pricing" }, { zh: "消费", en: "Shopping" }, { zh: "市场", en: "Markets" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-prices-are-chosen/", created: "2026-12-23"
   },
   {
     slug: "when-buyers-cant-see-quality",

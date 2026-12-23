@@ -30,6 +30,7 @@ Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
 Five counting rules
 Vowel space · formants F1 and F2
+Willingness to pay
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
 Anonymous marking
@@ -45,6 +46,7 @@ High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
 The planning fallacy: planning for the best case again
+Versioning: basic, standard and pro
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
@@ -54,6 +56,7 @@ The Wall Street crash of 1929
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
+Why bundling can earn more
 Duverger's tendency
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -92,6 +95,7 @@ Preferential attachment and hubs: scale-free networks
 The public goods game: why contributions decline
 Money growth and inflation
 r > g and the tail of the wealth distribution
+Dynamic pricing and the last seats
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
 Brooks's law: adding people to a late project
@@ -106,6 +110,7 @@ The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Trading across issues: how both sides gain
 Intergenerational income mobility
+Charm pricing: the weight of the first digit
 The keju and social mobility debate
 Language competition model: must one language win?
 Prepaying: shorten the term or lower the payment
@@ -136,6 +141,7 @@ Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
+Auto-renewal and hard-to-cancel subscriptions
 Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
@@ -148,6 +154,7 @@ The frontier of negotiation research: what is not known
 Open questions about online ads (2026)
 The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
+Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

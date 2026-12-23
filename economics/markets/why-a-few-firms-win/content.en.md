@@ -71,7 +71,7 @@ The ratio (P − MC)/P = 1/ε is the **Lerner index** (Lerner 1934), industrial 
 
 "Individual pricing" is **price discrimination**. What Chinese internet users call "big-data swindling of regulars" (dà shùjù shā shú: a platform quoting a higher price for the same thing to loyal customers or to people who rarely compare prices, based on their profile) is one form of it. The model yields a counter-intuitive result: perfect price discrimination beats uniform pricing on pure efficiency (output returns to 100), while its harm is distributional, capturing all buyer surplus. Real-world price discrimination is always partial, landing somewhere in between depending on the setting. The law does not treat it as a pure efficiency question: Article 24 of China's Personal Information Protection Law (in force 1 Nov 2021) forbids automated decision-making on personal data from applying unreasonable differential treatment in transaction prices and other terms, and the platform compliance guidelines of Feb 2026 mentioned in Chapter 12 list price discrimination as a risk. Which differences are "unreasonable" is decided case by case.
 
-This model has a single seller, one good, a fixed demand curve, and constant marginal cost. It does not explain **why** this seller lacks rivals—that comes in the chapters ahead. {.take}
+This model has a single seller, one good, a fixed demand curve, and constant marginal cost. It does not explain **why** this seller lacks rivals—that comes in the chapters ahead. For how selling several versions gets people who would pay more to show themselves, see [[how-prices-are-chosen#ch3|How Do Companies Set Prices?, chapter 3]]. {.take}
 
 ## Cost Structure Sets How Many Firms Fit {#ch2}
 
@@ -511,7 +511,7 @@ Vertical integration also has an unambiguous efficiency side. When separate upst
 
 Pure bundling can also raise welfare in another setting: when consumers' valuations for two goods are negatively correlated, a bundle lets more people buy both (Adams & Yellen 1976)—left aside here.
 
-All marginal costs are zero, competition in B is Bertrand, the rival's edge Δ is identical for all buyers, and V = 10, w = 2 are illustrative. The model clarifies when foreclosure is possible, not how any real case should be decided. {.take}
+All marginal costs are zero, competition in B is Bertrand, the rival's edge Δ is identical for all buyers, and V = 10, w = 2 are illustrative. The model clarifies when foreclosure is possible, not how any real case should be decided. For why bundling can earn more even with no rival to push out, see [[how-prices-are-chosen#ch5|How Do Companies Set Prices?, chapter 5]]. {.take}
 
 ## Winner-Take-All Is Not Inevitable {#ch10}
 

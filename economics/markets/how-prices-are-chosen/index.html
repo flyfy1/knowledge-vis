@@ -143,7 +143,7 @@
   .rows i.k0 { background:var(--cyan); } .rows i.k1 { background:var(--violet); } .rows i.k2 { background:var(--gold); }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
 </head>
 <body>
 <div class="topbar">
@@ -159,6 +159,7 @@
     <p class="sub" data-i18n-html="hero.sub">同一件东西，为什么是这个价？<br>为什么你和别人付的还不一样？</p>
     <p class="lead" data-i18n-html="hero.lead">价格不是从成本里长出来的。卖家想知道的是：每个人最多肯付多少。可惜没人会老实告诉他，他只好猜，或者设计一种卖法，让顾客自己露出来。分三档、打包、早买便宜晚买贵、标价 9.9 元，都是这样的设计。<strong>多数公司其实没算得那么精：调查里，过半数的公司说自己是在成本上加一截。</strong>这篇文章把三件事分开讲：理论上该怎么定，公司说自己怎么定，实验量到了什么。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章由 AI 写成。模型都很小，只有几群顾客、一个卖家，数字是我为了好算而设的，每个模型旁边都会说明。真实公司只在有公开来源时才提。文中的法规是 2026 年 12 月 23 日读到的样子，会变。这里没有法律建议，也没有经营建议。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-how-prices-are-chosen-20261223" data-source-revision="5588cc7f0039299c5fd5200e2dac7449e5a416b1" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；事实在 2026 年 12 月 23 日查过来源，并由另一个 Claude 会话独立审校；有些论文只读了摘要（逐条见 BRIEF.md），模型有测试钉住。没有人类专家审阅。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; facts were checked against sources on 23 December 2026 and reviewed by a separate Claude session, for some papers from the abstract only (listed in BRIEF.md), and the models are pinned by tests. No human expert has reviewed it.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：公司到底怎么定价？；涨价一成，能走掉多少客人？；为什么总有基础版、标准版和专业版？；三个套餐的页面，中间那个真的最好卖吗？；打包卖为什么反而能多赚？；机票和酒店为什么一天一个价？；最后几个座位该卖多少钱？；标价 9.99 真的有用吗？；免费试用和自动续费，怎么会一直扣钱？；网站会给我看一个比别人贵的价吗？；没有数据的小店，怎么知道别人肯付多少？。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: How do companies really set prices?; How many customers can you lose if you raise the price 10%?; Why do so many products come in three versions?; Do three-tier pricing pages and the decoy effect work?; Why does bundling make more money?; Why are plane tickets so expensive one day and cheap the next?; How should the last few seats be priced?; Does charm pricing like $9.99 actually work?; Why do free trials and subscriptions keep charging you?; Do websites show different prices to different people?; How can a small seller find the right price?.</span></p><p>claude-code-how-prices-are-chosen-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/5588cc7f0039299c5fd5200e2dac7449e5a416b1"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 5588cc7f</a></p></details>
   </div>
 </header>
 
@@ -198,7 +199,7 @@
       <li data-i18n-html="ch1.t3"><span class="ev c">数据估算</span> 从真实买卖里用模型推出来，靠的是模型的假设。</li>
       <li data-i18n-html="ch1.t4"><span class="ev d">实地实验</span> 随机给不同的人不同的价格或页面，再看真的买了多少。</li>
     </ul>
-    <p class="take" data-i18n-html="ch1.limit">成本并非不重要。低于成本就不该卖，所以它是一条底线。问卷也不能证明公司定错了价：老板凭经验选出的那一截，可能正好反映了顾客会不会走。</p>
+    <p class="take" data-i18n-html="ch1.limit">成本并非不重要。低于成本就不该卖，所以它是一条底线。问卷也不能证明公司定错了价：老板凭经验选出的那一截，可能正好反映了顾客会不会走。价钱可以商量的时候，见<a href="../../../society/work/how-negotiation-works/#ch2">《谈判技巧背后的道理》第 2 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch2">
@@ -330,7 +331,7 @@
     <p data-i18n-html="ch6.p4">小卖家离理论更远。在旧金山的爱彼迎上，多数房东要么天天一个价，要么只按简单的规律变，比如周末贵一点；经验多了也没有改。研究者估计，房东的利润因此少 0 到 15%，房客的好处少约 14%。 <span class="ev c">数据估算</span></p>
     <p data-i18n-html="ch6.p5"><strong>那为什么下大雨时，雨伞店不涨价？</strong>因为顾客会记仇。1986 年发表的一项加拿大电话调查问：雪铲平时卖 15 美元，大雪第二天涨到 20 美元，公平吗？107 个人里，82% 说不公平。这是人们嘴上说的，不是行为；但它说明了很多店为什么宁可卖光，也不涨价。</p>
     <p data-i18n-html="ch6.p6">电价也会在紧张时猛涨，那里的需求几乎不动，见<a href="../how-electricity-is-priced/#ch4">《电价是怎么定出来的》第四章</a>。</p>
-    <p class="take" data-i18n-html="ch6.limit">航空研究用的是选出来的一些航线，内部数据只来自一家公司。它们不能告诉你下周的票会涨还是会跌。</p>
+    <p class="take" data-i18n-html="ch6.limit">航空研究用的是选出来的一些航线，内部数据只来自一家公司。它们不能告诉你下周的票会涨还是会跌。网页上的广告位没有标价，每次打开都当场拍卖，见<a href="../how-online-ads-pay-a-page/#ch1">《网站广告是怎么赚钱的》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -339,7 +340,7 @@
     <h2 data-i18n="ch7.title">最后几个座位该卖多少钱？</h2>
     <p class="law" data-i18n-html="ch7.law">卖掉一个座位，就少了一次把它卖给更肯付的人的机会。在这一章的模型里，好的价格等于顾客的平均出价，加上这个机会的价钱。</p>
     <p data-i18n-html="ch7.p1">还有三天，剩最后一个座位。现在有人出 300 元，卖不卖？要看后面还会不会来一个肯出 500 的人。时间还多，就等；马上起飞，就卖，因为空座位一分不值。</p>
-    <p data-i18n-html="ch7.p2">这种问题有准确的解。1994 年，加列戈和范里津证明：如果顾客随机到来（<a href="../../../variants/claude-code/poisson-process/">泊松过程</a>），最高价的分布又恰好是一种常用的形状（指数分布），最好的价格可以写成一个公式。它有两条规律：剩得越少越贵；没卖出去的时间越长越便宜。所以价格像锯齿，每天慢慢往下滑，卖掉一张就跳上去。</p>
+    <p data-i18n-html="ch7.p2">这种问题有准确的解。1994 年，加列戈和范里津证明：如果顾客随机到来（<a href="../../../probability/stochastic/poisson-process/">泊松过程</a>），最高价的分布又恰好是一种常用的形状（指数分布），最好的价格可以写成一个公式。它有两条规律：剩得越少越贵；没卖出去的时间越长越便宜。所以价格像锯齿，每天慢慢往下滑，卖掉一张就跳上去。</p>
     <figure class="dia" id="dg-extra" data-dg="extra"><svg viewBox="0 0 360 160" role="img" data-i18n-aria="dg.extra.aria" aria-label="四根横条：剩 1 个座位时标价最高，剩 2 个、5 个、10 个时依次降低"><text x="70" y="27" font-size="14" text-anchor="end" class="ink" data-i18n="dg.extra.k1">剩 1 个</text><rect x="80" y="10.0" width="209.3" height="24.0" rx="3" fill="#e9b949" data-v="523.19"/><text x="297.27603999325544" y="27" font-size="14" text-anchor="start" class="m">523</text><text x="70" y="65" font-size="14" text-anchor="end" class="ink" data-i18n="dg.extra.k2">剩 2 个</text><rect x="80" y="48.0" width="168.1" height="24.0" rx="3" fill="#5b6a86" data-v="420.25"/><text x="256.0999379395922" y="65" font-size="14" text-anchor="start" class="m">420</text><text x="70" y="103" font-size="14" text-anchor="end" class="ink" data-i18n="dg.extra.k5">剩 5 个</text><rect x="80" y="86.0" width="114.8" height="24.0" rx="3" fill="#5b6a86" data-v="286.90"/><text x="202.7603339970514" y="103" font-size="14" text-anchor="start" class="m">287</text><text x="70" y="141" font-size="14" text-anchor="end" class="ink" data-i18n="dg.extra.k10">剩 10 个</text><rect x="80" y="124.0" width="78.2" height="24.0" rx="3" fill="#5b6a86" data-v="195.40"/><text x="166.1613694882236" y="141" font-size="14" text-anchor="start" class="m">195</text></svg><figcaption data-i18n-html="dg.extra.cap">图 8　同一时刻（销售期过半），剩下的座位数不同，最好的标价也不同。按比例画，用下面模型的默认设定算出。</figcaption></figure>
   </div>
   <div class="wide"><figure class="lab" id="lab7">
@@ -423,7 +424,7 @@
       <li data-i18n-html="ch9.r1"><strong>中国</strong>：《网络交易监督管理办法》第十八条，2021 年 5 月 1 日起施行。自动续费前五日，要用显著方式提醒；服务期间要能简便地随时取消。</li>
       <li data-i18n-html="ch9.r2"><strong>美国（联邦）</strong>：贸易委员会的“一键取消”规则，2025 年 7 月 8 日被上诉法院以程序问题撤销。2026 年 3 月 13 日，委员会重新开始征求意见；它的规则页面上，之后还没有新的草案。原有的一部网购法仍在用：2025 年 9 月 25 日，亚马逊就会员订阅的指控和解，付 10 亿美元罚款，退款 15 亿美元。</li>
       <li data-i18n-html="ch9.r3"><strong>美国加州</strong>：网上订的要能在网上取消，这一条早就有。2025 年 7 月 1 日起订立或续订的合同又加了几条，例如每年要提醒一次。</li>
-      <li data-i18n-html="ch9.r4"><strong>英国</strong>：新规定从 2027 年 1 月 1 日起生效，只管那天以后订的合同。续费前和试用到期前要提醒；网上订的，要能在网上退；试用转成付费、或续订一年以上之后，还有 14 天反悔期。</li>
+      <li data-i18n-html="ch9.r4"><strong>英国</strong>：2027 年 1 月 1 日或以后订的合同，适用一套新规定：续费前和试用到期前要提醒；网上订的，要能在网上退；试用转成付费、或续订一年以上之后，还有 14 天反悔期。</li>
       <li data-i18n-html="ch9.r5"><strong>欧盟</strong>：2026 年 6 月 19 日起，网上合同要有“撤回”按钮。它用于法定的反悔期，不是取消一份正在进行的订阅。取消按钮和试用到期须再次同意，写在 2026 年 11 月 11 日的《数字公平法》提案里，还不是法律。</li>
       <li data-i18n-html="ch9.r6"><strong>德国</strong>：2022 年 7 月 1 日起，网上订立的长期合同必须有取消按钮。</li>
     </ul>
@@ -510,15 +511,19 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../how-online-ads-pay-a-page/">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href="../how-online-ads-pay-a-page/#ch6">该文第 6 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a>：<a href="../when-buyers-cant-see-quality/#ch5">该文第 5 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../when-buyers-cant-see-quality/#ch9">该文第 9 章</a> → <a href="#ch10">本页第 10 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../why-a-few-firms-win/">为什么总是少数几家公司拿走整个市场</a>：<a href="../why-a-few-firms-win/#ch1">该文第 1 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../why-a-few-firms-win/#ch9">该文第 9 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../probability/stochastic/poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../../../probability/stochastic/poisson-process/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a>：<a href="../../../psychology/decision/why-we-choose-badly/#ch1">该文第 1 章</a> → <a href="#ch4">本页第 4 章</a>；<a href="../../../psychology/decision/why-we-choose-badly/#ch3">该文第 3 章</a> → <a href="#ch9">本页第 9 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/supply-demand/">供需与市场均衡 · 价格线如何相交</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../why-a-few-firms-win/">为什么总是少数几家公司拿走整个市场</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../when-buyers-cant-see-quality/">看不清质量的时候：柠檬市场与保险</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/poisson-process/">泊松过程 · 随机到达的规律</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../../psychology/decision/why-we-choose-badly/">明知道不划算，为什么还是这么选</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
     </ul>
   </div>
 </section>
@@ -526,10 +531,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>欧元区调查：Fabiani 等，欧洲央行工作论文 535（2005）。连锁店：DellaVigna 与 Gentzkow（QJE 2019）。弹性：Bijmolt 等（JMR 2005）。版本：Dupuit《De l’influence des péages》（1849，读的是意大利重印本里的法文原文）；Varian《Versioning Information Goods》（打印机的例子，转述自 Deneckere 与 McAfee 1996）。诱饵：Huber 等（1982、2014）；Yang 与 Lynn（JMR 2014）；Frederick 等（JMR 2014）；Wu 与 Cosguner（Marketing Science 2020）。中间项：Neumann 等（2016）。锚定：Li 等（2021）；Fudenberg 等（2012）；Jung 等（JMR 2016）。打包：Stigler（1963，数字据 Econlib 的 Stigler 传记）；Kenney 与 Klein（1983）；Adams 与 Yellen（1976）；Chu 等（AER 2011）；Crawford 与 Yurukoglu（AER 2012）。浮动价：Gallego 与 van Ryzin（Management Science 1994）；Williams（Econometrica 2022）；Hortaçsu 等（QJE 2024）；Huang（Airbnb，工作论文）；Kahneman 等（AER 1986）。价格结尾：Schindler 与 Kibarian（1996）；Anderson 与 Simester（2003，读的是摘要和他们 2008 年的综述）；Troll 等（2023）；List 等（REStud 2023）；Strulov-Shlain（REStud 2023）。订阅：DellaVigna 与 Malmendier（AER 2006）；Einav 等（AER 2025）；Miller 等（工作论文）；Yoganarasimhan 等（2023）；Luguri 与 Strahilevitz（2021）。个人定价：欧盟委员会（2018）；北京市消费者协会（2022）；Hannak 等（IMC 2014）；Dubé 与 Misra（JPE 2023）；Shiller（2020）。支付意愿：Schmidt 与 Bijmolt（2019）；Becker 等（1964）；Berry 等（JPE 2020）；Miller 等（JMR 2011）。有些论文只读了摘要，其中支撑主要说法的有：连锁店定价、品牌弹性、杨与林恩的 91 次尝试、中间项的 142 个结果、锚定实验的重做、9.99 的汇总分析、美国零售店的首位数字、按件数定价、有线电视、网页花招、口头出价与真实付款的差距，以及两项个人定价研究（招聘网站、浏览记录）。逐条记录、网址和法规出处见 BRIEF.md。</p><p><strong>模型。</strong>第三章：逐一试算 1 到 60 元的整数菜单。第五章：10 × 10 种顾客，逐一试价。第七章：倒推求解，在需求不随时间变时与 1994 年论文的公式和表一相符。第八章：感到的价格公式，逐分试价。第十一章：二项分布精确求和。设定都是我的。本文由 Claude Code（claude-opus-5-6）写成，没有人类专家审阅；只供了解，不构成法律或经营建议。</p></div></footer>
 
-<script src="models.js?v=20261224a"></script>
-<script src="copy.zh.js?v=20261224a"></script>
-<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
-<script src="app.js?v=20261224a"></script>
-<script defer src="../../../site-nav.js?v=sn-20261121a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
+<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
 </body>
 </html>

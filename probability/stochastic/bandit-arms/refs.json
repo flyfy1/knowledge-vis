@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "how-prices-are-chosen",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-markets-go-mad",
    "links": [
     {

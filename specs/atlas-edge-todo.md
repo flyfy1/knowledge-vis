@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2692 linked page pairs · 1716 covered by an atlas edge · 14 with no concept on one side · **962 to do**.
+2709 linked page pairs · 1726 covered by an atlas edge · 14 with no concept on one side · **969 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2607,9 +2607,38 @@ anchor; a link to the page top has no anchor).
 
 - `how-electricity-is-priced#ch9` → `simple-circuits#step3`: ? → simple-circuits
 
+## 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page → 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99
+
+- `how-online-ads-pay-a-page#ch6` → `how-prices-are-chosen#ch1`: ad-reserve-price → willingness-to-pay-distribution
+
 ## 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page → Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page
 
 - `how-online-ads-pay-a-page#ch9` → `how-chromium-renders-a-web-page#ch1`: ad-tracking-value → chromium-renderingng-pipeline
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits
+
+- `how-prices-are-chosen#ch1` → `how-negotiation-works#ch2`: willingness-to-pay-distribution → zone-of-possible-agreement
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 关税到底谁付 / Who Pays a Tariff
+
+- `how-prices-are-chosen#ch2` → `who-pays-a-tariff#elasticity`
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 电价是怎么定出来的 / How Electricity Is Priced
+
+- `how-prices-are-chosen#ch6` → `how-electricity-is-priced#ch4`: ? → scarcity-pricing-inelastic-demand
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page
+
+- `how-prices-are-chosen#ch6` → `how-online-ads-pay-a-page#ch1`: ? → real-time-bidding
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-prices-are-chosen#ch8` → `how-we-know-what-causes-what#ch6`: just-below-pricing → statistical-power-replication
+- `how-prices-are-chosen#ch11` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
+
+## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+
+- `how-prices-are-chosen#ch11` → `bandit-arms`
 
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 

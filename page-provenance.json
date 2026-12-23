@@ -5473,6 +5473,21 @@
       "path": "philosophy/mind/what-consciousness-is/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-prices-are-chosen": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-prices-are-chosen-20261223",
+      "kind": "original",
+      "sourceRevision": "5588cc7f0039299c5fd5200e2dac7449e5a416b1",
+      "previousSourceRevision": "5588cc7f0039299c5fd5200e2dac7449e5a416b1",
+      "scope": {
+        "zh": "整篇长文从零编写：公司到底怎么定价？；涨价一成，能走掉多少客人？；为什么总有基础版、标准版和专业版？；三个套餐的页面，中间那个真的最好卖吗？；打包卖为什么反而能多赚？；机票和酒店为什么一天一个价？；最后几个座位该卖多少钱？；标价 9.99 真的有用吗？；免费试用和自动续费，怎么会一直扣钱？；网站会给我看一个比别人贵的价吗？；没有数据的小店，怎么知道别人肯付多少？",
+        "en": "Whole essay written from scratch: How do companies really set prices?; How many customers can you lose if you raise the price 10%?; Why do so many products come in three versions?; Do three-tier pricing pages and the decoy effect work?; Why does bundling make more money?; Why are plane tickets so expensive one day and cheap the next?; How should the last few seats be priced?; Does charm pricing like $9.99 actually work?; Why do free trials and subscriptions keep charging you?; Do websites show different prices to different people?; How can a small seller find the right price?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "economics/markets/how-prices-are-chosen/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
