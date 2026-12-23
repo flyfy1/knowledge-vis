@@ -241,7 +241,7 @@ f3b: In a chemical change the atom kinds and totals stay; only the bonding chang
 modelT: Honest model notes
 model1: Bond angles and sizes in ball-and-stick pictures are schematic; real atoms and electron clouds cannot be drawn this way.
 model2: Particle motion is a deterministic sketch, not molecular dynamics; the boiling point assumes normal pressure (100 °C).
-model3: This page covers molecules only; ionic compounds such as table salt and metals are not built from molecules and need a different criterion.
+model3: The pictures show molecules only. Ionic compounds such as table salt, and metals, are not built from molecules; for them, ask directly whether a new substance has formed (step 3).
 nextT: Keep going (on this site)
 l1: Mass Conservation · step 1: split molecules into atoms and count each element
 l2: Particles & States · step 2: melting loosens the particle pattern — a physical change

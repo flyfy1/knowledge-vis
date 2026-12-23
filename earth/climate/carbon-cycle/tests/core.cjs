@@ -11,4 +11,7 @@ near(p[10].tag, .17, .01, 'marked atoms at year 10'); near(p[10].ex, .66, .01, '
 near(p[100].tag, .06, .005, 'marked atoms at year 100'); near(p[100].ex, .33, .005, 'excess at year 100');
 const h = M.holdRun(450, 200);
 near(h.held, 72, 1, '450 ppm reached'); near(h.at(0), 6.2, .05, 'allowed at once'); near(h.at(50), 3.2, .05, 'after 50 years'); near(h.at(200), 2.4, .05, 'after 200 years');
+// residence times: this page's flows, and the pre-industrial ones of IPCC AR5 WG1 figure 6.1 (GPP 108.9, sea uptake 60, deep-ocean outflow 101)
+near(M.P.A0 / (M.P.phot + M.P.ocUp), 2.8, .05, 'air, page'); near(M.P.D0 / M.P.ds, 617, 1, 'deep ocean, page');
+near(589 / (108.9 + 60), 3.5, .05, 'air, AR5'); near(37100 / 101, 370, 5, 'deep ocean, AR5');
 console.log('carbon-cycle core: PASS');

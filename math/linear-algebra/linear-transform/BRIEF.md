@@ -41,3 +41,9 @@ Numbers recomputed: Ap = (2.08, 0.34), det 1.03, inverse, B(Ap) = (1.307, 1.230)
 The English title, step 0 heading, definition and description now lead with “linear map”, the words nearly all searchers of this page typed; “linear transformation” follows as the synonym. Chinese is unchanged.
 Recomputed and unchanged: worked examples, preset and eigenvector claims.
 The provenance label now says that the site owner, unnamed, confirmed the author.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/linear-transform/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed, text only: a determinant near 0 makes the inverse magnify small errors, with one worked matrix (step 3); areas multiply when maps are composed, det(AB) = det(BA) = det A × det B, using example 4's matrices (step 5).
+- Not borrowed: the old labs. Grid, basis vectors, determinant as area, collapse and order of composition each have a lab here; that a shift is not linear is already in the Q&A.
+- `tests/core.cjs` (new) checks both passages.

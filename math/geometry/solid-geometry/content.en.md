@@ -72,6 +72,8 @@ pitchL: Tilt up–down (°)
 s0ro: {name}: V = {V}, E = {E}, F = {F}; V − E + F = {euler}.
 :::
 
+Try cutting one corner off a cube: that adds 2 vertices, 3 edges and 1 face, and 2 − 3 + 1 = 0, so the total stays 2. A hole changes it. A picture frame made of four square bars with mitred corners has 16 vertices, 32 edges and 16 faces, so V − E + F = 0. {#s0f .explain}
+
 ## Scale length, width and height by k: what happens to surface area and volume? {#step1 h2=s1t pre=1}
 
 ::: strings
@@ -184,6 +186,21 @@ heightAxis: height
 pyrLab: base 1×1, height H
 s4ro: k = {k} slices, H = {H}: estimated volume {est}; exact H/3 = {exact}; error {err}; the prism of the same base and height has volume {box}, the estimate is {ratio} of it.
 :::
+
+No adding up: split a cube into three {#s4h .sub tag=h3 i18n=text}
+
+When the height equals the base edge, you can see the third directly. Pick one corner of a cube; three of the faces do not touch it. Take each of those faces as a base and the chosen corner as the tip, and the cube splits into exactly three pyramids. Any one can be turned to match another, so their volumes are equal: one third each. **Drag the slider** to pull the pieces apart and push them back. {#s4f .explain}
+
+::: html step4-3
+s4cvb: A cube split into three identical pyramids that share one corner as their tip; the slider pulls them apart
+pullL: Pull the pieces apart
+:::
+
+::: strings
+s4bro: "Each piece stands on one face of the cube: base area 1, height 1, volume {v}. Together they make {sum}, the volume of the cube."
+:::
+
+These pyramids have their tips over a corner of the base, and still hold one third. Slide the tip sideways, parallel to the base, and the section at every height only slides along with it. Its area does not change, so neither does the volume (**Cavalieri’s principle**). If the height differs from the base edge, stretch the whole pyramid along its height: the volume grows by the same factor, and the third survives. {#s4g .explain}
 
 ## Does this net fold into a cube? {#step5 h2=s5t pre=1}
 

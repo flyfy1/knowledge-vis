@@ -69,3 +69,9 @@ Links in: similarity-scaling#step2.
 Corrected: step 3 called the pentagon the hardest section to find; on the slider grid the hexagon is rarest (28,611 positions: 10,248 triangles, 10,483 quadrilaterals, 5,480 pentagons, 2,400 hexagons) and needs both tilts and a position near the middle. The hexagon area is given as 3√3/4 ≈ 1.30, matching the readout. The first-view angles match the sliders (35°, 30°).
 Recomputed and unchanged: formula table, the three worked examples, all seven nets, slice volumes.
 On 320 px screens the four side-count boxes now fit the drawing, and the pyramid label sits below its base line.
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/solid-geometry/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: the cube split into three identical pyramids, as a lab in step 4 (it shows the third without a sum); why the tip may slide sideways and the height may differ (text, step 4); Euler's formula with a corner cut off (still 2) and for a frame with a hole (0) (text, step 0).
+- Not borrowed: the painted cube (a counting puzzle, not needed here), cuts at any angle (steps 2 and 3 have them), the slab stack (step 4 has it), a second net quiz (step 5 has seven nets).
+- `tests/core.cjs` (new) checks the three volumes, that the pieces are congruent and fill the cube, and both Euler counts.

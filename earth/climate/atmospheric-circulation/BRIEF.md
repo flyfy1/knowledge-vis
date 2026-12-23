@@ -35,3 +35,7 @@ Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing 
 - `tests/core.cjs` checks the lab: gap 121 °C without transport and about 45 °C at D = 0.6, peak about 5.2 PW at 35.3°, a global mean that does not depend on D, and energy balance poleward of 40°. It also recomputes 20 m per °C and the Held–Hou widths (31° and 15°, with a gap of 115 °C and a 10 km deep layer).
 - Constants: solar 340 W/m² with P2 coefficient −0.477, co-albedo 0.68 − 0.2 P2, emission 203.3 + 2.09 T (North's standard teaching values).
 - Not borrowed: the angular-momentum lab (example 2 has the same numbers, 134 and 697 m/s), the pressure-surface lab and the two-layer monsoon model (steps 1 and 4 already show both loops). No disagreement on facts.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+- Fixed: the Held–Hou width used a gap of 115 °C that the page never shows (step 1 gives 121) and did not say how deep the air layer is. It now uses 120 °C and 10 km, both stated: 32°, and 16° for a 12-hour day.
+- Recomputed: gap 121 and 45 °C, transport 5.2 PW at D = 0.6, 20 m per °C.

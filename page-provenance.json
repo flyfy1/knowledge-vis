@@ -45,14 +45,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
+      "sourceRevision": "9afb286a2dc5ab870d556c68543ba7288350305a",
       "scope": {
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "signal/systems/frequency-response/index.html",
-      "previousSourceRevision": "88654398b17a6b4710849eac790c5da77d34a89c",
+      "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -452,7 +452,7 @@
       "developer": "Alberto (Muse)",
       "edition": "muse-linear-transform-20261029",
       "kind": "original",
-      "sourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
+      "sourceRevision": "648f262bacac94aac38448797d0c332d1eb4a03f",
       "scope": {
         "zh": "从零写出二维线性变换课：网格变形、基向量记账、行列式读面积、可逆与坍缩、组合顺序",
         "en": "Wrote the 2D linear-map lesson from scratch: grid deformation, basis bookkeeping, determinant as area, invertible vs collapsed maps, composition order"
@@ -460,7 +460,7 @@
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
       "path": "math/linear-algebra/linear-transform/index.html",
       "originalSourceRevision": "fec9407f4127c63c9c5ec4753537cbc277e9852c",
-      "previousSourceRevision": "8700a9b5488eb8e8127b2d11de92c2e29b8763ee",
+      "previousSourceRevision": "80f2b49e6bc049da3f5103ea866fc83c8aa91f29",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
     },
@@ -856,20 +856,6 @@
       "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
       "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
     },
-    "cc-linear-transform": {
-      "developer": "Claude Code",
-      "edition": "claude-code-linear-transform-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《二维线性变换 · 矩阵如何挪动平面》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson 2D Linear Transformations · How Matrices Move the Plane"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/linear-transform/index.html",
-      "originalSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c",
-      "previousSourceRevision": "43d8a84d7455dc0904a92ee137d376f2beeaf04c"
-    },
     "cc-mandelbrot": {
       "developer": "Claude Code",
       "edition": "claude-code-mandelbrot-20261109",
@@ -1147,20 +1133,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/vectors/index.html",
-      "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
-      "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
-    },
-    "cc-solid-geometry": {
-      "developer": "Claude Code",
-      "edition": "claude-code-solid-geometry-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《立体几何 · 转一转，再切一刀》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Solid Geometry · Turn It, Then Cut It"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/solid-geometry/index.html",
       "originalSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8",
       "previousSourceRevision": "303209d17c00aa7ca2061396a294d9c633acdbe8"
     },
@@ -1733,18 +1705,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/lti-systems/index.html"
-    },
-    "cc-frequency-response": {
-      "developer": "Claude Code",
-      "edition": "claude-code-frequency-response-20261109",
-      "kind": "original",
-      "sourceRevision": "a7b874eb96bdfb8205f45316a5b147067f1ca019",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《频率响应与滤波 · 按频率挑食的盒子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Frequency Response & Filters · A Box That Eats by Frequency"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/frequency-response/index.html"
     },
     "cc-modulation": {
       "developer": "Claude Code",
