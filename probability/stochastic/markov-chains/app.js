@@ -144,7 +144,7 @@ function draw0() {
   diagram(ctx, { x0: 8, y0: 26, x1: W - 8, y1: H - 64 }, P, { active: cur });
   // history strip of the last days
   const last = path.slice(-40), cw = Math.min(18, (W - 16) / 40), y = H - 34;
-  label(ctx, t('c0strip', { n: last.length }), 8, y - 8, W - 16, { size: 11, weight: 500, color: C.muted });
+  label(ctx, t(last.length === 1 ? 'c0strip1' : 'c0strip', { n: last.length }), 8, y - 8, W - 16, { size: 11, weight: 500, color: C.muted });
   last.forEach((s, i) => { ctx.fillStyle = SC[s]; ctx.fillRect(8 + i * cw, y, cw - 2, 18); });
   ['go0a', 'go0b', 'go0c'].forEach((id, i) => $(id).setAttribute('aria-pressed', cur === i && path.length === 1));
   $('mat0').innerHTML = matrixHTML(P, cur);

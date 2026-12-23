@@ -80,6 +80,7 @@ ex5c: "write the next word"
 For web ranking see [[pagerank#step1|PageRank]]. In most of these, "only the present matters" is a simplification: after one day of rain and after a week of it, the chance of sun tomorrow may well differ. {#exp .explain}
 
 ::: strings
+c0strip1: "The bike’s position so far"
 c0strip: "The bike’s last {n} positions (oldest left, newest right)"
 s0readout: "Days walked: {days}. The bike is now at {s}. Tomorrow’s probabilities come from this row alone: {row}."
 :::
@@ -285,7 +286,7 @@ n8L: "Rounds n"
 ::: strings
 under: "under {x}"
 over: "over {x}"
-s8ro: "p = {p}, starting with {i}, after {n} rounds: ruined {ruin}, reached 10 {win}, still playing {mid}. Played to the end, the chance of ruin is {inf}."
+s8ro: "p = {p}, starting with {i}, after {n} rounds: ruined: {ruin}, reached 10: {win}, still playing: {mid}. Played to the end, the chance of ruin is {inf}."
 :::
 
 The chance of ruin has a formula: ((q/p)ⁱ − (q/p)¹⁰) ÷ (1 − (q/p)¹⁰) for p ≠ ½, where i is the starting money, and 1 − i/10 for p = ½. Starting with 5: {#s8f .explain}
