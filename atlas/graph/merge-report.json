@@ -17311,12 +17311,12 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3414412,
+  "sizeBytes": 3414432,
   "questionsBytes": 173006,
-  "combinedBytes": 3587418,
+  "combinedBytes": 3587438,
   "indexBytes": 61794,
   "chunkBytes": {
-    "math.nodes": 67019,
+    "math.nodes": 67039,
     "math.edges": 205061,
     "math.questions": 36438,
     "waves.nodes": 80345,
