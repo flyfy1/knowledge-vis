@@ -632,7 +632,7 @@ anchor; a link to the page top has no anchor).
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 地球公转与四季 / Earth’s Orbit & the Seasons
 
-- `kepler-orbits#step0` → `seasons-orbit#step0`
+- `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
 ## 轨道运动 · 椭圆、速度与凌日 / Orbital Motion · Ellipses, Speed & Transits → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow

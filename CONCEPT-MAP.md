@@ -5712,7 +5712,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | `earth/astronomy/kepler-orbits/` |
+| 开普勒轨道 · 椭圆、速度与凌日 / Kepler orbits · ellipses, speed and transits | `earth/astronomy/kepler-orbits/#step0` |
 
 ### 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 
