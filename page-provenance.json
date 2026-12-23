@@ -394,7 +394,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
+      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -402,7 +402,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2578,8 +2578,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
+      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "previousSourceRevision": "b4cb9b82b8d85ade358f8d8644662b0f8788d2a0",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -3407,7 +3407,7 @@
         "zh": "整篇长文从零编写：RenderingNG 多进程架构、字节流解析与预扫描阻塞、从右向左样式匹配与 InvalidationSet、LayoutNG 不可变片段与强制同步布局、四棵属性树、PaintArtifactCompositor 与图层爆炸、瓦片光栅化与 Pending/Active 双树、Viz 曲面聚合、WAAPI 合成线程隔离、Skia Graphite 前沿、卡顿排查提问",
         "en": "Whole essay written from scratch: multi-process RenderingNG pipeline, HTML/CSS parser blocking and preload scanner, right-to-left style matching and InvalidationSet, LayoutNG immutable fragments and forced reflow thrashing, four Property Trees, PaintArtifactCompositor and layer explosion, tiling and Pending/Active swap, Viz SurfaceAggregator, WAAPI compositor isolation, Skia Graphite frontier, jank triage"
       },
-      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template and verified 11/11 against Playwright Chromium 151.0.7922.34; independent cross-model review pending",
+      "originalAuthorship": "written from scratch by Antigravity (gemini-flash-worker-agy, thinking: on, effort unavailable; planned and verified by gemini-pro-orchestrator-neon, thinking: effort=1.00) in the Markdown site template and verified 11/11 against Playwright Chromium 151.0.7922.34; independent cross-model review pending; one sentence that links to how-search-engines-rank-pages added by a Claude Code registrar session on 2026-12-23 (commit 81cf137c6)",
       "path": "computing/software/how-chromium-renders-a-web-page/index.html",
       "originalSourceRevision": "d889d9c956bf213574bd4cc98ee431e458142cf0",
       "previousSourceRevision": "dae92263dc53cce21e4c3c8ec753705d446ccc83",
@@ -3494,8 +3494,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-when-buyers-cant-see-quality-20261125",
       "kind": "original",
-      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：风险厌恶与确定性等价、风险池化、柠檬市场与逆向选择、保险的死亡螺旋与强制参保、免赔额菜单与筛选、信号、道德风险与自付比例、信贷配给、信用分、大数据定价与参保规则的前沿",
         "en": "Whole essay written from scratch: risk aversion and the certainty equivalent, risk pooling, the market for lemons and adverse selection, the insurance death spiral and mandates, deductible menus and screening, signalling, moral hazard and co-pays, credit rationing, credit scores, the frontier of data-driven pricing and enrolment rules"
@@ -3659,7 +3659,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
+      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -3668,7 +3668,7 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074"
+      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72"
     },
     "why-banks-run": {
       "developer": "Claude Code",
@@ -3704,8 +3704,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-firms-win-20261202",
       "kind": "original",
-      "sourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "previousSourceRevision": "76138855a6c098816d24cea983a3504b2cb0a685",
       "scope": {
         "zh": "整篇长文从零编写：定价权：卖家为什么故意少卖；成本结构决定市场能容下几家；几家之间：数量竞争、价格竞争和差异化；进入：一个市场能养活几家；网络效应：用的人越多越值钱；两个标准的赛跑：小事件决定大结果；双边平台：为什么一边免费；数据与学习：越用越好，就会越来越大吗；捆绑、纵向一体化与自我优待；赢家通吃不是必然；怎么测量市场势力；前沿在哪：AI 这一摞生意；读懂一条反垄断新闻",
         "en": "Whole essay written from scratch: Pricing Power: Why a Seller Holds Back Output; Cost Structure Sets How Many Firms Fit; Among a Few Firms: Quantity, Price, and Differentiation; Entry: How Many Firms a Market Can Support; Network Effects: More Valuable as More People Use It; Two Standards Racing: Small Events Decide Big Outcomes; Two-Sided Platforms: Why One Side Is Free; Data and Learning: Does Getting Better Always Make You Bigger?; Tying, Vertical Integration, and Self-Preferencing; Winner-Take-All Is Not Inevitable; How Market Power Is Measured; Where the Frontier Is: The AI Stack; How to Read an Antitrust Headline"
@@ -3809,8 +3809,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-notes-sound-good-together-20261202",
       "kind": "original",
-      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
-      "previousSourceRevision": "a645fe093e9021228777ec2d6477cea950ad7f88",
+      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
+      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "scope": {
         "zh": "整篇长文从零编写：一个音，其实是一叠音；简单的比，共用的泛音；拍和粗糙；把粗糙加起来；换一种音色，低谷就搬家；一个五度接一个五度；为什么偏偏是十二；平均律：每个调都一样地有点不准；这套解释能走多远；自己去听",
         "en": "Whole essay written from scratch: A Note Is Really a Stack of Notes; Simple Ratios, Shared Partials; Beats and Roughness; Adding Up the Roughness; Change the Timbre and the Valleys Move; One Fifth After Another; Why Twelve, of All Numbers; Equal Temperament: Every Key a Little Out of Tune; How Far This Explanation Goes; Go Listen for Yourself"
@@ -3899,8 +3899,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
-      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
+      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "previousSourceRevision": "dd9491aeddb14b8d1b7448f542f7615450553161",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -3974,8 +3974,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
-      "previousSourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
+      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4004,8 +4004,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-a-few-words-do-most-of-the-work-20261202",
       "kind": "original",
-      "sourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
-      "previousSourceRevision": "73a5e1219b22ecde35940f49e4d17e308bd56bbf",
+      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
+      "previousSourceRevision": "2450f3665cc94a2b4657c226cb43c649b2a72d01",
       "scope": {
         "zh": "整篇长文从零编写：第二名是第一名的一半；读得越多，新词来得越慢；常用的词为什么短；一句话里有多少是多余的；猴子打字也有齐夫律：什么解释才算解释；从词到词元：模型怎么切；前沿在哪（2026 年 12 月）：每秒多少比特，每字多少比特；收尾：看到一条直线，问三件事",
         "en": "Whole essay written from scratch: The second word is half the first; The more you read, the slower new words come; Why common words are short; How much of a sentence is redundant; Monkey typing also gives Zipf's law: what counts as an explanation; From words to tokens: how models cut text; Where the frontier is (December 2026): bits per second, bits per character; Closing: when you see a straight line, ask three questions"
@@ -4139,8 +4139,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
-      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
+      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -4154,8 +4154,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-discipline-that-works-20261210",
       "kind": "original",
-      "sourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
-      "previousSourceRevision": "f6e24fcc4371dd29d80e56222289e90f1ff32688",
+      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
       "scope": {
         "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
         "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
@@ -4169,8 +4169,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
-      "previousSourceRevision": "f87e33fb373a735040b45ce84521ec67b2c73213",
+      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "previousSourceRevision": "7bcfe9d3146e25b2698cf73ba19a18a5899a83b6",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -4372,7 +4372,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "357b8905d2dd3dc580d2853bcaf7abff800d14b0",
+      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4381,7 +4381,7 @@
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "907f6d3dd85e4580a9a998820f69d4e3637e15a1"
+      "previousSourceRevision": "357b8905d2dd3dc580d2853bcaf7abff800d14b0"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
@@ -4740,8 +4740,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-perspective-works-20261223",
       "kind": "original",
-      "sourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
-      "previousSourceRevision": "a0f369296e8f81dfa52bd095598a47d08908ef09",
+      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "previousSourceRevision": "356576589a01a8ef88d8e839720daf118827f0ee",
       "scope": {
         "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
         "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
@@ -4755,8 +4755,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-dynasties-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
-      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa",
       "scope": {
         "zh": "整篇长文从零编写：中国的王朝到底能活多久；人口增长会拖垮王朝吗；国家的税基是怎么流失的；什么是“精英过剩”；国家越复杂，越难维持吗；团结会一代一代消退吗；气候和瘟疫会让王朝灭亡吗；外敌是原因，还是最后一根稻草；“王朝周期”这个说法本身对吗；国家兴亡研究的前沿（2026）；读到“某国要衰落了”，该问什么",
         "en": "Whole essay written from scratch: How Long Did Chinese Dynasties Last?; Did Population Growth Bring Dynasties Down?; How Does a State Lose Its Tax Base?; What Is Elite Overproduction?; Do Complex Societies Collapse Under Their Own Weight?; Does Solidarity Fade With Each Generation?; Did Climate and Plague End Dynasties?; Were Invaders the Cause, or the Last Straw?; Is the Dynastic Cycle Real?; What Do Researchers Still Disagree About? (2026); \"Is This Country in Decline?\" Six Questions to Ask"
@@ -4875,8 +4875,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-rich-get-richer-20261223",
       "kind": "original",
-      "sourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
-      "previousSourceRevision": "bba04e450f7cc1a4b80ae3e96a35298b671db793",
+      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
+      "previousSourceRevision": "04844b96a869659a0a68f9056e6d6f829ba29c72",
       "scope": {
         "zh": "整篇长文从零编写：基尼系数是什么意思？；基尼系数怎么计算？；各国的基尼系数是多少？；收入差距和财富差距是一回事吗？；光靠运气，钱也会集中吗？；资本回报：“r 大于 g”说的是什么？；工资差距和“找相似的人结婚”，各有多大作用？；父母的位置会传给孩子多少？；税和转移支付能缩小多少差距？；差距到底在不在扩大？专家还在争什么（2026）；“最富的 1% 拥有 35%”该怎么读？六个问题",
         "en": "Whole essay written from scratch: What Does the Gini Coefficient Mean?; How Do You Calculate the Gini Coefficient?; What Is the Gini Coefficient by Country?; Is Wealth Inequality the Same as Income Inequality?; Can Luck Alone Make the Rich Richer?; Returns on Capital: What Does \"r > g\" Mean?; How Much Do Pay and Marrying Someone Similar Matter?; How Much of Their Position Do Parents Pass On?; How Much Do Taxes and Transfers Reduce Inequality?; Is Inequality Rising? What Experts Still Dispute (2026); \"The Top 1% Own 35%\": Six Questions to Ask"
@@ -5213,7 +5213,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-keju-selected-officials-20261223",
       "kind": "original",
-      "sourceRevision": "fcb7bb36073335ba562b6e391b2e8a37686a41c5",
+      "sourceRevision": "eb3e3c3446db7c4256a43279ef7d2dc1ffad199e",
       "previousSourceRevision": "fcb7bb36073335ba562b6e391b2e8a37686a41c5",
       "scope": {
         "zh": "整篇长文从零编写：科举要考几级？秀才、举人、贡士、进士是什么；科举的录取率有多低；科举制度一千三百年里怎么变；科举怎么防作弊：糊名和誊录；考中靠实力还是靠运气；科举为什么要分省定名额；八股文是干什么用的；谁能考科举，要花多少钱；寒门考得上吗：两派史学家的数据；1905 年为什么废除科举，英国文官考试是学中国的吗；关于科举，学界还在争什么（2026）",
@@ -5228,7 +5228,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-search-engines-rank-pages-20261223",
       "kind": "original",
-      "sourceRevision": "4aa286600e3f8e4823ea127acbcf59a933e3c914",
+      "sourceRevision": "81cf137c6e5097c55c010dd24d99d2ed9767b4dc",
       "previousSourceRevision": "4aa286600e3f8e4823ea127acbcf59a933e3c914",
       "scope": {
         "zh": "整篇长文从零编写：文章发布以后会发生什么；搜索引擎怎样发现新网页；网页抓取了，为什么没被收录；搜索引擎怎样找到含有这些词的网页；关键词怎样变成分数：手算一次 BM25；没有写那个词，为什么也能被搜到；对上了的网页，怎样排出先后；哪些排名因素有证据，哪些只是传说；排名第一能拿到多少点击，标题有多大作用；AI 答案放在搜索结果上面，改变了什么；我的网页卡在哪一步：一张自查清单",
@@ -5243,7 +5243,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-the-golden-ratio-real-20261223",
       "kind": "original",
-      "sourceRevision": "f38afd322becfff6664812586074b6ce11d94e42",
+      "sourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
       "previousSourceRevision": "f38afd322becfff6664812586074b6ce11d94e42",
       "scope": {
         "zh": "整篇长文从零编写：黄金分割比例是多少，怎么算出来的？；黄金分割为什么是无理数？它有多“无理”？；斐波那契数列的规律，为什么会通向黄金分割？；五边形里为什么也有黄金分割？；斐波那契数列在自然界里真的存在吗？先数向日葵；植物不会算数，怎么找到 137.5°？；鹦鹉螺壳是黄金螺旋吗？；帕特农神庙和金字塔里有黄金分割吗？；黄金矩形真的更好看吗？脸也有黄金比例吗？；设计里谁真的用了黄金分割？还有什么没弄清楚？；看到“黄金比例”的说法，怎么自己检验？",
@@ -5258,7 +5258,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-draw-that-way-20261223",
       "kind": "original",
-      "sourceRevision": "db19a99b578ce83fe41d4a9d9479ec7e18c52755",
+      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
       "previousSourceRevision": "db19a99b578ce83fe41d4a9d9479ec7e18c52755",
       "scope": {
         "zh": "整篇长文从零编写：孩子画画分几个阶段，各在几岁？；为什么孩子画人，是一个头长出两条腿？；孩子画的是知道的，还是看到的？；孩子什么时候明白，画是在代表别的东西？；是手跟不上，还是脑子没想好？；文化和教法会改变孩子的画吗？；从画里能看出孩子聪明不聪明吗？；从画里能看出情绪、心理问题或者虐待吗？；哪些说法站住了，哪些还不知道？（截至 2026 年 12 月）；孩子拿画给你看，该怎么说？",
@@ -5273,7 +5273,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-children-wait-20261223",
       "kind": "original",
-      "sourceRevision": "562f07aba43fa5baea1c04739913d3097cddc488",
+      "sourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
       "previousSourceRevision": "562f07aba43fa5baea1c04739913d3097cddc488",
       "scope": {
         "zh": "整篇长文从零编写：棉花糖实验本来在测什么？；棉花糖实验真的预测了人生吗？；更大的研究发现了什么？；什么时候不等下去才合理？；孩子信不信大人，有多要紧？；孩子几岁才会等？；为什么有的孩子等得久？；自控力能练出来吗？；关于自控力，哪些说法站住了？；研究的前沿在哪？；在家里能做什么？",
