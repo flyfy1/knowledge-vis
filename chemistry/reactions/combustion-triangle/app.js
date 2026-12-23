@@ -159,7 +159,7 @@ function draw0() {
     }
   }
   const lineFor = (r, nm) => (r.burns ? t('burnLine', { name: t(nm) }) : r.missing[0] === 'fuel' ? t('noFuel', { name: t(nm) }) : r.missing[0] === 'oxygen' ? t('noO2', { name: t(nm) }) : t('noHeat', { name: t(nm), T: r.T, ign: r.ign }));
-  $('r0').textContent = [lineFor(res.w, 'nmWhite'), lineFor(res.r, 'nmRed'), lineFor(res.u, 'nmUnder'), lineFor(res.c, 'nmCopper')].join(' ');
+  $('r0').textContent = [lineFor(res.w, 'nmWhite'), lineFor(res.r, 'nmRed'), lineFor(res.u, 'nmUnder'), lineFor(res.c, 'nmCopper')].join(document.documentElement.lang.startsWith('zh') ? '' : ' ');
 }
 
 /* ---------- step 1: lighting — the heat budget ---------- */

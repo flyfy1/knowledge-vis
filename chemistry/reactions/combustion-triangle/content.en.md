@@ -27,7 +27,7 @@ barBurn: "Heat from burning"
 barLoss: "Heat lost to the air"
 ignLabel: "Ignition point {T} °C"
 minLabel: "Extinction line {p}%"
-correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Leave the lid on until the pan is cold, or the oil can catch fire again. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger."
+correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Leave the lid on until the pan is cold, or the oil can catch fire again. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger. If the fire is already bigger, or the lid is out of reach, leave, close the door and call the emergency number."
 wrong: "Think again: cold water sinks under hot oil, flashes into steam and throws burning oil about; fanning blows in more oxygen. Which choice removes a side without creating a new danger?"
 gasAir: "air"
 gasPure: "pure oxygen"
@@ -63,7 +63,7 @@ triSep: ", "
 
 How do we know all three are needed? The phosphorus experiment {#s0h2 .sub tag=h3 i18n=text}
 
-This classic textbook experiment separates the conditions one at a time. A beaker of hot water is covered with a copper plate. A small piece of **white phosphorus** and one of **red phosphorus** sit on the plate, and another piece of white phosphorus lies under the water. Copper conducts heat well, so the plate is at about the temperature of the water. Every fuel has an **ignition point**, the lowest temperature at which it starts to burn; textbooks give about 40 °C for white phosphorus and about 240 °C for red. Any two pieces differ in just one condition, so comparing which ones burn shows whether that condition is needed. (White phosphorus is toxic and can ignite by itself in air. This is for teacher demonstration only.) {#s0e .explain}
+This classic textbook experiment separates the conditions one at a time. A beaker of hot water is covered with a copper plate. A small piece of **white phosphorus** and one of **red phosphorus** sit on the plate, and another piece of white phosphorus lies under the water. Copper conducts heat well, so the plate is at about the temperature of the water. Every fuel has an **ignition point**, the lowest temperature at which it starts to burn; textbooks give about 40 °C for white phosphorus and about 240 °C for red. The white phosphorus on the plate differs from each of the other two pieces in just one condition, so comparing which ones burn shows whether that condition is needed. (White phosphorus is toxic and can ignite by itself in air. This is for teacher demonstration only.) {#s0e .explain}
 
 ::: html step0-2
 s0lgFlame: "Flame: burning"
@@ -102,7 +102,7 @@ light1: "Light it and start the clock"
 clearHist: "Clear history"
 :::
 
-What to watch: hold for 2 s, press “Light it”, and see the temperature climb part way and fall back. Drag the time slider to the moment the match comes away: only heat loss is left in the budget. Add 0.5 s each time and try again. From 3.3 s (the shortest time the model allows) the curve crosses the ignition point and never comes back down — once the match is gone, heat from burning alone is just enough to cover the loss. Grey lines keep your earlier attempts. {#s1hint .hint i18n=text}
+What to watch: hold for 2 s, press “Light it”, and see the temperature climb part way and fall back. Drag the time slider to the moment the match comes away: only heat loss is left in the budget. Add 0.5 s each time and try again. From 3.3 s (the shortest time the model allows) the curve crosses the ignition point and never drops below it again: once the match is gone, heat from burning alone is just enough to cover the loss. Grey lines keep your earlier attempts. {#s1hint .hint i18n=text}
 
 Worked example: how long must the match be held? {#wxh .sub tag=h3 i18n=text}
 
@@ -204,7 +204,7 @@ waterAmt: "Amount of water (g)"
 What to watch: start with the default, 0.5 g of water — the temperature dips and recovers. Raise the amount one notch at a time and find the first one that puts the fire out. Then press “Remove the fuel” and “Cover it” and see which side of the triangle goes dark. What all three have in common: heat from burning can no longer keep up with heat loss, and once the temperature falls below the ignition point the stick cannot relight itself. In a real fire hot embers can survive elsewhere, which is why firefighters keep soaking and turning over the remains. {#s3hint .hint i18n=text}
 
 ::: html step3-3
-quizPrompt: "Quick check: a pan of oil catches fire while you are cooking. What is the best thing to do?"
+quizPrompt: "Quick check: oil in a pan has just caught fire. The flames are small and the lid is within reach. What is the best thing to do?"
 quizA: "Throw a big bowl of cold water on it"
 quizB: "Put the lid on, then turn off the heat"
 quizC: "Fan it hard"
@@ -242,7 +242,7 @@ fm12: "The oil itself is the fuel, and carrying the pan can spill it. Turning of
 fm13: "The jet can throw burning oil out of the pan, and CO₂ hardly cools the oil, so it can catch fire again."
 fm20: "Water cools, but the gas keeps coming. If the flame goes out, the gas collects and can explode."
 fm21: "You cannot shut the air out of a jet of gas that keeps coming."
-fm22: "Shut the valve, if you can reach it safely. Without gas the flame goes out."
+fm22: "Shut the valve, if you can reach it safely. Without gas the flame goes out. If you cannot reach it safely, get out and call the emergency number from outside."
 fm23: "The flame may go out while the gas still flows. The gas collects and can explode."
 fm30: "Large amounts of water, from hoses and aircraft, cool the edge of the fire. That is work for fire crews."
 fm31: "A forest is far too big to cover. Crews throw soil only on small flames."
@@ -271,11 +271,11 @@ ft3b: "Extinguisher marked B (dry chemical, foam, CO₂)"
 ft3c: "Oxygen; dry chemical also stops the reactions inside the flame"
 ft3d: "Water: the fuel floats on it and spreads"
 ft4a: "Burning gas leak"
-ft4b: "Shut the valve, if you can do so safely"
+ft4b: "Shut the valve if you can do so safely; if not, get out and call the emergency number from outside"
 ft4c: "Fuel"
 ft4d: "Put out only the flame: the leaking gas can build up and explode"
 ft5a: "Live electrical equipment"
-ft5b: "Cut the power; extinguisher marked for electrical fires (see the letters below)"
+ft5b: "Cut the power if you can do so safely; extinguisher marked for electrical fires (see the letters below)"
 ft5c: "Heat source and oxygen"
 ft5d: "Water before the power is off: risk of shock"
 ft6a: "Forest"
