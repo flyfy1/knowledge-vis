@@ -106,6 +106,15 @@
    ]
   },
   {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "fourier",
    "links": [
     {

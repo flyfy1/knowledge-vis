@@ -4,8 +4,38 @@
  "refs": [
   {
    "from": "s0e",
+   "to": "magnets",
+   "anchor": "step2"
+  },
+  {
+   "from": "s1e",
+   "to": "electric-fields",
+   "anchor": "step4"
+  },
+  {
+   "from": "s2e",
+   "to": "projectile-circular",
+   "anchor": "step3"
+  },
+  {
+   "from": "s4e",
+   "to": "atomic-structure",
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p4",
    "to": "how-an-engine-moves-a-car",
    "anchor": "ch5"
+  },
+  {
+   "from": "x8p4",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p8",
+   "to": "electric-fields",
+   "anchor": "step4"
   }
  ],
  "backlinks": [

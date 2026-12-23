@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2814 linked page pairs · 1800 covered by an atlas edge · 14 with no concept on one side · **1000 to do**.
+2851 linked page pairs · 1820 covered by an atlas edge · 14 with no concept on one side · **1017 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -103,7 +103,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-soy-sauce-gets-its-flavor#ch6` → `why-spicy-is-not-a-taste#ch1`: soy-sauce-aroma-sources → ?
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
+## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator
 
 - `how-soy-sauce-gets-its-flavor#ch7` → `titration-curves`: amino-acid-nitrogen-label → ?
 - `how-soy-sauce-gets-its-flavor#ch10` → `titration-curves`
@@ -380,7 +380,19 @@ anchor; a link to the page top has no anchor).
 
 - `inverted-pendulum#step6` → `laplace#step4`: ? → poles
 
-## 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
+## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+- `sampling#step8` → `how-everything-becomes-bits`
+
+## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 一根线到底能传多少信息 / How Much a Wire Can Carry
+
+- `sampling#step8` → `how-much-a-wire-can-carry`
+
+## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
+
+- `sampling#step5` → `frequency-response#step2`
+
+## 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
 - `sampling#step6` → `convolution#step4`
 
@@ -397,7 +409,7 @@ anchor; a link to the page top has no anchor).
 - `laplace#step4` → `inverted-pendulum#step2`: poles → feedback
 - `laplace#step6` → `inverted-pendulum#step3`
 
-## 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `laplace#step6` → `sampling#step4`
 
@@ -524,14 +536,10 @@ anchor; a link to the page top has no anchor).
 
 - `parabola#step5` → `pythagoras#step5`
 
-## 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
+## v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
 - `velocity-vt#step0` → `linear-functions#step0`
 - `velocity-vt#step5` → `linear-functions#step0`
-
-## 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
-
-- `velocity-vt#step5` → `area-model#step1`: ? → area-model-multiplication
 
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
@@ -542,9 +550,9 @@ anchor; a link to the page top has no anchor).
 - `derivative#step3` → `parabola#step2`: ? → parabola
 - `derivative#step5` → `parabola#step2`: ? → parabola
 
-## 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+## 凸透镜成像规律：表格、光路图、公式与例题 / Convex Lens Images: Ray Diagrams, Table and Lens Formula → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
-- `lens#step5` → `gravitational-lensing#step0`
+- `lens#step7` → `gravitational-lensing`
 
 ## 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
@@ -604,19 +612,23 @@ anchor; a link to the page top has no anchor).
 
 - `equation-scale#step6` → `linear-functions#step2`: ? → slope
 
-## 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
+## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples
 
-- `mass-conservation#step5` → `particles-states#step0`
+- `mass-conservation#step7` → `buoyancy-archimedes`
 
-## 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
+## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
 
-- `mass-conservation#step5` → `reaction-rates#step0`: ? → collision-theory
+- `mass-conservation#step7` → `why-fusion-is-hard`
+
+## 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
+
+- `mass-conservation#step5` → `combustion-triangle#step1`
 
 ## 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
 - `cell-structure#step5` → `particles-states#step1`: ? → particles-states
 
-## 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+## 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light → 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math
 
 - `photosynthesis#step6` → `mass-conservation#step1`
 
@@ -633,7 +645,7 @@ anchor; a link to the page top has no anchor).
 
 - `chemical-equilibrium#step7` → `buffer-capacity#step0`
 
-## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math
 
 - `chemical-equilibrium#step5` → `mass-conservation#step1`
 
@@ -645,7 +657,7 @@ anchor; a link to the page top has no anchor).
 
 - `acid-base-equilibrium#step4` → `activation-energy#step3`
 
-## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
+## 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways → 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator
 
 - `acid-base-equilibrium#step5` → `titration-curves#step2`: ? → titration-curves
 
@@ -671,7 +683,7 @@ anchor; a link to the page top has no anchor).
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
-## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
 
@@ -708,31 +720,55 @@ anchor; a link to the page top has no anchor).
 
 - `blood-circulation#step5` → `cell-structure#step0`
 
-## 浮力与阿基米德 / Buoyancy & Archimedes → 密度 / Density
+## 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
+- `buoyancy-archimedes#step3` → `density#step7`
 - `buoyancy-archimedes#step5` → `density#step3`
-- `buoyancy-archimedes#step5` → `density#step4`
+
+## 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `buoyancy-archimedes#step7` → `why-the-planet-warms`
 
 ## 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
 - `combustion-triangle#step4` → `reaction-rates#step3`
 - `combustion-triangle#step5` → `reaction-rates#step3`
 
-## 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+## 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It → 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math
 
 - `combustion-triangle#step5` → `mass-conservation#step4`
 
-## 圆锥曲线 / Conic Sections → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
+## 圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率 / Conic Sections: Ellipse, Parabola, Hyperbola, Equations → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
 
-- `conic-sections#step5` → `circle-angles#step0`
+- `conic-sections#step2` → `gravity-orbits#step2`
+- `conic-sections#step5` → `gravity-orbits#step2`
+
+## 圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率 / Conic Sections: Ellipse, Parabola, Hyperbola, Equations → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+
+- `conic-sections#step3` → `reflection-refraction#step0`
+- `conic-sections#step5` → `reflection-refraction#step0`
+
+## 圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率 / Conic Sections: Ellipse, Parabola, Hyperbola, Equations → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
+
+- `conic-sections#step8` → `circle-angles`
 
 ## 等高线：怎么看懂，怎么判断坡陡坡缓 / Contour Lines: What They Are and How to Read Them → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
 - `contour-lines#step5` → `coordinate-plane#step0`
 
-## 密度 / Density → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples
 
-- `density#step5` → `mass-conservation#step0`
+- `density#step3` → `buoyancy-archimedes#step3`
+- `density#step8` → `buoyancy-archimedes#step4`
+- `density#step5` → `buoyancy-archimedes#step3`
+
+## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 分子与原子 / Atoms and Molecules
+
+- `density#step8` → `molecules-atoms`
+
+## 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It → 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
+
+- `density#step5` → `inverse-proportion#step0`
 
 ## 溶解与饱和 / Dissolution & Saturation → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
@@ -750,11 +786,22 @@ anchor; a link to the page top has no anchor).
 
 - `dna-replication#step5` → `genetics-probability#step0`
 
-## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
-- `doppler-effect#step5` → `standing-wave#step0`
+- `doppler-effect#step0` → `sound-waves#step1`: ? → sound-waves
+- `doppler-effect#step7` → `sound-waves#step2`
+- `doppler-effect#step5` → `sound-waves#step1`: ? → sound-waves
+- `doppler-effect#step5` → `sound-waves#step2`
 
-## 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
+
+- `doppler-effect#step2` → `how-we-see-inside-the-body#ch4`: doppler-effect → ?
+
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `doppler-effect#step9` → `relativity`
+
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `doppler-effect#step5` → `interference#step0`
 
@@ -794,40 +841,57 @@ anchor; a link to the page top has no anchor).
 
 - `equation-balancing#step7` → `chemical-equilibrium#step0`
 
-## 食物网 / Food Webs → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
+## 食物链和食物网：区别、箭头方向、营养级与能量传递 / Food Chain vs Food Web: Arrows, Trophic Levels, Energy → 光合作用 · 用光开工的糖厂 / Photosynthesis · A Sugar Factory Run by Light
 
+- `food-web#step0` → `photosynthesis#step1`: ? → photosynthesis
+- `food-web#step8` → `photosynthesis#step1`: ? → photosynthesis
 - `food-web#step5` → `photosynthesis#step1`: ? → photosynthesis
 
-## 食物网 / Food Webs → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
+## 食物链和食物网：区别、箭头方向、营养级与能量传递 / Food Chain vs Food Web: Arrows, Trophic Levels, Energy → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
-- `food-web#step5` → `logistic-growth#step3`
+- `food-web#step8` → `logistic-growth#step2`: ? → logistic-growth
 
-## 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently → 分子与原子 / Atoms and Molecules
+## 食物链和食物网：区别、箭头方向、营养级与能量传递 / Food Chain vs Food Web: Arrows, Trophic Levels, Energy → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
 
-- `isomers#step0` → `molecules-atoms#step0`
+- `food-web#step5` → `natural-selection#step0`
 
-## 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
+## 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count → 粒子与物态 · 热闹程度即温度 / Particles & States · Temperature Is How Wildly They Move
 
+- `isomers#step3` → `particles-states#step4`
 - `isomers#step5` → `particles-states#step4`
 
 ## 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
 
 - `latitude-longitude#step0` → `how-gps-finds-you#ch11`
 
-## 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
+## 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
 
-- `magnetic-force#step5` → `momentum-collision#step1`
+- `magnetic-force#step1` → `projectile-circular#step3`: magnetic-force → ?
+- `magnetic-force#step5` → `projectile-circular#step3`
 
-## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 进化是怎么发生的 / How Evolution Works
+## 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
-- `meiosis#step2` → `how-evolution-works#ch2`: meiosis → sources-of-genetic-variation
+- `magnetic-force#step3` → `atomic-structure#step1`: ? → atomic-structure
 
-## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
+## 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
-- `meiosis#step5` → `cell-structure#step1`: ? → cell-structure
+- `magnetic-force#step5` → `relativity#step5`
 
-## 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
+## 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
 
+- `meiosis#step4` → `cell-structure`
+
+## 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis → 进化是怎么发生的 / How Evolution Works
+
+- `meiosis#step8` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
+
+## 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `meiosis#step5` → `natural-selection#step1`
+
+## VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
+
+- `molecular-shapes#step3` → `atomic-structure#step3`: ? → electron-shells
 - `molecular-shapes#step5` → `atomic-structure#step3`: ? → electron-shells
 
 ## 分子与原子 / Atoms and Molecules → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
@@ -840,7 +904,7 @@ anchor; a link to the page top has no anchor).
 - `molecules-atoms#step0` → `why-atoms-stick-together#ch2`: ? → h2-plus-lcao
 - `molecules-atoms#step7` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
 
-## 分子与原子 / Atoms and Molecules → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
+## 分子与原子 / Atoms and Molecules → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 
 - `molecules-atoms#step6` → `isomers#step0`
 
@@ -860,12 +924,14 @@ anchor; a link to the page top has no anchor).
 
 - `natural-selection#step5` → `population-ecology#step1`: ? → logistic-growth
 
-## 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
+## 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
-- `patterns-sequences#step5` → `area-model#step2`
+- `patterns-sequences#step8` → `sequences-series#step0`
+- `patterns-sequences#step5` → `sequences-series#step0`
 
-## 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It → 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides
+## 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term → 方程天平 · 两边同做一件事 / Equations on a Balance · Do the Same to Both Sides
 
+- `patterns-sequences#step9` → `equation-scale#step3`
 - `patterns-sequences#step5` → `equation-scale#step3`
 
 ## pH 标度 / The pH Scale → 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples
@@ -880,11 +946,11 @@ anchor; a link to the page top has no anchor).
 
 - `photoelectric-effect#step5` → `atomic-structure#step2`
 
-## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
+## 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets → 凸透镜成像规律：表格、光路图、公式与例题 / Convex Lens Images: Ray Diagrams, Table and Lens Formula
 
 - `photoelectric-effect#step5` → `lens#step0`
 
-## 压强 / Pressure → 密度 / Density
+## 压强 / Pressure → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
 - `pressure#step2` → `density#step0`
 - `pressure#step5` → `density#step3`
@@ -910,13 +976,14 @@ anchor; a link to the page top has no anchor).
 - `seasons-orbit#step2` → `climate-energy#step0`: seasons-orbit → ?
 - `seasons-orbit#step5` → `climate-energy#step0`
 
-## 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
+## 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator → 酸碱平衡 · 分子在两边来回走 / Acid–Base Equilibrium · Molecules Move Both Ways
 
-- `titration-curves#step5` → `acid-base-equilibrium#step0`
+- `titration-curves#step7` → `acid-base-equilibrium#step1`: ? → weak-acid-equilibrium
+- `titration-curves#step5` → `acid-base-equilibrium#step1`: ? → weak-acid-equilibrium
 
-## 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
+## 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator → pH 标度 / The pH Scale
 
-- `titration-curves#step5` → `chemical-equilibrium#step0`
+- `titration-curves#step5` → `ph-scale#step1`: ? → ph-scale
 
 ## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 神经网络到底是什么 / What Is a Neural Network?
 
@@ -962,7 +1029,7 @@ anchor; a link to the page top has no anchor).
 
 - `bar-charts#step5` → `coordinate-plane#step1`
 
-## 鸡兔同笼 · 先假设，差额会说话 / Chickens & Rabbits · Assume First, Let the Gap Speak → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+## 鸡兔同笼 · 先假设，差额会说话 / Chickens & Rabbits · Assume First, Let the Gap Speak → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
 - `chicken-rabbit#step5` → `patterns-sequences#step1`
 
@@ -974,7 +1041,7 @@ anchor; a link to the page top has no anchor).
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 昼夜交替 · 地球自己在转 / Day and Night · The Earth Itself Is Turning
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
 - `clock-angles#step1` → `day-night-rotation#step4`: clock-angles → ?
 
@@ -990,7 +1057,11 @@ anchor; a link to the page top has no anchor).
 
 - `clock-angles#step5` → `linear-functions#step0`
 
-## 决策树与信息增益 / Decision Trees and Information Gain → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
+## 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example → 神经网络到底是什么 / What Is a Neural Network?
+
+- `decision-trees#step9` → `what-a-neural-network-is#ch3`: ? → hidden-layers-nonlinearity
+
+## 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
 
 - `decision-trees#step5` → `binary-search#step1`
 
@@ -1054,9 +1125,9 @@ anchor; a link to the page top has no anchor).
 
 - `mean-median-mode#step5` → `probability-distribution#step1`
 
-## 月相 · 从地球看被照亮的那一半 / Moon Phases · The Lit Half, Seen from Earth → 小孔成像 · 一个孔的相机 / Pinhole Camera · A Camera With One Tiny Hole
+## 月相变化图解：八种月相的名称、顺序、时间和成因 / Moon Phases: The 8 Phases in Order, Names and Causes → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
-- `moon-phases#step5` → `pinhole-camera#step0`
+- `moon-phases#step9` → `seasons-orbit#step0`
 
 ## 过拟合 / Overfitting → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -1078,13 +1149,19 @@ anchor; a link to the page top has no anchor).
 
 - `place-value#step5` → `division-remainder#step0`
 
-## 多边形内角和 · 撕下来拼一拼 / Polygon Angle Sums · Tear and Rearrange → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
+## 多边形内角和公式：(n − 2) × 180°，推导、例题与角度表 / Interior Angles of a Polygon: Sum Formula, Table, Examples → 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands
 
-- `polygon-angles#step5` → `pythagoras#step0`
+- `polygon-angles#step0` → `clock-angles#step0`
+- `polygon-angles#step9` → `clock-angles#step1`: ? → clock-angles
 
-## 多边形内角和 · 撕下来拼一拼 / Polygon Angle Sums · Tear and Rearrange → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
+## 多边形内角和公式：(n − 2) × 180°，推导、例题与角度表 / Interior Angles of a Polygon: Sum Formula, Table, Examples → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
-- `polygon-angles#step5` → `symmetry-rotation#step2`
+- `polygon-angles#step3` → `symmetry-rotation#step2`
+- `polygon-angles#step9` → `symmetry-rotation#step2`
+
+## 多边形内角和公式：(n − 2) × 180°，推导、例题与角度表 / Interior Angles of a Polygon: Sum Formula, Table, Examples → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
+
+- `polygon-angles#step9` → `pythagoras#step2`
 
 ## 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1156,7 +1233,7 @@ anchor; a link to the page top has no anchor).
 
 - `water-cycle#step8` → `climate-energy#step0`
 
-## 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 小波 · 让窗口随频率伸缩 / Wavelets · Windows That Stretch With Frequency → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `wavelets#step5` → `sampling#step3`: ? → sampling
 
@@ -1193,9 +1270,14 @@ anchor; a link to the page top has no anchor).
 
 - `binomial-normal#step5` → `probability-frequency#step0`
 
-## 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
+## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
 
-- `blackbody-radiation#step5` → `quantum-basics#step0`: blackbody-radiation → quantum-amplitude
+- `blackbody-radiation#step2` → `inverse-proportion#step2`: ? → inverse-proportion
+- `blackbody-radiation#step6` → `inverse-proportion#step2`: ? → inverse-proportion
+
+## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
+
+- `blackbody-radiation#step6` → `climate-energy#step2`: ? → climate-energy
 
 ## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
 
@@ -1259,7 +1341,7 @@ anchor; a link to the page top has no anchor).
 
 - `gravitational-lensing#step0` → `how-science-decides#ch4`
 
-## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
+## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像规律：表格、光路图、公式与例题 / Convex Lens Images: Ray Diagrams, Table and Lens Formula
 
 - `gravitational-lensing#step7` → `lens#step0`
 - `gravitational-lensing#step5` → `lens#step2`: ? → convex-lens
@@ -1293,7 +1375,7 @@ anchor; a link to the page top has no anchor).
 
 - `mechanical-energy#step5` → `lever-pulley#step3`
 
-## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
+## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
 - `mechanical-energy#step5` → `velocity-vt#step3`
 
@@ -1354,12 +1436,12 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
 
-## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
 - `relativity#step1` → `velocity-vt#step0`: relativity → ?
 - `relativity#step7` → `velocity-vt#step0`
 
-## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 - `relativity#step4` → `doppler-effect#step1`
 - `relativity#step7` → `doppler-effect#step1`
@@ -1393,7 +1475,7 @@ anchor; a link to the page top has no anchor).
 
 - `rsa-encryption#step5` → `division-remainder#step3`
 
-## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
 - `sequences-series#step5` → `patterns-sequences#step0`
 
@@ -1427,7 +1509,7 @@ anchor; a link to the page top has no anchor).
 
 - `sound-waves#step5` → `how-we-see-inside-the-body`
 
-## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 - `sound-waves#step1` → `doppler-effect#step1`: sound-waves → ?
 - `sound-waves#step6` → `doppler-effect#step1`
@@ -1445,9 +1527,13 @@ anchor; a link to the page top has no anchor).
 
 - `sound-waves#step6` → `resonance#step3`: ? → resonance
 
-## 泰勒级数 · 把曲线一项项贴上去 / Taylor Series · Patch the Curve Term by Term → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+## 泰勒级数（泰勒展开）：公式、常用展开式与误差 / Taylor Series Formula: Examples, Common Series and Error → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
 
-- `taylor-series#step5` → `exponents-logarithms#step1`
+- `taylor-series#step2` → `complex-numbers#step1`: taylor-series → ?
+
+## 泰勒级数（泰勒展开）：公式、常用展开式与误差 / Taylor Series Formula: Examples, Common Series and Error → 极限与 ε–δ · 你说多近，我就能多近 / Limits and ε–δ · Name How Close, and I Can Get That Close
+
+- `taylor-series#step9` → `limits-epsilon#step4`
 
 ## 向量 · 有方向的量 / Vectors · Quantities With a Direction → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
@@ -1498,7 +1584,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
-## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
 
@@ -1564,7 +1650,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch1` → `how-genes-become-traits#ch7`: ? → heritability
 
-## 进化是怎么发生的 / How Evolution Works → 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes
+## 进化是怎么发生的 / How Evolution Works → 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
 
 - `how-evolution-works#ch2` → `meiosis#step2`: sources-of-genetic-variation → meiosis
 
@@ -1588,7 +1674,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
 
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
+## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 
 - `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
 - `why-atoms-stick-together#ch11` → `isomers`: four-questions-for-a-material → ?
@@ -1874,7 +1960,7 @@ anchor; a link to the page top has no anchor).
 - `how-everything-becomes-bits` → `how-a-cpu-does-math`
 - `how-everything-becomes-bits#ch3` → `how-a-cpu-does-math#ch1`: ? → ieee754-bit-layout
 
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-everything-becomes-bits` → `sampling`
 - `how-everything-becomes-bits#ch7` → `sampling#step3`: ? → sampling
@@ -2020,7 +2106,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-frontier-model-takes#ch13` → `overfitting#step0`: reading-ai-news → ?
 
-## 神经网络到底是什么 / What Is a Neural Network? → 决策树与信息增益 / Decision Trees and Information Gain
+## 神经网络到底是什么 / What Is a Neural Network? → 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example
 
 - `what-a-neural-network-is#ch4` → `decision-trees#step1`: universal-approximation → decision-trees
 - `what-a-neural-network-is#ch9` → `decision-trees#step1`: ? → decision-trees
@@ -2852,7 +2938,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
 
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `how-rockets-reach-orbit#ch8` → `blackbody-radiation#step0`: reentry-heating → ?
 
@@ -2936,7 +3022,7 @@ anchor; a link to the page top has no anchor).
 - `why-cooking-times-vary#ch1` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
 - `why-cooking-times-vary#ch7` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
 
-## 一块肉要煮多久 / How Long Food Takes to Cook → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 一块肉要煮多久 / How Long Food Takes to Cook → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `why-cooking-times-vary#ch1` → `blackbody-radiation#step5`: ? → blackbody-radiation
 
@@ -3575,7 +3661,7 @@ anchor; a link to the page top has no anchor).
 
 - `is-the-golden-ratio-real#ch1` → `parabola#step2`: golden-ratio → parabola
 
-## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
 - `is-the-golden-ratio-real#ch3` → `patterns-sequences#step4`: fibonacci-ratio-limit → ?
 
@@ -3638,7 +3724,7 @@ anchor; a link to the page top has no anchor).
 - `what-travels-through-empty-space#ch1` → `magnets`: em-field-as-real-thing → ?
 - `what-travels-through-empty-space#ch13` → `magnets`
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
 - `what-travels-through-empty-space` → `magnetic-force`
 - `what-travels-through-empty-space#ch1` → `magnetic-force`: em-field-as-real-thing → ?
@@ -3657,7 +3743,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-travels-through-empty-space#ch5` → `standing-wave`: radiation-accelerating-charge → ?
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `what-travels-through-empty-space#ch7` → `blackbody-radiation`: em-spectrum-photon-energy → ?
 - `what-travels-through-empty-space#ch13` → `blackbody-radiation`
@@ -3671,7 +3757,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-travels-through-empty-space#ch9` → `fourier#step5`: friis-link-budget → fourier, spectrum
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `what-travels-through-empty-space#ch9` → `sampling`: friis-link-budget → ?
 - `what-travels-through-empty-space#ch13` → `sampling`
@@ -4190,7 +4276,7 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-smartwatch-can-measure#ch11` → `convolution#step2`: ? → convolution
 
-## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
 - `how-electricity-reaches-you#ch1` → `magnetic-force#step1`: grid-inertia-swing-equation → magnetic-force
 
@@ -4277,11 +4363,11 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 - `how-we-see-inside-the-body#ch4` → `doppler-effect#step2`: ? → doppler-effect
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-we-see-inside-the-body#ch4` → `sampling#step3`: ? → sampling
 
@@ -4297,7 +4383,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-see-inside-the-body#ch6` → `fourier#step5`: ? → fourier, spectrum
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
 - `how-we-see-inside-the-body#ch7` → `magnetic-force#step1`: ? → magnetic-force
 
@@ -4337,7 +4423,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-a-wire-can-carry#ch3` → `how-pixels-reach-a-screen#ch7`: compression-is-prediction → dsc-chroma
 
-## 一根线到底能传多少信息 / How Much a Wire Can Carry → 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+## 一根线到底能传多少信息 / How Much a Wire Can Carry → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-much-a-wire-can-carry#ch5` → `sampling#step3`: shannon-hartley → sampling
 

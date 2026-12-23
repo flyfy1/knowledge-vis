@@ -36,3 +36,11 @@ Step 3 now gives a short bilingual sequence before the screen control: first cat
 image by moving the screen to `v`, then switch to the magnifier scene to compare why a virtual
 image cannot be caught. This makes the control action follow the real-ray versus backward-
 extension explanation; the lens model, geometry and screen readout remain unchanged.
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer with a table of the five cases (each checked against the model), three worked examples and dioptres, questions.
+Anchors 0 to 5 unchanged; 6 table, 7 questions, 8 formula. Shown in the order 6, 0, 1, 2, 8, 3, 4, 7, 5.
+Sources opened: OpenStax University Physics 3, 2.4; Wikipedia: Thin lens.

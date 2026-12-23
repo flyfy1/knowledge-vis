@@ -1,3 +1,7 @@
-<div class="stage"><canvas class="cv" id="cv2" data-ratio="0.6" data-wide="0.42" role="img" data-i18n-aria="s2cv"></canvas></div>
-<div class="ctl"><label for="T2" data-i18n="lblT"></label><input type="range" id="T2" data-step="2" min="250" max="10000" step="1" value="5772"><output id="T2v">5772</output></div><div class="btn-row" role="group"><button id="p310" data-step="2" data-i18n="pBody"></button><button id="p2800" data-step="2" data-i18n="pBulb"></button><button id="p5772" data-step="2" data-i18n="pSun"></button><button id="p9940" data-step="2" data-i18n="pStar"></button></div>
-<p class="readout" id="ro2" aria-live="polite"></p>
+<div class="stage"><canvas id="c2" height="430" role="img" data-i18n-aria="s2t"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s2lgNow"></span></span><span class="lg"><span class="sw sw-dim"></span><span data-i18n="s2lgHist"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s2lgCurve"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s2lgDot"></span></span></p>
+<div class="controls"><label><span data-i18n="tempLabel"></span><output id="T2v"></output><input id="T2" data-step="2" type="range" min="250" max="10000" step="1" value="5772"></label></div>
+<div class="btn-row" id="pre2"></div>
+<div class="btn-row"><button class="btn" id="clear2" type="button" data-step="2" data-i18n="clearTrail"></button></div>
+<p class="readout" id="r2" aria-live="polite"></p>
+<div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt"></p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA"></span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB"></span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC"></span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check"></button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>

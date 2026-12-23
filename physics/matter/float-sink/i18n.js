@@ -93,7 +93,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "物理与电路",
-    "site.crumb.sub": "物质与流体"
+    "site.crumb.sub": "物质与流体",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -187,7 +189,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Physics & Circuits",
-    "site.crumb.sub": "Matter & Fluids"
+    "site.crumb.sub": "Matter & Fluids",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

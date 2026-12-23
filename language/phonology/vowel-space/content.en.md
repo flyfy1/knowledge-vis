@@ -21,7 +21,7 @@ foot: knowledge.integ.life · Vowel Space
 
 Step 0 · What is inside a vowel {#s0k .step-kicker i18n=text}
 
-This step asks: which numbers in the sound of a vowel decide which vowel it is? A voiced sound repeats F0 times a second; this **fundamental frequency F0** is heard as pitch. The sound also contains **harmonics** at F0, 2F0, 3F0, … (vertical lines; <a class="xlink" href="../../../signal/transforms/fourier/#step5">→ Fourier, step 5: from waveform to spectrum</a>). The vocal tract from larynx to lips acts as a set of resonators that boost harmonics near certain frequencies; these boosted peaks are the **formants**, numbered F1, F2, F3 from low to high (<a class="xlink" href="../../../physics/waves/resonance/#step3">→ Resonance, step 3: the resonance curve</a>). Pick a word and a speaker group and look at where the harmonics and peaks are. {#s0e .explain}
+This step asks: which numbers in the sound of a vowel decide which vowel it is? A voiced sound repeats F0 times a second; this **fundamental frequency F0** is heard as pitch. The sound also contains **harmonics** at F0, 2F0, 3F0, … (vertical lines; <a class="xlink" href="../../../signal/transforms/fourier/#step5">→ Fourier, step 5: from waveform to spectrum</a>). The vocal tract from larynx to lips acts as a set of resonators that boost harmonics near certain frequencies; these boosted peaks are the **formants**, numbered F1, F2, F3 from low to high (<a class="xlink" href="../../../physics/waves/resonance/#step3">→ Resonance: the resonance curve</a>). Pick a word and a speaker group and look at where the harmonics and peaks are. {#s0e .explain}
 
 ::: html step0-1
 :::

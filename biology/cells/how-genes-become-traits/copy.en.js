@@ -348,7 +348,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Cells & Molecules",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../dna-replication/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../dna-replication/#step4\">its step 4</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.2": "<a href=\"../meiosis/\">Meiosis · Shuffle, Halve, Make Gametes</a>: <a href=\"../meiosis/#step2\">its step 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step6\">its step 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../ecology/how-evolution-works/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.4": "<a href=\"../../../childhood/mind/why-children-melt-down/\">Why Small Children Melt Down, and What an Adult Can Do</a>: <a href=\"../../../childhood/mind/why-children-melt-down/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../../../health/body/why-weight-is-hard-to-lose/\">Why Weight Is Hard to Lose</a>: <a href=\"../../../health/body/why-weight-is-hard-to-lose/#ch5\">its chapter 5</a> → <a href=\"#ch7\">this page chapter 7</a>",

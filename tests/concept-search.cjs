@@ -756,7 +756,8 @@ chapters.push(
   ['固态电池', 'solid-state battery', BAT + '#ch9'],
   ['收益率曲线', 'yield curve', RATE + '#ch3'],
   ['泰勒规则', 'Taylor rule', RATE + '#ch6'],
-  ['VSEPR', 'VSEPR', BOND + '#ch6'],
+  // Since 2026-12-24 the lesson on molecular shapes carries VSEPR in its title, so it answers the bare word.
+  ['VSEPR', 'VSEPR', 'chemistry/matter/molecular-shapes/'],
   ['光刻机', 'EUV lithography', CHIP + '#ch6'],
   ['暗硅', 'dark silicon', CHIP + '#ch4'],
   ['pn 结', 'pn junction', CHIP + '#ch2'],

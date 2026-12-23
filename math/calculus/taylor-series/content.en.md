@@ -3,167 +3,322 @@ lang: en
 ---
 
 ::: strings
-back: ← Knowledge Index
-category: Mathematical Foundations
-stage: University
-langLabel: Language
-navLabel: Step navigation
-foot: Built with Claude Sonnet via Mini Claude Code · 由 Claude Sonnet（Mini Claude Code）构建
-pageTitle: Taylor Series · Patch the Curve Term by Term
-tagline: Add a polynomial term by term and the curve gets matched ever farther around one point; this is a “local” approximation, the counterpart of Fourier’s “global” one.
+back: "← Knowledge Index"
+navLabel: "Taylor series steps"
+pageTitle: "Taylor Series"
+tagline: "How can sin 2 and e^0.3 be found with only adding and multiplying? One way: at one point, make a polynomial agree with the function in value, slope and bend. Here is where the coefficients come from, how accurate a given number of terms is, and how far from the point it can work."
+foot: "Taylor Series · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Taylor Series Formula: Examples, Common Series and Error"
+category: "Mathematical Foundations"
+stage: "University"
+langLabel: "Language"
+fn_exp: "eˣ"
+fn_sin: "sin x"
+fn_cos: "cos x"
+fn_ln1p: "ln(1+x)"
+fn_geo: "1/(1−x)"
+stripHit: "term {j}: {j}!·c{jb}"
+stripZero: "term {j}: 0"
+c5b: "terms needed N (relative error ≤ 10⁻⁶)"
 :::
 
-## Add one more term and the fit gets tighter {#step0 h2=s0t pre=1}
+## What is a Taylor series, and how do you use the formula? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Term by term
+nav0: "Formula"
 :::
 
 ::: html step0-1
-s0step: "STEP 0 · "
-s0k: Replace the curve with a polynomial
+k0: "Formula"
 :::
 
-This step asks: can a simple polynomial stand in for sin x? A **Taylor polynomial** approximates a function near a point (here x = 0) by powers of x: c₀ + c₁x + c₂x² + …. The cyan line is sin x and the orange line the Taylor polynomial of degree n (n is the highest power). **What to do:** drag the degree n: n = 1 is the line y = x, which meets the curve only near 0; each extra term makes the orange line hug the curve farther on both sides of 0, until a whole stretch matches. The readout gives the polynomial and true value at x = 1.5, the **error** (the absolute difference) and the current polynomial. {#s0e .explain}
+A **Taylor series** writes a function as a polynomial. Near a point a, f(x) = f(a) + f′(a)(x − a) + f″(a)/2!·(x − a)² + …, and the k-th coefficient is **f⁽ᵏ⁾(a)/k!**. With a = 0 it is also called a **Maclaurin series** (<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>). Keep only the first few terms and you have an approximation. {#x0p1 .explain}
+
+**Worked example: sin 0.5.** The series of sin x is x − x³/3! + x⁵/5! − …, which gives 0.5 − 0.020833 + 0.000260 = **0.479427**. The true value is 0.479426, so three terms are right to five decimal places. {#x0p2 .explain}
+
+Add terms to sin x one by one {#x0h3 .sub tag=h3 i18n=text}
+
+Pₙ is the polynomial that matches sin x at 0 up to the n-th derivative; for its coefficients see <a href="#step3">the coefficient rule</a>. To say how far from 0 it can be used, take one concrete yardstick: the **usable range** is the largest r such that the error |sin x − Pₙ(x)| stays below 0.01 for every |x| ≤ r (error: the gap between true and approximate value at the same x). The pale green band is that range; every degree you try leaves a grey trace for comparison. {#s2e .explain}
 
 ::: html step0-2
-s0cv: Cyan: sin x; orange: Taylor polynomial, fitting farther as the degree rises
-degL: Highest power n of the polynomial
+c2a: "sin x and the Taylor polynomial Pₙ(x)"
+lgSin: "sin x"
+lgPn: "current Pₙ(x)"
+lgOld: "lower degrees tried"
+lgWin: "range where error < 0.01"
+nSlider: "degree n"
+play2: "Add terms from n = 0 to 15"
+clear2: "Clear grey traces"
 :::
 
+What to try: press play, or drag n up from 1. Each new odd degree pushes the band out by roughly 0.65–0.75 on each side (±0.39 at n = 1, ±5.50 at n = 15); even degrees change nothing. Outside the band Pₙ shoots off the plot: the top power always overwhelms the bounded sin x eventually. So any fixed n is good only on a finite stretch, but the stretch grows with n, and for sin x it has no upper limit. {#s2hint .hint i18n=text}
+
 ::: strings
-legPoly: Taylor polynomial of degree {n}
-s0ro: n = {n}: P(1.5) = {p}, sin 1.5 = {s}, error {e}; polynomial = {terms}.
+s2readout: "{prog}n = {n}: for |x| ≤ {r}, Pₙ stays within 0.01 of sin x everywhere. {same}"
+s2progress: "degree {c}/{N} · "
+s2same: "sin x has no even-degree terms, so P{nb} and P{mb} are the same polynomial."
 :::
 
-## Change the function or the expansion point: does it fit as well? {#step1 h2=s1t pre=1}
+## Taylor series of common functions: a table {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Other functions and centres
+nav1: "Common series"
 :::
 
 ::: html step1-1
-s1step: "STEP 1 · "
-s1k: Other functions, other centres
+k1: "Common series"
 :::
-
-This step asks: what decides how good a Taylor polynomial is? The **centre** a is the point we expand around, and the polynomial is written Σ cₖ(x − a)ᵏ. Choose a function (sin, cos, eˣ, 1/(1−x), ln(1+x)) and set the degree n and the centre a. **What to do:** whichever function you pick, the orange line fits best near the centre a (it passes through the white dot) and the error grows with distance; the readout compares the error 0.3 and 2.3 from the centre. For 1/(1−x) and ln(1+x) the orange and cyan lines part ways badly a bit farther right — the next step explains why. {#s1e .explain}
 
 ::: html step1-2
-s1cv: Taylor polynomials of one function for different centres and degrees
-centerL: Expansion centre a
+x1t1r0a: "Function"
+x1t1r0b: "Series about 0"
+x1t1r0c: "Where it converges"
+x1t1r1c: "every x"
+x1t1r2c: "every x"
+x1t1r3c: "every x"
 :::
+
+Series and intervals are from <a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-4-working-with-taylor-series" rel="noopener">OpenStax</a>. In the last row, if r is a whole number (0, 1, 2, …) the series is finite and holds for every x. For another centre, replace x by x − a and take the derivatives at a: about 1, for example, ln x = (x − 1) − (x − 1)²/2 + …. {#x1p2 .explain}
+
+## How do you find the coefficients, and why divide by k!? {#step3 h2=h3t pre=1}
 
 ::: strings
-s1ro: {name}, n = {n}, centre a = {a}: at x = {x} (0.3 from the centre) P = {p}, true value {f}; error {near} at 0.3 from the centre and {far} at 2.3 from the centre.
-:::
-
-## Is a higher degree always more accurate? {#step2 h2=s2t pre=1}
-
-::: strings
-nav2: 2 Error and radius of convergence
-:::
-
-::: html step2-1
-s2step: "STEP 2 · "
-s2k: The edge of convergence
-:::
-
-This step asks: does adding terms always help? The vertical axis is the error (log scale) and the horizontal axis x. For sin x the error falls everywhere as n grows. But 1/(1−x) and ln(1+x) get more accurate inside |x| &lt; 1 and, for |x| &gt; 1, adding terms makes the error larger: that is the **radius of convergence**, here 1 (red dashes) — the function has a “singularity” near x = ±1 (1/(1−x) is undefined at x = 1, ln(1+x) at x = −1), and the polynomial cannot get past it. **What to do:** switch function and drag n: inside the red lines the error falls; outside it grows with n. {#s2e .explain}
-
-::: html step2-2
-s2cv: Error of the Taylor polynomial against x (log scale, centre 0): outside the red lines more terms make it worse
-:::
-
-::: strings
-errAxis: error (log scale)
-radLab: radius of convergence = 1
-inf: ∞
-limited: converges only inside |x| < radius
-everywhere: converges for every x
-s2ro: {name}, n = {n}: error {e5} at x = 0.5 and {e15} at x = 1.5; radius of convergence {rad} ({kind}).
-:::
-
-## How does each term follow from the function itself? {#step3 h2=s3t pre=1}
-
-::: strings
-nav3: 3 Coefficients from derivatives
+nav3: "Coefficients"
 :::
 
 ::: html step3-1
-s3step: "STEP 3 · "
-s3k: Where the coefficients come from
+k3: "Coefficients"
 :::
 
-This step asks: how are the coefficients cₖ fixed? For the polynomial to “look like” the function at the centre, the value, the slope (first derivative), the curvature (second derivative) … must all agree, which gives **cₖ = f⁽ᵏ⁾(0)/k!** (f⁽ᵏ⁾ is the k-th [[derivative#step3|derivative]] and k! = 1×2×…×k). Bar heights are the coefficients (cyan = positive, red = negative), and bright bars are the terms in use (degree ≤ n). **What to do:** sin x has only odd powers with alternating signs (1, −1/6, 1/120, …); eˣ has all coefficients 1/k!; ln(1+x) has ±1/k, which decays slowly — one reason it converges slowly. {#s3e .explain}
+Differentiate k times, put in the centre, divide by k!. The k! is there because differentiating xᵏ k times produces a factor of k!, which has to be cancelled. {#x3p1 .explain}
+
+Differentiate P(x) = c₀ + c₁x + … + c₈x⁸ k times and set x = 0. Terms of degree below k have already become 0; terms of degree above k still carry a factor of x, so they vanish at 0 too; only cₖxᵏ leaves a constant, **k!·cₖ** (k factorial, 1·2·…·k, with 0! = 1). For that to equal the function’s k-th derivative f⁽ᵏ⁾(0), the only choice is **cₖ = f⁽ᵏ⁾(0) / k!**. The polynomial built this way is the **degree-n Taylor polynomial** Pₙ of f at 0; keep adding terms forever and you get the **Taylor series**. The bars show c₀ to c₈; the row of tiles below lists what each term leaves at 0 after k derivatives. {#s1e .explain}
 
 ::: html step3-2
-s3cv: The coefficients cₖ (bar heights): bright bars are terms of degree at most n
+fnPick: "Choose a function"
+c1a: "Taylor coefficients cₖ = f⁽ᵏ⁾(0)/k!"
+lgC1: "coefficient cₖ"
+lgK1: "selected k"
+kSlider: "number of derivatives k"
 :::
 
+What to try: pick eˣ and drag k. Every derivative is 1, so the coefficients are 1/k! and the bars collapse fast. Switch to sin x: the derivatives cycle 0, 1, 0, −1, so every even bar is zero and the odd ones alternate in sign. ln(1+x) has coefficients ±1/k, shrinking far more slowly, and 1/(1−x) has every coefficient equal to 1, not shrinking at all. Coefficients that collapse like 1/k! give a series that works for every x; the last two shrink too slowly, and both series have <a href="#step2">radius of convergence</a> 1. {#s1hint .hint}
+
 ::: strings
-coefTitle: coefficients cₖ of {name}
-s3ro: {name}: c₃ = {c3}, which is f⁽³⁾(0)/3! with f⁽³⁾(0) = {f3}; the terms up to degree {n} are in use.
+s1readout: "{fn}: f⁽{ks}⁾(0) = {d} and {k}! = {kf}, so c{kb} = {d} ÷ {kf} = {c}."
 :::
 
-## How many terms to compute eˣ to six decimals? {#step4 h2=s4t pre=1}
+## Why does matching one more derivative improve the fit? {#step7 h2=h7t pre=1}
 
 ::: strings
-nav4: 4 Computing numbers
+nav7: "Order of error"
+:::
+
+::: html step7-1
+k7: "Order of error"
+:::
+
+Each extra derivative you match puts another factor of x into the error. Match n of them and the error is roughly proportional to xⁿ⁺¹, so halving x divides it by about 2ⁿ⁺¹. Try it by placing a parabola yourself. {#x7p1 .explain}
+
+Approximate eˣ with a quadratic **P(x) = c₀ + c₁x + c₂x²**, and try to make the error shrink as fast as possible as x approaches 0. Here **error** means |eˣ − P(x)|, the gap between true and approximate value at the same x; smaller is better. At 0, eˣ has value 1, slope 1 (first derivative: how steep the curve is) and second derivative 1 (how fast the slope itself changes) ([[derivative#step2|Derivative: a slope at every point]]). P has value c₀, slope c₁ and second derivative 2c₂ there. One plot shows both curves. The error plot puts the distance h from 0 across and the error at h up the side, both on log scales (one step is ×10 across and ×100 up). On those axes an error of roughly C·hᵖ is a straight line of slope p, and **p is called the order of the error**: the larger p, the faster the error drops as h shrinks. {#s0e .explain}
+
+::: html step7-2
+c0a: "eˣ and your parabola P(x)"
+c0b: "error |eʰ − P(h)| vs h (log scales)"
+lgF0: "eˣ"
+lgP0: "your P(x)"
+lgRef0: "reference slopes 1, 2, 3"
+c0s: "constant c₀ (P’s value at 0)"
+c1s: "linear c₁ (P’s slope at 0)"
+c2s: "quadratic c₂ (half of P″(0))"
+match0: "Match derivatives: c₀ = 1, c₁ = 1, c₂ = 1/2"
+:::
+
+What to try: keep c₀ = 1 and drag c₁ from 0.5 to 1. The error line steepens from slope ≈ 1 to ≈ 2 and the ratio goes from about 2 to about 4. Then set c₂ to 0.5: slope ≈ 3, ratio ≈ 8. Conversely, if the value is off (c₀ ≠ 1) the error line goes flat: shrinking h no longer shrinks the error. Each extra derivative you match adds one to p. {#s0hint .hint i18n=text}
+
+::: strings
+s0readout: "Gaps at 0: value {d0}, slope {d1}, second derivative {d2}  |  error at h = 0.1: {e1}, at h = 0.2: {e2}, ratio {ratio}  |  slope of the error plot ≈ {slope}, order p = {order} (error roughly ∝ hᵖ)"
+:::
+
+## How do you bound the error? The Lagrange remainder {#step6 h2=h6t pre=1}
+
+::: strings
+nav6: "Error bound"
+:::
+
+::: html step6-1
+k6: "Error bound"
+:::
+
+The error is at most **M·|x − a|ⁿ⁺¹/(n+1)!**, where M caps the size of the (n+1)-th derivative between a and x (<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series" rel="noopener">OpenStax</a>). **Example:** compute sin 0.5 as x − x³/6. That is also the degree-4 polynomial, so the error is at most 0.5⁵/5! ≈ 0.00026, and the actual error is about 0.00026 too. {#x6p1 .explain}
+
+The error |sin x − Pₙ(x)| is the gap between the true value and the degree-n Taylor polynomial, and it can be capped using only x and n. Taylor’s theorem with the **Lagrange remainder** says the error equals f⁽ⁿ⁺¹⁾(ξ)·xⁿ⁺¹/(n+1)! for some ξ between 0 and x. Every derivative of sin lies between −1 and 1, so **error ≤ |x|ⁿ⁺¹ / (n+1)!**. That is an **error bound**: a guarantee the error is no larger, though the actual error can be far smaller. The plot puts the degree n across and the error up the side on a log scale (neighbouring grid lines are ×10⁵ apart). {#s3e .explain}
+
+::: html step6-2
+c3a: "sin x at a chosen x: actual error and bound (log scale)"
+lgAct: "actual error"
+lgBound: "bound |x|ⁿ⁺¹/(n+1)!"
+lgTol: "target 10⁻⁶"
+xSlider3: "evaluation point x"
+:::
+
+What to try: drag only x. For x < 2 the orange line falls from the start; at x = 2 the first step is flat; for x > 2 it first rises and then falls. Neighbouring points differ by the factor x/(n+2), so the bound keeps growing while n + 2 is below x, and only once n + 2 passes x does the factorial win. Until rounding error takes over, the white dots sit below the orange line. They drop only every other step because sin has no even-degree terms, so Pₙ and Pₙ₊₁ are sometimes the same polynomial. Unless x is large, the dots finally level off below 10⁻¹⁴: that is the computer’s rounding error, not the truncation error of leaving terms out, so the orange line keeps falling while the dots stop; errors that come out exactly 0 are drawn on the bottom edge. {#s3hint .hint i18n=text}
+
+::: strings
+s3readout: "x = {x}: the bound guarantees error < 10⁻⁶ once n ≥ {nb}; the actual error is already below 10⁻⁶ at n = {na}. Every white dot above 10⁻¹³ sits below the orange line (actual ≤ bound)."
+:::
+
+## Where does a Taylor series converge? The radius of convergence {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "Radius"
+:::
+
+::: html step2-1
+k2: "Radius"
+:::
+
+It is the distance from the centre to the nearest bad point (singularity). For 1/(1−x) that is x = 1, so about 0 the radius is 1, and beyond it more terms make things worse. eˣ, sin x and cos x have no bad points and converge for every x. {#x2p1 .explain}
+
+Keep adding terms to a Taylor polynomial forever and you have the Taylor series. It **converges** if more terms bring you closer to the true value. How far from the centre that works is set by a distance R, the **radius of convergence**: the series converges where |x − a| < R and diverges (terms keep growing) where |x − a| > R. Here the centre a is adjustable too: the polynomial becomes Σ cₖ(x − a)ᵏ with cₖ = f⁽ᵏ⁾(a)/k!. On the real line 1/(1+x²) has no breaks at all, but let x be a **complex number** (a point in the plane: real part across, imaginary part up) and the denominator 1 + x² is zero at x = ±i ([[complex-numbers#step1|Complex numbers: numbers as points in the plane]]). A theorem of complex analysis says R is the distance from the centre to the nearest such **singularity** (a point where the function is undefined or blows up), so R = √(1 + a²). The second plot is the complex plane and the green disc is where the series converges; the stretch it cuts out of the real axis is exactly the green band in the first plot. {#s4e .explain}
+
+::: html step2-2
+c4a: "On the real line: 1/(1+x²) and its degree-n Taylor polynomial"
+c4b: "Complex plane: centre a, singularities ±i, disc"
+lgLor: "1/(1+x²)"
+lgPn4: "degree-n Taylor polynomial about a"
+lgDisk: "convergence region |x − a| < R"
+lgPole: "singularities ±i"
+aSlider: "centre a"
+nSlider4: "degree n"
+quizPrompt: "Think: why does the Taylor series of 1/(1+x²) about 0 fail to converge at x = 1.5?"
+quizA: "The function is not differentiable at x = 1.5"
+quizB: "The denominator is zero at ±i in the complex plane, distance 1 from the centre, and 1.5 > 1"
+quizC: "Not enough terms yet; at 100 terms it will converge"
+check: "Check"
+:::
+
+What to try: keep a = 0 and drag n from 0 to 40. Inside the band (−1 to 1) the cyan curve settles onto the white one; outside it whips up and down and drifts further away, and the readout shows the inside error falling while the outside error grows. Then drag a to 2: the disc grows (radius √5 ≈ 2.24) and the green band widens and shifts right. Nothing on the real line explains this; the reason lives in the complex plane. {#s4hint .hint i18n=text}
+
+::: strings
+correct: "Right. The radius is set by the nearest singularity to the centre, whether or not the function looks smooth on the real line. 1.5 is outside the disc, so the terms keep growing."
+wrong: "Look again: on the real line this function is differentiable everywhere. Drag n and watch whether the error at x = 1.5 shrinks or grows, then look at the disc in the complex plane."
+s4readout: "Centre a = {a}: the nearest singularities ±i are R = √(1+a²) = {R} away, so the interval of convergence is ({lo}, {hi}). At n = {n}: inside, at x = a + 0.8R = {xin}, the error is {ein}; outside, at x = a + 1.2R = {xout}, it is {eout}."
+:::
+
+## How many terms do you need to compute eˣ? {#step4 h2=h4t pre=1}
+
+::: strings
+nav4: "Computing eˣ"
 :::
 
 ::: html step4-1
-s4step: "STEP 4 · "
-s4k: Computing numbers
+k4: "Computing eˣ"
 :::
 
-This step asks: how many terms does it take to actually compute a number with a Taylor series? The series of eˣ is 1 + x + x²/2! + x³/3! + …; the bars are the absolute sizes of the terms, and after the green dashes the terms are tiny: summing up to there leaves an error below 5×10⁻⁷ (about six decimals). **What to do:** drag x: the larger |x|, the more terms are needed (about 16 at x = 3, only 7 at x = 0.5). The readout also shows the small-angle approximation: sin x ≈ x is off by only 0.0206 at x = 0.5 and by far less for smaller x — the “small-angle approximation” physics uses all the time. {#s4e .explain}
+The larger x is, the more terms it takes. Negative x is harder still, because large positive and negative terms almost cancel. {#x4p1 .explain}
+
+The Taylor series of eˣ is 1 + x + x²/2! + x³/3! + … (the k-th term is xᵏ/k!). Here it is added up directly until the **relative error** is ≤ 10⁻⁶. Relative error = |partial sum − eˣ| ÷ eˣ, the error as a fraction of the true value; smaller is better. A **partial sum** is what you get after adding only the first N terms. Each bar on top is one term xᵏ/k! (cyan positive, pink negative); the lower plot records the number of terms N needed for every x you try. {#s5e .explain}
 
 ::: html step4-2
-s4cv: Sizes (absolute values) of the terms of the eˣ series: terms after the green line can be ignored
-xL: Variable x
+c5a: "each term xᵏ/k! (k = 0…29)"
+lgTerm: "positive term"
+lgNeg: "negative term"
+lgCut: "left of the orange dashes: enough terms"
+lgN: "terms needed at each x tried"
+xSlider5: "evaluation point x"
+sweep5: "Sweep x from −5 to 5"
+:::
+
+::: html step4-3
 :::
 
 ::: strings
-enough: terms up to {n} are enough
-termAxis: term index k
-s4ro: x = {x}: summing to term {need} gives {approx}, true value {exact}; for comparison the cubic polynomial for sin 0.5 gives {sa}, true {se}, and sin x ≈ x is off by only {sse}.
+s5readout: "{prog}x = {x}: terms added: {N}; the relative error is {rel} ≤ 10⁻⁶ (eˣ = {ex}, partial sum {S}). The largest term is {maxT}. {neg}"
+s5progress: "tried {c}/{N} values of x · "
+s5neg: "Positive and negative terms cancel here: the largest term is {ratio} times the answer, and rounding errors get magnified by that factor. A steadier method computes e^{ax} first ({Npos} terms) and takes the reciprocal."
+s5hint: "What to try: press sweep, or drag x by hand. As |x| grows the bars first rise (xᵏ growing) and then fall (k! catching up), and more terms are needed; between x = ±5 the positive side needs at most {nPos5} terms and the negative side at most {nNeg5}. For x < 0 the bars alternate in sign and the big terms almost cancel, which is exactly why the negative side costs more terms."
 :::
 
-## How do Taylor (local) and Fourier (global) differ? {#step5 h2=s5t pre=1}
+## Taylor series or Fourier series: what is the difference? {#step5 h2=h5t pre=1}
 
 ::: strings
-nav5: 5 Taylor vs Fourier
+nav5: "vs Fourier"
 :::
 
 ::: html step5-1
-s5step: "STEP 5 · "
-s5k: Two philosophies of approximation
+k5: "vs Fourier"
 :::
-
-This step asks: how does Taylor approximation differ from [[fourier#step0|Fourier]] approximation of the same function? Take g(x) = 1/(1 + x²), smooth along the whole real line, yet its Taylor series has radius of convergence only 1 (its singularities sit at x = ±i, invisible on the real axis). The orange line is the Taylor polynomial of degree n: more accurate inside |x| &lt; 1 and diverging beyond; the green dashes are the cosine Fourier partial sum on [−π, π], which fits “on average over the whole interval”, so it improves everywhere in the interval without favouring a point. **What to do:** raise n and see the orange line go wild outside |x| = 1; raise the Fourier terms and see the green dashes hug the cyan line across all of [−π, π]. Taylor needs higher derivatives at one point; Fourier needs integrals over a whole stretch. {#s5e .explain}
 
 ::: html step5-2
-s5cv: Cyan: g(x) = 1/(1+x²); orange: Taylor polynomial (centre 0); green dashes: Fourier cosine partial sum (interval [−π, π])
-ngL: Taylor degree n (even)
-nfL: Fourier terms N
-recapTitle: Recap
-recap1: Taylor: near the centre a approximate the function by Σ f⁽ᵏ⁾(a)/k!·(x−a)ᵏ; a higher degree fits better near the centre; the coefficients come from the derivatives.
-recap2: Convergence has an edge: 1/(1−x) and ln(1+x) have radius of convergence 1 and beyond it more terms get worse; sin, cos and eˣ converge everywhere.
-recap3: Taylor is a local approximation at a point and Fourier a global one over an interval; the small-angle approximation sin x ≈ x is the degree-1 Taylor polynomial.
-modelTitle: Scope and limits of this model
-modelText: Scope: one real variable, plotted on the real axis; coefficients from analytic formulas; the Fourier part is the cosine series of 1/(1+x²) on [−π, π] with coefficients from numerical integration (Simpson’s rule), using up to 12 terms; error readouts are double-precision results and below about 10⁻¹⁵ are dominated by rounding noise; the “radius of convergence” is demonstrated directly only for 1/(1−x) and ln(1+x), without the complex-variable explanation.
-link1: → Derivatives: why the coefficients are derivatives
-link2: → Fourier: the other, “global” kind of approximation
-link3: → Exponentials and logarithms: the basics of eˣ and ln
+x5t1r0b: "Taylor series"
+x5t1r0c: "Fourier series"
+x5t1r1a: "Built from"
+x5t1r1b: "powers 1, x, x², …"
+x5t1r1c: "sines and cosines"
+x5t1r2a: "Coefficients from"
+x5t1r2b: "derivatives at one point"
+x5t1r2c: "integrals over an interval"
+x5t1r3a: "Accurate"
+x5t1r3b: "near the centre, worse further away"
+x5t1r3c: "on average over the whole interval"
+x5t1r4a: "Needs"
+x5t1r4b: "derivatives of every order at the centre"
+x5t1r4c: "corners and jumps are allowed"
+x5t1r5a: "Typical use"
+x5t1r5b: "computing values, small-angle formulas, error analysis"
+x5t1r5c: "sound, images, periodic signals"
 :::
 
-Page complete. {#done .readout .success i18n=text}
+Take 1/(1+x²). Its degree-10 Taylor polynomial about 0 is off by only about 0.0002 at x = 0.5, yet at x = 2 it gives −819, where the true value is 0.2. For Fourier’s way, see [[fourier|the Fourier transform]]. {#x5p2 .explain}
+
+## Common questions about Taylor series {#step8 h2=h8t pre=1}
 
 ::: strings
-legG: g(x) = 1/(1+x²)
-legT: Taylor degree {n}
-legF: Fourier, {n} terms
-s5ro: At x = {x}: true value {g}; Taylor {tay} (error {et}); Fourier {fou} (error {ef}).
-docTitle: Taylor Series · Patch the Curve Term by Term
+nav8: "Q&A"
+:::
+
+::: html step8-1
+k8: "Questions"
+:::
+
+What is the difference between a Taylor and a Maclaurin series? {#x8h1 .sub tag=h3 i18n=text}
+
+A Maclaurin series is a Taylor series whose centre is 0. That is the only difference. {#x8p2 .explain}
+
+What is the difference between a Taylor polynomial and a Taylor series? {#x8h3 .sub tag=h3 i18n=text}
+
+A Taylor polynomial stops after finitely many terms and is an approximation; the Taylor series is the sum of infinitely many. {#x8p4 .explain}
+
+Why does physics replace sin x by x? {#x8h5 .sub tag=h3 i18n=text}
+
+It is the degree-1 Taylor polynomial, called the small-angle approximation, with the angle in radians. The relative error is about 0.17% at x = 0.1 (about 5.7°) and about 4% at x = 0.5 (about 29°). The usual formula for the period of a pendulum relies on it. {#x8p6 .explain}
+
+Do calculators really use Taylor series for sin? {#x8h7 .sub tag=h3 i18n=text}
+
+The idea is close, but they usually do not use it as it stands. A common way is to use the period to bring the angle into a small range and then apply a polynomial with specially tuned coefficients, which spreads the error evenly; another is CORDIC, which needs only additions and shifts. {#x8p8 .explain}
+
+Does every smooth function equal its Taylor series? {#x8h9 .sub tag=h3 i18n=text}
+
+No. For e^(−1/x²), set to 0 at 0, every derivative at 0 is 0, so its series is 0 everywhere and agrees with the function only at x = 0. {#x8p10 .explain}
+
+## Summary and formulas {#step9 h2=h9t pre=1}
+
+::: strings
+nav9: "Summary"
+:::
+
+::: html step9-1
+k9: "Summary"
+:::
+
+::: html step9-2
+s6fin: "Recap: matching value, slope and bend raises the order of the error <a href=\"#step7\">one step at a time</a>; the only way to match the k-th derivative is <a href=\"#step3\">cₖ = f⁽ᵏ⁾(a)/k!</a>; for sin x a <a href=\"#step0\">higher degree widens the usable range</a>, and the <a href=\"#step6\">Lagrange remainder</a> tells you how many terms to add without knowing the answer; but how far the series reaches is set by <a href=\"#step2\">the nearest singularity in the complex plane</a>; and when you compute with it, watch for <a href=\"#step4\">cancellation between positive and negative terms</a>."
+formula: "Pₙ(x) = Σₖ₌₀ⁿ f⁽ᵏ⁾(a)/k! · (x − a)ᵏ\n|f(x) − Pₙ(x)| ≤ max|f⁽ⁿ⁺¹⁾| · |x − a|ⁿ⁺¹ / (n+1)!\nradius R = distance from the centre to the nearest singularity"
+boundary: "Where this holds: the coefficient rule needs f to have enough derivatives at a; the remainder estimate needs a cap on f⁽ⁿ⁺¹⁾. Converging is not the same as converging to f: e^(−1/x²) (set to 0 at x = 0) has every derivative equal to 0 at 0, so its series converges everywhere to 0, which is not the function. A Taylor approximation is local: it is accurate near one point. To approximate evenly across a whole interval, Fourier series or other methods are often the better tool."
+linksTitle: "Where to go next"
+lk1: "Derivative: a slope at every point (the f⁽ᵏ⁾ behind each cₖ) →"
+lk2: "Newton’s method: root-finding with a tangent, the degree-1 Taylor polynomial →"
+lk3: "Limits: the ε–N definition for sequences (what “converges” means precisely) →"
+lk4: "Fourier transform: the spectrum view (global approximation, the counterpart to Taylor’s local one) →"
 :::

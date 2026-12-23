@@ -1,7 +1,38 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "food-web",
- "refs": [],
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "photosynthesis",
+   "anchor": "step1"
+  },
+  {
+   "from": "s2e",
+   "to": "energy-pyramid",
+   "anchor": "step1"
+  },
+  {
+   "from": "s4e",
+   "to": "population-ecology",
+   "anchor": "step2"
+  },
+  {
+   "from": "x8p6",
+   "to": "photosynthesis",
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p8",
+   "to": "energy-pyramid",
+   "anchor": "step4"
+  },
+  {
+   "from": "x8p10",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  }
+ ],
  "backlinks": [],
  "related": [],
  "bindings": []

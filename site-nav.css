@@ -607,3 +607,18 @@ html[data-template="lesson"]:not(:has(link[href*="lesson-shell.css"])) section.s
     color: CanvasText;
   }
 }
+
+/* Narrow marks. Two of the Mac's Chinese fonts draw °, ×, ÷, ±, ′, ≈, Greek letters and subscript digits a full
+   character wide, so "25 °C" and "f′ = 440" had holes in them. Songti SC does it itself (essay headings); PingFang SC
+   has no such glyphs, and the next family in the lessons' list, Hiragino Sans GB, supplies the wide ones. These rules
+   stand in for both names: the marks come from a Latin font already on the device, everything else in Songti stays
+   Songti, and Hiragino is only a fallback behind PingFang, so its other glyphs are not missed. No file is downloaded;
+   where a font is absent the browser goes on to the next family, as before. */
+@font-face { font-family:"Hiragino Sans GB"; font-weight:400; src:local("Helvetica Neue"),local("HelveticaNeue"),local("Arial"),local("ArialMT"),local("Roboto"),local("Roboto-Regular"),local("DejaVu Sans"),local("Liberation Sans"); unicode-range:U+B0-B1,U+D7,U+F7,U+370-3FF,U+2032-2033,U+2080-208E,U+221A,U+221E,U+2248,U+2260,U+2264-2265; }
+@font-face { font-family:"Hiragino Sans GB"; font-weight:700; src:local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold"),local("DejaVu Sans Bold"),local("Liberation Sans Bold"); unicode-range:U+B0-B1,U+D7,U+F7,U+370-3FF,U+2032-2033,U+2080-208E,U+221A,U+221E,U+2248,U+2260,U+2264-2265; }
+@font-face { font-family:"Songti SC"; font-weight:400; src:local("Songti SC Regular"),local("STSongti-SC-Regular"),local("Songti SC"); }
+@font-face { font-family:"Songti SC"; font-weight:700; src:local("Songti SC Bold"),local("STSongti-SC-Bold"); }
+@font-face { font-family:"Songti SC"; font-weight:400; src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Georgia"),local("Noto Serif"),local("DejaVu Serif"),local("Liberation Serif"); unicode-range:U+B0-B1,U+D7,U+F7,U+370-3FF,U+2032-2033,U+221A,U+221E,U+2248,U+2260,U+2264-2265; }
+@font-face { font-family:"Songti SC"; font-weight:700; src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Georgia Bold"),local("Georgia-Bold"),local("DejaVu Serif Bold"),local("Liberation Serif Bold"); unicode-range:U+B0-B1,U+D7,U+F7,U+370-3FF,U+2032-2033,U+221A,U+221E,U+2248,U+2260,U+2264-2265; }
+@font-face { font-family:"Songti SC"; font-weight:400; src:local("Helvetica Neue"),local("HelveticaNeue"),local("Arial Unicode MS"),local("Segoe UI"),local("Roboto"),local("DejaVu Sans"); unicode-range:U+2080-208E; }
+@font-face { font-family:"Songti SC"; font-weight:700; src:local("Helvetica Neue Bold"),local("HelveticaNeue-Bold"),local("Arial Unicode MS"),local("Segoe UI Bold"),local("Roboto Bold"),local("DejaVu Sans Bold"); unicode-range:U+2080-208E; }

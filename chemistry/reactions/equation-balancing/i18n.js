@@ -141,7 +141,8 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "化学反应",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../matter/molecules-atoms/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">分子与原子</a>：<a href=\"../../matter/molecules-atoms/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../mass-conservation/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../mass-conservation/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -283,7 +284,8 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Reactions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../../matter/molecules-atoms/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../matter/molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../../matter/molecules-atoms/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../mass-conservation/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../mass-conservation/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../mass-conservation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

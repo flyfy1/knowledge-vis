@@ -1,7 +1,33 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "mass-conservation",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "molecules-atoms",
+   "anchor": "step0"
+  },
+  {
+   "from": "s2e",
+   "to": "equation-balancing",
+   "anchor": "step1"
+  },
+  {
+   "from": "x6p5",
+   "to": "equation-balancing",
+   "anchor": "step1"
+  },
+  {
+   "from": "x7p8",
+   "to": "buoyancy-archimedes",
+   "anchor": null
+  },
+  {
+   "from": "x7p10",
+   "to": "why-fusion-is-hard",
+   "anchor": null
+  }
+ ],
  "backlinks": [
   {
    "from": "photosynthesis",
@@ -62,15 +88,6 @@
     {
      "from": "step5",
      "to": "step2"
-    }
-   ]
-  },
-  {
-   "from": "density",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
     }
    ]
   }

@@ -1,3 +1,6 @@
-<div class="stage"><canvas class="cv" id="cv2" data-ratio="0.9" data-wide="0.55" role="img" data-i18n-aria="s2cv"></canvas></div>
-<div class="btn-row"><button id="play2" data-step="2" data-i18n="play"></button><button id="reset2" data-step="2" data-i18n="reset2"></button></div><div class="ctl"><label for="day2" data-i18n="day"></label><input type="range" id="day2" data-step="2" min="0" max="29.5" step="0.5" value="0"><output id="day2v">0</output></div>
-<p class="readout" id="ro2" aria-live="polite"></p>
+<div class="stage twin narrow1"><canvas id="c2" role="img" data-i18n-aria="c2a"></canvas><canvas id="c2b" role="img" data-i18n-aria="c2b"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-moon"></span><span data-i18n="s2lgCell"></span></span><span class="lg"><span class="sw sw-sel"></span><span data-i18n="s2lgNow"></span></span></p>
+<div class="controls"><label><span data-i18n="age"></span><output id="age2v"></output><input id="age2" data-step="2" type="range" min="0" max="29.5" step="0.1" value="0"></label></div>
+<div class="btn-row"><button class="btn primary" id="play2" type="button" data-step="2" data-i18n="playMonth"></button><button class="btn" id="clear2" type="button" data-step="2" data-i18n="clear2"></button></div>
+<p class="readout" id="r2" aria-live="polite"></p>
+<p class="history" id="seen2label"></p><ul class="phase-list" id="seen2"></ul>

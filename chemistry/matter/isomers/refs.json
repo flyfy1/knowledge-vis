@@ -3,12 +3,30 @@
  "page": "isomers",
  "refs": [
   {
-   "from": "s0e",
-   "to": "molecules-atoms",
-   "anchor": "step0"
+   "from": "s4e",
+   "to": "particles-states",
+   "anchor": "step4"
+  },
+  {
+   "from": "x9p10",
+   "to": "molecular-shapes",
+   "anchor": "step2"
   }
  ],
  "backlinks": [
+  {
+   "from": "molecular-shapes",
+   "links": [
+    {
+     "from": "step8",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step6"
+    }
+   ]
+  },
   {
    "from": "molecules-atoms",
    "links": [

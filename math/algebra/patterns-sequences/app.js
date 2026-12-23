@@ -1,222 +1,298 @@
-/* patterns-sequences: geometry -> counted segments (pure) -> render. Totals are counted from segments, never hard-coded. */
-const SQ3 = Math.sqrt(3);
-const COL = { cyan: '#67d7f9', orange: '#f6a45b', green: '#74dfaa', grey: '#8aa0ad', ink: '#eaf4f8', muted: '#a8bac4', grid: '#294052', head: '#e0644e' };
+'use strict';
+// Patterns lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every table, seat and number comes from window.PATTERN_MODEL (model.js): seats are counted from the
+// drawing, never from the formula. Canvas text: panel titles, axis ticks, seat numbers and "+k" labels,
+// each kept in its own row or inside its own chair.
+(function () {
 
-/* Vertices (unit coordinates) of shape i in a chain; consecutive vertices form its sides. */
-function shapeVerts(kind, i) {
-  if (kind === 'sq') return [[i, 0], [i, 1], [i + 1, 1], [i + 1, 0]];
-  if (kind === 'tri') { const v = j => [j * 0.5, j % 2 === 0 ? 0 : SQ3 / 2]; return [v(i), v(i + 1), v(i + 2)]; }
-  const cx = i * SQ3, pts = [150, 210, 270, 330, 30, 90].map(a => [cx + Math.cos(a * Math.PI / 180), Math.sin(a * Math.PI / 180)]);
-  return pts;
-}
-const keyOf = (a, b) => { const f = p => p[0].toFixed(4) + ',' + p[1].toFixed(4); const ka = f(a), kb = f(b); return ka < kb ? ka + '|' + kb : kb + '|' + ka; };
-/* Chain of n shapes; a side shared by two neighbours is one stick. */
-function buildPattern(kind, n) {
-  const segs = [], seen = new Set();
-  for (let i = 0; i < n; i++) {
-    const v = shapeVerts(kind, i);
-    for (let j = 0; j < v.length; j++) {
-      const a = v[j], b = v[(j + 1) % v.length], k = keyOf(a, b);
-      if (!seen.has(k)) { seen.add(k); segs.push({ a, b, shape: i }); }
-    }
-  }
-  return segs;
-}
-const countSticks = (kind, n) => buildPattern(kind, n).length;
-const stepOf = kind => countSticks(kind, 2) - countSticks(kind, 1);
-/* Group label per stick: 'base' = the starter, otherwise the index of the shape that added it. */
-function decompose(kind, n) {
-  const segs = buildPattern(kind, n), baseN = countSticks(kind, 1) - stepOf(kind);
-  return segs.map((s, idx) => ({ ...s, group: idx < baseN ? 'base' : s.shape }));
-}
-const stairRows = n => Array.from({ length: n }, (_, i) => i + 1);
-const stairTotal = n => stairRows(n).reduce((s, r) => s + r, 0);
-const stepsList = n => stairRows(n).slice(1);
-const solveSquares = S => { const q = (S - 1) / 3; return { n: q, whole: Number.isInteger(q) && q >= 1 }; };
-
-/* ---------- canvas helpers ---------- */
-function setup(c) {
-  const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
-  const w = Math.max(200, Math.round(c.getBoundingClientRect().width || 300));
-  const ratio = (w >= 560 && c.dataset.wide) ? +c.dataset.wide : +c.dataset.ratio;
-  const h = Math.round(w * ratio);
-  c.style.height = h + 'px';
-  const bw = Math.round(w * dpr), bh = Math.round(h * dpr);
-  if (c.width !== bw) c.width = bw;
-  if (c.height !== bh) c.height = bh;
-  const ctx = c.getContext('2d');
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); c._dpr = dpr; c._labels = [];
-  ctx.clearRect(0, 0, w, h);
-  return { ctx, w, h };
-}
-const extentCache = {};
-function extent(kind, nMax) {
-  const k = kind + nMax;
-  if (!extentCache[k]) {
-    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
-    buildPattern(kind, nMax).forEach(s => [s.a, s.b].forEach(p => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); }));
-    extentCache[k] = { x0, y0, w: x1 - x0, h: y1 - y0 };
-  }
-  return extentCache[k];
-}
-/* Draw sticks as matches (body + red head), scaled to the chain of nMax shapes so growth is visible. */
-function drawSticks(ctx, segs, box, kind, nMax, colorOf, labelOf) {
-  const e = extent(kind, nMax), sc = Math.min(box.w / e.w, box.h / e.h), lw = Math.max(3, Math.min(7, sc * 0.09));
-  const ox = box.x + (box.w - e.w * sc) / 2 - e.x0 * sc, oy = box.y + (box.h + e.h * sc) / 2 + e.y0 * sc;
-  const P = p => [ox + p[0] * sc, oy - p[1] * sc];
-  segs.forEach((s, idx) => {
-    const a = P(s.a), b = P(s.b), col = colorOf(s, idx);
-    ctx.lineCap = 'round'; ctx.strokeStyle = col; ctx.lineWidth = lw;
-    ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
-    ctx.fillStyle = COL.head; ctx.beginPath(); ctx.arc(a[0], a[1], lw * 0.9, 0, 6.2832); ctx.fill();
-    const lab = labelOf && labelOf(s, idx);
-    if (lab) { ctx.fillStyle = COL.ink; ctx.font = '600 ' + Math.max(10, Math.min(13, sc * 0.2)) + 'px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(lab, (a[0] + b[0]) / 2 + (b[1] === a[1] ? 0 : 10), (a[1] + b[1]) / 2 + (b[1] === a[1] ? -10 : 0)); }
-  });
-}
-function panels(w, h) { return w >= 560 ? [{ x: 8, y: 8, w: w / 2 - 14, h: h - 16 }, { x: w / 2 + 6, y: 8, w: w / 2 - 14, h: h - 16 }] : [{ x: 8, y: 6, w: w - 16, h: h * 0.44 }, { x: 8, y: h * 0.5, w: w - 16, h: h * 0.48 }]; }
-// Canvas labels (2026-11-09 canvas text survey): within one drawing pass a label that would overlap one already
-// drawn on the same canvas moves a line down or up, and every label is kept inside the canvas. o.mw caps the width
-// (fillText maxWidth); o.free draws exactly at (x, y). Rotated or scaled text is drawn as given.
-let labelTurn = 0, labelTick = false;
-function text(ctx, s, x, y, o) {
-  o = o || {}; ctx.fillStyle = o.color || COL.muted; ctx.font = (o.bold ? '600 ' : '') + (o.size || 13) + 'px system-ui,sans-serif'; ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'alphabetic';
-  const c = ctx.canvas, T = ctx.getTransform(), d = c._dpr || 1;
-  if (!o.free && String(s).trim() && T.b === 0 && T.c === 0 && Math.abs(T.a - d) < 1e-6 && Math.abs(T.d - d) < 1e-6) {
-    if (!labelTick) { labelTick = true; queueMicrotask(() => { labelTurn++; labelTick = false; }); }
-    if (c._labelTurn !== labelTurn) { c._labelTurn = labelTurn; c._labels = []; }
-    const m = ctx.measureText(s), sq = o.mw && m.width > o.mw ? o.mw / m.width : 1, W = c.width / d, H = c.height / d, ox = T.e / d, oy = T.f / d;
-    const b = { l: x - m.actualBoundingBoxLeft * sq + ox, r: x + m.actualBoundingBoxRight * sq + ox, t: y - m.actualBoundingBoxAscent + oy, b: y + m.actualBoundingBoxDescent + oy };
-    const dx = b.l < 2 ? 2 - b.l : b.r > W - 2 ? Math.max(2 - b.l, W - 2 - b.r) : 0, dy = b.t < 2 ? 2 - b.t : b.b > H - 2 ? Math.max(2 - b.t, H - 2 - b.b) : 0;
-    x += dx; y += dy; b.l += dx; b.r += dx; b.t += dy; b.b += dy;
-    const lh = b.b - b.t + 3, hit = (q, e) => q.s !== s || Math.abs(q.l - b.l) > 1 || Math.abs(q.t - b.t) > 1 ? Math.min(q.r, b.r) - Math.max(q.l, b.l) > 2 && Math.min(q.b, b.b + e) - Math.max(q.t, b.t + e) > 2 : false;
-    const e = [0, lh, -lh, 2 * lh, -2 * lh, 3 * lh, -3 * lh].find(e => b.t + e >= 2 && b.b + e <= H - 2 && !c._labels.some(q => hit(q, e))) || 0;
-    y += e; c._labels.push({ s, l: b.l, r: b.r, t: b.t + e, b: b.b + e });
-  }
-  if (o.mw) ctx.fillText(s, x, y, o.mw); else ctx.fillText(s, x, y);
-}
-
-/* ---------- state ---------- */
-const S = { n0: 3, k0: -1, timer0: null, n1: 1, n2: 4, big2: 100, kind3: 'sq', n3: 4, n4: 4, s5: 301 };
 const $ = id => document.getElementById(id);
+const M = window.PATTERN_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', wood: '#8a6a4a', woodEdge: '#c79a6b', chair: '#55657a' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const stop0 = () => { if (S.timer0) { clearInterval(S.timer0); S.timer0 = null; } };
+const num = id => Number($(id).value);
 
-/* ---------- step 0 ---------- */
-function render0() {
-  const { ctx, w, h } = setup($('cv0')), segs = buildPattern('sq', S.n0), total = segs.length;
-  drawSticks(ctx, segs, { x: 12, y: 12, w: w - 24, h: h - 24 }, 'sq', 8, (s, i) => i < S.k0 ? COL.orange : COL.cyan, (s, i) => i < S.k0 ? String(i + 1) : '');
-  $('n0v').textContent = S.n0;
-  $('ro0').textContent = S.k0 < 0 ? t('s0ro', { n: S.n0, total }) : S.k0 >= total ? t('s0roDone', { total }) : t('s0roCount', { k: S.k0, total });
-}
-function count0() {
-  stop0(); const total = countSticks('sq', S.n0); S.k0 = 0;
-  if (reduceMotion()) { S.k0 = total; render0(); return; }
-  S.timer0 = setInterval(() => { S.k0++; if (S.k0 >= total) stop0(); render0(); }, 160); render0();
-}
-function reset0() { stop0(); S.k0 = -1; render0(); }
-
-/* ---------- step 1 ---------- */
-function render1() {
-  const { ctx, w, h } = setup($('cv1')), n = S.n1, segs = buildPattern('sq', n), total = segs.length;
-  drawSticks(ctx, segs, { x: 12, y: 8, w: w - 24, h: h * 0.5 }, 'sq', 9, s => (n > 1 && s.shape === n - 1) ? COL.orange : COL.cyan);
-  const cw = (w - 24) / 9;
-  for (let k = 1; k <= n; k++) {
-    const x = 12 + (k - 0.5) * cw, c = countSticks('sq', k);
-    text(ctx, String(c), x, h * 0.74, { align: 'center', size: 15, bold: true, color: k === n ? COL.orange : COL.ink });
-    text(ctx, String(k), x, h * 0.84, { align: 'center', size: 11 });
-    if (k > 1) {
-      const d = c - countSticks('sq', k - 1), xm = x - cw / 2;
-      ctx.strokeStyle = COL.green; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(xm, h * 0.74 - 6, cw * 0.38, Math.PI * 1.1, Math.PI * 1.9); ctx.stroke();
-      text(ctx, '+' + d, xm, h * 0.74 - cw * 0.38 - 10, { align: 'center', size: 12, color: COL.green, bold: true });
-    }
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) canvas.dataset.h = canvas.getAttribute('height') || 300;
+  const height = Number(width < 520 && canvas.dataset.narrowH ? canvas.dataset.narrowH : canvas.dataset.h);
+  if (canvas.style.height !== height + 'px') canvas.style.height = height + 'px';
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
   }
-  text(ctx, 'n', 6, h * 0.84, { size: 11 });
-  const d = n > 1 ? total - countSticks('sq', n - 1) : 0;
-  $('ro1').textContent = n === 1 ? t('s1ro1') : t('s1ro', { n, total, d, prev: total - d }) + (n >= 3 ? ' ' + t('s1roSame', { d }) : '');
-  $('add1').disabled = n >= 9;
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
+}
+function title(ctx, text, X, Y, maxW) {
+  let size = 12;
+  ctx.save(); ctx.fillStyle = C.text; ctx.textAlign = 'left';
+  do { ctx.font = `600 ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 8);
+  ctx.fillText(text, X, Y); ctx.restore();
 }
 
-/* ---------- step 2 ---------- */
-function render2() {
-  const { ctx, w, h } = setup($('cv2')), n = S.n2, segs = decompose('sq', n), total = segs.length;
-  const pal = [COL.cyan, COL.orange, COL.green];
-  drawSticks(ctx, segs, { x: 12, y: 8, w: w - 24, h: h * 0.62 }, 'sq', 10, s => s.group === 'base' ? COL.grey : pal[s.group % 3]);
-  text(ctx, '1 + 3 × ' + n + ' = ' + total, w / 2, h * 0.9, { align: 'center', size: Math.max(15, Math.min(22, w / 22)), bold: true, color: COL.ink });
-  $('n2v').textContent = n;
-  const N = Math.max(1, Math.min(2000, Math.round(+$('big2').value) || 1));
-  $('ro2').textContent = t('s2ro', { n, total }) + ' ' + t('s2roBig', { n: N, total: 1 + 3 * N, check: countSticks('sq', N) });
+/* ---------- drawing tables and seats ---------- */
+// Fit the model box (with seats) into rect at equal scale (capped), centred; y up.
+function fitView(rect, polys, cap = 64) {
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  polys.forEach(p => p.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }));
+  x0 -= 0.62; x1 += 0.62; y0 -= 0.62; y1 += 0.62;
+  const s = Math.min(cap, (rect.R - rect.L) / (x1 - x0), (rect.B - rect.T) / (y1 - y0));
+  const cx = (rect.L + rect.R) / 2, cy = (rect.T + rect.B) / 2, mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+  return { s, X: x => cx + (x - mx) * s, Y: y => cy - (y - my) * s };
 }
-
-/* ---------- step 3 ---------- */
-const KINDS = ['sq', 'tri', 'hex'], KIND_KEY = { sq: 'kSq', tri: 'kTri', hex: 'kHex' }, KIND_COL = { sq: COL.cyan, tri: COL.green, hex: COL.orange };
-function render3() {
-  const { ctx, w, h } = setup($('cv3')), kind = S.kind3, n = S.n3, [pf, pp] = panels(w, h), segs = buildPattern(kind, n);
-  drawSticks(ctx, segs, pf, kind, 10, () => KIND_COL[kind]);
-  const L = { x: pp.x + 38, y: pp.y + 8, w: pp.w - 50, h: pp.h - 44 }, ymax = 52, X = v => L.x + v / 10 * L.w, Y = v => L.y + L.h - v / ymax * L.h;
-  ctx.strokeStyle = COL.grid; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(L.x, L.y); ctx.lineTo(L.x, L.y + L.h); ctx.lineTo(L.x + L.w, L.y + L.h); ctx.stroke();
-  [0, 10, 20, 30, 40, 50].forEach(v => { text(ctx, String(v), L.x - 6, Y(v) + 4, { align: 'right', size: 11 }); if (v) { ctx.beginPath(); ctx.moveTo(L.x, Y(v)); ctx.lineTo(L.x + L.w, Y(v)); ctx.strokeStyle = '#1b2d3c'; ctx.stroke(); } });
-  [1, 5, 10].forEach(v => text(ctx, String(v), X(v), L.y + L.h + 15, { align: 'center', size: 11 }));
-  text(ctx, t('axisN'), L.x + L.w, L.y + L.h + 31, { align: 'right', size: 11 });
-  text(ctx, t('axisSticks'), L.x - 30, L.y - 1, { size: 11 });
-  KINDS.forEach(k => {
-    const pts = Array.from({ length: 10 }, (_, i) => [i + 1, countSticks(k, i + 1)]);
-    ctx.globalAlpha = k === kind ? 1 : 0.3; ctx.strokeStyle = KIND_COL[k]; ctx.lineWidth = k === kind ? 2 : 1.2; ctx.beginPath();
-    pts.forEach((p, i) => i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1]))); ctx.stroke();
-    pts.forEach(p => { ctx.fillStyle = KIND_COL[k]; ctx.beginPath(); ctx.arc(X(p[0]), Y(p[1]), p[0] === n && k === kind ? 6 : 3, 0, 6.2832); ctx.fill(); });
-    ctx.globalAlpha = 1;
+function drawTables(ctx, v, polys, colorOf) {
+  polys.forEach((p, i) => {
+    ctx.save(); ctx.beginPath(); p.forEach(([x, y], k) => { if (!k) ctx.moveTo(v.X(x), v.Y(y)); else ctx.lineTo(v.X(x), v.Y(y)); }); ctx.closePath();
+    ctx.fillStyle = colorOf ? colorOf(i) : C.wood; ctx.fill(); ctx.strokeStyle = C.woodEdge; ctx.lineWidth = 1.5; ctx.stroke(); ctx.restore();
   });
-  const total = segs.length;
-  ctx.setLineDash([4, 4]); ctx.strokeStyle = COL.muted; ctx.beginPath(); ctx.moveTo(X(n), Y(total)); ctx.lineTo(X(n), L.y + L.h); ctx.stroke(); ctx.setLineDash([]);
-  text(ctx, String(total), X(n), Y(total) - 10, { align: 'center', bold: true, color: COL.ink });
-  $('n3v').textContent = n;
-  KINDS.forEach(k => { const b = $('k3' + k); b.classList.toggle('active', k === kind); b.setAttribute('aria-pressed', k === kind ? 'true' : 'false'); });
-  $('ro3').textContent = t('s3ro', { kind: t(KIND_KEY[kind]), n, total, d: stepOf(kind) });
 }
-
-/* ---------- step 4 ---------- */
-function render4() {
-  const { ctx, w, h } = setup($('cv4')), n = S.n4, [ps, pb] = panels(w, h), rows = stairRows(n), total = stairTotal(n);
-  const r = Math.min(ps.w / 11, ps.h / 10.5, 13);
-  rows.forEach((len, i) => { for (let j = 0; j < len; j++) { ctx.fillStyle = i === n - 1 ? COL.orange : COL.cyan; ctx.beginPath(); ctx.arc(ps.x + 14 + j * r * 2.2, ps.y + 12 + i * r * 2.2, r * 0.8, 0, 6.2832); ctx.fill(); } });
-  const B = { x: pb.x + 6, y: pb.y + 22, w: pb.w - 12, h: pb.h - 52 }, cw = B.w / 9, tmax = stairTotal(9);
-  for (let k = 1; k <= 9; k++) {
-    const T = stairTotal(k), bh = T / tmax * B.h, x = B.x + (k - 0.5) * cw;
-    ctx.fillStyle = k <= n ? (k === n ? COL.orange : COL.cyan) : '#1b2d3c'; ctx.fillRect(x - cw * 0.34, B.y + B.h - bh, cw * 0.68, bh);
-    if (k <= n) { text(ctx, String(T), x, B.y + B.h - bh - 4, { align: 'center', size: 11, color: COL.ink, bold: true }); if (k > 1) text(ctx, '+' + k, x, B.y + B.h + 14, { align: 'center', size: 11, color: COL.green, bold: true }); }
-    text(ctx, String(k), x, B.y + B.h + 28, { align: 'center', size: 10 });
+const chairR = v => Math.max(4.5, Math.min(13, v.s * 0.2));
+function chair(ctx, v, seat, fill, { label = null, hollow = false, alpha = 1 } = {}) {
+  const r = chairR(v), X = v.X(seat.x), Y = v.Y(seat.y);
+  ctx.save(); ctx.globalAlpha = alpha; ctx.beginPath(); ctx.arc(X, Y, r, 0, 7);
+  if (hollow) { ctx.fillStyle = C.bg; ctx.fill(); ctx.strokeStyle = fill; ctx.lineWidth = 1.8; ctx.stroke(); } else { ctx.fillStyle = fill; ctx.fill(); }
+  if (label !== null && r >= 7) {
+    ctx.fillStyle = '#081018'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    let size = Math.min(11, r * 1.15); ctx.font = `700 ${size}px system-ui,sans-serif`;
+    while (ctx.measureText(String(label)).width > r * 1.8 && size > 7) { size -= 0.5; ctx.font = `700 ${size}px system-ui,sans-serif`; }
+    ctx.fillText(String(label), X, Y + 0.5);
   }
-  text(ctx, 'n', B.x - 2, B.y + B.h + 28, { size: 10 });
-  $('n4v').textContent = n;
-  $('ro4').textContent = t('s4ro', { n, total, d: n, list: stepsList(n).map(d => '+' + d).join(', ') });
-  $('note4').textContent = t('s4roLine');
+  ctx.restore();
+}
+function cross(ctx, v, seat, color, alpha = 1) {
+  const r = chairR(v) * 0.9, X = v.X(seat.x), Y = v.Y(seat.y);
+  ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = color; ctx.lineWidth = 2.4;
+  ctx.beginPath(); ctx.moveTo(X - r, Y - r); ctx.lineTo(X + r, Y + r); ctx.moveTo(X + r, Y - r); ctx.lineTo(X - r, Y + r); ctx.stroke(); ctx.restore();
 }
 
-/* ---------- step 5 ---------- */
-function render5() {
-  const Sv = Math.max(1, Math.min(100000, Math.round(+$('s5').value) || 1)), r = solveSquares(Sv);
-  $('ro5').textContent = Sv < 4 ? t('s5roLow', { s: Sv }) : r.whole ? t('s5roOk', { s: Sv, n: r.n }) : t('s5roNo', { s: Sv, q: (Math.round(r.n * 100) / 100).toString() });
+/* ---------- small bar chart with a "+k" row ---------- */
+// values: array for x = first..; shows bars, a row of increments above, ticks on the left.
+function barChart(ctx, rect, values, o) {
+  const P = { l: rect.L + 30, r: rect.R - 6, t: rect.T + 34, b: rect.B - 20 }, n = o.slots;
+  const step = (P.r - P.l) / n, bw = Math.min(30, step * 0.56), yMax = o.yMax;
+  const y = v => P.b - v / yMax * (P.b - P.t), x = i => P.l + step * (i + 0.5);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
+  o.yTicks.forEach(v => { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(String(v), P.l - 6, y(v) + 4); });
+  ctx.textAlign = 'center';
+  for (let i = 0; i < n; i++) ctx.fillText(String(o.first + i), x(i), P.b + 14);
+  values.forEach((v, i) => { ctx.fillStyle = i === values.length - 1 ? o.color : o.dim; ctx.fillRect(x(i) - bw / 2, y(v), bw, P.b - y(v)); });
+  // increments: one row, centred between neighbouring bars, with a small arc
+  ctx.font = '600 11px system-ui,sans-serif';
+  for (let i = 1; i < values.length; i++) {
+    const d = values[i] - values[i - 1], xm = (x(i - 1) + x(i)) / 2;
+    ctx.strokeStyle = C.orange; ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.moveTo(x(i - 1), P.t - 4); ctx.quadraticCurveTo(xm, P.t - 16, x(i), P.t - 4); ctx.stroke(); ctx.globalAlpha = 1;
+    ctx.fillStyle = C.orange; ctx.fillText('+' + d, xm, P.t - 18);
+  }
+  ctx.restore();
+  if (o.title) title(ctx, o.title, rect.L + 6, rect.T + 4, rect.R - rect.L - 12);
 }
 
-function renderAll() { render0(); render1(); render2(); render3(); render4(); render5(); }
-function boot() {
+/* ---------- shared animation runner ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+/* ---------- step 0: count ---------- */
+const s0 = { shown: Infinity, seen: new Map() };
+function draw0() {
+  const n = num('n0'); $('n0v').textContent = n;
+  const polys = M.row('square', n), S = M.seats(polys), order = M.seatOrder(S.free);
+  s0.seen.set(n, S.free.length);
+  const { ctx, W, H } = fitCanvas($('c0'));
+  title(ctx, t('c0', { n }), 10, 20, W - 20);
+  const v = fitView({ L: 10, T: 30, R: W - 10, B: H - 10 }, polys);
+  drawTables(ctx, v, polys);
+  order.forEach((seat, i) => chair(ctx, v, seat, i < s0.shown ? C.cyan : C.chair, { label: i < s0.shown ? i + 1 : null }));
+  const counted = Math.min(s0.shown, S.free.length);
+  const prog = counted < S.free.length ? t('s0progress', { c: counted, N: S.free.length }) : '';
+  const hist = [...s0.seen.entries()].sort((a, b) => a[0] - b[0]).map(([k, s]) => t('pair', { n: k, s })).join(t('sep'));
+  $('r0txt').textContent = prog + t('s0readout', { n, s: counted < S.free.length ? '?' : S.free.length, hist });
+}
+
+/* ---------- step 1: add one more ---------- */
+const s1 = { n: 3, phase: 1 };
+function draw1() {
+  const n = s1.n, ph = s1.phase;
+  const { ctx, W, H } = fitCanvas($('c1'));
+  const picH = Math.round(H * 0.44);
+  title(ctx, t('c1a', { n }), 10, 20, W - 20);
+  const full = M.row('square', 8), v = fitView({ L: 10, T: 30, R: W - 10, B: picH }, full, 56);
+  const polys = M.row('square', n), S = M.seats(polys);
+  // the newest table slides in during the first half of the animation
+  const slide = n > 1 ? Math.max(0, 1 - ph * 2) * 1.2 : 0;
+  const shifted = polys.map((p, i) => (i === n - 1 ? p.map(([x, y]) => [x + slide, y]) : p));
+  drawTables(ctx, v, shifted, i => (i === n - 1 && n > 1 ? '#a07a52' : C.wood));
+  S.free.forEach(seat => chair(ctx, v, seat.table === n - 1 && slide ? { ...seat, x: seat.x + slide } : seat, seat.table === n - 1 && n > 1 ? C.green : C.cyan));
+  if (n > 1) {
+    // seats lost at the joint: shown before the push, crossed out after it
+    const prev = M.seats(M.row('square', n - 1)).free, now = new Set(S.free.map(s => `${s.x.toFixed(3)},${s.y.toFixed(3)}`));
+    const lostOld = prev.filter(s => !now.has(`${s.x.toFixed(3)},${s.y.toFixed(3)}`));
+    const lostNew = S.hidden.filter(s => s.table === n - 1);
+    const alpha = ph < 0.5 ? 1 : Math.max(0.35, 1 - (ph - 0.5) * 1.3);
+    lostOld.forEach(s => { chair(ctx, v, s, C.pink, { alpha }); if (ph >= 0.5) cross(ctx, v, s, C.pink); });
+    lostNew.forEach(s => { const q = { ...s, x: s.x + slide }; chair(ctx, v, q, C.pink, { alpha }); if (ph >= 0.5) cross(ctx, v, q, C.pink); });
+  }
+  const vals = []; for (let k = 1; k <= n; k++) vals.push(M.countRow('square', k));
+  barChart(ctx, { L: 6, T: picH + 14, R: W - 6, B: H - 4 }, vals, { slots: 8, first: 1, yMax: 20, yTicks: [0, 10, 20], color: C.cyan, dim: 'rgba(103,215,249,0.4)', title: t('c1b') });
+  const d = n > 1 ? vals[n - 1] - vals[n - 2] : null;
+  $('r1txt').textContent = n === 1 ? t('s1start', { s: vals[0] }) : t('s1readout', { n, s: vals[n - 1], p: vals[n - 2], d, own: M.SHAPES.square, lost: M.SHAPES.square - d, list: vals.join(t('sep')) });
+  $('add1').disabled = n >= 8;
+}
+
+/* ---------- step 2: the rule without drawing ---------- */
+function n2() { const raw = Math.round(Number($('big2').value)); return raw >= 1 && raw <= 1000 ? raw : num('n2'); }
+function draw2() {
+  const n = n2(); $('n2v').textContent = num('n2');
+  const { ctx, W, H } = fitCanvas($('c2'));
+  title(ctx, t('c2', { n }), 10, 20, W - 20);
+  const shown = n <= 8 ? n : 4, polys = M.row('square', shown), S = M.seats(polys);
+  // for n > 8 the last drawn table stands for table n and sits 0.6 further right, behind a gap of dots
+  const drawn = polys.map((p, i) => p.map(([x, y]) => [x + (n > 8 && i === 3 ? 0.6 : 0), y]));
+  const v = fitView({ L: 10, T: 30, R: W - 10, B: H - 10 }, n > 8 ? drawn : M.row('square', Math.max(shown, 4)), 60);
+  drawTables(ctx, v, drawn, i => (i % 2 ? '#7c5f43' : C.wood));
+  S.free.forEach(seat => {
+    const end = seat.mx === 0 || seat.mx === shown; // the two end seats sit on the short sides
+    const dx = n > 8 && seat.table === 3 ? 0.6 : 0;
+    chair(ctx, v, { ...seat, x: seat.x + dx }, end ? C.orange : C.cyan);
+  });
+  if (n > 8) { // a gap with three dots stands for the tables not drawn
+    ctx.save(); ctx.fillStyle = C.muted;
+    for (let k = 0; k < 3; k++) { ctx.beginPath(); ctx.arc(v.X(3.12 + k * 0.18), v.Y(0.5), 2.6, 0, 7); ctx.fill(); }
+    ctx.restore();
+  }
+  const S2 = 2 * n, total = M.formula('square', n), counted = M.countRow('square', n);
+  $('r2txt').textContent = t('s2readout', { n, a: S2, s: total, g: counted, hidden: n > 8 ? t('s2hiddenNote', { m: n - 4 }) : '' });
+}
+
+/* ---------- step 3: other table shapes ---------- */
+const s3 = { shape: 'square' };
+const SHAPE_COL = { triangle: C.green, square: C.cyan, hexagon: C.violet };
+function draw3() {
+  const n = num('n3'), sh = s3.shape; $('n3v').textContent = n;
+  ['triangle', 'square', 'hexagon'].forEach(k => $('sh3' + k).setAttribute('aria-pressed', k === sh));
+  const { ctx, W, H } = fitCanvas($('c3'));
+  const picH = Math.round(H * 0.42);
+  title(ctx, t('c3a', { n, shape: t('shape_' + sh) }), 10, 20, W - 20);
+  const polys = M.row(sh, n), S = M.seats(polys);
+  const v = fitView({ L: 10, T: 30, R: W - 10, B: picH }, M.row('hexagon', 8).map(p => p.map(([x, y]) => [x * 0.98, y])), 46);
+  // use the hexagon row (the widest) for the scale so the three shapes are comparable; left-align
+  drawTables(ctx, v, polys);
+  S.free.forEach(seat => chair(ctx, v, seat, SHAPE_COL[sh]));
+  // chart: seats vs n for all three shapes
+  const R = { L: 6, T: picH + 14, R: W - 6, B: H - 4 }, P = { l: R.L + 30, r: R.R - 10, t: R.T + 22, b: R.B - 20 };
+  const x = k => P.l + (k - 1) / 7 * (P.r - P.l), y = s => P.b - s / 40 * (P.b - P.t);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  [0, 10, 20, 30, 40].forEach(s => { ctx.strokeStyle = s ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(s)); ctx.lineTo(P.r, y(s)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(String(s), P.l - 6, y(s) + 4); });
+  ctx.textAlign = 'center'; for (let k = 1; k <= 8; k++) ctx.fillText(String(k), x(k), P.b + 14);
+  ['triangle', 'square', 'hexagon'].forEach(k => {
+    const on = k === sh; ctx.strokeStyle = SHAPE_COL[k]; ctx.fillStyle = SHAPE_COL[k]; ctx.globalAlpha = on ? 1 : 0.3; ctx.lineWidth = on ? 2.4 : 1.4;
+    ctx.beginPath(); for (let q = 1; q <= 8; q++) { const Y = y(M.countRow(k, q)); if (q === 1) ctx.moveTo(x(q), Y); else ctx.lineTo(x(q), Y); } ctx.stroke();
+    for (let q = 1; q <= 8; q++) { ctx.beginPath(); ctx.arc(x(q), y(M.countRow(k, q)), on && q === n ? 6 : on ? 3.5 : 2.5, 0, 7); ctx.fill(); }
+  });
+  ctx.restore();
+  title(ctx, t('c3b'), R.L + 6, R.T + 4, R.R - R.L - 12);
+  const s = S.free.length, own = M.SHAPES[sh], d = M.perTable(sh);
+  $('r3txt').textContent = t('s3readout', { shape: t('shape_' + sh), n, s, own, d, f: M.formula(sh, n) });
+}
+
+/* ---------- step 4: work backwards ---------- */
+function draw4() {
+  const S = num('g4'); $('g4v').textContent = S;
+  const n = M.tablesNeeded(S), polys = M.row('square', n), seats = M.seatOrder(M.seats(polys).free);
+  const { ctx, W, H } = fitCanvas($('c4'));
+  title(ctx, t('c4', { S, n }), 10, 20, W - 20);
+  const v = fitView({ L: 10, T: 30, R: W - 10, B: H - 10 }, polys, 60);
+  drawTables(ctx, v, polys);
+  seats.forEach((seat, i) => chair(ctx, v, seat, i < S ? C.orange : C.muted, { hollow: i >= S }));
+  const q = (S - 2) / 2, exact = Number.isInteger(q);
+  $('r4txt').textContent = t('s4readout', { S, q: exact ? String(q) : q.toFixed(1), round: exact ? t('s4exact') : t('s4up'), n, seats: seats.length, empty: seats.length - S, less: n > 1 ? M.formula('square', n - 1) : 0 });
+}
+
+/* ---------- step 5: when the increment changes ---------- */
+function draw5() {
+  const k = num('k5'); $('k5v').textContent = k;
+  const polys = M.block(k), S = M.seats(polys);
+  const { ctx, W, H } = fitCanvas($('c5'));
+  const wide = W >= 560, picR = wide ? { L: 10, T: 30, R: W * 0.42, B: H - 10 } : { L: 10, T: 30, R: W - 10, B: Math.round(H * 0.42) };
+  title(ctx, t('c5a', { k }), 10, 20, (wide ? W * 0.42 : W) - 20);
+  const v = fitView(picR, polys, 40);
+  drawTables(ctx, v, polys, i => ((Math.floor(i / k) + i) % 2 ? '#7c5f43' : C.wood));
+  S.free.forEach(seat => chair(ctx, v, seat, C.cyan));
+  const tables = [], seats = [];
+  for (let q = 1; q <= k; q++) { tables.push(q * q); seats.push(M.seats(M.block(q)).free.length); }
+  const area = wide ? { L: W * 0.44, T: 8, R: W - 6, B: H - 4 } : { L: 6, T: Math.round(H * 0.42) + 12, R: W - 6, B: H - 4 };
+  const mid = (area.T + area.B) / 2;
+  barChart(ctx, { L: area.L, T: area.T, R: area.R, B: mid - 6 }, tables, { slots: 6, first: 1, yMax: 36, yTicks: [0, 18, 36], color: C.orange, dim: 'rgba(255,180,84,0.45)', title: t('c5b') });
+  barChart(ctx, { L: area.L, T: mid + 6, R: area.R, B: area.B }, seats, { slots: 6, first: 1, yMax: 24, yTicks: [0, 12, 24], color: C.cyan, dim: 'rgba(103,215,249,0.4)', title: t('c5c') });
+  const sep = t('sep');
+  $('r5txt').textContent = k === 1 ? t('r5one') : t('s5readout', { k, T: k * k, S: S.free.length, tl: tables.join(sep), td: M.diffs(tables).join(sep) || '—', sl: seats.join(sep), sd: M.diffs(seats).join(sep) || '—' });
+}
+
+/* ---------- staircase of dots (added by claude-opus-5-6, 2026-12-24) ---------- */
+function drawStairs() {
+  const n = num('n9'), s = n * (n + 1) / 2;
+  $('n9v').textContent = n;
+  const { ctx, W, H } = fitCanvas($('c9'));
+  title(ctx, t('c9', { n }), 10, 20, W - 20);
+  const cell = Math.min(34, (W - 24) / (n + 1), (H - 44) / n), r = cell * 0.34, x0 = (W - cell * (n + 1)) / 2, y0 = 34 + (H - 44 - cell * n) / 2;
+  for (let i = 0; i < n; i++) for (let j = 0; j <= n; j++) {
+    const mine = j <= i; ctx.beginPath(); ctx.arc(x0 + cell * (j + 0.5), y0 + cell * (i + 0.5), r, 0, 7);
+    if (mine) { ctx.fillStyle = i === n - 1 ? C.orange : C.cyan; ctx.fill(); } else { ctx.strokeStyle = C.muted; ctx.lineWidth = 1.6; ctx.stroke(); }
+  }
+  const sum = Array.from({ length: n }, (_, i) => i + 1).join(' + ') + (n > 1 ? ' = ' + s : '');
+  $('r9txt').textContent = t('r9', { n, s, m: n + 1, p: n * (n + 1), sum });
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); drawStairs(); draw5(); }
+
+function setup() {
+  $('n0').addEventListener('input', () => { stopAnim('s0'); s0.shown = Infinity; draw0(); });
+  $('count0').addEventListener('click', () => {
+    const N = M.countRow('square', num('n0'));
+    s0.shown = 0; draw0();
+    animate('s0', N * 380, p => { s0.shown = Math.min(N, Math.floor(p * (N + 0.999))); draw0(); }, () => { s0.shown = Infinity; draw0(); });
+  });
+  $('add1').addEventListener('click', () => { if (s1.n >= 8) return; s1.n++; s1.phase = 0; draw1(); animate('s1', 1600, p => { s1.phase = p; draw1(); }); });
+  $('reset1').addEventListener('click', () => { stopAnim('s1'); s1.n = 1; s1.phase = 1; draw1(); });
+  $('n2').addEventListener('input', () => { $('big2').value = ''; draw2(); });
+  $('big2').addEventListener('input', draw2);
+  $('checkQuiz').addEventListener('click', () => {
+    const v = Number($('quiz2').value), right = M.formula('square', 25), okA = $('quiz2').value.trim() !== '' && v === right;
+    $('quizFeedback').textContent = $('quiz2').value.trim() === '' ? t('quizEmpty') : okA ? t('quizRight', { s: right }) : t('quizWrong', { v: $('quiz2').value.trim() });
+    $('quizFeedback').style.color = okA ? C.green : C.orange;
+  });
+  ['triangle', 'square', 'hexagon'].forEach(k => $('sh3' + k).addEventListener('click', () => { s3.shape = k; draw3(); }));
+  $('n3').addEventListener('input', draw3);
+  $('g4').addEventListener('input', draw4);
+  $('k5').addEventListener('input', draw5);
+  $('n9').addEventListener('input', drawStairs);
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target)));
+    }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
   initLang();
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-  $('n0').addEventListener('input', e => { stop0(); S.k0 = -1; S.n0 = +e.target.value; render0(); });
-  $('count0').addEventListener('click', count0); $('reset0').addEventListener('click', reset0);
-  $('add1').addEventListener('click', () => { if (S.n1 < 9) S.n1++; render1(); });
-  $('reset1').addEventListener('click', () => { S.n1 = 1; render1(); });
-  $('n2').addEventListener('input', e => { S.n2 = +e.target.value; render2(); });
-  $('big2').addEventListener('input', render2);
-  KINDS.forEach(k => $('k3' + k).addEventListener('click', () => { S.kind3 = k; render3(); }));
-  $('n3').addEventListener('input', e => { S.n3 = +e.target.value; render3(); });
-  $('n4').addEventListener('input', e => { S.n4 = +e.target.value; render4(); });
-  $('s5').addEventListener('input', render5);
-  window.addEventListener('langchange', renderAll);
-  let raf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(renderAll); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) stop0(); });
-  const links = [...document.querySelectorAll('.step-nav a')], steps = [...document.querySelectorAll('.step')];
-  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60%' }); steps.forEach(s => io.observe(s)); }
-  renderAll();
+  window.addEventListener('langchange', refresh);
+  refresh();
 }
-if (typeof document !== 'undefined' && document.getElementById('cv0')) boot();
-if (typeof module !== 'undefined') module.exports = { buildPattern, countSticks, stepOf, decompose, stairTotal, stairRows, stepsList, solveSquares };
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

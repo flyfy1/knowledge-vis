@@ -60,3 +60,11 @@
 Artificial 2-D data with a two-rectangle true rule; the 8% label noise is injected. Real trees handle many features, categorical splits, missing data, pruning and cross-validation, and are often used in ensembles. Accuracy comparisons are for this fixed data only. Not validated by a human learner walk-through.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, the play-tennis data worked through, questions. Classifying a new student was a subject of the earlier lesson; its figure is new.
+Anchors 0 to 5 keep the subjects of the earlier lesson; 6 and 7 from the old edition, 8 worked example, 9 questions.
+Sources opened: scikit-learn user guide (decision trees); Wikipedia: ID3 algorithm, Information gain. Ids in app.js keep the numbers of the old edition.

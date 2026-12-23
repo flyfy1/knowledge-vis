@@ -51,15 +51,6 @@
    ]
   },
   {
-   "from": "decision-trees",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step1"
-    }
-   ]
-  },
-  {
    "from": "noise-into-pictures",
    "links": [
     {

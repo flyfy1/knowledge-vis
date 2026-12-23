@@ -26,11 +26,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "sampling",
-  "original": "sampling",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "monte-carlo",
   "original": "monte-carlo",
   "model": "claude-opus-5-5"
@@ -126,11 +121,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "velocity-vt",
-  "original": "velocity-vt",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "integral",
   "original": "integral",
   "model": "claude-opus-5-5"
@@ -138,11 +128,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "derivative",
   "original": "derivative",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "lens",
-  "original": "lens",
   "model": "claude-opus-5-5"
  },
  {
@@ -188,16 +173,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "equation-scale",
   "original": "equation-scale",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "day-night-rotation",
-  "original": "day-night-rotation",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "mass-conservation",
-  "original": "mass-conservation",
   "model": "claude-opus-5-5"
  },
  {
@@ -371,28 +346,8 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "activation-energy",
-  "original": "activation-energy",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "blood-circulation",
   "original": "blood-circulation",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "buoyancy-archimedes",
-  "original": "buoyancy-archimedes",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "conic-sections",
-  "original": "conic-sections",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "density",
-  "original": "density",
   "model": "claude-opus-5-5"
  },
  {
@@ -403,11 +358,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "dna-replication",
   "original": "dna-replication",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "doppler-effect",
-  "original": "doppler-effect",
   "model": "claude-opus-5-5"
  },
  {
@@ -431,43 +381,13 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "food-web",
-  "original": "food-web",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "isomers",
-  "original": "isomers",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "kinetic-theory",
   "original": "kinetic-theory",
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "magnetic-force",
-  "original": "magnetic-force",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "meiosis",
-  "original": "meiosis",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "molecular-shapes",
-  "original": "molecular-shapes",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "natural-selection",
   "original": "natural-selection",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "patterns-sequences",
-  "original": "patterns-sequences",
   "model": "claude-opus-5-5"
  },
  {
@@ -483,11 +403,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "resonance",
   "original": "resonance",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "titration-curves",
-  "original": "titration-curves",
   "model": "claude-opus-5-5"
  },
  {
@@ -526,11 +441,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "decision-trees",
-  "original": "decision-trees",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "embeddings",
   "original": "embeddings",
   "model": "claude-opus-5-5"
@@ -566,11 +476,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "moon-phases",
-  "original": "moon-phases",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "overfitting",
   "original": "overfitting",
   "model": "claude-opus-5-5"
@@ -583,11 +488,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "place-value",
   "original": "place-value",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "polygon-angles",
-  "original": "polygon-angles",
   "model": "claude-opus-5-5"
  },
  {
@@ -651,11 +551,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "blackbody-radiation",
-  "original": "blackbody-radiation",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "chaos-threebody",
   "original": "chaos-threebody",
   "model": "claude-opus-5-5"
@@ -683,11 +578,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "externalities",
   "original": "externalities",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "eye-vision",
-  "original": "eye-vision",
   "model": "claude-opus-5-5"
  },
  {
@@ -771,11 +661,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "taylor-series",
-  "original": "taylor-series",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "vectors",
   "original": "vectors",
   "model": "claude-opus-5-5"
@@ -798,6 +683,16 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "fees-compounding",
   "original": "fees-compounding",
+  "model": "claude-opus-5-5"
+ },
+ {
+  "slug": "eye-vision",
+  "original": "eye-vision",
+  "model": "claude-opus-5-5"
+ },
+ {
+  "slug": "activation-energy",
+  "original": "activation-energy",
   "model": "claude-opus-5-5"
  }
 ];

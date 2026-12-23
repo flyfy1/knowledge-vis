@@ -143,7 +143,7 @@
   @media (max-width:640px) { .cv.pair { height:560px; } .cv.strip { height:180px; } }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
+<link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
 <div class="topbar">
@@ -299,7 +299,7 @@
       <li data-i18n-html="ch4.b4"><strong>底边加一圈薄裙边，尖角改圆。</strong><strong>经验</strong>：接触面变大，拉力也不再集中在一个尖上。</li>
     </ul>
     <p class="take" data-i18n-html="ch4.limit">也不是越热越好。敞开打印机的那组试验里，平台从 75 升到 100 °C，90 °C 时翘得最少，正是厂家推荐的温度，更冷更热都多一些。可是每档只打了一件，差别也不比误差大多少。先用厂家推荐的温度。</p>
-    <p data-i18n-html="ch4.p8">为什么长度这么要紧？一段弯得很浅的弧，中间到两端的高差约等于长度的平方除以 8 倍半径。这是<a href="../../../variants/claude-code/taylor-series/">用多项式近似曲线</a>得到的结果。至于厚的东西为什么难弯，可以看<a href="../../structures/why-bridges-stand/#ch2">桥为什么能站住</a>。</p>
+    <p data-i18n-html="ch4.p8">为什么长度这么要紧？一段弯得很浅的弧，中间到两端的高差约等于长度的平方除以 8 倍半径。这是<a href="../../../math/calculus/taylor-series/">用多项式近似曲线</a>得到的结果。至于厚的东西为什么难弯，可以看<a href="../../structures/why-bridges-stand/#ch2">桥为什么能站住</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -364,7 +364,7 @@
     <p class="law" data-i18n-html="ch7.law">最高速度很少是瓶颈；真正卡住的，常常是一秒钟能熔化多少塑料，或者来不及加速。</p>
     <p data-i18n-html="ch7.p1">外面跑得再快，厨房一分钟只能炒一盘菜，客人还是得等。打印机的「厨房」是喷头：塑料导热很慢，丝心要热透需要时间。推得太快，中间还没化，阻力变大，齿轮就打滑。</p>
     <p data-i18n-html="ch7.p2">每秒要熔化的体积等于<strong>线宽 × 层高 × 速度</strong>。宽 0.45、高 0.2 毫米，以 300 毫米/秒画线，需要每秒 27 立方毫米。喷头给不出来，写着 300 也没有用。</p>
-    <p data-i18n-html="ch7.p3">另一个限制是起步和刹车。喷头不能一下子达到最高速，画短线时可能刚加速完就要减速。<a href="../../../physics/mechanics/velocity-vt/#step3">速度图下面的面积就是距离</a>，所以短线只能走成一个小三角。</p>
+    <p data-i18n-html="ch7.p3">另一个限制是起步和刹车。喷头不能一下子达到最高速，画短线时可能刚加速完就要减速。<a href="../../../physics/mechanics/velocity-vt/#step6">速度图下面的面积就是距离</a>，所以短线只能走成一个小三角。</p>
     <figure class="dia" id="dg-motion" data-dg="motion"><svg viewBox="0 0 360 180" role="img" data-i18n-aria="dg.motion.aria" aria-label="速度随时间变化的图：左边是一个梯形，顶到虚线；右边是一个小三角，没有碰到虚线"><line x1="24" y1="150" x2="340" y2="150" stroke="#a3aab8" stroke-width="1.5"/><line x1="24" y1="150" x2="24" y2="30" stroke="#a3aab8" stroke-width="1.5"/><line x1="24" y1="58" x2="340" y2="58" stroke="#a3aab8" stroke-width="1.4" stroke-dasharray="5 5"/><path d="M36 150 L82 58 H164 L210 150 Z" fill="#e9b949" fill-opacity="0.2" stroke="#e9b949" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M240 150 L268 94 L296 150 Z" fill="#63c7e6" fill-opacity="0.2" stroke="#63c7e6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><text x="32" y="46" font-size="14" class="m" data-i18n="dg.motion.v">设定的最高速</text><text x="123" y="112" font-size="14" text-anchor="middle" class="g" data-i18n="dg.motion.l">长线</text><text x="268" y="84" font-size="14" text-anchor="middle" class="c" data-i18n="dg.motion.s">短线</text><text x="340" y="170" font-size="14" text-anchor="end" class="m" data-i18n="dg.motion.t">时间</text></svg><figcaption data-i18n-html="dg.motion.cap">图 8：同样的最高速度和加速度。长线能跑到最高速，短线还没到就要刹车。面积等于线的长度；示意图。</figcaption></figure>
   </div>
   <div class="wide"><figure class="lab" id="lab7">
@@ -522,7 +522,7 @@
       <li data-i18n-html="site.bl.2"><a href="../../control/step-response/">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href="../../control/step-response/#step3">该课第 3 步</a> → <a href="#ch8">本页第 8 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../structures/why-bridges-stand/">桥为什么不塌</a>：<a href="../../structures/why-bridges-stand/#ch2">该文第 2 章</a> → <a href="#ch4">本页第 4 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../food/cooking/why-cooking-times-vary/">一块肉要煮多久</a>：<a href="../../../food/cooking/why-cooking-times-vary/#ch2">该文第 2 章</a> → <a href="#ch2">本页第 2 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../physics/mechanics/velocity-vt/">速度与 v-t 图 · 面积就是路</a>：<a href="../../../physics/mechanics/velocity-vt/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/mechanics/velocity-vt/">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href="../../../physics/mechanics/velocity-vt/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step1">该课第 1 步</a> → <a href="#ch8">本页第 8 章</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
     </ul>
@@ -530,7 +530,7 @@
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../chemistry/matter/why-atoms-stick-together/">原子为什么会粘在一起</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/materials-science/">材料科学 · 应力如何变成断裂</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/taylor-series/">泰勒级数 · 把曲线一项项贴上去</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../math/calculus/taylor-series/">泰勒级数（泰勒展开）：公式、常用展开式与误差</a></li>
     </ul>
   </div>
 </section>
@@ -538,10 +538,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>资料（读过全文或相关部分）。</strong>层间温度与粘合：Seppala 和 Migler 2016（Additive Manufacturing 12:71）；Seppala 等 2017（Soft Matter 13:6761）；Moetazedian 等 2021（3D Printing and Additive Manufacturing，10.1089/3dp.2021.0112）。强度：Eryıldız 2021（European Mechanical Science 5(3):116）；von Windheim 等（杜克大学，PLA）；Hernandez 等 2016（ABS）。膨胀与变软温度：Matsika-Klossa 等 2024（Materials 17:4668）。翘边：Armillotta、Bellotti 和 Cavallaro 2018（Robotics and Computer-Integrated Manufacturing 50:140）；ABS 长方体的翘边测量 2021（Materials，PMC8620654）。速度与振动：Go 和 Hart 2017（arXiv 1709.05918）；Yoon、Duan 和 Okwudire 2017；Klipper 固件说明书的「压力提前量」和「共振补偿」两页。粉末：一篇尼龙粉末打印翘曲模型（arXiv 2512.19188）；综述 PMC9003333。光固化：综述 PMC7922356。安全：NIOSH 2024-103；CPSC 2020 年报告和 2024 年召回公告；美国肺脏协会；普渡大学；多伦多都会大学；Bowers 等 2022（39 种树脂，PMC9351547）。</p><p><strong>资料（只读到摘要）。</strong>平台温度与附着：Spoerk 等 2018；受潮：Lendvai 等 2024；架桥：Pricci 等 2025、He 等 2026；颗粒：Stephens 等 2013、Azimi 等 2016；问卷：Chan 等 2018；Brion 和 Pattinson 2022；Kelly 等 2019。网址和每篇读到什么程度见 BRIEF.md。</p><p><strong>模型。</strong>第 2 章：沿高度方向的一维导热，加上墙两侧散热；230 °C 下的折合时间用 Seppala 等人的 WLF 参数；检验用的是同一篇论文图 2 和图 5 上读出的数，读数误差约一成。第 4 章：弹性薄片，每次只有最上面一层收缩。第 5 章：一个时间常数的指数衰减。第 7 章：匀加速、匀速、匀减速。第 8 章：带阻尼的弹簧。没有注明来源的设定都是本文自己取的。</p><p>由 Claude Code（claude-opus-5-6）写成，中英文两版出自同一个模型。文中不推荐任何品牌。</p></div></footer>
 
-<script src="models.js?v=20261223b"></script>
-<script src="copy.zh.js?v=20261223b"></script>
-<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
-<script src="app.js?v=20261223b"></script>
-<script defer src="../../../site-nav.js?v=sn-20261223d"></script>
+<script src="models.js?v=20261223c"></script>
+<script src="copy.zh.js?v=20261223c"></script>
+<script src="copy.en.js?v=20261223c" onerror="void 0"></script>
+<script src="app.js?v=20261223c"></script>
+<script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

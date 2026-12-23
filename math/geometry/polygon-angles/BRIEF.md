@@ -17,3 +17,11 @@
 平面简单多边形；角度由顶点坐标计算（符号转角法）；曲面上三角形内角和不是 180°（页内说明，不展开）；步 0 的“撕下来”是按角度旋转移动扇形的示意。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: the formula first, the quadrilateral, a table of regular polygons, finding the number of sides from an angle, questions.
+Anchors: 1 quadrilateral, 5 regular polygons, 8 questions are new; the steps of the old edition are at 0, 6, 2, 3, 4, 7 and 9. Shown in the order 2, 5, 0, 6, 1, 3, 4, 7, 8, 9. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax Prealgebra 2e, 9.3; Wikipedia: Internal and external angles.

@@ -94,7 +94,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -189,7 +190,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

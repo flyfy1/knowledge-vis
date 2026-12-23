@@ -73,7 +73,7 @@ s1pD: On the unit circle · 50°
 
 Conclusion: there are two ways to pin the point — coordinates (a, b), or (modulus, argument). They are **two readings of the same arrow**: one says “how far right, how far up”, the other says “how long, pointing which way”. Addition next door reads most naturally in the first; multiplication will need the second — get fluent in both. {#s1conc .readout}
 
-Check the boundaries one by one: drag the point onto the negative real axis and the argument reads +180°, not −180° — the right end of the principal interval is closed. On the unit circle (the dashed ring) the modulus stays 1 and only the angle moves; there the arrow tip’s coordinates are exactly (cos θ, sin θ) — that reading is established in [[trigonometry#step1|Step 1 of the trigonometry page]]. {#s1hint .hint}
+Check the boundaries one by one: drag the point onto the negative real axis and the argument reads +180°, not −180° — the right end of the principal interval is closed. On the unit circle (the dashed ring) the modulus stays 1 and only the angle moves; there the arrow tip’s coordinates are exactly (cos θ, sin θ) — that reading is established in [[trigonometry#step1|the unit circle page]]. {#s1hint .hint}
 
 ::: strings
 s1ro: z ≈ <b>{z}</b>: real part a ≈ <span>{a}</span>, imaginary part b ≈ <span>{b}</span>; modulus |z| = √(a² + b²) ≈ <b>{m}</b> (computed by Pythagoras); argument θ ≈ <b>{ang}</b> (counter-clockwise from the positive real axis). Displayed numbers are rounded after calculation from unrounded coordinates.

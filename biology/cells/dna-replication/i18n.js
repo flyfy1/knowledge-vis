@@ -84,9 +84,10 @@ const STR={
     "site.crumb.sub": "细胞与分子",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../how-genes-become-traits/\">基因是怎么决定性状的</a>",
-    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../meiosis/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/why-we-age/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "DNA Replication and Translation · A Zipper, a Copy and an Assembly Line",
@@ -172,9 +173,10 @@ const STR={
     "site.crumb.sub": "Cells & Molecules",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>",
-    "site.bl.2": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../meiosis/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../ecology/how-evolution-works/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.4": "<a href=\"../../ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

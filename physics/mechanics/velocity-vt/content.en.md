@@ -3,195 +3,362 @@ lang: en
 ---
 
 ::: strings
-docTitle: Velocity & v–t Graphs · The Area Under the Line Is the Distance — One Interaction at a Time
-back: ← Knowledge Index
-pageTitle: Velocity & v–t Graphs · Area Is Distance
-tagline: When the speed keeps changing, how far have you actually gone? This page starts with a race, then draws the same race two ways: an x–t graph and a v–t graph. By the end you will see that the area under a v–t graph is not decoration — slice the region into thin strips, add them up, and the distance computes itself. This is the first seed of integration in senior school; here we plant the intuition.
-foot: knowledge.integ.life · Velocity & v–t Graphs —— one interaction at a time
+back: "← Knowledge Index"
+navLabel: "Velocity–time graph steps"
+pageTitle: "Velocity–Time Graphs"
+tagline: "A bus pulls away from a stop, cruises, then brakes at the next one. A graph of its speed at every moment is enough to work out how far apart the stops are: count the area under the line."
+foot: "Velocity–Time Graphs · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Velocity–Time Graph: Slope, Area, Distance and Examples"
+category: "Physics & Circuits"
+stage: "Junior High"
+langLabel: "Language"
+c0title: "Track (distance / m)"
+c1track: "Track (distance / m)"
+c1xt: "Position–time: x / m up, t / s across"
+c2aT: "x–t: x / m vs t / s"
+c2bT: "v–t: v / (m/s) vs t / s"
+c3top: "v–t: v / (m/s) vs t / s (each cell = 1 m)"
+c3track: "Track (distance / m): +1 m for every cell counted"
+c4aT: "v–t: v / (m/s) vs t / s"
+c4bT: "Estimated distance / m vs strips N"
+c5track: "Track (distance / m)"
+c5vt: "v–t: v / (m/s) vs t / s"
+c5xt: "x–t: x / m vs t / s (height = area swept above)"
+c6T: "v–t: v / (m/s) vs t / s"
 :::
 
-## A Race: The Track and the Graph Tell the Same Story {#step0 h2=s0t}
+## How do you read a velocity–time graph? {#step1 h2=h1t pre=1}
 
 ::: strings
-nav0: 0 The Race
+nav1: "How to read it"
 :::
-
-Step 0 · The Race {#s0k .step-kicker i18n=text}
-
-This step answers: **who is faster, who finishes first — and how do the lines on a graph say it?** Two cars set off from 0 m together: car A covers 4 m every second, car B covers 2 m every second. Covering the same distance each second is called **uniform motion**. Above is the track; below is the **x–t graph** (time t on the horizontal axis, position x on the vertical axis): the lines grow exactly as far as the race has run — both panels always show the same race. {#s0e .explain}
-
-::: html step0-1
-play: Play ▶
-restart: Restart
-s0probeLab: Time probe t (shares one clock with the animation)
-:::
-
-Takeaway: on an x–t graph, **the steeper the line, the faster the motion** — A’s line is steeper, so A is faster. Reading an x–t graph means reading **steepness**. {#s0hint .hint}
-
-::: html step0-2
-s0lkLf: “Steepness” is the slope from the Linear Functions page: see how slope grows out of climbing a hill →
-start: Start exploring ↓
-:::
-
-::: strings
-pause: Pause ❚❚
-s0roStart: Not started yet: both cars are at 0 m. Press “Play” to watch the race, or drag the time probe directly.
-s0ro: At t = {t} s: car A is at <span>{xa} m</span>, car B at <span>{xb} m</span> — A leads by <b>{gap} m</b>. At any moment, the vertical gap between the two lines is exactly the gap on the track.
-s0roEnd: Race over (t = 10 s): car A has covered the full <b>40 m</b>, car B only <span>20 m</span> — half the speed, so exactly half the distance.
-cCarA: Car A · 4 m/s
-cCarB: Car B · 2 m/s
-cCarC: Car C · speeding up
-cFinish: Finish 40 m
-cStart: Start 0 m
-cTimeS: time t / s
-cPosM: position x / m
-cVelV: velocity v / (m/s)
-:::
-
-## The Same Race, a New Graph: the Speed at Every Moment {#step1 h2=s1t}
-
-::: strings
-nav1: 1 The v–t Graph
-:::
-
-Step 1 · The v–t Graph Appears {#s1k .step-kicker i18n=text}
-
-This step answers: **what does it look like to graph “the speed at each moment”?** Same cars A and B, plus a car C: C starts slowly, its speed rises from 0 to 4 m/s over the first 4 seconds, then stays at 4 m/s. Use the buttons to switch between the **x–t graph** and the **v–t graph** (time t horizontally, the speed v at that moment vertically) — one race, two drawings, side by side whenever you flip. {#s1e .explain}
 
 ::: html step1-1
-s1mXt: x–t graph (position)
-s1mVt: v–t graph (velocity)
-s1probeLab: Time probe t (same clock as the animation)
+k1: "How to read it"
 :::
 
-Do not mix them up: uniform motion is a **slanted line** on an x–t graph but a **flat line** on a v–t graph. On a v–t graph, ignore steepness and look at **how high** the line sits above the time axis — that height is the speed at that moment. Exactly the opposite of an x–t graph, and Step 3 drills it. {#s1hint .hint}
+Three things: **the height is the velocity at that moment, the slope is the acceleration, and the area between the line and the time axis is the displacement** (the same as the distance if the motion is always forward; <a class="xlink" href="https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs" rel="noopener">OpenStax</a>). {#x1p1 .explain}
+
+**Worked example:** a car starts from rest and speeds up evenly to 10 m/s in 4 s. The slope is 10 ÷ 4 = **2.5 m/s²**, its acceleration. The triangle’s area is ½ × 4 × 10 = **20 m**, the distance covered. {#x1p2 .explain}
+
+One race, two graphs {#x1h3 .sub tag=h3 i18n=text}
+
+Three runners start together and run for 8 seconds. Put “how fast right now” on the vertical axis and you have a **velocity–time graph (v–t graph)**: time t (s) across, current speed v (m/s) up. Ana (4 m/s) and Ben (2 m/s) run steadily; Cai starts from rest, gains 1 m/s every second, and holds 4 m/s after 4 s. Next to it is a **position–time graph (x–t graph)**, whose vertical axis is the distance from the start; both run on one clock. On a v–t graph you read **how high** the line is (higher = faster now), not how steep. On the x–t graph it is the other way round: there the steepness is the speed. {#s2e .explain}
+
+::: html step1-2
+c2aA: "Position–time graph of all three"
+c2bA: "Velocity–time graph of all three"
+runA4: "Ana: steady 4 m/s"
+runB2: "Ben: steady 2 m/s"
+runC: "Cai: +1 m/s each second, then 4 m/s from 4 s"
+clockT: "Clock t (s)"
+play: "▶ Play (1 s = 2 demo seconds)"
+q2prompt: "On the x–t graph, Cai’s line gets steeper during the first 4 s. What does that tell you?"
+q2a: "Cai is running uphill"
+q2b: "Cai is getting faster"
+q2c: "Cai is covering less and less ground"
+check: "Check"
+:::
+
+What to try: drag the clock from 0 to 8 s. Ana and Ben run steadily: sloped straight lines on the x–t graph, flat lines on the v–t graph (the height is the speed). Cai: for the first 4 s a slanted line on the v–t graph and an ever-steeper curve on the x–t graph; after 4 s Cai’s line runs parallel to Ana’s on the x–t graph and lies on top of it on the v–t graph. {#s2hint .hint i18n=text}
 
 ::: strings
-s1roX: At t = {t} s, positions: A <span>{xa} m</span>, B <span>{xb} m</span>, C <span>{xc} m</span>. This is the x–t graph — it shows who is ahead: the higher the line, the further along.
-s1roV: At t = {t} s, speeds: A <span>{va} m/s</span>, B <span>{vb} m/s</span>, C <span>{vc} m/s</span>. This is the v–t graph — it shows who is faster: the higher the line, the greater the speed.
-s1roVEnd: Race over: on the v–t graph, A and B are **flat lines** from start to finish (their speeds never changed); C’s line climbs first, then flattens — slowest at the start, as fast as A by the end.
+q2right: "Right. Steepness on an x–t graph is speed, so ever steeper means ever faster — matching the rising slanted line on the v–t graph."
+q2wrong: "Not quite: the vertical axis is distance from the start, not height above ground. A steeper line means more metres covered each second."
+pause: "❚❚ Pause"
+replay: "↺ Replay from 0"
+s2readout: "t = {t} s: Ana {va} m/s, {xa} m covered; Ben {vb} m/s, {xb} m; Cai {vc} m/s, {xc} m. {note}"
+s2noteUp: "Cai is still speeding up: the v–t line slopes upward and the x–t line keeps getting steeper."
+s2noteFlat: "Cai now matches Ana at 4 m/s: their v–t lines merge into one flat line, yet on the x–t graph Cai is still {lag} m behind — the distance lost during the slow start never comes back."
 :::
 
-## Why Should the Area Under the Graph Be the Distance? {#step2 h2=s2t}
+## What does each shape of line mean? {#step8 h2=h8t pre=1}
 
 ::: strings
-nav2: 2 Area Is Distance
+nav8: "Line shapes"
 :::
 
-Step 2 · Area Is Distance {#s2k .step-kicker i18n=text}
+::: html step8-1
+k8: "Line shapes"
+:::
 
-This step answers: **why does the area under a v–t graph equal the distance travelled?** Start with the honest case: speed never changes, the region is one whole rectangle, and one multiplication balances the books. Then a speed that grows steadily: the region is a triangle — computable whole, but also reachable by slicing it into thin rectangles and adding them up. The finer the slices, the closer the sum. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see [[why-3d-prints-fail#ch7|How 3D Printing Works, and Why Prints Fail, chapter 7]]. {#s2e .explain}
+::: html step8-2
+x8t1r0a: "Shape"
+x8t1r0b: "On a v–t graph"
+x8t1r0c: "On an x–t graph"
+x8t1r1a: "flat line"
+x8t1r1b: "steady velocity (on the axis: at rest)"
+x8t1r1c: "at rest"
+x8t1r2a: "straight line sloping up"
+x8t1r2b: "speeding up evenly; the slope is the acceleration"
+x8t1r2c: "steady forward motion; the slope is the velocity"
+x8t1r3a: "straight line sloping down"
+x8t1r3b: "slowing down evenly (while above the axis)"
+x8t1r3c: "moving back at a steady speed"
+x8t1r4a: "curve bending upward, getting steeper"
+x8t1r4b: "acceleration growing"
+x8t1r4c: "getting faster"
+x8t1r5a: "below the time axis"
+x8t1r5b: "moving the other way"
+x8t1r5c: "on the other side of the start"
+x8t1r6a: "two lines crossing"
+x8t1r6b: "same velocity at that moment, not necessarily side by side"
+x8t1r6c: "same place at that moment: they meet"
+:::
+
+## Why is the area under a velocity–time graph the distance? {#step6 h2=h6t pre=1}
+
+::: strings
+nav6: "Area"
+:::
+
+::: html step6-1
+k6: "Area"
+:::
+
+Because distance = speed × time, and a rectangle’s area = height × width, where the height is the speed and the width is the time. {#x6p1 .explain}
+
+At a steady speed the v–t graph is a flat line at height v. From t = 0 to t seconds, it encloses a rectangle. The rectangle is a speed (m/s) tall and a time (s) wide, so its area = height × width has units m/s × s = m. Each small cell here is 1 m/s tall and 1 s wide — “1 m/s for one second”, which is **1 m of travel**. Counting cells is counting metres. {#s3e .explain}
+
+::: html step6-2
+c3a: "Top: velocity–time graph with cells under the line; bottom: distance on a track"
+s3lgCell: "Cells counted (1 m each)"
+s3lgLine: "Speed line v"
+s3lgTrack: "Distance covered on the track"
+speedV: "Speed v (m/s)"
+durT: "Duration t (s)"
+countCells: "▶ Count cell by cell"
+:::
+
+What to try: press “Count cell by cell” and watch each cell light up while the track below moves on 1 m; when it finishes, the number of cells is v × t. Change the speed or the time: the rectangle gets taller or wider and the count follows. {#s3hint .hint i18n=text}
+
+::: strings
+counting: "Counting…"
+s3readout: "Rectangle: {v} m/s tall × {t} s wide = {area} cells = {area} m. Counted {n} of {area}; the track has advanced {n} m."
+:::
+
+## How do you find the distance when the velocity keeps changing? {#step2 h2=h2t pre=1}
+
+::: strings
+nav2: "Thin strips"
+:::
 
 ::: html step2-1
-s2aT: First, uniform: a steady 4 m/s for 3 s
-s2aBtn: Work out this area
-s2bT: Then, changing speed: v grows steadily from 0 to 4 m/s (over 2 s)
-s2bTri: Whole (triangle)
-s2b4: Slice into 4
-s2b8: Slice into 8
-s2b16: Slice into 16
+k2: "Thin strips"
 :::
 
-All velocities on this page are nonnegative, so **v–t area = displacement = distance**. For motion that reverses direction, signed area ∫v dt gives displacement; distance is ∫|v| dt. Adding narrow time strips is the basic idea of integration. {#s2hint .hint}
+Still from the area. Cut the time into many thin strips. Within each one the velocity hardly changes, so it is almost a rectangle, and the thinner the strips, the closer their sum is to the area under the line. When a 3D printer draws a short line, its speed graph is just a small triangle, which is why it cannot go fast; see [[why-3d-prints-fail#ch7|why 3D printing takes so long]]. {#x2p1 .explain}
+
+A car starts from rest, gains 1 m/s every second and drives for 6 s (ending at 6 m/s). Its v–t graph is a slanted line with a triangle beneath it. Is the triangle’s area, ½ × 6 s × 6 m/s = **18 m**, really the distance? Cut the 6 s into N narrow strips and pretend the speed is constant within each one. The **low estimate** uses the speed at the *start* of each strip (steps under the line); the **high estimate** uses the speed at the *end* (steps above it). The true distance is squeezed between them, and the thinner the strips, the closer both staircases hug the line ([[integral#step2|The definite integral: the same trick on a v–t graph is called integration]]). {#s4e .explain}
+
+::: html step2-2
+c4aA: "The slanted speed line and two staircases"
+c4bA: "The two estimates for every strip count tried"
+s4lgLow: "Low estimate (speed at start)"
+s4lgHigh: "High estimate (speed at end)"
+s4lgLine: "True speed line"
+s4lgExact: "Triangle area 18 m"
+strips: "Strips N"
+refine: "▶ Keep slicing (1 → 24 strips)"
+:::
+
+What to try: start at 1 strip and raise the count one notch at a time. On the speed graph, the blue steps and orange outlines close in on the white line. On the graph of estimates, each N you try leaves a pair of dots; watch the two rows converge on the green 18 m line from above and below. {#s4hint .hint i18n=text}
 
 ::: strings
-s2aIdle: Under the line sits one whole rectangle. Press the button to compute its area item by item and check it against the distance really travelled.
-s2aDone: Area = speed × time = <span>4 m/s × 3 s</span> = <b>12</b>, and the unit works out: m/s × s = m. The car really did travel <b>12 m</b> in those 3 s — look at the road strip below: counting area on the graph counts the distance.
-s2bIdle: Press “Whole (triangle)” to compute it at once, or slice it into strips and watch the staircase close in on the slanted line.
-s2bTriRo: The whole region is a triangle: area = ½ × base × height = ½ × <span>2 s × 4 m/s</span> = <b>4 m</b>. The distance covered in these 2 s is exactly 4 m.
-s2bCutRo: Sliced into {n} thin rectangles (each {dt} s wide, height taken at its left edge): the staircase sums to <b>{sum} m</b>; the exact value is 4 m, so it is still <b>{diff} m</b> short. The finer the slices, the tighter the staircase hugs the line, and the smaller the gap.
-cRoad: distance really travelled
+s4readout: "N = {n}, each strip {dt} s wide: low estimate {low} m, high estimate {high} m, the true distance lies between; they differ by {gap} m. Triangle area = {exact} m."
 :::
 
-## A Trip-Like Graph: Speeding Up, Cruising, Slowing Down {#step3 h2=s3t}
+## Worked example: how far apart are the bus stops? {#step3 h2=h3t pre=1}
 
 ::: strings
-nav3: 3 Reading a Real Trip
+nav3: "Bus example"
 :::
-
-Step 3 · Reading a Real Trip {#s3k .step-kicker i18n=text}
-
-This step answers: **given a trip-like v–t graph, how much can you read off it?** This car speeds up from 0 to 4 m/s during 0–2 s, holds 4 m/s during 2–5 s, then slows to 0 by 7 s. Drag the probe to any moment: what it reads is **the speed at that very moment** — it has a name, **instantaneous velocity**. Then light up the area segment by segment and see how much distance each part contributes. {#s3e .explain}
 
 ::: html step3-1
-s3probeLab: Moment probe t
-s3segLab: Light up the area, segment by segment (multi-select):
-s3seg1: Segment 1 · 0–2 s
-s3seg2: Segment 2 · 2–5 s
-s3seg3: Segment 3 · 5–7 s
-s3qLab: Decide what each segment is doing (watch whether its line rises, stays flat, or falls):
-s3qSeg1: Segment 1 (0–2 s)
-optAcc: Speeding up
-optUni: Constant speed
-optDec: Slowing down
-s3qSeg2: Segment 2 (2–5 s)
-s3qSeg3: Segment 3 (5–7 s)
+k3: "Bus example"
 :::
 
-Reading a v–t graph takes three moves: **check the height** (how high the line is = how fast), **check the trend** (rising = speeding up, flat = constant, falling = slowing down), **measure the area** (the area under a segment is the distance of that segment). {#s3hint .hint}
+::: html step3-2
+x3t1r0a: "Time"
+x3t1r0b: "Motion"
+x3t1r0c: "Acceleration (slope)"
+x3t1r0d: "Distance (area)"
+x3t1r1b: "speeding up"
+x3t1r2b: "steady"
+x3t1r3b: "braking"
+x3t1r4a: "total 15 s"
+x3t1r4d: "115 m, average 7.67 m/s"
+:::
+
+A bus takes 15 s between stops — from rest up to 10 m/s over 0–4 s, a steady 10 m/s over 4–12 s, braking to a stop over 12–15 s. The speed at one particular moment is the **instantaneous speed**: the height of the v–t line at that moment. The area swept under the line from the start to now is the distance so far — a triangle while speeding up, a rectangle while cruising, another triangle while braking. In the bottom x–t graph, the height at each moment equals the area swept in the graph above it. {#s5e .explain}
+
+::: html step3-3
+c5a: "Top: the bus on its track; middle: velocity–time graph with the area swept so far; bottom: position–time graph built from that area"
+s5lgV: "Speed line"
+s5lgArea: "Area swept = distance so far"
+s5lgX: "Position (built from the area)"
+s5lgAvg: "Average speed"
+showAvg: "Show the average-speed line"
+:::
+
+What to try: press Play and watch the bus, the blue area in the middle and the x–t line below advance together. While speeding up the x–t line gets steeper, while cruising it is straight, while braking it flattens out. Turn on the average-speed line and compare its rectangle with the blue trapezium. {#s5hint .hint i18n=text}
 
 ::: strings
-s3ro: At t = {t} s: instantaneous velocity <span>{v} m/s</span>; from the start until this moment it has travelled <b>{d} m</b> (= the area under the graph from 0 to {t} s).
-s3areaIdle: Press the buttons above to light up the area under each segment and see how much distance each contributes.
-s3segA1: Segment 1 (triangle): ½ × 2 s × 4 m/s = <b>4 m</b>
-s3segA2: Segment 2 (rectangle): 3 s × 4 m/s = <b>12 m</b>
-s3segA3: Segment 3 (triangle): ½ × 2 s × 4 m/s = <b>4 m</b>
-s3areaSum: Lit area so far: <b>{sum} m</b>.
-s3areaAll: All three lit: 4 + 12 + 4 = <b>20 m</b> — the distance for the whole trip. Add the areas of the segments and you get the total distance.
-qOk: ✓ Correct
-qNo: ✗ Not quite — is the line rising, flat, or falling?
+kindUp: "speeding up (line slopes up)"
+kindFlat: "cruising (line flat)"
+kindDown: "braking (line slopes down)"
+kindStop: "stopped"
+s5readout: "t = {t} s · {kind} · instantaneous speed {v} m/s · covered {x} m (= area swept)"
+s5segs: "The three areas: speeding up ½×{d1}×{v} = {a1} m; cruising {d2}×{v} = {a2} m; braking ½×{d3}×{v} = {a3} m; total {total} m. {avg}"
+s5avgNote: "Average speed = total distance ÷ total time = {total} m ÷ {T} s ≈ {avg} m/s: the rectangle under the pink dashed line has the same area as the bus’s trapezium."
 :::
 
-## A New Trip — Read It Yourself {#step4 h2=s4t}
+## Position–time graphs: where do you see who is faster? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav4: 4 Quiz
+nav0: "x–t graph"
 :::
 
-Step 4 · Quiz {#s4k .step-kicker i18n=text}
+::: html step0-1
+k0: "x–t graph"
+:::
 
-A fresh trip: from 0 to 6 m/s during 0–3 s, holding 6 m/s during 3–6 s, then slowing to 0 by 8 s. All three questions are read off this one graph — no memorising, just reading. {#s4e .explain}
+Look at the slope: the steeper the line on an x–t graph, the higher the velocity. Its height is a position, not a velocity, so do not mix it up with a v–t graph. {#x0p1 .explain}
+
+Plot “where am I at each moment”. The top half shows two side-by-side lanes. The bottom half is a **position–time graph (x–t graph)**: time t (s) across, distance from the start x (m) up. Each moment adds a point; the points join into a line. At a steady speed x = v·t, so the line is straight through the origin, and its **steepness** — metres climbed per second, Δx ÷ Δt — is exactly the speed. Steeper means faster ([[linear-functions#step0|Linear functions: slope is “how far up per step across”]]). {#s1e .explain}
+
+::: html step0-2
+c1a: "Top: two lanes; bottom: both runners on a position–time graph"
+runA: "Ana"
+runB: "Ben"
+s1lgGap: "Gap between them at the same moment"
+speedA: "Ana’s speed (m/s)"
+speedB: "Ben’s speed (m/s)"
+:::
+
+What to try: press Play and watch the two dots on the track grow the two lines below in step. Pause, then drag the clock: the dashed gap on the track equals the vertical gap between the lines. Now give them the same speed — the lines coincide and the gap stays 0. {#s1hint .hint i18n=text}
+
+::: strings
+laneA: "A"
+laneB: "B"
+s1readout: "t = {t} s: Ana is at {xa} m, Ben at {xb} m, {gap} m apart. On the x–t graph Ana’s line climbs {ka} m per second and Ben’s {kb} m — those steepnesses are their speeds."
+:::
+
+## Steady motion: distance = speed × time {#step7 h2=h7t pre=1}
+
+::: strings
+nav7: "Steady speed"
+:::
+
+::: html step7-1
+k7: "Steady speed"
+:::
+
+At 3 m/s for 5 s, for example, the distance is 3 × 5 = 15 m. {#x7p1 .explain}
+
+**Speed** means “metres covered each second”, measured in m/s. Moving in a straight line at an unchanging speed is called **uniform motion**: every second covers the same distance. So distance = speed × time (units: m/s × s = m). Below is a straight track starting at the left; each short tick marks where the walker was after another whole second. {#s0e .explain}
+
+::: html step7-2
+c0a: "Track: start on the left; ticks mark the position after each second"
+s0lgNow: "Position now"
+s0lgMark: "Mark left after each second"
+timeT: "Time so far t (s)"
+:::
+
+What to try: drag only the time slider and watch the dot move on, leaving one more mark each second, always the same gap apart. Then drag only the speed and watch every gap widen or shrink together. {#s0hint .hint i18n=text}
+
+::: strings
+s0readout: "{v} m/s for {t} s: distance = {v} m/s × {t} s = {s} m. Every pair of neighbouring marks is {v} m apart — the same distance each second, which is what “uniform” means."
+:::
+
+## Self-check: can you read a new graph? {#step4 h2=h4t pre=1}
+
+::: strings
+nav4: "Quiz"
+:::
 
 ::: html step4-1
-s4q1: Question 1: drag the probe to the moment <b>t = 7 s</b>, then press “Answer with the probe here”: what is the speed at that moment? (The probe reads the height of the line for you.)
-s4probeLab: Probe t
-s4q1Btn: Answer with the probe here
-s4q2: Question 2: how many metres did this trip cover in total? (Hint: compute the area of each of the three segments, then add.)
-s4q3: Question 3 (true or false): “On a v–t graph, the steeper the line, the greater the speed.” Is that right?
-judgeT: True
-judgeF: False
+k4: "Quiz"
+:::
+
+Below is the v–t graph of a different trip, with numbers unlike the bus above. Use the three skills — height for speed, rise or fall for speeding up or slowing down, area for distance — to answer three questions. Press “Check all” when done, and “Show working” if you want the sums. {#s6e .explain}
+
+::: html step4-2
+c6a: "Velocity–time graph for the self-check"
+q6cP: "③ True or false: “The steeper the line on a v–t graph, the higher the speed.”"
+checkAll: "Check all"
+showWork: "Show working"
 :::
 
 ::: strings
-s4probeRo: Probe: t = {t} s, the speed at this moment is <span>{v} m/s</span>.
-s4q1Ok: ✓ Correct: at t = 7 s the speed is <b>3 m/s</b>. Segment 3 is slowing down, the speed falling steadily from 6 m/s; 7 s is exactly the midpoint of that segment, and the speed has fallen to exactly half.
-s4q1NoT: ✗ The probe is not at t = 7 s yet (it was at t = {t} s). Drag it to that moment first, then answer.
-s4q2Ok: ✓ Correct: ½ × 3 s × 6 m/s + 3 s × 6 m/s + ½ × 2 s × 6 m/s = 9 + 18 + 6 = <b>33 m</b>. Triangles at both ends, a rectangle in the middle.
-s4q2No: ✗ Not quite. Go segment by segment: triangles at both ends (½ × base × height), a rectangle in the middle (base × height), then add them up.
-s4q3Ok: ✓ Correct judgement: the statement is **false**. A steep line only means the speed is **changing fast**; how large the speed is at a moment depends on **how high** the line is then (the reading on the vertical axis), not on steepness. Remember Step 1: car C’s line was steepest right at the start — when its speed was smallest.
-s4q3No: ✗ Think again: right when car C set off, its line was the steepest — yet its speed at that moment was nearly 0. Steepness tells you the speed is changing fast, not that the speed is large.
-s4score: Quiz progress: <b>{n} / 3</b> answered correctly.
-s4scoreDone: Quiz progress: <b>3 / 3</b> — all three right, done!
+q6aP: "① How fast is the car going at t = {t} s?"
+q6bP: "② How far does it travel from 0 to {T} s?"
+optV: "{v} m/s"
+optM: "{d} m"
+optTrue: "True"
+optFalse: "False"
+fbRight: "{n} of 3 correct."
+fbMiss: "Not finished yet: pick an answer for all three questions."
+fb1ok: "① Right: at t = {t} s the line is {v} m/s high."
+fb1no: "① Not quite: read how high the line is at t = {t} s — not the time axis, and not the peak."
+fb2ok: "② Right: the three areas add up to {d} m."
+fb2no: "② Not quite: work out the area of each piece (two triangles and a rectangle) and add them."
+fb3ok: "③ Right, the statement is false: a steep line only means the speed is changing quickly (rising or falling fast); how fast you are going is the height."
+fb3no: "③ Think again: on a v–t graph the speed is the height. Steepness only says how quickly the speed changes."
+work: "Working: t = {t} s falls in the speeding-up part, speed = {v} m/s. Distance = ½×{d1}×{vm} + {d2}×{vm} + ½×{d3}×{vm} = {a1} + {a2} + {a3} = {d} m."
 :::
 
-## Two Graphs, One Ledger {#step5 h2=s5t}
+## Common questions about velocity–time graphs {#step9 h2=h9t pre=1}
 
 ::: strings
-nav5: 5 Finale
+nav9: "Q&A"
 :::
 
-Step 5 · Finale {#s5k .step-kicker i18n=text}
+::: html step9-1
+k9: "Questions"
+:::
 
-One motion can be drawn two ways, and the two readings complement each other. Take these three sentences with you and this page is yours. {#s5e .explain}
+What does it mean when the line goes below the time axis? {#x9h1 .sub tag=h3 i18n=text}
+
+The velocity is negative: the object is moving the other way. For displacement, subtract the area below the axis; for distance, count both areas as positive and add. Go forward at 2 m/s for 5 s and back at 2 m/s for 3 s: the displacement is 10 − 6 = 4 m, the distance 10 + 6 = 16 m. {#x9p2 .explain}
+
+What is the difference between displacement and distance? {#x9h3 .sub tag=h3 i18n=text}
+
+Displacement is how far the end is from the start, with a direction; distance is the total length covered. They have the same size as long as you never turn back. {#x9p4 .explain}
+
+If two v–t lines cross, do the cars meet? {#x9h5 .sub tag=h3 i18n=text}
+
+Not necessarily. It only says that their velocities are equal at that moment. To see whether they meet, compare the areas and where each car started. In a chase, the gap is often largest or smallest at exactly that moment. {#x9p6 .explain}
+
+Does a negative slope always mean slowing down? {#x9h7 .sub tag=h3 i18n=text}
+
+No. With a positive velocity it does. If the velocity is already negative, a negative slope means going faster and faster the other way. {#x9p8 .explain}
+
+What causes the acceleration? {#x9h9 .sub tag=h3 i18n=text}
+
+A net force. For the same mass, a larger net force gives a steeper v–t line; see [[newton-laws|Newton’s laws of motion]]. {#x9p10 .explain}
+
+## Summary: two graphs, three ways to read them {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Summary"
+:::
 
 ::: html step5-1
-c1h: x–t graphs: read the steepness
-c1: Position against time: the steeper the line, the faster the motion; a flat line means standing still. Steepness answers “how fast”.
-c2h: v–t graphs: read the height
-c2: Velocity against time: what matters is not steepness but **how high** the line sits above the time axis — that height is the speed at that moment. Rising means speeding up, falling means slowing down, flat means constant speed.
-c3h: Area is distance
-c3: Here v≥0, so v–t area equals both displacement and distance. In general, signed area ∫v dt is displacement, while distance is ∫|v| dt; they differ for a return trip.
-s5fin: Coming attraction (senior school): slicing a region into infinitely thin strips and adding them up has a formal name — **integration** — and when you meet it, you will find that the area under a v–t graph is the very first account it settles. The seed is planted here today.
-s5lkLf: Slope was the steepness of a climb there; here it becomes velocity: back to Linear Functions, Step 0 →
-s5lkArea: Where does area = length × width come from? The Area Model page draws multiplication as a plot of land →
+k5: "Summary"
+:::
+
+::: html step5-2
+card1h: "x–t: read the steepness"
+card1: "The vertical axis is position. Steeper means more metres per second, so faster; a flat line means standing still."
+card2h: "v–t: read the height"
+card2: "The vertical axis is speed. Higher is faster; rising means speeding up, falling means slowing down, flat means steady."
+card3h: "Area is distance"
+card3: "The area under a v–t line is the distance covered: a rectangle at steady speed, a triangle for steady speeding up from rest, thin strips added up for anything else."
+boundary: "Scope: this page covers motion along one straight line, always forward (speed never negative). All numbers are illustrative values chosen for teaching, not measurements. If the vehicle reverses, its velocity goes negative and the “area” has to be counted with signs (see the questions above)."
+linksTitle: "Where to go next"
+lk1: "→ Linear functions: slope is “how far up per step across” — exactly the steepness of an x–t line"
+lk2: "→ Derivatives: start from average speed and close in on the speed at an instant"
+lk3: "→ The definite integral: adding strips back up on a v–t graph"
+lk4: "→ Newton’s laws: what makes speed change — pushing and acceleration"
 :::

@@ -37,7 +37,7 @@ kMiss: wrong shape
 
 How many times faster? {#s0h2 .sub tag=h3 i18n=text}
 
-An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change ([[activation-energy#step3|Activation energy, step 3]]). {#s0x .explain}
+An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change ([[activation-energy#step3|Activation energy]]). {#s0x .explain}
 
 ## Saturation: when every enzyme is busy, more substrate does not speed things up {#step1 h2=s1t pre=1}
 

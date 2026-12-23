@@ -102,7 +102,7 @@ window.ESSAY_COPY.zh = {
   "ch3.say.lost": "没找到。最高的峰在第 {d} 位，但它只是噪声里碰巧最高的一处。<em>拉长累加时间</em>再试。",
   "ch3.say.weak": "最高的峰其实就在正确的位置，但它和第二高的只差一点，接收机<em>不敢信</em>。再累加久一点。",
   "ch3.say.wrong": "用别的卫星的码去对，<em>累加再久也没有尖峰</em>。所以几十颗卫星可以同时用同一个频率，互不相扰。",
-  "ch3.p5": "累加时间长到 4 倍，噪声相对减半。这就是手机在窗边能定位、但要等一会儿的原因。损失 20 分贝，信号只剩百分之一，要累加几十到一百毫秒才找得到。手机还得同时猜对<a href=\"../../../variants/claude-code/doppler-effect/\">多普勒频移</a>，因为卫星在动，所以冷启动时要搜的格子很多。",
+  "ch3.p5": "累加时间长到 4 倍，噪声相对减半。这就是手机在窗边能定位、但要等一会儿的原因。损失 20 分贝，信号只剩百分之一，要累加几十到一百毫秒才找得到。手机还得同时猜对<a href=\"../../../physics/waves/doppler-effect/\">多普勒频移</a>，因为卫星在动，所以冷启动时要搜的格子很多。",
   "ch3.p6": "信号里还叠着一层很慢的数据，每秒 50 位，写着时间和轨道。一整页 1,500 位，要 30 秒才能播完。所以一台什么都不知道的接收机，开机后至少要等大约半分钟。手机通常快得多，第 8 章讲它走了什么捷径。",
   "ch3.limit": "模型假设载波已经对准、数据位已知。真实接收机的数据位每 20 毫秒可能翻一次，不处理的话，累加到那里就会自己抵消自己。被遮挡损失多少分贝，是你设的，不代表某一种墙。",
   "ch4.title": "卫星挤在一边，误差为什么会放大？",
@@ -407,7 +407,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../signal/systems/convolution/\">卷积 · 一步一交互</a>：<a href=\"../../../signal/systems/convolution/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../../devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch4\">本页第 4 章</a>、<a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/doppler-effect/\">多普勒效应 · 驶近变尖，驶远变沉</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>",
   "site.rel.2": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
 };

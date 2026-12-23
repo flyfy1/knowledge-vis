@@ -147,7 +147,7 @@ window.ESSAY_COPY.en = {
   "ch4.b3": "<strong>The first layer.</strong> <strong>Workshop lore:</strong> clean the bed, and bring the nozzle a little closer so that the first layer is pressed flat, but not so close that it scrapes or blocks the flow. The reasons are sound: grease keeps the plastic away from the bed, and a flatter line touches more of it.",
   "ch4.b4": "<strong>A thin brim around the base, and rounded corners.</strong> <strong>Workshop lore:</strong> more area holds the part down, and the pull no longer gathers at one sharp point.",
   "ch4.limit": "Hotter isn't always better. In the open-printer tests, with beds from 75 to 100 °C, lift was least at 90 °C, the temperature the maker recommended, and greater on either side. But they printed only one part at each step, and the differences were not much bigger than the scatter. Start from the maker's temperature.",
-  "ch4.p8": "Why does length matter so much? In a shallow arc, the height from middle to ends is about the length squared, divided by eight times the radius. That comes from <a href=\"../../../variants/claude-code/taylor-series/\">approximating a curve with a polynomial</a>. For why thick things are hard to bend, see <a href=\"../../structures/why-bridges-stand/#ch2\">why bridges stand</a>.",
+  "ch4.p8": "Why does length matter so much? In a shallow arc, the height from middle to ends is about the length squared, divided by eight times the radius. That comes from <a href=\"../../../math/calculus/taylor-series/\">approximating a curve with a polynomial</a>. For why thick things are hard to bend, see <a href=\"../../structures/why-bridges-stand/#ch2\">why bridges stand</a>.",
   "ch5.title": "What causes stringing in 3D prints?",
   "toc.ch5": "What causes stringing",
   "ch5.law": "The nozzle can stop at once, but the melt squeezed up inside it can't, and it keeps flowing for a moment.",
@@ -203,7 +203,7 @@ window.ESSAY_COPY.en = {
   "ch7.law": "Top speed is seldom the limit. More often it is how much plastic can be melted each second, or that there is no room to speed up.",
   "ch7.p1": "However fast the waiters run, if the kitchen makes one dish a minute the guests will wait. The nozzle is the printer's kitchen. Plastic conducts heat slowly, so it takes time to melt a filament right through. Push too fast and the core is still solid, the resistance climbs, and the gears slip.",
   "ch7.p2": "The volume to melt each second is <strong>line width × layer height × speed</strong>. A line 0.45 mm wide and 0.2 mm high at 300 mm/s needs 27 mm³ every second. If the hot end can't supply it, a setting of 300 does nothing.",
-  "ch7.p3": "The other limit is starting and stopping. The head can't jump to top speed, and on a short line it may have to brake as soon as it gets going. <a href=\"../../../physics/mechanics/velocity-vt/#step3\">The area under a speed graph is the distance</a>, so a short line is just a small triangle.",
+  "ch7.p3": "The other limit is starting and stopping. The head can't jump to top speed, and on a short line it may have to brake as soon as it gets going. <a href=\"../../../physics/mechanics/velocity-vt/#step6\">The area under a speed graph is the distance</a>, so a short line is just a small triangle.",
   "dg.motion.cap": "Figure 8. The same top speed and acceleration. The long line reaches top speed; the short one has to brake first. The area is the length of the line. Not to scale.",
   "dg.motion.aria": "Speed against time: on the left a trapezium reaches the dashed line; on the right a small triangle stays below it",
   "dg.motion.v": "top speed that was set",
@@ -353,11 +353,11 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../../control/step-response/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">Speed and the v–t Graph · Area Is Distance</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.7": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/taylor-series/\">Taylor Series · Patch the Curve Term by Term</a>"
+  "site.rel.3": "<a href=\"../../../math/calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>"
 };

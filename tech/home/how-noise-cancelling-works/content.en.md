@@ -232,7 +232,7 @@ Worse, **whether there is enough time depends on where the sound comes from.** L
 
 Same headphones, same circuit; only the direction changed.
 
-Slow computing is not the only source of delay. A filter itself makes sound late, by different amounts at different frequencies ([[frequency-response#step4|Frequency Response, step 4]]). The speaker cone is like a weight on a spring: push it, and it always moves a little late ([[resonance#step4|Resonance, step 4]]). All of this must be included before the opposite sound fits.
+Slow computing is not the only source of delay. A filter itself makes sound late, by different amounts at different frequencies ([[frequency-response#step4|Frequency Response, step 4]]). The speaker cone is like a weight on a spring: push it, and it always moves a little late ([[resonance#step4|Resonance]]). All of this must be included before the opposite sound fits.
 
 Feedforward also has a blind spot. The outside microphone does not know how things turned out at the ear. If the cup sits crooked or leaks, it carries on as before. To correct that, something must listen inside. {.take}
 

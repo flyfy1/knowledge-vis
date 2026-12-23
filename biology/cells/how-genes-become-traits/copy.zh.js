@@ -348,7 +348,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "细胞与分子",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href=\"../dna-replication/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../dna-replication/#step4\">该课第 4 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.2": "<a href=\"../meiosis/\">减数分裂 · 洗牌、切半，造配子</a>：<a href=\"../meiosis/#step2\">该课第 2 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step6\">该课第 6 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.4": "<a href=\"../../../childhood/mind/why-children-melt-down/\">孩子为什么会崩溃大哭，大人能做什么</a>：<a href=\"../../../childhood/mind/why-children-melt-down/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../../../health/body/why-weight-is-hard-to-lose/\">体重为什么难减</a>：<a href=\"../../../health/body/why-weight-is-hard-to-lose/#ch5\">该文第 5 章</a> → <a href=\"#ch7\">本页第 7 章</a>",

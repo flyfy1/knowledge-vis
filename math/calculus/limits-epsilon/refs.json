@@ -11,6 +11,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step9",
+     "to": "step4"
+    }
+   ]
   }
  ],
  "related": [],

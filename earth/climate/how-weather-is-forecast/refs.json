@@ -215,6 +215,15 @@
    ]
   },
   {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "kalman",
    "links": [
     {
@@ -236,7 +245,6 @@
   "thermodynamics",
   "sampling",
   "bayes-updating",
-  "doppler-effect",
   "chaos-threebody",
   "why-the-planet-warms",
   "monte-carlo",

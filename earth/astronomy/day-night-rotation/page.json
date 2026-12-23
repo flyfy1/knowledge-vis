@@ -2,25 +2,25 @@
   "slug": "day-night-rotation",
   "kind": "lesson",
   "title": {
-    "zh": "昼夜交替 · 地球自己在转",
-    "en": "Day and Night · The Earth Itself Is Turning"
+    "zh": "为什么有白天和黑夜？地球自转与昼夜交替的原因",
+    "en": "What Causes Day and Night? The Earth’s Rotation Explained"
   },
   "desc": {
-    "zh": "不是太阳绕着我们跑：地球绕着自己的轴转，每个地方轮流朝向太阳，于是有了昼夜。转满一圈是一天；站在转动的地面上看，太阳就成了东升西落。",
-    "en": "The Sun does not circle us: the Earth spins on its own axis and every place takes its turn facing the Sun — that is day and night. One full turn makes a day, and standing on the turning ground, the Sun appears to rise in the east and set in the west."
+    "zh": "白天黑夜是地球自转造成的：朝着太阳的一半是白天，背着的一半是黑夜，约 24 小时转一圈。动画演示昼夜交替、晨昏线、太阳东升西落、各地时刻和自转速度，附小测验。",
+    "en": "Day and night happen because the Earth spins once every 24 hours: the half facing the Sun has day, the other half night. Watch it turn, see why the Sun rises in the east, and take a quiz."
   },
   "tags": [
     {
+      "zh": "白天和黑夜",
+      "en": "Day and Night"
+    },
+    {
       "zh": "地球自转",
-      "en": "Earth's Rotation"
+      "en": "Earth’s Rotation"
     },
     {
       "zh": "晨昏线",
-      "en": "The Terminator"
-    },
-    {
-      "zh": "太阳东升西落",
-      "en": "Sunrise in the East"
+      "en": "Terminator"
     }
   ],
   "category": "earth",
@@ -32,40 +32,5 @@
   "order": 910,
   "layout": "lesson",
   "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "\n</div></section>"
-    },
-    "indent": "\n",
-    "leads": {
-      "h2:step0": "",
-      "s0result": "",
-      "h2:step1": "",
-      "s1result": "",
-      "h2:step2": "",
-      "s2result": "",
-      "h2:step3": "",
-      "s3result": "",
-      "h2:step4": "",
-      "s4result": "",
-      "h2:step5": ""
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a class=\"nav-step\" href=\"#{id}\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223cm"
+  "version": "20261224za"
 }

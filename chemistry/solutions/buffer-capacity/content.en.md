@@ -199,4 +199,4 @@ No. Hydrochloric acid is a strong acid: it splits completely in water, and chlor
 
 How is a buffer related to a titration curve? {#fq5 .sub tag=h3 i18n=text}
 
-When a weak acid is titrated with a strong base, the curve has a gentle stretch in the middle. That is the buffer region, and halfway along it HA and A⁻ are equal, so pH = pKa. [[titration-curves#step2|Titration curves, step 2]] shows it. {#fa5 .explain}
+When a weak acid is titrated with a strong base, the curve has a gentle stretch in the middle. That is the buffer region, and halfway along it HA and A⁻ are equal, so pH = pKa. [[titration-curves#step2|Titration curves]] shows it. {#fa5 .explain}

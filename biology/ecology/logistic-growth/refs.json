@@ -48,8 +48,8 @@
    "from": "food-web",
    "links": [
     {
-     "from": "step5",
-     "to": "step3"
+     "from": "step8",
+     "to": "step2"
     }
    ]
   },

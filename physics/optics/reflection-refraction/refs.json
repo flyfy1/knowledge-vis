@@ -46,6 +46,19 @@
    ]
   },
   {
+   "from": "conic-sections",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {
@@ -74,6 +87,10 @@
   {
    "from": "lens",
    "links": [
+    {
+     "from": "step0",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

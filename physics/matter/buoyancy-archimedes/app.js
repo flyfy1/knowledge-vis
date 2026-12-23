@@ -1,217 +1,358 @@
 'use strict';
-/* ---------- pure model ---------- */
-const G = 9.8, RHO_W = 1000, STEEL_KG = 800;
-const OBJS = { al: { rho: 2700, v: 200, k: 'objAl' }, fe: { rho: 7900, v: 100, k: 'objFe' } };
-const BLOCKS = { small: { v: 100, k: 'objSmall' }, mid: { v: 200, k: 'objMid' }, big: { v: 400, k: 'objBig' } };
-const LIQS = { water: 1000, salt: 1030, oil: 920 };
-const LIQ_KEY = { water: 'liqWater', salt: 'liqSalt', oil: 'liqOil' };
-const side = v => Math.cbrt(v);
-function weightN(rho, vCm3) { return rho * vCm3 * 1e-6 * G; }
-function subVol(vCm3, z) { return vCm3 * Math.max(0, Math.min(1, z / side(vCm3))); }
-function buoyN(rhoL, vSubCm3) { return rhoL * vSubCm3 * 1e-6 * G; }
-function scaleDrop(fb, z) { return fb * (1 + 0.01 * Math.sin(7.7 * z + 1)); }
-function floatFrac(rhoO, rhoL) { return Math.min(1, rhoO / rhoL); }
-function shipState(vM3, cargo) {
-  const m = STEEL_KG + cargo, cap = RHO_W * vM3, f = m / cap;
-  return { m, cap, rho: m / vM3, f, floats: m <= cap, left: cap - m };
-}
-/*KIT-BEGIN*/
+// Buoyancy lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every scene position, bar, plot point and readout comes from window.BUOY_MODEL (model.js).
+// Canvas text is limited to panel titles, axis ticks, three bar letters (step 3) and the hydrometer marks (step 5).
+(function () {
+
 const $ = id => document.getElementById(id);
-const C = { cyan: '#6ee7ff', orange: '#ffb454', pink: '#ff7a93', green: '#7ee2a8', muted: '#9aa7b8', text: '#e8edf4', line: '#2b3547', panel: '#1c2330' };
-const reduced = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-function fit(id) {
-  const cv = $(id), dpr = Math.min(window.devicePixelRatio || 1, 3);
-  if (cv.dataset.h === undefined) cv.dataset.h = cv.getAttribute('height') || '280';
-  cv.style.height = cv.dataset.h + 'px';
-  const w = cv.clientWidth, h = Number(cv.dataset.h);
-  const bw = Math.max(2, Math.round(w * dpr)), bh = Math.max(2, Math.round(h * dpr));
-  if (cv.width !== bw) cv.width = bw;
-  if (cv.height !== bh) cv.height = bh;
-  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h); ctx.W = w; ctx.H = h; return ctx;
-}
-function ln(c, x1, y1, x2, y2, col, w, dash) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.strokeStyle = col; c.lineWidth = w || 2; c.setLineDash(dash || []); c.stroke(); c.setLineDash([]); }
-function dt(c, x, y, r, col) { c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fillStyle = col; c.fill(); }
-function tx(c, s, x, y, col, size, al) { c.font = (size || 13) + 'px system-ui,sans-serif'; c.fillStyle = col || C.muted; c.textAlign = al || 'center'; c.textBaseline = 'middle'; c.fillText(s, x, y); }
-function rect(c, x, y, w, h, fill, stroke) { c.beginPath(); c.rect(x, y, w, h); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = 1.5; c.stroke(); } }
-function fmt(x, n) { return Number(x).toFixed(n === undefined ? 1 : n); }
-const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-function arrow(c, x1, y1, x2, y2, col, w) { ln(c, x1, y1, x2, y2, col, w); const a = Math.atan2(y2 - y1, x2 - x1), s = 9; c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - s * Math.cos(a - 0.45), y2 - s * Math.sin(a - 0.45)); c.lineTo(x2 - s * Math.cos(a + 0.45), y2 - s * Math.sin(a + 0.45)); c.closePath(); c.fillStyle = col; c.fill(); }
-function bindLang() {
-  document.querySelectorAll('#langToggle button').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
-}
-function bindSpy() {
-  const links = document.querySelectorAll('.nav-step');
-  const mark = i => links.forEach(a => a.classList.toggle('active', a.dataset.nav === String(i)));
-  mark(0);
-  if (!('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) mark(e.target.dataset.step); }); }, { rootMargin: '-35% 0px -55% 0px' });
-  document.querySelectorAll('.step').forEach(s => io.observe(s));
-}
-/* eased values: name -> {cur, tgt}; a single rAF loop runs only while something is moving */
-const Anim = { v: {}, on: false, redraw: null,
-  get(n, d) { return this.v[n] ? this.v[n].cur : d; },
-  set(n, tgt, snap) { const o = this.v[n] || (this.v[n] = { cur: tgt, tgt }); o.tgt = tgt; if (snap || reduced()) o.cur = tgt; this.kick(); },
-  kick() { if (this.on) return; this.on = true; requestAnimationFrame(() => this.tick()); },
-  tick() {
-    let moving = false;
-    for (const n in this.v) { const o = this.v[n], d = o.tgt - o.cur; if (Math.abs(d) > 0.004 * (1 + Math.abs(o.tgt))) { o.cur += d * 0.16; moving = true; } else o.cur = o.tgt; }
-    if (this.redraw) this.redraw();
-    if (moving && !document.hidden) requestAnimationFrame(() => this.tick()); else this.on = false;
-  } };
-/*KIT-END*/
+const M = window.BUOY_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#55657a', ghost: '#8696aa', water: 'rgba(80,160,230,0.28)', waterLine: '#5fb0ec', metal: '#b9c4d0', wall: '#6f8299' };
+const MATCOL = { al: '#cfd8e3', iron: '#7c8796', copper: '#e0915a', stone: '#a99b85' };
+const MATKEY = { al: 'matAl', iron: 'matIron', copper: 'matCopper', stone: 'matStone' };
+const LIQCOL = { oil: '#e8c95a', water: '#5fb0ec', brine: '#b79cff' };
+const LIQKEY = { oil: 'liqOil', water: 'liqWater', brine: 'liqBrine' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return v.toFixed(d); };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
 
-const S = { o0: 'al', z0: 0, o1: 'al', z1: 0, o2: 'mid', l2: 'water', z2: 2, l3: 'water', r3: 600, dropped: false, v4: 1, c4: 0 };
-const V3 = 200, H3 = 60;
-function fillSel(id, keys, kmap, cur) {
-  const el = $(id); el.innerHTML = '';
-  keys.forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = t(kmap[k]); if (k === cur) o.selected = true; el.appendChild(o); });
-}
-function tint(c, x, y, w, h, ys) { const top = Math.max(y, ys), b = y + h; if (b > top) rect(c, x, top, w, b - top, 'rgba(90,167,232,0.3)'); }
-
-/* ---- step 0 ---- */
-function drawS0() {
-  const c = fit('s0-cv'), W = c.W, o = OBJS[S.o0], s = side(o.v), z = Anim.get('z0', S.z0);
-  const ys = 215, floor = 300, px = 12, bx = W / 2 - 40, bs = s * px, by = ys + z * px - bs;
-  const wN = weightN(o.rho, o.v), fb = buoyN(RHO_W, subVol(o.v, z)), rd = wN - fb;
-  rect(c, W / 2 - 110, ys, 220, floor - ys, 'rgba(90,167,232,0.3)');
-  ln(c, W / 2 - 110, ys - 30, W / 2 - 110, floor, C.muted, 3); ln(c, W / 2 + 110, ys - 30, W / 2 + 110, floor, C.muted, 3); ln(c, W / 2 - 110, floor, W / 2 + 110, floor, C.muted, 3);
-  ln(c, W / 2 - 110, ys, W / 2 + 110, ys, C.cyan, 1.5, [6, 4]);
-  rect(c, bx, by, bs, bs, o.rho > 5000 ? '#7c8794' : '#c3ccd6', '#0a0e14'); tint(c, bx, by, bs, bs, ys);
-  const len = 26 + 8 * rd, top = by - 12 - len;
-  rect(c, W / 2 - 22, top - 34, 44, 34, '#243247', C.muted); tx(c, fmt(rd, 2) + ' N', W / 2, top - 17, C.orange, 12);
-  ln(c, W / 2, top, W / 2, by - 12, C.muted, 1.5);
-  c.beginPath(); const n = 10; for (let i = 0; i <= n; i++) { const yy = top + (len * i) / n, xx = W / 2 + (i % 2 ? 7 : -7); i ? c.lineTo(xx, yy) : c.moveTo(W / 2, yy); } c.strokeStyle = C.cyan; c.lineWidth = 2; c.stroke();
-  ln(c, W / 2, by - 12, W / 2, by, C.muted, 1.5);
-  if (fb > 0) arrow(c, bx + bs + 22, by + bs, bx + bs + 22, by + bs - 4 - 6 * fb, C.cyan, 3);
-  tx(c, t('lblFb') + ' ' + fmt(fb, 2) + ' N', bx + bs + 30, by + bs - 14 - 6 * fb, C.cyan, 12, 'left');
-}
-function roS0() {
-  const o = OBJS[S.o0], vs = subVol(o.v, S.z0), fb = buoyN(RHO_W, vs), w = weightN(o.rho, o.v);
-  $('s0-z-o').textContent = fmt(S.z0, 1) + ' ' + t('unitCm');
-  $('s0-ro').textContent = t('s0ro', { w: fmt(w, 2), vs: fmt(vs, 0), v: o.v, fb: fmt(fb, 2), r: fmt(w - fb, 2) });
-}
-/* ---- step 1 ---- */
-function drawS1() {
-  const c = fit('s1-cv'), W = c.W, o = OBJS[S.o1], s = side(o.v), z = Anim.get('z1', S.z1), px = 10;
-  const ys = 120, floor = 280, cx = Math.min(W * 0.24, 100), cw = 120, bs = s * px, by = ys + z * px - bs;
-  const vs = subVol(o.v, z), fb = buoyN(RHO_W, vs), ww = fb, d = scaleDrop(fb, z);
-  rect(c, cx - cw / 2, ys, cw, floor - ys, 'rgba(90,167,232,0.3)');
-  ln(c, cx - cw / 2, ys - 20, cx - cw / 2, floor, C.muted, 3); ln(c, cx + cw / 2, ys, cx + cw / 2, floor, C.muted, 3); ln(c, cx - cw / 2, floor, cx + cw / 2, floor, C.muted, 3);
-  ln(c, cx + cw / 2, ys, cx + cw / 2 + 34, ys + 10, C.muted, 3);
-  rect(c, cx - bs / 2, by, bs, bs, o.rho > 5000 ? '#7c8794' : '#c3ccd6', '#0a0e14'); tint(c, cx - bs / 2, by, bs, bs, ys);
-  ln(c, cx, by - 30, cx, by, C.muted, 1.5);
-  const bk = cx + cw / 2 + 28, bw = 64, bh = 80, bb = floor, fill = (vs / 400) * bh * 1.6;
-  ln(c, bk, bb - bh, bk, bb, C.muted, 3); ln(c, bk + bw, bb - bh, bk + bw, bb, C.muted, 3); ln(c, bk, bb, bk + bw, bb, C.muted, 3);
-  rect(c, bk + 1.5, bb - Math.min(bh, fill), bw - 3, Math.min(bh, fill), 'rgba(90,167,232,0.5)');
-  const bx0 = Math.max(bk + bw + 20, W * 0.6), sc = 28, base = floor;
-  rect(c, bx0, base - d * sc, 36, d * sc, C.orange); rect(c, bx0 + 76, base - ww * sc, 36, ww * sc, C.cyan);
-  tx(c, fmt(d, 2) + ' N', bx0 + 18, base - d * sc - 10, C.orange, 12); tx(c, fmt(ww, 2) + ' N', bx0 + 94, base - ww * sc - 10, C.cyan, 12);
-  tx(c, t('lblDrop'), bx0 + 18, base + 14, C.orange, 11); tx(c, t('lblBucket'), bx0 + 94, base + 14, C.cyan, 11);
-}
-function roS1() {
-  const o = OBJS[S.o1], vs = subVol(o.v, S.z1), fb = buoyN(RHO_W, vs), d = scaleDrop(fb, S.z1);
-  $('s1-z-o').textContent = fmt(S.z1, 1) + ' ' + t('unitCm');
-  $('s1-ro').textContent = t('s1ro', { d: fmt(d, 2), vs: fmt(vs, 0), ww: fmt(fb, 2), diff: fmt(Math.abs(d - fb), 3) });
-}
-/* ---- step 2 ---- */
-function drawS2() {
-  const c = fit('s2-cv'), W = c.W, H = c.H, ml = 46, mb = 34, mt = 14, mr = 14, rho = LIQS[S.l2];
-  const X = z => ml + (W - ml - mr) * z / 20, Y = f => H - mb - (H - mb - mt) * f / 4.5;
-  for (let z = 0; z <= 20; z += 5) { ln(c, X(z), mt, X(z), H - mb, '#22304a', 1); tx(c, String(z), X(z), H - mb + 14, C.muted, 11); }
-  for (let f = 0; f <= 4; f++) { ln(c, ml, Y(f), W - mr, Y(f), '#22304a', 1); tx(c, String(f), ml - 6, Y(f), C.muted, 11, 'right'); }
-  ln(c, ml, H - mb, W - mr, H - mb, C.muted, 1.5); ln(c, ml, mt, ml, H - mb, C.muted, 1.5);
-  tx(c, 'z (' + t('unitCm') + ')', W - mr, H - 8, C.muted, 12, 'right'); tx(c, 'F (N)', ml + 6, mt + 2, C.muted, 12, 'left');
-  for (const k in BLOCKS) {
-    const v = BLOCKS[k].v, sel = k === S.o2; c.beginPath();
-    for (let z = 0; z <= 20.01; z += 0.25) { const f = buoyN(rho, subVol(v, z)); z ? c.lineTo(X(z), Y(f)) : c.moveTo(X(z), Y(f)); }
-    c.strokeStyle = sel ? C.cyan : '#3a4a66'; c.lineWidth = sel ? 3 : 1.5; c.stroke();
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
   }
-  const v = BLOCKS[S.o2].v, z = Anim.get('z2', S.z2), f = buoyN(rho, subVol(v, z));
-  ln(c, X(side(v)), Y(0), X(side(v)), Y(buoyN(rho, v)), C.green, 1, [3, 3]);
-  ln(c, X(z), Y(f), X(z), H - mb, C.orange, 1, [3, 3]); dt(c, X(z), Y(f), 8, C.orange);
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function roS2() {
-  const v = BLOCKS[S.o2].v, vs = subVol(v, S.z2), full = S.z2 >= side(v) - 1e-9;
-  $('s2-z-o').textContent = fmt(S.z2, 1) + ' ' + t('unitCm');
-  $('s2-ro').textContent = t('s2ro', { s: fmt(side(v), 2), liq: t(LIQ_KEY[S.l2]), z: fmt(S.z2, 1), vs: fmt(vs, 0), fb: fmt(buoyN(LIQS[S.l2], vs), 2), state: t(full ? 's2full' : 's2part') });
+function title(ctx, text, X, Y, maxW) {
+  let size = 12.5;
+  ctx.save(); ctx.fillStyle = C.text; ctx.textAlign = 'left';
+  do { ctx.font = `600 ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 9);
+  ctx.fillText(text, X, Y, maxW); ctx.restore();
 }
-/* ---- step 3 ---- */
-const T3 = { ys: 110, floor: 290 };
-function s3Target() {
-  const rl = LIQS[S.l3];
-  if (!S.dropped) return T3.ys - H3 - 40;
-  return S.r3 > rl + 1e-9 ? T3.floor - H3 : T3.ys - H3 + floatFrac(S.r3, rl) * H3;
+function panel(ctx, W, o) {
+  const P = { l: o.left || 40, r: (o.x0 || 0) + (o.w || W) - (o.right || 14), t: o.top, b: o.bottom };
+  if (o.x0) P.l += o.x0;
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const y = v => P.b - (v - o.yMin) / (o.yMax - o.yMin) * (P.b - P.t);
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  for (const v of o.yTicks) {
+    ctx.strokeStyle = v === o.yMin ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillText((o.yFmt || String)(v), P.l - 6, y(v) + 4);
+  }
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(P.l, P.t); ctx.lineTo(P.l, P.b); ctx.stroke();
+  ctx.textAlign = 'center'; let lastR = -Infinity;
+  for (const v of o.xTicks) {
+    const X = x(v), s = (o.xFmt || String)(v), w = ctx.measureText(s).width;
+    ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(X, P.t); ctx.lineTo(X, P.b + 4); ctx.stroke();
+    const cx = Math.min(Math.max(X, P.l + w / 2), (o.x0 || 0) + (o.w || W) - 2 - w / 2);
+    if (cx - w / 2 < lastR + 6) continue;
+    ctx.fillText(s, cx, P.b + 15); lastR = cx + w / 2;
+  }
+  ctx.restore();
+  if (o.title) title(ctx, o.title, (o.x0 || 0) + 8, P.t - 9, (o.w || W) - 16);
+  return { x, y, P };
 }
-function drawS3() {
-  const c = fit('s3-cv'), W = c.W, rl = LIQS[S.l3], y = Anim.get('y3', s3Target()), x0 = W * 0.12, x1 = W * 0.62, ox = (x0 + x1) / 2 - 30;
-  rect(c, x0, T3.ys, x1 - x0, T3.floor - T3.ys, 'rgba(90,167,232,' + (0.2 + 0.25 * rl / 1030).toFixed(2) + ')');
-  ln(c, x0, 24, x0, T3.floor, C.muted, 3); ln(c, x1, 24, x1, T3.floor, C.muted, 3); ln(c, x0, T3.floor, x1, T3.floor, C.muted, 3); ln(c, x0, T3.ys, x1, T3.ys, C.cyan, 1.5, [6, 4]);
-  rect(c, ox, y, 60, H3, '#7c8794', '#0a0e14'); tint(c, ox, y, 60, H3, T3.ys);
-  const phi = clamp((y + H3 - T3.ys) / H3, 0, 1), w = weightN(S.r3, V3), fb = buoyN(rl, V3 * phi), k = 24;
-  const settled = Math.abs(y - s3Target()) < 0.6, fbShow = S.dropped && settled && S.r3 <= rl ? w : fb;
-  const ax = x1 + 36;
-  arrow(c, ax, y + H3 / 2, ax, y + H3 / 2 + k * w, C.pink, 3); tx(c, 'W ' + fmt(w, 2) + ' N', ax + 10, y + H3 / 2 + k * w / 2, C.pink, 12, 'left');
-  if (fbShow > 0.005) { arrow(c, ax + 62, y + H3 / 2, ax + 62, y + H3 / 2 - k * fbShow, C.cyan, 3); tx(c, t('lblFb') + ' ' + fmt(fbShow, 2) + ' N', ax + 62 - 4, y + H3 / 2 - k * fbShow - 12, C.cyan, 12, 'center'); }
+function path(ctx, pts, color, lw = 2, dash = null) {
+  if (pts.length < 2) return;
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; if (dash) ctx.setLineDash(dash);
+  ctx.beginPath(); pts.forEach(([X, Y], i) => (i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y))); ctx.stroke(); ctx.restore();
 }
-function roS3() {
-  $('s3-rho-o').textContent = S.r3 + ' ' + t('unitDens');
-  if (!S.dropped) { $('s3-ro').textContent = t('s3ready'); return; }
-  const rl = LIQS[S.l3], w = weightN(S.r3, V3), fm = buoyN(rl, V3);
-  let res;
-  if (Math.abs(S.r3 - rl) < 25) res = t('s3resNeutral');
-  else if (S.r3 < rl) res = t('s3resFloat', { w: fmt(w, 2), p: Math.round(100 * floatFrac(S.r3, rl)) });
-  else res = t('s3resSink', { fm: fmt(fm, 2), n: fmt(w - fm, 2) });
-  $('s3-ro').textContent = t('s3ro', { w: fmt(w, 2), fm: fmt(fm, 2), res });
+function dot(ctx, X, Y, color, r = 5, ring = false) {
+  ctx.save(); ctx.beginPath(); ctx.arc(X, Y, r, 0, 7);
+  if (ring) { ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.fillStyle = C.bg; ctx.fill(); ctx.stroke(); } else { ctx.fillStyle = color; ctx.fill(); }
+  ctx.restore();
 }
-/* ---- step 4 ---- */
-function drawS4() {
-  const c = fit('s4-cv'), W = c.W, ys = 150, floor = 300, st = shipState(S.v4, S.c4), hw = 60 + 80 * S.v4, hh = 70;
-  rect(c, 0, ys, W, floor - ys, 'rgba(90,167,232,0.28)'); ln(c, 0, ys, W, ys, C.cyan, 1.5, [6, 4]); ln(c, 0, floor, W, floor, C.muted, 3);
-  const bottom = Anim.get('boat', st.floats ? ys + Math.min(1, st.f) * hh - 0 : floor), cx = Math.min(W * 0.4, 170);
-  const top = bottom - hh;
-  rect(c, cx - hw / 2, top, hw, hh, '#6c7a8d', '#0a0e14'); tint(c, cx - hw / 2, top, hw, hh, ys);
-  if (S.c4 > 0) rect(c, cx - hw / 2 + 6, top - 4 - Math.min(30, S.c4 / 60), hw - 12, Math.min(30, S.c4 / 60), C.orange);
-  tx(c, fmt(st.m, 0) + ' ' + t('unitKg'), cx, top + 22, '#0a0e14', 13);
-  const bx = W - 70;   const scale = 90 / 3000; rect(c, bx - 40, 30, 36, st.m * scale, C.orange); rect(c, bx + 6, 30, 36, st.cap * scale, C.cyan);
-  tx(c, fmt(st.m, 0), bx - 22, 30 + st.m * scale + 12, C.orange, 11); tx(c, fmt(st.cap, 0), bx + 24, 30 + st.cap * scale + 12, C.cyan, 11);
-  tx(c, t('lblTotal'), bx - 22, 30 + st.m * scale + 26, C.orange, 10); tx(c, t('lblCap'), bx + 24, 30 + st.cap * scale + 26, C.cyan, 10);
+function arrow(ctx, x0, y0, x1, y1, color, lw = 3) {
+  const L = Math.hypot(x1 - x0, y1 - y0); if (L < 2) return;
+  const ux = (x1 - x0) / L, uy = (y1 - y0) / L, h = Math.min(9, L * 0.6);
+  ctx.save(); ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = lw; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - ux * h * 0.8, y1 - uy * h * 0.8); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - ux * h - uy * h * 0.55, y1 - uy * h + ux * h * 0.55); ctx.lineTo(x1 - ux * h + uy * h * 0.55, y1 - uy * h - ux * h * 0.55); ctx.closePath(); ctx.fill();
+  ctx.restore();
 }
-function roS4() {
-  const st = shipState(S.v4, S.c4);
-  $('s4-v-o').textContent = fmt(S.v4, 1) + ' ' + t('unitM3'); $('s4-c-o').textContent = S.c4 + ' ' + t('unitKg');
-  const res = st.floats ? t('s4resFloat', { p: Math.round(100 * st.f), left: fmt(st.left, 0) }) : t('s4resSink');
-  $('s4-ro').textContent = t('s4ro', { m: fmt(st.m, 0), rho: fmt(st.rho, 0), cap: fmt(st.cap, 0), res });
+// open tank: walls + liquid up to `surf`
+function tank(ctx, x0, x1, top, surf, bottom, liquid = C.water, line = C.waterLine) {
+  ctx.save(); ctx.fillStyle = liquid; ctx.fillRect(x0, surf, x1 - x0, bottom - surf);
+  ctx.strokeStyle = line; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x0, surf); ctx.lineTo(x1, surf); ctx.stroke();
+  ctx.strokeStyle = C.wall; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(x0, top); ctx.lineTo(x0, bottom); ctx.lineTo(x1, bottom); ctx.lineTo(x1, top); ctx.stroke(); ctx.restore();
 }
-function s4Target() { const st = shipState(S.v4, S.c4); return st.floats ? 150 + Math.min(1, st.f) * 70 : 300; }
+// spring scale hanging from the top edge; reading sets the pointer inside the housing
+function springScale(ctx, cx, topY, hookY, reading, full) {
+  const hh = 46, hw = 22, y0 = hookY - hh - 6;
+  ctx.save(); ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, topY); ctx.lineTo(cx, y0); ctx.stroke();
+  ctx.fillStyle = '#1d2a3a'; ctx.strokeStyle = C.wall; ctx.fillRect(cx - hw / 2, y0, hw, hh); ctx.strokeRect(cx - hw / 2, y0, hw, hh);
+  const py = y0 + 6 + (hh - 12) * Math.min(1, reading / full);
+  ctx.strokeStyle = C.cyan; ctx.lineWidth = 1.2; ctx.beginPath();
+  const turns = 7; for (let i = 0; i <= turns * 2; i++) { const yy = y0 + 4 + (py - y0 - 4) * i / (turns * 2); ctx.lineTo(cx + (i % 2 ? 5 : -5), yy); } ctx.stroke();
+  ctx.fillStyle = C.cyan; ctx.fillRect(cx - hw / 2 + 2, py - 1.5, hw - 4, 3);
+  ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, y0 + hh); ctx.lineTo(cx, hookY); ctx.stroke();
+  ctx.restore();
+}
 
-function redraw() { drawS0(); drawS1(); drawS2(); drawS3(); drawS4(); roS0(); roS1(); roS2(); roS3(); roS4(); }
-function fillAll() {
-  fillSel('s0-obj', Object.keys(OBJS), { al: 'objAl', fe: 'objFe' }, S.o0); fillSel('s1-obj', Object.keys(OBJS), { al: 'objAl', fe: 'objFe' }, S.o1);
-  fillSel('s2-obj', Object.keys(BLOCKS), { small: 'objSmall', mid: 'objMid', big: 'objBig' }, S.o2); fillSel('s2-liq', Object.keys(LIQS), LIQ_KEY, S.l2); fillSel('s3-liq', Object.keys(LIQS), LIQ_KEY, S.l3);
+/* ---------- shared animation runner ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
 }
-function boot() {
-  Anim.redraw = redraw; window.onLang = () => { fillAll(); redraw(); };
-  bindLang(); bindSpy();
-  const on = (id, ev, fn) => $(id).addEventListener(ev, fn);
-  on('s0-obj', 'change', e => { S.o0 = e.target.value; redraw(); });
-  on('s0-z', 'input', e => { S.z0 = Number(e.target.value); Anim.set('z0', S.z0); redraw(); });
-  on('s0-reset', 'click', () => { S.z0 = 0; $('s0-z').value = 0; Anim.set('z0', 0); redraw(); });
-  on('s1-obj', 'change', e => { S.o1 = e.target.value; redraw(); });
-  on('s1-z', 'input', e => { S.z1 = Number(e.target.value); Anim.set('z1', S.z1); redraw(); });
-  on('s1-reset', 'click', () => { S.z1 = 0; $('s1-z').value = 0; Anim.set('z1', 0); redraw(); });
-  on('s2-obj', 'change', e => { S.o2 = e.target.value; redraw(); });
-  on('s2-liq', 'change', e => { S.l2 = e.target.value; redraw(); });
-  on('s2-z', 'input', e => { S.z2 = Number(e.target.value); Anim.set('z2', S.z2); redraw(); });
-  on('s3-liq', 'change', e => { S.l3 = e.target.value; Anim.set('y3', s3Target()); redraw(); });
-  on('s3-rho', 'input', e => { S.r3 = Number(e.target.value); Anim.set('y3', s3Target()); redraw(); });
-  on('s3-drop', 'click', () => { S.dropped = true; Anim.set('y3', s3Target()); redraw(); });
-  on('s3-lift', 'click', () => { S.dropped = false; Anim.set('y3', s3Target()); redraw(); });
-  on('s4-v', 'input', e => { S.v4 = Number(e.target.value); Anim.set('boat', s4Target()); redraw(); });
-  on('s4-c', 'input', e => { S.c4 = Number(e.target.value); Anim.set('boat', s4Target()); redraw(); });
-  on('s4-reset', 'click', () => { S.v4 = 1; S.c4 = 0; $('s4-v').value = 1; $('s4-c').value = 0; Anim.set('boat', s4Target()); redraw(); });
-  Anim.set('z0', 0, true); Anim.set('z1', 0, true); Anim.set('z2', S.z2, true); Anim.set('y3', s3Target(), true); Anim.set('boat', s4Target(), true);
-  let rt = 0; window.addEventListener('resize', () => { cancelAnimationFrame(rt); rt = requestAnimationFrame(redraw); });
-  applyLang(getLang());
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+/* ---------- step 0: the reading drops ---------- */
+const s0 = { seen: new Set(Array.from({ length: 16 }, (_, i) => i)) };
+const zKey = v => Math.round(v * 5);
+function draw0() {
+  const z = num('z0'), q = M.lowered(z), B = M.BLOCK;
+  s0.seen.add(zKey(z));
+  $('z0v').textContent = z.toFixed(1);
+  const { ctx, W, H } = fitCanvas($('c0'));
+  title(ctx, t('c0scene'), 8, 19, W - 16);
+  const s = 7, surf = 118, cx = W / 2, bw = B.a * s, bh = B.h * s;
+  const bottomY = surf + z * s;
+  tank(ctx, cx - Math.min(150, W / 2 - 20), cx + Math.min(150, W / 2 - 20), 64, surf, surf + 12 * s + 12);
+  springScale(ctx, cx, 26, bottomY - bh, q.reading, B.W * 1.1);
+  ctx.save(); ctx.fillStyle = C.metal; ctx.fillRect(cx - bw / 2, bottomY - bh, bw, bh);
+  // submerged part tinted
+  if (q.hs > 0) { ctx.fillStyle = 'rgba(80,160,230,0.35)'; ctx.fillRect(cx - bw / 2, bottomY - q.hs * s, bw, q.hs * s); }
+  ctx.strokeStyle = C.wall; ctx.strokeRect(cx - bw / 2, bottomY - bh, bw, bh); ctx.restore();
+  const A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 12, yMin: 0, yMax: 6, yTicks: [0, 2, 4, 6], xTicks: [0, 2, 4, 6, 8, 10, 12], title: t('c0plot') });
+  path(ctx, [[A.x(0), A.y(B.W)], [A.x(12), A.y(B.W)]], C.text, 1.6);
+  const pts = [...s0.seen].sort((a, b) => a - b);
+  // draw the visited samples as connected runs
+  const run = (fy, col) => { let seg = []; pts.forEach((k, i) => { if (i && k !== pts[i - 1] + 1) { path(ctx, seg, col, 2.4); seg = []; } const v = k / 5; seg.push([A.x(v), A.y(fy(v))]); }); path(ctx, seg, col, 2.4); pts.forEach(k => { const v = k / 5; dot(ctx, A.x(v), A.y(fy(v)), col, 1.8); }); };
+  run(v => M.lowered(v).reading, C.cyan); run(v => M.lowered(v).Fb, C.orange);
+  dot(ctx, A.x(z), A.y(q.reading), C.cyan, 5.5); dot(ctx, A.x(z), A.y(q.Fb), C.orange, 5.5);
+  $('r0').textContent = t('s0readout', { z: z.toFixed(1), hs: q.hs.toFixed(1), read: fmt(q.reading), W: fmt(B.W), Fb: fmt(q.Fb), state: t(q.full ? 's0full' : 's0part') });
 }
-if (typeof document !== 'undefined' && document.getElementById('langToggle')) boot();
-if (typeof module !== 'undefined') module.exports = { weightN, subVol, buoyN, scaleDrop, floatFrac, shipState, side };
+
+/* ---------- step 1: pressure on the faces ---------- */
+function draw1() {
+  const z = num('z1'), f = M.faces(z), B = M.BLOCK;
+  $('z1v').textContent = z.toFixed(1);
+  const { ctx, W, H } = fitCanvas($('c1'));
+  title(ctx, t('c1scene'), 8, 19, W - 16);
+  const s = 7, surf = 52, cx = W / 2, bw = B.a * s, bh = B.h * s, k = 14; // k: px per N
+  const bot = surf + z * s, topY = bot - bh;
+  tank(ctx, cx - Math.min(150, W / 2 - 20), cx + Math.min(150, W / 2 - 20), 32, surf, surf + 20 * s + 78);
+  ctx.save(); ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(cx, 26); ctx.lineTo(cx, topY); ctx.stroke();
+  ctx.fillStyle = C.metal; ctx.fillRect(cx - bw / 2, topY, bw, bh); ctx.strokeStyle = C.wall; ctx.strokeRect(cx - bw / 2, topY, bw, bh); ctx.restore();
+  // side pressures: short grey arrows at three depths on the submerged part
+  for (let i = 1; i <= 3; i++) {
+    const yy = topY + bh * (i / 4), d = (yy - surf) / s;
+    if (d <= 0) continue;
+    const len = Math.min(30, 4 + d * 1.4);
+    arrow(ctx, cx - bw / 2 - len - 2, yy, cx - bw / 2 - 2, yy, C.raw, 2); arrow(ctx, cx + bw / 2 + len + 2, yy, cx + bw / 2 + 2, yy, C.raw, 2);
+  }
+  if (f.Ftop > 0) arrow(ctx, cx - 6, topY - 4 - f.Ftop * k, cx - 6, topY - 2, C.pink, 3.5);
+  arrow(ctx, cx + 6, bot + 4 + f.Fbot * k, cx + 6, bot + 2, C.cyan, 3.5);
+  const A = panel(ctx, W, { top: 322, bottom: H - 26, xMin: 0, xMax: 20, yMin: 0, yMax: 5, yTicks: [0, 1, 2, 3, 4, 5], xTicks: [0, 4, 8, 12, 16, 20], title: t('c1plot') });
+  const curve = fn => { const p = []; for (let i = 0; i <= 200; i++) { const v = 20 * i / 200; p.push([A.x(v), A.y(fn(M.faces(v)))]); } return p; };
+  path(ctx, curve(q => q.Ftop), C.pink, 2.2); path(ctx, curve(q => q.Fbot), C.cyan, 2.2); path(ctx, curve(q => q.net), C.orange, 2.6);
+  ctx.save(); ctx.strokeStyle = C.ghost; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(A.x(8), A.P.t); ctx.lineTo(A.x(8), A.P.b); ctx.stroke(); ctx.restore();
+  dot(ctx, A.x(z), A.y(f.Ftop), C.pink, 5); dot(ctx, A.x(z), A.y(f.Fbot), C.cyan, 5); dot(ctx, A.x(z), A.y(f.net), C.orange, 5.5);
+  $('r1').textContent = t('s1readout', { z: z.toFixed(1), Fbot: fmt(f.Fbot), Ftop: fmt(f.Ftop), net: fmt(f.net), Fb: fmt(M.lowered(z).Fb) });
+}
+
+/* ---------- step 2: overflow can ---------- */
+const s2 = { mat: 'al', rec: new Map() };
+function buildMats2() {
+  const box = $('mats2');
+  Object.keys(M.MATS).forEach(k => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn toggle'; b.dataset.mat = k; b.dataset.step = '2';
+    b.addEventListener('click', () => { s2.mat = k; record2(); draw2(); }); box.appendChild(b);
+  });
+}
+function record2() { const V = num('V2'); s2.rec.set(s2.mat + '|' + V, { mat: s2.mat, V }); }
+function draw2() {
+  const V = num('V2'), k = s2.mat, q = M.overflow(k, V);
+  $('V2v').textContent = String(V);
+  $('mats2').querySelectorAll('button').forEach(b => { b.textContent = t(MATKEY[b.dataset.mat]); b.setAttribute('aria-pressed', String(b.dataset.mat === k)); });
+  $('lg2').innerHTML = `<span class="lg"><span class="sw sw-ghost"></span><span>${t('s2lgLine')}</span></span><span class="lg"><span>${t('s2lgPts')}</span></span>` +
+    Object.keys(M.MATS).map(m => `<span class="lg"><span class="sw" style="background:${MATCOL[m]};border-radius:50%;width:10px;height:10px"></span><span>${t(MATKEY[m])}</span></span>`).join('');
+  const { ctx, W, H } = fitCanvas($('c2'));
+  title(ctx, t('c2scene'), 8, 19, W - 16);
+  // can (left) and beaker (right); the object volume sets its drawn size (cube side ∝ V^(1/3))
+  const s = 6, canW = 16 * s, canX = Math.max(14, W / 2 - canW - 20), canTop = 110, canBot = 220, rim = canTop + 10;
+  tank(ctx, canX, canX + canW, canTop, rim, canBot);
+  ctx.save(); ctx.strokeStyle = C.wall; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(canX + canW, rim + 2); ctx.lineTo(canX + canW + 26, rim + 12); ctx.stroke(); ctx.restore();
+  const side = Math.cbrt(V) * s, ox = canX + canW / 2, oy = rim + 14;
+  springScale(ctx, ox, 26, oy, q.reading, M.N(8.9 * 400) * 1.05);
+  ctx.save(); ctx.fillStyle = MATCOL[k]; ctx.fillRect(ox - side / 2, oy, side, side); ctx.strokeStyle = C.wall; ctx.strokeRect(ox - side / 2, oy, side, side); ctx.restore();
+  const bx = canX + canW + 40, bw = 8 * s, bTop = 140, bBot = 220, beakerCap = 450, lvl = bBot - (bBot - bTop) * q.spilledMass / beakerCap;
+  tank(ctx, bx, bx + bw, bTop, lvl, bBot);
+  // a falling stream from the spout
+  ctx.save(); ctx.strokeStyle = C.waterLine; ctx.lineWidth = 2; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(canX + canW + 26, rim + 12); ctx.quadraticCurveTo(bx + bw / 2, rim + 14, bx + bw / 2, lvl); ctx.stroke(); ctx.restore();
+  const A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 450, yMin: 0, yMax: 4.5, yTicks: [0, 1, 2, 3, 4], xTicks: [0, 100, 200, 300, 400], title: t('c2plot') });
+  path(ctx, [[A.x(0), A.y(0)], [A.x(450), A.y(M.N(450))]], C.ghost, 1.6, [6, 5]);
+  const mats = Object.keys(M.MATS);
+  s2.rec.forEach(r => { const off = (mats.indexOf(r.mat) - 1.5) * 4; dot(ctx, A.x(r.V) + off, A.y(M.overflow(r.mat, r.V).Fb), MATCOL[r.mat], 4.2); });
+  dot(ctx, A.x(V), A.y(q.Fb), MATCOL[k], 7, true);
+  $('r2').textContent = cap(t('s2readout', { mat: t(MATKEY[k]), V, W: fmt(q.W), read: fmt(q.reading), Fb: fmt(q.Fb), sm: fmt(q.spilledMass, 0), sw: fmt(q.spilledWeight) }));
+}
+
+/* ---------- step 3: float, hover or sink ---------- */
+const s3 = { liq: 'water', trail: [], y: null };
+function buildLiq3() {
+  const box = $('liq3');
+  Object.keys(M.LIQ).forEach(k => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn toggle'; b.dataset.liq = k; b.dataset.step = '3';
+    b.addEventListener('click', () => { s3.liq = k; addTrail3(); settle3(); }); box.appendChild(b);
+  });
+}
+function addTrail3() { const r = num('r3'); s3.trail = s3.trail.filter(p => !(p.liq === s3.liq && p.r === r)); s3.trail.push({ liq: s3.liq, r }); }
+const OBJ_SIDE = Math.cbrt(M.OBJ_V); // cm
+// target height of the cube's bottom above the tank floor, in cm (tank liquid depth 14 cm)
+const DEPTH3 = 14;
+function target3() { const q = M.settle(num('r3'), M.LIQ[s3.liq]); return q.state === 'sink' ? 0 : q.state === 'hover' ? (DEPTH3 - OBJ_SIDE) / 2 : DEPTH3 - q.frac * OBJ_SIDE; }
+function settle3() {
+  const to = target3(), from = s3.y === null ? to : s3.y;
+  animate('s3', 900, p => { const e = 1 - Math.pow(1 - p, 3); s3.y = from + (to - from) * e; draw3(); });
+}
+function draw3() {
+  const r = num('r3'), L = M.LIQ[s3.liq], q = M.settle(r, L);
+  if (s3.y === null) s3.y = target3();
+  $('r3v').textContent = r.toFixed(2);
+  $('liq3').querySelectorAll('button').forEach(b => { b.textContent = t(LIQKEY[b.dataset.liq]); b.setAttribute('aria-pressed', String(b.dataset.liq === s3.liq)); });
+  const { ctx, W, H } = fitCanvas($('c3'));
+  const split = Math.round(W * 0.58);
+  title(ctx, t('c3scene'), 8, 19, split - 16);
+  const s = Math.min(11, (split - 40) / 18), floor = 40 + 17 * s, tx0 = 18, tx1 = split - 14, surf = floor - DEPTH3 * s;
+  const liqFill = { oil: 'rgba(232,201,90,0.25)', water: C.water, brine: 'rgba(183,156,255,0.25)' }[s3.liq];
+  tank(ctx, tx0, tx1, floor - 17 * s, surf, floor, liqFill, LIQCOL[s3.liq]);
+  const side = OBJ_SIDE * s, ox = (tx0 + tx1) / 2, oyBot = floor - s3.y * s;
+  ctx.save(); ctx.fillStyle = '#d7b98e'; ctx.globalAlpha = 0.95; ctx.fillRect(ox - side / 2, oyBot - side, side, side); ctx.strokeStyle = C.wall; ctx.strokeRect(ox - side / 2, oyBot - side, side, side); ctx.restore();
+  // bars
+  title(ctx, t('c3bars'), split + 8, 19, W - split - 16);
+  const bTop = 44, bBot = floor, fmax = M.N(3 * M.OBJ_V), bh = v => (bBot - bTop) * v / fmax;
+  const cols = [[t('barW'), q.W, C.text], [t('barFb'), q.Fb, C.orange], [t('barN'), q.support, C.green]];
+  const cw = (W - split - 16) / 3;
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(split + 6, bBot); ctx.lineTo(W - 8, bBot); ctx.stroke();
+  cols.forEach(([lab, v, col], i) => {
+    const x = split + 8 + cw * i + cw * 0.2, w = cw * 0.6;
+    ctx.fillStyle = col; ctx.globalAlpha = 0.85; ctx.fillRect(x, bBot - bh(v), w, bh(v)); ctx.globalAlpha = 1;
+    ctx.fillStyle = C.muted; ctx.font = '12px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.fillText(lab, x + w / 2, bBot + 15);
+  });
+  ctx.restore();
+  const A = panel(ctx, W, { top: floor + 62, bottom: H - 26, xMin: 0, xMax: 3, yMin: 0, yMax: 1, yTicks: [0, 0.5, 1], yFmt: v => Math.round(v * 100) + '%', xTicks: [0, 0.5, 1, 1.5, 2, 2.5, 3], left: 46, title: t('c3plot') });
+  s3.trail.forEach(p => { const qq = M.settle(p.r, M.LIQ[p.liq]); dot(ctx, A.x(p.r), A.y(qq.frac), LIQCOL[p.liq], 3.2); });
+  ctx.save(); ctx.strokeStyle = LIQCOL[s3.liq]; ctx.globalAlpha = 0.6; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(A.x(L), A.P.t); ctx.lineTo(A.x(L), A.P.b); ctx.stroke(); ctx.restore();
+  dot(ctx, A.x(r), A.y(q.frac), LIQCOL[s3.liq], 6.5, true);
+  const p = { liq: t(LIQKEY[s3.liq]).replace(/\s*[\d.]+$/, ''), ro: r.toFixed(2), rl: L.toFixed(2), W: fmt(q.W), Fb: fmt(q.Fb), N: fmt(q.support), pct: fmt(q.frac * 100, 1) };
+  $('r3o').textContent = t(q.state === 'float' ? 's3float' : q.state === 'hover' ? 's3hover' : 's3sink', p);
+}
+
+/* ---------- step 4: steel boat ---------- */
+const s4 = { trail: [] };
+function draw4() {
+  const H4 = num('H4'), c = num('m4'), q = M.boat(H4, c), Bt = M.BOAT;
+  $('H4v').textContent = H4.toFixed(1); $('m4v').textContent = String(c);
+  const { ctx, W, H } = fitCanvas($('c4'));
+  title(ctx, t('c4scene'), 8, 19, W - 16);
+  const s = Math.min(12, (W - 60) / (Bt.L + 6)), surf = 110, bl = Bt.L * s, cx = W / 2, floor = surf + 9 * s + 8;
+  tank(ctx, 14, W - 14, 40, surf, Math.min(floor, 232));
+  const bottomY = q.sinks ? Math.min(floor, 232) - 3 : surf + q.draft * s, hp = H4 * s;
+  ctx.save();
+  if (q.sinks) { ctx.translate(cx, bottomY); ctx.rotate(-0.08); ctx.translate(-cx, -bottomY); }
+  // hull (open box): bottom + two ends; cargo as a block inside
+  ctx.fillStyle = 'rgba(150,165,185,0.25)'; ctx.fillRect(cx - bl / 2, bottomY - hp, bl, hp);
+  const cargoH = Math.min(hp - 2, (c / 1500) * hp * 0.9);
+  if (c > 0) { ctx.fillStyle = '#c89a5a'; ctx.fillRect(cx - bl * 0.3, bottomY - 3 - cargoH, bl * 0.6, cargoH); }
+  ctx.strokeStyle = q.sinks ? C.pink : C.metal; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx - bl / 2, bottomY - hp); ctx.lineTo(cx - bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY - hp); ctx.stroke();
+  ctx.restore();
+  if (q.sinks) { ctx.save(); ctx.fillStyle = C.water; ctx.fillRect(cx - bl / 2 + 2, bottomY - hp, bl - 4, hp - 2); ctx.restore(); }
+  const yMax = 11, A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 1500, yMin: 0, yMax, yTicks: [0, 2, 4, 6, 8, 10], xTicks: [0, 300, 600, 900, 1200, 1500], title: t('c4plot') });
+  const cmax = Math.max(0, Math.min(1500, q.maxCargo));
+  path(ctx, [[A.x(0), A.y(M.boat(H4, 0).draft)], [A.x(cmax), A.y(M.boat(H4, cmax).draft)]], C.cyan, 2.4);
+  ctx.save(); ctx.strokeStyle = C.pink; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(A.x(0), A.y(H4)); ctx.lineTo(A.x(1500), A.y(H4)); ctx.stroke(); ctx.restore();
+  s4.trail.forEach(p => { const qq = M.boat(p.H, p.c); if (p.H === H4) dot(ctx, A.x(p.c), A.y(Math.min(yMax, qq.draft)), qq.sinks ? C.pink : C.text, 3); });
+  dot(ctx, A.x(c), A.y(Math.min(yMax, q.draft)), q.sinks ? C.pink : C.cyan, 6.5, true);
+  const p = { H: H4.toFixed(1), c, m: q.mass, d: fmt(q.draft, 1), fb: fmt(q.freeboard, 1), avg: fmt(q.avg, 2), left: Math.max(0, q.maxCargo - c), max: Math.max(0, q.maxCargo), lv: fmt(q.lumpV, 0), lf: fmt(q.lumpFb), lw: fmt(q.lumpW) };
+  $('r4').textContent = q.maxCargo <= 0 && c === 0 ? t('s4none', p) : t(q.sinks ? 's4sink' : q.freeboard < 1e-9 ? 's4rim' : 's4float', p);
+}
+function addTrail4() { const H4 = num('H4'), c = num('m4'); s4.trail = s4.trail.filter(p => !(p.H === H4 && p.c === c)); s4.trail.push({ H: H4, c }); }
+
+/* ---------- step 5: hydrometer ---------- */
+const MARKS = [0.8, 0.9, 1.0, 1.1, 1.2];
+const sx0 = W => Math.max(Math.round(W * 0.32) + 90, W - 120);
+function draw5() {
+  const r = num('r5'), h = M.hydLevel(r), Hd = M.HYD;
+  $('r5v').textContent = r.toFixed(2);
+  const { ctx, W, H } = fitCanvas($('c5'));
+  title(ctx, t('c5scene'), 8, 19, W < 640 ? W - 16 : Math.min(sx0(W) - 40, W - 160));
+  const s = 7, surf = 170, stemL = 20, cx = Math.round(W * 0.32);
+  const bulbTop = surf + h * s, stemTop = bulbTop - stemL * s, bulbH = 34;
+  tank(ctx, cx - 50, cx + 50, 60, surf, surf + 17 * s + bulbH + 22);
+  ctx.save();
+  ctx.fillStyle = 'rgba(232,237,244,0.18)'; ctx.strokeStyle = C.text; ctx.lineWidth = 1.5;
+  ctx.fillRect(cx - 4, stemTop, 8, stemL * s); ctx.strokeRect(cx - 4, stemTop, 8, stemL * s);
+  ctx.beginPath(); ctx.ellipse(cx, bulbTop + bulbH / 2, 13, bulbH / 2, 0, 0, 7); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = C.ghost; ctx.beginPath(); ctx.arc(cx, bulbTop + bulbH - 8, 6, 0, 7); ctx.fill();
+  // marks on the stem (ticks only; numbers are on the strip)
+  ctx.strokeStyle = C.orange; ctx.lineWidth = 1.2;
+  MARKS.forEach(m => { const y = bulbTop - M.hydLevel(m) * s; ctx.beginPath(); ctx.moveTo(cx - 4, y); ctx.lineTo(cx + 4, y); ctx.stroke(); });
+  ctx.restore();
+  // scale strip: the stem enlarged, 0..20 cm above the bulb
+  const sx = Math.max(cx + 90, W - 120), s2 = (H - 80) / stemL, sb = H - 30, st = sb - stemL * s2;
+  const stx = Math.min(sx - 30, W - 150), narrow = W < 640;
+  title(ctx, t('c5scale'), narrow ? 8 : stx, narrow ? 36 : 19, narrow ? W - 16 : W - stx - 8);
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.lineWidth = 1; ctx.strokeRect(sx, st, 14, sb - st);
+  ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'right';
+  for (let c = 0; c <= stemL; c += 5) { const y = sb - c * s2; ctx.beginPath(); ctx.moveTo(sx - 4, y); ctx.lineTo(sx, y); ctx.stroke(); ctx.fillText(String(c), sx - 7, y + 4); }
+  ctx.textAlign = 'left'; ctx.fillStyle = C.orange; ctx.strokeStyle = C.orange;
+  MARKS.forEach(m => { const y = sb - M.hydLevel(m) * s2; ctx.beginPath(); ctx.moveTo(sx, y); ctx.lineTo(sx + 20, y); ctx.stroke(); ctx.fillText(m.toFixed(1), sx + 24, y + 4); });
+  const yc = sb - h * s2; ctx.fillStyle = C.cyan; ctx.beginPath(); ctx.moveTo(sx - 2, yc); ctx.lineTo(sx - 12, yc - 6); ctx.lineTo(sx - 12, yc + 6); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = C.cyan; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(sx, yc); ctx.lineTo(sx + 14, yc); ctx.stroke();
+  ctx.restore();
+  // dashed link from the real surface on the stem to the strip
+  ctx.save(); ctx.strokeStyle = C.cyan; ctx.globalAlpha = 0.35; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(cx + 6, surf); ctx.lineTo(sx - 14, yc); ctx.stroke(); ctx.restore();
+  $('r5o').textContent = t('s5readout', { r: r.toFixed(2), Vs: fmt(Hd.m / r, 1), h: fmt(h, 1), g1: fmt(M.hydLevel(0.8) - M.hydLevel(0.9), 1), g2: fmt(M.hydLevel(1.1) - M.hydLevel(1.2), 1) });
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+
+function setup() {
+  buildMats2(); buildLiq3();
+  $('z0').addEventListener('input', () => { stopAnim('s0'); draw0(); });
+  $('sweep0').addEventListener('click', () => {
+    s0.seen.clear();
+    animate('s0', 4000, p => { const v = Math.round(p * 60) / 5; for (let k = 0; k <= Math.round(v * 5); k++) s0.seen.add(k); $('z0').value = v.toFixed(1); draw0(); });
+  });
+  $('clear0').addEventListener('click', () => { stopAnim('s0'); s0.seen.clear(); draw0(); });
+  $('z1').addEventListener('input', draw1);
+  $('V2').addEventListener('input', () => { record2(); draw2(); });
+  $('clear2').addEventListener('click', () => { s2.rec.clear(); record2(); draw2(); });
+  $('r3').addEventListener('input', () => { addTrail3(); settle3(); });
+  $('clear3').addEventListener('click', () => { s3.trail = []; addTrail3(); draw3(); });
+  ['H4', 'm4'].forEach(id => $(id).addEventListener('input', () => { addTrail4(); draw4(); }));
+  $('clear4').addEventListener('click', () => { s4.trail = []; addTrail4(); draw4(); });
+  $('r5').addEventListener('input', draw5);
+  record2(); addTrail3(); addTrail4();
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

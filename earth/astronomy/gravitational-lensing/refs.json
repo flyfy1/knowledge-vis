@@ -67,8 +67,8 @@
    "from": "lens",
    "links": [
     {
-     "from": "step5",
-     "to": "step0"
+     "from": "step7",
+     "to": null
     }
    ]
   }

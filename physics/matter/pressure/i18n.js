@@ -85,7 +85,7 @@ const STR = {
     model3: "水柱走势按理想出流画，射程与密度无关，但孔处压强随密度成比例——两者别混为一谈。",
     nextT: "继续看（站内）",
     l1: "杠杆与滑轮 · 第 2 步：力放大一定要用位移来换（功的账本）",
-    l2: "密度 · 第 3 步：p = ρgh 里的 ρ，以及浮沉怎么比较",
+    l2: "密度：p = ρgh 里的 ρ，以及浮沉怎么比较",
     l3: "粒子与物态 · 第 1 步：气体压强背后的粒子热运动",
     unitN: "N",
     unitCm2: "cm²",
@@ -108,7 +108,7 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../../../earth/climate/water-cycle/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/water-cycle/#step8\">该课第 8 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：→ <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">该文第 6 章</a>"
   },
@@ -196,7 +196,7 @@ const STR = {
     model3: "Jet paths use ideal outflow, whose reach does not depend on ρ, while the pressure at a hole grows in proportion to ρ — keep the two apart.",
     nextT: "Keep going (on this site)",
     l1: "Levers & Pulleys · step 2: why gaining force always costs distance (the work ledger)",
-    l2: "Density · step 3: the ρ inside p = ρgh, and how floating is decided",
+    l2: "Density: the ρ inside p = ρgh, and how floating is decided",
     l3: "Particles & States · step 1: the particle motion behind gas pressure",
     unitN: "N",
     unitCm2: "cm²",
@@ -219,7 +219,7 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/water-cycle/#step8\">its step 8</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy & Archimedes</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a>"
   }

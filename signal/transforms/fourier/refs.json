@@ -93,7 +93,11 @@
    "links": [
     {
      "from": "step5",
-     "to": "step0"
+     "to": null
+    },
+    {
+     "from": "step9",
+     "to": "step5"
     }
    ]
   },
@@ -129,15 +133,6 @@
     {
      "from": "ch9",
      "to": "step5"
-    }
-   ]
-  },
-  {
-   "from": "doppler-effect",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
     }
    ]
   },

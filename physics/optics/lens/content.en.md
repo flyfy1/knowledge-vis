@@ -3,228 +3,345 @@ lang: en
 ---
 
 ::: strings
-docTitle: Convex Lens Imaging · Move the Candle, Change the Image — One Interaction per Step
-back: ← Knowledge Index
-pageTitle: Convex Lens Imaging · Move the Candle, Change the Image
-tagline: A candle stands before a convex lens: far away, its image is small and upside-down; drag it closer and the image grows; drag it past one special point and the image suddenly jumps to the same side of the lens, upright and magnified. No magic — just two watershed points: one focal length splits real from virtual, two focal lengths split shrinking from magnifying. Every image on this page is computed live from the lens formula 1/f = 1/u + 1/v — what the picture shows and what the words say are the same image.
-foot: knowledge.integ.life · Convex Lens Imaging —— One Interaction per Step series
-navLabel: Step navigation
+back: "← Knowledge Index"
+navLabel: "Convex lens steps"
+pageTitle: "How a Convex Lens Forms Images"
+tagline: "One convex lens can shrink a scene, enlarge a slide or work as a magnifier. It all depends on where the object stands. Drag a candle along the axis and see the two points, f and 2f, that decide whether the image is real or virtual, larger or smaller."
+foot: "Convex Lens · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "Convex Lens Images: Ray Diagrams, Table and Lens Formula"
+category: "Physics & Circuits"
+stage: "Junior High"
+langLabel: "Language"
+unitCm: " cm"
+lbF: "F"
+lb2F: "2F"
+lbObj: "object"
+lbImg: "image"
+lbVirt: "virtual image"
+lbEye: "eye"
+lbScreen: "screen"
+stretch: "(drawn {k}× taller than wide)"
+c0title: "Side view: a convex lens and a beam"
+c1title: "Three rays locate the image point (f = 10 cm)"
+zBeyond: "u > 2f"
+zBetween: "f < u < 2f"
+zInside: "u < f"
+offRight: "image {v} cm to the right (off the picture) →"
+offLeft: "← virtual image {v} cm to the left (off the picture)"
+zone_beyond2f: "beyond 2f"
+zone_at2f: "exactly at 2f"
+zone_between: "between f and 2f"
+zone_atf: "exactly at f"
+zone_inside: "inside f"
+kReal: "real"
+kVirtual: "virtual"
+up: "upright"
+down: "upside down"
+larger: "enlarged"
+smaller: "reduced"
+same: "same size"
+c3btitleEye: "What the eye sees"
+c4title_camera: "Camera: scene → sensor"
+c4title_projector: "Projector: slide → wall"
+c4title_magnifier: "Magnifier: letter → eye"
+note_camera: "The sensor sits just {v} cm behind the lens and the scene shrinks to {a} of its size."
+note_projector: "The wall must be {v} cm away; the picture is {a} times larger and upside down."
+note_magnifier: "The image is {v} cm away on the object’s side; an eye on the right sees it upright and {a} times larger."
+fb1ok: "① Right: u = 30 cm > 2f, so v = {v} cm and M = {m}: an upside-down, reduced, real image."
+fb1no: "① Not quite: 30 cm is beyond 2f = 20 cm. Is the image smaller or larger than the candle?"
+fb2ok: "② Right: the image distance goes from {v0} cm to {v1} cm and the magnification from {m0} to {m1} — larger and further, still real and upside down."
+fb2no: "② Not quite: 15 cm lies between f and 2f. Work out v = u·f ÷ (u − f) for both positions."
+fb3ok: "③ Right: 6 cm < f = 10 cm. Only inside the focus do you see an upright, enlarged virtual image."
+fb3no: "③ Not quite: for an upright, enlarged image, must the object be inside the focus or outside it?"
+fbNone: "Pick an option first."
 :::
 
-## Parallel light goes in — the lens gathers it to one point {#step0 h2=s0t}
+## What kind of image does a convex lens form? {#step6 h2=h6t pre=1}
 
 ::: strings
-nav0: 0 Parallel Light, One Point
+nav6: "Image table"
 :::
 
-Step 0 · Light through a Lens {#s0k .step-kicker i18n=text}
+::: html step6-1
+k6: "Image table"
+:::
 
-Known: light travels straight in one medium and bends at an interface (refraction). This step answers one question only: **where does a bundle parallel to the principal axis go after passing through a convex lens?** Two names first: the straight line through the centre of the lens, perpendicular to it, is the **principal axis**; the centre point of the lens is the **optical centre O**. Drag the focal-length slider and watch where the rays on the right meet. {#s0e .explain}
+It depends on the object distance u, from the object to the centre of the lens. **The focal length f divides real from virtual; twice the focal length divides reduced from enlarged.** Outside the focus the image is real and upside down; inside it, virtual, upright and enlarged. Beyond 2f the image is reduced; between f and 2f it is enlarged. {#x6p1 .explain}
+
+::: html step6-2
+x6t2r0a: "Object distance u"
+x6t2r0b: "Image distance v"
+x6t2r0c: "Way up"
+x6t2r0d: "Size"
+x6t2r0e: "Kind"
+x6t2r0f: "Used in"
+x6t2r1c: "inverted"
+x6t2r1d: "reduced"
+x6t2r1e: "real"
+x6t2r1f: "camera, eye"
+x6t2r2c: "inverted"
+x6t2r2d: "same size"
+x6t2r2e: "real"
+x6t2r2f: "measuring f"
+x6t2r3c: "inverted"
+x6t2r3d: "enlarged"
+x6t2r3e: "real"
+x6t2r3f: "projector"
+x6t2r4b: "no image"
+x6t2r4f: "parallel beam, as in a searchlight"
+x6t2r5b: "same side as object"
+x6t2r5c: "upright"
+x6t2r5d: "enlarged"
+x6t2r5e: "virtual"
+x6t2r5f: "magnifier"
+:::
+
+**Example:** a lens has f = 10 cm and a candle stands 30 cm away. Since 30 > 2 × 10, the image is on the far side, upside down and reduced, and a screen can catch it. Move the candle to 15 cm, between 10 and 20, and the image is still upside down but enlarged. {#x6p3 .explain}
+
+## What are the focus and focal length of a convex lens? {#step0 h2=h0t pre=1}
+
+::: strings
+nav0: "Focus"
+:::
 
 ::: html step0-1
-canvasLabel: Ideal thin-lens rays; nearby text gives values, view limits and keyboard instructions
-s0fLab: Focal length f (focus to optical centre)
+k0: "Focus"
 :::
 
-Conclusion: **a convex lens is a converging lens** — it gathers parallel light to its focus. Conditions: this page draws the idealised case of a **thin lens and rays near the axis**; rays near the rim of a real lens deviate slightly (spherical aberration), which this page does not develop. {#s0hint .hint}
+Light parallel to the axis meets at one point after a convex lens, the **focus**; its distance from the centre of the lens is the **focal length f** (<a class="xlink" href="https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses" rel="noopener">OpenStax</a>). Let sunlight through a magnifier: the distance from the lens to the smallest, brightest spot on the ground is roughly f. Keep the spot away from eyes, skin and anything that burns. {#x0p1 .explain}
+
+A convex lens is a clear piece of glass, thicker in the middle than at the edge. Light refracts once at its front surface and once at its back ([[reflection-refraction#step2|Reflection and refraction: how slanted light turns entering water]]), and rays nearer the edge turn more. The line through the lens centre, perpendicular to the lens, is the **principal axis**; the centre point is the **optical centre**. Rays arriving parallel to the axis all meet at one point on the axis after the lens: the **focus** F. Its distance from the optical centre is the **focal length** f. There is a focus on each side, equally far away. The lens here is treated as ideally thin, with rays close to the axis (paraxial rays). {#s0e .explain}
 
 ::: html step0-2
-start: Start exploring ↓
+s0t: "A parallel beam passes through a convex lens. What becomes of it?"
+s0lgIn: "Light heading for the lens"
+s0lgOut: "Light after the lens"
+s0lgHist: "Focus positions for earlier f"
+fSlider: "Focal length f"
+mBeam: "Parallel beam from the left"
+mPoint: "Point source at the left focus"
 :::
+
+What to try: with “Parallel beam from the left”, drag the focal-length slider and watch the point where the seven rays meet (the right-hand F) follow; old focus positions stay as small dots. Then press “Point source at the left focus” and watch light leaving the focus come out parallel. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro: The parallel light is gathered onto one point of the axis — the **focus F**: it sits <span>{f}</span> to the right of the optical centre (that distance is the **focal length**); the 2F point sits at <span>{f2}</span>. With f = {f}: {judge}
-s0judgeShort: A shorter focal length gives larger ray deflections and a nearer focus; it does not measure travel time.
-s0judgeMid: The focus is at an intermediate distance; this drawing compares geometry only.
-s0judgeLong: A longer focal length gives smaller deflections and a farther focus; travel time is not computed.
-cAxis: principal axis
-cFocusTag: focus F
-nextLens: Continue the existing lens lesson: why focus separates real and virtual images →
+s0beam: "All seven parallel rays cross the axis at x = {x} cm after the lens — exactly the focal length f = {f} cm. The shorter the focal length, the more sharply the beam is gathered."
+s0point: "With a point source at the left focus ({f} cm from the centre), every ray leaves the lens parallel to the axis. It is the previous picture run backwards."
 :::
 
-## Locating one image point takes only three rays {#step1 h2=s1t}
+## How do you draw a ray diagram for a convex lens? {#step1 h2=h1t pre=1}
 
 ::: strings
-nav1: 1 Three Special Rays
+nav1: "Ray diagram"
 :::
-
-Step 1 · Three Special Rays {#s1k .step-kicker i18n=text}
-
-Question: how do rays from one object point locate an image point? In this paraxial thin-lens model, two independent principal rays suffice. Real images are intersections of outgoing rays; virtual images are intersections of backward extensions. At the focal plane the outgoing rays are parallel and there is no finite image point. Drag the object or use the sliders and toggle rays. This step fixes f=60; distances and heights use the same arbitrary length unit;1/f=1/u+1/v. Here u>0 is real-object distance; v>0 is a real image on the right and v<0 a virtual image on the left. |v| is the positive distance size. {#s1e .explain}
 
 ::: html step1-1
-s1r1: Ray 1 · Parallel → through focus
-s1r2: Ray 2 · Through centre → straight
-s1r3: Ray 3 · Through focus → parallel
-s1uLab: Object distance u (candle to centre)
-s1hLab: Object height (flame tip to axis)
+k1: "Ray diagram"
 :::
 
-The third special ray is shown only if its lens-plane intercept is finite and inside the drawing. It is unavailable at u=f; use the first two rays to see parallel output. The lens symbol is not an aperture calculation. Large-angle, marginal and thick-lens behaviour is outside this approximation. {#s1hint .hint}
+Draw two special rays from the top of the object. Where they cross is the top of the image; the third ray is a check. A parallel ray goes through the focus, a ray through the centre goes straight on, and a ray through the focus comes out parallel. {#x1p1 .explain}
+
+If light from one point of an object meets again at one point after the lens, that point is its **image**. Three of the countless rays go where you can predict without any calculation: ① a ray **parallel to the axis** passes through <a href="#step0">the right focus F</a> afterwards; ② a ray **through the optical centre** carries straight on (the middle of the lens is like a thin flat plate); ③ a ray **through the left focus** leaves parallel to the axis (the same path run backwards). Where any two cross is the image point; the third checks it. The numbers come from the lens formula 1/f = 1/u + 1/v, where u is the distance from candle to centre (the **object distance**) and v from image to centre (the **image distance**). {#s1e .explain}
+
+::: html step1-2
+s1t: "A candle flame sends out countless rays. How can three of them locate its image?"
+s1lg1: "① parallel → through F"
+s1lg2: "② through centre, straight"
+s1lg3: "③ through left F → parallel"
+uSlider: "Object distance u (candle to centre)"
+hSlider: "Candle height"
+ray1: "① Parallel to the axis"
+ray2: "② Through the centre"
+ray3: "③ Through the left focus"
+:::
+
+What to try: turn on only ① and ② and see them cross at one point on the right; then turn on ③ — it passes through the very same point. Now drag the object distance or the candle height: the three rays move together, always crossing at one point, matching the (v, image height) the formula gives in the readout. {#s1hint .hint i18n=text}
 
 ::: strings
-s1rule1: Ray 1: leaves parallel to the axis, bends at the lens toward the far focus F.
-s1rule2: Ray 2: passes straight through the optical centre, undeviated.
-s1rule3: Ray 3: leaves through the near focus F, leaves the lens parallel to the axis.
-s1roIdle: Light at least one ray and watch where it goes after the lens.
-s1ro: Object distance u = {u}; the formula gives image distance v = <span>{v}</span>. The lit rays meet exactly there: absolute image height <span>{ih}</span> ({m}× the object height {oh}, <b>inverted</b>). Any two rays fix the point — the third joins on its own.
-s1roVirt: Object distance u = {u} (less than the focal length 60): on the right the rays spread apart and never meet; extend them **backwards** (dashed) and they meet on the left: |v| = <span>{v}</span>, absolute image height <span>{ih}</span> ({m}× the object height {oh}, <b>upright</b>) — a virtual image, more in Step 3.
-s1roInf: Object distance u = {u}, exactly the focal length: after the lens the rays run parallel and never meet — <b>the image is at infinity</b>, no image point can be drawn.
-cObjTip: flame tip
+s1readout: "Formula: v = u·f ÷ (u − f) = {v} cm, image height = {hi} cm (negative means below the axis, upside down). Where the drawn rays cross: {meets}."
+s1meet: "{a} and {b} at ({x}, {y})"
+s1one: "Only one ray is on; switch on another to get a crossing"
+s1none: "All three rays are off"
 :::
 
-## Drag the candle closer — the image wears five faces {#step2 h2=s2t}
+## How does the image change as the object moves closer? {#step2 h2=h2t pre=1}
 
 ::: strings
-nav2: 2 Move the Candle
+nav2: "Near and far"
 :::
-
-Step 2 · Moving the Candle (the core step) {#s2k .step-kicker i18n=text}
-
-Question: how does changing u change image distance and type? This step fixes a converging thin lens at f=60 and a real object of height H=26, in one arbitrary length unit. Light travels left to right; the object is at x=−u with u>0. v>0 is a real image on the right; v<0 is a virtual image on the left. Signed magnification M=−v/u is positive for upright and negative for inverted; size factor is|M|. Select the u=f preset, then press ←/→ once on the object slider (0.1 unit) to compare finite distances on either side. {#s2e .explain}
 
 ::: html step2-1
-cBandFar: u>2f · smaller, real
-cBandMid: f<u<2f · bigger, real
-cBandNear: u<f · bigger, virtual
-s2uLab: Object distance u
-s2pFar: Far, 3f (u = 180)
-s2p2f: Exactly 2f (u = 120)
-s2pMid: Between f and 2f (u = 90)
-s2pF: Exactly f (u = 60)
-s2pNear: Inside f (u = 30)
+k2: "Near and far"
 :::
 
-Only unrounded u=f has no finite image point. As u→f from below, v→−∞; from above, v→+∞. Rounded labels do not classify states; u−f below distinguishes the sides. At u=2f,M=−1; nearby values are not exactly equal size. A finite image outside the fixed view still exists. The scale does not auto-zoom. This is not the pinhole model: a lens must also satisfy its focal-length relation. {#s2hint .hint}
+Outside the focus, **the closer the object, the farther away and larger the image**. At the focus the image runs off to infinity. Inside it, the image jumps to the object’s side, upright and virtual. {#x2p1 .explain}
 
-Model: ideal converging thin lens, paraxial rays, real object, same surrounding medium on both sides,f>0. Dispersion, aberrations, aperture and diffraction are omitted. Steps use independent parameters; this step’s f does not follow step0’s focal slider. Rays do not encode travel time or energy fractions. {#modelScope .hint i18n=text}
+There are two kinds. A **real image** is where rays actually meet: on the far side of the lens, upside down. A **virtual image** forms when rays spread out after the lens and only their backward extensions (dashed) meet: on the candle’s side, upright. Image height ÷ object height is the **magnification** M = −v ÷ u (negative means upside down). Two points on the axis divide everything: the focus F (f from the centre) and the double focus 2F (2f away). They split object distances into three zones, coloured on the picture. Faded images are left behind as you move the candle; the chart plots image distance v against object distance u. {#s2e .explain}
 
 ::: html step2-2
-modelSource: Scientific basis: OpenStax · thin lenses, signs and principal rays ↗
+c2title: "The candle and its image"
+c2btitle: "Image distance v (up) vs object distance u (across), cm"
+s2lgReal: "Real image (rays truly meet)"
+s2lgVirt: "Virtual image (backward extensions meet)"
+s2lgGhost: "Images left behind"
+s2lgCurve: "v as u changes"
+u2Slider: "Object distance u (f = 10 cm)"
+at2F: "Put it at 2F"
+atF: "Put it at F"
+sweep2: "Move from 40 cm to 2 cm"
+clear2: "Clear the trail"
 :::
+
+What to try: press “Move from 40 cm to 2 cm” and watch only the image. It starts on the right, upside down and smaller than the candle; once the candle passes 2F it is larger, and moving further out; at F it runs off to infinity; past F it jumps to the left as an upright, enlarged virtual image. The v–u curve breaks at u = f — that is the jump. The two buttons put the candle exactly at 2F (same size) or F (no image). {#s2hint .hint i18n=text}
 
 ::: strings
-s2roGt: u = {u} (<b>beyond 2f</b>): the image sits on the other side, v = <span>{v}</span>, size factor|M|={m} — <b>inverted, shrunk, real</b>. A camera puts its subject in this zone.
-s2roEq2: u = {u} (<b>exactly 2f</b>): v = <span>{v}</span>, size factor|M|={m} — <b>inverted, same size, real</b>. This is the size watershed.
-s2roMid: u = {u} (<b>between f and 2f</b>): v = <span>{v}</span>, size factor|M|={m} — <b>inverted, magnified, real</b>. A projector puts its slide in this zone.
-s2roEqF: u = {u} (<b>exactly at the focus</b>): after the lens the rays run parallel and never meet — <b>the image is at infinity</b>, no screen anywhere can catch it. This is the real/virtual watershed.
-s2roLt: u = {u} (<b>less than f</b>): the rays spread on the right; their backward extensions meet on the left: |v| = <span>{v}</span>, size factor|M|={m} — <b>upright, magnified, virtual</b>. A magnifying glass holds its object in this zone.
-cFarTag: image far away →
+s2progress: "Visited {c}/{N} positions. "
+s2readout: "{prog}u = {u} cm, {zone}: v = {v} cm, M = {m} — a {kind} image, {orient}, {size} ({a} times the candle’s height)."
+s2inf: "{prog}u = {u} cm, exactly the focal length. The rays leave the lens parallel and never meet, nor do their backward extensions: the image is at infinity and no screen can catch it. An eye looking into the lens from the right still sees an enlarged view, because a relaxed eye focuses parallel light on the retina."
 :::
 
-## A real image can be caught; a virtual one can only be seen {#step3 h2=s3t}
+## How do you use the lens formula? {#step8 h2=h8t pre=1}
 
 ::: strings
-nav3: 3 Screen & Eye
+nav8: "Formula"
 :::
 
-Step 3 · Screen and Eye {#s3k .step-kicker i18n=text}
+::: html step8-1
+k8: "Formula"
+:::
 
-Question: which image can a screen intercept directly? This step uses separate fixed scenes: f=60,H=26; real scene u=150,v=100; virtual scene u=30,v=−60. Move screen p and compare with v. Only the unrounded equality p=v is labelled exactly in focus. Blur and patches are defocus illustrations, not irradiance, diffraction or a physical point-spread calculation. The eye icon indicates viewing direction, not internal-eye imaging. {#s3e .explain}
+**1/f = 1/u + 1/v**, which rearranges to v = u · f ÷ (u − f). Keep all three lengths in the same unit. A positive v is a real image on the far side; a negative v is a virtual image on the object’s side. Image height ÷ object height has the size |v| ÷ u (<a class="xlink" href="https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses" rel="noopener">OpenStax</a>). {#x8p1 .explain}
+
+::: html step8-2
+x8l2i0: "<strong>Image distance:</strong> f = 10 cm, u = 30 cm. v = 30 × 10 ÷ (30 − 10) = <strong>15 cm</strong>, and 15 ÷ 30 = 0.5, so the image is half as tall as the object and upside down."
+x8l2i1: "<strong>Magnifier:</strong> f = 10 cm, u = 6 cm. v = 60 ÷ (6 − 10) = <strong>−15 cm</strong>, and 15 ÷ 6 = 2.5, so you see an upright virtual image 2.5 times as tall."
+x8l2i2: "<strong>Focal length:</strong> a candle at 24 cm gives a sharp image on a screen 12 cm behind the lens. 1/f = 1/24 + 1/12 = 3/24, so f = <strong>8 cm</strong>."
+:::
+
+Glasses are labelled in **dioptres**, D = 1 ÷ f with f in metres: a convex lens with f = 0.5 m is +2 D, a common strength for reading glasses. {#x8p3 .explain}
+
+## What is the difference between a real and a virtual image? {#step3 h2=h3t pre=1}
+
+::: strings
+nav3: "Real or virtual"
+:::
 
 ::: html step3-1
-s3mReal: Scene 1 · Catch a real image
-s3mVirt: Scene 2 · The magnifier’s virtual image
+k3: "Real or virtual"
 :::
 
-Start with **Scene 1**: drag the screen to image distance v and catch the real image. Then switch to **Scene 2** to see why that screen cannot catch a virtual image. {#s3bridge .hint}
+A **real image** is where light actually meets, so a screen can catch it. No light meets at a **virtual image**; you see it only by looking back along the rays. For a convex lens, real images are always upside down and virtual ones upright. {#x3p1 .explain}
+
+Put a white **screen** to the right of the lens. Light from the tip of the flame that passes through the whole lens ({D} cm across) lights up a patch on the screen. A real image is where those rays truly meet: put the screen at the image distance and the patch shrinks to a point — a sharp upside-down flame; move it away and the patch widens and the image blurs. At a virtual image no light meets: to the right of the lens the light keeps spreading, so wherever the screen is, the patch is never narrower than the lens, and there is no image to catch. Yet an eye on the right, looking into the lens, extends the spreading rays backwards and sees an upright, enlarged virtual image. {#s3e .explain}
 
 ::: html step3-2
-s3scrLab: Screen position (distance from centre)
+c3title: "What the screen intercepts"
+c3btitle: "On the screen"
+s3lgCone: "Light from the flame tip through the lens"
+s3lgBack: "Backward extensions"
+s3lgSpot: "Patch on the screen"
+pSlider: "Screen distance from the centre"
+sceneReal: "Candle at 1.5f (u = 15 cm)"
+sceneMag: "Magnifier (u = 6 cm)"
+eyeBtn: "Remove the screen, look with an eye"
 :::
 
-A real image is an actual convergence of outgoing rays and can be intercepted there. A virtual image is an intersection of backward extensions and cannot be intercepted directly at that point. Another optical system could form a further image from the rays; that is not simulated here. {#s3hint .hint}
+What to try: choose “Candle at 1.5f” and drag the screen: “On the screen” goes from a blur to a sharp upside-down flame and back to a blur, and the patch width in the readout drops to 0 at 30 cm. Then choose “Magnifier” and drag the screen through its whole range: the patch is always wider than the lens, so nothing is caught. Finally press “Remove the screen, look with an eye”. The blur in “On the screen” only illustrates the patch width; it is not a brightness calculation. {#s3hint .hint i18n=text}
 
 ::: strings
-s3roSharp: The screen is at {p}, <b>exactly the image distance v = {v}</b>: the flame on it is **sharp**! A real image is where rays truly converge — the screen must sit exactly at the meeting point.
-s3roBlur: The screen is at {p}; the image distance is {v}, off by <span>{d}</span>: the image blurs into a blob (blur drawn schematically). The rays have not met yet (or have met and spread again) — the screen only slices a patch of light. Drag it to {v} and try.
-s3roVirt: Here u=30,v=−60: the virtual image is upright, enlarged and on the object side. A right-hand screen at p={p} cannot intercept this virtual image directly. Only outgoing directions and backward extensions are illustrated, not screen irradiance or real eye imaging.
-cScreen: screen
-cEye: eye
-cOnScreen: image on screen
-cNothing: only a light patch
+s3real: "The real image is at v = {v} cm. The screen is at {p} cm, {d} cm from it, and the light patch is {b} cm wide (closer to 0 = sharper). {sharp}"
+s3sharp: "The patch has shrunk to a point: a sharp, upside-down flame on the screen."
+s3mag: "The virtual image is {v} cm to the left, on the candle’s side. The screen is at {p} cm and the patch is {b} cm wide — wider than the {D} cm lens: the light keeps spreading, so no screen position catches an image."
+s3eye: "An eye on the right extends the spreading rays backwards; they meet {v} cm to the left, and it sees an upright image enlarged {m} times. No light actually meets there."
 :::
 
-## Three questions on the two watersheds {#step4 h2=s4t}
+## Which zone do cameras, projectors and magnifiers use? {#step4 h2=h4t pre=1}
 
 ::: strings
-nav4: 4 Self-Test
+nav4: "Three uses"
 :::
-
-Step 4 · Self-Test {#s4k .step-kicker i18n=text}
-
-No formulas — just the pocket rule: one focal length splits real from virtual, two split small from large. The axis diagram below stays available (f = 60). {#s4e .explain}
 
 ::: html step4-1
-s4q1: Q1. A camera lens is a convex lens. The person stands far away (u > 2f). What is the image on the sensor like?
-s4q1o0: Inverted, smaller, real
-s4q1o1: Upright, magnified, virtual
-s4q1o2: Inverted, magnified, real
+k4: "Three uses"
 :::
 
-Q2. A candle is dragged slowly from 3f to 1.5f (staying outside f the whole way). How does the image change? {#s4q2 .quiz-q i18n=text}
+Camera: u > 2f, a reduced real image. Projector: f < u < 2f, an enlarged real image. Magnifier: u < f, an enlarged virtual image. {#x4p1 .explain}
+
+The only difference between the three is which zone the object sits in. A **camera** shrinks a large scene into an upside-down real image on its film or sensor, so the scene is beyond 2f. A **projector** enlarges a small slide into an upside-down real image on a wall, so the slide sits between f and 2f (and goes in upside down). A **magnifier** gives the eye an upright, enlarged image, so the object is inside f and what you see is virtual. Each tool’s focal length and sizes are illustrative values. {#s4e .explain}
 
 ::: html step4-2
-s4q2o0: From magnified to smaller, still a real image
-s4q2o1: From smaller to magnified, still an inverted real image
-s4q2o2: Past some point it flips to an upright virtual image
+s4t: "A camera, a projector, a magnifier: which zone does each put the object in?"
+dCamera: "Camera f = 5 cm"
+dProjector: "Projector f = 10 cm"
+dMagnifier: "Magnifier f = 10 cm"
+u4Slider: "Object distance u"
 :::
 
-Q3a. A projector needs an inverted, magnified, real image. Which zone should the slide be in? {#s4q3a .quiz-q i18n=text}
-
-::: html step4-3
-s4zGt: u > 2f
-s4zMid: f < u < 2f
-s4zLt: u < f
-:::
-
-Q3b. A magnifying glass needs an upright, magnified, virtual image. Which zone should the object be in? {#s4q3b .quiz-q i18n=text}
-
-::: html step4-4
-:::
-
-All three questions ask the same thing: first locate u — beyond 2f, between f and 2f, or inside f — and orientation, size and real/virtual are all decided. {#s4hint .hint}
+What to try: press the three buttons in turn. Each tool’s slider only moves within the zone where that tool works. Look at where the image is (far side or same side), which way up, and how big. In the projector, slide the picture toward F: the wall has to move far back and the picture grows large. {#s4hint .hint i18n=text}
 
 ::: strings
-s4q1why: For u > 2f the image is inverted, smaller and real — a camera squeezes a big scene onto a tiny sensor, and the sensor can “catch” it.
-s4q2why: At 3f, u > 2f, so the image is smaller; at 1.5f it sits between f and 2f, so magnified. F is never crossed, so it stays an inverted real image — only crossing F flips it to virtual.
-s4q3awhy: An inverted, magnified, real image exists only for f < u < 2f: slides live in this zone — and a slide loaded upside down projects upright, for exactly this reason.
-s4q3bwhy: An upright, magnified, virtual image exists only for u < f: once the object crosses F it turns into an inverted real image and the magnifier “stops working”.
-s4ok: "✓ Correct. "
-s4no: "✗ Not quite. "
-s4idle: Tap an option to answer.
+s4readout: "{dev}: f = {f} cm, u = {u} cm ({zone}), v = {v} cm, M = {m} — {kind}, {orient}, {size}. {note}"
 :::
 
-## The whole page in three sentences {#step5 h2=s5t}
+## Common questions about convex lenses {#step7 h2=h7t pre=1}
 
 ::: strings
-nav5: 5 Finale · Three Sentences
+nav7: "Q&A"
 :::
 
-Step 5 · Finale {#s5k .step-kicker i18n=text}
+::: html step7-1
+k7: "Questions"
+:::
 
-Same candle, same lens. Everything needed to predict the image is two watersheds plus three rays. (Glass is not the only thing that can form images: the mass of a galaxy does it too, as a [[gravitational-lensing#step0|gravitational lens]].) {#s5e .explain}
+If you cover half the lens, do you lose half the image? {#x7h1 .sub tag=h3 i18n=text}
+
+No. Light from every point of the object reaches the whole lens. The uncovered half still forms a complete image, only dimmer. {#x7p2 .explain}
+
+How does a convex lens differ from a concave one? {#x7h3 .sub tag=h3 i18n=text}
+
+A convex lens is thicker in the middle and brings light together; a concave one is thinner in the middle and spreads it. For a real object a concave lens gives only upright, reduced, virtual images. Glasses for short sight are concave; those for long sight and reading are convex. See [[eye-vision#step3|how glasses correct sight]]. {#x7p4 .explain}
+
+If the image in a camera is upside down, why is the photo upright? {#x7h5 .sub tag=h3 i18n=text}
+
+The image on the sensor really is upside down; the camera reads it out in a known direction and shows it the right way up. The image on your retina is upside down too, and your brain makes sense of it without your noticing. {#x7p6 .explain}
+
+Why do some books write 1/v − 1/u = 1/f? {#x7h7 .sub tag=h3 i18n=text}
+
+They use another sign rule. There, distances to the left of the lens count as negative, so u is negative for a real object; here u is positive. Both give the same image, as long as you do not mix them (<a class="xlink" href="https://en.wikipedia.org/wiki/Thin_lens" rel="noopener">Wikipedia</a>). {#x7p8 .explain}
+
+Does a lens have to be glass? {#x7h9 .sub tag=h3 i18n=text}
+
+No. A drop of water, plastic and the lens in your eye all work. The gravity of a galaxy bends light as well and makes a [[gravitational-lensing|gravitational lens]], though that has no single focus. {#x7p10 .explain}
+
+## Quiz and summary {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Quiz and summary"
+:::
 
 ::: html step5-1
-c1h: One focal length splits real from virtual
-c1: u > f: rays truly meet — a **real image** on the other side. u < f: only the backward extensions meet — a **virtual image** on the same side. u = f: the rays leave parallel, the image is **at infinity**.
-c2h: Two focal lengths split small from large
-c2: u > 2f shrinks, u = 2f matches, f < u < 2f magnifies. Plus one blanket rule: **real images are always inverted, virtual images always upright**. Cameras, projectors and magnifiers merely park the object in different zones.
-c3h: Three rays do the drawing
-c3: The parallel ray bends through the focus, the centre ray walks straight, the through-focus ray leaves parallel. Any two fix the image point; the third arrives on its own — and exposes a wrong drawing on the spot.
-s5fin: Starting from one bundle of parallel light, you can now predict the image at any distance: compute the image distance with **1/v = 1/f − 1/u**, then compare u with f and 2f — orientation, size and real-vs-virtual all fall out. Cameras, projectors, magnifying glasses and the lens inside your own eye all run on this one formula.
-s5lkRr: Prerequisite: why does a ray bend at an interface at all? See the “through water” step of Reflection & Refraction →
+k5: "Quiz and summary"
 :::
 
-::: strings
-s1rule3Virtual: Ray3: for u<f, the incoming ray’s backward extension passes through the near F. Light travels right to the lens and then exits parallel; it does not first travel left through F.
-cOutside: finite image outside view
-viewInside: The finite image and its full height fit in this drawing.
-viewOutside: Image distance is finite and the image still exists. Its position or full height lies outside the fixed view; clipping is not infinity or absence of an image.
-viewInfinity: u=f: rays from this point leave parallel. No finite image point; image height and magnification have no finite value here.
-viewRaysOff: No rays are selected. Enable the first two again to compare the drawing with the image point.
-ray3Focus: At u=f the third principal ray has no finite lens-plane intercept and is omitted. Use the first two to observe parallel output.
-ray3Outside: The third ideal construction ray meets the lens plane outside this drawing and is omitted. This is a view limit, not a physical aperture calculation.
-formulaFinite: Same result: u−f={delta}; signed v={v}; M=−v/u={M}; image height hᵢ=MH={h}. Y points upward; lengths share one unit and M is dimensionless.
-formulaFocus: u−f=0: image at infinity (no finite image point). M and image height are not assigned a finite value in this state.
+::: html step5-2
+q1: "① A convex lens has f = 10 cm and the candle is 30 cm away. What image forms?"
+q1a: "Upside down, reduced, real"
+q1b: "Upside down, enlarged, real"
+q1c: "Upright, enlarged, virtual"
+q2: "② Same lens: the candle moves from 30 cm to 15 cm. How does the image change?"
+q2a: "Larger, and further from the lens"
+q2b: "Smaller, and closer to the lens"
+q2c: "It turns from real to virtual"
+q3: "③ Using this lens as a magnifier on print 6 cm away — which zone is the print in?"
+q3a: "u > 2f"
+q3b: "f < u < 2f"
+q3c: "u < f"
+check: "Check answers"
+s5fin: "A convex lens gathers parallel light at its focus. Where the three special rays cross is the image point, and it agrees with the formula. <strong>The focus divides real from virtual; 2F divides reduced from enlarged.</strong> A screen catches a real image, while a virtual one can only be seen by an eye. Cameras, projectors and magnifiers use u &gt; 2f, f &lt; u &lt; 2f and u &lt; f."
+formula: "1/f = 1/u + 1/v\nM = −v ÷ u\nu > 2f reduced real · f < u < 2f enlarged real · u < f enlarged virtual"
+boundary: "Scope: an ideal thin lens with paraxial rays. A real lens has thickness, so rays near its edge focus in slightly different places (aberration), and different colours have slightly different focal lengths. For legibility the diagrams are stretched vertically by the factor shown; crossings and formula results are unaffected by that stretch. The blur in the screen figure illustrates the patch width only, not brightness."
+linksTitle: "Where to go next"
+lk1: "→ Reflection and refraction: how slanted light turns entering water"
+lk2: "→ The eye and glasses: which lens puts the image back on the retina"
+lk3: "→ Pinhole camera: with no lens, similar triangles set the image size"
 :::

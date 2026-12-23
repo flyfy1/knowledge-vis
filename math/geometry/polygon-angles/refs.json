@@ -3,9 +3,19 @@
  "page": "polygon-angles",
  "refs": [
   {
-   "from": "s5e",
+   "from": "x5p5",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch4"
+  },
+  {
+   "from": "s0e",
+   "to": "clock-angles",
+   "anchor": "step0"
+  },
+  {
+   "from": "s3e",
+   "to": "symmetry-rotation",
+   "anchor": "step2"
   }
  ],
  "backlinks": [

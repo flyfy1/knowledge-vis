@@ -34,6 +34,24 @@
    ]
   },
   {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "food-web",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-evolution-works",
    "links": [
     {

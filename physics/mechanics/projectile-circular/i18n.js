@@ -104,7 +104,8 @@ const STR = {
     "site.crumb.sub": "力学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -209,7 +210,8 @@ const STR = {
     "site.crumb.sub": "Mechanics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.2": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

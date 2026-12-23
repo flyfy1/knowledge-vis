@@ -1,633 +1,477 @@
 'use strict';
-/* 凸透镜成像 · 蜡烛远近，像变样 — 全部逻辑（无依赖，原生 Canvas 2D）
-   依赖 i18n.js 先行加载：t() / getLang() / onLangRefresh()。
+// Convex lens lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every ray, image position and readout comes from window.LENS_MODEL (model.js). Canvas labels go through a
+// small placer that tries candidate spots and never lets two labels overlap, sit on a ray or leave the canvas.
+(function () {
 
-   ★ 红线落点：
-   1. 成像几何只由透镜公式纯函数 imageOf 给出：1/v = 1/f − 1/u（带符号），
-      像高 = −(v/u)·物高；读数、画布上的像、三条光线共用这一个来源。
-   2. 三条特殊光线的折射段由 rayLines 给出（线 1 过远侧焦点、线 2 过光心、
-      线 3 出射平行），三线交点与公式像点在数据坐标里恒重合（自查断言），
-      线性映射到像素后偏差 ≤2px（浏览器实测断言）。
-   3. 数值显示口径全页统一：fmtNum——两小数内精确则原样（整数优先），
-      否则 ≈ + 六位有效数字；负号一律 U+2212。
-   对账入口：window.LENS（imageOf / zoneOf / rayLines / intersect / geom / state）。 */
 const $ = id => document.getElementById(id);
-const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+const M = window.LENS_MODEL;
+const t = (...a) => window.t(...a);
+const lang = () => (document.documentElement.lang.startsWith('zh') ? 'zh' : 'en');
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', faint: 'rgba(232,237,244,0.22)' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
 
-/* ================= PURE-BEGIN ================= */
-/* 透镜公式：f 焦距、u 物距（>0）、h 物高。
-   约定：v>0 实像在透镜另一侧；v<0 虚像与物同侧（|v| 处）；
-   像高 imgH = −(v/u)·h（实像为负=倒立，虚像为正=正立）。 */
-function imageOf(f, u, h) {
-  h = h === undefined ? 1 : h;
-  const invalid={type:'invalid',v:null,m:null,mAbs:null,magnification:null,imgH:null};
-  if (![f,u,h].every(Number.isFinite)||f<=0||u<=0) return invalid;
-  if (u===f) return {type:'inf',v:Infinity,m:Infinity,mAbs:Infinity,magnification:null,imgH:null};
-  const v=(f/(u-f))*u, m=v/u, magnification=-m, imgH=magnification*h;
-  if (![v,m,imgH].every(Number.isFinite)) return invalid;
-  return {type:v>0?'real':'virtual',v,m,mAbs:Math.abs(m),magnification,imgH};
-}
-/* Boundary labels use unrounded distances,not an angular/distance tolerance band. */
-function zoneOf(f,u){
-  if(!Number.isFinite(f)||!Number.isFinite(u)||f<=0||u<=0)return 'invalid';
-  if(u===f)return 'eqf';if(u<f)return 'ltf';if(u===2*f)return 'eq2f';return u>2*f?'gt2f':'mid';
-}
-/* 三条特殊光线在透镜平面（x=0）右侧的折射线：{p:[x,y], d:[dx,dy]}（数据坐标，x 向右、y 向上，单位同 f/u/h）
-   r1：从 (0,h) 出发、穿过远侧焦点 (f,0)；r2：从 (0,0) 出发、沿物点→光心方向直行；
-   r3：从 (0,h3) 水平出射，h3 = h·f/(f−u)（u=f 时不存在，返回 null）。 */
-function rayLines(f, u, h) {
-  if (![f,u,h].every(Number.isFinite)||f<=0||u<=0)return {r1:null,r2:null,r3:null};
-  return {
-    r1: { p: [0, h], d: [f, -h] },
-    r2: { p: [0, 0], d: [u, -h] },
-    r3: (u === f) ? null : { p: [0, h * f / (f - u)], d: [1, 0] }
-  };
-}
-/* 两条直线（点+方向）的交点；平行返回 null */
-function lineIntersect(L1, L2) {
-  const den = L1.d[0] * L2.d[1] - L1.d[1] * L2.d[0];
-  if (den === 0) return null;
-  const dx = L2.p[0] - L1.p[0], dy = L2.p[1] - L1.p[1];
-  const s = (dx * L2.d[1] - dy * L2.d[0]) / den;
-  return [L1.p[0] + L1.d[0] * s, L1.p[1] + L1.d[1] * s];
-}
-/* 数值显示：两小数内精确 → 原样（整数优先、0.5/1.25 这类精确小数不带 ≈）；
-   否则 ≈ + 六位有效数字。负号统一 U+2212。 */
-function fmtNum(x){
-  if(x===Infinity)return '∞';if(x===-Infinity)return '−∞';if(!Number.isFinite(x))return '—';
-  const exact=Math.round(x*100)/100;
-  if(x===exact)return String(Object.is(x,-0)?0:x).replace(/-/g,'−');
-  const rounded=Number(x.toPrecision(6));
-  return ('≈'+rounded).replace(/-/g,'−');
-}
-/* ================= PURE-END ================= */
+// Static placeholders inside explanatory text (computed, never typed in).
+window.PAGE_PARAMS = { D: M.APERTURE };
 
-const F2 = 60;               /* 第 1–4 步共用焦距 */
-const cyan = '#6ee7ff', orange = '#ffb454', pink = '#ff7a93', green = '#7ee2a8', muted = '#9aa7b8';
-
-/* ---------- 画布适配（DPR）：沿用站内 fitCanvas 方案 ---------- */
-function fitCanvas(cv) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 3);
-  if (cv.dataset.cssH === undefined) {
-    const hAttr = parseInt(cv.getAttribute('height'), 10);
-    cv.dataset.cssH = hAttr ? String(hAttr) : '';
-  }
-  if (cv.dataset.cssH) cv.style.height = cv.dataset.cssH + 'px';
-  const w = cv.clientWidth;
-  const h = cv.clientHeight || parseInt(cv.dataset.cssH || '0', 10);
-  const bw = Math.max(2, Math.round(w * dpr));
-  const bh = Math.max(2, Math.round(h * dpr));
-  if (cv.width !== bw) cv.width = bw;
-  if (cv.height !== bh) cv.height = bh;
-  const ctx = cv.getContext('2d');
+// heightFor (optional): CSS height as a function of CSS width, so narrow screens keep the scene large and
+// do not waste space. Otherwise the authored height attribute is used once.
+function fitCanvas(canvas, heightFor) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h0) canvas.dataset.h0 = canvas.getAttribute('height') || 300;
+  const h = Math.round(heightFor ? heightFor(width) : Number(canvas.dataset.h0));
+  if (canvas.dataset.h !== String(h)) { canvas.dataset.h = h; canvas.style.height = h + 'px'; }
+  const height = h;
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  cv._w = w; cv._h = h;
-  return ctx;
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-const allCanvases = [];
-function regCanvas(id) { const cv = $(id); if (!allCanvases.includes(cv)) allCanvases.push(cv); return cv; }
-const refitHooks = [];
-function onRefit(fn) { refitHooks.push(fn); }
-let refitQueued = false;
-window.addEventListener('resize', () => {
-  if (refitQueued) return;
-  refitQueued = true;
-  requestAnimationFrame(() => {
-    refitQueued = false;
-    allCanvases.forEach(fitCanvas);
-    refitHooks.forEach(fn => { try { fn(); } catch (e) { console.error(e); } });
-  });
-});
 
-/* ---------- 视图与绘图原语 ---------- */
-const VIEWS = {};
-function makeView(cv, lensXFrac, div) {
-  const w = cv._w, h = cv._h;
-  const vw = {
-    w: w, h: h,
-    ppu: clamp(w / (div || 620), 0.6, 1.9),
-    lensX: Math.round(w * lensXFrac),
-    axisY: Math.round(h * 0.54)
+// Label placer: each label tries its candidate centres in order (then a smaller font) and takes the first
+// spot that is inside the canvas and clear of every earlier label or blocked box. A dark plate under the
+// text keeps it legible where it crosses a line.
+function labeler(ctx, W, H) {
+  const boxes = [];
+  const fits = b => b.x0 >= 2 && b.y0 >= 2 && b.x1 <= W - 2 && b.y1 <= H - 2 && !boxes.some(o => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
+  return {
+    block(x0, y0, x1, y1) { boxes.push({ x0: Math.min(x0, x1), y0: Math.min(y0, y1), x1: Math.max(x0, x1), y1: Math.max(y0, y1) }); },
+    // Treat a drawn line as an obstacle (small boxes every few px) so labels do not sit on rays.
+    seg(a, b, pad = 3) { const n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 5)); for (let i = 0; i <= n; i++) { const x = a[0] + (b[0] - a[0]) * i / n, y = a[1] + (b[1] - a[1]) * i / n; boxes.push({ x0: x - pad, y0: y - pad, x1: x + pad, y1: y + pad }); } },
+    put(text, cands, color = C.text, weight = '') {
+      for (const size of [12, 10.5]) {
+        ctx.save(); ctx.font = `${weight} ${size}px system-ui,sans-serif`;
+        const w = ctx.measureText(text).width, h = size + 3;
+        for (const [cx, cy] of cands) {
+          const b = { x0: cx - w / 2 - 3, x1: cx + w / 2 + 3, y0: cy - h / 2 - 1, y1: cy + h / 2 + 1 };
+          if (!fits(b)) continue;
+          boxes.push(b);
+          ctx.fillStyle = 'rgba(13,22,33,0.85)'; ctx.fillRect(b.x0, b.y0, b.x1 - b.x0, b.y1 - b.y0);
+          ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, cx, cy + 0.5);
+          ctx.restore(); return true;
+        }
+        ctx.restore();
+      }
+      return false;
+    }
   };
-  if(['s1-canvas','s2-canvas'].includes(cv.id))vw.ppu=Math.min(vw.ppu,(vw.lensX-12)/215);
-  vw.X = d => vw.lensX + d * vw.ppu;
-  vw.Y = g => vw.axisY - g * vw.ppu;
-  vw.xMax = (w - 6 - vw.lensX) / vw.ppu;
-  vw.xMin = (6 - vw.lensX) / vw.ppu;
-  VIEWS[cv.id] = vw;
-  return vw;
 }
-function line(ctx, x1, y1, x2, y2, color, width, dash) {
-  ctx.beginPath();
-  ctx.moveTo(x1, y1); ctx.lineTo(x2, y2);
-  ctx.strokeStyle = color; ctx.lineWidth = width || 1.6;
-  ctx.setLineDash(dash || []);
-  ctx.stroke();
-  ctx.setLineDash([]);
+// Candidate centres on rings around (x, y), starting at angle a0 (radians, canvas orientation) and fanning out.
+function ring(x, y, a0, radii, spread = [0, 0.35, -0.35, 0.7, -0.7, 1.1, -1.1, 1.6, -1.6, 2.2, -2.2, 3.14]) {
+  const out = [];
+  for (const r of radii) for (const d of spread) out.push([x + r * Math.cos(a0 + d), y + r * Math.sin(a0 + d)]);
+  return out;
 }
-function txt(ctx, str, x, y, color, align, size) {
-  ctx.font = (size || 12.5) + 'px system-ui, sans-serif';
-  ctx.fillStyle = color || muted;
-  ctx.textAlign = align || 'left';
-  ctx.textBaseline = 'middle';
-  ctx.fillText(str, x, y);
-  ctx.textBaseline = 'alphabetic';
-}
-function dot(ctx, x, y, color, r) {
-  ctx.beginPath(); ctx.arc(x, y, r || 4, 0, Math.PI * 2);
-  ctx.fillStyle = color; ctx.fill();
-}
-function lensHalfPx(vw) { return Math.min(vw.axisY - 12, vw.h - vw.axisY - 12, 132); }
-function drawLens(ctx, vw) {
-  const x = vw.lensX, half = lensHalfPx(vw);
-  const y0 = vw.axisY - half, y1 = vw.axisY + half;
-  ctx.beginPath();
-  ctx.ellipse(x, vw.axisY, 7, half, 0, 0, Math.PI * 2);
-  ctx.fillStyle = 'rgba(110,231,255,.07)';
-  ctx.fill();
-  line(ctx, x, y0, x, y1, 'rgba(110,231,255,.9)', 2.4);
-  ctx.fillStyle = 'rgba(110,231,255,.9)';
-  ctx.beginPath(); ctx.moveTo(x, y0 - 2); ctx.lineTo(x - 6, y0 + 11); ctx.lineTo(x + 6, y0 + 11); ctx.closePath(); ctx.fill();
-  ctx.beginPath(); ctx.moveTo(x, y1 + 2); ctx.lineTo(x - 6, y1 - 11); ctx.lineTo(x + 6, y1 - 11); ctx.closePath(); ctx.fill();
-}
-/* 主光轴 + 两侧 F/2F 刻度（2F 超出画面则不画）；窄幅（<520）时标签字号收小、贴轴更近，避免透镜附近拥挤 */
-function drawAxis(ctx, vw, f, axisLabel) {
-  ctx.save();
-  ctx.beginPath(); ctx.rect(0, 0, vw.w, vw.h); ctx.clip();
-  line(ctx, 2, vw.axisY, vw.w - 2, vw.axisY, 'rgba(154,167,184,.55)', 1.2, [7, 6]);
-  const compact = vw.w < 520;
-  const tickSize = compact ? 10 : 11.5, tickDy = compact ? 15 : 17;
-  [-1, 1].forEach(s => {
-    [[f, 'F'], [2 * f, '2F']].forEach(([d, lab]) => {
-      const x = vw.X(s * d);
-      if (x < 6 || x > vw.w - 6) return;
-      line(ctx, x, vw.axisY - 5, x, vw.axisY + 5, muted, 1.4);
-      txt(ctx, lab, x, vw.axisY + tickDy, muted, 'center', tickSize);
-    });
-  });
-  txt(ctx, 'O', vw.lensX, vw.axisY + tickDy, muted, 'center', tickSize);
-  if (axisLabel) txt(ctx, axisLabel, 8, vw.axisY - 13, muted, 'left', compact ? 11 : 12);
+// Panel title in the top-left; shrinks to 10.5px, then wraps onto a second line. Returns the y below it.
+function title(ctx, L, text, W) {
+  ctx.save(); ctx.fillStyle = C.text; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  let size = 12.5;
+  const fit = s => { ctx.font = `600 ${s}px system-ui,sans-serif`; return ctx.measureText(text).width <= W - 16; };
+  while (!fit(size) && size > 10.5) size -= 0.5;
+  let lines = [text];
+  if (!fit(size)) {
+    // break at the last space (or anywhere, for CJK) that keeps the first line inside the width
+    let cut = text.length;
+    while (cut > 1 && ctx.measureText(text.slice(0, cut)).width > W - 16) cut--;
+    const sp = text.lastIndexOf(' ', cut); if (sp > cut * 0.5) cut = sp;
+    lines = [text.slice(0, cut).trim(), text.slice(cut).trim()];
+  }
+  lines.forEach((ln, i) => { ctx.fillText(ln, 8, 17 + i * 15); L.block(4, 3 + i * 15, 12 + ctx.measureText(ln).width, 22 + i * 15); });
   ctx.restore();
+  return 22 + (lines.length - 1) * 15;
 }
-function flame(ctx, x, yBase, yTip, color) {
-  const dir = Math.sign(yBase - yTip) || 1;
-  const hgt = Math.abs(yTip - yBase), wdt = Math.max(4.5, hgt * 0.36);
-  ctx.beginPath();
-  ctx.moveTo(x - wdt / 2, yBase);
-  ctx.quadraticCurveTo(x - wdt / 2, yBase - dir * hgt * 0.5, x, yTip);
-  ctx.quadraticCurveTo(x + wdt / 2, yBase - dir * hgt * 0.5, x + wdt / 2, yBase);
-  ctx.closePath();
-  ctx.fillStyle = color; ctx.fill();
+function line(ctx, a, b, color, lw = 2.4, dash = null, alpha = 1) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = color; ctx.lineWidth = lw; if (dash) ctx.setLineDash(dash);
+  ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke(); ctx.restore();
 }
-/* 蜡烛：hPx 为带符号像素高（正=正立、负=倒立）；dashed=虚像（只描边） */
-function drawCandle(ctx, x, baseY, hPx, flameColor, dashed) {
-  const bodyH = hPx * 0.52;
-  ctx.save();
-  if (dashed) ctx.setLineDash([5, 4]);
-  ctx.beginPath();
-  ctx.rect(x - 3.5, Math.min(baseY, baseY - bodyH), 7, Math.abs(bodyH));
-  if (dashed) { ctx.strokeStyle = flameColor; ctx.lineWidth = 1.5; ctx.stroke(); }
-  else { ctx.fillStyle = 'rgba(232,220,196,.92)'; ctx.fill(); }
+// A ray with an arrowhead at its middle pointing from a to b.
+function ray(ctx, a, b, color, lw = 2.6, alpha = 1) {
+  line(ctx, a, b, color, lw, null, alpha);
+  const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, ang = Math.atan2(b[1] - a[1], b[0] - a[0]), s = 7 + lw;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.beginPath();
+  ctx.moveTo(mx + s * Math.cos(ang), my + s * Math.sin(ang));
+  ctx.lineTo(mx + s * Math.cos(ang + 2.5), my + s * Math.sin(ang + 2.5));
+  ctx.lineTo(mx + s * Math.cos(ang - 2.5), my + s * Math.sin(ang - 2.5));
+  ctx.closePath(); ctx.fill(); ctx.restore();
+}
+function arc(ctx, x, y, r, a0, a1, color, lw = 2) {
+  if (Math.abs(a1 - a0) < 1e-6) return;
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.beginPath(); ctx.arc(x, y, r, Math.min(a0, a1), Math.max(a0, a1)); ctx.stroke(); ctx.restore();
+}
+function dotAt(ctx, x, y, r, color) { ctx.save(); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.restore(); }
+
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+// Pointer dragging on a canvas maps to a slider value (the slider stays the keyboard-accessible equivalent).
+function dragOn(canvas, input, toValue, after) {
+  canvas.classList.add('drag');
+  let on = false;
+  const set = e => {
+    const r = canvas.getBoundingClientRect(), v = toValue(e.clientX - r.left, e.clientY - r.top, r.width, Number(canvas.dataset.h));
+    if (v === null || !isFinite(v)) return;
+    const lo = Number(input.min), hi = Number(input.max), st = Number(input.step);
+    input.value = String(Math.min(hi, Math.max(lo, Math.round(v / st) * st)));
+    after();
+  };
+  canvas.addEventListener('pointerdown', e => { on = true; canvas.setPointerCapture(e.pointerId); set(e); });
+  canvas.addEventListener('pointermove', e => { if (on) set(e); });
+  canvas.addEventListener('pointerup', () => { on = false; });
+  canvas.addEventListener('pointercancel', () => { on = false; });
+}
+
+/* ---------- lens diagram helpers ---------- */
+// World x ∈ [x0, x1] cm across the plot; y ∈ [yBot, yTop] cm. The vertical scale may be larger than the
+// horizontal one (stretch k, shown on the canvas); straight lines stay straight, so crossings are unchanged.
+function view(W, H, top, x0, x1, yBot, yTop) {
+  const P = { l: 10, r: W - 10, t: top, b: H - 22 };
+  const sx = (P.r - P.l) / (x1 - x0), sy = Math.max(sx, (P.b - P.t) / (yTop - yBot));
+  const X = x => P.l + (x - x0) * sx, Y = y => P.t + (yTop - y) * sy;
+  return { P, X, Y, sx, sy, k: sy / sx, x0, x1, yBot, yTop };
+}
+function clipTo(ctx, V) { ctx.save(); ctx.beginPath(); ctx.rect(V.P.l, V.P.t - 2, V.P.r - V.P.l, V.P.b - V.P.t + 4); ctx.clip(); }
+// Axis, lens outline, F and 2F marks on both sides; their labels are placed first so later labels avoid them.
+function lensFrame(ctx, L, V, f, opts = {}) {
+  const ay = V.Y(0);
+  line(ctx, [V.P.l, ay], [V.P.r, ay], C.axis, 1.2);
+  L.seg([V.P.l, ay], [V.P.r, ay], 2);
+  const lx = V.X(0), half = opts.half !== undefined ? opts.half * V.sy : Math.min(ay - V.P.t, V.P.b - ay) - 2, w = Math.min(10, Math.max(5, V.sx * 0.9));
+  ctx.save(); ctx.fillStyle = 'rgba(103,215,249,0.13)'; ctx.strokeStyle = '#8fd3ef'; ctx.lineWidth = 1.5; ctx.beginPath();
+  ctx.moveTo(lx, ay - half); ctx.quadraticCurveTo(lx + w * 2, ay, lx, ay + half); ctx.quadraticCurveTo(lx - w * 2, ay, lx, ay - half); ctx.fill(); ctx.stroke(); ctx.restore();
+  L.block(lx - w, ay - half, lx + w, ay + half);
+  for (const m of [-2, -1, 1, 2]) { const x = m * f; if (x >= V.x0 && x <= V.x1) line(ctx, [V.X(x), ay - 4], [V.X(x), ay + 4], C.text, 1.5); }
+}
+// F / 2F names and the stretch note, placed after the rays so the placer can steer around them.
+function lensLabels(L, V, f) {
+  const ay = V.Y(0);
+  for (const m of [-2, -1, 1, 2]) {
+    const x = m * f; if (x < V.x0 || x > V.x1) continue;
+    const X = V.X(x);
+    L.put(Math.abs(m) === 1 ? t('lbF') : t('lb2F'), [[X, ay + 14], [X, ay + 27], [X, ay - 13], [X + 13, ay + 14], [X - 13, ay + 14], [X, ay + 40], [X, ay - 26]], C.muted);
+  }
+  if (V.k > 1.05) L.put(t('stretch', { k: V.k.toFixed(1) }), [[V.P.r - 90, V.P.b + 12], [V.P.l + 100, V.P.b + 12], [V.P.r - 90, V.P.t + 8]], C.muted);
+}
+// A candle (or its image) standing on the axis at x with tip height y; flame at the tip.
+function candle(ctx, V, x, y, color, { dashed = false, alpha = 1 } = {}) {
+  const X = V.X(x), Y0 = V.Y(0), Y1 = V.Y(y), up = y >= 0 ? -1 : 1, bw = 5;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = color; ctx.fillStyle = dashed ? 'rgba(103,215,249,0.10)' : color; ctx.lineWidth = 1.6;
+  if (dashed) ctx.setLineDash([4, 3]);
+  ctx.beginPath(); ctx.rect(X - bw / 2, Math.min(Y0, Y1), bw, Math.abs(Y1 - Y0)); ctx.fill(); ctx.stroke();
+  const fh = Math.min(14, Math.max(7, Math.abs(Y1 - Y0) * 0.35));
+  ctx.beginPath(); ctx.ellipse(X, Y1 + up * fh * 0.55, 4, fh * 0.55, 0, 0, 7);
+  ctx.fillStyle = dashed ? 'rgba(255,180,84,0.18)' : C.orange; ctx.fill(); if (dashed) { ctx.strokeStyle = C.orange; ctx.stroke(); }
   ctx.restore();
-  if (dashed) {
-    ctx.save();
-    ctx.setLineDash([4, 3]);
-    ctx.strokeStyle = flameColor; ctx.lineWidth = 1.5;
-    const dir = Math.sign(hPx) || 1, yB = baseY - bodyH, yT = baseY - hPx;
-    const hgt = Math.abs(yT - yB), wdt = Math.max(4.5, hgt * 0.36);
-    ctx.beginPath();
-    ctx.moveTo(x - wdt / 2, yB);
-    ctx.quadraticCurveTo(x - wdt / 2, yB - dir * hgt * 0.5, x, yT);
-    ctx.quadraticCurveTo(x + wdt / 2, yB - dir * hgt * 0.5, x + wdt / 2, yB);
-    ctx.closePath(); ctx.stroke();
-    ctx.restore();
+  return [X - 7, Math.min(Y0, Y1 + up * fh * 1.1), X + 7, Math.max(Y0, Y1 + up * fh * 1.1)];
+}
+// Draw an after-lens line from the lens plane to the plot edge (forward), and optionally its backward extension.
+function afterLens(ctx, V, r, color, { back = false, lw = 2, toX = null } = {}) {
+  const [dx, dy] = r.dir, xEnd = toX !== null ? toX : (dx >= 0 ? V.x1 : V.x0), tEnd = (xEnd - 0) / dx;
+  const a = [V.X(0), V.Y(r.y0)], b = [V.X(xEnd), V.Y(r.y0 + tEnd * dy)];
+  line(ctx, a, b, color, lw);
+  if (back) { const tb = (V.x0 - 0) / dx; line(ctx, a, [V.X(V.x0), V.Y(r.y0 + tb * dy)], C.cyan, 1.3, [5, 4], 0.8); }
+  return [a, b];
+}
+const fmtRaw = (v, d = 1) => { const s = (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d); return s.includes('.') ? s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') : s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
+
+/* ---------- step 0: the focus ---------- */
+const s0 = { mode: 'beam', hist: new Set() };
+function draw0() {
+  const f = num('f0'); s0.hist.add(f);
+  $('f0v').textContent = fmt(f) + t('unitCm');
+  $('mBeam').setAttribute('aria-pressed', s0.mode === 'beam'); $('mPoint').setAttribute('aria-pressed', s0.mode === 'point');
+  const { ctx, W, H } = fitCanvas($('c0'), w => Math.max(230, Math.min(300, w * 0.36 + 60))), L = labeler(ctx, W, H);
+  const tb = title(ctx, L, t('c0title'), W);
+  const V = view(W, H, tb + 14, -32, 32, -4.5, 4.5);
+  lensFrame(ctx, L, V, f);
+  [...s0.hist].forEach(q => { if (q !== f) dotAt(ctx, V.X(q), V.Y(0), 3, C.text); });
+  const ys = [-3, -2, -1, 0, 1, 2, 3];
+  clipTo(ctx, V);
+  if (s0.mode === 'beam') {
+    ys.forEach(y => { ray(ctx, [V.X(-32), V.Y(y)], [V.X(0), V.Y(y)], C.orange, 1.8); afterLens(ctx, V, { y0: y, dir: [f, -y] }, C.cyan, { lw: 1.8 }); });
   } else {
-    flame(ctx, x, baseY - bodyH, baseY - hPx, flameColor);
-  }
-  dot(ctx, x, baseY, dashed ? flameColor : '#e8dcc4', 2.2);
-}
-/* 一条线段（数据坐标） */
-function seg(ctx, vw, a, b, color, width, dash) {
-  line(ctx, vw.X(a[0]), vw.Y(a[1]), vw.X(b[0]), vw.Y(b[1]), color, width, dash);
-}
-/* 沿直线 L 到 x=xEnd 的点 */
-function atX(L, xEnd) {
-  const s = (xEnd - L.p[0]) / L.d[0];
-  return [xEnd, L.p[1] + L.d[1] * s];
-}
-
-/* 核心光路：物点 P=(−u,h) 的三条特殊光线 + 像。
-   opts: {rays:{r1,r2,r3}, rayColor, showImageCandle, objH(蜡烛物高,单位), tagFar} */
-function drawOptics(ctx, vw, f, u, h, opts) {
-  const img = imageOf(f, u, h);
-  if(img.type==='invalid')return img;
-  const rl = rayLines(f, u, h);
-  const R = {...(opts.rays||{r1:true,r2:true,r3:true})};
-  R.r3=!!R.r3&&!!rl.r3&&vw.Y(rl.r3.p[1])>=6&&vw.Y(rl.r3.p[1])<=vw.h-6;
-
-  const rayCol = opts.rayColor || cyan;
-  const P = [-u, h];
-  ctx.save();
-  ctx.beginPath(); ctx.rect(0, 0, vw.w, vw.h); ctx.clip();
-  /* 入射段 */
-  if (R.r1) seg(ctx, vw, P, [0, h], rayCol, 1.8);
-  if (R.r3 && rl.r3) {
-    seg(ctx, vw, [-f, 0], P, 'rgba(110,231,255,.45)', 1.2, [4, 4]);   /* 过近侧 F 的来路（虚线示意） */
-    seg(ctx, vw, P, rl.r3.p, rayCol, 1.8);
-  }
-  if (img.type === 'inf') {
-    /* 折射光线互相平行（沿物点→光心方向） */
-    const dirL = { p: [0, 0], d: [u, -h] };
-    if (R.r2) seg(ctx, vw, P, atX(dirL, vw.xMax), rayCol, 1.8);
-    if (R.r1) { const L1 = { p: [0, h], d: [u, -h] }; seg(ctx, vw, [0, h], atX(L1, vw.xMax), rayCol, 1.8); }
-    // At u=f the third special ray has no finite lens-plane intercept; omit it.
-  } else {
-    const xEnd = img.type === 'real' ? Math.min(vw.xMax, img.v + 30) : vw.xMax;
-    if (R.r1) seg(ctx, vw, rl.r1.p, atX(rl.r1, xEnd), rayCol, 1.8);
-    if (R.r2) seg(ctx, vw, P, atX(rl.r2, xEnd), rayCol, 1.8);
-    if (R.r3 && rl.r3) seg(ctx, vw, rl.r3.p, [xEnd, rl.r3.p[1]], rayCol, 1.8);
-    if (img.type === 'virtual') {
-      /* 反向延长线（虚线）交于虚像点 */
-      const backX=Math.max(img.v,vw.xMin);
-      if (R.r1) seg(ctx, vw, rl.r1.p, atX(rl.r1,backX), 'rgba(126,226,168,.65)', 1.3, [5, 4]);
-      if (R.r2) seg(ctx, vw, rl.r2.p, atX(rl.r2,backX), 'rgba(126,226,168,.65)', 1.3, [5, 4]);
-      if (R.r3 && rl.r3) seg(ctx, vw, rl.r3.p, atX(rl.r3,backX), 'rgba(126,226,168,.65)', 1.3, [5, 4]);
-    }
+    ys.forEach(y => { line(ctx, [V.X(-f), V.Y(0)], [V.X(0), V.Y(y)], C.orange, 1.8); ray(ctx, [V.X(0), V.Y(y)], [V.X(32), V.Y(y)], C.cyan, 1.8); });
+    ctx.save(); ctx.shadowColor = C.orange; ctx.shadowBlur = 12; dotAt(ctx, V.X(-f), V.Y(0), 6, C.orange); ctx.restore();
   }
   ctx.restore();
-  /* A clipped finite image is still an image; the adjacent text reports its side and values. */
-  if(opts.showImageCandle&&img.type!=='inf'){
-    if(imageInView(img,vw)){
-      drawCandle(ctx,vw.X(img.v),vw.axisY,img.imgH*vw.ppu,img.type==='real'?pink:green,img.type==='virtual');
-      dot(ctx,vw.X(img.v),vw.Y(img.imgH),img.type==='real'?pink:green,3.4);
-    }else txt(ctx,t('cOutside'),vw.w-8,22,orange,'right',12);
-  }
-  /* 物点 */
-  dot(ctx, vw.X(P[0]), vw.Y(P[1]), orange, 3.6);
-  return img;
+  dotAt(ctx, V.X(s0.mode === 'beam' ? f : -f), V.Y(0), 4.5, C.text);
+  lensLabels(L, V, f);
+  // focal-length bracket under the axis
+  const by = V.Y(-3.9), fx = V.X(s0.mode === 'beam' ? f : -f);
+  line(ctx, [V.X(0), by], [fx, by], C.muted, 1.2); line(ctx, [V.X(0), by - 4], [V.X(0), by + 4], C.muted, 1.2); line(ctx, [fx, by - 4], [fx, by + 4], C.muted, 1.2);
+  L.put('f = ' + fmt(f) + ' cm', [[(V.X(0) + fx) / 2, by - 11], [(V.X(0) + fx) / 2, by + 11]], C.text);
+  const cross = M.beamCross(f, ys.filter(y => y !== 0));
+  $('r0').textContent = s0.mode === 'beam' ? t('s0beam', { x: fmt(cross[0], 2), f: fmt(f) }) : t('s0point', { f: fmt(f) });
 }
 
-function imageInView(img,vw){
-  if(!['real','virtual'].includes(img.type))return false;
-  const height=img.imgH*vw.ppu,x=vw.X(img.v),y=vw.Y(img.imgH),half=Math.max(4,Math.abs(height)*.48*.36/2);
-  return x-half>=6&&x+half<=vw.w-6&&Math.min(vw.axisY,y)>=6&&Math.max(vw.axisY,y)<=vw.h-6;
-}
-function imageViewNote(img,vw){return img.type==='inf'?t('viewInfinity'):imageInView(img,vw)?t('viewInside'):t('viewOutside');}
-function ray3Note(f,u,h,vw){const r=rayLines(f,u,h).r3;return !r?t('ray3Focus'):vw.Y(r.p[1])<6||vw.Y(r.p[1])>vw.h-6?t('ray3Outside'):'';}
-/* ---------- 状态 ---------- */
-const S = {
-  s0: { f: 60 },
-  s1: { u: 120, h: 30, rays: { r1: true, r2: false, r3: false } },
-  s2: { u: 180 },
-  s3: { mode: 'real', p: 60 },
-  s4: { picks: {}, wrong: {}, locked: {} }
-};
-
-/* ================= 第 0 步：平行光会聚 ================= */
-function render0() {
-  const cv = regCanvas('s0-canvas');
-  const ctx = fitCanvas(cv);
-  const vw = makeView(cv, 0.34, 620);
-  const f = S.s0.f;
-  ctx.clearRect(0, 0, vw.w, vw.h);
-  drawAxis(ctx, vw, f, t('cAxis'));
-  drawLens(ctx, vw);
-  /* 平行光束：入射水平、折射后过焦点再散开 */
-  const Fp = [vw.X(f), vw.axisY];
-  [-40, -20, 0, 20, 40].forEach(hu => {
-    const y = vw.Y(hu);
-    if (hu === 0) return; /* 与主光轴重合的一条不另画 */
-    line(ctx, 6, y, vw.lensX, y, cyan, 1.7);
-    const tEnd = (vw.w - 8 - vw.lensX) / (f * vw.ppu);
-    const eY = y + (Fp[1] - y) * tEnd;
-    line(ctx, vw.lensX, y, Fp[0], Fp[1], cyan, 1.7);
-    line(ctx, Fp[0], Fp[1], vw.w - 8, eY, 'rgba(110,231,255,.55)', 1.4);
+/* ---------- step 1: three construction rays ---------- */
+const RAYC = [C.orange, C.green, C.pink];
+function draw1() {
+  const u = num('u1'), h = num('h1'), f = M.F, im = M.image(u, f), R3 = M.rays(u, h, f);
+  $('u1v').textContent = fmt(u) + t('unitCm'); $('h1v').textContent = fmt(h) + t('unitCm');
+  const on = [$('ray1').checked, $('ray2').checked, $('ray3').checked];
+  const { ctx, W, H } = fitCanvas($('c1'), w => Math.max(250, Math.min(320, w * 0.34 + 80))), L = labeler(ctx, W, H);
+  const tb = title(ctx, L, t('c1title'), W);
+  const V = view(W, H, tb + 12, -42, 34, -11, 11);
+  lensFrame(ctx, L, V, f);
+  const objBox = candle(ctx, V, -u, h, C.orange);
+  clipTo(ctx, V);
+  R3.forEach((r, i) => {
+    if (!on[i] || !r) return;
+    const tip = [V.X(-u), V.Y(h)], hit = [V.X(0), V.Y(r.y0)];
+    line(ctx, tip, hit, RAYC[i], 2); L.seg(tip, hit);
+    const [a, b] = afterLens(ctx, V, r, RAYC[i]); L.seg(a, b);
   });
-  line(ctx, 6, vw.axisY, vw.w - 8, vw.axisY, 'rgba(110,231,255,.35)', 1.1, [3, 5]);
-  dot(ctx, Fp[0], Fp[1], orange, 5);
-  txt(ctx, t('cFocusTag'), Fp[0], Fp[1] - 20, orange, 'center', vw.w < 520 ? 11 : 12.5);
-  $('s0-f-val').textContent = f;
-  const judge = f <= 50 ? t('s0judgeShort') : f <= 70 ? t('s0judgeMid') : t('s0judgeLong');
-  $('s0-readout').innerHTML = t('s0ro', { f: fmtNum(f), f2: fmtNum(2 * f), judge: judge });
-}
-
-/* ================= 第 1 步：三条特殊光线 ================= */
-function render1() {
-  const cv = regCanvas('s1-canvas');
-  const ctx = fitCanvas(cv);
-  const vw = makeView(cv, 0.42, 680);
-  const st = S.s1, f = F2;
-  ctx.clearRect(0, 0, vw.w, vw.h);
-  drawAxis(ctx, vw, f, null);
-  drawLens(ctx, vw);
-  const anyRay = st.rays.r1 || st.rays.r2 || st.rays.r3;
-  drawCandle(ctx, vw.X(-st.u), vw.axisY, st.h * vw.ppu, orange, false);
-  txt(ctx, t('cObjTip'), vw.X(-st.u), vw.Y(st.h) - 14, orange, 'center', 11.5);
-  const img = drawOptics(ctx, vw, f, st.u, st.h, { rays: st.rays, showImageCandle: anyRay });
-  $('s1-u-val').textContent = fmtNum(st.u);
-  $('s1-h-val').textContent = fmtNum(st.h);
-  ['r1', 'r2', 'r3'].forEach(r => {
-    const b = $('s1-' + r);
-    b.classList.toggle('active', st.rays[r]);
-    b.setAttribute('aria-pressed', String(st.rays[r]));
-  });
-  const rules = [];
-  if (st.rays.r1) rules.push(t('s1rule1'));
-  if (st.rays.r2) rules.push(t('s1rule2'));
-  if (st.rays.r3) rules.push(t(st.u===f?'ray3Focus':st.u<f?'s1rule3Virtual':'s1rule3'));
-  if(st.rays.r3&&st.u!==f&&ray3Note(f,st.u,st.h,vw))rules.push(ray3Note(f,st.u,st.h,vw));
-  $('s1-rule').textContent = rules.length ? rules.join('\n') : t('s1roIdle');
-  const ro = $('s1-readout');
-  $('s1-view').textContent=anyRay?imageViewNote(img,vw):t('viewRaysOff');
-  if (!anyRay) { ro.innerHTML = ''; return; }
-  if (img.type === 'inf') ro.innerHTML = t('s1roInf', { u: fmtNum(st.u) });
-  else if (img.type === 'real') ro.innerHTML = t('s1ro', {
-    u: fmtNum(st.u), v: fmtNum(img.v), ih: fmtNum(Math.abs(img.imgH)), oh: fmtNum(st.h), m: fmtNum(img.mAbs)
-  });
-  else ro.innerHTML = t('s1roVirt', {
-    u: fmtNum(st.u), v: fmtNum(Math.abs(img.v)), ih: fmtNum(Math.abs(img.imgH)), oh: fmtNum(st.h), m: fmtNum(img.mAbs)
-  });
-}
-
-/* ================= 第 2 步：远近变像 ================= */
-function render2() {
-  const cv = regCanvas('s2-canvas');
-  const ctx = fitCanvas(cv);
-  const vw = makeView(cv, 0.46, 700);
-  const f = F2, u = S.s2.u, H = 26;
-  ctx.clearRect(0, 0, vw.w, vw.h);
-  /* 区域带（轴下、物侧）：三段以 F、2F 为界，当前段点亮 */
-  const zone = zoneOf(f, u);
-  const bandY0 = vw.axisY + 30, bandY1 = vw.axisY + 44;
-  const segs = [
-    { a: -215, b: -2 * f, col: '110,231,255', on: zone === 'gt2f' || zone === 'eq2f' },
-    { a: -2 * f, b: -f, col: '255,180,84', on: zone === 'mid' || zone === 'eq2f' },
-    { a: -f, b: 0, col: '126,226,168', on: zone === 'ltf' || zone === 'eqf' }
-  ];
-  segs.forEach(sg => {
-    ctx.fillStyle = 'rgba(' + sg.col + ',' + (sg.on ? 0.42 : 0.15) + ')';
-    ctx.fillRect(vw.X(sg.a), bandY0, vw.X(sg.b) - vw.X(sg.a), bandY1 - bandY0);
-    if (sg.on) { ctx.strokeStyle = 'rgba(' + sg.col + ',.9)'; ctx.lineWidth = 1.4; ctx.strokeRect(vw.X(sg.a), bandY0, vw.X(sg.b) - vw.X(sg.a), bandY1 - bandY0); }
-  });
-  drawAxis(ctx, vw, f, null);
-  drawLens(ctx, vw);
-  drawCandle(ctx, vw.X(-u), vw.axisY, H * vw.ppu, orange, false);
-  const img = drawOptics(ctx, vw, f, u, H, { rays: { r1: true, r2: true, r3: true }, showImageCandle: true, tagFar: t('cFarTag') });
-  $('s2-u-val').textContent = fmtNum(u);
-  const ro = $('s2-readout');
-  const base = { u: fmtNum(u), v: fmtNum(Math.abs(img.v)), m: fmtNum(img.mAbs) };
-  if (zone === 'gt2f') ro.innerHTML = t('s2roGt', base);
-  else if (zone === 'eq2f') ro.innerHTML = t('s2roEq2', { u: fmtNum(u), v: base.v, m: base.m });
-  else if (zone === 'mid') ro.innerHTML = t('s2roMid', base);
-  else if (zone === 'eqf') ro.innerHTML = t('s2roEqF', { u: fmtNum(u) });
-  else ro.innerHTML = t('s2roLt', base);
-  $('s2-view').textContent=imageViewNote(img,vw)+' '+ray3Note(f,u,H,vw);
-  $('s2-formula').textContent=img.type==='inf'?t('formulaFocus'):t('formulaFinite',{delta:fmtNum(u-f),v:fmtNum(img.v),M:fmtNum(img.magnification),h:fmtNum(img.imgH)});
-}
-
-/* ================= 第 3 步：光屏与眼睛 ================= */
-const S3F = 60, S3REAL = { u: 150, h: 26 }, S3VIRT = { u: 30, h: 26 };
-function drawScreen(ctx, vw, p, ghost) {
-  const x = vw.X(p), y0 = vw.axisY - 96, y1 = vw.axisY + 96;
-  ctx.save();
-  if (ghost) ctx.globalAlpha = 0.45;
-  ctx.fillStyle = 'rgba(200,210,224,.85)';
-  ctx.fillRect(x - 3, y0, 6, y1 - y0);
-  ctx.fillStyle = 'rgba(200,210,224,.5)';
-  ctx.fillRect(x - 14, y1, 28, 5);
   ctx.restore();
-  txt(ctx, t('cScreen'), x, y0 - 12, muted, 'center', 12);
-  return x;
+  const imgBox = candle(ctx, V, im.v, im.M * h, C.cyan);
+  L.block(...objBox); L.block(...imgBox);
+  const ix = V.X(im.v), iy = V.Y(im.M * h);
+  ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(ix, iy, 7, 0, 7); ctx.stroke(); ctx.restore();
+  L.block(ix - 8, iy - 8, ix + 8, iy + 8);
+  lensLabels(L, V, f);
+  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 20, V.Y(h / 2)], [V.X(-u), objBox[1] - 10]], C.orange);
+  L.put(t('lbImg'), [[imgBox[2] + 18, V.Y(im.M * h / 2)], [imgBox[0] - 18, V.Y(im.M * h / 2)], [ix, iy + 18], [ix + 26, iy]], C.cyan);
+  const names = ['①', '②', '③'], act = [0, 1, 2].filter(i => on[i] && R3[i]), meets = [];
+  for (let a = 0; a < act.length; a++) for (let b = a + 1; b < act.length; b++) {
+    const p = M.meet(R3[act[a]], R3[act[b]]); meets.push(t('s1meet', { a: names[act[a]], b: names[act[b]], x: fmt(p.x, 2), y: fmt(p.y, 2) }));
+  }
+  const ms = act.length === 0 ? t('s1none') : act.length === 1 ? t('s1one') : meets.join(lang() === 'zh' ? '；' : '; ');
+  $('r1').textContent = t('s1readout', { v: fmt(im.v, 2), hi: fmt(im.M * h, 2), meets: ms });
 }
-function render3() {
-  const cv = regCanvas('s3-canvas');
-  const ctx = fitCanvas(cv);
-  const vw = makeView(cv, 0.42, 680);
-  const st = S.s3;
-  ctx.clearRect(0, 0, vw.w, vw.h);
-  drawAxis(ctx, vw, S3F, null);
-  drawLens(ctx, vw);
-  $('s3-m-real').classList.toggle('active', st.mode === 'real');
-  $('s3-m-virt').classList.toggle('active', st.mode === 'virt');
-  $('s3-p-val').textContent = fmtNum(st.p);
-  const ro = $('s3-readout');
-  if (st.mode === 'real') {
-    const { u, h } = S3REAL;
-    const img = imageOf(S3F, u, h);
-    drawCandle(ctx, vw.X(-u), vw.axisY, h * vw.ppu, orange, false);
-    /* 光线只画到光屏为止（屏挡住后面的光） */
-    const rl = rayLines(S3F, u, h);
-    const P = [-u, h];
-    ctx.save();
-    ctx.beginPath(); ctx.rect(0, 0, vw.X(st.p) - 3, vw.h); ctx.clip();
-    seg(ctx, vw, P, [0, h], cyan, 1.7);
-    seg(ctx, vw, rl.r1.p, atX(rl.r1, vw.xMax), cyan, 1.7);
-    seg(ctx, vw, P, atX(rl.r2, vw.xMax), cyan, 1.7);
-    if (rl.r3) { seg(ctx, vw, P, rl.r3.p, cyan, 1.7); seg(ctx, vw, rl.r3.p, [vw.xMax, rl.r3.p[1]], cyan, 1.7); }
+
+/* ---------- step 2: near and far ---------- */
+const s2 = { hist: new Set(), sweeping: null };
+const ZCOL = { beyond2f: 'rgba(126,226,168,0.55)', between: 'rgba(255,180,84,0.55)', inside: 'rgba(255,122,147,0.55)' };
+function draw2() {
+  const u = num('u2'), f = M.F, h = M.H, im = M.image(u, f), z = M.zone(u, f);
+  $('u2v').textContent = fmt(u) + t('unitCm');
+  let { ctx, W, H } = fitCanvas($('c2'), w => Math.max(240, Math.min(300, w * 0.32 + 80))); let L = labeler(ctx, W, H);
+  const tb = title(ctx, L, t('c2title'), W);
+  const V = view(W, H, tb + 14, -42, 46, -8.5, 8.5);
+  // zone strip under the axis on the object side
+  const sy = V.Y(-7.6);
+  [['beyond2f', -42, -2 * f, 'zBeyond'], ['between', -2 * f, -f, 'zBetween'], ['inside', -f, 0, 'zInside']].forEach(([k, a, b, key]) => {
+    ctx.save(); ctx.fillStyle = ZCOL[k]; ctx.globalAlpha = k === (z === 'at2f' ? 'between' : z === 'atf' ? 'inside' : z) ? 1 : 0.45; ctx.fillRect(V.X(a), sy - 3, V.X(b) - V.X(a) - 1, 6); ctx.restore();
+    L.block(V.X(a), sy - 4, V.X(b), sy + 4);
+    L.put(t(key), [[(V.X(a) + V.X(b)) / 2, sy - 13], [(V.X(a) + V.X(b)) / 2, sy + 13]], C.muted);
+  });
+  lensFrame(ctx, L, V, f);
+  // images left behind
+  clipTo(ctx, V);
+  [...s2.hist].forEach(q => { if (q === u) return; const g = M.image(q, f); if ((g.type === 'real' || g.type === 'virtual') && g.v > V.x0 && g.v < V.x1) candle(ctx, V, g.v, g.M * h, C.cyan, { dashed: g.type === 'virtual', alpha: 0.2 }); });
+  ctx.restore();
+  const objBox = candle(ctx, V, -u, h, C.orange); L.block(...objBox);
+  const R3 = M.rays(u, h, f);
+  clipTo(ctx, V);
+  [0, 1].forEach(i => { const r = R3[i], tip = [V.X(-u), V.Y(h)], hit = [V.X(0), V.Y(r.y0)]; line(ctx, tip, hit, RAYC[i], 1.8); L.seg(tip, hit); const [a, b] = afterLens(ctx, V, r, RAYC[i], { back: im.type === 'virtual', lw: 1.8 }); L.seg(a, b); });
+  ctx.restore();
+  lensLabels(L, V, f);
+  if (im.type === 'real' || im.type === 'virtual') {
+    if (im.v > V.x0 && im.v < V.x1) {
+      const box = candle(ctx, V, im.v, im.M * h, C.cyan, { dashed: im.type === 'virtual' }); L.block(...box);
+      L.put(t(im.type === 'real' ? 'lbImg' : 'lbVirt'), [[box[2] + 30, V.Y(im.M * h / 2)], [box[0] - 30, V.Y(im.M * h / 2)], [V.X(im.v), box[1] - 10], [V.X(im.v), box[3] + 10]], C.cyan);
+    } else L.put(t(im.v > 0 ? 'offRight' : 'offLeft', { v: fmt(Math.abs(im.v)) }), im.v > 0 ? [[V.P.r - 120, V.P.t + 8], [V.P.r - 120, V.P.t + 26]] : [[V.P.l + 130, V.P.t + 8], [V.P.l + 130, V.P.t + 26]], C.cyan);
+  }
+  L.put(t('lbObj'), [[objBox[0] - 18, V.Y(h / 2)], [objBox[2] + 18, V.Y(h / 2)], [V.X(-u), objBox[1] - 10]], C.orange);
+
+  // chart: v against u
+  ({ ctx, W, H } = fitCanvas($('c2b'))); L = labeler(ctx, W, H);
+  const tb2 = title(ctx, L, t('c2btitle'), W);
+  const P = { l: 40, r: W - 12, t: tb2 + 10, b: H - 24 }, fx = x => P.l + x / 40 * (P.r - P.l), fy = y => P.t + (60 - y) / 120 * (P.b - P.t);
+  [['beyond2f', 2 * f, 40], ['between', f, 2 * f], ['inside', 0, f]].forEach(([k, a, b]) => { ctx.save(); ctx.fillStyle = ZCOL[k]; ctx.globalAlpha = 0.12; ctx.fillRect(fx(a), P.t, fx(b) - fx(a), P.b - P.t); ctx.restore(); });
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.lineWidth = 1;
+  for (const v of [-60, -30, 0, 30, 60]) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, fy(v)); ctx.lineTo(P.r, fy(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(String(v), P.l - 5, fy(v)); L.block(P.l - 30, fy(v) - 7, P.l - 3, fy(v) + 7); }
+  for (const x of [0, 10, 20, 30, 40]) { ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillText(String(x), fx(x), P.b + 5); L.block(fx(x) - 10, P.b + 3, fx(x) + 10, P.b + 18); }
+  ctx.restore();
+  line(ctx, [fx(f), P.t], [fx(f), P.b], C.pink, 1.1, [4, 4]);
+  ctx.save(); ctx.beginPath(); ctx.rect(P.l, P.t, P.r - P.l, P.b - P.t); ctx.clip(); ctx.strokeStyle = C.text; ctx.lineWidth = 1.8;
+  for (const [a, b] of [[0.2, f - 0.01], [f + 0.01, 40]]) { ctx.beginPath(); for (let i = 0; i <= 300; i++) { const x = a + (b - a) * i / 300, v = M.image(x, f).v; i ? ctx.lineTo(fx(x), fy(Math.max(-200, Math.min(200, v)))) : ctx.moveTo(fx(x), fy(Math.max(-200, Math.min(200, v)))); } ctx.stroke(); }
+  [...s2.hist].forEach(q => { const g = M.image(q, f); if (g.v !== null && q !== u) dotAt(ctx, fx(q), fy(g.v), 2.8, C.muted); });
+  if (im.v !== null) dotAt(ctx, fx(u), fy(im.v), 5.5, C.cyan);
+  ctx.restore();
+  line(ctx, [fx(u), P.t], [fx(u), P.b], C.cyan, 1, [3, 4]);
+  const prog = s2.sweeping !== null ? t('s2progress', { c: s2.sweeping, N: SWEEP2.length }) : '';
+  if (im.type === 'infinity') { $('r2').textContent = t('s2inf', { prog, u: fmt(u) }); return; }
+  const d = M.describe(im.M);
+  $('r2').textContent = t('s2readout', { prog, u: fmt(u), zone: t('zone_' + z), v: fmt(im.v, 2), m: fmt(im.M, 2), kind: t(im.type === 'real' ? 'kReal' : 'kVirtual'), orient: t(d.upright ? 'up' : 'down'), size: t(d.size), a: fmt(Math.abs(im.M), 2) });
+}
+const SWEEP2 = []; for (let x = 400; x >= 20; x -= 5) SWEEP2.push(x / 10);
+
+/* ---------- step 3: screen versus eye ---------- */
+const s3 = { scene: 'real', eye: false };
+const SCENE = { real: 15, mag: 6 };
+function blurDraw(ctx, cx, ay, ppc, hScreen, rb, inverted) {
+  // the candle image (height hScreen cm, inverted or not) smeared over a disc of radius rb px
+  const N = rb < 0.6 ? 1 : 24;
+  for (let i = 0; i < N; i++) {
+    const a = i * 2.39996, rr = N === 1 ? 0 : rb * Math.sqrt((i + 0.5) / N);
+    ctx.save(); ctx.globalAlpha = N === 1 ? 1 : 0.11; ctx.translate(cx + rr * Math.cos(a), ay + rr * Math.sin(a));
+    const tip = (inverted ? 1 : -1) * hScreen * ppc;
+    ctx.fillStyle = '#d8c7a0'; ctx.fillRect(-3, Math.min(0, tip), 6, Math.abs(tip));
+    ctx.fillStyle = C.orange; ctx.beginPath(); ctx.ellipse(0, tip + (inverted ? 1 : -1) * 8, 5, 9, 0, 0, 7); ctx.fill();
     ctx.restore();
-    dot(ctx, vw.X(P[0]), vw.Y(P[1]), orange, 3.4);
-    const sx = drawScreen(ctx, vw, st.p, false);
-    /* 屏面光斑：三条光线在屏面处的落点跨度——光被屏截住的可见证据。
-       落点由同一组光线实算（atX），柔光晕开为示意；像越清晰跨度越收拢、恰与屏上像重合。 */
-    const landYs = [rl.r1, rl.r2, rl.r3].filter(Boolean).map(L => vw.Y(atX(L, st.p)[1]));
-    const patchY0 = clamp(Math.min(...landYs), vw.axisY - 96, vw.axisY + 96);
-    const patchY1 = clamp(Math.max(...landYs), vw.axisY - 96, vw.axisY + 96);
-    ctx.save();
-    ctx.beginPath(); ctx.rect(0, 0, sx + 3, vw.h); ctx.clip();   /* 晕光不得越过屏的右面：屏后无光 */
-    ctx.shadowColor = 'rgba(170,242,255,.85)';
-    ctx.shadowBlur = 5 + Math.abs(st.p - img.v) * 0.22;
-    ctx.fillStyle = 'rgba(196,246,255,.30)';
-    ctx.fillRect(sx - 2, patchY0, 4, Math.max(2.5, patchY1 - patchY0));
-    ctx.restore();
-    /* 屏上的像：中心高由过心线在屏面处的位置定，大小按 p/u 缩放，模糊按离焦（示意） */
-    const imgHScreen = -(st.p / u) * h;
-    const blur = clamp(Math.abs(st.p - img.v) * 0.22, 0, 10);
-    ctx.save();
-    try { ctx.filter = 'blur(' + blur.toFixed(1) + 'px)'; } catch (e) { /* 不支持则以半透明示意 */ }
-    if (blur > 5) ctx.globalAlpha = 0.75;
-    drawCandle(ctx, sx, vw.axisY, imgHScreen * vw.ppu, pink, false);
-    ctx.restore();
-    txt(ctx, t('cOnScreen'), sx, vw.axisY + 118, pink, 'center', 11.5);
-    const d = Math.abs(st.p - img.v);
-    if (st.p === img.v) ro.innerHTML = t('s3roSharp', { p: fmtNum(st.p), v: fmtNum(img.v) });
-    else ro.innerHTML = t('s3roBlur', { p: fmtNum(st.p), v: fmtNum(img.v), d: fmtNum(d) });
+  }
+}
+function draw3() {
+  const p = num('p3'), f = M.F, h = M.H, u = SCENE[s3.scene], im = M.image(u, f), D = M.APERTURE, b = M.blur(p, u, f);
+  const eye = s3.eye && s3.scene === 'mag';
+  $('p3v').textContent = fmt(p) + t('unitCm');
+  $('sceneReal').setAttribute('aria-pressed', s3.scene === 'real'); $('sceneMag').setAttribute('aria-pressed', s3.scene === 'mag');
+  $('eyeBtn').setAttribute('aria-pressed', eye); $('eyeBtn').disabled = s3.scene !== 'mag'; $('p3').disabled = eye;
+  let { ctx, W, H } = fitCanvas($('c3')); let L = labeler(ctx, W, H);
+  const tb = title(ctx, L, t('c3title'), W);
+  const V = view(W, H, tb + 14, -18, 62, -9, 9);
+  lensFrame(ctx, L, V, f, { half: D / 2 });
+  const objBox = candle(ctx, V, -u, h, C.orange); L.block(...objBox);
+  const yi = im.M * h, tip = [V.X(-u), V.Y(h)];
+  const edge = y0 => ({ y0, dir: [-im.v, y0 - yi] }); // line from the lens edge through (or away from) the image point
+  const xEnd = eye ? V.x1 : p;
+  clipTo(ctx, V);
+  for (const y0 of [D / 2, 0, -D / 2]) {
+    const r = y0 === 0 ? { y0: 0, dir: [u, -h] } : edge(y0);
+    const dir = r.dir[0] < 0 ? [-r.dir[0], -r.dir[1]] : r.dir;
+    line(ctx, tip, [V.X(0), V.Y(y0)], C.orange, y0 === 0 ? 1.2 : 1.8, null, y0 === 0 ? 0.7 : 1);
+    afterLens(ctx, V, { y0, dir }, C.orange, { lw: y0 === 0 ? 1.2 : 1.8, toX: xEnd });
+    if (im.type === 'virtual' && (eye || y0 !== 0)) line(ctx, [V.X(0), V.Y(y0)], [V.X(im.v), V.Y(yi)], C.cyan, 1.3, [5, 4], 0.85);
+  }
+  ctx.restore();
+  if (im.type === 'virtual' && eye) { const box = candle(ctx, V, im.v, yi, C.cyan, { dashed: true }); L.block(...box); L.put(t('lbVirt'), [[box[0] - 34, V.Y(yi / 2)], [V.X(im.v), box[1] - 10]], C.cyan); }
+  if (!eye) {
+    // the screen and the light patch it catches
+    const sx = V.X(p); line(ctx, [sx, V.P.t], [sx, V.P.b], '#cfd8e3', 4, null, 0.55);
+    const yTop = D / 2 + (D / 2 - yi) / (-im.v) * p, yBot = -D / 2 + (-D / 2 - yi) / (-im.v) * p;
+    line(ctx, [sx, V.Y(Math.min(9, yTop))], [sx, V.Y(Math.max(-9, yBot))], C.text, 4);
+    L.block(sx - 3, V.P.t, sx + 3, V.P.b);
+    L.put(t('lbScreen'), [[sx + 26, V.P.t + 8], [sx - 26, V.P.t + 8]], C.text);
   } else {
-    const { u, h } = S3VIRT;
-    const img = imageOf(S3F, u, h);
-    drawCandle(ctx, vw.X(-u), vw.axisY, h * vw.ppu, orange, false);
-    drawOptics(ctx, vw, S3F, u, h, { rays: { r1: true, r2: true, r3: true }, showImageCandle: false });
-    if (img.v >= vw.xMin) drawCandle(ctx, vw.X(img.v), vw.axisY, img.imgH * vw.ppu, green, true);
-    drawScreen(ctx, vw, st.p, true);
-    txt(ctx, t('cNothing'), vw.X(st.p), vw.axisY + 118, muted, 'center', 11.5);
-    /* 眼睛：右侧看向透镜；视线（反向延长）落向虚像点 */
-    const ex = vw.w - 52, ey = vw.axisY - 64;
-    ctx.beginPath(); ctx.arc(ex, ey, 13, 0, Math.PI * 2);
-    ctx.strokeStyle = cyan; ctx.lineWidth = 1.8; ctx.stroke();
-    dot(ctx, ex, ey, cyan, 4.5);
-    txt(ctx, t('cEye'), ex, ey - 22, cyan, 'center', 12);
-    if (img.v >= vw.xMin) {
-      line(ctx, ex, ey, vw.X(img.v), vw.Y(img.imgH), 'rgba(126,226,168,.5)', 1.2, [4, 4]);
-      line(ctx, ex, ey, vw.X(img.v), vw.axisY, 'rgba(126,226,168,.35)', 1.2, [4, 4]);
-    }
-    ro.innerHTML = t('s3roVirt', { p: fmtNum(st.p) });
+    const ex = V.X(V.x1) - 18, ey = V.Y(0.6);
+    ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.ellipse(ex, ey, 12, 8, 0, 0, 7); ctx.stroke(); dotAt(ctx, ex - 4, ey, 4, C.cyan); ctx.restore();
+    L.block(ex - 13, ey - 9, ex + 13, ey + 9); L.put(t('lbEye'), [[ex - 4, ey - 20], [ex - 4, ey + 20]], C.text);
   }
+  lensLabels(L, V, f);
+  // right panel: what appears
+  ({ ctx, W, H } = fitCanvas($('c3b'))); L = labeler(ctx, W, H);
+  const tb2 = title(ctx, L, t(eye ? 'c3btitleEye' : 'c3btitle'), W);
+  const ppc = (H - tb2 - 30) / 26, cx = W / 2, ay = tb2 + 10 + (H - tb2 - 10) / 2;
+  ctx.save(); ctx.fillStyle = eye ? '#0d1621' : '#e9edf2'; ctx.globalAlpha = eye ? 1 : 0.08; ctx.fillRect(8, tb2 + 6, W - 16, H - tb2 - 14); ctx.restore();
+  ctx.save(); ctx.beginPath(); ctx.rect(8, tb2 + 6, W - 16, H - tb2 - 14); ctx.clip();
+  if (eye) blurDraw(ctx, cx, ay + Math.abs(yi) * ppc / 2, ppc, Math.abs(yi), 0, false);
+  else blurDraw(ctx, cx, ay - (h * p / u) * ppc / 2, ppc, h * p / u, b * ppc / 2, true); // chief ray: patch centre at −h·p/u
+  ctx.restore();
+  if (eye) $('r3').textContent = t('s3eye', { v: fmt(-im.v), m: fmt(im.M, 2) });
+  else if (im.type === 'real') $('r3').textContent = t('s3real', { v: fmt(im.v), p: fmt(p), d: fmt(Math.abs(p - im.v)), b: fmt(b, 2), sharp: b < 1e-9 ? t('s3sharp') : '' });
+  else $('r3').textContent = t('s3mag', { v: fmt(-im.v), p: fmt(p), b: fmt(b, 2), D });
 }
 
-/* ================= 第 4 步：自测参考带图 ================= */
-function render4band() {
-  const cv = regCanvas('s4-canvas');
-  const ctx = fitCanvas(cv);
-  const vw = makeView(cv, 0.68, 700);
-  const f = F2;
-  ctx.clearRect(0, 0, vw.w, vw.h);
-  const bandY0 = vw.axisY + 16, bandY1 = vw.axisY + 32;
-  const compact = vw.w < 520;
-  const segs = [
-    { a: -215, b: -2 * f, col: '110,231,255', lab: compact ? 'u>2f' : t('s4zGt') },
-    { a: -2 * f, b: -f, col: '255,180,84', lab: compact ? 'f<u<2f' : t('s4zMid') },
-    { a: -f, b: 0, col: '126,226,168', lab: compact ? 'u<f' : t('s4zLt') }
-  ];
-  segs.forEach(sg => {
-    ctx.fillStyle = 'rgba(' + sg.col + ',.28)';
-    ctx.fillRect(vw.X(sg.a), bandY0, vw.X(sg.b) - vw.X(sg.a), bandY1 - bandY0);
-    txt(ctx, sg.lab, (vw.X(sg.a) + vw.X(sg.b)) / 2, bandY1 + 16, 'rgba(' + sg.col + ',1)', 'center', 12);
+/* ---------- step 4: three uses ---------- */
+const s4 = { dev: 'camera' };
+function devWindow(d) {
+  const D = M.DEVICES[d]; let vMin = 0, vMax = 0, yMin = 0, yMax = D.h;
+  for (let i = 0; i <= 100; i++) { const u = D.uMin + (D.uMax - D.uMin) * i / 100, g = M.image(u, D.f); vMin = Math.min(vMin, g.v); vMax = Math.max(vMax, g.v); yMin = Math.min(yMin, g.M * D.h); yMax = Math.max(yMax, g.M * D.h); }
+  const ym = Math.max(-yMin + 1.2, yMax + 1.6); // symmetric about the axis so the lens is centred on it
+  return { x0: Math.min(-D.uMax, vMin) - 4, x1: Math.max(vMax, D.f * 1.5) + 6, y0: -ym, y1: ym };
+}
+function setDevice(d) {
+  s4.dev = d; const D = M.DEVICES[d], el = $('u4');
+  el.min = D.uMin; el.max = D.uMax; el.step = 0.5; el.value = D.u0; draw4();
+}
+function draw4() {
+  const d = s4.dev, D = M.DEVICES[d], u = num('u4'), im = M.image(u, D.f), dsc = M.describe(im.M), z = M.zone(u, D.f);
+  $('u4v').textContent = fmt(u) + t('unitCm');
+  [['dCamera', 'camera'], ['dProjector', 'projector'], ['dMagnifier', 'magnifier']].forEach(([id, k]) => $(id).setAttribute('aria-pressed', d === k));
+  const { ctx, W, H } = fitCanvas($('c4'), w => Math.max(240, Math.min(300, w * 0.32 + 80))), L = labeler(ctx, W, H);
+  const tb = title(ctx, L, t('c4title_' + d), W);
+  const w = devWindow(d), V = view(W, H, tb + 14, w.x0, w.x1, w.y0, w.y1);
+  lensFrame(ctx, L, V, D.f);
+  const objBox = candle(ctx, V, -u, D.h, C.orange); L.block(...objBox);
+  const R3 = M.rays(u, D.h, D.f);
+  clipTo(ctx, V);
+  [0, 1].forEach(i => { const r = R3[i], tip = [V.X(-u), V.Y(D.h)], hit = [V.X(0), V.Y(r.y0)]; line(ctx, tip, hit, RAYC[i], 1.8); L.seg(tip, hit); const [a, b] = afterLens(ctx, V, r, RAYC[i], { back: im.type === 'virtual', lw: 1.8 }); L.seg(a, b); });
+  ctx.restore();
+  const box = candle(ctx, V, im.v, im.M * D.h, C.cyan, { dashed: im.type === 'virtual' }); L.block(...box);
+  if (im.type === 'real') { const sx = V.X(im.v); line(ctx, [sx + 6, V.P.t + 4], [sx + 6, V.P.b - 4], '#cfd8e3', 3, null, 0.5); L.block(sx + 3, V.P.t, sx + 9, V.P.b); }
+  else { const ex = V.P.r - 16, ey = V.Y(D.h * 0.5); ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.ellipse(ex, ey, 12, 8, 0, 0, 7); ctx.stroke(); dotAt(ctx, ex - 4, ey, 4, C.cyan); ctx.restore(); L.block(ex - 13, ey - 9, ex + 13, ey + 9); L.put(t('lbEye'), [[ex - 4, ey - 20], [ex - 4, ey + 20]], C.text); }
+  L.put(t(im.type === 'real' ? 'lbImg' : 'lbVirt'), [[box[2] + 30, V.Y(im.M * D.h / 2)], [box[0] - 30, V.Y(im.M * D.h / 2)], [V.X(im.v), box[1] - 10], [V.X(im.v), box[3] + 10], [V.X(im.v), box[3] + 24], [box[2] + 30, V.Y(0) + 26], [box[0] - 30, V.Y(0) + 26], [V.X(im.v), V.P.b - 6]], C.cyan);
+  lensLabels(L, V, D.f);
+  L.put(t('lbObj'), [[objBox[0] - 20, V.Y(D.h / 2)], [V.X(-u), objBox[1] - 10], [objBox[2] + 20, V.Y(D.h / 2)]], C.orange);
+  const a = Math.abs(im.M);
+  $('r4').textContent = t('s4readout', { dev: t(d === 'camera' ? 'dCamera' : d === 'projector' ? 'dProjector' : 'dMagnifier').split(' ')[0], f: D.f, u: fmt(u), zone: t('zone_' + z), v: fmt(im.v, 2), m: fmt(im.M, 2), kind: t(im.type === 'real' ? 'kReal' : 'kVirtual'), orient: t(dsc.upright ? 'up' : 'down'), size: t(dsc.size), note: t('note_' + d, { v: fmt(Math.abs(im.v), 2), a: fmt(a, 2) }) });
+}
+
+/* ---------- step 5: quiz ---------- */
+const s5 = { checked: false };
+function checkQuiz() {
+  const Q = M.quiz(), pick = n => (document.querySelector(`input[name="${n}"]:checked`) || {}).value;
+  // correct options derived from the model: q1 from describe(), q2 from the change in v and |M|, q3 from zone()
+  const r1 = Q.q1.d.upright ? 'c' : Q.q1.d.size === 'smaller' ? 'a' : 'b';
+  const r2 = Q.q2.v1 > Q.q2.v0 && Math.abs(Q.q2.M1) > Math.abs(Q.q2.M0) ? 'a' : 'b';
+  const r3 = { beyond2f: 'a', between: 'b', inside: 'c' }[Q.q3];
+  const rows = [['q1', r1, 'fb1ok', 'fb1no', { v: fmt(Q.q1.v), m: fmt(Q.q1.M, 2) }], ['q2', r2, 'fb2ok', 'fb2no', { v0: fmt(Q.q2.v0), v1: fmt(Q.q2.v1), m0: fmt(Q.q2.M0, 2), m1: fmt(Q.q2.M1, 2) }], ['q3', r3, 'fb3ok', 'fb3no', {}]];
+  const box = $('quizFeedback'); box.innerHTML = '';
+  rows.forEach(([q, right, ok, no, p]) => {
+    const v = pick(q), el = document.createElement('p');
+    el.textContent = !v ? t('fbNone') : v === right ? t(ok, p) : t(no, p);
+    el.className = v === right ? 'ok' : 'no'; el.dataset.state = !v ? 'none' : v === right ? 'correct' : 'wrong';
+    box.appendChild(el);
   });
-  drawAxis(ctx, vw, f, null);
-  drawLens(ctx, vw);
-  drawCandle(ctx, vw.X(-150), vw.axisY, 22 * vw.ppu, orange, false);
+  s5.checked = true;
 }
 
-/* ---------- 自测判定 ---------- */
-const QUIZ = {
-  q1: { answer: 0, why: 's4q1why' },
-  q2: { answer: 1, why: 's4q2why' },
-  q3a: { answer: 1, why: 's4q3awhy' },
-  q3b: { answer: 2, why: 's4q3bwhy' }
-};
-function renderQuiz() {
-  Object.keys(QUIZ).forEach(q => {
-    const st = S.s4;
-    document.querySelectorAll('button[data-q="' + q + '"]').forEach(b => {
-      const opt = Number(b.dataset.opt);
-      b.classList.toggle('opt-correct', !!st.locked[q] && opt === QUIZ[q].answer);
-      b.classList.toggle('opt-wrong', (st.wrong[q] || []).includes(opt));
-      b.disabled = !!st.locked[q] && opt !== QUIZ[q].answer;
-    });
-    const ro = $('s4-' + q + '-ro');
-    if (!ro) return;
-    if (st.locked[q]) ro.innerHTML = '<span class="pos">' + t('s4ok') + '</span>' + t(QUIZ[q].why);
-    else if (st.picks[q] !== undefined) ro.innerHTML = '<span class="neg">' + t('s4no') + '</span>' + t(QUIZ[q].why);
-    else ro.innerHTML = t('s4idle');
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); if (s5.checked) checkQuiz(); }
+
+function setup() {
+  $('f0').addEventListener('input', draw0);
+  $('mBeam').addEventListener('click', () => { s0.mode = 'beam'; draw0(); });
+  $('mPoint').addEventListener('click', () => { s0.mode = 'point'; draw0(); });
+  ['u1', 'h1'].forEach(id => $(id).addEventListener('input', draw1));
+  ['ray1', 'ray2', 'ray3'].forEach(id => $(id).addEventListener('change', draw1));
+  const set2 = v => { stopAnim('s2'); s2.sweeping = null; $('u2').value = v; s2.hist.add(num('u2')); draw2(); };
+  $('u2').addEventListener('input', () => set2(num('u2')));
+  $('at2F').addEventListener('click', () => set2(2 * M.F));
+  $('atF').addEventListener('click', () => set2(M.F));
+  $('clear2').addEventListener('click', () => { stopAnim('s2'); s2.sweeping = null; s2.hist = new Set([num('u2')]); draw2(); });
+  $('sweep2').addEventListener('click', () => {
+    s2.hist.clear();
+    animate('s2', SWEEP2.length * 110, p => { const k = Math.min(SWEEP2.length - 1, Math.floor(p * SWEEP2.length)); for (let i = 0; i <= k; i++) s2.hist.add(SWEEP2[i]); s2.sweeping = k + 1; $('u2').value = SWEEP2[k]; draw2(); }, () => { s2.sweeping = null; draw2(); });
   });
-}
-function answer(q, opt) {
-  const st = S.s4;
-  if (st.locked[q]) return;
-  st.picks[q] = opt;
-  if (opt === QUIZ[q].answer) st.locked[q] = true;
-  else { st.wrong[q] = st.wrong[q] || []; if (!st.wrong[q].includes(opt)) st.wrong[q].push(opt); }
-  renderQuiz();
-}
+  s2.hist.add(num('u2'));
+  $('p3').addEventListener('input', draw3);
+  $('sceneReal').addEventListener('click', () => { s3.scene = 'real'; s3.eye = false; draw3(); });
+  $('sceneMag').addEventListener('click', () => { s3.scene = 'mag'; s3.eye = false; draw3(); });
+  $('eyeBtn').addEventListener('click', () => { if (s3.scene === 'mag') { s3.eye = !s3.eye; draw3(); } });
+  $('u4').addEventListener('input', draw4);
+  $('dCamera').addEventListener('click', () => setDevice('camera'));
+  $('dProjector').addEventListener('click', () => setDevice('projector'));
+  $('dMagnifier').addEventListener('click', () => setDevice('magnifier'));
+  setDevice('camera');
+  $('checkQuiz').addEventListener('click', checkQuiz);
 
-/* ---------- 渲染总入口 ---------- */
-function renderAll() { render0(); render1(); render2(); render3(); render4band(); renderQuiz(); badges(); }
-function badges() {
-  try {
-    const c = (window.KNOWLEDGE_CATEGORIES || []).find(x => x.id === 'physics');
-    const s = (window.KNOWLEDGE_STAGES || []).find(x => x.id === 'junior');
-    if (c) $('categoryBadge').textContent = c.name[getLang()];
-    if (s) $('stageBadge').textContent = s.name[getLang()];
-  } catch (e) { /* 配置缺失时徽标留空，不报错 */ }
-}
-
-let lensReadingTimer=null;
-function queueLensReading(){clearTimeout(lensReadingTimer);lensReadingTimer=setTimeout(saveLensReading,180);}
-function validLensReading(v){return !!v&&typeof v==='object'&&!Array.isArray(v)&&v.version===1&&v.lesson==='lens'&&v.s0&&v.s1&&v.s2&&v.s3&&[v.s0,v.s1,v.s2,v.s3,v.s1.rays].every(x=>x&&typeof x==='object'&&!Array.isArray(x))&&Number.isFinite(v.s0.f)&&v.s0.f>=40&&v.s0.f<=90&&v.s0.f%5===0&&Number.isFinite(v.s1.u)&&v.s1.u>=28&&v.s1.u<=215&&Number.isFinite(v.s1.h)&&v.s1.h>=10&&v.s1.h<=46&&v.s1.rays&&['r1','r2','r3'].every(k=>typeof v.s1.rays[k]==='boolean')&&Number.isFinite(v.s2.u)&&v.s2.u>=25&&v.s2.u<=200&&['real','virt'].includes(v.s3.mode)&&Number.isFinite(v.s3.p)&&v.s3.p>=35&&v.s3.p<=230;}
-function saveLensReading(){clearTimeout(lensReadingTimer);lensReadingTimer=null;try{const prior=history.state;history.replaceState({...((prior&&typeof prior==='object'&&!Array.isArray(prior))?prior:{}),knowledgeGeometryReading:{version:1,lesson:'lens',s0:{...S.s0},s1:{u:S.s1.u,h:S.s1.h,rays:{...S.s1.rays}},s2:{...S.s2},s3:{...S.s3}}},'');}catch(_){}}
-function restoreLensReading(){try{const v=history.state&&history.state.knowledgeGeometryReading;if(validLensReading(v)){S.s0.f=v.s0.f;S.s1.u=v.s1.u;S.s1.h=v.s1.h;for(const k of ['r1','r2','r3'])S.s1.rays[k]=v.s1.rays[k];S.s2.u=v.s2.u;S.s3.mode=v.s3.mode;S.s3.p=v.s3.p;}}catch(_){}}
-function syncLensControls(){for(const[id,v]of [['s0-f',S.s0.f],['s1-u',S.s1.u],['s1-h',S.s1.h],['s2-u',S.s2.u],['s3-p',S.s3.p]])$(id).value=v;}
-function continuousKeys(id,step,min,max){$(id).addEventListener('keydown',e=>{const d={ArrowUp:1,ArrowRight:1,ArrowDown:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();$(id).value=clamp(Number($(id).value)+d*step,min,max);$(id).dispatchEvent(new Event('input',{bubbles:true}));}});}
-/* ---------- 拖拽 ---------- */
-function bindDrag(cv, fn) {
-  cv.classList.add('dragc');
-  let pointer = null;
-  function move(e) {
-    if (e.pointerId !== pointer) return;
-    const r = cv.getBoundingClientRect();
-    fn(e.clientX - r.left, e.clientY - r.top);
-    queueLensReading();
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
   }
-  cv.addEventListener('pointerdown', e => { pointer = e.pointerId; try { cv.setPointerCapture(pointer); } catch (err) {} move(e); });
-  cv.addEventListener('pointermove', move);
-  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(ev => cv.addEventListener(ev, () => { pointer = null; }));
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
 }
 
-function init() {
-  restoreLensReading();
-  ['s0-canvas', 's1-canvas', 's2-canvas', 's3-canvas', 's4-canvas'].forEach(regCanvas);
-  /* 第 0 步 */
-  $('s0-f').addEventListener('input', e => { S.s0.f = Number(e.target.value); render0(); });
-  $('s0-start').addEventListener('click', () => document.getElementById('step1').scrollIntoView({ behavior: 'smooth' }));
-  /* 第 1 步 */
-  ['r1', 'r2', 'r3'].forEach(r => $('s1-' + r).addEventListener('click', () => { S.s1.rays[r] = !S.s1.rays[r]; render1(); }));
-  $('s1-u').addEventListener('input', e => { S.s1.u = Number(e.target.value); render1(); });
-  $('s1-h').addEventListener('input', e => { S.s1.h = Number(e.target.value); render1(); });
-  bindDrag($('s1-canvas'), (x, y) => {
-    const vw = VIEWS['s1-canvas']; if (!vw) return;
-    S.s1.u = clamp((vw.lensX - x) / vw.ppu, 28, 215);
-    S.s1.h = clamp((vw.axisY - y) / vw.ppu, 10, 46);
-    $('s1-u').value = S.s1.u;
-    $('s1-h').value = S.s1.h;
-    render1();
-  });
-  /* 第 2 步 */
-  $('s2-u').addEventListener('input', e => { S.s2.u = Number(e.target.value); render2(); });
-  const preset = (id, u) => $(id).addEventListener('click', () => { S.s2.u = u; $('s2-u').value = u; render2(); });
-  preset('s2-p-far', 180); preset('s2-p-2f', 120); preset('s2-p-mid', 90); preset('s2-p-f', 60); preset('s2-p-near', 30);
-  bindDrag($('s2-canvas'), x => {
-    const vw = VIEWS['s2-canvas']; if (!vw) return;
-    S.s2.u = clamp((vw.lensX - x) / vw.ppu, 25, 200);
-    $('s2-u').value = S.s2.u;
-    render2();
-  });
-  /* 第 3 步 */
-  $('s3-m-real').addEventListener('click', () => { S.s3.mode = 'real'; render3(); });
-  $('s3-m-virt').addEventListener('click', () => { S.s3.mode = 'virt'; render3(); });
-  $('s3-p').addEventListener('input', e => { S.s3.p = Number(e.target.value); render3(); });
-  bindDrag($('s3-canvas'), x => {
-    const vw = VIEWS['s3-canvas']; if (!vw) return;
-    S.s3.p = clamp((x - vw.lensX) / vw.ppu, 35, 230);
-    $('s3-p').value = S.s3.p;
-    render3();
-  });
-  /* 第 4 步 */
-  document.querySelectorAll('button[data-q]').forEach(b => {
-    b.addEventListener('click', () => answer(b.dataset.q, Number(b.dataset.opt)));
-  });
-  /* 步骤导航高亮 */
-  const observer = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) document.querySelectorAll('.nav-step').forEach(a => {
-      const active = a.dataset.nav === e.target.dataset.step;
-      a.classList.toggle('active', active);
-      if (active) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
-    });
-  }), { rootMargin: '-25% 0px -50% 0px' });
-  document.querySelectorAll('.step').forEach(el => observer.observe(el));
-
-  continuousKeys('s1-u',1,28,215);continuousKeys('s1-h',1,10,46);continuousKeys('s2-u',.1,25,200);continuousKeys('s3-p',1,35,230);
-  document.querySelectorAll('input').forEach(e=>e.addEventListener('input',queueLensReading));
-  document.querySelectorAll('button:not([data-q]):not([data-lang])').forEach(e=>e.addEventListener('click',queueLensReading));
-  document.querySelectorAll('a[href]').forEach(e=>e.addEventListener('click',()=>{if(!e.getAttribute('href').startsWith('#'))saveLensReading();}));
-  window.addEventListener('pagehide',saveLensReading);window.addEventListener('pageshow',()=>requestAnimationFrame(()=>{syncLensControls();renderAll();}));
-  syncLensControls();renderAll();
-  onLangRefresh(renderAll);
-  onRefit(renderAll);
-}
-document.addEventListener('DOMContentLoaded', init);
-
-/* 只读对账面：评审/自查用，UI 仍是唯一的修改路径 */
-window.LENS = {
-  imageOf: imageOf, zoneOf: zoneOf, rayLines: rayLines, lineIntersect: lineIntersect, fmtNum: fmtNum,
-  geom: id => VIEWS[id] || null,
-  get state() { return JSON.parse(JSON.stringify(S)); }
-};
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

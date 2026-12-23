@@ -56,3 +56,11 @@
 - 自查：node --check、键集/占位符比对、纯函数断言（localTime 四点、phaseOf 分类、apparentSun 四点、方向三断言）、**断网实测**（阻断全部外部请求后 3D 正常渲染）与**加载失败实测**（拦截 vendor 模块后双语提示层出现、2D 图与读数仍可用）、无头浏览器实测（含组合路径：播放中切语言、答题 × 拖时刻、反转方向 × 天空图、390、深链/预留位核对——终章无指向不存在页面的链接）。
 - 截图：桌面与 390 宽各 1 张（3D 场景处于能同时看见晨昏线与标记点的角度）。
 - 报告 ~/workspace/day-night-rotation-lab/build-report.md（写明：邻域宽度等构建自定口径、三件 vendor 的来源与版本、时间带反转口径）。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, why the Sun rises in the east, 24 h against 23 h 56 min, day lengths on other worlds, questions. The three-dimensional globe of the earlier lesson is gone; the flat figures cover the same points.
+Anchors: 0 answer, 4 direction and length of a day, 8 questions are new; the steps of the old edition are at 1, 2, 3, 7, 6 and 5. Shown in the order 0, 1, 2, 3, 4, 7, 6, 8, 5. Ids in app.js keep the numbers of the old edition.
+Sources opened: NASA planetary fact sheet; Wikipedia: Earth's rotation.

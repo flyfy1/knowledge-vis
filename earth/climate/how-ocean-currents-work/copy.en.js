@@ -132,7 +132,7 @@ window.ESSAY_COPY.en = {
   "toc.ch4": "Why does cold, salty water sink?",
   "ch4.law": "Colder water is heavier, and so is saltier water. Only where the surface is both cold and salty enough does it become heavy enough to sink into the deep.",
   "ch4.p1": "Wind handles the top hundred metres, not a depth of four thousand. Yet deep water moves as well, and it is cold everywhere, even beneath the equator. That water must have sunk somewhere very cold.",
-  "ch4.p2": "Anyone who has floated an egg in salt water knows that salt makes water heavier (<a href=\"../../../variants/claude-code/density/\">the density lesson</a> has the experiment). In the sea, temperature and salt together decide the weight, so this flow is called the <strong>thermohaline circulation</strong>: thermo for heat, haline for salt.",
+  "ch4.p2": "Anyone who has floated an egg in salt water knows that salt makes water heavier (<a href=\"../../../physics/matter/density/\">the density lesson</a> has the experiment). In the sea, temperature and salt together decide the weight, so this flow is called the <strong>thermohaline circulation</strong>: thermo for heat, haline for salt.",
   "dg.density.cap": "Fig. 5. How many kilograms a cubic metre of surface seawater weighs, from the international equation of state (EOS-80). Temperatures and salinities are representative. Even cooled almost to freezing, surface water in the North Pacific is lighter than the water below. The gold marks show the weight of the North Pacific’s deep water.",
   "dg.density.aria": "Four bars: tropical surface water about 1022, North Pacific surface water at minus 1.8 degrees about 1026.4, North Pacific deep water about 1027.7, North Atlantic surface water at 3 degrees about 1027.8. Longer bars are heavier.",
   "dg.density.a": "Tropical surface: 28 °C, salinity 34.5",
@@ -386,5 +386,5 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../how-weather-is-forecast/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.6": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/density/\">Density</a>"
+  "site.rel.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>"
 };

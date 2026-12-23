@@ -460,3 +460,24 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | atomic-structure | 整页换成 Claude 版（按真实比例推近、加减质子中子、逐个放电子、最外层柱图、得失电子）；新增三种粒子对照表、同位素、前 20 号元素表、问答；原版第 5 步的四道测验改成例题表；锚点按原版主题：#step0 里面有什么、#step1 质子数、#step2 电子层、#step3 最外层、#step4 离子、#step5 例题、#step6 小结，新增 #step7 元素表、#step8 问答 |
 | kalman | 整页换成 Claude 版（加权合并、反复测量、预测与更新、调 Q、只测位置求速度、测量中断）；新增定义、数值算例、四步手算表、Q 与 R 怎么选；原版的「读数与平均」和「稳态等于指数平滑」合成 #step4 一节加对照表；锚点按原版主题：#step0 合并、#step1 反复测量、#step2 预测与更新、#step3 调参、#step4 与平均的区别、#step5 位置与速度、#step6 小结与公式，旧版的测量中断移到 #step7，新增 #step8 问答 |
 | kepler-orbits | 本地址自 2026-11-17 起就是 Claude 版，旧地址上是同一课的冻结副本，这次删去；新增三定律总述、火星算例、八大行星数据表、问答；#step0–#step6 不变，新增 #step7 三定律（放在最前）、#step8 行星数据、#step9 问答；不再需要 defaultEdition 固定 |
+| blackbody-radiation | 整页换成 Claude 版（颜色、普朗克曲线、维恩、T⁴、紫外灾难、能量子）；新增定义、太阳算例、六种物体数值表、净散热算例、问答；锚点 0–6 不变，新增 #step7 数值表、#step8 问答 |
+| magnetic-force | 整页换成 Claude 版（方向、不做功、半径、周期、质谱、回旋加速器）；新增左手定则、质子算例、四种粒子数值表、速度选择器（原版主题，新图与新模型）、问答；锚点按原版主题：#step1 半径、#step2 周期、#step3 质谱、#step4 速度选择器、#step5 小结，不做功移到 #step6，回旋加速器 #step7，新增 #step8 问答 |
+| density | 整页换成 Claude 版（等质量比体积、切块、教室空气、排水法、王冠、密度塔）；新增定义与算例、17 种物质密度表、公式与换算表、问答；锚点按原版主题：#step2 单位与求质量、#step3 浮沉、#step4 排水法、#step5 小结，王冠移到 #step6，新增 #step7 密度表、#step8 问答 |
+| buoyancy-archimedes | 整页换成 Claude 版（弹簧秤、压力差、溢水杯、浮沉、钢船、密度计）；新增定义与算例、浸没比例表、问答；锚点按原版主题：#step1 阿基米德原理、#step2 来源与深度、#step5 小结，密度计移到 #step6，新增 #step7 问答 |
+| taylor-series | 整页换成 Claude 版（误差的阶、系数、sin 逐项、误差上界、收敛半径、算 eˣ）；新增定义、算例、七个常用展开式表、与傅里叶对比表（原版主题）、问答；锚点按原版主题：#step0 逐项、#step1 常用函数、#step2 收敛半径、#step3 系数、#step4 算 eˣ、#step5 与傅里叶比较，误差上界 #step6、误差的阶 #step7，新增 #step8 问答、#step9 小结 |
+| meiosis | 整页换成 Claude 版（为什么减半、两次分裂、独立分配、交叉互换、兄弟姐妹、不分离）；新增定义与算例、人体细胞各时期染色体与 DNA 数目表、与有丝分裂对比表（原版主题）、问答；锚点按原版主题：#step4 与有丝分裂比较、#step5 小结，兄弟姐妹移到 #step6、不分离 #step7，新增 #step8 问答 |
+| velocity-vt | 整页换成 Claude 版（匀速、x-t 图、v-t 图、面积、切条、公交车、自测）；新增斜率即加速度、例题、图线形状对照表、公交车例题表、问答；锚点按原版主题：#step0 x-t 图、#step1 v-t 图、#step2 切条、#step3 公交车、#step4 自测、#step5 小结，面积 #step6、匀速 #step7，新增 #step8 图线形状、#step9 问答 |
+| mass-conservation | 整页换成 Claude 版；新增定律内容、计算题与数据表、问答；锚点 0–5 不变，新增 #step6 计算、#step7 问答 |
+| sampling | 整页换成 Claude 版；重新制作原版的听混叠、看摩尔纹演示；新增采样率选择与数值表、问答；锚点 0–6 沿用，新增 #step7 听与看、#step8 选采样率、#step9 问答 |
+| day-night-rotation | 整页换成 Claude 版；新增直接答案、自转方向与两种「一天」、其他行星昼夜长度表、问答；原版的三维地球不再保留；锚点按原版主题重排，见 BRIEF |
+| polygon-angles | 整页换成 Claude 版；新增公式直接答案、四边形、正多边形角度表与反求边数、问答；锚点按原版主题：#step1 四边形、#step5 正多边形，其余见 BRIEF |
+| doppler-effect | 整页换成 Claude 版；新增直接答案、斜向运动（含血流测速）、公式表与例题、问答；锚点按原版主题：#step2 斜向运动，其余见 BRIEF |
+| lens | 整页换成 Claude 版；新增成像规律表、公式例题、问答；锚点 0–5 不变，新增 #step6 规律表、#step7 问答、#step8 公式与例题 |
+| conic-sections | 整页换成 Claude 版；新增四种曲线对照表、例题、问答；看方程认曲线为原版主题，新图与新模型；锚点按原版主题：#step1 离心率、#step3 反射、#step4 方程、#step5 小结，丹德林双球移到 #step6，新增 #step7 例题、#step8 问答 |
+| food-web | 整页换成 Claude 版；新增食物链与食物网区别、营养级表、能量算例、问答；锚点按原版主题，新增 #step6、#step7 算例、#step8 问答 |
+| isomers | 整页换成 Claude 版；新增类型表、书写异构体例题、问答；锚点按原版主题，沸点移到 #step6，新增 #step7 类型、#step8 例题、#step9 问答 |
+| decision-trees | 整页换成 Claude 版；重新制作给新学生分类的图；新增打网球数据集完整算例、问答；锚点按原版主题，新增 #step6、#step7、#step8 算例、#step9 问答 |
+| patterns-sequences | 整页换成 Claude 版；重新制作点阵台阶图；新增找规律步骤、火柴棒例题、常见规律表、问答；锚点按原版主题，新增 #step6 至 #step9 |
+| moon-phases | 整页换成 Claude 版；新增八种月相表、问答；同一面朝地球为原版主题，新图；锚点按原版主题，新增 #step6 升落、#step7 月相表、#step8 问答、#step9 小结 |
+| titration-curves | 整页换成 Claude 版；重新制作未知浓度练习；新增 pH 数据表、指示剂表、四种滴定对比、问答；锚点按原版主题，新增 #step6 浓度、#step7 四种类型、#step8 问答 |
+| molecular-shapes | 整页换成 Claude 版；新增构型与键角表、判断步骤与例题、问答；锚点 0–5 沿用，新增 #step6 构型表、#step7 判断方法、#step8 问答 |

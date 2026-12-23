@@ -10,9 +10,9 @@
   <title>酸碱平衡 · 拆开与结合从不停下</title>
   <link rel="stylesheet" href="style.css?v=20261117">
   <script src="model.js?v=20261117"></script>
-  <script src="i18n.js?v=20261223e"></script>
+  <script src="i18n.js?v=20261223f"></script>
   <link rel="stylesheet" href="../../../page-provenance.css">
-  <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223d">
+  <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224a">
 </head>
 <body>
   <header class="site-head">
@@ -34,7 +34,7 @@
   </nav>
   <main>
     <section class="step" id="step0" data-step="0"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s0k">第 0 步 · 两个方向</p><h2 data-i18n="s0t">弱酸溶液看起来静止不动，分子真的停下了吗？</h2><p class="explain" data-i18n-html="s0e">这一步要回答：弱酸溶进水后，拆开的比例为什么会停在某个值上？<strong>弱酸</strong>是在水里只有一部分分子拆开的酸，写作 HA ⇌ H⁺ + A⁻：H⁺ 是氢离子，A⁻ 是 HA 失去 H⁺ 后剩下的部分（叫<strong>共轭碱</strong>），双箭头表示拆开和重新结合两个方向都在发生。下面模拟 200 个酸分子，总浓度 c = 0.10 mol/L，每个分子代表 0.0005 mol/L。每一小段时间里，每个完整的 HA 都有固定的机会拆开（<strong>正向</strong>）；每个 H⁺ 遇到 A⁻、重新结合的机会则与 A⁻ 的浓度成正比（<strong>逆向</strong>）。拆开的越多，逆向就越频繁，直到两个方向每秒的次数相等。这时拆开的总数不再变，但拆合从未停止，这叫<strong>动态平衡</strong>（<a class="xlink" href="../../../chemistry/reactions/chemical-equilibrium/#step0">→ 化学平衡页第 0 步：平衡为什么是动态的</a>）。<strong>拆开比例 α</strong> = 拆开的分子数 ÷ 分子总数。为了看得清，这里选一种拆开较多的弱酸（与亚氯酸 HClO₂ 相近），平衡时约四分之一拆开。</p>
+      <p class="step-kicker" data-i18n="s0k">第 0 步 · 两个方向</p><h2 data-i18n="s0t">弱酸溶液看起来静止不动，分子真的停下了吗？</h2><p class="explain" data-i18n-html="s0e">这一步要回答：弱酸溶进水后，拆开的比例为什么会停在某个值上？<strong>弱酸</strong>是在水里只有一部分分子拆开的酸，写作 HA ⇌ H⁺ + A⁻：H⁺ 是氢离子，A⁻ 是 HA 失去 H⁺ 后剩下的部分（叫<strong>共轭碱</strong>），双箭头表示拆开和重新结合两个方向都在发生。下面模拟 200 个酸分子，总浓度 c = 0.10 mol/L，每个分子代表 0.0005 mol/L。每一小段时间里，每个完整的 HA 都有固定的机会拆开（<strong>正向</strong>）；每个 H⁺ 遇到 A⁻、重新结合的机会则与 A⁻ 的浓度成正比（<strong>逆向</strong>）。拆开的越多，逆向就越频繁，直到两个方向每秒的次数相等。这时拆开的总数不再变，但拆合从未停止，这叫<strong>动态平衡</strong>（<a class="xlink" href="../../../chemistry/reactions/chemical-equilibrium/#step0">→ 化学平衡：平衡为什么是动态的</a>）。<strong>拆开比例 α</strong> = 拆开的分子数 ÷ 分子总数。为了看得清，这里选一种拆开较多的弱酸（与亚氯酸 HClO₂ 相近），平衡时约四分之一拆开。</p>
       <div class="stage"><canvas id="c0" height="360" role="img" data-i18n-aria="s0t" aria-label="弱酸溶液看起来静止不动，分子真的停下了吗？"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-disc"></span><span data-i18n="lgIntact">完整的 HA</span></span><span class="lg"><span class="sw sw-pair"></span><span data-i18n="lgSplit">已拆开：A⁻（绿圈）+ H⁺（橙点）</span></span><span class="lg"><span class="sw sw-ringo"></span><span data-i18n="lgFlashF">橙色闪光 = 刚拆开</span></span><span class="lg"><span class="sw sw-ringc"></span><span data-i18n="lgFlashR">青色闪光 = 刚结合</span></span></p>
       <p class="legend"><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgAlpha">拆开比例 α</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="lgTheory">平衡式算出的 α</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgFwd">正向：每秒拆开次数</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgRev">逆向：每秒结合次数</span></span></p>
@@ -75,7 +75,7 @@
     </div></section>
 
     <section class="step" id="step3" data-step="3"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s3k">第 3 步 · 共同离子</p><h2 data-i18n="s3t">往弱酸里加入它自己的 A⁻，拆开的分子会变多还是变少？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：溶液里已经有额外的 A⁻ 时，平衡怎样移动？比如加入盐 NaA，它在水里完全拆成 Na⁺ 和 A⁻；这份与弱酸共有的 A⁻ 叫<strong>共同离子</strong>。加盐的瞬间还没有任何反应发生，但 [A⁻] 变大了，<strong>反应商 Q</strong>（Ka 的式子代入此刻浓度）超过 Ka。在分子层面，就是每个 H⁺ 碰上 A⁻ 的机会变多：逆向（重新结合）跑得比正向快，拆开的分子减少，直到两边每秒次数重新相等（<a class="xlink" href="../../../chemistry/reactions/chemical-equilibrium/#step2">→ 化学平衡页第 2 步：加料后体系怎样重新走平</a>）。模拟沿用第 0 步那 200 个分子（与亚氯酸相近的弱酸，0.10 mol/L）；网格下方的小绿点是加进来的 A⁻，每点同样代表 0.0005 mol/L。Na⁺ 不参与反应，没有画出。</p>
+      <p class="step-kicker" data-i18n="s3k">第 3 步 · 共同离子</p><h2 data-i18n="s3t">往弱酸里加入它自己的 A⁻，拆开的分子会变多还是变少？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：溶液里已经有额外的 A⁻ 时，平衡怎样移动？比如加入盐 NaA，它在水里完全拆成 Na⁺ 和 A⁻；这份与弱酸共有的 A⁻ 叫<strong>共同离子</strong>。加盐的瞬间还没有任何反应发生，但 [A⁻] 变大了，<strong>反应商 Q</strong>（Ka 的式子代入此刻浓度）超过 Ka。在分子层面，就是每个 H⁺ 碰上 A⁻ 的机会变多：逆向（重新结合）跑得比正向快，拆开的分子减少，直到两边每秒次数重新相等（<a class="xlink" href="../../../chemistry/reactions/chemical-equilibrium/#step2">→ 化学平衡：加料后体系怎样重新走平</a>）。模拟沿用第 0 步那 200 个分子（与亚氯酸相近的弱酸，0.10 mol/L）；网格下方的小绿点是加进来的 A⁻，每点同样代表 0.0005 mol/L。Na⁺ 不参与反应，没有画出。</p>
       <div class="stage"><canvas id="c3" height="380" role="img" data-i18n-aria="s3t" aria-label="往弱酸里加入它自己的 A⁻，拆开的分子会变多还是变少？"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-disc"></span><span data-i18n="lgIntact">完整的 HA</span></span><span class="lg"><span class="sw sw-pair"></span><span data-i18n="lgSplit">已拆开：A⁻（绿圈）+ H⁺（橙点）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgExtra">加入的 A⁻（来自 NaA）</span></span></p>
       <p class="legend"><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgAlpha">拆开比例 α</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="lgTheory">平衡式算出的 α</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgFwd">正向：每秒拆开次数</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgRev">逆向：每秒结合次数</span></span></p>
@@ -89,7 +89,7 @@
     </div></section>
 
     <section class="step" id="step4" data-step="4"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s4k">第 4 步 · 终点与快慢</p><h2 data-i18n="s4t">Ka 大，是不是说明这种酸拆得快？</h2><p class="explain" data-i18n-html="s4e">这一步要回答：Ka 管的是「停在哪」，还是「走多快」？模拟里有两个机会参数：<strong>kf</strong> 是每个 HA 每秒拆开的机会，<strong>kr</strong> 决定 H⁺ 与 A⁻ 每秒重新结合的机会。平衡时两方向次数相等：kf·[HA] = kr·[H⁺][A⁻]，移项得 [H⁺][A⁻]/[HA] = kf/kr，所以 <strong>Ka = kf / kr</strong>，只是一个比值。下面 A、B 两组各 400 个分子同时从全是 HA 出发。A 组固定（与第 0 步相同）；B 组可以只改快慢（kf、kr 乘同一个倍数，比值即 Ka 不变），也可以只改 Ka（kf 不变、只改 kr）。反应为什么有快有慢，另有专页（<a class="xlink" href="../../../chemistry/reactions/reaction-rates/#step0">→ 反应速率页第 0 步：数成功碰撞</a>）；催化剂让正逆两个方向同时加快，正是「只改快慢」这一种（<a class="xlink" href="../../../chemistry/reactions/activation-energy/#step3">→ 活化能页第 3 步：催化剂</a>）。</p>
+      <p class="step-kicker" data-i18n="s4k">第 4 步 · 终点与快慢</p><h2 data-i18n="s4t">Ka 大，是不是说明这种酸拆得快？</h2><p class="explain" data-i18n-html="s4e">这一步要回答：Ka 管的是「停在哪」，还是「走多快」？模拟里有两个机会参数：<strong>kf</strong> 是每个 HA 每秒拆开的机会，<strong>kr</strong> 决定 H⁺ 与 A⁻ 每秒重新结合的机会。平衡时两方向次数相等：kf·[HA] = kr·[H⁺][A⁻]，移项得 [H⁺][A⁻]/[HA] = kf/kr，所以 <strong>Ka = kf / kr</strong>，只是一个比值。下面 A、B 两组各 400 个分子同时从全是 HA 出发。A 组固定（与第 0 步相同）；B 组可以只改快慢（kf、kr 乘同一个倍数，比值即 Ka 不变），也可以只改 Ka（kf 不变、只改 kr）。反应为什么有快有慢，另有专页（<a class="xlink" href="../../../chemistry/reactions/reaction-rates/#step0">→ 反应速率页第 0 步：数成功碰撞</a>）；催化剂让正逆两个方向同时加快，正是「只改快慢」这一种（<a class="xlink" href="../../../chemistry/reactions/activation-energy/#step3">→ 活化能：催化剂</a>）。</p>
       <div class="stage"><canvas id="c4" height="330" role="img" data-i18n-aria="s4t" aria-label="Ka 大，是不是说明这种酸拆得快？"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgA">A 组（固定）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgB">B 组（可调）</span></span><span class="lg"><span class="sw sw-dashc"></span><span data-i18n="lgLevelA">A 的平衡值</span></span><span class="lg"><span class="sw sw-dasho"></span><span data-i18n="lgLevelB">B 的平衡值</span></span></p>
       <div class="controls">
@@ -122,7 +122,7 @@ x² + (Ka + s)·x − Ka·c = 0
       <li data-i18n-html="site.bl.3"><a href="../../reactions/which-way-reactions-go/">一个反应往哪边走，能走多远</a>：<a href="../../reactions/which-way-reactions-go/#ch6">该文第 6 章</a></li>
       <li data-i18n-html="site.bl.4"><a href="../buffer-capacity/">缓冲溶液：原理、pH 计算公式和算例</a>：<a href="../buffer-capacity/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.5"><a href="../ph-scale/">pH 标度</a>：<a href="../ph-scale/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../titration-curves/">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href="../titration-curves/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../titration-curves/">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href="../titration-curves/#step7">该课第 7 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../titration-curves/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.7"><a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/">酱油是怎么酿出来的</a>：<a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10">该文第 10 章</a></li>
       <li data-i18n-html="site.bl.8"><a href="../../../food/flavor/why-fermented-tofu-tastes-good/">酱豆腐为什么好吃</a>：<a href="../../../food/flavor/why-fermented-tofu-tastes-good/#ch9">该文第 9 章</a></li>
     </ul>
@@ -130,6 +130,6 @@ x² + (Ka + s)·x − Ka·c = 0
 </section>
   <footer class="site-foot" data-i18n="foot">本页由 Claude Code（claude-opus-5-5）独立编写。</footer>
   <script src="app.js?v=20261223a"></script>
-  <script defer src="../../../site-nav.js?v=sn-20261223d"></script>
+  <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

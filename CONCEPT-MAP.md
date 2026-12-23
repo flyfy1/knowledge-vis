@@ -5402,7 +5402,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 反馈控制 / Feedback control | `signal/control/inverted-pendulum/#step2` |
 
-### 采样与混叠 · 偷看得太懒，就会看错 / Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong
+### 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 `signal/sampling/sampling/` · lesson
 
@@ -5595,7 +5595,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 二次函数与抛物线 / Quadratic functions & parabolas | `math/algebra/parabola/#step2` |
 
-### 速度与 v-t 图 · 面积就是路 / Speed and the v–t Graph · Area Is Distance
+### v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
 `physics/mechanics/velocity-vt/` · lesson
 
@@ -5627,7 +5627,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 导数与瞬时变化率 / Derivatives & instantaneous rates | `math/calculus/derivative/#step2` |
 
-### 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
+### 凸透镜成像规律：表格、光路图、公式与例题 / Convex Lens Images: Ray Diagrams, Table and Lens Formula
 
 `physics/optics/lens/` · lesson
 
@@ -5740,7 +5740,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 方程与天平 · 两边同做一件事 / Equations as a balance · do the same to both sides | `math/algebra/equation-scale/#step1` |
 
-### 昼夜交替 · 地球自己在转 / Day and Night · The Earth Itself Is Turning
+### 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
 `earth/astronomy/day-night-rotation/` · lesson
 
@@ -5748,7 +5748,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 昼夜交替 · 地球自转 / Day and night · the Earth’s rotation | `earth/astronomy/day-night-rotation/#step2` |
 
-### 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
+### 质量守恒定律：内容、原因、计算与敞口实验 / Law of Conservation of Mass: Definition, Examples and Math
 
 `chemistry/reactions/mass-conservation/` · lesson
 
@@ -6136,7 +6136,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 血液循环 / Blood circulation | `biology/body/blood-circulation/#step1` |
 
-### 浮力与阿基米德 / Buoyancy & Archimedes
+### 浮力与阿基米德原理：公式、算例与浮沉条件 / Buoyancy and Archimedes’ Principle: Formula and Examples
 
 `physics/matter/buoyancy-archimedes/` · lesson
 
@@ -6152,7 +6152,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 燃烧三要素 / The fire triangle | `chemistry/reactions/combustion-triangle/#step3` |
 
-### 圆锥曲线 / Conic Sections
+### 圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率 / Conic Sections: Ellipse, Parabola, Hyperbola, Equations
 
 `math/geometry/conic-sections/` · lesson
 
@@ -6168,7 +6168,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 等高线 / Contour lines | `earth/geo/contour-lines/#step1` |
 
-### 密度 / Density
+### 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
 `physics/matter/density/` · lesson
 
@@ -6192,7 +6192,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | DNA 复制、转录与翻译 / DNA replication, transcription and translation | `biology/cells/dna-replication/#step3` |
 
-### 多普勒效应 · 驶近变尖，驶远变沉 / The Doppler Effect · Higher as It Approaches, Lower as It Leaves
+### 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
 `physics/waves/doppler-effect/` · lesson
 
@@ -6248,7 +6248,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 化学方程式配平 / Balancing chemical equations | `chemistry/reactions/equation-balancing/#step0` |
 
-### 食物网 / Food Webs
+### 食物链和食物网：区别、箭头方向、营养级与能量传递 / Food Chain vs Food Web: Arrows, Trophic Levels, Energy
 
 `biology/ecology/food-web/` · lesson
 
@@ -6256,7 +6256,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 食物网 / Food webs | `biology/ecology/food-web/#step1` |
 
-### 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
+### 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 
 `chemistry/matter/isomers/` · lesson
 
@@ -6280,7 +6280,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 经纬网 / Latitude & longitude | `earth/geo/latitude-longitude/#step1` |
 
-### 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
+### 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
 `physics/electromagnetism/magnetic-force/` · lesson
 
@@ -6288,7 +6288,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 磁场与洛伦兹力 / Magnetic force on moving charges | `physics/electromagnetism/magnetic-force/#step1` |
 
-### 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes
+### 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
 
 `biology/cells/meiosis/` · lesson
 
@@ -6296,7 +6296,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | `biology/cells/meiosis/#step2` |
 
-### 分子构型 · 电子对互相躲开 / Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way
+### VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles
 
 `chemistry/matter/molecular-shapes/` · lesson
 
@@ -6320,7 +6320,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 自然选择 / Natural selection | `biology/ecology/natural-selection/#step2` |
 
-### 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+### 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
 `math/algebra/patterns-sequences/` · lesson
 
@@ -6368,7 +6368,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 地球公转与四季 / Earth's orbit & the seasons | `earth/astronomy/seasons-orbit/#step2` |
 
-### 滴定曲线 · 终点附近 pH 的“悬崖” / Titration Curves · The pH Cliff Near the End Point
+### 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator
 
 `chemistry/solutions/titration-curves/` · lesson
 
@@ -6441,7 +6441,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands | `math/geometry/clock-angles/#step1` |
 
-### 决策树与信息增益 / Decision Trees and Information Gain
+### 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example
 
 `computing/ml/decision-trees/` · lesson
 
@@ -6513,7 +6513,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories | `probability/statistics/mean-median-mode/#step1` |
 
-### 月相 · 从地球看被照亮的那一半 / Moon Phases · The Lit Half, Seen from Earth
+### 月相变化图解：八种月相的名称、顺序、时间和成因 / Moon Phases: The 8 Phases in Order, Names and Causes
 
 `earth/astronomy/moon-phases/` · lesson
 
@@ -6545,7 +6545,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 位值与计数器 · 满十进一 / Place Value & the Counting Frame · Ten Makes One | `math/arithmetic/place-value/#step2` |
 
-### 多边形内角和 · 撕下来拼一拼 / Polygon Angle Sums · Tear and Rearrange
+### 多边形内角和公式：(n − 2) × 180°，推导、例题与角度表 / Interior Angles of a Polygon: Sum Formula, Table, Examples
 
 `math/geometry/polygon-angles/` · lesson
 
@@ -6673,7 +6673,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 二项分布到正态 / Binomial to normal | `probability/basics/binomial-normal/#step3` |
 
-### 黑体辐射 · 热的物体为什么发光 / Blackbody Radiation · Why Hot Things Glow
+### 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 `physics/modern/blackbody-radiation/` · lesson
 
@@ -6945,7 +6945,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 声音是波 / Sound Is a Wave | `physics/waves/sound-waves/#step1` |
 
-### 泰勒级数 · 把曲线一项项贴上去 / Taylor Series · Patch the Curve Term by Term
+### 泰勒级数（泰勒展开）：公式、常用展开式与误差 / Taylor Series Formula: Examples, Common Series and Error
 
 `math/calculus/taylor-series/` · lesson
 

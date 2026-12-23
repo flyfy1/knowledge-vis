@@ -100,14 +100,13 @@ const STR = {
     "site.bl.2": "<a href=\"../activation-energy/\">活化能 · 反应要翻过的那座山</a>：<a href=\"../activation-energy/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../chemical-equilibrium/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../chemical-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../combustion-triangle/\">燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理</a>：<a href=\"../combustion-triangle/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../combustion-triangle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../mass-conservation/\">质量守恒 · 原子一个都不丢</a>：<a href=\"../mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../which-way-reactions-go/#ch7\">该文第 7 章</a>",
-    "site.bl.7": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
-    "site.bl.8": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step4\">该课第 4 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.12": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
+    "site.bl.5": "<a href=\"../which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../which-way-reactions-go/#ch7\">该文第 7 章</a>",
+    "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step4\">该课第 4 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>"
   },
   en: {
     docTitle: "Reaction Rates · Counting Successful Collisions",
@@ -209,14 +208,13 @@ const STR = {
     "site.bl.2": "<a href=\"../activation-energy/\">Activation Energy · The Hill a Reaction Has to Climb</a>: <a href=\"../activation-energy/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../chemical-equilibrium/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../chemical-equilibrium/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../combustion-triangle/\">The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It</a>: <a href=\"../combustion-triangle/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../combustion-triangle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../mass-conservation/\">Mass Conservation · Not a Single Atom Lost</a>: <a href=\"../mass-conservation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../which-way-reactions-go/#ch7\">its chapter 7</a>",
-    "site.bl.7": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
-    "site.bl.8": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step4\">its step 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.12": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
+    "site.bl.5": "<a href=\"../which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../which-way-reactions-go/#ch7\">its chapter 7</a>",
+    "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step4\">its step 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>"
   }
 };
 let _lang = null, _langMem = 'zh';

@@ -102,7 +102,7 @@ const STR={
     fq4: "盐酸加氯化钠能作缓冲液吗？",
     fa4: "不能。盐酸是强酸，在水里完全电离，氯离子几乎不会再接住 H⁺。缓冲需要弱酸和它的共轭碱，或者弱碱和它的共轭酸。",
     fq5: "它和滴定曲线有什么关系？",
-    fa5: "用强碱滴定弱酸时，中间会有一段平缓的曲线，那就是缓冲区；正中间 HA 和 A⁻ 相等，pH = pKa。<a href=\"../titration-curves/#step2\">《滴定曲线》第 2 步</a>可以看到这一点。",
+    fa5: "用强碱滴定弱酸时，中间会有一段平缓的曲线，那就是缓冲区；正中间 HA 和 A⁻ 相等，pH = pKa。<a href=\"../titration-curves/#step2\">《滴定曲线》</a>可以看到这一点。",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "化学",
@@ -111,7 +111,7 @@ const STR={
     "site.bl.1": "<a href=\"../../reactions/chemical-equilibrium/\">化学平衡 · 人数不变，人还在跑</a>：<a href=\"../../reactions/chemical-equilibrium/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../acid-base-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../ph-scale/\">pH 标度</a>：<a href=\"../ph-scale/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../titration-curves/\">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>"
   },
   en: {
@@ -215,7 +215,7 @@ const STR={
     fq4: "Can hydrochloric acid and sodium chloride make a buffer?",
     fa4: "No. Hydrochloric acid is a strong acid: it splits completely in water, and chloride has almost no tendency to take H⁺ back. A buffer needs a weak acid with its conjugate base, or a weak base with its conjugate acid.",
     fq5: "How is a buffer related to a titration curve?",
-    fa5: "When a weak acid is titrated with a strong base, the curve has a gentle stretch in the middle. That is the buffer region, and halfway along it HA and A⁻ are equal, so pH = pKa. <a href=\"../titration-curves/#step2\">Titration curves, step 2</a> shows it.",
+    fa5: "When a weak acid is titrated with a strong base, the curve has a gentle stretch in the middle. That is the buffer region, and halfway along it HA and A⁻ are equal, so pH = pKa. <a href=\"../titration-curves/#step2\">Titration curves</a> shows it.",
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Chemistry",
@@ -224,7 +224,7 @@ const STR={
     "site.bl.1": "<a href=\"../../reactions/chemical-equilibrium/\">Chemical Equilibrium · Still Moving at Balance</a>: <a href=\"../../reactions/chemical-equilibrium/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../acid-base-equilibrium/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../ph-scale/\">The pH Scale</a>: <a href=\"../ph-scale/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../titration-curves/\">Titration Curves · The pH Cliff Near the End Point</a>: <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>"
   }
 };
