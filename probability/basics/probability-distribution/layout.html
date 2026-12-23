@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>分布、期望与方差 · 随机变量的画像</title>
+  <meta name="description" content="用一个可调分布，从概率柱形图走到期望、方差与尾部概率。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../../edition-compare.css">
+{{siteNavCss}}
+</head>
+<body>
+  <header class="site-head">
+    <div class="head-main">
+      <p class="backline"><a href="../../../" data-i18n="back">{{zh:back}}</a></p>
+      {{prose:page}}
+      <h1 data-i18n="title">{{zh:title}}</h1>
+      {{prose:page-2}}
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-lang="zh">中</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+<p class="edition-compare"><a href="../../../variants/claude-code/probability-distribution/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
+
+  <nav class="step-nav" aria-label="Lesson steps">
+    <a href="#step0" data-i18n="nav0">{{zh:nav0}}</a>
+    <a href="#step1" data-i18n="nav1">{{zh:nav1}}</a>
+    <a href="#step2" data-i18n="nav2">{{zh:nav2}}</a>
+    <a href="#step3" data-i18n="nav3">{{zh:nav3}}</a>
+    <a href="#step4" data-i18n="nav4">{{zh:nav4}}</a>
+  </nav>
+
+  <main>
+    <section class="step hero-step" id="step0">
+      <div class="step-inner">
+        {{prose:step0}}
+        <h2 data-i18n="s0t">{{zh:s0t}}</h2>
+        {{prose:step0-2}}
+        <div class="stage chart-stage">
+          <svg id="distribution-chart" viewBox="0 0 860 360" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">Probability distribution</title>
+            <desc id="chart-desc">Adjustable probability bars with mean and threshold markers.</desc>
+          </svg>
+          <div class="chart-legend" aria-live="polite">
+            <span class="legend-chip"><i class="swatch swatch-bar"></i><span data-i18n="legendProbability">{{zh:legendProbability}}</span></span>
+            <span class="legend-chip"><i class="swatch swatch-mean"></i><span data-i18n="legendMean">{{zh:legendMean}}</span></span>
+            <span class="legend-chip"><i class="swatch swatch-threshold"></i><span data-i18n="legendThreshold">{{zh:legendThreshold}}</span></span>
+          </div>
+        </div>
+        <div class="preset-row" role="group" aria-label="Distribution presets">
+          <span class="preset-label" data-i18n="presetLabel">{{zh:presetLabel}}</span>
+          <button class="btn preset" data-preset="balanced" data-i18n="presetBalanced">{{zh:presetBalanced}}</button>
+          <button class="btn preset" data-preset="right" data-i18n="presetRight">{{zh:presetRight}}</button>
+          <button class="btn preset" data-preset="left" data-i18n="presetLeft">{{zh:presetLeft}}</button>
+          <button class="btn preset" data-preset="wide" data-i18n="presetWide">{{zh:presetWide}}</button>
+        </div>
+        {{prose:step0-3}}
+        <a class="btn primary" href="#step1" data-i18n="start">{{zh:start}}</a>
+      </div>
+    </section>
+
+    <section class="step" id="step1">
+      <div class="step-inner">
+        {{prose:step1}}
+        <h2 data-i18n="s1t">{{zh:s1t}}</h2>
+        {{prose:step1-2}}
+        <p class="formula">E[X] = Σ x · P(X = x)</p>
+        <div class="controls" aria-label="Distribution controls">
+          <label><span><span data-i18n="centerLabel">{{zh:centerLabel}}</span> <output id="center-value">5.0</output></span><input id="center" type="range" min="1" max="9" step="0.1" value="5"></label>
+          <label><span><span data-i18n="spreadLabel">{{zh:spreadLabel}}</span> <output id="spread-value">1.7</output></span><input id="spread" type="range" min="0.6" max="3.5" step="0.1" value="1.7"></label>
+          <label><span><span data-i18n="skewLabel">{{zh:skewLabel}}</span> <output id="skew-value">0.0</output></span><input id="skew" type="range" min="-1" max="1" step="0.1" value="0"></label>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card accent"><span class="metric-label" data-i18n="meanMetric">{{zh:meanMetric}}</span><strong id="mean-value">5.00</strong><span data-i18n="meanUnit">{{zh:meanUnit}}</span></article>
+          <article class="metric-card"><span class="metric-label" data-i18n="modeMetric">{{zh:modeMetric}}</span><strong id="mode-value">5</strong><span data-i18n="modeUnit">{{zh:modeUnit}}</span></article>
+          <article class="metric-card"><span class="metric-label" data-i18n="meanGapMetric">{{zh:meanGapMetric}}</span><strong id="mean-gap-value">0.00</strong><span data-i18n="meanGapUnit">{{zh:meanGapUnit}}</span></article>
+        </div>
+        <p class="readout" id="mean-readout" aria-live="polite"></p>
+        {{prose:step1-3}}
+      </div>
+    </section>
+
+    <section class="step" id="step2">
+      <div class="step-inner">
+        {{prose:step2}}
+        <h2 data-i18n="s2t">{{zh:s2t}}</h2>
+        {{prose:step2-2}}
+        <p class="formula">Var(X) = E[(X − E[X])²] &nbsp; · &nbsp; σ = √Var(X)</p>
+        <div class="spread-visual" aria-hidden="true">
+          <div class="spread-track"><span class="spread-band" id="spread-band"></span><span class="spread-mean" id="spread-mean"></span></div>
+          <div class="spread-axis"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10</span></div>
+        </div>
+        <div class="metric-grid two">
+          <article class="metric-card"><span class="metric-label" data-i18n="varianceMetric">{{zh:varianceMetric}}</span><strong id="variance-value">2.89</strong><span data-i18n="varianceUnit">{{zh:varianceUnit}}</span></article>
+          <article class="metric-card accent"><span class="metric-label" data-i18n="sdMetric">{{zh:sdMetric}}</span><strong id="sd-value">1.70</strong><span data-i18n="sdUnit">{{zh:sdUnit}}</span></article>
+        </div>
+        <p class="readout" id="spread-readout" aria-live="polite"></p>
+        {{prose:step2-3}}
+      </div>
+    </section>
+
+    <section class="step" id="step3">
+      <div class="step-inner">
+        {{prose:step3}}
+        <h2 data-i18n="s3t">{{zh:s3t}}</h2>
+        {{prose:step3-2}}
+        <p class="formula">P(X ≥ k) = Σ<sub>x ≥ k</sub> P(X = x)</p>
+        <div class="controls threshold-control">
+          <label><span><span data-i18n="thresholdLabel">{{zh:thresholdLabel}}</span> <output id="threshold-value">7</output></span><input id="threshold" type="range" min="0" max="10" step="1" value="7"></label>
+        </div>
+        <div class="tail-meter"><div class="tail-fill" id="tail-fill"></div><span id="tail-percent">15.0%</span></div>
+        <div class="metric-grid two">
+          <article class="metric-card accent"><span class="metric-label" data-i18n="tailMetric">{{zh:tailMetric}}</span><strong id="tail-value">15.0%</strong><span data-i18n="tailUnit">{{zh:tailUnit}}</span></article>
+          <article class="metric-card"><span class="metric-label" data-i18n="zMetric">{{zh:zMetric}}</span><strong id="z-value">1.18σ</strong><span data-i18n="zUnit">{{zh:zUnit}}</span></article>
+        </div>
+        <p class="readout" id="tail-readout" aria-live="polite"></p>
+        {{prose:step3-3}}
+      </div>
+    </section>
+
+    <section class="step" id="step4">
+      <div class="step-inner">
+        {{prose:step4}}
+        <h2 data-i18n="s4t">{{zh:s4t}}</h2>
+        {{prose:step4-2}}
+        <div class="quiz" role="group" aria-label="Concept check">
+          <button class="quiz-option" data-choice="mode" data-i18n="quizMode">{{zh:quizMode}}</button>
+          <button class="quiz-option" data-choice="mean" data-i18n="quizMean">{{zh:quizMean}}</button>
+          <button class="quiz-option" data-choice="tail" data-i18n="quizTail">{{zh:quizTail}}</button>
+        </div>
+        <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
+        <details class="formula-box"><summary data-i18n="formulaSummary">{{zh:formulaSummary}}</summary><p><code>ΣP(X=x)=1</code> → <code>E[X]=ΣxP(X=x)</code> → <code>Var(X)=Σ(x−E[X])²P(X=x)</code> → <code>P(X≥k)=Σ<sub>x≥k</sub>P(X=x)</code></p></details>
+        <div class="btn-row"><button class="btn" id="reset" data-i18n="reset">{{zh:reset}}</button></div>
+        {{prose:step4-3}}
+      </div>
+    </section>
+  </main>
+
+  <footer><span data-i18n="footer">{{zh:footer}}</span></footer>
+  <script src="model.js"></script>
+  <script src="i18n.js?v=20261223md"></script>
+  <script src="app.js?v=20261223md"></script>
+{{siteNavJs}}
+</body>
+</html>
