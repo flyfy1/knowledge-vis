@@ -27,3 +27,7 @@
 - 中/英文由 `data-i18n`、`data-i18n-html` 和 `knowledge-lang` 机制切换；语言切换保留滑杆与选择状态。
 - 原生 range、radio、button 均可 Tab/键盘操作；canvas 同时配有读数文本，关键状态使用 `aria-live`。
 - 共享深色视觉语言、可横向滚动的步骤导航、窄屏下单列控制。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.
