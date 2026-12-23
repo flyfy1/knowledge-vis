@@ -1,0 +1,111 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-the-black-death-changed",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "public-health",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "body-in-balance",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "supply-demand",
+   "anchor": null
+  },
+  {
+   "from": "ch6.limit",
+   "to": "where-wages-come-from",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p4",
+   "to": "where-taxes-fall",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "public-health",
+  "numbers-lie",
+  "why-the-industrial-revolution-started-in-britain",
+  "supply-demand",
+  "where-wages-come-from",
+  "where-taxes-fall",
+  "why-some-countries-got-rich",
+  "how-small-choices-become-big-patterns",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch2.liceD",
+  "ch2.liceP",
+  "ch2.ratsD",
+  "ch2.ratsP",
+  "ch3.n",
+  "ch3.hit",
+  "ch3.vienna",
+  "ch3.stock",
+  "ch3.tunis",
+  "ch3.reach",
+  "ch4.mix",
+  "ch4.eng",
+  "ch6.w",
+  "ch6.real",
+  "ch6.phi",
+  "ch6.once",
+  "ch6.again",
+  "ch7.m",
+  "ch7.out",
+  "ch8.tipW",
+  "ch8.tipE",
+  "ch8.calm",
+  "ch10.b0",
+  "ch10.b7",
+  "ch10.b1",
+  "ch10.b2"
+ ]
+}
