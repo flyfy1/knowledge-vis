@@ -1195,8 +1195,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "板块构造 · 三种边界与证据", en: "Plate Tectonics · Boundaries, Causes and Evidence" },
     desc: { zh: "板块构造认为地球外壳分成若干移动的板块。本页讲清三种板块边界及实例、板块为什么会动、移动有多快，以及磁条、地震和 GPS 等证据，并回答常见问题。", en: "Plate tectonics says the Earth’s outer shell is split into moving plates. See the three boundary types with examples, what drives them, and the evidence." },
     tags: [{ zh: "板块边界", en: "Plate Boundaries" }, { zh: "地质时间", en: "Geologic Time" }, { zh: "地震证据", en: "Earthquake Evidence" }],
-    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/plate-tectonics/" }, defaultEdition: "original"
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/plate-tectonics/", created: "2026-10-29"
   },
   {
     slug: "climate-energy",
@@ -1600,8 +1599,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "分子与原子", en: "Atoms and Molecules" },
     desc: { zh: "原子是元素的最小单位，分子是两个或更多原子连成的整体。本页用对照表和可动手的图讲清区别：读懂 H₂O 这样的分子式、数原子、判断物理变化与化学变化。", en: "An atom is the smallest unit of an element; a molecule is two or more atoms bonded together. Compare them, read formulas like H₂O and count the atoms." },
     tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/molecules-atoms/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/molecules-atoms/" }, defaultEdition: "original"
+    category: "chemistry", subtopic: "matter", stage: "junior", status: "live", path: "chemistry/matter/molecules-atoms/", created: "2026-10-30"
   },
   {
     slug: "natural-selection",
@@ -1640,8 +1638,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "光电效应 · 光是一份一份的", en: "The Photoelectric Effect · Light Comes in Packets" },
     desc: { zh: "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。", en: "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/photoelectric-effect/" }, defaultEdition: "original"
+    category: "physics", subtopic: "modern", stage: "university", status: "live", path: "physics/modern/photoelectric-effect/", created: "2026-10-30"
   },
   {
     slug: "pressure",
@@ -1952,8 +1949,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "大气环流与季风 · 风从哪里来", en: "Atmospheric Circulation & Monsoons · Where Winds Come From" },
     desc: { zh: "大气环流把热带多余的热量送往两极。本页用可拖动的图讲清三圈环流、地转偏向力、信风与西风带，以及季风为什么随季节反向，附算例和常见误解。", en: "Atmospheric circulation moves heat from the tropics to the poles. See how three cells, the Coriolis effect and land–sea contrast make wind belts and monsoons." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30"
   },
   {
     slug: "auction-basics",

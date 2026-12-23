@@ -326,11 +326,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "plate-tectonics",
-  "original": "plate-tectonics",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "climate-energy",
   "original": "climate-energy",
   "model": "claude-opus-5-5"
@@ -566,11 +561,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "molecules-atoms",
-  "original": "molecules-atoms",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "natural-selection",
   "original": "natural-selection",
   "model": "claude-opus-5-5"
@@ -588,11 +578,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "ph-scale",
   "original": "ph-scale",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "photoelectric-effect",
-  "original": "photoelectric-effect",
   "model": "claude-opus-5-5"
  },
  {
@@ -783,11 +768,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "limits-epsilon",
   "original": "limits-epsilon",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "atmospheric-circulation",
-  "original": "atmospheric-circulation",
   "model": "claude-opus-5-5"
  },
  {

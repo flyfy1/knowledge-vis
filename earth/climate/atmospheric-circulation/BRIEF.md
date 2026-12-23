@@ -28,3 +28,10 @@ Links in: climate-energy#step0, seasons-orbit#step2.
 
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
 Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing toward the equator but opened at 30°, where the model draws a poleward push (now 20°); step 3 called ±30° and ±60° the middle of a belt; the step 0 label called cos φ the annual mean, against the 40% stated beside it; "real winds never get that fast" (individual jet streaks can come close) now speaks of average winds; the zh monsoon readout read "land is −10 K than sea".
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/atmospheric-circulation/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: how a temperature difference becomes a pressure difference and then wind (step 1); a heat-transport lab (step 1), rebuilt as a two-term energy-balance model; why the sea warms slowly and which way the South Asian monsoon blows (step 4); how the Hadley cell depends on the spin (a new question).
+- `tests/core.cjs` checks the lab: gap 121 °C without transport and about 45 °C at D = 0.6, peak about 5.2 PW at 35.3°, a global mean that does not depend on D, and energy balance poleward of 40°. It also recomputes 20 m per °C and the Held–Hou widths (31° and 15°, with a gap of 115 °C and a 10 km deep layer).
+- Constants: solar 340 W/m² with P2 coefficient −0.477, co-albedo 0.68 − 0.2 P2, emission 203.3 + 2.09 T (North's standard teaching values).
+- Not borrowed: the angular-momentum lab (example 2 has the same numbers, 134 and 697 m/s), the pressure-surface lab and the two-layer monsoon model (steps 1 and 4 already show both loops). No disagreement on facts.

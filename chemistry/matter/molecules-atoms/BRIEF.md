@@ -38,3 +38,9 @@
 
 ## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
 - Every fact and number re-checked, zh against en, and a 390 px zh screenshot looked at. One fix: the "nuclear reactor" link opened the chapter on decay; it now opens the fission chapter (#ch2).
+
+## 2026-12-23 Claude edition merged and retired (Claude Code, claude-opus-5-6; self-check only)
+- Owner decision of 2026-12-23: this page is the main edition; `variants/claude-code/molecules-atoms/` is now a redirect here (specs/claude-code-editions.md).
+- Borrowed: "same elements, different molecule, different substance" with a four-row table (step 6); ozone in the step 0 picker and as a seventh change in step 3 (3 O2 → 2 O3); how to judge charcoal, metals and salt, which have no molecules; which electrode gives which gas; how much farther apart molecules are in steam.
+- Numbers: boiling points O2 −183.0, O3 about −112, H2O2 150.2 °C (standard values); steam at 100 °C and 1 atm 0.598 g/L against water 958 g/L gives a volume ratio of about 1600, cube root 11.7.
+- Not borrowed: relative molecular mass (mass-conservation covers it) and the old edition's own electrolysis and burning labs (steps 2 and 4 already do both). No disagreement on facts.

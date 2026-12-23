@@ -94,7 +94,7 @@ nav2: 2 Measure h
 This step answers: can the photoelectric effect measure h? E<sub>k,max</sub> = hf − φ is a straight line in f: the slope is h and the intercept is −φ. Drag f and press Record to add a "measured" point to the plot (with a fixed small simulated measurement error of ±0.04 eV — this is a simulation, not a real measurement). With enough points, a least-squares line fit gives h from the slope (true value 4.136×10⁻¹⁵ eV·s) and φ from the intercept. The right plot shows current against intensity: above threshold, current is proportional to intensity. {#s2e .explain}
 
 ::: html step2-2
-s2o: Choose a metal and record at least 4 points at different f above threshold (the more spread out the better), and see whether the fitted h is close to 4.14; switch metal: the slope stays the same (h does not depend on the metal) and the intercept changes.
+s2o: Choose a metal and record at least 4 points at different f above threshold (the more spread out the better), and see whether the fitted h is close to 4.14; switch metal: the slope stays the same (h does not depend on the metal) and the intercept changes. Then clear the data and record just two points close together: the same reading error now throws h much further off.
 bAdd: Record a data point (f, max kinetic energy)
 bClear: Clear all data points
 :::
@@ -113,7 +113,7 @@ nav3: 3 Stopping voltage
 ::: html step3-1
 :::
 
-This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E<sub>k,max</sub>, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V<sub>s</sub> = E<sub>k,max</sub>/e. This page assumes the electron energies are uniformly distributed from 0 to E<sub>k,max</sub>, so I = I₀(1 − V/V<sub>s</sub>); that is a simplification and real curves are rounder. The grey dashed curve is half the intensity: intensity changes the current, not V<sub>s</sub>. {#s3e .explain}
+This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E<sub>k,max</sub>, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V<sub>s</sub> = E<sub>k,max</sub>/e. With no retarding voltage every electron is collected, and the current stays at its **saturation** value however far V is pushed the other way. This page assumes the electron energies are uniformly distributed from 0 to E<sub>k,max</sub>, so I = I₀(1 − V/V<sub>s</sub>); that is a simplification and real curves are rounder. The grey dashed curve is half the intensity: intensity changes the current, not V<sub>s</sub>. {#s3e .explain}
 
 ::: html step3-2
 s3o: Choose a metal, set f above threshold and sweep V from negative to positive: the current reaches zero at V = V_s; raise f and V_s moves right; compare V_s with E_k,max (the same number when E_k,max is in eV).
@@ -133,7 +133,7 @@ nav4: 4 Where waves fail
 ::: html step4-1
 :::
 
-This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately (<10⁻⁹ s), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
+This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately: in 1928 Lawrence and Beams found the first ones within about 3 × 10⁻⁹ s of the light arriving, consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
 
 ::: html step4-2
 s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from hours to the order of a second, yet it stays far longer than the blue bar (photon model, at most about 5 × 10⁻¹¹ s).
@@ -168,7 +168,7 @@ A wavelength of 400 nm is a frequency of about 7.5 × 10¹⁴ Hz. Choose sodium 
 
 Example 2: red light of 700 nm on sodium {#s6h2 .sub tag=h3 i18n=text}
 
-E = 1240/700 ≈ 1.77 eV, less than 2.36 eV, so no electrons come out. Making the red light ten times brighter sends ten times as many photons, and each one still falls short. Zinc (φ ≈ 4.3 eV) needs wavelengths below about 288 nm, so visible light cannot do it and ultraviolet can. {#s6c .explain}
+E = 1240/700 ≈ 1.77 eV, less than 2.36 eV, so no electrons come out. Making the red light ten times brighter sends ten times as many photons, and each one still falls short. Zinc (φ ≈ 4.3 eV) needs wavelengths below about 288 nm, so visible light cannot do it and ultraviolet can. Copper (about 4.65 eV, 267 nm) and platinum (about 5.65 eV, 219 nm) need still shorter ultraviolet, which is why ordinary lamps do not knock electrons out of everyday metals. {#s6c .explain}
 
 ## Recap and self-check {#step5 h2=s5t pre=1}
 
@@ -206,7 +206,7 @@ Questions and common mistakes {#s7k .step-kicker i18n=text}
 
 Does brighter light give faster electrons? {#q1 .sub tag=h3 i18n=text}
 
-No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. {#a1 .explain}
+No. At a fixed frequency, brighter light means more photons, so more electrons come out each second, but the energy each photon carries is unchanged. Only a higher frequency (a shorter wavelength) raises the maximum energy. One catch when comparing colours: at the same light power, a shorter wavelength means more energy per photon and so fewer photons per second. The electrons come out faster, but not in greater numbers. {#a1 .explain}
 
 Why does the equation give a maximum energy and not one energy? {#q2 .sub tag=h3 i18n=text}
 
