@@ -236,11 +236,11 @@ const TCOL = { stable: C.cyan, lose: C.orange, gain: C.pink, share: C.green };
 function draw3() {
   const Z = num('z3'), tend = M.tendency(Z), o = tend.o, sh = M.shells(Z);
   $('z3v').textContent = `${Z} · ${M.element(Z).sym}`;
-  const { ctx, W, H } = fitCanvas($('c3'), w => (w >= 600 ? 520 : 470));
+  const { ctx, W, H } = fitCanvas($('c3'), w => (w >= 600 ? 330 : 470)); // wide: the atom stands beside the chart
   const wide = W >= 600;
   // chart
-  const cy0 = textRow(ctx, t('c3chart'), 10, 20, W - 20, { size: 13 });
-  const P = { l: 34, r: W - 12, t: cy0 + 14, b: wide ? 228 : 236 };
+  const cW = wide ? W * 0.64 : W, cy0 = textRow(ctx, t('c3chart'), 10, 20, cW - 20, { size: 13 });
+  const P = { l: 34, r: cW - 12, t: cy0 + 14, b: wide ? H - 26 : 236 };
   const x = z => P.l + (z - 0.5) / 20 * (P.r - P.l), y = v => P.b - v / 8 * (P.b - P.t), bw = (P.r - P.l) / 20 * 0.66;
   ctx.save(); ctx.font = `400 11px ${FONT}`; ctx.fillStyle = C.muted; ctx.textAlign = 'right';
   for (const v of [0, 2, 4, 6, 8]) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillText(String(v), P.l - 6, y(v) + 4); }
@@ -255,10 +255,10 @@ function draw3() {
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2; ctx.strokeRect(x(Z) - bw / 2 - 2, y(o.count) - 2, bw + 4, P.b - y(o.count) + 2); ctx.restore();
   label(ctx, M.element(Z).sym, x(Z), y(o.count) - 6, { size: 12, color: C.text, align: 'center', weight: 700 });
   // atom
-  const aTop = P.b + 30;
-  const ay = textRow(ctx, t('c3atom', { sym: M.element(Z).sym, c: o.count, cap: o.cap }), 10, aTop + 12, W - 20, { size: 13 });
-  const R = Math.min(W / 2 - 14, (H - ay - 10) / 2);
-  drawShells(ctx, W / 2, ay + 4 + R, R, Z, sh, { highlight: o.index, colorOf: i => (i === o.index ? TCOL[tend.kind] : C.cyan) });
+  const aTop = wide ? 8 : P.b + 30, aL = wide ? cW + 6 : 0, aW = W - aL;
+  const ay = textRow(ctx, t('c3atom', { sym: M.element(Z).sym, c: o.count, cap: o.cap }), aL + 10, aTop + 12, aW - 20, { size: 13 });
+  const R = Math.min(aW / 2 - 14, (H - ay - 10) / 2);
+  drawShells(ctx, aL + aW / 2, ay + 4 + R, R, Z, sh, { highlight: o.index, colorOf: i => (i === o.index ? TCOL[tend.kind] : C.cyan) });
   const verdict = t(Z === 1 ? 'vLoseH' : Z === 5 ? 'vLoseB' : { stable: 'vStable', lose: 'vLose', gain: 'vGain', share: 'vShare' }[tend.kind], { n: tend.n });
   $('r3').textContent = t('s3readout', { name: capName(Z), arr: arrText(sh), L: o.index + 1, c: o.count, cap: o.cap, verdict });
 }
@@ -292,7 +292,7 @@ function draw4() {
   const nobleName = io.noble ? nameOf(io.noble) : '';
   const full = o.full ? t('fullYes', { noble: nobleName }) : t('fullNo');
   const q = io.charge > 0 ? '+' + io.charge : io.charge < 0 ? '−' + Math.abs(io.charge) : '0';
-  $('r4').textContent = t('s4readout', { Z, name: nameOf(Z), e, q, label: io.label, arr: arrText(io.shells), c: o.count, cap: o.cap, full }) + (s4.limit ? ' ' + t('eLimit') : '');
+  $('r4').textContent = t(e === 0 ? 's4bare' : 's4readout', { Z, name: nameOf(Z), e, q, label: io.label, arr: arrText(io.shells), c: o.count, cap: o.cap, full }) + (s4.limit ? ' ' + t('eLimit') : '');
   if (o.full && !s4.made.includes(io.label)) s4.made.push(io.label);
   $('made4').textContent = s4.made.length ? s4.made.join('  ') : t('madeNone');
   const [lo, hi] = eRange(Z);
@@ -320,7 +320,7 @@ function quiz(name, right, fbId, okKey, badKey) {
 
 function refresh() {
   draw0(); draw1(); draw2(); draw3(); draw4();
-  ['quizFeedback', 'quizFeedback2'].forEach(id => { const fb = $(id); if (fb.dataset.key) fb.textContent = t(fb.dataset.key); });
+  ['quizFeedback', 'quizFeedback2', 'quizFeedback3', 'quizFeedback4'].forEach(id => { const fb = $(id); if (fb.dataset.key) fb.textContent = t(fb.dataset.key); });
 }
 
 function setup() {
@@ -346,6 +346,8 @@ function setup() {
   $('add4').addEventListener('click', () => changeE(1));
   $('neutral4').addEventListener('click', () => { stopAnim('s4'); s4.fly = null; s4.limit = false; s4.e = num('z4'); draw4(); });
   $('checkQuiz2').addEventListener('click', () => quiz('quiz2', 'a', 'quizFeedback2', 'correct2', 'wrong2'));
+  $('checkQuiz3').addEventListener('click', () => quiz('quiz3', 'b', 'quizFeedback3', 'correct3', 'wrong3'));
+  $('checkQuiz4').addEventListener('click', () => quiz('quiz4', 'c', 'quizFeedback4', 'correct4', 'wrong4'));
 
   const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
   if ('IntersectionObserver' in window) {

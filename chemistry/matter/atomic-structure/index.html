@@ -25,7 +25,7 @@
     <p class="explain" data-i18n-html="x0p1">原子由两部分构成：中心一个带正电的<strong>原子核</strong>，里面是<strong>质子</strong>和<strong>中子</strong>；核外是带负电的<strong>电子</strong>，分层分布。原子不是实心的：核的直径只有原子的几万分之一（碳约为 1/28 000），却占了 99.9% 以上的质量，其余几乎全是空的。</p>
     <div class="tbl"><table><thead><tr><th data-i18n="x0t2r0a">粒子</th><th data-i18n="x0t2r0b">在哪里</th><th data-i18n="x0t2r0c">电荷</th><th data-i18n="x0t2r0d">质量（质子 = 1）</th><th data-i18n="x0t2r0e">决定什么</th></tr></thead><tbody>
 <tr><td data-i18n="x0t2r1a">质子</td><td data-i18n="x0t2r1b">原子核</td><td>+1</td><td>1</td><td data-i18n="x0t2r1e">是哪种元素</td></tr>
-<tr><td data-i18n="x0t2r2a">中子</td><td data-i18n="x0t2r2b">原子核</td><td>0</td><td>1.001</td><td data-i18n="x0t2r2e">是哪种同位素</td></tr>
+<tr><td data-i18n="x0t2r2a">中子</td><td data-i18n="x0t2r2b">原子核</td><td>0</td><td>1.001</td><td data-i18n="x0t2r2e">原子有多重</td></tr>
 <tr><td data-i18n="x0t2r3a">电子</td><td data-i18n="x0t2r3b">核外电子层</td><td>−1</td><td>1/1836</td><td data-i18n="x0t2r3e">化学性质和带电情况</td></tr>
 </tbody></table></div>
     <p class="explain" data-i18n-html="x0p3">数据来自 <a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax《化学》2.3 节</a> 和 <a class="xlink" href="https://physics.nist.gov/cgi-bin/cuu/Value?mpsme" rel="noopener">NIST</a>。</p>
@@ -49,7 +49,7 @@
     <p class="step-kicker" data-i18n="k1">质子数</p>
     <h2 data-i18n="h1t">什么决定它是哪种元素？</h2>
     <p class="explain" data-i18n-html="x1p1"><strong>质子数</strong>。6 个质子就是碳，7 个就是氮，跟中子和电子有几个无关。中子数不同的同种原子叫<strong>同位素</strong>：碳-12 有 6 个中子，占自然界碳的约 98.9%；碳-13 有 7 个，约占 1.1%；碳-14 有 8 个，只有痕量（<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" rel="noopener">OpenStax</a>）。</p>
-    <p class="explain" data-i18n-html="s1e">核里有两种粒子：<strong>质子</strong>带一份正电，<strong>中子</strong>不带电，两者差不多重。核外的电子带一份负电，质量只有质子的 1/1836。核里质子的个数叫<strong>质子数</strong>，记作 Z；核带几份正电（<strong>核电荷数</strong>）也就是 Z。质子数加中子数叫<strong>质量数</strong> A。上图把核画成一团小球——这是示意，比真实的核放大了几万亿倍。下面 20 格是 Z = 1 到 20 的元素，外框亮着的格子是你来过的。</p>
+    <p class="explain" data-i18n-html="s1e">核里有两种粒子：<strong>质子</strong>带一份正电，<strong>中子</strong>不带电，两者差不多重。核外的电子带一份负电，质量只有质子的 1/1836。核里质子的个数叫<strong>质子数</strong>，记作 Z，它就是元素周期表里的<strong>原子序数</strong>；核带几份正电（<strong>核电荷数</strong>）也就是 Z。质子数加中子数叫<strong>质量数</strong> A。上图把核画成一团小球——这是示意，比真实的核放大了几万亿倍。下面 20 格是 Z = 1 到 20 的元素，外框亮着的格子是你来过的。</p>
     <div class="stage"><canvas id="c1" height="380" role="img" data-i18n-aria="s1t" aria-label="碳原子和氮原子差在哪？是什么让一颗原子「是」碳？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-proton"></span><span data-i18n="s1lgP">质子（带一份正电）</span></span><span class="lg"><span class="sw sw-neutron"></span><span data-i18n="s1lgN">中子（不带电）</span></span><span class="lg"><span class="sw sw-now"></span><span data-i18n="s1lgNow">当前元素</span></span><span class="lg"><span class="sw sw-seen"></span><span data-i18n="s1lgSeen">来过的元素</span></span></p>
 <div class="btn-row">
@@ -110,7 +110,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k3">最外层</p>
     <h2 data-i18n="h3t">为什么最外层电子决定化学性质？</h2>
-    <p class="explain" data-i18n-html="s3e">决定原子「脾气」的是排布的最后一位。排布最外面的那一层叫<strong>最外层</strong>，那里的电子叫最外层电子。最外层最多住 8 个（只有一层时最多 2 个）。住满时原子比较<strong>稳定</strong>：不容易得到也不容易失去电子，所以氦、氖、氩很难与别的物质反应。没住满的原子在反应中倾向于通过得失电子让最外层变满：一般最外层<strong>少于 4 个</strong>的容易<strong>失去</strong>这几个（如钠、镁），<strong>多于 4 个</strong>的容易<strong>得到</strong>缺的几个（如氧、氯）；正好 4 个的（碳、硅）得失都不容易，常与别的原子共用电子。这是经验规律，只描述倾向，不保证一定反应；氢、硼等有例外。上图横轴是质子数 Z，纵轴是最外层电子数；下图是选中原子的电子层。</p>
+    <p class="explain" data-i18n-html="s3e">决定原子「脾气」的是排布的最后一位。排布最外面的那一层叫<strong>最外层</strong>，那里的电子叫最外层电子。最外层最多住 8 个（只有一层时最多 2 个）。住满时原子比较<strong>稳定</strong>：不容易得到也不容易失去电子，所以氦、氖、氩很难与别的物质反应。没住满的原子在反应中倾向于通过得失电子让最外层变满：一般最外层<strong>少于 4 个</strong>的容易<strong>失去</strong>这几个（如钠、镁），<strong>多于 4 个</strong>的容易<strong>得到</strong>缺的几个（如氧、氯）；正好 4 个的（碳、硅）得失都不容易，常与别的原子共用电子。这是经验规律，只描述倾向，不保证一定反应；氢、硼等有例外。柱状图的横轴是质子数 Z，纵轴是最外层电子数；旁边画的是选中原子的电子层。</p>
     <div class="stage"><canvas id="c3" height="440" role="img" data-i18n-aria="s3t" aria-label="为什么氖几乎不与别的物质反应，钠却一碰水就剧烈反应？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgStable">住满：稳定</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s3lgLose">少于 4：易失去</span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s3lgGain">多于 4：易得到</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s3lgShare">正好 4：常共用</span></span></p>
 <div class="controls"><label><span data-i18n="zSlider">质子数 Z（中性原子：电子数 = Z）</span><output id="z3v"></output><input id="z3" data-step="3" type="range" min="1" max="20" step="1" value="11"></label></div>
@@ -123,8 +123,8 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k4">离子</p>
     <h2 data-i18n="h4t">离子是什么？电荷怎么算？</h2>
-    <p class="explain" data-i18n-html="x4p1"><strong>电荷 = 质子数 − 电子数。</strong> 钠有 11 个质子，失去 1 个电子后剩 10 个：11 − 10 = +1，写作 Na⁺。它仍然是钠，因为质子数没变。</p>
-    <p class="explain" data-i18n-html="s4e">得到或失去电子时，质子数 Z 不变，所以仍是同一种元素；但电子数不再等于质子数，整体就带了电。这样带电的粒子叫<strong>离子</strong>。<strong>净电荷</strong> = 质子数 − 电子数：正的叫阳离子，负的叫阴离子，写在元素符号右上角，如 Na⁺（带 1 份正电）、Mg²⁺、Cl⁻、O²⁻。下面先选元素，再用按钮拿走或添上电子：一次最多变 3 个，而且不越过相邻稀有气体（氦、氖、氩）的排布。</p>
+    <p class="explain" data-i18n-html="x4p1"><strong>电荷 = 质子数 − 电子数。</strong> 钾有 19 个质子，失去 1 个电子后剩 18 个：19 − 18 = +1，写作 K⁺。它仍然是钾，因为质子数没变。</p>
+    <p class="explain" data-i18n-html="s4e">电子数和质子数不相等，整体就带电，这样的粒子叫<strong>离子</strong>。带正电的叫阳离子，带负电的叫阴离子，电荷写在元素符号右上角，如 K⁺（带 1 份正电）、Cl⁻（带 1 份负电）。下面先选元素，再用按钮拿走或添上电子：一次最多变 3 个，而且不越过相邻稀有气体（氦、氖、氩）的排布。</p>
     <div class="stage"><canvas id="c4" height="340" role="img" data-i18n-aria="s4t" aria-label="钠失去 1 个电子后，还是钠吗？它带什么电？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgKept">原有电子</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s4lgAdded">外来电子</span></span><span class="lg"><span class="sw sw-gone"></span><span data-i18n="s4lgGone">被拿走的电子</span></span></p>
 <div class="controls"><label><span data-i18n="zSlider">质子数 Z（中性原子：电子数 = Z）</span><output id="z4v"></output><input id="z4" data-step="4" type="range" min="1" max="20" step="1" value="11"></label></div>
@@ -140,6 +140,10 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k5">例题</p>
     <h2 data-i18n="h5t">例题：数出质子、中子和电子</h2>
+    <h3 class="sub" data-i18n="x5h4">先试两题</h3>
+    <div class="quiz"><p class="quiz-prompt" data-i18n="quiz3Prompt">某原子的质子数 Z = 9。它是什么元素？</p><div class="quiz-options"><label><input type="radio" name="quiz3" value="a"><span data-i18n="quiz3A">氧（O）</span></label><label><input type="radio" name="quiz3" value="b"><span data-i18n="quiz3B">氟（F）</span></label><label><input type="radio" name="quiz3" value="c"><span data-i18n="quiz3C">氖（Ne）</span></label></div><button class="btn" id="checkQuiz3" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback3" aria-live="polite"></p></div>
+<div class="quiz"><p class="quiz-prompt" data-i18n="quiz4Prompt">一个粒子有 8 个质子、10 个电子。它是什么？</p><div class="quiz-options"><label><input type="radio" name="quiz4" value="a"><span data-i18n="quiz4A">不带电的氧原子</span></label><label><input type="radio" name="quiz4" value="b"><span data-i18n="quiz4B">带 +2 电荷的氧离子</span></label><label><input type="radio" name="quiz4" value="c"><span data-i18n="quiz4C">带 −2 电荷的氧离子</span></label></div><button class="btn" id="checkQuiz4" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback4" aria-live="polite"></p></div>
+    <h3 class="sub" data-i18n="x5h5">四道例题</h3>
     <div class="tbl"><table><thead><tr><th data-i18n="x5t1r0a">题目</th><th data-i18n="x5t1r0b">质子</th><th data-i18n="x5t1r0c">中子</th><th data-i18n="x5t1r0d">电子</th><th data-i18n="x5t1r0e">排布</th></tr></thead><tbody>
 <tr><td data-i18n="x5t1r1a">氟-19，Z = 9</td><td>9</td><td>19 − 9 = 10</td><td>9</td><td>2, 7</td></tr>
 <tr><td data-i18n="x5t1r2a">镁-24，Z = 12</td><td>12</td><td>24 − 12 = 12</td><td>12</td><td>2, 8, 2</td></tr>

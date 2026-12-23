@@ -65,3 +65,14 @@ New: a direct answer, the three particles compared, isotopes of carbon, the firs
 Size: the page says the nucleus is about 28,000 times narrower than a carbon atom, from a radius of 77 pm and R = 1.2 fm x A^(1/3). OpenStax gives the order of magnitude 100,000.
 Anchors: 0 inside, 1 protons, 2 shells, 3 outer shell, 4 ions, 5 examples, 6 summary, 7 first 20, 8 questions. Shown in the order 0, 1, 2, 7, 3, 4, 5, 8, 6.
 Sources opened: OpenStax Chemistry 2e 2.2 (Thomson, Rutherford, Chadwick) and 2.3 (particles, carbon isotopes, charge), NIST CODATA (1836.15). Not opened: a source for the answers on the strong force and the Pauli principle.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Practice questions of the earlier lesson | two restored before the worked examples (Z = 9; 8 protons and 10 electrons); the others are covered by the two quizzes above |
+| Quiz 2 answered just above it (Mg²⁺) | other ions used as examples |
+| Charge rule given twice, and the question about sodium answered above it | shortened; the opening uses potassium |
+| Free electron slider | covered by the buttons that take and add electrons |
