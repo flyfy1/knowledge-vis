@@ -1,10 +1,10 @@
 'use strict';
-// Trigonometry (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Trigonometry core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, s) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(s), `${l}.${key} quotes "${s}"`); };
@@ -119,7 +119,6 @@ for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeh
 const NEUTRAL = new Set(['lgA', 'lgB', 'lgR', 'lgWave']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
-ok(STRINGS.zh.compare.includes('三角函数 · 单位圆') && STRINGS.en.compare.includes('Trigonometric Functions · The Unit Circle'), 'compare link names the original');
 
 // ---- every key referenced in HTML/app exists ----
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
@@ -127,8 +126,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 const ids = [...html.matchAll(/id="([^"]+)"/g)].map(m => m[1]); ok(new Set(ids).size === ids.length, 'element ids are unique');
 for (const id of ['th0', 'rad0', 'play0', 'd1', 'th2', 'play2', 'cos2', 'd3', 'd4', 'A5', 'w5', 'p5', 'play5', 'a6', 'b6', 't6', 'play6']) ok(ids.includes(id), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -139,7 +136,16 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/geometry/trigonometry/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 11; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- chart and worked examples added at this address ----
+{
+  const fig = fs.readdirSync(path.join(dir, 'figures')).map(f => fs.readFileSync(path.join(dir, 'figures', f), 'utf8')).join('');
+  let n = 0;
+  for (const m of fig.matchAll(/<tr><td>(\d+)°<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td(?: data-i18n="[^"]+")?>([^<]*)<\/td>/g)) { const d = Number(m[1]), tn = M.tanDeg(d); ok(m[2] === (d ? M.piForm(d * M.DEG) : '0') && m[3] === M.exactOf(M.cosDeg(d)) && m[4] === M.exactOf(M.sinDeg(d)) && m[5] === (tn === null ? '' : M.exactOf(tn)), 'chart row ' + d); n++; }
+  ok(n === 17, 'chart has 17 rows: ' + n);
+  const h = m => 70 - 60 * M.cosDeg(m * 12); ok(Math.abs(h(10) - 100) < 1e-9 && h(15) === 130 && h(0) === 10, 'Ferris wheel');
+  ok(Math.abs(Math.sin(30) + 0.988) < 5e-4, 'sin of 30 radians'); ok(Math.abs(M.cosDeg(420) - 0.5) < 1e-12 && Math.abs(M.sinDeg(-30) + 0.5) < 1e-12, 'coterminal angles');
+}
 
 console.log(`PASS trigonometry core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

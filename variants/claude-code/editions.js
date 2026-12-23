@@ -31,11 +31,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "trigonometry",
-  "original": "trigonometry",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "monte-carlo",
   "original": "monte-carlo",
   "model": "claude-opus-5-5"

@@ -16,3 +16,13 @@ Reuseexistingtokens/controls/loop. 48pxtargets,3pxfocus,EN/ZH320/2x/forcedcolors
 
 Step 4 now previews the three states around the pole: finite, undefined, and finite negative.
 This helps separate the domain break from a value merely leaving the visible canvas.
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 covers more of what people look for (radians, signs, reference angles, amplitude and phase), so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+Kept from the earlier lesson: cosine as the horizontal position a quarter turn ahead (#step3, now a small table), the Ferris wheel (now a worked example) and the piston (a sentence). Dropped: its sound player, the three waves on one console and the second circle; the Fourier lesson has the chained circles.
+Not carried over: the earlier text said the piston lingers near the top of its stroke. With a rod of finite length it lingers near the bottom.
+New: a direct answer, sin and cos of 150 degrees worked out, a chart of 17 angles, the signs by quadrant, degrees to radians, questions.
+Anchors: 0 unit circle, 1 coordinates, 2 sine wave, 3 cosine, 4 tangent, 5 amplitude, frequency and phase, 6 adding waves, 7 summary, 8 radians, 9 quadrants, 10 chart, 11 questions. Shown in the order 0, 1, 10, 9, 8, 2, 3, 4, 5, 6, 11, 7.
+Source opened: OpenStax Precalculus 2e, 5.2 (definition, reference angles, special values). The chart is checked row by row in tests/core.cjs.

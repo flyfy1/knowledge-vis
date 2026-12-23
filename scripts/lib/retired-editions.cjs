@@ -43,6 +43,7 @@ module.exports = {
     'solid-geometry': { 0: 0, 1: 2, 2: 3, 4: 4, 5: 4, 6: 5 },
     'sound-waves': { 0: 0, 1: 5, 2: 1, 3: 7, 4: 3, 5: 4, 6: 6 },
     'standing-wave': SAME,
+    trigonometry: { 0: 8, 1: 1, 2: 2, 3: 4, 4: 9, 5: 5, 6: 6, 7: 7 },
     'water-cycle': { 0: 6, 1: 0, 2: 1, 3: 2, 4: 3, 5: 4, 6: 8 },
   },
 };
