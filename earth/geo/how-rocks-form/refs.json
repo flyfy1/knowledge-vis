@@ -53,22 +53,95 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p5",
    "to": "natural-selection",
    "anchor": "step2"
+  },
+  {
+   "from": "ch9.p7",
+   "to": "how-the-solar-system-formed",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-evolution-works",
+   "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "contour-lines",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-reactor-stays-critical",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-atoms-stick-together",
-  "plate-tectonics",
   "density",
-  "carbon-cycle",
   "water-cycle",
-  "contour-lines",
-  "how-a-reactor-stays-critical",
-  "exponents-logarithms",
-  "natural-selection"
+  "exponents-logarithms"
  ],
  "bindings": [
   "ch2.d130",

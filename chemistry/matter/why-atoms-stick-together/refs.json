@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "how-rocks-form",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch11.links",
    "to": "atomic-structure",
    "anchor": null
@@ -171,6 +176,15 @@
     {
      "from": "ch6",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
     }
    ]
   },

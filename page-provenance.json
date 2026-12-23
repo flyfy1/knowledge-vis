@@ -5631,6 +5631,21 @@
       "path": "earth/astronomy/how-the-solar-system-formed/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-rocks-form": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-rocks-form-20261224",
+      "kind": "original",
+      "sourceRevision": "2a6a4e93cba375a8ebd8a9830d30e572794f5a8c",
+      "previousSourceRevision": "2a6a4e93cba375a8ebd8a9830d30e572794f5a8c",
+      "scope": {
+        "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
+        "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/geo/how-rocks-form/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

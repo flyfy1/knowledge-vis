@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1886,
-    "edges": 3288,
+    "nodes": 1893,
+    "edges": 3300,
     "trails": 14,
     "questions": 124,
-    "fragments": 373
+    "fragments": 374
   },
   "conflicts": [
     {
@@ -8619,6 +8619,132 @@
       "page": "gravity-orbits",
       "taughtBy": [
         "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "three-rock-types",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "three-rock-types",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "cooling-rate-crystal-size",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "cooling-rate-crystal-size",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "rock-cycle-paths",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "rock-cycle-paths",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "rock-cycle-paths",
+      "page": "water-cycle",
+      "taughtBy": [
+        "water-cycle"
+      ]
+    },
+    {
+      "concept": "stratigraphy-relative-age",
+      "page": "contour-lines",
+      "taughtBy": [
+        "contour-lines"
+      ]
+    },
+    {
+      "concept": "stratigraphy-relative-age",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "radiometric-dating-uranium-lead",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "radiometric-dating-uranium-lead",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "geological-time-scale",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "geochronology-frontier",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
       ]
     },
     {
@@ -23483,34 +23609,34 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4041872,
+  "sizeBytes": 4053654,
   "questionsBytes": 173006,
-  "combinedBytes": 4214878,
-  "indexBytes": 75260,
+  "combinedBytes": 4226660,
+  "indexBytes": 75509,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 216270,
+    "math.edges": 216655,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 175861,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 91806,
+    "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 140524,
+    "systems.edges": 140904,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
     "measurement.edges": 260124,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
-    "matter.edges": 100418,
+    "matter.edges": 100838,
     "matter.questions": 7898,
     "life.nodes": 186635,
     "life.edges": 180008,
     "life.questions": 2806,
-    "earth.nodes": 70230,
-    "earth.edges": 109601,
+    "earth.nodes": 75375,
+    "earth.edges": 114484,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 490228,
@@ -23529,7 +23655,7 @@
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 3145,
+    "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
@@ -23540,7 +23666,7 @@
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 11506,
-    "titles.en.earth": 3805,
+    "titles.en.earth": 4001,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
     "titles.en.tech": 4616
@@ -23553,7 +23679,7 @@
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 3145,
+    "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
     "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
@@ -23564,7 +23690,7 @@
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
     "titles.en.life": 11506,
-    "titles.en.earth": 3805,
+    "titles.en.earth": 4001,
     "titles.en.computing": 27455,
     "titles.en.society": 20484,
     "titles.en.tech": 4616
@@ -23573,5 +23699,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 102715
+  "upfrontBytes": 102964
 }

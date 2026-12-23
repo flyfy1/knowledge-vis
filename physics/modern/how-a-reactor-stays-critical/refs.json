@@ -38,6 +38,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-rocks-form",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch2.p1",
    "to": "public-health",
    "anchor": "step0"
@@ -162,6 +167,15 @@
   },
   {
    "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
    "links": [
     {
      "from": "ch8",

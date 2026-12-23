@@ -90,7 +90,7 @@ const STR = {
     s3t: "把一滴水放在山坡上，它会沿什么方向流？",
     nav3: "3 水往哪流",
     s3k: "第 3 步 · 水往哪流",
-    s3e: "这一步要回答：水在地形上往哪个方向流，和等高线有什么几何关系？水总是沿<strong>最陡的下坡方向</strong>流，这个方向和等高线垂直。选一块地形，设好水滴的位置，按「放水」，看水滴走出来的路径怎样一路垂直穿过等高线，最后流到哪里。",
+    s3e: "这一步要回答：水在地形上往哪个方向流，和等高线有什么几何关系？水总是沿<strong>最陡的下坡方向</strong>流，这个方向和等高线垂直。选一块地形，设好水滴的位置，按「放水」，看水滴走出来的路径怎样一路垂直穿过等高线，最后流到哪里。地面被水切开以后，露出的岩层哪一层更老，见<a href=\"../how-rocks-form/#ch7\">《三大类岩石是怎么形成的》第 7 章</a>。",
     s3stage: "地图：蓝点是水滴起点，蓝线是水流经过的路径（越走越长）；路径每一步都垂直于所在位置的等高线",
     s3canvas: "地图上的水流路径：垂直穿过等高线，从高处流向低处",
     s3ter: "地形",
@@ -171,7 +171,8 @@ const STR = {
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/ml/gradient-descent/\">梯度下降 · 摸黑下山</a>：<a href=\"../../../computing/ml/gradient-descent/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../how-rocks-form/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -262,7 +263,7 @@ const STR = {
     s3t: "Put a drop of water on a slope — which way does it flow?",
     nav3: "3 Where water goes",
     s3k: "Step 3 · Where water goes",
-    s3e: "This step asks: which way does water flow over the terrain, and how does that relate to contour lines? Water flows along the <strong>steepest downhill direction</strong>, which is perpendicular to the contours. Pick a terrain, set where the drop starts, press “Release water”, and watch the path cross every contour at a right angle and see where it ends.",
+    s3e: "This step asks: which way does water flow over the terrain, and how does that relate to contour lines? Water flows along the <strong>steepest downhill direction</strong>, which is perpendicular to the contours. Pick a terrain, set where the drop starts, press “Release water”, and watch the path cross every contour at a right angle and see where it ends. Where water has cut into the ground and exposed layers of rock, see <a href=\"../how-rocks-form/#ch7\">The Rock Cycle, chapter 7</a> for how to tell which is older.",
     s3stage: "Map: the blue dot is where the drop starts and the blue line is its path (growing as it goes); every step is perpendicular to the contour at that spot",
     s3canvas: "A water path on the map: crossing contours at right angles, from high ground to low",
     s3ter: "Terrain",
@@ -343,7 +344,8 @@ const STR = {
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/ml/gradient-descent/\">Gradient Descent · Feeling Your Way Downhill</a>: <a href=\"../../../computing/ml/gradient-descent/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../how-rocks-form/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../math/calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../../math/calculus/the-best-under-constraints/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = null;

@@ -42,7 +42,7 @@ const STR={
     r4: "N = {N}：这 5 个群体中第 100 代已固定（0 或 100%）的有 {fx} 个；40 个重复的 100 代后比例标准差 {sd}，理论 ≈ {th}。",
     s5t: "回顾与自测",
     nav5: "5 回顾自测",
-    s5e: "<strong>回顾</strong>：① 个体有可遗传的差异（浅色与深色）；② 环境（鸟、树皮）使不同个体的存活率不同；③ 存活的繁殖，种群的比例逐代改变，logit(p) 每代增加 ln(w深/w浅)；④ 选择越强变化越快，环境改变时种群的变化会滞后；⑤ 小种群里即使没有选择，偶然也会让比例漂变。",
+    s5e: "<strong>回顾</strong>：① 个体有可遗传的差异（浅色与深色）；② 环境（鸟、树皮）使不同个体的存活率不同；③ 存活的繁殖，种群的比例逐代改变，logit(p) 每代增加 ln(w深/w浅)；④ 选择越强变化越快，环境改变时种群的变化会滞后；⑤ 小种群里即使没有选择，偶然也会让比例漂变。化石的年代是怎么定出来的，见<a href=\"../../../earth/geo/how-rocks-form/#ch9\">《三大类岩石是怎么形成的》第 9 章</a>。",
     qq: "树皮被烟尘熏黑后，深色蛾为什么变多？",
     qo0: "浅色蛾为了躲避鸟，把自己变成了深色",
     qo1: "深色蛾被吃掉的概率更低，存活并繁殖得更多，把深色遗传给后代",
@@ -65,11 +65,12 @@ const STR={
     "site.bl.3": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-evolution-works/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.5": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
@@ -113,7 +114,7 @@ const STR={
     r4: "N = {N}: of these 5 populations {fx} have fixed (0 or 100%) by generation 100; over 40 repeats the standard deviation of the share after 100 generations is {sd}, theory ≈ {th}.",
     s5t: "Recap and self-check",
     nav5: "5 Recap & check",
-    s5e: "<strong>Recap</strong>: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection.",
+    s5e: "<strong>Recap</strong>: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. For how fossils are dated, see <a href=\"../../../earth/geo/how-rocks-form/#ch9\">The Rock Cycle, chapter 9</a>.",
     qq: "After soot blackened the bark, why did dark moths become more common?",
     qo0: "Light moths turned themselves dark to hide from birds",
     qo1: "Dark moths were less likely to be eaten, survived and bred more, and passed on their dark colour",
@@ -136,11 +137,12 @@ const STR={
     "site.bl.3": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-evolution-works/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.5": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../health/body/how-the-immune-system-decides/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

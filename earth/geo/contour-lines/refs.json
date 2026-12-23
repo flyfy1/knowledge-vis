@@ -3,6 +3,11 @@
  "page": "contour-lines",
  "refs": [
   {
+   "from": "s3e",
+   "to": "how-rocks-form",
+   "anchor": "ch7"
+  },
+  {
    "from": "fa5",
    "to": "the-best-under-constraints",
    "anchor": "ch2"
@@ -15,6 +20,15 @@
     {
      "from": "step1",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
     }
    ]
   },

@@ -123,7 +123,7 @@ nav5: 5 Recap & check
 ::: html step5-1
 :::
 
-**Recap**: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. {#s5e .explain}
+**Recap**: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. For how fossils are dated, see [[how-rocks-form#ch9|The Rock Cycle, chapter 9]]. {#s5e .explain}
 
 ::: html step5-2
 qq: After soot blackened the bark, why did dark moths become more common?

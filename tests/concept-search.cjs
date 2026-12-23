@@ -1614,6 +1614,17 @@ chapters.push(
   ['太阳系的年龄', 'how old is the solar system', SOLSYS + '#ch8'],
   ['第九行星', 'Planet Nine', SOLSYS + '#ch10'],
 );
+// how-rocks-form (2026-12-24, earth/geo).
+const ROCKS = 'earth/geo/how-rocks-form/';
+chapters.push(
+  ['三大类岩石', 'types of rocks', ROCKS + '#ch1'],
+  ['花岗岩和玄武岩的区别', 'granite vs basalt', ROCKS + '#ch3'],
+  ['岩石循环', 'rock cycle diagram', ROCKS + '#ch6'],
+  ['地层层序律', 'law of superposition', ROCKS + '#ch7'],
+  ['同位素测年', 'radiometric dating', ROCKS + '#ch8'],
+  ['地质年代表', 'geologic time scale', ROCKS + '#ch9'],
+  ['最古老的岩石', 'oldest rock on Earth', ROCKS + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

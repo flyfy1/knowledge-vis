@@ -546,7 +546,7 @@ The average distance between the two ends is √N·b, not N·b. A chain of {=ch8
 
 If each segment of the chain is different, some liking water, some avoiding it, some charged, it will no longer coil at random. The next chapter covers that kind of chain.
 
-The freely jointed chain lets the chain pass through itself, and it ignores the bond angles between neighbouring segments. Real chains are stiffer and coil out larger (in a good solvent they scale as N<sup>0.59</sup>, not N<sup>0.5</sup>). The lab is two-dimensional; the conclusion √N holds equally in three dimensions. {.take}
+The freely jointed chain lets the chain pass through itself, and it ignores the bond angles between neighbouring segments. Real chains are stiffer and coil out larger (in a good solvent they scale as N<sup>0.59</sup>, not N<sup>0.5</sup>). The lab is two-dimensional; the conclusion √N holds equally in three dimensions. Whether magma cools fast or slowly turns the same atoms into large crystals, small ones or glass; see [[how-rocks-form#ch3|The Rock Cycle, chapter 3]]. {.take}
 
 ## A Chain Folds Itself into a Machine: Proteins {#ch9}
 

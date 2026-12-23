@@ -77,7 +77,7 @@ const STR = {
     nav3: "3 碳去了哪",
     s3step: "第 3 步 · ",
     s3k: "碳的去向",
-    s3e: "<b>这一步回答：排放的碳到底去了哪里？</b>碳不会消失：累计排放 = 大气增量 + 陆地增量 + 海洋增量（表层加深层）。拖动年份看三段占比的变化，读数里的三项相加应等于累计排放。海洋的深层交换需要几十年到几百年，所以海洋占比随时间增大。",
+    s3e: "<b>这一步回答：排放的碳到底去了哪里？</b>碳不会消失：累计排放 = 大气增量 + 陆地增量 + 海洋增量（表层加深层）。拖动年份看三段占比的变化，读数里的三项相加应等于累计排放。海洋的深层交换需要几十年到几百年，所以海洋占比随时间增大。还有一种慢得多的存法，是变成石灰岩，见<a href=\"../../geo/how-rocks-form/#ch4\">《三大类岩石是怎么形成的》第 4 章</a>。",
     s3cv: "累计排放按去向分成大气、陆地、海洋三段的横向堆叠条",
     s3b: "<strong>海洋为什么吞不完？</strong>CO₂ 溶进海水后，大多要和碳酸根反应才留得住，用掉一点就少一点。结果是：表层海水里的碳每多 1%，它往空气里推回的 CO₂ 就多约 10%（这个倍数叫<strong>缓冲因子</strong>或雷维尔因子，本页模型取 10）。所以表层海水很快就和空气重新平衡，剩下的要等它慢慢混进深海。海水沉进深海、走一圈要约一千年，见<a href=\"../how-ocean-currents-work/#ch5\">《洋流是怎么形成的》第 5 章</a>。",
     s4t: "如果现在突然停止排放，二氧化碳会立刻回落吗？",
@@ -177,8 +177,9 @@ const STR = {
     "site.bl.3": "<a href=\"../climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>：<a href=\"../climate-energy/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch5\">该文第 5 章</a>",
     "site.bl.5": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a>",
+    "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -256,7 +257,7 @@ const STR = {
     nav3: "3 Where it goes",
     s3step: "Step 3 · ",
     s3k: "Where the carbon goes",
-    s3e: "<b>This step answers: where does the emitted carbon actually go?</b> Carbon is conserved: cumulative emissions = air gain + land gain + ocean gain (surface plus deep). Drag the year to see the three shares change; in the readout the three parts add up to the cumulative emissions. Mixing into the deep ocean takes decades to centuries, so the ocean’s share grows with time.",
+    s3e: "<b>This step answers: where does the emitted carbon actually go?</b> Carbon is conserved: cumulative emissions = air gain + land gain + ocean gain (surface plus deep). Drag the year to see the three shares change; in the readout the three parts add up to the cumulative emissions. Mixing into the deep ocean takes decades to centuries, so the ocean’s share grows with time. A far slower store is limestone; see <a href=\"../../geo/how-rocks-form/#ch4\">The Rock Cycle, chapter 4</a>.",
     s3cv: "A stacked bar splitting cumulative emissions into air, land and ocean",
     s3b: "<strong>Why can the ocean not just take it all?</strong> Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the <strong>buffer factor</strong>, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. One trip through the deep sea takes about a thousand years; see <a href=\"../how-ocean-currents-work/#ch5\">What Causes Ocean Currents?, chapter 5</a>.",
     s4t: "If emissions stopped suddenly, would CO₂ fall back right away?",
@@ -356,8 +357,9 @@ const STR = {
     "site.bl.3": "<a href=\"../climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>: <a href=\"../climate-energy/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch5\">its chapter 5</a>",
     "site.bl.5": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a>",
+    "site.bl.7": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

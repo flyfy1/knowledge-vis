@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1886 个概念 · 3288 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1893 个概念 · 3300 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3407,8 +3407,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 板块构造 · 三种边界 / Plate tectonics · three kinds of boundary | ../earth/geo/plate-tectonics/#step1 | plate-tectonics#step1 |
 | 逃逸速度与史瓦西半径 / Escape speed and the Schwarzschild radius | ../earth/astronomy/what-is-a-black-hole/#ch1 | what-is-a-black-hole |
 | 粘滑与弹性回跳 / Stick–slip and elastic rebound | ../earth/geo/what-magnitude-means/#ch1 | what-magnitude-means |
+| 三大类岩石 / The three types of rock | ../earth/geo/how-rocks-form/#ch1 | how-rocks-form |
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
+| 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
@@ -3422,6 +3424,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
 | 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | ../earth/astronomy/how-the-solar-system-formed/#ch4 | how-the-solar-system-formed |
+| 岩石循环的多条路径 / Paths through the rock cycle | ../earth/geo/how-rocks-form/#ch6 | how-rocks-form |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
 | 温盐环流：冷而咸的水沉进深海 / Thermohaline circulation: cold, salty water sinks | ../earth/climate/how-ocean-currents-work/#ch4 | how-ocean-currents-work |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
@@ -3431,16 +3434,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | ../earth/astronomy/how-the-solar-system-formed/#ch6 | how-the-solar-system-formed |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
+| 地层与相对年龄 / Rock layers and relative age | ../earth/geo/how-rocks-form/#ch7 | how-rocks-form |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
+| 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
 | 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
 | 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
+| 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
@@ -3450,6 +3456,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
+| 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
@@ -4653,7 +4660,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-402 个页面拥有 1883 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+403 个页面拥有 1890 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7867,6 +7874,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 集合预报与概率预报：“降水概率 70%”是什么意思 / Ensemble and probability forecasts: what '70% chance of rain' means | `earth/climate/how-weather-is-forecast/#ch6` |
 | 台风是一台热机：潜在强度 / A tropical cyclone is a heat engine: potential intensity | `earth/climate/how-weather-is-forecast/#ch7` |
 | 天气预报的前沿（2026）：机器学习模型和物理模型 / The weather-forecasting frontier (2026): machine-learning and physics models | `earth/climate/how-weather-is-forecast/#ch8` |
+
+### 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+`earth/geo/how-rocks-form/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 三大类岩石 / The three types of rock | `earth/geo/how-rocks-form/#ch1` |
+| 冷却快慢与晶体大小 / Cooling rate and crystal size | `earth/geo/how-rocks-form/#ch3` |
+| 岩石循环的多条路径 / Paths through the rock cycle | `earth/geo/how-rocks-form/#ch6` |
+| 地层与相对年龄 / Rock layers and relative age | `earth/geo/how-rocks-form/#ch7` |
+| 铀铅法测年 / Uranium–lead dating | `earth/geo/how-rocks-form/#ch8` |
+| 地质年代表 / The geological time scale | `earth/geo/how-rocks-form/#ch9` |
+| 测年前沿（2026） / The frontier of dating rocks (2026) | `earth/geo/how-rocks-form/#ch10` |
 
 ### “7 级”到底是什么意思 / What “Magnitude 7” Really Means
 

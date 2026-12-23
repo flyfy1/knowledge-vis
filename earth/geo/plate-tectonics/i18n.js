@@ -17,7 +17,7 @@
     s1t: "板块边界有哪三种？",
     nav1: "1 三种边界",
     s1k: "第 1 步 · 三种边界",
-    s1e: "区别在于两块板块的相对运动：分开（<strong>分离边界</strong>，也叫张裂边界）、靠拢（<strong>汇聚边界</strong>）或水平错动（<strong>转换边界</strong>）。在图中选一种类型，箭头表示相对运动，下面一行说明常见的结果。",
+    s1e: "区别在于两块板块的相对运动：分开（<strong>分离边界</strong>，也叫张裂边界）、靠拢（<strong>汇聚边界</strong>）或水平错动（<strong>转换边界</strong>）。在图中选一种类型，箭头表示相对运动，下面一行说明常见的结果。板块的移动也让石头变成别的石头，见<a href=\"../how-rocks-form/#ch6\">《三大类岩石是怎么形成的》第 6 章</a>。",
     divergent: "分离",
     convergent: "汇聚",
     transform: "转换",
@@ -118,9 +118,10 @@
     "site.crumb.sub": "地理与地质",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../astronomy/how-the-solar-system-formed/#ch11\">该文第 11 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../seismic-waves/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../how-rocks-form/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../seismic-waves/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-magnitude-means/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -139,7 +140,7 @@
     s1t: "What are the three types of plate boundary?",
     nav1: "1 Three boundaries",
     s1k: "Step 1 · Three boundaries",
-    s1e: "They differ in how the two plates move relative to each other: apart (<strong>divergent</strong>), together (<strong>convergent</strong>) or sideways (<strong>transform</strong>). Choose a type in the diagram; the arrows show the relative motion and the line below names the common result.",
+    s1e: "They differ in how the two plates move relative to each other: apart (<strong>divergent</strong>), together (<strong>convergent</strong>) or sideways (<strong>transform</strong>). Choose a type in the diagram; the arrows show the relative motion and the line below names the common result. Moving plates also turn one kind of rock into another; see <a href=\"../how-rocks-form/#ch6\">The Rock Cycle, chapter 6</a>.",
     divergent: "Divergent",
     convergent: "Convergent",
     transform: "Transform",
@@ -240,8 +241,9 @@
     "site.crumb.sub": "Geography & Geology",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../astronomy/how-the-solar-system-formed/#ch11\">its chapter 11</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../seismic-waves/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../how-rocks-form/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../seismic-waves/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-magnitude-means/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../../../philosophy/reasoning/how-science-decides/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };let lang=localStorage.getItem('knowledge-lang')||((navigator.language||'').startsWith('zh')?'zh':'en');window.t=k=>D[lang][k]||D.zh[k]||k;window.tr=window.t;window.setLang=l=>{lang=l;localStorage.setItem('knowledge-lang',l);document.documentElement.lang=l==='zh'?'zh-CN':'en';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll('[data-i18n-html]').forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));document.querySelectorAll('[data-i18n-aria]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.i18nAria)));document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('on',e.dataset.lang===lang));window.dispatchEvent(new Event('langchange'))};document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));setLang(lang)});})();

@@ -103,6 +103,15 @@
    ]
   },
   {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "blackbody-radiation",
    "links": [
     {

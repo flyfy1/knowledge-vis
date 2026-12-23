@@ -1,9 +1,21 @@
 {
   "slug": "how-rocks-form",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "geo",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/geo/how-rocks-form/",
+  "tags": [
+    { "zh": "岩石", "en": "Rocks" },
+    { "zh": "地质年代", "en": "Geological time" },
+    { "zh": "同位素测年", "en": "Radiometric dating" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；年龄、速度、温度等数值对照过公开来源，其中一部分只读到摘要，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。2026-12-24 由另一个没有参与写作的 Claude Code Agent（claude-opus-5-6）独立评审并修改；还没有地质学家审过。",
     "en": "Written by Claude Code (claude-opus-5-6). Ages, rates and temperatures were checked against published sources, some of them only as abstracts, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. Reviewed and corrected on 24 December 2026 by another Claude Code agent (claude-opus-5-6) that took no part in the writing. No geologist has reviewed it yet."

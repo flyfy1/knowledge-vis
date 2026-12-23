@@ -68,6 +68,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-rocks-form",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch10.p3",
    "to": "kepler-orbits",
    "anchor": "step5"
@@ -116,6 +121,15 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
     }
    ]
   },

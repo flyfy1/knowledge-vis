@@ -26,6 +26,11 @@
    "from": "s4e",
    "to": "how-evolution-works",
    "anchor": "ch4"
+  },
+  {
+   "from": "s5e",
+   "to": "how-rocks-form",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -78,6 +83,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch9",
      "to": "step2"
     }
    ]

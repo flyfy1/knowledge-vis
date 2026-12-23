@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2919 linked page pairs · 1865 covered by an atlas edge · 14 with no concept on one side · **1040 to do**.
+2939 linked page pairs · 1877 covered by an atlas edge · 14 with no concept on one side · **1048 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -924,6 +924,10 @@ anchor; a link to the page top has no anchor).
 
 - `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
 
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `natural-selection#step5` → `how-rocks-form#ch9`: ? → geological-time-scale
+
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
 - `natural-selection#step5` → `dna-replication#step4`
@@ -1294,6 +1298,10 @@ anchor; a link to the page top has no anchor).
 ## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 
 - `blackbody-radiation#step6` → `climate-energy#step2`: ? → climate-energy
+
+## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `carbon-cycle#step3` → `how-rocks-form#ch4`
 
 ## 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
 
@@ -2691,6 +2699,30 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work` → `what-causes-tides`
 - `how-ocean-currents-work#ch8` → `what-causes-tides#ch5`: el-nino-bjerknes-feedback → amphidromic-rotating-tides
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
+
+- `how-rocks-form#ch3` → `density#step2`: cooling-rate-crystal-size → density
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `how-rocks-form#ch4` → `carbon-cycle`
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
+
+- `how-rocks-form#ch6` → `seismic-waves`: rock-cycle-paths → ?
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `how-rocks-form#ch8` → `how-stars-live-and-die#ch9`: radiometric-dating-uranium-lead → stellar-nucleosynthesis
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `how-rocks-form#ch9` → `natural-selection#step2`: geological-time-scale → natural-selection
+
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 进化是怎么发生的 / How Evolution Works
+
+- `how-rocks-form#ch9` → `how-evolution-works#ch6`: geological-time-scale → common-ancestry-phylogeny
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 

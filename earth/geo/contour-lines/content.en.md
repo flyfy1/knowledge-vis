@@ -152,7 +152,7 @@ nav3: 3 Where water goes
 
 Step 3 · Where water goes {#s3k .step-kicker i18n=text}
 
-This step asks: which way does water flow over the terrain, and how does that relate to contour lines? Water flows along the **steepest downhill direction**, which is perpendicular to the contours. Pick a terrain, set where the drop starts, press “Release water”, and watch the path cross every contour at a right angle and see where it ends. {#s3e .explain}
+This step asks: which way does water flow over the terrain, and how does that relate to contour lines? Water flows along the **steepest downhill direction**, which is perpendicular to the contours. Pick a terrain, set where the drop starts, press “Release water”, and watch the path cross every contour at a right angle and see where it ends. Where water has cut into the ground and exposed layers of rock, see [[how-rocks-form#ch7|The Rock Cycle, chapter 7]] for how to tell which is older. {#s3e .explain}
 
 ::: html step3-1
 s3stage: Map: the blue dot is where the drop starts and the blue line is its path (growing as it goes); every step is perpendicular to the contour at that spot

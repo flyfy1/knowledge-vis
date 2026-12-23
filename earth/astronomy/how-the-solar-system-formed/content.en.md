@@ -456,7 +456,7 @@ Fitting all five points gives {=ch8.fit} billion years. Patterson used decay con
 
 Measurements today are far finer. The oldest things in meteorites are white specks rich in calcium and aluminium, the first solids to condense from hot gas. A 2012 measurement dates them to **4.5673 billion years**, with an uncertainty of only 160,000 years <span class="tag ob">Measured</span>. That is taken as time zero for the Solar System. Millimetre-sized beads called chondrules began to form at the same time and went on forming for about 3 million years, in line with how long discs last. Some researchers would move time zero about a million years earlier <span class="tag di">Disputed</span>.
 
-An isochron rests on three assumptions: the rocks formed together, they began with the same mix of lead, and no lead or uranium has entered or left since. Points in a straight line suggest that all three roughly hold; if they scatter, the method cannot be used. What it dates is the last time uranium and lead were separated in the rock, not the age of the atoms. {.take}
+An isochron rests on three assumptions: the rocks formed together, they began with the same mix of lead, and no lead or uranium has entered or left since. Points in a straight line suggest that all three roughly hold; if they scatter, the method cannot be used. What it dates is the last time uranium and lead were separated in the rock, not the age of the atoms. For how rocks on Earth are dated with zircon crystals, see [[how-rocks-form#ch8|The Rock Cycle, chapter 8]]. {.take}
 
 ## What do the leftovers tell us? Asteroids, comets and water {#ch9}
 

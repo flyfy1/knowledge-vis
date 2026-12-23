@@ -475,7 +475,7 @@ In the starting settings the crystals are 3 billion years old and lost up to 60%
 
 Potassium and argon are another common pair. Potassium-40 has a half-life of about 1.3 billion years and suits volcanic rock. Carbon-14 has a half-life of only about 5,700 years, so after some tens of thousands of years too little is left, and it cannot date dinosaurs or granite.
 
-Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. {.take}
+Always ask which event the age belongs to. A zircon’s age is the time that crystal grew. A zircon found among the sand grains of a sandstone is older than the sandstone. Marble and gneiss can have more than one age, one for the original rock and one for the change. The model also assumes that there was no lead to begin with and only one episode of damage; for real samples both often have to be shown first. Uranium itself was made in violent events among the stars; see [[how-stars-live-and-die#ch9|How Stars Live and Die, chapter 9]]. {.take}
 
 ## How do we know the dinosaurs died out 66 million years ago? {#ch9}
 
@@ -523,9 +523,9 @@ e: 4,567 million
 
 Squeeze 4,567 million years into one year and the Cambrian begins in the middle of November, {=ch9.cam} days before the end. The dinosaurs disappear about {=ch9.kpg} days before it.
 
-The age of the Earth itself is another matter. Its first surface rocks are gone. In 1956 Clair Patterson measured lead in meteorites instead and got 4.55 billion years, give or take 70 million (abstract only). How the solar system began is a subject for another essay.
+The age of the Earth itself is another matter. Its first surface rocks are gone. In 1956 Clair Patterson measured lead in meteorites instead and got 4.55 billion years, give or take 70 million (abstract only). For how the solar system began, see [[how-the-solar-system-formed#ch8|How Did the Solar System Form?, chapter 8]].
 
-People choose where the boundaries go. They first agree on a section of rock and a marker in it, then date it, so a few numbers on the chart change every few years; three did in June 2026. Early in 2024 the “Anthropocene” was turned down as a formal unit. That does not mean human influence is small. The argument was about whether, and where, to draw the line. {.take}
+People choose where the boundaries go. They first agree on a section of rock and a marker in it, then date it, so a few numbers on the chart change every few years; three did in June 2026. Early in 2024 the “Anthropocene” was turned down as a formal unit. That does not mean human influence is small. The argument was about whether, and where, to draw the line. For how fossils record the change of species, see [[how-evolution-works#ch6|How Evolution Works, chapter 6]]. {.take}
 
 ## What do geologists still not know about rocks? {#ch10}
 

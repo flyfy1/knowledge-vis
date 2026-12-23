@@ -409,6 +409,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-religions-spread",
   "how-bacteria-beat-antibiotics",
   "how-the-solar-system-formed",
+  "how-rocks-form",
   "scarcity-moves"
 ];
 
@@ -2705,6 +2706,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "三天后的雨能报准，三十天后的为什么永远报不准？这篇从风为什么绕着低压转讲起：冷暖空气相遇怎样长出温带气旋，怎样把大气切成格子一步步往前算，怎样把上千万个观测揉进模型得到“现在”，为什么初始误差两天翻一倍、预报推不过两周，五十个成员的集合预报怎样给出“降水概率 70%”，以及台风这台热机的能量从哪来。七个可以动手的模型，最后是机器学习预报模型和传统模型的成绩对比。", en: "Rain three days out can be forecast well, so why will rain thirty days out never be? This essay starts with why wind circles a low: how cyclones grow where warm and cold air meet, how the atmosphere is cut into grid cells and stepped forward, how tens of millions of observations are blended into the model to find out what 'now' is, why initial errors double in about two days so that forecasts cannot reach past two weeks, how a fifty-member ensemble produces '70% chance of rain', and where a typhoon's heat engine gets its energy. Seven hands-on models, ending with how machine-learning forecast models score against traditional ones." },
     tags: [{ zh: "天气", en: "Weather" }, { zh: "数值预报", en: "Numerical Prediction" }, { zh: "混沌与可预报性", en: "Chaos & Predictability" }, { zh: "概率预报", en: "Probabilistic Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "climate", stage: "university", status: "live", path: "earth/climate/how-weather-is-forecast/", created: "2026-12-02"
+  },
+  {
+    slug: "how-rocks-form",
+    title: { zh: "三大类岩石是怎么形成的，又怎么知道它几岁", en: "The Rock Cycle: Three Types of Rock and How We Know Their Age" },
+    desc: { zh: "岩浆岩、沉积岩、变质岩各是怎么来的，花岗岩和玄武岩有什么区别，岩石循环为什么不是一个圈，又怎么用铀和铅算出石头的年龄。配六个能动手的模型。", en: "How igneous, sedimentary and metamorphic rocks form, why the rock cycle is not a circle, and how uranium and lead tell us how old a rock is." },
+    tags: [{ zh: "岩石", en: "Rocks" }, { zh: "地质年代", en: "Geological time" }, { zh: "同位素测年", en: "Radiometric dating" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/how-rocks-form/", created: "2026-12-24"
   },
   {
     slug: "what-magnitude-means",

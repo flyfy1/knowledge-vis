@@ -17,8 +17,10 @@ Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
+The three types of rock
 Tide-raising force: a difference in gravity
 Black hole size and 'density'
+Cooling rate and crystal size
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
 Main-sequence lifetime: heavy stars die young
@@ -32,6 +34,7 @@ The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
 From dust to planets: planetesimals and accretion
+Paths through the rock cycle
 Spring and neap tides
 Thermohaline circulation: cold, salty water sinks
 Amphidromic points and rotating tides
@@ -41,16 +44,19 @@ Innermost stable orbit and the photon sphere
 The Islamic calendar
 Planetary migration: the giants moved
 S−P location and earthquake early warning
+Rock layers and relative age
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
 The giant impact: how the Moon formed
+Uranium–lead dating
 Tides and spaghettification
 Tidal resonance in bays, and tidal bores
 The 24 solar terms
 The Chinese leap month
+The geological time scale
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
@@ -60,6 +66,7 @@ Stellar nucleosynthesis: where elements come from
 Tidal constituents and tide tables
 The black hole shadow
 What is still unsettled in calendars (2026)
+The frontier of dating rocks (2026)
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability
