@@ -571,5 +571,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.12": "<a href=\"../how-the-os-talks-to-hardware/\">操作系统是怎么和硬件说话的</a>：<a href=\"../how-the-os-talks-to-hardware/#ch4\">该文第 4 章</a>",
   "site.bl.13": "<a href=\"../how-virtual-memory-works/\">虚拟内存是怎么工作的</a>：<a href=\"../how-virtual-memory-works/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../how-virtual-memory-works/#ch5\">该文第 5 章</a> → <a href=\"#ch10\">本页第 10 章</a>；<a href=\"../how-virtual-memory-works/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>；<a href=\"../how-virtual-memory-works/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../how-virtual-memory-works/#ch13\">该文第 13 章</a>",
   "site.bl.14": "<a href=\"../why-compute-waits-for-memory/\">为什么计算一直在等内存</a>：<a href=\"../why-compute-waits-for-memory/#ch2\">该文第 2 章</a>",
-  "site.bl.15": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>"
+  "site.bl.15": "<a href=\"../why-concurrent-programs-break/\">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href=\"../why-concurrent-programs-break/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.16": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>"
 };

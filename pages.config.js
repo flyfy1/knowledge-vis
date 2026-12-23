@@ -336,6 +336,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-the-immune-system-decides",
   "how-to-read-financial-statements",
   "what-stress-does",
+  "why-concurrent-programs-break",
   "scarcity-moves"
 ];
 
@@ -2582,6 +2583,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从磁盘上一份打不开的 .dat 字节流出发，一步步拆解混合加密容器、XOR 自反性、AES-ECB 与 CBC 破绽、已知明文校验、内存扫描时间窗、ARM64 调用约定、ADRP 寻址与 libc++ std::string 布局。八个可动手模型，全部基于真实排障过程脱敏整理。", en: "Starting from an unreadable .dat file on disk, trace hybrid encryption containers, XOR involution, AES-ECB vs CBC fingerprints, known-plaintext verification, ephemeral memory windows, ARM64 calling conventions, ADRP addressing, and libc++ std::string layout. Eight interactive models from a redacted real-world debugging session." },
     tags: [{ zh: "逆向工程", en: "Reverse Engineering" }, { zh: "密码学", en: "Cryptography" }, { zh: "ARM64", en: "ARM64" }, { zh: "系统与安全", en: "Systems & Security" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "systems", stage: "university", status: "live", path: "computing/systems/how-to-crack-an-encrypted-image/", created: "2026-11-19"
+  },
+  {
+    slug: "why-concurrent-programs-break",
+    title: { zh: "两个线程为什么会把程序弄坏：竞态、锁与死锁", en: "Why Concurrent Programs Break: Race Conditions, Locks and Deadlock" },
+    desc: { zh: "同一段代码单独跑永远对，两个线程一起跑却偶尔出错。错误来自步骤的交错。这篇文章数清所有交错，再讲互斥锁、条件变量、死锁、CAS 与 ABA、线性一致性、消息传递和 async/await，六个模型都可以动手。", en: "Why code that works in one thread fails in two: race conditions, mutexes, condition variables, deadlock, the ABA problem and async/await, with six labs to run." },
+    tags: [{ zh: "并发", en: "Concurrency" }, { zh: "操作系统", en: "Operating Systems" }, { zh: "锁与死锁", en: "Locks & Deadlock" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "systems", stage: "senior", status: "live", path: "computing/systems/why-concurrent-programs-break/", created: "2026-12-23"
   },
   {
     slug: "how-weather-is-forecast",

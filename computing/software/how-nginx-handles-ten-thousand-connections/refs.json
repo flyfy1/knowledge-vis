@@ -116,6 +116,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [

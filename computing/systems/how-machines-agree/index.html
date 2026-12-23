@@ -505,7 +505,7 @@
     <p data-i18n-html="ch6.p6">最终一致的难点是<strong>合并</strong>：两个副本在断开期间各自接受了修改，重新连上时怎么办？最省事的办法是“后写者胜”（last writer wins）：每次写带一个时间戳，合并时留下时间戳大的。下一章的模型会显示它悄悄丢掉了什么，第 8 章会显示时钟不准时它丢错了什么。</p>
     <p data-i18n-html="ch6.p7">更好的办法是把数据设计成<strong>怎么合并都不会冲突</strong>。2011 年 Marc Shapiro 等人把这类结构系统化，叫作 <strong>CRDT</strong>（无冲突复制数据类型）。最简单的例子是计数器：不存一个数，而是每个副本存一格“我这里加了几次”，合并时每一格取最大值，读的时候把各格加起来。合并满足交换律、结合律和幂等律，所以不管消息以什么顺序到达、重复几次，所有副本最终得到同一个和，而且一次加法都不会丢。集合、有序列表（协同编辑）、键值映射都有对应的 CRDT。代价是：它只适合“可以交换顺序”的操作。“余额不能小于 0”这种约束仍然需要排队，也就是需要共识。</p>
     <p data-i18n-html="ch6.p8">两者之间还有<strong>因果一致</strong>、<strong>读自己的写</strong>、<strong>单调读</strong>等模型，各自补上最终一致性里最让用户困惑的一种现象。</p>
-    <p class="take" data-i18n-html="ch6.limit">检查器用的是穷举：五个操作最多 120 种排法。真实系统的历史有成千上万个操作，判断是否线性一致在一般情况下是 NP 完全的，Jepsen 这类测试工具（第 9 章）靠剪枝和分解才能在合理时间内检查。模型只有一个寄存器、只有读和写；队列、集合、比较并交换各自有不同的合法历史。</p>
+    <p class="take" data-i18n-html="ch6.limit">检查器用的是穷举：五个操作最多 120 种排法。真实系统的历史有成千上万个操作，判断是否线性一致在一般情况下是 NP 完全的，Jepsen 这类测试工具（第 9 章）靠剪枝和分解才能在合理时间内检查。模型只有一个寄存器、只有读和写；队列、集合、比较并交换各自有不同的合法历史。同一个定义用在一台机器的无锁队列和计数器上是什么样，见<a href="../why-concurrent-programs-break/#ch6">《两个线程为什么会把程序弄坏》第 6 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -687,6 +687,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href="../why-concurrent-programs-break/#ch6">该文第 6 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../how-a-blockchain-agrees/">没有人管账，账本怎么对得上</a></li>
@@ -700,10 +704,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（凭作者记忆列出，写作时未逐篇重读；完整书目见 <code>BRIEF.md</code>）。</strong>Lamport，CACM 1978（逻辑时钟）与 1979（顺序一致性）；Gray 1978（两将军）；Ben-Or，PODC 1983；Fischer、Lynch、Paterson，J. ACM 1985（FLP）；Dwork、Lynch、Stockmeyer，J. ACM 1988；Oki、Liskov，PODC 1988；Gray、Cheriton，SOSP 1989（租约）；Schneider，ACM Computing Surveys 1990；Herlihy、Wing，TOPLAS 1990；Chandra、Toueg，J. ACM 1996；Lamport，TOCS 1998 与 Paxos Made Simple 2001；Brewer，PODC 2000 与 IEEE Computer 2012；Gilbert、Lynch，SIGACT News 2002；Burrows，OSDI 2006（Chubby）；Chandra 等，PODC 2007（Paxos Made Live）；DeCandia 等，SOSP 2007（Dynamo）；Hunt 等，USENIX ATC 2010（ZooKeeper）；Shapiro 等 2011（CRDT）；Abadi，IEEE Computer 2012（PACELC）；Corbett 等，OSDI 2012（Spanner）；Moraru 等，SOSP 2013（EPaxos）；Ongaro、Ousterhout，USENIX ATC 2014（Raft）与 Ongaro 博士论文 2014；Kulkarni 等 2014（HLC）；Yuan 等，OSDI 2014；Hawblitzel 等，SOSP 2015（IronFleet）；Wilcox 等，PLDI 2015（Verdi）；Newcombe 等，CACM 2015；Howard、Malkhi、Spiegelman 2016（Flexible Paxos）；Jepsen 报告（2013 年起）。</p><p><strong>模型。</strong>第 3 章：独立宕机，二项分布精确求和。第 4 章：公式 1 − (1 − d/R)^m，加第 5 章模型的重复选举。第 5 章：按 Raft 论文图 2 写的整毫秒模拟器，心跳 50 毫秒，选举超时 150–300 毫秒，单程延迟 8–20 毫秒（每条独立随机，因此会乱序），可选丢包；图 8 由脚本触发选举。第 6 章：单寄存器，穷举排法。第 7 章：同一个 Raft 模型对比“后写者胜”的存储。第 8 章：Lamport 时钟两条规则；租约条件是真实时间里的一次比较。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261210c"></script>
-<script src="copy.zh.js?v=20261210c"></script>
-<script src="copy.en.js?v=20261210c" onerror="void 0"></script>
-<script src="app.js?v=20261210c"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -5096,6 +5096,21 @@
       "path": "psychology/emotion/what-stress-does/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-concurrent-programs-break": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-concurrent-programs-break-20261223",
+      "kind": "original",
+      "sourceRevision": "f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8",
+      "previousSourceRevision": "f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么并发的错误很难复现？；互斥锁怎么保证一次只进一个？；怎么等一件事发生：条件变量为什么要用 while？；死锁是怎么发生的？怎么避免？；不用锁行不行？CAS 和 ABA 问题；并发的对象怎样才算正确？线性一致性；不共享内存会更安全吗？通道、actor 和 async/await；锁的代价有多大？为什么一把大锁常常是对的；前沿在哪（2026 年 12 月）；写并发代码之前，先问七件事",
+        "en": "Whole essay written from scratch: Why are race conditions so hard to reproduce?; How does a mutex let only one thread in?; Why do you wait on a condition variable in a while loop?; What causes a deadlock, and how do you prevent it?; Can you do without locks? CAS and the ABA problem; When is a concurrent object correct? Linearizability; Is message passing safer than shared memory? Channels, actors and async/await; How much does a lock cost, and why is one big lock often right?; Where is the frontier? (December 2026); What should you check before writing concurrent code?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23, with its sources opened while writing; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources are listed on the page and in BRIEF.md",
+      "path": "computing/systems/why-concurrent-programs-break/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

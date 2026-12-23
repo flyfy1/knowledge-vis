@@ -553,5 +553,6 @@ window.ESSAY_COPY.en = {
   "site.bl.13": "<a href=\"../how-thunderbolt-works/\">How Thunderbolt Works</a>: <a href=\"../how-thunderbolt-works/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.14": "<a href=\"../how-virtual-memory-works/\">How Virtual Memory Works</a>: <a href=\"../how-virtual-memory-works/#ch10\">its chapter 10</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../how-virtual-memory-works/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.15": "<a href=\"../storage-over-a-network/\">Drives Across a Wire</a>: <a href=\"../storage-over-a-network/#ch6\">its chapter 6</a> → <a href=\"#ch12\">this page chapter 12</a>",
-  "site.bl.16": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>: <a href=\"../why-nvme-is-fast/#ch7\">its chapter 7</a> → <a href=\"#ch11\">this page chapter 11</a>"
+  "site.bl.16": "<a href=\"../why-concurrent-programs-break/\">Why Concurrent Programs Break: Race Conditions, Locks and Deadlock</a>: <a href=\"../why-concurrent-programs-break/#ch7\">its chapter 7</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.17": "<a href=\"../why-nvme-is-fast/\">Why NVMe Is So Fast</a>: <a href=\"../why-nvme-is-fast/#ch7\">its chapter 7</a> → <a href=\"#ch11\">this page chapter 11</a>"
 };

@@ -536,12 +536,14 @@ Machine learning: examples instead of rules
 NMOS pulls down, PMOS pulls up: the transistor as a switch
 Processes, threads and the context switch
 Switches Make Logic Gates
+Thread interleavings: why race bugs are hard to reproduce
 Tokens and BPE tokenization
 The Turing machine: a tape, a head and a finite rule table
 The artificial neuron and the perceptron
 The CMOS inverter: one above, one below, one always off
 Hexadecimal: one digit per four bits
 Isolation levels and the five concurrency anomalies
+Mutexes and critical sections
 NAND Is Universal
 Predicting the next token (bigram model)
 Two yardsticks for a scheduler: turnaround and response time
@@ -549,6 +551,7 @@ Sum of products: any truth table becomes a circuit
 The universal Turing machine and the Church–Turing thesis
 Counting in Binary
 Character encodings and mojibake: ASCII, GBK and garbled text
+Condition variables and semaphores
 The diagonal argument: programs are countable, functions are not
 Hidden layers and activation functions
 Karnaugh maps: circling neighbouring 1s
@@ -557,6 +560,7 @@ The multilevel feedback queue: guessing the future from the past
 n-gram models and data sparsity
 Serializability, the conflict graph and two-phase locking
 Pull-up and pull-down networks: the dual structure of a CMOS gate
+Deadlock: four conditions and lock ordering
 Decoders and lookup tables: change the data, change the circuit
 The halting problem and the busy beaver
 Proportional share: lottery, stride and virtual runtime
@@ -569,6 +573,7 @@ How one attention head computes
 Bitmaps, channels and bit depth: pictures and sounds as numbers
 Carry-lookahead: working out the carry early
 Why a gate takes time: load capacitance, fan-out and the ring oscillator
+Lock-free programming, the CAS loop and the ABA problem
 Priority inversion and priority inheritance
 Rice's theorem: questions about program behaviour are undecidable
 Softmax and the loss function
@@ -579,11 +584,13 @@ The frontier of logic transistors (December 2026)
 The computability frontier (December 2026)
 Latches and Metastability
 Learned features and representations
+Message passing: channels, actors and async/await
 The scheduling frontier: EEVDF, sched_ext and hybrid cores
 Shift and add: how circuits multiply
 Sampling temperature, top-k and top-p
 Transaction frontier: deterministic databases, synchronized clocks, distributed SQL
 Clocks, Flip-Flops and Counters
+The frontier of concurrent programming (2026)
 The frontier of encoding (December 2026)
 The frontier of logic synthesis and AI-designed circuits (December 2026)
 The frontier of neural networks (2026): what scale changed

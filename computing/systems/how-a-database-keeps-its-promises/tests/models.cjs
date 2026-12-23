@@ -269,7 +269,7 @@ for (const lv of M.LEVELS.concat(['sifu'])) for (const sid of M.SCENARIO_IDS) {
   }
   for (const [l, md] of [['zh', zh], ['en', en]]) {
     for (const m of md.matchAll(/\[\[([a-z0-9-]+)/g)) ok(`${l}: [[${m[1]}]] is a live page`, reg.pages[m[1]] && reg.pages[m[1]].status === 'live', m[1]);
-    ok(`${l}: unregistered siblings are plain text`, !/\[\[(how-sqlite-fits|why-concurrent-programs-break|how-a-file-system-survives|how-machines-agree)/.test(md));
+    ok(`${l}: unregistered siblings are plain text`, !/\[\[(how-sqlite-fits|how-a-file-system-survives|how-machines-agree)/.test(md));
   }
 }
 

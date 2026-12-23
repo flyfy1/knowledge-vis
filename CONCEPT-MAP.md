@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1508 个概念 · 2658 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1515 个概念 · 2679 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3287,12 +3287,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
+| 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | ../computing/systems/why-concurrent-programs-break/#ch1 | why-concurrent-programs-break |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
 | 人工神经元与感知机 / The artificial neuron and the perceptron | ../computing/ml/what-a-neural-network-is/#ch2 | what-a-neural-network-is |
 | CMOS 反相器：一上一下，总有一边断开 / The CMOS inverter: one above, one below, one always off | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch3 | how-a-transistor-becomes-a-gate |
 | 十六进制：四个位一个字 / Hexadecimal: one digit per four bits | ../computing/foundations/how-everything-becomes-bits/#ch2 | how-everything-becomes-bits |
 | 隔离级别与五种并发异常 / Isolation levels and the five concurrency anomalies | ../computing/systems/how-a-database-keeps-its-promises/#ch2 | how-a-database-keeps-its-promises |
+| 互斥锁与临界区 / Mutexes and critical sections | ../computing/systems/why-concurrent-programs-break/#ch2 | why-concurrent-programs-break |
 | 与非门的通用性 / NAND Is Universal | ../computing/systems/switches-that-compute/#ch2 | switches-that-compute |
 | 预测下一个 token（二元模型） / Predicting the next token (bigram model) | ../computing/ml/how-a-chatbot-writes/#ch2 | how-a-chatbot-writes |
 | 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
@@ -3300,6 +3302,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
+| 条件变量与信号量 / Condition variables and semaphores | ../computing/systems/why-concurrent-programs-break/#ch3 | why-concurrent-programs-break |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
 | 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
@@ -3308,6 +3311,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
+| 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | ../computing/systems/why-concurrent-programs-break/#ch4 | why-concurrent-programs-break |
 | 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
 | 停机问题与忙碌海狸 / The halting problem and the busy beaver | ../computing/foundations/what-computers-cannot-compute/#ch6 | what-computers-cannot-compute |
 | 按份额分：彩票、步长与虚拟运行时间 / Proportional share: lottery, stride and virtual runtime | ../computing/systems/how-an-os-shares-a-cpu/#ch5 | how-an-os-shares-a-cpu |
@@ -3320,6 +3324,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 位图、通道和位深：图和声音怎样变成一串数 / Bitmaps, channels and bit depth: pictures and sounds as numbers | ../computing/foundations/how-everything-becomes-bits/#ch6 | how-everything-becomes-bits |
 | 超前进位：让进位提前算出来 / Carry-lookahead: working out the carry early | ../computing/foundations/from-truth-tables-to-an-alu/#ch5 | from-truth-tables-to-an-alu |
 | 门为什么要等：负载电容、扇出和环形振荡器 / Why a gate takes time: load capacitance, fan-out and the ring oscillator | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch6 | how-a-transistor-becomes-a-gate |
+| 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | ../computing/systems/why-concurrent-programs-break/#ch5 | why-concurrent-programs-break |
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
 | softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
@@ -3330,11 +3335,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
 | 学出来的特征与表示 / Learned features and representations | ../computing/ml/what-a-neural-network-is/#ch7 | what-a-neural-network-is |
+| 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | ../computing/systems/why-concurrent-programs-break/#ch7 | why-concurrent-programs-break |
 | 调度的前沿：EEVDF、sched_ext 与大小核 / The scheduling frontier: EEVDF, sched_ext and hybrid cores | ../computing/systems/how-an-os-shares-a-cpu/#ch9 | how-an-os-shares-a-cpu |
 | 移位相加：电路怎么做乘法 / Shift and add: how circuits multiply | ../computing/foundations/from-truth-tables-to-an-alu/#ch6 | from-truth-tables-to-an-alu |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
+| 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | ../computing/systems/why-concurrent-programs-break/#ch9 | why-concurrent-programs-break |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
 | 逻辑综合与 AI 设计电路的前沿（2026 年 12 月） / The frontier of logic synthesis and AI-designed circuits (December 2026) | ../computing/foundations/from-truth-tables-to-an-alu/#ch9 | from-truth-tables-to-an-alu |
 | 神经网络的前沿（2026）：规模改变了什么 / The frontier of neural networks (2026): what scale changed | ../computing/ml/what-a-neural-network-is/#ch10 | what-a-neural-network-is |
@@ -4275,7 +4282,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-347 个页面拥有 1505 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+348 个页面拥有 1512 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7264,6 +7271,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ARM64 调用约定与断点排查 / ARM64 Calling Convention & Breakpoint Triage | `computing/systems/how-to-crack-an-encrypted-image/#ch6` |
 | ARM64 ADRP 相对寻址与 ASLR / ARM64 ADRP Addressing & ASLR | `computing/systems/how-to-crack-an-encrypted-image/#ch7` |
 | sret 返回指针与 libc++ std::string 布局 / sret Return Pointer & libc++ std::string Layout | `computing/systems/how-to-crack-an-encrypted-image/#ch8` |
+
+### 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock
+
+`computing/systems/why-concurrent-programs-break/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | `computing/systems/why-concurrent-programs-break/#ch1` |
+| 互斥锁与临界区 / Mutexes and critical sections | `computing/systems/why-concurrent-programs-break/#ch2` |
+| 条件变量与信号量 / Condition variables and semaphores | `computing/systems/why-concurrent-programs-break/#ch3` |
+| 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | `computing/systems/why-concurrent-programs-break/#ch4` |
+| 无锁编程、CAS 循环与 ABA 问题 / Lock-free programming, the CAS loop and the ABA problem | `computing/systems/why-concurrent-programs-break/#ch5` |
+| 消息传递：通道、actor 与 async/await / Message passing: channels, actors and async/await | `computing/systems/why-concurrent-programs-break/#ch7` |
+| 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | `computing/systems/why-concurrent-programs-break/#ch9` |
 
 ### 天气预报是怎么算出来的 / How Weather Is Forecast
 

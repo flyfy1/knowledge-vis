@@ -128,16 +128,69 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-redis-answers-in-microseconds",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-v8-runs-javascript",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-database-keeps-its-promises",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-an-os-shares-a-cpu",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-cores-share-memory",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-cores-share-memory",
-  "how-an-os-shares-a-cpu",
   "graph-algorithms",
-  "markov-chains",
-  "how-a-database-keeps-its-promises",
-  "how-v8-runs-javascript",
-  "how-redis-answers-in-microseconds",
-  "how-machines-agree"
+  "markov-chains"
  ],
  "bindings": [
   "ch1.free3",

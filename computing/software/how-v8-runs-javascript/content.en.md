@@ -504,7 +504,7 @@ say.starved: <em>Microtask starvation!</em> Each <code>Promise.then</code> appen
 say.done: Turn finished cleanly in strict order: <code>{order}</code>—every microtask settled before the first macrotask phase ran.
 :::
 
-The model reflects Node.js `process.nextTick` and libuv Check/Timers ordering; browsers omit `nextTick` and run `MicrotaskCheckpoint` after each task callback and before animation frames (and `setTimeout(0)` vs `setImmediate` ordering is host-specific). {.take}
+The model reflects Node.js `process.nextTick` and libuv Check/Timers ordering; browsers omit `nextTick` and run `MicrotaskCheckpoint` after each task callback and before animation frames (and `setTimeout(0)` vs `setImmediate` ordering is host-specific). For why concurrency bugs remain even with a single thread, see [[why-concurrent-programs-break#ch7|Why Concurrent Programs Break, chapter 7]]. {.take}
 
 ## Where the frontier is (November 2026) {#ch10}
 

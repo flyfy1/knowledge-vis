@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1508,
-    "edges": 2658,
+    "nodes": 1515,
+    "edges": 2679,
     "trails": 14,
     "questions": 124,
-    "fragments": 318
+    "fragments": 319
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14447,6 +14447,168 @@
       ]
     },
     {
+      "concept": "thread-interleaving-count",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "thread-interleaving-count",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "mutex-critical-section",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "mutex-critical-section",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "condition-variable-semaphore",
+      "page": "how-an-os-shares-a-cpu",
+      "taughtBy": [
+        "process-thread-model",
+        "scheduling-turnaround-response",
+        "multilevel-feedback-queue",
+        "proportional-share-scheduling",
+        "priority-inversion",
+        "scheduling-frontier"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "deadlock-four-conditions",
+      "page": "how-a-database-keeps-its-promises",
+      "taughtBy": [
+        "acid-transaction",
+        "isolation-anomalies",
+        "serializability-conflict-graph",
+        "snapshot-isolation-write-skew",
+        "write-ahead-log-recovery",
+        "transaction-frontier"
+      ]
+    },
+    {
+      "concept": "lock-free-cas-aba",
+      "page": "how-cores-share-memory",
+      "taughtBy": [
+        "cache-coherence-problem",
+        "coherence-invariants",
+        "snooping-msi-mesi-moesi",
+        "directory-coherence",
+        "lost-update-race",
+        "atomic-instructions",
+        "contended-cache-line",
+        "sequential-consistency-store-buffer",
+        "tso-weak-ordering-fences",
+        "spinlock-scaling",
+        "coherence-frontier-2026",
+        "shared-data-checklist"
+      ]
+    },
+    {
+      "concept": "message-passing-csp-actors",
+      "page": "how-v8-runs-javascript",
+      "taughtBy": [
+        "v8-tiered-pipeline",
+        "v8-pointer-tagging-compression",
+        "v8-hidden-classes-map",
+        "v8-inline-caches",
+        "v8-ignition-bytecode",
+        "v8-deoptimization-osr",
+        "v8-elements-kind",
+        "v8-orinoco-gc",
+        "v8-eventloop-microtasks",
+        "v8-turboshaft-sandbox-jspi-frontier"
+      ]
+    },
+    {
+      "concept": "message-passing-csp-actors",
+      "page": "how-redis-answers-in-microseconds",
+      "taughtBy": [
+        "redis-event-loop",
+        "redis-resp-pipelining",
+        "redis-embstr-listpack-encodings",
+        "redis-incremental-rehash",
+        "redis-zset-skiplist",
+        "redis-io-threads",
+        "redis-bgsave-cow-aof",
+        "redis-active-expire",
+        "redis-approx-lru-morris-lfu",
+        "redis-hash-slots",
+        "redis-scan-reverse-cursor",
+        "redis-vector-sets-frontier"
+      ]
+    },
+    {
+      "concept": "concurrency-frontier",
+      "page": "how-machines-agree",
+      "taughtBy": [
+        "two-generals-flp",
+        "quorums-and-paxos",
+        "raft-consensus",
+        "linearizability-consistency",
+        "cap-pacelc-leases",
+        "consensus-frontier"
+      ]
+    },
+    {
       "concept": "cooking-time-thickness",
       "page": "thermodynamics",
       "taughtBy": [
@@ -16679,10 +16841,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3348448,
+  "sizeBytes": 3366616,
   "questionsBytes": 173006,
-  "combinedBytes": 3521454,
-  "indexBytes": 60562,
+  "combinedBytes": 3539622,
+  "indexBytes": 60868,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 203587,
@@ -16697,7 +16859,7 @@
     "systems.edges": 118178,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 185929,
+    "measurement.edges": 186417,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
@@ -16708,8 +16870,8 @@
     "earth.nodes": 41408,
     "earth.edges": 75386,
     "earth.questions": 6822,
-    "computing.nodes": 500055,
-    "computing.edges": 461881,
+    "computing.nodes": 505127,
+    "computing.edges": 472300,
     "computing.questions": 2766,
     "society.nodes": 302462,
     "society.edges": 460612,
@@ -16718,12 +16880,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 56961,
-    "titles.en": 66674
+    "titles.zh": 57215,
+    "titles.en": 66993
   },
   "titleBytes": {
-    "zh": 56961,
-    "en": 66674
+    "zh": 57215,
+    "en": 66993
   },
-  "upfrontBytes": 127236
+  "upfrontBytes": 127861
 }

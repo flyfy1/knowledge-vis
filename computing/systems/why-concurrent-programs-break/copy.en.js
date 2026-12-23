@@ -401,13 +401,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Systems & Security",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../software/how-redis-answers-in-microseconds/\">How Redis Answers in Microseconds</a>: <a href=\"../../software/how-redis-answers-in-microseconds/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../software/how-v8-runs-javascript/\">How V8 Runs JavaScript</a>: <a href=\"../../software/how-v8-runs-javascript/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../how-a-database-keeps-its-promises/\">What a Database Transaction Actually Guarantees</a>: <a href=\"../how-a-database-keeps-its-promises/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../how-an-os-shares-a-cpu/\">How One CPU Runs a Hundred Programs at Once</a>: <a href=\"../how-an-os-shares-a-cpu/#ch6\">its chapter 6</a>",
+  "site.bl.5": "<a href=\"../how-cores-share-memory/\">How Cores Share Memory</a>: <a href=\"../how-cores-share-memory/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../how-cores-share-memory/#ch10\">its chapter 10</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.6": "<a href=\"../how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>: <a href=\"../how-machines-agree/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../how-cores-share-memory/\">How Cores Share Memory</a>",
-  "site.rel.2": "<a href=\"../how-an-os-shares-a-cpu/\">How One CPU Runs a Hundred Programs at Once</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/graph-algorithms/\">Graph Algorithms · Let Edges Lead</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>",
-  "site.rel.5": "<a href=\"../how-a-database-keeps-its-promises/\">What a Database Transaction Actually Guarantees</a>",
-  "site.rel.6": "<a href=\"../../software/how-v8-runs-javascript/\">How V8 Runs JavaScript</a>",
-  "site.rel.7": "<a href=\"../../software/how-redis-answers-in-microseconds/\">How Redis Answers in Microseconds</a>",
-  "site.rel.8": "<a href=\"../how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/graph-algorithms/\">Graph Algorithms · Let Edges Lead</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/markov-chains/\">Markov Chains · The Next Step Depends Only on Now</a>"
 };

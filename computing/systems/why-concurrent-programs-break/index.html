@@ -168,6 +168,7 @@
     <p class="sub" data-i18n-html="hero.sub">同一段代码，一个线程跑永远对，两个线程一起跑偶尔错。<br>错从哪来？锁到底保证了什么？锁自己又带来什么麻烦？</p>
     <p class="lead" data-i18n-html="hero.lead">先给答案。<strong>并发程序会坏，是因为每个线程的步骤可以任意穿插，而写程序的人只想过其中几种穿插。</strong>锁的作用是禁止一部分穿插：同一把锁保护的几段代码，一次只有一段在执行。它不保证你锁对了地方，不保证别人不会等，也不保证两把锁不会互相卡死。第 1 章把两个线程的全部穿插一条条数出来；第 2 章从最普通的读和写造出一把锁；第 3 章讲怎么等“某件事发生”；第 4 章讲互相等到天荒地老的死锁；第 5 章看不用锁行不行；第 6 章问“并发的对象是正确的”究竟是什么意思；第 7 章换一条路，不共享内存，只传消息，并说明 async/await 为什么照样会出错；第 8、9 章是代价和前沿；第 10 章是一张写并发代码前的清单。</p>
     <p class="note" data-i18n-html="hero.note">这篇文章是 AI 写的。六个模型都是<strong>很小的玩具程序</strong>：两三个线程、几步操作，小到可以把所有可能全部走一遍，所以文中的次数和“能不能走到”都是穷举出来的，不是随机试出来的。概率除外：谁在什么时候被切走，由本文自己设定的规则决定，<strong>不是在真机上测的</strong>，用到时会再说明。读之前最好知道线程是什么（<a href="../how-an-os-shares-a-cpu/#ch1">进程和线程</a>：同一个程序里的几条执行流，共享同一份内存）。硬件那一层，也就是缓存怎么保持一致、原子指令怎么实现、自旋锁为什么会变慢，由<a href="../how-cores-share-memory/">多个核心怎么共用一块内存</a>负责，这里只用结论。</p>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-concurrent-programs-break-20261223" data-source-revision="f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8" data-model="claude-opus-5-6" data-thinking="thinking unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；来源在写作时逐一打开过，六个模型都在页面上运行，文中的数字由它们算出并有测试钉住。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; its sources were opened while writing, the six models run on the page, and the numbers in the text come from them and are pinned by tests.</span></p><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 · 思考深度：thinking unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 · Thinking: thinking unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：为什么并发的错误很难复现？；互斥锁怎么保证一次只进一个？；怎么等一件事发生：条件变量为什么要用 while？；死锁是怎么发生的？怎么避免？；不用锁行不行？CAS 和 ABA 问题；并发的对象怎样才算正确？线性一致性；不共享内存会更安全吗？通道、actor 和 async/await；锁的代价有多大？为什么一把大锁常常是对的；前沿在哪（2026 年 12 月）；写并发代码之前，先问七件事。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: Why are race conditions so hard to reproduce?; How does a mutex let only one thread in?; Why do you wait on a condition variable in a while loop?; What causes a deadlock, and how do you prevent it?; Can you do without locks? CAS and the ABA problem; When is a concurrent object correct? Linearizability; Is message passing safer than shared memory? Channels, actors and async/await; How much does a lock cost, and why is one big lock often right?; Where is the frontier? (December 2026); What should you check before writing concurrent code?.</span></p><p>claude-code-why-concurrent-programs-break-20261223 · <a href="https://github.com/flyfy1/knowledge-vis/commit/f717fbccb2a7fd6b0f4dd0c3521e9c05f5fca1c8"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · f717fbcc</a></p></details>
   </div>
 </header>
 
@@ -433,16 +434,19 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../software/how-redis-answers-in-microseconds/">Redis 如何在微秒级响应</a>：<a href="../../software/how-redis-answers-in-microseconds/#ch1">该文第 1 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../software/how-v8-runs-javascript/">V8 是怎么跑起一段 JavaScript 的</a>：<a href="../../software/how-v8-runs-javascript/#ch9">该文第 9 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../how-a-database-keeps-its-promises/">数据库的事务到底保证了什么</a>：<a href="../how-a-database-keeps-its-promises/#ch4">该文第 4 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../how-an-os-shares-a-cpu/">一颗 CPU 怎么同时跑一百个程序</a>：<a href="../how-an-os-shares-a-cpu/#ch6">该文第 6 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../how-cores-share-memory/">多个核心怎么共用一块内存</a>：<a href="../how-cores-share-memory/#ch5">该文第 5 章</a> → <a href="#ch1">本页第 1 章</a>；<a href="../how-cores-share-memory/#ch10">该文第 10 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a>：<a href="../how-machines-agree/#ch6">该文第 6 章</a> → <a href="#ch6">本页第 6 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../how-cores-share-memory/">多个核心怎么共用一块内存</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../how-an-os-shares-a-cpu/">一颗 CPU 怎么同时跑一百个程序</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/graph-algorithms/">图算法 · 让边带你走</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/markov-chains/">马尔可夫链 · 下一步只看现在</a></li>
-      <li data-i18n-html="site.rel.5"><a href="../how-a-database-keeps-its-promises/">数据库的事务到底保证了什么</a></li>
-      <li data-i18n-html="site.rel.6"><a href="../../software/how-v8-runs-javascript/">V8 是怎么跑起一段 JavaScript 的</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../software/how-redis-answers-in-microseconds/">Redis 如何在微秒级响应</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/graph-algorithms/">图算法 · 让边带你走</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/markov-chains/">马尔可夫链 · 下一步只看现在</a></li>
     </ul>
   </div>
 </section>
@@ -450,10 +454,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>写作时逐一打开过原文：AWS，《2025 年 10 月 N. Virginia（us-east-1）区域 DynamoDB 服务中断说明》<a href="https://aws.amazon.com/message/101925/">aws.amazon.com/message/101925</a>；N. Leveson、C. Turner，《Therac-25 事故调查》，IEEE Computer，1993 年 7 月；S. Lu 等，《Learning from Mistakes》，ASPLOS 2008；E. W. Dijkstra，EWD123《Cooperating Sequential Processes》、EWD310（哲学家就餐）和 EWD1000（考题的来历）；G. L. Peterson，《Myths About the Mutual Exclusion Problem》，Information Processing Letters，1981；futex(2) 手册页；B. Lampson、D. Redell，《Experience with Processes and Monitors in Mesa》，CACM，1980；POSIX.1-2024 的 pthread_cond_wait；R. 和 A. Arpaci-Dusseau，《Operating Systems: Three Easy Pieces》条件变量一章；E. Coffman、M. Elphick、A. Shoshani，《System Deadlocks》，Computing Surveys，1971；M. Michael，《Hazard Pointers》，IEEE TPDS，2004；M. Michael、M. Scott，无阻塞队列，1996；M. Herlihy、J. Wing，《Linearizability》，ACM TOPLAS，1990；C. A. R. Hoare，《Communicating Sequential Processes》，CACM，1978；C. Hewitt 等，ACTOR 形式体系，IJCAI 1973；A. Gerrand，《Share Memory By Communicating》，Go 博客，2010；Go 语言规范；Erlang 参考手册；T. Tu 等，《Understanding Real-World Concurrency Bugs in Go》，ASPLOS 2019；M. Blasgen 等，《The Convoy Phenomenon》，IBM 研究报告 RJ2516，1977 年（1979 年修订）；Rustonomicon；OpenJDK JEP 543；Python 3.14 文档；Go 1.25 发布说明和竞争检测器文档；M. Musuvathi 等，CHESS，OSDI 2008；C. Newcombe 等，《Use of Formal Methods at Amazon Web Services》，2014；J. Zhou 等，FoundationDB，SIGMOD 2021。</p><p><strong>模型。</strong>第 1 章：两个无循环的线程，动态规划数遍全部穿插；“换人的机会”和由它算出的概率是本文设定的示意，不是测量。第 2 章：入口协议的全状态搜索，“写会迟到”是每个线程一条先进先出的写缓冲。第 3 章：有界缓冲区，Mesa 语义，全状态搜索。第 4 章：哲学家的马尔可夫链，精确迭代；点谁行动的规则是本文设定的。第 5 章：Treiber 式的栈，数遍全部穿插；分配器归还旧地址是假设的最坏情形。第 6 章：穷举所有尊重时间先后的排法。第 8 章：阿姆达尔公式。代码在页面的 models.js 里，文中数字由测试从模型重新推出。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

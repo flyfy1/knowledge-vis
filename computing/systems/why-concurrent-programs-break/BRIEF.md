@@ -103,3 +103,9 @@ zh 320 and en 1280); canvas sweep 1096 states, no collisions. JEP 543 checked to
 Limits: the hazard-pointer checks cover two threads and one announcement slot. They do not cover the full C++ or Java memory model.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), independent reviewer: both editions read in full, main incident, study and version claims against sources, models re-derived, browser and canvas checks rerun
+
+## Status 2026-12-23 (registrar)
+
+Registered as computing/systems, stage senior. All 21 proposed edges added after checking each against its chapter. Back-links added on
+how-an-os-shares-a-cpu (ch6), how-a-database-keeps-its-promises (ch4), how-machines-agree (ch6), how-cores-share-memory (ch5, ch10),
+how-v8-runs-javascript (ch9) and how-redis-answers-in-microseconds (ch1). Linearizability stays with how-machines-agree.

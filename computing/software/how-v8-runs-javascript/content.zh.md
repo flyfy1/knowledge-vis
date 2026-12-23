@@ -504,7 +504,7 @@ say.starved: <em>微任务饥饿锁死！</em>每个 <code>Promise.then</code> �
 say.done: 本轮全部排空，严格输出：<code>{order}</code>——所有微任务都在第一个宏任务接手前已经跑完。
 :::
 
-模型展示的是 Node.js 的 `process.nextTick` 与 libuv Check/Timers 典型接缝；浏览器环境没有 `nextTick`，而是把微任务检查点嵌在每个任务回调与每一帧 `requestAnimationFrame` 渲染之前（如果两个计时器恰好在同一毫秒到期，顺序还取决于宿主调度精度）。 {.take}
+模型展示的是 Node.js 的 `process.nextTick` 与 libuv Check/Timers 典型接缝；浏览器环境没有 `nextTick`，而是把微任务检查点嵌在每个任务回调与每一帧 `requestAnimationFrame` 渲染之前（如果两个计时器恰好在同一毫秒到期，顺序还取决于宿主调度精度）。只有一个线程，为什么仍会有并发错误，见[[why-concurrent-programs-break#ch7|《两个线程为什么会把程序弄坏》第 7 章]]。 {.take}
 
 ## 前沿在哪（2026 年 11 月） {#ch10}
 

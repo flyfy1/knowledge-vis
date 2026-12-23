@@ -33,6 +33,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-concurrent-programs-break",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch2.p1",
    "to": "how-a-nic-moves-packets",
    "anchor": "ch3"
@@ -114,6 +119,15 @@
     {
      "from": "ch9",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
     }
    ]
   },

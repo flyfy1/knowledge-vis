@@ -28,6 +28,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.p5",
+   "to": "why-concurrent-programs-break",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch5.p1",
    "to": "how-git-stores-history",
    "anchor": "ch4"
@@ -88,7 +93,25 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    },
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  }
+ ],
  "related": [
   "how-postgresql-runs-a-query",
   "how-cores-share-memory",

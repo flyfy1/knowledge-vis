@@ -210,6 +210,15 @@
    ]
   },
   {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-we-forget",
    "links": [
     {

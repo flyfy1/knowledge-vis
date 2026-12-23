@@ -386,7 +386,7 @@
   <div class="wrap">
     <p data-i18n-html="ch6.p3">默认的 M 跑 10 毫秒。没有继承时，H 在第 3 毫秒开始等锁，一共等了 13 毫秒，从到达到完成用了 16 毫秒；把 M 拖到 40 毫秒，H 等锁的时间变成 43 毫秒。勾上优先级继承，H 只等 3 毫秒，也就是 L 临界区剩下的那一段，从到达到完成 6 毫秒，而且这个数和 M 多长无关。</p>
     <p data-i18n-html="ch6.p4">这个解法的系统化分析来自卡内基梅隆大学的 Lui Sha、Ragunathan Rajkumar 和 John Lehoczky 1990 年的论文。他们讨论了两种协议。<strong>优先级继承</strong>：持锁者在有更高优先级的任务等它时，临时升到那个优先级，放锁时降回来。它简单，但如果高优先级任务一路要拿好几把锁，可能被好几个低优先级任务各挡一次，形成一串。<strong>优先级天花板</strong>：每把锁事先标上“可能用它的任务里最高的那个优先级”，一个任务只有在自己的优先级高于所有被别人拿着的锁的天花板时才能拿锁。它能保证高优先级任务最多被挡一次，还能顺便避免死锁，代价是要事先知道谁会用哪把锁，这在实时系统里通常是知道的。</p>
-    <p data-i18n-html="ch6.p5">通用操作系统也会遇到这个问题，只是后果通常是“偶尔卡一下”而不是“重启”。Linux 从 2006 年前后开始为用户态的锁提供支持优先级继承的版本，实时补丁大量依赖它。在用户程序里，一个常见的变体是：后台线程拿着锁做低优先级的工作，界面线程等这把锁，于是界面卡顿；有些系统会让等锁的界面线程把自己的优先级“捐”给持锁的线程。互斥锁本身、死锁和别的并发问题，本站计划中讲并发的一篇会专门讨论，这里只讲调度的一面。</p>
+    <p data-i18n-html="ch6.p5">通用操作系统也会遇到这个问题，只是后果通常是“偶尔卡一下”而不是“重启”。Linux 从 2006 年前后开始为用户态的锁提供支持优先级继承的版本，实时补丁大量依赖它。在用户程序里，一个常见的变体是：后台线程拿着锁做低优先级的工作，界面线程等这把锁，于是界面卡顿；有些系统会让等锁的界面线程把自己的优先级“捐”给持锁的线程。互斥锁本身、死锁和别的并发问题，<a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>专门讨论，这里只讲调度的一面。</p>
     <p class="take" data-i18n-html="ch6.limit">模型只有一把锁、三个任务、整数毫秒。真实的反转常常藏在库函数、驱动或者内存分配器里的一把锁后面，调试时很难看出是哪三个任务。</p>
   </div>
 </section>
@@ -469,6 +469,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：→ <a href="#ch1">本页第 1 章</a>；<a href="../why-concurrent-programs-break/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a></li>
@@ -480,10 +484,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>R. H. Arpaci-Dusseau、A. C. Arpaci-Dusseau，《操作系统导论》（Operating Systems: Three Easy Pieces），第 4 章（进程）、第 6 章（受限直接执行：时钟中断和上下文切换）、第 7 章（调度入门：FIFO、SJF、STCF、RR 和本文第 2、3 章的例子）、第 8 章（多级反馈队列和它的五条规则）、第 9 章（比例份额：彩票、步长、CFS）、第 10 章（多处理器调度）、第 26 章（线程）。F. J. Corbató 等，CTSS，1962 年。C. A. Waldspurger、W. E. Weihl，彩票调度，OSDI 1994；步长调度，1995 年麻省理工学院技术报告。I. Stoica 等，EEVDF，1990 年代中期。L. Sha、R. Rajkumar、J. P. Lehoczky，《优先级继承协议》，IEEE Transactions on Computers，1990 年。G. Reeves 关于火星探路者重启的说明（1997 年 12 月）。R. D. Blumofe、C. E. Leiserson，工作窃取调度，1990 年代。J. Dean、L. A. Barroso，《大规模下的尾巴》，Communications of the ACM，2013 年。Linux 的版本号、年份和默认值凭记忆写成，未逐条核对。</p><p><strong>模型。</strong>第 1 章：一颗 CPU、毫秒为单位的时钟，协作式下程序自己阻塞才换人，时钟中断下每个间隔检查一次是否有人在等。第 2 章：FIFO、SJF、STCF、RR 和一个三级 MLFQ，复现 OSTEP 第 7 章的例子；SJF 最优性用穷举所有排法验证。第 3 章：时间片轮转加上每次切换的固定开销和换人后的半速热身，两者都是调出来的参数。第 4 章：OSTEP 第 8 章的规则，三级、时间片 10、20、40 毫秒，作业节奏是调出来的。第 5 章：彩票（固定种子的伪随机数）和步长调度，票数 3 : 2 : 1。第 6 章：固定优先级、一把锁，有无优先级继承。第 8 章：单服务台排队的公式 ρ/(1 − ρ)。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -318,7 +318,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch5.p5"></p>
-    <p class="take" data-i18n-html="ch5.limit">调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。</p>
+    <p class="take" data-i18n-html="ch5.limit">调度器只在读和写之间切换，真核心是同时在跑，一次写回会因为缓存行在路上而延迟。另外，按 C 和 C++ 的规矩，数据竞争的程序行为是未定义的，编译器可以把一百万次加法合并成一次，所以真程序连「小于两百万」都不保证。两个线程的步骤一共有多少种先后、为什么这类错误难复现，见<a href="../why-concurrent-programs-break/#ch1">《两个线程为什么会把程序弄坏》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -405,7 +405,7 @@
   <div class="wrap">
     <p data-i18n-html="ch10.p3"></p>
     <p data-i18n-html="ch10.p4">日常写程序用的是语言和系统提供的锁（互斥量），它们在等得久时会让线程睡下去，不是一直空转；但「锁所在的那一行在核心之间搬来搬去」的代价是一样的。更根本的办法还是第 7 章那句：别让太多核心抢同一样东西。</p>
-    <p class="take" data-i18n-html="ch10.limit">模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。</p>
+    <p class="take" data-i18n-html="ch10.limit">模拟器里每个核心每轮一次访问、整步完成，真机上读命中比一次总线请求快上百倍，抢锁的节奏也不整齐。持锁时间是调出来的；它只影响 TAS（成正比），对另外三种几乎没有影响。用锁写程序时会遇到什么，比如死锁，见<a href="../why-concurrent-programs-break/#ch4">《两个线程为什么会把程序弄坏》第 4 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch11">
@@ -439,6 +439,7 @@
       <li data-i18n-html="site.bl.9"><a href="../how-machines-agree/">几台随时会坏的机器怎么说出同一个答案</a>：→ <a href="#ch8">本页第 8 章</a>；<a href="../how-machines-agree/#ch6">该文第 6 章</a> → <a href="#ch8">本页第 8 章</a></li>
       <li data-i18n-html="site.bl.10"><a href="../how-the-os-talks-to-hardware/">操作系统是怎么和硬件说话的</a>：<a href="../how-the-os-talks-to-hardware/#ch7">该文第 7 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-the-os-talks-to-hardware/#ch14">该文第 14 章</a> → <a href="#ch9">本页第 9 章</a></li>
       <li data-i18n-html="site.bl.11"><a href="../how-virtual-memory-works/">虚拟内存是怎么工作的</a>：<a href="../how-virtual-memory-works/#ch13">该文第 13 章</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href="../why-concurrent-programs-break/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch8">本页第 8 章</a>；<a href="../why-concurrent-programs-break/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a>、<a href="#ch10">本页第 10 章</a>、<a href="#ch9">本页第 9 章</a>；<a href="../why-concurrent-programs-break/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a>、<a href="#ch7">本页第 7 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
     </ul>
   </div>
 </section>
@@ -446,10 +447,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer">多个核心怎么共用一块内存 · 一篇可以动手的长文。模型：窥探式 MSI / MESI / MOESI（Papamarcos 与 Patel 1984；Sorin、Hill、Wood 与 Nagarajan，《A Primer on Memory Consistency and Cache Coherence》第 2 版第 2、7、8 章），目录存储与消息数（同书第 8 章），全部交错的精确计数，CAS 与原子加法的随机调度，按 Chips and Cheese 实测的核心间交接时间，x86-TSO 抽象机（Sewell、Sarkar、Owens、Zappa Nardelli 与 Myreen，CACM 2010），Armv8 / RVWMO 风格的弱模型（Arm 白皮书《Synchronization Overview and Case Study on Arm Architecture》v1.2，2022；RISC-V 非特权规范 RVWMO 章），四种自旋锁（Mellor-Crummey 与 Scott，ACM TOCS 1991）。来源、日期和没有核实的地方见本目录的 BRIEF.md。</div></footer>
 
-<script src="models.js?v=20261121a"></script>
-<script src="copy.zh.js?v=20261121a"></script>
-<script src="copy.en.js?v=20261121a" onerror="void 0"></script>
-<script src="app.js?v=20261121a"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

@@ -401,13 +401,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "计算与智能",
   "site.crumb.sub": "系统与安全",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../software/how-redis-answers-in-microseconds/\">Redis 如何在微秒级响应</a>：<a href=\"../../software/how-redis-answers-in-microseconds/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../software/how-v8-runs-javascript/\">V8 是怎么跑起一段 JavaScript 的</a>：<a href=\"../../software/how-v8-runs-javascript/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../how-a-database-keeps-its-promises/\">数据库的事务到底保证了什么</a>：<a href=\"../how-a-database-keeps-its-promises/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../how-an-os-shares-a-cpu/\">一颗 CPU 怎么同时跑一百个程序</a>：<a href=\"../how-an-os-shares-a-cpu/#ch6\">该文第 6 章</a>",
+  "site.bl.5": "<a href=\"../how-cores-share-memory/\">多个核心怎么共用一块内存</a>：<a href=\"../how-cores-share-memory/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-cores-share-memory/#ch10\">该文第 10 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.6": "<a href=\"../how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：<a href=\"../how-machines-agree/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../how-cores-share-memory/\">多个核心怎么共用一块内存</a>",
-  "site.rel.2": "<a href=\"../how-an-os-shares-a-cpu/\">一颗 CPU 怎么同时跑一百个程序</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/graph-algorithms/\">图算法 · 让边带你走</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>",
-  "site.rel.5": "<a href=\"../how-a-database-keeps-its-promises/\">数据库的事务到底保证了什么</a>",
-  "site.rel.6": "<a href=\"../../software/how-v8-runs-javascript/\">V8 是怎么跑起一段 JavaScript 的</a>",
-  "site.rel.7": "<a href=\"../../software/how-redis-answers-in-microseconds/\">Redis 如何在微秒级响应</a>",
-  "site.rel.8": "<a href=\"../how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/graph-algorithms/\">图算法 · 让边带你走</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/markov-chains/\">马尔可夫链 · 下一步只看现在</a>"
 };

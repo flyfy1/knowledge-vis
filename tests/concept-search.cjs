@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// why-concurrent-programs-break (2026-12-23, computing/systems).
+const CP = 'computing/systems/why-concurrent-programs-break/';
+chapters.push(
+  ['线程交错', 'thread interleaving', CP + '#ch1'],
+  ['互斥锁', 'mutex', CP + '#ch2'],
+  ['信号量', 'semaphore', CP + '#ch3'],
+  ['死锁', 'deadlock', CP + '#ch4'],
+  ['ABA 问题', 'ABA problem', CP + '#ch5'],
+  ['协程', 'coroutine', CP + '#ch7'],
+);
 // what-stress-does (2026-12-23, psychology/emotion).
 const ST = 'psychology/emotion/what-stress-does/';
 chapters.push(

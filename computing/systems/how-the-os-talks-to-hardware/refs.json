@@ -255,6 +255,15 @@
    ]
   },
   {
+   "from": "why-concurrent-programs-break",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "why-nvme-is-fast",
    "links": [
     {

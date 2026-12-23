@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1953 linked page pairs · 1185 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
+1971 linked page pairs · 1201 covered by an atlas edge · 14 with no concept on one side · **756 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2045,6 +2045,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-database-keeps-its-promises#ch3` → `graph-algorithms`: serializability-conflict-graph → ?
 
+## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock
+
+- `how-a-database-keeps-its-promises#ch4` → `why-concurrent-programs-break#ch4`: ? → deadlock-four-conditions
+
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → Git 如何存下全部历史 / How Git Stores All History
 
 - `how-a-database-keeps-its-promises#ch5` → `how-git-stores-history#ch4`: snapshot-isolation-write-skew → git-commit-dag
@@ -2159,6 +2163,12 @@ anchor; a link to the page top has no anchor).
 ## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
 
 - `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
+
+## 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock → 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees
+
+- `why-concurrent-programs-break#ch4` → `how-a-database-keeps-its-promises#ch4`: deadlock-four-conditions → ?
+- `why-concurrent-programs-break#ch6` → `how-a-database-keeps-its-promises#ch3`: ? → serializability-conflict-graph
+- `why-concurrent-programs-break#ch10` → `how-a-database-keeps-its-promises`
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声音是波 · 看见自己的声音 / Sound Is a Wave · Seeing Your Own Voice
 

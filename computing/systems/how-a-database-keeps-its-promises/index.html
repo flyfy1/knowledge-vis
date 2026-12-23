@@ -333,7 +333,7 @@ COMMIT;   -- 或者 ROLLBACK;</pre>
     <figure class="dia" id="dg-twopl" data-dg="twopl"><svg viewBox="0 0 360 244" role="img" data-i18n-aria="dg.twopl.aria" aria-label="示意图：横轴时间，纵轴持有的锁数；蓝色虚线先阶梯上升再阶梯下降，金色实线阶梯上升后保持到提交才一次降到零，红色竖线标出锁点"><defs><marker id="ar-twopl-a3aab8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab8"/></marker></defs><line x1="40" y1="180" x2="344" y2="180" stroke="#a3aab8" stroke-width="1.4" marker-end="url(#ar-twopl-a3aab8)"/><line x1="40" y1="180" x2="40" y2="18" stroke="#a3aab8" stroke-width="1.4" marker-end="url(#ar-twopl-a3aab8)"/><text x="46" y="14" font-size="12" text-anchor="start" dominant-baseline="central" class="m" data-i18n="dg.twopl.y">持有的锁数</text><text x="344" y="196" font-size="12" text-anchor="end" dominant-baseline="central" class="m" data-i18n="dg.twopl.x">时间</text><path d="M40,180 L80,180 L80,140 L120,140 L120,100 L160,100 L160,60 L200,60 L200,100 L240,100 L240,140 L280,140 L280,180" fill="none" stroke="#63c7e6" stroke-width="2" stroke-dasharray="5 4"/><path d="M40,180 L80,180 L80,140 L120,140 L120,100 L160,100 L160,60 L300,60 L300,180" fill="none" stroke="#e9b949" stroke-width="2"/><line x1="160" y1="52" x2="160" y2="180" stroke="#f07a6d" stroke-width="1" stroke-dasharray="2 3"/><text x="166" y="40" font-size="12" text-anchor="start" dominant-baseline="central" class="r" data-i18n="dg.twopl.point">锁点</text><text x="56" y="120" font-size="12" text-anchor="start" dominant-baseline="central" data-i18n="dg.twopl.grow">加锁阶段</text><text x="214" y="128" font-size="12" text-anchor="start" dominant-baseline="central" class="c" data-i18n="dg.twopl.shrink">放锁阶段</text><text x="306" y="60" font-size="12" text-anchor="start" dominant-baseline="central" class="g" data-i18n="dg.twopl.commit">提交</text><rect x="40" y="222" width="14" height="4" rx="1" fill="rgba(233,185,73,1)" stroke="#e9b949" stroke-width="1.3"/><text x="60" y="224" font-size="12" text-anchor="start" dominant-baseline="central" data-i18n="dg.twopl.lstrict">严格两阶段锁</text><rect x="196" y="222" width="14" height="4" rx="1" fill="rgba(99,199,230,1)" stroke="#63c7e6" stroke-width="1.3"/><text x="216" y="224" font-size="12" text-anchor="start" dominant-baseline="central" data-i18n="dg.twopl.lbasic">基本两阶段锁</text></svg><figcaption data-i18n-html="dg.twopl.cap">图 3　一个事务持有的锁数随时间的变化。基本的两阶段锁先一把把加锁，过了锁点再一把把放锁；严格两阶段锁把写锁（通常连同所有锁）一直持有到提交那一刻一起放。示意，不按比例。</figcaption></figure>
     <p data-i18n-html="ch4.p3">基本的两阶段锁还有一个漏洞：T1 在放锁阶段放掉了 x 的写锁，T2 读了 x，然后 T1 回滚，T2 读到的就是脏数据，还得跟着回滚，一个连一个，叫级联回滚。所以实际系统几乎都用<strong>严格两阶段锁</strong>：写锁持有到事务结束。第 2 章实验台里的"可串行化（2PL）"就是这样实现的。</p>
     <p data-i18n-html="ch4.p4">回到实验台，选"写偏斜"和"可串行化（2PL）"。Alice 和 Bob 各自读了 x 和 y，各持有两把共享锁；Alice 要把 x 改成 0，需要 x 的排他锁，但 Bob 持有 x 的共享锁，于是 Alice 等 Bob；Bob 要改 y，等 Alice。两人互相等，谁也走不下去。这叫<strong>死锁</strong>。锁管理器发现等待关系成了环（Alice 等 Bob、Bob 等 Alice），只能挑一个牺牲者回滚，另一个继续。在这一格的 26 种可能执行里，有 15 种以死锁回滚收场；其余的执行里，要么一个人等另一个人提交、再读到新值，要么两人恰好一前一后。没有一种出错，但应用必须准备好"事务被数据库回滚，重试一次"。</p>
-    <p data-i18n-html="ch4.p5">死锁的四个必要条件、为什么按固定顺序加锁就能避免，是并发控制的一般问题（本系列《两个线程为什么会把程序弄坏》一篇专门讲）。数据库里常见的做法是定期在"等待图"里找环，或者给等锁设超时；两种做法都以回滚某个事务结束。</p>
+    <p data-i18n-html="ch4.p5">死锁的四个必要条件、为什么按固定顺序加锁就能避免，是并发控制的一般问题（<a href="../why-concurrent-programs-break/#ch4">《两个线程为什么会把程序弄坏》第 4 章</a>专门讲）。数据库里常见的做法是定期在"等待图"里找环，或者给等锁设超时；两种做法都以回滚某个事务结束。</p>
     <p data-i18n-html="ch4.p6">再看幻读。"可重复读（锁）"那一档把读锁也持有到提交，所以不可重复读和丢失更新都挡住了；但它只锁住已经存在的行。选"幻读"，T1 数出两行 A，锁住了这两行；T2 插入的是第三行，那行原来不存在，没有锁可以挡它。"重复预订"更糟：两个人数的时候一行预订都没有，什么都没锁住，16 种执行里 12 种出现了两条预订。要挡住幻读，锁必须加在<strong>条件</strong>上而不仅仅是行上：T1 锁住"值为 A 的行"这个谓词，任何会让一行进入或离开这个集合的写入都和它冲突。这叫<strong>谓词锁</strong>，同样出自 1976 年那篇论文。真实系统里通常用索引上的范围锁（锁住索引里一段键的区间和区间之间的空隙）来近似它。实验台里的"可串行化（2PL）"就带着谓词锁，所以幻读和重复预订在这一档都消失了。</p>
     <p class="take" data-i18n-html="ch4.limit">两阶段锁正确、好懂，但读者要等写者，写者要等读者，一个跑了很久的报表查询能把一整张表的写入都挡住。热点行上的等待和死锁回滚会随着并发数上升而增多；在"丢失更新"那一格里，8 种执行有 4 种以死锁回滚结束，因为两个人都先拿共享锁、再想升级成排他锁。下一章是另一条路：让读者根本不用等。</p>
   </div>
@@ -555,6 +555,10 @@ COMMIT;   -- 或者 ROLLBACK;</pre>
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../why-concurrent-programs-break/">两个线程为什么会把程序弄坏：竞态、锁与死锁</a>：<a href="../why-concurrent-programs-break/#ch4">该文第 4 章</a> → <a href="#ch4">本页第 4 章</a>；<a href="../why-concurrent-programs-break/#ch6">该文第 6 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../why-concurrent-programs-break/#ch10">该文第 10 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../software/how-postgresql-runs-a-query/">PostgreSQL 如何执行一条查询</a></li>
@@ -569,10 +573,10 @@ COMMIT;   -- 或者 ROLLBACK;</pre>
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>凭作者记忆引用，没有在写作时重新打开原文：Härder & Reuter 1983（ACID 的命名）；Gray 1981《The Transaction Concept》；Eswaran, Gray, Lorie & Traiger 1976（两阶段锁与谓词锁）；Gray 1978（两阶段提交）；Berenson, Bernstein, Gray, Melton, O'Neil & O'Neil 1995《A Critique of ANSI SQL Isolation Levels》；Adya 1999 博士论文及 Adya, Liskov & O'Neil 2000（与实现无关的隔离级别定义）；Fekete 等 2005《Making Snapshot Isolation Serializable》；Cahill, Röhm & Fekete 2008（SSI）；Ports & Grittner 2012（PostgreSQL 中的 SSI）；Mohan 等 1992（ARIES）；Gray & Lamport 2006（Paxos Commit）；Kingsbury & Alvaro 2020（Elle）；Kleppmann《设计数据密集型应用》第 7 章（全文的组织方式受它影响）。各条的核对状态见 <code>BRIEF.md</code>。</p><p><strong>模型。</strong>六个模型都在 <code>models.js</code> 里：两事务引擎实现了六档级别（四档用锁、两档用多版本），<code>tests/models.cjs</code> 穷举每一格的全部执行并核对异常表；冲突图与暴力枚举全部串行顺序互相核对；断电模型在每个断电点、每个"恢复中再断电"的位置检查恢复后的值。它们都是玩具，不是任何数据库的源码。本文由 Claude（AI）撰写。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>
