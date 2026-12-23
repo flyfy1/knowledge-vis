@@ -20,4 +20,24 @@ solute.permeable: solute permeable
 water.channel.open: water channel open
 atp.pump.off: ATP pump off
 tonicity.preset: tonicity preset
+doc.title: Membrane Transport · From Gradient to Flux
+doc.desc: Tune inside/outside concentration, permeability and ATP pumping to trace gradients into net flux, osmosis and cell-volume change.
+mode.diffusion: diffusion
+mode.active: active transport
+stage.label: membrane transport simulation
+side.inside: inside
+side.outside: outside
+solute.blocked: solute blocked
+water.channel.closed: water channel closed
+atp.pump.on: ATP pump on
+opt.custom: custom
+opt.hypo: hypotonic
+opt.iso: isotonic
+opt.hyper: hypertonic
+explain.initial: Particles still move randomly in both directions; the thicker arrow shows the net movement.
+explain.equal: Equal concentrations give zero net flux, although particles still exchange microscopically.
+explain.blocked: The gradient remains, but a closed membrane blocks solute crossing.
+explain.pump: ATP pays for uphill movement against the concentration gradient.
+explain.flux: A gradient of {g} meets permeability, so particles produce a net flux.
+lang.other: 中文
 :::
