@@ -40,6 +40,15 @@
    ]
   },
   {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

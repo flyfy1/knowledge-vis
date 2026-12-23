@@ -2890,8 +2890,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -2904,8 +2904,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -2988,8 +2988,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-vaccines-work-20261111",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：初次与二次免疫应答、防感染与防重症、疫苗效力、病例里的接种者比例、群体免疫所需接种率、保护消退与加强针",
         "en": "Whole essay written from scratch: primary and secondary immune responses, infection versus severe disease, vaccine efficacy, the vaccinated share of cases, the coverage needed for herd immunity, waning and boosters"
@@ -3865,8 +3865,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-stock-is-worth-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
         "en": "Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation"
@@ -3985,7 +3985,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -3994,7 +3994,7 @@
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "a1d66b5161ea7424bccd9536b6291dc7331e26dc"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
@@ -4955,6 +4955,36 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
       "path": "computing/foundations/from-truth-tables-to-an-alu/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-the-immune-system-decides": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-the-immune-system-decides-20261223",
+      "kind": "original",
+      "sourceRevision": "5bb1a866d36c4790b81dbc76890c0b17c4f92a53",
+      "previousSourceRevision": "ed5fbf64d1c239982e30066c2cf18b10eb17a572",
+      "scope": {
+        "zh": "整篇长文从零编写：免疫系统是怎么工作的？；没见过的病毒，免疫系统怎么认得出？；一百多段基因，怎么造得出上亿种抗体？；免疫系统为什么不攻击自己的身体？；生病时，为什么淋巴结会肿？；抗体为什么会越打越准？；发炎和发烧到底在干什么？；为什么会过敏？；自身免疫病是怎么来的？；免疫学的前沿在做什么？；血常规里的白细胞各在数什么？",
+        "en": "Whole essay written from scratch: How does the immune system work?; How does the immune system recognise a new virus?; How can a few genes make billions of antibodies?; Why doesn’t the immune system attack your own body?; Why do lymph nodes swell when you are sick?; Why do antibodies get better over time?; What are inflammation and fever for?; What causes allergies?; What causes autoimmune disease?; What is new in immunology?; What do white blood cell counts measure?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md; not read by a medical expert",
+      "path": "health/body/how-the-immune-system-decides/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-to-read-financial-statements": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-to-read-financial-statements-20261223",
+      "kind": "original",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "previousSourceRevision": "167ab6165d6087bc082c6711b29bbfc870ae1a7a",
+      "scope": {
+        "zh": "整篇长文从零编写：一笔交易怎么同时记进三张表？；资产负债表怎么看？公司有什么，又欠谁的；利润表怎么看？这一年赚了多少；现金流量表怎么看？利润去了哪里；为什么收入不等于收款？；生意越做越大，为什么反而缺钱？；ROE 是什么？同样的 14%，来路可能完全不同；回购和股权激励：每股收益涨了，股东就赚了吗？；怎么判断利润的质量？；前沿：财务报表正在怎么变？；十分钟怎么读一份年报？",
+        "en": "Whole essay written from scratch: How are the three financial statements linked?; How do you read a balance sheet?; How do you read an income statement?; How do you read a cash flow statement?; What is accrual accounting, and why is revenue not cash?; Why do profitable, growing companies run out of cash?; What is a good ROE, and where does it come from?; Do share buybacks really make shareholders richer?; How can you tell if earnings are high quality?; What is changing in financial reporting?; How do you read an annual report in ten minutes?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-22 and 2026-12-23 from model knowledge; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions and opened the sources listed in the page BRIEF.md",
+      "path": "investment/basics/how-to-read-financial-statements/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     }

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1487,
-    "edges": 2631,
+    "nodes": 1501,
+    "edges": 2651,
     "trails": 14,
     "questions": 124,
-    "fragments": 315
+    "fragments": 317
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6352,6 +6352,100 @@
       ]
     },
     {
+      "concept": "innate-vs-adaptive-immunity",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "vdj-recombination",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "clonal-selection",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "clonal-selection",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "affinity-maturation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "affinity-maturation",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "allergy-ige-mast-cells",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "self-tolerance-autoimmunity",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "immunology-frontier",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
       "concept": "threejs-render-call",
       "page": "computer-graphics",
       "taughtBy": [
@@ -6829,6 +6923,113 @@
         "regression-discontinuity",
         "statistical-power-replication",
         "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "three-statement-articulation",
+      "page": "stocks-bonds",
+      "taughtBy": [
+        "stocks-bonds"
+      ]
+    },
+    {
+      "concept": "three-statement-articulation",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "accrual-accounting",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cash-conversion-cycle",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "dupont-roe",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "share-buybacks-eps",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "earnings-quality",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "financial-reporting-frontier",
+      "page": "what-a-stock-is-worth",
+      "taughtBy": [
+        "dcf-valuation",
+        "valuation-multiples-pe",
+        "cape-shiller-pe",
+        "equity-risk-premium",
+        "capm-beta",
+        "factor-models-alpha",
+        "efficient-markets-random-walk",
+        "active-management-arithmetic",
+        "stock-market-frontier-2026"
       ]
     },
     {
@@ -16342,13 +16543,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3312753,
+  "sizeBytes": 3337933,
   "questionsBytes": 173006,
-  "combinedBytes": 3485759,
-  "indexBytes": 59819,
+  "combinedBytes": 3510939,
+  "indexBytes": 60308,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 203042,
+    "math.edges": 203587,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16360,13 +16561,13 @@
     "systems.edges": 117189,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 183833,
+    "measurement.edges": 185380,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 106611,
-    "life.edges": 91200,
+    "life.nodes": 111847,
+    "life.edges": 96884,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -16374,19 +16575,19 @@
     "computing.nodes": 500055,
     "computing.edges": 461881,
     "computing.questions": 2766,
-    "society.nodes": 296574,
-    "society.edges": 455856,
+    "society.nodes": 302462,
+    "society.edges": 460612,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 56125,
-    "titles.en": 65699
+    "titles.zh": 56643,
+    "titles.en": 66292
   },
   "titleBytes": {
-    "zh": 56125,
-    "en": 65699
+    "zh": 56643,
+    "en": 66292
   },
-  "upfrontBytes": 125518
+  "upfrontBytes": 126600
 }
