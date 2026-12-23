@@ -2245,18 +2245,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/food-web/index.html"
     },
-    "cc-meiosis": {
-      "developer": "Claude Code",
-      "edition": "claude-code-meiosis-20261109",
-      "kind": "original",
-      "sourceRevision": "5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《减数分裂 · 洗牌、切半，造配子》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Meiosis · Shuffle, Halve, Make Gametes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/meiosis/index.html"
-    },
     "cc-natural-selection": {
       "developer": "Claude Code",
       "edition": "claude-code-natural-selection-20261109",
@@ -5283,6 +5271,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (303209d17c00aa7ca2061396a294d9c633acdbe8, variants/claude-code/taylor-series/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of common series, a comparison with Fourier series (a subject of the earlier lesson) and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/calculus/taylor-series/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "meiosis": {
+      "developer": "Claude Code",
+      "edition": "claude-code-meiosis-20261224",
+      "kind": "original",
+      "sourceRevision": "016bba887beed23fad362a7020c6951be9844400",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义与算例、人的细胞各时期数目表、与有丝分裂的对比表、各节直接答案、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition and example, the table of counts for a human cell, the comparison with mitosis, the direct answers and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab, variants/claude-code/meiosis/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, a table of counts at each stage of a human cell, a comparison table with mitosis, direct answers and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "biology/cells/meiosis/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }

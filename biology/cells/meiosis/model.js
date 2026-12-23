@@ -1,5 +1,5 @@
 'use strict';
-// Meiosis lesson model (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Meiosis lesson model, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Pure functions shared by the page (window.MEIOSIS_MODEL) and node tests (module.exports).
 (function (root) {
   // Seeded generator (mulberry32) so every "run N times" button is reproducible in tests.

@@ -431,11 +431,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "meiosis",
-  "original": "meiosis",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "molecular-shapes",
   "original": "molecular-shapes",
   "model": "claude-opus-5-5"

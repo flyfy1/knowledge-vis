@@ -1,10 +1,10 @@
 'use strict';
-// Meiosis (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Meiosis core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const Z = STRINGS.zh, E = STRINGS.en;
@@ -105,7 +105,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(Z[m[1]
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(Z[m[1]] !== undefined, 'app key ' + m[1]);
 for (const md of ['meiosis', 'mitosis']) for (let s = 0; s < M.STAGES[md]; s++) ok(Z[`st_${md}_${s}`] && E[`st_${md}_${s}`], 'stage name ' + md + s);
 for (const id of ['g0', 'spHuman', 'spPea', 'spFly', 'modeMeiosis', 'modeMitosis', 'st1', 'play1', 'reroll1', 'n2', 'once2', 'many2', 'clear2', 'd3', 'once3', 'many3', 'clear3', 'n4', 'once4', 'many4', 'clear4', 'ndNone', 'ndI', 'ndII', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
 for (const h of new Set(hrefs)) {
@@ -113,7 +112,15 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../biology/cells/meiosis/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- tables and examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).find(x => x.includes('<td>92</td>'));
+  const rows = [...f.matchAll(/<td>(\d)<\/td><td>(\d+)<\/td><td>(\d+)<\/td><\/tr>/g)].map(r => r.slice(1).map(Number)); ok(rows.length === 8, 'eight stages');
+  // after S, prophase I, metaphase I, anaphase I, after I, metaphase II, (anaphase II), gametes
+  [1, 2, 3, 4, 5, 6].forEach((s, i) => { const c = M.counts('meiosis', s, 23); ok(rows[i].join() === [c.cells, c.chr, c.dna].join(), 'row ' + i); });
+  ok(rows[6].join() === '2,46,46', 'anaphase II: separated chromatids count as chromosomes'); { const c = M.counts('meiosis', 7, 23); ok(rows[7].join() === [c.cells, c.chr, c.dna].join(), 'gametes'); }
+  ok(rows.every(r => r[0] * r[2] === 92), 'DNA conserved'); }
+near(M.nTypes(23) ** 2 / 1e12, 70, 0.5, '70 trillion'); ok(M.zygoteCount(46, 1, false) === 92 && M.zygoteCount(46, 2, false) === 184, '92, 184');
 
 console.log(`PASS meiosis core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

@@ -1,98 +1,486 @@
-/* shared runtime: canvas fit, nav, loop, quiz. Page model + drawing follow. */
-const $=function(id){return document.getElementById(id)};
-const C={bg:'#0a0e14',panel:'#161b22',line:'#2b3547',text:'#e8edf4',muted:'#9aa7b8',acc:'#6ee7ff',acc2:'#ffb454',acc3:'#ff7a93',good:'#7ee2a8',vio:'#b49cff'};
-const DRAW={},TICK={},VIS={};
-const REDUCE=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function fit(cv){const w=Math.max(160,Math.floor(cv.clientWidth)),h=+cv.dataset.h||300,d=Math.min(window.devicePixelRatio||1,3);cv.style.height=h+'px';const bw=Math.round(w*d),bh=Math.round(h*d);if(cv.width!==bw)cv.width=bw;if(cv.height!==bh)cv.height=bh;const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);return{x:x,w:w,h:h}}
-function redraw(i){const cv=$('s'+i+'-canvas');if(!cv||!DRAW[i])return;const f=fit(cv);f.x.clearRect(0,0,f.w,f.h);DRAW[i](f.x,f.w,f.h)}
-function redrawAll(){for(const i in DRAW)redraw(i)}
-function txt(x,s,px,py,col,size,al){x.fillStyle=col||C.text;x.font=(size||13)+'px system-ui,sans-serif';x.textAlign=al||'left';x.fillText(s,px,py)}
-function line(x,x1,y1,x2,y2,col,lw){x.strokeStyle=col;x.lineWidth=lw||1;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke()}
-function dot(x,px,py,r,col){x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,6.2832);x.fill()}
-function arrow(x,x1,y1,x2,y2,col,lw){line(x,x1,y1,x2,y2,col,lw||2);const a=Math.atan2(y2-y1,x2-x1),s=7;x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-0.45),y2-s*Math.sin(a-0.45));x.lineTo(x2-s*Math.cos(a+0.45),y2-s*Math.sin(a+0.45));x.closePath();x.fill()}
-function ro(id,html){const e=$(id);if(e)e.innerHTML=html}
-function fx(v,n){return (+v).toFixed(n===undefined?2:n)}
-const FMT={};
-function slider(id,fmt,cb){const e=$(id);FMT[id]=function(){$(id+'-v').textContent=fmt(+e.value)};FMT[id]();e.addEventListener('input',function(){FMT[id]();cb(+e.value)})}
-function btn(id,cb){$(id).addEventListener('click',cb)}
-let _raf=0,_last=0;
-function loop(ts){_raf=0;const dt=Math.min(0.05,(ts-_last)/1000||0);_last=ts;let any=false;for(const i in TICK){if(VIS[i]&&TICK[i](dt))any=true}if(any&&!document.hidden)_raf=requestAnimationFrame(loop)}
-function kick(){if(!_raf&&!document.hidden){_last=performance.now();_raf=requestAnimationFrame(loop)}}
-let QUIZ={ans:-1,pick:-1,step:0};
-function renderQuiz(){const e=$('q-ro');if(!e)return;if(QUIZ.pick<0){e.textContent='';return}const ok=QUIZ.pick===QUIZ.ans;e.className='readout'+(ok?' ok':'');e.textContent=(ok?t('qRight')+' '+t('qwhy'):t('qWrong',{n:QUIZ.step}))}
-function bootCommon(page){
-  applyLang(getLang());
-  document.querySelectorAll('#langToggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);FMT_ALL();renderQuiz();page.render()})});
-  const secs=[].slice.call(document.querySelectorAll('.step')),links=[].slice.call(document.querySelectorAll('.step-nav a'));
-  function onScroll(){let cur=0;for(let i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<innerHeight*0.4)cur=i}links.forEach(function(a,i){a.classList.toggle('active',i===cur);if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')})}
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
-  if(typeof IntersectionObserver!=='undefined'){const io=new IntersectionObserver(function(es){es.forEach(function(e){VIS[e.target.dataset.step]=e.isIntersecting;if(e.isIntersecting)kick()})},{threshold:0.05});secs.forEach(function(s){io.observe(s)})}else secs.forEach(function(s){VIS[s.dataset.step]=true});
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)kick()});
-  let rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(redrawAll,60)});
-  document.querySelectorAll('[data-q-opt]').forEach(function(b){b.addEventListener('click',function(){QUIZ.pick=+b.dataset.qOpt;renderQuiz()})});
-  page.init();page.render();
+'use strict';
+// Meiosis lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every chromosome drawn, count, tally and frequency comes from window.MEIOSIS_MODEL (model.js).
+// Canvas text is limited to panel titles, axis ticks, row labels and cell counts in fixed slots.
+(function () {
+
+const $ = id => document.getElementById(id);
+const M = window.MEIOSIS_MODEL;
+const supN = n => String(n).replace(/\d/g, c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', blue: '#4f7cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#55657a', cell: 'rgba(126,160,200,0.07)', cellLine: '#3d5068', egg: '#c9d5e3' };
+const ORIGIN = { m: C.pink, p: C.cyan, e: C.egg };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+const trim = s => (s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s);
+const group = s => s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+const fx = (v, d) => trim(v.toFixed(d));
+let seedCounter = 1000;
+const nextSeed = () => ++seedCounter;
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+  }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function FMT_ALL(){for(const k in FMT)FMT[k]()}
+function fitText(ctx, text, x, y, maxW, { size = 12, min = 8, weight = '', color = C.text, align = 'left' } = {}) {
+  let s = size;
+  do { ctx.font = `${weight} ${s}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; s -= 0.5; } while (s > min);
+  ctx.fillStyle = color; ctx.textAlign = align; ctx.fillText(text, x, y);
+}
+function title(ctx, text, X, Y, maxW) { ctx.save(); fitText(ctx, text, X, Y, maxW, { weight: '600' }); ctx.restore(); }
+function roundRect(ctx, x, y, w, h, r) { r = Math.min(r, w / 2, h / 2); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 
-/* Meiosis: chromatids are {s:[top,bottom]} with segment origin 'M' (maternal) or 'P' (paternal). */
-const MODEL={
-  mk(o){return{s:[o,o]}},
-  prep(n,cross){const pairs=[];for(let p=0;p<n;p++){const m=[MODEL.mk('M'),MODEL.mk('M')],q=[MODEL.mk('P'),MODEL.mk('P')];if(cross&&cross[p]){const t=m[0].s[1];m[0]={s:[m[0].s[0],q[0].s[1]]};q[0]={s:[q[0].s[0],t]}}pairs.push({m:m,p:q})}return pairs},
-  meiosis(n,orient,cross){const pairs=MODEL.prep(n,cross),c1=[],c2=[];for(let p=0;p<n;p++){const a=orient[p]===0?pairs[p].m:pairs[p].p,b=orient[p]===0?pairs[p].p:pairs[p].m;c1.push(a);c2.push(b)}return{pairs:pairs,cell1:c1,cell2:c2,gametes:[c1.map(h=>h[0]),c1.map(h=>h[1]),c2.map(h=>h[0]),c2.map(h=>h[1])]}},
-  mitosis(n){const pairs=MODEL.prep(n,null),cell=pairs.map(p=>[p.m[0],p.p[0]]);return{cells:[cell,cell.map(a=>a.slice())]}},
-  sigG(g){return g.map(c=>c.s.join('')).join('|')},
-  sigCell(cell){return cell.map(pr=>pr.map(c=>c.s.join('')).join('+')).join('|')},
-  types(n){let a=[''];for(let i=0;i<n;i++)a=[].concat(...a.map(s=>[s+'R',s+'B']));return a},
-  gType(orient,side){return orient.map(b=>(b===0)===(side===0)?'R':'B').join('')},
-  gLabel(c){return(c.s[0]==='M'?'A':'a')+(c.s[1]==='M'?'B':'b')},
-  rng(seed){let s=seed>>>0;return function(){s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}},
-  locusMeiosis(rf,r){const cross=r()<Math.min(1,2*rf),m=MODEL.meiosis(1,[0],[cross]);return m.gametes.map(g=>MODEL.gLabel(g[0]))},
-  chrom(n,rep){return{c2:2*n,c1:n,ch:rep?4*n:2*n}}
-};
-const COL={M:'#e5675f',P:'#4f8fe8'};
-const S={n0:3,rep0:false,st:0,ori:[0,1],cross:false,n2:3,tally2:{},m2:0,g2:0,rf:0.2,t3:{AB:0,ab:0,Ab:0,aB:0},m3:0,mode4:'meio',run4:null,rs:20241030};
-const rnd=()=>{S.rs=(Math.imul(S.rs,1664525)+1013904223)>>>0;return S.rs/4294967296};
-function bar(x,cx,top,h,s,w){const hw=w/2;x.fillStyle=COL[s[0]];x.fillRect(cx-hw,top,w,h/2);x.fillStyle=COL[s[1]];x.fillRect(cx-hw,top+h/2,w,h/2)}
-function dbl(x,cx,top,h,c1,c2,w){bar(x,cx-w*0.65,top,h,c1.s,w);bar(x,cx+w*0.65,top,h,c2.s,w);dot(x,cx,top+h/2,w*0.7,'#d9dee7')}
-function single(x,cx,top,h,c,w){bar(x,cx,top,h,c.s,w);dot(x,cx,top+h/2,w*0.55,'#d9dee7')}
-function circle(x,cx,cy,r,col){x.strokeStyle=col||'rgba(160,170,185,.55)';x.lineWidth=1.5;x.beginPath();x.arc(cx,cy,r,0,6.2832);x.stroke()}
-DRAW[0]=function(x,w,h){const n=S.n0,pairs=MODEL.prep(n,null),sp=Math.min(110,(w-20)/n),x0=(w-n*sp)/2,bh=Math.min(110,h*0.55);
-  pairs.forEach((pr,i)=>{const cx=x0+sp*(i+0.5);if(S.rep0){dbl(x,cx-sp*0.2,h*0.2,bh,pr.m[0],pr.m[1],9);dbl(x,cx+sp*0.2,h*0.2,bh,pr.p[0],pr.p[1],9)}else{single(x,cx-sp*0.15,h*0.2,bh,pr.m[0],12);single(x,cx+sp*0.15,h*0.2,bh,pr.p[0],12)}txt(x,String(i+1),cx,h*0.2+bh+22,C.muted,12,'center')});
-  txt(x,t('lgM'),12,16,COL.M,12);txt(x,t('lgP'),w-12,16,COL.P,12,'right')};
-function r0(){const c=MODEL.chrom(S.n0,S.rep0);ro('s0-ro',t('r0',{n:S.n0,c2:c.c2,c1:c.c1,state:S.rep0?t('stRep',{ch:c.ch}):t('stUnrep',{c2:c.c2})}))}
-function m1(){return MODEL.meiosis(2,S.ori,[S.cross,S.cross])}
-DRAW[1]=function(x,w,h){const m=m1(),st=S.st,bh=h*0.17,bw=8;const cell=(cx,cy,r)=>circle(x,cx*w,cy*h,r*h);
-  const hom=(p,side)=>side==='L'?(S.ori[p]===0?m.pairs[p].m:m.pairs[p].p):(S.ori[p]===0?m.pairs[p].p:m.pairs[p].m);
-  const Dd=(cx,cy,h2)=>dbl(x,cx*w,cy*h-bh/2,bh,h2[0],h2[1],bw);const yy=[0.36,0.66];
-  if(st===0){cell(0.5,0.5,0.44);[[0.38,0.4,m.pairs[0].m],[0.6,0.36,m.pairs[0].p],[0.4,0.66,m.pairs[1].m],[0.62,0.64,m.pairs[1].p]].forEach(([a,b,hh])=>Dd(a,b,hh))}
-  else if(st===1){cell(0.5,0.5,0.44);[0,1].forEach(p=>{const cx=p===0?0.43:0.57,cy=yy[p];Dd(cx-0.04,cy,m.pairs[p].m);Dd(cx+0.04,cy,m.pairs[p].p);if(S.cross)txt(x,'✕',cx*w,cy*h+3,C.text,14,'center')})}
-  else if(st===2){cell(0.5,0.5,0.44);line(x,0.5*w,0.08*h,0.5*w,0.92*h,'rgba(255,255,255,.2)',1);[0,1].forEach(p=>{Dd(0.43,yy[p],hom(p,'L'));Dd(0.57,yy[p],hom(p,'R'))})}
-  else if(st===3){cell(0.5,0.5,0.44);[0,1].forEach(p=>{Dd(0.2,yy[p],hom(p,'L'));Dd(0.8,yy[p],hom(p,'R'))});arrow(x,0.4*w,0.5*h,0.3*w,0.5*h,C.acc2,2);arrow(x,0.6*w,0.5*h,0.7*w,0.5*h,C.acc2,2)}
-  else if(st===4){cell(0.27,0.5,0.32);cell(0.73,0.5,0.32);[0,1].forEach(p=>{Dd(0.27,yy[p],hom(p,'L'));Dd(0.73,yy[p],hom(p,'R'))})}
-  else if(st===5){cell(0.27,0.5,0.32);cell(0.73,0.5,0.32);line(x,0.1*w,0.5*h,0.44*w,0.5*h,'rgba(255,255,255,.15)',1);line(x,0.56*w,0.5*h,0.9*w,0.5*h,'rgba(255,255,255,.15)',1);[0,1].forEach(p=>{Dd(0.27,0.5+(p?0.14:-0.14),hom(p,'L'));Dd(0.73,0.5+(p?0.14:-0.14),hom(p,'R'))})}
-  else if(st===6){cell(0.27,0.5,0.32);cell(0.73,0.5,0.32);[[0.27,'L'],[0.73,'R']].forEach(([cx,sd])=>[0,1].forEach(p=>{const hh=hom(p,sd);single(x,(cx-0.08)*w,(0.5+(p?0.14:-0.14))*h-bh/2,bh,hh[0],bw);single(x,(cx+0.08)*w,(0.5+(p?0.14:-0.14))*h-bh/2,bh,hh[1],bw)}));arrow(x,0.27*w-0.02*w,0.2*h,0.27*w-0.1*w,0.2*h,C.acc2,2);arrow(x,0.27*w+0.02*w,0.2*h,0.27*w+0.1*w,0.2*h,C.acc2,2)}
-  else{[[0.22,0.28,0],[0.22,0.74,1],[0.78,0.28,2],[0.78,0.74,3]].forEach(([cx,cy,gi])=>{circle(x,cx*w,cy*h,0.2*h);m.gametes[gi].forEach((c,j)=>single(x,(cx+(j?0.04:-0.04))*w,cy*h-bh/2,bh,c,bw))})}};
-function r1(){const st=S.st,m=S.st>=4?1:0,c=st<=1?4:(st<=3?4:(st<=6?2:2));const chn=st<=6?(st>=6?2:4):2;const ori=[0,1].map(p=>t('oriTxt',{p:p+1,side:S.ori[p]===0?t('sideL'):t('sideR')})).join('；');ro('s1-ro',t('r1',{s:st,name:t('stg'+st),ori:ori,cr:S.cross?t('crOn'):t('crOff'),cnt:t('cnt1',{c:st<=3?4:2,ch:st<=3?8:(st<=5?4:(st===6?4:2))})}))}
-function tl2(){const ty=MODEL.types(S.n2),mx=ty.reduce((a,k)=>Math.max(a,S.tally2[k]||0),0);return{ty:ty,mx:mx}}
-DRAW[2]=function(x,w,h){const{ty,mx}=tl2(),p={x:20,y:20,w:w-40,h:h-70},bw=p.w/ty.length,exp=S.g2/ty.length,top=Math.max(mx,exp*1.3,4);x.strokeStyle=C.line;x.strokeRect(p.x,p.y,p.w,p.h);
-  ty.forEach((k,i)=>{const v=S.tally2[k]||0,bh=v/top*p.h;x.fillStyle=C.acc;x.fillRect(p.x+i*bw+2,p.y+p.h-bh,bw-4,bh);txt(x,k,p.x+i*bw+bw/2,p.y+p.h+14,C.muted,Math.min(11,bw*0.4+2),'center')});
-  if(S.g2>0){x.setLineDash([4,4]);line(x,p.x,p.y+p.h-exp/top*p.h,p.x+p.w,p.y+p.h-exp/top*p.h,C.acc2,1.5);x.setLineDash([])}};
-function r2(){const{ty,mx}=tl2(),seen=ty.filter(k=>(S.tally2[k]||0)>0).length,exp=S.g2/ty.length;ro('s2-ro',t('r2',{n:S.n2,k:ty.length,m:S.m2,g:S.g2,seen:seen,ratio:S.g2?fx(mx/exp,2):'—',human:Math.pow(2,23).toLocaleString('en-US')}))}
-function do2(times){for(let i=0;i<times;i++){const o=[];for(let p=0;p<S.n2;p++)o.push(rnd()<0.5?0:1);const a=MODEL.gType(o,0),b=MODEL.gType(o,1);[a,a,b,b].forEach(k=>S.tally2[k]=(S.tally2[k]||0)+1);S.m2++;S.g2+=4}}
-DRAW[3]=function(x,w,h){const p={x:20,y:20,w:w-40,h:h-70},ks=['AB','ab','Ab','aB'],tot=ks.reduce((a,k)=>a+S.t3[k],0),exp=[(1-S.rf)/2,(1-S.rf)/2,S.rf/2,S.rf/2],bw=p.w/4;x.strokeStyle=C.line;x.strokeRect(p.x,p.y,p.w,p.h);
-  ks.forEach((k,i)=>{const f=tot?S.t3[k]/tot:0,bh=f/0.6*p.h;x.fillStyle=i<2?C.acc:C.acc3;x.fillRect(p.x+i*bw+10,p.y+p.h-bh,bw-20,bh);txt(x,k,p.x+i*bw+bw/2,p.y+p.h+16,C.text,14,'center');const ey=p.y+p.h-exp[i]/0.6*p.h;x.setLineDash([4,3]);line(x,p.x+i*bw+4,ey,p.x+(i+1)*bw-4,ey,C.acc2,2);x.setLineDash([]);if(tot)txt(x,fx(f*100,0)+'%',p.x+i*bw+bw/2,p.y+p.h-bh-6,C.text,12,'center')});txt(x,t('lgDash'),p.x+4,p.y+14,C.acc2,12)};
-function r3(){const g=S.t3.AB+S.t3.ab+S.t3.Ab+S.t3.aB;ro('s3-ro',t('r3',{rf:fx(S.rf,2),m:S.m3,g:g,ab:S.t3.AB,ab2:S.t3.ab,r1:S.t3.Ab,r2:S.t3.aB,meas:g?fx((S.t3.Ab+S.t3.aB)/g,3):t('noData')}))}
-function do3(times){for(let i=0;i<times;i++){MODEL.locusMeiosis(S.rf,rnd).forEach(l=>S.t3[l]++);S.m3++}}
-function run4(){const n=3;if(S.mode4==='mito'){const m=MODEL.mitosis(n);S.run4={cells:m.cells,types:new Set(m.cells.map(MODEL.sigCell)).size,c:2*n}}else{const o=[],cr=[];for(let p=0;p<n;p++){o.push(rnd()<0.5?0:1);cr.push(rnd()<0.5)}const m=MODEL.meiosis(n,o,cr);S.run4={cells:m.gametes,types:new Set(m.gametes.map(MODEL.sigG)).size,c:n}}}
-DRAW[4]=function(x,w,h){const r=S.run4,cells=r.cells,k=cells.length,cw=w/k,bh=h*0.34;cells.forEach((cell,i)=>{const cx=cw*(i+0.5),rad=Math.min(cw*0.45,h*0.4);circle(x,cx,h*0.5,rad);const items=S.mode4==='mito'?cell.flat():cell,m=items.length,sp=Math.min(14,(rad*1.6)/m);items.forEach((c,j)=>single(x,cx+(j-(m-1)/2)*sp,h*0.5-bh/2,bh,c,Math.max(4,sp*0.55)))})};
-function r4(){const r=S.run4;ro('s4-ro',t('r4',{kind:t(S.mode4==='mito'?'kMito':'kMeio'),cells:r.cells.length,c:r.c,types:r.types}))}
-function init(){
-  slider('s0-n',v=>fx(v,0),v=>{S.n0=v;redraw(0);r0()});btn('s0-rep',()=>{S.rep0=true;redraw(0);r0()});btn('s0-reset',()=>{S.rep0=false;redraw(0);r0()});
-  slider('s1-s',v=>fx(v,0),v=>{S.st=v;redraw(1);r1()});btn('s1-flip',()=>{S.ori=[rnd()<0.5?0:1,rnd()<0.5?0:1];redraw(1);r1()});btn('s1-cross',()=>{S.cross=!S.cross;$('s1-cross').classList.toggle('active',S.cross);redraw(1);r1()});
-  slider('s2-n',v=>fx(v,0),v=>{S.n2=v;S.tally2={};S.m2=0;S.g2=0;redraw(2);r2()});btn('s2-go',()=>{do2(10);redraw(2);r2()});btn('s2-reset',()=>{S.tally2={};S.m2=0;S.g2=0;redraw(2);r2()});
-  slider('s3-rf',v=>fx(v,2),v=>{S.rf=v;S.t3={AB:0,ab:0,Ab:0,aB:0};S.m3=0;redraw(3);r3()});btn('s3-go',()=>{do3(25);redraw(3);r3()});btn('s3-reset',()=>{S.t3={AB:0,ab:0,Ab:0,aB:0};S.m3=0;redraw(3);r3()});
-  const setM=k=>{S.mode4=k;$('s4-mito').classList.toggle('active',k==='mito');$('s4-meio').classList.toggle('active',k==='meio');run4();redraw(4);r4()};btn('s4-mito',()=>setM('mito'));btn('s4-meio',()=>setM('meio'));btn('s4-again',()=>{run4();redraw(4);r4()});run4();$('s4-meio').classList.add('active')}
-function render(){redrawAll();r0();r1();r2();r3();r4()}
+/* ---------- shared animation runner ---------- */
+const anims = {};
+function animate(key, ms, frame, done) {
+  stopAnim(key);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - start) / ms);
+    frame(p);
+    if (p < 1) anims[key] = { id: requestAnimationFrame(tick), frame, done };
+    else { delete anims[key]; if (done) done(); }
+  };
+  anims[key] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(key) { if (anims[key]) { cancelAnimationFrame(anims[key].id); delete anims[key]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
 
-QUIZ.ans=0;QUIZ.step=0;
-if(typeof document!=='undefined'&&document.getElementById('langToggle'))bootCommon({init:init,render:render});
+/* ---------- chromosome drawing ---------- */
+// One chromatid as a rounded rod from (x, y0) downward, coloured segment by segment.
+function rodV(ctx, x, y0, len, wd, segs) {
+  ctx.save(); roundRect(ctx, x - wd / 2, y0, wd, len, wd / 2); ctx.clip();
+  segs.forEach(s => { ctx.fillStyle = ORIGIN[s.o]; ctx.fillRect(x - wd / 2, y0 + s.a * len, wd, (s.b - s.a) * len + 0.5); });
+  ctx.restore();
+}
+function rodH(ctx, x0, y, len, wd, segs) {
+  ctx.save(); roundRect(ctx, x0, y - wd / 2, len, wd, wd / 2); ctx.clip();
+  segs.forEach(s => { ctx.fillStyle = ORIGIN[s.o]; ctx.fillRect(x0 + s.a * len, y - wd / 2, (s.b - s.a) * len + 0.5, wd); });
+  ctx.restore();
+}
+// A chromosome centred at (cx, cy): one or two chromatids side by side, joined at the centromere.
+function chrom(ctx, cx, cy, len, wd, chs) {
+  const k = chs.length, gap = wd * 0.35;
+  chs.forEach((c, i) => rodV(ctx, cx + (i - (k - 1) / 2) * (wd + gap), cy - len / 2, len, wd, c.segs));
+  ctx.fillStyle = '#0d1621'; ctx.strokeStyle = C.text; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.arc(cx, cy, Math.max(2, wd * 0.42) + (k - 1) * wd * 0.35, 0, 7); ctx.fill(); ctx.stroke();
+}
+function cellShape(ctx, cx, cy, rx, ry) {
+  ctx.save(); ctx.fillStyle = C.cell; ctx.strokeStyle = C.cellLine; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore();
+}
+function plate(ctx, x, y0, y1, horiz) {
+  ctx.save(); ctx.strokeStyle = 'rgba(232,237,244,0.35)'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.2; ctx.beginPath();
+  if (horiz) { ctx.moveTo(y0, x); ctx.lineTo(y1, x); } else { ctx.moveTo(x, y0); ctx.lineTo(x, y1); }
+  ctx.stroke(); ctx.restore();
+}
+const whole = (o, k) => Array.from({ length: k }, () => ({ segs: [{ a: 0, b: 1, o }] }));
+
+/* ---------- step 0: why halve ---------- */
+const s0 = { sp: 'human' };
+const SPKEY = { human: 'spHuman', pea: 'spPea', fly: 'spFly' };
+function draw0() {
+  const g = num('g0'), twoN = M.SPECIES[s0.sp];
+  $('g0v').textContent = String(g);
+  Object.keys(SPKEY).forEach(k => $(SPKEY[k].replace('sp', 'sp')).setAttribute('aria-pressed', k === s0.sp));
+  const { ctx, W, H } = fitCanvas($('c0'));
+  title(ctx, t('c0title'), 8, 18, W - 16);
+  const maxV = M.zygoteCount(twoN, 6, false) * 1.12, P = { l: 52, r: W - 10, t: 34, b: H - 30 };
+  const y = v => P.b - v / maxV * (P.b - P.t), colW = (P.r - P.l) / 7;
+  const step = [500, 1000] .find(s => (P.b - P.t) * s / maxV >= 30) || 1000;
+  const tick = maxV > 2000 ? step : maxV > 200 ? 100 : maxV > 100 ? 50 : 20;
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.textAlign = 'right';
+  for (let v = 0; v <= maxV; v += tick) { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.fillText(group(String(v)), P.l - 6, y(v) + 4); }
+  for (let k = 0; k <= 6; k++) {
+    const cx = P.l + (k + 0.5) * colW, bw = Math.min(26, colW * 0.34);
+    fitText(ctx, t('gen', { g: k }), cx, H - 10, colW - 4, { size: 11, color: k <= g ? C.text : C.muted, align: 'center' });
+    if (k > g) continue;
+    const full = M.zygoteCount(twoN, k, false), half = M.zygoteCount(twoN, k, true);
+    ctx.fillStyle = C.raw; ctx.fillRect(cx + 1, y(full), bw, P.b - y(full));
+    ctx.fillStyle = C.cyan; ctx.fillRect(cx - bw - 1, y(half), bw, P.b - y(half));
+    // value above the grey bar only when it clears the cyan one
+    if (k === g) {
+      ctx.textAlign = 'center'; ctx.fillStyle = C.text; ctx.font = '11px system-ui,sans-serif';
+      if (y(half) - y(full) > 14 || k === 0) ctx.fillText(group(String(full)), cx + 1 + bw / 2, y(full) - 5);
+    }
+  }
+  ctx.restore();
+  const full = M.zygoteCount(twoN, g, false), half = M.zygoteCount(twoN, g, true);
+  $('r0').textContent = t('s0readout', { gs: supN(g), sp: t(SPKEY[s0.sp]), g, half, twoN, full: group(String(full)), ratio: full / half });
+}
+
+/* ---------- step 1: the stages ---------- */
+const N1 = 3;
+const s1 = { mode: 'meiosis', seed: 7, data: null, orient: null, cross: null, maxSeen: 0 };
+function roll1(seed) {
+  const r = M.rng(seed);
+  s1.orient = Array.from({ length: N1 }, () => r() < 0.5);
+  s1.cross = Array.from({ length: N1 }, () => 0.25 + r() * 0.5);
+  s1.data = M.meiosis(N1, s1.orient, s1.cross);
+}
+function layout1(mode, st, W, H) {
+  const top = 30, cy = (top + H - 8) / 2, ry = (H - top - 12) / 2;
+  const u = ry * 0.62, wd = Math.max(3, Math.min(10, u * 0.1)), L = M.LENGTHS.map(v => v * u);
+  const D = s1.data, cells = [], items = [], plates = [];
+  const stackY = (lens, gap = 8) => { const tot = lens.reduce((a, b) => a + b, 0) + gap * (lens.length - 1); let y0 = cy - tot / 2; return lens.map(l => { const c = y0 + l / 2; y0 += l + gap; return c; }); };
+  const rx1 = Math.min(W * 0.44, ry * 1.7);
+  const scatter = (rep, scale = 1) => {
+    const order = [['m', 0], ['p', 1], ['m', 2], ['p', 0], ['m', 1], ['p', 2]];
+    order.forEach(([o, i], k) => items.push({ x: W / 2 + (k - 2.5) / 2.5 * rx1 * 0.62, y: cy + (k % 2 ? 0.12 : -0.12) * ry, len: L[i] * scale, wd: wd * (scale > 1 ? 1 : 1), chs: whole(o, rep ? 2 : 1) }));
+  };
+  if (st <= 1 || (mode === 'mitosis' && st === 2)) { cells.push([W / 2, cy, rx1, ry]); scatter(st >= 1); return { cells, items, plates }; }
+  if (mode === 'mitosis') {
+    const sc = 0.45, order = [['m', 0], ['p', 0], ['m', 1], ['p', 1], ['m', 2], ['p', 2]], lens = order.map(([, i]) => L[i] * sc), ys = stackY(lens, 6);
+    if (st === 3) { cells.push([W / 2, cy, rx1, ry]); plates.push([W / 2, cy - ry * 0.9, cy + ry * 0.9]); order.forEach(([o], k) => items.push({ x: W / 2, y: ys[k], len: lens[k], wd, chs: whole(o, 2) })); }
+    else if (st === 4) { cells.push([W / 2, cy, Math.min(W * 0.47, rx1 * 1.12), ry * 0.92]); order.forEach(([o], k) => [-1, 1].forEach(sg => items.push({ x: W / 2 + sg * rx1 * 0.6, y: ys[k], len: lens[k], wd, chs: whole(o, 1) }))); }
+    else {
+      const rx = Math.min(W * 0.22, ry * 1.1);
+      [W * 0.27, W * 0.73].forEach(cx => { cells.push([cx, cy, rx, ry * 0.9]); order.forEach(([o, i], k) => items.push({ x: cx + (k - 2.5) / 2.5 * rx * 0.62, y: cy, len: L[i] * 0.8, wd: Math.min(wd, rx * 0.1), chs: whole(o, 1) })); });
+    }
+    return { cells, items, plates };
+  }
+  // meiosis
+  const homolog = (i, side) => { const q = D.pairs[i], toA = s1.orient[i] ? q.p : q.m, toB = s1.orient[i] ? q.m : q.p; return side === 'A' ? toA : toB; };
+  if (st === 2) {
+    cells.push([W / 2, cy, rx1, ry]);
+    for (let i = 0; i < N1; i++) { const x = W / 2 + (i - 1) * rx1 * 0.55; items.push({ x: x - wd * 1.6, y: cy, len: L[i], wd, chs: D.pairs[i].m }); items.push({ x: x + wd * 1.6, y: cy, len: L[i], wd, chs: D.pairs[i].p }); }
+    return { cells, items, plates };
+  }
+  const ys = stackY(L);
+  if (st === 3 || st === 4) {
+    const spread = st === 3 ? wd * 1.6 : rx1 * 0.55;
+    cells.push([W / 2, cy, st === 3 ? rx1 : Math.min(W * 0.47, rx1 * 1.12), st === 3 ? ry : ry * 0.92]);
+    if (st === 3) plates.push([W / 2, cy - ry * 0.9, cy + ry * 0.9]);
+    for (let i = 0; i < N1; i++) { items.push({ x: W / 2 - spread, y: ys[i], len: L[i], wd, chs: homolog(i, 'A') }); items.push({ x: W / 2 + spread, y: ys[i], len: L[i], wd, chs: homolog(i, 'B') }); }
+    return { cells, items, plates };
+  }
+  if (st === 5 || st === 6) {
+    const rx = Math.min(W * 0.22, ry * 1.1);
+    [['A', W * 0.27], ['B', W * 0.73]].forEach(([side, cx]) => {
+      cells.push([cx, cy, rx, ry * 0.9]);
+      if (st === 6) plates.push([cx, cy - ry * 0.8, cy + ry * 0.8]);
+      for (let i = 0; i < N1; i++) items.push(st === 5 ? { x: cx + (i - 1) * rx * 0.48, y: cy, len: L[i], wd, chs: homolog(i, side) } : { x: cx, y: ys[i], len: L[i], wd, chs: homolog(i, side) });
+    });
+    return { cells, items, plates };
+  }
+  const rx = Math.min(W * 0.115, ry * 0.75);
+  D.gametes.forEach((g, k) => {
+    const cx = W * (0.125 + 0.25 * k); cells.push([cx, cy, rx, ry * 0.8]);
+    g.forEach((c, i) => items.push({ x: cx + (i - 1) * rx * 0.45, y: cy, len: L[i] * 0.9, wd: Math.min(wd, rx * 0.16), chs: [c] }));
+  });
+  return { cells, items, plates };
+}
+function draw1() {
+  const max = M.STAGES[s1.mode] - 1, st = Math.min(num('st1'), max);
+  $('st1').max = String(max); if (num('st1') > max) $('st1').value = String(max);
+  $('st1v').textContent = `${st}/${max}`;
+  $('modeMeiosis').setAttribute('aria-pressed', s1.mode === 'meiosis'); $('modeMitosis').setAttribute('aria-pressed', s1.mode === 'mitosis');
+  $('reroll1').disabled = s1.mode !== 'meiosis';
+  s1.maxSeen = Math.max(s1.maxSeen, st);
+  let { ctx, W, H } = fitCanvas($('c1'));
+  title(ctx, `${st} · ${t(`st_${s1.mode}_${st}`)}`, 8, 18, W - 16);
+  const lay = layout1(s1.mode, st, W, H);
+  lay.cells.forEach(c => cellShape(ctx, ...c));
+  lay.plates.forEach(p => plate(ctx, ...p));
+  lay.items.forEach(it => chrom(ctx, it.x, it.y, it.len, it.wd, it.chs));
+  // counts chart
+  ({ ctx, W, H } = fitCanvas($('c1b')));
+  title(ctx, t('c1btitle'), 8, 18, W - 16);
+  const P = { l: 36, r: W - 14, t: 32, b: H - 24 }, yMax = 4 * N1;
+  const x = s => P.l + s / max * (P.r - P.l), y = v => P.b - v / yMax * (P.b - P.t);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif';
+  for (let v = 0; v <= yMax; v += N1) { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.textAlign = 'right'; ctx.fillText(String(v), P.l - 6, y(v) + 4); }
+  for (let s = 0; s <= max; s++) { ctx.fillStyle = s === st ? C.text : C.muted; ctx.textAlign = 'center'; ctx.fillText(String(s), x(s), P.b + 16); }
+  const upto = Math.max(st, Math.min(s1.maxSeen, max));
+  [['chr', C.green, -2], ['dna', C.orange, 2]].forEach(([k, col, dy]) => {
+    ctx.strokeStyle = col; ctx.lineWidth = 2.2; ctx.beginPath();
+    for (let s = 0; s <= upto; s++) { const v = M.counts(s1.mode, s, N1)[k], X = x(s), Y = y(v) + dy; if (!s) ctx.moveTo(X, Y); else { ctx.lineTo(X, y(M.counts(s1.mode, s - 1, N1)[k]) + dy); ctx.lineTo(X, Y); } }
+    ctx.stroke();
+    for (let s = 0; s <= upto; s++) { ctx.fillStyle = col; ctx.globalAlpha = s === st ? 1 : 0.6; ctx.beginPath(); ctx.arc(x(s), y(M.counts(s1.mode, s, N1)[k]) + dy, s === st ? 5 : 3, 0, 7); ctx.fill(); }
+    ctx.globalAlpha = 1;
+  });
+  ctx.strokeStyle = 'rgba(232,237,244,0.4)'; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(x(st), P.t); ctx.lineTo(x(st), P.b); ctx.stroke();
+  ctx.restore();
+  const c = M.counts(s1.mode, st, N1);
+  let txt = t('s1readout', { mode: t(s1.mode === 'meiosis' ? 'modeMeiosis' : 'modeMitosis'), s: st, name: t(`st_${s1.mode}_${st}`), cells: c.cells, chr: c.chr, dna: c.dna });
+  if (st === max) txt += ' ' + (s1.mode === 'meiosis' ? t('s1tailMeiosis', { n: N1, two: 2 * N1, rec: s1.data.gametes.flat().filter(M.isRecombinant).length }) : t('s1tailMitosis', { two: 2 * N1 }));
+  $('r1').textContent = txt;
+}
+function play1() {
+  const max = M.STAGES[s1.mode] - 1; s1.maxSeen = 0; $('st1').value = '0';
+  animate('play1', (max + 1) * 1100, p => { $('st1').value = String(Math.min(max, Math.floor(p * (max + 1)))); s1.maxSeen = 0; draw1(); });
+}
+
+/* ---------- step 2: independent assortment ---------- */
+const s2 = { tally: null, runs: 0, orient: null };
+const L2 = [1, 0.8, 0.62, 0.5];
+function reset2() { const n = num('n2'); s2.tally = new Array(1 << n).fill(0); s2.runs = 0; s2.orient = null; }
+function run2(k) {
+  const n = num('n2'), seed = nextSeed(), r = M.rng(seed);
+  for (let j = 0; j < k; j++) {
+    const orient = Array.from({ length: n }, () => r() < 0.5);
+    M.assortTypes(n, orient).forEach(tp => s2.tally[tp]++);
+    s2.runs++; s2.orient = orient;
+  }
+  draw2();
+}
+function draw2() {
+  const n = num('n2'), types = M.nTypes(n);
+  $('n2v').textContent = String(n);
+  const { ctx, W, H } = fitCanvas($('c2'));
+  title(ctx, t('c2top'), 8, 18, W - 16);
+  // top: line-up around a horizontal plate
+  const topH = 150, py = 30 + topH / 2, u = topH * 0.4, wd = Math.max(4, Math.min(8, u * 0.12));
+  plate(ctx, py, 16, W - 16, true);
+  const orient = s2.orient || new Array(n).fill(false);
+  for (let i = 0; i < n; i++) {
+    const x = W / 2 + (i - (n - 1) / 2) * Math.min(90, (W - 40) / n), len = L2[i] * u;
+    const up = orient[i] ? 'p' : 'm', down = orient[i] ? 'm' : 'p';
+    chrom(ctx, x, py - 6 - len / 2, len, wd, whole(up, 2));
+    chrom(ctx, x, py + 6 + len / 2, len, wd, whole(down, 2));
+    if (!s2.orient) { ctx.fillStyle = 'rgba(13,22,33,0.6)'; ctx.fillRect(x - 3 * wd, py - topH / 2, 6 * wd, topH); }
+  }
+  // bottom: tally with recipes
+  const by = 30 + topH + 20;
+  title(ctx, t('c2bot'), 8, by, W - 16);
+  const sq = Math.min(10, ((W - 60) / types) * 0.55), recipeH = n * (sq + 2);
+  const P = { l: 44, r: W - 12, t: by + 14, b: H - 10 - recipeH - 6 };
+  const exp = 4 * s2.runs / types, maxV = Math.max(4, ...s2.tally, exp * 1.25);
+  const y = v => P.b - v / maxV * (P.b - P.t), colW = (P.r - P.l) / types;
+  const tick = [1, 2, 5, 10, 20, 50, 100, 200, 500].find(s => (P.b - P.t) * s / maxV >= 26) || 1000;
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.textAlign = 'right';
+  for (let v = 0; v <= maxV; v += tick) { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.fillText(String(v), P.l - 6, y(v) + 4); }
+  const lastTypes = s2.orient ? M.assortTypes(n, s2.orient) : [];
+  for (let tp = 0; tp < types; tp++) {
+    const cx = P.l + (tp + 0.5) * colW, bw = Math.min(30, colW * 0.6);
+    ctx.fillStyle = lastTypes.includes(tp) ? C.orange : '#8fa3bb';
+    ctx.fillRect(cx - bw / 2, y(s2.tally[tp]), bw, P.b - y(s2.tally[tp]));
+    for (let i = 0; i < n; i++) { ctx.fillStyle = (tp >> i) & 1 ? C.cyan : C.pink; ctx.fillRect(cx - sq / 2, P.b + 6 + i * (sq + 2), sq, sq); }
+  }
+  if (s2.runs) { ctx.strokeStyle = C.text; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(P.l, y(exp)); ctx.lineTo(P.r, y(exp)); ctx.stroke(); ctx.setLineDash([]); }
+  ctx.restore();
+  if (!s2.runs) { $('r2').textContent = t('s2empty', { ns: supN(n), n, types }) + ' ' + t('s2human', { human: group(String(M.nTypes(23))) }); return; }
+  const seen = s2.tally.filter(v => v > 0).length;
+  const note = (s2.runs <= 3 ? t('s2note1') + ' ' : '') + t('s2human', { human: group(String(M.nTypes(23))) });
+  $('r2').textContent = t('s2readout', { ns: supN(n), n, types, runs: s2.runs, gam: 4 * s2.runs, seen, exp: fx(exp, 1), note });
+}
+
+/* ---------- step 3: crossing over ---------- */
+const PA = 0.05;
+const s3 = { hist: {}, last: null };
+const dKey = () => num('d3').toFixed(2);
+function run3(k) {
+  const d = num('d3'), pb = PA + d, r = M.rng(nextSeed()), h = s3.hist[dKey()] || (s3.hist[dKey()] = { runs: 0, tally: { AB: 0, ab: 0, Ab: 0, aB: 0 } });
+  for (let j = 0; j < k; j++) {
+    const c = 1e-6 + r() * (1 - 2e-6);
+    M.twoGeneGametes(PA, pb, c).forEach(g => h.tally[g]++);
+    h.runs++; s3.last = c;
+  }
+  draw3();
+}
+function draw3() {
+  const d = num('d3'), pb = PA + d, h = s3.hist[dKey()];
+  $('d3v').textContent = fx(d, 2);
+  const { ctx, W, H } = fitCanvas($('c3'));
+  title(ctx, t('c3top'), 8, 18, W - 16);
+  const X0 = 24, X1 = W - 24, len = X1 - X0, wd = 12, ys = [58, 78, 104, 124];
+  const segsFor = k => {
+    if (s3.last == null) return [{ a: 0, b: 1, o: k < 2 ? 'm' : 'p' }];
+    const m = M.meiosis(1, [false], [s3.last]).pairs[0];
+    return [m.m[0], m.m[1], m.p[0], m.p[1]][k].segs;
+  };
+  ys.forEach((yy, k) => rodH(ctx, X0, yy, len, wd, segsFor(k)));
+  ctx.save();
+  [PA, pb].forEach((pos, g) => {
+    const X = X0 + pos * len;
+    ctx.strokeStyle = 'rgba(232,237,244,0.55)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X, ys[0] - 10); ctx.lineTo(X, ys[3] + 10); ctx.stroke();
+    ctx.font = '600 13px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.fillStyle = C.pink; ctx.fillText(g ? 'B' : 'A', X, ys[0] - 14);
+    ctx.fillStyle = C.cyan; ctx.fillText(g ? 'b' : 'a', X, ys[3] + 24);
+  });
+  if (s3.last != null) { const X = X0 + s3.last * len; ctx.strokeStyle = C.text; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(X, ys[1] - 8); ctx.lineTo(X, ys[2] + 8); ctx.stroke(); }
+  ctx.restore();
+  // bottom: RF vs distance
+  const by = 182; title(ctx, t('c3bot'), 8, by, W - 16);
+  const P = { l: 44, r: W - 14, t: by + 16, b: H - 24 }, x = v => P.l + v / 0.9 * (P.r - P.l), y = v => P.b - v / 50 * (P.b - P.t);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif';
+  for (let v = 0; v <= 50; v += 10) { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.textAlign = 'right'; ctx.fillText(v + '%', P.l - 6, y(v) + 4); }
+  const xs = (P.r - P.l) / 9 >= 30 ? 0.1 : 0.2;
+  for (let v = 0; v <= 0.9001; v += xs) { ctx.fillStyle = C.muted; ctx.textAlign = 'center'; ctx.fillText(fx(v, 1), x(v), P.b + 16); }
+  ctx.strokeStyle = C.orange; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x(0), y(0)); ctx.lineTo(x(0.9), y(100 * M.expectedRF(0, 0.9))); ctx.stroke();
+  Object.entries(s3.hist).forEach(([k, q]) => {
+    const tot = 4 * q.runs; if (!tot) return;
+    const rf = 100 * (q.tally.Ab + q.tally.aB) / tot, cur = k === dKey();
+    ctx.fillStyle = cur ? C.cyan : C.text; ctx.globalAlpha = cur ? 1 : 0.8;
+    ctx.beginPath(); ctx.arc(x(Number(k)), y(rf), Math.min(8, 2.5 + Math.sqrt(q.runs) * 0.35), 0, 7); ctx.fill(); ctx.globalAlpha = 1;
+  });
+  ctx.strokeStyle = 'rgba(103,215,249,0.5)'; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(x(d), P.t); ctx.lineTo(x(d), P.b); ctx.stroke();
+  ctx.restore();
+  const exp = fx(100 * M.expectedRF(PA, pb), 1);
+  $('h3').textContent = t('s3hint', { max: fx(100 * M.expectedRF(0, 0.9), 1) });
+  if (!h || !h.runs) { $('r3').textContent = t('s3empty', { d: fx(d, 2), exp }); return; }
+  const tot = 4 * h.runs, rf = 100 * (h.tally.Ab + h.tally.aB) / tot;
+  let txt = t('s3readout', { d: fx(d, 2), runs: h.runs, total: tot, ...h.tally, rf: fx(rf, 1), exp });
+  if (s3.last != null) txt += ' ' + t('s3last', { c: fx(s3.last, 2), where: t(s3.last > PA && s3.last < pb ? 's3between' : 's3outside') });
+  $('r3').textContent = txt;
+}
+
+/* ---------- step 4: siblings ---------- */
+const s4 = { hist: null, runs: 0, last: null, sum: 0, sum2: 0 };
+const GP = [[C.cyan, C.blue], [C.orange, C.pink]]; // [father side: grandfather, grandmother], [mother side: …]
+function reset4() { const n = num('n4'); s4.hist = new Array(2 * n + 1).fill(0); s4.runs = 0; s4.sum = 0; s4.sum2 = 0; }
+function run4(k) {
+  const n = num('n4'), r = M.rng(nextSeed());
+  for (let j = 0; j < k; j++) { const p = M.siblingPair(n, r); s4.hist[p.shared]++; s4.runs++; const f = p.shared / (2 * n); s4.sum += f; s4.sum2 += f * f; s4.last = p; }
+  draw4();
+}
+function draw4() {
+  const n = num('n4'), two = 2 * n;
+  $('n4v').textContent = String(n);
+  const { ctx, W, H } = fitCanvas($('c4'));
+  const lab = 54, X0 = lab + 6, X1 = W - 8, pw = (X1 - X0) / n, cw = Math.max(2, Math.min(14, pw / 2 - 1.5)), rowH = 34;
+  const rows = [30, 30 + rowH + 22];
+  [['c4kid1', 0], ['c4kid2', 1]].forEach(([key, r]) => {
+    ctx.save(); ctx.textBaseline = 'middle'; fitText(ctx, t(key), 4, rows[r] + rowH / 2, lab - 4, { size: 12, weight: '600' }); ctx.restore();
+    if (!s4.last) return;
+    const kid = r ? s4.last.b : s4.last.a;
+    kid.forEach((pair, i) => pair.forEach((g, side) => {
+      const x = X0 + i * pw + pw / 2 + (side ? 0.75 : -0.75 - cw);
+      ctx.fillStyle = GP[side][g]; roundRect(ctx, x, rows[r], cw, rowH, Math.min(3, cw / 2)); ctx.fill();
+    }));
+  });
+  if (s4.last) s4.last.a.forEach((pair, i) => pair.forEach((g, side) => {
+    if (s4.last.b[i][side] !== g) return;
+    const x = X0 + i * pw + pw / 2 + (side ? 0.75 + cw / 2 : -0.75 - cw / 2);
+    ctx.fillStyle = C.green; ctx.beginPath(); ctx.arc(x, rows[0] + rowH + 11, Math.max(1.6, Math.min(3.5, cw / 2)), 0, 7); ctx.fill();
+  }));
+  // histogram of shared fraction
+  const by = rows[1] + rowH + 34; title(ctx, t('c4bot'), 8, by, W - 16);
+  const P = { l: 44, r: W - 14, t: by + 16, b: H - 24 }, x = f => P.l + f * (P.r - P.l);
+  const maxV = Math.max(4, ...s4.hist), y = v => P.b - v / maxV * (P.b - P.t);
+  const tick = [1, 2, 5, 10, 20, 50, 100, 200, 500].find(s => (P.b - P.t) * s / maxV >= 24) || 1000;
+  ctx.save(); ctx.font = '11px system-ui,sans-serif';
+  for (let v = 0; v <= maxV; v += tick) { ctx.strokeStyle = v ? C.grid : C.axis; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); ctx.fillStyle = C.muted; ctx.textAlign = 'right'; ctx.fillText(String(v), P.l - 6, y(v) + 4); }
+  [0, 0.25, 0.5, 0.75, 1].forEach(f => { ctx.fillStyle = C.muted; ctx.textAlign = 'center'; ctx.fillText(Math.round(f * 100) + '%', x(f), P.b + 16); });
+  const bw = Math.max(2, (P.r - P.l) / (two + 1) * 0.8);
+  s4.hist.forEach((c, k) => { if (!c) return; const isLast = s4.last && k === s4.last.shared; ctx.fillStyle = isLast ? C.orange : C.cyan; ctx.fillRect(x(k / two) - bw / 2, y(c), bw, P.b - y(c)); });
+  if (s4.runs) { const m = s4.sum / s4.runs; ctx.strokeStyle = C.text; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(x(m), P.t); ctx.lineTo(x(m), P.b); ctx.stroke(); }
+  ctx.restore();
+  const inv = group(String(Math.round(1 / M.pIdentical(n)))), sdT = fx(100 * M.sharedSD(n), 1);
+  if (!s4.runs) { $('r4').textContent = t('s4empty', { n, two, sdT, inv }); return; }
+  const mean = s4.sum / s4.runs, sd = Math.sqrt(Math.max(0, s4.sum2 / s4.runs - mean * mean));
+  $('r4').textContent = t('s4readout', { ts: supN(two), k: s4.last.shared, two, pct: fx(100 * s4.last.shared / two, 1), runs: s4.runs, mean: fx(100 * mean, 1), sd: fx(100 * sd, 1), sdT, inv });
+}
+
+/* ---------- step 5: nondisjunction ---------- */
+const s5 = { mode: 'none' };
+const ND = { ndNone: 'none', ndI: 'I', ndII: 'II' };
+function draw5() {
+  Object.keys(ND).forEach(id => $(id).setAttribute('aria-pressed', ND[id] === s5.mode));
+  const R = M.nondisjunction(s5.mode, 23);
+  const { ctx, W, H } = fitCanvas($('c5'));
+  const rowH = (H - 8) / 4, wd = 6, len = Math.min(44, rowH * 0.42);
+  // chromatid sets per cell for the tracked pair (m = maternal, p = paternal)
+  const m2 = whole('m', 2), p2 = whole('p', 2);
+  const afterI = s5.mode === 'I' ? [[m2, p2], []] : [[m2], [p2]];
+  const gam = s5.mode === 'I' ? [[whole('m', 1), whole('p', 1)], [whole('m', 1), whole('p', 1)], [], []]
+    : s5.mode === 'II' ? [[whole('m', 1), whole('m', 1)], [], [whole('p', 1)], [whole('p', 1)]]
+      : [[whole('m', 1)], [whole('m', 1)], [whole('p', 1)], [whole('p', 1)]];
+  const rows = [
+    { key: 'c5rowP', cells: [[[m2, p2], null]] },
+    { key: 'c5row0', cells: afterI.map((c, k) => [c, R.afterIChr[k]]) },
+    { key: 'c5row1', cells: gam.map((c, k) => [c, R.gametes[k]]) },
+    { key: 'c5row2', cells: gam.map((c, k) => [c.concat([whole('e', 1)]), R.zygotes[k]]) }
+  ];
+  rows.forEach((row, r) => {
+    const y0 = 4 + r * rowH; title(ctx, t(row.key), 8, y0 + 14, W - 16);
+    const k = row.cells.length, slot = (W - 16) / Math.max(k, 1), cy = y0 + 22 + (rowH - 26) / 2, rx = Math.min(slot * 0.42, 70), ry = (rowH - 30) / 2;
+    row.cells.forEach(([chs, count], i) => {
+      const cx = 8 + slot * (i + 0.5) * (k === 1 ? 1 : 1);
+      const bad = count != null && count !== (r === 3 ? 46 : 23);
+      cellShape(ctx, cx, cy, rx, ry);
+      if (bad) { ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, 7); ctx.stroke(); ctx.restore(); }
+      // rods in the left part of the cell, the count in the right part; they never share space
+      // wide cells: rods left, count right; narrow cells: rods above, count below. They never share space.
+      const narrow = count != null && rx < 48, w = rx < 50 ? 4 : wd;
+      const centre = count == null || narrow ? cx : cx - rx * 0.36, room = count == null ? rx : narrow ? rx * 1.2 : rx * 0.62;
+      const L5 = narrow ? Math.min(len, ry * 0.95) : len, yc = narrow ? cy - ry * 0.28 : cy;
+      const sp = chs.length > 1 ? Math.min(w * 3.6, (room - 2.6 * w) / (chs.length - 1)) : 0;
+      chs.forEach((c, j) => chrom(ctx, centre + (j - (chs.length - 1) / 2) * sp, yc, L5, w, c));
+      if (count != null) { ctx.save(); ctx.textBaseline = 'middle'; fitText(ctx, t('cnt', { c: count }), narrow ? cx : cx + rx * 0.42, narrow ? cy + ry * 0.6 : cy, narrow ? rx * 1.3 : rx * 0.66, { size: narrow ? 11 : 13, weight: '700', color: bad ? C.orange : C.text, align: 'center' }); ctx.restore(); }
+    });
+  });
+  const tail = { none: 's5tailNone', I: 's5tailI', II: 's5tailII' }[s5.mode];
+  const sep = t('listSepNum');
+  $('r5').textContent = t('s5readout', { mode: t({ none: 'ndNone', I: 'ndI', II: 'ndII' }[s5.mode]), gam: R.gametes.join(sep), normal: R.normal, zyg: R.zygotes.join(sep), tail: t(tail) });
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+
+function setup() {
+  Object.keys(SPKEY).forEach(k => $(SPKEY[k]).addEventListener('click', () => { s0.sp = k; draw0(); }));
+  $('g0').addEventListener('input', draw0);
+
+  roll1(s1.seed);
+  $('modeMeiosis').addEventListener('click', () => { stopAnim('play1'); s1.mode = 'meiosis'; s1.maxSeen = 0; draw1(); });
+  $('modeMitosis').addEventListener('click', () => { stopAnim('play1'); s1.mode = 'mitosis'; s1.maxSeen = 0; if (num('st1') > 5) $('st1').value = '5'; draw1(); });
+  $('st1').addEventListener('input', () => { stopAnim('play1'); draw1(); });
+  $('play1').addEventListener('click', play1);
+  $('reroll1').addEventListener('click', () => { s1.seed = nextSeed(); roll1(s1.seed); draw1(); });
+
+  reset2(); run2(1);
+  $('n2').addEventListener('input', () => { reset2(); draw2(); });
+  $('once2').addEventListener('click', () => run2(1));
+  $('many2').addEventListener('click', () => run2(50));
+  $('clear2').addEventListener('click', () => { reset2(); draw2(); });
+
+  run3(1);
+  $('d3').addEventListener('input', () => { s3.last = null; draw3(); });
+  $('once3').addEventListener('click', () => run3(1));
+  $('many3').addEventListener('click', () => run3(100));
+  $('clear3').addEventListener('click', () => { s3.hist = {}; s3.last = null; draw3(); });
+
+  reset4(); run4(1);
+  $('n4').addEventListener('input', () => { reset4(); s4.last = null; draw4(); });
+  $('once4').addEventListener('click', () => run4(1));
+  $('many4').addEventListener('click', () => run4(200));
+  $('clear4').addEventListener('click', () => { reset4(); s4.last = null; draw4(); });
+
+  Object.keys(ND).forEach(id => $(id).addEventListener('click', () => { s5.mode = ND[id]; draw5(); }));
+
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked');
+    const ok = !!choice && choice.value === 'b';
+    $('quizFeedback').textContent = t(ok ? 'correct' : 'wrong');
+    $('quizFeedback').style.color = ok ? C.green : C.orange;
+    $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
+  });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target)));
+    }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  initLang();
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  window.addEventListener('langchange', refresh);
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

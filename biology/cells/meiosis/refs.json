@@ -3,7 +3,22 @@
  "page": "meiosis",
  "refs": [
   {
+   "from": "s1e",
+   "to": "dna-replication",
+   "anchor": "step1"
+  },
+  {
+   "from": "x4p2",
+   "to": "cell-structure",
+   "anchor": null
+  },
+  {
    "from": "s2e",
+   "to": "genetics-probability",
+   "anchor": "step2"
+  },
+  {
+   "from": "x8p10",
    "to": "how-evolution-works",
    "anchor": "ch2"
   }
