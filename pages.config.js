@@ -376,6 +376,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-search-engines-rank-pages",
   "is-the-golden-ratio-real",
   "why-children-draw-that-way",
+  "can-children-wait",
   "scarcity-moves"
 ];
 
@@ -2379,6 +2380,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁的孩子为什么把人画成一个大头长两条腿？这篇讲涂鸦、蝌蚪人到写实的大致年龄和出处，知道、看见、计划和手各起什么作用，画能不能看出智力和情绪，以及大人怎么说。", en: "Why do 4-year-olds draw people as a head with legs? Drawing stages by age, what children know and see, and what a drawing can't tell you about a child." },
     tags: [{ zh: "儿童画", en: "Children's Drawings" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/why-children-draw-that-way/", created: "2026-12-23"
+  },
+  {
+    slug: "can-children-wait",
+    title: { zh: "棉花糖之后：孩子的自控力从哪来", en: "The Marshmallow Test and Self-Control: Can Children Learn to Wait?" },
+    desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
   },
   {
     slug: "why-children-melt-down",

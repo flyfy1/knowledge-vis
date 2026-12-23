@@ -10,6 +10,7 @@ Asch's conformity experiment: unanimity matters more than numbers
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 Confirmation bias: testing only what will say yes
+The marshmallow test: how delay of gratification is measured
 Drug targets and receptor occupancy
 The three energy systems and critical speed
 The basic reproduction number R₀ · epidemic curves
@@ -41,6 +42,7 @@ The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
 Brain lesions and double dissociation: why it takes two patients
+The marshmallow test replicated: how much prediction is left
 Metabolic adaptation: expenditure falls more than the lost tissue explains
 Averaging exponentials gives a power law
 Motivated reasoning: welcome evidence gets better marks
@@ -73,6 +75,7 @@ Protection against infection vs severe disease
 Intellectual and visual realism: drawing what you know or what you see
 Milgram's obedience studies and their rereading
 Partial reinforcement, extinction and the extinction burst
+To wait or not: expected delay and trust in the adult
 Sleep and memory consolidation
 The spacing effect
 Surrogate endpoints: a better number is not a healthier person
@@ -86,6 +89,7 @@ Liver enzyme interactions, grapefruit juice, and prodrugs
 Low-fat versus low-carb: what the diet trials found
 Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
+Executive function: inhibition, working memory, flexibility
 Blood glucose as negative feedback
 Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
@@ -117,6 +121,7 @@ Overconfidence and calibration: 90% intervals that are too narrow
 The peak–end rule and duration neglect: memory is not experience
 The evidence on spanking: a small, consistent link, a disputed cause
 Pluralistic ignorance: everyone thinks everyone else agrees
+What a culture teaches children to wait for
 How much sleep and deep sleep you need
 Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
@@ -130,6 +135,7 @@ How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
 Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
+Does attention training work? Near and far transfer
 The frontier of exercise science (2026)
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
@@ -154,6 +160,7 @@ The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
+The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)

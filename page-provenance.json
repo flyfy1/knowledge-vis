@@ -5268,6 +5268,21 @@
       "path": "childhood/learning/why-children-draw-that-way/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "can-children-wait": {
+      "developer": "Claude Code",
+      "edition": "claude-code-can-children-wait-20261223",
+      "kind": "original",
+      "sourceRevision": "562f07aba43fa5baea1c04739913d3097cddc488",
+      "previousSourceRevision": "562f07aba43fa5baea1c04739913d3097cddc488",
+      "scope": {
+        "zh": "整篇长文从零编写：棉花糖实验本来在测什么？；棉花糖实验真的预测了人生吗？；更大的研究发现了什么？；什么时候不等下去才合理？；孩子信不信大人，有多要紧？；孩子几岁才会等？；为什么有的孩子等得久？；自控力能练出来吗？；关于自控力，哪些说法站住了？；研究的前沿在哪？；在家里能做什么？",
+        "en": "Whole essay written from scratch: What was the marshmallow test really testing?; Does the marshmallow test predict success in life?; What did the bigger marshmallow study find?; When does it make sense not to wait?; Does a child's trust in the adult matter?; At what age can children wait?; Why can some children wait longer than others?; Can self-control be trained?; Which claims about self-control held up?; Where is the research going?; How can you help a child wait?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/can-children-wait/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

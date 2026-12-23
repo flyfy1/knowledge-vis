@@ -42,6 +42,15 @@
    ]
   },
   {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "decision-trees",
    "links": [
     {

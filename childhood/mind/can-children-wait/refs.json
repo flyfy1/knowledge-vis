@@ -106,19 +106,65 @@
    "from": "ch11.q6",
    "to": "how-habits-form",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch11.q7",
+   "to": "what-sleep-does",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch3",
+     "to": null
+    },
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-children-melt-down",
-  "how-we-know-what-causes-what",
   "regression-correlation",
   "bayes-updating",
   "expected-value",
   "memory-attention",
-  "how-habits-form",
   "why-we-go-along",
-  "discipline-that-works",
   "why-we-choose-badly"
  ],
  "bindings": [

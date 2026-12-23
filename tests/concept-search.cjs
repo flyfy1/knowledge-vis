@@ -1362,6 +1362,14 @@ chapters.push(
   ['视觉写实', 'intellectual realism', DRAW + '#ch3'],
   ['绘人测验', 'draw-a-person test', DRAW + '#ch7'],
 );
+// can-children-wait (2026-12-23, childhood/mind).
+const WAIT = 'childhood/mind/can-children-wait/';
+chapters.push(
+  ['棉花糖实验', 'marshmallow test', WAIT + '#ch1'],
+  ['棉花糖实验重复', 'marshmallow test replication', WAIT + '#ch3'],
+  ['执行功能', 'executive function', WAIT + '#ch6'],
+  ['专注力训练', 'brain training for children', WAIT + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

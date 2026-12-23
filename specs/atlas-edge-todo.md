@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2455 linked page pairs · 1552 covered by an atlas edge · 14 with no concept on one side · **889 to do**.
+2471 linked page pairs · 1558 covered by an atlas edge · 14 with no concept on one side · **899 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1622,9 +1622,53 @@ anchor; a link to the page top has no anchor).
 
 - `why-children-draw-that-way#ch10` → `discipline-that-works#ch8`
 
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `can-children-wait` → `why-children-melt-down`
+- `can-children-wait#ch6` → `why-children-melt-down#ch3`: executive-function-components → emotion-regulation-development
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `can-children-wait` → `discipline-that-works`
+- `can-children-wait#ch8` → `discipline-that-works#ch5`: executive-function-training-transfer → effect-size-overlap
+- `can-children-wait#ch11` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `can-children-wait` → `how-habits-form`
+- `can-children-wait#ch7` → `how-habits-form#ch1`: self-control-culture → habit-vs-goal-directed
+- `can-children-wait#ch9` → `how-habits-form#ch7`
+- `can-children-wait#ch11` → `how-habits-form#ch8`
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `can-children-wait#ch2` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `can-children-wait#ch4` → `expected-value#step1`: ? → expected-value
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `can-children-wait#ch7` → `why-we-go-along`: self-control-culture → ?
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `can-children-wait#ch11` → `what-sleep-does`
+
+## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `why-children-melt-down` → `can-children-wait`
+- `why-children-melt-down#ch3` → `can-children-wait`: emotion-regulation-development → ?
+- `why-children-melt-down#ch11` → `can-children-wait#ch4`
+
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
+## 管教：什么真的管用 / Discipline: What Actually Works → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `discipline-that-works#ch5` → `can-children-wait#ch8`: effect-size-overlap → executive-function-training-transfer
 
 ## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
@@ -3518,6 +3562,10 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch4` → `discipline-that-works#ch4`: reinforcement-schedules-variable-reward → partial-reinforcement-extinction-burst
 - `how-habits-form#ch8` → `discipline-that-works`
 - `how-habits-form#ch8` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `how-habits-form#ch7` → `can-children-wait#ch1`: ? → delay-of-gratification-task
 
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 

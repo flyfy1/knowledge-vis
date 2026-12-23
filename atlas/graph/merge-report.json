@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1713,
-    "edges": 3000,
+    "nodes": 1720,
+    "edges": 3012,
     "trails": 14,
     "questions": 124,
-    "fragments": 348
+    "fragments": 349
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -409,6 +409,126 @@
         "zero-lower-bound-qe",
         "debt-dynamics-r-minus-g",
         "central-banks-2026"
+      ]
+    },
+    {
+      "concept": "delay-of-gratification-task",
+      "page": "why-children-melt-down",
+      "taughtBy": [
+        "tantrum-anger-distress",
+        "tantrum-duration-distribution",
+        "emotion-regulation-development",
+        "co-regulation-mismatch-repair",
+        "temperament-goodness-of-fit",
+        "emotion-coaching-evidence",
+        "emotion-development-frontier"
+      ]
+    },
+    {
+      "concept": "marshmallow-replication",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "marshmallow-replication",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "rational-waiting-trust",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "rational-waiting-trust",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "executive-function-components",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "self-control-culture",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "self-control-culture",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "executive-function-training-transfer",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "executive-function-training-transfer",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "self-control-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -20320,10 +20440,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3726952,
+  "sizeBytes": 3740168,
   "questionsBytes": 173006,
-  "combinedBytes": 3899958,
-  "indexBytes": 68714,
+  "combinedBytes": 3913174,
+  "indexBytes": 68988,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 212443,
@@ -20338,13 +20458,13 @@
     "systems.edges": 130665,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 220661,
+    "measurement.edges": 221966,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
-    "life.nodes": 144062,
-    "life.edges": 129146,
+    "life.nodes": 149344,
+    "life.edges": 134866,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
@@ -20353,7 +20473,7 @@
     "computing.edges": 486342,
     "computing.questions": 2766,
     "society.nodes": 343575,
-    "society.edges": 499026,
+    "society.edges": 499468,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
@@ -20365,7 +20485,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7349,
+    "titles.zh.life": 7666,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
@@ -20376,7 +20496,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 8893,
+    "titles.en.life": 9284,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
@@ -20389,7 +20509,7 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7349,
+    "titles.zh.life": 7666,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
@@ -20400,7 +20520,7 @@
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 8893,
+    "titles.en.life": 9284,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 17260,
@@ -20410,5 +20530,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 96169
+  "upfrontBytes": 96443
 }
