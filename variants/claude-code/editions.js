@@ -351,11 +351,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "conic-sections",
-  "original": "conic-sections",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "dissolution-saturation",
   "original": "dissolution-saturation",
   "model": "claude-opus-5-5"

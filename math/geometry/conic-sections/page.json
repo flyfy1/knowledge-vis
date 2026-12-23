@@ -2,17 +2,25 @@
   "slug": "conic-sections",
   "kind": "lesson",
   "title": {
-    "zh": "圆锥曲线",
-    "en": "Conic Sections"
+    "zh": "圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率",
+    "en": "Conic Sections: Ellipse, Parabola, Hyperbola, Equations"
   },
   "desc": {
-    "zh": "圆、椭圆、抛物线、双曲线看起来毫不相干，其实是同一个圆锥被不同角度的平面切出来的一家人，一个离心率 e 就能把它们连成一条线。",
-    "en": "Circle, ellipse, parabola and hyperbola look unrelated, yet they are one family cut from the same cone by planes at different angles — and a single number, the eccentricity e, strings them on one line."
+    "zh": "圆、椭圆、抛物线、双曲线怎样从同一个圆锥切出来？一张表对照定义、标准方程和离心率 e，附焦点计算例题、用判别式 B² − 4AC 认曲线，以及可以动手拖的图。",
+    "en": "How one cone gives a circle, ellipse, parabola and hyperbola. A table of definitions, standard equations and eccentricity, worked examples, the B² − 4AC test, and figures you can drag."
   },
   "tags": [
     {
-      "zh": "数学基础",
-      "en": "Mathematical Foundations"
+      "zh": "圆锥曲线",
+      "en": "Conic Sections"
+    },
+    {
+      "zh": "椭圆",
+      "en": "Ellipse"
+    },
+    {
+      "zh": "离心率",
+      "en": "Eccentricity"
     }
   ],
   "category": "math",
@@ -23,46 +31,6 @@
   "created": "2026-10-30",
   "order": 1420,
   "layout": "lesson",
-  "titleKey": "pageTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": [
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "\n</div></section>",
-        "</div></section>"
-      ]
-    },
-    "indent": "",
-    "leads": {
-      "s0k": "\n",
-      "step0-1": "\n",
-      "s1k": "\n",
-      "step1-1": "\n",
-      "s2k": "\n",
-      "step2-1": "\n",
-      "s3k": "\n",
-      "step3-1": "\n",
-      "s4k": "\n",
-      "step4-1": "\n"
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a class=\"nav-step\" href=\"#{id}\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261209b"
+  "titleKey": "docTitle",
+  "version": "20261224za"
 }

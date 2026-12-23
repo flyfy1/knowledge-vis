@@ -145,7 +145,38 @@
     return { P, out, F1, F2, miss: missDistance(P, out, F2), leg1: t, leg2, path: t + leg2, towards: (F2[0] - P[0]) * out[0] + (F2[1] - P[1]) * out[1] > 0 };
   }
 
-  const api = { D2R, ALPHA, H, sectionCoef, to3D, onCone, ecc, kind, sectionRuns, sectionCurve, sectionShape, sideHits, dandelin, focalCheck, ellipsePoint, pinCurve, TMAX, pencil, pinDistances, LR, polarR, fdPoint, fdCheck, kindOfE, reflect, missDistance, parabolaRay, ellipseRay };
+  // ---- A x² + B xy + C y² + E y = 1 (equation figure; added by claude-opus-5-6, 2026-12-24) ----
+  // Coefficients are tenths, so the tests for zero are done in whole numbers.
+  function classify(A, B, C, E) {
+    const D = Math.round(100 * (B * B - 4 * A * C)), det = 10 * D - Math.round(1000 * A * E * E); // det = 4000 × the 3×3 determinant
+    let kind;
+    if (D < 0) kind = det === 0 ? 'point' : (A + C) * det > 0 ? 'none' : Math.abs(B) < 1e-9 && Math.abs(A - C) < 1e-9 ? 'circle' : 'ellipse';
+    else if (D > 0) kind = det === 0 ? 'cross' : 'hyperbola';
+    else if (det !== 0) kind = 'parabola';
+    else if (Math.abs(A) > 1e-9) kind = A > 0 ? 'parallel' : 'none';
+    else if (Math.abs(C) > 1e-9) { const q = Math.round(100 * (E * E + 4 * C)); kind = q > 0 ? 'parallel' : q === 0 ? 'line' : 'none'; }
+    else kind = Math.abs(E) > 1e-9 ? 'line' : 'none';
+    return { D: D / 100, kind };
+  }
+  const quad = (A, B, C, E, x, y) => A * x * x + B * x * y + C * y * y + E * y - 1;
+  // Marching squares on the box [−R, R]²: short segments where the function changes sign.
+  function zeroSegments(f, R = 4, n = 120) {
+    const at = i => -R + 2 * R * i / n, v = [], segs = [];
+    for (let j = 0; j <= n; j++) { v.push([]); for (let i = 0; i <= n; i++) v[j].push(f(at(i), at(j))); }
+    for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
+      const q = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], p = [];
+      for (let k = 0; k < 4; k++) {
+        const [a, b] = [q[k], q[(k + 1) % 4]], fa = v[a[1]][a[0]], fb = v[b[1]][b[0]];
+        if ((fa < 0) !== (fb < 0)) { const s = fa / (fa - fb); p.push([at(a[0] + s * (b[0] - a[0])), at(a[1] + s * (b[1] - a[1]))]); }
+      }
+      for (let k = 0; k + 1 < p.length; k += 2) segs.push([p[k], p[k + 1]]);
+    }
+    return segs;
+  }
+  // The one point of a 'point' case: where both partial derivatives vanish.
+  const quadCentre = (A, B, C, E) => { const d = 4 * A * C - B * B; return [B * E / d, -2 * A * E / d]; };
+
+  const api = { classify, quad, zeroSegments, quadCentre, D2R, ALPHA, H, sectionCoef, to3D, onCone, ecc, kind, sectionRuns, sectionCurve, sectionShape, sideHits, dandelin, focalCheck, ellipsePoint, pinCurve, TMAX, pencil, pinDistances, LR, polarR, fdPoint, fdCheck, kindOfE, reflect, missDistance, parabolaRay, ellipseRay };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.CONIC_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

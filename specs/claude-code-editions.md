@@ -474,3 +474,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | polygon-angles | 整页换成 Claude 版；新增公式直接答案、四边形、正多边形角度表与反求边数、问答；锚点按原版主题：#step1 四边形、#step5 正多边形，其余见 BRIEF |
 | doppler-effect | 整页换成 Claude 版；新增直接答案、斜向运动（含血流测速）、公式表与例题、问答；锚点按原版主题：#step2 斜向运动，其余见 BRIEF |
 | lens | 整页换成 Claude 版；新增成像规律表、公式例题、问答；锚点 0–5 不变，新增 #step6 规律表、#step7 问答、#step8 公式与例题 |
+| conic-sections | 整页换成 Claude 版；新增四种曲线对照表、例题、问答；看方程认曲线为原版主题，新图与新模型；锚点按原版主题：#step1 离心率、#step3 反射、#step4 方程、#step5 小结，丹德林双球移到 #step6，新增 #step7 例题、#step8 问答 |

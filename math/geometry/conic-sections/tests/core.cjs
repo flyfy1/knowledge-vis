@@ -1,10 +1,10 @@
 'use strict';
-// Conic sections (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Conic sections core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0;
 const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => { assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`); checks++; };
@@ -140,9 +140,7 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const kd of ['circle', 'ellipse', 'parabola', 'hyperbola']) ok(STRINGS.zh['k_' + kd] && STRINGS.en['k_' + kd], 'type name ' + kd);
 for (const m of app.matchAll(/\$\('([A-Za-z0-9_]+)'\)/g)) ok(html.includes(`id="${m[1]}"`), 'element ' + m[1]);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
 { const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]); ok(new Set(ids).size === ids.length, 'element ids are unique: ' + ids.filter((x, i) => ids.indexOf(x) !== i)); }
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -153,7 +151,20 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/geometry/conic-sections/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- equation figure and worked examples added at this address ----
+{ for (let a = -30; a <= 30; a += 3) for (let b = -30; b <= 30; b += 3) for (let c = -30; c <= 30; c += 3) for (let e = -30; e <= 30; e += 6) {
+    const A = a / 10, B = b / 10, C = c / 10, E = e / 10, r = M.classify(A, B, C, E), D = b * b - 4 * a * c;
+    ok(Math.sign(r.D) === Math.sign(D), 'sign of the discriminant');
+    if (D < 0) { const p = M.quadCentre(A, B, C, E), v = M.quad(A, B, C, E, p[0], p[1]); // the extreme value decides: opposite sign to A = a real ellipse
+      ok(r.kind === (Math.abs(v) < 1e-9 ? 'point' : v * A > 0 ? 'none' : b === 0 && a === c ? 'circle' : 'ellipse'), 'ellipse, point or empty ' + [a, b, c, e]); }
+    else if (D > 0) { const p = M.quadCentre(A, B, C, E), v = M.quad(A, B, C, E, p[0], p[1]); ok(r.kind === (Math.abs(v) < 1e-9 ? 'cross' : 'hyperbola'), 'hyperbola or crossing lines ' + [a, b, c, e]); }
+    else ok(['parabola', 'parallel', 'line', 'none'].includes(r.kind), 'discriminant 0'); }
+  const K = (...a) => M.classify(...a).kind;
+  ok(K(1, 0, 1, 0) === 'circle' && K(0.2, 0, 1, 0) === 'ellipse' && K(1, 0, 0, 1) === 'parabola' && K(1, 0, -1, 0) === 'hyperbola' && K(1, 1, 1, 0) === 'ellipse', 'presets');
+  ok(K(0.2, 0, 0, 0) === 'parallel' && K(0.2, 0, -0.1, 0) === 'hyperbola' && K(1, 0, 0, 0) === 'parallel' && K(0, 0, -1, 2) === 'line' && K(0, 0, 0, 1) === 'line' && K(-1, 0, 0, 0) === 'none' && K(1, 2, 1, 1) === 'parabola' && K(1, 0, -1, 2) === 'cross' && K(-1, 0, -1, 2) === 'point' && K(-1, 0, -1, 0) === 'none', 'the cases named in the text');
+  for (const q of [[1, 0, 1, 0], [0.2, 0, 1, 0], [1, 0, 0, 1], [1, 0, -1, 0], [1, 1, 1, 0]]) { const s = M.zeroSegments((x, y) => M.quad(...q, x, y)); ok(s.length > 40, 'drawn'); for (const g of s) for (const p of g) ok(Math.abs(M.quad(...q, p[0], p[1])) < 0.01, 'drawn points satisfy the equation'); }
+  near(Math.sqrt(25 - 9) / 5, 0.8, 1e-12, 'ellipse example'); near(Math.sqrt(9 + 16) / 3, 1.67, 0.005, 'hyperbola example'); near(30 * 30 / (4 * 9), 25, 1e-12, 'dish'); near(M.parabolaRay(25, 30, 40).P[1], 9, 1e-12, 'dish depth'); }
 
 console.log(`PASS conic-sections core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

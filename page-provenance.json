@@ -657,20 +657,6 @@
       "originalSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9",
       "previousSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9"
     },
-    "cc-conic-sections": {
-      "developer": "Claude Code",
-      "edition": "claude-code-conic-sections-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《圆锥曲线》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Conic Sections"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/conic-sections/index.html",
-      "originalSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9",
-      "previousSourceRevision": "ffea5fbed19845085f629eaedb5840dece5a5bd9"
-    },
     "cc-patterns-sequences": {
       "developer": "Claude Code",
       "edition": "claude-code-patterns-sequences-20261109",
@@ -5251,6 +5237,20 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (12c2becad8e15d9b7748f9cc3b5673cf34adbc24, variants/claude-code/doppler-effect/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct answer, motion at an angle with a blood-flow example, a table of formulas with worked examples, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/waves/doppler-effect/index.html",
+      "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "conic-sections": {
+      "developer": "Claude Code",
+      "edition": "claude-code-conic-sections-20261224",
+      "kind": "original",
+      "sourceRevision": "9224e2b6fd39ee3afa0b16999fa6649694a84e13",
+      "scope": {
+        "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；四种曲线对照表、看方程认曲线（原版主题，新图与新模型）、例题、问答由 claude-opus-5-6 新写",
+        "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the four curves, naming a curve from its equation (a subject of the earlier lesson, with a new figure and model), the examples and the questions are new, by claude-opus-5-6"
+      },
+      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (ffea5fbed19845085f629eaedb5840dece5a5bd9, variants/claude-code/conic-sections/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a table of the four curves, rebuilt the equation figure of the earlier lesson, and added worked examples and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
+      "path": "math/geometry/conic-sections/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
     }
