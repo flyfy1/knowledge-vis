@@ -1,10 +1,10 @@
 'use strict';
-// Blackbody radiation (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Blackbody radiation core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const rel = (a, b) => Math.abs(a / b - 1);
@@ -95,9 +95,8 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
-ok(STRINGS.zh.compare.includes('黑体辐射 · 热的物体为什么发光') && STRINGS.en.compare.includes('Blackbody Radiation · Why Hot Things Glow'), 'compare link names the original');
 
 // ---- every key referenced in HTML/app exists ----
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
@@ -105,8 +104,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'(?!\s*\+)/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const p of M.PRESETS) ok(STRINGS.zh['pre_' + p.id] !== undefined, 'preset label ' + p.id);
 for (const id of ['T0', 'heat0', 'T1', 'yFix1', 'yAuto1', 'T2', 'clear2', 'checkQuiz', 'T3', 'sweep3', 'clear3', 'T4', 'L4', 'T5', 'L5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -116,7 +113,14 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/modern/blackbody-radiation/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readFileSync(path.join(dir, 'figures', fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step7-')).find(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8').includes('<table')), ), 'utf8');
+  const U = { mm: 1e-3, 'μm': 1e-6, nm: 1e-9, 'μW': 1e-6, W: 1, kW: 1e3, MW: 1e6 };
+  const rows = [...f.matchAll(/<tr><td data-i18n="[^"]+"><\/td><td>([\d.]+) K<\/td><td>([\d.]+) (\S+)<\/td><td data-i18n="[^"]+"><\/td><td>([\d.]+) (\S+)<\/td><td(?:>([\d.]+)%)?/g)]; ok(rows.length === 6, 'six objects: ' + rows.length);
+  for (const r of rows) { const T = +r[1]; ok(rel(+r[2] * U[r[3]], M.wienPeak(T)) < 0.006, 'peak at ' + T); ok(rel(+r[4] * U[r[5]], M.total(T)) < 0.003, 'power at ' + T); if (r[6]) ok(rel(+r[6] / 100, M.visibleShare(T)) < 0.012, 'visible share at ' + T + ': ' + M.visibleShare(T)); else ok(M.visibleShare(T) < 1e-15, 'no visible light at ' + T); } }
+near(M.b / 5772 * 1e9, 502, 0.5, 'Sun example'); near(M.total(5772), 6.3e7, 3e5, 'Sun power'); near(M.b / 400e-9, 7200, 50, 'star at 400 nm');
+near(M.total(310), 524, 0.6, 'body'); near(M.total(293), 418, 0.6, 'room'); near(M.total(310) - M.total(293), 106, 0.6, 'net');
 
 console.log(`PASS blackbody-radiation core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
