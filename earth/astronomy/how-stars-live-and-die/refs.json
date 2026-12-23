@@ -1,0 +1,120 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-stars-live-and-die",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "blackbody-radiation",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "gravity-orbits",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.s2",
+   "to": "blackbody-radiation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "atomic-structure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-fusion-is-hard",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p8",
+   "to": "what-is-a-black-hole",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p10",
+   "to": "cosmology-expansion",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch11.q1",
+   "to": "blackbody-radiation",
+   "anchor": "step2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "gravity-orbits",
+  "kinetic-theory",
+  "why-fusion-is-hard",
+  "how-a-reactor-stays-critical",
+  "blackbody-radiation",
+  "atomic-structure",
+  "why-atoms-stick-together",
+  "what-is-a-black-hole",
+  "cosmology-expansion"
+ ],
+ "bindings": [
+  "ch1.mc",
+  "ch1.mc30",
+  "ch2.tc",
+  "ch2.tau",
+  "ch2.dr",
+  "ch2.dt",
+  "ch3.simple",
+  "ch3.lratio",
+  "ch3.cube",
+  "ch3.t1",
+  "ch3.t10",
+  "ch4.m110",
+  "ch4.m800",
+  "ch4.m3500",
+  "ch6.sir",
+  "ch6.sirobs",
+  "ch6.sirnr",
+  "ch6.mch",
+  "ch6.cube",
+  "ch7.eH",
+  "ch7.eHe",
+  "ch7.ratio",
+  "ch7.eRest",
+  "ch8.earths",
+  "ch8.ns"
+ ]
+}

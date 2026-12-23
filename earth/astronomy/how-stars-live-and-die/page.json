@@ -1,0 +1,25 @@
+{
+  "slug": "how-stars-live-and-die",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；日期、质量、温度等数值在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。另一个 Claude Code 代理（claude-opus-5-6）做了独立评审：检查了全文论证、五个模型和图 3、图 10，并对照了第 10 章所引论文的摘要或正文；没有逐条重查所有数值，也没有天文学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Dates, masses, temperatures and other values were checked against published sources while writing, listed in BRIEF.md; model numbers come from the page's own code and are pinned by tests. A separate Claude Code agent (claude-opus-5-6) reviewed it independently: the argument, the five models, Figs. 3 and 10, and the abstracts or full texts of the papers behind Chapter 10. It did not recheck every value, and no astronomer has reviewed the page."
+  },
+  "dynamicKeys": {
+    "u": ["msun", "lsun", "mlsun", "k", "cm3", "big", "mid", "small", "km", "tcm", "day"],
+    "ch1.say": ["fall", "fly"],
+    "ch2.say": ["rest", "heal", "none", "run", "fade", "edge"],
+    "ch2.word": ["rest", "heal", "none", "run", "fade", "edge"],
+    "ch4.say": ["young", "mid", "old", "ask", "hit", "miss"],
+    "ch6.say": ["ok", "edge", "gone", "nr"],
+    "ch8.say": ["good", "steep", "flat", "bright", "dim"]
+  }
+}
