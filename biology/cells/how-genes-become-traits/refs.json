@@ -1,0 +1,87 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-genes-become-traits",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "dna-replication",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "genetics-probability",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "genetics-probability",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "meiosis",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-children-melt-down",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "dna-replication",
+  "cell-structure",
+  "binomial-normal",
+  "genetics-probability",
+  "meiosis",
+  "numbers-lie",
+  "regression-correlation",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.silent",
+  "ch1.swap",
+  "ch1.stop",
+  "ch1.start",
+  "ch3.n2",
+  "ch3.n3",
+  "ch3.iptg",
+  "ch5.g1",
+  "ch5.g5",
+  "ch5.fam",
+  "ch6.fake",
+  "ch6.h1",
+  "ch6.h2",
+  "ch7.h",
+  "ch7.low",
+  "ch7.bias",
+  "ch9.r",
+  "ch9.med",
+  "ch9.low",
+  "ch9.top",
+  "ch9.rlow",
+  "ch9.toplow",
+  "ch9.tenthlow"
+ ]
+}

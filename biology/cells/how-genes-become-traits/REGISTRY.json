@@ -1,0 +1,255 @@
+{
+  "slug": "how-genes-become-traits",
+  "path": "biology/cells/how-genes-become-traits/",
+  "category": "biology",
+  "subtopic": "cells",
+  "stage": "senior",
+  "title": {
+    "zh": "基因是怎么决定性状的",
+    "en": "How Genes Become Traits"
+  },
+  "desc": {
+    "zh": "基因是怎么决定性状的？亲手把一段真实的 DNA 译成蛋白质，再看基因开关、多基因遗传、身高的遗传率、全基因组关联分析和基因检测的风险分到底说明什么。",
+    "en": "How do genes determine traits? Translate real DNA by hand, then see gene expression, polygenic traits, how much of height is genetic, and what risk scores mean."
+  },
+  "tags": [
+    {
+      "zh": "生物",
+      "en": "Biology"
+    },
+    {
+      "zh": "遗传",
+      "en": "Genetics"
+    },
+    {
+      "zh": "基因",
+      "en": "Genes"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "cell-differentiation-same-genome",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "同样的 DNA，不同的细胞",
+        "en": "Same DNA, different cells"
+      },
+      "desc": {
+        "zh": "几乎每个细胞的 DNA 都一样，读哪些基因、读多少，决定它是哪种细胞；三花猫的毛色和多莉羊都是例证。",
+        "en": "Nearly every cell has the same DNA; which genes it reads, and how much, makes it one cell type or another, as calico cats and Dolly the sheep show."
+      },
+      "aliases": {
+        "zh": [
+          "细胞分化",
+          "为什么细胞 DNA 一样却长得不同",
+          "三花猫为什么有三种颜色",
+          "X 染色体失活"
+        ],
+        "en": [
+          "cell differentiation",
+          "why do cells with the same DNA look different",
+          "why are calico cats female",
+          "X chromosome inactivation"
+        ]
+      },
+      "relatedPages": [
+        "dna-replication",
+        "cell-structure"
+      ]
+    },
+    {
+      "id": "gene-regulation-switch",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "基因开关：阻遏、激活与记忆",
+        "en": "Gene switches: repressors, activators and memory"
+      },
+      "desc": {
+        "zh": "蛋白质抓住基因旁边的 DNA，挡住或招来抄写；两个互相关闭的基因在强度和合作程度够高时能记住一个短信号。",
+        "en": "Proteins grip DNA near a gene to block or call in copying; two genes that shut each other off can remember a brief signal if they are strong and cooperative enough."
+      },
+      "aliases": {
+        "zh": [
+          "基因表达调控",
+          "基因是怎么打开和关上的",
+          "乳糖操纵子",
+          "增强子",
+          "阻遏蛋白",
+          "乳糖不耐受的基因"
+        ],
+        "en": [
+          "gene regulation",
+          "how are genes turned on and off",
+          "lac operon",
+          "enhancer",
+          "repressor protein",
+          "genetic toggle switch",
+          "lactase persistence"
+        ]
+      },
+      "relatedPages": [
+        "dna-replication"
+      ]
+    },
+    {
+      "id": "polygenic-trait-bell-curve",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "多基因遗传与钟形曲线",
+        "en": "Polygenic traits and the bell curve"
+      },
+      "desc": {
+        "zh": "许多小作用相加，再由环境磨平，就成了钟形；同一对父母的孩子，遗传差别仍有人群的约七成。",
+        "en": "Many small effects add up to a bell curve, smoothed by the environment; children of one couple still differ genetically about 70% as much as the population."
+      },
+      "aliases": {
+        "zh": [
+          "多基因遗传",
+          "多基因性状",
+          "数量性状",
+          "身高基因",
+          "眼睛颜色是一个基因决定的吗",
+          "卷舌头 遗传"
+        ],
+        "en": [
+          "polygenic trait",
+          "polygenic inheritance",
+          "quantitative trait",
+          "height gene",
+          "is eye color controlled by one gene",
+          "is tongue rolling genetic"
+        ]
+      },
+      "relatedPages": [
+        "binomial-normal",
+        "genetics-probability",
+        "meiosis"
+      ]
+    },
+    {
+      "id": "genome-wide-association",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "全基因组关联分析",
+        "en": "Genome-wide association studies"
+      },
+      "desc": {
+        "zh": "逐处比较 DNA 与性状，试得太多所以门槛极严；找到的是位置和路标，不是原因。",
+        "en": "DNA is compared with a trait place by place under a very strict bar because so many tests are made; it finds places and signposts, not causes."
+      },
+      "aliases": {
+        "zh": [
+          "全基因组关联分析",
+          "GWAS 是什么",
+          "全基因组显著性",
+          "连锁不平衡",
+          "肥胖基因 FTO"
+        ],
+        "en": [
+          "genome-wide association study",
+          "what is a GWAS",
+          "genome-wide significance",
+          "linkage disequilibrium",
+          "FTO gene"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "regression-correlation",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "heritability",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "遗传率：说什么，不说什么",
+        "en": "Heritability: what it does and does not say"
+      },
+      "desc": {
+        "zh": "一群人在一个环境里，性状差异中来自基因相加作用的份额；不是“你有几成遗传”，不固定，也不能解释群体之间的差别。",
+        "en": "The share of trait variation in one group and environment that comes from additive genetic differences; not how genetic a person is, not fixed, and silent on gaps between groups."
+      },
+      "aliases": {
+        "zh": [
+          "遗传率",
+          "身高多少由遗传决定",
+          "双胞胎研究",
+          "缺失的遗传率",
+          "遗传度"
+        ],
+        "en": [
+          "heritability",
+          "how much of height is genetic",
+          "twin study",
+          "missing heritability"
+        ]
+      },
+      "relatedPages": [
+        "genetics-probability",
+        "regression-correlation"
+      ]
+    },
+    {
+      "id": "polygenic-score-limits",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "多基因风险分能说多少",
+        "en": "What a polygenic risk score can and cannot say"
+      },
+      "desc": {
+        "zh": "风险分只挪动机会的大小；用到祖先不同的人身上准确度会掉，平均分不能拿来比较人群。",
+        "en": "A risk score only shifts the odds; it loses accuracy in people of other ancestries, and average scores cannot be used to compare groups."
+      },
+      "aliases": {
+        "zh": [
+          "多基因风险评分",
+          "基因检测准不准",
+          "基因检测报告怎么看",
+          "患病风险分"
+        ],
+        "en": [
+          "polygenic risk score",
+          "polygenic score",
+          "are genetic tests accurate",
+          "how accurate are DNA health tests"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "genetics-probability"
+      ]
+    },
+    {
+      "id": "genotype-phenotype-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "从基因型到性状的前沿（2026）",
+        "en": "The frontier from genotype to trait (2026)"
+      },
+      "desc": {
+        "zh": "译码已清楚；仍在争缺失的遗传率、全基因模型和风险分的用处，变化最快的是读懂开关和改写字母。",
+        "en": "The code is settled; missing heritability, the omnigenic model and the value of risk scores are argued over, while reading switches and editing letters move fastest."
+      },
+      "aliases": {
+        "zh": [
+          "全基因模型",
+          "AlphaGenome",
+          "碱基编辑 婴儿"
+        ],
+        "en": [
+          "omnigenic model",
+          "AlphaGenome",
+          "base editing baby"
+        ]
+      },
+      "relatedPages": [
+        "dna-replication"
+      ]
+    }
+  ]
+}
