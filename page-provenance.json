@@ -2982,8 +2982,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
-      "previousSourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
+      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
+      "previousSourceRevision": "dd0d1ac5f472ef22d8af13e4e9ffca1a20fff786",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -4483,8 +4483,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-choose-badly-20261202",
       "kind": "original",
-      "sourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
-      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
+      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
+      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16",
       "scope": {
         "zh": "整篇长文从零编写：第一个数字会拖住后面的估计；今天的一块钱和明天的一块钱：不一致的耐心；不选也是一种选；钱在心里分了账户；觉得自己有九成把握的时候；容易想到的就觉得常见；哪些结论站住了：重复实验之后；前沿在哪；收尾：下次做选择之前",
         "en": "Whole essay written from scratch: The first number drags the estimate; Today's money and tomorrow's money: inconsistent patience; Not choosing is also a choice; Money gets split into mental accounts; Feeling 90% sure; What comes to mind easily feels common; Which findings survived: after the replications; Where the frontier is; Wrap-up: before your next choice"
@@ -5337,7 +5337,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-probability-fools-us-20261223",
       "kind": "original",
-      "sourceRevision": "1ba99b81c471e164fd76a663b2a139167aa28c2c",
+      "sourceRevision": "c10ed77cc695abb8a1ae5ebb5e6073e230f1a083",
       "previousSourceRevision": "1ba99b81c471e164fd76a663b2a139167aa28c2c",
       "scope": {
         "zh": "整篇长文从零编写：三门问题：为什么换门更好？；如果主持人不知道车在哪，还该换吗？；为什么那么多人觉得是一半一半？；伯特兰的箱子：看见一枚金币，另一枚也是金的吗？；男孩女孩悖论：两个孩子都是男孩的机会有多大？；生日悖论：为什么只要 23 个人？；真实的生日并不均匀，23 还对吗？；百万分之一的巧合，为什么天天发生？；随机的结果，为什么看起来不随机？；人真的不擅长概率吗？2026 年还在争什么；遇到一道新的概率题，该怎么想？",
