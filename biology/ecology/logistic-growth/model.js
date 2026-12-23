@@ -57,7 +57,8 @@ const stepDiscrete = (N, r) => N + r * N * (1 - N);          // N measured in un
 function iterate(N0, r, n) { const xs = [N0]; for (let i = 0; i < n; i++) xs.push(stepDiscrete(xs[xs.length - 1], r)); return xs; }
 // Behaviour of the long run from N0 = 0.05 (N0 < K): 'monotone' | 'damped' | 'cycle' (with period) | 'chaos'.
 function classify(r, N0 = 0.05) {
-  const xs = iterate(N0, r, 3000), tail = xs.slice(-256);
+  const xs = iterate(N0, r, 3000), tail = xs.slice(-256), gone = xs.findIndex(x => x < 0);
+  if (gone >= 0) return { kind: 'crash', period: 0, gen: gone };
   if (tail.every(x => Math.abs(x - 1) < 1e-7)) return { kind: xs.some(x => x > 1 + 1e-9) ? 'damped' : 'monotone', period: 1 };
   for (const p of [2, 3, 4, 5, 6, 8, 16, 32]) if (tail.every((x, i) => i < p || Math.abs(x - tail[i - p]) < 1e-7)) return { kind: 'cycle', period: p };
   // at a bifurcation point (r = 2 exactly) the swing still shrinks, only very slowly
@@ -66,7 +67,7 @@ function classify(r, N0 = 0.05) {
   return { kind: 'chaos', period: 0 };
 }
 const SAFE_R = 1;      // continuous-like behaviour (no overshoot) for 0 < r ≤ 1
-const MAX_R = 2.9;     // above 3 the recursion can leave [0, ∞)
+const MAX_R = 3.1;     // above 3 one generation can give a negative number: the model breaks
 
 const api = { BACT, REF, cellsAfter, gramsAfter, gensToReach, biggestBelow, expN, logN, doublingTime, perCapita, growth, peakN, peakGrowth, tInflection, YEAST, sse, fitLogistic, rms, fitExpEarly, stepDiscrete, iterate, classify, SAFE_R, MAX_R };
 if (typeof module !== 'undefined' && module.exports) module.exports = api;

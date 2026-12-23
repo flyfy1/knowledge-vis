@@ -157,7 +157,7 @@ function draw2() {
     if (ne <= 1100) dot(ctx, A.x(ne), A.y(r), 4.5, C.orange, C.bg);
     dot(ctx, A.x(nl), A.y(pc), 5.5, C.cyan, C.bg);
   }
-  $('rd2').textContent = t('s2readout', { t: fmt(tt, 1), nl: fmt(nl, 0), ne: sci(ne), pc: fmt(pc, 3), pct: fmt(100 * pc / r, 0) });
+  $('rd2').textContent = t('s2readout', { t: fmt(tt, 1), nl: fmt(nl, Math.abs(nl - K) < 1 && Math.abs(nl - K) > 0.05 ? 1 : 0), ne: sci(ne), pc: pc > 0 && pc < 0.001 ? t('lt001') : fmt(pc, 3), pct: pc > 0 && pc / r < 0.005 ? '<1' : fmt(100 * pc / r, 0) });
 }
 
 /* ---------- step 3: steepest moment ---------- */
@@ -237,14 +237,14 @@ function draw5() {
 
 /* ---------- step 6: discrete logistic ---------- */
 function draw6() {
-  const r = num('r6'), xs = M.iterate(0.05, r, 40), cls = M.classify(r);
+  const r = num('r6'), cls = M.classify(r), xs = M.iterate(0.05, r, cls.kind === 'crash' ? Math.min(40, cls.gen) : 40);
   $('r6v').textContent = fmt(r);
   {
     const { ctx, W, H } = fitCanvas($('c6'));
     const A = panel(ctx, W, H, { xMin: -0.5, xMax: 40.5, yMin: 0, yMax: 1.4, yTicks: [0, 0.5, 1], xTicks: ticksFor(W, [0, 10, 20, 30, 40], [0, 20, 40]), title: t('c6title') });
     seg(ctx, A.P.l, A.y(1), A.P.r, A.y(1), C.k, 1.2, [6, 4]);
-    ctx.strokeStyle = 'rgba(103,215,249,0.55)'; ctx.lineWidth = 1.5; ctx.beginPath(); xs.forEach((v, i) => ctx[i ? 'lineTo' : 'moveTo'](A.x(i), A.y(v))); ctx.stroke();
-    xs.forEach((v, i) => dot(ctx, A.x(i), A.y(v), 2.8, C.cyan));
+    ctx.strokeStyle = 'rgba(103,215,249,0.55)'; ctx.lineWidth = 1.5; ctx.beginPath(); xs.forEach((v, i) => ctx[i ? 'lineTo' : 'moveTo'](A.x(i), A.y(Math.max(0, v)))); ctx.stroke();
+    xs.forEach((v, i) => dot(ctx, A.x(i), A.y(Math.max(0, v)), v < 0 ? 5 : 2.8, v < 0 ? C.pink : C.cyan));
   }
   {
     const { ctx, W, H } = fitCanvas($('c6b'));
@@ -258,7 +258,7 @@ function draw6() {
     ctx.stroke(); ctx.restore();
     dot(ctx, A.x(1), A.y(1), 4.5, C.text, C.bg);
   }
-  $('rd6').textContent = t('s6readout', { r: fmt(r), kind: t('k_' + cls.kind, { p: cls.period }) });
+  $('rd6').textContent = t('s6readout', { r: fmt(r), kind: t('k_' + cls.kind, { p: cls.period, g: cls.gen }) });
 }
 
 function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw6(); }

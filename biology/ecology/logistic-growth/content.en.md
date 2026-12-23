@@ -37,7 +37,7 @@ nav8: "S and J"
 k8: "S and J"
 :::
 
-A **J-curve** is exponential growth: resources are unlimited, each individual keeps adding at the same rate, and the more there are, the faster the total climbs, without end. An **S-curve** is logistic growth: resources are limited, crowding slows growth, and the population levels off near the **carrying capacity K**. {#x8p1 .explain}
+A **J-curve** is exponential growth: resources are unlimited, each individual keeps adding at the same rate, written r, and the more there are, the faster the total climbs, without end. An **S-curve** is logistic growth: resources are limited, crowding slows growth, and the population levels off near the **carrying capacity K**. Below, N is the number of individuals, N₀ the number at the start, and dN/dt how fast the total grows. {#x8p1 .explain}
 
 ::: html step8-2
 x8t2r0b: "J-curve (exponential)"
@@ -62,7 +62,7 @@ x8t2r6c: "yeast in a test tube"
 
 Worked example: both start at 10. How many after 6 hours? {#x8h3 .sub tag=h3 i18n=text}
 
-Take r = 0.5 per hour and K = 600. J-curve: N = 10·e^(0.5 × 6) = 10 × 20.09 ≈ **201**. S-curve: N = 600 ÷ (1 + 59·e⁻³) = 600 ÷ 3.94 ≈ **152**. Not far apart yet. By 12 hours the J-curve is at 4034 and the S-curve at 523, already close to its ceiling. {#x8p4 .explain}
+Take r = 0.5 per hour and K = 600. J-curve: N = N₀·e<sup>rt</sup> = 10·e<sup>0.5 × 6</sup> = 10 × 20.09 ≈ **201**. S-curve: N = K ÷ (1 + ((K − N₀)/N₀)·e<sup>−rt</sup>) = 600 ÷ (1 + 59·e⁻³) = 600 ÷ 3.94 ≈ **152**. Not far apart yet. By 12 hours the J-curve is at 4034 and the S-curve at 523, already close to its ceiling. {#x8p4 .explain}
 
 The phases of an S-curve {#x8h5 .sub tag=h3 i18n=text}
 
@@ -73,7 +73,7 @@ x8t6r0c: "Total growth, share of its maximum"
 x8t6r0d: "Phase"
 x8t6r1d: "nearly exponential"
 x8t6r2d: "speeding up"
-x8t6r3d: "fastest (inflection point)"
+x8t6r3d: "fastest: the curve is steepest here (inflection point)"
 x8t6r4d: "slowing down"
 x8t6r5d: "near the plateau"
 x8t6r6d: "balance"
@@ -101,11 +101,11 @@ q0c: "about 5000 tonnes"
 check: "Check"
 c0a: "Bar chart of bacteria count by generation"
 gens: "Generations g (20 minutes each)"
-logScale: "Switch to a log axis"
+logScale: "Log axis"
 play0: "Play from generation 0 to 144"
 :::
 
-What to try: drag the slider on the linear axis first. Whichever generation you pick, only the last few bars are visible and the rest hug the floor, because each bar is twice the one before. Then switch to the log axis, where equal heights mean equal factors (every gap between neighbouring ticks is the same factor), so bars that ×2 every generation line up along a straight slope. The mass comparison in the readout passes a person, a blue whale and a pyramid, and overtakes the Earth at generation 133 (about 44.3 hours). Real populations must therefore be braked somewhere. {#s0hint .hint i18n=text}
+What to try: drag the slider on the linear axis first. Whichever generation you pick, only the last few bars are visible and the rest hug the floor, because each bar is twice the one before. Then press “Log axis”, where equal heights mean equal factors (every gap between neighbouring ticks is the same factor), so bars that ×2 every generation line up along a straight slope. The mass comparison in the readout passes a person, a blue whale and a pyramid, and overtakes the Earth at generation 133 (about 44.3 hours). Real populations must therefore be braked somewhere. {#s0hint .hint i18n=text}
 
 ::: strings
 fb0right: "Right. 2⁷² ≈ {N} cells; at 1 picogram each that is about {mass}."
@@ -176,7 +176,8 @@ play2: "Play from t = 0 to 24 hours"
 What to try: press "Play" and watch both charts together. Early on N is far below K, the dot in the per-capita chart sits almost at height r, and the two growth curves coincide. When N reaches half of K the per-capita rate is down to half, and the cyan curve falls visibly below the orange dashed one. Near K the per-capita rate approaches 0 and the curve levels off. So the S shape is not drawn on separately; it follows directly from the per-capita rate sinking to 0. Then drag K: it only changes where the curve finally levels off, while the early stretch barely moves. {#s2hint .hint i18n=text}
 
 ::: strings
-s2readout: "t = {t} h: logistic model N = {nl}; exponential model with the same r N = {ne}. Per-capita growth rate now r(1 − N/K) = {pc}, only {pct}% of r."
+lt001: "less than 0.001"
+s2readout: "t = {t} h: logistic model N = {nl}; exponential model with the same r: N = {ne}. Per-capita growth rate now r(1 − N/K) = {pc}, only {pct}% of r."
 :::
 
 ## Why is growth fastest at K/2? {#step6 h2=h6t pre=1}
@@ -283,7 +284,7 @@ nav4: "High r"
 k4: "High r"
 :::
 
-Above, everything changed smoothly; if a population breeds only once a year (as many insects do), the model works generation by generation: N<sub>t+1</sub> = N<sub>t</sub> + rN<sub>t</sub>(1 − N<sub>t</sub>/K). The difference is a **lag**: each generation's increase is set by how crowded the previous one was, and it is added all at once, so it can jump straight past K. Below, N is measured in units of K (1 on the vertical axis means K), starting at 0.05K. The chart titled "Cobweb" has this generation across and the next one up: the green parabola is the rule, and bouncing from the diagonal to the parabola and back to the diagonal steps through the generations one by one. In 1976 the ecologist Robert May showed that this simple rule turns [[chaos-threebody#step0|chaotic (→ Chaos and the Three-Body Problem: tiny differences, huge outcomes)]] once r is large enough. {#s6e .explain}
+Above, everything changed smoothly; if a population breeds only once a year (as many insects do), the model works generation by generation: N<sub>t+1</sub> = N<sub>t</sub> + rN<sub>t</sub>(1 − N<sub>t</sub>/K). The difference is a **lag**: each generation's increase is set by how crowded the previous one was, and it is added all at once, so it can jump straight past K. Below, N is measured in units of K (1 on the vertical axis means K), starting at 0.05K. The chart titled "Cobweb" has this generation across and the next one up: the green parabola is the rule, and bouncing from the diagonal to the parabola and back to the diagonal steps through the generations one by one. In 1976 the ecologist Robert May showed that this simple rule turns [[chaos-threebody#step0|chaotic (→ Chaos and the Three-Body Problem: tiny differences, huge outcomes)]] once r is large enough. Note that r here is not quite the r used above: there it was a continuous rate (growth e<sup>rt</sup>, doubling time ln 2 ÷ r), here it means "multiply by up to 1 + r each generation". {#s6e .explain}
 
 ::: html step4-2
 c6a: "Population computed generation by generation"
@@ -299,13 +300,14 @@ p6c: "r = 2.2"
 p6d: "r = 2.8"
 :::
 
-What to try: press the four buttons r = 0.8, 1.8, 2.2 and 2.8 in turn, then drag slowly yourself. In the cobweb, for r ≤ 1 the path climbs like a staircase to the crossing point; between 1 and 2 it spirals around the crossing and closes in; beyond 2 the spiral no longer closes, first hopping between 2 values, from about 2.45 between 4, and beyond about 2.57 turning chaotic. The classification in the readout is computed from the tail of the run after 3000 generations. This shows that "a generation-by-generation model with large r" can produce wild swings all by itself; real population swings may also come from predators or weather, and this page cannot tell those apart. {#s6hint .hint i18n=text}
+What to try: press the four buttons r = 0.8, 1.8, 2.2 and 2.8 in turn, then drag slowly yourself. In the cobweb, for r ≤ 1 the path climbs like a staircase to the crossing point; between 1 and 2 it spirals around the crossing and closes in; beyond 2 the spiral no longer closes, first hopping between 2 values, from about 2.45 between 4, and beyond about 2.57 turning chaotic. Past r = 3 the model breaks: one generation overshoots K so far that the next comes out negative, which no real population can be. The classification in the readout is computed from the tail of the run after 3000 generations. This shows that "a generation-by-generation model with large r" can produce wild swings all by itself; this fits species whose generations do not overlap. Where generations overlap and births go on all the time, such jumps are mostly an artefact of counting in steps. Real swings may also come from predators or weather, and this page cannot tell those apart. {#s6hint .hint i18n=text}
 
 ::: strings
 k_monotone: "it approaches K steadily without overshooting (true for all r ≤ 1)."
 k_damped: "it overshoots K, then swings back and forth with shrinking swings and settles at K (1 < r ≤ 2)."
 k_cycle: "it no longer settles at K but cycles among {p} values."
 k_chaos: "it jumps irregularly and never repeats: this is chaos. Start a hair's breadth away and within a few dozen generations the path is completely different."
+k_crash: "the model breaks down: generation {g} comes out negative. Real populations cannot go below zero, so the rule no longer describes anything here."
 s6readout: "r = {r}: {kind}"
 :::
 
