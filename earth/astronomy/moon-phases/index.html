@@ -37,7 +37,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k1">从地球看</p>
     <h2 data-i18n="h1t">为什么月亮有时圆、有时弯？</h2>
-    <p class="explain" data-i18n-html="x1p1">看月亮和太阳的方向差多少。<strong>月亮在太阳那一侧时亮面背对我们（新月），在太阳对面时亮面正对我们（满月）</strong>，中间就看到半圆或弯月。拖动滑杆，两张图一起变。</p>
+    <p class="explain" data-i18n-html="x1p1">看月亮和太阳的方向差多少。<strong>月亮在太阳那一侧时亮面背对我们（新月），在太阳对面时亮面正对我们（满月）</strong>，中间就看到弯月、半圆，或大半个月亮。拖动滑杆，两张图一起变。</p>
     <p class="explain" data-i18n-html="s1e">我们站在地球上，只能看到月亮<strong>朝着地球的那一半</strong>。这一半里有多少是亮的，取决于月亮转到了哪里。我们看到的亮的形状就叫<strong>月相</strong>。俯视图里虚线框住的是朝着地球的那一半；另一张图是站在北半球抬头看到的月亮。下面的「亮的部分」是指圆面上亮的面积占整个圆面的百分之几。如果月亮从新月起转过的角度是 θ，亮的部分就是 <strong>(1 − cos θ) ÷ 2</strong>：90° 时是一半，180° 时是整个圆面。（cos 可以用计算器算，看不懂可以先跳过。）</p>
     <div class="stage twin wide3"><canvas id="c1" role="img" data-i18n-aria="c1a" aria-label="俯视：虚线是朝着地球的那一半"></canvas><canvas id="c1b" role="img" data-i18n-aria="c1b" aria-label="在北半球抬头看到的月亮"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-dashF"></span><span data-i18n="s1lgFace">朝着地球的那一半</span></span><span class="lg"><span class="sw sw-lit"></span><span data-i18n="s1lgLit">被照亮的一半</span></span></p>
@@ -104,7 +104,7 @@
     <h2 data-i18n="h3t">为什么不是每次满月都有月食？</h2>
     <p class="explain" data-i18n-html="x3p1">因为月亮的轨道相对地球的轨道<strong>斜了约 5°</strong>，满月时它多半从地球影子的上方或下方经过。新月时也一样，月亮的影子多半落不到地球上，所以也不是每月都有日食。日食和月食加起来，一年有 4 到 7 次（<a class="xlink" href="https://science.nasa.gov/moon/eclipses/" rel="noopener">NASA</a>）。</p>
     <p class="explain" data-i18n-html="s4e">地球背后完全照不到太阳光的那块影子叫<strong>本影</strong>；在月亮那么远的地方，本影的半径大约是 4600 千米，而月亮的半径是 1737 千米。月亮碰到本影，就是<strong>月食</strong>：整个月亮进去叫月全食，进去一部分叫月偏食。</p>
-    <div class="stage"><canvas id="c4" role="img" data-i18n-aria="c4" aria-label="在月亮那么远的地方：每次满月，月亮离地球影子有多远"></canvas></div>
+    <div class="stage"><canvas id="c4" role="img" data-i18n-aria="c4" aria-label="在月亮那么远的地方：每次满月，月亮离地球影子有多远（千米）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-shadow"></span><span data-i18n="s4lgShadow">地球的本影</span></span><span class="lg"><span class="sw sw-moon"></span><span data-i18n="s4lgMoon">满月（没进影子）</span></span><span class="lg"><span class="sw sw-ecl"></span><span data-i18n="s4lgEcl">满月（碰到影子：月食）</span></span><span class="lg"><span class="sw sw-sel"></span><span data-i18n="s4lgSel">选中的这次满月</span></span></p>
 <div class="controls"><label><span data-i18n="fullIdx">这一年的第几次满月</span><output id="k4v"></output><input id="k4" data-step="4" type="range" min="1" max="13" step="1" value="3"></label><label><span data-i18n="tilt4">月亮轨道的倾角（真实值 5.1°）</span><output id="i4v"></output><input id="i4" data-step="4" type="range" min="0" max="5.1" step="0.1" value="5.1"></label></div>
 <div class="btn-row"><button class="btn" id="prev4" type="button" data-step="4" data-i18n="prevYear">上一年</button><button class="btn" id="next4" type="button" data-step="4" data-i18n="nextYear">下一年</button></div>

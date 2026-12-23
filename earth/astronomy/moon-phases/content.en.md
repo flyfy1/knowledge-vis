@@ -82,7 +82,7 @@ nav1: "View from Earth"
 k1: "View from Earth"
 :::
 
-It depends on the angle between the Moon and the Sun. **When the Moon is on the Sun’s side, its lit half faces away from us (new moon); opposite the Sun, it faces us (full moon).** In between we see a half or a crescent. Drag the slider and both pictures change together. {#x1p1 .explain}
+It depends on the angle between the Moon and the Sun. **When the Moon is on the Sun’s side, its lit half faces away from us (new moon); opposite the Sun, it faces us (full moon).** In between we see a crescent, a half or a gibbous (more than half) moon. Drag the slider and both pictures change together. {#x1p1 .explain}
 
 From Earth we can only see **the half of the Moon that faces Earth**. How much of that half is lit depends on where the Moon is on its orbit. The lit shape we see is called the Moon's **phase**. In the view from above, the dashed outline marks the half facing Earth; the other picture is the Moon as you see it looking up from the northern hemisphere. "Lit part" below means the bright area as a percentage of the whole disc. If the Moon has turned through an angle θ since new moon, the lit part is **(1 − cos θ) ÷ 2**: at 90° that is a half, at 180° the whole disc. (cos is a button on a calculator; you can skip this line.) {#s1e .explain}
 
@@ -231,7 +231,7 @@ Because the Moon’s orbit is **tilted by about 5°** to Earth’s, a full moon 
 The part of Earth's shadow that gets no direct sunlight at all is the **umbra**; at the Moon's distance its radius is about 4600 km, while the Moon's radius is 1737 km. When the Moon touches the umbra we get a **lunar eclipse**: total if the whole Moon goes in, partial if only part of it does. {#s4e .explain}
 
 ::: html step3-2
-c4: "Each full moon's distance from Earth's shadow"
+c4: "Each full moon's distance from Earth's shadow (km)"
 s4lgShadow: "Earth's umbra"
 s4lgMoon: "full moon (misses the shadow)"
 s4lgEcl: "full moon (touches it: eclipse)"
