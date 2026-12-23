@@ -147,3 +147,10 @@ Final build:
 Not verified: Garrett 1972, Egbert and Ray 2000, Hart-Davis 2024 and Beemster 2026 beyond abstract or preprint; the power station figures. Not reopened: Butikov, Karsten, Pelling and Green, Roos and Velema, Woodworth, HKO, Remote Sensing 16, 1507, People's Daily, Haigh. The Lancaster City Council page did not open and is no longer cited.
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: models recomputed, NOAA data refetched, selected sources, zh against en, browser at 1280, 390 and 320 px
+
+## Status 2026-12-23 (registrar)
+
+Registered as earth/astronomy, stage senior. All 13 proposed edges added after checking each against its chapter. The atlas concept `resonance` is sourced
+at the resonance lesson (step 3), the step chapter 7 needs, so that edge stands. "tide" was added as a search name here and 月亮 on moon-phases, because the
+new names had moved both searches. Back-links added on moon-phases (steps 2 and 4), gravity-orbits, day-night-rotation, resonance, fourier and
+what-is-a-black-hole (ch5).

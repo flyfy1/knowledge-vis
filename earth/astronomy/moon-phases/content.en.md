@@ -71,7 +71,7 @@ s2step: "STEP 2 · "
 s2k: ONE MONTH
 :::
 
-This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a **synodic month**), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. {#s2e .explain}
+This step answers: what are the order and period of the phases? The Moon takes about 29.53 days to go once round relative to the Sun (a **synodic month**), about 12.2° per day. Press Play or drag the day: the eight small Moons below light up one by one, recording the phases already seen. Around new and full Moon the tides on the coast are at their largest too; see [[what-causes-tides#ch4|What Causes Tides, chapter 4]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The Moon over one month, eight phases appearing in turn
@@ -121,7 +121,7 @@ s4step: "STEP 4 · "
 s4k: SAME FACE
 :::
 
-This step answers: how are the Moon’s spin and orbit related? The orange dot on the Moon’s surface is a “near-side marker”. Choose “Real: one spin per orbit” and the marker always points at Earth; choose “Suppose no spin”, drag θ, and the marker keeps a fixed direction and drifts away from Earth. The readout gives the angle between the marker direction and the Earth direction. {#s4e .explain}
+This step answers: how are the Moon’s spin and orbit related? The orange dot on the Moon’s surface is a “near-side marker”. Choose “Real: one spin per orbit” and the marker always points at Earth; choose “Suppose no spin”, drag θ, and the marker keeps a fixed direction and drifts away from Earth. The readout gives the angle between the marker direction and the Earth direction. Why the Moon turns exactly once per orbit has to do with tides; see [[what-causes-tides#ch9|What Causes Tides, chapter 9]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: A marker on the Moon and the direction to Earth

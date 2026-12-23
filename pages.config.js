@@ -353,6 +353,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-evolution-works",
   "what-caused-the-great-depression",
   "why-the-rich-get-richer",
+  "what-causes-tides",
   "scarcity-moves"
 ];
 
@@ -2634,6 +2635,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", en: "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
     tags: [{ zh: "恒星", en: "Stars" }, { zh: "天体物理", en: "Astrophysics" }, { zh: "恒星演化", en: "Stellar Evolution" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-stars-live-and-die/", created: "2026-12-23"
+  },
+  {
+    slug: "what-causes-tides",
+    title: { zh: "潮汐是怎么形成的，为什么一天涨两次", en: "What Causes Tides, and Why Are There Two High Tides a Day?" },
+    desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
+    tags: [{ zh: "潮汐", en: "Tides" }, { zh: "月球", en: "The Moon" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
   },
   {
     slug: "how-weather-is-forecast",

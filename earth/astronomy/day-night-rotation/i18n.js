@@ -38,7 +38,7 @@ const STR = {
     s2t: "让地球转起来：一圈就是一天",
     nav2: "2 转起来",
     s2k: "第 2 步 · 转起来",
-    s2e: "这一步要回答：让地球自己转起来，小人会依次经历什么？他几点天黑、几点天亮？<br>地球绕着自己的地轴转，叫<strong>自转</strong>。图上转的速度是动画速度，一圈代表真实的 24 小时。<br>先定两个时刻的名字：小人<strong>正对太阳</strong>的时刻叫<strong>正午</strong>，记 12 点；小人<strong>正背对太阳</strong>的时刻叫<strong>半夜</strong>，记 0 点。按下播放，看小人依次经过黄昏、入夜、半夜、清晨、日出，再回到正午；下方的时间带会把走过的时段逐段涂上颜色。",
+    s2e: "这一步要回答：让地球自己转起来，小人会依次经历什么？他几点天黑、几点天亮？<br>地球绕着自己的地轴转，叫<strong>自转</strong>。图上转的速度是动画速度，一圈代表真实的 24 小时。<br>先定两个时刻的名字：小人<strong>正对太阳</strong>的时刻叫<strong>正午</strong>，记 12 点；小人<strong>正背对太阳</strong>的时刻叫<strong>半夜</strong>，记 0 点。按下播放，看小人依次经过黄昏、入夜、半夜、清晨、日出，再回到正午；下方的时间带会把走过的时段逐段涂上颜色。地球转一圈是一天，海水却涨落两次，见<a href=\"../what-causes-tides/#ch3\">《潮汐是怎么形成的》第 3 章</a>。",
     topCap: "俯视图（从北极上空往下看，阳光从右边来）",
     topLabel: "从北极上空往下看的地球：标记点沿圆边移动，弧是已经转过的角度",
     restart: "从正午重新转一圈",
@@ -164,8 +164,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../moon-phases/\">月相 · 从地球看被照亮的那一半</a>：<a href=\"../moon-phases/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../seasons-orbit/\">地球公转与四季</a>：<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">经纬网</a>：<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Day and Night · The Earth Itself Is Turning",
@@ -204,7 +205,7 @@ const STR = {
     s2t: "Make the Earth turn: one full turn is one day",
     nav2: "2 Start turning",
     s2k: "Step 2 · Start turning",
-    s2e: "Question: once the Earth itself starts turning, what does the figure go through, in order? At what times does his sky get dark, and at what times does it get light?<br>The Earth spinning around its own axis is called <strong>rotation</strong>. The speed in the picture is just animation speed; one full turn stands for a real 24 hours.<br>First, names for two moments: when the figure <strong>faces the Sun squarely</strong>, that moment is called <strong>noon</strong>, written as 12:00; when he <strong>faces exactly away</strong>, that moment is <strong>midnight</strong>, 0:00. Press play and watch him pass through dusk, into night, past midnight, into dawn and sunrise, and back to noon; the time band below colours in each stretch of time as it passes.",
+    s2e: "Question: once the Earth itself starts turning, what does the figure go through, in order? At what times does his sky get dark, and at what times does it get light?<br>The Earth spinning around its own axis is called <strong>rotation</strong>. The speed in the picture is just animation speed; one full turn stands for a real 24 hours.<br>First, names for two moments: when the figure <strong>faces the Sun squarely</strong>, that moment is called <strong>noon</strong>, written as 12:00; when he <strong>faces exactly away</strong>, that moment is <strong>midnight</strong>, 0:00. Press play and watch him pass through dusk, into night, past midnight, into dawn and sunrise, and back to noon; the time band below colours in each stretch of time as it passes. The Earth turns once a day, yet the sea rises and falls twice; see <a href=\"../what-causes-tides/#ch3\">What Causes Tides, chapter 3</a>.",
     topCap: "Top view (looking down from above the North Pole; sunlight comes from the right)",
     topLabel: "The Earth seen from above the North Pole: the marker travels around the rim, the arc is the angle turned so far",
     restart: "Turn one full day again, from noon",
@@ -330,8 +331,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../moon-phases/\">Moon Phases · The Lit Half, Seen from Earth</a>: <a href=\"../moon-phases/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../seasons-orbit/\">Earth’s Orbit & the Seasons</a>: <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../geo/latitude-longitude/\">Latitude & Longitude</a>: <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang;

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1589,
-    "edges": 2796,
+    "nodes": 1596,
+    "edges": 2809,
     "trails": 14,
     "questions": 124,
-    "fragments": 330
+    "fragments": 331
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -10901,6 +10901,132 @@
       ]
     },
     {
+      "concept": "tidal-force-differential",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "tidal-force-differential",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "tidal-force-differential",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "two-tidal-bulges",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "two-tidal-bulges",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "spring-neap-tides",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "spring-neap-tides",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "amphidromic-rotating-tides",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "amphidromic-rotating-tides",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "tidal-resonance-bay",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "tidal-constituents-prediction",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "tidal-constituents-prediction",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "tide-frontier",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "tide-frontier",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
       "concept": "cone-response-trichromacy",
       "page": "eye-vision",
       "taughtBy": [
@@ -18286,22 +18412,22 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3506408,
+  "sizeBytes": 3520232,
   "questionsBytes": 173006,
-  "combinedBytes": 3679414,
-  "indexBytes": 63659,
+  "combinedBytes": 3693238,
+  "indexBytes": 63903,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205519,
     "math.questions": 36438,
     "waves.nodes": 80345,
-    "waves.edges": 164842,
+    "waves.edges": 166240,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 119960,
+    "systems.edges": 120468,
     "systems.questions": 21577,
     "measurement.nodes": 46300,
     "measurement.edges": 194021,
@@ -18312,8 +18438,8 @@
     "life.nodes": 128267,
     "life.edges": 111990,
     "life.questions": 2806,
-    "earth.nodes": 47491,
-    "earth.edges": 84216,
+    "earth.nodes": 53182,
+    "earth.edges": 90490,
     "earth.questions": 6822,
     "computing.nodes": 510579,
     "computing.edges": 479109,
@@ -18325,12 +18451,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 60055,
-    "titles.en": 70434
+    "titles.zh": 60231,
+    "titles.en": 70686
   },
   "titleBytes": {
-    "zh": 60055,
-    "en": 70434
+    "zh": 60231,
+    "en": 70686
   },
-  "upfrontBytes": 134093
+  "upfrontBytes": 134589
 }

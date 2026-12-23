@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "day-night-rotation",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "what-causes-tides",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "moon-phases",
@@ -21,6 +27,15 @@
     },
     {
      "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": null,
      "to": "step2"
     }
    ]

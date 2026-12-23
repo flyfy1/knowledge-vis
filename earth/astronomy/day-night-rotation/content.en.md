@@ -72,7 +72,7 @@ nav2: 2 Start turning
 
 Step 2 · Start turning {#s2k .step-kicker i18n=text}
 
-Question: once the Earth itself starts turning, what does the figure go through, in order? At what times does his sky get dark, and at what times does it get light?<br>The Earth spinning around its own axis is called **rotation**. The speed in the picture is just animation speed; one full turn stands for a real 24 hours.<br>First, names for two moments: when the figure **faces the Sun squarely**, that moment is called **noon**, written as 12:00; when he **faces exactly away**, that moment is **midnight**, 0:00. Press play and watch him pass through dusk, into night, past midnight, into dawn and sunrise, and back to noon; the time band below colours in each stretch of time as it passes. {#s2e .explain}
+Question: once the Earth itself starts turning, what does the figure go through, in order? At what times does his sky get dark, and at what times does it get light?<br>The Earth spinning around its own axis is called **rotation**. The speed in the picture is just animation speed; one full turn stands for a real 24 hours.<br>First, names for two moments: when the figure **faces the Sun squarely**, that moment is called **noon**, written as 12:00; when he **faces exactly away**, that moment is **midnight**, 0:00. Press play and watch him pass through dusk, into night, past midnight, into dawn and sunrise, and back to noon; the time band below colours in each stretch of time as it passes. The Earth turns once a day, yet the sea rises and falls twice; see [[what-causes-tides#ch3|What Causes Tides, chapter 3]]. {#s2e .explain}
 
 ::: html step2-1
 topCap: Top view (looking down from above the North Pole; sunlight comes from the right)

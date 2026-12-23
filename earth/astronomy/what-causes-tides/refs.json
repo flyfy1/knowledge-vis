@@ -48,16 +48,69 @@
    "anchor": "step4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "gravity-orbits",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "moon-phases",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    },
+    {
+     "from": "step4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-is-a-black-hole",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "fourier",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "gravity-orbits",
-  "what-is-a-black-hole",
   "newton-laws",
-  "moon-phases",
-  "day-night-rotation",
-  "fourier",
   "how-weather-is-forecast",
-  "resonance",
   "interference",
   "how-electricity-reaches-you"
  ],

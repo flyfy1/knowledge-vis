@@ -6,6 +6,11 @@
    "from": "s3e",
    "to": "frequency-response",
    "anchor": "step5"
+  },
+  {
+   "from": "s3e",
+   "to": "what-causes-tides",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -15,6 +20,19 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
+    },
+    {
+     "from": "ch6",
+     "to": "step3"
     }
    ]
   },

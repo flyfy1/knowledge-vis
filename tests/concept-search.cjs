@@ -1188,6 +1188,16 @@ chapters.push(
   ['皮凯蒂', 'piketty', RICH + '#ch6'],
   ['代际收入流动', 'intergenerational income mobility', RICH + '#ch8'],
 );
+// what-causes-tides (2026-12-23, earth/astronomy).
+const TIDES = 'earth/astronomy/what-causes-tides/';
+chapters.push(
+  ['潮汐是怎么形成的', 'what causes tides', TIDES + '#ch1'],
+  ['为什么一天涨两次潮', 'why are there two high tides a day', TIDES + '#ch2'],
+  ['大潮和小潮', 'spring tide', TIDES + '#ch4'],
+  ['无潮点', 'amphidromic point', TIDES + '#ch5'],
+  ['钱塘江大潮', 'bay of fundy', TIDES + '#ch7'],
+  ['潮汐能', 'tidal energy', TIDES + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

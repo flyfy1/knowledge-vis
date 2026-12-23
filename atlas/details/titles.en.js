@@ -519,14 +519,18 @@ Planetary energy balance and effective temperature
 Plate tectonics · three kinds of boundary
 Escape speed and the Schwarzschild radius
 Stick–slip and elastic rebound
+Tide-raising force: a difference in gravity
 Black hole size and 'density'
 Greenhouse effect: one infrared-absorbing layer
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
+Why there are two high tides a day
 Black holes don't suck
 Emission height: cooler air higher up radiates to space
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
+Spring and neap tides
+Amphidromic points and rotating tides
 "Already saturated" and logarithmic forcing
 Innermost stable orbit and the photon sphere
 S−P location and earthquake early warning
@@ -535,14 +539,17 @@ Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
 Core-collapse supernovae and neutron stars
 Tides and spaghettification
+Tidal resonance in bays, and tidal bores
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
+Tidal constituents and tide tables
 The black hole shadow
 Ocean lag and the time constant
 Omori's law and aftershock probability
 Open questions about stars (2026)
+The frontier of tide research (2026)
 Why earthquakes can't be predicted
 Weighing Sgr A* with the star S2
 Gravitational waves from merging black holes

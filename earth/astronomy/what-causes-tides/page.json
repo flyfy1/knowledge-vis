@@ -1,6 +1,18 @@
 {
   "slug": "what-causes-tides",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/astronomy/what-causes-tides/",
+  "tags": [
+    { "zh": "潮汐", "en": "Tides" },
+    { "zh": "月球", "en": "The Moon" },
+    { "zh": "海洋", "en": "Oceans" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "noaa.js",
@@ -9,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；日期、潮差、速度等数值在写作时对照过公开来源，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住，潮汐预报与 NOAA 公布的预报对照过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审（重算模型、对照 NOAA 数据、抽查来源和中英文），评审者也是 AI。",
     "en": "Written by Claude Code (claude-opus-5-6). Dates, tidal ranges, speeds and other values were checked against published sources while writing, listed in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests, and the tide prediction is compared with NOAA’s published one. Independently reviewed on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session (models recomputed, tide predictions checked against NOAA, sources spot-checked, English against Chinese); the reviewer is also an AI."

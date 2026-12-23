@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "gravitational-lensing",
    "anchor": "step0"
+  },
+  {
+   "from": "s0e",
+   "to": "what-causes-tides",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -32,6 +37,15 @@
     {
      "from": "step6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-tides",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
     }
    ]
   },
