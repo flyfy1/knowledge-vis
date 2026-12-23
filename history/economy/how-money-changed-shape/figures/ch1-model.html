@@ -1,0 +1,16 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch1.ctl.n"></span><input type="range" id="c1N" min="4" max="12" step="1" value="8"><output id="c1No" for="c1N"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.seed"></span><input type="range" id="c1S" min="1" max="10" step="1" value="2"><output id="c1So" for="c1S"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.lean"></span><input type="range" id="c1L" min="0" max="1" step="0.05" value="0"><output id="c1Lo" for="c1L"></output></label>
+  </div>
+  <canvas class="cv tall" id="c1Cv" role="img" data-i18n-aria="ch1.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch1.read.gross"></span><b id="c1Gross"></b></div>
+    <div><span data-i18n="ch1.read.all"></span><b id="c1All" class="g"></b></div>
+    <div><span data-i18n="ch1.read.saved"></span><b id="c1Saved" class="c"></b></div>
+  </div>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+</figure>

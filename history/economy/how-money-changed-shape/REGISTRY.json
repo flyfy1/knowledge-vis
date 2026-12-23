@@ -1,0 +1,242 @@
+{
+  "slug": "how-money-changed-shape",
+  "path": "history/economy/how-money-changed-shape/",
+  "category": "history",
+  "subtopic": "economy",
+  "subtopicName": {
+    "zh": "经济史",
+    "en": "Economic History"
+  },
+  "stage": "senior",
+  "title": {
+    "zh": "货币的起源：从贝壳、金本位到今天的钱",
+    "en": "The History of Money: From Barter Myth to Gold Standard to Bank Money"
+  },
+  "desc": {
+    "zh": "货币真是从以物易物来的吗？贝壳、铸币、交子、白银、金本位、银行存款，每换一次形态都是被什么逼的？用五个可以动手的模型，对照史料和检测数据讲清楚。",
+    "en": "Did barter really come first? How shells, coins, paper notes, silver, gold and bank records each became money, and what broke them, in five hands-on models."
+  },
+  "tags": {
+    "zh": [
+      "货币史",
+      "铸币",
+      "交子",
+      "白银",
+      "金本位",
+      "数字货币"
+    ],
+    "en": [
+      "history of money",
+      "coins",
+      "paper money",
+      "silver",
+      "gold standard",
+      "digital currency"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "origin-of-money-ledgers",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "货币的起源：以物易物，还是记账",
+        "en": "The Origin of Money: Barter or Bookkeeping"
+      },
+      "desc": {
+        "zh": "没有一个纯粹的以物易物经济留下记录，记账却比铸币早一千多年；账本能消掉来往的债，消不掉长期的亏欠。",
+        "en": "No pure barter economy has been documented, while written accounts are more than a thousand years older than coins; ledgers cancel mutual debts, not lasting deficits."
+      },
+      "aliases": {
+        "zh": [
+          "货币的起源",
+          "货币的历史",
+          "以物易物存在过吗",
+          "以物易物的神话"
+        ],
+        "en": [
+          "origin of money",
+          "history of money",
+          "barter myth",
+          "did barter come before money"
+        ]
+      },
+      "relatedPages": [
+        "where-money-comes-from"
+      ]
+    },
+    {
+      "id": "first-coins",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "最早的铸币",
+        "en": "The First Coins"
+      },
+      "desc": {
+        "zh": "吕底亚、中国和印度各有自己的早期铸币，年代有重叠也有争议；铸币从一开始就比所含的金属值钱。",
+        "en": "Lydia, China and India each have early coins with overlapping or disputed dates; from the start a coin passed for more than its metal."
+      },
+      "aliases": {
+        "zh": [
+          "最早的硬币",
+          "世界上最早的货币"
+        ],
+        "en": [
+          "first coins",
+          "oldest coins in the world",
+          "lydian coins"
+        ]
+      },
+      "relatedPages": [
+        "where-money-comes-from"
+      ]
+    },
+    {
+      "id": "coin-debasement",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "减成色：同样的银，更多的钱",
+        "en": "Debasement: More Coins from the Same Silver"
+      },
+      "desc": {
+        "zh": "把银摊薄可以多买东西，直到物价跟上；物价跟得越紧，成色掉得越快。",
+        "en": "Thinning the silver buys the ruler extra goods until prices catch up; the closer prices follow, the faster the silver goes."
+      },
+      "aliases": {
+        "zh": [
+          "铸币减成色",
+          "罗马货币贬值",
+          "罗马银币含银量"
+        ],
+        "en": [
+          "currency debasement",
+          "roman debasement",
+          "denarius silver content"
+        ]
+      },
+      "relatedPages": [
+        "what-makes-prices-rise",
+        "where-money-comes-from"
+      ]
+    },
+    {
+      "id": "greshams-law",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "劣币驱逐良币（格雷欣法则）",
+        "en": "Gresham's Law"
+      },
+      "desc": {
+        "zh": "好钱坏钱必须按同一个价收时，劣币会驱逐良币；按含银量计价时两种并存，可以拒收时良币胜出。",
+        "en": "Bad money drives out good when both must be taken at one value; priced by weight both stay, and where light coin can be refused good money wins."
+      },
+      "aliases": {
+        "zh": [
+          "劣币驱逐良币",
+          "格雷欣法则",
+          "劣币驱逐良币是什么意思"
+        ],
+        "en": [
+          "gresham's law",
+          "bad money drives out good",
+          "what is gresham's law"
+        ]
+      },
+      "relatedPages": [
+        "when-buyers-cant-see-quality"
+      ]
+    },
+    {
+      "id": "chinese-paper-money",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "交子、会子和宝钞",
+        "en": "Paper Money in Song, Yuan and Ming China"
+      },
+      "desc": {
+        "zh": "商人的收据在 1023 年成为官方纸币；决定它命运的是发出多少、收回多少和库里的准备金。",
+        "en": "A merchants' receipt became state money in 1023; its fate turned on how much went out, how much came back and the reserve."
+      },
+      "aliases": {
+        "zh": [
+          "交子",
+          "世界上最早的纸币",
+          "宋朝纸币",
+          "元朝纸币",
+          "会子"
+        ],
+        "en": [
+          "jiaozi",
+          "first paper money",
+          "who invented paper money",
+          "song dynasty paper money",
+          "yuan dynasty paper money"
+        ]
+      },
+      "relatedPages": [
+        "what-makes-prices-rise",
+        "where-money-comes-from"
+      ]
+    },
+    {
+      "id": "price-specie-flow",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "金本位的自动调节",
+        "en": "Price–Specie Flow and the Classical Gold Standard"
+      },
+      "desc": {
+        "zh": "黄金流失使物价下跌、出口变多，黄金再流回来；实际上利率和信用做了大部分工作。",
+        "en": "Losing gold lowers prices, raises exports and brings gold back; in practice interest rates and credibility did most of the work."
+      },
+      "aliases": {
+        "zh": [
+          "金本位是怎么运作的",
+          "古典金本位",
+          "休谟的物价与黄金流动机制"
+        ],
+        "en": [
+          "how did the gold standard work",
+          "classical gold standard",
+          "price specie flow mechanism"
+        ]
+      },
+      "relatedPages": [
+        "what-sets-an-exchange-rate"
+      ]
+    },
+    {
+      "id": "money-history-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "没有黄金以后的钱：前沿与争论（2026）",
+        "en": "Money after Gold: Open Questions (2026)"
+      },
+      "desc": {
+        "zh": "钱大多是银行账上的承诺；公众要不要央行数字货币、现金会不会消失，仍在争论。",
+        "en": "Most money is a bank's recorded promise; whether the public needs central bank digital money, and whether cash will vanish, is still argued over."
+      },
+      "aliases": {
+        "zh": [
+          "现金会消失吗",
+          "货币的未来",
+          "信用货币",
+          "今天的钱靠什么支撑",
+          "布雷顿森林体系"
+        ],
+        "en": [
+          "will cash disappear",
+          "future of money",
+          "what backs money today",
+          "fiat money",
+          "bretton woods system"
+        ]
+      },
+      "relatedPages": [
+        "what-makes-a-stablecoin-stable",
+        "where-money-comes-from",
+        "how-a-blockchain-agrees",
+        "why-banks-run"
+      ]
+    }
+  ]
+}
