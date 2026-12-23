@@ -16,6 +16,8 @@ const num = id => Number($(id).value);
 // Fixed decimals; trailing zeros are trimmed only when there is a decimal point (90 stays 90).
 const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s === '-0' ? '0' : s; };
 const pct = (v, d = 1) => fmt(100 * v, d) + '%';
+// a chance that is not quite 0 or 1 must not read as 0% or 100%
+const chance = v => v > 0 && v < 0.0005 ? t('under', { x: '0.1%' }) : v > 0.9995 && v < 1 ? t('over', { x: '99.9%' }) : pct(v, 1);
 const name = i => t('st' + i);
 const vec = d => d.map((v, i) => `${name(i)} ${pct(v, 1)}`).join(t('sep'));
 
@@ -180,7 +182,7 @@ function draw1() {
     ctx.stroke(); ctx.fillStyle = SC[i]; ctx.beginPath(); ctx.arc(A.x(day), A.y(d[i]), 4.5, 0, 7); ctx.fill(); ctx.restore();
   }
   const counts = d.map(v => Math.round(v * FLEET));
-  $('r1').textContent = t('s1readout', { day, now: vec(d), bikes: counts.map((c, i) => `${name(i)} ${c}`).join(t('sep')), pi: vec(pi), gap: fmt(M.tv(d, pi), 4) });
+  $('r1').textContent = t('s1readout', { day, now: vec(d), bikes: counts.map((c, i) => `${name(i)} ${c}`).join(t('sep')), pi: vec(pi), gap: (g => g > 1e-9 && g < 0.0001 ? t('under', { x: '0.0001' }) : fmt(g, 4))(M.tv(d, pi)) });
 }
 
 /* ---------- step 2: the steady state is a balance ---------- */
@@ -190,15 +192,15 @@ function draw2() {
   const d = s2.d, f = M.flows(d, M.P0), nx = M.step(d, M.P0), gap = M.tv(nx, d) * 2;
   $('a2v').textContent = pct(d[0], 1); $('b2v').textContent = pct(d[1], 1); $('c2v').textContent = pct(d[2], 1);
   const { ctx, W, H } = fitCanvas($('c2'));
-  const top = 0.45;
-  const A = panel(ctx, W, { top: 36, bottom: H - 28, left: 44, xMin: -0.5, xMax: 2.5, yMin: 0, yMax: top, yTicks: [0, 0.1, 0.2, 0.3, 0.4], yFmt: v => pct(v, 0), xTicks: [0, 1, 2], xFmt: i => name(i), title: t('c2title') });
+  const top = 0.55;
+  const A = panel(ctx, W, { top: 36, bottom: H - 28, left: 44, xMin: -0.5, xMax: 2.5, yMin: 0, yMax: top, yTicks: [0, 0.1, 0.2, 0.3, 0.4, 0.5], yFmt: v => pct(v, 0), xTicks: [0, 1, 2], xFmt: i => name(i), title: t('c2title') });
   const bw = Math.min(46, (A.x(1) - A.x(0)) * 0.3);
   f.forEach((q, i) => {
     ctx.fillStyle = C.pink; ctx.fillRect(A.x(i) - bw - 2, A.y(Math.min(top, q.out)), bw, A.y(0) - A.y(Math.min(top, q.out)));
     ctx.fillStyle = C.green; ctx.fillRect(A.x(i) + 2, A.y(Math.min(top, q.inn)), bw, A.y(0) - A.y(Math.min(top, q.inn)));
   });
   const st = gap < 1e-9 ? t('s2steady') : t('s2moving');
-  $('r2').textContent = t('s2readout', { now: vec(d), next: vec(nx), flows: f.map((q, i) => t('flowItem', { s: name(i), o: pct(q.out, 1), i: pct(q.inn, 1) })).join(t('sep')), gap: pct(gap / 2, 2), st });
+  $('r2').textContent = t('s2readout', { now: vec(d), next: vec(nx), flows: f.map((q, i) => t('flowItem', { s: name(i), o: pct(q.out, 1), i: pct(q.inn, 1) })).join(t('sep')), gap: gap >= 1e-9 && gap / 2 < 0.0001 ? t('under', { x: '0.01%' }) : pct(gap / 2, 2), st });
 }
 
 /* ---------- step 3: how fast the start is forgotten ---------- */
@@ -321,6 +323,18 @@ function draw7() {
   const kind = Math.abs(l) < 1e-9 ? t('s7inst') : Math.abs(l + 1) < 1e-9 ? t('s7flip') : t(l < 0 ? 's7osc' : 's7mono', { l: fmt(l, 2).replace('-', '−') });
   $('r7').textContent = t('s7ro', { p1: pct(S[1], 1), p2: pct(S[2], 1), q1: pct(R[1], 1), q2: pct(R[2], 1), pi: pct(pi, 1), kind });
 }
+/* one actual run of days: the share of sunny days so far */
+const s9 = { seed: 11 };
+function draw9() {
+  const a = num('a7'), b = num('b7'), n = num('n9'), run = M.weatherRun(a, b, n, s9.seed), pi = b / (a + b), { ctx, W, H } = fitCanvas($('c9'));
+  $('n9v').textContent = String(n);
+  const A = panel(ctx, W, { top: 36, bottom: H - 74, left: 44, xMin: 0, xMax: n, yMin: 0, yMax: 1, yTicks: [0, 0.25, 0.5, 0.75, 1], yFmt: v => pct(v, 0), xTicks: niceTicks(0, n, Math.max(3, Math.floor(W / 90))), title: t('c9t') });
+  hline(ctx, A, pi, C.text, [5, 4]);
+  let k = 0; ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2; ctx.beginPath(); run.forEach((v, i) => { k += v; const X = A.x(i + 1), Y = A.y(k / (i + 1)); if (!i) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }); ctx.stroke();
+  const m = Math.min(n, Math.floor((W - 16) / 12)); label(ctx, t('w9strip'), 8, H - 30, W - 16);
+  for (let i = 0; i < m; i++) { ctx.fillStyle = run[i] ? C.orange : C.cyan; ctx.fillRect(8 + i * 12, H - 20, 10, 12); } ctx.restore();
+  $('r9').textContent = t('w9ro', { n, k, s: pct(k / n, 1), pi: pct(pi, 1) });
+}
 /* ---------- the gambler: absorbing ends ---------- */
 function draw8() {
   const p = num('p8'), i = num('i8'), n = num('n8'), d = M.gambler(p, i, n), top = Math.max(0.3, Math.min(1, Math.max(...d) * 1.1));
@@ -329,15 +343,15 @@ function draw8() {
   const A = panel(ctx, W, { top: 36, bottom: H - 28, left: 44, xMin: -0.6, xMax: 10.6, yMin: 0, yMax: top, yTicks: niceTicks(0, top, 4), yFmt: v => pct(v, 0), xTicks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], xFmt: v => String(v), title: t('c8t') });
   const bw = (A.x(1) - A.x(0)) * 0.7;
   d.forEach((v, x) => { ctx.fillStyle = x === 0 ? C.pink : x === 10 ? C.green : C.cyan; ctx.fillRect(A.x(x) - bw / 2, A.y(v), bw, A.y(0) - A.y(v)); });
-  $('r8').textContent = t('s8ro', { p: fmt(p, 2), i, n, ruin: pct(d[0], 1), win: pct(d[10], 1), mid: pct(Math.max(0, 1 - d[0] - d[10]), 1), inf: pct(M.ruin(p, i), 1) });
+  $('r8').textContent = t('s8ro', { p: fmt(p, 2), i, n, ruin: chance(d[0]), win: chance(d[10]), mid: chance(Math.max(0, d.slice(1, 10).reduce((s, v) => s + v, 0))), inf: chance(M.ruin(p, i)) });
 }
 
-function refresh() { draw7(); draw8(); draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
+function refresh() { draw7(); draw9(); draw8(); draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); }
 
 function setup() {
   initLang();
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-  ['a7', 'b7'].forEach(id => $(id).addEventListener('input', draw7)); ['p8', 'i8', 'n8'].forEach(id => $(id).addEventListener('input', draw8));
+  ['a7', 'b7'].forEach(id => $(id).addEventListener('input', () => { draw7(); draw9(); })); $('n9').addEventListener('input', draw9); $('new9').addEventListener('click', () => { s9.seed++; draw9(); }); ['p8', 'i8', 'n8'].forEach(id => $(id).addEventListener('input', draw8));
   s0.rnd = M.rng(s0.seed);
   ['go0a', 'go0b', 'go0c'].forEach((id, i) => $(id).addEventListener('click', () => { s0.path = [i]; draw0(); }));
   $('day0').addEventListener('click', () => walk0(1));

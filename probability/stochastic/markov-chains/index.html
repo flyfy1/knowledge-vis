@@ -23,7 +23,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s0k">一辆车</p>
     <h2 data-i18n="s0t">什么是马尔可夫链？</h2>
-    <p class="explain" data-i18n-html="s0a"><strong>马尔可夫链</strong>是一种随机过程：系统在几个状态之间一步步跳转，下一步去哪个状态的概率只由当前状态决定，与之前的经过无关。把这些概率排成一张表，就是<strong>转移矩阵</strong>。有了它，就能算出几步之后在各个状态的概率，以及长期在每个状态停留的比例。</p>
+    <p class="explain" data-i18n-html="s0a"><strong>马尔可夫链</strong>是一种随机过程：系统在几个状态之间一步步跳转，下一步去哪个状态的概率只由当前状态决定，与之前的经过无关。知道这些概率，就能算出几步之后在各个状态的概率，以及长期在每个状态停留的比例。</p>
     <p class="explain" data-i18n-html="s0e">要预测一辆车明天停在哪，需要知道它的哪些历史？把每个站叫作一个<strong>状态</strong>。<strong>转移概率</strong> P<sub>ij</sub> 是「今天在 i 站，明天在 j 站」的概率；把它们排成表就是<strong>转移矩阵</strong> P，每一行是一个出发站，行内三个数加起来等于 1。这个模型的核心假设叫<strong>无记忆性</strong>（马尔可夫性）：只要知道今天在哪，昨天、前天在哪都不再提供任何信息。图中箭头越粗概率越大，橙色是从车现在所在站出发的箭头；回到自己的小圈是「留在原站」。这些概率是教学设定，不是真实数据；模拟正是按无记忆规则生成的，下面「按昨天在哪分开统计」的那张表让你从数据里亲眼验证这一点。</p>
     <div class="stage"><canvas id="c0" height="340" role="img" data-i18n-aria="c0title" aria-label="三个站之间的转移：箭头越粗，概率越大"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s0lgOut">从车现在所在站出发的转移</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s0lgOther">其他转移</span></span><span class="lg"><span class="sw sw-metro"></span><span data-i18n="st0">地铁</span></span><span class="lg"><span class="sw sw-campus"></span><span data-i18n="st1">大学</span></span><span class="lg"><span class="sw sw-park"></span><span data-i18n="st2">公园</span></span></p>
@@ -57,11 +57,18 @@
 <tr><td data-i18n="wm2a">雨</td><td data-i18n="wm2b">0.4</td><td data-i18n="wm2c">0.6</td></tr>
 </tbody></table></div>
     <ol class="calc"><li data-i18n-html="wc1">今天晴，明天晴的概率：直接读第一行，<b>0.8</b>。</li><li data-i18n-html="wc2">今天晴，后天晴：中间那天可能晴也可能雨，两条路加起来：0.8 × 0.8 + 0.2 × 0.4 = 0.64 + 0.08 = <b>0.72</b>。这就是矩阵 P² 左上角的数。</li><li data-i18n-html="wc3">长期有多少天是晴天？设比例为 π，要求过一天不变：π = 0.8π + 0.4(1 − π)，解得 π = 0.4 ÷ (0.2 + 0.4) = <b>2/3 ≈ 66.7%</b>。</li></ol>
-    <p class="explain" data-i18n-html="s7p">一般地，晴转雨的概率是 a、雨转晴的概率是 b，长期晴天比例就是 b ÷ (a + b)。下面拖动 a 和 b，看两种起点怎样走到同一个数。</p>
+    <p class="explain" data-i18n-html="s7p">一般地，晴转雨的概率是 a、雨转晴的概率是 b，长期晴天比例就是 b ÷ (a + b)。下面拖动 a 和 b，看两种起点怎样走到同一个数。读数里的乘数 1 − a − b，是这张 2 × 2 表的第二个<a href="../../../math/linear-algebra/eigenvectors/#step6">特征值</a>（第一个总是 1），也就是今天的影响每过一天还剩下多少。</p>
     <div class="stage"><canvas id="c7" height="240" role="img" data-i18n-aria="c7t" aria-label="n 天后是晴天的概率"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw" style="background:#ffb454"></span><span data-i18n="s7lgS">今天晴</span></span><span class="lg"><span class="sw" style="background:#67d7f9"></span><span data-i18n="s7lgR">今天雨</span></span><span class="lg"><span class="sw sw-hdash"></span><span data-i18n="s7lgP">长期比例</span></span></p>
 <div class="controls"><label><span data-i18n="a7L">晴转雨的概率 a</span><output id="a7v"></output><input id="a7" data-step="1" type="range" min="0.05" max="1" step="0.05" value="0.2"></label><label><span data-i18n="b7L">雨转晴的概率 b</span><output id="b7v"></output><input id="b7" data-step="1" type="range" min="0.05" max="1" step="0.05" value="0.4"></label></div>
 <p class="readout" id="r7" aria-live="polite"></p>
+    <h3 class="sub" data-i18n="s7wh">一段很长的天气记录，也会稳定下来</h3>
+    <p class="explain" data-i18n-html="s7w">上图画的是概率。现在用同样的 a 和 b 随机生成一段具体的天气，一天天数下去，看到目前为止晴天占多少。每一段都从晴天开始。</p>
+    <div class="stage"><canvas id="c9" height="270" role="img" data-i18n-aria="c9t" aria-label="一次模拟中，到目前为止的晴天比例"></canvas></div>
+<div class="controls"><label><span data-i18n="n9L">显示的天数</span><output id="n9v"></output><input id="n9" data-step="1" type="range" min="10" max="1000" step="10" value="100"></label></div>
+<div class="btn-row"><button class="btn" id="new9" type="button" data-step="1" data-i18n="new9">换一段天气</button></div>
+<p class="readout" id="r9" aria-live="polite"></p>
+    <p class="hint" data-i18n="s7whint">可以这样试：只看 10 天，多按几次「换一段天气」，比例忽高忽低。再拖到 1000 天：每一段最后都靠近虚线，也就是长期比例。然后把 a 和 b 都设成 0.05：晴天和雨天都连成长长的一片，要多得多的天数才稳定。</p>
   </div>
 </section>
 
@@ -69,7 +76,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s1k">一整个车队</p>
     <h2 data-i18n="s1t">怎样算出 n 步之后的分布？</h2>
-    <p class="explain" data-i18n-html="s1e">不追踪每一辆车，能不能直接算出车队的分布？记第 t 天在各站的车所占的份额为一行数 π<sub>t</sub>。明天某站的份额 = 各站今天的份额 × 从那里来这个站的概率，再加起来：<strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>。反复乘 P，就得到任意一天的分布（<a href="../../../math/linear-algebra/eigenvectors/#step3">特征向量：反复乘同一个矩阵，主方向会自己浮出来</a>）。上图是选中那天三个站各有多少车（白色竖线是后面要讲的稳态份额），下图是份额逐日的变化，虚线是稳态份额。车数是 300 × 份额四舍五入，代表平均情况，不是一次模拟。</p>
+    <p class="explain" data-i18n-html="s1e">不追踪每一辆车，能不能直接算出车队的分布？记第 t 天在各站的车所占的份额为一行数 π<sub>t</sub>。明天某站的份额 = 各站今天的份额 × 从那里来这个站的概率，再加起来：<strong>π<sub>t+1</sub> = π<sub>t</sub> P</strong>。反复乘 P，就得到任意一天的分布：π<sub>t</sub> = π<sub>0</sub>Pᵗ，Pᵗ 的第 i 行就是从 i 站出发、t 天之后的分布（<a href="../../../math/linear-algebra/eigenvectors/#step3">特征向量：反复乘同一个矩阵，主方向会自己浮出来</a>）。上图是选中那天三个站各有多少车（白色竖线是后面要讲的稳态份额），下图是份额逐日的变化，虚线是稳态份额。车数是 300 × 份额四舍五入，代表平均情况，不是一次模拟。</p>
     <div class="btn-row"><button class="btn toggle" id="st1_m" type="button" data-step="2" data-i18n="st1_m">全在地铁出发</button><button class="btn toggle" id="st1_u" type="button" data-step="2" data-i18n="st1_u">全在大学出发</button><button class="btn toggle" id="st1_p" type="button" data-step="2" data-i18n="st1_p">全在公园出发</button><button class="btn toggle" id="st1_even" type="button" data-step="2" data-i18n="st1_even">三站平分出发</button></div>
 <div class="stage"><canvas id="c1" height="420" role="img" data-i18n-aria="s1t" aria-label="怎样算出 n 步之后的分布？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-metro"></span><span data-i18n="st0">地铁</span></span><span class="lg"><span class="sw sw-campus"></span><span data-i18n="st1">大学</span></span><span class="lg"><span class="sw sw-park"></span><span data-i18n="st2">公园</span></span><span class="lg"><span class="sw sw-hdash"></span><span data-i18n="s1lgPi">稳态份额</span></span><span class="lg"><span class="sw sw-bar"></span><span data-i18n="s1lgBar">上图白线：稳态份额</span></span></p>
@@ -147,7 +154,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s5k">等一个图案</p>
     <h2 data-i18n="s5t">用马尔可夫链算等待时间：抛几次才出现 HH？</h2>
-    <p class="explain" data-i18n-html="s5e">同样是连着两次、每次出现的概率都是 1/4 的图案，等待时间一样吗？用一条马尔可夫链来记「已经凑出了图案的多少」：状态 ∅ 表示还没开头，H 表示末尾已对上第一个字母，依此类推；最后一个状态（双圈）一旦到达就停止，叫<strong>吸收态</strong>。橙色箭头表示下一次抛出 H（正面）时去哪，青色表示抛出 T（反面）时去哪。设 E<sub>s</sub> 是从状态 s 出发还要抛的平均次数，看下一次抛：<strong>E<sub>s</sub> = 1 + ½E<sub>抛 H 后的状态</sub> + ½E<sub>抛 T 后的状态</sub></strong>，吸收态 E = 0，解这组方程就得到期望等待次数（<strong>首步分析</strong>）。下图是模拟出的等待次数分布（紫）与精确分布（橙色虚线），绿线是精确期望。</p>
+    <p class="explain" data-i18n-html="s5e">同样是连着两次、每次出现的概率都是 1/4 的图案，等待时间一样吗？用一条马尔可夫链来记「已经凑出了图案的多少」：状态 ∅ 表示还没开头，H 表示末尾已对上第一个字母，依此类推；最后一个状态（双圈）一旦到达就停止，和赌徒的 0 与 10 一样，是吸收态。橙色箭头表示下一次抛出 H（正面）时去哪，青色表示抛出 T（反面）时去哪。设 E<sub>s</sub> 是从状态 s 出发还要抛的平均次数，看下一次抛：<strong>E<sub>s</sub> = 1 + ½E<sub>抛 H 后的状态</sub> + ½E<sub>抛 T 后的状态</sub></strong>，吸收态 E = 0，解这组方程就得到期望等待次数（<strong>首步分析</strong>）。下图是模拟出的等待次数分布（紫）与精确分布（橙色虚线），绿线是精确期望。</p>
     <div class="btn-row"><button class="btn toggle" id="pt_HH" type="button" data-step="7">HH</button><button class="btn toggle" id="pt_HT" type="button" data-step="7">HT</button><button class="btn toggle" id="pt_HHH" type="button" data-step="7">HHH</button><button class="btn toggle" id="pt_HTH" type="button" data-step="7">HTH</button></div>
 <div class="stage"><canvas id="c5" height="440" role="img" data-i18n-aria="s5t" aria-label="用马尔可夫链算等待时间：抛几次才出现 HH？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s5lgH">下一次是 H</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s5lgT">下一次是 T</span></span><span class="lg"><span class="sw sw-violet"></span><span data-i18n="s5lgSim">模拟的比例</span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="s5lgEx">精确概率</span></span><span class="lg"><span class="sw sw-line"></span><span data-i18n="s5lgE">精确期望</span></span></p>
