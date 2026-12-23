@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1569 个概念 · 2771 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1576 个概念 · 2780 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2971,7 +2971,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 减数分裂与配子多样性 / Meiosis and gamete diversity | ../biology/cells/meiosis/#step2 | meiosis#step2 |
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
-| 自然选择与遗传漂变 / Natural selection and genetic drift | ../biology/ecology/natural-selection/#step2 | natural-selection#step2 |
+| 自然选择 / Natural selection | ../biology/ecology/natural-selection/#step2 | natural-selection#step2 |
 | 阳性预测值 · 检测阳性说明什么 / Positive predictive value · what a positive test means | ../probability/inference/bayes-diagnostics/#step3 | bayes-diagnostics#step3, public-health#step1 |
 | 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape | ../probability/basics/probability-distribution/#step0 | probability-distribution#step0 |
 | 回归与相关 / Regression & Correlation | ../probability/statistics/regression-correlation/#step1 | regression-correlation#step1 |
@@ -3128,6 +3128,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
+| 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
 | 进出平衡与设定点 / Inflow, outflow and the set point | ../biology/body/body-in-balance/#ch1 | body-in-balance |
 | 研究设计与健康用户效应：观察研究为什么会看错 / Study designs and the healthy-user effect: why observational studies mislead | ../health/evidence/how-to-read-a-medical-study/#ch1 | how-to-read-a-medical-study |
@@ -3147,6 +3148,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 知觉窄化：耳朵被调成母语的形状 / Perceptual narrowing: ears tuned to the home language | ../childhood/learning/how-children-learn-to-talk/#ch2 | how-children-learn-to-talk |
 | 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
+| 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
@@ -3162,6 +3164,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
 | 口服吸收、首过效应与生物利用度 / Oral absorption, first-pass effect, and bioavailability | ../health/medicine/how-drugs-work/#ch5 | how-drugs-work |
 | 体能—疲劳模型：训练效果为什么滞后 / The fitness–fatigue model: why training pays off late | ../health/body/what-exercise-changes/#ch3 | what-exercise-changes |
+| 遗传漂变：没有选择的进化 / Genetic drift: evolution without selection | ../biology/ecology/how-evolution-works/#ch4 | how-evolution-works |
 | 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
 | 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
@@ -3184,12 +3187,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 最优复习间隔 / The optimal gap between study sessions | ../psychology/cognition/why-we-forget/#ch4 | why-we-forget |
 | 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
 | 可靠性理论：冗余用完的机器 / Reliability theory: machines that run out of redundancy | ../health/body/why-we-age/#ch4 | why-we-age |
+| 新物种是怎么产生的：生殖隔离 / How new species form: reproductive isolation | ../biology/ecology/how-evolution-works/#ch5 | how-evolution-works |
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
+| 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
@@ -3209,6 +3214,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
+| 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | ../psychology/cognition/how-the-brain-divides-its-work/#ch9 | how-the-brain-divides-its-work |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
@@ -3228,6 +3234,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
+| 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | ../biology/ecology/how-evolution-works/#ch10 | how-evolution-works |
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
@@ -4336,7 +4343,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-356 个页面拥有 1566 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+357 个页面拥有 1573 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -6029,7 +6036,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 自然选择与遗传漂变 / Natural selection and genetic drift | `biology/ecology/natural-selection/#step2` |
+| 自然选择 / Natural selection | `biology/ecology/natural-selection/#step2` |
 
 ### 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
 
@@ -6748,6 +6755,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | `arts/visual/how-perspective-works/#ch6` |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | `arts/visual/how-perspective-works/#ch9` |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | `arts/visual/how-perspective-works/#ch10` |
+
+### 进化是怎么发生的 / How Evolution Works
+
+`biology/ecology/how-evolution-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 遗传变异从哪里来 / Where genetic variation comes from | `biology/ecology/how-evolution-works/#ch2` |
+| 选择系数与固定概率 / The selection coefficient and the chance of fixation | `biology/ecology/how-evolution-works/#ch3` |
+| 遗传漂变：没有选择的进化 / Genetic drift: evolution without selection | `biology/ecology/how-evolution-works/#ch4` |
+| 新物种是怎么产生的：生殖隔离 / How new species form: reproductive isolation | `biology/ecology/how-evolution-works/#ch5` |
+| 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | `biology/ecology/how-evolution-works/#ch6` |
+| 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | `biology/ecology/how-evolution-works/#ch7` |
+| 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | `biology/ecology/how-evolution-works/#ch10` |
 
 ### 原子为什么会粘在一起 / Why Atoms Stick Together
 

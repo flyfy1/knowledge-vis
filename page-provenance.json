@@ -5241,6 +5241,21 @@
       "path": "history/economy/what-the-black-death-changed/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-evolution-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-evolution-works-20261223",
+      "kind": "original",
+      "sourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
+      "previousSourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
+      "scope": {
+        "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
+        "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "biology/ecology/how-evolution-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

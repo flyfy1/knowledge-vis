@@ -116,3 +116,13 @@ READY. This status replaces the writer's last line: Buri's counts were checked a
 Still open: the full text of Nilsson and Pelger 1994, Buri 1956 and Lederberg 1952 was not opened; Lewontin 1972 is cited from general knowledge; the apple fly, elephant seal, Hawaiian bat, vitamin C, cave fish and tapeworm items rest on Wikipedia or summaries.
 
 Verified-By: Claude Code (claude-opus-5-6), a separate session from the writer: independent review of claims, sources, models, both languages, graph names, browser tests and screenshots
+
+## Status 2026-12-23 (registrar)
+
+Registered as biology/ecology, stage senior. All 9 proposed edges added after checking each against its chapter; natural-selection > genetic-drift sits in
+the lesson's own fragment and cites its step 4. The registry proposal is done: the live concept natural-selection is now titled 自然选择 / Natural
+selection, has the seven aliases, and keeps its id, page and #step2; genetic-drift alone owns 遗传漂变 / genetic drift.
+Search: the tag 遗传 / Genetics became 物种形成 / Speciation (it took "genetics" away from genetics-probability), the tag 演化 / Evolution of why-we-age
+became 演化生物学 / Evolutionary Biology, and the aliases 突变, mutation and theory of evolution were added.
+Back-links added on natural-selection (step 4), genetics-probability (step 0), meiosis (step 2), dna-replication (step 4), why-we-age (ch3) and
+random-walks (ch2).

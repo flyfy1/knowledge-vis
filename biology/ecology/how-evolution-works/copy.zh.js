@@ -335,13 +335,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "生物",
   "site.crumb.sub": "生态与进化",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../cells/dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href=\"../../cells/dna-replication/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../cells/meiosis/\">减数分裂 · 洗牌、切半，造配子</a>：<a href=\"../../cells/meiosis/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../natural-selection/#step4\">该课第 4 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>：<a href=\"../../../health/body/why-we-age/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/meiosis/\">减数分裂 · 洗牌、切半，造配子</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
-  "site.rel.5": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
-  "site.rel.8": "<a href=\"../../../health/body/why-we-age/\">人为什么会变老</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>"
 };

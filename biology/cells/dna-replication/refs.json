@@ -1,8 +1,27 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "dna-replication",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    },
+    {
+     "from": "ch2",
+     "to": "step4"
+    }
+   ]
+  },
   {
    "from": "natural-selection",
    "links": [

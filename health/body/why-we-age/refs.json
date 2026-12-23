@@ -23,6 +23,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-evolution-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p2",
    "to": "dna-replication",
    "anchor": "step3"
@@ -33,7 +38,17 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-long-will-the-money-last",
   "body-in-balance",

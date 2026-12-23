@@ -1168,6 +1168,20 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
+const EVO = 'biology/ecology/how-evolution-works/';
+chapters.push(
+  ['突变是随机的吗', 'are mutations random', EVO + '#ch2'],
+  ['选择系数', 'fixation probability', EVO + '#ch3'],
+  ['遗传漂变', 'genetic drift', EVO + '#ch4'],
+  ['新物种是怎么产生的', 'what is speciation', EVO + '#ch5'],
+  ['人是猴子变的吗', 'did humans evolve from monkeys', EVO + '#ch6'],
+  ['眼睛是怎么进化来的', 'how did the eye evolve', EVO + '#ch7'],
+);
+for (const q of ['自然选择', 'natural selection', '适者生存', 'peppered moth']) {
+  const hit = first(q);
+  ok(hit && hit.href.startsWith('biology/ecology/natural-selection/'), `"${q}" opens natural-selection (got ${hit && hit.href})`);
+}
 // what-the-black-death-changed (2026-12-23, history/economy).
 const PLAGUE = 'history/economy/what-the-black-death-changed/';
 chapters.push(

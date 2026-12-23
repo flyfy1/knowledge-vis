@@ -63,16 +63,57 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "dna-replication",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "dna-replication",
-  "meiosis",
-  "natural-selection",
   "logistic-growth",
-  "random-walks",
   "binomial-normal",
-  "eye-vision",
-  "why-we-age"
+  "eye-vision"
  ],
  "bindings": [
   "ch1.R",

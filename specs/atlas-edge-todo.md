@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2094 linked page pairs · 1300 covered by an atlas edge · 14 with no concept on one side · **780 to do**.
+2108 linked page pairs · 1305 covered by an atlas edge · 14 with no concept on one side · **789 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -682,6 +682,10 @@ anchor; a link to the page top has no anchor).
 
 - `dissolution-saturation#step5` → `reaction-rates#step0`: ? → collision-theory
 
+## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 进化是怎么发生的 / How Evolution Works
+
+- `dna-replication#step4` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
+
 ## DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
 - `dna-replication#step5` → `genetics-probability#step0`
@@ -745,6 +749,10 @@ anchor; a link to the page top has no anchor).
 ## 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
 - `magnetic-force#step5` → `momentum-collision#step1`
+
+## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 进化是怎么发生的 / How Evolution Works
+
+- `meiosis#step2` → `how-evolution-works#ch2`: meiosis → sources-of-genetic-variation
 
 ## 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes → 细胞 · 生命的最小单位间 / The Cell · Life's Smallest Workshop
 
@@ -1409,6 +1417,31 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
+## 进化是怎么发生的 / How Evolution Works → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
+
+- `how-evolution-works` → `dna-replication#step1`
+- `how-evolution-works#ch2` → `dna-replication#step4`: sources-of-genetic-variation → ?
+
+## 进化是怎么发生的 / How Evolution Works → 减数分裂 · 洗牌、切半，造配子 / Meiosis · Shuffle, Halve, Make Gametes
+
+- `how-evolution-works#ch2` → `meiosis#step2`: sources-of-genetic-variation → meiosis
+
+## 进化是怎么发生的 / How Evolution Works → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-evolution-works#ch2` → `body-in-balance#ch8`: sources-of-genetic-variation → antibiotic-selection-window
+
+## 进化是怎么发生的 / How Evolution Works → 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From
+
+- `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
+
+## 进化是怎么发生的 / How Evolution Works → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
+
+## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
+
+- `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体 · 同一组原子，不同的拼法 / Isomers · The Same Atoms, Put Together Differently
 
@@ -2595,6 +2628,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-age` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 - `why-we-age#ch10` → `how-we-know-what-causes-what#ch1`: ageing-frontier → confounding-causal-diagram
+
+## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
+
+- `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
 
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
 

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1569,
-    "edges": 2771,
+    "nodes": 1576,
+    "edges": 2780,
     "trails": 14,
     "questions": 124,
-    "fragments": 327
+    "fragments": 328
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3877,6 +3877,120 @@
         "latency-throughput-frequency",
         "sve-sme-amx",
         "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "sources-of-genetic-variation",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "sources-of-genetic-variation",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "selection-coefficient-fixation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "selection-coefficient-fixation",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "genetic-drift",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "speciation-reproductive-isolation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "speciation-reproductive-isolation",
+      "page": "meiosis",
+      "taughtBy": [
+        "meiosis"
+      ]
+    },
+    {
+      "concept": "common-ancestry-phylogeny",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "common-ancestry-phylogeny",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "complex-trait-stepwise-evolution",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "complex-trait-stepwise-evolution",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "evolution-frontier",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "evolution-frontier",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
       ]
     },
     {
@@ -17849,10 +17963,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3471555,
+  "sizeBytes": 3483793,
   "questionsBytes": 173006,
-  "combinedBytes": 3644561,
-  "indexBytes": 62892,
+  "combinedBytes": 3656799,
+  "indexBytes": 63157,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17866,14 +17980,14 @@
     "systems.nodes": 36301,
     "systems.edges": 119960,
     "systems.questions": 21577,
-    "measurement.nodes": 46144,
-    "measurement.edges": 189916,
+    "measurement.nodes": 46300,
+    "measurement.edges": 192459,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 91105,
     "matter.questions": 7898,
-    "life.nodes": 122512,
-    "life.edges": 107399,
+    "life.nodes": 128267,
+    "life.edges": 111990,
     "life.questions": 2806,
     "earth.nodes": 47491,
     "earth.edges": 84216,
@@ -17888,12 +18002,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 59393,
-    "titles.en": 69592
+    "titles.zh": 59623,
+    "titles.en": 69892
   },
   "titleBytes": {
-    "zh": 59393,
-    "en": 69592
+    "zh": 59623,
+    "en": 69892
   },
-  "upfrontBytes": 132484
+  "upfrontBytes": 133049
 }

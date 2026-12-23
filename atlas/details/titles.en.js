@@ -240,7 +240,7 @@ Confidence intervals & standard error
 Estimation & uncertainty
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
-Natural selection and genetic drift
+Natural selection
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
 Regression & Correlation
@@ -387,6 +387,7 @@ Membrane transport · diffusion, osmosis and pumps
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
+Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
@@ -406,6 +407,7 @@ Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
 Secondary response and memory cells
+The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
 How long and how often tantrums usually are
 V(D)J recombination: billions of receptors from a few parts
@@ -421,6 +423,7 @@ The Easterlin paradox and relative income: comparing with others
 How emotion regulation develops: from the adult to the child
 Oral absorption, first-pass effect, and bioavailability
 The fitness–fatigue model: why training pays off late
+Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 Protection against infection vs severe disease
 Milgram's obedience studies and their rereading
@@ -443,12 +446,14 @@ Mental accounting: money in separate mental jars
 The optimal gap between study sessions
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
+How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
 Appraisal: challenge or threat
+The tree of life: did humans evolve from monkeys?
 The dose curve of exercise and lifespan
 Fever as a raised set point
 What fMRI measures: blood flow and a statistical threshold
@@ -468,6 +473,7 @@ The frontier of ageing research (2026)
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
+How complex organs evolve step by step: the eye
 Brain networks and reverse inference: a lit area is not a label
 How adults respond to children's emotions: the evidence on emotion coaching
 The frontier of exercise science (2026)
@@ -487,6 +493,7 @@ The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
 The frontier of discipline research (2026)
 The frontier of research on young children's emotions (2026)
+The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of child language research (2026)

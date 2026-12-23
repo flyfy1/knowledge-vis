@@ -22,8 +22,8 @@
       "en": "Evolution"
     },
     {
-      "zh": "遗传",
-      "en": "Genetics"
+      "zh": "物种形成",
+      "en": "Speciation"
     },
     {
       "zh": "长文",
@@ -44,14 +44,14 @@
       },
       "aliases": {
         "zh": [
-          "基因突变",
+          "基因突变", "突变",
           "新突变",
           "突变是随机的吗",
           "变异的来源",
           "影印平板实验"
         ],
         "en": [
-          "genetic mutation",
+          "genetic mutation", "mutation",
           "de novo mutation",
           "are mutations random",
           "sources of variation",
@@ -252,7 +252,7 @@
           "进化可以预测吗"
         ],
         "en": [
-          "open questions in evolution",
+          "open questions in evolution", "theory of evolution",
           "Asgard archaea",
           "extended evolutionary synthesis",
           "is evolution predictable"

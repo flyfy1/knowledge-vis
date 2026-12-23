@@ -335,13 +335,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Biology",
   "site.crumb.sub": "Ecology & Evolution",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../cells/dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../../cells/dna-replication/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../cells/meiosis/\">Meiosis · Shuffle, Halve, Make Gametes</a>: <a href=\"../../cells/meiosis/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../natural-selection/#step4\">its step 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: <a href=\"../../../health/body/why-we-age/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/meiosis/\">Meiosis · Shuffle, Halve, Make Gametes</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
-  "site.rel.5": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
-  "site.rel.8": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>"
 };

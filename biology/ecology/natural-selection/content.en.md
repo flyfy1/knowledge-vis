@@ -102,7 +102,7 @@ nav4: 4 Chance vs selection
 ::: html step4-1
 :::
 
-This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is **genetic drift**; the smaller the population the larger the fluctuation, and one colour can vanish altogether (**fixation**). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. {#s4e .explain}
+This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is **genetic drift**; the smaller the population the larger the fluctuation, and one colour can vanish altogether (**fixation**). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. Someone has counted this drift in bottles of real fruit flies; see [[how-evolution-works#ch4|How Evolution Works, chapter 4]]. {#s4e .explain}
 
 ::: html step4-2
 s4o: Increase N from 10 to 1000: the paths go from wild to almost flat; the number "fixed" in the statistics falls; press "run 5 new random populations" for a fresh batch and compare.

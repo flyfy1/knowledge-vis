@@ -171,6 +171,10 @@
     "zh": ["蛋白质合成", "蛋白质是怎么合成的", "中心法则", "转录", "mRNA", "核糖体"],
     "en": ["protein synthesis", "how are proteins made", "central dogma", "transcription", "mRNA", "ribosome", "gene expression"]
   },
+  "natural-selection": {
+    "zh": ["适者生存", "物竞天择", "桦尺蛾", "胡椒蛾"],
+    "en": ["survival of the fittest", "peppered moth", "how does natural selection work"]
+  },
   "food-web": {
     "zh": ["食物链", "食物链是什么"],
     "en": ["food chain", "food chains"]
