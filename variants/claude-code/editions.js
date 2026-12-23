@@ -771,11 +771,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "atmospheric-circulation",
-  "original": "atmospheric-circulation",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "auction-basics",
   "original": "auction-basics",
   "model": "claude-opus-5-5"

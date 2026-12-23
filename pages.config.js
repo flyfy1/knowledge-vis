@@ -1948,8 +1948,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "大气环流与季风 · 风从哪里来", en: "Atmospheric Circulation & Monsoons · Where Winds Come From" },
     desc: { zh: "大气环流把热带多余的热量送往两极。本页用可拖动的图讲清三圈环流、地转偏向力、信风与西风带，以及季风为什么随季节反向，附算例和常见误解。", en: "Atmospheric circulation moves heat from the tropics to the poles. See how three cells, the Coriolis effect and land–sea contrast make wind belts and monsoons." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/atmospheric-circulation/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/atmospheric-circulation/", created: "2026-10-30"
   },
   {
     slug: "auction-basics",

@@ -56,6 +56,26 @@ play: Play air parcels
 reset: Reset
 :::
 
+**How does a temperature difference become wind?** Warm air is puffier than cold air, so the same amount of air makes a taller column. High up, at any given height, the pressure is therefore higher on the warm side, and air flows from warm to cold. That lowers the pressure at the ground on the warm side, so near the ground the wind blows from cold to warm and closes the loop. Each extra 1 °C in the column lifts the 500 hPa level by about 20 m. {#s1a .explain}
+
+How much heat does the circulation move? {#s1h .sub tag=h3 i18n=text}
+
+If air and sea carried no heat at all, the equator would be more than a hundred degrees warmer than the poles. Drag the transport strength, which lumps winds and ocean currents together, and watch the temperature curve flatten. {#s1b .explain}
+
+::: html step1-3
+s1cvb: Annual-mean temperature from the equator to the pole; the stronger the transport, the flatter the curve; the grey dashed line is the case with no transport
+trLbl: Transport strength D (W/m² per °C)
+:::
+
+::: strings
+axTemp: annual-mean temperature (°C)
+noTr: no transport
+s1rob: "D = {D}: equator {eq} °C, pole {po} °C, a gap of {gap} °C. Poleward transport peaks at about {pw} PW, near latitude 35°."
+s1rob0: "D = 0: each latitude has to balance on its own. Equator {eq} °C, pole {po} °C, a gap of {gap} °C."
+:::
+
+At about D = 0.6 both the gap and the transport come close to the real Earth, where observations give a peak of roughly 5 to 6 PW in each hemisphere (1 PW is 10¹⁵ watts). The global average does not change with D, because transport only shifts heat from low to high latitudes. This is a simplified model that knows only latitude and does not say whether winds or ocean currents do the carrying. {#s1c .explain}
+
 ::: strings
 pause: Pause
 axLat: latitude
@@ -182,7 +202,7 @@ s4step: "Step 4 · "
 s4k: Monsoon
 :::
 
-<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The small curve below is the land-minus-sea difference (a toy sinusoid peaking in July, as in the northern hemisphere). Drag the month: the arrows change direction and length with the difference. {#s4e .explain}
+<b>This step answers: how does land–sea contrast decide the wind direction?</b> Land warms and cools faster than the sea: wind and waves stir the top few tens of metres of water, which all absorb heat together, while on land only a thin surface layer takes part. In summer the land is hotter, its air rises, surface pressure drops and the wind blows from sea to land (summer monsoon); in winter it reverses. The wind is also deflected on its way, so South Asia’s summer monsoon arrives from the southwest and its winter monsoon from the northeast. The small curve below is the land-minus-sea difference (a toy sinusoid peaking in July, as in the northern hemisphere). Drag the month: the arrows change direction and length with the difference. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Coastline cross-section with surface and upper-level wind arrows and the yearly temperature-difference curve
@@ -259,6 +279,10 @@ Questions and common mistakes {#s7k .step-kicker i18n=text}
 Why are there three cells instead of one? {#q1 .sub tag=h3 i18n=text}
 
 Because Earth spins fast. Example 2 shows that a single cell reaching the pole would need impossibly fast winds. The Hadley and polar cells are driven directly by warm air rising and cold air sinking. The Ferrel cell between them is different: it is an average left behind by the storms of middle latitudes, and it runs in the opposite sense. {#a1 .explain}
+
+What if Earth spun faster or slower? {#q8 .sub tag=h3 i18n=text}
+
+The faster the spin, the narrower the Hadley cell. An estimate by Held and Hou (1980) makes its width inversely proportional to the spin rate and proportional to the square root of the equator–pole temperature gap there would be without transport. With Earth’s values it gives about 31°, close to the real edge near 30°. With a 12-hour day it would shrink to about 15°; with a 48-hour day it would reach well into higher latitudes, where the estimate shows only the trend. {#a8 .explain}
 
 What is the ITCZ? {#q2 .sub tag=h3 i18n=text}
 
