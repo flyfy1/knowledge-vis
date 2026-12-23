@@ -26,7 +26,7 @@ const STR={
     r1: "[S] = {s} mM，Kₘ = {km} mM，Vmax = {vmax}：v = {v}（是 Vmax 的 {pct}%）；约 {occ}/10 的酶被底物占据。",
     s2t: "温度：先加快，再因变性而崩溃",
     nav2: "2 温度",
-    s2e: "这一步要回答：为什么酶在体温附近最活跃，太热就失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C 约快 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。",
+    s2e: "这一步要回答：为什么酶在体温附近最活跃，太热就失效？温度升高，分子碰撞更剧烈，反应本身加快（温度每升高 10 °C 约快 2 倍，见活化能页）；但酶是蛋白质，温度过高会<strong>变性</strong>（立体结构被破坏，活性中心变形，不可逆）。两条曲线乘在一起：灰色虚线是“只考虑加快”，青色是仍保持折叠状态的酶比例（我们取一半变性发生在 50 °C），橙色是它们的乘积——活性曲线，峰值处是<strong>最适温度</strong>。面粉里的酶怎样给酵母准备糖，见<a href=\"../../../food/cooking/how-bread-rises/#ch4\">《面团是怎么变成面包和馒头的》第 4 章</a>。",
     s2o: "把温度从 0 拉到 80 °C：活性先上升、过了最适温度后突然下降；对照读数里的最适温度；注意在 37 °C 与 45 °C 之间，活性随温度怎样变化。",
     lT: "温度 T（°C）",
     r2: "T = {t} °C：加快因子 {rate}（相对 37 °C），保持折叠的比例 {fold}%，活性 {act}（相对最大值 {pct}%）；最适温度约 {topt} °C。",
@@ -71,9 +71,10 @@ const STR={
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../body/body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">该文第 7 章</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">该文第 2 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Enzymes · Catalysts of the Living World",
@@ -101,7 +102,7 @@ const STR={
     r1: "[S] = {s} mM, Kₘ = {km} mM, Vmax = {vmax}: v = {v} ({pct}% of Vmax); about {occ}/10 of the enzymes are occupied.",
     s2t: "Temperature: faster at first, then a collapse from denaturation",
     nav2: "2 Temperature",
-    s2e: "This step answers: why are enzymes most active near body temperature and useless when too hot? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, irreversibly). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>.",
+    s2e: "This step answers: why are enzymes most active near body temperature and useless when too hot? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it <strong>denatures</strong> (its three-dimensional structure is destroyed, the active site is deformed, irreversibly). The two curves are multiplied: the grey dashed line is \"speed-up only\", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the <strong>optimum temperature</strong>. For how enzymes in flour make sugar for yeast, see <a href=\"../../../food/cooking/how-bread-rises/#ch4\">How Dough Becomes Bread, chapter 4</a>.",
     s2o: "Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.",
     lT: "Temperature T (°C)",
     r2: "T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {fold}%, activity {act} ({pct}% of the maximum); optimum temperature about {topt} °C.",
@@ -146,9 +147,10 @@ const STR={
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../body/body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch7\">its chapter 7</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.5": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch2\">its chapter 2</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.6": "<a href=\"../../../health/medicine/how-drugs-work/\">How Drugs Work</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../health/medicine/how-drugs-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

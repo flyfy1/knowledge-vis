@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-bread-rises",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p1",
    "to": "activation-energy",
    "anchor": "step2"
@@ -38,7 +43,21 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-bread-rises",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-soy-sauce-gets-its-flavor",
   "activation-energy",

@@ -246,7 +246,7 @@
     <p data-i18n-html="ch2.p8">形状也有影响。同样 3 厘米，平板（牛排）在沸水里要 14 分钟，圆柱（香肠、一条鱼）7 分钟，球（肉丸）只要 5 分钟。球的热从四面八方同时往里走，中心附近的体积又很小，“要喂热的肉”少；平板只从两面进热。一块牛排的“厚”是它最薄的那个方向，一只整鸡最厚的地方是鸡腿和胸之间，所以烤鸡的时间看的是最厚的那一截，而不是重量。按重量算的菜谱（每公斤多少分钟）隐含了一个假设：形状不变、按比例放大。那样重量涨 8 倍，厚度只涨 2 倍，时间涨 4 倍，正是重量的三分之二次方，而不是“每公斤多少分钟”的正比。</p>
     <p data-i18n-html="ch2.p9">这对感恩节火鸡这种大家伙特别要紧。一只 2 公斤的鸡烤一个多小时，一只 8 公斤的火鸡重了 4 倍，厚度只涨了约 1.6 倍（4 的立方根），按平方律时间涨约 2.5 倍，而不是 4 倍；在烤箱里表面交热慢，指数小于 2，实际的倍数还要更小，落在 1.6 倍（正比于厚度）和 2.5 倍之间。照“每公斤多少分钟”去烤大火鸡，容易把胸肉烤干。反过来，按比例放大的小东西（鹌鹑、鸽子、小土豆）熟得出奇地快。</p>
     <p data-i18n-html="ch2.p10">面条和米饭也一样。细挂面两三分钟，粗的乌冬或宽粉要十分钟上下，粗一倍差不多四倍；这里走进去的除了热，还有水，水在淀粉里扩散得比热慢得多，所以米要先泡。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型用的是同一个有限体积求解器，在平板、圆柱和球三种对称形状上各算一次，中心目标 57 °C；它在测试里和平板、球的级数精确解对过。真正的牛排不是无限大，边缘从侧面也进热；整鸡更不是任何一种规则形状。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型用的是同一个有限体积求解器，在平板、圆柱和球三种对称形状上各算一次，中心目标 57 °C；它在测试里和平板、球的级数精确解对过。真正的牛排不是无限大，边缘从侧面也进热；整鸡更不是任何一种规则形状。面包和馒头烤多久、蒸多久，见<a href="../how-bread-rises/#ch9">《面团是怎么变成面包和馒头的》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -523,6 +523,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../how-bread-rises/">面团是怎么变成面包和馒头的</a>：<a href="../how-bread-rises/#ch7">该文第 7 章</a> → <a href="#ch9">本页第 9 章</a>；<a href="../how-bread-rises/#ch8">该文第 8 章</a> → <a href="#ch3">本页第 3 章</a>；<a href="../how-bread-rises/#ch9">该文第 9 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
@@ -544,10 +548,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>H. McGee，On Food and Cooking: The Science and Lore of the Kitchen（修订版，Scribner，2004）：鸡蛋和肉里蛋白质的凝固温度、胶原和明胶、高原烹饪。N. Myhrvold、C. Young、M. Bilet，Modernist Cuisine（2011）：导热和烹饪时间、低温慢煮、余温。J. Kenji López-Alt，The Food Lab（W. W. Norton，2015）：反向煎、余温和静置。D. E. Baldwin，Sous vide cooking: A review，International Journal of Gastronomy and Food Science 1（2012）：低温慢煮的升温时间和杀菌。Y. A. Çengel、A. J. Ghajar，Heat and Mass Transfer（McGraw-Hill）：平板和球的级数解、毕渥数、传热系数的范围、传热传质类比。J. Fourier，Théorie analytique de la chaleur（1822）。Charles Williams 的煮蛋公式（据英国媒体报道）。USDA-FSIS 禽肉沙门氏菌时间—温度表；美国农业部 2011 年猪肉温度的新闻稿；FDA Food Code 2022。水的安托万常数和国际标准大气（工程手册通用值）。逐条说明和没有核实的地方见本页目录里的 BRIEF.md。</p><p><strong>模型。</strong>第 1、2、5、6、8、9 章用同一个有限体积导热求解器（平板、圆柱或球，隐式欧拉，表面对流边界，格点不超过 100 °C，多出的热算作蒸发）。肉：导热系数 0.46 W/(m·K)、密度 1,050 kg/m³、比热 3.5 kJ/(kg·K)；鸡蛋：0.54、1,035、3.6。表面传热系数：沸水 600，蒸汽 1,500，频繁翻面的煎锅取 170 °C、150（等效值），风扇烤箱 180 °C、35，普通烤箱 180 °C、20，低温烤箱 110 °C、18，水浴 200（单位 W/(m²·K)）。第 3 章：同体积的球，蛋黄占三分之一重量。第 4 章：胶原一级反应，阿伦尼乌斯参数由“95 °C 2.5 小时、60 °C 48 小时化开九成”两点定；失水是 5% 到 35% 的 S 形曲线，中点 62 °C。第 6 章：静置时对流 5、辐射 6，加按刘易斯类比算的蒸发，厨房 22 °C、相对湿度 50%。第 7 章：安托万方程（两组常数）和国际标准大气。第 8 章：两面射入、穿透深度 1 厘米的指数衰减热源。第 9 章：D₆₀ = 26/7 分钟、z = 5.6 °C，沿中心温度积分。所有参数都是为模型挑的典型值。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
-<script src="models.js?v=20261210b"></script>
-<script src="copy.zh.js?v=20261210b"></script>
-<script src="copy.en.js?v=20261210b" onerror="void 0"></script>
-<script src="app.js?v=20261210b"></script>
+<script src="models.js?v=20261223a"></script>
+<script src="copy.zh.js?v=20261223a"></script>
+<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
+<script src="app.js?v=20261223a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>

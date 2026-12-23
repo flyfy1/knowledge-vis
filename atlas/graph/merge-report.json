@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1596,
-    "edges": 2809,
+    "nodes": 1603,
+    "edges": 2816,
     "trails": 14,
     "questions": 124,
-    "fragments": 331
+    "fragments": 332
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2717,6 +2717,92 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "gluten-network",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "yeast-dough-fermentation",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "yeast-dough-fermentation",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "sourdough-yeast-lab-balance",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "sourdough-yeast-lab-balance",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "oven-spring",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "oven-spring",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "starch-gelatinisation-crumb-set",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "bread-frontier",
+      "page": "why-browning-tastes-good",
+      "taughtBy": [
+        "maillard-vs-caramelisation",
+        "surface-drying-water-wall",
+        "alkali-maillard-ph",
+        "aroma-window-overcooking",
+        "searing-juices-reverse-sear",
+        "browning-frontier"
       ]
     },
     {
@@ -18412,31 +18498,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3520232,
+  "sizeBytes": 3529846,
   "questionsBytes": 173006,
-  "combinedBytes": 3693238,
-  "indexBytes": 63903,
+  "combinedBytes": 3702852,
+  "indexBytes": 64125,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205519,
     "math.questions": 36438,
     "waves.nodes": 80345,
-    "waves.edges": 166240,
+    "waves.edges": 166648,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 120468,
+    "systems.edges": 120968,
     "systems.questions": 21577,
     "measurement.nodes": 46300,
     "measurement.edges": 194021,
     "measurement.questions": 30126,
-    "matter.nodes": 74163,
-    "matter.edges": 91105,
+    "matter.nodes": 78839,
+    "matter.edges": 94514,
     "matter.questions": 7898,
     "life.nodes": 128267,
-    "life.edges": 111990,
+    "life.edges": 112493,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
@@ -18451,12 +18537,12 @@
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 60231,
-    "titles.en": 70686
+    "titles.zh": 60463,
+    "titles.en": 70932
   },
   "titleBytes": {
-    "zh": 60231,
-    "en": 70686
+    "zh": 60463,
+    "en": 70932
   },
-  "upfrontBytes": 134589
+  "upfrontBytes": 135057
 }

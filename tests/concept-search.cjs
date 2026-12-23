@@ -1198,6 +1198,16 @@ chapters.push(
   ['钱塘江大潮', 'bay of fundy', TIDES + '#ch7'],
   ['潮汐能', 'tidal energy', TIDES + '#ch10'],
 );
+// how-bread-rises (2026-12-23, food/cooking).
+const BREAD = 'food/cooking/how-bread-rises/';
+chapters.push(
+  ['面筋是什么', 'what is gluten', BREAD + '#ch2'],
+  ['面团含水量', 'dough hydration', BREAD + '#ch3'],
+  ['为什么面团发不起来', 'why is my dough not rising', BREAD + '#ch4'],
+  ['老面馒头', 'sourdough starter temperature', BREAD + '#ch6'],
+  ['炉内膨胀', 'oven spring', BREAD + '#ch7'],
+  ['面包为什么会变硬', 'why does bread go stale', BREAD + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

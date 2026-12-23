@@ -354,6 +354,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-caused-the-great-depression",
   "why-the-rich-get-richer",
   "what-causes-tides",
+  "how-bread-rises",
   "scarcity-moves"
 ];
 
@@ -2789,6 +2790,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。", en: "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations." },
     tags: [{ zh: "结构力学", en: "Structural Mechanics" }, { zh: "桥梁", en: "Bridges" }, { zh: "材料与强度", en: "Strength of Materials" }, { zh: "工程安全", en: "Engineering Safety" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
+  },
+  {
+    slug: "how-bread-rises",
+    title: { zh: "面团是怎么变成面包和馒头的", en: "How Dough Becomes Bread" },
+    desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
+    tags: [{ zh: "烘焙", en: "Baking" }, { zh: "食品科学", en: "Food Science" }, { zh: "面包", en: "Bread" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/how-bread-rises/", created: "2026-12-23"
   },
   {
     slug: "why-browning-tastes-good",

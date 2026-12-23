@@ -53,15 +53,56 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-browning-tastes-good",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-soy-sauce-gets-its-flavor",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "enzymes",
-  "logistic-growth",
-  "how-soy-sauce-gets-its-flavor",
   "ph-scale",
-  "kinetic-theory",
-  "why-cooking-times-vary",
-  "why-browning-tastes-good"
+  "kinetic-theory"
  ],
  "bindings": [
   "ch3.salt",

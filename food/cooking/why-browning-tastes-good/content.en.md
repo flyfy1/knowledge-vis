@@ -160,7 +160,7 @@ This explains the most common searing mistake: **crowding the pan**. Too much co
 
 Notice also the "steady dry crust T" readout. Even once dry, a 200 °C pan does not heat the crust to 200 °C, because wet 100 °C meat right underneath pulls heat inward: the crust levels off near {=ch3.steady200} °C (or {=ch3.steady250} °C in a 250 °C pan, and {=ch3.steady160} °C in a 160 °C pan). Heavy cast iron or a film of oil raises h and speeds up both drying and climbing; an oven's air has a far lower h, so surfaces dry much more slowly there.
 
-This 1-D model lets only the top 0.5 mm dry and ignores pan cooling, oil splatter, and juices squeezed out as interior proteins shrink—if new moisture keeps weeping onto the surface, it gets pinned back at 100 °C. {.take}
+This 1-D model lets only the top 0.5 mm dry and ignores pan cooling, oil splatter, and juices squeezed out as interior proteins shrink—if new moisture keeps weeping onto the surface, it gets pinned back at 100 °C. Steamed buns stay white for the same reason, a surface that never dries; see [[how-bread-rises#ch9|How Dough Becomes Bread, chapter 9]]. {.take}
 
 ## How much faster for every ten degrees {#ch4}
 

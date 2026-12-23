@@ -87,3 +87,11 @@ Status 2026-12-23 (writer): written, built, models test 569/569, browser test an
 
 Status 2026-12-23 (reviewer): READY. Corrected: the ch9 lab said "cooked" from a centre that runs hot; ch5 times read as a schedule; ch7 "ceiling" contradicted by published rises above it; Gänzle's strains no longer called San Francisco sourdough; safety text added for starters, no-knead dough, alkali and coeliac disease; flour names compared. Not verified: Bloksma 1990 (second-hand through Campden BRI, page reopened), Vandenbosch 2025, Salvadó 2011 and Shewry & Belton 2024 beyond their abstracts, Liza-Diaz 2026 (second-hand).
 Verified-By: Claude Code (claude-opus-5-6), a separate session from the writer. Scope: read zh and en in full (BRIEF.md was opened with the English read); models of ch3, ch5, ch6, ch7 and ch9 re-derived or checked against outside data; sources above; model, build, browser and canvas checks rerun.
+
+## Status 2026-12-23 (registrar)
+
+Registered as food/cooking, stage senior. All 7 proposed edges added after checking each against its chapter; pages named without a concept start at the
+concept the chapter uses (moromi-microbial-relay, cooking-time-thickness, surface-drying-water-wall). koji-making-heat was left out: no sentence of the
+essay is about koji. The tag Fermentation became Bread, so that a search for "bread" or 面包 opens this page and "fermentation" stays with fermented tofu.
+Back-links added on why-browning-tastes-good (ch3), why-cooking-times-vary (ch2), how-soy-sauce-gets-its-flavor (ch4), enzymes (step 2) and
+logistic-growth (step 0). No safety wording was touched.

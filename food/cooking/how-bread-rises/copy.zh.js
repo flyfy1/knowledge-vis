@@ -359,12 +359,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "烹饪的物理",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">酶 · 生物体内的催化剂</a>：<a href=\"../../../biology/cells/enzymes/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长 · S 形曲线从哪来</a>：<a href=\"../../../biology/ecology/logistic-growth/#step0\">该课第 0 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../why-browning-tastes-good/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">酶 · 生物体内的催化剂</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/logistic-growth/\">种群增长 · S 形曲线从哪来</a>",
-  "site.rel.3": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
-  "site.rel.6": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>",
-  "site.rel.7": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>"
 };

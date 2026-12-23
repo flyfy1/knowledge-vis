@@ -359,12 +359,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "The Physics of Cooking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes · Catalysts of the Living World</a>: <a href=\"../../../biology/cells/enzymes/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>: <a href=\"../../../biology/ecology/logistic-growth/#step0\">its step 0</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/enzymes/\">Enzymes · Catalysts of the Living World</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/logistic-growth/\">Population Growth · Where the S-Curve Comes From</a>",
-  "site.rel.3": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
-  "site.rel.6": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>",
-  "site.rel.7": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>"
 };
