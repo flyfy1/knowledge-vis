@@ -117,3 +117,9 @@ Verdict: READY for registration. The argument and all six models hold; the corre
 - Not verified: Bergsland and Vogt 1962 and Labov 1990 and 2007 themselves; Her's and Blythe and Croft's papers beyond their abstracts; symbols on a real phone (only desktop Chrome at phone widths).
 
 Verified-By: Claude Code (claude-opus-5-6), separate reviewer session. Scope: both editions read in full, sources above, models re-derived, build, model, browser and canvas checks.
+
+## Status 2026-12-23 (registrar)
+
+Registered as language/change (new subtopic 语言变化 / Language Change), stage senior. All 8 proposed edges added after checking each against its
+chapter (same model, analogy and related become the atlas type connection). Back-links added on phonemes (step 3), vowel-space (step 1),
+how-chinese-characters-work (ch3), logistic-growth (step 2), natural-selection (step 1) and why-a-few-words-do-most-of-the-work (ch3).

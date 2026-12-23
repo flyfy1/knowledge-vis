@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1534 个概念 · 2710 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1541 个概念 · 2718 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3907,6 +3907,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 汉字是语素音节文字：不是图画，也不是“表意” / Chinese is a morphosyllabic script: neither pictures nor ideographs | ../language/writing/how-chinese-characters-work/#ch1 | how-chinese-characters-work |
 | 名义年利率、月利率与实际年利率 / Nominal rate, periodic rate and effective annual rate | ../economics/money/where-a-mortgage-payment-goes/#ch1 | where-a-mortgage-payment-goes |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
+| 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
@@ -3914,6 +3915,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 元音空间 · 共振峰 F1 与 F2 / Vowel space · formants F1 and F2 | ../language/phonology/vowel-space/#step1 | vowel-space#step1 |
 | 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
+| 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
@@ -3929,6 +3931,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
+| 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
 | 税基流失：越重越逃，越逃越重 / The shrinking tax base: heavier loads, more flight | ../history/states/why-dynasties-cycle/#ch3 | why-dynasties-cycle |
 | 常用词为什么短：齐夫简略律与高效编码 / Why common words are short: Zipf's law of abbreviation and efficient coding | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch3 | why-a-few-words-do-most-of-the-work |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
@@ -3940,8 +3943,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
+| 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
+| 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | ../history/states/why-dynasties-cycle/#ch5 | why-dynasties-cycle |
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
@@ -3951,6 +3956,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
+| 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
@@ -3961,6 +3967,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
+| 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
 | 席位分配与阿拉巴马悖论 / Apportionment and the Alabama paradox | ../society/civics/same-votes-different-winner/#ch7 | same-votes-different-winner |
 | 通胀、实际利率与提前还贷的机会成本 / Inflation, the real rate and the opportunity cost of prepaying | ../economics/money/where-a-mortgage-payment-goes/#ch8 | where-a-mortgage-payment-goes |
@@ -4301,7 +4308,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-351 个页面拥有 1531 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+352 个页面拥有 1538 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7953,6 +7960,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 信用利差：违约概率 × 违约损失 / Credit spread: default probability × loss given default | `investment/rates/what-the-yield-curve-says/#ch10` |
 | 评级、垃圾债与违约扎堆 / Ratings, junk bonds and clustered defaults | `investment/rates/what-the-yield-curve-says/#ch11` |
 | 2022–2026 年：倒挂、解除倒挂与美债收益率上涨 / 2022–2026: inversion, un-inversion and rising Treasury yields | `investment/rates/what-the-yield-curve-says/#ch12` |
+
+### 语言为什么会变 / Why Languages Change
+
+`language/change/how-languages-change/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | `language/change/how-languages-change/#ch2` |
+| 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | `language/change/how-languages-change/#ch3` |
+| 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | `language/change/how-languages-change/#ch4` |
+| 声调的产生 / Tonogenesis: where tones come from | `language/change/how-languages-change/#ch7` |
+| 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | `language/change/how-languages-change/#ch8` |
+| 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | `language/change/how-languages-change/#ch9` |
+| 语言变化的前沿（2026） / The frontier of language change (2026) | `language/change/how-languages-change/#ch10` |
 
 ### 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 

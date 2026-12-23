@@ -3,6 +3,11 @@
  "page": "logistic-growth",
  "refs": [
   {
+   "from": "s2e",
+   "to": "how-languages-change",
+   "anchor": "ch4"
+  },
+  {
    "from": "s3e",
    "to": "why-dynasties-cycle",
    "anchor": "ch2"
@@ -51,6 +56,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

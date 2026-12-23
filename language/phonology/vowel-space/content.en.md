@@ -37,7 +37,7 @@ ampAxis: relative level (schematic)
 
 Step 1 · Two numbers, one point {#s1k .step-kicker i18n=text}
 
-This step asks: using only the first two formants, can the ten vowels be told apart? Each point is the average (F1, F2) of one vowel over the 33 men. On the **F1–F2 plane** the horizontal axis is F2 and the vertical axis is F1. This page chooses to let F2 increase from right to left and F1 increase downwards, and uses a **log scale** on both axes (equal distances mean equal ratios; <a class="xlink" href="../../../math/algebra/exponents-logarithms/#step3">→ Exponents & logarithms, step 3: logs turn multiplication into addition</a>). Click a word to see where it sits. {#s1e .explain}
+This step asks: using only the first two formants, can the ten vowels be told apart? Each point is the average (F1, F2) of one vowel over the 33 men. On the **F1–F2 plane** the horizontal axis is F2 and the vertical axis is F1. This page chooses to let F2 increase from right to left and F1 increase downwards, and uses a **log scale** on both axes (equal distances mean equal ratios; <a class="xlink" href="../../../math/algebra/exponents-logarithms/#step3">→ Exponents & logarithms, step 3: logs turn multiplication into addition</a>). Click a word to see where it sits. Over centuries these points can move together as a set; see [[how-languages-change#ch1|Why Languages Change, chapter 1]]. {#s1e .explain}
 
 ::: html step1-1
 :::

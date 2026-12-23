@@ -3,6 +3,11 @@
  "page": "natural-selection",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-languages-change",
+   "anchor": "ch5"
+  },
+  {
    "from": "s2e",
    "to": "how-the-immune-system-decides",
    "anchor": "ch6"
@@ -36,6 +41,15 @@
    "links": [
     {
      "from": null,
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch5",
      "to": "step2"
     }
    ]

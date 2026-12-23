@@ -116,14 +116,14 @@ const bind = (key, x, d = 0) => ok(`{=${key}}`, B[key] === x.toFixed(d).replace(
   const used = [...app.matchAll(/t\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => k.includes('.') && !k.endsWith('.')); ok('every key app.js uses exists', used.every(k => Z[k] != null), used.filter(k => Z[k] == null).join());
   for (const [p, ks] of Object.entries(PJ.dynamicKeys)) for (const k of ks) ok(`dynamic key ${p}.${k}`, Z[p + '.' + k] != null);
   const st = l => (fs.readFileSync(path.join(DIR, `content.${l}.md`), 'utf8').match(/\[\[[^\]|]+/g) || []).join(); ok('same links in both editions', st('zh') === st('en'));
-  ok('page.json has no status while a draft', PJ.status == null);
+  ok('page.json is live since registration', PJ.status === 'live');
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   ok('at most 6 concepts + frontier', REG.concepts.length <= 7);
   const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), pages = SR.pages, atlas = fs.readFileSync(path.join(ROOT, 'atlas/data.js'), 'utf8');
-  const taken = new Map(); for (const [id, c] of Object.entries(SR.concepts)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || []), (c.title || {}).zh, (c.title || {}).en]) if (a) taken.set(a.toLowerCase(), c.id || id);
+  const taken = new Map(); for (const [id, c] of Object.entries(SR.concepts)) if (c.page !== 'how-languages-change') for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || []), (c.title || {}).zh, (c.title || {}).en]) if (a) taken.set(a.toLowerCase(), c.id || id);
   const al = REG.concepts.flatMap(c => [...c.aliases.zh, ...c.aliases.en, c.title.zh, c.title.en]); ok('aliases unique', new Set(al).size === al.length);
   for (const a of al) ok(`alias "${a}" is free`, !taken.has(a.toLowerCase()), taken.get(a.toLowerCase()));
-  for (const c of REG.concepts) { ok(`anchor ${c.anchor}`, html.includes(`id="${c.anchor.slice(1)}"`)); ok(`id ${c.id} is new`, !atlas.includes(`"id":"${c.id}"`)); for (const p of c.relatedPages) ok(`related ${p} is live`, Object.values(pages).some(q => q.status === 'live' && (q.path || '').split('/').includes(p))); }
+  for (const c of REG.concepts) { ok(`anchor ${c.anchor}`, html.includes(`id="${c.anchor.slice(1)}"`)); ok(`id ${c.id} is new`, !atlas.includes(`"id":"${c.id}"`) || (SR.concepts[c.id] || {}).page === 'how-languages-change'); for (const p of c.relatedPages) ok(`related ${p} is live`, Object.values(pages).some(q => q.status === 'live' && (q.path || '').split('/').includes(p))); }
 }
 if (fails) { console.error(`${fails} of ${n} checks failed`); process.exit(1); }
 console.log(`${n}/${n} model checks passed`);

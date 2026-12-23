@@ -1,9 +1,21 @@
 {
   "slug": "how-languages-change",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "status": "live",
+  "path": "language/change/how-languages-change/",
+  "tags": [
+    { "zh": "语言变化", "en": "Language Change" },
+    { "zh": "历史语言学", "en": "Historical Linguistics" },
+    { "zh": "方言", "en": "Dialects" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["words-data.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223a",
+  "version": "20261223b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；读音、年代和研究结论逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），数字有测试钉住；2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并改正。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; readings, dates and findings were checked against sources (some only in abstract or summary, see BRIEF.md) and the numbers are pinned by tests; independently reviewed and corrected on 2026-12-23 in a separate Claude Code (claude-opus-5-6) session."

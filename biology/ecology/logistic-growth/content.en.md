@@ -67,7 +67,7 @@ nav2: 2 A Finite World
 
 Step 2 · A Finite World {#s2k .step-kicker i18n=text}
 
-The dish is only so big, the food only so much. Introduce **carrying capacity K**: each generation’s effective rate becomes r·(1 − N/K) — as N nears K this term nears 0 and growth stalls. Same parameters, two lines: teal ignores K (exponential), orange obeys K (logistic). Watch where they part ways. {#s2e .explain}
+The dish is only so big, the food only so much. Introduce **carrying capacity K**: each generation’s effective rate becomes r·(1 − N/K) — as N nears K this term nears 0 and growth stalls. Same parameters, two lines: teal ignores K (exponential), orange obeys K (logistic). Watch where they part ways. A new way of saying something spreads through a population along the same S-curve; see [[how-languages-change#ch4|Why Languages Change, chapter 4]]. {#s2e .explain}
 
 ::: html step2-1
 s2rLab: Growth rate r

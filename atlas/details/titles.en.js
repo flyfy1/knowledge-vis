@@ -1151,6 +1151,7 @@ Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
+Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
@@ -1158,6 +1159,7 @@ Five counting rules
 Vowel space · formants F1 and F2
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
+The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The tempo effect: postponement lowers period fertility
 Heaps' law: the more you read, the slower new words come
@@ -1173,6 +1175,7 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Small-world networks and six degrees
+How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Character frequency and coverage: a few thousand characters cover a book
@@ -1184,8 +1187,10 @@ Redundancy and entropy rate of language
 The median voter theorem
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
+Tonogenesis: where tones come from
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
+Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
@@ -1195,6 +1200,7 @@ Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 Floating rates: what a rate change does to the payment
+Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
 Interest as the price of time
 Frontier: bits per second, bits per character
@@ -1205,6 +1211,7 @@ Strategic voting and the Gibbard–Satterthwaite theorem
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
+The frontier of language change (2026)
 Loan amortisation and extra payments
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

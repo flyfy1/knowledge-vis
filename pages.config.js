@@ -180,7 +180,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "language": [
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
-    { id: "writing", name: { zh: "文字", en: "Writing" } }
+    { id: "writing", name: { zh: "文字", en: "Writing" } },
+    { id: "change", name: { zh: "语言变化", en: "Language Change" } }
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
@@ -342,6 +343,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-data-is-found-on-disk",
   "how-perspective-works",
   "why-dynasties-cycle",
+  "how-languages-change",
   "scarcity-moves"
 ];
 
@@ -2910,6 +2912,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "把同一个借款人一年、两年……十年的利率连成一条线，新闻说它“倒挂了”“陡峭了”“预示衰退”。这篇从零息债券讲起，一步步拆出远期利率、预期和期限溢价，再讲久期、凸性、曲线的三种动法和倒挂的成因，接着走到公司债：违约概率、回收率、信用利差和垃圾债的违约为什么扎堆，最后是 2022–2026 年这条曲线的真实经历。十二个可以动手的模型，只讲机制，不是投资建议。", en: "Line up one borrower's one-, two- … ten-year interest rates and you get a curve the news calls “inverted”, “steepening” or “a recession signal”. Starting from zero-coupon bonds, this essay separates forward rates, expectations and the term premium, then covers duration, convexity, the three ways a curve moves and why it inverts, and moves on to corporate bonds: default probability, recovery, credit spreads and why junk-bond defaults cluster, ending with what the curve actually did in 2022–2026. Twelve hands-on models; mechanisms only, not investment advice." },
     tags: [{ zh: "收益率曲线", en: "Yield Curve" }, { zh: "债券", en: "Bonds" }, { zh: "信用利差", en: "Credit Spreads" }, { zh: "利率", en: "Interest Rates" }, { zh: "长文", en: "Long-form Essay" }],
     category: "investment", subtopic: "rates", stage: "university", status: "live", path: "investment/rates/what-the-yield-curve-says/", created: "2026-11-25"
+  },
+  {
+    slug: "how-languages-change",
+    title: { zh: "语言为什么会变", en: "Why Languages Change" },
+    desc: { zh: "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。", en: "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect." },
+    tags: [{ zh: "语言变化", en: "Language Change" }, { zh: "历史语言学", en: "Historical Linguistics" }, { zh: "方言", en: "Dialects" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",

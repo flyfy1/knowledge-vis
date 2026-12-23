@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1534,
-    "edges": 2710,
+    "nodes": 1541,
+    "edges": 2718,
     "trails": 14,
     "questions": 124,
-    "fragments": 322
+    "fragments": 323
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -4145,6 +4145,125 @@
         "container-seccomp-capabilities",
         "container-pid1-signals-zombies",
         "container-frontier-microvm-erofs-wasi"
+      ]
+    },
+    {
+      "concept": "regular-sound-change",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "regular-sound-change",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "comparative-method",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "spread-of-linguistic-forms",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "tonogenesis",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "tonogenesis",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "dialect-continuum",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "glottochronology",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "glottochronology",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "language-change-frontier",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
       ]
     },
     {
@@ -17192,10 +17311,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3403860,
+  "sizeBytes": 3414412,
   "questionsBytes": 173006,
-  "combinedBytes": 3576866,
-  "indexBytes": 61579,
+  "combinedBytes": 3587418,
+  "indexBytes": 61794,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
@@ -17204,19 +17323,19 @@
     "waves.edges": 163994,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 83865,
+    "circuits.edges": 84376,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
     "systems.edges": 118178,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 187383,
+    "measurement.edges": 187854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
     "life.nodes": 117028,
-    "life.edges": 100881,
+    "life.edges": 101404,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -17224,19 +17343,19 @@
     "computing.nodes": 510579,
     "computing.edges": 479109,
     "computing.questions": 2766,
-    "society.nodes": 307586,
-    "society.edges": 463997,
+    "society.nodes": 312661,
+    "society.edges": 467855,
     "society.questions": 3743,
     "tech.nodes": 53177,
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 58064,
-    "titles.en": 67994
+    "titles.zh": 58309,
+    "titles.en": 68280
   },
   "titleBytes": {
-    "zh": 58064,
-    "en": 67994
+    "zh": 58309,
+    "en": 68280
   },
-  "upfrontBytes": 129573
+  "upfrontBytes": 130074
 }

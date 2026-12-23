@@ -33,7 +33,7 @@ const STR = {
     s2t: "容纳量 K 登场：曲线被压弯",
     nav2: "2 世界装不下",
     s2k: "第 2 步 · 世界装不下",
-    s2e: "培养皿就这么大，食物就这么多。引入<strong>容纳量 K</strong>（环境最多养得起多少）：每一代的实际增长率变成 r·(1 − N/K)——N 越接近 K，这一项越接近 0，涨得越慢。同一组参数画两条线：青线不管 K（指数），橙线受 K 约束（逻辑斯蒂）。看它们从哪一代开始分家。",
+    s2e: "培养皿就这么大，食物就这么多。引入<strong>容纳量 K</strong>（环境最多养得起多少）：每一代的实际增长率变成 r·(1 − N/K)——N 越接近 K，这一项越接近 0，涨得越慢。同一组参数画两条线：青线不管 K（指数），橙线受 K 约束（逻辑斯蒂）。看它们从哪一代开始分家。一个新说法在人群里普及，走的也是这条 S 形曲线，见<a href=\"../../../language/change/how-languages-change/#ch4\">《语言为什么会变》第 4 章</a>。",
     s2rLab: "增长率 r",
     s2kLab: "容纳量 K",
     s2conc: "结论：<strong>S 形不是画出来的，是「越挤越难生」逐代算出来的</strong>：前期像指数，中期最陡，后期被 (1 − N/K) 摁回平坦。",
@@ -80,12 +80,13 @@ const STR = {
     "site.bl.3": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch1\">该文第 1 章</a>",
     "site.bl.4": "<a href=\"../../../history/states/why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../../../history/states/why-dynasties-cycle/#ch2\">该文第 2 章</a>",
     "site.bl.5": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../../../investment/rates/compound-interest/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../math/calculus/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../../../math/calculus/ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.11": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.6": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../../language/change/how-languages-change/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../math/calculus/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>：<a href=\"../../../math/calculus/ode-phase-portraits/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/mechanics/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>：<a href=\"../../../physics/mechanics/chaos-threebody/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../society/population/why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../../../society/population/why-fewer-babies/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Population Growth · Where the S-Curve Comes From — One Interaction per Step",
@@ -116,7 +117,7 @@ const STR = {
     s2t: "Enter carrying capacity K: the curve bends",
     nav2: "2 A Finite World",
     s2k: "Step 2 · A Finite World",
-    s2e: "The dish is only so big, the food only so much. Introduce <strong>carrying capacity K</strong>: each generation’s effective rate becomes r·(1 − N/K) — as N nears K this term nears 0 and growth stalls. Same parameters, two lines: teal ignores K (exponential), orange obeys K (logistic). Watch where they part ways.",
+    s2e: "The dish is only so big, the food only so much. Introduce <strong>carrying capacity K</strong>: each generation’s effective rate becomes r·(1 − N/K) — as N nears K this term nears 0 and growth stalls. Same parameters, two lines: teal ignores K (exponential), orange obeys K (logistic). Watch where they part ways. A new way of saying something spreads through a population along the same S-curve; see <a href=\"../../../language/change/how-languages-change/#ch4\">Why Languages Change, chapter 4</a>.",
     s2rLab: "Growth rate r",
     s2kLab: "Carrying capacity K",
     s2conc: "Takeaway: <strong>the S is not drawn — it falls out of “the fuller it gets, the harder to grow”, iterated</strong>: exponential-like early, steepest midway, flattened by (1 − N/K) late.",
@@ -163,12 +164,13 @@ const STR = {
     "site.bl.3": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch1\">its chapter 1</a>",
     "site.bl.4": "<a href=\"../../../history/states/why-dynasties-cycle/\">Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle</a>: <a href=\"../../../history/states/why-dynasties-cycle/#ch2\">its chapter 2</a>",
     "site.bl.5": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../../../investment/rates/compound-interest/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../math/calculus/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../../../math/calculus/ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.11": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.6": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../../language/change/how-languages-change/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../math/calculus/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>: <a href=\"../../../math/calculus/ode-phase-portraits/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../physics/mechanics/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>: <a href=\"../../../physics/mechanics/chaos-threebody/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../society/population/why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../../../society/population/why-fewer-babies/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

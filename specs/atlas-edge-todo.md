@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2019 linked page pairs · 1233 covered by an atlas edge · 14 with no concept on one side · **772 to do**.
+2034 linked page pairs · 1243 covered by an atlas edge · 14 with no concept on one side · **777 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -2950,6 +2950,23 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-yield-curve-says#ch12` → `can-a-country-go-bankrupt#ch3`: yield-curve-2022-2026 → ?
 
+## 语言为什么会变 / Why Languages Change → 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
+
+- `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
+
+## 语言为什么会变 / Why Languages Change → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `how-languages-change#ch6` → `why-a-few-words-do-most-of-the-work#ch3`: ? → word-length-efficient-coding
+- `how-languages-change#ch9` → `why-a-few-words-do-most-of-the-work#ch1`: glottochronology → zipf-law
+
+## 语言为什么会变 / Why Languages Change → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
+
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
+
+- `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
+
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
@@ -2961,6 +2978,10 @@ anchor; a link to the page top has no anchor).
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast
 
 - `how-chinese-characters-work#ch1` → `phonemes#step1`: morphosyllabic-writing → phonemes
+
+## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语言为什么会变 / Why Languages Change
+
+- `how-chinese-characters-work#ch3` → `how-languages-change#ch3`: phono-semantic-compounds → comparative-method
 
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
