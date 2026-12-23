@@ -22,3 +22,7 @@ Fixed nominal rates, no inflation, tax or fees; amounts in generic units; loan m
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 Queries on flat rate against compound interest reach this page; step 0 now has a short section with a worked loan. 319.44, 299.71 and 9.31% a year (monthly rate times 12) recomputed numerically.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+The added flat-rate passage was recomputed: 319.44 and 299.71 a month, 790 interest, 9.3% a year. No error found. Link target interest-rates-bonds#step2 fits.
