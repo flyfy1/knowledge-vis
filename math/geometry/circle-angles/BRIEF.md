@@ -56,3 +56,7 @@ semicircles so the Thales result follows from the existing half-angle rule.
 Search Console, 2026-12-10 to 12-22: 138 impressions on the English page, no clicks; 134 for "inscribed angle".
 Title, description and first heading use the search term (titleKey is docTitle). Step 0 opens with a definition and a table of the four cases; steps 7 (worked examples) and 8 (Q&A) are new.
 Numbers: 70/360 x 2 pi x 6 = 7.33; 2 x 5 x sin 30 = 5; 80 and 280 degrees give 40 and 140, as the step 4 readout shows.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Recomputed: 70 degrees, 7.3 cm, 62 degrees, chord 5. Corrected a wrong statement in steps 2 and 4: they said the subtraction form of the proof applies when P is on the minor arc. There the centre always lies inside the angle and the parts still add (to the reflex angle). Subtraction is needed when P is on the major arc close to A or B. The Q&A already had this right. Step 3 told readers to set the central angle to 180 degrees with a slider that does not exist; it now names d = 0.
