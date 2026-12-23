@@ -49,13 +49,14 @@ const MODEL={
   fold(T){return 1/(1+Math.exp((T-50)/3))},
   speedT(T){const q=Math.pow(2,(T-37)/10);return q},
   act(T){return MODEL.speedT(T)*MODEL.fold(T)},
+  cooled(T){return Math.min(1,MODEL.fold(T)/MODEL.fold(37))}, // heated to T, then measured at 37 °C: unfolded enzyme stays unfolded
   topt(){let b=0,bt=0;for(let T=0;T<=80;T+=0.1){const a=MODEL.act(T);if(a>b){b=a;bt=T}}return bt},
   PH:{pepsin:[0.8,3.2],amylase:[5.8,8.2],trypsin:[6.8,9.2]},
   phAct(k,ph){const[a,b]=MODEL.PH[k];return 1/(1+Math.pow(10,a-ph)+Math.pow(10,ph-b))},
   phOpt(k){let b=0,bp=0;for(let p=0;p<=12;p+=0.01){const v=MODEL.phAct(k,p);if(v>b){b=v;bp=p}}return bp},
   inh(kind,i,s){const ki=2,km=1,vm=1;const vmA=kind==='non'?vm/(1+i/ki):vm,kmA=kind==='comp'?km*(1+i/ki):km;return{vmA:vmA,kmA:kmA,v:vmA*s/(kmA+s),v0:vm*s/(km+s)}}
 };
-const S={sub:'match',sim:null,run0:false,s1:1,km:1,e1:1,t2:25,ph:7,enz:'amylase',i4:3,s4:2,kind:'comp',seed:1};
+const S={sub:'match',sim:null,run0:false,s1:1,km:1,e1:1,t2:25,hot:null,ph:7,enz:'amylase',i4:3,s4:2,kind:'comp',seed:1};
 function reset0(){S.sim=MODEL.makeSim(S.seed);S.run0=false}
 function shape(x,type,px,py,r,col){x.fillStyle=col;x.beginPath();if(type==='match'){x.moveTo(px,py-r);x.lineTo(px+r,py+r*0.8);x.lineTo(px-r,py+r*0.8)}else if(type==='near'){x.moveTo(px-r*0.6,py-r*0.7);x.lineTo(px+r*0.6,py-r*0.7);x.lineTo(px+r,py+r*0.8);x.lineTo(px-r,py+r*0.8)}else x.arc(px,py,r,0,6.2832);x.closePath();x.fill()}
 DRAW[0]=function(x,w,h){const k=w/MODEL.W,k2=h/MODEL.H,s=Math.min(k,k2),ox=(w-MODEL.W*s)/2,oy=(h-MODEL.H*s)/2;x.strokeStyle=C.line;x.strokeRect(ox,oy,MODEL.W*s,MODEL.H*s);
@@ -69,8 +70,8 @@ function plot(x,p,f,x0,x1,y1,col,lw,dash){x.setLineDash(dash?[5,4]:[]);x.strokeS
 DRAW[1]=function(x,w,h){const p={x:44,y:14,w:w-60,h:h-84},vmax=S.e1,f=s=>MODEL.mm(s,S.km,vmax);axes(x,p,'[S] (mM)','v');plot(x,p,f,0,10,4,C.acc2,3);line(x,p.x,p.y+p.h*(1-vmax/4),p.x+p.w,p.y+p.h*(1-vmax/4),'rgba(255,255,255,.2)',1);x.setLineDash([4,4]);line(x,p.x+p.w*S.km/10,p.y+p.h,p.x+p.w*S.km/10,p.y+p.h*(1-vmax/2/4),C.good,1);x.setLineDash([]);dot(x,p.x+p.w*S.s1/10,p.y+p.h*(1-f(S.s1)/4),6,C.acc);
   const occ=MODEL.occ(S.s1,S.km),cw=Math.min(36,(w-20)/10);for(let i=0;i<10;i++){const filled=i<Math.round(occ*10);x.fillStyle=filled?C.acc2:'#3a4658';x.fillRect(10+i*(cw+2),h-30,cw,22);if(filled)dot(x,10+i*(cw+2)+cw/2,h-19,5,C.acc)}};
 function r1(){const v=MODEL.mm(S.s1,S.km,S.e1),vm=S.e1;ro('s1-ro',t('r1',{s:fx(S.s1,2),km:fx(S.km,2),vmax:fx(vm,0),v:fx(v,2),pct:fx(v/vm*100,0),occ:Math.round(MODEL.occ(S.s1,S.km)*10)}))}
-DRAW[2]=function(x,w,h){const p=pr(w,h),amax=MODEL.act(MODEL.topt());axes(x,p,'T (°C)','');plot(x,p,T=>MODEL.speedT(T),0,80,amax*1.05,'rgba(160,170,185,.6)',1.5,true);plot(x,p,T=>MODEL.fold(T)*amax,0,80,amax*1.05,C.acc,2);plot(x,p,T=>MODEL.act(T),0,80,amax*1.05,C.acc2,3);dot(x,p.x+p.w*S.t2/80,p.y+p.h*(1-MODEL.act(S.t2)/(amax*1.05)),6,C.text)};
-function r2(){const a=MODEL.act(S.t2),m=MODEL.act(MODEL.topt());ro('s2-ro',t('r2',{t:S.t2,rate:fx(MODEL.speedT(S.t2),2),fold:fx(MODEL.fold(S.t2)*100,0),act:fx(a,2),pct:fx(a/m*100,0),topt:fx(MODEL.topt(),1)}))}
+DRAW[2]=function(x,w,h){const p=pr(w,h),amax=MODEL.act(MODEL.topt());axes(x,p,'T (°C)','');plot(x,p,T=>MODEL.speedT(T),0,80,amax*1.05,'rgba(160,170,185,.6)',1.5,true);plot(x,p,T=>MODEL.fold(T)*amax,0,80,amax*1.05,C.acc,2);plot(x,p,T=>MODEL.act(T),0,80,amax*1.05,C.acc2,3);dot(x,p.x+p.w*S.t2/80,p.y+p.h*(1-MODEL.act(S.t2)/(amax*1.05)),6,C.text);if(S.hot!==null){const px=p.x+p.w*S.hot/80,y0=p.y+p.h*(1-MODEL.act(37)/(amax*1.05)),py=p.y+p.h*(1-MODEL.act(37)*MODEL.cooled(S.hot)/(amax*1.05));x.setLineDash([4,4]);line(x,p.x+p.w*37/80,y0,px,y0,C.good,1);line(x,px,y0,px,py,C.good,1);x.setLineDash([]);dot(x,px,py,6,C.good)}};
+function r2(){ro('s2-cool',S.hot===null?t('cool0'):t('cool1',{t:S.hot,p:fx(MODEL.cooled(S.hot)*100,0)}));const a=MODEL.act(S.t2),m=MODEL.act(MODEL.topt());ro('s2-ro',t('r2',{t:S.t2,rate:fx(MODEL.speedT(S.t2),2),fold:fx(MODEL.fold(S.t2)*100,0),act:fx(a,2),pct:fx(a/m*100,0),topt:fx(MODEL.topt(),1)}))}
 DRAW[3]=function(x,w,h){const p=pr(w,h);axes(x,p,'pH','');['pepsin','amylase','trypsin'].forEach(k=>plot(x,p,ph=>MODEL.phAct(k,ph),0,12,1.05,k===S.enz?C.acc2:'rgba(160,170,185,.5)',k===S.enz?3:1.2));dot(x,p.x+p.w*S.ph/12,p.y+p.h*(1-MODEL.phAct(S.enz,S.ph)/1.05),6,C.acc)};
 function r3(){ro('s3-ro',t('r3',{enz:t({pepsin:'nPepsin',amylase:'nAmylase',trypsin:'nTrypsin'}[S.enz]),ph:fx(S.ph,2),act:fx(MODEL.phAct(S.enz,S.ph)*100,0),opt:fx(MODEL.phOpt(S.enz),1)}))}
 DRAW[4]=function(x,w,h){const p=pr(w,h),I=MODEL.inh(S.kind,S.i4,S.s4);axes(x,p,'[S] (mM)','v');plot(x,p,s=>MODEL.inh(S.kind,0,s).v,0,20,1.1,'rgba(160,170,185,.6)',1.5,true);plot(x,p,s=>MODEL.inh(S.kind,S.i4,s).v,0,20,1.1,S.kind==='comp'?C.acc:C.acc3,3);dot(x,p.x+p.w*S.s4/20,p.y+p.h*(1-I.v/1.1),6,C.text)};
@@ -81,7 +82,7 @@ function setKind(k){S.kind=k;$('s4-comp').classList.toggle('active',k==='comp');
 function init(){
   ['match','near','miss'].forEach(k=>btn('s0-'+k,()=>setSub(k)));btn('s0-play',()=>{S.run0=!S.run0;if(S.run0){if(REDUCE){for(let i=0;i<100;i++)MODEL.step(S.sim,0.02,S.sub);S.run0=false;redraw(0);r0()}else kick()}});btn('s0-reset',()=>{reset0();redraw(0);r0()});
   slider('s1-s',v=>fx(v,2),v=>{S.s1=v;redraw(1);r1()});slider('s1-km',v=>fx(v,2),v=>{S.km=v;redraw(1);r1()});slider('s1-e',v=>fx(v,0),v=>{S.e1=v;redraw(1);r1()});
-  slider('s2-t',v=>v+' °C',v=>{S.t2=v;redraw(2);r2()});
+  slider('s2-t',v=>v+' °C',v=>{S.t2=v;redraw(2);r2()});btn('s2-heat',()=>{S.hot=S.hot===null?S.t2:Math.max(S.hot,S.t2);redraw(2);r2()});btn('s2-fresh',()=>{S.hot=null;redraw(2);r2()});
   slider('s3-ph',v=>fx(v,2),v=>{S.ph=v;redraw(3);r3()});['pepsin','amylase','trypsin'].forEach(k=>btn('s3-'+k,()=>setEnz(k)));
   slider('s4-i',v=>fx(v,1),v=>{S.i4=v;redraw(4);r4()});slider('s4-s',v=>fx(v,1),v=>{S.s4=v;redraw(4);r4()});btn('s4-comp',()=>setKind('comp'));btn('s4-non',()=>setKind('non'));
   reset0();setSub('match');setEnz('amylase');setKind('comp')}

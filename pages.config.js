@@ -1163,8 +1163,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "遗传与概率 · 从配子到表型", en: "Genetics & Probability · From Gametes to Phenotypes" },
     desc: { zh: "从等位基因分离到 Punnett 方格、独立分配和条件概率，亲手把 3:1 与 9:3:3:1 拆成一条可追踪的因果链。", en: "Trace segregation, Punnett squares, independent assortment and conditional probability until 3:1 and 9:3:3:1 become causal, recomputable outcomes." },
     tags: [{ zh: "孟德尔遗传", en: "Mendelian Genetics" }, { zh: "Punnett 方格", en: "Punnett Squares" }, { zh: "条件概率", en: "Conditional Probability" }],
-    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/genetics-probability/" }
+    category: "probability", subtopic: "basics", stage: "senior", status: "live", path: "probability/basics/genetics-probability/", created: "2026-10-29"
   },
   {
     slug: "supply-demand",
@@ -1548,8 +1547,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "酶：怎样起作用，受什么影响，酶活力单位怎么算", en: "Enzymes: How They Work, What Affects Them, Enzyme Units" },
     desc: { zh: "酶怎样起作用，底物浓度、温度、pH 和抑制剂怎样改变它的速率；再讲酶活力单位 U 的定义，并用一道算例算出 U/mL 和比活力 U/mg。", en: "How enzymes work and what changes their speed: substrate, temperature, pH and inhibitors. Also what an enzyme unit (U) is, with a worked U/mL and U/mg example." },
     tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/enzymes/" }
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30"
   },
   {
     slug: "equation-balancing",
@@ -1801,8 +1799,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "反比例函数：什么是成反比，公式 y = k/x、图像和例题", en: "Inversely Proportional: Meaning, Formula and Examples" },
     desc: { zh: "两个量的乘积不变就是成反比例：y = k/x，x 变成 2 倍，y 就变成一半。用一张表和正比例对照，再拖动图像、做两道例题，学会判断什么是反比例，什么不是。", en: "Inversely proportional means the product stays constant: y = k/x, so when x doubles, y halves. Compare it with direct proportion and work through examples." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/inverse-proportion/" }
+    category: "math", subtopic: "algebra", stage: "junior", status: "live", path: "math/algebra/inverse-proportion/", created: "2026-10-30"
   },
   {
     slug: "llm-sampling",
@@ -2307,8 +2304,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "利率与债券 · 利率升为什么债价跌", en: "Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise" },
     desc: { zh: "债券是一串未来现金流，利率升了、折现重了，老债券就必须降价才卖得掉。", en: "A bond is a stream of future cash; when rates rise, discounting gets heavier, so an old bond must drop in price to sell." },
     tags: [{ zh: "投资", en: "Investment" }],
-    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/interest-rates-bonds/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/interest-rates-bonds/" }
+    category: "investment", subtopic: "rates", stage: "senior", status: "live", path: "investment/rates/interest-rates-bonds/", created: "2026-10-30"
   },
   {
     slug: "atlas-investment",

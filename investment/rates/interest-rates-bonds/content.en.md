@@ -106,6 +106,26 @@ lblOldBond: Old bond price
 lblNewBond: New bond price
 :::
 
+Now you are the seller: what price will a buyer accept? {#s3h2 .sub tag=h3 i18n=text}
+
+A buyer compares your old bond with a new one by its **yield to maturity**: the yearly return from paying your price and collecting every payment to the end. Move your asking price along the curve. Above the market price the buyer earns less than a new bond pays, so nobody buys; below it, buyers compete and bid the price up. Only one price leaves neither side a reason to move. {#s3ask .explain}
+
+::: html step3-3
+askCv: "Buyer’s yield to maturity against your asking price, with the new rate as a dashed line"
+askLbl: "Your asking price"
+askBtn: "Go to the market price"
+:::
+
+::: strings
+askX: "asking price"
+askY: "buyer’s yield to maturity"
+askNew: "new bond: {r}%"
+askRo: "At {p} the buyer earns {y}% a year; a new bond pays {r}%."
+askCheap: "Better than a new bond: buyers bid the price up."
+askDear: "Worse than a new bond: nobody buys at this price."
+askSame: "The same as a new bond: this is the market price."
+:::
+
 ## For the same 1% rise, why does a long bond fall further? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -186,6 +206,10 @@ At a premium the price is above the principal, because the coupon is higher than
 Why do bonds with different maturities pay different rates? {#fq4 .sub tag=h3 i18n=text}
 
 Because rates are set for each length of loan. [[what-the-yield-curve-says#ch3|What the yield curve says]] shows how to read them side by side. {#fa4 .explain}
+
+Do prices rise as much as they fall? {#fq5 .sub tag=h3 i18n=text}
+
+Not quite. Take the 5% bond with ten years left. If the market rate goes from 5% to 6%, its price falls by 73.60; if it goes from 5% to 4%, the price rises by 81.11. The curve in step 4 bends upward, so it is steeper on the side of low rates. {#fa5 .explain}
 
 ## Rates and bonds in three sentences {#step5 h2=s5t pre=1}
 

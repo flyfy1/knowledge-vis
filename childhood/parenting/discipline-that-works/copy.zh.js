@@ -415,5 +415,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/genetics-probability/\">遗传与概率 · 从配子到表型</a>"
+  "site.rel.5": "<a href=\"../../../probability/basics/genetics-probability/\">遗传与概率 · 从配子到表型</a>"
 };

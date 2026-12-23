@@ -261,11 +261,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "genetics-probability",
-  "original": "genetics-probability",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "supply-demand",
   "original": "supply-demand",
   "model": "claude-opus-5-5"
@@ -471,11 +466,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "enzymes",
-  "original": "enzymes",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "equation-balancing",
   "original": "equation-balancing",
   "model": "claude-opus-5-5"
@@ -613,11 +603,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "intervals-fences",
   "original": "intervals-fences",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "inverse-proportion",
-  "original": "inverse-proportion",
   "model": "claude-opus-5-5"
  },
  {
@@ -905,9 +890,4 @@ window.CLAUDE_EDITIONS = [
   "original": "fees-compounding",
   "model": "claude-opus-5-5"
  },
- {
-  "slug": "interest-rates-bonds",
-  "original": "interest-rates-bonds",
-  "model": "claude-opus-5-5"
- }
 ];

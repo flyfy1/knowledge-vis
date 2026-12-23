@@ -317,5 +317,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>",
   "site.rel.6": "<a href=\"../why-one-rate-moves-everything/\">央行调一个利率，为什么所有东西的价格都跟着动</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>"
+  "site.rel.7": "<a href=\"../../../investment/rates/interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>"
 };

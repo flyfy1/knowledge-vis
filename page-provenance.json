@@ -548,20 +548,6 @@
       "originalSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6",
       "previousSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6"
     },
-    "cc-inverse-proportion": {
-      "developer": "Claude Code",
-      "edition": "claude-code-inverse-proportion-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《反比例函数 · 此消彼长》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Inverse Proportion · One Up, One Down"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/inverse-proportion/index.html",
-      "originalSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6",
-      "previousSourceRevision": "d912bd406fdcb0e180260848d745b4928fd64ff6"
-    },
     "cc-place-value": {
       "developer": "Claude Code",
       "edition": "claude-code-place-value-20261109",
@@ -1752,18 +1738,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/bayes-diagnostics/index.html"
     },
-    "cc-genetics-probability": {
-      "developer": "Claude Code",
-      "edition": "claude-code-genetics-probability-20261109",
-      "kind": "original",
-      "sourceRevision": "185f4c6a52e867c5f0cc3231501f4e24a6b861cc",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《遗传与概率 · 从配子到表型》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Genetics & Probability · From Gametes to Phenotypes"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/genetics-probability/index.html"
-    },
     "cc-probability-distribution": {
       "developer": "Claude Code",
       "edition": "claude-code-probability-distribution-20261109",
@@ -2436,18 +2410,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/energy-pyramid/index.html"
     },
-    "cc-enzymes": {
-      "developer": "Claude Code",
-      "edition": "claude-code-enzymes-20261109",
-      "kind": "original",
-      "sourceRevision": "aa68be23df92debf40ad034a66b1d2e7b827d3ea",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《酶 · 生物体内的催化剂》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Enzymes · Catalysts of the Living World"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/enzymes/index.html"
-    },
     "cc-cell-structure": {
       "developer": "Claude Code",
       "edition": "claude-code-cell-structure-20261109",
@@ -2555,18 +2517,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/blood-circulation/index.html"
-    },
-    "cc-interest-rates-bonds": {
-      "developer": "Claude Code",
-      "edition": "claude-code-interest-rates-bonds-20261109",
-      "kind": "original",
-      "sourceRevision": "dada10b8f5f316890832ce30a0bb1154a75d9e9c",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《利率与债券 · 利率升为什么债价跌》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/interest-rates-bonds/index.html"
     },
     "cc-food-web": {
       "developer": "Claude Code",

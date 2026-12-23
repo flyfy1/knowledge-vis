@@ -31,6 +31,15 @@
    ]
   },
   {
+   "from": "inverse-proportion",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "real-number-line",
    "links": [
     {

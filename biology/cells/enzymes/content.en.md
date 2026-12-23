@@ -35,6 +35,10 @@ kNear: similar shape
 kMiss: wrong shape
 :::
 
+How many times faster? {#s0h2 .sub tag=h3 i18n=text}
+
+An enzyme lowers the activation energy, and the rate depends on that energy exponentially: lowering it by ΔEₐ multiplies the rate by e^(ΔEₐ/RT). At 37 °C every 6 kJ/mol or so of lowering gives another factor of 10, so 40 kJ/mol gives about 5 million. The heat released by the reaction does not change ([[activation-energy#step3|Activation energy, step 3]]). {#s0x .explain}
+
 ## Saturation: when every enzyme is busy, more substrate does not speed things up {#step1 h2=s1t pre=1}
 
 ::: strings
@@ -68,13 +72,22 @@ nav2: 2 Temperature
 
 This step answers: why does warming first speed an enzyme up and then stop it? Warming makes molecules collide harder, so the reaction itself speeds up (about 2× per 10 °C, see the activation-energy lesson); but an enzyme is a protein, and at high temperature it **denatures** (its three-dimensional structure is destroyed, the active site is deformed, usually for good). The two curves are multiplied: the grey dashed line is "speed-up only", the cyan line is the fraction of enzyme still folded (half denatured at 50 °C here), and the orange line is their product, the activity curve, whose peak is the **optimum temperature**. Here it falls at about 46 °C, which follows from the assumed 50 °C midpoint. Real enzymes differ, and a longer test gives a lower optimum, because more of the enzyme denatures while you measure. For how enzymes in flour make sugar for yeast, see [[how-bread-rises#ch4|How Dough Becomes Bread, chapter 4]]. {#s2e .explain}
 
+Does cooling bring a cooked enzyme back? Set the temperature to 60 °C and press “Heat, cool to 37 °C, measure”. The green dot is the activity measured back at 37 °C, drawn above the temperature the tube was heated to. In this model unfolded enzyme never refolds, so what heat has taken away stays lost. Cold is different: it only slows the enzyme, and warming brings the speed back. {#s2cool .explain}
+
 ::: html step2-2
+bHeat: "Heat, cool to 37 °C, measure"
+bFresh: "Fresh tube"
 s2o: Drag the temperature from 0 to 80 °C: activity rises, then falls abruptly past the optimum; compare with the optimum in the readout; between 37 °C and 45 °C notice how activity changes with temperature.
 lT: Temperature T (°C)
 :::
 
 ::: strings
 r2: T = {t} °C: speed-up factor {rate} (relative to 37 °C), folded fraction {fold}%, activity {act} ({pct}% of the maximum); optimum temperature about {topt} °C.
+:::
+
+::: strings
+cool0: "Fresh tube: not heated yet."
+cool1: "Heated to {t} °C at most, then cooled: at 37 °C it works at {p}% of the speed of a fresh tube."
 :::
 
 ## pH: each enzyme has its own optimum {#step3 h2=s3t pre=1}

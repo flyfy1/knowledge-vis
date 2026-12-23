@@ -106,6 +106,22 @@ s2ro: k = {k}, x = {x}: y = {k} ÷ {x} = {y}; shaded area x × y = {A}.
 s2roOff: (y is beyond 10, the top of the graph, so the point is off the picture.)
 :::
 
+What if k or x is negative? {#s2h2 .sub tag=h3 i18n=text}
+
+The full graph of y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. {#s2br .explain}
+
+::: html step2-3
+brAria: "Both branches of y = k/x, with the rectangle from the origin to the point"
+brK: "Constant k (may be negative)"
+:::
+
+::: strings
+brRo: "k = {k}, x = {x}: y = {k} ÷ {d} = {y}, in quadrant {q}. The shaded area is {a}, the size of k without its sign."
+brOff: "(The point is off the picture; the shading is cut at the edge.)"
+brX0: "x = 0: {k} ÷ 0 has no value, so there is no point here. The two branches never join."
+brZero: "k = 0: y is 0 whatever x is. Nothing falls as x grows, so this is not an inverse proportion."
+:::
+
 ## How do we tell inverse from direct proportion at a glance? {#step3 h2=s3t pre=1}
 
 ::: strings
@@ -193,6 +209,14 @@ Then y = k/x², and doubling x divides y by 4. The light reaching a page from a 
 Where does this turn up in science? {#fq3 .sub tag=h3 i18n=text}
 
 At a fixed voltage, current is inversely proportional to resistance ([[ohms-law#step0|Ohm’s law]]). For a gas at a fixed temperature, pressure is inversely proportional to volume. {#fa3 .explain}
+
+Does the curve ever reach the axis? {#fq4 .sub tag=h3 i18n=text}
+
+No. For y = 6/x, x = 10 gives 0.6, x = 100 gives 0.06 and x = 10,000 gives 0.0006. The values get as close to 0 as you like, but 6 divided by a number is never 0. {#fa4 .explain}
+
+Can the graph be separate points instead of a curve? {#fq5 .sub tag=h3 i18n=text}
+
+Yes. If 120 yuan is shared by n people, n can only be a whole number, so the graph is a row of points on the curve. With 7 people it does not even divide exactly: 120 ÷ 7 = 17.142…, so some pay 17.14 and some 17.15. {#fa5 .explain}
 
 ## Given one point, find another {#step5 h2=s5t pre=1}
 
