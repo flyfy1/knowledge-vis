@@ -2982,8 +2982,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "a3a44e7d38c4b3e85f5c32fafe19d1f96d640eea",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -3957,8 +3957,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-stock-is-worth-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "8a88cabf524726fb8f2355a518fb8e5d61d55168",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：股票是对未来现金的索取权、折现、戈登增长模型、市盈率与反向 DCF、席勒市盈率、无风险利率加股权风险溢价、CAPM 与因子、有效市场、指数基金与主动管理的算术、泡沫、2026 年 11 月的前沿、看到一个估值时问的四件事",
         "en": "Whole essay written from scratch: a share as a claim on future cash, discounting, the Gordon growth model, P/E and the reverse DCF, Shiller's CAPE, the risk-free rate plus the equity risk premium, CAPM and factors, efficient markets, the arithmetic of index funds and active management, bubbles, the frontier in November 2026, four questions to ask of any valuation"
@@ -4077,7 +4077,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -4086,7 +4086,7 @@
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "a1d66b5161ea7424bccd9536b6291dc7331e26dc"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
@@ -5069,7 +5069,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-financial-statements-20261223",
       "kind": "original",
-      "sourceRevision": "167ab6165d6087bc082c6711b29bbfc870ae1a7a",
+      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
       "previousSourceRevision": "167ab6165d6087bc082c6711b29bbfc870ae1a7a",
       "scope": {
         "zh": "整篇长文从零编写：一笔交易怎么同时记进三张表？；资产负债表怎么看？公司有什么，又欠谁的；利润表怎么看？这一年赚了多少；现金流量表怎么看？利润去了哪里；为什么收入不等于收款？；生意越做越大，为什么反而缺钱？；ROE 是什么？同样的 14%，来路可能完全不同；回购和股权激励：每股收益涨了，股东就赚了吗？；怎么判断利润的质量？；前沿：财务报表正在怎么变？；十分钟怎么读一份年报？",
