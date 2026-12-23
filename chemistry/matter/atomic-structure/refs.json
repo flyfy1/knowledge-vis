@@ -8,6 +8,11 @@
    "anchor": "step0"
   },
   {
+   "from": "s1e",
+   "to": "what-causes-the-northern-lights",
+   "anchor": "ch2"
+  },
+  {
    "from": "x7p2",
    "to": "periodic-trends",
    "anchor": "step1"
@@ -89,6 +94,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch2",
      "to": "step2"
     }
    ]

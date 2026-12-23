@@ -158,7 +158,7 @@ const STR = {
     x8h3: "通电导线受的力也是洛伦兹力吗？",
     x8p4: "是。导线里许多运动电荷受的力合起来就是安培力，F = BIL·sinθ，电动机靠它转动，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">发动机和电动机怎样驱动汽车</a>。反过来，导线切割磁感线会产生电压，见<a href=\"../electromagnetic-induction/#step1\">电磁感应</a>。",
     x8h5: "速度和磁场不垂直会怎样？",
-    x8p6: "粒子走螺旋线：垂直于磁场的那部分速度让它转圈，沿磁场的那部分让它匀速前进。太阳来的带电粒子就这样绕着地球的磁感线进入高层大气，引起极光（<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field\" rel=\"noopener\">OpenStax</a>）。",
+    x8p6: "粒子走螺旋线：垂直于磁场的那部分速度让它转圈，沿磁场的那部分让它匀速前进。有些带电粒子就这样绕着地球的磁感线落进高层大气，引起极光（<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field\" rel=\"noopener\">OpenStax</a>）。不过夜里明亮的极光，电子多半来自地球背后被太阳风拉长的磁尾，不是从太阳直接灌进两极的（<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch4\">为什么不会直接灌进来</a>）。",
     x8h7: "洛伦兹力和电场力有什么不同？",
     x8p8: "电场力 qE 对静止的电荷也起作用，方向沿电场，能让粒子加速；洛伦兹力只作用在运动的电荷上，方向垂直于速度，不改变快慢。有的书把两者之和 q(E + v × B) 叫洛伦兹力。见<a href=\"../electric-fields/#step4\">电场</a>。",
     h5t: "小结、公式与自测",
@@ -182,12 +182,13 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电磁",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.3": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">极光是怎么形成的，太阳风暴有多危险</a>：<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.4": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -346,7 +347,7 @@ const STR = {
     x8h3: "Is the force on a wire the same thing?",
     x8p4: "Yes. The forces on all the moving charges in the wire add up to F = BIL·sinθ, which is what turns an electric motor; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">how engines and electric motors work</a>. The reverse, a wire moving through a field and producing a voltage, is <a href=\"../electromagnetic-induction/#step1\">electromagnetic induction</a>.",
     x8h5: "What if the velocity is not perpendicular to the field?",
-    x8p6: "It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Charged particles spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field\" rel=\"noopener\">OpenStax</a>).",
+    x8p6: "It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Some charged particles spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field\" rel=\"noopener\">OpenStax</a>). In the bright auroras of the night, though, most of the electrons come from the magnetic tail that the solar wind pulls out behind the Earth, not straight from the Sun (<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch4\">why they don't stream straight in</a>).",
     x8h7: "How does the magnetic force differ from the electric force?",
     x8p8: "The electric force qE also acts on a charge at rest, points along the field and can speed a particle up. The magnetic force acts only on moving charges, points across the velocity and leaves the speed alone. Many books use “Lorentz force” for the sum of the two, q(E + v × B). See <a href=\"../electric-fields/#step4\">electric fields</a>.",
     h5t: "Summary, formulas and a self-check",
@@ -370,12 +371,13 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.3": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field</a>: <a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.4": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

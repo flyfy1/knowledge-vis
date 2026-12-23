@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1962,
-    "edges": 3413,
+    "nodes": 1969,
+    "edges": 3425,
     "trails": 14,
     "questions": 124,
-    "fragments": 384
+    "fragments": 385
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -14387,6 +14387,135 @@
       ]
     },
     {
+      "concept": "auroral-emission-lines",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "auroral-emission-lines",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "magnets",
+      "taughtBy": [
+        "magnets"
+      ]
+    },
+    {
+      "concept": "magnetotail-substorm",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "auroral-oval-kp",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "cme-travel-forecast",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "cme-travel-forecast",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "aurora-frontier",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
       "concept": "tidal-force-differential",
       "page": "gravity-orbits",
       "taughtBy": [
@@ -24800,10 +24929,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4174008,
+  "sizeBytes": 4187354,
   "questionsBytes": 173006,
-  "combinedBytes": 4347014,
-  "indexBytes": 78035,
+  "combinedBytes": 4360360,
+  "indexBytes": 78278,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 218334,
@@ -24812,7 +24941,7 @@
     "waves.edges": 191437,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 92254,
+    "circuits.edges": 94126,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
     "systems.edges": 144784,
@@ -24821,13 +24950,13 @@
     "measurement.edges": 268442,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
-    "matter.edges": 110870,
+    "matter.edges": 111308,
     "matter.questions": 7898,
     "life.nodes": 186635,
     "life.edges": 186346,
     "life.questions": 2806,
-    "earth.nodes": 75375,
-    "earth.edges": 114484,
+    "earth.nodes": 81153,
+    "earth.edges": 120037,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 491106,
@@ -24836,7 +24965,7 @@
     "society.edges": 575530,
     "society.questions": 3743,
     "tech.nodes": 85387,
-    "tech.edges": 140850,
+    "tech.edges": 142222,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -24846,7 +24975,7 @@
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 3294,
+    "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
@@ -24857,7 +24986,7 @@
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11506,
-    "titles.en.earth": 4001,
+    "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
     "titles.en.tech": 4894
@@ -24870,7 +24999,7 @@
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
-    "titles.zh.earth": 3294,
+    "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
@@ -24881,7 +25010,7 @@
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11506,
-    "titles.en.earth": 4001,
+    "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
     "titles.en.tech": 4894
@@ -24890,5 +25019,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 105490
+  "upfrontBytes": 105733
 }

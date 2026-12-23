@@ -322,7 +322,7 @@ How much should the field lines be twisted? A tokamak drives megaampere-scale cu
 
 A magnetic field holds individual particles in place. But a plasma is a large body of charged fluid, and how high a pressure it can sustain depends on how much the field can support. This is measured by β = plasma pressure ÷ magnetic pressure. The β a tokamak can run stably at is only a few percent (the Troyon limit). That point directly sets the size in the next chapter. {#ch5.p4}
 
-Model note: large-aspect-ratio approximation; q held constant across the radius; collisions and electric fields ignored. Orbits are integrated at true scale, and energy conservation serves as a check (the test on this page requires a relative error below one part in a million). {#ch5.limit .take}
+Model note: large-aspect-ratio approximation; q held constant across the radius; collisions and electric fields ignored. Orbits are integrated at true scale, and energy conservation serves as a check (the test on this page requires a relative error below one part in a million). The Earth’s field bounces particles back and forth in the same way; see [[what-causes-the-northern-lights#ch4|What Causes the Northern Lights?, chapter 4]]. {#ch5.limit .take}
 :::
 
 ::: strings

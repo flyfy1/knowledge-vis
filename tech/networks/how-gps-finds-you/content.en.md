@@ -297,7 +297,7 @@ Here are the published figures side by side:
 - **A phone in central London:** researchers testing a Sony phone measured a horizontal error of 33.7 m with ordinary positioning (root mean square, 14 sites, published online 2017). In the same trial a dedicated receiver module managed 25.9 m over 18 sites, which included the phone's 14. {#a4}
 - **Survey equipment with two frequencies and a correction service:** down to a few centimetres in real time (chapter 10). {#a5}
 
-The model treats every error as random, independent and even in all directions, and lets one HDOP stand for the geometry. The default electron count, the noise and the average satellite height of 40° are my choices, not the figures of any particular phone. {.take}
+The model treats every error as random, independent and even in all directions, and lets one HDOP stand for the geometry. The default electron count, the noise and the average satellite height of 40° are my choices, not the figures of any particular phone. For what a solar storm does to positions, see [[what-causes-the-northern-lights#ch8|What Causes the Northern Lights?, chapter 8]]. {.take}
 
 ## Why is GPS wrong between tall buildings? {#ch6}
 

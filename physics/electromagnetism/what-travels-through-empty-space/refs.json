@@ -297,6 +297,15 @@
    ]
   },
   {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {

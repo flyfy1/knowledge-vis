@@ -17,7 +17,7 @@
       "id": "auroral-emission-lines", "anchor": "#ch2",
       "title": { "zh": "极光的颜色：谁来得及发光", "en": "The colours of the aurora: which atoms get to shine" },
       "desc": { "zh": "电子撞上氧和氮，它们等一会儿才发光。红光要等一两分钟，只能在空气极稀的高处；绿光约 1 秒，多在 115 公里上下；最猛时底下露紫边。", "en": "Electrons excite oxygen and nitrogen, which wait before they shine. Red waits minutes and needs very thin air; green takes a second and peaks near 115 km; a purple hem shows in the strongest displays." },
-      "aliases": { "zh": ["极光", "极光是怎么形成的", "北极光", "南极光", "极光为什么有不同颜色", "极光为什么是绿色的"], "en": ["aurora", "aurora borealis", "northern lights", "what causes the northern lights", "why are the northern lights green", "aurora colors"] },
+      "aliases": { "zh": ["北极光", "南极光", "极光为什么有不同颜色", "极光为什么是绿色的"], "en": ["aurora borealis", "why are the northern lights green", "aurora colors"] },
       "relatedPages": ["atomic-structure", "blackbody-radiation"]
     },
     {

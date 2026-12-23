@@ -424,6 +424,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-a-camera-makes-a-picture",
   "what-plastic-is",
   "what-standard-deviation-means",
+  "what-causes-the-northern-lights",
   "scarcity-moves"
 ];
 
@@ -2720,6 +2721,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "约 46 亿年前，一团冷气体塌缩、转快、摊成盘，盘里的尘埃一步步长成行星。六个能动手的模型，讲清雪线、行星搬家、月亮的来历，以及年龄怎么量。", en: "About 4.6 billion years ago a cold gas cloud collapsed, spun up and flattened into a disc, and its dust grew into planets. Six models you can run yourself." },
     tags: [{ zh: "太阳系", en: "Solar System" }, { zh: "行星形成", en: "Planet Formation" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-the-solar-system-formed/", created: "2026-12-24"
+  },
+  {
+    slug: "what-causes-the-northern-lights",
+    title: { zh: "极光是怎么形成的，太阳风暴有多危险", en: "What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field" },
+    desc: { zh: "太阳风把地球磁场拉出一条长尾巴，尾巴松手时把电子推进高空，空气就亮了。六个能动手的模型，讲清极光的颜色、位置和预报，以及太阳风暴对电网、卫星和导航的影响。", en: "The solar wind stretches Earth's magnetic field into a tail. When the tail lets go, electrons rush down and make the air glow. Six models you can run yourself." },
+    tags: [{ zh: "极光", en: "Aurora" }, { zh: "太阳风暴", en: "Solar Storms" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-the-northern-lights/", created: "2026-12-24"
   },
   {
     slug: "what-causes-tides",

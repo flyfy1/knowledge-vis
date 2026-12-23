@@ -116,6 +116,15 @@
    ]
   },
   {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-causes-tides",
    "links": [
     {

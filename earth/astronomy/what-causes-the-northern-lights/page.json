@@ -1,9 +1,21 @@
 {
   "slug": "what-causes-the-northern-lights",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/astronomy/what-causes-the-northern-lights/",
+  "tags": [
+    { "zh": "极光", "en": "Aurora" },
+    { "zh": "太阳风暴", "en": "Solar Storms" },
+    { "zh": "天文", "en": "Astronomy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md，其中不少论文只读了摘要，正文在用到的地方注明；模型数字由页面代码算出并有测试钉住。另一个 Claude Code 代理（claude-opus-5-6）做了独立评审：读了中英文全文，重算了六个模型的关键数字，重查了部分来源；没有逐条重查所有数值，也没有空间物理学家审过。",

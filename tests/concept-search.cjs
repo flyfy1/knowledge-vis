@@ -1736,6 +1736,17 @@ chapters.push(
   ['误差传递', 'combining uncertainties', STDEV + '#ch9'],
   ['离群值', 'median absolute deviation', STDEV + '#ch10'],
 );
+// what-causes-the-northern-lights (2026-12-24, earth/astronomy).
+const AURORA = 'earth/astronomy/what-causes-the-northern-lights/';
+chapters.push(
+  ['极光为什么有不同颜色', 'why are the northern lights green', AURORA + '#ch2'],
+  ['磁镜', 'magnetosphere', AURORA + '#ch4'],
+  ['磁重联', 'auroral substorm', AURORA + '#ch5'],
+  ['Kp 指数', 'where can you see the northern lights', AURORA + '#ch6'],
+  ['日冕物质抛射', 'solar wind', AURORA + '#ch7'],
+  ['卡林顿事件', 'geomagnetic storm', AURORA + '#ch8'],
+  ['木星极光', 'do other planets have auroras', AURORA + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1912,6 +1923,11 @@ for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR 
 for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['Standard Deviation', STDEV], ['what does standard deviation mean', STDEV]]) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === href, `"${q}" opens the page ${href} itself (got ${hit && hit.href})`);
+}
+// what-causes-the-northern-lights: the question of the whole page opens the page itself.
+for (const q of ['极光', 'aurora', '极光是怎么形成的', 'what causes the northern lights']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === AURORA, `"${q}" opens the page ${AURORA} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

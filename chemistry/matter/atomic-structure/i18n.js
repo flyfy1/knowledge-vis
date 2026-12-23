@@ -70,7 +70,7 @@ const STR = {
     nav1: "质子数",
     k1: "质子数",
     x1p1: "<strong>质子数</strong>。6 个质子就是碳，7 个就是氮，跟中子和电子有几个无关。中子数不同的同种原子叫<strong>同位素</strong>：碳-12 有 6 个中子，占自然界碳的约 98.9%；碳-13 有 7 个，约占 1.1%；碳-14 有 8 个，只有痕量（<a class=\"xlink\" href=\"https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism\" rel=\"noopener\">OpenStax</a>）。",
-    s1e: "核里有两种粒子：<strong>质子</strong>带一份正电，<strong>中子</strong>不带电，两者差不多重。核外的电子带一份负电，质量只有质子的 1/1836。核里质子的个数叫<strong>质子数</strong>，记作 Z；核带几份正电（<strong>核电荷数</strong>）也就是 Z。质子数加中子数叫<strong>质量数</strong> A。上图把核画成一团小球——这是示意，比真实的核放大了几万亿倍。下面 20 格是 Z = 1 到 20 的元素，外框亮着的格子是你来过的。",
+    s1e: "核里有两种粒子：<strong>质子</strong>带一份正电，<strong>中子</strong>不带电，两者差不多重。核外的电子带一份负电，质量只有质子的 1/1836。核里质子的个数叫<strong>质子数</strong>，记作 Z；核带几份正电（<strong>核电荷数</strong>）也就是 Z。质子数加中子数叫<strong>质量数</strong> A。上图把核画成一团小球——这是示意，比真实的核放大了几万亿倍。下面 20 格是 Z = 1 到 20 的元素，外框亮着的格子是你来过的。原子受了撞击会发光，极光的颜色就是这么来的，见<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">《极光是怎么形成的》第 2 章</a>。",
     s1t: "碳原子和氮原子差在哪？是什么让一颗原子「是」碳？",
     s1lgP: "质子（带一份正电）",
     s1lgN: "中子（不带电）",
@@ -219,11 +219,12 @@ const STR = {
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>",
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">恒星的一生</a>：<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.7": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">极光是怎么形成的，太阳风暴有多危险</a>：<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -294,7 +295,7 @@ const STR = {
     nav1: "Protons",
     k1: "Protons",
     x1p1: "The <strong>number of protons</strong>. Six protons make carbon and seven make nitrogen, however many neutrons or electrons there are. Atoms of one element with different numbers of neutrons are <strong>isotopes</strong>: carbon-12 has 6 neutrons and makes up about 98.9% of natural carbon, carbon-13 has 7 (about 1.1%), and carbon-14 has 8 and occurs only in traces (<a class=\"xlink\" href=\"https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism\" rel=\"noopener\">OpenStax</a>).",
-    s1e: "The nucleus holds two kinds of particle: <strong>protons</strong> carry one unit of positive charge, <strong>neutrons</strong> carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the <strong>atomic number</strong> Z; the nucleus carries Z units of positive charge (the <strong>nuclear charge</strong>). Protons plus neutrons is the <strong>mass number</strong> A. The top picture draws the nucleus as a cluster of balls, a sketch, trillions of times larger than a real nucleus. The 20 tiles below are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited.",
+    s1e: "The nucleus holds two kinds of particle: <strong>protons</strong> carry one unit of positive charge, <strong>neutrons</strong> carry none, and the two weigh about the same. The electrons outside carry one unit of negative charge each and weigh only 1/1836 of a proton. The number of protons is the <strong>atomic number</strong> Z; the nucleus carries Z units of positive charge (the <strong>nuclear charge</strong>). Protons plus neutrons is the <strong>mass number</strong> A. The top picture draws the nucleus as a cluster of balls, a sketch, trillions of times larger than a real nucleus. The 20 tiles below are the elements Z = 1 to 20; tiles with a bright outline are ones you have visited. Atoms that are struck can give off light, which is where the colours of the aurora come from; see <a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">What Causes the Northern Lights?, chapter 2</a>.",
     s1t: "What separates a carbon atom from a nitrogen atom? What makes an atom “be” carbon?",
     s1lgP: "Proton (one + charge)",
     s1lgN: "Neutron (no charge)",
@@ -443,11 +444,12 @@ const STR = {
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>",
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.8": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.7": "<a href=\"../../../earth/astronomy/what-causes-the-northern-lights/\">What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field</a>: <a href=\"../../../earth/astronomy/what-causes-the-northern-lights/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.9": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

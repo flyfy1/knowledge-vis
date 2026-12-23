@@ -5800,6 +5800,21 @@
       "path": "probability/statistics/what-standard-deviation-means/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-causes-the-northern-lights": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-causes-the-northern-lights-20261224",
+      "kind": "original",
+      "sourceRevision": "95e7caf436729b84290194f01e636dcf0312ca97",
+      "previousSourceRevision": "95e7caf436729b84290194f01e636dcf0312ca97",
+      "scope": {
+        "zh": "整篇长文从零编写：极光长什么样，在哪里能看到？；极光为什么有绿、红、紫？；太阳到底送来了什么？；太阳的粒子为什么不会从两极直接灌进来？；极光的能量从哪来？地球背后的磁尾；太阳风暴来了，极光为什么会往南扩？；太阳活动周期和极光预报：能提前多久知道？；太阳风暴有多危险？电网、卫星和导航；人类怎么弄懂极光的？从五色光到人造卫星；别的行星有极光吗？还有什么没弄懂（2026）；怎样才能看到极光？",
+        "en": "Whole essay written from scratch: What are the northern lights, and where can you see them?; Why are the northern lights green, red and purple?; What does the Sun actually send us? The solar wind; Why don't solar particles stream straight in at the poles?; Where do the northern lights get their energy? The magnetic tail; Why do the northern lights reach farther south in a solar storm?; How far ahead can the northern lights be forecast? The solar cycle and Kp; How dangerous are solar storms? Power grids, satellites and GPS; Who discovered what causes the northern lights?; Do other planets have auroras? And what is still unknown (2026)?; How can you see the northern lights?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/what-causes-the-northern-lights/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

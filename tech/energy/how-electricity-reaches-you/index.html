@@ -509,7 +509,7 @@
   <div class="wrap">
     <p data-i18n-html="ch10.p3">这个小电网在默认负荷（1800 兆瓦）下是“N−1 安全”的：任意一座电厂或一条线出事，其余部分都撑得住。电厂 A 跳闸时，频率最低到 48.80 赫兹，刚好碰到第一级，切掉 90 兆瓦（5%），其余用户不受影响。把负荷拖到 ×1.1（1980 兆瓦）再断开 B–X 线：B 的电挤到 B–Y 线和 X–Y 线上，两条线过载 4 秒后一起跳开，B 被孤立，X、Y、Z 只剩 A 和 C 两座电厂；低频减载切到第五级（共 495 兆瓦）也不够，频率跌到 47.5 赫兹，A 和 C 也被保护断开，1980 兆瓦的用户全部停电。同样 ×1.2 时，电厂 A 跳闸有低频减载能撑住（切掉 216 兆瓦），关掉低频减载就全黑。</p>
     <p data-i18n-html="ch10.p4">这就是为什么电网平时要留着余量，看起来“浪费”：备用机组（第 2 章）、不满载的线路、能自动切负荷的继电器，都是为那几秒钟准备的。光伏和风电越多，转动惯量越少（第 1 章），频率掉得越快，现在的电网会要求它们通过电力电子控制提供“合成惯量”和快速调频，或者保留一部分同步机组。真实的大停电调查报告往往有几百页，原因各不相同；这个模型只演示一种最常见的链条。</p>
-    <p class="take" data-i18n-html="ch10.limit">潮流用的是直流近似（只算有功功率、忽略电压和无功），每个“孤岛”一个频率。线路过载后 4 秒跳开是为了让你看得清；真实的热保护通常要几十秒到几十分钟，而电压崩溃、失步等过程这里没有。低频减载第一级 48.8 赫兹、5% 来自英国；后面每降 0.2 赫兹再切 5%、47.5 赫兹机组保护跳开是示意值。线路限额是我按“负荷 ×1.05 时任一元件断开都不过载”设的；电厂调速器的反应时间取 6 秒，也是示意值。</p>
+    <p class="take" data-i18n-html="ch10.limit">潮流用的是直流近似（只算有功功率、忽略电压和无功），每个“孤岛”一个频率。线路过载后 4 秒跳开是为了让你看得清；真实的热保护通常要几十秒到几十分钟，而电压崩溃、失步等过程这里没有。低频减载第一级 48.8 赫兹、5% 来自英国；后面每降 0.2 赫兹再切 5%、47.5 赫兹机组保护跳开是示意值。线路限额是我按“负荷 ×1.05 时任一元件断开都不过载”设的；电厂调速器的反应时间取 6 秒，也是示意值。太阳风暴怎样让电网停电，见<a href="../../../earth/astronomy/what-causes-the-northern-lights/#ch8">《极光是怎么形成的》第 8 章</a>。</p>
   </div>
 </section>
 
@@ -540,9 +540,10 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../computing/systems/how-power-reaches-the-cpu/">电是怎么送进 CPU 的</a>：<a href="../../../computing/systems/how-power-reaches-the-cpu/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a>；<a href="../../../computing/systems/how-power-reaches-the-cpu/#ch12">该文第 12 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../how-a-solar-cell-works/">一块硅片怎么把阳光变成电</a>：<a href="../how-a-solar-cell-works/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../vehicles/how-an-engine-moves-a-car/">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href="../../vehicles/how-an-engine-moves-a-car/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../earth/astronomy/what-causes-the-northern-lights/">极光是怎么形成的，太阳风暴有多危险</a>：<a href="../../../earth/astronomy/what-causes-the-northern-lights/#ch8">该文第 8 章</a> → <a href="#ch10">本页第 10 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../how-a-solar-cell-works/">一块硅片怎么把阳光变成电</a>：<a href="../how-a-solar-cell-works/#ch5">该文第 5 章</a> → <a href="#ch8">本页第 8 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../vehicles/how-an-engine-moves-a-car/">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href="../../vehicles/how-an-engine-moves-a-car/#ch5">该文第 5 章</a> → <a href="#ch6">本页第 6 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -567,10 +568,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>关于这一页。</strong>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、核对来源、补示意图，并把价格一章让给<a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a>。所有模型都在页面的 models.js 里，可以逐行核对。文中凡是“模型里”的数，都由这些模型算出，并由页面目录下的测试固定；凡是查来的数，出处如下。</p><p><strong>模型来源。</strong>摇摆方程、下垂调速器、再热汽轮机和自动发电控制：P. Kundur, <em>Power System Stability and Control</em>（1994），第 9、11 章；A. Bergen &amp; V. Vittal, <em>Power Systems Analysis</em>。线损 P²R/V²、理想变压器、三相恒等式：电工教材的标准结果。储能：按功率、能量和往返效率的调度。连锁故障：直流潮流近似加单母线频率模型。</p><p><strong>查到的数据。</strong></p><p>转动惯量 H 2–7 秒、负荷让步 1–2、美国低频减载 59.5 赫兹（得州 59.3）：P. Denholm 等，<em>Inertia and the Power Grid: A Guide Without the Spin</em>，NREL/TP-6A20-73856，2020 年 5 月。</p><p>下垂不超过 5%（联合循环燃气轮机不超过 4%）：NERC, <em>Reliability Guideline: Primary Frequency Control</em>，2023 年 9 月版，表 4.2。</p><p>中国电网频率偏差限值 ±0.2 赫兹（系统容量较小时可放宽到 ±0.5）：GB/T 15945-2008（只见到标准网站的摘录，未打开标准原文）。低压 220/380 伏：GB/T 156-2017（同样只见到摘录）。</p><p>2019 年 8 月 9 日英国停电：Ofgem, <em>9 August 2019 power outage report</em>，2020 年 1 月 3 日。</p><p>美国输配电损耗约 5%（2018–2022）：EIA，常见问题“How much electricity is lost in transmission and distribution in the United States?”，2023 年 11 月更新。输电电压 110 千伏以上、长距离 115–1200 千伏：维基百科 Electric power transmission 条目。</p><p>导线电阻：Southwire 产品规格表（Drake 795 千圆密耳级）。</p><p>电流之战、尼亚加拉、高压直流：美国能源部，<em>The War of the Currents: AC vs. DC Power</em>。</p><p>用电、太阳能、风电曲线：CAISO Today's Outlook 历史数据，2024 年 7 月 16 日和 4 月 14 日，每 5 分钟值取小时平均；“用电”不含正在充电的电池和抽水蓄能水泵（CAISO Today's Outlook 页面说明）。</p><p>储能往返效率 82%（电池）、79%（抽水蓄能），2019 年；加州电池 4.9 吉瓦（2023 年 4 月）：EIA Today in Energy，2021 年 2 月 12 日和 2023 年 6 月 21 日。加州电池 21,112 兆瓦：加州能源委员会（CEC）新闻稿，2026 年 8 月 7 日。</p><p>全网规模、备用、爬坡速度、小电网的参数都是示意值，正文里已标明。本页不讨论能源政策。</p></div></footer>
 
-<script src="models.js?v=20261223b"></script>
-<script src="copy.zh.js?v=20261223b"></script>
-<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
-<script src="app.js?v=20261223b"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

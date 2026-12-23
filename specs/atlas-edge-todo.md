@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3114 linked page pairs · 1991 covered by an atlas edge · 14 with no concept on one side · **1109 to do**.
+3130 linked page pairs · 2002 covered by an atlas edge · 14 with no concept on one side · **1114 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2743,6 +2743,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
 
+## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field
+
+- `how-stars-live-and-die#ch2` → `what-causes-the-northern-lights#ch3`: hydrostatic-equilibrium-star → ?
+
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
@@ -2758,6 +2762,22 @@ anchor; a link to the page top has no anchor).
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 
 - `how-the-solar-system-formed#ch11` → `plate-tectonics#step0`
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `what-causes-the-northern-lights#ch3` → `what-travels-through-empty-space#ch3`: ? → em-wave-equation
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `what-causes-the-northern-lights#ch3` → `how-stars-live-and-die#ch2`: ? → hydrostatic-equilibrium-star
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `what-causes-the-northern-lights#ch7` → `how-weather-is-forecast`: cme-travel-forecast → ?
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-causes-the-northern-lights#ch10` → `how-the-solar-system-formed`: aurora-frontier → ?
 
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
 

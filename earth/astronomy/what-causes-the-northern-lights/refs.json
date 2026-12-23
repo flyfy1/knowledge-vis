@@ -58,18 +58,67 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "atomic-structure",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-fusion-is-hard",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "atomic-structure",
   "blackbody-radiation",
-  "magnetic-force",
-  "why-fusion-is-hard",
   "magnets",
   "how-weather-is-forecast",
-  "how-stars-live-and-die",
-  "electromagnetic-induction",
-  "how-electricity-reaches-you",
-  "how-gps-finds-you"
+  "electromagnetic-induction"
  ],
  "bindings": [
   "ch1.chicago",
