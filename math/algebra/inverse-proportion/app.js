@@ -68,7 +68,7 @@ function render5() { const { ctx, w, h } = setup($('cv5')), q = QUESTIONS[S.q % 
   const y1 = k / q.x1; line(ctx, g.X(q.x1), g.Y(0), g.X(q.x1), g.Y(Math.min(ymax, y1)), COL.green, 1.5, [4, 4]); if (S.checked) dot(ctx, g.X(q.x1), g.Y(y1), 7, COL.green); else text(ctx, '?', g.X(q.x1), g.Y(Math.min(ymax, y1)) - 8, { align: 'center', size: 16, color: COL.green, bold: true });
   const gs = parseFloat($('g5').value); if (!S.checked) { $('ro5').textContent = t('s5roAsk', { x0: q.x0, y0: q.y0, x1: q.x1 }); return; } $('ro5').textContent = Math.abs(gs - y1) < 0.01 ? t('s5roOk', { k, x1: q.x1, y1: fmt(y1) }) : t('s5roNo', { x0: q.x0, y0: q.y0, k, x1: q.x1, y1: fmt(y1), g: isNaN(gs) ? '?' : gs }); }
 function wire() {
-  slider('L0', render0); slider('m1', render1); slider('k2', render2); slider('x2', render2); slider('x3', render3); [0, 1].forEach(i => $('sc' + i).addEventListener('click', () => { S.sc = i; const v = $('v4'); if (i === 0) { v.min = 20; v.max = 120; v.step = 10; v.value = 60; } else { v.min = 5; v.max = 60; v.step = 5; v.value = 20; } render4(); })); slider('v4', render4);
+  slider('L0', render0); slider('m1', render1); slider('k2', render2); slider('x2', render2); slider('x3', render3); [0, 1].forEach(i => $('sc' + i).addEventListener('click', () => { S.sc = i; const v = $('v4'); if (i === 0) { v.min = 20; v.max = 120; v.step = 10; v.value = 60; } else { v.min = 10; v.max = 60; v.step = 5; v.value = 20; } render4(); })); slider('v4', render4);
   $('chk5').addEventListener('click', () => { S.checked = true; render5(); }); $('nx5').addEventListener('click', () => { S.q++; S.checked = false; $('g5').value = ''; render5(); }); $('g5').addEventListener('input', () => { S.checked = false; render5(); });
 }
 

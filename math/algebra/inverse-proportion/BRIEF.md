@@ -22,3 +22,7 @@
 
 Search Console, 2026-12-10 to 12-22: 125 impressions over 47 "proportion" queries, average position 19.8.
 The title, description and first heading now say "inversely proportional" with the symbol and formula; step 0 has a definition and a table against direct proportion; step 6 has two examples and three questions.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
+
+Examples recomputed, all right. Corrected: in step 4 the worker slider went down to 5 while the drawing and the readout stopped at 10; the slider now starts at 10. One garbled Chinese sentence in step 2.
