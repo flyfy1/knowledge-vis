@@ -1,0 +1,30 @@
+{
+  "slug": "how-gps-finds-you",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；系统参数、精度承诺、实测数据和近期事件在 2026-12-23 打开来源核对，厂家自称的数字在正文注明。模型数字由页面代码算出并有测试钉住，解算程序用公开讲义里的七星例题检验。",
+    "en": "Written by Claude Code (claude-opus-5-6). System parameters, promised accuracy, field measurements and recent events were checked against opened sources on 2026-12-23; the text says which figures are a maker's own claims. Model numbers come from the page's own code and are pinned by tests, and the solver is checked against a published seven-satellite example."
+  },
+  "dynamicKeys": {
+    "u": ["m", "km", "cm", "ms", "us", "ns", "db", "day", "deg", "s", "tecu", "acc", "chip", "x"],
+    "ch3.say": ["found", "lost", "weak", "wrong"],
+    "ch4.dir": ["0", "1", "2", "3"],
+    "ch4.say": ["good", "mid", "bad", "none"],
+    "ch5.bar": ["sat", "iono", "noise", "air", "all"],
+    "ch5.say": ["iono", "noise", "dual", "sat"],
+    "ch6.dir": ["l", "r"],
+    "ch6.say": ["open", "echo", "wrong", "clean", "block", "lucky"],
+    "ch7.bar": ["rho", "pos"],
+    "ch7.say": ["all", "one", "zero", "ecc"],
+    "ch8.say": ["off", "imu", "map", "beacon"]
+  }
+}
