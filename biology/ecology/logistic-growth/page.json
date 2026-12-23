@@ -2,24 +2,24 @@
   "slug": "logistic-growth",
   "kind": "lesson",
   "title": {
-    "zh": "种群增长 · S 形曲线从哪来",
-    "en": "Population Growth · Where the S-Curve Comes From"
+    "zh": "种群增长曲线：S 形曲线和 J 形曲线的区别",
+    "en": "S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)"
   },
   "desc": {
-    "zh": "没有天花板时种群按倍数狂奔，有了容纳量 K 就被压成 S 形：每一代的实际增长率由 r(1−N/K) 当场实算；把 r 推过安全区，还能亲眼看到离散模型振荡失效。",
-    "en": "With no ceiling a population multiplies wildly; with carrying capacity K it bends into an S. The effective rate r(1−N/K) is computed generation by generation — and if you push r past the safe zone, you can watch the discrete model oscillate and break."
+    "zh": "资源不限时种群按 J 形曲线指数增长；资源有限时增长变慢，停在环境容纳量 K 附近，形成 S 形曲线。附对比表、公式算例、K/2 增长最快的原因和酵母实测数据。",
+    "en": "With no limits a population follows a J-shaped curve; with limited resources growth slows and levels off at the carrying capacity K, giving an S-curve. Formula, example and real yeast data."
   },
   "tags": [
     {
-      "zh": "指数增长",
-      "en": "Exponential Growth"
+      "zh": "S 形曲线",
+      "en": "S-Curve"
     },
     {
-      "zh": "逻辑斯蒂",
-      "en": "Logistic"
+      "zh": "逻辑斯蒂增长",
+      "en": "Logistic Growth"
     },
     {
-      "zh": "容纳量 K",
+      "zh": "环境容纳量",
       "en": "Carrying Capacity"
     }
   ],
@@ -31,60 +31,6 @@
   "created": "2026-10-21",
   "order": 950,
   "layout": "lesson",
-  "version": "20261223d",
-  "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "mainGaps": [
-      "\n\n",
-      "\n\n",
-      "\n\n",
-      "\n\n",
-      "\n\n",
-      "\n\n",
-      "\n\n"
-    ],
-    "stepNav": {
-      "item": "\n  <a href=\"#{id}\" class=\"nav-step\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": "\n"
-    },
-    "filled": [
-      "back",
-      "pageTitle",
-      "tagline",
-      "nav0",
-      "nav1",
-      "nav2",
-      "nav3",
-      "nav4",
-      "nav5",
-      "s0k",
-      "s0t",
-      "s0next",
-      "s0reset",
-      "s1k",
-      "s1t",
-      "s1rLab",
-      "s2k",
-      "s2t",
-      "s2rLab",
-      "s2kLab",
-      "s0next#2",
-      "s0reset#2",
-      "s3k",
-      "s3t",
-      "s3n0Lab",
-      "s3kLab",
-      "s3next",
-      "s3reset",
-      "s4k",
-      "s4t",
-      "s4rLab",
-      "s5k",
-      "s5t",
-      "s5lkExp",
-      "s5lkEq",
-      "foot"
-    ]
-  }
+  "version": "20261223v",
+  "titleKey": "docTitle"
 }

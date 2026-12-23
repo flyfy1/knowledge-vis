@@ -1,5 +1,5 @@
 'use strict';
-// Population Growth (Claude Code edition) — pure model shared by the page and node tests.
+// Population Growth, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6 — pure model shared by the page and node tests.
 // Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Continuous exponential and logistic growth (closed forms), the per-capita rate, the growth-rate
 // parabola and its peak, a least-squares fit to Carlson's yeast data, and the discrete logistic

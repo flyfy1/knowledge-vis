@@ -4,23 +4,38 @@
  "refs": [
   {
    "from": "s0e",
-   "to": "how-bread-rises",
-   "anchor": "ch4"
+   "to": "sequences-series",
+   "anchor": "step2"
   },
   {
    "from": "s1e",
-   "to": "why-farming-began",
-   "anchor": "ch8"
+   "to": "exponents-logarithms",
+   "anchor": "step2"
   },
   {
-   "from": "s2e",
+   "from": "x3p1",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s6e",
+   "to": "chaos-threebody",
+   "anchor": "step0"
+  },
+  {
+   "from": "x9p6",
+   "to": "why-fewer-babies",
+   "anchor": null
+  },
+  {
+   "from": "x9p8",
    "to": "how-languages-change",
    "anchor": "ch4"
   },
   {
-   "from": "s3e",
-   "to": "why-dynasties-cycle",
-   "anchor": "ch2"
+   "from": "x9p8",
+   "to": "how-bread-rises",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [

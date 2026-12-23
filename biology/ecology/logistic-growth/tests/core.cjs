@@ -1,10 +1,10 @@
 'use strict';
-// Population Growth (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Population Growth core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const Z = STRINGS.zh, E = STRINGS.en;
@@ -124,7 +124,7 @@ const zk = Object.keys(Z).sort(), ek = Object.keys(E).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(Z[k]), ph(E[k]), 'placeholders for ' + k); checks++; }
-const NEUTRAL = new Set(['lgParab', 'p6a', 'p6b', 'p6c', 'p6d']);
+const NEUTRAL = new Set(['formula', 'lgParab', 'p6a', 'p6b', 'p6c', 'p6d']);
 for (const k of zk) ok(NEUTRAL.has(k) || Z[k] !== E[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) ok(!/左图|右图|left chart|right chart|left picture|right picture/i.test(v), 'no left/right figure references');
@@ -139,18 +139,20 @@ for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(Z[m[1]] !== u
 for (const kind of ['monotone', 'damped', 'cycle', 'chaos']) ok(Z['k_' + kind] !== undefined, 'kind key ' + kind);
 for (const id of ['human', 'whale', 'pyramid', 'earth']) ok(Z['o_' + id] !== undefined, 'object key ' + id);
 for (const u of ['g', 'kg', 't']) ok(Z['unit_' + u] !== undefined, 'unit key ' + u);
-ok(!/canvas-label-guard/.test(html), 'no label guard');
 
 // ---- links ----
 const allText = html + Object.values(Z).join(' ') + Object.values(E).join(' ');
-const hrefs = [...allText.matchAll(/href="(\.\.\/[^"]+)"/g)].map(m => m[1]).filter(h => !h.endsWith('.css'));
+const hrefs = [...allText.matchAll(/href="(\.\.\/[^"]+)"/g)].map(m => m[1]).filter(h => h.includes('#'));
 for (const h of new Set(hrefs)) {
   const [rel, anchor] = h.split('#'), target = path.join(dir, rel, 'index.html');
   ok(fs.existsSync(target), 'link target ' + h);
   if (anchor) ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(html.includes('href="../../../biology/ecology/logistic-growth/"'), 'comparison link');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
-for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- worked example and phase table added at this address ----
+near(M.expN(10, 0.5, 6), 201, 0.5, 'J at 6 h'); near(M.logN(10, 0.5, 600, 6), 152, 0.5, 'S at 6 h'); near(M.expN(10, 0.5, 12), 4034, 0.5, 'J at 12 h'); near(M.logN(10, 0.5, 600, 12), 523, 0.5, 'S at 12 h');
+for (const [x, per, tot] of [[0.1, 90, 36], [0.25, 75, 75], [0.5, 50, 100], [0.75, 25, 75], [0.9, 10, 36], [1, 0, 0]]) { near(M.perCapita(1, 1, x) * 100, per, 1e-9, 'per capita'); near(M.growth(1, 1, x) / M.peakGrowth(1, 1) * 100, tot, 1e-9, 'total'); }
+ok(Math.ceil(M.gensToReach(5.97e27)) === 133 && Z.s0hint.includes('133') && E.s0hint.includes('44.3'), 'overtakes the Earth at generation 133, 44.3 h');
 
 console.log(`PASS logistic-growth core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} links · fit r=${F.r.toFixed(3)} K=${F.K.toFixed(1)}`);

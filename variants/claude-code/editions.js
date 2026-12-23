@@ -221,11 +221,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "logistic-growth",
-  "original": "logistic-growth",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "acid-base-equilibrium",
   "original": "acid-base-equilibrium",
   "model": "claude-opus-5-5"

@@ -30,3 +30,12 @@
 - CONCEPT-MAP 拟行：#step2 逻辑斯蒂与 K、#step3 K 是吸引子。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 one edition (Claude Code, claude-opus-5-6; self-check only)
+
+Owner's decision: one edition per topic. The edition written on 2026-11-09 is the better lesson (growth per individual as the thread, a fit to real yeast data, a cobweb), so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+Kept from the earlier lesson: its links to bread, language change and dynasties, and its anchors. Dropped: the readout of the Lyapunov exponent and the crash above r = 3 (the slider now ends at 2.9).
+New: S-curve against J-curve in a table, both models worked out at 6 and 12 hours, the phases of an S-curve in per cent, questions (overshoot, falling rate, world population).
+Anchors: 0 doubling, 1 rate, 2 carrying capacity, 3 above K, 4 high r, 5 summary, 6 fastest at K/2, 7 yeast, 8 S and J, 9 questions. Shown in the order 8, 0, 1, 2, 6, 3, 7, 4, 9, 5.
+Source opened: OpenStax Biology 2e, 45.3 (definitions, yeast, wild populations around K). The yeast data and the cod closure of 1992 were checked when the edition was written, not again.
