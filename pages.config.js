@@ -1235,8 +1235,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "vowel-space",
-    title: { zh: "元音空间 · 用两个共振峰给元音定位", en: "Vowel Space · Placing Vowels by Two Formants" },
-    desc: { zh: "用 Peterson 与 Barney 1952 年的元音测量，看基频和共振峰的分工、10 个元音在 F1–F2 平面上的位置，以及为什么要先按说话人整体缩放才能认对。", en: "Using Peterson and Barney's 1952 vowel measurements, separate pitch from formants, place ten vowels on the F1–F2 plane, and see why rescaling by speaker comes before recognition." },
+    title: { zh: "元音的共振峰：美式英语元音 F1、F2 对照表", en: "Vowel Formants: F1 and F2 Chart for American English Vowels" },
+    desc: { zh: "共振峰是声道放大的频率，F1 和 F2 基本决定听到的是哪个元音。查男声、女声、童声十个美式英语元音的 F1、F2 对照表，再在图上看它们怎样分布。", en: "Formants are the frequencies the vocal tract boosts. See F1 and F2 for ten American English vowels, for men, women and children, on a chart you can explore." },
     tags: [{ zh: "共振峰", en: "Formants" }, { zh: "元音", en: "Vowels" }, { zh: "说话人归一化", en: "Speaker Normalisation" }],
     category: "language", subtopic: "phonology", stage: "senior", status: "live", path: "language/phonology/vowel-space/", created: "2026-11-08"
   },
@@ -1527,8 +1527,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "enzymes",
-    title: { zh: "酶 · 生物体内的催化剂", en: "Enzymes · Catalysts of the Living World" },
-    desc: { zh: "酶用一个形状合适的“口袋”把底物拉到一起，让反应在体温下就能飞快进行：从锁钥配合，到饱和、温度、pH 和抑制剂。", en: "An enzyme pulls substrates together in a pocket of the right shape so reactions run fast at body temperature: from lock-and-key fit to saturation, temperature, pH and inhibitors." },
+    title: { zh: "酶：怎样起作用，受什么影响，酶活力单位怎么算", en: "Enzymes: How They Work, What Affects Them, Enzyme Units" },
+    desc: { zh: "酶怎样起作用，底物浓度、温度、pH 和抑制剂怎样改变它的速率；再讲酶活力单位 U 的定义，并用一道算例算出 U/mL 和比活力 U/mg。", en: "How enzymes work and what changes their speed: substrate, temperature, pH and inhibitors. Also what an enzyme unit (U) is, with a worked U/mL and U/mg example." },
     tags: [{ zh: "生物", en: "Biology" }],
     category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/enzymes/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/enzymes/" }

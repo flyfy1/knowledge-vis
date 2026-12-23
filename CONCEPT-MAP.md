@@ -5596,7 +5596,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 音位与最小对立 / Phonemes & minimal pairs | `language/phonology/phonemes/#step1` |
 
-### 元音空间 · 用两个共振峰给元音定位 / Vowel Space · Placing Vowels by Two Formants
+### 元音的共振峰：美式英语元音 F1、F2 对照表 / Vowel Formants: F1 and F2 Chart for American English Vowels
 
 `language/phonology/vowel-space/` · lesson
 
@@ -5895,7 +5895,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 能量金字塔与营养级 / The energy pyramid and trophic levels | `biology/ecology/energy-pyramid/#step1` |
 
-### 酶 · 生物体内的催化剂 / Enzymes · Catalysts of the Living World
+### 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
 
 `biology/cells/enzymes/` · lesson
 
