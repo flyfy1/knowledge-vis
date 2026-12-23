@@ -538,7 +538,7 @@ When each person is 60% right, a majority of 11 is right about 75% of the time, 
 
 Copying is more troubling. When each person is 60% right, once more than one-sixth of the group copies the leader (1 − 1/(2 × 0.6) ≈ 17%), adding more people only pushes the majority's chance of being right toward 60%, the leader's own level. The wisdom of crowds comes from independent errors canceling out. When everyone copies the same answer, the errors no longer cancel. {#ch9.after2}
 
-In the model, everyone has the same p, and everyone who copies copies the same one person. Real correlations are more complicated. This is also why many settings that need a collective judgment have people write down their views on their own before discussing them. {#ch9.limit .take}
+In the model, everyone has the same p, and everyone who copies copies the same one person. Real correlations are more complicated. This is also why many settings that need a collective judgment have people write down their views on their own before discussing them. How many votes a jury needs to convict also changes which mistake it makes; see [[how-courts-decide#ch7|How Courts Decide, chapter 7]]. {#ch9.limit .take}
 :::
 
 ::: strings

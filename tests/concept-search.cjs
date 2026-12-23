@@ -1571,6 +1571,17 @@ chapters.push(
   ['水锤', 'water hammer', WATER + '#ch7'],
   ['铅水管', 'PFAS in drinking water', WATER + '#ch10'],
 );
+// how-courts-decide (2026-12-24, society/law).
+const COURTS = 'society/law/how-courts-decide/';
+chapters.push(
+  ['举证责任', 'presumption of innocence', COURTS + '#ch2'],
+  ['排除合理怀疑', 'balance of probabilities', COURTS + '#ch3'],
+  ['检察官谬误', 'prosecutor\'s fallacy', COURTS + '#ch5'],
+  ['英美法系', 'stare decisis', COURTS + '#ch6'],
+  ['辩诉交易', 'plea bargaining', COURTS + '#ch9'],
+  ['饥饿法官效应', 'hungry judge effect', COURTS + '#ch10'],
+  ['冤案率', 'wrongful conviction rate', COURTS + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

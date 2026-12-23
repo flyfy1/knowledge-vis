@@ -177,7 +177,7 @@ const STR = {
     s6lkMc: "频率这条路：撒得够多，频率就露出概率的脸 →",
     s6linkIdx: "← 回知识索引，看概率线的下一站",
     s6fbNone: "选一项，看看你的贝叶斯直觉这一页练出来没有。",
-    s6fbRight: "<strong>答对了。</strong>P(证据 | 无辜) = 百万分之一，说的是「随便抓个无辜者，证据撞上的概率」；P(无辜 | 证据) 还要乘上先验、再除以证据出现的总概率——一座上千万人的城市里，单是「无辜但撞上证据」的人就可能有好几个。方向一反、底子缺席，这正是第 0 步那笔账在法庭上的翻版。",
+    s6fbRight: "<strong>答对了。</strong>P(证据 | 无辜) = 百万分之一，说的是「随便抓个无辜者，证据撞上的概率」；P(无辜 | 证据) 还要乘上先验、再除以证据出现的总概率——一座上千万人的城市里，单是「无辜但撞上证据」的人就可能有好几个。方向一反、底子缺席，这正是第 0 步那笔账在法庭上的翻版。法庭上真的有人这样算错过，见<a href=\"../../../society/law/how-courts-decide/#ch5\">《法院怎么判案》第 5 章</a>。",
     s6fbWrong: "不对。再想想第 0 步：检测再准，也不能直接把「P(阳性 | 没病)」读成「P(没病 | 阳性)」。错在<strong>把两个方向的条件概率偷换了</strong>：P(证据 | 无辜) 是百万分之一，不等于 P(无辜 | 证据)——后者还取决于底子，也就是人群里有多少人可能撞上这份证据。",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
@@ -213,8 +213,9 @@ const STR = {
     "site.bl.27": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.28": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>",
     "site.bl.29": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href=\"../../../signal/control/kalman/#step1\">该课第 1 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../signal/control/kalman/#step8\">该课第 8 步</a>；<a href=\"../../../signal/control/kalman/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.30": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.31": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.30": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch5\">该文第 5 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.31": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.32": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -383,7 +384,7 @@ const STR = {
     s6lkMc: "The frequency road: toss enough, and frequency shows probability's face →",
     s6linkIdx: "← Back to the index, for the next stop on the probability line",
     s6fbNone: "Pick one — see whether this page has trained your Bayesian instincts.",
-    s6fbRight: "<strong>Correct.</strong> P(evidence | innocent) = one in a million talks about a random innocent person matching the evidence; P(innocent | evidence) still has to be multiplied by the prior and divided by how often the evidence shows up at all — in a city of millions, several innocent people may match. Swap the direction and drop the base rate, and you get step 0's ledger wearing a wig in court.",
+    s6fbRight: "<strong>Correct.</strong> P(evidence | innocent) = one in a million talks about a random innocent person matching the evidence; P(innocent | evidence) still has to be multiplied by the prior and divided by how often the evidence shows up at all — in a city of millions, several innocent people may match. Swap the direction and drop the base rate, and you get step 0's ledger wearing a wig in court. Real courts have made this mistake; see <a href=\"../../../society/law/how-courts-decide/#ch5\">How Courts Decide, chapter 5</a>.",
     s6fbWrong: "Not quite. Think back to step 0: however accurate a test is, you cannot read P(positive | healthy) as P(healthy | positive). <strong>The error is swapping the two directions of a conditional probability</strong>: P(evidence | innocent) being one in a million does not make P(innocent | evidence) one in a million — the latter still depends on the base: how many people could produce this evidence.",
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
@@ -419,8 +420,9 @@ const STR = {
     "site.bl.27": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.28": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>",
     "site.bl.29": "<a href=\"../../../signal/control/kalman/\">Kalman Filter Explained: Predict, Update and an Example</a>: <a href=\"../../../signal/control/kalman/#step1\">its step 1</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../signal/control/kalman/#step8\">its step 8</a>; <a href=\"../../../signal/control/kalman/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.30": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.31": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.30": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch5\">its chapter 5</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.31": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.32": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

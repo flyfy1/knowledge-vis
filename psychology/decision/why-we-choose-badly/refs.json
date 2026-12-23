@@ -472,6 +472,15 @@
    ]
   },
   {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-negotiation-works",
    "links": [
     {

@@ -412,6 +412,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.8": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.10": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch11\">该文第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/ethics-decisions/\">伦理决策 · 把取舍说清楚</a>",

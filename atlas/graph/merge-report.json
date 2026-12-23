@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1858,
-    "edges": 3243,
+    "nodes": 1865,
+    "edges": 3253,
     "trails": 14,
     "questions": 124,
-    "fragments": 369
+    "fragments": 370
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3814,6 +3814,138 @@
         "kernel-bypass",
         "os-hardware-frontier",
         "io-troubleshooting"
+      ]
+    },
+    {
+      "concept": "burden-of-proof",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "standard-of-proof",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "standard-of-proof",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "prosecutors-fallacy",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "prosecutors-fallacy",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "prosecutors-fallacy",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "prosecutors-fallacy",
+      "page": "why-probability-fools-us",
+      "taughtBy": [
+        "monty-hall-problem",
+        "information-protocol",
+        "bertrands-box-paradox",
+        "boy-or-girl-paradox",
+        "birthday-problem",
+        "law-of-truly-large-numbers",
+        "probability-intuition-frontier"
+      ]
+    },
+    {
+      "concept": "settlement-and-pleas",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "settlement-and-pleas",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "settlement-and-pleas",
+      "page": "how-negotiation-works",
+      "taughtBy": [
+        "batna-reservation-price",
+        "zone-of-possible-agreement",
+        "nash-bargaining-solution",
+        "first-offer-effect",
+        "integrative-logrolling",
+        "bargaining-private-information",
+        "negotiation-frontier"
+      ]
+    },
+    {
+      "concept": "judicial-consistency",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "judicial-consistency",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "courts-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -22963,10 +23095,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3993523,
+  "sizeBytes": 4005235,
   "questionsBytes": 173006,
-  "combinedBytes": 4166529,
-  "indexBytes": 74205,
+  "combinedBytes": 4178241,
+  "indexBytes": 74419,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 215339,
@@ -22981,13 +23113,13 @@
     "systems.edges": 139213,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 256521,
+    "measurement.edges": 259143,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 100004,
     "matter.questions": 7898,
     "life.nodes": 181483,
-    "life.edges": 174143,
+    "life.edges": 174583,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -22995,8 +23127,8 @@
     "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 390230,
-    "society.edges": 552037,
+    "society.nodes": 395740,
+    "society.edges": 556421,
     "society.questions": 3743,
     "tech.nodes": 80221,
     "tech.edges": 135066,
@@ -23011,7 +23143,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17159,
+    "titles.zh.society": 17451,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -23022,7 +23154,7 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19991,
+    "titles.en.society": 20267,
     "titles.en.tech": 4616
   },
   "titleBytes": {
@@ -23035,7 +23167,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17159,
+    "titles.zh.society": 17451,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -23046,12 +23178,12 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19991,
+    "titles.en.society": 20267,
     "titles.en.tech": 4616
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 101660
+  "upfrontBytes": 101874
 }

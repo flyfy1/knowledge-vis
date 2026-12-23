@@ -13,6 +13,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.limit",
+   "to": "how-courts-decide",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p2",
    "to": "game-theory",
    "anchor": null
@@ -116,6 +121,15 @@
     {
      "from": "ch9",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

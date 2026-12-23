@@ -439,7 +439,7 @@ Looking back, almost anything can count: the same name, the same school, the sam
 
 The same trap appears in data analysis. Try twenty comparisons, and one is likely to look “significant”; see [[numbers-lie#c4|section 4 of “Every Number Was True, and the Conclusion Was Still Wrong”]].
 
-All this shows that a coincidence does not need a special explanation. It does not prove that a particular one has no cause. If several people in one factory get the same rare illness, the right response is to investigate, and not to shrug that anything can happen in a large sample. {.take}
+All this shows that a coincidence does not need a special explanation. It does not prove that a particular one has no cause. If several people in one factory get the same rare illness, the right response is to investigate, and not to shrug that anything can happen in a large sample. In court, hearing “the chance of a coincidental match” as “the chance of innocence” does real harm; see [[how-courts-decide#ch5|How Courts Decide, chapter 5]]. {.take}
 
 ## Why do random results look streaky? {#ch9}
 

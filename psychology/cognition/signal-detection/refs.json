@@ -26,6 +26,11 @@
    "from": "s3e",
    "to": "why-children-draw-that-way",
    "anchor": "ch8"
+  },
+  {
+   "from": "s3e",
+   "to": "how-courts-decide",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -151,6 +156,15 @@
     {
      "from": "ch2",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
     }
    ]
   },

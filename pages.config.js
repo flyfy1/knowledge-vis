@@ -148,7 +148,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
     { id: "work", name: { zh: "工作", en: "Work" } },
-    { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
+    { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } },
+    { id: "law", name: { zh: "法律", en: "Law" } }
   ],
   "earth": [
     { id: "astronomy", name: { zh: "天文", en: "Astronomy" } },
@@ -403,6 +404,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-tests-measure",
   "how-money-changed-shape",
   "how-tap-water-reaches-you",
+  "how-courts-decide",
   "scarcity-moves"
 ];
 
@@ -3280,6 +3282,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "基尼系数是什么意思、怎么计算、各国是多少？先用五个人的收入手算一遍，再看贫富差距怎样被运气、资本回报、工资、婚姻、遗产和税收拉开或收窄。", en: "What the Gini coefficient means, how to calculate it and its value by country, then how luck, returns, pay, marriage, inheritance and tax move inequality." },
     tags: [{ zh: "基尼系数", en: "Gini Coefficient" }, { zh: "贫富差距", en: "Inequality" }, { zh: "财富分配", en: "Wealth Distribution" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "inequality", stage: "senior", status: "live", path: "society/inequality/why-the-rich-get-richer/", created: "2026-12-23"
+  },
+  {
+    slug: "how-courts-decide",
+    title: { zh: "法院怎么判案：疑罪从无，以及两大法系的区别", en: "Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law" },
+    desc: { zh: "证据永远不完整，法院凭什么敢下判决？举证责任、证明标准、排除合理怀疑和高度盖然性是什么意思，陪审员怎么投票，两大法系差在哪里，错判有多少。配五个可以动手的模型。", en: "Evidence is never complete, so how can a court dare to decide? Burden and standards of proof, juries, common law and civil law, pleas and wrongful convictions." },
+    tags: [{ zh: "法律", en: "Law" }, { zh: "证据", en: "Evidence" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "law", stage: "senior", status: "live", path: "society/law/how-courts-decide/", created: "2026-12-24"
   },
   {
     slug: "how-small-choices-become-big-patterns",

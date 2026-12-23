@@ -317,6 +317,15 @@
    ]
   },
   {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "how-small-choices-become-big-patterns",
    "links": [
     {

@@ -224,7 +224,7 @@ l3: The evidence must settle the proportion
 
 In 2003 the Court of Appeal quashed the convictions (*R v Clark* [2003] EWCA Crim 1020). This is often told wrongly: **statistics were not the main reason**. The main reason was that microbiology results for the second child had not been given to the defence. Statistics were a separate ground, argued only briefly. The court thought it very likely that the figure grossly overstated how rare such deaths are, and said that if the point had been fully argued, the appeal would in all probability have succeeded on it too.
 
-For why "something very unlikely happened" is less surprising than it sounds, see <a href="../../../probability/basics/why-probability-fools-us/#ch8">why probability fools us</a>. {.take}
+For why "something very unlikely happened" is less surprising than it sounds, see [[why-probability-fools-us#ch8|why probability fools us]]. {.take}
 
 ## Common law vs civil law: what is the difference? {#ch6}
 
@@ -415,7 +415,7 @@ At the default settings the plaintiff sees a 70% chance and the defendant 50%. T
 
 Cost rules change this. In Germany (Code of Civil Procedure, §91) and, as a general rule, in England, the losing side pays the other's costs. In the US each side generally pays its own lawyers. In the model, switching to loser pays shrinks the room from {=ch9.gap} to {=ch9.gapl}: each side expects to win, so each expects the other to pay. It also discourages weak claims, which the model leaves out.
 
-For how the money in a settlement gets divided, see [[game-theory|game theory]] and <a href="../../work/how-negotiation-works/#ch2">how negotiation works</a>. {.take}
+For how the money in a settlement gets divided, see [[game-theory|game theory]] and [[how-negotiation-works#ch2|how negotiation works]]. {.take}
 
 ## Would a different judge have decided differently? {#ch10}
 
@@ -523,7 +523,7 @@ l6: What was decided? Can it be appealed?
 - **See how the court handles evidence against its conclusion.** Good reasons say why something was not believed, not only that it wasn't. (Chapters 3 and 4) {#q3}
 - **When the news says "overturned", check which point was overturned.** It may be the facts, the procedure or the law. (Chapter 8) {#q4}
 
-For taking an argument apart, see <a href="../../../philosophy/reasoning/how-arguments-work/">how arguments work</a>.
+For taking an argument apart, see [[how-arguments-work|how arguments work]].
 
 Back to the start: evidence is never complete, so how can a court dare to decide? Because the rules were agreed in advance: who must prove it, how strongly, who loses if it stays unclear, and which door leads back after a mistake. Rules can't make every decision right. What they can do is show who carries the risk and why it was put there, and give the next case a chance to place it better. {#sum .sum}
 

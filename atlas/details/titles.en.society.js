@@ -6,6 +6,7 @@ Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
+Burden of proof and the presumption of innocence
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
@@ -56,6 +57,7 @@ Forgiving mistakes: generous tit for tat
 The rule of three: when nobody buys
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
+Standard of proof: beyond a reasonable doubt
 Structural virality: broadcast or relay
 Threshold models: how many must go first
 The Wall Street crash of 1929
@@ -77,6 +79,7 @@ Nash bargaining solution: how to split the extra
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
+Prosecutor's fallacy
 Regional examination quotas
 Small-world networks and six degrees
 How new forms spread: preference and drift
@@ -87,6 +90,7 @@ Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
 Character frequency and coverage: a few thousand characters cover a book
+Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
 The eight-legged essay
@@ -133,6 +137,7 @@ The Farming Ratchet
 How much pro-natal policies achieve
 From advertiser spend to page income
 The Black Death and Serfdom: Two Paths
+Plea bargains and settlements: how most cases end
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
@@ -148,6 +153,7 @@ Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
+Hungry judges and judicial consistency
 The frontier of research on the keju (2026)
 Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
@@ -165,6 +171,7 @@ The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
 The frontier of cooperation research (2026)
+Wrongful conviction rates and what is not known
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments

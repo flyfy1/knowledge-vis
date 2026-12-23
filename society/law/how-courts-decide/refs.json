@@ -18,6 +18,11 @@
    "anchor": "step6"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-probability-fools-us",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.p2",
    "to": "same-votes-different-winner",
    "anchor": "ch9"
@@ -33,16 +38,78 @@
    "anchor": null
   },
   {
+   "from": "ch9.limit",
+   "to": "how-negotiation-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch10.p7",
    "to": "why-we-choose-badly",
    "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "how-arguments-work",
+   "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "same-votes-different-winner",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "hypothesis-testing",
-  "signal-detection",
-  "bayes-updating",
   "bayes-diagnostics",
   "numbers-lie",
   "game-theory",

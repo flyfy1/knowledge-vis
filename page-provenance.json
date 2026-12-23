@@ -5571,6 +5571,21 @@
       "path": "chemistry/matter/molecular-shapes/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "how-courts-decide": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-courts-decide-20261224",
+      "kind": "original",
+      "sourceRevision": "81d130c925e38ea53b38bd3273acd020d7c502c0",
+      "previousSourceRevision": "81d130c925e38ea53b38bd3273acd020d7c502c0",
+      "scope": {
+        "zh": "整篇长文从零编写：法院判案，到底在判什么？；举证责任是什么？谁来证明？；“排除合理怀疑”要多确定？；目击者和口供可靠吗？；检察官谬误是什么？；大陆法系和英美法系有什么区别？；陪审团和合议庭，几个人一起判更准吗？；上诉和再审，在查什么？；认罪认罚与和解：为什么多数案子没有开庭？；换个法官，结果会不会不同？；冤案有多少？还有什么不知道？",
+        "en": "Whole essay written from scratch: What does a court actually decide?; What is the burden of proof, and who carries it?; How sure is \"beyond a reasonable doubt\"?; How reliable are eyewitnesses and confessions?; What is the prosecutor's fallacy?; Common law vs civil law: what is the difference?; Are juries and panels more accurate than one judge?; What do appeals and retrials check?; Plea bargains and settlements: why do most cases never go to trial?; Would a different judge have decided differently?; How many people are wrongly convicted, and what don't we know?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/law/how-courts-decide/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

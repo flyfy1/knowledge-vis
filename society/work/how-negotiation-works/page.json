@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "由 Claude 于 2026-12-23 写成，同日由另一个 Claude 会话独立审校。研究数字对照论文或摘要；哪些只读了摘要，逐条见 BRIEF.md。",
     "en": "Written by Claude on 2026-12-23 and independently reviewed the same day by a separate Claude session. Research figures were checked against the papers or their abstracts; BRIEF.md lists which were read only as abstracts."

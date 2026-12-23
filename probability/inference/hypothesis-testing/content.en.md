@@ -108,7 +108,7 @@ s3step: "Step 3 · "
 s3k: Type II error and power
 :::
 
-<b>This step answers: when something really is wrong, how likely is the test to notice?</b> Blue bars show the fair coin; the bars on the right belong to a real coin with bias q. The part of them inside the rejection region (green) is the probability of correctly rejecting H₀, the power = 1 − β; the part outside (red) is a miss, the type II error β. The further q is from 0.5 and the more flips, the higher the power; tightening α lowers it. Drag q, the number of flips and α. {#s3e .explain}
+<b>This step answers: when something really is wrong, how likely is the test to notice?</b> Blue bars show the fair coin; the bars on the right belong to a real coin with bias q. The part of them inside the rejection region (green) is the probability of correctly rejecting H₀, the power = 1 − β; the part outside (red) is a miss, the type II error β. The further q is from 0.5 and the more flips, the higher the power; tightening α lowers it. Drag q, the number of flips and α. Courts also have to choose a line between convicting the innocent and freeing the guilty; see [[how-courts-decide#ch3|How Courts Decide, chapter 3]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: The distribution for a fair coin (blue) and a biased one (green/red) with green inside the rejection region

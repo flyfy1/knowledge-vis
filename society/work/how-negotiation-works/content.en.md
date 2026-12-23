@@ -77,7 +77,7 @@ This gap is called the zone of possible agreement, or ZOPA. It makes two things 
 
 So a failed negotiation is not always a failure. With no gap, leaving is the correct result. The real waste is a gap with no deal, and we will see that this happens often.
 
-In real life nobody draws you the two limits. People are often unsure of their own, and limits shift as the talks go on. {.take}
+In real life nobody draws you the two limits. People are often unsure of their own, and limits shift as the talks go on. Most lawsuits are settled in this way before any trial; see [[how-courts-decide#ch9|How Courts Decide, chapter 9]]. {.take}
 
 ## How should the gap be split? What does the Nash bargaining solution say? {#ch3}
 
