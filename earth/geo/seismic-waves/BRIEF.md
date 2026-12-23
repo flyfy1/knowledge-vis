@@ -67,3 +67,10 @@ Kept from the earlier lesson: magnitude and energy (now a table) and reading a s
 Corrected: Lehmann inferred an inner core in 1936; that it is solid was shown later.
 Anchors: 0 kinds of wave and S − P, 1 epicentre, 2 bending, 3 P shadow and the liquid outer core, 4 magnitude, 5 reading a trace, 6 S shadow and travel times, 7 sizing the core, 8 summary, 9 questions. Shown in the order 0, 1, 5, 4, 2, 3, 6, 7, 9, 8 without step numbers.
 Sources opened: OpenStax University Physics 17.2 (speeds, S waves and the liquid core), Michigan Tech (body and surface waves). The USGS page on magnitude could only be read through a search summary (tenfold amplitude, about 32 times the energy).
+
+## 2026-12-23 Independent review of the merge (Claude Code, claude-opus-5-6; the reviewer did not do the merge)
+
+Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
+The magnitude table uses log E = 1.5 M + 4.8 and 4.184 GJ per tonne of TNT, the same as models.js of what-magnitude-means; all five rows agree, and the page now links there.
+Corrected: "d = S − P × 8.4" lacked brackets; the core "needs to be a little bigger" was also shown when it was 1000 km too small.
+Recomputed without a difference: 8.4 km per second, the 15 km miss for +2 s, layer angles, shadow edges for five core radii.

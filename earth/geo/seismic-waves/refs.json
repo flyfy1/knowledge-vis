@@ -8,6 +8,11 @@
    "anchor": "step4"
   },
   {
+   "from": "s7e",
+   "to": "what-magnitude-means",
+   "anchor": null
+  },
+  {
    "from": "s2e",
    "to": "reflection-refraction",
    "anchor": "step2"
