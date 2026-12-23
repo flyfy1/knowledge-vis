@@ -261,7 +261,7 @@ window.ESSAY_COPY.en = {
   "c8.title": "Most people are below the average",
   "c8.law": "When a distribution has a long tail, extreme values pull the mean away, so most people fall below it.",
   "c8.p1": "Fifty ordinary office workers sit in a bar. A very rich man walks in, and the bar’s “average wealth” jumps many times over. Not one person has become any richer.",
-  "c8.p2": "Incomes, house prices, city populations and book sales often have this shape: most sit bunched on the left, with a few stretching out a long tail to the right.",
+  "c8.p2": "Incomes, house prices, city populations and book sales often have this shape: most sit bunched on the left, with a few stretching out a long tail to the right. Project overruns look like this too: the middle one is on budget while the average is far over; see <a href=\"../../../society/work/why-projects-run-late/#ch6\">Why Projects Run Late, chapter 6</a>.",
   "c8.h": "Monthly incomes of 1,000 people in an imaginary town",
   "c8.how": "The bars show the income distribution. The blue line marks the median (the income of the person right in the middle), and the gold line marks the mean. Drag “Income spread” to see how the two lines separate, then press “A very rich man moves in”.",
   "c8.cv": "Histogram of 1,000 people’s monthly incomes, with median and mean marked",

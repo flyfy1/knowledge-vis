@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1720,
-    "edges": 3012,
+    "nodes": 1754,
+    "edges": 3064,
     "trails": 14,
     "questions": 124,
-    "fragments": 349
+    "fragments": 354
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6103,6 +6103,140 @@
       ]
     },
     {
+      "concept": "real-time-bidding",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "real-time-bidding",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "first-price-bid-shading",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "first-price-bid-shading",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "position-auction-gsp",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "position-auction-gsp",
+      "page": "mechanism-design",
+      "taughtBy": [
+        "mechanism-auction"
+      ]
+    },
+    {
+      "concept": "ad-reserve-price",
+      "page": "auction-basics",
+      "taughtBy": [
+        "auctions"
+      ]
+    },
+    {
+      "concept": "ad-reserve-price",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "publisher-revenue-chain",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "publisher-revenue-chain",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "ad-tracking-value",
+      "page": "how-web-login-works",
+      "taughtBy": [
+        "http-cookie-session",
+        "password-hashing-salting",
+        "oauth-oidc-authorization-code",
+        "jwt-id-token",
+        "web-single-sign-on",
+        "passkeys-webauthn",
+        "web-login-frontier-2026"
+      ]
+    },
+    {
+      "concept": "ad-tracking-value",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "online-ads-frontier",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
       "concept": "vertical-spread-collar",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -11519,6 +11653,154 @@
       ]
     },
     {
+      "concept": "photoplethysmography",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "photoplethysmography",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "photoplethysmography",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
+      "concept": "motion-artefact-cadence-lock",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "motion-artefact-cadence-lock",
+      "page": "convolution",
+      "taughtBy": [
+        "convolution"
+      ]
+    },
+    {
+      "concept": "heart-rate-variability-rmssd",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "pulse-oximetry-two-colours",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "energy-expenditure-estimate-error",
+      "page": "what-exercise-changes",
+      "taughtBy": [
+        "energy-systems-critical-power",
+        "vo2max-oxygen-chain",
+        "fitness-fatigue-model",
+        "strength-neural-hypertrophy",
+        "exercise-dose-response",
+        "exercise-frontier"
+      ]
+    },
+    {
+      "concept": "energy-expenditure-estimate-error",
+      "page": "why-weight-is-hard-to-lose",
+      "taughtBy": [
+        "body-weight-energy-dynamics",
+        "metabolic-adaptation",
+        "appetite-feedback-leptin",
+        "diet-trials-low-carb-low-fat",
+        "glp1-weight-loss-drugs",
+        "weight-loss-frontier"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "wearable-alert-predictive-value",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "wearable-frontier",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "wearable-frontier",
+      "page": "what-stress-does",
+      "taughtBy": [
+        "hpa-axis-cortisol-feedback",
+        "arousal-performance-inverted-u",
+        "allostatic-load",
+        "controllability-learned-helplessness",
+        "challenge-threat-appraisal",
+        "social-gradient-health",
+        "stress-research-frontier"
+      ]
+    },
+    {
       "concept": "dcf-valuation",
       "page": "compound-interest",
       "taughtBy": [
@@ -12547,6 +12829,89 @@
       ]
     },
     {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "divorce-prediction-crossvalidation",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "gottman-four-horsemen-ratio",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "couple-communication-direction",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "demand-withdraw-pattern",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "trust-repair-deception",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "couples-research-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "energy-systems-critical-power",
       "page": "body-in-balance",
       "taughtBy": [
@@ -12725,6 +13090,189 @@
       "page": "gravity-orbits",
       "taughtBy": [
         "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "intrinsic-extrinsic-motivation",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "intrinsic-extrinsic-motivation",
+      "page": "what-makes-people-happy",
+      "taughtBy": [
+        "life-evaluation-vs-experience",
+        "income-wellbeing-log",
+        "easterlin-paradox-relative-income",
+        "hedonic-adaptation",
+        "peak-end-rule",
+        "happiness-research-frontier"
+      ]
+    },
+    {
+      "concept": "effort-opportunity-cost-of-time",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "effort-opportunity-cost-of-time",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "temporal-motivation-procrastination",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "temporal-motivation-procrastination",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "goal-gradient-middle-slump",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "overjustification-crowding-out",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "overjustification-crowding-out",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "goal-setting-effects",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "goal-setting-effects",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "motivation-research-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "motivation-research-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
       ]
     },
     {
@@ -18669,6 +19217,140 @@
       ]
     },
     {
+      "concept": "critical-path-method",
+      "page": "graph-algorithms",
+      "taughtBy": [
+        "graph-algorithms"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "critical-path-method",
+      "page": "probability-distribution",
+      "taughtBy": [
+        "probability-distribution"
+      ]
+    },
+    {
+      "concept": "planning-fallacy",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "work-handoff-queues",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "cost-overrun-long-tail",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "cost-overrun-long-tail",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "brooks-law",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "reference-class-forecasting",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "reference-class-forecasting",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "project-forecasting-frontier",
+      "page": "why-we-choose-badly",
+      "taughtBy": [
+        "anchoring-adjustment",
+        "present-bias-hyperbolic-discounting",
+        "default-effect-choice-architecture",
+        "mental-accounting",
+        "overconfidence-calibration",
+        "availability-representativeness",
+        "behavioural-replication-record",
+        "behavioural-frontier"
+      ]
+    },
+    {
       "concept": "paradox-of-thrift",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -20440,43 +21122,43 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3740168,
+  "sizeBytes": 3800724,
   "questionsBytes": 173006,
-  "combinedBytes": 3913174,
-  "indexBytes": 68988,
+  "combinedBytes": 3973730,
+  "indexBytes": 70292,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 212443,
+    "math.edges": 212920,
     "math.questions": 36438,
     "waves.nodes": 80533,
-    "waves.edges": 171874,
+    "waves.edges": 172773,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 90862,
     "circuits.questions": 12351,
     "systems.nodes": 41495,
-    "systems.edges": 130665,
+    "systems.edges": 131174,
     "systems.questions": 21577,
     "measurement.nodes": 61837,
-    "measurement.edges": 221966,
+    "measurement.edges": 231110,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
-    "life.nodes": 149344,
-    "life.edges": 134866,
+    "life.nodes": 159747,
+    "life.edges": 145303,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 102971,
     "earth.questions": 6822,
-    "computing.nodes": 515725,
-    "computing.edges": 486342,
+    "computing.nodes": 515751,
+    "computing.edges": 488197,
     "computing.questions": 2766,
-    "society.nodes": 343575,
-    "society.edges": 499468,
+    "society.nodes": 354422,
+    "society.edges": 510991,
     "society.questions": 3743,
-    "tech.nodes": 64372,
-    "tech.edges": 118222,
+    "tech.nodes": 69799,
+    "tech.edges": 122808,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
@@ -20485,22 +21167,22 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7666,
+    "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 14701,
-    "titles.zh.tech": 3134,
+    "titles.zh.society": 15329,
+    "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9284,
+    "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17260,
-    "titles.en.tech": 3710
+    "titles.en.society": 17951,
+    "titles.en.tech": 4035
   },
   "titleBytes": {
     "titles.zh.math": 3036,
@@ -20509,26 +21191,26 @@
     "titles.zh.systems": 1843,
     "titles.zh.measurement": 2917,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 7666,
+    "titles.zh.life": 8181,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 14701,
-    "titles.zh.tech": 3134,
+    "titles.zh.society": 15329,
+    "titles.zh.tech": 3408,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2272,
     "titles.en.measurement": 3372,
     "titles.en.matter": 4761,
-    "titles.en.life": 9284,
+    "titles.en.life": 9925,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 17260,
-    "titles.en.tech": 3710
+    "titles.en.society": 17951,
+    "titles.en.tech": 4035
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 96443
+  "upfrontBytes": 97747
 }

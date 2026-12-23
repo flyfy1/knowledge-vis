@@ -1,0 +1,177 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-projects-run-late",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "probability-distribution",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "graph-algorithms",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "switches-that-compute",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "monte-carlo",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-we-choose-badly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "poisson-process",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch8.e2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "monte-carlo",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-we-choose-badly",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "graph-algorithms",
+  "switches-that-compute",
+  "probability-distribution",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.mode",
+  "ch1.mean",
+  "ch1.p80",
+  "ch1.on",
+  "ch1.on5",
+  "ch1.on20",
+  "ch1.p50",
+  "ch1.p80f",
+  "ch1.avg",
+  "ch1.onMode",
+  "ch1.onMean",
+  "ch1.onMean20",
+  "ch1.planMean",
+  "ch1.on3",
+  "ch1.on10",
+  "ch1.gam",
+  "ch1.expo",
+  "ch1.tri",
+  "ch1.p80All",
+  "ch1.onR",
+  "ch1.p80R",
+  "ch1.book",
+  "ch1.bookMean",
+  "ch2.all5",
+  "ch2.all3",
+  "ch2.all10",
+  "ch2.need",
+  "ch2.ship",
+  "ch3.on",
+  "ch3.p50",
+  "ch3.p80",
+  "ch3.alone",
+  "ch3.cB",
+  "ch3.cO",
+  "ch3.onR",
+  "ch3.p808",
+  "ch3.p80d",
+  "ch5.one",
+  "ch5.mean",
+  "ch5.fast",
+  "ch5.m50",
+  "ch5.m90",
+  "ch5.m95",
+  "ch5.p80",
+  "ch5.same",
+  "ch5.two",
+  "ch5.k3",
+  "ch8.keep",
+  "ch8.add",
+  "ch8.even",
+  "ch8.keep4",
+  "ch8.add4",
+  "ch8.more1",
+  "ch8.more",
+  "ch8.c2",
+  "ch8.c4",
+  "ch9.k",
+  "ch9.cov",
+  "ch9.in",
+  "ch9.inT",
+  "ch9.in2",
+  "ch9.lo",
+  "ch9.hi",
+  "ch9.lo4",
+  "ch9.hi4",
+  "ch9.off"
+ ]
+}

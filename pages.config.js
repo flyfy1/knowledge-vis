@@ -145,6 +145,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
     { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
+    { id: "work", name: { zh: "工作", en: "Work" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -165,7 +166,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "decision", name: { zh: "判断与决策", en: "Judgement & Decision-Making" } },
     { id: "behaviour", name: { zh: "行为", en: "Behaviour" } },
     { id: "emotion", name: { zh: "情绪与幸福", en: "Emotion & Well-being" } },
-    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } }
+    { id: "social", name: { zh: "社会心理", en: "Social Psychology" } },
+    { id: "motivation", name: { zh: "动力", en: "Motivation" } }
   ],
   "health": [
     { id: "body", name: { zh: "身体", en: "The Body" } },
@@ -377,6 +379,11 @@ window.KNOWLEDGE_ESSAYS = [
   "is-the-golden-ratio-real",
   "why-children-draw-that-way",
   "can-children-wait",
+  "what-keeps-us-going",
+  "what-a-smartwatch-can-measure",
+  "why-projects-run-late",
+  "how-online-ads-pay-a-page",
+  "what-couples-arguments-predict",
   "scarcity-moves"
 ];
 
@@ -2710,6 +2717,13 @@ window.KNOWLEDGE_PAGES = [
     category: "economics", subtopic: "markets", stage: "university", status: "live", path: "economics/markets/how-electricity-is-priced/", created: "2026-12-02"
   },
   {
+    slug: "how-online-ads-pay-a-page",
+    title: { zh: "网站广告是怎么赚钱的：一次展示背后的竞价", en: "How Ad Auctions Work, and How Much AdSense Pays a Web Page" },
+    desc: { zh: "打开网页的一瞬间，广告位怎样被拍卖？谁在出价，底价和中间商各起什么作用，网站能分到多少，一千次浏览的收入为什么差得很远。", en: "How does a web page earn from ads? How ad auctions work, how much AdSense pays per 1,000 views, who takes a cut on the way, and why earnings vary so widely." },
+    tags: [{ zh: "网络广告", en: "Online Advertising" }, { zh: "拍卖", en: "Auctions" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "economics", subtopic: "markets", stage: "senior", status: "live", path: "economics/markets/how-online-ads-pay-a-page/", created: "2026-12-23"
+  },
+  {
     slug: "when-buyers-cant-see-quality",
     title: { zh: "看不清质量的时候：柠檬市场与保险", en: "When Buyers Can't See Quality: Lemons and Insurance" },
     desc: { zh: "二手车市场为什么烂车多？保险为什么要免赔额、要体检？医保为什么要大家都参加？银行为什么宁可不借也不涨利率？这篇从期望和风险厌恶讲起：风险池化、柠檬市场、保险的死亡螺旋、免赔额菜单、信号、道德风险、信贷配给和信用分，八个可以动手的模型，最后是大数据定价、基因信息和医保参保规则的前沿。", en: "Why are used-car lots full of lemons? Why does insurance come with deductibles and medical exams? Why should everyone join public health insurance, and why will a bank refuse a loan rather than raise the rate? Starting from expected value and risk aversion: risk pooling, the market for lemons, the insurance death spiral, deductible menus, signalling, moral hazard, credit rationing and credit scores, with eight hands-on models, ending at the frontier of data-driven pricing, genetic information and enrolment rules." },
@@ -3165,6 +3179,20 @@ window.KNOWLEDGE_PAGES = [
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
   },
   {
+    slug: "what-keeps-us-going",
+    title: { zh: "内在动机和外在动机：干劲是从哪来的", en: "Intrinsic vs Extrinsic Motivation: Where Motivation Comes From" },
+    desc: { zh: "内在动机和外在动机有什么区别？为什么开头最难、中段最没劲，奖励会不会毁掉兴趣，目标和意志力到底管不管用：看证据有多大，再动手试模型。", en: "Intrinsic vs extrinsic motivation explained: why starting is hard, why effort sags midway, whether rewards kill interest, and what goals and willpower do." },
+    tags: [{ zh: "动机", en: "Motivation" }, { zh: "拖延", en: "Procrastination" }, { zh: "工作与激励", en: "Work and Incentives" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "motivation", stage: "senior", status: "live", path: "psychology/motivation/what-keeps-us-going/", created: "2026-12-23"
+  },
+  {
+    slug: "what-couples-arguments-predict",
+    title: { zh: "夫妻吵架能预测离婚吗：研究到底发现了什么", en: "Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen" },
+    desc: { zh: "看伴侣吵一刻钟，真能九成准确地预测离婚？拆开这个数字，再看四骑士、五比一、一个追一个躲、伴侣咨询的效果，以及研究说不了什么。", en: "Can 15 minutes of arguing predict divorce with 90% accuracy? A look at that claim, the four horsemen, the 5:1 ratio, and whether couples therapy works." },
+    tags: [{ zh: "亲密关系", en: "Relationships" }, { zh: "心理学", en: "Psychology" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/what-couples-arguments-predict/", created: "2026-12-23"
+  },
+  {
     slug: "why-we-go-along",
     title: { zh: "明明看得出别人错了，为什么还是跟着说", en: "Why We Go Along with Others" },
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
@@ -3198,6 +3226,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "why-projects-run-late",
+    title: { zh: "项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律", en: "Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law" },
+    desc: { zh: "每一步的估计都不离谱，项目为什么还是晚？从偏斜的工期、互相等待和排队讲到规划谬误、关键路径、布鲁克斯定律，以及哪些办法真有证据。", en: "Why do projects run late even when every estimate is fair? Skewed tasks, waiting on other teams, the planning fallacy, Brooks's law, and what helps." },
+    tags: [{ zh: "项目管理", en: "Project Management" }, { zh: "估时", en: "Estimation" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "work", stage: "senior", status: "live", path: "society/work/why-projects-run-late/", created: "2026-12-23"
+  },
+  {
+    slug: "what-a-smartwatch-can-measure",
+    title: { zh: "智能手表准吗：心率、血压、睡眠和卡路里是怎么测的", en: "How Accurate Are Smartwatches? What They Measure and What They Guess" },
+    desc: { zh: "手表上的数字，哪些是量出来的，哪些是猜出来的？从一束绿光讲起，看心率、心率变异性、血氧、卡路里、睡眠和血压各有多少证据，以及房颤提醒响了有几成是真的。", en: "How accurate are smartwatches for heart rate, HRV, blood oxygen, calories, sleep and blood pressure? What is measured, what is guessed, and what alerts mean." },
+    tags: [{ zh: "智能手表", en: "Smartwatches" }, { zh: "心率", en: "Heart Rate" }, { zh: "心率变异性", en: "Heart Rate Variability" }, { zh: "测量误差", en: "Measurement Error" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "devices", stage: "senior", status: "live", path: "tech/devices/what-a-smartwatch-can-measure/", created: "2026-12-23"
   },
   {
     slug: "how-a-solar-cell-works",

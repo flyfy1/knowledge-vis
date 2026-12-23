@@ -1,0 +1,76 @@
+{
+  "slug": "how-online-ads-pay-a-page",
+  "path": "economics/markets/how-online-ads-pay-a-page/",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "senior",
+  "title": { "zh": "网站广告是怎么赚钱的：一次展示背后的竞价", "en": "How Ad Auctions Work, and How Much AdSense Pays a Web Page" },
+  "desc": {
+    "zh": "打开网页的一瞬间，广告位怎样被拍卖？谁在出价，底价和中间商各起什么作用，网站能分到多少，一千次浏览的收入为什么差得很远。",
+    "en": "How does a web page earn from ads? How ad auctions work, how much AdSense pays per 1,000 views, who takes a cut on the way, and why earnings vary so widely."
+  },
+  "tags": [
+    { "zh": "网络广告", "en": "Online Advertising" },
+    { "zh": "拍卖", "en": "Auctions" },
+    { "zh": "互联网", "en": "The Web" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "real-time-bidding",
+      "anchor": "#ch1",
+      "title": { "zh": "实时竞价：网页加载时的拍卖", "en": "Real-time bidding: an auction while the page loads" },
+      "desc": { "zh": "每次有人打开网页，广告位就问价、比价、卖掉一次；整个过程不超过网页加载的时间。", "en": "Each time a page is opened its ad space is offered, bid for and sold, in no more time than the page takes to load." },
+      "aliases": { "zh": ["实时竞价", "广告竞价", "程序化广告", "网站广告位怎么卖"], "en": ["real-time bidding explained", "RTB", "programmatic advertising", "how do online ad auctions work", "ad exchange"] },
+      "relatedPages": ["auction-basics", "expected-value"]
+    },
+    {
+      "id": "first-price-bid-shading",
+      "anchor": "#ch4",
+      "title": { "zh": "压价：第二价格换成第一价格以后", "en": "Bid shading: from second price to first price" },
+      "desc": { "zh": "付自己的出价时要往下压；换规则那天成交价跳高，买家学会压价后回落到原来附近。", "en": "When winners pay their own bid they bid below value; prices jump when the rule changes and fall back as buyers learn." },
+      "aliases": { "zh": ["第一价格广告拍卖", "广告出价压价"], "en": ["bid shading", "first-price ad auction", "why did Google move to first-price auctions"] },
+      "relatedPages": ["auction-basics", "mechanism-design"]
+    },
+    {
+      "id": "position-auction-gsp",
+      "anchor": "#ch5",
+      "title": { "zh": "搜索广告的多个位置：广义第二价格", "en": "Search ad slots: the generalized second-price auction" },
+      "desc": { "zh": "几个位置一起卖，付下一名的价；照实出价不一定最好，有时退一位赚得更多。", "en": "Several places sold together at the next bidder's price; honest bidding is not always best, and dropping a place can pay more." },
+      "aliases": { "zh": ["广义第二价格拍卖", "搜索广告排名", "竞价排名怎么收费"], "en": ["generalized second-price auction", "GSP auction", "how do Google Ads auctions work", "position auction"] },
+      "relatedPages": ["auction-basics", "mechanism-design"]
+    },
+    {
+      "id": "ad-reserve-price",
+      "anchor": "#ch6",
+      "title": { "zh": "广告底价", "en": "Floor prices for ads" },
+      "desc": { "zh": "竞价的人少时底价能多卖钱，人多时几乎没用；定得太高会让广告位空着。", "en": "A floor adds income when few bid and almost none when many do; set too high, it leaves space unsold." },
+      "aliases": { "zh": ["广告底价", "拍卖保留价"], "en": ["ad floor price", "price floor CPM", "auction reserve price"] },
+      "relatedPages": ["auction-basics", "why-a-few-firms-win"]
+    },
+    {
+      "id": "publisher-revenue-chain",
+      "anchor": "#ch7",
+      "title": { "zh": "从广告主的钱到网站的收入", "en": "From advertiser spend to page income" },
+      "desc": { "zh": "浏览 × 广告数 × 价格 × 留下的比例；中间几层收费，价格又是长尾的，所以只能给出范围。", "en": "Views × ads × price × share kept; fees come off at several layers and prices have a long tail, so only a range is honest." },
+      "aliases": { "zh": ["网站广告收入", "AdSense 分成", "一千次浏览多少钱", "页面 RPM", "CPM 是什么"], "en": ["how does AdSense work", "how much does AdSense pay per 1000 views", "AdSense revenue share", "AdSense RPM by country", "CPM vs RPM", "website ad revenue"] },
+      "relatedPages": ["numbers-lie", "expected-value"]
+    },
+    {
+      "id": "ad-tracking-value",
+      "anchor": "#ch9",
+      "title": { "zh": "跟踪值多少钱，谁付代价", "en": "What ad tracking is worth, and who pays" },
+      "desc": { "zh": "两个随机实验里，没有第三方 Cookie 的读者让网站少收约三成到五成；读者付出的是隐私和等待。", "en": "In two experiments, readers without third-party cookies brought sites about three to five tenths less; readers pay in privacy and waiting." },
+      "aliases": { "zh": ["第三方 Cookie", "广告跟踪", "广告拦截", "可见展示", "无效点击"], "en": ["third-party cookies", "ad tracking", "ad blocking", "viewable impression", "invalid clicks"] },
+      "relatedPages": ["how-web-login-works", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "online-ads-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "网络广告的未解问题（2026）", "en": "Open questions about online ads (2026)" },
+      "desc": { "zh": "法院要求的改动、没有跨站跟踪的广告、会学习的出价算法：对网站收入的影响都还没有定论。", "en": "Court-ordered changes, ads without cross-site tracking and bidding algorithms that learn: the effect on sites is not yet known." },
+      "aliases": { "zh": ["谷歌广告垄断案", "Cookie 停用"], "en": ["Google ad tech case", "Privacy Sandbox", "algorithmic collusion in auctions"] },
+      "relatedPages": ["why-a-few-firms-win"]
+    }
+  ]
+}

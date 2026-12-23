@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "monte-carlo",
- "refs": [],
+ "refs": [
+  {
+   "from": "s6e",
+   "to": "why-projects-run-late",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
   {
    "from": "hashing",
@@ -197,6 +203,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
     }
    ]
   },

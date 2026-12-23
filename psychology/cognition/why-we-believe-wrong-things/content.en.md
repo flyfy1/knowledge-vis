@@ -321,7 +321,7 @@ Why does this help a wrong belief survive? Because **if you do not remember bein
 
 What can be done? In a 2012 review, Neal Roese and Kathleen Vohs concluded that thinking seriously about how things could have turned out otherwise can reduce it. But the meta-analysis above did not see the various remedies clearly lower the effect. A record made beforehand is safer than an effort made afterwards: **write down your prediction and how sure you are, and date it.** Paper does not change its story.
 
-**Where this chapter stops.** Sometimes it is reasonable to find an event more likely afterwards, because you have learned something. The bias lies in remembering today’s knowledge as yesterday’s. Whether your confidence is accurate in the first place is another subject; see [[why-we-choose-badly#ch5|Chapter 5 of “Why We Choose Badly, Predictably”]]. For why “I’ve got this” is often unreliable when studying, see [[why-we-forget#ch8|Chapter 8 of “Why We Forget What We Studied”]]. {.take}
+**Where this chapter stops.** Sometimes it is reasonable to find an event more likely afterwards, because you have learned something. The bias lies in remembering today’s knowledge as yesterday’s. Whether your confidence is accurate in the first place is another subject; see [[why-we-choose-badly#ch5|Chapter 5 of “Why We Choose Badly, Predictably”]]. For why “I’ve got this” is often unreliable when studying, see [[why-we-forget#ch8|Chapter 8 of “Why We Forget What We Studied”]]. Once a couple has split up, every argument looks like a sign; see [[what-couples-arguments-predict#ch1|Can Arguments Predict Divorce?, chapter 1]]. {.take}
 
 ## What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper {#ch7}
 

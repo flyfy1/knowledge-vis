@@ -15,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223c",
+  "version": "20261223d",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；研究结果在写作时对照过公开来源，清单见 BRIEF.md，其中不少只读到摘要；模型的数字在测试里用枚举、另写的模拟和论文公布的数字核对过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。",
     "en": "Written by Claude Code (claude-opus-5-6). Findings were checked against published sources while writing, listed in BRIEF.md; for many only the abstract was read. The models are tested against enumeration, separately written simulations and published figures. Independently reviewed and revised on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session; the reviewer is also an AI."

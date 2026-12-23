@@ -4,6 +4,7 @@
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
@@ -19,6 +20,7 @@ Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
+Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Total fertility rate and the replacement level of 2.1
@@ -32,11 +34,13 @@ The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
+Bid shading: from second price to first price
 Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
+The planning fallacy: planning for the best case again
 Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
@@ -51,14 +55,18 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
+Search ad slots: the generalized second-price auction
 Regional examination quotas
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
 The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
+Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
+Floor prices for ads
 Character frequency and coverage: a few thousand characters cover a book
+The long tail of overruns: the middle project is on budget, the average is not
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -74,6 +82,7 @@ Money growth and inflation
 r > g and the tail of the wealth distribution
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
+Brooks's law: adding people to a late project
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
@@ -87,9 +96,11 @@ The keju and social mobility debate
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
+From advertiser spend to page income
 The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
+What ad tracking is worth, and who pays
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
@@ -103,6 +114,7 @@ The frontier of research on the keju (2026)
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)
+Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
@@ -114,7 +126,9 @@ The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+Open questions about online ads (2026)
 Ancient DNA and the Black Death: Open Questions (2026)
+The frontier of project forecasting: what is not known
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags

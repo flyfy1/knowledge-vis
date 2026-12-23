@@ -1,0 +1,69 @@
+{
+  "slug": "what-keeps-us-going",
+  "kind": "essay",
+  "category": "psychology",
+  "subtopic": "motivation",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/motivation/what-keeps-us-going/",
+  "tags": [
+    { "zh": "动机", "en": "Motivation" },
+    { "zh": "拖延", "en": "Procrastination" },
+    { "zh": "工作与激励", "en": "Work and Incentives" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-23",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；主要研究对照了摘要或全文，少数老研究只按后人转述；模型数字由页面代码算出并有测试钉住。2026-12-23 由另一个 Claude（claude-opus-5-6）会话独立复核并改正。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; the main studies were checked against abstracts or full texts, and a few old ones only against later accounts; the model numbers come from the page's own code and are pinned by tests. Independently reviewed and corrected on 2026-12-23 by a separate Claude (claude-opus-5-6) session."
+  },
+  "dynamicKeys": {
+    "u": [
+      "min",
+      "day"
+    ],
+    "ch2.say": [
+      "both",
+      "one",
+      "none"
+    ],
+    "ch3.say": [
+      "one",
+      "up",
+      "same",
+      "down"
+    ],
+    "ch4.say": [
+      "one",
+      "some",
+      "many"
+    ],
+    "ch6.say": [
+      "fit",
+      "miss",
+      "start",
+      "shallow"
+    ],
+    "ch7.say": [
+      "low",
+      "mid",
+      "high"
+    ]
+  }
+}

@@ -44,6 +44,12 @@
   ul.saved li{border-top:1px solid var(--line)}
   ul.saved a{display:flex;align-items:center;min-height:44px;padding:4px 2px;text-decoration:none;color:var(--text)}
   ul.saved a:hover{color:var(--cyan)}
+  .pack{border-color:var(--cyan)}
+  .pack[data-phase=done]{border-color:var(--green)}
+  .pack[data-phase=missing],.pack[data-phase=space]{border-color:var(--amber)}
+  .pack .big{font-size:22px;line-height:1.35;font-weight:700;margin:0 0 6px}
+  .pack[data-phase=done] .big{color:var(--green)}
+  .pack ul{margin:8px 0;padding-left:20px;font-size:14px;overflow-wrap:anywhere}
   .status-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--green)}
   .offline .status-dot{background:var(--amber)}
 </style>
@@ -62,6 +68,15 @@
     <p class="dim" id="missingPath"></p>
   </div>
 
+  <section id="pack" class="panel pack" aria-labelledby="packTitle">
+    <p class="big" id="packTitle" role="status"></p>
+    <p id="packText"></p>
+    <progress id="packBar" max="1" value="0" hidden></progress>
+    <ul id="packMissing" hidden></ul>
+    <p class="dim" id="packNote"></p>
+    <div class="buttons"><button id="packGo" class="primary" type="button" hidden></button> <button id="packPause" type="button" hidden></button> <button id="packCheck" type="button" hidden></button></div>
+  </section>
+
   <div class="panel">
     <p data-t="how1"></p>
     <p data-t="how2" class="dim"></p>
@@ -75,11 +90,10 @@
     <table class="cats" id="cats"></table>
   </div>
 
-  <h2 data-t="dlH"></h2>
-  <div class="panel">
+  <h2 data-t="dlH" class="notPack"></h2>
+  <div class="panel notPack">
     <div class="buttons">
       <button id="dlRead" class="primary" type="button" disabled></button>
-      <button id="saveAll" type="button" disabled></button>
     </div>
     <div class="buttons">
       <button id="pause" type="button" hidden></button>
@@ -89,8 +103,8 @@
     <p id="allStatus" class="dim" role="status" aria-live="polite"></p>
   </div>
 
-  <h2 data-t="autoH"></h2>
-  <div class="panel">
+  <h2 data-t="autoH" class="notPack"></h2>
+  <div class="panel notPack">
     <p data-t="autoInfo" class="dim"></p>
     <label><span data-t="autoLabel"></span>
       <select id="limit">
@@ -109,6 +123,7 @@
 </div>
 <script>window.KGOfflinePage = true;</script>
 <script src="/offline-sync.mjs"></script>
+<script src="/offline-pack.mjs"></script>
 <script>
 (function () {
   'use strict';
@@ -119,7 +134,7 @@
       missing: '这一页还没有保存，没网时打不开。联网后打开一次，它就会存下来。',
       how1: '打开过的页面会连同它的图、模型和交互一起保存在这个浏览器里，没网也能看。',
       how2: '联网、没开省流量时，浏览器会在空闲时慢慢下载和你读过的内容相邻的页面，读得越多，存得越多（不超过下面的上限）。',
-      how3: '想提前存好（坐飞机、地铁前），用下面的按钮。手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开。',
+      how3: '手机上可以「添加到主屏幕」/「安装应用」，像 App 一样打开；装好以后会自动保存全部内容。',
       storedH: '已经存了什么', dlH: '下载', autoH: '自动下载',
       summary: function (n, total) { return '已保存 ' + n + ' / ' + total + ' 页'; },
       storage: function (used, quota, persisted) { return '本站离线数据约 ' + used + ' MB' + (quota ? '，浏览器给的空间约 ' + quota + ' MB' : '') + '。' + (persisted ? '已设为持久保存，浏览器不会自动清掉。' : '浏览器空间紧张时可能清掉它。'); },
@@ -127,9 +142,20 @@
       catBtn: '下载这一类', catDone: '已全部存好',
       dlRead: function (n, mb) { return '下载读过的和相邻的（' + n + ' 页，约 ' + mb + ' MB）'; },
       dlReadNone: '下载读过的和相邻的（还没读过页面）',
-      allBtn: function (n, mb) { return '保存全部 ' + n + ' 页（约 ' + mb + ' MB）'; },
+      pack: {
+        idle: '把全部内容存到这台设备', ask: '现在用的是移动数据', list: '正在准备…', load: '正在保存全部内容', wait: '等待网络', check: '正在逐个核对文件', done: '全部存好了，可以离线使用',
+        missing: function (n) { return '还缺 ' + n + ' 个文件'; }, space: '空间不够，没有存完', paused: '已暂停', old: '再刷新一次本页就可以开始', elsewhere: '另一个标签页正在保存',
+        idleText: function (size) { return '坐飞机前点一次：全部文章（中文和英文）、交互、搜索、知识地图，约 ' + (size ? size + ' MB' : '200 MB') + '。中途断开也没关系，下次接着存。'; },
+        askText: function (size) { return '全部内容约 ' + (size ? size + ' MB' : '200 MB') + '，传输时会压缩，流量大约是它的三分之一。要用移动数据下载吗？'; },
+        count: function (n, total, mb, all) { return n + ' / ' + total + ' 个文件 · ' + mb + ' / ' + all + ' MB'; },
+        waitText: '有网时会自动继续，已经存好的不会丢。需要登录的 Wi-Fi，请先在浏览器里登录。', keepOpen: '请让这一页开着，屏幕会保持亮着。已经存下的文章现在就能离线打开。',
+        doneText: function (n, mb, when) { return n + ' 个文件，' + mb + ' MB，每一个都和清单核对过。上次核对：' + when + '。'; },
+        older: function (when) { return '离线可以完整使用 ' + when + ' 核对过的那一版。'; }, some: '已经存下的部分离线能打开。',
+        newer: '网站有新内容，存好之前继续用现在这一版。', spaceText: function (need, free) { return '还需要约 ' + need + ' MB，浏览器只给了 ' + free + ' MB。清理手机空间后再试。'; },
+        notKept: '浏览器没有保证长期保存。空间紧张时系统可能清掉它，出发前请再打开这一页看一眼。', go: '保存全部', resume: '继续', fetch: '补上缺的文件', update: '更新到最新', pause: '暂停', check: '再核对一遍'
+      },
       cancel: '停止', pause: '暂停', resume: '继续',
-      loading: '正在读取页面清单…', unavailable: '页面清单要联网才能读取（或离线功能还没启用：刷新一次本页）。',
+      unavailable: '页面清单要联网才能读取（或离线功能还没启用：刷新一次本页）。',
       needSW: '这个浏览器还没启用离线功能。刷新一次本页再试。',
       quota: function (mb) { return '浏览器可用空间只剩约 ' + mb + ' MB，可能存不下。'; },
       progress: function (done, total, mb) { return '已处理 ' + done + ' / ' + total + ' 项，新下载约 ' + mb + ' MB'; },
@@ -148,7 +174,7 @@
       missing: 'This page has not been saved yet, so it cannot open offline. Open it once while online and it will be kept.',
       how1: 'Every page you open is kept in this browser with its figures, models and interactive parts, and works without a network.',
       how2: 'While you are online and not saving data, the browser slowly downloads pages next to what you have read in idle moments: the more you read, the more is kept (up to the limit below).',
-      how3: 'To save ahead (before a flight or the subway), use the buttons below. On a phone, “Add to Home screen” / “Install app” opens the site like an app.',
+      how3: 'On a phone, “Add to Home screen” / “Install app” opens the site like an app; once installed, it saves everything by itself.',
       storedH: 'What is stored', dlH: 'Download', autoH: 'Automatic download',
       summary: function (n, total) { return n + ' of ' + total + ' pages saved'; },
       storage: function (used, quota, persisted) { return 'Offline data about ' + used + ' MB' + (quota ? ' of about ' + quota + ' MB the browser allows' : '') + '. ' + (persisted ? 'Storage is persistent: the browser will not clear it on its own.' : 'The browser may clear it when space runs low.'); },
@@ -156,9 +182,20 @@
       catBtn: 'Download', catDone: 'All saved',
       dlRead: function (n, mb) { return 'Download what I have read + neighbours (' + n + ' pages, about ' + mb + ' MB)'; },
       dlReadNone: 'Download what I have read + neighbours (nothing read yet)',
-      allBtn: function (n, mb) { return 'Save all ' + n + ' pages (about ' + mb + ' MB)'; },
+      pack: {
+        idle: 'Save everything on this device', ask: 'You are on mobile data', list: 'Preparing…', load: 'Saving everything', wait: 'Waiting for a connection', check: 'Checking every file', done: 'Everything is saved, ready to use offline',
+        missing: function (n) { return n + (n === 1 ? ' file is' : ' files are') + ' still missing'; }, space: 'Not enough space to save everything', paused: 'Paused', old: 'Reload this page once more to start', elsewhere: 'Another tab is saving',
+        idleText: function (size) { return 'Press once before a flight: every essay (Chinese and English), the interactive parts, search and the atlas, about ' + (size ? size + ' MB' : '200 MB') + '. If it is interrupted, it continues where it stopped.'; },
+        askText: function (size) { return 'Everything is about ' + (size ? size + ' MB' : '200 MB') + '; it is compressed on the way to roughly a third of that. Download over mobile data?'; },
+        count: function (n, total, mb, all) { return n + ' / ' + total + ' files · ' + mb + ' / ' + all + ' MB'; },
+        waitText: 'It continues by itself when there is a connection; nothing saved is lost. If the Wi-Fi has a login page, log in to it in the browser first.', keepOpen: 'Please keep this page open; the screen stays on. Essays already saved open offline right away.',
+        doneText: function (n, mb, when) { return n + ' files, ' + mb + ' MB, each one checked against the list. Last check: ' + when + '.'; },
+        older: function (when) { return 'The complete version checked on ' + when + ' works offline.'; }, some: 'What is saved so far opens offline.',
+        newer: 'The site has something new. Until it is saved, you keep using the present version.', spaceText: function (need, free) { return 'About ' + need + ' MB more is needed and the browser allows ' + free + ' MB. Free some space on the device and try again.'; },
+        notKept: 'The browser does not promise to keep this. It may clear it when space runs low, so look at this page again before you leave.', go: 'Save everything', resume: 'Continue', fetch: 'Fetch what is missing', update: 'Update now', pause: 'Pause', check: 'Check again'
+      },
       cancel: 'Stop', pause: 'Pause', resume: 'Resume',
-      loading: 'Reading the page list…', unavailable: 'The page list needs a network connection (or offline support is not active yet: reload this page).',
+      unavailable: 'The page list needs a network connection (or offline support is not active yet: reload this page).',
       needSW: 'Offline support is not active in this tab yet. Reload this page and try again.',
       quota: function (mb) { return 'The browser has only about ' + mb + ' MB of storage left; it may not all fit.'; },
       progress: function (done, total, mb) { return done + ' / ' + total + ' items done, about ' + mb + ' MB newly downloaded'; },
@@ -186,7 +223,7 @@
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === lang); });
     $('limit').options[0].textContent = t('autoOff');
-    renderNet(); refresh();
+    renderNet(); refresh(); if (typeof drawPack === 'function') drawPack();
   }
   function renderNet() {
     var on = navigator.onLine;
@@ -235,8 +272,7 @@
       var busy = !!(job && !job.finished);
       $('dlRead').textContent = s.readSet ? t('dlRead')(s.readSet, mb(s.readSetBytes + s.searchBytes)) : t('dlReadNone');
       $('dlRead').disabled = busy || !s.readSet;
-      $('saveAll').textContent = s.allPages ? t('allBtn')(s.allPages, mb(s.allBytes)) : t('loading');
-      $('saveAll').disabled = busy || !s.allPages;
+      document.querySelectorAll('.notPack').forEach(function (el) { el.hidden = !!s.pack; });
       $('limit').value = String(s.limit);
       $('autoState').textContent = (t('autoState')[s.auto] || '');
       listSaved(s);
@@ -247,6 +283,11 @@
     caches.keys().then(function (names) {
       var pageCaches = names.filter(function (n) { return n === 'visual-pages-v1' || n.indexOf('visual-shell-') === 0; });
       return Promise.all(pageCaches.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); }));
+    }).then(function (lists) {
+      return K.packActive().then(function (a) {
+        if (a) lists.push(Object.keys(a.files).map(function (p) { return {url: location.origin + p}; }));
+        return lists;
+      });
     }).then(function (lists) {
       return K.manifest().then(function (m) {
         var seen = {}, items = [];
@@ -291,11 +332,48 @@
     if (Date.now() - lastRefresh > 3000) { lastRefresh = Date.now(); refresh(); }
   }
 
+  // ---------- everything (offline-pack.mjs) ----------
+  var P = null, size = null, wake = null, lastPhase = '';
+  function when(ms) { return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-CN' : 'en-GB', {dateStyle: 'medium', timeStyle: 'short'}).format(ms); }
+  function drawPack(s) {
+    if (!P) { $('packTitle').textContent = t('pack').idle; $('packText').textContent = ('caches' in window) ? t('unavailable') : t('needSW'); return; }
+    s = s || P.state();
+    var w = t('pack'), phase = s.elsewhere && s.phase === 'idle' ? 'elsewhere' : s.phase, busy = /^(list|load|wait|check)$/.test(phase), a = s.active, whole = size ? mb(size.bytes) : '';
+    $('pack').setAttribute('data-phase', phase);
+    $('packTitle').textContent = (phase === 'done' ? '✓ ' : '') + (typeof w[phase] === 'function' ? w[phase](s.missing.length) : w[phase]);
+    $('packText').textContent = phase === 'done' ? w.doneText(a.count, mb(a.bytes), when(a.checked)) : phase === 'idle' ? w.idleText(whole) : phase === 'ask' ? w.askText(whole) :
+      phase === 'space' ? w.spaceText(mb(s.needBytes || 0), mb(s.freeBytes || 0)) : phase === 'check' ? s.files + ' / ' + s.total : s.totalBytes ? w.count(s.files, s.total, mb(s.bytes), mb(s.totalBytes)) : '';
+    $('packBar').hidden = !busy && phase !== 'paused'; $('packBar').value = phase === 'check' ? s.files / Math.max(1, s.total) : s.bytes / Math.max(1, s.totalBytes);
+    $('packMissing').hidden = phase !== 'missing'; $('packMissing').textContent = '';
+    if (phase === 'missing') s.missing.slice(0, 12).forEach(function (p) { var li = document.createElement('li'); try { li.textContent = decodeURIComponent(p); } catch (e) { li.textContent = p; } $('packMissing').appendChild(li); });
+    if (s.missing.length > 12 && phase === 'missing') { var more = document.createElement('li'); more.textContent = '+ ' + (s.missing.length - 12); $('packMissing').appendChild(more); }
+    $('packNote').textContent = [phase === 'wait' ? w.waitText : '', phase === 'load' && !a ? w.keepOpen : '',
+      phase === 'done' && s.newer ? w.newer : '', phase !== 'done' && a && phase !== 'missing' ? w.older(when(a.checked)) : '', /^(missing|space|paused)$/.test(phase) && !a ? w.some : '',
+      phase === 'done' && s.persisted === false ? w.notKept : ''].filter(Boolean).join(' ');
+    var go = phase === 'idle' || phase === 'ask' ? w.go : phase === 'paused' ? w.resume : phase === 'missing' ? w.fetch : phase === 'space' ? w.resume : phase === 'done' && s.newer ? w.update : '';
+    $('packGo').hidden = !go; $('packGo').textContent = go;
+    $('packPause').hidden = !/^(load|wait)$/.test(phase) || !!s.elsewhere; $('packPause').textContent = w.pause;
+    $('packCheck').hidden = phase !== 'done'; $('packCheck').textContent = w.check;
+    // A phone that goes to sleep stops the download.
+    if (busy && !wake && navigator.wakeLock && document.visibilityState === 'visible') { wake = navigator.wakeLock.request('screen').then(function (l) { l.addEventListener('release', function () { wake = null; }); return l; }, function () { return null; }); }
+    if (!busy && wake) { wake.then(function (l) { if (l) l.release(); }); wake = null; }
+    if (phase !== lastPhase) { lastPhase = phase; refresh(); }
+  }
+  function takePack() {
+    if (P || !window.KGPack) return;
+    P = window.KGPack;
+    P.on(drawPack);
+    P.size().then(function (s) { size = s; drawPack(); });
+  }
+  addEventListener('kg-pack', takePack); takePack();
+  $('packGo').addEventListener('click', function () { P.start(); });
+  $('packPause').addEventListener('click', function () { P.pause(); });
+  $('packCheck').addEventListener('click', function () { P.recheck(); });
+
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.addEventListener('click', function () { lang = b.getAttribute('data-lang'); try { localStorage.setItem('knowledge-lang', lang); } catch (e) {} render(); });
   });
   $('dlRead').addEventListener('click', function () { start('read'); });
-  $('saveAll').addEventListener('click', function () { start('all'); });
   $('pause').addEventListener('click', function () {
     if (!job) return;
     if (job.paused) { job.resume(); $('pause').textContent = t('pause'); } else { job.pause(); $('pause').textContent = t('resume'); }

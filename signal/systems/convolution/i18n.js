@@ -154,8 +154,9 @@ const STR = {
     "site.bl.8": "<a href=\"../lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../lti-systems/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Convolution · One Interaction at a Time",
@@ -303,8 +304,9 @@ const STR = {
     "site.bl.8": "<a href=\"../lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../lti-systems/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
     "site.bl.10": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

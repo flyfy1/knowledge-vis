@@ -1,0 +1,149 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-online-ads-pay-a-page",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "expected-value",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "auction-basics",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "auction-basics",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "auction-basics",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "mechanism-design",
+   "anchor": "s1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "expected-value",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-web-login-works",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "how-chromium-renders-a-web-page",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.o3",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch10"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-web-login-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "auction-basics",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "expected-value",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "mechanism-design",
+  "numbers-lie",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch3.e",
+  "ch4.b",
+  "ch4.j",
+  "ch4.a",
+  "ch5.p1",
+  "ch5.p2",
+  "ch5.turn",
+  "ch6.n0",
+  "ch6.n1",
+  "ch6.g6",
+  "ch7.g",
+  "ch8.top",
+  "ch11.lo",
+  "ch11.hi",
+  "ch11.k"
+ ]
+}

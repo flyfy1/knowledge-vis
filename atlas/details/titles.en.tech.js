@@ -5,16 +5,19 @@ How GPS finds you: pseudoranges and clock bias
 Inertia and grid frequency
 Evaporation absorbs heat, condensation releases it: refrigerants and boiling point
 The Otto cycle and compression ratio
+Photoplethysmography: counting heartbeats with light
 X-ray attenuation: why bone shows up white
 Accelerometer: a proof mass on a spring
 Delay sets the highest frequency that can be cancelled
 CT: rebuilding a slice from projections (Radon transform and filtered back-projection)
 Torque, power and the gearbox
 Governor droop and automatic generation control
+Motion artefacts and cadence lock
 The vapour-compression cycle: compress, condense, throttle, evaporate
 The coefficient of performance and its Carnot ceiling
 Why dead reckoning drifts
 Feedback cancelling, howling and the waterbed effect
+Heart rate variability (RMSSD) and missed beats
 Following the load curve
 How an electric motor makes torque
 Ultrasound: echo timing, acoustic impedance and Doppler
@@ -24,7 +27,9 @@ Where a car's energy goes over 100 km
 Heat pumps in the cold: balance point, backup heat and defrost
 Why transmission uses high voltage
 MRI: precession, T1/T2 and k-space
+Pulse oximetry: two colours of light, and the evidence on skin tone
 How much heat a house loses: UA, degree days and the heating bill
+Why calories on a watch are far off
 Passive isolation, and why voices still get through
 Radiation dose: millisieverts, background and common scans
 Regenerative braking and motorway drag
@@ -35,12 +40,14 @@ Metamerism: how a screen fools the eye
 The refrigerant bill: ozone and global warming potential
 Three-phase power
 Transparency mode
+How many smartwatch alerts are real
 Well-to-wheel emissions and the grid
 The frontier of car powertrains (2026)
 The duck curve and net load
 The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps
 The noise-cancelling frontier: hear earlier, fit each wearer, choose what to remove
 Compression: store only the surprise
+Wearable health monitoring: open questions (2026)
 Grid storage and round-trip efficiency
 Path loss and Shannon capacity
 Cascading blackouts and load shedding

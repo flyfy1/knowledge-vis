@@ -1,0 +1,36 @@
+{
+  "slug": "what-couples-arguments-predict",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "psychology",
+  "subtopic": "social",
+  "stage": "senior",
+  "status": "live",
+  "path": "psychology/social/what-couples-arguments-predict/",
+  "tags": [
+    { "zh": "亲密关系", "en": "Relationships" },
+    { "zh": "心理学", "en": "Psychology" },
+    { "zh": "统计", "en": "Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成。研究数字对照论文或摘要写作，哪些只读了摘要，逐条见 BRIEF.md。同日由另一个 Claude 会话独立审校，没有真人专家审阅。",
+    "en": "Written by Claude on 2026-12-23. Research figures were written against the papers or their abstracts; which were read only as abstracts is itemised in BRIEF.md. Reviewed the same day by a separate Claude session; no human expert has reviewed it."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/ch*-model.html"] }],
+  "dynamicKeys": {
+    "ch3.say": ["noise", "weak", "real"],
+    "ch4.say": ["above", "below"],
+    "ch6.mode": ["hToS", "sToH", "both", "third"],
+    "ch6.true": ["hToS", "sToH", "both", "third"],
+    "ch6.say": ["hToS", "sToH", "both", "third"],
+    "ch7.cv": ["a", "b", "all"],
+    "ch7.side": ["b", "a", "both"],
+    "ch7.say": ["fake", "even", "hidden", "flat", "lean"],
+    "ch9.trial": ["edu", "shm", "our", "own"],
+    "ch9.say": ["edu", "shm", "our", "own"]
+  }
+}

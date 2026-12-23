@@ -235,6 +235,15 @@
    ]
   },
   {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "how-noise-cancelling-works",
    "links": [
     {

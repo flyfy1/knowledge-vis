@@ -48,6 +48,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch5.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch6.limit",
    "to": "what-stress-does",
    "anchor": "ch4"
@@ -69,6 +74,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch5"
     }
    ]

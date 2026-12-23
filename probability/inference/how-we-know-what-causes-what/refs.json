@@ -53,6 +53,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-couples-arguments-predict",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -245,6 +250,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-online-ads-pay-a-page",
+   "links": [
+    {
+     "from": "ch2",
      "to": "ch1"
     }
    ]
@@ -477,6 +491,28 @@
    ]
   },
   {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    },
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {
@@ -487,6 +523,15 @@
   },
   {
    "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
    "links": [
     {
      "from": "ch8",

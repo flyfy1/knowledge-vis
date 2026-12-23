@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2490 linked page pairs · 1571 covered by an atlas edge · 14 with no concept on one side · **905 to do**.
+2560 linked page pairs · 1625 covered by an atlas edge · 14 with no concept on one side · **921 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1696,6 +1696,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
 
+## 管教：什么真的管用 / Discipline: What Actually Works → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `discipline-that-works#ch4` → `what-keeps-us-going#ch6`: partial-reinforcement-extinction-burst → overjustification-crowding-out
+
 ## 管教：什么真的管用 / Discipline: What Actually Works → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 
 - `discipline-that-works#ch5` → `can-children-wait#ch8`: effect-size-overlap → executive-function-training-transfer
@@ -2562,6 +2566,10 @@ anchor; a link to the page top has no anchor).
 ## 电价是怎么定出来的 / How Electricity Is Priced → 简单电路 · 电流要走一圈 / Simple Circuits · Current Must Go Round
 
 - `how-electricity-is-priced#ch9` → `simple-circuits#step3`: ? → simple-circuits
+
+## 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page → Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page
+
+- `how-online-ads-pay-a-page#ch9` → `how-chromium-renders-a-web-page#ch1`: ad-tracking-value → chromium-renderingng-pipeline
 
 ## 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance → 维克里拍卖（第二价格拍卖）：为什么报真实价格最划算 / Vickrey Auction Explained: Second-Price vs First-Price Bids
 
@@ -3625,6 +3633,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-believe-wrong-things#ch6` → `why-we-forget#ch8`: hindsight-bias → illusion-of-learning
 
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `why-we-believe-wrong-things#ch6` → `what-couples-arguments-predict#ch1`: hindsight-bias → ?
+
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `why-we-believe-wrong-things#ch9` → `how-vaccines-work`: backfire-effect → ?
@@ -3707,6 +3719,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
 
+## 钱能买到多少快乐 / How Much Happiness Money Buys → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `what-makes-people-happy#ch5` → `what-keeps-us-going#ch6`: hedonic-adaptation → overjustification-crowding-out
+
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-makes-people-happy#ch6` → `what-stress-does#ch4`: ? → allostatic-load
@@ -3714,6 +3730,14 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `what-stress-does#ch4` → `what-sleep-does#ch9`: allostatic-load → ?
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `what-stress-does#ch5` → `what-couples-arguments-predict#ch8`
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `what-stress-does#ch6` → `what-keeps-us-going#ch5`: controllability-learned-helplessness → ?
 
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 运动到底改变了身体什么 / What Exercise Changes in the Body
 
@@ -3726,6 +3750,37 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 一条健康新闻该信几分 / How to Read a Medical Study
 
 - `what-stress-does#ch9` → `how-to-read-a-medical-study#ch7`: ? → meta-analysis-forest-plot
+
+## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
+
+- `what-stress-does#ch10` → `what-a-smartwatch-can-measure#ch7`: stress-research-frontier → ?
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 钱能买到多少快乐 / How Much Happiness Money Buys
+
+- `what-keeps-us-going#ch5` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-keeps-us-going#ch5` → `what-stress-does#ch6`: ? → controllability-learned-helplessness
+- `what-keeps-us-going#ch8` → `what-stress-does#ch3`: ? → arousal-performance-inverted-u
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `what-keeps-us-going#ch6` → `discipline-that-works#ch5`: overjustification-crowding-out → effect-size-overlap
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `what-keeps-us-going#ch10` → `how-we-know-what-causes-what#ch6`: motivation-research-frontier → statistical-power-replication
+
+## 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-couples-arguments-predict#ch8` → `what-stress-does#ch5`
+- `what-couples-arguments-predict#ch9` → `what-stress-does#ch7`: ? → challenge-threat-appraisal
+
+## 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch6`: couples-research-frontier → hindsight-bias
+- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch1`: couples-research-frontier → confirmation-bias
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
@@ -3758,6 +3813,10 @@ anchor; a link to the page top has no anchor).
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
+
+- `why-we-go-along#ch9` → `what-couples-arguments-predict#ch3`: ? → divorce-prediction-crossvalidation
 
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
@@ -3830,6 +3889,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
 - `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
+
+## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-a-smartwatch-can-measure#ch7` → `what-stress-does#ch10`: ? → stress-research-frontier
+
+## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
+
+- `what-a-smartwatch-can-measure#ch11` → `convolution#step2`: ? → convolution
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 磁场与洛伦兹力 · 力总是垂直于速度 / Magnetic Force · The Force Is Always Sideways to the Velocity
 

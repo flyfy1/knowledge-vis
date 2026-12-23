@@ -120,6 +120,21 @@
     return manifestP;
   }
 
+  // ---------- the pack (offline-pack.mjs): the whole site, saved on purpose ----------
+  var PACK = 'visual-pack-v1';
+  function packActive() {
+    return caches.has(PACK).then(function (has) {
+      return has ? caches.match(loc.origin + '/__pack/active', {cacheName: PACK}).then(function (r) { return r ? r.json() : null; }) : null;
+    }).catch(function () { return null; });
+  }
+  // The installed app saves everything by itself; elsewhere only after somebody asked for it.
+  function installed() { return !!((global.matchMedia && global.matchMedia('(display-mode: standalone)').matches) || nav.standalone); }
+  function packWanted() { try { return !!JSON.parse(global.localStorage.getItem('kg-pack') || '{}').want; } catch (e) { return false; } }
+  function loadPack() {
+    if (global.KGPack || doc.querySelector('script[data-kg-pack]')) return;
+    var s = doc.createElement('script'); s.src = '/offline-pack.mjs'; s.async = true; s.setAttribute('data-kg-pack', ''); doc.head.appendChild(s);
+  }
+
   // ---------- storage checks ----------
   // One keys() pass per job into a set of stored paths (a per-file caches.match with ignoreSearch scans the whole
   // cache, which is slow once a reader has saved thousands of files).
@@ -367,13 +382,14 @@
     return items;
   }
   function stats() {
-    return Promise.all([manifest(), caches.keys(), estimate(), nav.storage && nav.storage.persisted ? nav.storage.persisted().catch(function () { return false; }) : Promise.resolve(false)])
+    return Promise.all([manifest(), caches.keys(), estimate(), nav.storage && nav.storage.persisted ? nav.storage.persisted().catch(function () { return false; }) : Promise.resolve(false), packActive()])
       .then(function (r) {
         var m = r[0], names = r[1].filter(function (n) { return n === PAGES || n.indexOf('visual-shell-') === 0; });
         return Promise.all(names.map(function (n) { return caches.open(n).then(function (c) { return c.keys(); }); })).then(function (lists) {
           var have = {};
           lists.forEach(function (l) { l.forEach(function (q) { have[new URL(q.url).pathname] = 1; }); });
-          var out = {release: m ? m.release : '', pages: 0, bytes: 0, byCat: {}, cats: m ? m.cats : {}, usage: r[2].usage || 0,
+          if (r[4]) Object.keys(r[4].files).forEach(function (p) { have[p] = 1; });
+          var out = {pack: !!r[4], release: m ? m.release : '', pages: 0, bytes: 0, byCat: {}, cats: m ? m.cats : {}, usage: r[2].usage || 0,
             quota: r[2].quota || 0, persisted: !!r[3], reads: readState().reads.length, limit: readState().limit, auto: auto.state};
           if (!m) return out;
           m.pages.forEach(function (pg) {
@@ -394,12 +410,15 @@
     if (manual) manual.stop('clear');
     var s = readState();
     writeState({limit: s.limit, reads: [], done: {}});
-    return Promise.all([caches.delete(PAGES), caches.delete(ASSETS)]);
+    if (global.KGPack) global.KGPack.forget();
+    return Promise.all([caches.delete(PAGES), caches.delete(ASSETS), caches.delete(PACK)]).then(function () {
+      if (nav.serviceWorker && nav.serviceWorker.controller) nav.serviceWorker.controller.postMessage({type: 'pack-changed'});
+    });
   }
   function setLimit(mb) { var s = readState(); s.limit = Math.max(0, +mb || 0); writeState(s); }
 
   global.KGOffline = {
-    manifest: manifest, stats: stats, download: download, clear: clear, setLimit: setLimit,
+    manifest: manifest, packActive: packActive, stats: stats, download: download, clear: clear, setLimit: setLimit,
     state: readState, auto: function () { return auto; },
     // Resolves when this page's tier 1 and tier 2 work has finished (tests).
     idle: function () { return Promise.resolve(visitP).then(function () { return auto.promise; }).then(function () { return auto; }); },
@@ -411,7 +430,17 @@
   ['scroll', 'wheel', 'keydown', 'pointerdown', 'touchstart'].forEach(function (t) {
     global.addEventListener(t, function () { lastActivity = Date.now(); }, {passive: true, capture: true});
   });
-  visitP = manifest().then(function (m) {
+  // A new worker that a browser has left waiting (sw.mjs, install) is asked once more to take over.
+  if (nav.serviceWorker && nav.serviceWorker.getRegistration) nav.serviceWorker.getRegistration().then(function (reg) {
+    if (!reg) return;
+    var nudge = function () { if (reg.waiting) reg.waiting.postMessage({type: 'skip'}); };
+    nudge(); [5000, 15000, 40000].forEach(function (ms) { setTimeout(nudge, ms); });
+  }).catch(function () {});
+  global.addEventListener('appinstalled', function () { try { global.localStorage.setItem('kg-pack', '{"want":1}'); } catch (e) {} loadPack(); });
+  var whole = installed() || packWanted();
+  if (whole) loadPack();
+  // With everything saved, or on its way, there is nothing left to collect page by page.
+  visitP = (whole ? Promise.resolve(null) : manifest()).then(function (m) {
     if (!m) return null;
     return Promise.resolve(visit(m)).catch(function () {}).then(function () { return startAuto(m); });
   });

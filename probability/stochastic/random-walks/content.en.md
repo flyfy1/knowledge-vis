@@ -298,7 +298,7 @@ The answer changes a lot from era to era. In 1971–1989 the correlation between
 
 Taking all eras together, the one-month variance ratio is {=ch5.allvr21}, just above the top of the range, {=ch5.allhi21}, but that comes mostly from the 1970s and 1980s. Researchers have also recorded two patterns pointing opposite ways. Comparing individual shares with each other: shares that rose most over the past 3–12 months tend to keep beating the rest over the next 3–12 months (momentum; Jegadeesh and Titman, 1993). In the time series of portfolios and whole-market indexes: 3–5-year returns tend to reverse (Fama and French with size-sorted portfolios, Poterba and Summers with market indexes and variance ratios, both 1988). Such patterns often weaken once published: McLean and Pontiff (2016) looked at 97 predictors and found average returns 58% lower after publication than in the original samples.
 
-The shuffled band is only a rough test: shuffling also destroys volatility clustering, which makes the variance ratio itself noisier, so the band is drawn too narrow and "outside the band" is not strict statistical significance. Conclusions from one index and one data source do not carry over automatically to other markets. {.take}
+The shuffled band is only a rough test: shuffling also destroys volatility clustering, which makes the variance ratio itself noisier, so the band is drawn too narrow and "outside the band" is not strict statistical significance. Conclusions from one index and one data source do not carry over automatically to other markets. Project cost overruns have a heavy tail as well; see [[why-projects-run-late#ch6|Why Projects Run Late, chapter 6]]. {.take}
 
 ## Hitting a wall: gambler's ruin {#ch6}
 

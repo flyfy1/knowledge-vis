@@ -110,7 +110,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.11": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.12": "<a href=\"../../inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -221,7 +222,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.11": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step5\">this page step 5</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.12": "<a href=\"../../inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.13": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.14": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

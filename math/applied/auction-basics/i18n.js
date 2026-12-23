@@ -107,7 +107,7 @@ const STR = {
     s1lgBest: "最优报价 v/2",
     clearDots: "清空试过的点",
     s1hint: "观察顺序：保持 v = 80，把报价从 100 慢慢拖到 0。上图橙色点越来越少（赢得少了），下图白点却先升后降，在 b = 40 附近最高。再换一个 v（会清空白点）：最高点总在 v 的一半。本页 v、b 的所有格点上，模拟平均与公式相差都不到 1 元。适用条件：只有一个对手，你对他报价的估计是 0–100 均匀，你只在乎平均收益。",
-    x0p1: "对手越多，压价越少。n 个人、估值 0–100 均匀时，均衡报价是估值 × (n − 1)/n：2 人报一半，5 人报八成，10 人报九成。",
+    x0p1: "对手越多，压价越少。n 个人、估值 0–100 均匀时，均衡报价是估值 × (n − 1)/n：2 人报一半，5 人报八成，10 人报九成。网络广告从第二价格换成第一价格以后发生了什么，见<a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch4\">《网站广告是怎么赚钱的》第 4 章</a>。",
     s1readout: "报 {b}：模拟中赢下 {w} 的场次（公式 {wt}）；赢一次赚 v − b = {g} 元；平均每场收益 模拟 {e} 元 · 公式 {et} 元。最优报价 v/2 = {best}，期望收益 {bv} 元。",
     h2t: "收入等价：哪种拍卖让卖家收得更多？",
     nav2: "收入等价",
@@ -196,11 +196,12 @@ const STR = {
     "site.crumb.sub": "数学应用",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">电价是怎么定出来的</a>：<a href=\"../../../economics/markets/how-electricity-is-priced/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
-    "site.bl.4": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">网站广告是怎么赚钱的：一次展示背后的竞价</a>：<a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>、<a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">该文第 13 章</a>",
+    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../../calculus/the-best-under-constraints/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -308,7 +309,7 @@ const STR = {
     s1lgBest: "best bid v/2",
     clearDots: "Clear tried bids",
     s1hint: "What to try: keep v = 80 and slide the bid slowly from 100 down to 0. The orange dots thin out (you win less often), yet the white dots rise and then fall, peaking near b = 40. Change v (this clears the dots): the peak is always at half of v. Across every v and b on the sliders, the simulated average stays within $1 of the formula. Assumptions: one rival, your belief about their bid is uniform on 0–100, and you care only about the average payoff.",
-    x0p1: "The more rivals, the less you shade. With n bidders and values spread evenly over 0–100, the equilibrium bid is value × (n − 1)/n: half with 2 bidders, 80% with 5, 90% with 10.",
+    x0p1: "The more rivals, the less you shade. With n bidders and values spread evenly over 0–100, the equilibrium bid is value × (n − 1)/n: half with 2 bidders, 80% with 5, 90% with 10. For what happened when online ads moved from second price to first price, see <a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch4\">How Ad Auctions Work, chapter 4</a>.",
     s1readout: "Bid {b}: won {w} of the simulated auctions (formula {wt}); each win earns v − b = {g}; average payoff per auction: simulated {e} · formula {et}. Best bid v/2 = {best}, expected payoff {bv}.",
     h2t: "Revenue equivalence: which auction earns the seller more?",
     nav2: "Revenue",
@@ -397,11 +398,12 @@ const STR = {
     "site.crumb.sub": "Applied Mathematics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../economics/markets/how-electricity-is-priced/\">How Electricity Is Priced</a>: <a href=\"../../../economics/markets/how-electricity-is-priced/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
-    "site.bl.4": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">How Ad Auctions Work, and How Much AdSense Pays a Web Page</a>: <a href=\"../../../economics/markets/how-online-ads-pay-a-page/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>, <a href=\"#step5\">this page step 5</a>",
+    "site.bl.3": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch13\">its chapter 13</a>",
+    "site.bl.5": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../../calculus/the-best-under-constraints/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

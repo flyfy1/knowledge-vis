@@ -236,7 +236,7 @@ In the default night, true deep sleep is 95 minutes. The Apple Watch reports {=c
 
 In one experiment with 63 people who had insomnia, the feedback was assigned at random and had nothing to do with how they had slept. By evening, those told they had slept badly felt less alert and more tired than those told they had slept well. If a sleep score makes you tense, you lose nothing by not looking.
 
-In the simulation, each wearer's errors are drawn independently from the averages and standard deviations in the paper, which is my simplification. The paper measured one night in healthy good sleepers, and errors are often larger in people who sleep badly. Algorithms are also updated, so these numbers describe the versions tested. {.take}
+In the simulation, each wearer's errors are drawn independently from the averages and standard deviations in the paper, which is my simplification. The paper measured one night in healthy good sleepers, and errors are often larger in people who sleep badly. Algorithms are also updated, so these numbers describe the versions tested. For how accurate a watch is on heart rate, blood oxygen and calories, see [[what-a-smartwatch-can-measure#ch3|How Accurate Are Smartwatches?, chapter 3]]. {.take}
 
 ## Does Sleep Help You Remember? {#ch5}
 

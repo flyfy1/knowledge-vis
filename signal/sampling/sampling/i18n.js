@@ -120,7 +120,7 @@ const STR = {
     s6t: "采样之前，先学会眯眼",
     nav6: "6 先眯眼",
     s6k: "第 6 步 · 终章",
-    s6e: "抗混叠要在抽取前抑制来不及表示的高频。两侧使用同一原图和抽取管线：右侧先做两遍<strong>有限盒式卷积模糊</strong>。比较纹路能否减弱、细节损失多少。盒式滤波有旁瓣，不能保证所有混叠都消失；结果随图案和步长而变。这是图像抽取示例，不是理想砖墙低通。",
+    s6e: "抗混叠要在抽取前抑制来不及表示的高频。两侧使用同一原图和抽取管线：右侧先做两遍<strong>有限盒式卷积模糊</strong>。比较纹路能否减弱、细节损失多少。盒式滤波有旁瓣，不能保证所有混叠都消失；结果随图案和步长而变。这是图像抽取示例，不是理想砖墙低通。手表用光测心跳也要采样，手臂一摆就容易认错节奏，见<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch3\">《智能手表准吗》第 3 章</a>。",
     s6direct: "直接抽取",
     s6blur: "先模糊再抽取",
     patScene: "风景 + 细条纹",
@@ -148,9 +148,10 @@ const STR = {
     "site.bl.7": "<a href=\"../../transforms/laplace/\">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href=\"../../transforms/laplace/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.8": "<a href=\"../../transforms/wavelets/\">小波 · 让窗口随频率伸缩</a>：<a href=\"../../transforms/wavelets/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.9": "<a href=\"../../transforms/z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../../transforms/z-transform/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../transforms/z-transform/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.10": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Sampling & Aliasing · One Interaction at a Time",
@@ -264,7 +265,7 @@ const STR = {
     s6t: "Before you sample, learn to squint",
     nav6: "6 Squint first",
     s6k: "Step 6 · Finale",
-    s6e: "Anti-aliasing suppresses high frequencies before decimation. Both sides use the same source and decimator; the right side first applies a <strong>finite box convolution twice</strong>. Compare how much moiré weakens and how much detail is lost. A box filter has sidelobes and cannot guarantee zero aliasing; results depend on the pattern and stride. This image example is not an ideal brick-wall low-pass.",
+    s6e: "Anti-aliasing suppresses high frequencies before decimation. Both sides use the same source and decimator; the right side first applies a <strong>finite box convolution twice</strong>. Compare how much moiré weakens and how much detail is lost. A box filter has sidelobes and cannot guarantee zero aliasing; results depend on the pattern and stride. This image example is not an ideal brick-wall low-pass. A watch samples light to count heartbeats, and a swinging arm can make it lock on to the wrong rhythm; see <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch3\">How Accurate Are Smartwatches?, chapter 3</a>.",
     s6direct: "Direct decimation",
     s6blur: "Blur first, then decimate",
     patScene: "Scene + fine stripes",
@@ -292,9 +293,10 @@ const STR = {
     "site.bl.7": "<a href=\"../../transforms/laplace/\">Laplace Transform & ROC · Giving Frequencies a Lifespan</a>: <a href=\"../../transforms/laplace/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.8": "<a href=\"../../transforms/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>: <a href=\"../../transforms/wavelets/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.9": "<a href=\"../../transforms/z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../../transforms/z-transform/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../transforms/z-transform/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.11": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.12": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.10": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">How Accurate Are Smartwatches? What They Measure and What They Guess</a>: <a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.13": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 

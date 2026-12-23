@@ -90,7 +90,7 @@ Step 3 · Synthesis {#s3k .kicker i18n=text}
 ## Turn the mechanism into a reusable rule {#s3t}
 
 ::: prose s3-2
-Write values first, then see how the rule sets payment. Ask whether changing a bid changes winner, price or utility. Mechanism design shapes rules and incentives; it does not choose values for participants. For setting the rules of a shared kitchen, see <a href="../../../society/cooperation/why-strangers-cooperate/#ch11">Why Strangers Cooperate, chapter 11</a>. {#s3e .explain}
+Write values first, then see how the rule sets payment. Ask whether changing a bid changes winner, price or utility. Mechanism design shapes rules and incentives; it does not choose values for participants. For setting the rules of a shared kitchen, see <a href="../../../society/cooperation/why-strangers-cooperate/#ch11">Why Strangers Cooperate, chapter 11</a>. For the rules when several ad slots are sold at once, see <a href="../../../economics/markets/how-online-ads-pay-a-page/#ch5">How Ad Auctions Work, chapter 5</a>. {#s3e .explain}
 :::
 
 ::: strings

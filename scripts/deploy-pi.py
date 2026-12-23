@@ -21,8 +21,9 @@ PI_HOST = 'songyy-pi'
 PI_DIR = '/home/songyy/projects/visual-site'
 # Files that tell a visitor, a crawler or the offline worker about new addresses (rsync patterns; a leading / means
 # the site root). They are copied last, so a new page is never announced before its scripts and styles are there.
-ANNOUNCING = ('*.html', '/sitemap.xml', '/sw.mjs', '/offline-pages.json', '/pages.config.js', '/home-data.js',
+ANNOUNCING = ('*.html', '/sitemap.xml', '/offline-pages.json', '/pages.config.js', '/home-data.js',
               '/site-nav-data.js', '/llms.txt', '/pagefind/pagefind-entry.json', '/analytics-release.json')
+LAST = ('/sw.mjs', '/offline-pack.json')
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -78,7 +79,9 @@ def copy_passes(directory, destination):
     """The rsync commands that publish directory, in order: everything that announces nothing, then the full copy.
     Neither uses --delete."""
     full = ('rsync', '-a', directory + '/', destination + '/')
-    return [full[:2] + tuple('--exclude=' + pattern for pattern in ANNOUNCING) + full[2:], full]
+    # The worker and the list of "save everything" come after all else: every file must already match its hash.
+    return [full[:2] + tuple('--exclude=' + pattern for pattern in patterns) + full[2:]
+            for patterns in (ANNOUNCING + LAST, LAST)] + [full]
 
 def build_package(directory, revision):
     """Write the publication package of HEAD into directory (empty): committed files minus internal ones, with every
@@ -118,6 +121,8 @@ def build_package(directory, revision):
     left = publish_filter.find_internal(directory)
     if left:
         raise SystemExit('Internal files left in the package: ' + ', '.join(left[:10]))
+    # Hashes of the finished files for "save everything" (specs/offline.md "The pack"): nothing may change after this.
+    run('node', 'scripts/build-offline-pack.cjs', directory)
 
 def main():
     if sys.argv[1:2] == ['--package']:

@@ -43,6 +43,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-keeps-us-going",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p3",
    "to": "why-markets-go-mad",
    "anchor": "ch6"
@@ -131,6 +136,11 @@
    "from": "ch5.limit",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-projects-run-late",
+   "anchor": "ch4"
   },
   {
    "from": "ch6.p1",
@@ -372,6 +382,28 @@
    ]
   },
   {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-couples-arguments-predict",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {
@@ -381,6 +413,15 @@
     {
      "from": "ch9",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-projects-run-late",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
     }
    ]
   }

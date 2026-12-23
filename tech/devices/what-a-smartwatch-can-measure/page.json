@@ -1,0 +1,113 @@
+{
+  "slug": "what-a-smartwatch-can-measure",
+  "kind": "essay",
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "status": "live",
+  "path": "tech/devices/what-a-smartwatch-can-measure/",
+  "tags": [
+    { "zh": "智能手表", "en": "Smartwatches" },
+    { "zh": "心率", "en": "Heart Rate" },
+    { "zh": "心率变异性", "en": "Heart Rate Variability" },
+    { "zh": "测量误差", "en": "Measurement Error" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-23",
+  "tags": [
+    {
+      "zh": "智能手表",
+      "en": "Smartwatches"
+    },
+    {
+      "zh": "心率",
+      "en": "Heart Rate"
+    },
+    {
+      "zh": "心率变异性",
+      "en": "Heart Rate Variability"
+    },
+    {
+      "zh": "测量误差",
+      "en": "Measurement Error"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "category": "tech",
+  "subtopic": "devices",
+  "stage": "senior",
+  "path": "tech/devices/what-a-smartwatch-can-measure/",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）编写，中英文两版由同一个模型写成；写作时查阅了论文摘要、部分全文和官方页面，文末列出来源；真实信号来自公开数据集 PPG-DaLiA（CC BY 4.0），模型数字由页面代码算出并有测试钉住。",
+    "en": "This essay was written with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; it consulted paper abstracts, some full texts and official pages while writing, listed at the end; the real signals come from the public data set PPG-DaLiA (CC BY 4.0), and model numbers come from the page's own code and are pinned by tests."
+  },
+  "dynamicKeys": {
+    "ch3.say": [
+      "good",
+      "lock",
+      "off"
+    ],
+    "ch3.cv": [
+      "sig",
+      "true",
+      "arm",
+      "pick"
+    ],
+    "ch3.x.say": [
+      "good",
+      "lock",
+      "off"
+    ],
+    "ch3.x.cv": [
+      "sig",
+      "acc",
+      "true",
+      "arm",
+      "pick"
+    ],
+    "ch4.say": [
+      "none",
+      "bad",
+      "fix",
+      "few"
+    ],
+    "ch6.say": [
+      "big",
+      "small"
+    ],
+    "ch8.say": [
+      "zero",
+      "low",
+      "high",
+      "same"
+    ],
+    "ch8.pass": [
+      "yes",
+      "no"
+    ],
+    "ch8.cv": [
+      "ideal",
+      "watch"
+    ],
+    "ch9.say": [
+      "low",
+      "high"
+    ],
+    "ch9.cv": [
+      "real",
+      "false"
+    ]
+  }
+}
