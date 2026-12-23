@@ -3,16 +3,6 @@
  "page": "sampling",
  "refs": [
   {
-   "from": "x8p3",
-   "to": "how-everything-becomes-bits",
-   "anchor": null
-  },
-  {
-   "from": "x8p3",
-   "to": "how-much-a-wire-can-carry",
-   "anchor": null
-  },
-  {
    "from": "s4e",
    "to": "fourier",
    "anchor": "step5"
@@ -21,6 +11,16 @@
    "from": "s5e",
    "to": "frequency-response",
    "anchor": "step2"
+  },
+  {
+   "from": "x8p3",
+   "to": "how-everything-becomes-bits",
+   "anchor": null
+  },
+  {
+   "from": "x8p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": null
   },
   {
    "from": "x7p5",
@@ -79,6 +79,15 @@
     {
      "from": "step6",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step6"
     }
    ]
   },

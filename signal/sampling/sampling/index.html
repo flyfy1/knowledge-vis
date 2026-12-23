@@ -12,9 +12,9 @@
   <a href="#step1" class="nav-step" data-nav="1" data-i18n="nav1">同一组样点</a>
   <a href="#step2" class="nav-step" data-nav="2" data-i18n="nav2">混叠频率</a>
   <a href="#step3" class="nav-step" data-nav="3" data-i18n="nav3">奈奎斯特条件</a>
-  <a href="#step8" class="nav-step" data-nav="8" data-i18n="nav8">怎样选</a>
   <a href="#step4" class="nav-step" data-nav="4" data-i18n="nav4">频谱复制</a>
   <a href="#step5" class="nav-step" data-nav="5" data-i18n="nav5">抗混叠滤波</a>
+  <a href="#step8" class="nav-step" data-nav="8" data-i18n="nav8">怎样选</a>
   <a href="#step7" class="nav-step" data-nav="7" data-i18n="nav7">听和看</a>
   <a href="#step9" class="nav-step" data-nav="9" data-i18n="nav9">问答</a>
   <a href="#step6" class="nav-step" data-nav="6" data-i18n="nav6">小结</a></nav>
@@ -26,13 +26,13 @@
     <p class="explain" data-i18n-html="x0p1"><strong>采样</strong>就是每隔固定时间记下信号的一个数值，每秒记录的次数叫<strong>采样率</strong> fₛ。<strong>采样定理</strong>说：如果信号里没有高于 B 的频率，那么只要 fₛ > 2B，这些样点就能唯一确定原来的信号（<a class="xlink" href="https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem" rel="noopener">维基百科</a>）。采样太慢时，高频会留下和某个低频一模一样的样点，这叫<strong>混叠</strong>。</p>
     <p class="explain" data-i18n-html="x0p2"><strong>算例：</strong> 5 根辐条的车轮每秒转 4.6 圈，每秒就有 4.6 × 5 = 23 根辐条经过顶端。24 帧/秒的视频里，这 23 次看起来是 23 − 24 = −1 次，也就是每秒<strong>倒转</strong> 1/5 = 0.2 圈。</p>
     <h3 class="sub" data-i18n="x0h3">试一试：给一根辐条拍视频</h3>
-    <p class="explain" data-i18n-html="s0e">这里的采样率就是电影的 24 帧/秒。车轮上只画一根辐条，真实转速 f（圈/秒，顺时针为正）。两帧之间辐条真实转过 360°·f/f<sub>s</sub>，可照片里看不出中间多转了几整圈，眼睛只会用<strong>最短</strong>的那段转动把两帧连起来：扣掉整圈后落在 −180°…180° 之间的那个角度。</p>
+    <p class="explain" data-i18n-html="s0e">这里的采样率就是电影的 24 帧/秒。先只画一根辐条，真实转速 f（圈/秒，顺时针为正）。两帧之间辐条真实转过 360°·f/f<sub>s</sub>，可照片里看不出中间多转了几整圈，眼睛只会用<strong>最短</strong>的那段转动把两帧连起来：扣掉整圈后落在 −180°…180° 之间的那个角度。</p>
     <div class="stage twin even"><canvas id="c0" height="300" role="img" data-i18n-aria="c0a" aria-label="视频画面：辐条在各帧的位置"></canvas><canvas id="c0b" height="300" role="img" data-i18n-aria="c0b" aria-label="视频里的转速 vs 真实转速（圈/秒）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s0lgSpoke">当前帧的辐条</span></span><span class="lg"><span class="sw sw-faint"></span><span data-i18n="s0lgTrail">前几帧（越淡越早）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s0lgLine">视频里的转速（模型）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s0lgDot">你试过的转速</span></span></p>
-<div class="controls"><label><span data-i18n="fSlider0">真实转速 f（圈/秒）</span><output id="f0v"></output><input id="f0" data-step="0" type="range" min="0" max="50" step="0.5" value="23"></label></div>
+<div class="controls"><label><span data-i18n="fSlider0">真实转速 f（圈/秒）</span><output id="f0v"></output><input id="f0" data-step="0" type="range" min="0" max="50" step="0.1" value="23"></label><label><span data-i18n="nSlider0">辐条数</span><output id="n0v"></output><input id="n0" data-step="0" type="range" min="1" max="8" step="1" value="1"></label></div>
 <div class="btn-row"><button class="btn primary" id="play0" type="button" data-step="0" data-i18n="play0">播放 1 秒视频（24 帧，慢放）</button><button class="btn" id="reset0" type="button" data-step="0" data-i18n="reset0">清除试过的转速</button></div>
 <p class="readout" id="r0" aria-live="polite"></p><p class="readout" id="r0b" aria-live="polite"></p>
-    <p class="hint" data-i18n="s0hint">观察顺序：先把 f 拖到 24，每一帧辐条都回到原位，视频里车轮静止；再拖到 23 和 25，一个慢慢倒转、一个慢慢正转。按「播放」看一秒钟的 24 帧：真实转了 23 圈，画面里只倒退了 1 圈。「视频里的转速」图上的白点是你试过的转速，它们都落在同一条锯齿线上：每隔 24 圈/秒，视频里的转速回到 0。</p>
+    <p class="hint" data-i18n="s0hint">观察顺序：先把 f 拖到 24，每一帧辐条都回到原位，视频里车轮静止；再拖到 25 和 23，一个慢慢正转、一个慢慢倒转。停在 23，按「播放」看一秒钟的 24 帧：真实转了 23 圈，画面里只倒退了 1 圈。「视频里的转速」图上的白点是你试过的转速，它们都落在同一条锯齿线上：每隔 24 圈/秒，视频里的转速回到 0。最后把辐条数调到 5、f 调到 4.6，核对上面的算例：辐条越多，越低的转速就开始倒转。</p>
   </div>
 </section>
 
@@ -41,7 +41,7 @@
     <p class="step-kicker" data-i18n="k1">同一组样点</p>
     <h2 data-i18n="h1t">为什么会混叠？不同的波留下同一组样点</h2>
     <p class="explain" data-i18n-html="x1p1">因为样点之间发生了什么，没有任何记录。频率相差整数个采样率的两个波，在两次采样之间多转或少转了整数圈，到了采样时刻又对上了。</p>
-    <p class="explain" data-i18n-html="s1e">原信号是 cos(2πft)，t 是秒；采样率 f<sub>s</sub> = 8 Hz（赫兹 = 每秒周期数），所以样点是 x[n] = cos(2πf·n/f<sub>s</sub>)，n 是整数编号，第 n 个样点在 t = n/f<sub>s</sub> 秒。把频率换成 f + k·f<sub>s</sub>（k 是任意整数），在每个采样时刻相位多出 2π·k·n，正好是整数圈，所以样点一个不差。这些频率叫彼此的<strong>别名</strong>（alias）。余弦对负频率对称，cos(−θ) = cos θ，所以写成 |f + k·f<sub>s</sub>|。</p>
+    <p class="explain" data-i18n-html="s1e">原信号是 cos(2πft)，t 是秒；采样率 f<sub>s</sub> = 8 Hz（赫兹 = 每秒周期数），所以样点是 x[n] = cos(2πf·n/f<sub>s</sub>)，n 是整数编号，第 n 个样点在 t = n/f<sub>s</sub> 秒。把频率换成 f + k·f<sub>s</sub>（k 是任意整数），在每个采样时刻相位（波在一圈里走到了哪个角度）多出 2π·k·n，正好是整数圈，所以样点一个不差。这些频率叫彼此的<strong>别名</strong>（alias）。余弦对负频率对称，cos(−θ) = cos θ，所以写成 |f + k·f<sub>s</sub>|。</p>
     <div class="stage"><canvas id="c1" height="300" role="img" data-i18n-aria="c1" aria-label="1 秒内的原信号、候选与 9 个样点（fₛ = 8 Hz，横轴为秒）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s1lgOrig">原信号 cos(2πft)</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgCand">候选 cos(2π|f + k·8|t)</span></span><span class="lg"><span class="sw sw-faint"></span><span data-i18n="s1lgAll">其他候选</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s1lgDot">样点（每 1/8 秒一个）</span></span></p>
 <div class="controls">
@@ -67,8 +67,8 @@
 <label><span data-i18n="fSlider2">真实频率 f（kHz）</span><output id="f2v"></output><input id="f2" data-step="2" type="range" min="0" max="60" step="0.1" value="30"></label>
 </div>
 <p class="readout" id="r2" aria-live="polite"></p>
-<div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt">小测：用 48 kHz 采样，一个 40 kHz 的超声干扰会变成多少赫兹？</p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA">40 kHz：超声频率高，原样保留</span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB">8 kHz：变成一个听得见的音</span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC">24 kHz：落在奈奎斯特频率上</span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
     <p class="hint" data-i18n="s2hint">观察顺序：先保持 fₛ = 44.1 kHz，把 f 从 0 慢慢拖到 60：fₐ 先跟着涨，到 22.05 kHz 掉头往下，到 44.1 kHz 回到 0，再往上爬。拖过的每个 f 都留下一个点。再换一个 fₛ：拐点跟着 fₛ/2 移动，折线的形状不变。</p>
+    <div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt">小测：用 48 kHz 采样，一个 40 kHz 的超声干扰会变成多少赫兹？</p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA">40 kHz：超声频率高，原样保留</span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB">8 kHz：变成一个听得见的音</span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC">24 kHz：落在奈奎斯特频率上</span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check">核对</button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
   </div>
 </section>
 
@@ -76,7 +76,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k3">奈奎斯特条件</p>
     <h2 data-i18n="h3t">采样定理：样点能还原出原来的信号吗？</h2>
-    <p class="explain" data-i18n-html="x3p1">能，条件有两个：事先知道信号的最高频率 B，并且采样率<strong>严格大于</strong> 2B。2B 叫<strong>奈奎斯特率</strong>，由信号决定；fₛ/2 叫<strong>奈奎斯特频率</strong>，由采样设备决定。恰好等于两倍还不够：样点可能全落在零点上，振幅和相位也分不开。</p>
+    <p class="explain" data-i18n-html="x3p1">能，条件有两个：事先知道信号的最高频率 B，并且采样率<strong>严格大于</strong> 2B。2B 叫<strong>奈奎斯特率</strong>，由信号决定；fₛ/2 叫<strong>奈奎斯特频率</strong>，由采样设备决定。恰好等于两倍还不够：样点可能全落在零点上，振幅和相位也分不开。例如用 10 Hz 采样 5 Hz 的余弦：振幅 1、相位 60°，与振幅 0.5、相位 0°，留下的样点完全相同。</p>
     <p class="explain" data-i18n-html="s3e"><strong>理想重建</strong>（香农插值）在第 n 个样点处放一个 sinc 脉冲 sinc(f<sub>s</sub>t − n)，乘上样点的值，再全部相加。sinc(u) = sin(πu)/(πu)：它在自己的样点处等于 1，在其他样点处都等于 0，所以重建曲线一定穿过每个样点；它只含低于 f<sub>s</sub>/2 的频率。于是：若事先知道原信号的频率都低于 f<sub>s</sub>/2（这叫已知<strong>带限</strong>），重建就是原信号；否则重建出来的是最低的那个别名。这里 f<sub>s</sub> = 10 Hz，原信号 cos(2πft + φ)，φ 是相位；只用 n = −200…219 共 420 个样点，所以会有一点截断误差。</p>
     <div class="stage"><canvas id="c3" height="300" role="img" data-i18n-aria="c3" aria-label="原信号、样点与理想重建（0–2 秒，fₛ = 10 Hz）"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s3lgOrig">原信号</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgRec">理想重建（420 个样点）</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s3lgDot">样点（每 0.1 秒一个）</span></span></p>
@@ -84,24 +84,9 @@
 <label><span data-i18n="fSlider3">原信号频率 f（Hz）</span><output id="f3v"></output><input id="f3" data-step="3" type="range" min="0" max="20" step="0.25" value="3"></label>
 <label><span data-i18n="phSlider3">相位 φ（度）</span><output id="p3v"></output><input id="p3" data-step="3" type="range" min="0" max="180" step="5" value="0"></label>
 </div>
+<div class="btn-row"><button class="btn toggle" id="lines3" type="button" data-step="3" data-i18n="lines3">直线连点</button></div>
 <p class="readout" id="r3" aria-live="polite"></p>
-    <p class="hint" data-i18n="s3hint">观察顺序：φ 保持 0，先把 f 停在 3 Hz，青色重建盖住灰色原信号；拖到 7 Hz，青色变成 3 Hz 的慢波（重建与原信号差很大，与预测的别名几乎重合）；拖到 5 Hz，再拖 φ：φ = 90° 时样点全是 0，重建成了一条直线。整个滑杆范围内，重建与预测之差不超过 0.013，在 5 Hz 边界处最大。</p>
-  </div>
-</section>
-
-<section class="step" id="step8" data-step="8">
-  <div class="step-inner">
-    <p class="step-kicker" data-i18n="k8">怎样选</p>
-    <h2 data-i18n="h8t">采样率怎么选？常用采样率一览</h2>
-    <ol class="calc"><li data-i18n-html="x8l1i0"><strong>确定要保留的最高频率 B。</strong>电话语音保留到约 3.4 kHz，人耳大约能听到 20 kHz。</li><li data-i18n-html="x8l1i1"><strong>算出下限 2B。</strong>语音要高于 6.8 kHz，音乐要高于 40 kHz。</li><li data-i18n-html="x8l1i2"><strong>给滤波器留余地。</strong>电话取 8 kHz，从 3.4 到 4 kHz 有 0.6 kHz 的过渡；CD 取 44.1 kHz，从 20 到 22.05 kHz 有 2.05 kHz（<a class="xlink" href="https://en.wikipedia.org/wiki/44,100_Hz" rel="noopener">维基百科</a>）。</li></ol>
-    <div class="tbl"><table><thead><tr><th data-i18n="x8t2r0a">采样率 fₛ</th><th data-i18n="x8t2r0b">奈奎斯特频率 fₛ/2</th><th data-i18n="x8t2r0c">典型用途</th><th data-i18n="x8t2r0d">5 kHz 的音变成</th></tr></thead><tbody>
-<tr><td>8 kHz</td><td>4 kHz</td><td data-i18n="x8t2r1c">电话语音</td><td data-i18n="x8t2r1d">3 kHz（混叠）</td></tr>
-<tr><td>16 kHz</td><td>8 kHz</td><td data-i18n="x8t2r2c">网络通话（宽带语音）</td><td data-i18n="x8t2r2d">5 kHz</td></tr>
-<tr><td>44.1 kHz</td><td>22.05 kHz</td><td data-i18n="x8t2r3c">音乐 CD</td><td data-i18n="x8t2r3d">5 kHz</td></tr>
-<tr><td>48 kHz</td><td>24 kHz</td><td data-i18n="x8t2r4c">视频和专业录音</td><td data-i18n="x8t2r4d">5 kHz</td></tr>
-<tr><td>96 kHz</td><td>48 kHz</td><td data-i18n="x8t2r5c">部分专业录音设备</td><td data-i18n="x8t2r5d">5 kHz</td></tr>
-</tbody></table></div>
-    <p class="explain" data-i18n-html="x8p3">用途依据<a class="xlink" href="https://en.wikipedia.org/wiki/Sampling_(signal_processing)" rel="noopener">维基百科：采样</a>。最后一列假设采样前没有滤波。声音、图片和文字怎样变成数字，见<a href="../../../computing/foundations/how-everything-becomes-bits/">一切是怎么变成 0 和 1 的</a>；一条线每秒能传多少，见<a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>。</p>
+    <p class="hint" data-i18n="s3hint">观察顺序：φ 保持 0，先把 f 停在 3 Hz，青色重建盖住灰色原信号；拖到 7 Hz，青色变成 3 Hz 的慢波（重建与原信号差很大，与预测的别名几乎重合）；拖到 5 Hz，再拖 φ：φ = 90° 时样点全是 0，重建成了一条直线。整个滑杆范围内，重建与预测之差不超过 0.013，在 5 Hz 边界处最大。回到 3 Hz，打开「直线连点」：把点用直线连起来并不是原来的波，采样定理说的是用 sinc 脉冲重建。</p>
   </div>
 </section>
 
@@ -119,6 +104,7 @@
 </div>
 <p class="readout" id="r4" aria-live="polite"></p>
     <p class="hint" data-i18n="s4hint">观察顺序：B 保持 6 kHz，把 fₛ 从 24 往下拖：副本彼此靠近，fₛ = 12 kHz（= 2B）时首尾正好相接；再往下，粉色重叠区出现，百分比开始上涨。再固定 fₛ、拖 B，看到的是同一件事：要紧的只是 fₛ 和 2B 谁大。</p>
+    <p class="explain" data-i18n-html="x4p9">单独一个 30 kHz 的音也是这样：频谱上有 −30 和 30 两根线，每隔 44.1 kHz 复制一份，−30 + 44.1 = 14.1 kHz 那根就落进了 0 到 22.05 kHz。</p>
   </div>
 </section>
 
@@ -135,7 +121,23 @@
 <label><span data-i18n="nSlider">滤波器阶数 N</span><output id="n5v"></output><input id="n5" data-step="5" type="range" min="1" max="10" step="1" value="2"></label>
 </div>
 <p class="readout" id="r5" aria-live="polite"></p>
-    <p class="hint" data-i18n="s5hint">观察顺序：f_c 留在 20 kHz，把 N 从 1 拖到 10：增益曲线越来越陡，30 kHz 处的粉点沉下去，「采样后剩下的成分」图里的假音变矮；想要的 5 kHz 几乎不受影响。再看 24.1 kHz 那条虚线：从 20 到 24.1 kHz 只有 4.1 kHz 的过渡带，N = 10 时那里也只压了约 16 dB。f_c 往下拖能多压一些，代价是 20 kHz 附近的高音也被削弱。这道窄缝就是 44.1 kHz 留给滤波器的余量（这里只是带宽算账，不讲它的历史来历）。</p>
+    <p class="hint" data-i18n="s5hint">观察顺序：f_c 留在 20 kHz，把 N 从 1 拖到 10：增益曲线越来越陡，30 kHz 处的粉点沉下去，「采样后剩下的成分」图里的假音变矮；想要的 5 kHz 几乎不受影响。再看 24.1 kHz 那条虚线：从 20 到 24.1 kHz 只有 4.1 kHz 的过渡带，N = 10 时那里也只压了约 16 dB。f_c 往下拖能多压一些，代价是 20 kHz 附近的高音也被削弱。为什么看 24.1 而不是 22.05？22.05 到 24.1 kHz 的成分会折到 20 到 22.05 kHz，人耳听不到；超过 24.1 kHz 才会折进能听到的范围。这道窄缝就是 44.1 kHz 留给滤波器的余量（这里只是带宽算账，不讲它的历史来历）。</p>
+  </div>
+</section>
+
+<section class="step" id="step8" data-step="8">
+  <div class="step-inner">
+    <p class="step-kicker" data-i18n="k8">怎样选</p>
+    <h2 data-i18n="h8t">采样率怎么选？常用采样率一览</h2>
+    <ol class="calc"><li data-i18n-html="x8l1i0"><strong>确定要保留的最高频率 B。</strong>电话语音保留到约 3.4 kHz，人耳大约能听到 20 kHz。</li><li data-i18n-html="x8l1i1"><strong>算出下限 2B。</strong>语音要高于 6.8 kHz，音乐要高于 40 kHz。</li><li data-i18n-html="x8l1i2"><strong>给滤波器留余地。</strong>电话取 8 kHz，从 3.4 到 4 kHz 有 0.6 kHz 的过渡；CD 取 44.1 kHz，从 20 到 22.05 kHz 有 2.05 kHz（<a class="xlink" href="https://en.wikipedia.org/wiki/44,100_Hz" rel="noopener">维基百科</a>）。</li></ol>
+    <div class="tbl"><table><thead><tr><th data-i18n="x8t2r0a">采样率 fₛ</th><th data-i18n="x8t2r0b">奈奎斯特频率 fₛ/2</th><th data-i18n="x8t2r0c">典型用途</th><th data-i18n="x8t2r0d">5 kHz 的音变成</th></tr></thead><tbody>
+<tr><td>8 kHz</td><td>4 kHz</td><td data-i18n="x8t2r1c">电话语音</td><td data-i18n="x8t2r1d">3 kHz（混叠）</td></tr>
+<tr><td>16 kHz</td><td>8 kHz</td><td data-i18n="x8t2r2c">网络通话（宽带语音）</td><td data-i18n="x8t2r2d">5 kHz</td></tr>
+<tr><td>44.1 kHz</td><td>22.05 kHz</td><td data-i18n="x8t2r3c">音乐 CD</td><td data-i18n="x8t2r3d">5 kHz</td></tr>
+<tr><td>48 kHz</td><td>24 kHz</td><td data-i18n="x8t2r4c">视频和专业录音</td><td data-i18n="x8t2r4d">5 kHz</td></tr>
+<tr><td>96 kHz</td><td>48 kHz</td><td data-i18n="x8t2r5c">部分专业录音设备</td><td data-i18n="x8t2r5d">5 kHz</td></tr>
+</tbody></table></div>
+    <p class="explain" data-i18n-html="x8p3">用途依据<a class="xlink" href="https://en.wikipedia.org/wiki/Sampling_(signal_processing)" rel="noopener">维基百科：采样</a>。最后一列假设采样前没有滤波。声音、图片和文字怎样变成数字，见<a href="../../../computing/foundations/how-everything-becomes-bits/">一切是怎么变成 0 和 1 的</a>；一条线每秒能传多少，见<a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>。</p>
   </div>
 </section>
 
@@ -200,14 +202,15 @@ f 与 f + k·fₛ 的样点相同 → fₐ = |f − k·fₛ|（取最近的整�
       <li data-i18n-html="site.bl.3"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../../earth/climate/how-weather-is-forecast/#ch3">该文第 3 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.4"><a href="../../../physics/electromagnetism/what-travels-through-empty-space/">信号穿过真空的时候，到底是什么在传</a>：<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch9">该文第 9 章</a>；<a href="../../../physics/electromagnetism/what-travels-through-empty-space/#ch13">该文第 13 章</a></li>
       <li data-i18n-html="site.bl.5"><a href="../modulation/">调制与频移 · 把信号搬上高频运走</a>：<a href="../modulation/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../transforms/laplace/">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href="../../transforms/laplace/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../transforms/wavelets/">小波 · 让窗口随频率伸缩</a>：<a href="../../transforms/wavelets/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../transforms/z-transform/">Z 变换 · 把 s 平面卷成单位圆</a>：<a href="../../transforms/z-transform/#step5">该课第 5 步</a> → <a href="#step4">本页第 4 步</a>；<a href="../../transforms/z-transform/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch2">该文第 2 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch5">该文第 5 章</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.13"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../systems/frequency-response/">频率响应与滤波 · 按频率挑食的盒子</a>：<a href="../../systems/frequency-response/#step6">该课第 6 步</a> → <a href="#step6">本页第 6 步</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../transforms/laplace/">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href="../../transforms/laplace/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../transforms/wavelets/">小波 · 让窗口随频率伸缩</a>：<a href="../../transforms/wavelets/#step5">该课第 5 步</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../transforms/z-transform/">Z 变换 · 把 s 平面卷成单位圆</a>：<a href="../../transforms/z-transform/#step5">该课第 5 步</a> → <a href="#step4">本页第 4 步</a>；<a href="../../transforms/z-transform/#step6">该课第 6 步</a> → <a href="#step4">本页第 4 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../../tech/devices/what-a-smartwatch-can-measure/">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href="../../../tech/devices/what-a-smartwatch-can-measure/#ch2">该文第 2 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch5">该文第 5 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../../tech/medical/how-we-see-inside-the-body/">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href="../../../tech/medical/how-we-see-inside-the-body/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.14"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">采样定理与混叠 · 由 Claude Code 构建（claude-opus-5-5 编写，claude-opus-5-6 合并修订）</footer><script src="model.js?v=20261224za"></script><script src="app.js?v=20261224za"></script><script defer src="../../../site-nav.js?v=sn-20261224a"></script>

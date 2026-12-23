@@ -15,6 +15,11 @@
     const step = 360 * f / fs, { k, g } = aliasSigned(f, fs), app = 360 * g / fs;
     return { step, turns: k + 0, app, appHz: g, edge: Math.abs(Math.abs(app) - 180) < 1e-9 };
   }
+  // N equal spokes: the camera sees N·f spokes a second pass the top, folds that, and the wheel turns 1/N of it.
+  function wheelN(f, N, fs = FPS) {
+    const w = wheel(N * f, fs), step = 360 * f / fs;
+    return { step, rate: N * f, turns: w.turns, left: w.appHz, app: w.app / N, appHz: w.appHz / N, edge: w.edge };
+  }
   // Spoke angle (degrees, clockwise from 12 o'clock) in frame m; the camera sees only this.
   const spoke = (f, m, fs = FPS) => wrap180(360 * f * m / fs);
 
@@ -48,7 +53,8 @@
     const xs = samples(f, ph), P = predicted(f, ph), ts = [], y = [], x = [], p = [];
     for (let i = 0; i <= S3.pts; i++) { const t = S3.T * i / S3.pts; ts.push(t); y.push(recon(xs, t)); x.push(cosw(f, t, ph)); p.push(P.fn(t)); }
     const rms = (a, b) => Math.sqrt(a.reduce((s, v, i) => s + (v - b[i]) ** 2, 0) / a.length);
-    return { ts, y, x, p, P, eOrig: rms(y, x), eAlias: rms(y, p) };
+    const l = ts.map(t => { const n = Math.min(Math.floor(t * S3.fs), S3.T * S3.fs - 1), u = t * S3.fs - n; return cosw(f, n / S3.fs, ph) * (1 - u) + cosw(f, (n + 1) / S3.fs, ph) * u; }); // straight lines from dot to dot
+    return { ts, y, x, p, l, P, eOrig: rms(y, x), eAlias: rms(y, p), eLine: rms(l, x) };
   }
 
   // Step 4: triangular baseband spectrum of bandwidth B, copied every fs.
@@ -101,7 +107,7 @@
   const stripeLeft = r => (Math.sin((2 * r + 1) * Math.PI / 4) / ((2 * r + 1) * Math.sin(Math.PI / 4))) ** 2;
   const falsePeriod = m => { const g = fold(1 / PIC.period, 1 / m); return g < 1e-9 ? Infinity : 1 / g; };
 
-  const api = { tone, silent, PIC, picture, decimate, boxBlur, blurRadius, stripeLeft, falsePeriod, aliasK, aliasSigned, fold, wrap180, FPS, wheel, spoke, S1, cosw, sameSamples, RATES, S3, sinc, samples, recon, predicted, reconRun, tri, sampledSpec, aliasFraction, aliasFractionTheory, S5, butter, dB, antiAlias };
+  const api = { tone, silent, PIC, picture, decimate, boxBlur, blurRadius, stripeLeft, falsePeriod, aliasK, aliasSigned, fold, wrap180, FPS, wheel, wheelN, spoke, S1, cosw, sameSamples, RATES, S3, sinc, samples, recon, predicted, reconRun, tri, sampledSpec, aliasFraction, aliasFractionTheory, S5, butter, dB, antiAlias };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SAMP_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

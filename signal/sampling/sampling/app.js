@@ -90,8 +90,8 @@ function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; can
 /* ---------- step 0: the strobed wheel ---------- */
 const s0 = { m: 5, playing: false, tried: new Set([23]) };
 function draw0() {
-  const f = num('f0'), w = M.wheel(f);
-  $('f0v').textContent = fmt(f, 1);
+  const f = num('f0'), N = num('n0'), w = M.wheelN(f, N), r1 = v => (Math.abs(v) < 0.005 ? 0 : v);
+  $('n0v').textContent = String(N); $('f0v').textContent = fmt(f, 1);
   let { ctx, W, H } = fitCanvas($('c0'));
   title(ctx, t('c0a'), 8, 17, W - 16);
   const cx = W / 2, cy = (H + 26) / 2, R = Math.min(W / 2 - 24, (H - 26) / 2 - 22);
@@ -99,7 +99,9 @@ function draw0() {
   ctx.strokeStyle = C.axis; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.stroke();
   for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(cx + (R - 6) * Math.sin(a), cy - (R - 6) * Math.cos(a)); ctx.lineTo(cx + R * Math.sin(a), cy - R * Math.cos(a)); ctx.stroke(); }
   const P = deg => [cx + R * 0.86 * Math.sin(deg * Math.PI / 180), cy - R * 0.86 * Math.cos(deg * Math.PI / 180)];
-  const m = s0.m, from = Math.max(0, m - 5);
+  const m = s0.m, from = Math.max(0, m - (N > 1 ? 1 : 5)); // many spokes: only the frame before, or the picture fills up
+  if (N > 1) for (const [j, col, al] of [[m - 1, C.orange, 0.45], [m, C.cyan, 0.9]]) if (j >= 0) for (let i = 1; i < N; i++) { const [X, Y] = P(M.spoke(f, j) + 360 * i / N); ctx.globalAlpha = al; ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(X, Y); ctx.stroke(); }
+  ctx.globalAlpha = 1;
   for (let j = from; j < m; j++) {
     const [X, Y] = P(M.spoke(f, j)); ctx.globalAlpha = 0.18 + 0.5 * (j - from + 1) / (m - from + 1);
     ctx.strokeStyle = C.orange; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(X, Y); ctx.stroke();
@@ -120,18 +122,19 @@ function draw0() {
   ctx.restore();
 
   ({ ctx, W, H } = fitCanvas($('c0b')));
-  const B = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 50, yMin: -13, yMax: 13, yTicks: [-12, -6, 0, 6, 12], xTicks: true, xSteps: [6, 12, 24], minPx: 26, title: t('c0b') });
+  const B = panel(ctx, W, { top: 26, bottom: H - 26, xMin: 0, xMax: 50, yMin: -13 / N, yMax: 13 / N, yTicks: [-12, -6, 0, 6, 12].map(v => v / N), xTicks: true, xSteps: [6, 12, 24], minPx: 26, title: t('c0b') });
   ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2;
-  for (let k = 0; k <= 2; k++) { // one tooth per multiple of 24, drawn separately so the jumps are not joined
-    const a = Math.max(0, 24 * k - 12), b = Math.min(50, 24 * k + 12);
-    ctx.beginPath(); ctx.moveTo(B.x(a), B.y(a - 24 * k)); ctx.lineTo(B.x(b), B.y(b - 24 * k)); ctx.stroke();
+  const per = M.FPS / N;
+  for (let k = 0; per * k - per / 2 < 50; k++) { // one tooth per multiple of 24/N, drawn separately so the jumps are not joined
+    const a = Math.max(0, per * k - per / 2), b = Math.min(50, per * k + per / 2);
+    ctx.beginPath(); ctx.moveTo(B.x(a), B.y(a - per * k)); ctx.lineTo(B.x(b), B.y(b - per * k)); ctx.stroke();
   }
   ctx.restore();
-  for (const v of s0.tried) if (v !== f) dot(ctx, B.x(v), B.y(M.wheel(v).appHz), 3.5, C.text);
+  for (const v of s0.tried) if (v !== f) dot(ctx, B.x(v), B.y(M.wheelN(v, N).appHz), 3.5, C.text);
   dot(ctx, B.x(f), B.y(w.appHz), 6, C.cyan);
   vline(ctx, B.x(f), B.P.t, B.P.b, C.cyan);
   const dir = w.edge ? t('dirEdge') : Math.abs(w.appHz) < 1e-9 ? t('dirStill') : w.appHz > 0 ? t('dirCW') : t('dirCCW');
-  $('r0').textContent = t('s0readout', { f: fmt(f, 1), step: fmt(w.step, 1), k: w.turns, app: fmt(w.app, 1), dir, fa: fmt(Math.abs(w.appHz), 1) });
+  $('r0').textContent = N > 1 ? t('s0many', { f: fmt(f, 1), N, rate: fmt(w.rate, 1), k: w.turns, left: fmt(r1(w.left), 1), dir, fa: fmt(Math.abs(r1(w.appHz)), 2) }) : t('s0readout', { f: fmt(f, 1), step: fmt(w.step, 1), k: w.turns, app: fmt(w.app, 1), dir, fa: fmt(Math.abs(w.appHz), 1) });
   $('r0b').textContent = s0.playing || s0.m === 24 ? t('s0play', { m: s0.m, tr: fmt(f * s0.m / 24, 2), ap: fmt(w.appHz * s0.m / 24, 2) }) : '';
 }
 
@@ -168,6 +171,7 @@ function draw2() {
 }
 
 /* ---------- step 3: ideal reconstruction ---------- */
+const s3 = { lines: false };
 function draw3() {
   const f = num('f3'), phd = num('p3'), ph = phd * Math.PI / 180, R = M.reconRun(f, ph), fs = M.S3.fs;
   $('f3v').textContent = fmt(f, 2); $('p3v').textContent = phd + '°';
@@ -176,11 +180,12 @@ function draw3() {
   const ts = grid(0, 2, Math.max(400, Math.round(W * 1.5)));
   curve(ctx, A, ts, v => M.cosw(f, v, ph), C.ghost, { lw: 1.8, dash: [6, 4] });
   curve(ctx, A, R.ts, (v, i) => R.y[i], C.cyan, { lw: 2.4 });
+  $('lines3').setAttribute('aria-pressed', String(s3.lines)); if (s3.lines) curve(ctx, A, R.ts, (v, i) => R.l[i], C.orange, { lw: 2 });
   for (let n = 0; n <= 2 * fs; n++) dot(ctx, A.x(n / fs), A.y(M.cosw(f, n / fs, ph)), 4.5, C.text);
   const P = R.P, g = P.g;
   const note = Math.abs(g) < 1e-9 && f > 0 ? t('s3zero') : P.edge ? t('s3edge') : f < fs / 2 ? t('s3below') : t('s3above');
   const rph = Math.round(P.phase * 180 / Math.PI);
-  $('r3').textContent = t('s3readout', { f: fmt(f, 2), ph: phd, fa: fmt(P.fa, 2), amp: fmt(P.amp, 3), rph: P.amp < 0 ? 0 : rph, e0: R.eOrig.toFixed(3), e1: R.eAlias.toFixed(3), note });
+  $('r3').textContent = t('s3readout', { f: fmt(f, 2), ph: phd, fa: fmt(P.fa, 2), amp: fmt(P.amp, 3), rph: P.amp < 0 ? 0 : rph, e0: R.eOrig.toFixed(3), e1: R.eAlias.toFixed(3), note }) + (s3.lines ? ' ' + t('s3lines', { el: R.eLine.toFixed(3), e0: R.eOrig.toFixed(3) }) : '');
 }
 
 /* ---------- step 4: spectral copies ---------- */
@@ -276,6 +281,7 @@ function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw5(); draw7
 
 function setup() {
   $('f0').addEventListener('input', () => { stopAnim('s0'); s0.playing = false; s0.m = 5; s0.tried.add(num('f0')); draw0(); });
+  $('n0').addEventListener('input', () => { stopAnim('s0'); s0.playing = false; s0.m = 5; s0.tried = new Set([num('f0')]); draw0(); });
   $('play0').addEventListener('click', () => {
     s0.playing = true; s0.m = 0; draw0();
     animate('s0', 24 * 260, p => { s0.m = Math.min(24, Math.floor(p * 24.999)); draw0(); }, () => { s0.playing = false; s0.m = 24; draw0(); });
@@ -295,6 +301,7 @@ function setup() {
     $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
   });
 
+  $('lines3').addEventListener('click', () => { s3.lines = !s3.lines; draw3(); });
   ['f3', 'p3'].forEach(id => $(id).addEventListener('input', draw3));
   ['b4', 'fs4'].forEach(id => $(id).addEventListener('input', draw4));
   ['fc5', 'n5'].forEach(id => $(id).addEventListener('input', draw5));
