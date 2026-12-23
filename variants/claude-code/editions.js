@@ -371,11 +371,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "activation-energy",
-  "original": "activation-energy",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "blood-circulation",
   "original": "blood-circulation",
   "model": "claude-opus-5-5"

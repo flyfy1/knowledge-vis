@@ -11,6 +11,7 @@ const SAME = 'same';
 module.exports = {
   SAME,
   RETIRED: {
+    'activation-energy': { 0: 0, 1: 1, 2: 6, 3: 2, 4: 3, 5: 4, 6: 5 },
     'atmospheric-circulation': { 0: 1, 1: 1, 2: 2, 3: 7, 4: 3, 5: 4 },
     'atomic-structure': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 6 },
     'auction-basics': { 0: 0, 1: 0, 2: 1, 3: 2, 4: 3, 5: 5, 6: 6 },

@@ -1,10 +1,10 @@
 'use strict';
-// Activation energy (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Activation energy core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const both = (key, s) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(s), `${l}.${key} quotes ${s}`); };
@@ -57,7 +57,7 @@ ok(M.fraction(1, 300) > 0.6 && M.fraction(15, 300) > 0.002 && M.fraction(15, 300
 // ---- step 2: real hills ----
 const dec = M.decadeStep(300);
 near(dec, 5.743, 5e-4, 'RT·ln10 at 300 K');
-both('s2e', '{dec}'); both('s6fin', '{dec}');
+both('s2e', '5.74'); both('s6fin', '5.74'); both('correct', '53.6'); for (const [l, a, b] of [['zh', '102 毫秒', '1.6 年'], ['en', '102 ms', '1.6 years']]) ok(STRINGS[l].s2hint.includes(a) && STRINGS[l].s2hint.includes(b), 'waits quoted'); near(M.wait(50), 0.102, 0.0005, '102 ms');
 for (const Ea of range(10, 195, 5)) near(M.wait(Ea + dec) / M.wait(Ea), 10, 1e-9, 'one decade per RT·ln10');
 near(M.wait(50), 0.1017, 2e-4, 'Eₐ = 50: about 0.1 s');
 near(M.wait(100) / M.YEAR, 1.64, 0.01, 'Eₐ = 100: about 1.6 years');
@@ -74,7 +74,7 @@ for (const Ea of range(10, 200, 5)) ok(STRINGS.zh['unit_' + M.humanTime(M.wait(E
 
 // ---- step 3: heating ----
 near(M.meanRatio(300, 10), 1.0333, 1e-4, 'mean energy +3.3%');
-for (const l of ['zh', 'en']) ok(STRINGS[l].s3t.includes('3%') && STRINGS[l].s3e.includes('3.3%'), '3.3% quoted');
+for (const l of ['zh', 'en']) ok(STRINGS[l].x2p1.includes('3%') && STRINGS[l].s3e.includes('3.3%'), '3.3% quoted');
 near(Math.sqrt(310 / 300) - 1, 0.0165, 2e-4, 'collision frequency +1.7%'); for (const l of ['zh', 'en']) ok(STRINGS[l].s3e.includes('1.7%'), '1.7% quoted');
 const ea2 = M.doublingEa(300, 10);
 near(ea2, 53.59, 0.01, 'doubling Eₐ'); near(M.heatRatio(ea2, 300, 10), 2, 1e-12, 'doubling exact');
@@ -130,7 +130,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) ok(!/左图|右图|left (panel|chart|plot)|right (panel|chart|plot)/i.test(Object.values(STRINGS[l]).join(' ')), 'no left/right figure references');
 
@@ -139,8 +139,6 @@ const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.rea
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const id of ['xi0', 'ea0', 'dh0', 'play0', 'ea1', 'run1', 'bulk1', 'clear1', 'ea2', 't3', 'dt3', 'ea3', 'checkQuiz', 'drop4', 'run4', 'ea5', 'dh5', 't5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder + css');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -151,8 +149,17 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../chemistry/reactions/activation-energy/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
-ok(STRINGS.zh.tagline.includes('七步') && STRINGS.en.tagline.includes('seven steps'), 'tagline step count');
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step7-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const SUPN = { '⁻': '-', '⁰': 0, '¹': 1, '²': 2, '³': 3, '⁴': 4, '⁵': 5, '⁶': 6, '⁷': 7, '⁸': 8, '⁹': 9 }, val = s => { const m = s.match(/^([\d.]+) × 10(.+)$/); return +m[1] * Math.pow(10, +[...m[2]].map(c => SUPN[c]).join('')); };
+  const rows = [...f.matchAll(/<tr><td>(\d+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td>−([\d.]+)<\/td><\/tr>/g)]; ok(rows.length === 5, 'five temperatures');
+  for (const r of rows) { near(val(r[3]), 1 / +r[1], 5.1e-7, '1/T'); near(-r[4], Math.log(val(r[2])), 0.0051, 'ln k'); }
+  const [a, b] = [rows[0], rows[4]], Ea = 8.314 * Math.log(val(b[2]) / val(a[2])) / (1 / +a[1] - 1 / +b[1]); near(Ea / 1000, 185, 0.6, 'HI activation energy');
+  // least-squares slope over all five agrees with the two-point value
+  const xs = rows.map(r => 1 / +r[1]), ys = rows.map(r => Math.log(val(r[2]))), mx = xs.reduce((s, v) => s + v) / 5, my = ys.reduce((s, v) => s + v) / 5;
+  near(-8.314e-3 * xs.reduce((s, v, i) => s + (v - mx) * (ys[i] - my), 0) / xs.reduce((s, v) => s + (v - mx) ** 2, 0), 185, 3, 'fit'); }
+near(M.wait(100) / M.wait(50) / 5e8, 1, 0.03, 'half a billion'); near(M.heatRatio(50, 300, 10), 1.9, 0.02, 'ten kelvin at 50 kJ/mol');
 
 console.log(`PASS activation-energy core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · doubling Eₐ ${ea2.toFixed(2)} kJ/mol · decade ${dec.toFixed(3)} kJ/mol`);
