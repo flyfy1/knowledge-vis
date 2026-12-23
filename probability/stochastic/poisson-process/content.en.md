@@ -79,6 +79,8 @@ s1k: The gaps between arrivals
 
 This step asks: what pattern do the gaps between neighbouring arrivals follow? Measure every gap and draw a histogram (bar height is “density”: the share of gaps in a bin divided by the bin width, so the areas add up to 1). The orange line is the theoretical **exponential distribution** λ·e<sup>−λt</sup>, with mean 1/λ. **What to do:** press “Add samples” repeatedly: the cyan bars settle onto the orange line. With few samples they are ragged; the shape only emerges with many. Change λ: the whole curve stretches sideways but keeps its shape, and the shortest gaps are always the most common. {#s1e .explain}
 
+Why exponential? “The gap is longer than t” means “nothing happens in the next t”, and the table in step 0 gives that chance as e<sup>−λt</sup>. At t = 1/λ it is e<sup>−1</sup> ≈ 37%: only about a third of the gaps are longer than average. {#s1d .explain}
+
 ::: html step1-2
 s1cv: Gap histogram (cyan bars) and the exponential curve (orange line)
 addGaps: Add samples
@@ -132,6 +134,8 @@ s3k: No memory
 
 This step asks: if you have waited s seconds with nothing arriving, how much longer must you wait? The orange bars keep only the samples whose gap exceeds s, subtract the s seconds already waited, and show the distribution of the **remaining wait**; the cyan outline is the distribution of all gaps. **Memorylessness** means the two have the same shape and the remaining wait still averages 1/λ — how long you have waited tells you nothing about the future. **What to do:** drag s: the orange sample shrinks (the readout gives the count and the theoretical survival chance e<sup>−λs</sup>) but its shape keeps tracking the cyan line. This is special to the exponential; it is not true of waiting times in general. {#s3e .explain}
 
+For contrast, suppose the gaps were spread evenly between 0 and 2 minutes, also 1 minute on average. After 1 minute with nothing, the rest is at most 1 minute and averages 0.5 minute, so the time already waited does count. With exponential gaps averaging 1 minute, the rest still averages 1 minute. {#s3d .explain}
+
 ::: html step3-2
 s3cv: All gaps (cyan outline) and the remaining wait after s seconds (orange bars)
 waitedL: Already waited s (s)
@@ -156,6 +160,8 @@ s4k: Merge and thin
 :::
 
 This step asks: what do you get by merging two independent random arrival streams? Cyan is the stream of rate λ₁, violet the stream of rate λ₂, orange their merge; green keeps each event of the merged stream with probability p (“thinning”). The results: the merged stream is again a Poisson process with rate λ₁ + λ₂; the thinned stream is again Poisson with rate p·(λ₁ + λ₂). **What to do:** change the rates and p and compare the counts at the right of each row; in the readout, “measured” is the average rate from a separate 300-second simulation. {#s4e .explain}
+
+The reason shows up in a tiny slice of time Δt. Stream A has an event in it with probability λ₁Δt and stream B with probability λ₂Δt; both at once is so rare that it can be ignored, so the merged stream has probability (λ₁ + λ₂)Δt. Thinning multiplies each slice’s probability by p. The slices still do not affect each other, so both results are Poisson processes. {#s4d .explain}
 
 ::: html step4-2
 s4cv: Four rows of arrival times: stream A, stream B, merged, thinned
@@ -261,11 +267,11 @@ It is a different idea. In survey statistics, **Poisson sampling** means going t
 
 Why does the wait for a bus feel longer than the average gap? {#fq3 .sub tag=h3 i18n=text}
 
-If buses came as a Poisson process, one every 10 minutes on average, you would wait 10 minutes on average, not 5. You are more likely to turn up during a long gap than a short one, and the gap you land in averages 20 minutes. Buses that keep to a regular timetable do better. {#fa3 .explain}
+If buses came as a Poisson process, one every 10 minutes on average, you would wait 10 minutes on average, not 5. You are more likely to turn up during a long gap than a short one, and the gap you land in averages 20 minutes. A smaller example shows why. If the gaps alternate between 5 and 15 minutes, they average 10, but three quarters of the time falls in the long gaps, so the average wait is 0.25 × 2.5 + 0.75 × 7.5 = 6.25 minutes, not 5. The wait is shortest when all the gaps are equal. {#fa3 .explain}
 
 What if the rate changes during the day? {#fq4 .sub tag=h3 i18n=text}
 
-Then it is a non-homogeneous Poisson process, with a rate λ(t) that depends on time. The count in a stretch of time is still Poisson, and its mean is the area under λ(t) over that stretch. The gaps no longer follow one exponential distribution. {#fa4 .explain}
+Then it is a non-homogeneous Poisson process, with a rate λ(t) that depends on time. The count in a stretch of time is still Poisson, and its mean is the area under λ(t) over that stretch. The gaps no longer follow one exponential distribution. Pooling busy and quiet hours pushes the dispersion ratio above 1: if half the hours average 2 events and half average 8, the pooled counts have mean 5 and variance 5 + 9 = 14, a ratio of 2.8. {#fa4 .explain}
 
 How is it related to flipping coins? {#fq5 .sub tag=h3 i18n=text}
 

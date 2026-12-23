@@ -69,3 +69,8 @@ Numbers recomputed: P(4; 3) 0.168, e^-2 0.135, e^-2.5 0.082, e^-3 0.050; counts 
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 The question on Poisson sampling now defines it, contrasts it with simple random sampling, and says that the worked numbers are the equal-probability case (Bernoulli sampling). Recomputed and unchanged: formula table, all worked examples; the 90% range of the dispersion ratio for ten windows with mean 2 simulated as 0.35 to 1.65.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed as text, with new examples: why gaps are exponential (no event in t), evenly spread gaps as a contrast to memorylessness, why merging and thinning keep the process Poisson (tiny slices), why random bus gaps lengthen the wait (alternating 5 and 15 minutes), and why pooling busy and quiet hours raises the dispersion ratio.
+Not borrowed: the call-log, bus-stop and changing-rate simulations. They would double the length of the page, and each now has a worked number instead.
