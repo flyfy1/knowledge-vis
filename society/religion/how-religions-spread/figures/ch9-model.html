@@ -1,0 +1,27 @@
+<figure class="lab" id="lab9">
+  <h3 data-i18n="ch9.model.title"></h3>
+  <p class="how" data-i18n="ch9.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch9.ctl.who">
+      <label><input type="radio" name="c9who" value="christian"><span data-i18n="ch9.ctl.christian"></span></label>
+      <label><input type="radio" name="c9who" value="muslim" checked><span data-i18n="ch9.ctl.muslim"></span></label>
+      <label><input type="radio" name="c9who" value="none"><span data-i18n="ch9.ctl.none"></span></label>
+      <label><input type="radio" name="c9who" value="hindu"><span data-i18n="ch9.ctl.hindu"></span></label>
+      <label><input type="radio" name="c9who" value="buddhist"><span data-i18n="ch9.ctl.buddhist"></span></label>
+      <label><input type="radio" name="c9who" value="other"><span data-i18n="ch9.ctl.other"></span></label>
+      <label><input type="radio" name="c9who" value="jewish"><span data-i18n="ch9.ctl.jewish"></span></label>
+    </div>
+    <label class="rng"><span data-i18n="ch9.ctl.tfr"></span><input type="range" id="c9T" min="1" max="3.5" step="0.1" value="2.2"><output id="c9To" for="c9T"></output></label>
+    <label class="rng"><span data-i18n="ch9.ctl.age"></span><input type="range" id="c9A" min="18" max="45" step="1" value="24"><output id="c9Ao" for="c9A"></output></label>
+    <label class="chk"><input type="checkbox" id="c9S" checked><span data-i18n="ch9.ctl.sw"></span></label>
+  </div>
+  <canvas class="cv" id="c9Cv" role="img" data-i18n-aria="ch9.cv.aria"></canvas>
+  <canvas class="cv gap" id="c9Cv2" role="img" data-i18n-aria="ch9.cv.aria2"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch9.read.m"></span><b id="c9M" class="g"></b></div>
+    <div><span data-i18n="ch9.read.p"></span><b id="c9P" class="n"></b></div>
+    <div><span data-i18n="ch9.read.ch"></span><b id="c9C" class="c"></b></div>
+    <div><span data-i18n="ch9.read.age"></span><b id="c9G" class=""></b></div>
+  </div>
+  <p class="say" id="c9Say" aria-live="polite"></p>
+</figure>

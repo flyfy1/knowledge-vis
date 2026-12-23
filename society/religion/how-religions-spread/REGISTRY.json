@@ -1,0 +1,71 @@
+{
+  "slug": "how-religions-spread",
+  "path": "society/religion/how-religions-spread/",
+  "category": "society",
+  "subtopic": "religion",
+  "subtopicName": { "zh": "宗教与社会", "en": "Religion and Society" },
+  "stage": "senior",
+  "title": {
+    "zh": "世界主要宗教是怎么传开的，各有多少人",
+    "en": "Major World Religions: How They Spread, and How Many Follow Each"
+  },
+  "desc": {
+    "zh": "世界主要宗教有哪些，各有多少人？佛教怎么传入中国，基督教怎么在罗马变多，伊斯兰教怎么沿商路传开？六个可以动手的模型，加上普查、史书和调查数据。",
+    "en": "The largest religions in the world by number of followers, and how each one spread: trade routes, rulers, translation, migration and births, in six models."
+  },
+  "tags": {
+    "zh": ["世界宗教", "宗教人口", "佛教", "基督教", "伊斯兰教", "丝绸之路"],
+    "en": ["world religions", "religious demography", "Buddhism", "Christianity", "Islam", "Silk Road"]
+  },
+  "concepts": [
+    {
+      "id": "counting-religious-affiliation", "anchor": "#ch1",
+      "title": { "zh": "宗教人数怎么数", "en": "Counting Religious Affiliation" },
+      "desc": { "zh": "同一群人，问归属、问信念、问仪式，得到的比例可以差好几倍。", "en": "Ask the same people about belonging, belief or ritual, and the share can differ several times over." },
+      "aliases": { "zh": ["世界主要宗教有哪些", "世界宗教人口", "中国有多少人信教"], "en": ["major world religions", "largest religions in the world", "religious affiliation surveys"] },
+      "relatedPages": ["numbers-lie"]
+    },
+    {
+      "id": "religious-growth-compounding", "anchor": "#ch3",
+      "title": { "zh": "信徒人数的复利增长", "en": "Compound Growth of a Religion" },
+      "desc": { "zh": "每十年多四成，三百年能把一千人变成几百万；几个百分点的差别就是几倍的结果。", "en": "At 40 per cent a decade a thousand people become millions in three centuries, and a few points change the result several times." },
+      "aliases": { "zh": ["早期基督教的增长", "斯塔克的估计"], "en": ["growth of early christianity", "rise of christianity in the roman empire"] },
+      "relatedPages": ["compound-interest", "logistic-growth"]
+    },
+    {
+      "id": "trade-route-diffusion-of-belief", "anchor": "#ch5",
+      "title": { "zh": "信仰沿商路传播", "en": "Belief Along Trade Routes" },
+      "desc": { "zh": "信仰沿商路先跳到远处的城镇，几百年后才走进中间的乡村。", "en": "Along trade routes a faith leaps to distant towns first and walks into the countryside between them centuries later." },
+      "aliases": { "zh": ["伊斯兰教怎么传到东南亚", "丝绸之路与佛教"], "en": ["how did religions spread", "spread of islam along trade routes", "buddhism on the silk road"] },
+      "relatedPages": ["how-small-choices-become-big-patterns"]
+    },
+    {
+      "id": "buddhism-translation-china", "anchor": "#ch6",
+      "title": { "zh": "佛教传入中国与译经", "en": "How Buddhism Took Root in China" },
+      "desc": { "zh": "几百年的译经和对孝道、君臣问题的回答，让佛教在中国扎根，也改变了佛教。", "en": "Centuries of translation, and answers to questions about parents and rulers, rooted Buddhism in China and changed it." },
+      "aliases": { "zh": ["佛教是怎么传入中国的", "鸠摩罗什译经", "会昌毁佛"], "en": ["how did buddhism spread to china", "translation of buddhist texts"] },
+      "relatedPages": ["how-chinese-characters-work"]
+    },
+    {
+      "id": "state-and-conversion", "anchor": "#ch7",
+      "title": { "zh": "国家与改信", "en": "States and Conversion" },
+      "desc": { "zh": "法律能很快变；多数家庭的信仰跟着变，常要几百年，每代只变一点。", "en": "Law can change fast; for most families' faith to follow often takes centuries, a little in each generation." },
+      "aliases": { "zh": ["宗教与国家", "人头税与改信"], "en": ["state religion and conversion", "religious conversion under rule"] },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    },
+    {
+      "id": "religious-switching-retention", "anchor": "#ch10",
+      "title": { "zh": "留下、离开与加入", "en": "Religious Switching and Retention" },
+      "desc": { "zh": "孩子数、留下的比例和加入的人数合起来，决定一个群体的去留。", "en": "Births, the share of children who stay and the number who join decide together whether a group lasts." },
+      "aliases": { "zh": ["改信", "宗教为什么会消失"], "en": ["religious switching", "why do religions disappear", "leaving a religion"] },
+      "relatedPages": ["markov-chains", "why-fewer-babies"]
+    },
+    {
+      "id": "religion-demography-frontier", "anchor": "#ch11",
+      "title": { "zh": "宗教研究里没定论的事", "en": "Open Questions About Religion and Society" },
+      "desc": { "zh": "宗教是否让人更合作、越现代是否越不信教、中国该怎么数，都还在争。", "en": "Whether religion makes people cooperate, whether modern life always means less of it, and how to count China are unsettled." },
+      "aliases": { "zh": ["宗教与合作", "世俗化"], "en": ["religion and cooperation", "secularization"] },
+      "relatedPages": ["how-we-know-what-causes-what"]
+    }
+  ]
+}

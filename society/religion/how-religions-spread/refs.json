@@ -1,0 +1,68 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-religions-spread",
+ "refs": [
+  {
+   "from": "ch3.p1",
+   "to": "compound-interest",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-fewer-babies",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-fewer-babies",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "why-fewer-babies",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.p4",
+   "to": "markov-chains",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "compound-interest",
+  "logistic-growth",
+  "how-small-choices-become-big-patterns",
+  "how-chinese-characters-work",
+  "how-we-know-what-causes-what",
+  "markov-chains",
+  "why-fewer-babies"
+ ],
+ "bindings": [
+  "ch3.fill",
+  "ch3.low",
+  "ch3.high",
+  "ch4.open",
+  "ch4.shut",
+  "ch4.none",
+  "ch5.town",
+  "ch5.land",
+  "ch5.creep",
+  "ch7.egypt",
+  "ch7.half",
+  "ch7.most",
+  "ch9.min",
+  "ch9.max",
+  "ch9.old",
+  "ch10.c",
+  "ch10.n",
+  "ch10.m",
+  "ch10.join"
+ ]
+}
