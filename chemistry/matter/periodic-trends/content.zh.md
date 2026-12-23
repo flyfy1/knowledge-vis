@@ -267,4 +267,4 @@ nav7: 7 问答
 
 这些规律有什么用？ {#fq5 .sub tag=h3 i18n=text}
 
-可以预测原子怎样成键。电负性差很大时，例如 Na 与 Cl 相差 2.23，倾向于离子键；H 与 O 相差 1.24，是极性键；C 与 H 相差 0.35，几乎没有极性。[[why-atoms-stick-together#ch4|从共价键到离子键]]接着讲这件事；[[molecular-shapes#step4|《分子构型》第 4 步]]说明极性键什么时候会让整个分子有极性。 {#fa5 .explain}
+可以预测原子怎样成键。电负性差很大时，例如 Na 与 Cl 相差 2.23，倾向于离子键；H 与 O 相差 1.24，是极性键；C 与 H 相差 0.35，几乎没有极性。[[why-atoms-stick-together#ch4|从共价键到离子键]]接着讲这件事；[[molecular-shapes#step4|《分子构型》]]说明极性键什么时候会让整个分子有极性。 {#fa5 .explain}

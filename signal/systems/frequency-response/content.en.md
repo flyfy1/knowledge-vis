@@ -390,4 +390,4 @@ Not in this sense. An amplifier that clips turns one sine into several frequenci
 
 Is resonance a frequency response? {#q6 .sub tag=h3 i18n=text}
 
-Yes. A lightly damped swing or spring responds most strongly near one frequency. [[resonance#step3|Resonance, step 3]] draws the curve for a mass on a spring. {#a6 .explain}
+Yes. A lightly damped swing or spring responds most strongly near one frequency. [[resonance#step3|Resonance]] draws the curve for a mass on a spring. {#a6 .explain}

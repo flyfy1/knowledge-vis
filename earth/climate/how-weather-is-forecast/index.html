@@ -280,7 +280,7 @@
     <h2 data-i18n="ch4.title">今天的天气到底是什么样：把观测揉进模型</h2>
     <p class="law" data-i18n-html="ch4.law">预报要从“现在”出发，可没有人知道现在每个格点的真值。资料同化把上一次的预报和新来的观测按各自的误差加权，合成今天的起点，叫分析场；这就是卡尔曼滤波，只是状态有上亿个分量，没人能把它的误差矩阵写下来。</p>
     <p data-i18n-html="ch4.p1">一个格点上的道理，<a href="../../../signal/control/kalman/#step2">《卡尔曼滤波》</a>已经讲完了：预测 x̂⁻ 带着误差方差 P⁻，新测量 z 带着误差方差 R，增益 K = P⁻/(P⁻ + R)，更新后 x̂ = x̂⁻ + K·(z − x̂⁻)：谁更准，就更信谁。气象里把预测叫“背景”，把更新后的结果叫“分析”，道理一样。这也是一次贝叶斯更新：预报是先验，观测是证据（<a href="../../../probability/inference/bayes-updating/#step1">《贝叶斯》</a>）。把它搬到整个大气上，多出来三个麻烦。</p>
-    <p data-i18n-html="ch4.p2">第一，观测又少又不直接。探空气球大多一天只放两次，站点集中在陆地上；飞机只在航线上；卫星测的不是温度，而是某个波段的辐射亮度，要经过一个“观测算子”才能和模型里的温度、水汽比较；天气雷达靠回波的多普勒频移测雨滴朝雷达方向的速度（<a href="../../../physics/waves/doppler-effect/#step2">《多普勒效应》第 2 步</a>）。欧洲中期天气预报中心说它的分析用到约 6,000 万个经过质量控制的观测（2025 年 2 月 AIFS 投入业务时的介绍，没有写明是每天还是每个同化周期），但相对于几亿个格点、每个格点好几个变量，这仍然稀疏得很。</p>
+    <p data-i18n-html="ch4.p2">第一，观测又少又不直接。探空气球大多一天只放两次，站点集中在陆地上；飞机只在航线上；卫星测的不是温度，而是某个波段的辐射亮度，要经过一个“观测算子”才能和模型里的温度、水汽比较；天气雷达靠回波的多普勒频移测雨滴朝雷达方向的速度（<a href="../../../physics/waves/doppler-effect/#step2">《多普勒效应》</a>）。欧洲中期天气预报中心说它的分析用到约 6,000 万个经过质量控制的观测（2025 年 2 月 AIFS 投入业务时的介绍，没有写明是每天还是每个同化周期），但相对于几亿个格点、每个格点好几个变量，这仍然稀疏得很。</p>
     <p data-i18n-html="ch4.p3">第二，一个观测要影响它的邻居。一个气压观测不只改这一格的气压，也该改周围的气压，甚至改风：按第 1 章的地转平衡，气压场一变，风就该跟着变。把这些“一起错”的关系写下来，就是背景误差的<strong>协方差矩阵</strong> B。<a href="../../../signal/control/kalman/#step5">《卡尔曼滤波》</a>里那个二维的状态（位置和速度）就有一个 2 × 2 的矩阵；这里光格点就有约 8.6 × 10⁸ 个，每个格点还有好几个变量；就算每格只记一个数，B 也有 7.4 × 10¹⁷ 个元素，存不下，更算不了。</p>
     <p data-i18n-html="ch4.p4">第三，所以只能近似。主流的办法有两类：<strong>变分法</strong>（3D-Var、4D-Var）把 B 写成一个模型化的、大体固定的形式，求一个同时最贴近背景和观测的场；4D-Var 还让这个场经过一段时间窗口的模型积分后贴近窗口里所有时刻的观测。<strong>集合卡尔曼滤波</strong>（EnKF）同时跑几十个预报，用它们之间的差别估计“此刻哪里的预报最不确定、误差怎样连着走”，B 每天都随天气变。现在的大中心多用两者的混合。</p>
     <figure class="dia" id="dg-cycle" data-dg="cycle"><svg viewBox="0 0 360 270" role="img" data-i18n-aria="dg.cycle.aria" aria-label="循环示意图：预报、观测、分析三个方框连成环，箭头上写着每 6 小时一次；分析指向一条通往中期预报的箭头">
@@ -497,7 +497,7 @@
       <li data-i18n-html="site.rel.4"><a href="../../geo/latitude-longitude/">经度和纬度：怎么读、怎么写，一度有多少千米</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../../variants/claude-code/kinetic-theory/">气体压强的微观图景 · 撞墙的账本</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../astronomy/seasons-orbit/">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a></li>
-      <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/buoyancy-archimedes/">浮力与阿基米德原理：公式、算例与浮沉条件</a></li>
+      <li data-i18n-html="site.rel.7"><a href="../../../physics/matter/buoyancy-archimedes/">浮力与阿基米德原理：公式、算例与浮沉条件</a></li>
       <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/ode-phase-portraits/">微分方程相图 · 捕食者与猎物的回路</a></li>
       <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/thermodynamics/">热力学 · 一口气追踪能量</a></li>
       <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/sampling/">采样与混叠 · 偷看得太懒，就会看错</a></li>

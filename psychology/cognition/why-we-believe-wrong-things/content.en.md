@@ -201,7 +201,7 @@ But the original is better known for another claim: that after reading, **each s
 
 ### What would a perfectly fair reader do? {#h.fair .sub3}
 
-Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|step 1 of “Bayes”]]. It also assumes that nobody picked the studies out beforehand. How news reaches you changes how much it counts; see [[why-probability-fools-us#ch2|Chapter 2 of “Monty Hall Problem and Birthday Paradox”]].
+Let us work out an ideal reader first, for comparison. Write belief as **odds**: 80% sure is 4 to 1, and 20% sure is 1 to 4. Suppose each supporting study is 1.5 times as likely to turn up if the claim is true as if it is false. Then reading one multiplies the odds by 1.5. Odds of 4 to 1 become 6 to 1, or 86%. Odds of 1 to 4 become 1.5 to 4, or 27%. An opposing study divides the odds by 1.5. That is Bayesian updating, explained from scratch in [[bayes-updating#step1|“Bayes”]]. It also assumes that nobody picked the studies out beforehand. How news reaches you changes how much it counts; see [[why-probability-fools-us#ch2|Chapter 2 of “Monty Hall Problem and Birthday Paradox”]].
 
 Now add a partial reader, who gives a study only part of its weight when it goes against the side they started on.
 

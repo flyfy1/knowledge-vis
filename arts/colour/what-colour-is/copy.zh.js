@@ -317,7 +317,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "色彩",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch8\">该文第 8 章</a>",
-  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step7\">该课第 7 步</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step8\">该课第 8 步</a>",
+  "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step7\">该课第 7 步</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step8\">该课第 8 步</a>",
   "site.bl.3": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../../../physics/waves/interference/#step7\">该课第 7 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",

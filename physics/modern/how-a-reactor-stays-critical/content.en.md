@@ -162,7 +162,7 @@ toc: Moderation and cross sections
 
 Fission neutrons are as fast as bullets, and uranium-235 has trouble catching them; a slowed neutron is hundreds of times more likely to be captured. Neutrons slow down by hitting light nuclei, and the lighter the nucleus, the more energy it takes away per collision. {.law}
 
-In billiards, a cue ball that strikes an equal-mass ball head-on stops dead and hands all its speed to the other ball; but if it hits a cushion, it bounces back at nearly the same speed (see [[momentum-collision#step2|Momentum & Collisions, step 2]]). A neutron has almost the same mass as a hydrogen nucleus (a single proton), so a head-on hit can hand over all its energy. A carbon nucleus is 12 times heavier, so it takes only a small part of the energy. Hitting uranium-238 is almost like hitting a wall.
+In billiards, a cue ball that strikes an equal-mass ball head-on stops dead and hands all its speed to the other ball; but if it hits a cushion, it bounces back at nearly the same speed (see [[momentum-collision#step2|Momentum & Collisions]]). A neutron has almost the same mass as a hydrogen nucleus (a single proton), so a head-on hit can hand over all its energy. A carbon nucleus is 12 times heavier, so it takes only a small part of the energy. Hitting uranium-238 is almost like hitting a wall.
 
 ::: diagram dg-moderate keys=dg.moderate
 cap: Figure 3. A neutron hitting different nuclei. Hitting hydrogen can take away all its energy, hitting carbon at most 28%, and hitting uranium almost bounces it back. The scale below shows a neutron's energy from birth to "thermal": it falls from 2 million electron-volts to 0.025 eV, a span of eight orders of magnitude. Schematic, not to scale.

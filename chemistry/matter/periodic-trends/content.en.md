@@ -267,4 +267,4 @@ Positive ions are smaller and negative ions are larger. Sodium loses its whole o
 
 What are the trends good for? {#fq5 .sub tag=h3 i18n=text}
 
-They predict how atoms bond. A large electronegativity difference, such as 2.23 between Na and Cl, points to an ionic bond; 1.24 between H and O gives a polar one; 0.35 between C and H gives one that is almost non-polar. [[why-atoms-stick-together#ch4|How bonds go from covalent to ionic]] continues from here, and [[molecular-shapes#step4|molecular shapes, step 4]] shows when polar bonds make a polar molecule. {#fa5 .explain}
+They predict how atoms bond. A large electronegativity difference, such as 2.23 between Na and Cl, points to an ionic bond; 1.24 between H and O gives a polar one; 0.35 between C and H gives one that is almost non-polar. [[why-atoms-stick-together#ch4|How bonds go from covalent to ionic]] continues from here, and [[molecular-shapes#step4|molecular shapes]] shows when polar bonds make a polar molecule. {#fa5 .explain}

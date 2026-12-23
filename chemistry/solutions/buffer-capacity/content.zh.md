@@ -199,4 +199,4 @@ nav6: 6 问答
 
 它和滴定曲线有什么关系？ {#fq5 .sub tag=h3 i18n=text}
 
-用强碱滴定弱酸时，中间会有一段平缓的曲线，那就是缓冲区；正中间 HA 和 A⁻ 相等，pH = pKa。[[titration-curves#step2|《滴定曲线》第 2 步]]可以看到这一点。 {#fa5 .explain}
+用强碱滴定弱酸时，中间会有一段平缓的曲线，那就是缓冲区；正中间 HA 和 A⁻ 相等，pH = pKa。[[titration-curves#step2|《滴定曲线》]]可以看到这一点。 {#fa5 .explain}
