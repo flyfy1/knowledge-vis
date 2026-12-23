@@ -1,0 +1,109 @@
+{
+  "slug": "why-concurrent-programs-break",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；来源在写作时逐一打开过，六个模型都在页面上运行，文中的数字由它们算出并有测试钉住。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both editions; its sources were opened while writing, the six models run on the page, and the numbers in the text come from them and are pinned by tests."
+  },
+  "dynamicKeys": {
+    "op": [
+      "read",
+      "add",
+      "write",
+      "checkY",
+      "checkN",
+      "putY",
+      "putN",
+      "lock1",
+      "lock2",
+      "unlock1",
+      "unlock2",
+      "work"
+    ],
+    "ch1.end": [
+      "counter",
+      "lock",
+      "stale",
+      "cross"
+    ],
+    "ch2.op": [
+      "setFlag",
+      "setTurn",
+      "seeFlag1",
+      "seeFlag0",
+      "turnMine",
+      "turnOther",
+      "leave",
+      "clearFlag",
+      "flushF1",
+      "flushF0",
+      "flushT"
+    ],
+    "ch2.say": [
+      "fine",
+      "both",
+      "stuck",
+      "alone"
+    ],
+    "ch3.op": [
+      "sleepP",
+      "sleepC",
+      "resleepP",
+      "resleepC",
+      "errorP",
+      "errorC",
+      "doP",
+      "doC",
+      "spurious"
+    ],
+    "ch3.say": [
+      "fine",
+      "error",
+      "asleep",
+      "asleepSpur"
+    ],
+    "ch4.say": [
+      "naive",
+      "order",
+      "waiter"
+    ],
+    "ch5.op": [
+      "readTop",
+      "announce",
+      "recheckOk",
+      "recheckNo",
+      "readNext",
+      "readFreed",
+      "casOk",
+      "casNo",
+      "casFree",
+      "casKeep",
+      "allocOld",
+      "allocNew",
+      "pushOk",
+      "pushNo"
+    ],
+    "ch5.say": [
+      "plain",
+      "tag",
+      "hazard"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
