@@ -22296,9 +22296,9 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3933152,
+  "sizeBytes": 3933158,
   "questionsBytes": 173006,
-  "combinedBytes": 4106158,
+  "combinedBytes": 4106164,
   "indexBytes": 72990,
   "chunkBytes": {
     "math.nodes": 72088,
@@ -22325,7 +22325,7 @@
     "earth.nodes": 64364,
     "earth.edges": 103501,
     "earth.questions": 6822,
-    "computing.nodes": 515751,
+    "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
     "society.nodes": 381423,

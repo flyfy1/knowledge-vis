@@ -3,258 +3,350 @@ lang: en
 ---
 
 ::: strings
-docTitle: Day and Night · The Earth Itself Is Turning
-languageLabel: Language
-back: ← Knowledge Index
-format3d: Interactive 3D
-pageTitle: Day and Night
-tagline: When day turns to night, what actually moves? Not the Sun going around us — the Earth itself turns, and the side you live on takes turns facing the Sun.
-navLabel: Step navigation
-foot: Day and Night · One interaction at a time
+back: "← Knowledge Index"
+navLabel: "Day and night steps"
+pageTitle: "What Causes Day and Night?"
+tagline: "It looks as if the Sun goes round us every day, but it is the Earth that turns. A lamp, a spinning Earth and a patch of sky show where day and night come from, why the Sun rises in the east, and why clocks differ around the world."
+foot: "Day and Night · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
+docTitle: "What Causes Day and Night? The Earth’s Rotation Explained"
+category: "Earth & Space"
+stage: "Primary"
+langLabel: "Language"
+kid: "Sam"
+lampOff: "Switch the lamp off"
+lampOn: "Switch the lamp on"
+st_day: "day"
+st_night: "night"
+st_edge: "right on the terminator"
+st_sunrise: "around sunrise"
+st_sunset: "around sunset"
+playTurn: "Spin the Earth once (24 hours)"
+pause: "Pause"
+resume: "Keep spinning"
+ph_noon: "noon: he is facing the Sun head-on"
+ph_midnight: "midnight: his back is straight to the Sun"
+ph_sunrise: "around sunrise: he has just been turned across the terminator into the light"
+ph_sunset: "around sunset: he is being turned across the terminator into the dark"
+ph_day: "daytime: he is on the lit half"
+ph_night: "night-time: he is on the dark half"
+reverse: "What if the Earth spun backwards? (imagine)"
+reverseOff: "Back to the real spin"
+east: "E"
+west: "W"
+overhead: "overhead"
+sky_overhead: "is straight overhead"
+sky_eastHigh: "is in the eastern sky"
+sky_westHigh: "is in the western sky"
+sky_eastRim: "is right on the eastern horizon"
+sky_westRim: "is right on the western horizon"
+sky_below: "is out of sight"
+altUp: "{a}° above the horizon"
+altDown: "{a}° below the horizon"
+altZero: "at a height of 0°"
+city_beijing: "Beijing"
+city_tokyo: "Tokyo"
+city_london: "London"
+city_newyork: "New York"
+q3b: "About {ny} the evening before"
+q3c: "About {wrong} the next morning"
+f1ok: "Right. The Earth has turned your place onto the half facing away from the Sun."
+f1a: "No: the Sun never stops shining or “rests”; the Earth has turned you to the side facing away from it."
+f1c: "No: clouds only block the Sun for a while, and a cloudless night is just as dark."
+f2ok: "Right. One turn is one day, about 24 hours."
+f2b: "No: a month is roughly how long the Moon takes to go round the Earth."
+f2c: "No: a year is how long the Earth takes to go round the Sun (its orbit)."
+f3ok: "Right. New York is about {d}° west of Beijing; at one hour per 15° its clock is about {h} hours behind, so it is around {ny} the evening before."
+f3a: "No: different longitudes get the Sun overhead at different moments."
+f3c: "No: New York is west of Beijing, so you subtract the difference instead of adding it."
+unanswered: "Not answered yet."
 :::
 
-## The figure on the globe: is it day or night where he is? {#step0 h2=s0t}
+## What causes day and night? {#step0 h2=h0t pre=1}
 
 ::: strings
-nav0: 0 Meet the figure
+nav0: "Answer"
 :::
-
-Step 0 · Meet the figure {#s0k .step-kicker i18n=text}
-
-Question: the little figure (the orange marker) on this globe — is it day or night where he is, and how can you tell?<br>The thin line running through the North and South Poles and poking out a little is the **axis** — an imaginary line that the Earth spins around; it is not a real stick through the planet.<br>**About scale**: the Sun and the Earth in this picture are not drawn at their real sizes or distance — the real Sun could fit about 1.3 million Earths inside it, and it is about 150 million kilometres away; drawn truly to scale, this page would be almost empty. Drag the Earth to look from another angle, find the figure, then read the line below. {#s0e .explain}
 
 ::: html step0-1
-dragHint: Drag to change your view · scroll or pinch to zoom — that turns your eyes, not the Earth. Scroll the page outside the canvas.
-canvasLabel: A 3D Earth you can drag to view from other angles: the Sun is on the right, parallel light comes from the right, the orange marker is where the little figure lives
-markerHere: The figure lives here
-loadFail: The 3D view failed to load: this site's self-hosted three.js module could not be loaded. Don't worry — this page's 2D diagrams and readouts still work. To see the 3D part, check your connection and reload.
-texNote: The continents are drawn schematically — this is not a real map; they only help you keep your bearings.
-viewReset: View: back to a clear angle
+k0: "Answer"
 :::
 
-Takeaway: to tell whether a place is in day or night, first look at which way it faces — the side facing the Sun is in daytime, and the side facing away is in night. On this page the Sun stays still and only the Earth turns (step 4 explains why we set it up this way). {#s0result .readout i18n=text}
+**Because the Earth spins.** The Sun can light only the half of the Earth that faces it. That half has **day**; the half facing away has **night**. The Earth turns once in about 24 hours and carries every place through the lit half and then the dark half, again and again. {#x0p1 .explain}
+
+**Example:** at noon in Beijing the Sun is shining on Asia. Twelve hours later the Earth has made half a turn: Beijing faces away from the Sun and it is midnight there, while in South America it is around midday. {#x0p2 .explain}
+
+Neither the Moon nor clouds make it dark at night, and nor does the Earth’s journey round the Sun. That journey takes a year and goes with [[seasons-orbit|the seasons]]. {#x0p3 .explain}
+
+## What is the terminator? The Sun lights only half the Earth {#step1 h2=h1t pre=1}
 
 ::: strings
-play: Make the Earth turn
-pause: Pause
-s0roT: Where the figure is: {phase} — {face}.
+nav1: "Half lit"
 :::
-
-## Lights on: one half bright, one half dark {#step1 h2=s1t}
-
-::: strings
-nav1: 1 Lights on
-:::
-
-Step 1 · Lights on {#s1k .step-kicker i18n=text}
-
-Question: once we switch the “lamp” on, why is only half of the Earth lit? Where is the line between light and dark, and what decides it?<br>The Sun is so far away that its light reaches us in parallel lines, like a row of arrows marching side by side — this is called **parallel light**; only the half of the sphere facing those arrows can be lit.<br>The line between the lit half and the dark half is called the **terminator**: anyone standing on it is watching either a sunrise or a sunset (step 2, once the Earth turns, makes clear which is which). In the side view below, the terminator is computed from the direction the sunlight comes from — it does not move when you change your viewing angle. {#s1e .explain}
 
 ::: html step1-1
-sideCap: Side view (looking from the side; sunlight comes in level from the right)
-sideLabel: Side view: the circle is the Earth, the Sun is on the right, the line between light and dark is the terminator
+k1: "Half lit"
 :::
 
-Takeaway: the half facing the Sun is daytime, the half facing away is night, and the dividing line is the terminator. It is fixed by the direction of the sunlight — turning your view only moves your eyes, never the line. {#s1result .readout i18n=text}
+The **terminator** is the line between day and night. Anyone standing on it is watching a sunrise or a sunset. {#x1p1 .explain}
+
+The Sun is so far from the Earth that its light arrives as a row of almost exactly parallel straight lines, called **parallel light**. The circle in the middle of the picture is a ball (think of it as the Earth), and the yellow lamp can move around it, sending parallel light from its side. The half of the ball facing the lamp is lit; the half facing away gets no light. The line between the lit half and the dark half is called the **terminator**. Standing on the lit half means **day**; standing on the dark half means **night**. Sam is standing on top of the ball. Note that the lamp and ball are not drawn to scale. The real Sun could hold about 1.3 million Earths and is about 150 million km away; drawn to scale, this page would show just a tiny dot. {#s0e .explain}
+
+::: html step1-2
+c0title: "Lamp and ball (sizes and distance not to scale)"
+s0lgLamp: "lamp (the Sun)"
+s0lgRay: "parallel light rays"
+s0lgLit: "lit half"
+s0lgTerm: "terminator"
+s0lgKid: "Sam"
+lampSlider: "Lamp position (around the ball)"
+:::
+
+What to try: drag the lamp all the way round the ball. The lit half always faces the lamp, and the white dashed line (the terminator) always crosses the rays at a right angle. When the lamp is on Sam’s side it is day for him; when it moves to the far side it is night. Then switch the lamp off: with no light, there is no day or night. {#s0hint .hint i18n=text}
 
 ::: strings
-lightOffBtn: Lights off (take the Sun away)
-lightOnBtn: Lights on (bring the Sun back)
-s1roOn: With the light on: the half of the Earth facing the Sun is in daytime, the half facing away is in night. However you drag the 3D view around, that dividing line only ever follows the direction of the sunlight.
-s1roOff: With the light off: there is no Sun, and the whole Earth is dark — without sunlight, there is no difference between day and night at all.
+s0readout: "Lamp at {a}°: exactly half of the ball is lit ({pct}%), and the terminator always crosses the light rays at a right angle. Where Sam stands it is {state}."
+s0off: "Lamp off: the whole ball is dark, and there is no day or night at all."
 :::
 
-## Make the Earth turn: one full turn is one day {#step2 h2=s2t}
+## What happens to one place as the Earth turns once? {#step2 h2=h2t pre=1}
 
 ::: strings
-nav2: 2 Start turning
+nav2: "One turn"
 :::
-
-Step 2 · Start turning {#s2k .step-kicker i18n=text}
-
-Question: once the Earth itself starts turning, what does the figure go through, in order? At what times does his sky get dark, and at what times does it get light?<br>The Earth spinning around its own axis is called **rotation**. The speed in the picture is just animation speed; one full turn stands for a real 24 hours.<br>First, names for two moments: when the figure **faces the Sun squarely**, that moment is called **noon**, written as 12:00; when he **faces exactly away**, that moment is **midnight**, 0:00. Press play and watch him pass through dusk, into night, past midnight, into dawn and sunrise, and back to noon; the time band below colours in each stretch of time as it passes. The Earth turns once a day, yet the sea rises and falls twice; see [[what-causes-tides#ch3|What Causes Tides, chapter 3]]. {#s2e .explain}
 
 ::: html step2-1
-topCap: Top view (looking down from above the North Pole; sunlight comes from the right)
-topLabel: The Earth seen from above the North Pole: the marker travels around the rim, the arc is the angle turned so far
-restart: Turn one full day again, from noon
-timeLab: Time of day (drag the slider to set the figure's time directly)
-speedLab: Animation speed
-bandLab: The time band for this turn (time that passes leaves its colour behind)
-bandLabel: A 24-hour time band: stretches of time passed are coloured in segment by segment
+k2: "One turn"
 :::
 
-Takeaway: one full rotation takes 24 hours. In this page's model (the figure stands on the equator, and the axis is not tilted), he gets sunrise at 6:00 and sunset at 18:00 — 12 hours of day and 12 of night. In another place, or another season, the lengths differ; the wrap-up explains. {#s2result .readout i18n=text}
+Noon, sunset, midnight, sunrise and noon again, all in 24 hours. The Earth turns once a day, yet the sea rises and falls twice; [[what-causes-tides#ch3|the tides]] explain why. {#x2p1 .explain}
+
+Now look **down from right above the North Pole**: the circle is the Earth and the dot in the middle is the North Pole. The Earth turns around an **axis** through the North and South Poles (an imaginary line it turns around — there is no real rod stuck through the Earth); this turning is called **rotation**. Seen from above the North Pole the Earth turns **anticlockwise**, once a day, that is once every 24 hours. Sunlight comes in parallel from the right, so the right half is lit and the left half is dark, with the terminator between them. Sam stands on the equator (the orange dot) and is carried round with the Earth. In the picture one turn takes a dozen seconds or so; that is just animation speed, standing for a real 24 hours. {#s1e .explain}
+
+::: html step2-2
+c1title: "From above the North Pole (sunlight from the right)"
+c1band: "Sam’s 24 hours: the hours turned through get coloured in"
+s1lgPole: "centre = North Pole"
+s1lgKid: "Sam (on the equator)"
+s1lgSpin: "direction of spin"
+s1lgDay: "daytime hours"
+s1lgNight: "night-time hours"
+tSlider: "Time where Sam is"
+clearBand: "Clear the time strip"
+:::
+
+What to try: press “Spin the Earth once” and watch orange Sam travel anticlockwise: from facing the Sun (12:00 noon) to the terminator (18:00 sunset), into the dark half (0:00 midnight), and back to the terminator (6:00 sunrise). The strip below colours each stretch he passes through yellow (day) or dark blue (night); after a full turn, yellow and blue take exactly half each. You can also drag the time slider. {#s1hint .hint i18n=text}
 
 ::: strings
-phDay: daytime
-phNight: night
-phDusk: dusk
-phDawn: dawn
-phDuskL: dusk (the Sun is setting)
-phDawnL: dawn (the Sun is rising)
-roFace: the side he is on faces the Sun
-roBack: the side he is on faces away from the Sun
-roEdge: he is standing right on the terminator, the border between light and dark
-faceDayS: faces the Sun squarely
-faceNightS: faces away from the Sun
-faceEdgeS: stands right on the terminator
-cvSun: Sun
-cvAxis: Axis
-cvTerm: Terminator
-cvPerson: Figure
-cvEast: East
-cvWest: West
-cvNorth: North Pole
-cvHorizon: Horizon
-cvBelow: Below the horizon — out of sight
-progressT: Turned about {h} hours so far / one full turn is 24 hours
-progressFull: A full turn (24 hours) is done, and the band is completely coloured. Press “Turn one full day again, from noon” to clear it and watch once more.
-s2roT: Where the figure is, it is now about {time} — {phase}
+s1readout: "For Sam it is now {clock} — {ph}."
+s1progress: "Turned {h} hours so far, out of 24 for a full turn."
 :::
 
-## Stand on the figure: why does the Sun rise in the east and set in the west? {#step3 h2=s3t}
+## Why does the Sun rise in the east and set in the west? {#step3 h2=h3t pre=1}
 
 ::: strings
-nav3: 3 Stand on the figure
+nav3: "East to west"
 :::
-
-Step 3 · A different viewpoint {#s3k .step-kicker i18n=text}
-
-Question: the Earth is the thing turning — so why, standing on the ground, does the Sun look like the thing that moves, rising in the east and setting in the west?<br>Standing on the ground, the line where the sky you can see meets the ground is called the **horizon**. The sky view on the right draws the sky exactly as the figure sees it: the path the Sun seems to take through his sky is computed from the same turning angle as the space view on the left, at the same moment. Set the Earth turning and compare the two sides. {#s3e .explain}
 
 ::: html step3-1
-viewModeLabel: Switch viewpoint
-viewBoth: See both views together
-viewSpace: Space view only
-viewGround: Stand on the figure
-capSpace: Seen from space
-capGround: Standing on the figure
-skyLabel: The figure's sky view: the horizon and the path the Sun seems to take across his sky
+k3: "East to west"
 :::
 
-The same moment, two ways of seeing it. {#sameTime .hint i18n=text}
+Because the Earth turns from west to east and carries us eastwards. Trees seem to slide backwards when you sit in a moving car; in the same way the Sun seems to move the opposite way to us, up in the east and down in the west. {#x3p1 .explain}
+
+Sam cannot feel himself turning; all he sees is the sky. The first picture is Sam’s sky: he faces south, so east is on his left and west on his right. The line across the middle is the **horizon**, where sky and ground seem to meet when you stand on the ground; once the Sun drops below it, you cannot see it. The second picture again looks down from above the North Pole at the very same moment. The Earth turns **from west to east** (anticlockwise seen from above the North Pole), carrying Sam round towards the Sun again and again. To him it looks as if the Sun rises over the eastern horizon, climbs overhead by noon and sets in the west. The Sun rising in the east and setting in the west is how the Earth’s spin looks from the ground. {#s2e .explain}
 
 ::: html step3-2
+c2sky: "Sam’s sky (facing south: east on the left, west on the right)"
+c2top: "The same moment, seen from above the North Pole"
+s2lgSun: "the Sun"
+s2lgTrail: "where the Sun has been"
+s2lgPath: "the Sun’s path through the day"
+s2lgHorizon: "horizon"
 :::
 
-Takeaway: the Earth rotates from west to east and carries us eastward with it, so it looks as if the Sun were travelling the other way: up in the east, down in the west. The Sun's rising and setting is rotation seen from the ground — the thing that really keeps turning is the Earth. {#s3result .readout i18n=text}
+What to try: press “Spin the Earth once” and watch the Sun in the first picture climb from the left (east) along the dashed arch, pass overhead and set on the right (west), leaving dots where it has been; at the same time the second picture shows Sam being carried anticlockwise. Then press “What if the Earth spun backwards?” and play again: Sam goes round clockwise and the Sun rises on the right (west). East and west still mean the directions on the map (for China, the Pacific Ocean is to the east); they do not swap. {#s2hint .hint i18n=text}
 
 ::: strings
-s3roT: It is now about {time}. From space: the figure's side {face}. Standing on the figure: {sun}.
-sunBelow: the Sun is below the horizon, out of sight — the sky is dark
-sunRise: the Sun is rising over the eastern horizon
-sunHigh: the Sun is up in the sky, travelling from the east towards the west
-sunSet: the Sun is sinking towards the western horizon
+s2readout: "{clock}: the Sun {where}, {alt}."
+s2rev: "(Imaginary) The Earth spins backwards: Sam is carried round clockwise and the Sun now rises in the west. The real Sun rises in the east, so the Earth’s real spin must be west to east."
 :::
 
-## Which way does it turn — and how long is one turn? {#step4 h2=s4t}
+## Which way does the Earth spin, and how long does one turn take? {#step4 h2=h4t pre=1}
 
 ::: strings
-nav4: 4 Which way does it turn?
+nav4: "Direction and time"
 :::
-
-Step 4 · Direction and period {#s4k .step-kicker i18n=text}
-
-Question: which way does the Earth actually turn, how can we know, and what would happen if it turned the other way?<br>First, a promise from step 0 to keep: this page holds the Sun still and turns only the Earth because day and night depend only on which side faces the Sun — turning either one would show the same thing, and turning the Earth itself is what lets us study the rotation.<br>One more new word: while it rotates, the Earth also travels around the Sun, taking one year per lap — that is called **revolution**; revolution plus a tilted axis is what makes the seasons, which is another page's story, not this one's. A year does not hold a whole number of days; for what happens to the leftover, see [[how-calendars-keep-time#ch1|Why Do We Have Leap Years?, chapter 1]]. {#s4e .explain}
 
 ::: html step4-1
+k4: "Direction and time"
 :::
 
-This is an imagination button: press it and the rotation flips around and time runs backwards — watch where sunrise would come from then. {#revNote .hint i18n=text}
+**Direction: from west to east**, anticlockwise seen from above the North Pole. **Time: about 24 hours measured against the Sun**, or 23 hours 56 minutes 4 seconds measured against the distant stars (<a class="xlink" href="https://en.wikipedia.org/wiki/Earth%27s_rotation" rel="noopener">Wikipedia</a>). {#x4p1 .explain}
+
+**Where do the missing 4 minutes come from?** While it spins, the Earth also moves along its orbit, about 360° ÷ 365 ≈ 1° each day. After one full turn it must therefore turn about 1° more before it faces the Sun again. Turning 360° takes 24 × 60 = 1440 minutes, so 1° takes about 1440 ÷ 360 = **4 minutes**. {#x4p2 .explain}
+
+A year is not a whole number of days either. Leap years take care of what is left over; see [[how-calendars-keep-time#ch1|how calendars keep time]]. {#x4p3 .explain}
+
+How long is a day on other worlds? {#x4h4 .sub tag=h3 i18n=text}
 
 ::: html step4-2
+x4t5r0a: "World"
+x4t5r0b: "From one noon to the next"
+x4t5r0c: "In Earth days"
+x4t5r1a: "Jupiter"
+x4t5r1b: "9.9 hours"
+x4t5r1c: "about 0.4 days"
+x4t5r2a: "Earth"
+x4t5r2b: "24.0 hours"
+x4t5r2c: "1 day"
+x4t5r3a: "Mars"
+x4t5r3b: "24.7 hours"
+x4t5r3c: "about 1.03 days"
+x4t5r4a: "The Moon"
+x4t5r4b: "708.7 hours"
+x4t5r4c: "about 29.5 days"
+x4t5r5a: "Venus"
+x4t5r5b: "2802 hours"
+x4t5r5c: "about 117 days"
+x4t5r6a: "Mercury"
+x4t5r6b: "4222.6 hours"
+x4t5r6c: "about 176 days"
 :::
 
-This slider changes the animation speed, not how fast the real Earth turns. {#speedNote .hint i18n=text}
+Figures from <a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">NASA</a>. All of these worlds have day and night for the same reason as the Earth: the Sun lights one half, and the world turns. {#x4p6 .explain}
 
-::: html step4-3
-:::
-
-Takeaway: the Earth rotates from west to east (counterclockwise, seen from above the North Pole), and one full rotation is one day — 24 hours. The faster it turned, the shorter a day would be. {#s4result .readout i18n=text}
+## When it is noon in Beijing, what time is it in London and New York? {#step7 h2=h7t pre=1}
 
 ::: strings
-revBtn: Imagine it: turn the Earth backwards
-revBackBtn: Back to the real direction (west to east)
-s4roNorm: The real direction: looking down from above the North Pole, the Earth turns counterclockwise — that is what “from west to east” means. The Sun rises in the east, just as we see every day.
-s4roRev: The imagined backwards direction: look at the figure's sky view — the Sun now rises in the west! But in the real world the Sun rises in the east, so the real rotation can only be from west to east.
+nav7: "Around the world"
 :::
 
-## Quiz: when day turns to night, what is really moving? {#step5 h2=s5t}
+::: html step7-1
+k7: "Around the world"
+:::
+
+By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference. {#x7p1 .explain}
+
+Because the Earth turns, different places take turns being carried into the lit half. Maps give east–west position as **longitude**: a full circle is 360°, London is near 0°, Beijing is at about 116° east, Tokyo about 140° east and New York about 74° west. The Earth turns 360° in 24 hours, so 15° every hour: a place 15° of longitude further east gets the Sun overhead one hour earlier. The picture again looks down from above the North Pole; the four coloured dots are four cities (drawn on one circle so they are easy to see). {#s3e .explain}
+
+::: html step7-2
+c3title: "Four cities at one moment (from above the North Pole)"
+bjSlider: "Local time in Beijing"
+:::
+
+What to try: drag Beijing to 12:00. Blue Beijing faces the Sun, while pink New York sits on the dark half, close to midnight. Then drag slowly onwards and watch the terminator sweep across the cities one after another: whoever is turned into the lit half first gets sunrise first. These times are worked out from longitude and are called “local solar time”; everyday clocks use time zones shared across a region, which can differ by tens of minutes, and some places also move their clocks an hour forward in summer. {#s3hint .hint i18n=text}
 
 ::: strings
-nav5: 5 Quiz
+s3row: "{city} {clock} ({st})"
+s3readout: "At the same moment: {rows}."
 :::
 
-Step 5 · Quiz {#s5k .step-kicker i18n=text}
-
-All four questions match the demonstrations you just did: a wrong answer tells you which mistaken idea it came from, and a right answer locks that question. {#s5e .explain i18n=text}
-
-::: html step5-1
-q1t: It is night where you are right now. What is the most direct reason?
-q1o0: The side of the Earth I am on is facing away from the Sun
-q1o1: Clouds are covering the Sun
-q1o2: The Sun has clocked off for a rest
-q1o3: The Moon is blocking the sunlight
-q2t: The Earth rotates exactly once. How much time have we lived through?
-q2o0: One year
-q2o1: One day (24 hours)
-q2o2: One month
-q3t: The Sun rises in the east in the morning. Why?
-q3o0: The Sun really travels around the Earth from east to west
-q3o1: The Earth turns from west to east, carrying us around towards the Sun
-q3o2: The wind blows the Sun across the sky
-q4t: In the picture, the figure is facing the Sun squarely. What time is it where he is?
-q4o0: 6:00 in the morning
-q4o1: Noon, 12:00
-q4o2: Midnight, 0:00
-:::
+## How fast does the Earth spin, and why can’t we feel it? {#step6 h2=h6t pre=1}
 
 ::: strings
-q1ok: Right. At night the Sun has not gone anywhere — our side has simply turned away from it.
-q1w1: Clouds only block the Sun for a little while. On a clear, cloudless night the sky is just as dark — clouds are not the reason for night.
-q1w2: The Sun shines all the time, day and night alike. We are the ones who turned onto the side facing away.
-q1w3: The Moon blocking the Sun is called an eclipse. It is rare and lasts only a few minutes — it is not what makes every night dark.
-q2ok: Right. One rotation = one day, 24 hours.
-q2w0: One year is the time for one revolution — the Earth going once around the Sun, not spinning once.
-q2w2: One month is roughly how long the Moon takes to go once around the Earth; it has nothing to do with the Earth's spin.
-q3ok: Right. We are the ones turning: the Earth rotates from west to east and carries us eastward, so the Sun looks as if it rises in the east.
-q3w0: It only looks that way — we ourselves are the thing turning. Go back to step 3 and compare the two views of the same moment once more.
-q3w2: The wind does not decide where the Sun is; on a windless night the sky still gets dark on schedule.
-q4ok: Right. Facing the Sun squarely is noon, 12:00 (the name fixed in step 2).
-q4w0: 6:00 is the moment the figure has just turned onto the terminator — sunrise, when he catches only the first sliver of light. He is not facing the Sun squarely yet.
-q4w2: 0:00 is when the figure faces exactly away from the Sun — that is the opposite case: away is midnight, squarely facing is noon.
-quizScore: {n} / 4 questions answered correctly
-quizGateDone: All four correct! Keep going: the last page has the three takeaways and this page's “model honesty” notes.
-quizGateTodo: Answer all four correctly to complete the wrap-up (still {n} to go).
-:::
-
-## Three sentences to take away {#step6 h2=finT h2part=1}
-
-::: strings
-nav6: 6 Wrap-up
+nav6: "Speed"
 :::
 
 ::: html step6-1
-finK: Wrap-up
-fc1t: It is the Earth that turns
-fc1b: Day and night happen because the Earth rotates: the Sun basically stays put, and the ground under our feet carries us around.
-fc2t: Facing the Sun is daytime
-fc2b: When your side faces the Sun it is day; once it turns away, it is night. As the terminator sweeps past a place, that place's sky lights up (or goes dark).
-fc3t: East-to-west is an appearance
-fc3b: The Sun rising in the east and setting in the west is west-to-east rotation looking like the Sun is travelling. The root cause is always the Earth's rotation.
-modelT: Model honesty: where did this page simplify?
-model1: ① The axis really is tilted: this page draws the axis upright, with sunlight squarely on the equator, so every place gets exactly 12 hours of day and 12 of night. The real axis tilts by about 23.5°, and daytime length changes with the seasons — that belongs to the seasons page.
-model2: ② There is another way to measure “one turn”: this page's 24 hours is measured against the Sun (a solar day). Measured against the distant stars, one turn actually takes 23 hours 56 minutes; the missing few minutes come from revolution, which this page does not open up.
-model3: ③ Sizes, distances and continent shapes are schematic (as step 0 said). But drawing the sunlight as parallel lines is a serious approximation, not a shortcut: the Sun is so far away that its light arrives at the Earth almost perfectly parallel.
-nextT: Coming next (in preparation — no links yet)
-pv1t: Why does the Moon change shape?
-pv1b: Moon phases (in preparation): the half of the Moon lit by the Sun turns towards us at different angles, and its shape seems to change. A link will be added here once that page is live.
-pv2t: Revolution and the seasons
-pv2b: Why are summer days longer? (In preparation): the axis is tilted, so as the Earth revolves, the northern and southern hemispheres take turns leaning towards the Sun. A link will be added here once that page is live.
+k6: "Speed"
+:::
+
+About 1670 km an hour at the equator, less towards the poles and almost nothing at the poles themselves. We do not feel it because the ground, the air and our bodies all move together at a steady speed, and the turning is very slow. {#x6p1 .explain}
+
+The Earth’s radius is about 6371 km, so the equator is 2 × π × radius, about 40 000 km, around. Covering that in 24 hours means about 1670 km every hour — faster than a jet plane. The further from the equator, the smaller the circle. **Latitude** says how far from the equator you are: 0° at the equator, 90° at the North Pole; Beijing is at about 40° north. The picture shows the Earth from the side, and the orange ring is the circle a person at that latitude travels round each day. Why can’t we feel it? We, the air and the buildings all move together at the same speed, and that speed hardly changes. The turning is also very gentle — just once a day — so the “turning force” needed is less than 0.4% of gravity. It is like sitting in a plane in smooth flight, where the water in your cup stays level. {#s4e .explain}
+
+::: html step6-2
+c4side: "Earth from the side: orange ring = the daily circle"
+c4bar: "Kilometres travelled per hour"
+s4lgRing: "daily circle at this latitude"
+s4lgOld: "latitudes you tried"
+s4lgAxis: "axis"
+latSlider: "Latitude (how far from the equator)"
+:::
+
+What to try: drag the latitude slowly from 0 (equator) to 90 (North Pole). The orange ring shrinks and the “this latitude” bar gets shorter: at the equator you outrun a jet, at Beijing (about 40°) you do about 1280 km an hour, beyond about 57° you are slower than the plane, and at the pole you hardly move. Latitudes you have tried leave faint rings behind. {#s4hint .hint i18n=text}
+
+::: html step6-3
+x6t2r0a: "Place"
+x6t2r0b: "Latitude"
+x6t2r0c: "Daily circle"
+x6t2r0d: "Each hour"
+x6t2r0e: "Each second"
+x6t2r1a: "Singapore"
+x6t2r2a: "Guangzhou"
+x6t2r3a: "Beijing"
+x6t2r4a: "London"
+x6t2r5a: "Reykjavik"
 :::
 
 ::: strings
-finGateDone: You answered all four quiz questions correctly — these three sentences are officially yours.
-finGateTodo: A small reminder: go back to step 5 and answer all four quiz questions correctly, and these three sentences are truly yours.
+bar_here: "this latitude"
+bar_train: "fast train 350"
+bar_plane: "jet plane 900"
+s4readout: "Latitude {lat}°: the daily circle is about {circ} km long, so about {kmh} km every hour (about {ms} m every second) — {r1} times a fast train and {r2} times a jet plane. The turning force needed is about {g}% of gravity."
+s4pole: "Latitude 90° (the North Pole): you stand right on the axis and simply turn slowly on the spot, once a day, hardly moving at all."
+:::
+
+## Common questions about day and night {#step8 h2=h8t pre=1}
+
+::: strings
+nav8: "Q&A"
+:::
+
+::: html step8-1
+k8: "Questions"
+:::
+
+How do we know it is the Earth that spins? {#x8h1 .sub tag=h3 i18n=text}
+
+In 1851 Léon Foucault hung a 67-metre pendulum in the Panthéon in Paris. Its swing turned by about 11° an hour, just as a spinning Earth predicts (<a class="xlink" href="https://en.wikipedia.org/wiki/Earth%27s_rotation" rel="noopener">Wikipedia</a>). Nothing pushes it round; the Earth is turning. At the North Pole the swing would turn 15° an hour; it turns more slowly at lower latitudes and not at all on the equator. {#x8p2 .explain}
+
+Why are days longer in summer? {#x8h3 .sub tag=h3 i18n=text}
+
+Because the Earth’s axis is tilted, by about 23.5°. In summer our half of the Earth leans towards the Sun, so more than half of each turn is spent on the lit side. See [[seasons-orbit#step3|why days get longer and shorter]]. {#x8p4 .explain}
+
+Are there places with daylight or darkness all day? {#x8h5 .sub tag=h3 i18n=text}
+
+Yes. Inside the Arctic and Antarctic Circles there is at least one day a year when the Sun does not set and one when it does not rise. At the poles themselves, day and night each last about half a year. {#x8p6 .explain}
+
+What if the Earth stopped spinning? {#x8h7 .sub tag=h3 i18n=text}
+
+There would still be day and night, but very slowly. Only the journey round the Sun would change which side is lit, so one day and one night together would take a whole year. {#x8p8 .explain}
+
+Is the Earth’s spin slowing down? {#x8h9 .sub tag=h3 i18n=text}
+
+Over the long run, yes, mainly because of tides raised by the Moon. Ancient eclipse records show the day growing by about 1.8 milliseconds a century on average (<a class="xlink" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5247521/" rel="noopener">2016 study</a>). It also speeds up and slows down a little from year to year, far too little to notice. {#x8p10 .explain}
+
+## Summary and quiz {#step5 h2=h5t pre=1}
+
+::: strings
+nav5: "Summary and quiz"
+:::
+
+::: html step5-1
+k5: "Summary and quiz"
+:::
+
+::: html step5-2
+s5fin: "<strong>Day and night come from the Earth’s rotation.</strong> The Sun lights the half of the Earth that faces it. The Earth turns west to east around its axis, so every place takes turns on the lit half and the dark half, one turn every 24 hours. Standing on the turning ground, we see the Sun rise in the east and set in the west. At any moment some places have day and others night, and every 15° further east the Sun is overhead an hour earlier. At the equator we are carried along at about 1670 km an hour, yet cannot feel it because everything moves with us and the turning is extremely gentle."
+truthTitle: "What this page simplifies"
+truth1: "The axis: this page draws the axis upright, so every place gets 12 hours of day and 12 of night. The real axis is tilted by about 23.5°, so the length of the day changes with the seasons — see <a href=\"../../../earth/astronomy/seasons-orbit/\">the seasons</a>."
+truth2: "The length of a day: “one turn in 24 hours” here is measured against the Sun. Measured against the distant stars, one turn takes about 23 hours 56 minutes; the missing minutes come from the Earth also travelling round the Sun at the same time (its orbit, which takes a year)."
+truth3: "Sizes and distances: the Sun and Earth are not drawn to scale. Drawing sunlight as parallel lines, though, is a very good approximation, because the Sun is so far away."
+quizTitle: "Test yourself"
+q1: "1. It is night where you are. What is the most direct reason?"
+q1a: "The Sun has gone down to rest"
+q1b: "Your side of the Earth is facing away from the Sun"
+q1c: "Clouds are blocking the Sun"
+q2: "2. About how long does the Earth take to spin round once?"
+q2a: "A day (24 hours)"
+q2b: "A month"
+q2c: "A year"
+q3: "3. When it is 12:00 local time in Beijing, what is the local time in New York (74° west), roughly?"
+q3a: "Also 12:00"
+check: "Check"
+linksTitle: "Where to next"
+lk1: "Latitude and longitude: how longitude and time line up →"
+lk2: "Earth’s orbit and the seasons: with a tilted axis, why days get longer and shorter →"
+lk3: "Moon phases: the Moon is always half lit, too →"
 :::

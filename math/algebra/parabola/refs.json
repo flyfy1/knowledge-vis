@@ -47,8 +47,12 @@
    "from": "conic-sections",
    "links": [
     {
+     "from": "step0",
+     "to": "step1"
+    },
+    {
      "from": "step5",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   }

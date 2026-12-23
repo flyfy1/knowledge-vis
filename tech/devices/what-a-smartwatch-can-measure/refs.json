@@ -94,7 +94,7 @@
    "from": "sampling",
    "links": [
     {
-     "from": "step6",
+     "from": "step7",
      "to": "ch3"
     }
    ]

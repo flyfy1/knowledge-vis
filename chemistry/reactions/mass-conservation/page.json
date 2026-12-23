@@ -2,25 +2,25 @@
   "slug": "mass-conservation",
   "kind": "lesson",
   "title": {
-    "zh": "质量守恒 · 原子一个都不丢",
-    "en": "Mass Conservation · Not a Single Atom Lost"
+    "zh": "质量守恒定律：内容、原因、计算与敞口实验",
+    "en": "Law of Conservation of Mass: Definition, Examples and Math"
   },
   "desc": {
-    "zh": "化学反应看起来变重变轻，原子却一个不多、一个不少，只是重新排队。这一页把反应拆开逐个原子数，再用天平对账：敞口跑掉的气体、从空气里加入的氧，都逃不过这本账。",
-    "en": "Reactions seem to gain or lose weight, yet not a single atom is created or destroyed — they only reshuffle. Take reactions apart and count atoms one by one, then settle it on a balance: escaping gas and oxygen joining from the air both show up in the ledger."
+    "zh": "参加化学反应的各物质质量总和，等于生成的各物质质量总和，因为原子只是重新组合。用天平实验看懂密闭和敞口的区别，附计算例题、六个反应的质量表和常见问题。",
+    "en": "In a chemical reaction the total mass of the reactants equals the total mass of the products, because atoms are only rearranged. See it on a balance, then work through examples and a table."
   },
   "tags": [
     {
-      "zh": "原子重排",
-      "en": "Atom Rearrangement"
+      "zh": "质量守恒定律",
+      "en": "Conservation of Mass"
     },
     {
-      "zh": "配平",
-      "en": "Balancing"
+      "zh": "化学方程式",
+      "en": "Chemical Equations"
     },
     {
-      "zh": "气体逸出",
-      "en": "Escaping Gas"
+      "zh": "原子",
+      "en": "Atoms"
     }
   ],
   "category": "chemistry",
@@ -32,26 +32,5 @@
   "order": 920,
   "layout": "lesson",
   "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a class=\"nav-step\" href=\"#{id}\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223an"
+  "version": "20261224za"
 }

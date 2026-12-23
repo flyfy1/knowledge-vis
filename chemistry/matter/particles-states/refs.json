@@ -35,6 +35,10 @@
    "from": "isomers",
    "links": [
     {
+     "from": "step3",
+     "to": "step4"
+    },
+    {
      "from": "step5",
      "to": "step4"
     }
@@ -63,15 +67,6 @@
     {
      "from": "ch11",
      "to": null
-    }
-   ]
-  },
-  {
-   "from": "mass-conservation",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
     }
    ]
   },
@@ -112,19 +107,6 @@
     {
      "from": "step5",
      "to": "step0"
-    }
-   ]
-  },
-  {
-   "from": "density",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    },
-    {
-     "from": "step5",
-     "to": "step2"
     }
    ]
   },

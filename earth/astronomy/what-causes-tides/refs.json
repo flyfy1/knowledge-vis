@@ -90,12 +90,12 @@
    "from": "moon-phases",
    "links": [
     {
-     "from": "step2",
-     "to": "ch4"
-    },
-    {
      "from": "step4",
      "to": "ch9"
+    },
+    {
+     "from": "step8",
+     "to": "ch4"
     }
    ]
   },

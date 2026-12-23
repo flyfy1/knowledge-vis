@@ -239,7 +239,7 @@ const STR = {
     q5: "每个系统都有频率响应吗？",
     a5: "按这里的意思，不是。会削顶的放大器把一个正弦变成好几个频率，每个频率配一个数就描述不了它。系统必须是线性的，而且不随时间改变。",
     q6: "共振也是频率响应吗？",
-    a6: "是。阻尼小的秋千或弹簧在某个频率附近反应最强。<a href=\"../../../physics/waves/resonance/#step3\">共振第 3 步</a>画出了弹簧振子的这条曲线。",
+    a6: "是。阻尼小的秋千或弹簧在某个频率附近反应最强。<a href=\"../../../physics/waves/resonance/#step3\">共振</a>画出了弹簧振子的这条曲线。",
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "信号与系统",
@@ -252,9 +252,10 @@ const STR = {
     "site.bl.5": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../physics/waves/resonance/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.7": "<a href=\"../../sampling/modulation/\">调制与频移 · 把信号搬上高频运走</a>：<a href=\"../../sampling/modulation/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../sampling/modulation/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.8": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.8": "<a href=\"../../sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../sampling/sampling/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Frequency Response: Bode Plots, Cutoff and Filter Design",
@@ -487,7 +488,7 @@ const STR = {
     q5: "Does every system have a frequency response?",
     a5: "Not in this sense. An amplifier that clips turns one sine into several frequencies, so no single number per frequency describes it. The system must be linear and must not change with time.",
     q6: "Is resonance a frequency response?",
-    a6: "Yes. A lightly damped swing or spring responds most strongly near one frequency. <a href=\"../../../physics/waves/resonance/#step3\">Resonance, step 3</a> draws the curve for a mass on a spring.",
+    a6: "Yes. A lightly damped swing or spring responds most strongly near one frequency. <a href=\"../../../physics/waves/resonance/#step3\">Resonance</a> draws the curve for a mass on a spring.",
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Signals & Systems",
@@ -500,9 +501,10 @@ const STR = {
     "site.bl.5": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../../health/body/what-sleep-does/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../physics/waves/resonance/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.7": "<a href=\"../../sampling/modulation/\">Modulation · Shipping Signals on a Carrier</a>: <a href=\"../../sampling/modulation/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../sampling/modulation/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.8": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.8": "<a href=\"../../sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../sampling/sampling/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.11": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

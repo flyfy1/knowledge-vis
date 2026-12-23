@@ -147,7 +147,7 @@ window.ESSAY_COPY.zh = {
   "ch4.b3": "<strong>第一层。</strong><strong>经验</strong>：平台擦干净，喷头离平台近一点，让第一层压扁一些，但不要近到刮平台、挤不出料。道理说得通：油会隔开塑料，压扁了接触面更大。",
   "ch4.b4": "<strong>底边加一圈薄裙边，尖角改圆。</strong><strong>经验</strong>：接触面变大，拉力也不再集中在一个尖上。",
   "ch4.limit": "也不是越热越好。敞开打印机的那组试验里，平台从 75 升到 100 °C，90 °C 时翘得最少，正是厂家推荐的温度，更冷更热都多一些。可是每档只打了一件，差别也不比误差大多少。先用厂家推荐的温度。",
-  "ch4.p8": "为什么长度这么要紧？一段弯得很浅的弧，中间到两端的高差约等于长度的平方除以 8 倍半径。这是<a href=\"../../../variants/claude-code/taylor-series/\">用多项式近似曲线</a>得到的结果。至于厚的东西为什么难弯，可以看<a href=\"../../structures/why-bridges-stand/#ch2\">桥为什么能站住</a>。",
+  "ch4.p8": "为什么长度这么要紧？一段弯得很浅的弧，中间到两端的高差约等于长度的平方除以 8 倍半径。这是<a href=\"../../../math/calculus/taylor-series/\">用多项式近似曲线</a>得到的结果。至于厚的东西为什么难弯，可以看<a href=\"../../structures/why-bridges-stand/#ch2\">桥为什么能站住</a>。",
   "ch5.title": "3D 打印为什么会拉丝？",
   "toc.ch5": "为什么拉丝",
   "ch5.law": "喷头说停就停，压在里面的熔料却停不下来，还会继续流一小会儿。",
@@ -203,7 +203,7 @@ window.ESSAY_COPY.zh = {
   "ch7.law": "最高速度很少是瓶颈；真正卡住的，常常是一秒钟能熔化多少塑料，或者来不及加速。",
   "ch7.p1": "外面跑得再快，厨房一分钟只能炒一盘菜，客人还是得等。打印机的「厨房」是喷头：塑料导热很慢，丝心要热透需要时间。推得太快，中间还没化，阻力变大，齿轮就打滑。",
   "ch7.p2": "每秒要熔化的体积等于<strong>线宽 × 层高 × 速度</strong>。宽 0.45、高 0.2 毫米，以 300 毫米/秒画线，需要每秒 27 立方毫米。喷头给不出来，写着 300 也没有用。",
-  "ch7.p3": "另一个限制是起步和刹车。喷头不能一下子达到最高速，画短线时可能刚加速完就要减速。<a href=\"../../../physics/mechanics/velocity-vt/#step3\">速度图下面的面积就是距离</a>，所以短线只能走成一个小三角。",
+  "ch7.p3": "另一个限制是起步和刹车。喷头不能一下子达到最高速，画短线时可能刚加速完就要减速。<a href=\"../../../physics/mechanics/velocity-vt/#step6\">速度图下面的面积就是距离</a>，所以短线只能走成一个小三角。",
   "dg.motion.cap": "图 8：同样的最高速度和加速度。长线能跑到最高速，短线还没到就要刹车。面积等于线的长度；示意图。",
   "dg.motion.aria": "速度随时间变化的图：左边是一个梯形，顶到虚线；右边是一个小三角，没有碰到虚线",
   "dg.motion.v": "设定的最高速",
@@ -353,11 +353,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../../control/step-response/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">速度与 v-t 图 · 面积就是路</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.7": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/taylor-series/\">泰勒级数 · 把曲线一项项贴上去</a>"
+  "site.rel.3": "<a href=\"../../../math/calculus/taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>"
 };

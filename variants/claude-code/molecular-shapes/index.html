@@ -1,111 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="category" content="chemistry">
-  <meta name="stage" content="senior">
-  <meta name="author" content="Claude Code (claude-opus-5-5)">
-  <title>分子构型 · 只靠「互相躲开」能算出多少</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="model.js"></script>
-  <script src="i18n.js"></script>
-  <link rel="stylesheet" href="../../../page-provenance.css">
+<meta charset="UTF-8">
+<script>location.replace("../../../chemistry/matter/molecular-shapes/" + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=../../../chemistry/matter/molecular-shapes/">
+<title>VSEPR 模型与分子的空间构型：形状表、键角与判断方法 · Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</title>
 </head>
-<body>
-  <header class="site-head">
-    <div class="head-main">
-      <p class="backline"><a href="../../../" data-i18n="back"></a></p>
-      <h1 data-i18n="pageTitle"></h1>
-      <p class="tagline" data-i18n="tagline"></p>
-      <p class="compare"><a href="../../../chemistry/matter/molecular-shapes/" data-i18n="compare"></a></p>
-      <!-- page-provenance --><details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-molecular-shapes-20261109" data-source-revision="fb22e334b44c8217197772242fa7e5149c59c50f"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本页由 Claude Code（claude-opus-5-5）独立编写，由 lead 会话（claude-opus-5-5）自查验收；尚无人工或跨模型评审。</span><span class="provenance-en" lang="en">This page was written independently with Claude Code (claude-opus-5-5) and self-checked by the lead session (claude-opus-5-5); no human or cross-model review yet.</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整课由 claude-opus-5-5 从零编写，是原版《分子构型 · 电子对互相躲开》的平行版本。</span><span class="provenance-en" lang="en">Scope: Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Molecular Shapes · Electron Pairs Keeping Out of Each Other\.</span></p><p>claude-code-molecular-shapes-20261109 · <a href="https://github.com/flyfy1/knowledge-vis/commit/fb22e334b44c8217197772242fa7e5149c59c50f"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · fb22e334</a></p></details>
-    </div>
-    <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-      <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
-    </div>
-  </header>
-  <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel">
-    <a class="nav-step" href="#step0" data-i18n="nav0"></a><a class="nav-step" href="#step1" data-i18n="nav1"></a>
-    <a class="nav-step" href="#step2" data-i18n="nav2"></a><a class="nav-step" href="#step3" data-i18n="nav3"></a>
-    <a class="nav-step" href="#step4" data-i18n="nav4"></a><a class="nav-step" href="#step5" data-i18n="nav5"></a>
-  </nav>
-  <main>
-    <section class="step" id="step0" data-step="0"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s0k"></p><h2 data-i18n="s0t"></h2><p class="explain" data-i18n-html="s0e"></p>
-      <div class="stage twin"><canvas id="c0" height="320" role="img" data-i18n-aria="c0a"></canvas><canvas id="c0b" height="320" role="img" data-i18n-aria="c0b"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-orange-dot"></span><span data-i18n="s0lgDom"></span></span><span class="lg"><span class="sw sw-trail"></span><span data-i18n="s0lgTrail"></span></span><span class="lg"><span class="sw sw-core"></span><span data-i18n="s0lgCore"></span></span></p>
-      <div class="controls">
-        <label><span data-i18n="nSlider"></span><output id="n0v"></output><input id="n0" data-step="0" type="range" min="2" max="6" step="1" value="4"></label>
-        <label><span data-i18n="kSlider"></span><output id="k0v"></output><input id="k0" data-step="0" type="range" min="0" max="1000" step="1" value="1000"></label>
-        <label><span data-i18n="yaw"></span><output id="y0v"></output><input id="y0" data-step="0" type="range" min="0" max="360" step="5" value="30"></label>
-      </div>
-      <div class="btn-row"><button class="btn primary" id="play0" type="button" data-step="0" data-i18n="play0"></button><button class="btn" id="reseed0" type="button" data-step="0" data-i18n="reseed0"></button></div>
-      <p class="readout" id="r0" aria-live="polite"></p><p class="hint" data-i18n="s0hint"></p>
-    </div></section>
-
-    <section class="step" id="step1" data-step="1"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s1k"></p><h2 data-i18n="s1t"></h2><p class="explain" data-i18n-html="s1e"></p>
-      <div class="stage twin"><canvas id="c1" height="320" role="img" data-i18n-aria="c1a"></canvas><canvas id="c1b" height="320" role="img" data-i18n-aria="c1b"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-orange-dot"></span><span data-i18n="s1lgPair1"></span></span><span class="lg"><span class="sw sw-green-dot"></span><span data-i18n="s1lgPair2"></span></span><span class="lg"><span class="sw sw-violet"></span><span data-i18n="s1lgCurve"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s1lgDot"></span></span></p>
-      <div class="controls">
-        <label><span data-i18n="tSlider"></span><output id="t1v"></output><input id="t1" data-step="1" type="range" min="60" max="180" step="0.5" value="180"></label>
-        <label><span data-i18n="yaw"></span><output id="y1v"></output><input id="y1" data-step="1" type="range" min="0" max="360" step="5" value="30"></label>
-      </div>
-      <div class="btn-row"><button class="btn" id="flat1" type="button" data-step="1" data-i18n="flat1"></button><button class="btn" id="clear1" type="button" data-step="1" data-i18n="clear1"></button></div>
-      <p class="readout" id="r1" aria-live="polite"></p><p class="hint" data-i18n-html="s1hint"></p>
-    </div></section>
-
-    <section class="step" id="step2" data-step="2"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s2k"></p><h2 data-i18n="s2t"></h2><p class="explain" data-i18n-html="s2e"></p>
-      <div class="stage twin"><canvas id="c2" height="320" role="img" data-i18n-aria="c2a"></canvas><canvas id="c2b" height="320" role="img" data-i18n-aria="c2b"></canvas></div>
-      <p class="legend" id="lg2"></p>
-      <div class="controls">
-        <label><span data-i18n="domSlider"></span><output id="n2v"></output><input id="n2" data-step="2" type="range" min="3" max="6" step="1" value="4"></label>
-        <label><span data-i18n="loneSlider"></span><output id="l2v"></output><input id="l2" data-step="2" type="range" min="0" max="2" step="1" value="1"></label>
-        <label><span data-i18n="lamSlider"></span><output id="m2v"></output><input id="m2" data-step="2" type="range" min="1" max="2" step="0.05" value="1"></label>
-        <label><span data-i18n="yaw"></span><output id="y2v"></output><input id="y2" data-step="2" type="range" min="0" max="360" step="5" value="30"></label>
-      </div>
-      <p class="readout" id="r2" aria-live="polite"></p><p class="hint" data-i18n="s2hint"></p>
-    </div></section>
-
-    <section class="step" id="step3" data-step="3"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s3k"></p><h2 data-i18n="s3t"></h2><p class="explain" data-i18n-html="s3e"></p>
-      <div class="mol-row" id="mols3"></div>
-      <div class="stage"><canvas id="c3" height="300" role="img" data-i18n-aria="c3a"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-cyan-dot"></span><span data-i18n="s3lgBond"></span></span><span class="lg"><span class="sw sw-pink-dot"></span><span data-i18n="s3lgLone"></span></span><span class="lg"><span class="sw sw-core"></span><span data-i18n="s3lgCore"></span></span></p>
-      <div class="controls"><label><span data-i18n="yaw"></span><output id="y3v"></output><input id="y3" data-step="3" type="range" min="0" max="360" step="5" value="30"></label></div>
-      <p class="readout" id="r3" aria-live="polite"></p>
-      <div class="table-wrap"><table class="cmp" id="tab3"><thead><tr><th data-i18n="thMol"></th><th data-i18n="thAxe"></th><th data-i18n="thModel"></th><th data-i18n="thExp"></th><th data-i18n="thDiff"></th></tr></thead><tbody></tbody></table></div>
-      <p class="hint" data-i18n="s3hint"></p>
-    </div></section>
-
-    <section class="step" id="step4" data-step="4"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s4k"></p><h2 data-i18n="s4t"></h2><p class="explain" data-i18n-html="s4e"></p>
-      <div class="stage twin"><canvas id="c4" height="300" role="img" data-i18n-aria="c4a"></canvas><canvas id="c4b" height="300" role="img" data-i18n-aria="c4b"></canvas></div>
-      <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgBond"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s4lgNet"></span></span><span class="lg"><span class="sw sw-violet"></span><span data-i18n="s4lgCurve"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s4lgDot"></span></span></p>
-      <div class="controls"><label><span data-i18n="bendSlider"></span><output id="t4v"></output><input id="t4" data-step="4" type="range" min="90" max="180" step="0.5" value="140"></label></div>
-      <div class="btn-row"><button class="btn" id="clear4" type="button" data-step="4" data-i18n="clear4"></button></div>
-      <p class="readout" id="r4" aria-live="polite"></p>
-      <div class="mol-row" id="mols4"></div>
-      <div class="stage"><canvas id="c4c" height="300" role="img" data-i18n-aria="c4c"></canvas></div>
-      <div class="controls"><label><span data-i18n="yaw"></span><output id="y4v"></output><input id="y4" data-step="4" type="range" min="0" max="360" step="5" value="30"></label></div>
-      <p class="readout" id="r4b" aria-live="polite"></p><p class="hint" data-i18n="s4hint"></p>
-    </div></section>
-
-    <section class="step" id="step5" data-step="5"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s5k"></p><h2 data-i18n="s5t"></h2>
-      <div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt"></p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA"></span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB"></span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC"></span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check"></button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
-      <div class="finale"><p data-i18n-html="s5fin"></p><p class="formula" data-i18n="formula"></p><p data-i18n="boundary"></p>
-        <p class="links-title" data-i18n="linksTitle"></p>
-        <a class="xlink" href="../../../chemistry/matter/atomic-structure/#step3" data-i18n="lk1"></a>
-        <a class="xlink" href="../../../chemistry/matter/periodic-trends/#step0" data-i18n="lk2"></a>
-        <a class="xlink" href="../../../physics/electromagnetism/electric-fields/#step0" data-i18n="lk3"></a>
-        <a class="xlink" href="../../../chemistry/matter/isomers/#step3" data-i18n="lk4"></a>
-      </div>
-    </div></section>
-  </main>
-  <footer class="site-foot" data-i18n="foot"></footer>
-  <script src="app.js"></script>
+<body style="background:#0a0e14;color:#e6edf6;font-family:sans-serif;text-align:center;padding-top:20vh;">
+<p><a style="color:#67d7f9" href="../../../chemistry/matter/molecular-shapes/">VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a></p>
 </body>
 </html>

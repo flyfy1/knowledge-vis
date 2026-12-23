@@ -3,14 +3,39 @@
  "page": "blackbody-radiation",
  "refs": [
   {
-   "from": "s2e",
+   "from": "x2p1",
    "to": "how-stars-live-and-die",
    "anchor": "ch4"
   },
   {
+   "from": "s2e",
+   "to": "inverse-proportion",
+   "anchor": "step2"
+  },
+  {
+   "from": "x7p2",
+   "to": "what-colour-is",
+   "anchor": "ch6"
+  },
+  {
+   "from": "s4e",
+   "to": "kinetic-theory",
+   "anchor": "step1"
+  },
+  {
    "from": "s5e",
    "to": "photoelectric-effect",
-   "anchor": "step0"
+   "anchor": "step1"
+  },
+  {
+   "from": "x8p4",
+   "to": "what-colour-is",
+   "anchor": null
+  },
+  {
+   "from": "x8p6",
+   "to": "why-the-planet-warms",
+   "anchor": null
   }
  ],
  "backlinks": [

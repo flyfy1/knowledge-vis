@@ -7,6 +7,10 @@
    "from": "molecular-shapes",
    "links": [
     {
+     "from": "step0",
+     "to": "step0"
+    },
+    {
      "from": "step5",
      "to": "step0"
     }
@@ -42,6 +46,14 @@
   {
    "from": "magnetic-force",
    "links": [
+    {
+     "from": "step6",
+     "to": "step4"
+    },
+    {
+     "from": "step8",
+     "to": "step4"
+    },
     {
      "from": "step5",
      "to": "step4"

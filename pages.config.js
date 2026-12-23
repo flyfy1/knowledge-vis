@@ -776,11 +776,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "sampling",
-    title: { zh: "采样与混叠 · 偷看得太懒，就会看错", en: "Sampling & Aliasing · Peek Too Lazily and You'll See It Wrong" },
-    desc: { zh: "车轮在视频里为什么会倒转？采样就是每隔一会儿偷看世界一眼——看得太懒，眼睛会连出一波根本不存在的假信号。奈奎斯特的那条线、44.1 kHz 的由来，都在这里亲手玩明白。", en: "Why do wheels spin backwards on video? Sampling is peeking at the world every so often — peek too lazily and your eyes will invent a signal that was never there. Play with the Nyquist line and the origin of 44.1 kHz until they click." },
-    tags: [{ zh: "采样", en: "Sampling" }, { zh: "混叠", en: "Aliasing" }, { zh: "奈奎斯特", en: "Nyquist" }],
-    category: "signal", subtopic: "sampling", stage: "university", status: "live", path: "signal/sampling/sampling/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/sampling/" }
+    title: { zh: "采样定理与混叠：奈奎斯特频率、算例与频谱图解", en: "Nyquist Sampling Theorem and Aliasing, with Examples" },
+    desc: { zh: "采样定理：采样率必须高于信号最高频率的两倍，否则会发生混叠。用车轮倒转、录音和条纹图片看懂奈奎斯特频率、折叠公式、频谱复制和抗混叠滤波，附算例与常用采样率表。", en: "Sample at more than twice the highest frequency, or aliasing turns it into a false low one. See it in a backward wheel, a sound and a picture, with the folding formula, examples and a table." },
+    tags: [{ zh: "采样定理", en: "Sampling Theorem" }, { zh: "混叠", en: "Aliasing" }, { zh: "奈奎斯特频率", en: "Nyquist Frequency" }],
+    category: "signal", subtopic: "sampling", stage: "university", status: "live", path: "signal/sampling/sampling/", created: "2026-10-16"
   },
   {
     slug: "trigonometry",
@@ -957,11 +956,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "velocity-vt",
-    title: { zh: "速度与 v-t 图 · 面积就是路", en: "Speed and the v–t Graph · Area Is Distance" },
-    desc: { zh: "先看一场赛跑：位置—时间图像的陡缓就是快慢；换上速度—时间图像，看的是高低、不是陡缓；图像下方的面积，数出来正是走过的路——把加速段切成 4 条、8 条、16 条窄条，台阶和会一步步贴近真路程。", en: "Start with a race: on a position–time graph, steepness is speed. Switch to a velocity–time graph and you read height, not steepness — and the area under the graph counts out exactly the distance travelled. Slice the speeding-up stretch into 4, 8, 16 thin strips and watch the step sums close in on the true distance." },
-    tags: [{ zh: "位置—时间图", en: "Position–Time Graph" }, { zh: "速度—时间图", en: "Velocity–Time Graph" }, { zh: "图像下面积", en: "Area Under Graph" }],
-    category: "physics", subtopic: "mechanics", stage: "junior", status: "live", path: "physics/mechanics/velocity-vt/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/velocity-vt/" }
+    title: { zh: "v-t 图像怎么看？斜率是加速度，面积是位移", en: "Velocity–Time Graph: Slope, Area, Distance and Examples" },
+    desc: { zh: "v-t 图像三步看懂：高度是速度，斜率是加速度，线下面积是位移。用公交车的例题算出加速度和路程，对比 x-t 图和 v-t 图，附各种图线形状的含义和自测题。", en: "Read a velocity–time graph: height is velocity, slope is acceleration and the area under the line is displacement. Includes a worked bus example, a table of line shapes and a short quiz." },
+    tags: [{ zh: "v-t 图像", en: "Velocity–Time Graph" }, { zh: "位移与路程", en: "Distance" }, { zh: "加速度", en: "Acceleration" }],
+    category: "physics", subtopic: "mechanics", stage: "junior", status: "live", path: "physics/mechanics/velocity-vt/", created: "2026-10-20"
   },
   {
     slug: "integral",
@@ -988,11 +986,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "lens",
-    title: { zh: "凸透镜成像 · 远近变像", en: "The Convex Lens · Near or Far, the Image Transforms" },
-    desc: { zh: "蜡烛离凸透镜的远近一变，像的大小、正倒、实虚全跟着变：越过二倍焦距，像由大变小；越过一倍焦距，像从光屏上跳进眼睛里——实像能被屏接住，虚像接不住、只能看。三条特殊光线，就能把像画出来。", en: "Slide a candle toward a convex lens and everything about its image changes — size, orientation, real or virtual. Cross twice the focal length and the image starts shrinking; cross one focal length and it leaps off the screen into your eye: a real image can be caught on a screen, a virtual one can only be seen. Three special rays are all it takes to draw exactly where the image lands." },
-    tags: [{ zh: "焦距", en: "Focal Length" }, { zh: "实像与虚像", en: "Real & Virtual Images" }, { zh: "放大镜", en: "The Magnifier" }],
-    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/lens/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/lens/" }
+    title: { zh: "凸透镜成像规律：表格、光路图、公式与例题", en: "Convex Lens Images: Ray Diagrams, Table and Lens Formula" },
+    desc: { zh: "凸透镜成像规律一张表看懂：物距大于 2f 倒立缩小，f 到 2f 之间倒立放大，小于 f 正立放大虚像。可拖动的光路图，附透镜公式 1/f = 1/u + 1/v 的例题和常见问题。", en: "See where a convex lens puts the image: beyond 2f reduced, between f and 2f enlarged, inside f virtual. Drag the candle in a live ray diagram, then use 1/f = 1/u + 1/v in worked examples." },
+    tags: [{ zh: "凸透镜", en: "Convex Lens" }, { zh: "透镜成像", en: "Image Formation" }, { zh: "焦距", en: "Focal Length" }],
+    category: "physics", subtopic: "optics", stage: "junior", status: "live", path: "physics/optics/lens/", created: "2026-10-20"
   },
   {
     slug: "interference",
@@ -1096,19 +1093,17 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "day-night-rotation",
-    title: { zh: "昼夜交替 · 地球自己在转", en: "Day and Night · The Earth Itself Is Turning" },
-    desc: { zh: "不是太阳绕着我们跑：地球绕着自己的轴转，每个地方轮流朝向太阳，于是有了昼夜。转满一圈是一天；站在转动的地面上看，太阳就成了东升西落。", en: "The Sun does not circle us: the Earth spins on its own axis and every place takes its turn facing the Sun — that is day and night. One full turn makes a day, and standing on the turning ground, the Sun appears to rise in the east and set in the west." },
-    tags: [{ zh: "地球自转", en: "Earth's Rotation" }, { zh: "晨昏线", en: "The Terminator" }, { zh: "太阳东升西落", en: "Sunrise in the East" }],
-    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/day-night-rotation/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/day-night-rotation/" }
+    title: { zh: "为什么有白天和黑夜？地球自转与昼夜交替的原因", en: "What Causes Day and Night? The Earth’s Rotation Explained" },
+    desc: { zh: "白天黑夜是地球自转造成的：朝着太阳的一半是白天，背着的一半是黑夜，约 24 小时转一圈。动画演示昼夜交替、晨昏线、太阳东升西落、各地时刻和自转速度，附小测验。", en: "Day and night happen because the Earth spins once every 24 hours: the half facing the Sun has day, the other half night. Watch it turn, see why the Sun rises in the east, and take a quiz." },
+    tags: [{ zh: "白天和黑夜", en: "Day and Night" }, { zh: "地球自转", en: "Earth’s Rotation" }, { zh: "晨昏线", en: "Terminator" }],
+    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/day-night-rotation/", created: "2026-10-20"
   },
   {
     slug: "mass-conservation",
-    title: { zh: "质量守恒 · 原子一个都不丢", en: "Mass Conservation · Not a Single Atom Lost" },
-    desc: { zh: "化学反应看起来变重变轻，原子却一个不多、一个不少，只是重新排队。这一页把反应拆开逐个原子数，再用天平对账：敞口跑掉的气体、从空气里加入的氧，都逃不过这本账。", en: "Reactions seem to gain or lose weight, yet not a single atom is created or destroyed — they only reshuffle. Take reactions apart and count atoms one by one, then settle it on a balance: escaping gas and oxygen joining from the air both show up in the ledger." },
-    tags: [{ zh: "原子重排", en: "Atom Rearrangement" }, { zh: "配平", en: "Balancing" }, { zh: "气体逸出", en: "Escaping Gas" }],
-    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/mass-conservation/", created: "2026-10-21",
-    editions: { "claude-code": "variants/claude-code/mass-conservation/" }
+    title: { zh: "质量守恒定律：内容、原因、计算与敞口实验", en: "Law of Conservation of Mass: Definition, Examples and Math" },
+    desc: { zh: "参加化学反应的各物质质量总和，等于生成的各物质质量总和，因为原子只是重新组合。用天平实验看懂密闭和敞口的区别，附计算例题、六个反应的质量表和常见问题。", en: "In a chemical reaction the total mass of the reactants equals the total mass of the products, because atoms are only rearranged. See it on a balance, then work through examples and a table." },
+    tags: [{ zh: "质量守恒定律", en: "Conservation of Mass" }, { zh: "化学方程式", en: "Chemical Equations" }, { zh: "原子", en: "Atoms" }],
+    category: "chemistry", subtopic: "reactions", stage: "junior", status: "live", path: "chemistry/reactions/mass-conservation/", created: "2026-10-21"
   },
   {
     slug: "cell-structure",
@@ -1477,11 +1472,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "buoyancy-archimedes",
-    title: { zh: "浮力与阿基米德", en: "Buoyancy & Archimedes" },
-    desc: { zh: "把物体慢慢浸入水里，弹簧秤读数一路掉下去——掉的那部分恰好等于被它排开的水的重量。", en: "Lower an object into water and the spring scale reading keeps dropping — by exactly the weight of the water it pushes aside." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/buoyancy-archimedes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/buoyancy-archimedes/" }
+    title: { zh: "浮力与阿基米德原理：公式、算例与浮沉条件", en: "Buoyancy and Archimedes’ Principle: Formula and Examples" },
+    desc: { zh: "浮力等于物体排开的液体受到的重力：F浮 = ρ液 g V排。用弹簧秤和溢水杯看懂阿基米德原理，附算例、浸没比例表和浮沉条件，并解释钢船为什么能浮。", en: "Buoyant force equals the weight of the fluid displaced: F = ρgV. See Archimedes’ principle with a spring scale and an overflow can, then use worked examples to tell what floats and why steel ships do." },
+    tags: [{ zh: "浮力", en: "Buoyancy" }, { zh: "阿基米德原理", en: "Archimedes’ Principle" }, { zh: "浮沉条件", en: "Float or Sink" }],
+    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/buoyancy-archimedes/", created: "2026-10-30"
   },
   {
     slug: "combustion-triangle",
@@ -1492,11 +1486,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "conic-sections",
-    title: { zh: "圆锥曲线", en: "Conic Sections" },
-    desc: { zh: "圆、椭圆、抛物线、双曲线看起来毫不相干，其实是同一个圆锥被不同角度的平面切出来的一家人，一个离心率 e 就能把它们连成一条线。", en: "Circle, ellipse, parabola and hyperbola look unrelated, yet they are one family cut from the same cone by planes at different angles — and a single number, the eccentricity e, strings them on one line." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "senior", status: "live", path: "math/geometry/conic-sections/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/conic-sections/" }
+    title: { zh: "圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率", en: "Conic Sections: Ellipse, Parabola, Hyperbola, Equations" },
+    desc: { zh: "圆、椭圆、抛物线、双曲线怎样从同一个圆锥切出来？一张表对照定义、标准方程和离心率 e，附焦点计算例题、用判别式 B² − 4AC 认曲线，以及可以动手拖的图。", en: "How one cone gives a circle, ellipse, parabola and hyperbola. A table of definitions, standard equations and eccentricity, worked examples, the B² − 4AC test, and figures you can drag." },
+    tags: [{ zh: "圆锥曲线", en: "Conic Sections" }, { zh: "椭圆", en: "Ellipse" }, { zh: "离心率", en: "Eccentricity" }],
+    category: "math", subtopic: "geometry", stage: "senior", status: "live", path: "math/geometry/conic-sections/", created: "2026-10-30"
   },
   {
     slug: "contour-lines",
@@ -1507,11 +1500,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "density",
-    title: { zh: "密度", en: "Density" },
-    desc: { zh: "同样大的铁块和木块，天平一称就分出高下——「每立方厘米里装了多少质量」就是密度。", en: "An iron block and a wood block of the same size: one weighing tells them apart. Density is how much mass fits in each cubic centimetre." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/density/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/density/" }
+    title: { zh: "密度是什么？公式、单位换算与常见物质密度表", en: "Density: Formula, Units, Table and How to Calculate It" },
+    desc: { zh: "密度是单位体积的质量，ρ = m/V。讲清公式和 g/cm³ 与 kg/m³ 的换算，附常见物质密度表、算例，用排水法测不规则物体，并解释物体的浮沉。", en: "Density is mass per unit volume, ρ = m/V. Learn the formula and units, convert g/cm³ to kg/m³, look up common materials in a table, and measure an irregular object by displacement." },
+    tags: [{ zh: "密度", en: "Density" }, { zh: "密度公式", en: "Density Formula" }, { zh: "排水法", en: "Displacement Method" }],
+    category: "physics", subtopic: "matter", stage: "junior", status: "live", path: "physics/matter/density/", created: "2026-10-30"
   },
   {
     slug: "dissolution-saturation",
@@ -1531,11 +1523,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "doppler-effect",
-    title: { zh: "多普勒效应 · 驶近变尖，驶远变沉", en: "The Doppler Effect · Higher as It Approaches, Lower as It Leaves" },
-    desc: { zh: "一个发声的源在运动，波前被挤密或拉疏；从波前的间距算出听到的频率，再到掠过时的音调曲线和超音速的马赫锥。", en: "A sound source moves, and its wavefronts bunch up or stretch out; from the wavefront spacing work out the heard frequency, then the pitch curve of a pass-by and the Mach cone." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/doppler-effect/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/doppler-effect/" }
+    title: { zh: "多普勒效应：公式、原理、例题与救护车警笛", en: "Doppler Effect: Formula, Examples and Why Sirens Drop" },
+    desc: { zh: "声源和听者彼此靠近时听到的频率变高，远离时变低：f′ = f(c ± u)/(c ∓ v)。用动画数波峰，附警笛例题、四种情况对照表、斜向运动、回声测速、马赫锥和常见问题。", en: "Moving closer raises the frequency you hear, moving apart lowers it: f′ = f(c ± u)/(c ∓ v). See why by counting wave crests, with a siren worked out, a table of cases, radar and sonic booms." },
+    tags: [{ zh: "多普勒效应", en: "Doppler Effect" }, { zh: "声波", en: "Sound Waves" }, { zh: "马赫锥", en: "Mach Cone" }],
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/doppler-effect/", created: "2026-10-30"
   },
   {
     slug: "electric-fields",
@@ -1585,19 +1576,17 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "food-web",
-    title: { zh: "食物网", en: "Food Webs" },
-    desc: { zh: "草、兔、狐连成网——吃与被吃把能量一层层往上送，网里任何一个结点变了，别处也会跟着变。", en: "Grass, rabbit, fox joined into a web — eating and being eaten passes energy up level by level, and a change at any node ripples to others." },
-    tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "ecology", stage: "junior", status: "live", path: "biology/ecology/food-web/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/food-web/" }
+    title: { zh: "食物链和食物网：区别、箭头方向、营养级与能量传递", en: "Food Chain vs Food Web: Arrows, Trophic Levels, Energy" },
+    desc: { zh: "食物链是一条线，食物网是许多条链交织成的网。箭头从被吃的指向吃它的。用一个池塘学会数食物链、排营养级、算能量传递，看少了一种生物会怎样，附例题和问答。", en: "A food chain is one path; a food web is many chains joined. Arrows point from the eaten to the eater. Count chains, find trophic levels and work out energy." },
+    tags: [{ zh: "食物链", en: "Food Chain" }, { zh: "食物网", en: "Food Web" }, { zh: "营养级", en: "Trophic Level" }],
+    category: "biology", subtopic: "ecology", stage: "junior", status: "live", path: "biology/ecology/food-web/", created: "2026-10-30"
   },
   {
     slug: "isomers",
-    title: { zh: "同分异构体 · 同一组原子，不同的拼法", en: "Isomers · The Same Atoms, Put Together Differently" },
-    desc: { zh: "分子式相同、原子连接方式不同，就是不同的分子：数骨架、判断“画法不同还是分子不同”，再看单键与双键怎样让镜像般的异构体分得开。", en: "Same molecular formula, different connections between atoms, means different molecules: count the skeletons, tell \"drawn differently\" from \"really different\", and see why double bonds keep cis and trans apart." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/isomers/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/isomers/" }
+    title: { zh: "同分异构体：定义、类型、判断方法与数目（附例题）", en: "Isomers: Definition, Types, Examples and How to Count" },
+    desc: { zh: "同分异构体是分子式相同、结构不同的化合物。讲清碳链异构、位置异构、官能团异构和顺反异构，怎样判断两个结构是否同一种，C₄H₁₀ 到 C₈H₁₈ 各有几种，附例题。", en: "Isomers have the same molecular formula but different structures. See the types with examples, how to tell two drawings apart, and how many isomers C₄H₁₀ to C₈H₁₈ have." },
+    tags: [{ zh: "同分异构体", en: "Isomers" }, { zh: "构造异构", en: "Structural Isomers" }, { zh: "顺反异构", en: "Cis–trans" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/isomers/", created: "2026-10-30"
   },
   {
     slug: "kinetic-theory",
@@ -1616,27 +1605,24 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "magnetic-force",
-    title: { zh: "磁场与洛伦兹力 · 力总是垂直于速度", en: "Magnetic Force · The Force Is Always Sideways to the Velocity" },
-    desc: { zh: "从一个带电粒子在磁场里“拐弯”出发，推出圆半径、周期，再用它称离子质量、挑选速度。", en: "Start with a charged particle bending in a magnetic field, derive its radius and period, then use them to weigh ions and pick out a speed." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "electromagnetism", stage: "senior", status: "live", path: "physics/electromagnetism/magnetic-force/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/magnetic-force/" }
+    title: { zh: "洛伦兹力：公式、左手定则、圆周运动半径与周期", en: "Magnetic Force on a Moving Charge: F = qvB and r = mv/qB" },
+    desc: { zh: "洛伦兹力 F = qvB，方向用左手定则判断，始终垂直于速度，不做功。由它推出圆周运动半径 r = mv/(qB) 和周期 T = 2πm/(qB)，附质子、电子算例、速度选择器和质谱仪。", en: "The magnetic force on a moving charge is F = qvB, always at right angles to the velocity. See the right-hand rule, the circle r = mv/qB and its period, with worked examples and applications." },
+    tags: [{ zh: "洛伦兹力", en: "Lorentz Force" }, { zh: "左手定则", en: "Right-Hand Rule" }, { zh: "质谱仪", en: "Mass Spectrometer" }],
+    category: "physics", subtopic: "electromagnetism", stage: "senior", status: "live", path: "physics/electromagnetism/magnetic-force/", created: "2026-10-30"
   },
   {
     slug: "meiosis",
-    title: { zh: "减数分裂 · 洗牌、切半，造配子", en: "Meiosis · Shuffle, Halve, Make Gametes" },
-    desc: { zh: "染色体成对配对、交换片段、先分开同源染色体再分开姐妹染色单体：一个二倍体细胞变成四个互不完全相同的单倍体配子。", en: "Chromosomes pair up, swap pieces, first separate the homologs and then the sister chromatids: one diploid cell becomes four haploid gametes that are not all alike." },
-    tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/meiosis/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/meiosis/" }
+    title: { zh: "减数分裂：过程图解、各时期特点、与有丝分裂的区别", en: "Meiosis: Stages, Diagram and How It Differs from Mitosis" },
+    desc: { zh: "减数分裂复制一次、分裂两次，把一个 2n 细胞变成四个 n 的配子。用可拖动的图看清各时期，附染色体与 DNA 数目表、与有丝分裂的对比，讲清交叉互换和不分离。", en: "Meiosis copies DNA once and divides twice, turning one diploid cell into four haploid gametes. Step through each stage, count chromosomes and DNA, compare it with mitosis, and see crossing over." },
+    tags: [{ zh: "减数分裂", en: "Meiosis" }, { zh: "减数分裂与有丝分裂", en: "Meiosis vs Mitosis" }, { zh: "交叉互换", en: "Crossing Over" }],
+    category: "biology", subtopic: "cells", stage: "senior", status: "live", path: "biology/cells/meiosis/", created: "2026-10-30"
   },
   {
     slug: "molecular-shapes",
-    title: { zh: "分子构型 · 电子对互相躲开", en: "Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way" },
-    desc: { zh: "中心原子周围的电子对彼此排斥，自己排成最分散的队形；水为什么弯、甲烷为什么是正四面体，都从这里来。", en: "Electron pairs around a central atom repel one another and settle into the most spread-out arrangement; that is why water is bent and methane is a regular tetrahedron." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/molecular-shapes/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/molecular-shapes/" }
+    title: { zh: "VSEPR 模型与分子的空间构型：形状表、键角与判断方法", en: "Molecular Geometry: VSEPR Chart, Shapes and Bond Angles" },
+    desc: { zh: "怎样判断分子的空间构型？先数电子域和孤对电子，再查表：直线形、平面三角形、四面体、三角锥、V 形等。附键角表、例题、可转动的 3D 模型和极性判断。", en: "Find a molecule’s shape with VSEPR: count bonds and lone pairs, then read the chart of shapes and bond angles. With worked examples, a 3D model and polarity." },
+    tags: [{ zh: "分子构型", en: "Molecular Geometry" }, { zh: "VSEPR", en: "VSEPR" }, { zh: "键角", en: "Bond Angle" }, { zh: "分子极性", en: "Molecular Polarity" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/molecular-shapes/", created: "2026-10-30"
   },
   {
     slug: "molecules-atoms",
@@ -1655,11 +1641,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "patterns-sequences",
-    title: { zh: "找规律 · 不画也能报出第 100 个", en: "Patterns · Name the 100th Without Drawing It" },
-    desc: { zh: "用火柴棒摆图形：数出前几个，找到“每次多几根”，就能直接算出任意第 n 个。", en: "Build shapes from matchsticks: count the first few, find how many are added each time, then compute any figure n directly." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "algebra", stage: "primary", status: "live", path: "math/algebra/patterns-sequences/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/patterns-sequences/" }
+    title: { zh: "找规律：怎样找出规律、算出第 n 个（图解和例题）", en: "Number Patterns: How to Find the Rule and the nth Term" },
+    desc: { zh: "找规律的方法：先算相邻两个数的差，差不变就写成「差 × n + 一个数」。用拼桌子和火柴棒图解，算出第 100 个，附常见数列表、差会变的规律、例题和问答。", en: "Find the rule in a number pattern: subtract neighbours, and if the difference stays the same the rule is difference × n plus a number. With pictures, examples and a table." },
+    tags: [{ zh: "找规律", en: "Number Patterns" }, { zh: "第 n 个", en: "nth Term" }, { zh: "等差", en: "Common Difference" }],
+    category: "math", subtopic: "algebra", stage: "primary", status: "live", path: "math/algebra/patterns-sequences/", created: "2026-10-30"
   },
   {
     slug: "periodic-trends",
@@ -1708,11 +1693,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "titration-curves",
-    title: { zh: "滴定曲线 · 终点附近 pH 的“悬崖”", en: "Titration Curves · The pH Cliff Near the End Point" },
-    desc: { zh: "往酸里一滴滴加碱：pH 先缓慢爬升，在等当点附近陡然跳升；指示剂变色要对准这个跳升。", en: "Add base to acid drop by drop: pH creeps up, then leaps near the equivalence point; the indicator must change colour right on that leap." },
-    tags: [{ zh: "化学", en: "Chemistry" }],
-    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/titration-curves/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/titration-curves/" }
+    title: { zh: "酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择", en: "Titration Curve Explained: Equivalence Point, pKa, Indicator" },
+    desc: { zh: "滴定曲线怎么看？强酸的化学计量点 pH 是 7，弱酸大于 7，半中和点的 pH 等于 pKa。附可拖动的滴定图、pH 数据表、指示剂变色范围表、浓度计算例题和问答。", en: "How to read an acid–base titration curve: the equivalence point, the half-equivalence point (pH = pKa) and the right indicator, with interactive graphs and an example." },
+    tags: [{ zh: "滴定曲线", en: "Titration Curve" }, { zh: "化学计量点", en: "Equivalence Point" }, { zh: "酸碱指示剂", en: "pH Indicator" }],
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/titration-curves/", created: "2026-10-30"
   },
   {
     slug: "attention-mechanism",
@@ -1779,11 +1763,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "decision-trees",
-    title: { zh: "决策树与信息增益", en: "Decision Trees and Information Gain" },
-    desc: { zh: "每一刀都问一个是非题：怎样挑最能降低混乱度的那一刀，一刀接一刀长成一棵树，又为什么不能长得太深。", en: "Each cut asks a yes/no question: how to pick the cut that reduces disorder the most, grow a tree one cut at a time, and why it should not grow too deep." },
-    tags: [{ zh: "计算与智能", en: "Computing & AI" }],
-    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/decision-trees/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/decision-trees/" }
+    title: { zh: "决策树算法：信息增益怎么算，例题与图解", en: "Decision Tree Algorithm: Entropy, Information Gain, Example" },
+    desc: { zh: "决策树怎样一步步长成：熵、基尼指数和信息增益的公式，「是否打球」经典例题的手算过程，怎样给新数据分类，树太深为什么会过拟合，附可拖动的图和问答。", en: "How a decision tree is built: entropy, Gini and information gain formulas, the play-tennis example worked by hand, classifying a new case, and why deep trees overfit." },
+    tags: [{ zh: "决策树", en: "Decision Tree" }, { zh: "信息增益", en: "Information Gain" }, { zh: "熵", en: "Entropy" }],
+    category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/decision-trees/", created: "2026-10-30"
   },
   {
     slug: "embeddings",
@@ -1850,11 +1833,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "moon-phases",
-    title: { zh: "月相 · 从地球看被照亮的那一半", en: "Moon Phases · The Lit Half, Seen from Earth" },
-    desc: { zh: "月亮永远有半边被太阳照亮；我们每晚看到多少，取决于它在轨道上跑到了哪里。", en: "Half the Moon is always lit by the Sun; how much of it we see each night depends on where it is on its orbit." },
-    tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/moon-phases/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/moon-phases/" }
+    title: { zh: "月相变化图解：八种月相的名称、顺序、时间和成因", en: "Moon Phases: The 8 Phases in Order, Names and Causes" },
+    desc: { zh: "月相是怎么形成的？八种月相按顺序是新月、蛾眉月、上弦月、盈凸月、满月、亏凸月、下弦月、残月，约 29.5 天一轮。附农历日期、升落时间表、可拖动的图和问答。", en: "What causes the phases of the Moon? See the eight phases in order, from new moon to waning crescent, with a chart of dates, moonrise times and an interactive diagram." },
+    tags: [{ zh: "月相", en: "Moon Phases" }, { zh: "满月", en: "Full Moon" }, { zh: "朔望月", en: "Lunar Month" }],
+    category: "earth", subtopic: "astronomy", stage: "primary", status: "live", path: "earth/astronomy/moon-phases/", created: "2026-10-30"
   },
   {
     slug: "overfitting",
@@ -1882,11 +1864,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "polygon-angles",
-    title: { zh: "多边形内角和 · 撕下来拼一拼", en: "Polygon Angle Sums · Tear and Rearrange" },
-    desc: { zh: "三角形的三个角拼在一起是平角 180°；任何多边形都能剖成三角形，内角和就是 (n − 2) × 180°。", en: "A triangle’s three angles fit together into a straight angle of 180°; any polygon can be cut into triangles, so its interior angles add up to (n − 2) × 180°." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/polygon-angles/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/polygon-angles/" }
+    title: { zh: "多边形内角和公式：(n − 2) × 180°，推导、例题与角度表", en: "Interior Angles of a Polygon: Sum Formula, Table, Examples" },
+    desc: { zh: "n 边形内角和 = (n − 2) × 180°，外角和 = 360°。附三角形到十二边形的角度表、由内角求边数的例题，用动画看懂三种推导、凹多边形和正多边形铺地砖。", en: "The interior angles of an n-sided polygon add up to (n − 2) × 180°, the exterior angles to 360°. See why in moving pictures, with a table from triangle to 12-gon and worked examples." },
+    tags: [{ zh: "多边形内角和", en: "Interior Angles" }, { zh: "外角和", en: "Exterior Angles" }, { zh: "正多边形", en: "Regular Polygons" }],
+    category: "math", subtopic: "geometry", stage: "junior", status: "live", path: "math/geometry/polygon-angles/", created: "2026-10-30"
   },
   {
     slug: "probability-frequency",
@@ -2007,11 +1988,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "blackbody-radiation",
-    title: { zh: "黑体辐射 · 热的物体为什么发光", en: "Blackbody Radiation · Why Hot Things Glow" },
-    desc: { zh: "温度越高，颜色从红变白再变蓝；经典理论在紫外一端失败，普朗克的“能量一份一份”把它救了回来。", en: "Hotter things glow from red to white to blue; classical theory fails in the ultraviolet, and Planck’s idea that energy comes in lumps rescues it." },
-    tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/blackbody-radiation/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/blackbody-radiation/" }
+    title: { zh: "黑体辐射：普朗克定律、维恩位移定律与辐射曲线", en: "Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve" },
+    desc: { zh: "黑体辐射只由温度决定：峰值波长 λ = b/T，总功率 σT⁴，整条曲线由普朗克定律给出。拖动温度看曲线变化，附太阳、人体、灯丝的数值表和算例，讲清紫外灾难。", en: "Blackbody radiation depends only on temperature. Drag a slider to see the curve change, then use Wien’s law, σT⁴ and Planck’s law, with worked examples and a table from the human body to the Sun." },
+    tags: [{ zh: "黑体辐射", en: "Blackbody Radiation" }, { zh: "普朗克定律", en: "Planck’s Law" }, { zh: "维恩位移定律", en: "Wien’s Law" }],
+    category: "physics", subtopic: "modern", stage: "senior", status: "live", path: "physics/modern/blackbody-radiation/", created: "2026-10-30"
   },
   {
     slug: "carbon-cycle",
@@ -2269,11 +2249,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "taylor-series",
-    title: { zh: "泰勒级数 · 把曲线一项项贴上去", en: "Taylor Series · Patch the Curve Term by Term" },
-    desc: { zh: "多项式一项项加上去，曲线在一点附近被逐段贴合到重合；这是“局部”的逼近，与傅里叶“整体”的逼近恰成对照。", en: "Add a polynomial term by term and the curve gets matched ever farther around one point; this is a “local” approximation, the counterpart of Fourier’s “global” one." },
-    tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
-    category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/taylor-series/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/taylor-series/" }
+    title: { zh: "泰勒级数（泰勒展开）：公式、常用展开式与误差", en: "Taylor Series Formula: Examples, Common Series and Error" },
+    desc: { zh: "泰勒公式把函数写成多项式：系数是 f⁽ᵏ⁾(a)/k!。附 sin、cos、eˣ、ln(1+x) 等常用展开式，用算例和动图讲清误差估计、收敛半径，以及与傅里叶级数的区别。", en: "The Taylor series writes a function as a polynomial with coefficients f⁽ᵏ⁾(a)/k!. See a worked example, a table for sin, cos, eˣ and ln(1+x), the error bound and the radius of convergence." },
+    tags: [{ zh: "泰勒级数", en: "Taylor Series" }, { zh: "麦克劳林级数", en: "Maclaurin Series" }, { zh: "收敛半径", en: "Radius of Convergence" }],
+    category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/taylor-series/", created: "2026-10-30"
   },
   {
     slug: "vectors",

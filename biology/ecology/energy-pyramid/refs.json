@@ -13,6 +13,23 @@
    ]
   },
   {
+   "from": "food-web",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step1"
+    },
+    {
+     "from": "step8",
+     "to": "step4"
+    },
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "carbon-cycle",
    "links": [
     {

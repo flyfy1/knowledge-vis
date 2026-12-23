@@ -1,4 +1,9 @@
-<p style="margin-top:10px">
-      <a class="fourier-link" href="../../../math/algebra/linear-functions/#step0" data-i18n="s0lkLf"></a>
-    </p>
-    <button class="btn primary" id="s0-start" data-i18n="start" style="margin-top:14px"></button>
+<div class="stage"><canvas id="c1" height="400" role="img" data-i18n-aria="c1a"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="runA"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="runB"></span></span><span class="lg"><span class="sw sw-guide"></span><span data-i18n="s1lgGap"></span></span></p>
+<div class="controls">
+<label><span data-i18n="speedA"></span><output id="vAv"></output><input id="vA" data-step="1" type="range" min="1" max="6" step="1" value="4"></label>
+<label><span data-i18n="speedB"></span><output id="vBv"></output><input id="vB" data-step="1" type="range" min="1" max="6" step="1" value="2"></label>
+<label><span data-i18n="clockT"></span><output id="t1v"></output><input id="t1" data-step="1" type="range" min="0" max="8" step="0.1" value="5"></label>
+</div>
+<div class="btn-row"><button class="btn primary" id="play1" type="button" data-step="1" data-i18n="play"></button></div>
+<p class="readout" id="r1" aria-live="polite"></p>

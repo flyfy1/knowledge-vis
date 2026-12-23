@@ -3,22 +3,36 @@
  "page": "moon-phases",
  "refs": [
   {
-   "from": "s2e",
-   "to": "what-causes-tides",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s2e",
+   "from": "x2p1",
    "to": "how-calendars-keep-time",
    "anchor": "ch2"
   },
   {
-   "from": "s4e",
+   "from": "s3e",
+   "to": "day-night-rotation",
+   "anchor": "step3"
+  },
+  {
+   "from": "x4p1",
    "to": "what-causes-tides",
    "anchor": "ch9"
+  },
+  {
+   "from": "x8p12",
+   "to": "what-causes-tides",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
+  {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
   {
    "from": "how-calendars-keep-time",
    "links": [

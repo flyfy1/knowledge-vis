@@ -10,7 +10,7 @@ const t = (...a) => window.t(...a);
 const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#7d8ea3', ghost: '#8696aa', fn: '#6b7f97' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
-const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return v.toFixed(d).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') || '0'; };
+const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return (v.toFixed(d).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') || '0').replace('-', '−'); };
 
 function fitCanvas(canvas) {
   const dpr = Math.min(3, window.devicePixelRatio || 1);
@@ -114,7 +114,7 @@ function draw0() {
   const v = M.speed(lam);
   if (s0.view === 'right') $('r0').textContent = t('s0right', { xs: M.crests('right', tt, lam).map(x => x.toFixed(2)).join(', '), v: fmt(v) });
   else if (s0.view === 'left') $('r0').textContent = t('s0left', { xs: M.crests('left', tt, lam).map(x => x.toFixed(2)).join(', '), v: fmt(v) });
-  else $('r0').textContent = t('s0both', { s: M.clock(tt).toFixed(2), nodes: M.nodes(lam).map(x => fmt(x)).join(', ') });
+  else $('r0').textContent = t('s0both', { s: (Math.round(M.clock(tt) * 100) / 100 + 0).toFixed(2).replace('-', '−'), nodes: M.nodes(lam).map(x => fmt(x)).join(', ') });
 }
 
 /* ---------- step 1: envelope, nodes, antinodes ---------- */

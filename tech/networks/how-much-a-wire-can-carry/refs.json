@@ -271,6 +271,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "sampling",
+   "links": [
+    {
+     "from": "step8",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [
@@ -280,7 +289,6 @@
   "probability-distribution",
   "signal-detection",
   "exponents-logarithms",
-  "sampling",
   "fourier",
   "binomial-normal",
   "monte-carlo",

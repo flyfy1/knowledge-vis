@@ -71,7 +71,7 @@
    "from": "meiosis",
    "links": [
     {
-     "from": "step2",
+     "from": "step6",
      "to": "ch5"
     }
    ]

@@ -102,7 +102,7 @@ window.ESSAY_COPY.en = {
   "ch3.say.lost": "Not found. The tallest peak is at chip {d}, but it is only the luckiest bit of noise. <em>Add up for longer</em> and try again.",
   "ch3.say.weak": "The tallest peak is in fact in the right place, but it barely beats the next one, so a receiver <em>could not trust it</em>. Add up a little longer.",
   "ch3.say.wrong": "With another satellite's code there is <em>no spike, however long you add up</em>. That is why dozens of satellites can share one frequency without getting in each other's way.",
-  "ch3.p5": "Add up for four times as long and the noise is halved relative to the signal. That is why a phone near a window can still get a fix, but needs a moment. With 20 dB of loss only a hundredth of the signal is left, and it takes fifty to a hundred milliseconds of adding to find it. The phone must also guess the <a href=\"../../../variants/claude-code/doppler-effect/\">Doppler shift</a> caused by the moving satellite, so a cold start means a lot of combinations to try.",
+  "ch3.p5": "Add up for four times as long and the noise is halved relative to the signal. That is why a phone near a window can still get a fix, but needs a moment. With 20 dB of loss only a hundredth of the signal is left, and it takes fifty to a hundred milliseconds of adding to find it. The phone must also guess the <a href=\"../../../physics/waves/doppler-effect/\">Doppler shift</a> caused by the moving satellite, so a cold start means a lot of combinations to try.",
   "ch3.p6": "Riding on the code is a very slow stream of data, 50 bits a second, carrying the time and the orbit. One full page is 1,500 bits, which takes 30 seconds. So a receiver that knows nothing must wait at least half a minute or so after switching on. Phones are usually much faster, and chapter 8 explains the shortcut.",
   "ch3.limit": "The model assumes the carrier wave is already matched and the data bits are known. In a real receiver a data bit may flip every 20 ms, and unless that is dealt with, the sum starts cancelling itself. The loss in decibels is yours to set and does not stand for any particular wall.",
   "ch4.title": "Why do bunched satellites make the error bigger?",
@@ -407,7 +407,7 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../../signal/systems/convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../../../signal/systems/convolution/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.7": "<a href=\"../../devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#ch4\">this page chapter 4</a>, <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/doppler-effect/\">The Doppler Effect · Higher as It Approaches, Lower as It Leaves</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>",
   "site.rel.2": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>"
 };

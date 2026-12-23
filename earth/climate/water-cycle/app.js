@@ -18,7 +18,7 @@ const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-redu
 const num = id => Number($(id).value);
 const degC = () => (lang() === 'zh' ? ' ℃' : ' °C');
 // Fixed decimals; trailing zeros are trimmed only when there is a decimal point (90 stays 90).
-const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s === '-0' ? '0' : s; };
+const fmt = (v, d = 1) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s === '-0' ? '0' : s.replace('-', '−'); };
 const group = s => { const [i, f] = s.split('.'); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (f ? '.' + f : ''); };
 // Two significant figures for tiny numbers, sensible decimals for bigger ones.
 const sig = v => { if (v === 0) return '0'; const a = Math.abs(v); if (a >= 100) return group(fmt(v, 0)); if (a >= 10) return fmt(v, 1); if (a >= 1) return fmt(v, 2); const d = Math.min(8, 1 - Math.floor(Math.log10(a))); return fmt(v, d); };

@@ -25,3 +25,12 @@
 ## 交付
 - 自查：node --check、键集比对、面积/路程断言（台阶逼近单调性、第 4 步 20 m）、无头浏览器实测（含组合路径与 390）。
 - 报告 ~/workspace/velocity-vt-lab/build-report.md。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer that also covers slope as acceleration (neither lesson had it), a worked example, a table of line shapes on both graphs, a table of the bus trip, questions on negative velocity, displacement and crossing lines.
+Changed: the text no longer says "left" and "right" graph, because the graphs stand one above the other on phones.
+Anchors: 0 position–time graph, 1 velocity–time graph, 2 thin strips, 3 bus trip, 4 quiz, 5 summary, 6 area, 7 steady speed, 8 line shapes, 9 questions. Shown in the order 1, 8, 6, 2, 3, 0, 7, 4, 9, 5. Ids in app.js keep the numbers of the old edition.
+Source opened: OpenStax Physics, 2.4.

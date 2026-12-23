@@ -31,3 +31,11 @@
 g=9.8，水 1000、盐水 1030、植物油 920 kg/m³；称量误差为 ±1% 的确定性正弦抖动，不是实测。动画是缓动，不是流体力学；真实浮沉有振荡、阻力、表面张力。船模型为长方体壳，不含稳性、浪、重心。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, the aluminium block worked out, a table of how much of six floating or sinking pairs is under the surface, direct answers, questions.
+Anchors: 0 what it is, 1 Archimedes' principle, 2 cause and depth, 3 float or sink, 4 steel ships, 5 summary, 6 hydrometer, 7 questions. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax University Physics 1, 14.1 and 14.4.

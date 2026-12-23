@@ -132,7 +132,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch4": "冷而咸的水为什么会往下沉？",
   "ch4.law": "水越冷越重，越咸也越重。只有又冷又够咸的地方，表面的水才能重到沉进深海。",
   "ch4.p1": "风管得了上面一百米，管不到四千米深处。可是深海的水也在流，而且处处冰冷，连赤道底下也是。这些水一定是从很冷的地方沉下去的。",
-  "ch4.p2": "做过盐水浮鸡蛋的人都知道，加盐让水变重（<a href=\"../../../variants/claude-code/density/\">密度那一课</a>有实验）。在海里，冷热和咸淡一起决定轻重，所以这种环流叫<strong>温盐环流</strong>：温是温度，盐是盐分。",
+  "ch4.p2": "做过盐水浮鸡蛋的人都知道，加盐让水变重（<a href=\"../../../physics/matter/density/\">密度那一课</a>有实验）。在海里，冷热和咸淡一起决定轻重，所以这种环流叫<strong>温盐环流</strong>：温是温度，盐是盐分。",
   "dg.density.cap": "图 5　几种表层海水每立方米重多少公斤，按国际海水状态方程（EOS-80）计算。温度和盐度是代表性的取值。北太平洋的表层水就算冷到快结冰，还是比深水轻。金色竖线标出北太平洋深水的位置。",
   "dg.density.aria": "四条横条：热带表层水约 1022，北太平洋表层水冷到零下 1.8 度约 1026.4，北太平洋深水约 1027.7，北大西洋表层水 3 度约 1027.8，横条越长越重。",
   "dg.density.a": "热带表层：28 °C，盐度 34.5",
@@ -386,5 +386,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/density/\">密度</a>"
+  "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>"
 };

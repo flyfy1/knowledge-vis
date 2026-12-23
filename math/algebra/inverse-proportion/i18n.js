@@ -134,7 +134,10 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "代数与函数"
+    "site.crumb.sub": "代数与函数",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../../../physics/matter/density/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/modern/blackbody-radiation/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -269,7 +272,10 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Algebra & Functions"
+    "site.crumb.sub": "Algebra & Functions",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../../../physics/matter/density/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../../physics/modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../../physics/modern/blackbody-radiation/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/modern/blackbody-radiation/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

@@ -45,7 +45,7 @@ s0done: Done: the output first reaches {peak} ({po}% above the steady-state valu
 
 Step 1 · The first knob {#s1k .step-kicker i18n=text}
 
-This step asks: how does the shape change with more or less damping? **Damping** is the force proportional to velocity that drains motion energy (<a class="xlink" href="../../../physics/waves/resonance/#step1">→ Resonance, step 1: how damping removes energy</a>). The **damping ratio ζ** (zeta) turns it into a unitless number: actual damping divided by the damping that just stops the back-and-forth swing. ζ &lt; 1 is **underdamped** (passes the target, swings back); ζ = 1 is **critically damped**; ζ &gt; 1 is **overdamped** (never passes, but slow). {#s1e .explain}
+This step asks: how does the shape change with more or less damping? **Damping** is the force proportional to velocity that drains motion energy (<a class="xlink" href="../../../physics/waves/resonance/#step1">→ Resonance: how damping removes energy</a>). The **damping ratio ζ** (zeta) turns it into a unitless number: actual damping divided by the damping that just stops the back-and-forth swing. ζ &lt; 1 is **underdamped** (passes the target, swings back); ζ = 1 is **critically damped**; ζ &gt; 1 is **overdamped** (never passes, but slow). {#s1e .explain}
 
 ::: html step1-1
 zeta: Damping ratio ζ

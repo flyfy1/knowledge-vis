@@ -30,6 +30,15 @@
  ],
  "backlinks": [
   {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "atmospheric-circulation",
    "links": [
     {

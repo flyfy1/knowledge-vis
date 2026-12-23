@@ -24,7 +24,7 @@ const STR = {
     nav0: "0 迎面相撞",
     s0k: "第 0 步 · 两列波相遇",
     s0a: "<strong>驻波</strong>是波形不向前走、只在原地起伏的波。两列振幅和频率相同、方向相反的波叠加起来，就会形成驻波。一直不动的点叫<strong>波节</strong>，摆动最大的点叫<strong>波腹</strong>；相邻两个波节相距半个波长。最常见的例子是拨动的琴弦。",
-    s0e: "两列振幅、波长、快慢都相同的波从两头迎面跑来，叠加后绳上每一点怎样运动？先说清一列波：绳上每一点按正弦规律上下振动，最大位移叫<strong>振幅</strong> A（这里 A = 1 cm）；同一时刻相邻两个波峰的距离叫<strong>波长</strong> λ（这里 λ = 2 m）；每一点完成一次上下所用的时间叫<strong>周期</strong> T（这里故意放慢成 2 s，真实绳波快得多）。向右跑的波写成 y₁ = A·sin(ωt − kx)，向左跑的写成 y₂ = A·sin(ωt + kx)，其中 k = 2π/λ、ω = 2π/T（正弦波从哪来：<a href=\"../../../math/geometry/trigonometry/#step2\">→ 三角函数页第 2 步：把圆上的高度摊开，就是正弦波</a>）。两列波在同一点相遇时，位移直接相加：y = y₁ + y₂（<strong>叠加</strong>，对小振幅的线性振动成立）。这和干涉页讲的不是一回事：那里是两个波源在平面上相遇，看路程差（<a href=\"../interference/#step1\">→ 干涉页第 1 步</a>）；这里只有一条线，两列波方向相反。",
+    s0e: "两列振幅、波长、快慢都相同的波从两头迎面跑来，叠加后绳上每一点怎样运动？先说清一列波：绳上每一点按正弦规律上下振动，最大位移叫<strong>振幅</strong> A（这里 A = 1 cm）；同一时刻相邻两个波峰的距离叫<strong>波长</strong> λ（这里 λ = 2 m）；每一点完成一次上下所用的时间叫<strong>周期</strong> T（这里故意放慢成 2 s，真实绳波快得多）。向右跑的波写成 y₁ = A·sin(ωt − kx)，向左跑的写成 y₂ = A·sin(ωt + kx)，其中 k = 2π/λ、ω = 2π/T（正弦波从哪来：<a href=\"../../../math/geometry/trigonometry/#step2\">→ 单位圆：把圆上的高度摊开，就是正弦波</a>）。两列波在同一点相遇时，位移直接相加：y = y₁ + y₂（<strong>叠加</strong>，对小振幅的线性振动成立）。这和干涉页讲的不是一回事：那里是两个波源在平面上相遇，看路程差（<a href=\"../interference/#step1\">→ 干涉页第 1 步</a>）；这里只有一条线，两列波方向相反。",
     s0lgR: "右行波 y₁",
     s0lgL: "左行波 y₂",
     s0lgS: "叠加 y = y₁ + y₂",
@@ -158,7 +158,7 @@ const STR = {
     s4t: "共振：什么频率的轻推，能让弦大幅摆动？",
     nav4: "4 共振",
     s4k: "第 4 步 · 共振",
-    s4e: "在弦上一处用很小的力来回推，推的频率 f 从低扫到高，弦的振动什么时候会变得很大？上一步的 fₙ 是这根弦自己能稳定振动的频率，叫<strong>固有频率</strong>（L = 0.65 m、v = 143 m/s 时是 110、220、330、440… Hz）。推力加在离左端 0.1L 处，等振动稳定后看它多大。纵轴是<strong>放大倍数</strong>：弦上最大振幅 ÷ 极慢地推（f 接近 0）时弦的最大弯曲；越大，说明同样的小推力换来越大的振动。峰的位置由 fₙ 决定；峰有多高、多宽取决于<strong>阻尼</strong>（摩擦和空气把能量带走的快慢），这里用阻尼比 ζ 表示，是选定的示意值，所以峰高、峰宽只是示意模型，不是测量数据（<a href=\"../resonance/#step3\">→ 共振页第 3 步：一个振子的共振曲线</a>）。",
+    s4e: "在弦上一处用很小的力来回推，推的频率 f 从低扫到高，弦的振动什么时候会变得很大？上一步的 fₙ 是这根弦自己能稳定振动的频率，叫<strong>固有频率</strong>（L = 0.65 m、v = 143 m/s 时是 110、220、330、440… Hz）。推力加在离左端 0.1L 处，等振动稳定后看它多大。纵轴是<strong>放大倍数</strong>：弦上最大振幅 ÷ 极慢地推（f 接近 0）时弦的最大弯曲；越大，说明同样的小推力换来越大的振动。峰的位置由 fₙ 决定；峰有多高、多宽取决于<strong>阻尼</strong>（摩擦和空气把能量带走的快慢），这里用阻尼比 ζ 表示，是选定的示意值，所以峰高、峰宽只是示意模型，不是测量数据（<a href=\"../resonance/#step3\">→ 共振：一个振子的共振曲线</a>）。",
     s4lgS: "稳定后的弦形",
     s4lgArrow: "箭头 = 推力位置",
     s4lgCurve: "示意模型曲线",
@@ -229,11 +229,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a>",
-    "site.bl.4": "<a href=\"../doppler-effect/\">多普勒效应 · 驶近变尖，驶远变沉</a>：<a href=\"../doppler-effect/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.7": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -258,7 +257,7 @@ const STR = {
     nav0: "0 Head-on",
     s0k: "STEP 0 · TWO WAVES MEET",
     s0a: "A <strong>standing wave</strong> is a wave whose shape stays in place and only rises and falls. It forms when two waves of the same amplitude and frequency travel in opposite directions and add up. Points that never move are called <strong>nodes</strong>; points that swing the most are <strong>antinodes</strong>. Neighbouring nodes are half a wavelength apart. A plucked guitar string is the most familiar example.",
-    s0e: "Two waves with the same amplitude, wavelength and timing run in from opposite ends. Once they overlap, how does each point of the rope move? First, one wave. Every point of the rope bobs up and down along a sine curve; its largest displacement is the <strong>amplitude</strong> A (here A = 1 cm). At one instant, the distance from one crest to the next is the <strong>wavelength</strong> λ (here λ = 2 m). The time a point takes for one full up-and-down is the <strong>period</strong> T (slowed down to 2 s here; real rope waves are much faster). The right-moving wave is y₁ = A·sin(ωt − kx) and the left-moving one is y₂ = A·sin(ωt + kx), with k = 2π/λ and ω = 2π/T (where a sine wave comes from: <a href=\"../../../math/geometry/trigonometry/#step2\">→ Trigonometry, step 2: unroll the height on a circle and you get a sine wave</a>). Where the two waves meet, their displacements simply add: y = y₁ + y₂ (<strong>superposition</strong>, valid for small, linear vibrations). This is not the interference page’s setup — there two sources meet on a plane and the path difference decides (<a href=\"../interference/#step1\">→ Interference, step 1</a>); here there is one line and two opposite directions.",
+    s0e: "Two waves with the same amplitude, wavelength and timing run in from opposite ends. Once they overlap, how does each point of the rope move? First, one wave. Every point of the rope bobs up and down along a sine curve; its largest displacement is the <strong>amplitude</strong> A (here A = 1 cm). At one instant, the distance from one crest to the next is the <strong>wavelength</strong> λ (here λ = 2 m). The time a point takes for one full up-and-down is the <strong>period</strong> T (slowed down to 2 s here; real rope waves are much faster). The right-moving wave is y₁ = A·sin(ωt − kx) and the left-moving one is y₂ = A·sin(ωt + kx), with k = 2π/λ and ω = 2π/T (where a sine wave comes from: <a href=\"../../../math/geometry/trigonometry/#step2\">→ The unit circle: unroll the height on a circle and you get a sine wave</a>). Where the two waves meet, their displacements simply add: y = y₁ + y₂ (<strong>superposition</strong>, valid for small, linear vibrations). This is not the interference page’s setup — there two sources meet on a plane and the path difference decides (<a href=\"../interference/#step1\">→ Interference, step 1</a>); here there is one line and two opposite directions.",
     s0lgR: "Right-moving y₁",
     s0lgL: "Left-moving y₂",
     s0lgS: "Sum y = y₁ + y₂",
@@ -392,7 +391,7 @@ const STR = {
     s4t: "Resonance: which push frequency makes the string swing hard?",
     nav4: "4 Resonance",
     s4k: "STEP 4 · RESONANCE",
-    s4e: "Push the string back and forth at one spot with a tiny force, and sweep the push frequency f from low to high. When does the vibration get large? The fₙ from the last step are the frequencies the string can sustain on its own: its <strong>natural frequencies</strong> (110, 220, 330, 440, … Hz for L = 0.65 m and v = 143 m/s). The push acts 0.1L from the left end; we wait for the motion to settle, then measure it. The vertical axis is the <strong>amplification</strong>: the largest swing on the string ÷ the largest bend when pushed very slowly (f near 0). Bigger means the same tiny push buys a bigger vibration. Where the peaks sit is set by fₙ; how tall and wide they are depends on <strong>damping</strong> (how quickly friction and air carry energy away), given here by the damping ratio ζ. ζ is a chosen illustrative value, so peak heights and widths are a schematic model, not measured data (<a href=\"../resonance/#step3\">→ Resonance, step 3: one oscillator’s resonance curve</a>).",
+    s4e: "Push the string back and forth at one spot with a tiny force, and sweep the push frequency f from low to high. When does the vibration get large? The fₙ from the last step are the frequencies the string can sustain on its own: its <strong>natural frequencies</strong> (110, 220, 330, 440, … Hz for L = 0.65 m and v = 143 m/s). The push acts 0.1L from the left end; we wait for the motion to settle, then measure it. The vertical axis is the <strong>amplification</strong>: the largest swing on the string ÷ the largest bend when pushed very slowly (f near 0). Bigger means the same tiny push buys a bigger vibration. Where the peaks sit is set by fₙ; how tall and wide they are depends on <strong>damping</strong> (how quickly friction and air carry energy away), given here by the damping ratio ζ. ζ is a chosen illustrative value, so peak heights and widths are a schematic model, not measured data (<a href=\"../resonance/#step3\">→ Resonance: one oscillator’s resonance curve</a>).",
     s4lgS: "Settled string shape",
     s4lgArrow: "Arrow = where the push acts",
     s4lgCurve: "Schematic model curve",
@@ -463,11 +462,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
     "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a>",
-    "site.bl.4": "<a href=\"../doppler-effect/\">The Doppler Effect · Higher as It Approaches, Lower as It Leaves</a>: <a href=\"../doppler-effect/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.7": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

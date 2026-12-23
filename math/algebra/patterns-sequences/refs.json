@@ -1,7 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "patterns-sequences",
- "refs": [],
+ "refs": [
+  {
+   "from": "x8p2",
+   "to": "sequences-series",
+   "anchor": "step0"
+  },
+  {
+   "from": "x9p8",
+   "to": "linear-functions",
+   "anchor": "step0"
+  },
+  {
+   "from": "x9p8",
+   "to": "equation-scale",
+   "anchor": "step3"
+  }
+ ],
  "backlinks": [
   {
    "from": "sequences-series",

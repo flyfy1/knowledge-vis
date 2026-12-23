@@ -108,6 +108,19 @@
    ]
   },
   {
+   "from": "conic-sections",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

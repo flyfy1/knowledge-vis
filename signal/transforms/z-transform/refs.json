@@ -16,7 +16,7 @@
    "from": "sampling",
    "links": [
     {
-     "from": "step4",
+     "from": "step6",
      "to": "step5"
     }
    ]

@@ -115,6 +115,12 @@ function label(c, s, x, y, color, placed, f, align) {
   }
   placed.push({ x: lx, y: ly, w, h }); c.fillStyle = color; c.textAlign = 'left'; c.fillText(s, lx, ly);
 }
+// one line, or as many as the width needs: broken at spaces and brackets, else between characters
+function wrapped(c, s, right, y, maxW) {
+  const parts = s.split(/(?<= )|(?=（)/).flatMap(p => c.measureText(p.trim()).width > maxW ? [...p] : [p]), rows = [''];
+  for (const p of parts) { const n = rows.length - 1; if (rows[n] && c.measureText((rows[n] + p).trim()).width > maxW) rows.push(p); else rows[n] += p; }
+  c.textAlign = 'right'; rows.forEach((r, i) => c.fillText(r.trim(), right, y + (i - (rows.length - 1) / 2) * 14));
+}
 const lg = Math.log10;
 
 /* ───────── ch1: X-ray attenuation through three paths ───────── */
@@ -216,8 +222,8 @@ const lg = Math.log10;
       const xt = []; const st5 = tmax > 150 ? 50 : tmax > 60 ? 20 : 10; for (let x = 0; x <= tmax; x += st5) xt.push([x, fmt(x, 0)]); xTicks(c, f, xt);
       yTicks(c, f, [0, -20, -40, -60, -80].map(v => [v, fmt(v, 0)]));
       // depth scale the machine shows (1540 m/s), drawn under the time ticks
-      c.fillStyle = C.mute; c.textAlign = 'center';
-      for (let d = 0; ; d += 2) { const tt2 = 2 * d / 100 / M.C0 * 1e6; if (tt2 > tmax) break; const px = X(tt2); if (px > f.L + 10 && px < f.R - 10) c.fillText(fmt(d, 0), px, f.B + 26); }
+      c.fillStyle = C.mute; c.textAlign = 'center'; const xEnd = f.R - c.measureText(t('ch3.cv.x')).width - 14; // clear of the axis name
+      for (let d = 0; ; d += 2) { const tt2 = 2 * d / 100 / M.C0 * 1e6; if (tt2 > tmax) break; const px = X(tt2); if (px > f.L + 10 && px < xEnd) c.fillText(fmt(d, 0), px, f.B + 26); }
       c.textAlign = 'left'; c.fillText(t('ch3.cv.depth'), f.L, f.B + 40);
       // echoes: narrow pulses whose height is the level in dB; reverberations behind a gas interface
       const spikes = r.echoes.map(e => [e.t, e.level]);
@@ -272,7 +278,7 @@ const lg = Math.log10;
         line(c, a, COL[k], 2); line(c, b, COL[k], 2);
         dot(c, fL.X(P.TR), fL.Y(m0), 4, COL[k]); dot(c, fR.X(P.TE), fR.Y(M.signal(k, P.TR, P.TE)), 5, COL[k]);
       }
-      const placed = [];
+      const placed = [{ x: Math.min(fL.X(P.TR) + 4, fL.R - 24), y: fL.T + 8, w: c.measureText(t('ch5.cv.tr')).width, h: 14 }];
       for (const k of KEYS) label(c, t('ui.rx.' + k), fL.X(4950), fL.Y(M.mz(k, 4950)) - 10, COL[k], placed, fL, 'right');
     },
     text() {
@@ -341,12 +347,12 @@ const lg = Math.log10;
       c.textAlign = 'right';
       refs.forEach(([k, v, col], i) => {
         const yy = rowY(i);
-        c.fillStyle = C.mute; c.fillText(t(k), labW - 6, yy);
+        c.fillStyle = C.mute; wrapped(c, t(k), labW - 6, yy, labW - 10);
         dot(c, f.X(Math.max(-3, lg(v))), yy, 5, col);
       });
       // you: total as a bar, the medical part in red at its right end
       const yy = rowY(refs.length) + 6, bh = 16, xt = f.X(Math.min(2, Math.max(-3, lg(y.total))));
-      c.fillStyle = C.ink; c.textAlign = 'right'; c.fillText(t('ch9.cv.you'), labW - 6, yy);
+      c.fillStyle = C.ink; wrapped(c, t('ch9.cv.you'), labW - 6, yy, labW - 10);
       c.fillStyle = 'rgba(233,185,73,.85)'; c.fillRect(f.L, yy - bh / 2, xt - f.L, bh);
       if (y.medical > 0) { const xm = f.X(Math.max(-3, lg(Math.max(1e-3, y.total - y.medical)))); c.fillStyle = C.red; c.fillRect(xm, yy - bh / 2, xt - xm, bh); }
     },

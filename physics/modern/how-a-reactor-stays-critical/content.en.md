@@ -56,7 +56,7 @@ No one can predict when a single nucleus will decay, but a large group loses hal
 
 In hospitals, bone scans and cardiac perfusion tests often use a radioactive drug called technetium-99m. Its half-life is only 6 hours, so it cannot be shipped far or stored. The hospital's answer is a "technetium generator": it contains molybdenum-99, which has a half-life of 66 hours and decays into technetium as it goes. Each morning a nurse flushes the newly formed technetium out with saline, which the trade calls "milking". One generator lasts about a week, and fresh technetium is available every day.
 
-Atomic nuclei are made of protons and neutrons. The number of protons decides which element it is (see [[atomic-structure#step1|Atomic Structure, step 1]]). Atoms of the same element with different numbers of neutrons are called isotopes. Most isotopes have stable nuclei. A nucleus with too many or too few neutrons changes into another nucleus by emitting particles; this is called **radioactive decay**.
+Atomic nuclei are made of protons and neutrons. The number of protons decides which element it is (see [[atomic-structure#step1|Atomic Structure]]). Atoms of the same element with different numbers of neutrons are called isotopes. Most isotopes have stable nuclei. A nucleus with too many or too few neutrons changes into another nucleus by emitting particles; this is called **radioactive decay**.
 
 ::: diagram dg-decay keys=dg.decay
 cap: Figure 1. Three common kinds of decay. In α decay a cluster of two protons and two neutrons escapes from the nucleus by tunnelling through the Coulomb barrier formed by electrical repulsion. In β decay a neutron turns into a proton and emits an electron. In γ decay only a high-energy photon is emitted and the nucleus keeps the same composition. Schematic, not to scale.
@@ -162,7 +162,7 @@ toc: Moderation and cross sections
 
 Fission neutrons are as fast as bullets, and uranium-235 has trouble catching them; a slowed neutron is hundreds of times more likely to be captured. Neutrons slow down by hitting light nuclei, and the lighter the nucleus, the more energy it takes away per collision. {.law}
 
-In billiards, a cue ball that strikes an equal-mass ball head-on stops dead and hands all its speed to the other ball; but if it hits a cushion, it bounces back at nearly the same speed (see [[momentum-collision#step2|Momentum & Collisions, step 2]]). A neutron has almost the same mass as a hydrogen nucleus (a single proton), so a head-on hit can hand over all its energy. A carbon nucleus is 12 times heavier, so it takes only a small part of the energy. Hitting uranium-238 is almost like hitting a wall.
+In billiards, a cue ball that strikes an equal-mass ball head-on stops dead and hands all its speed to the other ball; but if it hits a cushion, it bounces back at nearly the same speed (see [[momentum-collision#step2|Momentum & Collisions]]). A neutron has almost the same mass as a hydrogen nucleus (a single proton), so a head-on hit can hand over all its energy. A carbon nucleus is 12 times heavier, so it takes only a small part of the energy. Hitting uranium-238 is almost like hitting a wall.
 
 ::: diagram dg-moderate keys=dg.moderate
 cap: Figure 3. A neutron hitting different nuclei. Hitting hydrogen can take away all its energy, hitting carbon at most 28%, and hitting uranium almost bounces it back. The scale below shows a neutron's energy from birth to "thermal": it falls from 2 million electron-volts to 0.025 eV, a span of eight orders of magnitude. Schematic, not to scale.

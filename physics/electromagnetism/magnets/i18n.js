@@ -97,7 +97,8 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "电磁",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
+    "site.bl.1": "<a href=\"../magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../magnetic-force/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -195,7 +196,8 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
+    "site.bl.1": "<a href=\"../magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../magnetic-force/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
   }
 };
 let currentLang = 'en';

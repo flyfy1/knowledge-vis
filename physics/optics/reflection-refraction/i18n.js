@@ -182,11 +182,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">引力透镜 · 宇宙里的凸透镜</a>：<a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/geo/seismic-waves/#step8\">该课第 8 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">该文第 4 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">该文第 10 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.5": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../lens/\">凸透镜成像 · 远近变像</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../../thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/geometry/conic-sections/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">该文第 4 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">该文第 10 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.6": "<a href=\"../eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>：<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../pinhole-camera/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "Reflection vs Refraction: Differences, Laws and Examples",
@@ -369,11 +370,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../earth/astronomy/gravitational-lensing/\">Gravitational Lensing · A Cosmic Convex Lens</a>: <a href=\"../../../earth/astronomy/gravitational-lensing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../../earth/geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>: <a href=\"../../../earth/geo/seismic-waves/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/geo/seismic-waves/#step8\">its step 8</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">its chapter 4</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">its chapter 10</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.5": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../lens/\">The Convex Lens · Near or Far, the Image Transforms</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../../thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/geometry/conic-sections/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch4\">its chapter 4</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch10\">its chapter 10</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.6": "<a href=\"../eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>: <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../pinhole-camera/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../../thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

@@ -213,16 +213,17 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "物质构成",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../molecular-shapes/\">分子构型 · 电子对互相躲开</a>：<a href=\"../molecular-shapes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.1": "<a href=\"../molecular-shapes/\">VSEPR 模型与分子的空间构型：形状表、键角与判断方法</a>：<a href=\"../molecular-shapes/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../molecular-shapes/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../molecules-atoms/\">分子与原子</a>：<a href=\"../molecules-atoms/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../molecules-atoms/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../periodic-trends/\">元素周期律：原子半径、电离能、电负性的变化规律</a>：<a href=\"../periodic-trends/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>",
-    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒 · 原子一个都不丢</a>：<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">恒星的一生</a>：<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.8": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -436,16 +437,17 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../molecular-shapes/\">Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way</a>: <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.1": "<a href=\"../molecular-shapes/\">Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a>: <a href=\"../molecular-shapes/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>: <a href=\"../molecules-atoms/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../molecules-atoms/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../periodic-trends/\">Periodic Trends: Atomic Radius, Ionization, Electronegativity</a>: <a href=\"../periodic-trends/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>",
-    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Mass Conservation · Not a Single Atom Lost</a>: <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.8": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../../physics/electromagnetism/magnetic-force/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

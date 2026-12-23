@@ -237,15 +237,6 @@
    ]
   },
   {
-   "from": "taylor-series",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step1"
-    }
-   ]
-  },
-  {
    "from": "what-travels-through-empty-space",
    "links": [
     {

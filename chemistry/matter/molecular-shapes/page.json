@@ -2,17 +2,29 @@
   "slug": "molecular-shapes",
   "kind": "lesson",
   "title": {
-    "zh": "分子构型 · 电子对互相躲开",
-    "en": "Molecular Shapes · Electron Pairs Keeping Out of Each Other's Way"
+    "zh": "VSEPR 模型与分子的空间构型：形状表、键角与判断方法",
+    "en": "Molecular Geometry: VSEPR Chart, Shapes and Bond Angles"
   },
   "desc": {
-    "zh": "中心原子周围的电子对彼此排斥，自己排成最分散的队形；水为什么弯、甲烷为什么是正四面体，都从这里来。",
-    "en": "Electron pairs around a central atom repel one another and settle into the most spread-out arrangement; that is why water is bent and methane is a regular tetrahedron."
+    "zh": "怎样判断分子的空间构型？先数电子域和孤对电子，再查表：直线形、平面三角形、四面体、三角锥、V 形等。附键角表、例题、可转动的 3D 模型和极性判断。",
+    "en": "Find a molecule’s shape with VSEPR: count bonds and lone pairs, then read the chart of shapes and bond angles. With worked examples, a 3D model and polarity."
   },
   "tags": [
     {
-      "zh": "化学",
-      "en": "Chemistry"
+      "zh": "分子构型",
+      "en": "Molecular Geometry"
+    },
+    {
+      "zh": "VSEPR",
+      "en": "VSEPR"
+    },
+    {
+      "zh": "键角",
+      "en": "Bond Angle"
+    },
+    {
+      "zh": "分子极性",
+      "en": "Molecular Polarity"
     }
   ],
   "category": "chemistry",
@@ -23,39 +35,6 @@
   "created": "2026-10-30",
   "order": 1600,
   "layout": "lesson",
-  "runtimeKeys": [
-    "stepWord",
-    "obsLab",
-    "quizT",
-    "modelT",
-    "linksT",
-    "back",
-    "cat_chemistry",
-    "stage_senior",
-    "langLabel",
-    "navLabel",
-    "foot"
-  ],
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a href=\"#{id}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223a"
+  "version": "20261224zb",
+  "titleKey": "docTitle"
 }

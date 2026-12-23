@@ -18,3 +18,12 @@ Blackbody, peak wavelength, Wien's law (0); radiant exitance, Planck's law (1); 
 Ideal emitter with emissivity 1; display colour from a published approximation; exitance rather than radiance; the sliders sample the formula and add no noise; stars and bulbs deviate from blackbody curves.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer and the Sun worked out, a table from the cosmic microwave background to Sirius (rows checked against the model), net heat loss of a body in a room, questions.
+Changed: a lamp filament is less like a blackbody than the old text said; the slider now stops exactly on 5772 K and 9940 K when a button sets them; "every second" next to W/m² removed.
+Anchors 0 to 6 unchanged; 7 table, 8 questions.
+Sources opened: OpenStax University Physics 3, 6.1; Wikipedia: Ultraviolet catastrophe, Cosmic microwave background, Sun, Sirius.

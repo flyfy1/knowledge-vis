@@ -2,25 +2,25 @@
   "slug": "lens",
   "kind": "lesson",
   "title": {
-    "zh": "凸透镜成像 · 远近变像",
-    "en": "The Convex Lens · Near or Far, the Image Transforms"
+    "zh": "凸透镜成像规律：表格、光路图、公式与例题",
+    "en": "Convex Lens Images: Ray Diagrams, Table and Lens Formula"
   },
   "desc": {
-    "zh": "蜡烛离凸透镜的远近一变，像的大小、正倒、实虚全跟着变：越过二倍焦距，像由大变小；越过一倍焦距，像从光屏上跳进眼睛里——实像能被屏接住，虚像接不住、只能看。三条特殊光线，就能把像画出来。",
-    "en": "Slide a candle toward a convex lens and everything about its image changes — size, orientation, real or virtual. Cross twice the focal length and the image starts shrinking; cross one focal length and it leaps off the screen into your eye: a real image can be caught on a screen, a virtual one can only be seen. Three special rays are all it takes to draw exactly where the image lands."
+    "zh": "凸透镜成像规律一张表看懂：物距大于 2f 倒立缩小，f 到 2f 之间倒立放大，小于 f 正立放大虚像。可拖动的光路图，附透镜公式 1/f = 1/u + 1/v 的例题和常见问题。",
+    "en": "See where a convex lens puts the image: beyond 2f reduced, between f and 2f enlarged, inside f virtual. Drag the candle in a live ray diagram, then use 1/f = 1/u + 1/v in worked examples."
   },
   "tags": [
     {
+      "zh": "凸透镜",
+      "en": "Convex Lens"
+    },
+    {
+      "zh": "透镜成像",
+      "en": "Image Formation"
+    },
+    {
       "zh": "焦距",
       "en": "Focal Length"
-    },
-    {
-      "zh": "实像与虚像",
-      "en": "Real & Virtual Images"
-    },
-    {
-      "zh": "放大镜",
-      "en": "The Magnifier"
     }
   ],
   "category": "physics",
@@ -31,79 +31,6 @@
   "created": "2026-10-20",
   "order": 770,
   "layout": "lesson",
-  "version": "20261223d",
-  "titleKey": "docTitle",
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "leads": {
-      "modelScope": "",
-      "step2-2": ""
-    },
-    "mainGaps": [
-      "\n\n<!-- ============ 步骤 0：光穿过透镜 ============ -->\n",
-      "\n\n<!-- ============ 步骤 1：三条特殊光线 ============ -->\n",
-      "\n\n<!-- ============ 步骤 2：远近变像 ============ -->\n",
-      "\n\n<!-- ============ 步骤 3：光屏与眼睛 ============ -->\n",
-      "\n\n<!-- ============ 步骤 4：自测 ============ -->\n",
-      "\n\n<!-- ============ 步骤 5：终章 ============ -->\n",
-      "\n\n"
-    ],
-    "stepNav": {
-      "item": "\n  <a href=\"#{id}\" class=\"nav-step\" data-nav=\"{n}\" data-i18n=\"{key}\"></a>",
-      "end": "\n"
-    },
-    "filled": [
-      "back",
-      "pageTitle",
-      "nav0",
-      "nav1",
-      "nav2",
-      "nav3",
-      "nav4",
-      "nav5",
-      "s0k",
-      "s0t",
-      "s0fLab",
-      "start",
-      "s1k",
-      "s1t",
-      "s1r1",
-      "s1r2",
-      "s1r3",
-      "s1uLab",
-      "s1hLab",
-      "s2k",
-      "s2t",
-      "s2uLab",
-      "s2pFar",
-      "s2p2f",
-      "s2pMid",
-      "s2pF",
-      "s2pNear",
-      "s3k",
-      "s3t",
-      "s3mReal",
-      "s3mVirt",
-      "s3scrLab",
-      "s4k",
-      "s4t",
-      "s4q1o0",
-      "s4q1o1",
-      "s4q1o2",
-      "s4q2",
-      "s4q2o0",
-      "s4q2o1",
-      "s4q2o2",
-      "s4q3a",
-      "s4q3b",
-      "s5k",
-      "s5t",
-      "c1h",
-      "c2h",
-      "c3h",
-      "s5lkRr",
-      "foot"
-    ],
-    "label": "<details class=\"page-provenance\" data-developer=\"{{developer}}\" data-edition=\"{{edition}}\" data-source-revision=\"{{sourceRevision}}\">\n      <summary><span class=\"provenance-zh\" lang=\"zh-CN\">{{developer}} 开发 · {{kind.zh}}</span><span class=\"provenance-en\" lang=\"en\">Developed with {{developer}} · {{kind.en}}</span></summary>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">原页面的贡献保留；本版本的改进由 {{developer}} 完成。</span><span class=\"provenance-en\" lang=\"en\">This edition includes {{developer}} improvements and retains the original contributors’ work.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">改进范围：{{scope.zh}}。</span><span class=\"provenance-en\" lang=\"en\">Scope: {{scope.en}}.</span></p>\n      <p><span class=\"provenance-zh\" lang=\"zh-CN\">版本：</span><span class=\"provenance-en\" lang=\"en\">Edition: </span><code>{{edition}}</code> · <a href=\"https://github.com/flyfy1/knowledge-vis/commit/{{sourceRevision}}\"><span class=\"provenance-zh\" lang=\"zh-CN\">源码修订</span><span class=\"provenance-en\" lang=\"en\">Source revision</span>&nbsp;{{short}}</a></p>\n    </details>"
-  }
+  "version": "20261224za",
+  "titleKey": "docTitle"
 }

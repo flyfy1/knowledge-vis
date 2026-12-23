@@ -80,14 +80,12 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">从一张真值表到一台运算器</a>：<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch6\">该文第 6 章</a>",
     "site.bl.2": "<a href=\"../../algebra/inverse-proportion/\">反比例函数：什么是成反比，公式 y = k/x、图像和例题</a>：<a href=\"../../algebra/inverse-proportion/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../algebra/patterns-sequences/\">找规律 · 不画也能报出第 100 个</a>：<a href=\"../../algebra/patterns-sequences/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../geometry/circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../../geometry/circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../geometry/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>：<a href=\"../../geometry/perimeter-area/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../geometry/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../../geometry/symmetry-rotation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../physics/mechanics/velocity-vt/\">速度与 v-t 图 · 面积就是路</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../place-value/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../../geometry/circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../../geometry/circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>：<a href=\"../../geometry/perimeter-area/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../geometry/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../../geometry/symmetry-rotation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Multiplication Is Area · One Interaction at a Time",
@@ -168,14 +166,12 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>: <a href=\"../../../computing/foundations/from-truth-tables-to-an-alu/#ch6\">its chapter 6</a>",
     "site.bl.2": "<a href=\"../../algebra/inverse-proportion/\">Inversely Proportional: Meaning, Formula and Examples</a>: <a href=\"../../algebra/inverse-proportion/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../algebra/patterns-sequences/\">Patterns · Name the 100th Without Drawing It</a>: <a href=\"../../algebra/patterns-sequences/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../division-remainder/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../division-remainder/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../place-value/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../geometry/circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../../geometry/circle-intro/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../geometry/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>: <a href=\"../../geometry/perimeter-area/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../geometry/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../../geometry/symmetry-rotation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../physics/mechanics/velocity-vt/\">Speed and the v–t Graph · Area Is Distance</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../division-remainder/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../division-remainder/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../place-value/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../../geometry/circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../../geometry/circle-intro/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>: <a href=\"../../geometry/perimeter-area/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../geometry/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../../geometry/symmetry-rotation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let _lang = null;

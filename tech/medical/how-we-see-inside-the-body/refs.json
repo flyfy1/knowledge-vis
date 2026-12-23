@@ -75,6 +75,15 @@
  ],
  "backlinks": [
   {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "sound-waves",
    "links": [
     {
@@ -99,7 +108,6 @@
   "why-the-sky-is-blue",
   "convolution",
   "fourier",
-  "doppler-effect",
   "sampling",
   "interference",
   "resonance",

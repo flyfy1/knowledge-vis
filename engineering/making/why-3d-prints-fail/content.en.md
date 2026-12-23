@@ -332,7 +332,7 @@ However fast the waiters run, if the kitchen makes one dish a minute the guests 
 
 The volume to melt each second is **line width × layer height × speed**. A line 0.45 mm wide and 0.2 mm high at 300 mm/s needs {=ch7.need} mm³ every second. If the hot end can't supply it, a setting of 300 does nothing.
 
-The other limit is starting and stopping. The head can't jump to top speed, and on a short line it may have to brake as soon as it gets going. [[velocity-vt#step3|The area under a speed graph is the distance]], so a short line is just a small triangle.
+The other limit is starting and stopping. The head can't jump to top speed, and on a short line it may have to brake as soon as it gets going. [[velocity-vt#step6|The area under a speed graph is the distance]], so a short line is just a small triangle.
 
 ::: diagram dg-motion keys=dg.motion
 cap: Figure 8. The same top speed and acceleration. The long line reaches top speed; the short one has to brake first. The area is the length of the line. Not to scale.

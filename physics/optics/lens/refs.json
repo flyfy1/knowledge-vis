@@ -3,9 +3,19 @@
  "page": "lens",
  "refs": [
   {
-   "from": "s5e",
+   "from": "s0e",
+   "to": "reflection-refraction",
+   "anchor": "step2"
+  },
+  {
+   "from": "x7p4",
+   "to": "eye-vision",
+   "anchor": "step3"
+  },
+  {
+   "from": "x7p10",
    "to": "gravitational-lensing",
-   "anchor": "step0"
+   "anchor": null
   }
  ],
  "backlinks": [

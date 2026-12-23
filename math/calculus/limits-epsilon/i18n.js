@@ -70,7 +70,8 @@ const STR={
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     pageTitle: "Limits and ε–δ · Name How Close, and I Can Get That Close",
@@ -142,7 +143,8 @@ const STR={
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../algebra/sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../algebra/sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 
