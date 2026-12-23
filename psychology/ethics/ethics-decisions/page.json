@@ -29,5 +29,12 @@
   "status": "live",
   "path": "psychology/ethics/ethics-decisions/",
   "created": "2026-10-29",
-  "order": 1310
+  "order": 1310,
+  "layout": "framed",
+  "table": {
+    "type": "i18n"
+  },
+  "missingKeys": [
+    "s1hint"
+  ]
 }
