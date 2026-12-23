@@ -47,3 +47,8 @@ Corrected: the example said λ = 2 “at first” although step 1 has no wavelen
 
 Owner's decision: one edition per topic. Borrowed as text: measuring λ from the band spacing (with a loudspeaker example solved exactly: x₁ = 2.594 m), and why real still points only nearly stop.
 Not borrowed: the amplitude map, the detector line and the unequal-frequency animation. This page already covers the same ideas with its envelope view, the phase step and the beats question.
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+The loudspeaker example now says that the two play in step; otherwise the centre need not be loud. Recomputed and unchanged: x₁ = 2.594 m (path difference exactly 0.5 m), λ estimate 0.52 m.
+tests/phase-core.cjs no longer needs commit 2fdb47b2, which clones of main do not have. The original displacement functions are copied into the test from that commit (read on GitHub); besides the text comparison, all 23,040 displacement values are now compared with them. The fixed graph size 39/51/14 became a lower bound, because the graph has grown.
