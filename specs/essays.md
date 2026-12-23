@@ -21,7 +21,9 @@ The first essay was `demos/scarcity-moves/`. Six more were added on 2026-11-11 a
   is bilingual by contract (specs/visual-page-provenance.md).
 - **Language toggle** reads `中 | EN`. It sets `html[lang]` and shares the site's `knowledge-lang` storage
   key. In English mode no CJK may be visible: not in text, `aria-label`, `title` or canvas labels.
-- **Layout.** No horizontal overflow at 1280/390/320. Every control is at least 48 px. Canvas labels are laid
+- **Layout.** No horizontal overflow at 1280/390/320. Slider labels must be able to wrap: a `white-space:nowrap` label
+  next to its track ran past 320 px (and up to 960 px) in English on four essays, fixed 2026-12-23 in their `page.css`; check
+  320, 390 and a tablet width in English, whose labels are the longest. Every control is at least 48 px. Canvas labels are laid
   out by the page itself; `canvas-label-guard.js` is not used. Canvases are drawn only while on screen
   (IntersectionObserver). Under reduced motion, simulations jump to their final state.
 - **Back link** to the homepage goes up through the page's depth (`../../../`).

@@ -129,3 +129,10 @@
   svg text.mono { font-family:var(--mono); }
   .claims { list-style:none; padding:0 !important; }
   .claims li { padding:10px 0; border-bottom:1px solid var(--line); margin:0 !important; }
+  /* Long slider labels wrap above their track on narrow screens (2026-12-23: English labels ran past 320 px). */
+  .ctl label.rng > span { flex:0 1 auto; min-width:0; white-space:normal; line-height:1.45; }
+  @media (max-width:1040px) {
+    .ctl label.rng { flex-wrap:wrap; gap:0 10px; justify-content:space-between; }
+    .ctl label.rng output { margin-left:auto; }
+    .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
+  }

@@ -169,6 +169,15 @@
     .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
     .row .lbl { min-width:100%; }
   }
+  /* The 3 x 7 check table shares the width at 320 px instead of keeping 34 px columns (2026-12-23). */
+  @media (max-width:420px) { .hmat { grid-template-columns:auto repeat(7, minmax(0,1fr)); } .hmat span { padding-left:0; padding-right:0; } }
+  /* Long slider labels wrap above their track on narrow screens (2026-12-23: English labels ran past 320 and 390 px). */
+  .ctl label.rng > span { flex:0 1 auto; min-width:0; white-space:normal; line-height:1.45; }
+  @media (max-width:1040px) {
+    .ctl label.rng { flex-wrap:wrap; gap:0 10px; justify-content:space-between; min-width:0; }
+    .ctl label.rng output { margin-left:auto; }
+    .ctl label.rng input[type=range] { order:3; flex:1 1 100%; }
+  }
 </style>
 <link rel="stylesheet" href="../../../page-provenance.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
