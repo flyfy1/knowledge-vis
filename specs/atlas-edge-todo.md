@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1854 linked page pairs · 1112 covered by an atlas edge · 14 with no concept on one side · **728 to do**.
+1856 linked page pairs · 1114 covered by an atlas edge · 14 with no concept on one side · **728 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -410,6 +410,7 @@ anchor; a link to the page top has no anchor).
 
 ## 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
+- `frequency-response#step8` → `z-transform#step6`
 - `frequency-response#step6` → `z-transform#step6`
 
 ## 调制与频移 · 把信号搬上高频运走 / Modulation · Shipping Signals on a Carrier → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency

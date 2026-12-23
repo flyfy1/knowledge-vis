@@ -7,3 +7,10 @@ Known: reader has seen sample points and frequency-response plots. Question: whe
 S3 repair only: retain n integer and digitalω rad/sample, with explicit2πf/Fs bridge. Same s3.M/w and actual FIR sample buffer drive formula, measurement and plots. Native range.05..π supports exact preexisting zero/sidelobe presets; arrows.005,Shift.05,Home.05,Endπ. At rank-one0/π use surviving-basis normalization; zero output has no measurable phase/local group delay. Other RC/quiz/bandpass/state loops remain existing.
 
 New terms at repaired steps: t seconds vs n integer index; fHz vs physical angular frequencyrad/s and digitalrad/sample; known bandlimit, removable singularity and exact zero. Labels and conditions are bilingual; existing CSS tokens,source/atlas navigation and state semantics are reused. No new persistence, learner tracking or privileged operations. Acceptance and limits are in the indexed signal-domain verification record.
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+Title and description start with the search term (titleKey is docTitle). Step 0 opens with a definition and a filter table; step 2 has a table of first-order values; steps 7 (worked examples) and 8 (Q&A) are new.
+Corrected claims: a two-line Bode sketch is off by up to 3 dB (it said a dB or two); the RC rounds edges because it weakens highs as well as delaying unevenly (it named only the delay); phase distortion was said to muffle sound.
+Numbers recomputed from the page's formulas: fc 99.5 Hz; one stage needs fc ≥ 98.3 and ≤ 50.3; two ideal stages 143.2 to 166.6; M = 8 gives 0.14 dB at 50 Hz. Links in: resonance#step3.
+Canvas: the frequency axis label has its own row, R sits inside the resistor, and the −20 dB label sits below its line, because these texts collided on phones.

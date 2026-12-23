@@ -25,6 +25,10 @@
    "from": "frequency-response",
    "links": [
     {
+     "from": "step8",
+     "to": "step6"
+    },
+    {
      "from": "step6",
      "to": "step6"
     }
