@@ -18,11 +18,32 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   const firstLoad=await p.evaluate(()=>({chunks:Object.keys(ATLAS.chunks).length,scripts:[...document.scripts].map(s=>s.src)}));
   ok(firstLoad.scripts.filter(s=>s.includes('/details/')).length<firstLoad.chunks,'details load on demand, not all up front');
   ok(!firstLoad.scripts.some(s=>/\/atlas\/(data|questions)\.js/.test(s)),'full graph files are not loaded by the atlas page');
-  // 2026-12-10 (index format v4): titles are per language; the parser loads only the reader's (en here) with the index.
+  // 2026-12-23 (index format v5): titles are per language and region; the parser loads the default concept's region in the reader's language.
   const parserTitles=await p.evaluate(()=>[...document.querySelectorAll('head script[defer][src*="/titles."],head script[defer][src*="details/titles."]')].map(s=>s.getAttribute('src')));
-  ok(parserTitles.length===1&&/^details\/titles\.en\.js\?v=[0-9a-f]{10}$/.test(parserTitles[0]),'only the reader\'s title file loads with the index: '+parserTitles);
-  ok(await p.evaluate(()=>ATLAS.chunks['titles.en']===document.querySelector('head script[src^="details/titles."]').getAttribute('src')),'title loader URL is the hashed chunk URL');
-  ok(await p.evaluate(()=>ATLAS.nodes.every(n=>n.title.en)),'English titles present at first paint');
+  ok(parserTitles.length===1&&/^details\/titles\.en\.waves\.js\?v=[0-9a-f]{10}$/.test(parserTitles[0]),'only one region\'s titles load with the index: '+parserTitles);
+  ok(await p.evaluate(()=>ATLAS.chunks['titles.en.waves']===document.querySelector('head script[src^="details/titles."]').getAttribute('src')),'title loader URL is the hashed chunk URL');
+  ok(await p.evaluate(()=>ATLAS.nodes.filter(n=>n.group==='waves').every(n=>n.title.en)),'the default region has its English titles');
+  // Columns start closed: only the concept in play and its neighbours show, all with titles, and no other title file was fetched.
+  const settled=()=>p.waitForFunction(()=>[...document.querySelectorAll('.node:not([hidden]) strong,.result:not([hidden]) strong,#detailTitle')].every(e=>e.textContent.trim()&&e.textContent!=='…'));
+  await settled();
+  const start=await p.evaluate(()=>{const near=new Set(['fourier']);for(const e of ATLAS.edges)if(e.from==='fourier'||e.to==='fourier'){near.add(e.from);near.add(e.to);}
+   const regions=new Set([...near].map(id=>ATLAS.nodes.find(n=>n.id===id).group));
+   return {near:[...near].sort(),shown:[...document.querySelectorAll('.node:not([hidden])')].map(e=>e.dataset.node).sort(),regions:[...regions].sort(),titles:[...document.scripts].map(s=>(s.getAttribute('src')||'').match(/^details\/titles\.(\w+)\.(\w+)\.js/)).filter(Boolean).map(m=>m[1]+'.'+m[2]).sort(),paths:document.querySelectorAll('#connections .edge-path').length,edges:ATLAS.edges.filter(e=>e.from==='fourier'||e.to==='fourier').length};});
+  assert.deepEqual(start.shown,start.near,'closed map shows the concept and its neighbours');checks++;
+  assert.deepEqual(start.titles.filter(t=>t.startsWith('en.')),start.regions.map(r=>'en.'+r),'title files: only the regions on screen');checks++;
+  ok(start.titles.filter(t=>t.startsWith('zh.')).every(t=>start.regions.includes(t.slice(3))),'the other language is fetched for the regions on screen only');
+  assert.equal(start.paths,start.edges,'every relation is drawn');checks++;
+  // Opening a column shows all of its concepts and fetches its titles; closing it returns to the concepts in play.
+  const far=await p.evaluate(on=>ATLAS.groups.map(g=>g.id).find(g=>!on.includes(g)),start.regions),toggle=p.locator(`[data-region-toggle=${far}]`);
+  assert.equal(await toggle.getAttribute('aria-expanded'),'false');await toggle.focus();await p.keyboard.press('Enter');await settled();
+  assert.equal(await p.locator(`.region[data-group=${far}] .node:not([hidden])`).count(),await p.evaluate(g=>ATLAS.nodes.filter(n=>n.group===g).length,far),'open column shows all its concepts');checks++;
+  assert.equal(await toggle.getAttribute('aria-expanded'),'true');ok(await p.evaluate(g=>document.activeElement.dataset.regionToggle===g,far),'focus stays on the column button');
+  await p.keyboard.press('Enter');assert.equal(await p.locator(`.region[data-group=${far}] .node:not([hidden])`).count(),0,'closed again');checks++;
+  // A direct link to a concept elsewhere shows its title without the default region's file in the head.
+  const direct=await context.newPage();direct.on('pageerror',e=>errors.push(String(e)));await direct.goto(base+'/atlas/?node=bayes');
+  ok((await direct.locator('#detailTitle').innerText()).length>3,'direct link title');ok(!(await direct.locator('head script[src*="titles.en.waves"]').evaluateAll(a=>a.filter(s=>s.defer).length)),'a direct link does not load the default region first');
+  // A search ranks titles of regions that were never opened.
+  await direct.locator('#search').fill('photosynthesis');await direct.waitForSelector('[data-result=photosynthesis]:not([hidden])');ok(/hotosynthesis/.test(await direct.locator('[data-result=photosynthesis] strong').innerText()),'search reaches an unopened region');await direct.close();
   // 2026-12-02: question titles are details/question-list.js, requested by the first render (not in the index).
   await p.waitForSelector('#questions [data-question]');ok(!(await p.locator('#questions [data-details-wait]').count()),'question list arrives after first paint');
   const data=await p.evaluate(async()=>{await ATLAS.loadDetails();return JSON.parse(JSON.stringify(ATLAS));});

@@ -5,15 +5,15 @@
   document.documentElement.style.setProperty('--map-min-width',`${D.groups.length*216}px`);
   const $ = id => document.getElementById(id);
   const STR = {
-    en:{readingStart:"Optional start: {concept} →",readingTry:"Check with the existing projection experiment →",readingSource:"OpenStax University Physics15.3 · circular projection and harmonic motion ↗",taskLabel:"Try this station · no completion tracking",taskOpen:"Open this experiment →",taskObserve:"Compare your prediction · what to look for and why",taskSource:"Read the claim’s supporting source ↗",taskPrevious:"← Previous concept",taskNext:"Next concept →",workName:'Work & energy',workOpen:'Integrate spring work & compare energy changes →',"foundationsSummary":"Starting ideas · expand when useful","foundationsIntro":"Revisit a definition or decode a symbol, then return to the same question.","foundationsInspect":"Inspect this concept →","foundationsSource":"Open its lesson or textbook →","foundationsEvidence":"Read the supporting source ↗","checkTitle":"Predict first · ideal free spring","checkScope":"Assume A>0, m>0, k>0: an ideal horizontal spring, no damping and no sustained driving.","checkQuestion":"As the block crosses equilibrium x=0, must its velocity also be zero? Predict before opening the explanation.","checkReveal":"Reveal the explanation & a way to check","checkAnswer":"No. At that instant spring force and acceleration x″ are zero, but speed |v|=Aω>0. Velocity x′ can have either sign. Zero acceleration at one instant does not imply uniform motion afterward. Zero-amplitude rest is outside this question.","checkVerify":"Open slopes view, keeping phase; then choose “Cross”","returnExperiment":"Return to current experiment: {name} →","projectionName":"Circle projection","ratesName":"Slopes & net force","travelName":"Signed area & travel","responseName":"Driven steady response","trailContext":"You are viewing “{node}”, which is outside this route. You can also select one of this route’s concepts to inspect its explanation.",travelOpen:'Signed area: compare displacement & distance →',motionOpen:'Free motion: try the circle projection →',ratesOpen:'Rates & net force: inspect signed slopes →',responseOpen:'Driven response: compare damping, peaks & poles →',motionReading:'External textbook; an associated experiment is also available here.',back:'← Knowledge Index',eyebrow:'CONCEPTS & CONNECTIONS',title:'Knowledge Atlas',intro:'Look up something you don’t understand and open the place in a lesson that shows it, or start from a question and follow the connections between ideas — across mathematics, physics, chemistry, life, the Earth, computing and society.',routes:'Start with a question',questions:'Questions to start from',moreQuestions:'More questions',openStep:'Open this step →',questionReveal:'Think first, then reveal',stageLabel:'Stage',allStages:'All stages',stagePrimary:'Primary',stageJunior:'Junior',stageSenior:'Senior',stageUniversity:'University',explore:'Explore the connections',graph:'Map',list:'List',searchLabel:'Find a concept',groupLabel:'Region',reset:'Clear filters',invalid:'This link contains an unknown selection. Showing Fourier analysis; you can choose another concept.',mapHelp:'Select a concept to reveal its connections. Numbers match the explanations. Positions group topics; distances have no numerical meaning.',mapFooter:'Arrows follow the written relation. They do not imply a required learning order.',emptyTitle:'No matching concepts',emptyBody:'Try another term, or clear the filters to see the full map.',scope:'An editorial map, not a complete curriculum. Connections are curated and linked to explanations. External readings are marked separately from interactive lessons.',allLessons:'Browse all interactive lessons →',placeholder:'Fourier, probability, photosynthesis…',all:'All regions',concepts:'concepts',connections:'connections',regions:'regions',matches:'matching concepts',selected:'Selected',related:'Connection',hint:'Explore concept',route:'Suggested route',routeHint:'An editorial sequence, not a prerequisite rule.',closeRoute:'Close route',openLesson:'Open interactive lesson →',readSource:'Read textbook explanation ↗',external:'External reading · no interactive lesson here yet',internal:'Opens the relevant section in an existing lesson.',relatedTitle:'Why these concepts connect',evidence:'Read the supporting explanation →',externalEvidence:'Read the external source ↗',exploreNode:'Explore',outside:'The selected concept is outside these results. Its explanation remains open.',viewLabel:'View',mapLabel:'Knowledge map. Scroll horizontally for more topics.',counts:'{n} concepts · {e} connections · {g} regions\n{p} pages with an interactive explanation · curated with sources',detailsLoading:'Loading the explanation…',questionsLoading:'Loading questions…',questionsFailed:'The questions could not be loaded. Check the connection and reload the page.',detailsFailed:'This explanation could not be loaded. Check the connection and reload the page.',moreResults:'Show all {n} concepts',status:'{n} matching concepts · selected: {title}',initialNote:'Waves, circuits, systems and measurement',trailStop:'Stop',outsideTag:'Outside results',mapContext:'The map keeps all concepts for context. Nonmatching concepts are labelled Outside results; List shows only matches.'},
-    zh:{readingStart:"可先看：{concept} →",readingTry:"用已有的投影实验核对 →",readingSource:"OpenStax大学物理15.3 · 圆周投影与简谐振动 ↗",taskLabel:"本站实验任务 · 不记录掌握状态",taskOpen:"打开本站对应实验 →",taskObserve:"核对预测 · 该看什么，为什么",taskSource:"查看这条解释的依据 ↗",taskPrevious:"← 上一个概念",taskNext:"下一个概念 →",workName:'功与能量',workOpen:'对位移积分求弹簧功，核对能量变化 →',"foundationsSummary":"起步提示 · 按需展开","foundationsIntro":"回看一个定义或读懂一个符号，再回到同一个问题。","foundationsInspect":"查看这个概念 →","foundationsSource":"打开对应课程或教材 →","foundationsEvidence":"查看解释依据 ↗","checkTitle":"先预测 · 理想自由弹簧","checkScope":"条件：A>0、m>0、k>0；理想水平弹簧，无阻尼、无持续驱动。","checkQuestion":"物块经过平衡位置 x=0 时，速度也一定为零吗？先预测，再展开解释。","checkReveal":"展开解释与核对方法","checkAnswer":"不是。按本题条件，过平衡点时弹簧力和加速度 x″ 为零，速率却是 |v|=Aω>0。速度 x′ 的方向可正可负。一个瞬间加速度为零，不代表以后一直匀速。零振幅静止不在本题条件内。","checkVerify":"打开斜率视图并保留相位，再选“过平衡点”","returnExperiment":"回到当前实验：{name} →","projectionName":"圆周投影","ratesName":"斜率与净力","travelName":"有符号面积与路程","responseName":"受迫稳态响应","trailContext":"当前查看的「{node}」不在本路线中。也可选择本路线中的概念，查看对应解释。",travelOpen:'有符号面积：比较位移与路程 →',motionOpen:'自由运动：验证圆周投影 →',ratesOpen:'斜率与净力：比较带方向的变化率 →',responseOpen:'受迫响应：对比阻尼、峰值与极点 →',motionReading:'外部教材；本站也提供关联实验。',back:'← 知识索引',eyebrow:'概念与联系',title:'知识地图',intro:'搜一个不懂的词，直接打开课程里讲它的那一步；或者从一个问题出发，沿着概念之间的联系走——从数学、物理到化学、生命、地球、计算与社会。',routes:'从一个问题开始',questions:'从问题开始',moreQuestions:'更多问题',openStep:'打开这一步 →',questionReveal:'先想一想，再揭晓',stageLabel:'学段',allStages:'全部学段',stagePrimary:'小学',stageJunior:'初中',stageSenior:'高中',stageUniversity:'大学',explore:'探索概念之间的联系',graph:'地图',list:'列表',searchLabel:'寻找一个概念',groupLabel:'主题区域',reset:'清除筛选',invalid:'链接中的概念不存在，已显示傅里叶分析。你可以选择其他概念。',mapHelp:'选择一个概念，显示它的直接联系。编号对应右侧或下方的解释。位置按主题编排，距离不代表数值。',mapFooter:'箭头方向对应关系陈述，不代表必须遵循的学习顺序。',emptyTitle:'没有匹配的概念',emptyBody:'换一个关键词，或清除筛选，重新查看完整地图。',scope:'这是一张人工编排的地图，尚未覆盖完整课程。每条关系都附有解释依据，外部阅读与站内交互讲解分别标注。',allLessons:'浏览全部交互讲解 →',placeholder:'傅里叶、概率、光合作用……',all:'全部区域',concepts:'个概念',connections:'条关系',regions:'个区域',matches:'个匹配概念',selected:'当前选择',related:'关系',hint:'探索概念',route:'建议路线',routeHint:'这是建议的探索顺序，不是必修先后关系。',closeRoute:'收起路线',openLesson:'打开交互讲解 →',readSource:'阅读教材解释 ↗',external:'外部阅读 · 暂无本站交互讲解',internal:'直接进入已有知识页的相关章节。',relatedTitle:'这些概念为什么相连',evidence:'查看解释依据 →',externalEvidence:'查看外部来源 ↗',exploreNode:'探索',outside:'当前概念不在筛选结果内，已保留它的解释。',viewLabel:'显示方式',mapLabel:'知识地图。可横向滚动查看其他主题。',counts:'{n} 个概念 · {e} 条关系 · {g} 个主题区域\n{p} 个页面有交互讲解 · 人工编排并附来源',detailsLoading:'正在载入解释……',questionsLoading:'正在载入问题……',questionsFailed:'问题列表没能载入。请检查网络后刷新页面。',detailsFailed:'这段解释没能载入。请检查网络后刷新页面。',moreResults:'显示全部 {n} 个概念',status:'{n} 个匹配概念 · 当前：{title}',initialNote:'波动、电路、系统与测量',trailStop:'第',outsideTag:'不在结果内',mapContext:'地图保留全部概念作为上下文；不匹配项标注“不在结果内”，列表只显示匹配结果。'}
+    en:{regionOpen:"Show all {n}",regionClose:"Show fewer",readingStart:"Optional start: {concept} →",readingTry:"Check with the existing projection experiment →",readingSource:"OpenStax University Physics15.3 · circular projection and harmonic motion ↗",taskLabel:"Try this station · no completion tracking",taskOpen:"Open this experiment →",taskObserve:"Compare your prediction · what to look for and why",taskSource:"Read the claim’s supporting source ↗",taskPrevious:"← Previous concept",taskNext:"Next concept →",workName:'Work & energy',workOpen:'Integrate spring work & compare energy changes →',"foundationsSummary":"Starting ideas · expand when useful","foundationsIntro":"Revisit a definition or decode a symbol, then return to the same question.","foundationsInspect":"Inspect this concept →","foundationsSource":"Open its lesson or textbook →","foundationsEvidence":"Read the supporting source ↗","checkTitle":"Predict first · ideal free spring","checkScope":"Assume A>0, m>0, k>0: an ideal horizontal spring, no damping and no sustained driving.","checkQuestion":"As the block crosses equilibrium x=0, must its velocity also be zero? Predict before opening the explanation.","checkReveal":"Reveal the explanation & a way to check","checkAnswer":"No. At that instant spring force and acceleration x″ are zero, but speed |v|=Aω>0. Velocity x′ can have either sign. Zero acceleration at one instant does not imply uniform motion afterward. Zero-amplitude rest is outside this question.","checkVerify":"Open slopes view, keeping phase; then choose “Cross”","returnExperiment":"Return to current experiment: {name} →","projectionName":"Circle projection","ratesName":"Slopes & net force","travelName":"Signed area & travel","responseName":"Driven steady response","trailContext":"You are viewing “{node}”, which is outside this route. You can also select one of this route’s concepts to inspect its explanation.",travelOpen:'Signed area: compare displacement & distance →',motionOpen:'Free motion: try the circle projection →',ratesOpen:'Rates & net force: inspect signed slopes →',responseOpen:'Driven response: compare damping, peaks & poles →',motionReading:'External textbook; an associated experiment is also available here.',back:'← Knowledge Index',eyebrow:'CONCEPTS & CONNECTIONS',title:'Knowledge Atlas',intro:'Look up something you don’t understand and open the place in a lesson that shows it, or start from a question and follow the connections between ideas — across mathematics, physics, chemistry, life, the Earth, computing and society.',routes:'Start with a question',questions:'Questions to start from',moreQuestions:'More questions',openStep:'Open this step →',questionReveal:'Think first, then reveal',stageLabel:'Stage',allStages:'All stages',stagePrimary:'Primary',stageJunior:'Junior',stageSenior:'Senior',stageUniversity:'University',explore:'Explore the connections',graph:'Map',list:'List',searchLabel:'Find a concept',groupLabel:'Region',reset:'Clear filters',invalid:'This link contains an unknown selection. Showing Fourier analysis; you can choose another concept.',mapHelp:'Select a concept to reveal its connections. Numbers match the explanations. Positions group topics; distances have no numerical meaning.',mapFooter:'Arrows follow the written relation. They do not imply a required learning order.',emptyTitle:'No matching concepts',emptyBody:'Try another term, or clear the filters to see the full map.',scope:'An editorial map, not a complete curriculum. Connections are curated and linked to explanations. External readings are marked separately from interactive lessons.',allLessons:'Browse all interactive lessons →',placeholder:'Fourier, probability, photosynthesis…',all:'All regions',concepts:'concepts',connections:'connections',regions:'regions',matches:'matching concepts',selected:'Selected',related:'Connection',hint:'Explore concept',route:'Suggested route',routeHint:'An editorial sequence, not a prerequisite rule.',closeRoute:'Close route',openLesson:'Open interactive lesson →',readSource:'Read textbook explanation ↗',external:'External reading · no interactive lesson here yet',internal:'Opens the relevant section in an existing lesson.',relatedTitle:'Why these concepts connect',evidence:'Read the supporting explanation →',externalEvidence:'Read the external source ↗',exploreNode:'Explore',outside:'The selected concept is outside these results. Its explanation remains open.',viewLabel:'View',mapLabel:'Knowledge map. Scroll horizontally for more topics.',counts:'{n} concepts · {e} connections · {g} regions\n{p} pages with an interactive explanation · curated with sources',detailsLoading:'Loading the explanation…',questionsLoading:'Loading questions…',questionsFailed:'The questions could not be loaded. Check the connection and reload the page.',detailsFailed:'This explanation could not be loaded. Check the connection and reload the page.',moreResults:'Show all {n} concepts',status:'{n} matching concepts · selected: {title}',initialNote:'Waves, circuits, systems and measurement',trailStop:'Stop',outsideTag:'Outside results',mapContext:'The map keeps all concepts for context. Nonmatching concepts are labelled Outside results; List shows only matches.'},
+    zh:{regionOpen:"展开全部 {n} 个",regionClose:"收起",readingStart:"可先看：{concept} →",readingTry:"用已有的投影实验核对 →",readingSource:"OpenStax大学物理15.3 · 圆周投影与简谐振动 ↗",taskLabel:"本站实验任务 · 不记录掌握状态",taskOpen:"打开本站对应实验 →",taskObserve:"核对预测 · 该看什么，为什么",taskSource:"查看这条解释的依据 ↗",taskPrevious:"← 上一个概念",taskNext:"下一个概念 →",workName:'功与能量',workOpen:'对位移积分求弹簧功，核对能量变化 →',"foundationsSummary":"起步提示 · 按需展开","foundationsIntro":"回看一个定义或读懂一个符号，再回到同一个问题。","foundationsInspect":"查看这个概念 →","foundationsSource":"打开对应课程或教材 →","foundationsEvidence":"查看解释依据 ↗","checkTitle":"先预测 · 理想自由弹簧","checkScope":"条件：A>0、m>0、k>0；理想水平弹簧，无阻尼、无持续驱动。","checkQuestion":"物块经过平衡位置 x=0 时，速度也一定为零吗？先预测，再展开解释。","checkReveal":"展开解释与核对方法","checkAnswer":"不是。按本题条件，过平衡点时弹簧力和加速度 x″ 为零，速率却是 |v|=Aω>0。速度 x′ 的方向可正可负。一个瞬间加速度为零，不代表以后一直匀速。零振幅静止不在本题条件内。","checkVerify":"打开斜率视图并保留相位，再选“过平衡点”","returnExperiment":"回到当前实验：{name} →","projectionName":"圆周投影","ratesName":"斜率与净力","travelName":"有符号面积与路程","responseName":"受迫稳态响应","trailContext":"当前查看的「{node}」不在本路线中。也可选择本路线中的概念，查看对应解释。",travelOpen:'有符号面积：比较位移与路程 →',motionOpen:'自由运动：验证圆周投影 →',ratesOpen:'斜率与净力：比较带方向的变化率 →',responseOpen:'受迫响应：对比阻尼、峰值与极点 →',motionReading:'外部教材；本站也提供关联实验。',back:'← 知识索引',eyebrow:'概念与联系',title:'知识地图',intro:'搜一个不懂的词，直接打开课程里讲它的那一步；或者从一个问题出发，沿着概念之间的联系走——从数学、物理到化学、生命、地球、计算与社会。',routes:'从一个问题开始',questions:'从问题开始',moreQuestions:'更多问题',openStep:'打开这一步 →',questionReveal:'先想一想，再揭晓',stageLabel:'学段',allStages:'全部学段',stagePrimary:'小学',stageJunior:'初中',stageSenior:'高中',stageUniversity:'大学',explore:'探索概念之间的联系',graph:'地图',list:'列表',searchLabel:'寻找一个概念',groupLabel:'主题区域',reset:'清除筛选',invalid:'链接中的概念不存在，已显示傅里叶分析。你可以选择其他概念。',mapHelp:'选择一个概念，显示它的直接联系。编号对应右侧或下方的解释。位置按主题编排，距离不代表数值。',mapFooter:'箭头方向对应关系陈述，不代表必须遵循的学习顺序。',emptyTitle:'没有匹配的概念',emptyBody:'换一个关键词，或清除筛选，重新查看完整地图。',scope:'这是一张人工编排的地图，尚未覆盖完整课程。每条关系都附有解释依据，外部阅读与站内交互讲解分别标注。',allLessons:'浏览全部交互讲解 →',placeholder:'傅里叶、概率、光合作用……',all:'全部区域',concepts:'个概念',connections:'条关系',regions:'个区域',matches:'个匹配概念',selected:'当前选择',related:'关系',hint:'探索概念',route:'建议路线',routeHint:'这是建议的探索顺序，不是必修先后关系。',closeRoute:'收起路线',openLesson:'打开交互讲解 →',readSource:'阅读教材解释 ↗',external:'外部阅读 · 暂无本站交互讲解',internal:'直接进入已有知识页的相关章节。',relatedTitle:'这些概念为什么相连',evidence:'查看解释依据 →',externalEvidence:'查看外部来源 ↗',exploreNode:'探索',outside:'当前概念不在筛选结果内，已保留它的解释。',viewLabel:'显示方式',mapLabel:'知识地图。可横向滚动查看其他主题。',counts:'{n} 个概念 · {e} 条关系 · {g} 个主题区域\n{p} 个页面有交互讲解 · 人工编排并附来源',detailsLoading:'正在载入解释……',questionsLoading:'正在载入问题……',questionsFailed:'问题列表没能载入。请检查网络后刷新页面。',detailsFailed:'这段解释没能载入。请检查网络后刷新页面。',moreResults:'显示全部 {n} 个概念',status:'{n} 个匹配概念 · 当前：{title}',initialNote:'波动、电路、系统与测量',trailStop:'第',outsideTag:'不在结果内',mapContext:'地图保留全部概念作为上下文；不匹配项标注“不在结果内”，列表只显示匹配结果。'}
   };
   let lang;
   try { lang = localStorage.getItem('knowledge-lang'); } catch (_) {}
   if (!['en','zh'].includes(lang)) lang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
-  // An empty or missing text in this language falls back to the other one (a concept title whose
-  // details/titles.<lang>.js has not arrived yet shows the other language's title, never a blank).
-  const pick = value => { if (value == null) return ''; if (typeof value === 'string') return value; const v = value[lang]; return v == null || v === '' ? (value[lang === 'zh' ? 'en' : 'zh'] || '') : v; };
+  // An empty or missing text in this language falls back to the other one. A concept title that has not
+  // arrived in either language yet (details/titles.<lang>.<region>.js) shows "…", never a blank.
+  const pick = value => { if (value == null) return ''; if (typeof value === 'string') return value; const v = value[lang]; return v == null || v === '' ? (value[lang === 'zh' ? 'en' : 'zh'] || (value.zh === '' && value.en === '' ? '…' : '')) : v; };
   const t = key => STR[lang][key];
   const formulas={
       'time ↔ frequency':{zh:'时域 ↔ 频域',en:'time ↔ frequency'},'drive → response peak':{zh:'驱动 → 响应峰值',en:'drive → response peak'},
@@ -36,12 +36,13 @@
   // The question list (titles, stage, chain) is itself a chunk since 2026-12-02: details/question-list.js,
   // requested on first render. An index without that chunk (older build, investment atlas) has it inline.
   const QL = 'question-list', questionsLoaded = () => !chunks || !chunks[QL] || loaded.has(QL);
-  // Concept titles, one file per language since 2026-12-10 (index format v4): atlas/index.html loads the
-  // reader's language with the index; a title file that ran before this script is listed in D.titleLangs.
-  const TITLE_LANGS = ['zh','en'], titleChunk = l => 'titles.'+l;
-  const titlesLoaded = l => !chunks || !chunks[titleChunk(l)] || loaded.has(titleChunk(l));
-  if (chunks) for (const l of D.titleLangs||[]) loaded.add(titleChunk(l));
-  let titlesShown = true;  // false while the last render lacked this language's titles
+  // Concept titles, one file per language and region since 2026-12-23 (index format v5): only the regions on
+  // screen load. A title file that ran before this script (atlas/index.html) is listed in D.titleParts.
+  const TITLE_LANGS = ['zh','en'], titleChunk = (l,g) => 'titles.'+l+'.'+g;
+  const arrived = id => !chunks || !chunks[id] || loaded.has(id);
+  if (chunks) for (const id of D.titleParts||[]) loaded.add(id);
+  let titlesShown = true;  // false while the last render lacked a title it shows
+  const openRegions = new Set();  // map columns the reader has opened; a closed one shows only the concepts in play
   const pendingQuestionDetails = new Map();  // region prompts that arrive before the list (order-independent merge)
   D.addDetails = (id,payload) => {
     if (payload.questionList) {
@@ -72,7 +73,7 @@
   D.loadDetails = (regions='all',kinds=['nodes','edges','questions']) => {
     const gs = regions==='all' ? D.groups.map(g => g.id) : [].concat(regions);
     const qs = kinds.includes('questions') ? loadChunk(QL).then(() => Promise.all(gs.map(g => loadChunk(part(g,'questions'))))) : Promise.resolve();
-    return Promise.all(gs.flatMap(g => kinds.filter(k => k!=='questions').map(k => loadChunk(part(g,k)))).concat(regions==='all' ? [loadChunk('trails')] : [], TITLE_LANGS.map(l => loadChunk(titleChunk(l))), [qs]));
+    return Promise.all(gs.flatMap(g => kinds.filter(k => k!=='questions').map(k => loadChunk(part(g,k)))).concat(regions==='all' ? [loadChunk('trails')] : [], TITLE_LANGS.flatMap(l => gs.map(g => loadChunk(titleChunk(l,g)))), [qs]));
   };
   // Routes with station tasks list their task nodes as `tasks`; the task text arrives in details/trails.js.
   const tasksPending = r => !!r && !r.stationTasks && !!(r.tasks||[]).length && !!chunks && !!chunks.trails && !loaded.has('trails');
@@ -135,6 +136,7 @@
   D.groups.forEach(g=>{
     const col=make('section','region');col.dataset.group=g.id;
     const title=make('h3');title.dataset.groupTitle=g.id;col.append(title);
+    if(chunks){const toggle=button('',()=>{if(openRegions.has(g.id))openRegions.delete(g.id);else openRegions.add(g.id);render();},'region-toggle');toggle.dataset.regionToggle=g.id;col.append(toggle);}
     D.nodes.filter(n=>n.group===g.id).forEach(n=>{
       const e=button('',()=>select(n.id),'node');e.dataset.node=n.id;
       e.append(make('strong'),make('small'));col.append(e);elements.set(n.id,e);
@@ -310,7 +312,6 @@
   }
   let frame;
   function render(){
-    titlesShown=titlesLoaded(lang);
     const previousStartingFocus=startingIdeas.contains(document.activeElement)?document.activeElement:null;
     document.documentElement.lang=lang==='zh'?'zh-CN':'en';
     document.querySelectorAll('[data-i18n]').forEach(e=>{const zh=e.dataset.i18nZh,en=e.dataset.i18nEn;e.textContent=(lang==='zh'&&zh)?zh:(lang==='en'&&en)?en:t(e.dataset.i18n);});
@@ -334,10 +335,13 @@
     if(order.some((el,i)=>box.children[i]!==el))box.append(...order);
     moreResults.hidden=state.view!=='list'||matches.length<=listState.limit;moreResults.textContent=t('moreResults').replace('{n}',matches.length);
     edges.forEach((e,i)=>neighbors.set(e.from===state.node?e.to:e.from,i+1));
+    // Map: a closed column shows only the concepts in play, so every drawn connection has both ends.
+    const inPlay=new Set([state.node,...neighbors.keys(),...inRoute()]);
+    document.querySelectorAll('[data-region-toggle]').forEach(e=>{const id=e.dataset.regionToggle,open=regionOpen(id),n=D.nodes.filter(x=>x.group===id).length;e.hidden=state.group===id;e.setAttribute('aria-expanded',String(open));e.textContent=t(open?'regionClose':'regionOpen').replace('{n}',n);e.setAttribute('aria-label',e.textContent+' · '+pick(D.groups.find(g=>g.id===id).label));});
     D.nodes.forEach(n=>{
       const e=elements.get(n.id), selected=n.id===state.node, number=neighbors.get(n.id);
       e.querySelector('strong').textContent=pick(n.title);e.querySelector('small').textContent=(selected?t('selected'):number?`${t('related')} ${number}`:t('hint'))+(!ids.has(n.id)?` · ${t('outsideTag')}`:'');
-      e.setAttribute('aria-pressed',String(selected));e.classList.toggle('neighbor',!!number);e.classList.toggle('outside',!ids.has(n.id));
+      e.hidden=!inPlay.has(n.id)&&!regionOpen(n.group);e.setAttribute('aria-pressed',String(selected));e.classList.toggle('neighbor',!!number);e.classList.toggle('outside',!ids.has(n.id));
       const result=results.get(n.id);result.hidden=!shown.has(n.id);result.querySelector('strong').textContent=pick(n.title);result.querySelector('small').textContent=pick(n.description);result.setAttribute('aria-pressed',String(selected));
     });
     document.querySelectorAll('[data-trail]').forEach(e=>{const r=D.trails.find(r=>r.id===e.dataset.trail);e.setAttribute('aria-pressed',String(state.trail===r.id));e.querySelector('strong').textContent=pick(r.title);e.querySelector('span').textContent=`${t('route')} · ${r.nodes.length} ${t('concepts')}`;});
@@ -350,7 +354,21 @@
     for(const id of ['motion','response']){const note=$(id+'-route-context'),visible=!!routeContext()&&(id==='response'?state.trail==='response':['motion','kinematics','travel','work'].includes(state.trail));note.hidden=!visible;note.textContent=visible?routeContext():'';}
     renderStartingIdeas(previousStartingFocus);
     cancelAnimationFrame(frame);frame=requestAnimationFrame(drawEdges);
+    titlesShown=neededTitles(lang).every(arrived);
     requestDetails();
+  }
+  const regionOpen=g=>!chunks||openRegions.has(g)||state.group===g;
+  // Concepts of the active route, its background and the opened question.
+  function inRoute(){const r=D.trails.find(r=>r.id===state.trail),q=state.question&&questionById.get(state.question);return [...(r?[...r.nodes,...(r.background||[])]:[]),...(q?q.chain:[])];}
+  // Title files of what is on screen in one language: the concept, its relations, the route, the list or the open columns.
+  function neededTitles(l){
+    if(!chunks)return [];
+    const gs=new Set(),node=id=>{const n=byId.get(id);if(n)gs.add(n.group);};
+    node(state.node);inRoute().forEach(node);
+    for(const e of activeEdges()){node(e.from);node(e.to);if(e.reading&&e.reading.startNode)node(e.reading.startNode);}
+    if(state.view==='list')listShown.forEach(node);else D.groups.forEach(g=>{if(regionOpen(g.id))gs.add(g.id);});
+    if(state.q.trim())D.groups.forEach(g=>gs.add(g.id));  // a search ranks every title
+    return [...gs].map(g=>titleChunk(l,g));
   }
   // On-demand details: what the current state shows decides which chunks load.
   function neededChunks(){
@@ -360,8 +378,7 @@
     const route=D.trails.find(r=>r.id===state.trail);
     if(route){for(const id of route.nodes)node(id,['nodes','edges']);for(const id of route.background||[])node(id,['nodes']);if(tasksPending(route))want.add('trails');}
     if(!questionsLoaded())want.add(QL);  // the question list is on first paint
-    if(!titlesLoaded(lang))want.add(titleChunk(lang));
-    if(state.q.trim())TITLE_LANGS.forEach(l=>want.add(titleChunk(l)));  // search matches titles in both languages
+    for(const l of state.q.trim()?TITLE_LANGS:[lang])neededTitles(l).forEach(id=>want.add(id));  // search matches titles in both languages
     const q=state.question&&questionById.get(state.question);if(q)want.add(part(q.group,'questions'));
     for(const e of activeEdges())if(e.reading&&e.reading.startNode)node(e.reading.startNode,['nodes']);
     if(state.view==='list')listShown.forEach(id=>node(id,['nodes']));
@@ -374,9 +391,9 @@
   function prefetchChunks(){
     if(!chunks||requested.size)return [];
     const want=new Set();for(const e of activeEdges())for(const id of [e.from,e.to]){const n=byId.get(id);if(n)for(const k of ['nodes','edges'])want.add(part(n.group,k));}
-    const next=[...want].filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id));
-    // Then the other language's titles (a search or a language switch needs them; offline keeps them).
-    return next.length?next:TITLE_LANGS.map(titleChunk).filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id));
+    const left=ids=>ids.filter(id=>chunks[id]&&!loaded.has(id)&&!failed.has(id)),next=left([...want]);
+    // Then the other language's titles for what is on screen, so a language switch is instant.
+    return next.length?next:left(neededTitles(lang==='zh'?'en':'zh'));
   }
   function requestDetails(){
     const need=neededChunks();
@@ -389,11 +406,14 @@
     queueMicrotask(()=>{
       rerenderQueued=false;
       if(!waiting()){if(!requested.size)requestDetails();return;}
-      // Re-render in place; keep focus on the equivalent control (e.g. #detailTitle is rebuilt).
-      const active=document.activeElement,id=active&&active!==document.body?active.id:'';
-      render();
-      if(id&&document.activeElement!==active){const again=document.getElementById(id);if(again&&again!==document.activeElement)again.focus({preventScroll:true});}
+      renderInPlace();
     });
+  }
+  // Re-render and keep focus on the equivalent control (e.g. #detailTitle is rebuilt).
+  function renderInPlace(){
+    const active=document.activeElement,id=active&&active!==document.body?active.id:'';
+    render();
+    if(id&&document.activeElement!==active){const again=document.getElementById(id);if(again&&again!==document.activeElement)again.focus({preventScroll:true});}
   }
   const NS='http://www.w3.org/2000/svg';
   function svg(tag,attrs){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e;}
@@ -414,8 +434,10 @@
       const g=svg('g',{class:'edge-number',transform:`translate(${mx},${my})`});g.append(svg('circle',{r:10}));const label=svg('text',{});label.textContent=i+1;g.append(label);root.append(g);
     });
   }
-  // A switch waits for that language's titles (details/titles.<lang>.js) unless they are here; on a failed load it switches anyway (titles fall back).
-  document.querySelectorAll('[data-lang]').forEach(e=>e.addEventListener('click',()=>{const next=e.dataset.lang;const go=()=>{lang=next;try{localStorage.setItem('knowledge-lang',lang);}catch(_){}if(['zh','en'].includes(new URLSearchParams(location.search).get('lang')))save();render();};if(titlesLoaded(next))go();else loadChunk(titleChunk(next)).then(go,go);}));
+  // A switch waits for the titles on screen in that language unless they are here; on a failed load it switches anyway (titles fall back).
+  // The choice is stored at once (the reader may leave before the titles arrive) and the last click wins.
+  let wantedLang=lang;
+  document.querySelectorAll('[data-lang]').forEach(e=>e.addEventListener('click',()=>{const next=wantedLang=e.dataset.lang;try{localStorage.setItem('knowledge-lang',next);}catch(_){}const go=()=>{if(wantedLang!==next)return;lang=next;if(['zh','en'].includes(new URLSearchParams(location.search).get('lang')))save();renderInPlace();};const need=neededTitles(next).filter(id=>!arrived(id));if(!need.length)go();else Promise.all(need.map(loadChunk)).then(go,go);}));
   document.querySelectorAll('[data-view]').forEach(e=>e.addEventListener('click',()=>{state.view=e.dataset.view;save();render();}));
   $('search').addEventListener('input',()=>{state.q=$('search').value;state.view='list';save();render();});
   $('group').addEventListener('change',()=>{state.group=$('group').value;state.view='list';save();render();});

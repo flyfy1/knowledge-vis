@@ -8,7 +8,12 @@ Start with [WORKFLOW](../WORKFLOW.md), [UI/bilingual policy](../UI-I18N-SPEC.md)
 
 ## Current state
 
-- **Titles by language, index format v4 (Claude Code, 2026-12-10):** concept titles left
+- **Titles by region, map columns open on a click, index format v5 (Claude Code, 2026-12-23):** titles are
+  `details/titles.<zh|en>.<region>.js`, loaded for the regions on screen; map columns start closed and show only the
+  concepts in play. Up front 140,855 → 94,748 bytes in the worst case (71,353 on the default page) at 1,680 concepts.
+  Contract: [specs/atlas-search-index.md](../specs/atlas-search-index.md) "Index format v5".
+
+- **Titles by language, index format v4 (Claude Code, 2026-12-10; replaced by v5):** concept titles left
   `atlas-index.js` for `details/titles.zh.js` / `details/titles.en.js`; `atlas/index.html` loads
   only the reader's language with the index (inline loader, hashes written by the build and
   checked by `--check`), app.js loads the other on a switch, a search, `loadDetails()` or in

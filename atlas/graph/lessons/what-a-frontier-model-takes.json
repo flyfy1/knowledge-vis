@@ -1178,7 +1178,7 @@
         "zh": "《聊天 AI 是怎么“写”出一句话的》第 5 章算了一个注意力头；这一篇开头接着讲，一个真实的 Transformer 块怎样把注意力和前馈层、残差叠成一层。",
         "en": "Chapter 5 of the chatbot essay computes one attention head; this essay opens by building a real Transformer block from attention, a feed-forward layer and residual connections."
       },
-      "source": "../computing/ml/what-a-frontier-model-takes/"
+      "source": "../computing/ml/what-a-frontier-model-takes/#ch1"
     },
     {
       "from": "llm-inference-memory-bound",
