@@ -2,5 +2,6 @@
   "how-tap-water-reaches-you": { "selector": "#dg-head svg" },
   "how-a-home-language-gets-lost": { "selector": "#dg-alba svg" },
   "why-planes-fly": { "selector": "#dg-forces svg" },
+  "how-the-solar-system-formed": { "selector": "#dg-rings svg" },
   "how-rockets-reach-orbit": { "selector": "#dg-stage svg" }
 }
