@@ -1,0 +1,135 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "genetics-probability",
+ "refs": [
+  {
+   "from": "s0e",
+   "to": "meiosis",
+   "anchor": "step1"
+  },
+  {
+   "from": "x0p5",
+   "to": "how-evolution-works",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s2e",
+   "to": "counting-permutations",
+   "anchor": "step3"
+  },
+  {
+   "from": "s3e",
+   "to": "meiosis",
+   "anchor": "step2"
+  },
+  {
+   "from": "s4e",
+   "to": "meiosis",
+   "anchor": "step3"
+  },
+  {
+   "from": "x3p4",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "x3p4",
+   "to": "why-probability-fools-us",
+   "anchor": "ch5"
+  },
+  {
+   "from": "x10p6",
+   "to": "how-genes-become-traits",
+   "anchor": "ch4"
+  },
+  {
+   "from": "x10p6",
+   "to": "what-colour-is",
+   "anchor": "ch1"
+  },
+  {
+   "from": "x10p8",
+   "to": "how-genes-become-traits",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "dna-replication",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "meiosis",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step2"
+    },
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": []
+}

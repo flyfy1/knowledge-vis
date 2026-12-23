@@ -44,3 +44,27 @@ Not borrowed: the gamete-by-gamete draw, the 16-cell square and the linkage step
 ## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
 
 Recomputed: exactly 1/4 aa 42.2%, 31.1% and 25.8% at n = 4, 8 and 12; none at all 31.6%, 10.0% and 3.2%. Corrected: chances below 0.05% were shown as "0.0%" (for example 6 aa of 6, and 8 or more of 12); they now read "<0.1%". The readout already says that exactly a quarter is impossible when n is not a multiple of 4.
+
+## 2026-12-24 rebuilt on the fuller edition (Claude Code, claude-opus-5-6; self-check only)
+
+Everything above this section describes the earlier lesson. The merge of 2026-12-23 had kept the thinner edition. The page now uses the text, drawings and model of the edition written by claude-opus-5-5 (2026-11-09), revised, plus what only the earlier page had.
+Anchors: 0 alleles and segregation, 1 Punnett square, 2 two genes, 3 phenotype back to genotype, 4 check and summary keep their subjects, because other pages link to them. New: 5 small batch, 6 listing gametes, 7 linkage, 8 test cross, 9 ratios and examples, 10 questions. Reading order: 0, 1, 5, 6, 2, 7, 8, 3, 9, 10, 4. Ids in app.js keep the numbers of the old edition.
+
+| Loss, or part of the earlier page | Now |
+|---|---|
+| Two-gene cross chooser with area diagram | restored, step 2 |
+| Test cross with 200 simulated offspring | restored, step 8 |
+| Probability tree for the next generation | restored, step 3 |
+| Basic terms | restored as a table, step 0 |
+| What recombination is | restored, step 7 |
+| Scope | restored at the end, step 4 |
+| Three links to meiosis | restored, steps 0, 2, 7 |
+| Quiz answers printed above the quiz | three new questions; tests check that no answer stands elsewhere |
+| Gamete rule with four examples (earlier page) | kept, step 6, as a table |
+| Small batch, up to 12, "less than 0.1%" (earlier page) | kept, step 5, on the fuller edition's drawing (n = 1 to 12) |
+| Recombination slider (earlier page) | covered by the slider in step 7 |
+| Evidence filter (earlier page) | covered by step 3; the "carrier detected" option is left out because its answer is always 1 or 0 |
+| Clicking a cell; brightness map of 16 weighted cells (earlier page) | left out: the squares print the genotypes, and step 7 says in words how the cells change |
+
+Corrected in the fuller edition: a chance under 0.05% was shown as 0%; for n = 3, 7 and 11 two counts tie and only one was named; an allele was defined as a copy, not a version; the quiz was answered in the hint above it.
+Sources opened: OpenStax Biology 2e 12.1, 12.2, 12.3, 13.1; NHGRI glossary (allele, genotype, phenotype, dominant, carrier); Mendel 1865 in English (mendelweb.org); Reid and Ross 2011 (linkage groups II and V).
