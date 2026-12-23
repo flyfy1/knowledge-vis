@@ -1,0 +1,45 @@
+{
+  "slug": "can-children-wait",
+  "kind": "essay",
+  "created": "2026-12-23",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "status": "live",
+  "path": "childhood/mind/can-children-wait/",
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "自控力", "en": "Self-Control" },
+    { "zh": "养育", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261223b",
+  "dynamicKeys": {
+    "ch3.say": [
+      "back",
+      "path"
+    ],
+    "ch4.q": [
+      "never",
+      "zero"
+    ],
+    "ch4.say": [
+      "quit",
+      "never",
+      "zero"
+    ],
+    "ch6.rule": [
+      "idle",
+      "colour",
+      "shape",
+      "done"
+    ]
+  }
+}

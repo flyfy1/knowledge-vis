@@ -372,6 +372,11 @@ window.KNOWLEDGE_ESSAYS = [
   "how-ocean-currents-work",
   "how-rockets-reach-orbit",
   "why-strangers-cooperate",
+  "how-the-keju-selected-officials",
+  "how-search-engines-rank-pages",
+  "is-the-golden-ratio-real",
+  "why-children-draw-that-way",
+  "can-children-wait",
   "scarcity-moves"
 ];
 
@@ -2370,6 +2375,20 @@ window.KNOWLEDGE_PAGES = [
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-talk/", created: "2026-12-10"
   },
   {
+    slug: "why-children-draw-that-way",
+    title: { zh: "孩子的画为什么是那个样子？", en: "Why Do Children Draw That Way?" },
+    desc: { zh: "四岁的孩子为什么把人画成一个大头长两条腿？这篇讲涂鸦、蝌蚪人到写实的大致年龄和出处，知道、看见、计划和手各起什么作用，画能不能看出智力和情绪，以及大人怎么说。", en: "Why do 4-year-olds draw people as a head with legs? Drawing stages by age, what children know and see, and what a drawing can't tell you about a child." },
+    tags: [{ zh: "儿童画", en: "Children's Drawings" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/why-children-draw-that-way/", created: "2026-12-23"
+  },
+  {
+    slug: "can-children-wait",
+    title: { zh: "棉花糖之后：孩子的自控力从哪来", en: "The Marshmallow Test and Self-Control: Can Children Learn to Wait?" },
+    desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
+  },
+  {
     slug: "why-children-melt-down",
     title: { zh: "孩子为什么会崩溃大哭，大人能做什么", en: "Why Small Children Melt Down, and What an Adult Can Do" },
     desc: { zh: "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。", en: "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home." },
@@ -2522,6 +2541,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一条 SET user:42 \"alice\" 或 ZRANGEBYSCORE 请求发出去，Redis 的主事件循环几乎在微秒级把结果写回套接字。这篇按 Redis 8.0 的设计与源码规格，把这一趟往返拆开：单线程事件循环与锁竞争、RESP2/RESP3 与管道、redisObject 的 44 字节 embstr 与 listpack、渐进式双表 rehash、带跨度的 ZSET 跳表、Redis 8 多线程网络 I/O、BGSAVE 写时复制与多部分 AOF、采样过期与近似 LRU / Morris 计数器 LFU、16,384 集群槽位与逆二进制 SCAN 游标，以及 Vector Sets 与无共享前沿架构。十一个可动手模型都用页面里重写的同一套算法运行。", en: "Send one SET user:42 \"alice\" or ZRANGEBYSCORE request and Redis's main event loop writes the reply back to the socket in microseconds. Following Redis 8.0 internals and specs, this essay unpacks that round-trip: the lock-free event loop, RESP2/RESP3 and pipelining, redisObject's 44-byte embstr cliff and listpack, progressive two-table rehashing, span-indexed ZSET skiplists, Redis 8 threaded network I/O, BGSAVE fork copy-on-write and multi-part AOF, active expiration and approximate LRU / Morris-counter LFU, 16,384 cluster hash slots and reverse-binary SCAN cursors, plus Vector Sets and shared-nothing frontiers. Eleven hands-on models run the exact underlying algorithms in the page." },
     tags: [{ zh: "Redis", en: "Redis" }, { zh: "内存存储", en: "In-Memory Store" }, { zh: "事件循环", en: "Event Loop" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-redis-answers-in-microseconds/", created: "2026-11-21"
+  },
+  {
+    slug: "how-search-engines-rank-pages",
+    title: { zh: "搜索引擎怎样给网页排名：好文章为什么没人来", en: "How Search Engines Rank Pages, and Why a Good Page Gets No Visitors" },
+    desc: { zh: "好文章发出去为什么没人来？从被发现、抓取、收录、匹配、排名到被点击，一步步讲网页在哪里丢掉，怎样从外面看出卡在哪一步，AI 答案又改变了什么。", en: "Why does a good page get no visitors? How search engines find, crawl, index, match and rank pages, how clicks fall by position, and what AI answers change." },
+    tags: [{ zh: "搜索引擎", en: "Search Engines" }, { zh: "信息检索", en: "Information Retrieval" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "senior", status: "live", path: "computing/software/how-search-engines-rank-pages/", created: "2026-12-23"
   },
   {
     slug: "how-sqlite-fits-a-database-in-one-file",
@@ -2902,6 +2928,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-the-industrial-revolution-started-in-britain/", created: "2026-12-10"
   },
   {
+    slug: "how-the-keju-selected-officials",
+    title: { zh: "科举制度：考试流程、录取率和谁考得上", en: "The Chinese Imperial Examination (Keju): How It Worked and Who Passed" },
+    desc: { zh: "科举一共要考几级？秀才、举人、贡士、进士各是什么？录取率到底是百分之几？讲清每个数字的分母，再看糊名誊录、分省名额、八股文、作弊、花费，以及寒门究竟上去了多少。五个可以动手的模型，十张示意图。", en: "How China's imperial examination worked, stage by stage: who could sit it, real pass rates and what they count, cheating, the eight-legged essay, and who rose." },
+    tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "科举", en: "Imperial Examination" }, { zh: "社会流动", en: "Social Mobility" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/how-the-keju-selected-officials/", created: "2026-12-23"
+  },
+  {
     slug: "why-dynasties-cycle",
     title: { zh: "王朝为什么兴衰：“周期”是真的吗", en: "Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle" },
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
@@ -3012,6 +3045,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "汉字不是图画，也不是直接表达意思的“表意文字”：它一个字记一个音节、通常也是一个语素，大多数字是“形旁加声旁”的形声字。这篇从世界上的三类文字讲起：六书和它的毛病、声旁还有多准、部首管什么、甲骨文到楷书的隶变、1950–60 年代的简化、几千个字怎样覆盖一本书、一个字带多少比特、拼音输入法怎样猜字、Unicode 怎样给汉字编号，六个可以动手的模型，最后核对流行说法，再教你认一个没见过的字。", en: "Chinese characters are not pictures, and they are not an \"ideographic\" script that writes ideas directly: each character writes one syllable, usually one morpheme, and most characters pair a meaning component with a sound component. Starting from the three kinds of writing in the world, this essay covers the six categories and their flaws, how well the sound component still works, what radicals do, the change from oracle bones to standard script, the simplification of the 1950s and 60s, how a few thousand characters cover a book, how many bits a character carries, how pinyin input guesses characters and how Unicode numbers them, with six hands-on models, ending with a check of popular claims and a method for reading a character you have never seen." },
     tags: [{ zh: "汉字", en: "Chinese Characters" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "语言统计", en: "Language Statistics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-chinese-characters-work/", created: "2026-12-10"
+  },
+  {
+    slug: "is-the-golden-ratio-real",
+    title: { zh: "黄金分割和斐波那契数列：哪些是真的，哪些是传说", en: "Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth" },
+    desc: { zh: "黄金分割比例约 1.618，怎么算出来的？它和斐波那契数列是什么关系？向日葵里真有它，鹦鹉螺、帕特农神庙和“完美脸型”多半没有。逐条看证据，自己动手量。", en: "The golden ratio, about 1.618: how to calculate it, how the Fibonacci sequence leads to it, and what holds up in sunflowers, shells, temples and faces." },
+    tags: [{ zh: "黄金分割", en: "Golden Ratio" }, { zh: "斐波那契数列", en: "Fibonacci Sequence" }, { zh: "自然中的数学", en: "Mathematics in Nature" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
   },
   {
     slug: "the-best-under-constraints",

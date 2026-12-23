@@ -11,6 +11,7 @@ Fees & compounding · what 1% really costs
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
+The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
@@ -26,6 +27,7 @@ Five counting rules
 Vowel space · formants F1 and F2
 Zipf's law: the second is half the first
 The level-payment (annuity) formula
+Anonymous marking
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
@@ -49,6 +51,7 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
 Population momentum: the people already born set the next decades
+Regional examination quotas
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
@@ -57,6 +60,7 @@ Why common words are short: Zipf's law of abbreviation and efficient coding
 The yard-sale model: fair trades that concentrate wealth
 Character frequency and coverage: a few thousand characters cover a book
 The demographic transition and why fertility falls
+The eight-legged essay
 Elite overproduction
 Equal-principal versus equal-payment repayment
 The Great Divergence: Britain and the Yangzi Delta
@@ -79,6 +83,7 @@ Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Intergenerational income mobility
+The keju and social mobility debate
 Prepaying: shorten the term or lower the payment
 The Farming Ratchet
 How much pro-natal policies achieve
@@ -94,6 +99,7 @@ Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
+The frontier of research on the keju (2026)
 Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The population frontier (December 2026)

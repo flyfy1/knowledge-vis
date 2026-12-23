@@ -147,7 +147,7 @@ s5step: "STEP 5 · "
 s5k: Put it to use
 :::
 
-This step asks: given a list of numbers, how do you tell which kind it is? Check whether the **differences** of neighbours are constant (arithmetic) or the **ratios** are constant (geometric). For example 3, 7, 11, 15 has a constant difference 4; 2, 6, 18, 54 a constant ratio 3; 1, 4, 9, 16 has differences 3, 5, 7 and changing ratios, so it is neither (these are the squares). The first 4 terms are shown: choose a type and press Check to see the general term and the next numbers filled in; “Next list” clears your choice. {#s5e .explain}
+This step asks: given a list of numbers, how do you tell which kind it is? Check whether the **differences** of neighbours are constant (arithmetic) or the **ratios** are constant (geometric). For example 3, 7, 11, 15 has a constant difference 4; 2, 6, 18, 54 a constant ratio 3; 1, 4, 9, 16 has differences 3, 5, 7 and changing ratios, so it is neither (these are the squares). The first 4 terms are shown: choose a type and press Check to see the general term and the next numbers filled in; “Next list” clears your choice. In another famous sequence each term is the sum of the two before; for how it leads to the golden ratio, see [[is-the-golden-ratio-real#ch3|Golden Ratio and Fibonacci Sequence in Nature, chapter 3]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: The first 4 terms are known, the next 2 are question marks

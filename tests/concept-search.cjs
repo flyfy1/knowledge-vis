@@ -1327,6 +1327,49 @@ chapters.push(
   ['公共品博弈', 'public goods game', COOP + '#ch6'],
   ['利他惩罚', 'altruistic punishment', COOP + '#ch7'],
 );
+// how-the-keju-selected-officials (2026-12-23, history/states).
+const KEJU = 'history/states/how-the-keju-selected-officials/';
+chapters.push(
+  ['科举', 'imperial examination', KEJU + '#ch1'],
+  ['糊名', 'anonymous marking', KEJU + '#ch4'],
+  ['南北卷', 'regional exam quotas', KEJU + '#ch6'],
+  ['八股文', 'eight-legged essay', KEJU + '#ch7'],
+);
+// how-search-engines-rank-pages (2026-12-23, computing/software).
+const SEEK = 'computing/software/how-search-engines-rank-pages/';
+chapters.push(
+  ['搜索引擎', 'how does google search work', SEEK + '#ch1'],
+  ['网络爬虫', 'crawled currently not indexed', SEEK + '#ch2'],
+  ['倒排索引', 'inverted index', SEEK + '#ch4'],
+  ['BM25', 'TF-IDF', SEEK + '#ch5'],
+  ['语义搜索', 'semantic search', SEEK + '#ch6'],
+  ['零点击搜索', 'AI Overviews', SEEK + '#ch10'],
+);
+// is-the-golden-ratio-real (2026-12-23, math/arithmetic).
+const PHI = 'math/arithmetic/is-the-golden-ratio-real/';
+chapters.push(
+  ['黄金分割', 'golden section', PHI + '#ch1'],
+  ['斐波那契数列', 'Fibonacci sequence', PHI + '#ch3'],
+  ['黄金角', 'golden angle', PHI + '#ch5'],
+  ['鹦鹉螺', 'golden spiral', PHI + '#ch7'],
+  ['帕特农神庙黄金分割', 'golden ratio in architecture', PHI + '#ch8'],
+);
+// why-children-draw-that-way (2026-12-23, childhood/learning).
+const DRAW = 'childhood/learning/why-children-draw-that-way/';
+chapters.push(
+  ['涂鸦期', 'stages of drawing', DRAW + '#ch1'],
+  ['蝌蚪人', 'tadpole person', DRAW + '#ch2'],
+  ['视觉写实', 'intellectual realism', DRAW + '#ch3'],
+  ['绘人测验', 'draw-a-person test', DRAW + '#ch7'],
+);
+// can-children-wait (2026-12-23, childhood/mind).
+const WAIT = 'childhood/mind/can-children-wait/';
+chapters.push(
+  ['棉花糖实验', 'marshmallow test', WAIT + '#ch1'],
+  ['棉花糖实验重复', 'marshmallow test replication', WAIT + '#ch3'],
+  ['执行功能', 'executive function', WAIT + '#ch6'],
+  ['专注力训练', 'brain training for children', WAIT + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

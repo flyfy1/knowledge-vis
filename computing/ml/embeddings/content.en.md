@@ -73,7 +73,7 @@ nav1: 1 Measuring similarity
 
 Step 1 · Measuring similarity {#s1k .step-kicker i18n=text}
 
-This step answers: which quantity tells us whether two word vectors are alike? The **dot product** A·B is the sum of the per-dimension products (the bars in the third row below added up). The **cosine similarity** cos = A·B / (|A||B|) looks only at the angle between the vectors, runs from −1 to 1 and ignores length. The **Euclidean distance** is the straight-line distance between the vectors’ endpoints and does depend on length. Pick word A and word B, then drag “scale B” with A fixed: B’s bars grow, the cosine does not move at all, and the distance changes. At the bottom is the cosine of A with every word (orange = the B you picked). {#s1e .explain}
+This step answers: which quantity tells us whether two word vectors are alike? The **dot product** A·B is the sum of the per-dimension products (the bars in the third row below added up). The **cosine similarity** cos = A·B / (|A||B|) looks only at the angle between the vectors, runs from −1 to 1 and ignores length. The **Euclidean distance** is the straight-line distance between the vectors’ endpoints and does depend on length. Pick word A and word B, then drag “scale B” with A fixed: B’s bars grow, the cosine does not move at all, and the distance changes. At the bottom is the cosine of A with every word (orange = the B you picked). Search engines find pages by meaning this way too; see [[how-search-engines-rank-pages#ch6|How Search Engines Rank Pages, chapter 6]]. {#s1e .explain}
 
 ::: html step1-1
 s1aL: Word A

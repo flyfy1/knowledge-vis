@@ -142,7 +142,7 @@ s5step: "STEP 5 · "
 s5k: WRAP-UP
 :::
 
-This step answers: from the interior angle, can we work out the number of sides? In a regular n-gon each interior angle = (n − 2) × 180° ÷ n and each exterior angle = 180° − interior = 360° ÷ n, so n = 360 ÷ (180 − interior). Drag the interior angle a and see whether n is a whole number: only then does such a regular polygon exist. {#s5e .explain}
+This step answers: from the interior angle, can we work out the number of sides? In a regular n-gon each interior angle = (n − 2) × 180° ÷ n and each exterior angle = 180° − interior = 360° ÷ n, so n = 360 ÷ (180 − interior). Drag the interior angle a and see whether n is a whole number: only then does such a regular polygon exist. In a regular pentagon, diagonal to side is the golden ratio; see [[is-the-golden-ratio-real#ch4|Golden Ratio and Fibonacci Sequence in Nature, chapter 4]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: The regular polygon with that interior angle

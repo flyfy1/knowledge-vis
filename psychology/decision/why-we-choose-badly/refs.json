@@ -229,6 +229,23 @@
    ]
   },
   {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "discipline-that-works",
    "links": [
     {
@@ -255,6 +272,15 @@
     },
     {
      "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch7"
     }
    ]

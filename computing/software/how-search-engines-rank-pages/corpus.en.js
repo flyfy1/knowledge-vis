@@ -1,0 +1,10 @@
+/* English labels for the twelve invented pages in models.js. words: id -> word shown. forms: other spellings a reader may type -> id. */
+(function (root) {
+  const T = {
+    titles: ['How to fix squeaky bike brakes', 'Bicycle brake noise: repairs that work', 'Bike shop: weekend opening hours and repairs', 'How to choose a bike', 'A short history of the bicycle', 'How bread rises', 'How to make sourdough bread', 'How to clean an oven', 'Car brakes: when to change the pads', 'How to fix a noisy door', 'BIKE BIKE BIKE', 'Everything about bicycles on one long page'],
+    words: { how: 'how', fix: 'fix', squeak: 'squeak', bike: 'bike', brake: 'brake', pad: 'pad', clean: 'clean', bicycle: 'bicycle', noise: 'noise', repair: 'repair', rim: 'rim', shop: 'shop', open: 'open', hour: 'hour', weekend: 'weekend', choose: 'choose', size: 'size', frame: 'frame', price: 'price', history: 'history', wheel: 'wheel', chain: 'chain', museum: 'museum', bread: 'bread', rise: 'rise', yeast: 'yeast', dough: 'dough', oven: 'oven', warm: 'warm', sour: 'sour', flour: 'flour', soda: 'soda', vinegar: 'vinegar', car: 'car', change: 'change', door: 'door', hinge: 'hinge', oil: 'oil' },
+    stop: ['a', 'an', 'the', 'to', 'of', 'and', 'or', 'in', 'on', 'at', 'for', 'with', 'is', 'are', 'do', 'does', 'i', 'my', 'it', 'its', 's', 'when'],
+    forms: { fixing: 'fix', fixed: 'fix', fixes: 'fix', squeaky: 'squeak', squeaking: 'squeak', squeaks: 'squeak', bikes: 'bike', brakes: 'brake', braking: 'brake', pads: 'pad', cleaning: 'clean', bicycles: 'bicycle', noisy: 'noise', noises: 'noise', repairs: 'repair', repairing: 'repair', rims: 'rim', shops: 'shop', opening: 'open', hours: 'hour', weekends: 'weekend', choosing: 'choose', sizes: 'size', frames: 'frame', prices: 'price', wheels: 'wheel', chains: 'chain', rises: 'rise', rising: 'rise', ovens: 'oven', sourdough: 'sour', cars: 'car', changing: 'change', doors: 'door', hinges: 'hinge' }
+  };
+  if (typeof module === 'object' && module.exports) module.exports = T; else root.SEARCH_CORPUS_EN = T;
+})(typeof self !== 'undefined' ? self : this);

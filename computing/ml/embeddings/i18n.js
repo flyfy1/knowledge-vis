@@ -51,7 +51,7 @@ const STR = {
     s1t: "怎样衡量两个词有多相似？",
     nav1: "1 衡量相似",
     s1k: "第 1 步 · 衡量相似",
-    s1e: "这一步要回答：两个词向量「像不像」，用什么量来比？<strong>点积</strong> A·B 是各维乘积之和（下图第三行的柱子相加）；<strong>余弦相似度</strong> cos = A·B / (|A||B|) 只看两个向量的夹角，范围 −1 到 1，与长度无关；<strong>欧氏距离</strong>是两个向量端点之间的直线距离，受长度影响。选词 A、词 B，再拖动「放大 B」：保持 A 不变，看 B 的柱子整体变高，余弦相似度纹丝不动，而距离在变。最下方是 A 与所有词的余弦相似度（橙色 = 你选的 B）。",
+    s1e: "这一步要回答：两个词向量「像不像」，用什么量来比？<strong>点积</strong> A·B 是各维乘积之和（下图第三行的柱子相加）；<strong>余弦相似度</strong> cos = A·B / (|A||B|) 只看两个向量的夹角，范围 −1 到 1，与长度无关；<strong>欧氏距离</strong>是两个向量端点之间的直线距离，受长度影响。选词 A、词 B，再拖动「放大 B」：保持 A 不变，看 B 的柱子整体变高，余弦相似度纹丝不动，而距离在变。最下方是 A 与所有词的余弦相似度（橙色 = 你选的 B）。搜索引擎也用这种办法按意思找网页，见<a href=\"../../software/how-search-engines-rank-pages/#ch6\">《搜索引擎怎样给网页排名》第 6 章</a>。",
     s1aL: "词 A",
     s1bL: "词 B",
     cv1: "词 A、词 B 的维度柱、逐维乘积与相似度排名",
@@ -148,9 +148,10 @@ const STR = {
     "site.bl.4": "<a href=\"../noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>：<a href=\"../noise-into-pictures/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>：<a href=\"../what-a-frontier-model-takes/#ch13\">该文第 13 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：<a href=\"../../systems/how-data-is-found-on-disk/#ch10\">该文第 10 章</a>",
-    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../software/how-search-engines-rank-pages/\">搜索引擎怎样给网页排名：好文章为什么没人来</a>：<a href=\"../../software/how-search-engines-rank-pages/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：<a href=\"../../systems/how-data-is-found-on-disk/#ch10\">该文第 10 章</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Word Embeddings · Words as a Map",
@@ -203,7 +204,7 @@ const STR = {
     s1t: "How do we measure how similar two words are?",
     nav1: "1 Measuring similarity",
     s1k: "Step 1 · Measuring similarity",
-    s1e: "This step answers: which quantity tells us whether two word vectors are alike? The <strong>dot product</strong> A·B is the sum of the per-dimension products (the bars in the third row below added up). The <strong>cosine similarity</strong> cos = A·B / (|A||B|) looks only at the angle between the vectors, runs from −1 to 1 and ignores length. The <strong>Euclidean distance</strong> is the straight-line distance between the vectors’ endpoints and does depend on length. Pick word A and word B, then drag “scale B” with A fixed: B’s bars grow, the cosine does not move at all, and the distance changes. At the bottom is the cosine of A with every word (orange = the B you picked).",
+    s1e: "This step answers: which quantity tells us whether two word vectors are alike? The <strong>dot product</strong> A·B is the sum of the per-dimension products (the bars in the third row below added up). The <strong>cosine similarity</strong> cos = A·B / (|A||B|) looks only at the angle between the vectors, runs from −1 to 1 and ignores length. The <strong>Euclidean distance</strong> is the straight-line distance between the vectors’ endpoints and does depend on length. Pick word A and word B, then drag “scale B” with A fixed: B’s bars grow, the cosine does not move at all, and the distance changes. At the bottom is the cosine of A with every word (orange = the B you picked). Search engines find pages by meaning this way too; see <a href=\"../../software/how-search-engines-rank-pages/#ch6\">How Search Engines Rank Pages, chapter 6</a>.",
     s1aL: "Word A",
     s1bL: "Word B",
     cv1: "Dimension bars of words A and B, per-dimension products and the similarity ranking",
@@ -300,9 +301,10 @@ const STR = {
     "site.bl.4": "<a href=\"../noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>: <a href=\"../noise-into-pictures/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>: <a href=\"../what-a-frontier-model-takes/#ch13\">its chapter 13</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: <a href=\"../../systems/how-data-is-found-on-disk/#ch10\">its chapter 10</a>",
-    "site.bl.8": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../software/how-search-engines-rank-pages/\">How Search Engines Rank Pages, and Why a Good Page Gets No Visitors</a>: <a href=\"../../software/how-search-engines-rank-pages/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: <a href=\"../../systems/how-data-is-found-on-disk/#ch10\">its chapter 10</a>",
+    "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

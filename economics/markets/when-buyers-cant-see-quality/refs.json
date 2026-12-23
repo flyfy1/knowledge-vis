@@ -78,6 +78,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-the-keju-selected-officials",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p6",
    "to": "scarcity-moves",
    "anchor": "c5"
@@ -197,6 +202,15 @@
     {
      "from": "ch5",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-keju-selected-officials",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
     }
    ]
   },

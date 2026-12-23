@@ -96,8 +96,9 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -194,8 +195,9 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

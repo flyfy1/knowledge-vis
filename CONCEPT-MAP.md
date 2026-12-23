@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1687 个概念 · 2958 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1720 个概念 · 3012 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2746,6 +2746,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 导数与瞬时变化率 / Derivatives & instantaneous rates | ../math/calculus/derivative/#step2 | derivative#step2 |
 | 指数与对数 / Exponents & logarithms | ../math/algebra/exponents-logarithms/#step2 | exponents-logarithms#step2 |
 | 期望 / Expected value | ../probability/basics/expected-value/#step1 | expected-value#step1 |
+| 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | ../math/arithmetic/is-the-golden-ratio-real/#ch1 | is-the-golden-ratio-real |
 | 和弦功能与终止式 / Chord function & cadences | ../math/applied/music-theory/#step2 | music-theory#step2 |
 | 定积分与有符号累加 / Definite integral & signed accumulation | ../math/calculus/integral/#step2 | integral#step2 |
 | 同分异构体 / Isomers | ../chemistry/matter/isomers/#step1 | isomers#step1 |
@@ -2753,6 +2754,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | ../math/arithmetic/is-the-golden-ratio-real/#ch3 | is-the-golden-ratio-real |
+| 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | ../math/arithmetic/is-the-golden-ratio-real/#ch5 | is-the-golden-ratio-real |
+| 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | ../math/arithmetic/is-the-golden-ratio-real/#ch7 | is-the-golden-ratio-real |
+| 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | ../math/arithmetic/is-the-golden-ratio-real/#ch8 | is-the-golden-ratio-real |
+| 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | ../math/arithmetic/is-the-golden-ratio-real/#ch10 | is-the-golden-ratio-real |
 | 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | ../math/calculus/the-best-under-constraints/#ch1 | the-best-under-constraints |
 | 行列式 · 有符号的面积倍率 / The determinant · a signed area scale factor | ../math/linear-algebra/linear-transform/#step2 | linear-transform#step2 |
 | 特征向量 / Eigenvectors | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1 |
@@ -3156,6 +3162,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
 | 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
 | 确认偏误：只试会说“对”的 / Confirmation bias: testing only what will say yes | ../psychology/cognition/why-we-believe-wrong-things/#ch1 | why-we-believe-wrong-things |
+| 棉花糖实验：延迟满足怎么测 / The marshmallow test: how delay of gratification is measured | ../childhood/mind/can-children-wait/#ch1 | can-children-wait |
 | 药物靶点与受体占位曲线 / Drug targets and receptor occupancy | ../health/medicine/how-drugs-work/#ch2 | how-drugs-work |
 | 三条供能路与临界速度 / The three energy systems and critical speed | ../health/body/what-exercise-changes/#ch1 | what-exercise-changes |
 | 基本再生数 R₀ · 传播曲线 / The basic reproduction number R₀ · epidemic curves | ../biology/body/public-health/#step0 | public-health#step0 |
@@ -3171,6 +3178,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
+| 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | ../childhood/learning/why-children-draw-that-way/#ch1 | why-children-draw-that-way |
 | 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | ../health/body/what-sleep-does/#ch1 | what-sleep-does |
 | 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
@@ -3186,6 +3194,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
 | 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | ../psychology/cognition/how-the-brain-divides-its-work/#ch3 | how-the-brain-divides-its-work |
+| 棉花糖实验的重做：预测力缩小了多少 / The marshmallow test replicated: how much prediction is left | ../childhood/mind/can-children-wait/#ch3 | can-children-wait |
 | 代谢适应：减重后消耗下降得比组织更多 / Metabolic adaptation: expenditure falls more than the lost tissue explains | ../health/body/why-weight-is-hard-to-lose/#ch3 | why-weight-is-hard-to-lose |
 | 很多条指数的平均是幂函数 / Averaging exponentials gives a power law | ../psychology/cognition/why-we-forget/#ch2 | why-we-forget |
 | 动机性推理：合心意的证据评得更高 / Motivated reasoning: welcome evidence gets better marks | ../psychology/cognition/why-we-believe-wrong-things/#ch3 | why-we-believe-wrong-things |
@@ -3196,6 +3205,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
+| 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
@@ -3214,8 +3224,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 养成习惯要多久：渐近曲线与 21 天的来历 / How long a habit takes: the asymptotic curve and where "21 days" came from | ../psychology/behaviour/how-habits-form/#ch3 | how-habits-form |
 | 真相错觉效应：听多了就觉得是真的 / The illusory truth effect: repetition feels like truth | ../psychology/cognition/why-we-believe-wrong-things/#ch5 | why-we-believe-wrong-things |
 | 防感染与防重症 / Protection against infection vs severe disease | ../biology/body/how-vaccines-work/#ch3 | how-vaccines-work |
+| 智力写实与视觉写实：画知道的，还是看到的 / Intellectual and visual realism: drawing what you know or what you see | ../childhood/learning/why-children-draw-that-way/#ch3 | why-children-draw-that-way |
 | 米尔格拉姆服从实验，和后来的重读 / Milgram's obedience studies and their rereading | ../psychology/social/why-we-go-along/#ch3 | why-we-go-along |
 | 部分强化、消退与消退爆发：偶尔让步最难改 / Partial reinforcement, extinction and the extinction burst | ../childhood/parenting/discipline-that-works/#ch4 | discipline-that-works |
+| 等还是不等：对时长的估计和对大人的信任 / To wait or not: expected delay and trust in the adult | ../childhood/mind/can-children-wait/#ch5 | can-children-wait |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
@@ -3227,7 +3239,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可控性与习得性无助：后来被改写的结论 / Controllability and learned helplessness: a conclusion rewritten | ../psychology/emotion/what-stress-does/#ch6 | what-stress-does |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
 | 低脂对低碳：饮食随机试验比出了什么 / Low-fat versus low-carb: what the diet trials found | ../health/body/why-weight-is-hard-to-lose/#ch6 | why-weight-is-hard-to-lose |
+| 双重表征：既是一样东西，又代表另一样 / Dual representation: being one thing and standing for another | ../childhood/learning/why-children-draw-that-way/#ch4 | why-children-draw-that-way |
 | 效应量：两条分布重叠多少 / Effect size: how much two distributions overlap | ../childhood/parenting/discipline-that-works/#ch5 | discipline-that-works |
+| 执行功能：抑制、工作记忆、灵活转换 / Executive function: inhibition, working memory, flexibility | ../childhood/mind/can-children-wait/#ch6 | can-children-wait |
 | 血糖的负反馈 / Blood glucose as negative feedback | ../biology/body/body-in-balance/#ch4 | body-in-balance |
 | 享乐适应：中奖、受伤和适应不了的事 / Hedonic adaptation: lottery wins, injuries and what we never get used to | ../psychology/emotion/what-makes-people-happy/#ch5 | what-makes-people-happy |
 | 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
@@ -3251,6 +3265,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
+| 手和计划：画画时的精细动作 / Hand and planning: fine motor control in drawing | ../childhood/learning/why-children-draw-that-way/#ch5 | why-children-draw-that-way |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
 | 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | ../health/body/why-we-age/#ch8 | why-we-age |
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
@@ -3258,6 +3273,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 峰终规律与时长忽略：回忆和经历不一样 / The peak–end rule and duration neglect: memory is not experience | ../psychology/emotion/what-makes-people-happy/#ch8 | what-makes-people-happy |
 | 打屁股的证据：小而一致的关联，因果有争议 / The evidence on spanking: a small, consistent link, a disputed cause | ../childhood/parenting/discipline-that-works/#ch6 | discipline-that-works |
 | 多数无知：人人都以为别人赞成 / Pluralistic ignorance: everyone thinks everyone else agrees | ../psychology/social/why-we-go-along/#ch6 | why-we-go-along |
+| 文化教孩子等什么 / What a culture teaches children to wait for | ../childhood/mind/can-children-wait/#ch7 | can-children-wait |
 | 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | ../health/body/what-sleep-does/#ch8 | what-sleep-does |
 | 间隔重复与扩展间隔 / Spaced repetition and expanding intervals | ../psychology/cognition/why-we-forget/#ch5 | why-we-forget |
 | 气质与契合度：天生的差别 / Temperament and goodness of fit: inborn differences | ../childhood/mind/why-children-melt-down/#ch6 | why-children-melt-down |
@@ -3269,7 +3285,9 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | ../psychology/cognition/how-the-brain-divides-its-work/#ch9 | how-the-brain-divides-its-work |
+| 拿画当测验：看不准智力，看不出虐待 / Drawings as tests: weak for intelligence, no use for spotting abuse | ../childhood/learning/why-children-draw-that-way/#ch7 | why-children-draw-that-way |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
+| 专注力训练有用吗：近迁移和远迁移 / Does attention training work? Near and far transfer | ../childhood/mind/can-children-wait/#ch8 | can-children-wait |
 | 运动科学的前沿（2026） / The frontier of exercise science (2026) | ../health/body/what-exercise-changes/#ch10 | what-exercise-changes |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
@@ -3287,12 +3305,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
+| 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
 | 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | ../biology/ecology/how-evolution-works/#ch10 | how-evolution-works |
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 预防针、眼力与 AI（2026） / Prebunking, discernment and AI (2026) | ../psychology/cognition/why-we-believe-wrong-things/#ch10 | why-we-believe-wrong-things |
+| 儿童自控力研究的前沿（2026） / The frontier of research on children's self-control (2026) | ../childhood/mind/can-children-wait/#ch10 | can-children-wait |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | ../health/body/what-sleep-does/#ch10 | what-sleep-does |
 | 压力研究：站住的、没站住的和前沿（2026） / Stress research: what held up, what fell, and the frontier (2026) | ../psychology/emotion/what-stress-does/#ch10 | what-stress-does |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
@@ -3393,6 +3413,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
+| 从发布到有人来：六道关 / From published to visited: six gates | ../computing/software/how-search-engines-rank-pages/#ch1 | how-search-engines-rank-pages |
 | 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | ../computing/systems/why-concurrent-programs-break/#ch1 | why-concurrent-programs-break |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
@@ -3407,11 +3428,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
 | 积之和：任何真值表都能变成电路 / Sum of products: any truth table becomes a circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch2 | from-truth-tables-to-an-alu |
 | 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
+| 网页怎样被发现、抓取和收录 / How pages are found, crawled and indexed | ../computing/software/how-search-engines-rank-pages/#ch2 | how-search-engines-rank-pages |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
 | 条件变量与信号量 / Condition variables and semaphores | ../computing/systems/why-concurrent-programs-break/#ch3 | why-concurrent-programs-break |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
+| 倒排索引 / The inverted index | ../computing/software/how-search-engines-rank-pages/#ch4 | how-search-engines-rank-pages |
 | 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
 | LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | ../computing/systems/how-data-is-found-on-disk/#ch5 | how-data-is-found-on-disk |
@@ -3419,6 +3442,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
 | 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | ../computing/systems/how-data-is-found-on-disk/#ch6 | how-data-is-found-on-disk |
+| BM25：给词打分 / BM25: scoring by words | ../computing/software/how-search-engines-rank-pages/#ch5 | how-search-engines-rank-pages |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
 | 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | ../computing/systems/why-concurrent-programs-break/#ch4 | why-concurrent-programs-break |
 | 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
@@ -3437,10 +3461,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
 | 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | ../computing/systems/how-data-is-found-on-disk/#ch7 | how-data-is-found-on-disk |
+| 按意思匹配：语义搜索 / Matching by meaning: semantic search | ../computing/software/how-search-engines-rank-pages/#ch6 | how-search-engines-rank-pages |
 | softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
 | 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
 | 同一串位，不同读法：类型、文件头和魔数 / The same bits, read different ways: types, headers and magic numbers | ../computing/foundations/how-everything-becomes-bits/#ch8 | how-everything-becomes-bits |
+| 点击率随排名位置下降 / How clicks fall with search position | ../computing/software/how-search-engines-rank-pages/#ch9 | how-search-engines-rank-pages |
 | 逻辑晶体管的前沿（2026 年 12 月） / The frontier of logic transistors (December 2026) | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch9 | how-a-transistor-becomes-a-gate |
 | 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
@@ -3451,6 +3477,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | ../computing/systems/how-data-is-found-on-disk/#ch10 | how-data-is-found-on-disk |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
+| AI 答案与零点击搜索（2026） / AI answers and zero-click search (2026) | ../computing/software/how-search-engines-rank-pages/#ch10 | how-search-engines-rank-pages |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
 | 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | ../computing/systems/why-concurrent-programs-break/#ch9 | why-concurrent-programs-break |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
@@ -4003,6 +4030,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 采集一小时换多少 / Foraging Return Rates | ../history/economy/why-farming-began/#ch2 | why-farming-began |
 | 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
+| 科举制度 / The imperial examination system (keju) | ../history/states/how-the-keju-selected-officials/#ch1 | how-the-keju-selected-officials |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
@@ -4018,6 +4046,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 元音空间 · 共振峰 F1 与 F2 / Vowel space · formants F1 and F2 | ../language/phonology/vowel-space/#step1 | vowel-space#step1 |
 | 齐夫定律：第二名是第一名的一半 / Zipf's law: the second is half the first | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch1 | why-a-few-words-do-most-of-the-work |
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
+| 糊名与誊录（匿名阅卷） / Anonymous marking | ../history/states/how-the-keju-selected-officials/#ch4 | how-the-keju-selected-officials |
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
@@ -4041,6 +4070,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
 | 人口惯性：已经出生的人决定未来几十年 / Population momentum: the people already born set the next decades | ../society/population/why-fewer-babies/#ch4 | why-fewer-babies |
+| 考试的地区名额 / Regional examination quotas | ../history/states/how-the-keju-selected-officials/#ch6 | how-the-keju-selected-officials |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
 | 税基流失：越重越逃，越逃越重 / The shrinking tax base: heavier loads, more flight | ../history/states/why-dynasties-cycle/#ch3 | why-dynasties-cycle |
@@ -4049,6 +4079,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 庭院旧货模型：公平交易也会集中 / The yard-sale model: fair trades that concentrate wealth | ../society/inequality/why-the-rich-get-richer/#ch5 | why-the-rich-get-richer |
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | ../language/writing/how-chinese-characters-work/#ch7 | how-chinese-characters-work |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
+| 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
@@ -4071,6 +4102,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 友谊悖论：你的朋友比你朋友多 / The friendship paradox: your friends have more friends | ../society/networks/how-small-choices-become-big-patterns/#ch5 | how-small-choices-become-big-patterns |
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
+| 科举与社会流动之争 / The keju and social mobility debate | ../history/states/how-the-keju-selected-officials/#ch9 | how-the-keju-selected-officials |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
@@ -4086,6 +4118,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
 | 不平等测量的争论（2026） / The dispute over measuring inequality (2026) | ../society/inequality/why-the-rich-get-richer/#ch10 | why-the-rich-get-richer |
 | 利息是时间的价格 / Interest as the price of time | ../economics/money/where-money-comes-from/#ch6 | where-money-comes-from |
+| 科举研究的前沿（2026） / The frontier of research on the keju (2026) | ../history/states/how-the-keju-selected-officials/#ch11 | how-the-keju-selected-officials |
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
@@ -4454,7 +4487,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-373 个页面拥有 1684 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+378 个页面拥有 1717 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -6951,6 +6984,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | `childhood/learning/how-children-learn-to-talk/#ch6` |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | `childhood/learning/how-children-learn-to-talk/#ch10` |
 
+### 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+`childhood/learning/why-children-draw-that-way/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | `childhood/learning/why-children-draw-that-way/#ch1` |
+| 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | `childhood/learning/why-children-draw-that-way/#ch2` |
+| 智力写实与视觉写实：画知道的，还是看到的 / Intellectual and visual realism: drawing what you know or what you see | `childhood/learning/why-children-draw-that-way/#ch3` |
+| 双重表征：既是一样东西，又代表另一样 / Dual representation: being one thing and standing for another | `childhood/learning/why-children-draw-that-way/#ch4` |
+| 手和计划：画画时的精细动作 / Hand and planning: fine motor control in drawing | `childhood/learning/why-children-draw-that-way/#ch5` |
+| 拿画当测验：看不准智力，看不出虐待 / Drawings as tests: weak for intelligence, no use for spotting abuse | `childhood/learning/why-children-draw-that-way/#ch7` |
+| 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | `childhood/learning/why-children-draw-that-way/#ch9` |
+
+### 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+`childhood/mind/can-children-wait/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 棉花糖实验：延迟满足怎么测 / The marshmallow test: how delay of gratification is measured | `childhood/mind/can-children-wait/#ch1` |
+| 棉花糖实验的重做：预测力缩小了多少 / The marshmallow test replicated: how much prediction is left | `childhood/mind/can-children-wait/#ch3` |
+| 等还是不等：对时长的估计和对大人的信任 / To wait or not: expected delay and trust in the adult | `childhood/mind/can-children-wait/#ch5` |
+| 执行功能：抑制、工作记忆、灵活转换 / Executive function: inhibition, working memory, flexibility | `childhood/mind/can-children-wait/#ch6` |
+| 文化教孩子等什么 / What a culture teaches children to wait for | `childhood/mind/can-children-wait/#ch7` |
+| 专注力训练有用吗：近迁移和远迁移 / Does attention training work? Near and far transfer | `childhood/mind/can-children-wait/#ch8` |
+| 儿童自控力研究的前沿（2026） / The frontier of research on children's self-control (2026) | `childhood/mind/can-children-wait/#ch10` |
+
 ### 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 `childhood/mind/why-children-melt-down/` · essay
@@ -7304,6 +7365,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Redis Cluster 16,384 哈希槽与 {hash-tag} / Redis Cluster 16,384 hash slots & {hash-tag} | `computing/software/how-redis-answers-in-microseconds/#ch9` |
 | SCAN 逆二进制游标与扩缩容遍历 / Reverse-binary SCAN cursor across resizes | `computing/software/how-redis-answers-in-microseconds/#ch9` |
 | Redis 8 Vector Sets、kvobj 与无共享架构 / Redis 8 Vector Sets, kvobj & shared-nothing engines | `computing/software/how-redis-answers-in-microseconds/#ch10` |
+
+### 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors
+
+`computing/software/how-search-engines-rank-pages/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 从发布到有人来：六道关 / From published to visited: six gates | `computing/software/how-search-engines-rank-pages/#ch1` |
+| 网页怎样被发现、抓取和收录 / How pages are found, crawled and indexed | `computing/software/how-search-engines-rank-pages/#ch2` |
+| 倒排索引 / The inverted index | `computing/software/how-search-engines-rank-pages/#ch4` |
+| BM25：给词打分 / BM25: scoring by words | `computing/software/how-search-engines-rank-pages/#ch5` |
+| 按意思匹配：语义搜索 / Matching by meaning: semantic search | `computing/software/how-search-engines-rank-pages/#ch6` |
+| 点击率随排名位置下降 / How clicks fall with search position | `computing/software/how-search-engines-rank-pages/#ch9` |
+| AI 答案与零点击搜索（2026） / AI answers and zero-click search (2026) | `computing/software/how-search-engines-rank-pages/#ch10` |
 
 ### SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
 
@@ -8082,6 +8157,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | `history/economy/why-the-industrial-revolution-started-in-britain/#ch7` |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | `history/economy/why-the-industrial-revolution-started-in-britain/#ch10` |
 
+### 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
+
+`history/states/how-the-keju-selected-officials/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 科举制度 / The imperial examination system (keju) | `history/states/how-the-keju-selected-officials/#ch1` |
+| 糊名与誊录（匿名阅卷） / Anonymous marking | `history/states/how-the-keju-selected-officials/#ch4` |
+| 考试的地区名额 / Regional examination quotas | `history/states/how-the-keju-selected-officials/#ch6` |
+| 八股文 / The eight-legged essay | `history/states/how-the-keju-selected-officials/#ch7` |
+| 科举与社会流动之争 / The keju and social mobility debate | `history/states/how-the-keju-selected-officials/#ch9` |
+| 科举研究的前沿（2026） / The frontier of research on the keju (2026) | `history/states/how-the-keju-selected-officials/#ch11` |
+
 ### 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 
 `history/states/why-dynasties-cycle/` · essay
@@ -8314,6 +8402,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 字频与覆盖率：几千个字覆盖一本书 / Character frequency and coverage: a few thousand characters cover a book | `language/writing/how-chinese-characters-work/#ch7` |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | `language/writing/how-chinese-characters-work/#ch9` |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | `language/writing/how-chinese-characters-work/#ch10` |
+
+### 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+`math/arithmetic/is-the-golden-ratio-real/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | `math/arithmetic/is-the-golden-ratio-real/#ch1` |
+| 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | `math/arithmetic/is-the-golden-ratio-real/#ch3` |
+| 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | `math/arithmetic/is-the-golden-ratio-real/#ch5` |
+| 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | `math/arithmetic/is-the-golden-ratio-real/#ch7` |
+| 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | `math/arithmetic/is-the-golden-ratio-real/#ch8` |
+| 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | `math/arithmetic/is-the-golden-ratio-real/#ch10` |
 
 ### 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints
 

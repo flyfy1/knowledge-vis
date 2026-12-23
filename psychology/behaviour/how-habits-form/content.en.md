@@ -449,7 +449,7 @@ f: The catchier the claim, the more to ask its source
 
 **No basis, or not replicated.** "21 days" comes from an observation of cosmetic surgery patients (Chapter 3). "Willpower is a muscle" and "sugar restores willpower" did not hold up in replications. "Dopamine fasting" is in Chapter 9. "Never break the streak" has no evidence behind it; the odd missed day matters little.
 
-This chapter's sorting is a summary, not a measurement. "Held up" refers to the direction and the broad conditions, not to every number; "not replicated" means the effect was close to zero in large, preregistered tests, not that it is absolutely absent in everyone. {.take}
+This chapter's sorting is a summary, not a measurement. "Held up" refers to the direction and the broad conditions, not to every number; "not replicated" means the effect was close to zero in large, preregistered tests, not that it is absolutely absent in everyone. For children, and why putting the treat out of sight helps them wait, see [[can-children-wait#ch1|The Marshmallow Test and Self-Control, chapter 1]]. {.take}
 
 ## Exercise, eating, sleep and children's routines {#ch8}
 

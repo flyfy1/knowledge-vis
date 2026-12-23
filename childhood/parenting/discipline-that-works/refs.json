@@ -48,6 +48,11 @@
    "anchor": "c7"
   },
   {
+   "from": "ch5.limit",
+   "to": "can-children-wait",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch6.p5",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -89,6 +94,32 @@
     {
      "from": "ch9",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
+    },
+    {
+     "from": "ch11",
+     "to": "ch4"
     }
    ]
   },

@@ -1,0 +1,119 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-keju-selected-officials",
+ "refs": [
+  {
+   "from": "ch3.p4",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "numbers-lie",
+   "anchor": "c2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "numbers-lie",
+   "anchor": "c9"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "when-buyers-cant-see-quality",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "where-wages-come-from",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-the-rich-get-richer",
+   "anchor": null
+  },
+  {
+   "from": "ch11.d3",
+   "to": "why-dynasties-cycle",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "where-wages-come-from",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-the-rich-get-richer",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": [
+  "ch2.ent",
+  "ch2.m91",
+  "ch2.m50",
+  "ch2.ever",
+  "ch2.sit",
+  "ch2.ten",
+  "ch5.one",
+  "ch5.many",
+  "ch5.lone",
+  "ch5.lmany",
+  "ch6.ps",
+  "ch6.pn",
+  "ch6.fs",
+  "ch6.fn",
+  "ch6.mv",
+  "ch6.fs50",
+  "ch6.fn50",
+  "ch9.mx",
+  "ch9.qx",
+  "ch9.mx10",
+  "ch9.qx10",
+  "ch9.khi",
+  "ch9.klo"
+ ]
+}
