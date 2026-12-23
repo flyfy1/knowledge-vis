@@ -37,7 +37,7 @@ nSlider: "Years left on deposit, n"
 play0: "Play year by year"
 :::
 
-What to try: keep r = 7% and n = 30 and press “Play year by year”; watch the orange layer grow from barely visible to the thickest one. Then drag n back to about 5: the orange is still thin and compound and simple are nearly the same. The difference needs time. Finally drag r from 7% to 14%: the rate only doubles, yet the orange layer after 30 years grows several times over. {#s0hint .hint i18n=text}
+What to try: keep r = 7% and n = 30 and press “Play year by year”; watch the orange layer grow from barely visible to the thickest one. Then drag n back to about 5: the orange is still thin and compound and simple are nearly the same. The difference needs time. Finally drag r from 7% to 14%: the rate only doubles, yet the orange layer after 30 years becomes about ten times as big. {#s0hint .hint i18n=text}
 
 What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
 
