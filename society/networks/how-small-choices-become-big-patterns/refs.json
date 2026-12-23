@@ -148,6 +148,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-religions-spread",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p2",
    "to": "why-some-things-go-viral",
    "anchor": "ch5"
@@ -283,6 +288,15 @@
     {
      "from": "ch8",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
     }
    ]
   }

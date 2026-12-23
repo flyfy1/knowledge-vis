@@ -149,6 +149,15 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

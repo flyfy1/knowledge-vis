@@ -322,7 +322,7 @@ Whether it can be seen depends on the weather, the place, how far the Moon has m
 
 When dates are needed in advance, people use a calculated calendar. An old method is the **tabular calendar**: odd months have 30 days, even months 29, and in 11 years out of every 30 the last month gets an extra day. Its average month fits the Moon very well, but a particular month can be a day or two away from the date that is announced. Saudi Arabia’s Umm al-Qura calendar is calculated for Mecca, and the authorities can still adjust Ramadan and other religious months after reports of a sighting.
 
-The model in Chapter 6 uses the tabular calendar, only to show how the year moves through the seasons. It cannot tell you when Ramadan begins where you live. For that, follow your local religious authority. {.take}
+The model in Chapter 6 uses the tabular calendar, only to show how the year moves through the seasons. It cannot tell you when Ramadan begins where you live. For that, follow your local religious authority. For when and where the major world religions began, see [[how-religions-spread#ch2|Major World Religions, chapter 2]]. {.take}
 
 ## How does the Hebrew calendar keep Passover in spring? {#ch6}
 

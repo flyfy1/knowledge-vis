@@ -5586,6 +5586,21 @@
       "path": "society/law/how-courts-decide/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-religions-spread": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-religions-spread-20261224",
+      "kind": "original",
+      "sourceRevision": "b69dd46f229d1af5ff373a7a47b8eb4c6b6b3610",
+      "previousSourceRevision": "b69dd46f229d1af5ff373a7a47b8eb4c6b6b3610",
+      "scope": {
+        "zh": "整篇长文从零编写：世界主要宗教有哪些，各有多少人？；这些宗教是什么时候、从哪里开始的？；基督教在罗马帝国是怎么变多的？；人为什么会改信？常常从认识的人开始；佛教和伊斯兰教怎么沿着商路传开？；佛教是怎么传入中国的？；国家能让人改信吗？；宗教怎样跟着人搬家？；为什么有的宗教人数涨得快？；为什么有人离开，为什么有的宗教消失了？；还没弄清的事，和怎样读一张世界宗教地图",
+        "en": "Whole essay written from scratch: What Are the Largest Religions in the World?; When and Where Did the Major Religions Begin?; How Did Christianity Spread in the Roman Empire?; Why Do People Convert to a Religion? It Often Starts With People They Know; How Did Trade Routes Spread Buddhism and Islam?; How Did Buddhism Spread to China?; Did Conquest and Rulers Spread Religion?; How Does Migration Spread Religion?; Why Are Some Religions Growing Faster Than Others?; Why Do People Leave a Religion, and Why Do Some Disappear?; Open Questions, and How to Read a World Religion Map"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/religion/how-religions-spread/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

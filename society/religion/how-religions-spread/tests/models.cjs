@@ -79,14 +79,14 @@ const has = (k, zh, en) => { ok(`zh ${k} says ${zh}`, String(Z[k]).includes(zh),
   ok('no Chinese in app.js or models.js', !/[\u4e00-\u9fff]/.test(app + fs.readFileSync(path.join(DIR, 'models.js'), 'utf8')));
   const miss = [...app.matchAll(/\b[tu]\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => !k.endsWith('.')).filter(k => Z[k] == null && Z['u.' + k] == null); ok('every key app.js uses exists', miss.length === 0, miss.join());
   for (const [p, ks] of Object.entries(PJ.dynamicKeys)) for (const k of ks) ok(`dynamic key ${p}.${k}`, Z[p + '.' + k] != null);
-  ok('page.json: essay layout, no status while a draft', PJ.layout === 'essay' && PJ.status == null);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   const R = json(path.join(DIR, 'REGISTRY.json')), SR = json(path.join(ROOT, 'site-registry.json')), taken = new Map();
   ok('six concepts plus the frontier', R.concepts.length === 7);
   for (const l of ['zh', 'en']) { const md = fs.readFileSync(path.join(DIR, `content.${l}.md`), 'utf8'); ok(`registry title and description match ${l}`, md.includes(`# ${R.title[l]} {#hero}`) && md.includes(`desc: ${R.desc[l]}\n`)); }
   for (const c of R.concepts) ok(`anchor ${c.anchor}`, html.includes(`id="${c.anchor.slice(1)}"`));
-  for (const [id, c] of Object.entries(SR.concepts)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
+  for (const [id, c] of Object.entries(SR.concepts)) if (c.page !== R.slug) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
   const all = R.concepts.flatMap(c => [...c.aliases.zh, ...c.aliases.en].map(a => a.toLowerCase())), clash = all.filter(a => taken.has(a));
-  ok('no duplicate alias', new Set(all).size === all.length); ok('no alias owned by a live concept', clash.length === 0, clash.map(a => `${a} (${taken.get(a)})`).join()); ok('no concept id taken', R.concepts.every(c => !SR.concepts[c.id]));
+  ok('no duplicate alias', new Set(all).size === all.length); ok('no alias owned by a live concept', clash.length === 0, clash.map(a => `${a} (${taken.get(a)})`).join()); ok('no concept id taken', R.concepts.every(c => !SR.concepts[c.id] || SR.concepts[c.id].page === R.slug));
   ok('no Markdown link left as text', ![...Object.values(Z), ...Object.values(E)].some(s => /\]\(/.test(String(s))));
   const dead = R.concepts.flatMap(c => c.relatedPages).filter(p => !(SR.pages[p] && SR.pages[p].status === 'live')); ok('related pages are live', dead.length === 0, dead.join());
 }

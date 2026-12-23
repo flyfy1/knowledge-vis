@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2866 linked page pairs · 1831 covered by an atlas edge · 14 with no concept on one side · **1021 to do**.
+2882 linked page pairs · 1842 covered by an atlas edge · 14 with no concept on one side · **1026 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -36,6 +36,10 @@ anchor; a link to the page top has no anchor).
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
 - `where-money-comes-from` → `stocks-bonds`
+
+## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law
+
+- `same-votes-different-winner#ch9` → `how-courts-decide#ch7`: condorcet-jury-theorem → ?
 
 ## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
 
@@ -2615,6 +2619,10 @@ anchor; a link to the page top has no anchor).
 - `why-concurrent-programs-break#ch6` → `how-a-database-keeps-its-promises#ch3`: ? → serializability-conflict-graph
 - `why-concurrent-programs-break#ch10` → `how-a-database-keeps-its-promises`
 
+## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each
+
+- `how-calendars-keep-time#ch5` → `how-religions-spread#ch2`: islamic-lunar-calendar → ?
+
 ## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
@@ -4215,6 +4223,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
 
+## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each
+
+- `how-small-choices-become-big-patterns#ch6` → `how-religions-spread#ch4`: network-contagion-threshold → ?
+
 ## 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
 - `why-some-things-go-viral#ch1` → `numbers-lie#c8`: ? → mean-vs-median-long-tail
@@ -4251,6 +4263,15 @@ anchor; a link to the page top has no anchor).
 
 - `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
 - `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
+
+## 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+- `how-religions-spread#ch4` → `how-small-choices-become-big-patterns#ch6`: ? → network-contagion-threshold
+
+## 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `how-religions-spread#ch11` → `how-calendars-keep-time#ch4`: religion-demography-frontier → gregorian-reform-1582
+- `how-religions-spread#ch11` → `how-calendars-keep-time#ch5`: religion-demography-frontier → islamic-lunar-calendar
 
 ## 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
 

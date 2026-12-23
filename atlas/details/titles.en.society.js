@@ -7,6 +7,7 @@ Auctions: bidding and telling the truth
 BATNA and reservation price: your fallback and your limit
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
+Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
@@ -54,6 +55,7 @@ The planning fallacy: planning for the best case again
 Versioning: basic, standard and pro
 Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
+Compound Growth of a Religion
 The rule of three: when nobody buys
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
@@ -84,11 +86,13 @@ Regional examination quotas
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
+Belief Along Trade Routes
 The banking panics of the 1930s and the shrinking of money
 Why common words are short: Zipf's law of abbreviation and efficient coding
 Hand-offs queue up: a day of work takes a week
 The yard-sale model: fair trades that concentrate wealth
 Floor prices for ads
+How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
@@ -138,6 +142,7 @@ How much pro-natal policies achieve
 From advertiser spend to page income
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
+States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
@@ -162,6 +167,7 @@ The Peter principle: the best worker may not be the best manager
 The population frontier (December 2026)
 Price–Specie Flow and the Classical Gold Standard
 Reference class forecasting: how similar projects turned out
+Religious Switching and Retention
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
@@ -182,6 +188,7 @@ The frontier of performance appraisal: what is not known
 Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
+Open Questions About Religion and Society
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

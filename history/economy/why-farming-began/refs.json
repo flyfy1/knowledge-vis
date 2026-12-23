@@ -63,6 +63,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-religions-spread",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-some-countries-got-rich",
    "anchor": "ch8"
@@ -119,6 +124,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch9"
     }
    ]

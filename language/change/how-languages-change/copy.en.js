@@ -354,6 +354,7 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../phonology/vowel-space/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.7": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.8": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.9": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>",
   "site.rel.2": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>",

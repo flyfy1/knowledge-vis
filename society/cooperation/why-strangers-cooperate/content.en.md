@@ -482,7 +482,7 @@ In 2016 and 2018 two teams repeated a number of well-known experiments. Of 18 in
 - **Lost wallets.** In 2019 researchers handed in more than 17,000 “found” wallets in 355 cities in 40 countries and waited to see whether anyone would email the owner. For wallets with no money, 40% of owners heard back. With money, 51% did. Experts had predicted the opposite, and the result was much loved. {#c1}
 - **Measured another way.** In 2023 another team ran a similar test in one of those countries. Besides counting emails, they checked whether the wallet had been kept safe and could be collected. Only 27.4% sent an email, but 77.8% of the wallets could be recovered. Putting money in brought more emails and made no difference to recovery. Counting emails alone would treat someone who kept a wallet safe for its owner as dishonest. {#c2}
 
-People in laboratories are mostly students, the sums are small, and they know they are being watched. These experiments tell us which conditions can move cooperation. They cannot tell us how good the people of a given society are. {.take}
+People in laboratories are mostly students, the sums are small, and they know they are being watched. These experiments tell us which conditions can move cooperation. They cannot tell us how good the people of a given society are. Whether religion makes people cooperate more is still debated too; see [[how-religions-spread#ch11|Major World Religions, chapter 11]]. {.take}
 
 ## What are researchers still arguing about? {#ch10}
 

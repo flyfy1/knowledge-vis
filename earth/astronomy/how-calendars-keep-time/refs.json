@@ -18,6 +18,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-religions-spread",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch7.p2",
    "to": "moon-phases",
    "anchor": "step0"
@@ -81,6 +86,19 @@
     {
      "from": "ch4",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": "ch5"
     }
    ]
   }

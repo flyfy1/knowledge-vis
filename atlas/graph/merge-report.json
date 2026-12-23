@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1865,
-    "edges": 3253,
+    "nodes": 1872,
+    "edges": 3263,
     "trails": 14,
     "questions": 124,
-    "fragments": 370
+    "fragments": 371
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -8233,6 +8233,106 @@
         "nested-paging",
         "vm-frontier",
         "vm-checklist"
+      ]
+    },
+    {
+      "concept": "counting-religious-affiliation",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "religious-growth-compounding",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "religious-growth-compounding",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "trade-route-diffusion-of-belief",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "buddhism-translation-china",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "state-and-conversion",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "religious-switching-retention",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "religious-switching-retention",
+      "page": "why-fewer-babies",
+      "taughtBy": [
+        "total-fertility-replacement",
+        "fertility-tempo-effect",
+        "population-momentum",
+        "demographic-transition",
+        "pronatal-policy-effects",
+        "population-frontier-2026"
+      ]
+    },
+    {
+      "concept": "religion-demography-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
       ]
     },
     {
@@ -23095,13 +23195,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4005235,
+  "sizeBytes": 4015762,
   "questionsBytes": 173006,
-  "combinedBytes": 4178241,
-  "indexBytes": 74419,
+  "combinedBytes": 4188768,
+  "indexBytes": 74702,
   "chunkBytes": {
     "math.nodes": 72088,
-    "math.edges": 215339,
+    "math.edges": 215813,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 175080,
@@ -23113,13 +23213,13 @@
     "systems.edges": 139213,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 259143,
+    "measurement.edges": 259610,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 100004,
     "matter.questions": 7898,
     "life.nodes": 181483,
-    "life.edges": 174583,
+    "life.edges": 174985,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -23127,8 +23227,8 @@
     "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 395740,
-    "society.edges": 556421,
+    "society.nodes": 399965,
+    "society.edges": 560987,
     "society.questions": 3743,
     "tech.nodes": 80221,
     "tech.edges": 135066,
@@ -23143,7 +23243,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17451,
+    "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -23154,7 +23254,7 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 20267,
+    "titles.en.society": 20484,
     "titles.en.tech": 4616
   },
   "titleBytes": {
@@ -23167,7 +23267,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17451,
+    "titles.zh.society": 17623,
     "titles.zh.tech": 3851,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -23178,12 +23278,12 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 20267,
+    "titles.en.society": 20484,
     "titles.en.tech": 4616
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 101874
+  "upfrontBytes": 102157
 }

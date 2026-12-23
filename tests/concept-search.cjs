@@ -1582,6 +1582,16 @@ chapters.push(
   ['饥饿法官效应', 'hungry judge effect', COURTS + '#ch10'],
   ['冤案率', 'wrongful conviction rate', COURTS + '#ch11'],
 );
+// how-religions-spread (2026-12-24, society/religion).
+const FAITH = 'society/religion/how-religions-spread/';
+chapters.push(
+  ['世界宗教人口', 'largest religions in the world', FAITH + '#ch1'],
+  ['早期基督教的增长', 'rise of christianity in the roman empire', FAITH + '#ch3'],
+  ['丝绸之路与佛教', 'buddhism on the silk road', FAITH + '#ch5'],
+  ['佛教是怎么传入中国的', 'how did buddhism spread to china', FAITH + '#ch6'],
+  ['宗教为什么会消失', 'leaving a religion', FAITH + '#ch10'],
+  ['世俗化', 'secularization', FAITH + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

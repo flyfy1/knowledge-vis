@@ -330,6 +330,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../how-the-keju-selected-officials/\">科举制度：考试流程、录取率和谁考得上</a>：<a href=\"../how-the-keju-selected-officials/#ch11\">该文第 11 章</a>",
   "site.bl.8": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.9": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.10": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>",
   "site.rel.2": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",

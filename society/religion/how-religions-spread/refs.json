@@ -13,6 +13,21 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch5.p6",
+   "to": "why-farming-began",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p8",
+   "to": "how-languages-change",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch9.p3",
    "to": "why-fewer-babies",
    "anchor": "ch5"
@@ -31,18 +46,85 @@
    "from": "ch10.p4",
    "to": "markov-chains",
    "anchor": "step3"
+  },
+  {
+   "from": "ch11.f2",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "compound-interest",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "numbers-lie",
-  "compound-interest",
   "logistic-growth",
-  "how-small-choices-become-big-patterns",
   "how-chinese-characters-work",
   "how-we-know-what-causes-what",
-  "markov-chains",
-  "why-fewer-babies"
+  "markov-chains"
  ],
  "bindings": [
   "ch3.fill",

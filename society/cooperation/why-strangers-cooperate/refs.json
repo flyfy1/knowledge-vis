@@ -73,6 +73,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-religions-spread",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch11.p2",
    "to": "mechanism-design",
    "anchor": null
@@ -129,6 +134,15 @@
     {
      "from": "ch6",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-religions-spread",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
     }
    ]
   },
