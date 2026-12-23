@@ -726,11 +726,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "compound-interest",
-  "original": "compound-interest",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "counting-permutations",
   "original": "counting-permutations",
   "model": "claude-opus-5-5"

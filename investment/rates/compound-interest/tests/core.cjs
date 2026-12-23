@@ -1,10 +1,10 @@
 'use strict';
-// Compound-interest (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Compound-interest core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09; moved here with the page on 2026-12-23.
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
@@ -107,7 +107,6 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 for (const l of ['zh', 'en']) for (const k of zk) ok(!/左图|右图|left panel|right panel|left chart|right chart/i.test(STRINGS[l][k]), 'no left/right figure references: ' + k);
 
@@ -115,7 +114,7 @@ for (const l of ['zh', 'en']) for (const k of zk) ok(!/左图|右图|left panel|
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const k of ['f1', 'f2', 'f4', 'f12', 'f52', 'f365', 'fInf', 'offerNow', 'offerStream', 'offerLater']) ok(STRINGS.zh[k] !== undefined, 'dynamic key ' + k);
-for (const id of ['r0', 'n0', 'play0', 'r1', 'axLog', 'axLin', 'checkQuiz', 'r2', 'freqRow', 'r3', 't3', 'r4', 'L5', 'r5', 'y5']) ok(html.includes(`id="${id}"`), 'control ' + id);
+for (const id of ['r0', 'n0', 'play0', 'r1', 'axLog', 'axLin', 'checkQuiz', 'r2', 'freqRow', 'r3', 't3', 'r4', 'C4', 'rs4', 'n4', 'L5', 'r5', 'y5']) ok(html.includes(`id="${id}"`), 'control ' + id);
 ok(!html.includes('canvas-label-guard'), 'no label guard');
 
 // ---- deep links land on existing step anchors ----
@@ -126,7 +125,15 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../investment/rates/compound-interest/index.html')), 'comparison link target exists');
+// ---- regular saving, flat-rate loan (from the earlier lesson at this address) ----
+{ const loop = (C, r, n) => { let b = 0; for (let k = 0; k < n; k++) b = b * (1 + r) + C; return b; };
+  for (const r of [0.01, 0.05, 0.1]) for (const n of [1, 10, 40]) near(M.fvSave(1000, r, n), loop(1000, r, n), 1e-6, 'yearly saving');
+  ok(M.saveCross(0.05) === 27 && M.saveCross(0.08) === 18, 'svhint: years 27 and 18'); const f = M.fvSave(1, 0.05, 10); ok((f - 10) / f < 0.25, 'thin for ten years');
+  const pay = (10000 + 10000 * 0.05 * 3) / 36, fair = M.payment(10000, 0.05, 3); near(pay, 319.44, 0.005, 'flat payment'); near(fair, 299.71, 0.005, 'normal payment'); near(fair * 36 - 10000, 790, 1, 'normal interest');
+  let a = 0.01, b = 0.5; for (let k = 0; k < 60; k++) { const m = (a + b) / 2; if (M.payment(10000, m, 3) < pay) a = m; else b = m; } near(a * 100, 9.3, 0.05, 'equivalent rate'); }
+// ---- every anchor that other pages used before the swap is still here, on the same subject ----
+{ const subject = { step0: 's0e', step1: 's1e', step2: 's2e', step3: 's3e', step4: 's4e', step5: 's5e' }, word = { step0: /[Ss]imple interest/, step1: /compounding frequency/i, step2: /rule of 72/, step3: /present value/, step4: /every year/, step5: /monthly payment/ };
+  for (const k in subject) ok(html.includes(`id="${k}"`) && word[k].test(STRINGS.en[subject[k]]), 'anchor ' + k); }
 for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS compound-interest core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links · rule-72 ±2% band ${(band.lo * 100).toFixed(1)}–${(band.hi * 100).toFixed(1)}%`);

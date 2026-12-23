@@ -26,3 +26,10 @@ Queries on flat rate against compound interest reach this page; step 0 now has a
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 The added flat-rate passage was recomputed: 319.44 and 299.71 a month, 790 interest, 9.3% a year. No error found. Link target interest-rates-bonds#step2 fits.
+
+## 2026-12-23 the Claude Code edition takes over this address (Claude Code, claude-opus-5-6)
+
+Owner's decision: the edition written on 2026-11-09 (variants/claude-code/compound-interest/) is the better lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson, by Claude Sonnet.
+Kept from the earlier lesson: title, description and tagline; the section on flat-rate loans (step 0); saving the same amount every year (first half of step 4, redrawn in this page's style, with the year in which interest overtakes the deposits); the link to population growth.
+Step order: other pages link to #step0 to #step5, so each number keeps its subject: 0 simple and compound, 1 how often interest is paid, 2 doubling and the rule of 72, 3 discounting, 4 yearly amounts, 5 loans. The edition had 1 and 2 the other way round. Its three prizes are the second half of step 4, because a yearly prize is the same stream of payments read backwards. Step 6 is the wrap-up. No anchor had to be remapped.
+Dropped from the earlier lesson: the bars for six frequencies and the exact-against-72/r lines (the new figures show the same and the error), and the link to distributions.
