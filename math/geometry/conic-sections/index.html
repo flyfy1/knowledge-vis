@@ -61,8 +61,8 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k2">钉子和绳</p>
     <h2 data-i18n="h2t">怎样用两颗钉子和一根绳画椭圆？</h2>
-    <p class="explain" data-i18n-html="x2p1">把绳子两头系在两颗钉子上，用笔绷紧绳子转一圈。绳长不变，所以<strong>到两颗钉子的距离之和</strong>不变，画出的就是椭圆。双曲线则是<strong>距离之差</strong>不变。</p>
-    <p class="explain" data-i18n-html="s2e">在纸上钉两颗钉子 F₁、F₂，相距 2c；拿一根长 2a 的绳子，两头系在钉子上，用笔把绳子绷紧转一圈，笔尖画出的就是椭圆：笔尖 P 时时满足 PF₁ + PF₂ = 2a。把「和」换成「差」：|PF₁ − PF₂| = 2a，画出的就是双曲线的两支。为了写方程，把两颗钉子放在 x 轴上 (−c, 0) 和 (c, 0)，原点在正中：椭圆是 x²/a² + y²/b² = 1，其中 b² = a² − c²；双曲线是 x²/a² − y²/b² = 1，其中 b² = c² − a²。<strong>离心率</strong> e = c/a：钉子离得越开（c 越接近 a），椭圆越扁。行星绕太阳的轨道就是椭圆，太阳在一个焦点上（<a href="../../../earth/astronomy/gravity-orbits/#step2">引力与轨道：轨道为什么只在两个半径之间来回</a>）。</p>
+    <p class="explain" data-i18n-html="x2p1">上面用两个球得到的「距离之和不变」，用一根绳子就能做到：把绳子两头系在两颗钉子上，用笔绷紧绳子转一圈。绳长不变，所以<strong>到两颗钉子的距离之和</strong>不变，画出的就是椭圆。双曲线则是<strong>距离之差</strong>不变。</p>
+    <p class="explain" data-i18n-html="s2e">设两颗钉子是 F₁、F₂，相距 2c，绳长 2a。笔尖 P 时时满足 PF₁ + PF₂ = 2a，两颗钉子就是焦点。把「和」换成「差」：|PF₁ − PF₂| = 2a，画出的就是双曲线的两支。为了写方程，把两颗钉子放在 x 轴上 (−c, 0) 和 (c, 0)，原点在正中：椭圆是 x²/a² + y²/b² = 1，其中 b² = a² − c²；双曲线是 x²/a² − y²/b² = 1，其中 b² = c² − a²。<strong>离心率</strong> e = c/a：钉子离得越开（c 越接近 a），椭圆越扁。行星绕太阳的轨道就是椭圆，太阳在一个焦点上（<a href="../../../earth/astronomy/gravity-orbits/#step2">引力与轨道：轨道为什么只在两个半径之间来回</a>）。</p>
     <div class="stage"><canvas id="c2" height="340" role="img" data-i18n-aria="s2t" aria-label="不用圆锥，怎样在纸上直接画出椭圆和双曲线？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="lgF1">钉子 F₁ 与 PF₁</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgF2">钉子 F₂ 与 PF₂</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgPencil">白点 = 笔尖 P</span></span><span class="lg"><span class="sw sw-trail"></span><span data-i18n="lgTrail">笔尖走过的点</span></span></p>
 <div class="btn-row"><button class="btn toggle" id="mode2sum" type="button" data-step="2" data-i18n="modeSum">距离之和 = 2a（椭圆）</button><button class="btn toggle" id="mode2diff" type="button" data-step="2" data-i18n="modeDiff">距离之差 = 2a（双曲线）</button></div>
@@ -81,13 +81,13 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k1">离心率</p>
     <h2 data-i18n="h1t">离心率 e 是什么？</h2>
-    <p class="explain" data-i18n-html="x1p1"><strong>离心率 e</strong> 说明曲线离圆有多远：0 是圆，越接近 1 椭圆越扁长，等于 1 是抛物线，大于 1 是双曲线。它等于曲线上一点到焦点的距离除以到准线的距离，在每一点都一样。地球轨道 e = 0.017，几乎是圆；水星 0.206（<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">NASA</a>）。</p>
+    <p class="explain" data-i18n-html="x1p1"><strong>离心率 e</strong> 说明曲线离圆有多远：0 是圆，越接近 1 椭圆越扁长，等于 1 是抛物线，大于 1 是双曲线。地球轨道 e = 0.017，几乎是圆；水星 0.206（<a class="xlink" href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" rel="noopener">NASA</a>）。</p>
     <p class="explain" data-i18n-html="s3e">取一个定点 F（<strong>焦点</strong>）和一条定直线（<strong>准线</strong>）。对平面上任一点 P，量出它到焦点的距离 PF 和到准线的距离 PD（垂直量过去）。把所有满足 <strong>PF = e · PD</strong> 的点连起来：e < 1 得到椭圆，e = 1 得到抛物线，e > 1 得到双曲线的两支。这个 e 就是<strong>离心率</strong>，和<a href="#step0">切圆锥</a>时的 sin β ÷ sin 60°、<a href="#step2">钉子和绳</a>的 c/a 是同一个数（可以证明，这里不展开）。为了让各条曲线大小可比，我们固定一个尺寸：从 F 垂直向上量到曲线的距离始终是 1.5；于是准线在 F 左边 1.5 ÷ e 处，e 越小准线越远，e → 0 时准线退到无穷远，曲线变成以 F 为圆心的圆。</p>
     <div class="stage"><canvas id="c3" height="340" role="img" data-i18n-aria="s3t" aria-label="能不能用一个数，把圆、椭圆、抛物线、双曲线排成一条线？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="lgF">焦点 F 与 PF</span></span><span class="lg"><span class="sw sw-vdash"></span><span data-i18n="lgDir">紫色虚线 = 准线</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgCurE">当前 e 的曲线</span></span><span class="lg"><span class="sw sw-faint"></span><span data-i18n="lgSeenE">淡色 = 之前的 e（抛物线 e = 1 为橙色）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgPD">PD（P 到准线的垂直距离）</span></span></p>
 <div class="controls">
 <label><span data-i18n="eSlider">离心率 e</span><output id="e3v"></output><input id="e3" data-step="3" type="range" min="0" max="2.5" step="0.05" value="0.6"></label>
-<label><span data-i18n="thSlider">点 P 的方向（从 F 看过去的角度）</span><output id="t3v"></output><input id="t3" data-step="3" type="range" min="-180" max="180" step="1" value="60"></label>
+<label><span data-i18n="thSlider">点 P 的方向（从 F 看过去的角度）</span><output id="t3v"></output><input id="t3" data-step="3" type="range" min="-180" max="180" step="1" value="80"></label>
 </div>
 <div class="btn-row"><button class="btn primary" id="sweep3" type="button" data-step="3" data-i18n="sweepE">把 e 从 0.2 扫到 2.0</button><button class="btn" id="clear3" type="button" data-step="3" data-i18n="clearGhosts">清除淡色曲线</button></div>
 <p class="readout" id="r3txt" aria-live="polite"></p>
@@ -100,7 +100,7 @@
     <p class="step-kicker" data-i18n="k3">反射聚焦</p>
     <h2 data-i18n="h3t">焦点为什么能聚光？</h2>
     <p class="explain" data-i18n-html="x3p1">抛物线形的镜子把平行光反射到同一点，椭圆形的镜子把一个焦点发出的光送到另一个焦点。卫星天线用前一条；在椭圆形的「耳语廊」里，站在一个焦点轻声说话，另一个焦点的人能听清，用的是后一条（<a class="xlink" href="https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections" rel="noopener">OpenStax</a>）。</p>
-    <p class="explain" data-i18n-html="s4e">把曲线做成镜子，光碰到镜面时按<strong>反射定律</strong>弹开：入射光和反射光与镜面法线（垂直于镜面的线）的夹角相等（<a href="../../../physics/optics/reflection-refraction/#step0">反射与折射：入射角等于反射角</a>）。抛物线镜：竖直落下的平行光，反射后都穿过焦点。椭圆镜：从一个焦点射出的光，反射后都穿过另一个焦点。这里的反射方向是按镜面在每个落点的法线逐条算出来的。按「发射」，每条光线上放一个光脉冲，以同样的速度前进：因为每条路程一样长，它们会同时到达焦点。</p>
+    <p class="explain" data-i18n-html="s4e">把曲线做成镜子，光碰到镜面时按<strong>反射定律</strong>弹开：入射光和反射光与镜面法线（垂直于镜面的线）的夹角相等（<a href="../../../physics/optics/reflection-refraction/#step0">反射与折射：入射角等于反射角</a>）。这里的反射方向是按镜面在每个落点的法线逐条算出来的。按「发射」，每条光线上放一个光脉冲，以同样的速度前进：因为每条路程一样长，它们会同时到达焦点。</p>
     <div class="stage"><canvas id="c4" height="360" role="img" data-i18n-aria="s4t" aria-label="为什么叫「焦点」？抛物面和椭圆面怎样把光汇到一点？"></canvas></div>
 <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgMirror">镜面</span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="lgIn">入射光</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgOut">反射光</span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="lgFoci">焦点</span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="lgPulse">白点 = 同速前进的光脉冲</span></span></p>
 <div class="btn-row"><button class="btn toggle" id="mir4par" type="button" data-step="4" data-i18n="mirPar">抛物线镜（平行光）</button><button class="btn toggle" id="mir4ell" type="button" data-step="4" data-i18n="mirEll">椭圆镜（从一个焦点出发）</button></div>
@@ -121,7 +121,7 @@
 <div class="btn-row"><button class="btn" type="button" data-q4="1" data-step="4" data-i18n="q4p1">圆</button><button class="btn" type="button" data-q4="2" data-step="4" data-i18n="q4p2">椭圆</button><button class="btn" type="button" data-q4="3" data-step="4" data-i18n="q4p3">抛物线</button><button class="btn" type="button" data-q4="4" data-step="4" data-i18n="q4p4">双曲线</button><button class="btn" type="button" data-q4="5" data-step="4" data-i18n="q4p5">斜放的椭圆</button></div>
 <div class="controls"><label><span data-i18n="q4A">x² 的系数 A</span><output id="qAv"></output><input id="qA" data-step="4" type="range" min="-3" max="3" step="0.1" value="1"></label><label><span data-i18n="q4B">xy 的系数 B</span><output id="qBv"></output><input id="qB" data-step="4" type="range" min="-3" max="3" step="0.1" value="0"></label><label><span data-i18n="q4C">y² 的系数 C</span><output id="qCv"></output><input id="qC" data-step="4" type="range" min="-3" max="3" step="0.1" value="1"></label><label><span data-i18n="q4E">y 的系数 E</span><output id="qEv"></output><input id="qE" data-step="4" type="range" min="-3" max="3" step="0.1" value="0"></label></div>
 <p class="readout" id="rq" aria-live="polite"></p>
-    <p class="explain" data-i18n-html="x4p2">先按「椭圆」，再慢慢把 C 拖过 0：C 是正数时曲线闭合；C = 0 时是两条平行线；C 变成负数，它就张开成双曲线。再按「抛物线」，把 E 拖到 0，看抛物线怎样退化。</p>
+    <p class="explain" data-i18n-html="x4p2">先按「椭圆」，再慢慢把 C 拖过 0：C 是正数时曲线闭合；C = 0 时是两条平行线；C 变成负数，它就张开成双曲线。再按「抛物线」，把 E 拖到 0，看抛物线怎样退化。一般的方程里还可以有 x 的一次项 Dx。它不出现在 B² − 4AC 里，所以判断是哪一类的方法不变；但它会移动曲线、改变大小，也会影响图像是否退化：y² = 1 是两条平行线，y² + x = 1 却是抛物线。</p>
   </div>
 </section>
 
@@ -129,7 +129,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k7">例题</p>
     <h2 data-i18n="h7t">圆锥曲线例题</h2>
-    <ol class="calc"><li data-i18n-html="x7l1i0"><strong>椭圆 x²/25 + y²/9 = 1 的焦点和离心率：</strong>a = 5，b = 3，c = √(25 − 9) = 4。焦点在 (−4, 0) 和 (4, 0)，e = 4 ÷ 5 = <strong>0.8</strong>，任一点到两焦点的距离之和是 2a = 10。</li><li data-i18n-html="x7l1i1"><strong>双曲线 x²/9 − y²/16 = 1：</strong>c = √(9 + 16) = 5，e = 5 ÷ 3 ≈ <strong>1.67</strong>，渐近线是 y = ±(4/3)x。注意双曲线用加号，椭圆用减号。</li><li data-i18n-html="x7l1i2"><strong>碟形天线的焦点：</strong>口径 60 cm，深 9 cm，截面是 y = x²/(4f)。边缘处 x = 30，y = 9，所以 f = 30² ÷ (4 × 9) = <strong>25 cm</strong>，接收头放在碟底正前方 25 cm 处。</li><li data-i18n-html="x7l1i3"><strong>x² + xy + y² = 1 是什么曲线？</strong>B² − 4AC = 1 − 4 = −3，小于 0，是<strong>椭圆</strong>。xy 项让它斜着放。</li></ol>
+    <ol class="calc"><li data-i18n-html="x7l1i0"><strong>椭圆 x²/25 + y²/9 = 1 的焦点和离心率：</strong>a = 5，b = 3，c = √(25 − 9) = 4。焦点在 (−4, 0) 和 (4, 0)，e = 4 ÷ 5 = <strong>0.8</strong>，任一点到两焦点的距离之和是 2a = 10。</li><li data-i18n-html="x7l1i1"><strong>双曲线 x²/9 − y²/16 = 1：</strong>c = √(9 + 16) = 5，e = 5 ÷ 3 ≈ <strong>1.67</strong>，渐近线（两支向外越来越靠近的两条直线）是 y = ±(4/3)x。注意双曲线用加号，椭圆用减号。</li><li data-i18n-html="x7l1i2"><strong>碟形天线的焦点：</strong>口径 60 cm，深 9 cm，截面是 y = x²/(4f)。边缘处 x = 30，y = 9，所以 f = 30² ÷ (4 × 9) = <strong>25 cm</strong>，接收头放在碟底正前方 25 cm 处。</li><li data-i18n-html="x7l1i3"><strong>x² + xy + y² = 1 是什么曲线？</strong>B² − 4AC = 1 − 4 = −3，小于 0，是<strong>椭圆</strong>。xy 项让它斜着放。</li></ol>
   </div>
 </section>
 

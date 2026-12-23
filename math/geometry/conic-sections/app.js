@@ -242,7 +242,7 @@ function draw3() {
   if (!inView) line = t('s3inf');
   else if (e === 0) line = t('s3circle', { pf: f2(q.pf) });
   else line = t('s3readout', { pf: f2(q.pf), pd: f2(q.pd), ratio: f3(q.ratio), branch: M.polarR(e, th) < 0 ? t('farBranch') : '' });
-  $('r3txt').textContent = t('s3kind', { e: e.toFixed(2), kind: t('k_' + kd), d: isFinite(dx) ? f2(-dx) : '∞' }) + line;
+  $('r3txt').textContent = t('s3kind', { e: e.toFixed(2), kind: t('k_' + kd) }) + (isFinite(dx) ? t('s3dir', { d: f2(-dx) }) : '') + line;
 }
 
 /* ---------- step 4: reflection ---------- */
@@ -329,7 +329,8 @@ function setup() {
   $('mode2diff').addEventListener('click', () => { stopAnim('s2'); s2.mode = 'diff'; $('a2').value = 1.6; $('cs2').value = 2.6; s2.trail.clear(); mark2(num('p2')); draw2(); });
   $('draw2').addEventListener('click', () => {
     s2.trail.clear();
-    animate('s2', 6000, p => { const k = Math.min(199, Math.floor(p * 200)); for (let q = 0; q <= k; q++) s2.trail.add(q); $('p2').value = (k / 200).toFixed(3); draw2(); });
+    animate('s2', 6000, p => { const k = Math.min(199, Math.floor(p * 200)); for (let q = 0; q <= k; q++) s2.trail.add(q); // the hyperbola's run ends outside the picture, so bring the pencil back to the vertex
+      $('p2').value = k === 199 && s2.mode === 'diff' ? 0.25 : (k / 200).toFixed(3); draw2(); });
   });
   $('clear2').addEventListener('click', () => { stopAnim('s2'); s2.trail.clear(); mark2(num('p2')); draw2(); });
   mark2(num('p2'));
