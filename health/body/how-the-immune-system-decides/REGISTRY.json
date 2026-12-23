@@ -1,0 +1,244 @@
+{
+  "slug": "how-the-immune-system-decides",
+  "path": "health/body/how-the-immune-system-decides/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "免疫系统怎么分清敌我",
+    "en": "How the Immune System Works: Telling Friend from Foe"
+  },
+  "desc": {
+    "zh": "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。",
+    "en": "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained."
+  },
+  "tags": [
+    {
+      "zh": "免疫学",
+      "en": "Immunology"
+    },
+    {
+      "zh": "过敏与自身免疫",
+      "en": "Allergy & Autoimmunity"
+    },
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "innate-vs-adaptive-immunity",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "先天免疫和适应性免疫",
+        "en": "Innate and adaptive immunity"
+      },
+      "desc": {
+        "zh": "先天免疫几分钟到几小时内动手，只认微生物的常见特征；适应性免疫要好几天，每个细胞带一种独有的受体。",
+        "en": "Innate immunity acts within minutes to hours on features common to microbes; adaptive immunity takes days, and each of its cells carries its own receptor."
+      },
+      "aliases": {
+        "zh": [
+          "免疫系统怎么工作",
+          "免疫系统如何工作",
+          "先天免疫",
+          "固有免疫",
+          "适应性免疫",
+          "获得性免疫",
+          "先天免疫和适应性免疫的区别"
+        ],
+        "en": [
+          "how does the immune system work",
+          "innate immunity",
+          "adaptive immunity",
+          "innate vs adaptive immunity"
+        ]
+      },
+      "relatedPages": [
+        "how-vaccines-work"
+      ]
+    },
+    {
+      "id": "vdj-recombination",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "V(D)J 重组：一百多段基因拼出上亿种受体",
+        "en": "V(D)J recombination: billions of receptors from a few parts"
+      },
+      "desc": {
+        "zh": "抗体和 T 细胞受体由几类基因片段随机拼成，零件相加、拼法相乘，接缝处再随机添减字母。",
+        "en": "Antibodies and T cell receptors are joined at random from a few kinds of gene segment; combinations multiply, and random letters at the seams multiply them again."
+      },
+      "aliases": {
+        "zh": [
+          "V(D)J 重组",
+          "抗体多样性",
+          "免疫受体库",
+          "基因片段重排",
+          "免疫系统怎么识别病毒"
+        ],
+        "en": [
+          "V(D)J recombination",
+          "antibody diversity",
+          "immune repertoire",
+          "how do antibodies recognize new viruses"
+        ]
+      },
+      "relatedPages": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "id": "clonal-selection",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "克隆选择：病毒挑出认得它的细胞",
+        "en": "Clonal selection: the virus picks the cells that fit"
+      },
+      "desc": {
+        "zh": "抗原不教细胞造抗体，只从现成的细胞里选出合适的，让它们带着同一种受体大量扩增。",
+        "en": "An antigen does not teach cells to make antibodies; it selects suitable ones already present, which multiply into clones with the same receptor."
+      },
+      "aliases": {
+        "zh": [
+          "克隆选择",
+          "克隆扩增",
+          "为什么淋巴结会肿"
+        ],
+        "en": [
+          "clonal selection theory",
+          "clonal expansion",
+          "why do lymph nodes swell"
+        ]
+      },
+      "relatedPages": [
+        "how-vaccines-work",
+        "natural-selection"
+      ]
+    },
+    {
+      "id": "affinity-maturation",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "亲和力成熟：抗体越打越准",
+        "en": "Affinity maturation: how antibodies improve"
+      },
+      "desc": {
+        "zh": "B 细胞在生发中心里故意突变受体基因，再争抢抗原，几轮以后留下抓得更紧的抗体。",
+        "en": "In germinal centres B cells mutate their receptor genes and compete for antigen; after several rounds the surviving antibodies grip more tightly."
+      },
+      "aliases": {
+        "zh": [
+          "亲和力成熟",
+          "体细胞高频突变",
+          "生发中心"
+        ],
+        "en": [
+          "affinity maturation",
+          "somatic hypermutation",
+          "germinal center"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "how-vaccines-work"
+      ]
+    },
+    {
+      "id": "allergy-ige-mast-cells",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "为什么会过敏：IgE 和肥大细胞",
+        "en": "What causes allergies: IgE and mast cells"
+      },
+      "desc": {
+        "zh": "第一次接触让肥大细胞插上 IgE，没有症状；再次接触，过敏原拉住 IgE，几分钟内放出组胺。",
+        "en": "First contact arms mast cells with IgE and causes no symptoms; on a later contact the allergen links the IgE and histamine is released within minutes."
+      },
+      "aliases": {
+        "zh": [
+          "过敏",
+          "为什么会过敏",
+          "肥大细胞",
+          "免疫球蛋白E",
+          "花粉过敏"
+        ],
+        "en": [
+          "why do we have allergies",
+          "what causes allergies",
+          "mast cells",
+          "IgE antibodies",
+          "histamine"
+        ]
+      },
+      "relatedPages": [
+        "bayes-diagnostics"
+      ]
+    },
+    {
+      "id": "self-tolerance-autoimmunity",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "免疫耐受与自身免疫",
+        "en": "Immune tolerance and autoimmune disease"
+      },
+      "desc": {
+        "zh": "胸腺淘汰抓自己太紧的 T 细胞，漏网的靠外围几道刹车管住；几道刹车同时失灵，就可能出现自身免疫病。",
+        "en": "The thymus removes T cells that grip self too tightly, and brakes outside it hold the escapees; autoimmune disease can follow when several brakes fail together."
+      },
+      "aliases": {
+        "zh": [
+          "自身免疫病",
+          "免疫耐受",
+          "胸腺选择",
+          "调节性T细胞",
+          "免疫系统为什么攻击自己"
+        ],
+        "en": [
+          "what causes autoimmune disease",
+          "immune tolerance",
+          "thymic selection",
+          "regulatory T cells",
+          "why does the immune system attack the body"
+        ]
+      },
+      "relatedPages": [
+        "why-we-age"
+      ]
+    },
+    {
+      "id": "immunology-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "免疫学的前沿（2026）",
+        "en": "The frontier of immunology (2026)"
+      },
+      "desc": {
+        "zh": "松开刹车治癌症、CAR-T 重置自身免疫、引导抗体进化的疫苗，以及仍有争议的危险模型和“增强免疫力”产品。",
+        "en": "Releasing brakes against cancer, resetting autoimmunity with CAR-T, vaccines that steer antibody evolution, and disputes over the danger model and immune-boosting products."
+      },
+      "aliases": {
+        "zh": [
+          "免疫学前沿",
+          "CAR-T",
+          "免疫检查点",
+          "癌症免疫治疗"
+        ],
+        "en": [
+          "immunology frontier",
+          "CAR T cells",
+          "immune checkpoint inhibitors",
+          "cancer immunotherapy"
+        ]
+      },
+      "relatedPages": [
+        "how-drugs-work"
+      ]
+    }
+  ]
+}

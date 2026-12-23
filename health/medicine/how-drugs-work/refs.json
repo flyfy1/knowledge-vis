@@ -53,6 +53,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch7.p4",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p5",
    "to": "body-in-balance",
    "anchor": "ch8"
@@ -68,7 +73,17 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-the-immune-system-decides",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "enzymes",
   "body-in-balance",
