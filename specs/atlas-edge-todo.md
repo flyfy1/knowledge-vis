@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2229 linked page pairs · 1391 covered by an atlas edge · 14 with no concept on one side · **824 to do**.
+2249 linked page pairs · 1403 covered by an atlas edge · 14 with no concept on one side · **832 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -1439,6 +1439,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
 
+## 进化是怎么发生的 / How Evolution Works → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `how-evolution-works#ch3` → `why-farming-began#ch4`: selection-coefficient-fixation → domestication-syndrome
+
 ## 进化是怎么发生的 / How Evolution Works → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
@@ -2820,6 +2824,30 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-black-death-changed#ch10` → `why-dynasties-cycle#ch7`
 
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
+
+- `why-farming-began#ch1` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `why-farming-began#ch3` → `carbon-cycle#step2`: ? → carbon-cycle
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 进化是怎么发生的 / How Evolution Works
+
+- `why-farming-began#ch4` → `how-evolution-works#ch3`: domestication-syndrome → selection-coefficient-fixation
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
+
+- `why-farming-began#ch5` → `energy-pyramid#step1`: ? → energy-pyramid
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `why-farming-began#ch8` → `why-dynasties-cycle#ch2`: population-ratchet-farming → demographic-fiscal-model
+
+## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `why-farming-began#ch8` → `what-the-black-death-changed#ch6`: population-ratchet-farming → labour-scarcity-real-wages
+
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
 
 - `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
@@ -2842,6 +2870,10 @@ anchor; a link to the page top has no anchor).
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+- `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
 

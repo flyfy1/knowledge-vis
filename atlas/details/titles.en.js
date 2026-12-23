@@ -1208,6 +1208,7 @@ Auctions: bidding and telling the truth
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
+Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
 Interest rates & bond prices · rates up, prices down
@@ -1227,6 +1228,7 @@ Zipf's law: the second is half the first
 The level-payment (annuity) formula
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
+The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 Comparing Gini coefficients by country
 Heaps' law: the more you read, the slower new words come
@@ -1240,6 +1242,7 @@ The Wall Street crash of 1929
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
+Independent Origins of Agriculture
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
@@ -1258,6 +1261,7 @@ The Great Divergence: Britain and the Yangzi Delta
 The gold standard between the wars
 Redundancy and entropy rate of language
 The median voter theorem
+The Health Cost of Early Farming
 Preferential attachment and hubs: scale-free networks
 Money growth and inflation
 r > g and the tail of the wealth distribution
@@ -1272,12 +1276,14 @@ The friendship paradox: your friends have more friends
 Who wins and loses from inflation
 Intergenerational income mobility
 Prepaying: shorten the term or lower the payment
+The Farming Ratchet
 How much pro-natal policies achieve
 The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 Epidemics and Scapegoats
+How Farming Spread
 Floating rates: what a rate change does to the payment
 Glottochronology: why the word clock fails
 Explaining the Industrial Revolution: A Ledger and the Frontier
@@ -1289,6 +1295,7 @@ The population frontier (December 2026)
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
+Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks

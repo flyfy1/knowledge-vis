@@ -71,6 +71,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

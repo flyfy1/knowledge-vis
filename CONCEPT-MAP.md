@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1631 个概念 · 2857 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1638 个概念 · 2865 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3964,6 +3964,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
+| 采集一小时换多少 / Foraging Return Rates | ../history/economy/why-farming-began/#ch2 | why-farming-began |
 | 基尼系数：意思和算法 / The Gini coefficient: meaning and calculation | ../society/inequality/why-the-rich-get-richer/#ch1 | why-the-rich-get-richer |
 | 大萧条的几种解释 / Explanations of the Great Depression | ../history/economy/what-caused-the-great-depression/#ch11 | what-caused-the-great-depression |
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
@@ -3983,6 +3984,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 月供公式（等额本息） / The level-payment (annuity) formula | ../economics/money/where-a-mortgage-payment-goes/#ch2 | where-a-mortgage-payment-goes |
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
+| 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
@@ -3996,6 +3998,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
+| 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
 | 工业启蒙：知识和手艺之间的桥（Mokyr） / The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch5 | why-the-industrial-revolution-started-in-britain |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
 | 形声字：形旁给类别，声旁给一个被磨模糊的读音 / Phono-semantic compounds: a meaning class and a worn sound hint | ../language/writing/how-chinese-characters-work/#ch3 | how-chinese-characters-work |
@@ -4014,6 +4017,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 两次大战之间的金本位 / The gold standard between the wars | ../history/economy/what-caused-the-great-depression/#ch5 | what-caused-the-great-depression |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
+| 农业的健康代价 / The Health Cost of Early Farming | ../history/economy/why-farming-began/#ch7 | why-farming-began |
 | 优先连接与枢纽：无标度网络 / Preferential attachment and hubs: scale-free networks | ../society/networks/how-small-choices-become-big-patterns/#ch4 | how-small-choices-become-big-patterns |
 | 货币数量与通胀 / Money growth and inflation | ../economics/money/where-money-comes-from/#ch4 | where-money-comes-from |
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
@@ -4028,12 +4032,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 通胀的赢家和输家 / Who wins and loses from inflation | ../economics/money/where-money-comes-from/#ch5 | where-money-comes-from |
 | 代际收入流动 / Intergenerational income mobility | ../society/inequality/why-the-rich-get-richer/#ch8 | why-the-rich-get-richer |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
+| 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
 | 猴子打字也有齐夫律：什么解释才算解释 / Monkeys typing obey Zipf too: what counts as an explanation | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch5 | why-a-few-words-do-most-of-the-work |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | ../history/economy/what-the-black-death-changed/#ch9 | what-the-black-death-changed |
+| 农业怎么传开 / How Farming Spread | ../history/economy/why-farming-began/#ch9 | why-farming-began |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
 | 语言年代学：词汇时钟为什么不准 / Glottochronology: why the word clock fails | ../language/change/how-languages-change/#ch9 | how-languages-change |
 | 工业革命的几种解释：一张账与前沿 / Explaining the Industrial Revolution: A Ledger and the Frontier | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch10 | why-the-industrial-revolution-started-in-britain |
@@ -4045,6 +4051,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
 | 策略投票与吉巴德–萨特斯韦特定理 / Strategic voting and the Gibbard–Satterthwaite theorem | ../society/civics/same-votes-different-winner/#ch5 | same-votes-different-winner |
+| 农业起源的前沿 / Open Questions on the Origins of Agriculture | ../history/economy/why-farming-began/#ch11 | why-farming-began |
 | 真实年利率：内部收益率与分期手续费 / The true annual rate: IRR and flat-fee instalments | ../economics/money/where-a-mortgage-payment-goes/#ch7 | where-a-mortgage-payment-goes |
 | 阿罗不可能定理 / Arrow's impossibility theorem | ../society/civics/same-votes-different-winner/#ch6 | same-votes-different-winner |
 | 前沿：真实社交网络上的大规模实验 / Frontier: large-scale experiments on real social networks | ../society/networks/how-small-choices-become-big-patterns/#ch7 | how-small-choices-become-big-patterns |
@@ -4398,7 +4405,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-365 个页面拥有 1628 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+366 个页面拥有 1635 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7956,6 +7963,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | `history/economy/what-the-black-death-changed/#ch8` |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | `history/economy/what-the-black-death-changed/#ch9` |
 | 古 DNA 与黑死病：前沿与争论（2026） / Ancient DNA and the Black Death: Open Questions (2026) | `history/economy/what-the-black-death-changed/#ch11` |
+
+### 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
+
+`history/economy/why-farming-began/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 采集一小时换多少 / Foraging Return Rates | `history/economy/why-farming-began/#ch2` |
+| 野草怎么变成庄稼 / The Domestication Syndrome | `history/economy/why-farming-began/#ch4` |
+| 农业的几个起点 / Independent Origins of Agriculture | `history/economy/why-farming-began/#ch6` |
+| 农业的健康代价 / The Health Cost of Early Farming | `history/economy/why-farming-began/#ch7` |
+| 种地的棘轮 / The Farming Ratchet | `history/economy/why-farming-began/#ch8` |
+| 农业怎么传开 / How Farming Spread | `history/economy/why-farming-began/#ch9` |
+| 农业起源的前沿 / Open Questions on the Origins of Agriculture | `history/economy/why-farming-began/#ch11` |
 
 ### 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 

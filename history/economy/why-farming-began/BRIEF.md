@@ -93,3 +93,12 @@ Test expectations changed with the page: `ch9.twenty` 29% to 31% (preset 39 to 3
 Still open: not re-read by the reviewer: Bowles and Choi 2019, Colledge and Conolly 2010, the full text of Fuller 2009 (abstract gives 27% and 39%, not the decimals), Allaby 2017 and 2021 (2017 abstract read), Shennan 2013 (abstract; the 30–60% is not in it), Kavanagh 2018, Zhang 2024 and Wood 1992. No DNA found for the first farmers of the Alps. The Pearl River objection and the Jiahu dispute rest on search extracts.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking unavailable), independent review: cold read zh and en, sources, models re-derived, build, model, browser and canvas checks.
+
+## Status 2026-12-23 (registrar)
+
+Registered as history/economy, stage senior. 8 of the 11 proposed edges added. Left out: radioactive-decay-half-life, carbon-cycle and energy-pyramid,
+because chapters 1, 3 and 5 have no concept of their own to point at; their text links stay. Links made live: how-evolution-works (ch4),
+what-the-black-death-changed and why-dynasties-cycle (ch8). Back-links added on why-the-industrial-revolution-started-in-britain (ch1),
+natural-selection (step 0), logistic-growth (step 1), how-evolution-works (ch3), why-dynasties-cycle (ch2), random-walks (ch3) and numbers-lie (c3).
+tests/models.cjs: the draft check is now "live", and the two collision checks skip this essay's own concepts, which are in the registry since registration;
+a clash with any other page still fails.

@@ -363,6 +363,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-probability-fools-us",
   "what-sleep-does",
   "why-spicy-is-not-a-taste",
+  "why-farming-began",
   "scarcity-moves"
 ];
 
@@ -2889,6 +2890,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "黑死病死了多少人，怎么传开，怎么结束，是不是它终结了封建制度？用六个可以动手的模型，对照古 DNA、工资记录和各国档案，把定论和争论分开讲。", en: "How many people died in the Black Death, how it spread, how it ended, and whether it ended feudalism: six hands-on models set against DNA and wage records." },
     tags: [{ zh: "黑死病", en: "Black Death" }, { zh: "鼠疫", en: "plague" }, { zh: "中世纪", en: "Middle Ages" }, { zh: "劳工法", en: "Statute of Labourers" }, { zh: "农奴制", en: "serfdom" }, { zh: "古 DNA", en: "ancient DNA" }],
     category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/what-the-black-death-changed/", created: "2026-12-23"
+  },
+  {
+    slug: "why-farming-began",
+    title: { zh: "新石器革命：人类为什么开始种地", en: "The Neolithic Revolution: Why Did Humans Start Farming?" },
+    desc: { zh: "人类为什么开始种地，农业是怎么起源的，水稻起源于哪里？用五个可以动手的模型，把气候、人口、宴会等几种解释和谷粒、骨头、古 DNA 的证据放在一起看。", en: "Why did humans start farming, and was agriculture a mistake? Five hands-on models test the causes of the Neolithic Revolution against seeds, bones and DNA." },
+    tags: [{ zh: "新石器革命", en: "Neolithic Revolution" }, { zh: "农业起源", en: "origins of agriculture" }, { zh: "驯化", en: "domestication" }, { zh: "水稻", en: "rice" }, { zh: "考古", en: "archaeology" }, { zh: "古 DNA", en: "ancient DNA" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/why-farming-began/", created: "2026-12-23"
   },
   {
     slug: "why-the-industrial-revolution-started-in-britain",

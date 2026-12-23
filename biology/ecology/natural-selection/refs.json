@@ -3,6 +3,11 @@
  "page": "natural-selection",
  "refs": [
   {
+   "from": "s0e",
+   "to": "why-farming-began",
+   "anchor": "ch4"
+  },
+  {
    "from": "s1e",
    "to": "how-languages-change",
    "anchor": "ch5"
@@ -63,6 +68,15 @@
    "links": [
     {
      "from": null,
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step2"
     }
    ]

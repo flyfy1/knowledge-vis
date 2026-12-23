@@ -23,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.p2",
+   "to": "how-evolution-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p3",
    "to": "energy-pyramid",
    "anchor": "step1"
@@ -43,6 +48,16 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "why-dynasties-cycle",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch9.p3",
    "to": "random-walks",
    "anchor": "ch3"
@@ -53,16 +68,75 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "scarcity-moves",
-  "natural-selection",
   "food-web",
-  "numbers-lie",
   "public-health",
-  "logistic-growth",
-  "why-the-industrial-revolution-started-in-britain",
-  "random-walks",
   "how-we-know-what-causes-what"
  ],
  "bindings": [

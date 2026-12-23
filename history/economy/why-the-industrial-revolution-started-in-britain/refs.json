@@ -33,6 +33,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch2.p5",
    "to": "why-some-countries-got-rich",
    "anchor": "ch1"
@@ -84,6 +89,15 @@
     {
      "from": "ch10",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
     }
    ]
   },

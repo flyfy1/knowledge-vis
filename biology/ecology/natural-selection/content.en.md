@@ -16,7 +16,7 @@ nav0: 0 Who gets eaten
 ::: html step0-1
 :::
 
-This step answers: why does the environment decide which individuals survive? The moth has two heritable colours: light and dark. Birds hunt by sight, and the more a moth contrasts with the bark the easier it is to spot. Let the bark darkness be b (0 is pale, 1 is black). A light moth survives with probability w_light = 1 − k·b and a dark moth with w_dark = 1 − k·(1 − b), with k = 0.5 the predation strength (the chance of being eaten when fully visible). Press "let the birds hunt one round": each moth survives at random with its own survival probability. {#s0e .explain}
+This step answers: why does the environment decide which individuals survive? The moth has two heritable colours: light and dark. Birds hunt by sight, and the more a moth contrasts with the bark the easier it is to spot. Let the bark darkness be b (0 is pale, 1 is black). A light moth survives with probability w_light = 1 − k·b and a dark moth with w_dark = 1 − k·(1 − b), with k = 0.5 the predation strength (the chance of being eaten when fully visible). Press "let the birds hunt one round": each moth survives at random with its own survival probability. People can be the environment without meaning to: sickles and baskets turned wild grasses into crops; see [[why-farming-began#ch4|The Neolithic Revolution, chapter 4]]. {#s0e .explain}
 
 ::: html step0-2
 s0o: Set the bark pale first (b = 0.2) and hunt a few rounds (resetting before each): light moths survive better; then set the bark dark (b = 0.9): the result reverses; compare the measured survival rates in the readout with the formula values (random, so they deviate).

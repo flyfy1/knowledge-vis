@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1631,
-    "edges": 2857,
+    "nodes": 1638,
+    "edges": 2865,
     "trails": 14,
     "questions": 124,
-    "fragments": 336
+    "fragments": 337
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -16550,6 +16550,108 @@
       ]
     },
     {
+      "concept": "foraging-return-rates",
+      "page": "scarcity-moves",
+      "taughtBy": [
+        "opportunity-cost",
+        "marginal-thinking",
+        "sunk-cost",
+        "comparative-advantage",
+        "price-signal",
+        "incentives",
+        "market-failure",
+        "growth-from-ideas",
+        "spending-is-income",
+        "income-to-the-scarce",
+        "institutions-trust",
+        "ai-cheap-thinking",
+        "ai-tasks-wages",
+        "relative-prices-after-ai",
+        "ai-forecast"
+      ]
+    },
+    {
+      "concept": "domestication-syndrome",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "independent-origins-agriculture",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "neolithic-health-cost",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "neolithic-health-cost",
+      "page": "public-health",
+      "taughtBy": [
+        "positive-predictive-value",
+        "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "population-ratchet-farming",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "population-ratchet-farming",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "farming-spread-wave",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "agriculture-origins-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "protein-hydrolysis-taste",
       "page": "enzymes",
       "taughtBy": [
@@ -18987,10 +19089,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3576160,
+  "sizeBytes": 3585709,
   "questionsBytes": 173006,
-  "combinedBytes": 3749166,
-  "indexBytes": 65075,
+  "combinedBytes": 3758715,
+  "indexBytes": 65323,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205946,
@@ -19005,13 +19107,13 @@
     "systems.edges": 120968,
     "systems.questions": 21577,
     "measurement.nodes": 56751,
-    "measurement.edges": 207688,
+    "measurement.edges": 209077,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 98094,
     "matter.questions": 7898,
     "life.nodes": 133327,
-    "life.edges": 117139,
+    "life.edges": 117591,
     "life.questions": 2806,
     "earth.nodes": 53182,
     "earth.edges": 90490,
@@ -19019,19 +19121,19 @@
     "computing.nodes": 510579,
     "computing.edges": 480606,
     "computing.questions": 2766,
-    "society.nodes": 328582,
-    "society.edges": 482637,
+    "society.nodes": 332938,
+    "society.edges": 486330,
     "society.questions": 3743,
     "tech.nodes": 59292,
     "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 61451,
-    "titles.en": 72047
+    "titles.zh": 61602,
+    "titles.en": 72248
   },
   "titleBytes": {
-    "zh": 61451,
-    "en": 72047
+    "zh": 61602,
+    "en": 72248
   },
-  "upfrontBytes": 137122
+  "upfrontBytes": 137571
 }

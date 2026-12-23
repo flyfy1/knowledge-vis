@@ -8,6 +8,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s1e",
+   "to": "why-farming-began",
+   "anchor": "ch8"
+  },
+  {
    "from": "s2e",
    "to": "how-languages-change",
    "anchor": "ch4"
@@ -51,6 +56,15 @@
    "links": [
     {
      "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch8",
      "to": null
     }
    ]

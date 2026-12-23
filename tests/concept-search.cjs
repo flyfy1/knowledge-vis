@@ -1246,6 +1246,16 @@ chapters.push(
   ['为什么越吃越能吃辣', 'how to build spice tolerance', SPICY + '#ch7'],
   ['吃辣会得胃溃疡吗', 'does spicy food cause ulcers', SPICY + '#ch9'],
 );
+// why-farming-began (2026-12-23, history/economy).
+const FARM = 'history/economy/why-farming-began/';
+chapters.push(
+  ['最优觅食', 'optimal foraging theory', FARM + '#ch2'],
+  ['作物驯化', 'crop domestication', FARM + '#ch4'],
+  ['水稻起源于哪里', 'where did farming begin', FARM + '#ch6'],
+  ['骨学悖论', 'osteological paradox', FARM + '#ch7'],
+  ['农业陷阱', 'neolithic demographic transition', FARM + '#ch8'],
+  ['农业的传播', 'demic diffusion', FARM + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

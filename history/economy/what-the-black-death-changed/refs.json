@@ -102,6 +102,15 @@
    ]
   },
   {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-the-industrial-revolution-started-in-britain",
    "links": [
     {

@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.limit",
+   "to": "why-farming-began",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -200,6 +205,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch3"
     }
    ]
