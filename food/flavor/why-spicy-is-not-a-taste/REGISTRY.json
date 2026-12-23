@@ -1,0 +1,225 @@
+{
+  "slug": "why-spicy-is-not-a-taste",
+  "path": "food/flavor/why-spicy-is-not-a-taste/",
+  "category": "food",
+  "subtopic": "flavor",
+  "stage": "senior",
+  "title": {
+    "zh": "辣为什么不是一种味道",
+    "en": "Why Spicy Is Not a Taste"
+  },
+  "desc": {
+    "zh": "辣不是味道，是辣椒素骗了嘴里感觉烫的神经。从辣椒素、史高维尔辣度单位讲到花椒的麻、喝牛奶管不管用、能不能越吃越能吃，以及吃辣对身体好不好。",
+    "en": "Spicy is not a taste: capsaicin tricks nerves that sense heat. What Scoville units measure, whether milk helps, and if tolerance can be built."
+  },
+  "tags": [
+    {
+      "zh": "风味",
+      "en": "Flavor"
+    },
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "感觉",
+      "en": "Senses"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "capsaicin-trpv1",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "辣椒素和 TRPV1：烫的假警报",
+        "en": "Capsaicin and TRPV1: a false heat alarm"
+      },
+      "desc": {
+        "zh": "辣椒素让感觉烫的 TRPV1 通道在体温下打开，所以辣是触痛觉，不是味觉。",
+        "en": "Capsaicin makes TRPV1, the channel that senses heat, open at body temperature, so spiciness is pain and heat, not a taste."
+      },
+      "aliases": {
+        "zh": [
+          "辣椒素是什么",
+          "辣是味觉还是痛觉",
+          "TRPV1",
+          "为什么辣会觉得烫",
+          "化学感觉"
+        ],
+        "en": [
+          "what is capsaicin",
+          "is spicy a taste",
+          "TRPV1 receptor",
+          "why does chili feel hot",
+          "chemesthesis"
+        ]
+      },
+      "relatedPages": [
+        "action-potential",
+        "how-drugs-work",
+        "neuroscience-basics"
+      ]
+    },
+    {
+      "id": "sichuan-pepper-tingle",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "花椒的麻",
+        "en": "The tingle of Sichuan pepper"
+      },
+      "desc": {
+        "zh": "花椒里的山椒素让触觉神经自己响起来，感觉像每秒约五十次的震动；和辣不是一回事。",
+        "en": "Sanshool in Sichuan pepper sets off touch nerves, which feels like a vibration of about 50 beats a second. It is not the burn of chilli."
+      },
+      "aliases": {
+        "zh": [
+          "花椒为什么麻",
+          "麻和辣的区别",
+          "羟基山椒素"
+        ],
+        "en": [
+          "why Sichuan pepper tingles",
+          "mala sensation",
+          "sanshool"
+        ]
+      },
+      "relatedPages": [
+        "action-potential"
+      ]
+    },
+    {
+      "id": "scoville-scale",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "史高维尔辣度单位",
+        "en": "The Scoville scale"
+      },
+      "desc": {
+        "zh": "最初是稀释多少倍还能勉强尝出辣，现在多用色谱量辣椒素类物质，每公斤 1 毫克约算 16 SHU。",
+        "en": "First the dilution at which the burn can only just be tasted; now mostly measured by chromatography, with 1 mg of capsaicin per kg counted as 16 SHU."
+      },
+      "aliases": {
+        "zh": [
+          "辣度单位",
+          "SHU 是什么",
+          "史高维尔指数",
+          "辣度怎么测"
+        ],
+        "en": [
+          "Scoville heat units",
+          "what is SHU",
+          "how is spiciness measured",
+          "jalapeño Scoville"
+        ]
+      },
+      "relatedPages": [
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "burn-log-dose",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "辣感随浓度的对数增长",
+        "en": "Burn grows with the log of the dose"
+      },
+      "desc": {
+        "zh": "辣椒素每加倍，平均打分只加约 6.5 分（满分 100），不会翻倍。",
+        "en": "Each doubling of capsaicin adds about 6.5 points on a 100-point scale instead of doubling the burn."
+      },
+      "aliases": {
+        "zh": [
+          "辣椒加倍为什么没辣一倍",
+          "辣度翻倍"
+        ],
+        "en": [
+          "why twice the chili is not twice as hot",
+          "Weber–Fechner law"
+        ]
+      },
+      "relatedPages": [
+        "how-drugs-work"
+      ]
+    },
+    {
+      "id": "capsaicin-desensitisation",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "吃辣的敏化和脱敏",
+        "en": "Building tolerance to spicy food"
+      },
+      "desc": {
+        "zh": "实验室里反复给辣椒素，辣感先一路变强，停几分钟反而变钝；两周每天接触，约降四分之一。",
+        "en": "In the lab the burn climbs dose after dose, then dulls after a few minutes' break; two weeks of daily contact lowers it by about a quarter."
+      },
+      "aliases": {
+        "zh": [
+          "能吃辣是练出来的吗",
+          "辣椒素脱敏",
+          "为什么越吃越能吃辣"
+        ],
+        "en": [
+          "how to build spice tolerance",
+          "capsaicin desensitization",
+          "sensitisation"
+        ]
+      },
+      "relatedPages": [
+        "what-makes-people-happy"
+      ]
+    },
+    {
+      "id": "spicy-food-health-evidence",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "吃辣和健康：证据到哪一步",
+        "en": "Spicy food and health: what the evidence shows"
+      },
+      "desc": {
+        "zh": "长寿的说法来自观察研究；没有发现饮食是胃溃疡的主要原因；极浓的辣椒素和儿童要特别小心。",
+        "en": "Claims of longer life rest on observation; diet isn't a main cause of ulcers; extreme capsaicin and children need real care."
+      },
+      "aliases": {
+        "zh": [
+          "吃辣对身体好吗",
+          "吃辣会得胃溃疡吗",
+          "辣椒进眼睛怎么办"
+        ],
+        "en": [
+          "is spicy food bad for you",
+          "does spicy food cause ulcers",
+          "chili in eyes"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "spicy-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "辣：没弄清和还在争的",
+        "en": "Spiciness: open questions"
+      },
+      "desc": {
+        "zh": "练辣时变的是神经末梢还是大脑，牛奶里谁出力，辣椒何时进的中国。",
+        "en": "Whether tolerance changes nerve endings or the brain, what works in milk, and when chillies reached China."
+      },
+      "aliases": {
+        "zh": [
+          "辣的前沿研究"
+        ],
+        "en": [
+          "open questions about spicy food"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}
