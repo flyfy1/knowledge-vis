@@ -111,7 +111,7 @@ async function go(next,{push=true,focus=false,scroll=false}={}){
   busy=null;const moved=shown!==target||!scene;if(push&&(moved||next.node!==undefined||next.origin!==undefined)){if(!moved)save(true);else{const old=shown;shown=target;const camera=view;view=null;save(true);view=camera;shown=old;}}
   shown=target;if(moved)showScene(push);render();
   if(state.node&&!concepts.get(state.node)?.relations)state.node=null;
-  if(focus)$('detail-title')?.focus({preventScroll:true});if(scroll)$('scene').scrollIntoView({behavior:'instant',block:'start'});
+  if(focus)$('detail-title')?.focus({preventScroll:true});if(scroll)$(matchMedia('(max-width:760px)').matches?'detail':'scene').scrollIntoView({behavior:'instant',block:'start'});
   if(state.node)explain(state.node);trace();ahead();
 }
 const openSubject=(id,options)=>go({group:id,node:null},{focus:true,...options}),openConcept=(id,options)=>state.node===id&&shown?undefined:go({node:id},options);

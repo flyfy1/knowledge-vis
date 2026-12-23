@@ -35,6 +35,8 @@
 .subject.concept{display:block;border-left:1px solid #23344b;min-height:96px}.subject.concept strong{font-size:14px;font-weight:600}.subject.concept small{white-space:normal;font-size:12px;line-height:1.5}
 #node-list{content-visibility:auto;contain-intrinsic-size:auto 600px}
 @media(max-width:760px){.planet-label{font-size:11px;max-width:112px}.planet-label.nebula{font-size:12.5px;max-width:96px}.scene{height:460px}.subjects{grid-template-columns:repeat(2,minmax(0,1fr))}.subjects .subject{display:block;padding:9px 11px}.subjects .subject small{display:block;margin-top:3px;white-space:normal}}
+/* Stacked layout: the panel comes right under the picture, so a tapped concept is explained where the reader looks. */
+@media(max-width:760px){.workspace{display:flex;flex-direction:column}.map-panel{display:contents}.map-panel>*{flex:none}#detail{order:1}.interaction,.legend,.semantics,.layout-notes{order:2}.interaction{margin-top:16px}}
 @media(max-width:360px){.scene{height:420px}}
 @media(prefers-reduced-motion:reduce){.scene[data-busy]::after{animation:none}.scene canvas,.scene svg.flat{transition:none}}
 @media(forced-colors:active){.planet-label.gate,.subject{border-color:CanvasText}}

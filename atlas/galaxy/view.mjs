@@ -40,7 +40,7 @@ export function createLabels(box){
         if(shown.size>=limit)break;const size=sizes.get(q.id);if(!size||!q.visible)continue;
         const [w,h]=size,x=Math.max(w/2+4,Math.min(width-w/2-4,q.x));if(Math.abs(x-q.x)>w/2+q.sr)continue;
         for(const y of q.nebula?[q.y-h/2,q.y+q.sr*.55,q.y-q.sr*.55-h]:[q.y+Math.max(8,q.sr*.4),q.y-Math.max(8,q.sr*.4)-h]){
-          if(y<44||y+h>height-6)continue;
+          if(y<(q.nebula?40:width<380?92:62)||y+h>height-6)continue;
           const a={x:x-w/2-3,y:y-2,w:w+6,h:h+4};
           if(taken.some(b=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y))continue;
           taken.push(a);shown.add(q.id);const el=items.get(q.id);el.style.transform=`translate(${Math.round(x-w/2)}px,${Math.round(y)}px)`;el.classList.toggle('faint',q.priority>=2);break;
