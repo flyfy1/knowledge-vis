@@ -8,6 +8,8 @@ export function pageKey(pathname) {
   return /\/$|\.html$/.test(p) ? p : p + '/';
 }
 export const pageHref = (page, lang) => (lang === 'en' ? '/en' : '') + page;
+// Pages whose text can carry notes: all but the lists, the map and our own pages.
+export const notesHere = path => !/^\/($|my-reading\/|reader-privacy\/|offline\/|atlas\/)/.test(pageKey(path));
 export const slugOf = page => page.split('/').filter(Boolean).pop() || '';
 
 // Progress of the same lesson read in its other edition (variants/<edition>/<slug>/) counts too, for marks and totals.
