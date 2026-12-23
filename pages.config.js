@@ -400,6 +400,7 @@ window.KNOWLEDGE_ESSAYS = [
   "will-anyone-want-it",
   "how-attachment-works",
   "what-tests-measure",
+  "how-money-changed-shape",
   "scarcity-moves"
 ];
 
@@ -2955,6 +2956,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
+  },
+  {
+    slug: "how-money-changed-shape",
+    title: { zh: "货币的起源：从贝壳、金本位到今天的钱", en: "The History of Money: From Barter Myth to Gold Standard to Bank Money" },
+    desc: { zh: "货币真是从以物易物来的吗？贝壳、铸币、交子、白银、金本位、银行存款，每换一次形态都是被什么逼的？用五个可以动手的模型，对照史料和检测数据讲清楚。", en: "Did barter really come first? How shells, coins, paper notes, silver, gold and bank records each became money, and what broke them, in five hands-on models." },
+    tags: [{ zh: "货币史", en: "history of money" }, { zh: "铸币", en: "coins" }, { zh: "交子", en: "paper money" }, { zh: "白银", en: "silver" }, { zh: "金本位", en: "gold standard" }, { zh: "数字货币", en: "digital currency" }],
+    category: "history", subtopic: "economy", stage: "senior", status: "live", path: "history/economy/how-money-changed-shape/", created: "2026-12-24"
   },
   {
     slug: "what-caused-the-great-depression",

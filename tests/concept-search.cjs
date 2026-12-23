@@ -1550,6 +1550,17 @@ chapters.push(
   ['MBTI 准吗', 'is the MBTI accurate', TESTS + '#ch9'],
   ['AI 智商测试', 'can AI take an IQ test', TESTS + '#ch11'],
 );
+// how-money-changed-shape (2026-12-24, history/economy).
+const MONEYHIST = 'history/economy/how-money-changed-shape/';
+chapters.push(
+  ['以物易物存在过吗', 'barter myth', MONEYHIST + '#ch1'],
+  ['最早的硬币', 'oldest coins in the world', MONEYHIST + '#ch3'],
+  ['罗马货币贬值', 'roman debasement', MONEYHIST + '#ch4'],
+  ['格雷欣法则', 'bad money drives out good', MONEYHIST + '#ch5'],
+  ['世界上最早的纸币', 'who invented paper money', MONEYHIST + '#ch6'],
+  ['古典金本位', 'how did the gold standard work', MONEYHIST + '#ch9'],
+  ['现金会消失吗', 'what backs money today', MONEYHIST + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

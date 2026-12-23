@@ -23,6 +23,7 @@ The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
 Nominal rate, periodic rate and effective annual rate
+The Origin of Money: Barter or Bookkeeping
 Phonemes & minimal pairs
 How Plague Spreads: Rats, Fleas and Lungs
 Real-time bidding: an auction while the page loads
@@ -40,6 +41,7 @@ The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
+The First Coins
 Bid shading: from second price to first price
 Comparing Gini coefficients by country
 The halo effect: one impression colours every rating
@@ -61,6 +63,7 @@ Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Why bundling can earn more
+Debasement: More Coins from the Same Silver
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
 Fake doors and minimum viable products
@@ -92,6 +95,7 @@ Emotion and sharing
 Equal-principal versus equal-payment repayment
 First-offer effect: who opens, and how high
 The Great Divergence: Britain and the Yangzi Delta
+Gresham's Law
 Language shift across three generations
 The gold standard between the wars
 Redundancy and entropy rate of language
@@ -109,6 +113,7 @@ Tonogenesis: where tones come from
 Brooks's law: adding people to a late project
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
+Paper Money in Song, Yuan and Ming China
 The Condorcet paradox (majority cycles)
 Costly punishment and cooperation
 Dialect continuum: language or dialect
@@ -149,6 +154,7 @@ Frontier: bits per second, bits per character
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
 The population frontier (December 2026)
+Price–Specie Flow and the Classical Gold Standard
 Reference class forecasting: how similar projects turned out
 The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
@@ -162,6 +168,7 @@ The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments
+Money after Gold: Open Questions (2026)
 The frontier of negotiation research: what is not known
 Open questions about online ads (2026)
 The frontier of performance appraisal: what is not known

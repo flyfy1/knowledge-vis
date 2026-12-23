@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1844 个概念 · 3217 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1851 个概念 · 3230 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4098,6 +4098,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
 | 汉字是语素音节文字：不是图画，也不是“表意” / Chinese is a morphosyllabic script: neither pictures nor ideographs | ../language/writing/how-chinese-characters-work/#ch1 | how-chinese-characters-work |
 | 名义年利率、月利率与实际年利率 / Nominal rate, periodic rate and effective annual rate | ../economics/money/where-a-mortgage-payment-goes/#ch1 | where-a-mortgage-payment-goes |
+| 货币的起源：以物易物，还是记账 / The Origin of Money: Barter or Bookkeeping | ../history/economy/how-money-changed-shape/#ch1 | how-money-changed-shape |
 | 音位与最小对立 / Phonemes & minimal pairs | ../language/phonology/phonemes/#step1 | phonemes#step1 |
 | 鼠疫的三条传播途径 / How Plague Spreads: Rats, Fleas and Lungs | ../history/economy/what-the-black-death-changed/#ch2 | what-the-black-death-changed |
 | 实时竞价：网页加载时的拍卖 / Real-time bidding: an auction while the page loads | ../economics/markets/how-online-ads-pay-a-page/#ch1 | how-online-ads-pay-a-page |
@@ -4115,6 +4116,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
+| 最早的铸币 / The First Coins | ../history/economy/how-money-changed-shape/#ch3 | how-money-changed-shape |
 | 压价：第二价格换成第一价格以后 / Bid shading: from second price to first price | ../economics/markets/how-online-ads-pay-a-page/#ch4 | how-online-ads-pay-a-page |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
 | 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
@@ -4136,6 +4138,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
 | 银行挤兑与存款保险 / Bank runs and deposit insurance | ../economics/money/where-money-comes-from/#ch3 | where-money-comes-from |
 | 打包为什么能多赚 / Why bundling can earn more | ../economics/markets/how-prices-are-chosen/#ch5 | how-prices-are-chosen |
+| 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 假门测试和最小可行产品 / Fake doors and minimum viable products | ../economics/markets/will-anyone-want-it/#ch4 | will-anyone-want-it |
@@ -4167,6 +4170,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 等额本金与等额本息 / Equal-principal versus equal-payment repayment | ../economics/money/where-a-mortgage-payment-goes/#ch4 | where-a-mortgage-payment-goes |
 | 先开价效应：谁先开口，开多高 / First-offer effect: who opens, and how high | ../society/work/how-negotiation-works/#ch5 | how-negotiation-works |
 | 大分流：英国与江南 / The Great Divergence: Britain and the Yangzi Delta | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch6 | why-the-industrial-revolution-started-in-britain |
+| 劣币驱逐良币（格雷欣法则） / Gresham's Law | ../history/economy/how-money-changed-shape/#ch5 | how-money-changed-shape |
 | 三代人之间，语言丢掉多少 / Language shift across three generations | ../language/change/how-a-home-language-gets-lost/#ch7 | how-a-home-language-gets-lost |
 | 两次大战之间的金本位 / The gold standard between the wars | ../history/economy/what-caused-the-great-depression/#ch5 | what-caused-the-great-depression |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
@@ -4184,6 +4188,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | ../society/work/why-projects-run-late/#ch8 | why-projects-run-late |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
+| 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | ../history/economy/how-money-changed-shape/#ch6 | how-money-changed-shape |
 | 孔多塞悖论（多数循环） / The Condorcet paradox (majority cycles) | ../society/civics/same-votes-different-winner/#ch4 | same-votes-different-winner |
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | ../society/cooperation/why-strangers-cooperate/#ch7 | why-strangers-cooperate |
 | 方言连续体：语言和方言的界线 / Dialect continuum: language or dialect | ../language/change/how-languages-change/#ch8 | how-languages-change |
@@ -4224,6 +4229,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
 | 人口前沿（2026 年 12 月） / The population frontier (December 2026) | ../society/population/why-fewer-babies/#ch10 | why-fewer-babies |
+| 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | ../history/economy/how-money-changed-shape/#ch9 | how-money-changed-shape |
 | 参考类预测：同类的项目最后用了计划的几倍 / Reference class forecasting: how similar projects turned out | ../society/work/why-projects-run-late/#ch9 | why-projects-run-late |
 | 斯穆特—霍利关税法 / The Smoot-Hawley tariff | ../history/economy/what-caused-the-great-depression/#ch9 | what-caused-the-great-depression |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | ../history/states/why-dynasties-cycle/#ch10 | why-dynasties-cycle |
@@ -4237,6 +4243,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大萧条怎么结束：还在争的问题（2026） / What ended the Great Depression: open debates (2026) | ../history/economy/what-caused-the-great-depression/#ch10 | what-caused-the-great-depression |
 | 语言变化的前沿（2026） / The frontier of language change (2026) | ../language/change/how-languages-change/#ch10 | how-languages-change |
 | 等额本息与提前还款 / Loan amortisation and extra payments | ../economics/money/where-money-comes-from/#ch7 | where-money-comes-from |
+| 没有黄金以后的钱：前沿与争论（2026） / Money after Gold: Open Questions (2026) | ../history/economy/how-money-changed-shape/#ch10 | how-money-changed-shape |
 | 谈判研究的前沿：还不知道什么 / The frontier of negotiation research: what is not known | ../society/work/how-negotiation-works/#ch11 | how-negotiation-works |
 | 网络广告的未解问题（2026） / Open questions about online ads (2026) | ../economics/markets/how-online-ads-pay-a-page/#ch10 | how-online-ads-pay-a-page |
 | 绩效评估的前沿：还不知道什么 / The frontier of performance appraisal: what is not known | ../society/work/why-performance-ratings-go-wrong/#ch11 | why-performance-ratings-go-wrong |
@@ -4611,7 +4618,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-396 个页面拥有 1841 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+397 个页面拥有 1848 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8309,6 +8316,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | `health/medicine/how-drugs-work/#ch6` |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | `health/medicine/how-drugs-work/#ch7` |
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | `health/medicine/how-drugs-work/#ch10` |
+
+### 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
+
+`history/economy/how-money-changed-shape/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 货币的起源：以物易物，还是记账 / The Origin of Money: Barter or Bookkeeping | `history/economy/how-money-changed-shape/#ch1` |
+| 最早的铸币 / The First Coins | `history/economy/how-money-changed-shape/#ch3` |
+| 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | `history/economy/how-money-changed-shape/#ch4` |
+| 劣币驱逐良币（格雷欣法则） / Gresham's Law | `history/economy/how-money-changed-shape/#ch5` |
+| 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | `history/economy/how-money-changed-shape/#ch6` |
+| 金本位的自动调节 / Price–Specie Flow and the Classical Gold Standard | `history/economy/how-money-changed-shape/#ch9` |
+| 没有黄金以后的钱：前沿与争论（2026） / Money after Gold: Open Questions (2026) | `history/economy/how-money-changed-shape/#ch10` |
 
 ### 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices
 

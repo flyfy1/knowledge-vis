@@ -66,7 +66,7 @@ Every layer in Figure 1 is only a promise about the layer above it. A bank depos
 
 The Bank for International Settlements (BIS) calls this property the **singleness** of money: whether a deposit is at one bank or another, and whatever form the money takes, it is accepted at face value, and nobody asks "which bank's 100 yuan is this?" Singleness is not natural. It is maintained by a whole set of rules. A stablecoin that wants to join the bottom of this stack has to answer the same question: why should it be accepted at face value?
 
-Figure 1 leaves out a lot of layers: money market funds, repo between banks, foreign-currency deposits. They too promise to be "almost money", and they too failed in 2008. How many layers there are is not the point. The point is what keeps each layer's promise. {.take}
+Figure 1 leaves out a lot of layers: money market funds, repo between banks, foreign-currency deposits. They too promise to be "almost money", and they too failed in 2008. How many layers there are is not the point. The point is what keeps each layer's promise. For how these layers were left once money could no longer be changed for gold, see [[how-money-changed-shape#ch10|The History of Money, chapter 10]]. {.take}
 
 ## How a payment settles, and why cross-border payments are slow and costly {#ch2}
 

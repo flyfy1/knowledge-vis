@@ -38,6 +38,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch9.limit",
+   "to": "what-caused-the-great-depression",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p3",
    "to": "where-money-comes-from",
    "anchor": "ch2"
@@ -63,13 +68,54 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-makes-prices-rise",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "when-buyers-cant-see-quality",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-stablecoin-stable",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "what-sets-an-exchange-rate",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "where-money-comes-from",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "where-money-comes-from",
-  "what-makes-prices-rise",
-  "when-buyers-cant-see-quality",
-  "what-sets-an-exchange-rate",
-  "what-makes-a-stablecoin-stable",
   "how-a-blockchain-agrees",
   "why-banks-run"
  ],

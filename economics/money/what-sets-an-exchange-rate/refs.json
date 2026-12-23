@@ -113,6 +113,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch7.limit",
+   "to": "how-money-changed-shape",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch8.p5",
    "to": "where-money-comes-from",
    "anchor": "ch3"
@@ -181,6 +186,19 @@
     {
      "from": "ch4",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
     }
    ]
   },

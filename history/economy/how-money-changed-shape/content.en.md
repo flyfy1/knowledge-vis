@@ -404,7 +404,7 @@ With Hume's shock (a fifth left) the gap is down to a tenth in {=ch9.close} year
 
 Did the real thing work like this? Only partly. Lawrence Officer's survey notes that gold flows between the main countries before 1914 were too small for Hume's mechanism, and that prices in different countries tended to rise and fall together. Much of the work was done by interest rates. When gold ran low, the Bank of England raised its rate and drew in short-term money from abroad; it changed the rate almost 200 times between 1880 and 1913. It also rested on belief: people expected the promise to be kept, so they rarely tested it.
 
-The price was that a country could not choose. To defend its gold, it had to raise rates even in a slump. That trade-off is still with us in every fixed exchange rate; see [[what-sets-an-exchange-rate#ch7|What Sets an Exchange Rate, chapter 7]]. {.take}
+The price was that a country could not choose. To defend its gold, it had to raise rates even in a slump. That trade-off is still with us in every fixed exchange rate; see [[what-sets-an-exchange-rate#ch7|What Sets an Exchange Rate, chapter 7]]. For how gold spread the slump from country to country in the 1930s, see [[what-caused-the-great-depression#ch5|What Caused the Great Depression?, chapter 5]]. {.take}
 
 ## What Backs Money Now That Gold Is Gone? {#ch10}
 

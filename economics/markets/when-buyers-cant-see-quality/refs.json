@@ -43,6 +43,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-money-changed-shape",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch4.p5",
    "to": "veil-of-ignorance",
    "anchor": "step0"
@@ -230,6 +235,15 @@
     {
      "from": "ch5",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-money-changed-shape",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
     }
    ]
   },

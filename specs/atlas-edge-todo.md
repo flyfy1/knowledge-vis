@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2785 linked page pairs · 1774 covered by an atlas edge · 14 with no concept on one side · **997 to do**.
+2797 linked page pairs · 1784 covered by an atlas edge · 14 with no concept on one side · **999 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3180,6 +3180,14 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+
+## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
+
+- `how-money-changed-shape#ch10` → `how-a-blockchain-agrees`: money-history-frontier → ?
+
+## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 银行为什么会挤兑 / Why Banks Run
+
+- `how-money-changed-shape#ch10` → `why-banks-run`: money-history-frontier → ?
 
 ## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 经济是怎样被计量的 / How an Economy Is Measured
 

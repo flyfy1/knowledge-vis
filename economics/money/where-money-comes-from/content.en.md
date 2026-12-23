@@ -78,7 +78,7 @@ The problem with barter has a name: the **double coincidence of wants**. Every t
 
 IOUs have a problem of their own: whoever holds one must believe the person who wrote it will make good. Set trust to 100%, and private IOUs work as well as bank IOUs. Set it to 10%, and for the first 30 rounds they are no better than barter. So the best IOU is one written by a third party everyone trusts. Today that third party is the bank, and behind the bank is the central bank. The number in your account is the bank's IOU to you: “I owe you this much. You can ask for it at any time, or pass it on to someone else.” {#ch1.p4}
 
-This model shows **why** IOUs work well, not **how** money actually appeared in history. The textbook story that barter came first and money later is disputed by anthropologists and historians, and many think record-keeping and credit came before coins. The model also leaves out forgery, default and the cost of storage. {#ch1.take .take}
+This model shows **why** IOUs work well, not **how** money actually appeared in history. The textbook story that barter came first and money later is disputed by anthropologists and historians, and many think record-keeping and credit came before coins. The model also leaves out forgery, default and the cost of storage. For the evidence on each side, see [[how-money-changed-shape#ch1|The History of Money, chapter 1]]. {#ch1.take .take}
 :::
 
 ::: strings

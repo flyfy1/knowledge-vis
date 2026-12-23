@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1844,
-    "edges": 3217,
+    "nodes": 1851,
+    "edges": 3230,
     "trails": 14,
     "questions": 124,
-    "fragments": 367
+    "fragments": 368
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -5788,6 +5788,176 @@
         "replication-vs-erasure-coding",
         "network-storage-frontier",
         "network-storage-checklist"
+      ]
+    },
+    {
+      "concept": "origin-of-money-ledgers",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "first-coins",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "coin-debasement",
+      "page": "what-makes-prices-rise",
+      "taughtBy": [
+        "aggregate-demand-supply-shocks",
+        "phillips-curve-slope-evidence",
+        "inflation-expectations-anchoring",
+        "wage-price-spiral-disinflation",
+        "deflation-debt-deflation",
+        "hyperinflation-seigniorage",
+        "inflation-decomposition-2021-2026"
+      ]
+    },
+    {
+      "concept": "coin-debasement",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "greshams-law",
+      "page": "when-buyers-cant-see-quality",
+      "taughtBy": [
+        "certainty-equivalent-insurance",
+        "lemons-market",
+        "insurance-death-spiral",
+        "deductible-screening",
+        "signaling",
+        "moral-hazard",
+        "credit-rationing",
+        "credit-score",
+        "information-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "chinese-paper-money",
+      "page": "what-makes-prices-rise",
+      "taughtBy": [
+        "aggregate-demand-supply-shocks",
+        "phillips-curve-slope-evidence",
+        "inflation-expectations-anchoring",
+        "wage-price-spiral-disinflation",
+        "deflation-debt-deflation",
+        "hyperinflation-seigniorage",
+        "inflation-decomposition-2021-2026"
+      ]
+    },
+    {
+      "concept": "chinese-paper-money",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "price-specie-flow",
+      "page": "what-sets-an-exchange-rate",
+      "taughtBy": [
+        "balance-of-payments",
+        "exchange-rate-overshooting",
+        "trilemma-exchange-rate-regimes",
+        "currency-crisis-speculative-attack",
+        "foreign-currency-debt-balance-sheet",
+        "rmb-fixing-managed-float",
+        "reserve-currency-dollar",
+        "dollar-rmb-dedollarisation-2026"
+      ]
+    },
+    {
+      "concept": "money-history-frontier",
+      "page": "what-makes-a-stablecoin-stable",
+      "taughtBy": [
+        "money-hierarchy-settlement",
+        "payment-rails-settlement-finality",
+        "bitcoin-unit-of-account",
+        "stablecoin-peg-reserves",
+        "stablecoin-run-depeg",
+        "cbdc-design",
+        "stablecoin-regulation-2025",
+        "stablecoin-frontier-2026"
+      ]
+    },
+    {
+      "concept": "money-history-frontier",
+      "page": "where-money-comes-from",
+      "taughtBy": [
+        "money-as-iou",
+        "loans-create-deposits",
+        "bank-run",
+        "quantity-theory-inflation",
+        "inflation-winners-losers",
+        "interest-price-of-time",
+        "loan-amortisation",
+        "monetary-transmission",
+        "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "money-history-frontier",
+      "page": "how-a-blockchain-agrees",
+      "taughtBy": [
+        "hash-chain-tamper-evidence",
+        "merkle-proof",
+        "proof-of-work-difficulty",
+        "double-spend-confirmation",
+        "proof-of-stake-bft",
+        "consensus-incentives-51-attack",
+        "smart-contract-state-machine",
+        "blockchain-frontier"
+      ]
+    },
+    {
+      "concept": "money-history-frontier",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
       ]
     },
     {
@@ -22667,10 +22837,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3967541,
+  "sizeBytes": 3980155,
   "questionsBytes": 173006,
-  "combinedBytes": 4140547,
-  "indexBytes": 73718,
+  "combinedBytes": 4153161,
+  "indexBytes": 73943,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 215339,
@@ -22699,8 +22869,8 @@
     "computing.nodes": 515751,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 385428,
-    "society.edges": 545600,
+    "society.nodes": 390230,
+    "society.edges": 551497,
     "society.questions": 3743,
     "tech.nodes": 74880,
     "tech.edges": 129067,
@@ -22715,7 +22885,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16914,
+    "titles.zh.society": 17159,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22726,7 +22896,7 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19741,
+    "titles.en.society": 19991,
     "titles.en.tech": 4306
   },
   "titleBytes": {
@@ -22739,7 +22909,7 @@
     "titles.zh.life": 9291,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 16914,
+    "titles.zh.society": 17159,
     "titles.zh.tech": 3602,
     "titles.en.math": 3582,
     "titles.en.waves": 3826,
@@ -22750,12 +22920,12 @@
     "titles.en.life": 11207,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
-    "titles.en.society": 19741,
+    "titles.en.society": 19991,
     "titles.en.tech": 4306
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 101173
+  "upfrontBytes": 101398
 }

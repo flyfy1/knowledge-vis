@@ -5552,6 +5552,21 @@
       "path": "psychology/individual/what-tests-measure/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-money-changed-shape": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-money-changed-shape-20261224",
+      "kind": "original",
+      "sourceRevision": "d586784707971c908d5d8398fe69e97ba2e88c88",
+      "previousSourceRevision": "d586784707971c908d5d8398fe69e97ba2e88c88",
+      "scope": {
+        "zh": "整篇长文从零编写：货币是从以物易物来的吗？；人们为什么用贝壳、粮食和称重的白银当钱？；世界上最早的硬币是谁造的？；统治者怎么靠减成色赚钱？；劣币驱逐良币是什么意思，什么时候不成立？；世界上最早的纸币为什么出现在四川？；宋、元、明的纸币为什么都贬值了？；全世界的白银为什么流向中国？；金本位是怎么运作的？；不挂钩黄金以后，钱靠什么支撑？；人们凭什么相信一种钱？",
+        "en": "Whole essay written from scratch: Did Barter Come Before Money?; Why Did People Use Shells, Grain and Weighed Silver?; Who Made the First Coins?; How Did Rulers Gain by Thinning the Coinage?; What Is Gresham's Law, and When Does It Fail?; Why Did Paper Money Begin in Sichuan?; Why Did Song, Yuan and Ming Paper Money Fail?; Why Did the World's Silver Flow to China?; How Did the Gold Standard Work?; What Backs Money Now That Gold Is Gone?; What Makes People Trust Any Kind of Money?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/economy/how-money-changed-shape/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

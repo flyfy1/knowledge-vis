@@ -1,6 +1,20 @@
 {
   "slug": "how-money-changed-shape",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "history",
+  "subtopic": "economy",
+  "stage": "senior",
+  "status": "live",
+  "path": "history/economy/how-money-changed-shape/",
+  "tags": [
+    { "zh": "货币史", "en": "history of money" },
+    { "zh": "铸币", "en": "coins" },
+    { "zh": "交子", "en": "paper money" },
+    { "zh": "白银", "en": "silver" },
+    { "zh": "金本位", "en": "gold standard" },
+    { "zh": "数字货币", "en": "digital currency" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",

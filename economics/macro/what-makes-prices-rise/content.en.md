@@ -529,7 +529,7 @@ Back to the seigniorage model in Chapter 6. Push the deficit past the ceiling (b
 
 This also explains why hyperinflation can end "suddenly". Sargent (1982, "The Ends of Four Big Inflations") studied hyperinflations in Austria, Hungary, Poland and Germany in the 1920s and found that each ended abruptly when fiscal reform and a new monetary regime arrived together, without years of high unemployment. In the language of Chapter 3, θ suddenly became very high: people believed not a promise but the fact that the government no longer needed to print money.
 
-The model has only one variable (how much money people are willing to hold); there is no currency substitution, no wage indexation and no politics. In reality, hyperinflations almost always come with war, regime change or a large external-debt crisis; the model can show only the arithmetic among them. {.take}
+The model has only one variable (how much money people are willing to hold); there is no currency substitution, no wage indexation and no politics. In reality, hyperinflations almost always come with war, regime change or a large external-debt crisis; the model can show only the arithmetic among them. For how the paper money of Song, Yuan and Ming China lost its value step by step, see [[how-money-changed-shape#ch7|The History of Money, chapter 7]]. {.take}
 
 ## The frontier: decomposing the 2021–2026 inflations {#ch10}
 
