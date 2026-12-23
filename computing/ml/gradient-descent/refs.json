@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "what-a-neural-network-is",
    "anchor": "ch6"
+  },
+  {
+   "from": "s1e",
+   "to": "contour-lines",
+   "anchor": "step0"
   }
  ],
  "backlinks": [

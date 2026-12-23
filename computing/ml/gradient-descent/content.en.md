@@ -57,7 +57,7 @@ nav1: 1 2D Terrain
 
 Step 1 · 2-D Terrain {#s1k .step-kicker i18n=text}
 
-Now the terrain is two-dimensional: a round bowl f(x, y) = ½(x² + y²) whose contours are concentric circles. **Click anywhere to drop the ball**, then step (or play) and watch it descend. The field of arrows shows −∇f at sampled points — the steepest downhill direction right there. Watch where arrows cross the circles: they pierce every contour **at a right angle**, and they shrink as the floor nears — the slope is dying. Notice how little the gradient tells you: it says how to take the steepest next step, and not one word about where the valley is. Descending means chaining local judgments into a global path. {#s1e .explain}
+Now the terrain is two-dimensional: a round bowl f(x, y) = ½(x² + y²) whose [[contour-lines#step0|contours]] are concentric circles. **Click anywhere to drop the ball**, then step (or play) and watch it descend. The field of arrows shows −∇f at sampled points — the steepest downhill direction right there. Watch where arrows cross the circles: they pierce every contour **at a right angle**, and they shrink as the floor nears — the slope is dying. Notice how little the gradient tells you: it says how to take the steepest next step, and not one word about where the valley is. Descending means chaining local judgments into a global path. {#s1e .explain}
 
 f(x, y) = ½(x² + y²), ∇f = (x, y), x ← x − η·∇f(x) {#s1formula .formula i18n=text}
 
