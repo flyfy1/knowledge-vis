@@ -1,0 +1,122 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-fluids-flow",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "pressure",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "newton-laws",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p9",
+   "to": "kinetic-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "blood-circulation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "mechanical-energy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "ohms-law",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "blood-circulation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "atmospheric-circulation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "similarity-scaling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch10.k1",
+   "to": "mechanical-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "chaos-threebody",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "kinetic-theory",
+  "newton-laws",
+  "mechanical-energy",
+  "pressure",
+  "ohms-law",
+  "blood-circulation",
+  "similarity-scaling",
+  "atmospheric-circulation",
+  "how-weather-is-forecast",
+  "chaos-threebody"
+ ],
+ "bindings": [
+  "ch1.cardH",
+  "ch1.cardW",
+  "ch1.h13",
+  "ch1.h48",
+  "ch1.t90h",
+  "ch1.t90a",
+  "ch1.t90w",
+  "ch1.nuRatio",
+  "ch2.v",
+  "ch2.d",
+  "ch3.v1",
+  "ch3.v2",
+  "ch3.ideal",
+  "ch3.head",
+  "ch5.needle",
+  "ch5.needle2",
+  "ch5.atm",
+  "ch5.r80",
+  "ch6.tap",
+  "ch6.honey",
+  "ch6.rey",
+  "ch7.st",
+  "ch7.st3",
+  "ch7.per",
+  "ch7.cd20",
+  "ch7.cd100",
+  "ch7.err",
+  "ch8.fog",
+  "ch8.fogH",
+  "ch8.r1",
+  "ch8.jump",
+  "ch8.over",
+  "ch9.re",
+  "ch9.d",
+  "ch9.ship",
+  "ch9.cdA"
+ ]
+}
