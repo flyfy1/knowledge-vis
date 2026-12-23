@@ -3913,8 +3913,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
+      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -5246,7 +5246,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
+      "sourceRevision": "7796112daa12cb3e4f2354e26f8d60464e69b772",
       "previousSourceRevision": "f2a9fe5acc3df65be05608dff030d45cae179080",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
