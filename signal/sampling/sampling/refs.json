@@ -39,6 +39,15 @@
    ]
   },
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step7"
+    }
+   ]
+  },
+  {
    "from": "how-everything-becomes-bits",
    "links": [
     {

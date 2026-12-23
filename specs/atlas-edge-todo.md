@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3055 linked page pairs · 1946 covered by an atlas edge · 14 with no concept on one side · **1095 to do**.
+3072 linked page pairs · 1961 covered by an atlas edge · 14 with no concept on one side · **1097 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1685,6 +1685,14 @@ anchor; a link to the page top has no anchor).
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 一条健康新闻该信几分 / How to Read a Medical Study
 
 - `why-rhythm-moves-us#ch9` → `how-to-read-a-medical-study`
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+
+- `how-a-camera-makes-a-picture#ch2` → `reflection-refraction`
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+
+- `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
 

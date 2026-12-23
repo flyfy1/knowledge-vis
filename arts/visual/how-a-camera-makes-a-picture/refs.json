@@ -68,13 +68,56 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "lens",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "pinhole-camera",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "lens",
   "eye-vision",
-  "inside-a-phone",
   "poisson-process",
-  "what-colour-is",
   "sampling",
   "noise-into-pictures"
  ],

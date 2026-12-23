@@ -24,6 +24,15 @@
    ]
   },
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "gravitational-lensing",
    "links": [
     {

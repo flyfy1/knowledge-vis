@@ -494,6 +494,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Computing & AI",
   "site.crumb.sub": "Machine Learning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/probability-distribution/\">Probability Distributions · Randomness Has a Shape</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",

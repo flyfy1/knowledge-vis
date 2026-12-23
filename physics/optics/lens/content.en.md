@@ -267,7 +267,7 @@ k4: "Three uses"
 
 Camera: u > 2f, a reduced real image. Projector: f < u < 2f, an enlarged real image. Magnifier: u < f, an enlarged virtual image. {#x4p1 .explain}
 
-The only difference between the three is which zone the object sits in. A **camera** shrinks a large scene into an upside-down real image on its film or sensor, so the scene is beyond 2f. A **projector** enlarges a small slide into an upside-down real image on a wall, so the slide sits between f and 2f (and goes in upside down). A **magnifier** gives the eye an upright, enlarged image, so the object is inside f and what you see is virtual. Each tool’s focal length and sizes are illustrative values. {#s4e .explain}
+The only difference between the three is which zone the object sits in. A **camera** shrinks a large scene into an upside-down real image on its film or sensor, so the scene is beyond 2f. A **projector** enlarges a small slide into an upside-down real image on a wall, so the slide sits between f and 2f (and goes in upside down). A **magnifier** gives the eye an upright, enlarged image, so the object is inside f and what you see is virtual. Each tool’s focal length and sizes are illustrative values. For how a camera’s aperture sets how blurred the background is, see [[how-a-camera-makes-a-picture#ch3|How Does a Camera Make a Picture?, chapter 3]]. {#s4e .explain}
 
 ::: html step4-2
 s4t: "A camera, a projector, a magnifier: which zone does each put the object in?"

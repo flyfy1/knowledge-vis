@@ -6,9 +6,23 @@
    "from": "s2hint",
    "to": "how-perspective-works",
    "anchor": "ch1"
+  },
+  {
+   "from": "s3hint",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "how-perspective-works",
    "links": [

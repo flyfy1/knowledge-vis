@@ -1702,6 +1702,17 @@ chapters.push(
   ['咖啡因半衰期', 'caffeine half-life', COFFEE + '#ch9'],
   ['冷萃咖啡酸不酸', 'is cold brew less acidic', COFFEE + '#ch10'],
 );
+// how-a-camera-makes-a-picture (2026-12-24, arts/visual).
+const CAMERA = 'arts/visual/how-a-camera-makes-a-picture/';
+chapters.push(
+  ['背景虚化', 'depth of field', CAMERA + '#ch3'],
+  ['安全快门', 'rolling shutter', CAMERA + '#ch4'],
+  ['感光度', 'what is ISO in photography', CAMERA + '#ch6'],
+  ['曝光三要素', 'exposure triangle', CAMERA + '#ch7'],
+  ['拜耳滤镜', 'demosaicing', CAMERA + '#ch8'],
+  ['计算摄影', 'portrait mode', CAMERA + '#ch9'],
+  ['内容凭证', 'content credentials', CAMERA + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

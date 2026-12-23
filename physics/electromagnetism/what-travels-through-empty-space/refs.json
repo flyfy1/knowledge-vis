@@ -279,6 +279,15 @@
    ]
   },
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {

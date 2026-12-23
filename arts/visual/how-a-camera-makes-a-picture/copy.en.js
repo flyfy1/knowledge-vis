@@ -354,12 +354,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Pictures & Drawing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../colour/what-colour-is/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../how-perspective-works/#ch6\">its chapter 6</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../../../physics/optics/lens/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../physics/optics/pinhole-camera/\">Pinhole Camera · A Camera With One Tiny Hole</a>: <a href=\"../../../physics/optics/pinhole-camera/#step3\">its step 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../physics/optics/lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
-  "site.rel.3": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>",
-  "site.rel.4": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
-  "site.rel.5": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>",
-  "site.rel.6": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>",
-  "site.rel.7": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>",
+  "site.rel.2": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
+  "site.rel.3": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>",
+  "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">How a Machine Turns Noise into a Picture</a>"
 };

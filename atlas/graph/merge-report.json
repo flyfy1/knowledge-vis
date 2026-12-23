@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1942,
-    "edges": 3375,
+    "nodes": 1949,
+    "edges": 3388,
     "trails": 14,
     "questions": 124,
-    "fragments": 381
+    "fragments": 382
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -860,6 +860,114 @@
         "quantum-error-correction",
         "quantum-frontier-2026",
         "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "exposure-stops",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "aperture-depth-of-field",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "aperture-depth-of-field",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "shutter-motion-blur",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "iso-gain-noise",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "iso-gain-noise",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "bayer-demosaicing",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "bayer-demosaicing",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "computational-photography",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "photography-frontier",
+      "page": "noise-into-pictures",
+      "taughtBy": [
+        "generation-as-sampling",
+        "forward-diffusion-process",
+        "score-and-langevin",
+        "denoising-objective-tweedie",
+        "ddpm-vs-ddim",
+        "probability-flow-and-flow-matching",
+        "classifier-free-guidance",
+        "diffusion-memorisation",
+        "latent-diffusion-cross-attention",
+        "generative-model-frontier-2026"
       ]
     },
     {
@@ -24419,16 +24527,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4136362,
+  "sizeBytes": 4148855,
   "questionsBytes": 173006,
-  "combinedBytes": 4309368,
-  "indexBytes": 77277,
+  "combinedBytes": 4321861,
+  "indexBytes": 77514,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 217923,
     "math.questions": 36438,
-    "waves.nodes": 91029,
-    "waves.edges": 185412,
+    "waves.nodes": 95925,
+    "waves.edges": 190970,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 92254,
@@ -24437,7 +24545,7 @@
     "systems.edges": 143494,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 262302,
+    "measurement.edges": 262739,
     "measurement.questions": 30126,
     "matter.nodes": 88583,
     "matter.edges": 105693,
@@ -24449,17 +24557,17 @@
     "earth.edges": 114484,
     "earth.questions": 6822,
     "computing.nodes": 515757,
-    "computing.edges": 490228,
+    "computing.edges": 490646,
     "computing.questions": 2766,
     "society.nodes": 416402,
     "society.edges": 575061,
     "society.questions": 3743,
     "tech.nodes": 85387,
-    "tech.edges": 140398,
+    "tech.edges": 140850,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3575,
+    "titles.zh.waves": 3864,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -24470,7 +24578,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4337,
+    "titles.en.waves": 4677,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -24483,7 +24591,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3036,
-    "titles.zh.waves": 3575,
+    "titles.zh.waves": 3864,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
@@ -24494,7 +24602,7 @@
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
-    "titles.en.waves": 4337,
+    "titles.en.waves": 4677,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
@@ -24509,5 +24617,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 104732
+  "upfrontBytes": 104969
 }

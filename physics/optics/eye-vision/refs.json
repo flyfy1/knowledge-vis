@@ -13,6 +13,15 @@
    ]
   },
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-perspective-works",
    "links": [
     {

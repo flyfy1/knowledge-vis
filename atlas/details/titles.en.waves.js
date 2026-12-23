@@ -14,6 +14,7 @@ Sound Is a Wave
 Velocity–time graphs
 Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
+The exposure triangle: trading aperture, shutter and ISO in stops
 Harmonics and timbre
 Superposition & interference
 Net force & Newton’s second law
@@ -27,6 +28,7 @@ Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
 Viscosity and shear stress
 Work & energy changes
+Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 Rayleigh's 1/λ⁴ law
@@ -38,13 +40,16 @@ Beats and roughness
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
 Polyrhythm
+Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
+ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
 Swing ratio and microtiming
 Why the sky isn't violet: the eye's three cones
+Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Tapping in time: prediction and error correction
@@ -53,11 +58,13 @@ Timbre decides which intervals are smooth
 Kármán vortex street and Strouhal number
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
+Computational photography: merged bursts and synthetic blur
 How traditions count beats
 Pythagorean tuning and the comma
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Mie scattering: why clouds are white
+When is a photo still a record: rules and the frontier (2026)
 From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Open questions about rhythm, and how to count a song

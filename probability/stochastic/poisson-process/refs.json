@@ -25,6 +25,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-bacteria-beat-antibiotics",
    "links": [
     {

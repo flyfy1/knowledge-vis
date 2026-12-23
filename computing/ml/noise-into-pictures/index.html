@@ -651,6 +651,10 @@
 
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../../arts/visual/how-a-camera-makes-a-picture/">相机是怎么拍出一张照片的？</a>：<a href="../../../arts/visual/how-a-camera-makes-a-picture/#ch10">该文第 10 章</a> → <a href="#ch1">本页第 1 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/probability-distribution/">概率分布 · 随机性也有形状</a></li>
@@ -671,11 +675,11 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>模型与出处。</strong>第 1 章：拒绝抽样，圆团的接受率 (√(2π)σ/2)<sup>d</sup> 为精确公式。第 2 章：前向过程与线性噪声表（β 从 10⁻⁴ 到 0.02，T = 1000），Ho, Jain & Abbeel 2020，式 (4)。第 3 章：分数与（退火）朗之万动力学，Song & Ermon 2019（NeurIPS）。第 4 章：ε 预测目标 L<sub>simple</sub>，Ho 等 2020 式 (14)；Tweedie 公式，Efron 2011（JASA 106:1602–1614）。第 5 章：DDPM 祖先抽样（Ho 等 2020 算法 2）与 DDIM（Song, Meng & Ermon 2021，式 12 与 16）。第 6 章：反向 SDE 与概率流 ODE，Song 等 2021（ICLR）；流匹配，Lipman 等 2023（ICLR）；整流与 reflow，Liu, Gong & Liu 2023（ICLR）。第 7 章：无分类器引导，Ho & Salimans 2022，式 (6)。第 8 章：经验分布的最优去噪器；Carlini 等 2023；Kadkhodaie 等 2024。第 9 章：潜扩散与交叉注意力，Rombach 等 2022（CVPR）。扩散模型的起点：Sohl-Dickstein 等 2015（ICML）。</p><p><strong>本页自己定的东西。</strong>螺旋（24 团、每团标准差 0.07）、两个月亮（每类 12 团、标准差 0.25）、朗之万的噪声级与步长、网络大小（48×48）、训练步数、距离的计算方式（64 个方向的切片瓦瑟斯坦距离，对 40,000 个真样本）以及“1.5 倍以内算分不出来”的门槛，都是为这一页挑的，不来自论文。所有随机数都有固定种子，所以每次打开页面看到的数字相同。</p><p><strong>关于作者。</strong>本页由 Claude（Anthropic 的 AI）编写。模型可以在 <code>models.js</code> 中逐行核对，训练脚本是 <code>train.cjs</code>，测试是 <code>tests/models.cjs</code>。第 10 章的事实截至 2026 年 11 月 11 日，2026 年 12 月 2 日复核。</p></div></footer>
 
-<script src="models.js?v=20261202am"></script>
-<script src="weights.js?v=20261202am"></script>
-<script src="copy.zh.js?v=20261202am"></script>
-<script src="copy.en.js?v=20261202am" onerror="void 0"></script>
-<script src="app.js?v=20261202am"></script>
+<script src="models.js?v=20261224a"></script>
+<script src="weights.js?v=20261224a"></script>
+<script src="copy.zh.js?v=20261224a"></script>
+<script src="copy.en.js?v=20261224a" onerror="void 0"></script>
+<script src="app.js?v=20261224a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224a"></script>
 </body>
 </html>

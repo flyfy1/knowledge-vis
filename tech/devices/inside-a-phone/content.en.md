@@ -268,7 +268,7 @@ By default, at 20 photons per µm², a 0.8 µm pixel receives only about 13 phot
 
 This noise is called **shot noise**. It comes from the act of counting itself, and no amount of good circuitry can remove it; you can only collect more photons: bigger pixels, longer exposures, or more frames. Night mode is the third option: it shoots many frames in quick succession and averages them after aligning. For why the fluctuation in a count is √N, see <a href="../../../probability/stochastic/poisson-process/#step2">the number of arrivals in a window in the Poisson process</a>; for why averaging N measurements shrinks the error only by √N, see <a href="../../../probability/statistics/central-limit-theorem/#step3">the precision cost in the central limit theorem</a>. Keep this model in mind; chapter six uses it. {#cam.after2}
 
-The model contains only photon noise. A real sensor also has readout-circuit noise and dark current; each pixel is covered by a red, green or blue filter and receives only part of the light; and hand shake and moving objects mean the frames must be aligned before they can be stacked. {#cam.limit .take}
+The model contains only photon noise. A real sensor also has readout-circuit noise and dark current; each pixel is covered by a red, green or blue filter and receives only part of the light; and hand shake and moving objects mean the frames must be aligned before they can be stacked. For how phones line up many frames and compute a blurred background, see [[how-a-camera-makes-a-picture#ch9|How Does a Camera Make a Picture?, chapter 9]]. {#cam.limit .take}
 :::
 
 ::: strings

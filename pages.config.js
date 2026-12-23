@@ -421,6 +421,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-inventions-spread-slowly",
   "why-rhythm-moves-us",
   "how-coffee-and-tea-extract",
+  "how-a-camera-makes-a-picture",
   "scarcity-moves"
 ];
 
@@ -2353,6 +2354,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "节拍是你心里均匀的脉搏，节奏是声音实际落下的位置，两者错开一点，人就想动。从一下一下的拍子讲到拍号、切分、复节奏和摇摆，再看跟拍误差、想动的实验、会打拍子的动物和各地的数拍法。八个可以听、也可以静音看的模型。", en: "The beat is the even pulse you feel; the rhythm is where sounds fall. Hear time signatures, syncopation, polyrhythm and swing, and why music moves us." },
     tags: [{ zh: "节奏", en: "Rhythm" }, { zh: "节拍与拍号", en: "Metre and Time Signatures" }, { zh: "切分音", en: "Syncopation" }, { zh: "音乐心理学", en: "Music Psychology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-rhythm-moves-us/", created: "2026-12-24"
+  },
+  {
+    slug: "how-a-camera-makes-a-picture",
+    title: { zh: "相机是怎么拍出一张照片的？", en: "How Does a Camera Make a Picture?" },
+    desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
+    tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
   },
   {
     slug: "how-perspective-works",

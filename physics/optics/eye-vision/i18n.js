@@ -95,11 +95,12 @@ const STR = {
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -195,11 +196,12 @@ const STR = {
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

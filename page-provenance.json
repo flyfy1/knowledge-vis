@@ -5754,6 +5754,21 @@
       "path": "food/drinks/how-coffee-and-tea-extract/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-a-camera-makes-a-picture": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-camera-makes-a-picture-20261224",
+      "kind": "original",
+      "sourceRevision": "0cea3744bc8f0f4b6fae66ce4f6bc8829ba7e859",
+      "previousSourceRevision": "0cea3744bc8f0f4b6fae66ce4f6bc8829ba7e859",
+      "scope": {
+        "zh": "整篇长文从零编写：一个小孔为什么能成像？；镜头比小孔多做了什么？光圈值又是什么意思？；景深是什么？光圈怎么让背景变糊？；快门速度怎么冻住动作，又怎么拍出拖影？；照片为什么有噪点？像素越多越好吗？；ISO 是什么？它真的让传感器更敏感吗？；曝光三要素怎么配合？光圈、快门、ISO 一起动；相机怎么看见颜色？白平衡在平衡什么？；手机没有大镜头，靠什么拍夜景和虚化？；算出来的照片还算照片吗？（截至 2026 年 12 月）；拍照时先动哪个旋钮？五种场面",
+        "en": "Whole essay written from scratch: Why does a small hole make an image?; What does a lens add, and what is an f-number?; What is depth of field, and why does a wide aperture blur the background?; How does shutter speed freeze or smear motion?; Why are photos noisy, and are more megapixels better?; What is ISO, and does it make the sensor more sensitive?; How do aperture, shutter speed and ISO work together?; How does a camera see colour, and what does white balance do?; How do phones manage night shots and blurred backgrounds without a big lens?; Is a computed photo still a photo? (as of December 2026); Which setting should you change first? Five situations"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/visual/how-a-camera-makes-a-picture/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
