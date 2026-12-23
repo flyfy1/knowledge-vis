@@ -1,3 +1,7 @@
-<div class="stage"><canvas class="cv" id="cv2" data-ratio="0.6" data-wide="0.45" role="img" data-i18n-aria="s2cv"></canvas></div>
-<div class="ctl"><label for="n2" data-i18n="nn"></label><input type="range" id="n2" data-step="2" min="3" max="12" step="1" value="6"><output id="n2v">6</output></div>
-<p class="readout" id="ro2" aria-live="polite"></p>
+<div class="stage twin even"><canvas id="c2" height="330" role="img" data-i18n-aria="s2t"></canvas><canvas id="c2b" height="330" role="img" data-i18n-aria="s2t"></canvas></div>
+<div class="controls"><label><span data-i18n="nSides"></span><output id="n2v"></output><input id="n2" data-step="2" type="range" min="3" max="12" step="1" value="6"></label></div>
+<div class="btn-row">
+<button class="btn toggle" id="mode2v" type="button" data-step="2" data-i18n="cutVertex"></button><button class="btn toggle" id="mode2c" type="button" data-step="2" data-i18n="cutCentre"></button>
+<button class="btn primary" id="cut2" type="button" data-step="2" data-i18n="cutPlay"></button><button class="btn" id="shape2" type="button" data-step="2" data-i18n="reshape"></button>
+</div>
+<p class="readout" id="r2" aria-live="polite"></p>

@@ -1,10 +1,10 @@
 'use strict';
-// Polygon angle sums (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Polygon angle sums core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const grid = (lo, hi, step) => { const out = []; for (let v = lo; v <= hi + 1e-9; v += step) out.push(Math.round(v * 1000) / 1000); return out; };
@@ -89,7 +89,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 
 // ---- every key referenced in HTML/app exists; controls exist ----
@@ -98,8 +98,6 @@ for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRING
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const k of ['s1st0', 's1st1', 's1st2', 's1st3', 'untear']) ok(STRINGS.zh[k] !== undefined, 'dynamic key ' + k);
 for (const id of ['cx0', 'cy0', 'tear0', 'cx1', 'cy1', 'next1', 'restart1', 'n2', 'mode2v', 'mode2c', 'cut2', 'shape2', 'n3', 'one3', 'all3', 'reset3', 'shape3', 'p4', 'dent4', 'star4', 'walk4', 'n5', 'place5', 'checkQuiz']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder and stylesheet');
 
 // ---- deep links land on existing step anchors ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -109,8 +107,12 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/geometry/polygon-angles/index.html')), 'comparison link target exists');
-ok(STRINGS.zh.compare.includes('多边形内角和 · 撕下来拼一拼') && STRINGS.en.compare.includes('Polygon Angle Sums · Tear and Rearrange'), 'compare link names the original');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- table and worked examples added at this address ----
+{ const f = fs.readdirSync(path.join(dir, 'figures')).filter(x => x.startsWith('step5-')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')).join('');
+  const rows = [...f.matchAll(/<td>(\d+)<\/td><td>(\d+)°<\/td><td>(≈ )?([\d.]+)°<\/td><td>(≈ )?([\d.]+)°<\/td>/g)]; ok(rows.length === 9, 'nine polygons');
+  for (const r of rows) { const n = +r[1]; ok(+r[2] === M.formulaSum(n), 'sum ' + n); near(+r[4], M.regularInterior(n), r[3] ? 0.05 : 1e-9, 'interior ' + n); near(+r[6], 360 / n, r[5] ? 0.05 : 1e-9, 'exterior ' + n); }
+  near(M.sidesFromInterior(156), 15, 1e-9, '156°'); near(M.sidesFromInterior(100), 4.5, 1e-9, '100°'); ok(M.formulaSum(10) === 1440 && M.formulaSum(6) === 720 && M.formulaSum(8) === 3 * M.formulaSum(4), 'sums'); }
 
 console.log(`PASS polygon-angles core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

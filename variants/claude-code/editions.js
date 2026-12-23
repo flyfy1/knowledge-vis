@@ -541,11 +541,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "polygon-angles",
-  "original": "polygon-angles",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "probability-frequency",
   "original": "probability-frequency",
   "model": "claude-opus-5-5"

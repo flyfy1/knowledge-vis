@@ -51,6 +51,7 @@ module.exports = {
     'photoelectric-effect': { 0: 0, 1: 1, 2: 3, 3: 2, 4: 4, 5: 5 },
     'plate-tectonics': { 0: 3, 1: 1, 2: 5, 3: 3, 4: 2, 5: 1 },
     'poisson-process': { 0: 0, 1: 2, 2: 1, 3: 3, 4: 7, 5: 4, 6: 5 },
+    'polygon-angles': { 0: 0, 1: 6, 2: 2, 3: 3, 4: 4, 5: 7, 6: 9 },
     'reflection-refraction': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 5, 5: 4 },
     relativity: { 0: 0, 1: 1, 2: 2, 3: 3, 4: 6, 5: 4, 6: 5, 7: 7 },
     sampling: SAME,

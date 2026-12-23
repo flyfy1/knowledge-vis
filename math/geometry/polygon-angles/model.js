@@ -1,5 +1,5 @@
 'use strict';
-// Polygon angle sums (Claude Code edition) — pure geometry shared by the page and tests/core.cjs.
+// Polygon angle sums, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6 — pure geometry shared by the page and tests/core.cjs.
 // Author: Claude Code (claude-opus-5-5), 2026-11-09.
 // Coordinates are mathematical (y up). Every angle on the page is measured from vertex coordinates
 // with atan2 of cross and dot products; no angle is filled in from a formula.
