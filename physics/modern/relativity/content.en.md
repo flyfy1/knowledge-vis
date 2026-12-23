@@ -17,7 +17,7 @@ c0b: "Clock moving right at β (ground view)"
 c1: "Spacetime (c = 1): x across, ct up, in light-seconds"
 c2strip: "The car as the ground sees it at time t"
 c2: "Spacetime (c = 1): x across, ct up, in light-seconds"
-c3: "Surviving fraction   distance fallen / km (ground measure)"
+c3: "Surviving fraction (up) · fall in km, ground (across)"
 c3g: "Ground view: 15 km of air, the muon’s clock runs γ times slow"
 c3m: "Muon view: the air rushes in, squashed to {h} km"
 c4: "Spacetime (c = 1): x / light-years, ct / years"
@@ -173,7 +173,7 @@ lg3Atm: "Atmosphere to cross (length in each view)"
 sBeta3: "Muon speed β"
 :::
 
-What to try: drag the speed to 0.9 first: the cyan line also drops towards 0 quickly. Then ease it towards 0.9995: the cyan line flattens out, while the orange dashed line stays glued to 0 (the readout puts it around 10⁻¹¹). In the bars below, the atmosphere stays the same length in the ground view and shrinks in the muon view; in the readout the two views always give the same surviving fraction. {#s3hint .hint i18n=text}
+What to try: drag the speed to 0.9 first: the cyan line also drops towards 0 quickly. Then ease it towards 0.9995: the cyan line flattens out, while the orange dashed line stays glued to 0 (the readout stays between about 10⁻¹¹ and 10⁻¹⁰). In the bars below, the atmosphere stays the same length in the ground view and shrinks in the muon view; in the readout the two views always give the same surviving fraction. {#s3hint .hint i18n=text}
 
 ::: strings
 s3readout: "β = {b}, γ = {g}. Flight time: {tg} µs on the ground’s clock, {tm} µs on the muon’s own clock. Fraction reaching the ground: without relativity {pc}; ground view (lifetime γτ = {gt} µs) {pg}; muon view ({hm} km of air) {pm}."
@@ -189,9 +189,9 @@ nav6: "Twins"
 k6: "Twins"
 :::
 
-Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship. {#x6p1 .explain}
+Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship, because at 0.8c clocks run at 0.6 of the normal rate. {#x6p1 .explain}
 
-Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its **proper time**: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The set-up looks symmetric (the traveller sees Earth moving too), so why isn’t the Earth twin the younger one? Because the ship turns round: the outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides. {#s4e .explain}
+Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its **proper time**: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides. {#s4e .explain}
 
 ::: html step6-2
 s4t: "A round trip to a star a few light-years away: who comes back younger?"
@@ -223,7 +223,7 @@ k4: "Adding speeds"
 
 Not 1.2c, but (0.6 + 0.6)/(1 + 0.6 × 0.6) = 1.2/1.36 ≈ **0.882c**. {#x4p1 .explain}
 
-A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w, but then 0.6c + 0.6c = 1.2c, faster than light. The Lorentz transformation gives **u = (v + w)/(1 + vw/c²)**. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare [[doppler-effect#step1|Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts]]). {#s5e .explain}
+A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w. The Lorentz transformation gives **u = (v + w)/(1 + vw/c²)**. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare [[doppler-effect#step1|Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts]]). {#s5e .explain}
 
 ::: html step4-2
 s5t: "Launch a probe forward from a moving ship. Can the speeds add up past light?"
@@ -307,7 +307,7 @@ k7: "Summary"
 
 ::: html step7-2
 s7fin: "<strong>Time dilation</strong>: light speed is constant, so moving clocks run slow by γ = 1/√(1 − β²). <strong>Spacetime diagram</strong>: coordinates depend on the observer, the interval s² does not. <strong>Simultaneity</strong>: the line of “same moment” tilts, so it depends on who is asking. <strong>Length contraction</strong>: the ground says the muon’s clock is slow, the muon says the trip is short, and both get the same number. <strong>Twins</strong>: the one who turns round comes back younger. <strong>Speeds</strong> do not simply add; light speed is the ceiling. <strong>Energy</strong>: the closer to light speed, the dearer each bit of speed, heading to infinity."
-gps: "An everyday example: GPS satellites orbit at about 3.87 km/s. By special relativity alone their clocks fall behind ground clocks by about 7 µs a day; weaker gravity up there makes them gain about 45 µs, so in total they run fast by about 38 µs a day. Uncorrected, position errors would build up by about 10 km a day (<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">Ohio State University</a>)."
+gps: "An everyday example: GPS satellites orbit at about 3.87 km/s. By special relativity alone their clocks fall behind ground clocks by about 7 µs a day; weaker gravity up there makes them gain about 45 µs, so in total they run fast by about 38 µs a day. Light covers about 300 m in 1 µs, so an uncorrected clock would let position errors build up by about 10 km a day (<a class=\"xlink\" href=\"https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html\" rel=\"noopener\">Ohio State University</a>)."
 formula: "γ = 1 / √(1 − β²)\nx′ = γ(x − β·ct), ct′ = γ(ct − β·x)\nu = (v + w) / (1 + vw/c²)\nK = (γ − 1)mc²"
 boundary: "Scope: special relativity deals with inertial observers, and this page uses a single space dimension. The twin’s turn is idealised as instant; the acceleration during the turn does not change the result, because proper time depends only on the world line. The muons have one speed and a 15 km production height, with no energy loss or speed spread. The satellite speed is for a circular orbit of radius 26 560 km; the effect of gravity belongs to general relativity and is only quoted here."
 linksTitle: "Where to go next"

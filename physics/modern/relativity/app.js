@@ -89,8 +89,8 @@ function spacetime(ctx, W, o) {
   const x = v => P.l + (v - o.xMin) * o.s, y = v => P.b - (v - o.tMin) * o.s;
   ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
   const step = o.s >= 22 ? 1 : 2;
-  for (let v = Math.ceil(o.xMin); v <= o.xMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.t); ctx.lineTo(x(v), P.b); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'center'; ctx.fillText(String(v), x(v), P.b + 15); } }
-  for (let v = Math.ceil(o.tMin); v <= o.tMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'right'; ctx.fillText(String(v), P.l - 6, y(v) + 4); } }
+  for (let v = Math.ceil(o.xMin); v <= o.xMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.t); ctx.lineTo(x(v), P.b); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'center'; ctx.fillText(String(v).replace('-', '−'), x(v), P.b + 15); } }
+  for (let v = Math.ceil(o.tMin); v <= o.tMax; v++) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); if (v % step === 0) { ctx.textAlign = 'right'; ctx.fillText(String(v).replace('-', '−'), P.l - 6, y(v) + 4); } }
   ctx.restore();
   if (o.title) title(ctx, o.title, 8, P.t - 12, W - 16);
   return { x, y, P };
