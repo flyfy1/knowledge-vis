@@ -1781,6 +1781,17 @@ chapters.push(
   ['欧拉恒等式', 'euler\'s identity', EULER + '#ch8'],
   ['超越数', 'is e irrational', EULER + '#ch10'],
 );
+// what-blood-pressure-means (2026-12-24, health/body).
+const BLOODP = 'health/body/what-blood-pressure-means/';
+chapters.push(
+  ['收缩压', 'systolic vs diastolic', BLOODP + '#ch1'],
+  ['脉压差大', 'pulse pressure', BLOODP + '#ch2'],
+  ['高血压是怎么引起的', 'what causes high blood pressure', BLOODP + '#ch3'],
+  ['动脉斑块', 'how do arteries get clogged', BLOODP + '#ch5'],
+  ['白大衣高血压', 'white coat hypertension', BLOODP + '#ch6'],
+  ['高血压标准', 'what is high blood pressure', BLOODP + '#ch7'],
+  ['去肾神经术', 'renal denervation', BLOODP + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1977,6 +1988,11 @@ for (const q of ['恐龙是怎么灭绝的', 'what killed the dinosaurs']) {
 for (const q of ['自然常数', '自然常数 e', 'euler\'s number', '自然常数 e 是怎么来的', 'what is euler\'s number']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === EULER, `"${q}" opens the page ${EULER} itself (got ${hit && hit.href})`);
+}
+// what-blood-pressure-means: the question of the whole page opens the page itself.
+for (const q of ['高压和低压是什么意思', 'what do blood pressure numbers mean']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BLOODP, `"${q}" opens the page ${BLOODP} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

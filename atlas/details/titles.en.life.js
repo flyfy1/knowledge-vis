@@ -39,11 +39,13 @@ Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
+Systolic and diastolic pressure
 The two parts of a tantrum: anger peaks first, distress lasts
 Task-switch cost: how much a change of rule slows you
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
 The inverted U: stress and performance, and how weak the evidence is
+Arterial stiffness and the windkessel
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
@@ -77,6 +79,7 @@ Zero-order elimination of alcohol
 Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
+How blood pressure is controlled and why it runs high
 The Chicxulub crater
 Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
@@ -105,6 +108,7 @@ Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
+Atherosclerosis and plaque rupture
 The bystander effect and diffusion of responsibility
 The cost of chronic short sleep
 Co-regulation: the still face, mismatch and repair
@@ -165,6 +169,7 @@ Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
+White-coat and masked hypertension
 The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
 Why are there so few new antibiotics?
@@ -174,6 +179,7 @@ Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
 Background extinction rate and the sixth extinction
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
+Blood pressure thresholds and the trials behind them
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
 Brain networks and reverse inference: a lit area is not a label
@@ -203,6 +209,7 @@ The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
+Frontier: new blood pressure treatments and open questions
 Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
 The frontier of research on children's drawing (2026)

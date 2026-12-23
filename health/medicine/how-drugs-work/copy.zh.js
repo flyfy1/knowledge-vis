@@ -361,6 +361,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../../body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../body/how-the-immune-system-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../body/what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../../body/what-blood-pressure-means/#ch8\">该文第 8 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
