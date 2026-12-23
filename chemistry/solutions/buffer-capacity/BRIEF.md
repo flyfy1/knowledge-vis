@@ -37,3 +37,9 @@ After a dose larger than the buffer, the next opposite dose is said to neutraliz
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6; reviewer did not write the page)
 
 The reworked model was checked against a separately written charge-balance solver over all 360 step-2 slider positions: largest pH difference 5e-13, inventories exact in either order of addition. No error found.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Borrowed, in new words and with this page's own numbers: the comparison with pure water, where the formula comes from and when it fails, capacity ≈ 0.41 × C with the 1/2 → 1/11 argument, the useful range pKa ± 1 with three pairs, why an off-centre ratio resists only one direction, and the blood example.
+Not borrowed: the buffer-index chart, the two-beaker drawing and the pair picker; the four interactions here already cover their ideas.
+Also new: worked examples, a Q&A step, and a title that says what the page answers. All numbers were computed with app.js or a separate charge-balance solver.

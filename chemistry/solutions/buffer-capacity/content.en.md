@@ -3,9 +3,9 @@ lang: en
 ---
 
 ::: strings
-docTitle: Buffer Solutions · Resist Acid–Base Pushes
+docTitle: "Buffer Solutions: How They Work, pH Formula and Examples"
 back: ← Knowledge Index
-pageTitle: Buffer Solutions · Resist Acid–Base Pushes
+pageTitle: Buffer Solutions
 tagline: A weak acid and its conjugate base work together: neutralize an incoming push first, then let pH move a little.
 navLabel: Step navigation
 foot: Buffer Solutions · Resist Acid–Base Pushes
@@ -20,13 +20,17 @@ cvDilute: dilute
 cvConc: concentrated
 :::
 
-## Watch who catches the incoming H⁺ / OH⁻ {#step0 h2=s0t}
+## What is a buffer solution, and what catches the added acid? {#step0 h2=s0t}
 
 ::: strings
 nav0: 0 See resistance
 :::
 
 STEP 0 · DYNAMIC BUFFER {#s0k .step-kicker i18n=text}
+
+A **buffer solution** is one whose pH changes very little when a small amount of acid or base is added. It contains a weak acid and its conjugate base, both in useful amounts, for example acetic acid and sodium acetate. {#s0a .explain}
+
+Compare it with plain water. Add 0.01 mol of strong acid to 1 L of pure water and the pH drops from 7 to 2. Add the same acid to the buffer below, with 0.05 mol/L each of HA and A⁻, and the pH only moves from 4.80 to 4.62. {#s0b .explain}
 
 A buffer contains **HA ⇌ H⁺ + A⁻**. Add acid and A⁻ catches H⁺ to become HA; add base and HA gives up H⁺. Each button adds 0.01 mol/L—watch pH and the two inventories change. Press the same button five times and the buffer runs out. {#s0e .explain}
 
@@ -56,6 +60,8 @@ nav1: 1 Ratio sets pH
 STEP 1 · HENDERSON–HASSELBALCH {#s1k .step-kicker i18n=text}
 
 At fixed temperature, **pH = pKa + log([A⁻]/[HA])**. pKa is the acid identity; the ratio sets the current pH. Move both controls and see what changes. {#s1e .explain}
+
+The formula comes from the weak-acid equilibrium Ka = [H⁺][A⁻]/[HA]: take −log of both sides and rearrange. At a ratio of 1, pH = pKa, and each tenfold increase in the ratio adds 1 to the pH. It needs both HA and A⁻ to be far more plentiful than the H⁺ and OH⁻ in the solution. {#s1d .explain}
 
 ::: html step1-1
 pKaLab: pKa
@@ -98,6 +104,8 @@ STEP 3 · BUFFER CAPACITY {#s3k .step-kicker i18n=text}
 
 Move total concentration C. Every dot is a buffer with the same pKa and starting ratio, so all of them start at the same pH; the orange one is yours. A more concentrated buffer has more HA/A⁻ inventory, so the same push changes pH less. {#s3e .explain}
 
+**Buffer capacity** can be measured as the moles of strong acid or base per litre that shift the pH by 1. Starting from a 1:1 ratio, A⁻ is 1/2 of the total; when the pH has dropped by 1 the ratio is 1:10 and A⁻ is only 1/11. The acid needed is therefore about 0.41 × C, and doubling the total concentration doubles the capacity. {#s3c .explain}
+
 ::: html step3-1
 capacityLabel: Buffer-capacity comparison
 concLab: total buffer concentration C (mol/L)
@@ -125,3 +133,70 @@ modelBody: This lesson uses ideal concentrations and a fixed temperature of 25 �
 linkAcid: → Acid–base equilibrium: Ka, dilution, and common ion
 linkEq: → Chemical equilibrium: the new balance after a push
 :::
+
+## Worked examples: make a buffer, then add acid {#step5 h2=s5t}
+
+::: strings
+nav5: 5 Examples
+:::
+
+STEP 5 · EXAMPLES {#s5k .step-kicker i18n=text}
+
+0.10 mol/L acetic acid with 0.20 mol/L sodium acetate {#s5h1 .sub tag=h3 i18n=text}
+
+::: html step5-1
+ex1: "Acetic acid has pKa 4.76, so pH = 4.76 + log(0.20/0.10) = 4.76 + 0.30 = <b>5.06</b>."
+ex2: "Add 0.01 mol of strong acid to 1 L: A⁻ becomes 0.19 mol and HA becomes 0.11 mol."
+ex3: "The new pH is 4.76 + log(0.19/0.11) ≈ <b>5.00</b>, a drop of only 0.06."
+:::
+
+Which pair should you choose? Look at the pKa {#s5h2 .sub tag=h3 i18n=text}
+
+A pair is useful over roughly **pKa ± 1**, which means ratios from 0.1 to 10. The pH you want should lie in that range, the closer to the pKa the better. {#s5r .explain}
+
+::: html step5-2
+pbH1: "Pair"
+pbH2: "pKa (25 °C)"
+pbH3: "Useful range"
+pb1: "Acetic acid / acetate"
+pb2: "Dihydrogen phosphate / hydrogen phosphate"
+pb3: "Ammonium / ammonia"
+:::
+
+For a phosphate buffer at pH 7.40, the ratio is 10^(7.40 − 7.21) ≈ **1.5**: about 1.5 times as much HPO₄²⁻ as H₂PO₄⁻. That is the ideal, dilute result. Real phosphate buffers contain more salt, which lowers the effective pKa to about 6.8, so the finished buffer is adjusted with a pH meter. {#s5p .explain}
+
+Why is the pH of blood 7.4? {#s5h3 .sub tag=h3 i18n=text}
+
+::: html step5-3
+ex4: "Blood is buffered by dissolved CO₂ (carbonic acid) and bicarbonate, HCO₃⁻, with an apparent pKa of about 6.1 at body temperature."
+ex5: "Normal arterial blood holds about 1.2 and 24 mmol/L of them, a ratio of 20."
+ex6: "pH = 6.1 + log 20 ≈ <b>7.40</b>. The ratio is far from 1, yet this buffer works well because the lungs breathe out extra CO₂ and the kidneys adjust HCO₃⁻. The beakers on this page have no such supply."
+:::
+
+## Common questions about buffer solutions {#step6 h2=s6t}
+
+::: strings
+nav6: 6 Q&A
+:::
+
+STEP 6 · QUESTIONS {#s6k .step-kicker i18n=text}
+
+Does adding water change the pH of a buffer? {#fq1 .sub tag=h3 i18n=text}
+
+Hardly, because the ratio stays the same. Dilute a 1:1 acetate buffer from 0.1 to 0.001 mol/L and the pH only goes from 4.76 to about 4.79; at 0.0001 mol/L it is about 4.96. The capacity, however, shrinks by the same factor as the concentration. {#fa1 .explain}
+
+When is the Henderson–Hasselbalch equation inaccurate? {#fq2 .sub tag=h3 i18n=text}
+
+When HA or A⁻ is so scarce that it is comparable to the H⁺ or OH⁻ in the solution. For an acetate buffer with a total of 0.1 mol/L and a ratio of 0.01, the formula gives 2.76, while the full charge balance gives about 3.05. {#fa2 .explain}
+
+Does a buffer resist acid and base equally well? {#fq3 .sub tag=h3 i18n=text}
+
+Only near a 1:1 ratio. At a ratio of 10 there is plenty of A⁻ and little HA: lowering the pH by 1 still takes about 0.41 × C of strong acid, but raising it by 1 takes only about 0.08 × C of strong base. {#fa3 .explain}
+
+Can hydrochloric acid and sodium chloride make a buffer? {#fq4 .sub tag=h3 i18n=text}
+
+No. Hydrochloric acid is a strong acid: it splits completely in water, and chloride has almost no tendency to take H⁺ back. A buffer needs a weak acid with its conjugate base, or a weak base with its conjugate acid. {#fa4 .explain}
+
+How is a buffer related to a titration curve? {#fq5 .sub tag=h3 i18n=text}
+
+When a weak acid is titrated with a strong base, the curve has a gentle stretch in the middle. That is the buffer region, and halfway along it HA and A⁻ are equal, so pH = pKa. [[titration-curves#step2|Titration curves, step 2]] shows it. {#fa5 .explain}
