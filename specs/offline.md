@@ -273,6 +273,9 @@ pack exists or is wanted, tier 1 and 2 collect nothing more.
   files are pruned): path, size and the first 16 hex digits of SHA-256 of every published file a browser can use. New
   essays and new folders are in it without extra steps. Nothing may change a file of the package after this step. The deploy copies `sw.mjs` and
   this list in a third pass, when all files they describe are live.
+- **Same bytes**: hashes hold only if nothing on the way changes a file. Cloudflare did on pages with `name@version`
+  (e-mail hiding), so `inject-offline.cjs` puts `<!--email_off-->` around the body of every page with an `@`. Do not
+  switch on other rewriting (minifying, Rocket Loader, automatic beacon) for this host.
 - **Store**: cache `visual-pack-v1`, one entry `/__pack/<hash>` per file, plus `active` (the complete, checked version:
   release, time of the check, path → hash) and `draft` (a download under way). A file is stored only if its bytes have
   the listed hash, so a Wi-Fi login page can never take its place. Requests carry `?kgpack=<hash>` and pass the worker by.

@@ -91,6 +91,9 @@ try {
   assert.ok(!shell.some(u => /google-analytics/.test(u)), 'GA loader never precached');
 
   require('../scripts/build-offline-pack.cjs').build(root);
+  const {keepAt} = require('../scripts/inject-offline.cjs'), raw = '<head></head><body class="a"><p>react@19.3.1</p></body></html>';
+  assert.equal(keepAt(raw), '<head></head><body class="a"><!--email_off--><p>react@19.3.1</p><!--/email_off--></body></html>', 'no e-mail hiding');
+  assert.equal(keepAt(keepAt(raw)), keepAt(raw)); assert.equal(keepAt('<body>plain</body>'), '<body>plain</body>');
   // The pack lists every file once, with the hash of what is really in the package.
   const packList = JSON.parse(read('offline-pack.json')), packed = new Map(packList.files.map(f => [f[0], f]));
   assert.equal(packList.schema, 1); assert.equal(packed.size, packList.files.length);
