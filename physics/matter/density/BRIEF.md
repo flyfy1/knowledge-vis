@@ -57,3 +57,12 @@
 
 ## 模拟与现实、模型失配
 模拟：密度取 20 ℃、1 atm 典型值；称量误差用确定性正弦伪噪声（±2%）；点阵是记账示意；浮沉动画是缓动，不是流体力学求解。现实：密度随温度、杂质、气孔变化；水 4 ℃ 最密；真实浮沉有振荡与阻尼；量筒读数有视差。本页结论只覆盖实心均匀物体与静止液体。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, a table of 17 materials in both units (sorted, checked for agreement and for floating or sinking), a table of the three forms of the formula and the conversions, questions.
+Anchors: 0 formula, 1 any size, 2 units and mass, 3 float or sink, 4 displacement, 5 summary, 6 mixtures, 7 table, 8 questions. Shown in the order 0, 7, 1, 2, 4, 3, 6, 8, 5. Ids in app.js keep the numbers of the old edition.
+The pine in the figures is 0.5 g/cm³ and the one in the textbook table 0.37; the page says so.
+Sources opened: OpenStax University Physics 1, 14.1 (tables 14.1 and 14.2); Wikipedia: Density.

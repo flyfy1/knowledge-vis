@@ -386,11 +386,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "density",
-  "original": "density",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "dissolution-saturation",
   "original": "dissolution-saturation",
   "model": "claude-opus-5-5"

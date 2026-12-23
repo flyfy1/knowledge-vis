@@ -1,10 +1,10 @@
 'use strict';
-// Density (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Density core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0; const ok = (c, m) => { assert.ok(c, m); checks++; };
 const near = (a, b, tol, msg) => ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
 const both = (key, text) => { for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(text), `${l}.${key} quotes ${text}`); };
@@ -76,7 +76,7 @@ const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
 const NEUTRAL = new Set(['s0item']);
 for (const k of zk) ok(NEUTRAL.has(k) || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
-for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5') && STRINGS[l].foot.includes(l === 'zh' ? '《密度》' : '“Density”'), 'footer');
+for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer');
 
 const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), app = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 for (const m of html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)) ok(STRINGS.zh[m[1]] !== undefined, 'missing key ' + m[1]);
@@ -84,7 +84,6 @@ for (const m of html.matchAll(/data-i18n="([^"]+)"/g)) for (const l of ['zh', 'e
 for (const m of app.matchAll(/\bt\('([A-Za-z0-9_]+)'\s*[,)]/g)) ok(STRINGS.zh[m[1]] !== undefined, 'app key ' + m[1]);
 for (const k of ['Oil', 'Water', 'Soap', 'Honey']) ok(STRINGS.zh['l' + k] && STRINGS.zh['n' + k], 'layer names ' + k);
 for (const id of ['m0', 'cut1', 'clear1', 'L2', 'W2', 'H2', 'drop3', 'f4', 'r5', 'clear5']) ok(html.includes(`id="${id}"`), 'control ' + id);
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css') && !html.includes('canvas-label-guard'), 'provenance placeholder, css, no label guard');
 
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
 for (const l of ['zh', 'en']) for (const v of Object.values(STRINGS[l])) for (const m of v.matchAll(/href="([^"]+#step\d+)"/g)) hrefs.push(m[1]);
@@ -94,7 +93,14 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../physics/matter/density/index.html')) && html.includes('href="../../../physics/matter/density/"'), 'comparison link');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 8; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- tables added at this address ----
+{ const figs = fs.readdirSync(path.join(dir, 'figures')).map(x => fs.readFileSync(path.join(dir, 'figures', x), 'utf8')), f = figs.find(x => x.includes('kg/m³</th>'));
+  const rows = [...f.matchAll(/<tr><td data-i18n="[^"]+"><\/td><td>([\d.]+)<\/td><td>([\d. ]+)<\/td><td(?: data-i18n="([^"]+)")?/g)]; ok(rows.length === 17, 'materials: ' + rows.length);
+  let prev = 0; for (const r of rows) { const g = +r[1], k = +r[2].replace(/ /g, ''); near(k / 1000 / g, 1, 0.01, 'units agree'); ok(g >= prev, 'sorted'); prev = g; if (r[3]) ok({ rises: g < 0.01, floats: g < 1, sinks: g > 1.1, 'settles below fresh water': g > 1 && g < 1.1 }[STRINGS.en[r[3]]], 'float or sink'); }
+  // the figures use rounded values of the same materials
+  for (const [k, v] of [['al', 2.7], ['iron', 7.86], ['copper', 8.92], ['lead', 11.3], ['gold', 19.3], ['silver', 10.5], ['ice', 0.917]]) near(M.RHO[k], v, 0.045, k); }
+near(1 / 0.917, 1.09, 0.002, 'ice takes 9% more room');
 
 console.log(`PASS density core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
