@@ -39,3 +39,17 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, the aluminium block worked out, a table of how much of six floating or sinking pairs is under the surface, direct answers, questions.
 Anchors: 0 what it is, 1 Archimedes' principle, 2 cause and depth, 3 float or sink, 4 steel ships, 5 summary, 6 hydrometer, 7 questions. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax University Physics 1, 14.1 and 14.4.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Overflow can with a partly sunk object | restored in step 1: slider for the part under water; the plot now runs over the volume under water |
+| Choice of liquid in the depth graph | restored in step 2 |
+| Why a light object rises when it is let go | restored in the readout of step 3 |
+| Link to measuring density by displacement | restored |
+| V displaced, ρ and g unexplained at the first formula; units changed without a word in the example; other symbols in the table; the depth answer given four times | corrected |
+| Iron on the spring scale, ship of 800 kg, bars of mass against displaced water | covered by steps 1 and 4 |
+| Simulated weighing error of 1% | left out: it only blurred the equality |

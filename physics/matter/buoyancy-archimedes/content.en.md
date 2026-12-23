@@ -14,10 +14,10 @@ stage: "Junior High"
 langLabel: "Language"
 c0scene: "A spring scale lowers the block into water"
 c0plot: "Force (N) vs depth of the bottom face (cm)"
-c1scene: "Water pushing on each face of the block"
+c1scene: "The liquid pushing on each face of the block"
 c1plot: "Force (N) vs depth of the bottom face (cm)"
 c2scene: "Overflow can: the water pushed out runs into a beaker"
-c2plot: "Buoyant force (N) vs volume of the object (cm³)"
+c2plot: "Buoyant force (N) vs volume under water (cm³)"
 matAl: "aluminium"
 matIron: "iron"
 matCopper: "copper"
@@ -47,9 +47,9 @@ nav0: "Buoyancy"
 k0: "Buoyancy"
 :::
 
-**Buoyancy** is the upward push of a liquid or gas on anything in it. It equals the weight of the fluid pushed aside (Archimedes’ principle): **F<sub>b</sub> = ρ<sub>fluid</sub> g V<sub>displaced</sub>** (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy" rel="noopener">OpenStax</a>). The object has not become lighter; its weight is unchanged, but the water carries part of it. {#x0p1 .explain}
+**Buoyancy** is the upward push of a liquid or gas on anything in it. It equals the weight of the fluid pushed aside (Archimedes’ principle): **F<sub>b</sub> = ρ<sub>fluid</sub> g V<sub>displaced</sub>** (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy" rel="noopener">OpenStax</a>). Here ρ<sub>fluid</sub> is the density of the fluid, g ≈ 9.8 N/kg, and V<sub>displaced</sub> is the volume of the part below the surface. The object has not become lighter; its weight is unchanged, but the water carries part of it. {#x0p1 .explain}
 
-**Worked example:** a 200 cm³ aluminium block weighs 5.29 N and is completely under water. Buoyant force = 1000 × 9.8 × 0.0002 = **1.96 N**, so a spring scale reads 5.29 − 1.96 = **3.33 N**. {#x0p2 .explain}
+**Worked example:** a 200 cm³ aluminium block weighs 5.29 N and is completely under water. 200 cm³ = 0.0002 m³ and water has a density of 1000 kg/m³, so the buoyant force = 1000 × 9.8 × 0.0002 = **1.96 N**, so a spring scale reads 5.29 − 1.96 = **3.33 N**. {#x0p2 .explain}
 
 Lower it into water and watch the scale {#x0h3 .sub tag=h3 i18n=text}
 
@@ -89,15 +89,17 @@ Fill an **overflow can** until the water is level with its spout, then lower an 
 
 ::: html step1-2
 s2t: "How big is the buoyant force — and does it depend on how heavy the object is?"
+p2Slider: "Part under water"
 V2Slider: "Volume of the object (cm³)"
 clearRecords: "Clear records"
 :::
 
-What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. That is **Archimedes’ principle**: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>. {#s2hint .hint}
+What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. Then set “Part under water” to 50%: half the water is pushed out, the force is halved, and the dot is still on the line. That is **Archimedes’ principle**: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>. {#s2hint .hint}
 
 ::: strings
 s2lgLine: "weight of the displaced water"
 s2lgPts: "each dot: one measured buoyant force (colour = material)"
+s2part: "{mat}, {V} cm³, only {p}% under water: it pushes out {Vs} cm³ of water. The scale drops from {W} N to {read} N, so the buoyant force is {Fb} N; {sm} g of water ran into the beaker, weighing {sw} N. The two match."
 s2readout: "{mat}, {V} cm³: {W} N in air, {read} N under water, so the buoyant force is {Fb} N; {sm} g of water ran into the beaker, weighing {sw} N. The two match."
 :::
 
@@ -111,23 +113,23 @@ nav2: "Cause and depth"
 k2: "Cause and depth"
 :::
 
-It comes from the difference in pressure between bottom and top: the bottom is deeper, where the water presses harder. Once the object is fully under, going deeper adds the same push to both faces, so **buoyancy no longer changes with depth**. {#x2p1 .explain}
+It comes from the difference in pressure between bottom and top: the bottom is deeper, where the water presses harder. **Once the object is fully under, buoyancy no longer changes with depth**; the figure shows why. {#x2p1 .explain}
 
-Water pushes on every surface it touches, straight into that surface, and the deeper you go the larger the **pressure** (force on each square metre): p = ρgh, where ρ is the density of water, 1000 kg/m³, and h is the depth below the surface ([[pressure#step2|Pressure: deeper water presses harder]]). The left and right sides of the block see the same pressure at each depth, so their forces are equal and opposite and cancel (grey). The top face is pushed down and the bottom face is pushed up, and the bottom is deeper, so the upward push is larger. The difference is the buoyant force. Pressures here count only the water’s share: air pressure acts on the water surface and on the scale alike and cancels out. {#s1e .explain}
+Water pushes on every surface it touches, straight into that surface, and the deeper you go the larger the **pressure** (force on each square metre): p = ρgh, where ρ is the density of the liquid (1000 kg/m³ for water) and h is the depth below the surface ([[pressure#step2|Pressure: deeper water presses harder]]). The left and right sides of the block see the same pressure at each depth, so their forces are equal and opposite and cancel (grey). The top face is pushed down and the bottom face is pushed up, and the bottom is deeper, so the upward push is larger. The difference is the buoyant force. Pressures here count only the water’s share: air pressure acts on the water surface and on the scale alike and cancels out. {#s1e .explain}
 
 ::: html step2-2
 s1t: "How does the water push the block up — and why doesn’t going deeper change it once it is under?"
-s1lgTop: "water pushing down on the top face"
-s1lgBot: "water pushing up on the bottom face"
+s1lgTop: "liquid pushing down on the top face"
+s1lgBot: "liquid pushing up on the bottom face"
 s1lgNet: "difference = buoyant force"
 s1lgSide: "side forces (cancel left–right)"
 z1Slider: "Depth of the bottom face below the surface (cm)"
 :::
 
-What to watch: drag the slider from 0 to 20 cm. While the block sticks out of the water its top face feels no water pressure (the pink line stays on 0) and only the cyan line rises. Once it is fully under (8 cm) both lines rise, and at the same rate, so their difference (orange) stops changing: deeper down, the two faces each gain the same extra push. The buoyant force stays put not because the water “can’t lift any more”, but because the pushes on both faces grow together. {#s1hint .hint i18n=text}
+What to watch: drag the slider from 0 to 20 cm. While the block sticks out of the water its top face feels no water pressure (the pink line stays on 0) and only the cyan line rises. Once it is fully under (8 cm) both lines rise, and at the same rate, so their difference (orange) stops changing: deeper down, the two faces each gain the same extra push. The buoyant force stays put not because the water “can’t lift any more”, but because the pushes on both faces grow together. Then switch to brine or oil: the orange line still levels off, only higher or lower. The denser the liquid, the bigger the push. {#s1hint .hint i18n=text}
 
 ::: strings
-s1readout: "Bottom {z} cm deep: the bottom face is pushed up with {Fbot} N, the top face pushed down with {Ftop} N, a difference of {net} N. The spring scale measured the same buoyant force, {Fb} N."
+s1readout: "In {liq}, bottom {z} cm deep: the bottom face is pushed up with {Fbot} N, the top face pushed down with {Ftop} N, a difference of {net} N. The spring scale measured the same buoyant force, {Fb} N."
 :::
 
 ## What decides whether an object floats or sinks? {#step3 h2=h3t pre=1}
@@ -144,6 +146,8 @@ Compare the densities. Less than the liquid: it floats. Equal: it hovers. Greate
 
 ::: html step3-2
 x3t2r0a: "Object and liquid"
+x3t2r0b: "Object (g/cm³)"
+x3t2r0c: "Liquid (g/cm³)"
 x3t2r0d: "Result"
 x3t2r1a: "Cork in water"
 x3t2r1d: "floats, 24% under"
@@ -159,7 +163,7 @@ x3t2r6a: "Iron in water"
 x3t2r6d: "sinks"
 :::
 
-ρ<sub>1</sub> is the density of the object and ρ<sub>2</sub> that of the liquid, from <a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure" rel="noopener">OpenStax</a>; for more materials see [[density#step7|the density table]]. {#x3p3 .explain}
+The densities are from <a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure" rel="noopener">OpenStax</a>; for more materials see [[density#step7|the density table]]. {#x3p3 .explain}
 
 Every object here is 200 cm³; you change only its **density** (mass per cubic centimetre, g/cm³) and the liquid. The weight is W = ρ<sub>object</sub>gV and the largest possible buoyant force, when fully under, is ρ<sub>liquid</sub>gV. V and g are the same in both, so all that matters is which density is bigger. ρ<sub>object</sub> &lt; ρ<sub>liquid</sub>: fully under, buoyancy beats weight, so the object rises until only part of it is under — just enough to displace its own weight of liquid. That is **floating**, and the fraction under is ρ<sub>object</sub> / ρ<sub>liquid</sub>. ρ<sub>object</sub> = ρ<sub>liquid</sub>: it can rest anywhere — **neutral buoyancy**. ρ<sub>object</sub> &gt; ρ<sub>liquid</sub>: it sinks, and the bottom of the tank supplies the missing **support force**. {#s3e .explain}
 
@@ -175,7 +179,7 @@ r3Slider: "Density of the object ρobj (g/cm³)"
 What to watch: in fresh water drag the density slowly from 0.2 to 3 and follow the dots in the lower plot. They climb a slope (fraction under = ρobj / ρliquid), hit 100 % at 1.00, and stay at 100 % from then on, just as the green support bar appears. Switch to brine and to oil: the slope gets shallower or steeper and the bend moves to 1.10 or 0.92. An object of density 1.05 sinks in fresh water but floats in strong brine — which is why an egg floats in salty water. {#s3hint .hint i18n=text}
 
 ::: strings
-s3float: "In {liq}: ρobj = {ro} is less than ρliquid = {rl}, so it floats with {pct}% of it under the surface (= {ro} ÷ {rl}); the buoyant force {Fb} N exactly equals the weight {W} N."
+s3float: "In {liq}: ρobj = {ro} is less than ρliquid = {rl}, so it floats with {pct}% of it under the surface (= {ro} ÷ {rl}); the buoyant force {Fb} N exactly equals the weight {W} N. Held fully under, it would be pushed up with {fm} N, more than its weight, so it rises when you let go."
 s3hover: "In {liq}: ρobj = ρliquid = {rl}, neutrally buoyant. Fully under, the buoyant force {Fb} N equals the weight {W} N, so it balances wherever it is."
 s3sink: "In {liq}: ρobj = {ro} is more than ρliquid = {rl}, so it sinks. Even fully under, buoyancy reaches only {Fb} N, {N} N short of the weight {W} N; the bottom of the tank supplies the rest."
 :::
@@ -280,5 +284,6 @@ boundary: "Scope: still, incompressible liquids; rigid, solid, uniform objects (
 linksTitle: "Related lessons on this site"
 lk1: "→ Pressure: deeper water presses harder — the source of buoyancy"
 lk2: "→ Density: a density tower — liquids and objects stack up by density"
+lk4: "→ Displacement: how to measure the density of an irregular object"
 lk3: "→ Float and sink: the same plasticine sinks as a ball and floats as a boat"
 :::

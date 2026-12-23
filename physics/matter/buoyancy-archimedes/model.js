@@ -27,8 +27,9 @@
 
   // ---- step 2: overflow can ----
   // Object of material k and volume V cm³ fully under water in a brim-full can.
-  function overflow(k, V, rhoL = 1) {
-    const m = MATS[k] * V, W = N(m), spilled = V * rhoL, Fb = N(spilled);
+  // part = share of the volume below the surface (0–1)
+  function overflow(k, V, rhoL = 1, part = 1) {
+    const m = MATS[k] * V, W = N(m), spilled = V * part * rhoL, Fb = N(spilled);
     return { m, W, reading: W - Fb, Fb, spilledMass: spilled, spilledWeight: N(spilled) };
   }
 

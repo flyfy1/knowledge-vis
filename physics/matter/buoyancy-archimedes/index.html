@@ -21,8 +21,8 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k0">什么是浮力</p>
     <h2 data-i18n="h0t">什么是浮力？物体在水里为什么变「轻」？</h2>
-    <p class="explain" data-i18n-html="x0p1"><strong>浮力</strong>是液体或气体对浸在里面的物体向上的托力。它等于物体排开的液体受到的重力（阿基米德原理）：<strong>F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub></strong>（<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy" rel="noopener">OpenStax</a>）。物体没有变轻，重力还是那么大，只是水分担了一部分。</p>
-    <p class="explain" data-i18n-html="x0p2"><strong>算例：</strong> 200 cm³ 的铝块重 5.29 N，全部浸没在水里。浮力 = 1000 × 9.8 × 0.0002 = <strong>1.96 N</strong>，弹簧秤读数 = 5.29 − 1.96 = <strong>3.33 N</strong>。</p>
+    <p class="explain" data-i18n-html="x0p1"><strong>浮力</strong>是液体或气体对浸在里面的物体向上的托力。它等于物体排开的液体受到的重力（阿基米德原理）：<strong>F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub></strong>（<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy" rel="noopener">OpenStax</a>）。ρ<sub>液</sub> 是液体的密度，g ≈ 9.8 N/kg，V<sub>排</sub> 是物体浸在液面以下那部分的体积。物体没有变轻，重力还是那么大，只是水分担了一部分。</p>
+    <p class="explain" data-i18n-html="x0p2"><strong>算例：</strong> 200 cm³ 的铝块重 5.29 N，全部浸没在水里。200 cm³ = 0.0002 m³，水的密度是 1000 kg/m³，浮力 = 1000 × 9.8 × 0.0002 = <strong>1.96 N</strong>，弹簧秤读数 = 5.29 − 1.96 = <strong>3.33 N</strong>。</p>
     <h3 class="sub" data-i18n="x0h3">慢慢放进水里，看读数</h3>
     <p class="explain" data-i18n-html="s0e">铝块长 5 cm、宽 5 cm、高 8 cm，体积 200 cm³，质量 540 g，所受<strong>重力</strong> W = mg = 0.54 kg × 9.8 N/kg ≈ 5.29 N（本页 g 取 9.8 N/kg）。<strong>弹簧秤读数</strong>是弹簧向上拉住铝块的力。铝块静止时，向上的力合起来必须等于向下的重力。浸进水里以后读数变小，说明水也在向上托它，这个托力叫<strong>浮力</strong>，F<sub>浮</sub> = W − 读数。滑杆控制铝块底面在水面下的深度。</p>
     <div class="stage"><canvas id="c0" height="470" role="img" data-i18n-aria="s0t" aria-label="铝块浸进水里，弹簧秤的读数为什么变小？"></canvas></div>
@@ -43,10 +43,11 @@
     <div class="btn-row mats" id="mats2"></div>
 <div class="stage"><canvas id="c2" height="480" role="img" data-i18n-aria="s2t" aria-label="浮力有多大？跟物体有多重有关系吗？"></canvas></div>
 <p class="legend" id="lg2"></p>
-<div class="controls"><label><span data-i18n="V2Slider">物体体积（cm³）</span><output id="V2v"></output><input id="V2" data-step="2" type="range" min="50" max="400" step="50" value="200"></label></div>
+<div class="controls"><label><span data-i18n="V2Slider">物体体积（cm³）</span><output id="V2v"></output><input id="V2" data-step="2" type="range" min="50" max="400" step="50" value="200"></label>
+<label><span data-i18n="p2Slider">浸入的部分</span><output id="p2v"></output><input id="p2" data-step="2" type="range" min="10" max="100" step="10" value="100"></label></div>
 <div class="btn-row"><button class="btn" id="clear2" type="button" data-step="2" data-i18n="clearRecords">清空记录</button></div>
 <p class="readout" id="r2" aria-live="polite"></p>
-    <p class="hint" data-i18n-html="s2hint">观察顺序：先只选铝，把体积从 50 拖到 400，点排成一条过原点的直线；再换成铁、铜、石块重复。铁块比同样大的铝块重了将近 3 倍，可它的点落在同一条线上：浮力只看排开了多少水，跟物体本身多重、是什么做的无关。这就是<strong>阿基米德原理</strong>：浸在液体里的物体受到向上的浮力，大小等于它排开的液体受到的重力，F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub>。</p>
+    <p class="hint" data-i18n-html="s2hint">观察顺序：先只选铝，把体积从 50 拖到 400，点排成一条过原点的直线；再换成铁、铜、石块重复。铁块比同样大的铝块重了将近 3 倍，可它的点落在同一条线上：浮力只看排开了多少水，跟物体本身多重、是什么做的无关。再把「浸入的部分」调到 50%：排开的水少一半，浮力也少一半，点仍在线上。这就是<strong>阿基米德原理</strong>：浸在液体里的物体受到向上的浮力，大小等于它排开的液体受到的重力，F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub>。</p>
   </div>
 </section>
 
@@ -54,13 +55,14 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="k2">来源与深度</p>
     <h2 data-i18n="h2t">浮力是怎么产生的？和深度有关吗？</h2>
-    <p class="explain" data-i18n-html="x2p1">浮力来自上下两面的压力差：底面更深，水压更大。全部浸没以后，再往下放，上下两面的压力增加得一样多，所以<strong>浮力不再随深度变化</strong>。</p>
-    <p class="explain" data-i18n-html="s1e">水对浸在里面的每个面都有压力，方向垂直压向这个面；越深的地方<strong>压强</strong>（每平方米面积上受的压力）越大：p = ρgh，ρ 是水的密度 1000 kg/m³，h 是这个位置在水面下的深度（<a href="../pressure/#step2">压强：水越深压得越重</a>）。铝块左右两个侧面在同一深度受到的压强一样，压力大小相等、方向相反，互相抵消（灰色）。上表面被往下压，下表面被往上推，而下表面更深，所以向上的力更大。两者之差就是浮力。本页的压强都只算水造成的那部分，大气压同时压在水面和秤上，互相抵消。</p>
-    <div class="stage"><canvas id="c1" height="560" role="img" data-i18n-aria="s1t" aria-label="水是怎样把铝块往上托的？为什么浸没以后再往深处放，浮力不变？"></canvas></div>
-<p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lgTop">水压上表面的力（向下）</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgBot">水推下表面的力（向上）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgNet">两者之差 = 浮力</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s1lgSide">侧面的力（左右抵消）</span></span></p>
-<div class="controls"><label><span data-i18n="z1Slider">底面在水面下的深度（cm）</span><output id="z1v"></output><input id="z1" data-step="1" type="range" min="0" max="20" step="0.5" value="4"></label></div>
+    <p class="explain" data-i18n-html="x2p1">浮力来自上下两面的压力差：底面更深，水压更大。<strong>全部浸没以后，浮力不再随深度变化</strong>，下图可以看到原因。</p>
+    <p class="explain" data-i18n-html="s1e">水对浸在里面的每个面都有压力，方向垂直压向这个面；越深的地方<strong>压强</strong>（每平方米面积上受的压力）越大：p = ρgh，ρ 是液体的密度（水是 1000 kg/m³），h 是这个位置在液面下的深度（<a href="../pressure/#step2">压强：水越深压得越重</a>）。铝块左右两个侧面在同一深度受到的压强一样，压力大小相等、方向相反，互相抵消（灰色）。上表面被往下压，下表面被往上推，而下表面更深，所以向上的力更大。两者之差就是浮力。本页的压强都只算水造成的那部分，大气压同时压在水面和秤上，互相抵消。</p>
+    <div class="btn-row mats" id="liq1"></div>
+<div class="stage"><canvas id="c1" height="490" role="img" data-i18n-aria="s1t" aria-label="水是怎样把铝块往上托的？为什么浸没以后再往深处放，浮力不变？"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lgTop">液体压上表面的力（向下）</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgBot">液体推下表面的力（向上）</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgNet">两者之差 = 浮力</span></span><span class="lg"><span class="sw sw-raw"></span><span data-i18n="s1lgSide">侧面的力（左右抵消）</span></span></p>
+<div class="controls"><label><span data-i18n="z1Slider">底面在液面下的深度（cm）</span><output id="z1v"></output><input id="z1" data-step="1" type="range" min="0" max="20" step="0.5" value="4"></label></div>
 <p class="readout" id="r1" aria-live="polite"></p>
-    <p class="hint" data-i18n="s1hint">观察顺序：把滑杆从 0 拖到 20 cm。铝块露出水面时，上表面不受水的压力（粉线贴着 0），只有青线在升。全部浸没（8 cm）以后两条线都在上升，而且上升得一样快，所以它们的差（橙线）不再变：再深的地方，上下两面多受的压力同样多。浮力不变不是因为水「托不动了」，而是上下两个面的压力一起变大。</p>
+    <p class="hint" data-i18n="s1hint">观察顺序：把滑杆从 0 拖到 20 cm。铝块露出水面时，上表面不受水的压力（粉线贴着 0），只有青线在升。全部浸没（8 cm）以后两条线都在上升，而且上升得一样快，所以它们的差（橙线）不再变：再深的地方，上下两面多受的压力同样多。浮力不变不是因为水「托不动了」，而是上下两个面的压力一起变大。再换成浓盐水或植物油：橙线照样变平，只是高一些或低一些，液体密度越大，浮力越大。</p>
   </div>
 </section>
 
@@ -69,7 +71,7 @@
     <p class="step-kicker" data-i18n="k3">浮沉条件</p>
     <h2 data-i18n="h3t">物体的浮沉条件是什么？</h2>
     <p class="explain" data-i18n-html="x3p1">比较物体和液体的密度：小于液体，漂浮；等于，悬浮；大于，下沉。漂浮时浮力等于重力，浸没的比例 = ρ<sub>物</sub> ÷ ρ<sub>液</sub>。</p>
-    <div class="tbl"><table><thead><tr><th data-i18n="x3t2r0a">物体与液体</th><th>ρ<sub>1</sub> (g/cm³)</th><th>ρ<sub>2</sub> (g/cm³)</th><th data-i18n="x3t2r0d">结果</th></tr></thead><tbody>
+    <div class="tbl"><table><thead><tr><th data-i18n="x3t2r0a">物体与液体</th><th data-i18n="x3t2r0b">物体密度（g/cm³）</th><th data-i18n="x3t2r0c">液体密度（g/cm³）</th><th data-i18n="x3t2r0d">结果</th></tr></thead><tbody>
 <tr><td data-i18n="x3t2r1a">软木塞，水</td><td>0.24</td><td>1.00</td><td data-i18n="x3t2r1d">浮，浸没 24%</td></tr>
 <tr><td data-i18n="x3t2r2a">橡木，水</td><td>0.71</td><td>1.00</td><td data-i18n="x3t2r2d">浮，浸没 71%</td></tr>
 <tr><td data-i18n="x3t2r3a">冰，淡水</td><td>0.917</td><td>1.00</td><td data-i18n="x3t2r3d">浮，浸没 92%</td></tr>
@@ -77,7 +79,7 @@
 <tr><td data-i18n="x3t2r5a">铁，水银</td><td>7.86</td><td>13.6</td><td data-i18n="x3t2r5d">浮，浸没 58%</td></tr>
 <tr><td data-i18n="x3t2r6a">铁，水</td><td>7.86</td><td>1.00</td><td data-i18n="x3t2r6d">沉</td></tr>
 </tbody></table></div>
-    <p class="explain" data-i18n-html="x3p3">ρ<sub>1</sub> 是物体的密度，ρ<sub>2</sub> 是液体的密度，数值来自<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure" rel="noopener">OpenStax</a>，更多材料见<a href="../density/#step7">密度表</a>。</p>
+    <p class="explain" data-i18n-html="x3p3">密度数值来自<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure" rel="noopener">OpenStax</a>，更多材料见<a href="../density/#step7">密度表</a>。</p>
     <p class="explain" data-i18n-html="s3e">物体体积都是 200 cm³，只改物体的<strong>密度</strong>（每立方厘米的质量，g/cm³）和液体。重力 W = ρ<sub>物</sub>gV，全部浸没时浮力最大 F<sub>最大</sub> = ρ<sub>液</sub>gV，两者的 V、g 一样，所以只要比较两个密度。ρ<sub>物</sub> &lt; ρ<sub>液</sub>：浮力最大时比重力大，物体上浮，露出水面一部分，直到浸在液体中的那部分排开的液体正好和它一样重，这叫<strong>漂浮</strong>；浸入的比例 = ρ<sub>物</sub> / ρ<sub>液</sub>。ρ<sub>物</sub> = ρ<sub>液</sub>：哪里都能停，叫<strong>悬浮</strong>。ρ<sub>物</sub> &gt; ρ<sub>液</sub>：沉到底，杯底补上差的那部分<strong>支持力</strong>。</p>
     <div class="btn-row mats" id="liq3"></div>
 <div class="stage"><canvas id="c3" height="500" role="img" data-i18n-aria="s3t" aria-label="松开手，物体是浮、是沉，还是停在水中间？"></canvas></div>
@@ -145,6 +147,7 @@
 <p class="links-title" data-i18n="linksTitle">站内相关</p>
 <a class="xlink" href="../../../physics/matter/pressure/#step2" data-i18n="lk1">→ 压强：水越深压强越大——浮力的来源</a>
 <a class="xlink" href="../density/#step3" data-i18n="lk2">→ 密度：密度塔——不同液体、不同物体按密度排队</a>
+<a class="xlink" href="../density/#step4" data-i18n="lk4">→ 排水法：怎样测不规则物体的密度</a>
 <a class="xlink" href="../../../physics/matter/float-sink/#step2" data-i18n="lk3">→ 浮与沉：同一块橡皮泥，球沉船浮</a>
 </div>
   </div>
