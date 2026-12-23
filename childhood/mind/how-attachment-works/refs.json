@@ -96,18 +96,66 @@
    "from": "ch10.m4",
    "to": "discipline-that-works",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch10.m5",
+   "to": "can-children-wait",
+   "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
   "natural-selection",
-  "why-children-melt-down",
   "inverted-pendulum",
   "pid-control",
   "body-in-balance",
-  "how-we-know-what-causes-what",
   "regression-correlation",
-  "discipline-that-works",
   "numbers-lie",
   "markov-chains"
  ],

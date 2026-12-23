@@ -39,6 +39,15 @@
    ]
   },
   {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-children-melt-down",
    "links": [
     {

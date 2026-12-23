@@ -7,6 +7,7 @@ Photosynthesis
 The action potential · an all-or-none nerve pulse
 Anchoring and adjustment: the first number drags the estimate
 Asch's conformity experiment: unanimity matters more than numbers
+The attachment behavioural system: why children cling
 Dynamic energy balance: weight approaches a new level instead of falling in a line
 Parts of the brain and their functions: lobes, cerebellum, brainstem
 Same DNA, different cells
@@ -59,6 +60,7 @@ Perceptual narrowing: ears tuned to the home language
 Present bias and hyperbolic discounting: inconsistent patience
 Deep sleep and REM sleep
 Secondary response and memory cells
+The secure base: a loop of comfort and exploring
 The selection coefficient and the chance of fixation
 Striatum and dopamine: how prediction errors stamp in an action
 The tadpole figure: a head with legs
@@ -89,6 +91,7 @@ Partial reinforcement, extinction and the extinction burst
 To wait or not: expected delay and trust in the adult
 Sleep and memory consolidation
 The spacing effect
+The Strange Situation and the four patterns
 Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
@@ -115,12 +118,14 @@ The optimal gap between study sessions
 Polygenic traits and the bell curve
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
+Parental sensitivity and the transmission gap
 How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
+How much attachment predicts
 Appraisal: challenge or threat
 The tree of life: did humans evolve from monkeys?
 The Dunning–Kruger effect: how much of the chart is statistics
@@ -147,6 +152,7 @@ Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
 The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
+Does attachment last? The chain and the root
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
@@ -173,6 +179,7 @@ The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
+The frontier of attachment research (2026)
 The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)

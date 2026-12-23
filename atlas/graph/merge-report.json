@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1830,
-    "edges": 3195,
+    "nodes": 1837,
+    "edges": 3207,
     "trails": 14,
     "questions": 124,
-    "fragments": 365
+    "fragments": 366
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3051,6 +3051,124 @@
         "training-cross-entropy",
         "generation-loop-scale",
         "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "attachment-behavioural-system",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "attachment-behavioural-system",
+      "page": "why-children-melt-down",
+      "taughtBy": [
+        "tantrum-anger-distress",
+        "tantrum-duration-distribution",
+        "emotion-regulation-development",
+        "co-regulation-mismatch-repair",
+        "temperament-goodness-of-fit",
+        "emotion-coaching-evidence",
+        "emotion-development-frontier"
+      ]
+    },
+    {
+      "concept": "secure-base-control-loop",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "secure-base-control-loop",
+      "page": "pid-control",
+      "taughtBy": [
+        "pid-controller"
+      ]
+    },
+    {
+      "concept": "secure-base-control-loop",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "strange-situation-patterns",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sensitivity-transmission-gap",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "sensitivity-transmission-gap",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "attachment-outcome-effect-sizes",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "attachment-stability-prototype",
+      "page": "markov-chains",
+      "taughtBy": [
+        "markov-chains"
+      ]
+    },
+    {
+      "concept": "attachment-frontier",
+      "page": "why-children-melt-down",
+      "taughtBy": [
+        "tantrum-anger-distress",
+        "tantrum-duration-distribution",
+        "emotion-regulation-development",
+        "co-regulation-mismatch-repair",
+        "temperament-goodness-of-fit",
+        "emotion-coaching-evidence",
+        "emotion-development-frontier"
       ]
     },
     {
@@ -22413,10 +22531,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3943501,
+  "sizeBytes": 3956232,
   "questionsBytes": 173006,
-  "combinedBytes": 4116507,
-  "indexBytes": 73217,
+  "combinedBytes": 4129238,
+  "indexBytes": 73503,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 214894,
@@ -22428,16 +22546,16 @@
     "circuits.edges": 91331,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 138299,
+    "systems.edges": 138737,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 251370,
+    "measurement.edges": 253776,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 99092,
     "matter.questions": 7898,
-    "life.nodes": 171584,
-    "life.edges": 162893,
+    "life.nodes": 176538,
+    "life.edges": 168618,
     "life.questions": 2806,
     "earth.nodes": 64364,
     "earth.edges": 103501,
@@ -22458,7 +22576,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8795,
+    "titles.zh.life": 9043,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 16914,
@@ -22469,7 +22587,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 10624,
+    "titles.en.life": 10934,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19741,
@@ -22482,7 +22600,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
     "titles.zh.matter": 3943,
-    "titles.zh.life": 8795,
+    "titles.zh.life": 9043,
     "titles.zh.earth": 2918,
     "titles.zh.computing": 24823,
     "titles.zh.society": 16914,
@@ -22493,7 +22611,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
     "titles.en.matter": 4761,
-    "titles.en.life": 10624,
+    "titles.en.life": 10934,
     "titles.en.earth": 3498,
     "titles.en.computing": 27455,
     "titles.en.society": 19741,
@@ -22503,5 +22621,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 100672
+  "upfrontBytes": 100958
 }

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1830 个概念 · 3195 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1837 个概念 · 3207 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3173,6 +3173,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 动作电位 · 全或无的神经脉冲 / The action potential · an all-or-none nerve pulse | ../biology/body/action-potential/#step1 | action-potential#step1, neuroscience-basics#step1 |
 | 锚定与调整：第一个数字会拖住估计 / Anchoring and adjustment: the first number drags the estimate | ../psychology/decision/why-we-choose-badly/#ch1 | why-we-choose-badly |
 | 阿希从众实验：一致比人数更要紧 / Asch's conformity experiment: unanimity matters more than numbers | ../psychology/social/why-we-go-along/#ch1 | why-we-go-along |
+| 依恋行为系统：孩子为什么黏人 / The attachment behavioural system: why children cling | ../childhood/mind/how-attachment-works/#ch1 | how-attachment-works |
 | 体重的动态能量平衡：靠近新平衡，而不是直线下降 / Dynamic energy balance: weight approaches a new level instead of falling in a line | ../health/body/why-weight-is-hard-to-lose/#ch2 | why-weight-is-hard-to-lose |
 | 大脑各个区域的功能：四个叶、小脑和脑干 / Parts of the brain and their functions: lobes, cerebellum, brainstem | ../psychology/cognition/how-the-brain-divides-its-work/#ch1 | how-the-brain-divides-its-work |
 | 同样的 DNA，不同的细胞 / Same DNA, different cells | ../biology/cells/how-genes-become-traits/#ch2 | how-genes-become-traits |
@@ -3225,6 +3226,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 现时偏好与双曲贴现：不一致的耐心 / Present bias and hyperbolic discounting: inconsistent patience | ../psychology/decision/why-we-choose-badly/#ch2 | why-we-choose-badly |
 | 深度睡眠与快速眼动睡眠 / Deep sleep and REM sleep | ../health/body/what-sleep-does/#ch3 | what-sleep-does |
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
+| 安全基地：安慰和独立的循环 / The secure base: a loop of comfort and exploring | ../childhood/mind/how-attachment-works/#ch2 | how-attachment-works |
 | 选择系数与固定概率 / The selection coefficient and the chance of fixation | ../biology/ecology/how-evolution-works/#ch3 | how-evolution-works |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
@@ -3255,6 +3257,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 等还是不等：对时长的估计和对大人的信任 / To wait or not: expected delay and trust in the adult | ../childhood/mind/can-children-wait/#ch5 | can-children-wait |
 | 睡眠与记忆巩固 / Sleep and memory consolidation | ../health/body/what-sleep-does/#ch5 | what-sleep-does |
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
+| 陌生情境和四种依恋类型 / The Strange Situation and the four patterns | ../childhood/mind/how-attachment-works/#ch3 | how-attachment-works |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 时间动机理论与拖延 / Temporal motivation theory and procrastination | ../psychology/motivation/what-keeps-us-going/#ch3 | what-keeps-us-going |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
@@ -3281,12 +3284,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 多基因遗传与钟形曲线 / Polygenic traits and the bell curve | ../biology/cells/how-genes-become-traits/#ch5 | how-genes-become-traits |
 | 强化程序与不确定的奖励：为什么可变比率最难停 / Schedules of reinforcement: why variable rewards are the hardest to quit | ../psychology/behaviour/how-habits-form/#ch4 | how-habits-form |
 | 可靠性理论：冗余用完的机器 / Reliability theory: machines that run out of redundancy | ../health/body/why-we-age/#ch4 | why-we-age |
+| 父母的敏感和传递的缺口 / Parental sensitivity and the transmission gap | ../childhood/mind/how-attachment-works/#ch5 | how-attachment-works |
 | 新物种是怎么产生的：生殖隔离 / How new species form: reproductive isolation | ../biology/ecology/how-evolution-works/#ch5 | how-evolution-works |
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
+| 依恋能预测多少 / How much attachment predicts | ../childhood/mind/how-attachment-works/#ch6 | how-attachment-works |
 | 评估：挑战还是威胁 / Appraisal: challenge or threat | ../psychology/emotion/what-stress-does/#ch7 | what-stress-does |
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | ../biology/ecology/how-evolution-works/#ch6 | how-evolution-works |
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
@@ -3313,6 +3318,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 病例里打过疫苗的比例 / The vaccinated share of cases | ../biology/body/how-vaccines-work/#ch5 | how-vaccines-work |
 | 轮着做的算术：为什么件件都晚 / The arithmetic of juggling: why everything finishes late | ../psychology/cognition/what-switching-tasks-costs/#ch7 | what-switching-tasks-costs |
 | 衰老研究的前沿（2026） / The frontier of ageing research (2026) | ../health/body/why-we-age/#ch10 | why-we-age |
+| 依恋会跟一辈子吗：链条和树根 / Does attachment last? The chain and the root | ../childhood/mind/how-attachment-works/#ch7 | how-attachment-works |
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 逆火效应：纠正会适得其反吗 / The backfire effect: do corrections make it worse? | ../psychology/cognition/why-we-believe-wrong-things/#ch9 | why-we-believe-wrong-things |
@@ -3339,6 +3345,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
 | 减重研究的前沿（2026） / The frontier of weight-loss research (2026) | ../health/body/why-weight-is-hard-to-lose/#ch10 | why-weight-is-hard-to-lose |
+| 依恋研究的前沿（2026） / The frontier of attachment research (2026) | ../childhood/mind/how-attachment-works/#ch10 | how-attachment-works |
 | 前沿：真实工作里的切换 / The frontier: switching in real work | ../psychology/cognition/what-switching-tasks-costs/#ch10 | what-switching-tasks-costs |
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
@@ -4597,7 +4604,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-394 个页面拥有 1827 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+395 个页面拥有 1834 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7136,6 +7143,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 文化教孩子等什么 / What a culture teaches children to wait for | `childhood/mind/can-children-wait/#ch7` |
 | 专注力训练有用吗：近迁移和远迁移 / Does attention training work? Near and far transfer | `childhood/mind/can-children-wait/#ch8` |
 | 儿童自控力研究的前沿（2026） / The frontier of research on children's self-control (2026) | `childhood/mind/can-children-wait/#ch10` |
+
+### 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+`childhood/mind/how-attachment-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 依恋行为系统：孩子为什么黏人 / The attachment behavioural system: why children cling | `childhood/mind/how-attachment-works/#ch1` |
+| 安全基地：安慰和独立的循环 / The secure base: a loop of comfort and exploring | `childhood/mind/how-attachment-works/#ch2` |
+| 陌生情境和四种依恋类型 / The Strange Situation and the four patterns | `childhood/mind/how-attachment-works/#ch3` |
+| 父母的敏感和传递的缺口 / Parental sensitivity and the transmission gap | `childhood/mind/how-attachment-works/#ch5` |
+| 依恋能预测多少 / How much attachment predicts | `childhood/mind/how-attachment-works/#ch6` |
+| 依恋会跟一辈子吗：链条和树根 / Does attachment last? The chain and the root | `childhood/mind/how-attachment-works/#ch7` |
+| 依恋研究的前沿（2026） / The frontier of attachment research (2026) | `childhood/mind/how-attachment-works/#ch10` |
 
 ### 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 

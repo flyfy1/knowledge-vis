@@ -1,6 +1,18 @@
 {
   "slug": "how-attachment-works",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "status": "live",
+  "path": "childhood/mind/how-attachment-works/",
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "依恋", "en": "Attachment" },
+    { "zh": "养育", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",
@@ -8,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223a",
+  "version": "20261223b",
   "dynamicKeys": {
     "ch2.say": [
       "fast",

@@ -24,6 +24,15 @@
    ]
   },
   {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-a-neural-network-is",
    "links": [
     {

@@ -1530,6 +1530,15 @@ chapters.push(
   ['厚尾创新', 'how many ideas to test', WANT + '#ch7'],
   ['精益创业有用吗', 'does lean startup work', WANT + '#ch10'],
 );
+// how-attachment-works (2026-12-24, childhood/mind).
+const ATTACH = 'childhood/mind/how-attachment-works/';
+chapters.push(
+  ['分离焦虑', 'separation anxiety', ATTACH + '#ch1'],
+  ['陌生情境', 'Strange Situation', ATTACH + '#ch3'],
+  ['依恋对孩子将来的影响', 'effects of insecure attachment', ATTACH + '#ch6'],
+  ['依恋类型测试', 'attachment style quiz', ATTACH + '#ch7'],
+  ['依恋研究前沿', 'attachment research frontier', ATTACH + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

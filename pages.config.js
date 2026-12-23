@@ -397,6 +397,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-prices-are-chosen",
   "why-some-things-go-viral",
   "will-anyone-want-it",
+  "how-attachment-works",
   "scarcity-moves"
 ];
 
@@ -2406,6 +2407,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
+  },
+  {
+    slug: "how-attachment-works",
+    title: { zh: "依恋是怎么回事，它到底决定多少", en: "Attachment in Children: How It Works, and How Much It Decides" },
+    desc: { zh: "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。", en: "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "依恋", en: "Attachment" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-attachment-works/", created: "2026-12-23"
   },
   {
     slug: "why-children-melt-down",

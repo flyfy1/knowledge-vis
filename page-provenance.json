@@ -5522,6 +5522,21 @@
       "path": "economics/markets/will-anyone-want-it/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-attachment-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-attachment-works-20261223",
+      "kind": "original",
+      "sourceRevision": "ff6d37e608ba9e0419ecb69bcb585b249ad2a9cc",
+      "previousSourceRevision": "ff6d37e608ba9e0419ecb69bcb585b249ad2a9cc",
+      "scope": {
+        "zh": "整篇长文从零编写：孩子为什么总要黏着大人？；黏人和独立，是反着来的吗？；陌生情境到底测的是什么？；不同国家的孩子，依恋不一样吗？；父母要多敏感，孩子才会安全？；依恋能预测孩子的将来吗？；小时候的依恋，会跟一辈子吗？；没有固定的人照顾，会怎样？；托班、老人带、哭着睡，会伤到依恋吗？；关于依恋，哪些说法站住了？；在家里，这意味着什么？",
+        "en": "Whole essay written from scratch: Why do young children cling to their parents?; Are clinginess and independence opposites?; What does the Strange Situation measure?; Is attachment different in different countries?; How sensitive do parents need to be?; Does attachment predict a child's future?; Does early attachment last a lifetime?; What happens when nobody stays?; Do day care, grandparents or sleep training harm attachment?; Which claims about attachment hold up?; What does this mean at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/how-attachment-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

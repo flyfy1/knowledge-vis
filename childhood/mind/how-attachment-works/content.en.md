@@ -581,7 +581,7 @@ c3: After three it is too late
 - **“The first three years decide everything.”** Security often changes within childhood, more often for the better. Deprived children did better when they reached a family before two, which means sooner is better, not that a door shuts. Language has no gate that closes either; see [[how-children-learn-to-talk|How Children Learn to Talk]]. {#m2}
 - **“You only need to get it right half the time.”** This comes from a university press release about a study of 83 families. The broad point, that perfection is not required, fits other evidence. “Half” is not a pass mark anyone has measured. {#m3}
 - **“Time-out damages attachment.”** I found no direct evidence for it; see [[discipline-that-works#ch8|chapter 8 of Discipline]]. {#m4}
-- **“Security comes from keeping your word.”** Kept promises affect whether a child is willing to wait; see <a href="../can-children-wait/#ch5">chapter 5 of The Marshmallow Test and Self-Control</a>. What they have to do with attachment has not been properly tested. {#m5}
+- **“Security comes from keeping your word.”** Kept promises affect whether a child is willing to wait; see [[can-children-wait#ch5|chapter 5 of The Marshmallow Test and Self-Control]]. What they have to do with attachment has not been properly tested. {#m5}
 
 ### Frontier: established {#h.est .sub3}
 

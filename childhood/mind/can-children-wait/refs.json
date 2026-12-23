@@ -53,6 +53,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-attachment-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.p1",
    "to": "memory-attention",
    "anchor": "step0"
@@ -114,6 +119,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "why-children-melt-down",
    "links": [

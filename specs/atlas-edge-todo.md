@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2747 linked page pairs · 1754 covered by an atlas edge · 14 with no concept on one side · **979 to do**.
+2766 linked page pairs · 1766 covered by an atlas edge · 14 with no concept on one side · **986 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1673,6 +1673,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk#ch4` → `why-children-draw-that-way#ch4`: vocabulary-norms-variability → dual-representation-symbols
 
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `how-children-learn-to-talk#ch8` → `how-attachment-works#ch7`: ? → attachment-stability-prototype
+
 ## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `why-children-draw-that-way` → `how-children-learn-to-talk`
@@ -1722,6 +1726,10 @@ anchor; a link to the page top has no anchor).
 
 - `can-children-wait#ch4` → `expected-value#step1`: ? → expected-value
 
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `can-children-wait#ch5` → `how-attachment-works#ch3`: rational-waiting-trust → strange-situation-patterns
+
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 
 - `can-children-wait#ch7` → `why-we-go-along`: self-control-culture → ?
@@ -1729,6 +1737,26 @@ anchor; a link to the page top has no anchor).
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `can-children-wait#ch11` → `what-sleep-does`
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
+
+- `how-attachment-works#ch2` → `pid-control#step1`: secure-base-control-loop → pid-controller
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `how-attachment-works#ch2` → `body-in-balance#ch1`: secure-base-control-loop → steady-state-set-point
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
+
+- `how-attachment-works#ch5` → `genetics-probability#step1`: sensitivity-transmission-gap → mendelian-inheritance
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-attachment-works#ch10` → `how-children-learn-to-talk`: attachment-frontier → ?
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `how-attachment-works#ch10` → `can-children-wait#ch5`: attachment-frontier → rational-waiting-trust
 
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 

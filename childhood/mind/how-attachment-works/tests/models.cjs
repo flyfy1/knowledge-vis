@@ -90,7 +90,7 @@ for (const v of ['22,914', '20,720', '1,153', '4,819', '961', '705', '0.28', '0.
   const ke = Object.keys(E).sort(), cjk = /[㐀-鿿＀-￯]/;
   ok('copy keys zh = en', Object.keys(Z).sort().join() === ke.join());
   ok('no CJK in English copy', !ke.some(k => cjk.test(E[k])), ke.filter(k => cjk.test(E[k])).slice(0, 5).join());
-  ok('page.json carries no status before registration, or live after it', PJ.status === undefined || PJ.status === 'live');
+  ok('page is live', PJ.status === 'live');
   const app = read('app.js'); ok('no Chinese in app.js or models.js', !cjk.test(app) && !cjk.test(read('models.js')));
   const missing = [...new Set([...app.matchAll(/t\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]))].filter(k => k.includes('.') && !k.endsWith('.') && Z[k] == null); ok('every literal key app.js uses exists', !missing.length, missing.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
@@ -109,7 +109,7 @@ for (const v of ['22,914', '20,720', '1,153', '4,819', '961', '705', '0.28', '0.
   ok('every page link is live', slugs.every(live), slugs.filter(s => !live(s)).join()); ok('related pages are live', reg.concepts.flatMap(c => c.relatedPages).every(live), reg.concepts.flatMap(c => c.relatedPages).filter(s => !live(s)).join());
   const must = ['feedback', 'pid-controller', 'steady-state-set-point', 'regression-correlation', 'confounding-causal-diagram', 'natural-selection', 'mendelian-inheritance', 'markov-chains', 'statistical-power-replication', 'relative-vs-absolute-risk'];
   ok('links every concept the design requires', must.every(m => ZMD.includes(`[[concept:${m}`) && EMD.includes(`[[concept:${m}`)), must.filter(m => !EMD.includes(`[[concept:${m}`)).join());
-  ok('links the four pages the brief names', ['why-children-melt-down', 'discipline-that-works', 'how-children-learn-to-talk'].every(s => slugs.includes(s)) && [ZMD, EMD].every(s => s.includes('../can-children-wait/#ch5')));
+  ok('links the four pages the brief names', ['why-children-melt-down', 'discipline-that-works', 'how-children-learn-to-talk'].every(s => slugs.includes(s)) && [ZMD, EMD].every(s => s.includes('[[can-children-wait#ch5|')));
   ok('English description about 150 characters', reg.desc.en.length >= 130 && reg.desc.en.length <= 165, reg.desc.en.length);
 }
 console.log(`${n - fails}/${n} checks passed`);
