@@ -85,7 +85,7 @@ play0: "Run the whole reaction"
 What to watch: first drag only the reaction coordinate (or press “Run the whole reaction”) and see in the top panel which bond breaks and which forms, while the dot in the bottom panel climbs to the summit and slides down. Then drag only Eₐ: the summit moves, both plateaus stay put. Finally drag ΔH: the right plateau moves, and so does the reverse climb Eₐ′. However negative ΔH gets, the dot still has to get over Eₐ first. {#s0hint .hint i18n=text}
 
 ::: strings
-s0readout: "Reaction coordinate ξ = {xi}: energy {E} kJ/mol above the reactants. The forward reaction must first climb Eₐ = {Ea} kJ/mol, then drops to ΔH = {dH} kJ/mol ({kind}). Going backwards from the products, the climb is Eₐ′ = Eₐ − ΔH = {Ear} kJ/mol."
+s0readout: "Reaction coordinate ξ = {xi}: energy {E} kJ/mol relative to the reactants. The forward reaction must first climb Eₐ = {Ea} kJ/mol, then drops to ΔH = {dH} kJ/mol ({kind}). Going backwards from the products, the climb is Eₐ′ = Eₐ − ΔH = {Ear} kJ/mol."
 :::
 
 ## How do you calculate activation energy with the Arrhenius equation? {#step7 h2=h7t pre=1}
@@ -119,6 +119,7 @@ c7plot: "ln k against 1000/T (hot on the left)"
 s7lgPt: "your measurements"
 s7lgFit: "line fitted to them"
 s7lgTrue: "true line"
+s7lgNow: "temperature chosen now"
 rxLabel7: "Unknown reaction, number"
 tLabel7: "Temperature T (K)"
 add7b: "Measure k at this temperature"
@@ -296,6 +297,7 @@ tSlider5: "Temperature T (K)"
 What to watch: keep ΔH = −30 (exothermic) and drag the temperature. Both lines rise, but the orange one (reverse, the taller climb) is steeper, so K falls and equilibrium shifts toward the reactants. Now drag ΔH to a positive (endothermic) value: the cyan line becomes the steeper one. Finally drag only Eₐ: both lines move up or down together and the vertical gap between them (that gap is K) stays the same. The height of the hill sets the speed, not the destination. {#s5hint .hint i18n=text}
 
 ::: strings
+s5readout300: "T = {T} K: k_f = {kf} /s, k_r = {kr} /s, K = k_f/k_r = {K} (Eₐ′ = {Ear} kJ/mol). Drag the temperature above 300 K to see how each side changes."
 s5readout: "T = {T} K: k_f = {kf} /s, k_r = {kr} /s, K = k_f/k_r = {K} (Eₐ′ = {Ear} kJ/mol). From 300 K to {T} K: k_f ×{gf}, k_r ×{gr}; {who}."
 :::
 

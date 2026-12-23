@@ -295,13 +295,13 @@ function draw5() {
   const lo = Math.floor(Math.min(...all) / 2) * 2 - 1, hi = Math.ceil(Math.max(...all) / 2) * 2 + 1;
   const span = hi - lo, stepE = span > 24 ? 6 : span > 12 ? 4 : 2, yt = [];
   for (let e = Math.ceil(lo / stepE) * stepE; e <= hi; e += stepE) yt.push({ v: e, s: pow10(e) });
-  const m = panel(ctx, W, { top: 236, bottom: H - 28, left: 46, xMin: 300, xMax: 500, yMin: lo, yMax: hi, yTicks: yt, xTicks: xticks(300, 500, W - 58, [25, 50, 100], 34, v => fmt(v, 0) + ' K'), title: t('c5bot') });
+  const m = panel(ctx, W, { top: 236, bottom: H - 28, left: 46, xMin: 300, xMax: 500, yMin: lo, yMax: hi, yTicks: yt, xTicks: xticks(300, 500, W - 58, [25, 50, 100], W < 420 ? 30 : 34, v => fmt(v, 0) + ' K'), title: t('c5bot') });
   const curve = (e, col) => { const pts = []; for (let TT = 300; TT <= 500; TT += 2) pts.push([m.x(TT), m.y(lk(e, TT))]); line(ctx, pts, col, 2.4); dot(ctx, m.x(300), m.y(lk(e, 300)), 4.5, col, true); dot(ctx, m.x(T), m.y(lk(e, T)), 6, col); };
   curve(Ea, C.cyan); curve(Ea - dH, C.orange);
   line(ctx, [[m.x(T), m.P.t], [m.x(T), m.P.b]], C.text, 1.2, [3, 3], 0.6);
   const q = M.twoWay(Ea, dH, T);
   const who = T === 300 ? t('whoNone') : dH > 0 ? t('whoF') : dH < 0 ? t('whoR') : t('whoEq');
-  $('r5').textContent = t('s5readout', { T, kf: M.sci(q.kf, 2), kr: M.sci(q.kr, 2), K: M.sci(q.K, 2), Ear: q.EaRev, gf: M.sci(q.gainF, 2), gr: M.sci(q.gainR, 2), who });
+  $('r5').textContent = t(T === 300 ? 's5readout300' : 's5readout', { T, kf: M.sci(q.kf, 2), kr: M.sci(q.kr, 2), K: M.sci(q.K, 2), Ear: q.EaRev, gf: M.sci(q.gainF, 2), gr: M.sci(q.gainR, 2), who });
 }
 
 /* ---------- step 7: measure k, fit the slope, find Eₐ ---------- */
