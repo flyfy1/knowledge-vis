@@ -41,7 +41,7 @@ fo3a: "y doubles"
 fo3b: "y halves"
 fo4: "Graph"
 fo4a: "a straight line through (0, 0)"
-fo4b: "a hyperbola that never meets the axes"
+fo4b: "a curve that never meets the axes"
 fo5: "Example"
 fo5a: "cost and number of tickets"
 fo5b: "speed and time over a fixed distance"
@@ -57,7 +57,7 @@ len0: Length L
 :::
 
 ::: strings
-s0ro: Length {L}, width = 12 ÷ {L} = {W}; area {L} × {W} = {A}, always 12.
+s0ro: Length {L}, width = 12 ÷ {L} {eq} {W}; the area, length × width, is always 12.
 :::
 
 ## If the length becomes m times as long, what happens to the width? {#step1 h2=s1t pre=1}
@@ -79,7 +79,7 @@ mm: Multiplier m for the length
 :::
 
 ::: strings
-s1ro: Length 2 × {m} = {L}, width 6 ÷ {m} = {W}, product {L} × {W} = {A}.
+s1ro: Length 2 × {m} = {L}, width 6 ÷ {m} {eq} {W}; the product is still {A}.
 :::
 
 ## Plot every (x, y): what shape is it? {#step2 h2=s2t pre=1}
@@ -93,7 +93,7 @@ s2step: "STEP 2 · "
 s2k: HYPERBOLA
 :::
 
-This step answers: what does a fixed-product relation look like on a graph? An inverse proportion is y = k ÷ x (k is a nonzero constant; here positive). The orange point’s x and y are the rectangle’s length and width, and the shaded rectangle has area k. Drag x: the point slides along the curve, the shaded shape changes but its area does not; the curve hugs the axes ever closer without touching them. {#s2e .explain}
+This step answers: what does a fixed-product relation look like on a graph? An inverse proportion is y = k ÷ x (k is a nonzero constant; here positive). Its graph is a curve called a **hyperbola**. The orange point’s x and y are the rectangle’s length and width, and the shaded rectangle has area k. Drag x: the point slides along the curve, the shaded shape changes but its area does not; the curve hugs the axes ever closer without touching them. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The curve y = k/x and the shaded rectangle (area k)
@@ -102,13 +102,13 @@ xx: Value of x
 :::
 
 ::: strings
-s2ro: k = {k}, x = {x}: y = {k} ÷ {x} = {y}; shaded area x × y = {A}.
+s2ro: k = {k}, x = {x}: y = {k} ÷ {x} {eq} {y}; shaded area x × y = {A}.
 s2roOff: (y is beyond 10, the top of the graph, so the point is off the picture.)
 :::
 
 What if k or x is negative? {#s2h2 .sub tag=h3 i18n=text}
 
-The full graph of y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. {#s2br .explain}
+The full hyperbola y = k/x has two separate branches. The axes divide the plane into four **quadrants** ([[coordinate-plane#step4|the signs in each]]), numbered I to IV anticlockwise from the top right. For k > 0 the branches lie in quadrants I and III; for k < 0, in II and IV. Move x through 0 and the point jumps from one branch to the other: nothing can be divided by 0, so the graph has a gap there. {#s2br .explain}
 
 ::: html step2-3
 brAria: "Both branches of y = k/x, with the rectangle from the origin to the point"
@@ -120,6 +120,21 @@ brRo: "k = {k}, x = {x}: y = {k} ÷ {d} {eq} {y}, in quadrant {q}. The shaded ar
 brOff: "(The point is off the picture; the shading is cut at the edge.)"
 brX0: "x = 0: {k} ÷ 0 has no value, so there is no point here. The two branches never join."
 brZero: "k = 0: y is 0 whatever x is. Nothing falls as x grows, so this is not an inverse proportion."
+:::
+
+Does the curve ever touch the axis? Zoom out {#zmh .sub tag=h3 i18n=text}
+
+This is y = 6/x again. Move the slider to show more and more of the x axis. On the picture the curve soon lies on the axis. Read the value of y before you believe it. {#zmb .explain}
+
+::: html step2-4
+zmAlt: "The curve y = 6/x drawn over a longer and longer stretch of the x axis"
+zmLab: "Right end of the x axis"
+:::
+
+::: strings
+zmRo: "At x = {x}, y = 6 ÷ {x} = {y}, and x × y is still 6. On this picture that is {p} above the axis."
+zmPx: "{n} pixels"
+zmLt: "less than a tenth of a pixel"
 :::
 
 ## How do we tell inverse from direct proportion at a glance? {#step3 h2=s3t pre=1}
@@ -148,6 +163,37 @@ invRatio: Inverse: y ÷ x
 invProd: Inverse: x × y
 :::
 
+Direct, inverse or neither? {#srh .sub tag=h3 i18n=text}
+
+Pick a situation and look at its numbers. Decide what kind of relation it is, then compare the two rows of bars. {#srb .explain}
+
+::: html step3-3
+srAlt: "Bars for y ÷ x and for x × y at x = 1 to 6 in the chosen situation"
+sr0: "Apples at 3 yuan each"
+sr1: "A 120 km trip"
+sr2: "Rectangle, perimeter 20 cm"
+sr3: "Area of a square"
+srD: "Direct"
+srI: "Inverse"
+srN: "Neither"
+:::
+
+::: strings
+srR: "y ÷ x"
+srP: "x × y"
+srAsk: "{w} For x = 1, 2, 3, 4, 5, 6 the values are y = {ys}. Which kind is it?"
+srw0: "x is the number of apples and y the price in yuan."
+srw1: "x is the number of hours and y the speed in km/h that gets you there in that time."
+srw2: "x is one side and y the other, in cm."
+srw3: "x is the side in cm and y the area in cm²."
+srYes: "Right. "
+srNo: "Not this one. "
+sra0: "y ÷ x is 3 every time, so this is direct proportion."
+sra1: "x × y is 120 every time, so this is inverse proportion."
+sra2: "One side grows while the other shrinks, but the products are 9, 16, 21, 24, 25 and 24. What stays the same is the sum, x + y = 10. Neither."
+sra3: "Both grow together, but y ÷ x runs from 1 to 6 and x × y grows even faster. Neither."
+:::
+
 ## With a fixed distance, are speed and time inversely proportional? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -159,12 +205,13 @@ s4step: "STEP 4 · "
 s4k: IN REAL LIFE
 :::
 
-This step answers: which real quantities are inversely proportional? Whenever a “total” is fixed, the product of the two quantities is that total: for a 120 km trip, speed × time = 120; for a job of 60 person-days, people × days = 60. Choose a situation, drag the value, and watch the point on the curve. {#s4e .explain}
+This step answers: which real quantities are inversely proportional? Whenever a “total” is fixed, the product of the two quantities is that total: for a 120 km trip, speed × time = 120; for a job of 60 person-days, people × days = 60. Choose a situation, drag the value, and watch the point. The number of people is always a whole number, so the third graph is a row of dots. In the second one the whole curve is drawn only to make the shape easy to see. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The inverse-proportion curve of a real situation
 scTrip: A 120 km trip
 scWork: A 60 person-day job
+scFare: "120 yuan shared by a group"
 val4: Value
 :::
 
@@ -172,6 +219,8 @@ This holds only while the total is fixed: real roads have traffic and larger cre
 
 ::: strings
 s4roTrip: At {v} km/h it takes {t} hours; speed × time = {p} (km).
+s4roFare1: "1 person pays all {t} yuan; people × share = {p}."
+s4roFare: "{v} people share 120 yuan: {t} yuan each; people × share = {p}."
 s4roWork: With {v} people it takes {t} days; people × days = {p} (person-days).
 :::
 
@@ -200,7 +249,7 @@ ex5: "At the same pace, four people need 60/4 = <b>15 days</b>."
 
 Is every “one goes up, the other goes down” an inverse proportion? {#fq1 .sub tag=h3 i18n=text}
 
-No. In y = 10 − x, y falls as x rises, but the products 1 × 9, 2 × 8 and 3 × 7 are 9, 16 and 21. Only a constant product makes an inverse proportion. {#fa1 .explain}
+No. In a rectangle with a fixed perimeter one side also shrinks as the other grows, but the product changes (step 3 lets you check). Only a constant product makes an inverse proportion. {#fa1 .explain}
 
 What if y is inversely proportional to the square of x? {#fq2 .sub tag=h3 i18n=text}
 
@@ -209,10 +258,6 @@ Then y = k/x², and doubling x divides y by 4. The light reaching a page from a 
 Where does this turn up in science? {#fq3 .sub tag=h3 i18n=text}
 
 At a fixed voltage, current is inversely proportional to resistance ([[ohms-law#step0|Ohm’s law]]). For a gas at a fixed temperature, pressure is inversely proportional to volume. {#fa3 .explain}
-
-Does the curve ever reach the axis? {#fq4 .sub tag=h3 i18n=text}
-
-No. For y = 6/x, x = 10 gives 0.6, x = 100 gives 0.06 and x = 10,000 gives 0.0006. The values get as close to 0 as you like, but 6 divided by a number is never 0. {#fa4 .explain}
 
 Can the graph be separate points instead of a curve? {#fq5 .sub tag=h3 i18n=text}
 
@@ -241,7 +286,7 @@ recap1: Fixed product: when one grows several times, the other shrinks by the sa
 recap2: The graph is the hyperbola y = k ÷ x, which never meets the axes.
 recap3: Test: x × y constant means inverse; y ÷ x constant means direct.
 modelTitle: Scope and limits of this model
-modelText: We use the branch with k > 0 and x > 0; for k < 0 the curve lies in the other two quadrants. In real life an inverse relation holds only while the total is fixed; not every “one up, one down” is strictly inverse.
+modelText: Except in the graph with both branches in step 2, the page uses k > 0 and x > 0, because lengths, times and numbers of people are positive. In real life an inverse relation holds only while the total is fixed; not every “one up, one down” is strictly inverse.
 linkArea: → Multiplication as Area: area = length × width, counted in squares
 linkLin: → Linear Functions: another kind of change, the same amount each step
 linkPar: → Quadratic Functions & the Parabola: a third common function graph
@@ -252,6 +297,7 @@ Page complete. {#done .readout .success i18n=text}
 ::: strings
 s5roAsk: Given ({x0}, {y0}), find y at x = {x1}. Start with k = {x0} × {y0}.
 s5roOk: Correct: k = {k}, y = {k} ÷ {x1} = {y1}.
+s5roNone: Type a number in the box first.
 s5roNo: Not right: k = {x0} × {y0} = {k}, so y = {k} ÷ {x1} = {y1}. You entered {g}.
 docTitle: "Inversely Proportional: Meaning, Formula and Examples"
 :::
