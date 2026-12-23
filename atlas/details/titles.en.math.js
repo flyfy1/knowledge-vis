@@ -35,6 +35,7 @@ Permutations & combinations
 Derivatives & instantaneous rates
 Exponents & logarithms
 Expected value
+The golden ratio: whole to longer as longer to shorter
 Chord function & cadences
 Definite integral & signed accumulation
 Isomers
@@ -42,6 +43,11 @@ Molecular shapes and polarity
 Musical intervals & frequency ratios
 Periodic trends
 Sequences & Series
+Fibonacci sequence: ratios of neighbours approach the golden ratio
+Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals
+The logarithmic spiral and the nautilus: not a golden spiral
+Golden ratio myths: Parthenon, pyramids, faces and beauty
+Frontier: how flower heads make Fibonacci numbers, and how old the pattern is
 Convex functions: a local minimum is the global one
 The determinant · a signed area scale factor
 Eigenvectors

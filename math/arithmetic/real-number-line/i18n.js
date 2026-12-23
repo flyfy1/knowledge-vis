@@ -64,7 +64,7 @@ const STR = {
     nav5: "5 终章",
     s5step: "第 5 步 · ",
     s5k: "终章",
-    s5e: "这一步要回答：怎样判断 √n 是什么数？如果 n 是完全平方数（1、4、9、16…），√n 是整数；否则 √n 一定是无理数（不能写成分数）。输入 n，页面算出 √n 的小数展开，并把它放在数轴上。",
+    s5e: "这一步要回答：怎样判断 √n 是什么数？如果 n 是完全平方数（1、4、9、16…），√n 是整数；否则 √n 一定是无理数（不能写成分数）。输入 n，页面算出 √n 的小数展开，并把它放在数轴上。黄金分割比也是无理数，而且是最难用分数逼近的一个，见<a href=\"../is-the-golden-ratio-real/#ch2\">《黄金分割和斐波那契数列》第 2 章</a>。",
     s5cv: "√n 在数轴上的位置",
     nIn: "整数 n（1–200）",
     recapTitle: "回顾",
@@ -84,7 +84,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "数与运算"
+    "site.crumb.sub": "数与运算",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../is-the-golden-ratio-real/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -149,7 +151,7 @@ const STR = {
     nav5: "5 Wrap-up",
     s5step: "STEP 5 · ",
     s5k: "WRAP-UP",
-    s5e: "This step answers: how do we tell what kind of number √n is? If n is a perfect square (1, 4, 9, 16 …), √n is a whole number; otherwise √n is always irrational (not a fraction). Enter n: the page computes the decimal expansion of √n and places it on the number line.",
+    s5e: "This step answers: how do we tell what kind of number √n is? If n is a perfect square (1, 4, 9, 16 …), √n is a whole number; otherwise √n is always irrational (not a fraction). Enter n: the page computes the decimal expansion of √n and places it on the number line. The golden ratio is irrational too, and the hardest number to approximate with fractions; see <a href=\"../is-the-golden-ratio-real/#ch2\">Golden Ratio and Fibonacci Sequence in Nature, chapter 2</a>.",
     s5cv: "Where √n sits on the number line",
     nIn: "Whole number n (1–200)",
     recapTitle: "Recap",
@@ -169,7 +171,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Numbers & Operations"
+    "site.crumb.sub": "Numbers & Operations",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../is-the-golden-ratio-real/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

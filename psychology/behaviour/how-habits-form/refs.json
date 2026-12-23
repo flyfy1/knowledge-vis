@@ -73,6 +73,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch7.limit",
+   "to": "can-children-wait",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch8.p3",
    "to": "what-sleep-does",
    "anchor": "ch11"
@@ -99,6 +104,27 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch7",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "what-sleep-does",
    "links": [

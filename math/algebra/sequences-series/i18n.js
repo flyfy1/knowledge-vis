@@ -70,7 +70,7 @@ const STR = {
     nav5: "5 认出数列",
     s5step: "第 5 步 · ",
     s5k: "用起来",
-    s5e: "这一步要回答：看到一列数，怎么判断它是哪一类？检查相邻项的<strong>差</strong>是否恒定（等差）、相邻项的<strong>比</strong>是否恒定（等比）。例如 3, 7, 11, 15 差恒为 4；2, 6, 18, 54 比恒为 3；1, 4, 9, 16 差是 3, 5, 7 在变、比也在变，两者都不是（它们是平方数）。前 4 项已给出，选一类并点「检查」，会显示通项公式并填出后面的数；「换一列」会清除选择。",
+    s5e: "这一步要回答：看到一列数，怎么判断它是哪一类？检查相邻项的<strong>差</strong>是否恒定（等差）、相邻项的<strong>比</strong>是否恒定（等比）。例如 3, 7, 11, 15 差恒为 4；2, 6, 18, 54 比恒为 3；1, 4, 9, 16 差是 3, 5, 7 在变、比也在变，两者都不是（它们是平方数）。前 4 项已给出，选一类并点「检查」，会显示通项公式并填出后面的数；「换一列」会清除选择。还有一列数，后一项是前两项之和，它和黄金分割的关系见<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">《黄金分割和斐波那契数列》第 3 章</a>。",
     s5cv: "前 4 项已知，后 2 项问号",
     k_arith: "等差",
     k_geo: "等比",
@@ -97,7 +97,8 @@ const STR = {
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../biology/ecology/logistic-growth/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../../../investment/rates/compound-interest/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../investment/rates/compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.2": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../../../investment/rates/compound-interest/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../investment/rates/compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">该文第 3 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -168,7 +169,7 @@ const STR = {
     nav5: "5 Recognise the sequence",
     s5step: "STEP 5 · ",
     s5k: "Put it to use",
-    s5e: "This step asks: given a list of numbers, how do you tell which kind it is? Check whether the <strong>differences</strong> of neighbours are constant (arithmetic) or the <strong>ratios</strong> are constant (geometric). For example 3, 7, 11, 15 has a constant difference 4; 2, 6, 18, 54 a constant ratio 3; 1, 4, 9, 16 has differences 3, 5, 7 and changing ratios, so it is neither (these are the squares). The first 4 terms are shown: choose a type and press Check to see the general term and the next numbers filled in; “Next list” clears your choice.",
+    s5e: "This step asks: given a list of numbers, how do you tell which kind it is? Check whether the <strong>differences</strong> of neighbours are constant (arithmetic) or the <strong>ratios</strong> are constant (geometric). For example 3, 7, 11, 15 has a constant difference 4; 2, 6, 18, 54 a constant ratio 3; 1, 4, 9, 16 has differences 3, 5, 7 and changing ratios, so it is neither (these are the squares). The first 4 terms are shown: choose a type and press Check to see the general term and the next numbers filled in; “Next list” clears your choice. In another famous sequence each term is the sum of the two before; for how it leads to the golden ratio, see <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">Golden Ratio and Fibonacci Sequence in Nature, chapter 3</a>.",
     s5cv: "The first 4 terms are known, the next 2 are question marks",
     k_arith: "Arithmetic",
     k_geo: "Geometric",
@@ -195,7 +196,8 @@ const STR = {
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../biology/ecology/logistic-growth/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../../../investment/rates/compound-interest/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../investment/rates/compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.2": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../../../investment/rates/compound-interest/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../investment/rates/compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

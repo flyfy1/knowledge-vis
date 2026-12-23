@@ -138,6 +138,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch6.limit",
+   "to": "can-children-wait",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch7.c2",
    "to": "where-wages-come-from",
    "anchor": "ch2"
@@ -168,6 +173,28 @@
     {
      "from": "ch5",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch6"
     }
    ]
   },
@@ -210,6 +237,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
     }
    ]
   },

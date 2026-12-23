@@ -22,6 +22,15 @@
    ]
   },
   {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "derivative",
    "links": [
     {

@@ -82,7 +82,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">飞机为什么能飞</a>：<a href=\"../../../engineering/flight/why-planes-fly/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.6": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -165,7 +166,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/flight/why-planes-fly/\">How Do Planes Fly?</a>: <a href=\"../../../engineering/flight/why-planes-fly/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.6": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

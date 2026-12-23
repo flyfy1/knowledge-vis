@@ -18,6 +18,11 @@
    "anchor": null
   },
   {
+   "from": "hero.note",
+   "to": "can-children-wait",
+   "anchor": null
+  },
+  {
    "from": "ch2.p3",
    "to": "mean-median-mode",
    "anchor": null
@@ -26,6 +31,11 @@
    "from": "ch3.p6",
    "to": "memory-attention",
    "anchor": "step0"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "can-children-wait",
+   "anchor": null
   },
   {
    "from": "ch4.p3",
@@ -81,6 +91,11 @@
    "from": "ch11.q2",
    "to": "discipline-that-works",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch11.q4",
+   "to": "can-children-wait",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -90,6 +105,19 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },

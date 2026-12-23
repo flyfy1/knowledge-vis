@@ -1,8 +1,24 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "real-number-line",
- "refs": [],
- "backlinks": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "is-the-golden-ratio-real",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  }
+ ],
  "related": [],
  "bindings": []
 }

@@ -134,7 +134,7 @@ say.asyncAfter: <code>async</code> 脚本直到 HTML 解析完毕（{htmlEnd} ms
 
 按默认参数（外部 CSS 花 30 毫秒、JS 共 70 毫秒）看上面的时间线：开着 <code>HTMLPreloadScanner</code> 时，<code>app.js</code> 在第 2 毫秒就与样式表并行起跑，整页在 {=ch2.blockDcl} 毫秒解析完；把预加载扫描器关掉，<code>app.js</code> 只能等到第 16 毫秒才被发现，<code>DOMContentLoaded</code> 直接推迟到 {=ch2.noPreDcl} 毫秒，白白多等 {=ch2.saved} 毫秒。如果你把模式切到 <code>defer</code>，解析器干脆不再等脚本，首次绘制（First Paint）立刻提前到 {=ch2.deferFp} 毫秒，哪怕脚本直到 {=ch2.deferDcl} 毫秒才执行结束。把 CSS 耗时滑杆拉过 50 毫秒，还能看到即便 JS 早就下完了，同步执行条依然要对齐紫色的 CSSOM 终点才敢开跑。
 
-模型省掉了：网络 TCP/TLS 握手、字节解码缓冲切片、<code>document.write()</code> 重入解析器回退，以及多份分块样式表各自带媒体查询（如 <code>media="print"</code> 不阻塞渲染）时的细粒度区分。 {.take}
+模型省掉了：网络 TCP/TLS 握手、字节解码缓冲切片、<code>document.write()</code> 重入解析器回退，以及多份分块样式表各自带媒体查询（如 <code>media="print"</code> 不阻塞渲染）时的细粒度区分。搜索引擎收录网页时也可能要这样渲染一遍，见[[how-search-engines-rank-pages#ch2|《搜索引擎怎样给网页排名》第 2 章]]。 {.take}
 
 ## 样式计算：从右向左匹配与失效集 {#ch3}
 

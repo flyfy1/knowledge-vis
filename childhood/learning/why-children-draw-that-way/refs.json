@@ -1,0 +1,158 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-children-draw-that-way",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-perspective-works",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-perspective-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "eye-vision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "regression-correlation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "what-colour-is",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p5",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "discipline-that-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.q1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "signal-detection",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "memory-attention",
+  "eye-vision"
+ ],
+ "bindings": [
+  "ch2.h",
+  "ch2.a",
+  "ch2.half",
+  "ch3.arc",
+  "ch3.p",
+  "ch3.lo",
+  "ch3.hi",
+  "ch5.tc",
+  "ch5.ta",
+  "ch5.x",
+  "ch5.all",
+  "ch5.low",
+  "ch5.mid",
+  "ch5.high",
+  "ch7.a27",
+  "ch7.a33",
+  "ch7.a20",
+  "ch7.exp",
+  "ch8.f",
+  "ch8.t",
+  "ch8.p",
+  "ch8.even",
+  "ch8.even100",
+  "ch8.weak"
+ ]
+}

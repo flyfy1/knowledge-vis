@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2416 linked page pairs · 1521 covered by an atlas edge · 14 with no concept on one side · **881 to do**.
+2489 linked page pairs · 1570 covered by an atlas edge · 14 with no concept on one side · **905 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1625,9 +1625,80 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
 
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+- `how-children-learn-to-talk#ch4` → `why-children-draw-that-way#ch4`: vocabulary-norms-variability → dual-representation-symbols
+
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `why-children-draw-that-way` → `how-children-learn-to-talk`
+- `why-children-draw-that-way#ch1` → `how-children-learn-to-talk#ch4`: scribble-to-shape → vocabulary-norms-variability
+- `why-children-draw-that-way#ch4` → `how-children-learn-to-talk#ch3`: dual-representation-symbols → vocabulary-explosion-model
+- `why-children-draw-that-way#ch10` → `how-children-learn-to-talk#ch5`: ? → language-input-quantity-quality
+
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 眼睛与眼镜 · 为什么近视要戴凹透镜 / The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens
+
+- `why-children-draw-that-way#ch3` → `eye-vision#step2`: intellectual-visual-realism → eye-vision
+
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-children-draw-that-way#ch6` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 颜色到底是什么 / What Colour Is
+
+- `why-children-draw-that-way#ch8` → `what-colour-is`
+
+## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `why-children-draw-that-way#ch10` → `discipline-that-works#ch8`
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `can-children-wait` → `why-children-melt-down`
+- `can-children-wait#ch6` → `why-children-melt-down#ch3`: executive-function-components → emotion-regulation-development
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `can-children-wait` → `discipline-that-works`
+- `can-children-wait#ch8` → `discipline-that-works#ch5`: executive-function-training-transfer → effect-size-overlap
+- `can-children-wait#ch11` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `can-children-wait` → `how-habits-form`
+- `can-children-wait#ch7` → `how-habits-form#ch1`: self-control-culture → habit-vs-goal-directed
+- `can-children-wait#ch9` → `how-habits-form#ch7`
+- `can-children-wait#ch11` → `how-habits-form#ch8`
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `can-children-wait#ch2` → `numbers-lie#c1`: ? → regression-to-the-mean
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
+
+- `can-children-wait#ch4` → `expected-value#step1`: ? → expected-value
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `can-children-wait#ch7` → `why-we-go-along`: self-control-culture → ?
+
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `can-children-wait#ch11` → `what-sleep-does`
+
+## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `why-children-melt-down` → `can-children-wait`
+- `why-children-melt-down#ch3` → `can-children-wait`: emotion-regulation-development → ?
+- `why-children-melt-down#ch11` → `can-children-wait#ch4`
+
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
+## 管教：什么真的管用 / Discipline: What Actually Works → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `discipline-that-works#ch5` → `can-children-wait#ch8`: effect-size-overlap → executive-function-training-transfer
 
 ## 管教：什么真的管用 / Discipline: What Actually Works → 遗传与概率 · 从配子到表型 / Genetics & Probability · From Gametes to Phenotypes
 
@@ -2075,6 +2146,18 @@ anchor; a link to the page top has no anchor).
 - `how-redis-answers-in-microseconds` → `why-compute-waits-for-memory`
 - `how-redis-answers-in-microseconds#ch1` → `why-compute-waits-for-memory#ch1`: redis-event-loop → pipeline-memory-stall
 - `how-redis-answers-in-microseconds#ch11` → `why-compute-waits-for-memory`
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `how-search-engines-rank-pages#ch7` → `numbers-lie#c5`: ? → simpsons-paradox
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-search-engines-rank-pages#ch8` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `how-search-engines-rank-pages#ch10` → `what-a-frontier-model-takes#ch10`: ai-search-answers-frontier → mixture-of-experts, speculative-decoding
 
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 硬盘里到底是什么 / What a Drive Is Made Of
 
@@ -3003,6 +3086,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
 
+## 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed → 语言为什么会变 / Why Languages Change
+
+- `how-the-keju-selected-officials#ch3` → `how-languages-change`
+
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
@@ -3302,6 +3389,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
 
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
+
+- `is-the-golden-ratio-real#ch1` → `parabola#step2`: golden-ratio → parabola
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 找规律 · 不画也能报出第 100 个 / Patterns · Name the 100th Without Drawing It
+
+- `is-the-golden-ratio-real#ch3` → `patterns-sequences#step4`: fibonacci-ratio-limit → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `is-the-golden-ratio-real#ch8` → `how-perspective-works`: golden-ratio-myths → ?
+
+## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+
+- `is-the-golden-ratio-real#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
+
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
@@ -3489,6 +3592,10 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch4` → `discipline-that-works#ch4`: reinforcement-schedules-variable-reward → partial-reinforcement-extinction-burst
 - `how-habits-form#ch8` → `discipline-that-works`
 - `how-habits-form#ch8` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
+
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
+
+- `how-habits-form#ch7` → `can-children-wait#ch1`: ? → delay-of-gratification-task
 
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 

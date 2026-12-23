@@ -474,7 +474,7 @@ Using the table over and over makes a [[markov-chains#step3|Markov chain]], in w
 
 **Moving up the ranks is not the same as earning more than your parents.** There are always five fifths, so when some go up others come down. Ask instead whether children's real incomes exceed their parents'. Another study by Chetty and colleagues estimates that about 90% of Americans born in 1940 out-earned their parents, against about 50% of those born in the 1980s. The main reason was that the gains from growth were shared less evenly, more than that growth slowed.
 
-The chances in the table are averages for groups, not the fate of any child, and they do not give causes: children of high-income parents also tend to have different schools, health and neighbours (see [[how-we-know-what-causes-what#ch1|How Do We Know What Causes What?, chapter 1]]). Because of rounding, the columns of the original table do not add up to exactly 100%, and I have rescaled them. {.take}
+The chances in the table are averages for groups, not the fate of any child, and they do not give causes: children of high-income parents also tend to have different schools, health and neighbours (see [[how-we-know-what-causes-what#ch1|How Do We Know What Causes What?, chapter 1]]). Because of rounding, the columns of the original table do not add up to exactly 100%, and I have rescaled them. For whether an examination let poor men rise centuries ago, and how historians argue about it, see [[how-the-keju-selected-officials#ch9|How the Keju Worked, chapter 9]]. {.take}
 
 ## How Much Do Taxes and Transfers Reduce Inequality? {#ch9}
 

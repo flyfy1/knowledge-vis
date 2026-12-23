@@ -1,0 +1,237 @@
+{
+  "slug": "is-the-golden-ratio-real",
+  "path": "math/arithmetic/is-the-golden-ratio-real/",
+  "category": "math",
+  "subtopic": "arithmetic",
+  "stage": "senior",
+  "title": {
+    "zh": "黄金分割和斐波那契数列：哪些是真的，哪些是传说",
+    "en": "Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth"
+  },
+  "desc": {
+    "zh": "黄金分割比例约 1.618，怎么算出来的？它和斐波那契数列是什么关系？向日葵里真有它，鹦鹉螺、帕特农神庙和“完美脸型”多半没有。逐条看证据，自己动手量。",
+    "en": "The golden ratio, about 1.618: how to calculate it, how the Fibonacci sequence leads to it, and what holds up in sunflowers, shells, temples and faces."
+  },
+  "tags": [
+    {
+      "zh": "黄金分割",
+      "en": "Golden Ratio"
+    },
+    {
+      "zh": "斐波那契数列",
+      "en": "Fibonacci Sequence"
+    },
+    {
+      "zh": "自然中的数学",
+      "en": "Mathematics in Nature"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "golden-ratio",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "黄金分割比：全长比长截等于长截比短截",
+        "en": "The golden ratio: whole to longer as longer to shorter"
+      },
+      "desc": {
+        "zh": "由 x² = x + 1 解出 (1 + √5)/2 ≈ 1.618；0.618 是它的倒数。它是无理数，连分数全是 1，最难用分数逼近。",
+        "en": "Solving x² = x + 1 gives (1 + √5)/2, about 1.618; 0.618 is its reciprocal. It is irrational, its continued fraction is all 1s, and fractions approximate it worst."
+      },
+      "aliases": {
+        "zh": [
+          "黄金分割",
+          "黄金比例",
+          "黄金分割比例",
+          "黄金分割点",
+          "0.618",
+          "黄金矩形",
+          "外中比",
+          "最无理的数"
+        ],
+        "en": [
+          "golden ratio number",
+          "golden ratio symbol",
+          "golden ratio formula",
+          "how to calculate the golden ratio",
+          "golden section",
+          "golden rectangle",
+          "divine proportion",
+          "1.618",
+          "most irrational number"
+        ]
+      },
+      "relatedPages": [
+        "real-number-line",
+        "parabola",
+        "polygon-angles"
+      ]
+    },
+    {
+      "id": "fibonacci-ratio-limit",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "斐波那契数列：相邻两项的比走向黄金分割",
+        "en": "Fibonacci sequence: ratios of neighbours approach the golden ratio"
+      },
+      "desc": {
+        "zh": "每个数等于前两个数的和。从任何两个正数开始，相邻两项之比都走向 φ，误差每步缩小约 2.6 倍并变号。",
+        "en": "Each number is the sum of the two before. From any two positive starting numbers the ratio of neighbours approaches φ, with the error changing sign and shrinking about 2.6 times per step."
+      },
+      "aliases": {
+        "zh": [
+          "斐波那契数列",
+          "斐波那契数列规律",
+          "兔子数列",
+          "卢卡斯数",
+          "斐波那契和黄金分割的关系"
+        ],
+        "en": [
+          "Fibonacci numbers",
+          "Fibonacci sequence and golden ratio",
+          "rabbit problem",
+          "Lucas numbers",
+          "Fibonacci formula"
+        ]
+      },
+      "relatedPages": [
+        "sequences-series",
+        "patterns-sequences"
+      ]
+    },
+    {
+      "id": "phyllotaxis-golden-angle",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "叶序与黄金角：向日葵的螺旋为什么是 34 和 55",
+        "en": "Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals"
+      },
+      "desc": {
+        "zh": "新芽长在旧芽留下的最大空当里，相邻两芽的夹角自己走到 137.5° 附近，于是看到斐波那契数条螺旋。768 组实测里约 74% 是斐波那契数。",
+        "en": "New buds form where older ones leave most room, and the angle between them settles near 137.5°, giving Fibonacci numbers of spirals. About 74% of 768 counts in real sunflowers were Fibonacci numbers."
+      },
+      "aliases": {
+        "zh": [
+          "叶序",
+          "黄金角",
+          "137.5度",
+          "自然界的斐波那契数列",
+          "向日葵螺旋",
+          "向日葵为什么是斐波那契"
+        ],
+        "en": [
+          "Fibonacci sequence in nature",
+          "golden angle",
+          "137.5 degrees",
+          "sunflower spirals",
+          "phyllotaxis",
+          "Fibonacci in plants",
+          "Vogel spiral"
+        ]
+      },
+      "relatedPages": [
+        "how-small-choices-become-big-patterns",
+        "symmetry-rotation"
+      ]
+    },
+    {
+      "id": "logarithmic-spiral-nautilus",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "对数螺旋与鹦鹉螺：不是黄金螺旋",
+        "en": "The logarithmic spiral and the nautilus: not a golden spiral"
+      },
+      "desc": {
+        "zh": "按固定比例添壳就得到对数螺旋，倍数可以是任何数。鹦鹉螺每圈约 3 倍，黄金螺旋约 6.85 倍。",
+        "en": "Growing in fixed proportion gives a logarithmic spiral with any factor. A nautilus grows about 3 times per turn, a golden spiral about 6.85."
+      },
+      "aliases": {
+        "zh": [
+          "鹦鹉螺",
+          "黄金螺旋",
+          "对数螺旋",
+          "等角螺旋",
+          "斐波那契螺旋"
+        ],
+        "en": [
+          "nautilus shell golden ratio",
+          "golden spiral",
+          "logarithmic spiral",
+          "equiangular spiral",
+          "Fibonacci spiral"
+        ]
+      },
+      "relatedPages": [
+        "similarity-scaling"
+      ]
+    },
+    {
+      "id": "golden-ratio-myths",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "黄金分割的传说：帕特农、金字塔、脸和审美",
+        "en": "Golden ratio myths: Parthenon, pyramids, faces and beauty"
+      },
+      "desc": {
+        "zh": "可选的边很多、线又有粗细时，很容易套出黄金矩形。帕特农的尺寸是 9:4；偏好实验结果不一，效应很弱。",
+        "en": "With many edges to choose from and lines of some thickness, a golden rectangle is easy to find. The Parthenon's dimensions are 9:4, and preference studies disagree about a weak effect."
+      },
+      "aliases": {
+        "zh": [
+          "帕特农神庙黄金分割",
+          "金字塔黄金分割",
+          "黄金比例脸",
+          "黄金分割是真的吗",
+          "蒙娜丽莎黄金分割",
+          "费希纳实验"
+        ],
+        "en": [
+          "golden ratio in architecture",
+          "golden ratio in art",
+          "Parthenon golden ratio",
+          "pyramid golden ratio",
+          "golden ratio face",
+          "golden ratio myth",
+          "golden ratio debunked",
+          "Fechner experiment"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "why-we-choose-badly"
+      ]
+    },
+    {
+      "id": "phyllotaxis-open-questions",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：花盘怎样长出斐波那契数，这种排列有多古老",
+        "en": "Frontier: how flower heads make Fibonacci numbers, and how old the pattern is"
+      },
+      "desc": {
+        "zh": "4.07 亿年前的一种陆生植物已有非斐波那契的螺旋；非洲菊的原基成圈出现；堆圆盘模型还没有对准各类比例。",
+        "en": "An early land plant of about 407 million years ago had non-Fibonacci spirals; gerbera buds appear in a ring; disc-stacking models do not yet match the proportions of each kind of count."
+      },
+      "aliases": {
+        "zh": [
+          "植物叶序的起源",
+          "非洲菊花盘",
+          "堆圆盘模型"
+        ],
+        "en": [
+          "evolution of Fibonacci spirals",
+          "Asteroxylon mackiei leaves",
+          "disc stacking model",
+          "gerbera flower head patterning"
+        ]
+      },
+      "relatedPages": [
+        "how-small-choices-become-big-patterns"
+      ]
+    }
+  ]
+}

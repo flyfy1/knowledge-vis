@@ -62,7 +62,7 @@ const STR = {
     nav5: "5 终章",
     s5step: "第 5 步 · ",
     s5k: "终章",
-    s5e: "这一步要回答：已知内角能反推边数吗？正 n 边形每个内角 = (n − 2) × 180° ÷ n，外角 = 180° − 内角 = 360° ÷ n，所以 n = 360 ÷ (180 − 内角)。拖动内角 a，看 n 是不是整数：是整数才有对应的正多边形。",
+    s5e: "这一步要回答：已知内角能反推边数吗？正 n 边形每个内角 = (n − 2) × 180° ÷ n，外角 = 180° − 内角 = 360° ÷ n，所以 n = 360 ÷ (180 − 内角)。拖动内角 a，看 n 是不是整数：是整数才有对应的正多边形。正五边形的对角线和边之比是黄金分割比，见<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">《黄金分割和斐波那契数列》第 4 章</a>。",
     s5cv: "满足内角条件的正多边形",
     aa: "正多边形的内角 a（度）",
     recapTitle: "回顾",
@@ -81,7 +81,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "几何"
+    "site.crumb.sub": "几何",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -144,7 +146,7 @@ const STR = {
     nav5: "5 Wrap-up",
     s5step: "STEP 5 · ",
     s5k: "WRAP-UP",
-    s5e: "This step answers: from the interior angle, can we work out the number of sides? In a regular n-gon each interior angle = (n − 2) × 180° ÷ n and each exterior angle = 180° − interior = 360° ÷ n, so n = 360 ÷ (180 − interior). Drag the interior angle a and see whether n is a whole number: only then does such a regular polygon exist.",
+    s5e: "This step answers: from the interior angle, can we work out the number of sides? In a regular n-gon each interior angle = (n − 2) × 180° ÷ n and each exterior angle = 180° − interior = 360° ÷ n, so n = 360 ÷ (180 − interior). Drag the interior angle a and see whether n is a whole number: only then does such a regular polygon exist. In a regular pentagon, diagonal to side is the golden ratio; see <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">Golden Ratio and Fibonacci Sequence in Nature, chapter 4</a>.",
     s5cv: "The regular polygon with that interior angle",
     aa: "Interior angle a of the regular polygon (degrees)",
     recapTitle: "Recap",
@@ -163,7 +165,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Geometry"
+    "site.crumb.sub": "Geometry",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

@@ -1,0 +1,21 @@
+<figure class="lab" id="lab1">
+  <h3 data-i18n="ch1.model.title"></h3>
+  <p class="how" data-i18n="ch1.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch1.ctl.crawl"></span><input type="range" id="c1Crawl" min="0" max="1" step="0.01" value="0.8"><output id="c1Crawlo" for="c1Crawl"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.index"></span><input type="range" id="c1Index" min="0" max="1" step="0.01" value="0.5"><output id="c1Indexo" for="c1Index"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.search"></span><input type="range" id="c1Search" min="0" max="2000" step="10" value="200"><output id="c1Searcho" for="c1Search"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.shown"></span><input type="range" id="c1Shown" min="0" max="1" step="0.01" value="0.1"><output id="c1Showno" for="c1Shown"></output></label>
+    <label class="rng"><span data-i18n="ch1.ctl.click"></span><input type="range" id="c1Click" min="0" max="1" step="0.01" value="0.05"><output id="c1Clicko" for="c1Click"></output></label>
+  </div>
+  <div class="read">
+    <div><span data-i18n="ch1.read.pages"></span><b id="c1Pages" class="c"></b></div>
+    <div><span data-i18n="ch1.read.crawled"></span><b id="c1Rc" class="c"></b></div>
+    <div><span data-i18n="ch1.read.indexed"></span><b id="c1Ri" class="c"></b></div>
+    <div><span data-i18n="ch1.read.shown"></span><b id="c1Rs" class="v"></b></div>
+    <div><span data-i18n="ch1.read.visits"></span><b id="c1Rv" class="g"></b></div>
+  </div>
+  <p class="btitle" data-i18n="ch1.bars.title"></p>
+  <div class="bars" id="c1Bars"></div>
+  <p class="say" id="c1Say" aria-live="polite"></p>
+</figure>

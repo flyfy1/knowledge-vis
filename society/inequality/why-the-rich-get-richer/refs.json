@@ -48,6 +48,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-the-keju-selected-officials",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.t1",
    "to": "where-taxes-fall",
    "anchor": "ch4"
@@ -106,6 +111,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-the-keju-selected-officials",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

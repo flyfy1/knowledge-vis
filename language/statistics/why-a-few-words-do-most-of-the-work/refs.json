@@ -33,6 +33,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p2",
    "to": "hashing",
    "anchor": "step0"
@@ -143,6 +148,19 @@
     {
      "from": "ch3",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch1"
     }
    ]
   },

@@ -18,6 +18,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch7.p2",
    "to": "how-a-gpu-computes",
    "anchor": "ch9"
@@ -49,6 +54,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "how-web-login-works",
    "links": [

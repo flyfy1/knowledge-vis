@@ -236,8 +236,8 @@
     "en": ["phone signal"]
   },
   "pagerank": {
-    "zh": ["搜索引擎", "搜索引擎是怎么排名的", "网页排名", "谷歌搜索"],
-    "en": ["search engine", "how does google search work", "google search", "page rank"]
+    "zh": ["网页排名"],
+    "en": ["page rank"]
   },
   "llm-sampling": {
     "zh": ["大语言模型"],
@@ -394,5 +394,9 @@
   "chaos-threebody": {
     "zh": ["蝴蝶效应"],
     "en": ["butterfly effect"]
+  },
+  "real-number-line": {
+    "zh": ["无理数", "实数"],
+    "en": ["irrational number", "irrational numbers", "real numbers"]
   }
 }
