@@ -4,8 +4,8 @@
  "group": "math",
  "note": "No economics group in the atlas; group set to math as supply-demand does on the site. Edge sources are existing site pages merged separately.",
  "title": {
-  "zh": "外部性与公地悲剧",
-  "en": "Externalities & the tragedy of the commons"
+  "zh": "外部性与庇古税",
+  "en": "Externalities and Pigouvian taxes"
  },
  "description": {
   "zh": "当部分成本落在第三方身上，市场按私人成本多生产，无谓损失 = ½·e·(Q_m − Q*)；税率等于边际外部损害的庇古税使福利最大；公地被过度使用；科斯：无成本谈判下权利归谁不影响效率。线性模型，损害为常数。",

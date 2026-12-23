@@ -794,7 +794,7 @@ toc: 读懂一条反垄断新闻
 
 一个市场最后只剩少数几家，最常见的原因是*成本*：固定成本大、边际成本小，市场只够养活几家。其次是*需求一侧的规模*：网络效应和数据回路让领先自我强化，但前提是用户只能待在一边、数据回报递减得慢。少数几家并不自动意味着高价：价格取决于*竞争方式*和*进入是否容易*。伤害买家的情形是具体的：价格被定在远高于边际成本处、更好的对手被捆绑或排序挤走、用户被转换成本锁住。每一条都有对应的量可以测，而测量本身也有争议。 {#sum .sum tag=div}
 
-相关页面：<a href="../../../demos/scarcity-moves/">稀缺会搬家</a> · <a href="../../../math/applied/supply-demand/">供需与市场均衡</a> · <a href="../../../math/applied/game-theory/">博弈论</a> · <a href="../../../math/applied/prisoners-dilemma/">囚徒困境与演化博弈</a> · <a href="../../../math/applied/externalities/">外部性与公地悲剧</a> · <a href="../../../math/applied/auction-basics/">拍卖</a> {#links style="margin-top:2em"}
+相关页面：<a href="../../../demos/scarcity-moves/">稀缺会搬家</a> · <a href="../../../math/applied/supply-demand/">供需与市场均衡</a> · <a href="../../../math/applied/game-theory/">博弈论</a> · <a href="../../../math/applied/prisoners-dilemma/">囚徒困境与演化博弈</a> · <a href="../../../math/applied/externalities/">外部性与庇古税</a> · <a href="../../../math/applied/auction-basics/">拍卖</a> {#links style="margin-top:2em"}
 
 ::: strings
 merit.h1: 量

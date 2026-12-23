@@ -304,8 +304,8 @@
     "en": ["polls", "opinion polls"]
   },
   "prisoners-dilemma": {
-    "zh": ["合作的演化", "为什么要合作"],
-    "en": ["evolution of cooperation", "cooperation"]
+    "zh": ["为什么要合作"],
+    "en": ["cooperation"]
   },
   "latitude-longitude": {
     "zh": ["经纬度", "经纬度是什么", "经度", "纬度"],
@@ -372,8 +372,8 @@
     "en": ["second price auction", "vickrey auction"]
   },
   "externalities": {
-    "zh": ["外部性", "庇古税"],
-    "en": ["externality", "pigouvian tax"]
+    "zh": ["外部性", "庇古税", "外部成本"],
+    "en": ["externality", "pigouvian tax", "external cost"]
   },
   "risk-pooling": {
     "zh": ["保险"],

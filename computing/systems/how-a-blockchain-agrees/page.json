@@ -21,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261223b",
+  "version": "20261223c",
   "dynamicKeys": {
     "ch1.say": ["ok", "bad", "last", "mined"],
     "ch3.say": ["up", "down", "same"],

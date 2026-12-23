@@ -5193,6 +5193,21 @@
       "path": "engineering/flight/how-rockets-reach-orbit/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-strangers-cooperate": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-strangers-cooperate-20261223",
+      "kind": "original",
+      "sourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "previousSourceRevision": "784846eaa0621c9da3ec7f26a9d83085d02611c3",
+      "scope": {
+        "zh": "整篇长文从零编写：占便宜更划算，为什么还有人合作？；还会再见面，结果会有什么不同？；以牙还牙是什么策略？它为什么赢了？；一次误会之后，以牙还牙会怎样？；你没见过我，为什么肯帮我？；大家凑钱，为什么越凑越少？；允许罚人，合作就能保住吗？；公地悲剧是什么意思？公地一定会毁掉吗？；哪些实验站住了，哪些没有？；现在还在争什么？；怎样设计一个让人愿意合作的规则？",
+        "en": "Whole essay written from scratch: Why do people cooperate when cheating pays better?; What changes if you will meet again?; What is the tit for tat strategy, and why did it win?; What happens to tit for tat when someone makes a mistake?; Why would someone who has never met me help me?; Why does giving fade in public goods games?; Does punishment keep cooperation going?; What is the tragedy of the commons, and is it inevitable?; Which cooperation experiments held up?; What are researchers still arguing about?; How do you design rules people want to follow?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cooperation/why-strangers-cooperate/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -1318,6 +1318,15 @@ chapters.push(
   ['再入大气层', 'heat shield', ROCKET + '#ch8'],
   ['火箭回收原理', 'reusable rockets', ROCKET + '#ch9'],
 );
+// why-strangers-cooperate (2026-12-23, society/cooperation) owns the tragedy of the commons and the evolution of cooperation; externalities keeps external cost and the Pigouvian tax.
+const COOP = 'society/cooperation/why-strangers-cooperate/';
+chapters.push(
+  ['公地悲剧', 'tragedy of the commons', COOP + '#ch8'],
+  ['以牙还牙', 'tit for tat', COOP + '#ch3'],
+  ['合作的演化', 'evolution of cooperation', COOP + '#ch3'],
+  ['公共品博弈', 'public goods game', COOP + '#ch6'],
+  ['利他惩罚', 'altruistic punishment', COOP + '#ch7'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

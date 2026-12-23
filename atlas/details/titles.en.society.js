@@ -4,6 +4,7 @@
 Risk & return · the risk premium
 Stocks & bonds · ownership vs lending
 Auctions: bidding and telling the truth
+Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
@@ -34,6 +35,7 @@ Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
 Loans create deposits
 How Many People Died in the Black Death
+Forgiving mistakes: generous tit for tat
 The six categories and the three: how characters are classified
 The spoiler effect and independence of irrelevant alternatives
 Threshold models: how many must go first
@@ -42,6 +44,7 @@ The amortisation schedule: why early payments are mostly interest
 Bank runs and deposit insurance
 Duverger's tendency
 Independent Origins of Agriculture
+Indirect reciprocity: how reputation supports cooperation
 The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Labour Scarcity and Real Wages
 Phono-semantic compounds: a meaning class and a worn sound hint
@@ -62,6 +65,7 @@ Redundancy and entropy rate of language
 The median voter theorem
 The Health Cost of Early Farming
 Preferential attachment and hubs: scale-free networks
+The public goods game: why contributions decline
 Money growth and inflation
 r > g and the tail of the wealth distribution
 The Statute of Labourers: Capping Wages by Law
@@ -69,6 +73,7 @@ Tonogenesis: where tones come from
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
 The Condorcet paradox (majority cycles)
+Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 The friendship paradox: your friends have more friends
@@ -81,6 +86,7 @@ The Black Death and Serfdom: Two Paths
 Steam Engine Efficiency: From Newcomen to Cornwall
 Monkeys typing obey Zipf too: what counts as an explanation
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
+The tragedy of the commons and how commons are governed
 Epidemics and Scapegoats
 How Farming Spread
 Floating rates: what a rate change does to the payment
@@ -98,6 +104,7 @@ Open Questions on the Origins of Agriculture
 The true annual rate: IRR and flat-fee instalments
 Arrow's impossibility theorem
 Frontier: large-scale experiments on real social networks
+The frontier of cooperation research (2026)
 What ended the Great Depression: open debates (2026)
 The frontier of language change (2026)
 Loan amortisation and extra payments

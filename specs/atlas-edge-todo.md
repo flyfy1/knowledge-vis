@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2382 linked page pairs · 1500 covered by an atlas edge · 14 with no concept on one side · **868 to do**.
+2398 linked page pairs · 1509 covered by an atlas edge · 14 with no concept on one side · **875 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1200,7 +1200,7 @@ anchor; a link to the page top has no anchor).
 
 - `expected-value#step5` → `bandit-arms#step0`
 
-## 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
+## 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill → 气候反馈 · 一笔一笔对上能量账 / Climate Feedback · Balance the Energy Ledger
 
 - `externalities#step5` → `climate-feedback#step0`
 
@@ -2471,7 +2471,7 @@ anchor; a link to the page top has no anchor).
 - `why-a-few-firms-win#ch3` → `prisoners-dilemma`: cournot-bertrand-hhi → ?
 - `why-a-few-firms-win#ch13` → `prisoners-dilemma`
 
-## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets? → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `why-a-few-firms-win#ch13` → `externalities`
 
@@ -2567,7 +2567,7 @@ anchor; a link to the page top has no anchor).
 
 - `where-taxes-fall#ch5` → `why-the-rich-get-richer#ch9`: marginal-average-tax-rate → ?
 
-## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与公地悲剧 · 账记在谁头上 / Externalities & the Tragedy of the Commons · Who Pays the Bill
+## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 外部性与庇古税 · 账记在谁头上 / Externalities and Pigouvian Taxes · Who Pays the Bill
 
 - `where-taxes-fall#ch7` → `externalities#step3`: ? → externalities
 
@@ -3614,9 +3614,37 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
 
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `why-we-go-along#ch6` → `why-strangers-cooperate#ch6`: pluralistic-ignorance → public-goods-game
+
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `why-strangers-cooperate#ch1` → `game-theory`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 进化是怎么发生的 / How Evolution Works
+
+- `why-strangers-cooperate#ch4` → `how-evolution-works`: reciprocity-with-errors → ?
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `why-strangers-cooperate#ch6` → `why-we-go-along#ch6`: public-goods-game → pluralistic-ignorance
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
+
+- `why-strangers-cooperate#ch7` → `how-small-choices-become-big-patterns#ch2`: costly-punishment → threshold-cascade
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-strangers-cooperate#ch9` → `how-to-read-a-medical-study`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
+
+- `why-strangers-cooperate#ch11` → `mechanism-design`
 
 ## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 房价为什么这么贵 / Why Housing Costs So Much
 

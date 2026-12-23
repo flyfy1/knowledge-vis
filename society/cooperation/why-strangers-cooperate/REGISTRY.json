@@ -3,117 +3,256 @@
   "path": "society/cooperation/why-strangers-cooperate/",
   "category": "society",
   "subtopic": "cooperation",
-  "subtopicName": { "zh": "合作与规则", "en": "Cooperation and Rules" },
+  "subtopicName": {
+    "zh": "合作与规则",
+    "en": "Cooperation and Rules"
+  },
   "stage": "senior",
-  "title": { "zh": "陌生人为什么能合作", "en": "Why Strangers Cooperate" },
+  "title": {
+    "zh": "陌生人为什么能合作",
+    "en": "Why Strangers Cooperate"
+  },
   "desc": {
     "zh": "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。",
     "en": "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try."
   },
   "tags": [
-    { "zh": "社会", "en": "Society" },
-    { "zh": "合作", "en": "Cooperation" },
-    { "zh": "博弈论", "en": "Game Theory" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "社会",
+      "en": "Society"
+    },
+    {
+      "zh": "合作",
+      "en": "Cooperation"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "concepts": [
     {
       "id": "direct-reciprocity-tit-for-tat",
       "anchor": "#ch3",
-      "title": { "zh": "以牙还牙与直接回报", "en": "Tit for tat and direct reciprocity" },
+      "title": {
+        "zh": "以牙还牙与直接回报",
+        "en": "Tit for tat and direct reciprocity"
+      },
       "desc": {
         "zh": "先合作，以后照抄对方的上一步；它在 1980 年的程序比赛里总分第一，却从不赢过单个对手，换一批对手冠军就可能换人。",
         "en": "Cooperate first, then copy the other's last move; it topped the 1980 tournament without outscoring a single opponent, and a different field can crown a different winner."
       },
       "aliases": {
-        "zh": ["以牙还牙", "一报还一报", "以牙还牙策略", "阿克塞尔罗德", "重复囚徒困境比赛", "未来的影子"],
-        "en": ["tit for tat", "tit for tat strategy", "tit for tat game theory", "Axelrod tournament", "iterated prisoner's dilemma tournament", "direct reciprocity", "shadow of the future"]
+        "zh": [
+          "以牙还牙",
+          "一报还一报",
+          "以牙还牙策略",
+          "阿克塞尔罗德",
+          "重复囚徒困境比赛",
+          "未来的影子",
+          "合作的演化"
+        ],
+        "en": [
+          "tit for tat",
+          "tit for tat strategy",
+          "tit for tat game theory",
+          "Axelrod tournament",
+          "iterated prisoner's dilemma tournament",
+          "direct reciprocity",
+          "shadow of the future",
+          "evolution of cooperation"
+        ]
       },
-      "relatedPages": ["prisoners-dilemma", "game-theory"]
+      "relatedPages": [
+        "prisoners-dilemma",
+        "game-theory"
+      ]
     },
     {
       "id": "reciprocity-with-errors",
       "anchor": "#ch4",
-      "title": { "zh": "有失误时要宽容：宽容版以牙还牙", "en": "Forgiving mistakes: generous tit for tat" },
+      "title": {
+        "zh": "有失误时要宽容：宽容版以牙还牙",
+        "en": "Forgiving mistakes: generous tit for tat"
+      },
       "desc": {
         "zh": "一次失误会让两个以牙还牙互相报复不停；偶尔原谅或“赢了照旧、输了就换”能恢复合作，敲诈策略在大群体里站不住。",
         "en": "One slip locks two tit for tat players into retaliation; occasional forgiveness or win-stay, lose-shift restores cooperation, and extortion fails in large populations."
       },
       "aliases": {
-        "zh": ["宽容的以牙还牙", "赢了照旧输了就换", "敲诈策略", "零行列式策略"],
-        "en": ["generous tit for tat", "win-stay lose-shift", "tit for two tats", "zero-determinant strategies", "extortion strategy", "noise in the prisoner's dilemma"]
+        "zh": [
+          "宽容的以牙还牙",
+          "赢了照旧输了就换",
+          "敲诈策略",
+          "零行列式策略"
+        ],
+        "en": [
+          "generous tit for tat",
+          "win-stay lose-shift",
+          "tit for two tats",
+          "zero-determinant strategies",
+          "extortion strategy",
+          "noise in the prisoner's dilemma"
+        ]
       },
-      "relatedPages": ["prisoners-dilemma", "how-small-choices-become-big-patterns"]
+      "relatedPages": [
+        "prisoners-dilemma",
+        "how-small-choices-become-big-patterns"
+      ]
     },
     {
       "id": "indirect-reciprocity",
       "anchor": "#ch5",
-      "title": { "zh": "间接回报：名声怎样撑住合作", "en": "Indirect reciprocity: how reputation supports cooperation" },
+      "title": {
+        "zh": "间接回报：名声怎样撑住合作",
+        "en": "Indirect reciprocity: how reputation supports cooperation"
+      },
       "desc": {
         "zh": "帮过别人的人更容易得到第三个人帮助；知道对方过去的机会要大于代价除以好处，而且要分清为什么拒绝。",
         "en": "Those who help are helped by third parties; the chance of knowing someone's past must exceed cost over benefit, and the record must say why help was refused."
       },
       "aliases": {
-        "zh": ["间接互惠", "名声与合作", "闲话的作用", "为什么要帮陌生人"],
-        "en": ["indirect reciprocity", "image scoring", "gossip and cooperation", "why do we help strangers"]
+        "zh": [
+          "间接互惠",
+          "名声与合作",
+          "闲话的作用",
+          "为什么要帮陌生人"
+        ],
+        "en": [
+          "indirect reciprocity",
+          "image scoring",
+          "gossip and cooperation",
+          "why do we help strangers"
+        ]
       },
-      "relatedPages": ["when-buyers-cant-see-quality", "why-we-go-along"]
+      "relatedPages": [
+        "when-buyers-cant-see-quality",
+        "why-we-go-along"
+      ]
     },
     {
       "id": "public-goods-game",
       "anchor": "#ch6",
-      "title": { "zh": "公共品实验：贡献为什么越来越少", "en": "The public goods game: why contributions decline" },
+      "title": {
+        "zh": "公共品实验：贡献为什么越来越少",
+        "en": "The public goods game: why contributions decline"
+      },
       "desc": {
         "zh": "很多人别人出他就出，但总少出一点，于是投入一轮轮下降；有多少来自意愿、多少来自没弄懂规则，还在争。",
         "en": "Many people give if others do but fall a little short, so giving declines round by round; how much is willingness and how much confusion is disputed."
       },
       "aliases": {
-        "zh": ["公共品博弈", "搭便车", "有条件的合作者"],
-        "en": ["public goods game", "free rider problem", "conditional cooperation", "conditional cooperators"]
+        "zh": [
+          "公共品博弈",
+          "搭便车",
+          "有条件的合作者"
+        ],
+        "en": [
+          "public goods game",
+          "free rider problem",
+          "conditional cooperation",
+          "conditional cooperators"
+        ]
       },
-      "relatedPages": ["scarcity-moves", "why-we-go-along"]
+      "relatedPages": [
+        "scarcity-moves",
+        "why-we-go-along"
+      ]
     },
     {
       "id": "costly-punishment",
       "anchor": "#ch7",
-      "title": { "zh": "花钱罚人：惩罚能不能保住合作", "en": "Costly punishment and cooperation" },
+      "title": {
+        "zh": "花钱罚人：惩罚能不能保住合作",
+        "en": "Costly punishment and cooperation"
+      },
       "desc": {
         "zh": "罚得够重、肯罚的人够多，投入就上升；但惩罚本身烧钱，短期常得不偿失，还可能罚到好人。",
         "en": "Heavy enough fines from enough people raise giving, but punishing burns money, often loses in the short run and can hit the givers."
       },
       "aliases": {
-        "zh": ["利他惩罚", "第三方惩罚", "反社会惩罚"],
-        "en": ["altruistic punishment", "costly punishment", "antisocial punishment", "peer punishment"]
+        "zh": [
+          "利他惩罚",
+          "第三方惩罚",
+          "反社会惩罚"
+        ],
+        "en": [
+          "altruistic punishment",
+          "costly punishment",
+          "antisocial punishment",
+          "peer punishment"
+        ]
       },
-      "relatedPages": ["how-small-choices-become-big-patterns", "mechanism-design"]
+      "relatedPages": [
+        "how-small-choices-become-big-patterns",
+        "mechanism-design"
+      ]
     },
     {
       "id": "commons-governance",
       "anchor": "#ch8",
-      "title": { "zh": "公地悲剧与公地治理", "en": "The tragedy of the commons and how commons are governed" },
+      "title": {
+        "zh": "公地悲剧与公地治理",
+        "en": "The tragedy of the commons and how commons are governed"
+      },
       "desc": {
         "zh": "谁都能来又没人管的资源容易用垮；边界清楚、规矩自定、有人查看、由轻到重处罚的公地可以长久。",
         "en": "Open, unmanaged resources are easily ruined; commons with clear boundaries, self-made rules, monitoring and graduated penalties can last."
       },
       "aliases": {
-        "zh": ["公地悲剧", "公地悲剧是什么意思", "公地悲剧效应", "奥斯特罗姆", "公共资源治理"],
-        "en": ["tragedy of the commons", "what is the tragedy of the commons", "Garrett Hardin", "Elinor Ostrom", "common-pool resources", "Ostrom design principles"]
+        "zh": [
+          "公地悲剧",
+          "公地悲剧是什么意思",
+          "公地悲剧效应",
+          "奥斯特罗姆",
+          "公共资源治理"
+        ],
+        "en": [
+          "tragedy of the commons",
+          "what is the tragedy of the commons",
+          "Garrett Hardin",
+          "Elinor Ostrom",
+          "common-pool resources",
+          "Ostrom design principles"
+        ]
       },
-      "relatedPages": ["externalities", "scarcity-moves", "logistic-growth"]
+      "relatedPages": [
+        "externalities",
+        "scarcity-moves",
+        "logistic-growth"
+      ]
     },
     {
       "id": "cooperation-frontier",
       "anchor": "#ch10",
-      "title": { "zh": "合作研究的前沿（2026）", "en": "The frontier of cooperation research (2026)" },
+      "title": {
+        "zh": "合作研究的前沿（2026）",
+        "en": "The frontier of cooperation research (2026)"
+      },
       "desc": {
         "zh": "重复、名声和规矩的作用已清楚；仍在争一次性合作的动机和个人惩罚的分量；机器之间与全球规模的合作还没有答案。",
         "en": "Repetition, reputation and rules are understood; motives in one-off games and the weight of peer punishment are argued over; machines and global scale are open."
       },
       "aliases": {
-        "zh": ["合作研究的争议", "人工智能之间的合作", "人类为什么合作"],
-        "en": ["open questions in cooperation", "cooperation between AI agents", "why do humans cooperate"]
+        "zh": [
+          "合作研究的争议",
+          "人工智能之间的合作",
+          "人类为什么合作"
+        ],
+        "en": [
+          "open questions in cooperation",
+          "cooperation between AI agents",
+          "why do humans cooperate"
+        ]
       },
-      "relatedPages": ["prisoners-dilemma", "why-we-go-along"]
+      "relatedPages": [
+        "prisoners-dilemma",
+        "why-we-go-along"
+      ]
     }
   ]
 }

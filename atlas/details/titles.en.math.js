@@ -46,7 +46,7 @@ Convex functions: a local minimum is the global one
 The determinant · a signed area scale factor
 Eigenvectors
 Word embeddings
-Externalities & the tragedy of the commons
+Externalities and Pigouvian taxes
 Laplace transform
 Limits & the ε–δ definition
 The Mandelbrot set · a fractal grown by iteration

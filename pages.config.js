@@ -144,6 +144,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
     { id: "networks", name: { zh: "网络与集体行为", en: "Networks & Collective Behaviour" } },
     { id: "inequality", name: { zh: "贫富与机会", en: "Inequality and Opportunity" } },
+    { id: "cooperation", name: { zh: "合作与规则", en: "Cooperation and Rules" } },
     { id: "population", name: { zh: "人口与家庭", en: "Population & Family" } }
   ],
   "earth": [
@@ -370,6 +371,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-calendars-keep-time",
   "how-ocean-currents-work",
   "how-rockets-reach-orbit",
+  "why-strangers-cooperate",
   "scarcity-moves"
 ];
 
@@ -2057,8 +2059,8 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "externalities",
-    title: { zh: "外部性与公地悲剧 · 账记在谁头上", en: "Externalities & the Tragedy of the Commons · Who Pays the Bill" },
-    desc: { zh: "工厂排污的代价落在别人身上，市场就会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution costs fall on others, the market produces too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
+    title: { zh: "外部性与庇古税 · 账记在谁头上", en: "Externalities and Pigouvian Taxes · Who Pays the Bill" },
+    desc: { zh: "工厂排污的代价落在别人身上，这叫外部成本，市场因此会多生产；庇古税、产权与协商是把这笔账拉回价格里的几种办法。", en: "When a factory’s pollution falls on others, that external cost makes the market produce too much; a Pigouvian tax, property rights and bargaining are ways to pull that bill back into the price." },
     tags: [{ zh: "数学基础", en: "Mathematical Foundations" }],
     category: "math", subtopic: "applied", stage: "university", status: "live", path: "math/applied/externalities/", created: "2026-10-30",
     editions: { "claude-code": "variants/claude-code/externalities/" }
@@ -3136,6 +3138,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "阿希的线段实验里三分之一的回答跟了明显错的多数；米尔格拉姆的电击实验和斯坦福监狱实验后来被翻出档案重读；旁观的人越多，每个人越不伸手；人人私下反对、又都以为别人赞成。这篇从从众的两种理由讲起，五个可以动手的模型，再看哪些经典实验站住了，最后是线上从众的前沿和让一屋子人敢说不同意见的办法。", en: "In Asch's line experiment a third of the answers followed an obviously wrong majority; Milgram's shock studies and the Stanford Prison Experiment were later reread from their archives; the more people stand by, the less each one acts; everyone privately disagrees and assumes everyone else agrees. Starting from the two reasons people conform, with five hands-on models; then which classic experiments held up, the frontier of conformity online, and how to get a room to voice disagreement." },
     tags: [{ zh: "社会心理学", en: "Social Psychology" }, { zh: "从众与服从", en: "Conformity and Obedience" }, { zh: "重复危机", en: "Replication Crisis" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "social", stage: "senior", status: "live", path: "psychology/social/why-we-go-along/", created: "2026-12-10"
+  },
+  {
+    slug: "why-strangers-cooperate",
+    title: { zh: "陌生人为什么能合作", en: "Why Strangers Cooperate" },
+    desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
+    tags: [{ zh: "社会", en: "Society" }, { zh: "合作", en: "Cooperation" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-strangers-cooperate/", created: "2026-12-23"
   },
   {
     slug: "why-the-rich-get-richer",
