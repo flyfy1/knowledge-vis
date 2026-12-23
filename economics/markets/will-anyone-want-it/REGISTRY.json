@@ -1,0 +1,206 @@
+{
+  "slug": "will-anyone-want-it",
+  "path": "economics/markets/will-anyone-want-it/",
+  "category": "economics",
+  "subtopic": "markets",
+  "stage": "senior",
+  "title": {
+    "zh": "最小可行产品：做出来之前，怎么知道有没有人要",
+    "en": "Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea"
+  },
+  "desc": {
+    "zh": "大家都说“好啊我会买”，为什么做出来没人买？说和做差多少，几个人的意见能说明什么，假门和预售测到了什么，要多少人、看几次才算数，创业训练的随机实验又说了什么。",
+    "en": "Everyone says they'd buy it, so why does nobody pay? What interviews, landing pages, pre-orders and A/B tests can tell you, and how many people you need."
+  },
+  "tags": [
+    {
+      "zh": "创业",
+      "en": "Start-ups"
+    },
+    {
+      "zh": "统计",
+      "en": "Statistics"
+    },
+    {
+      "zh": "实验",
+      "en": "Experiments"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hypothetical-bias",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "假想偏差：说的价格和真付的价格",
+        "en": "Hypothetical bias: stated price and paid price"
+      },
+      "desc": {
+        "zh": "说出来的价格平均偏高约 21%，少数研究里高出好几倍；定价未必错得多，销量预测会错得多。",
+        "en": "Stated prices average about 21% too high, and several times too high in a few studies; the sales forecast suffers more than the price."
+      },
+      "aliases": {
+        "zh": [
+          "假想偏差",
+          "支付意愿调查",
+          "购买意向准不准"
+        ],
+        "en": [
+          "hypothetical bias",
+          "stated vs actual willingness to pay",
+          "do purchase intentions predict sales"
+        ]
+      },
+      "relatedPages": [
+        "why-we-choose-badly",
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "rule-of-three-zero-events",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "三分法则：一个都没有时的上限",
+        "en": "The rule of three: when nobody buys"
+      },
+      "desc": {
+        "zh": "n 个人里零个买，真实比例的 95% 上限约为 3/n；20 个人没人买，仍可能有一成多的人会买。",
+        "en": "If none of n people buy, the 95% upper limit is about 3/n: after 20 people and no sale, over a tenth might still buy."
+      },
+      "aliases": {
+        "zh": [
+          "三分法则",
+          "零事件置信上限",
+          "用户访谈要几个人"
+        ],
+        "en": [
+          "rule of three statistics",
+          "zero events confidence interval",
+          "how many user interviews are enough"
+        ]
+      },
+      "relatedPages": [
+        "statistical-inference",
+        "binomial-normal"
+      ]
+    },
+    {
+      "id": "fake-door-demand-test",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "假门测试和最小可行产品",
+        "en": "Fake doors and minimum viable products"
+      },
+      "desc": {
+        "zh": "东西还没做，先看有没有人点、有没有人付钱；每一步测到的不同，两个方向都会骗人，也要对来的人说实话。",
+        "en": "Before building, see who clicks and who pays; each step measures something different, can mislead both ways, and calls for honesty."
+      },
+      "aliases": {
+        "zh": [
+          "假门测试",
+          "最小可行产品",
+          "落地页测试",
+          "预售测试",
+          "产品市场契合"
+        ],
+        "en": [
+          "fake door test",
+          "minimum viable product",
+          "landing page test",
+          "pre-order validation",
+          "painted door test",
+          "product-market fit",
+          "product market fit meaning"
+        ]
+      },
+      "relatedPages": [
+        "when-buyers-cant-see-quality",
+        "bayes-diagnostics"
+      ]
+    },
+    {
+      "id": "optional-stopping-peeking",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "偷看结果：看到赢就停",
+        "en": "Peeking: stopping at the first win"
+      },
+      "desc": {
+        "zh": "没有差别时，看一次误报 5%，看十次约 19%，看二十次约 25%；人数和看几次要事先定好。",
+        "en": "With no real difference, one look gives 5% false alarms, ten about 19% and twenty about 25%; fix the size and the looks beforehand."
+      },
+      "aliases": {
+        "zh": [
+          "偷看实验结果",
+          "提前停止实验",
+          "A/B 测试要多少人"
+        ],
+        "en": [
+          "peeking problem",
+          "optional stopping",
+          "when to stop an A/B test",
+          "A/B test peeking"
+        ]
+      },
+      "relatedPages": [
+        "hypothesis-testing",
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "experiment-portfolio-fat-tails",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "试很多想法，还是试准一个",
+        "en": "Many rough tests or one good one"
+      },
+      "desc": {
+        "zh": "想法之间差别不大，就试准几个；偶尔有特别好的，就多试几个，哪怕试得粗。",
+        "en": "If ideas are much alike, test a few well; if now and then one is exceptional, test more of them roughly."
+      },
+      "aliases": {
+        "zh": [
+          "实验组合",
+          "厚尾创新"
+        ],
+        "en": [
+          "A/B testing with fat tails",
+          "how many ideas to test",
+          "lean experimentation"
+        ]
+      },
+      "relatedPages": [
+        "bandit-arms",
+        "expected-value"
+      ]
+    },
+    {
+      "id": "demand-testing-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "需求检验的未解问题（2026）",
+        "en": "Open questions about testing demand (2026)"
+      },
+      "desc": {
+        "zh": "假门的点击能多准地预测销量、早点检验会不会偏向小改动：都还没有定论。",
+        "en": "How well fake-door clicks predict sales, and whether early tests favour small changes: neither is settled."
+      },
+      "aliases": {
+        "zh": [
+          "精益创业有用吗",
+          "创业方法随机实验"
+        ],
+        "en": [
+          "does lean startup work",
+          "randomised trials of entrepreneurship training"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    }
+  ]
+}
