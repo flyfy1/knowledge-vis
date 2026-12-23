@@ -93,7 +93,7 @@ s3step: "STEP 3 · "
 s3k: OVERLAPS
 :::
 
-This step answers: when do the hands lie on top of each other? The minute hand gains 5.5° per minute, so closing a full 360° gap takes 360 ÷ 5.5 ≈ 65.45 minutes; overlaps are not on the hour. Press Play to let time run: each overlap lights its mark on the timeline below and adds to the count. Or use the slider to jump to the k-th overlap. {#s3e .explain}
+This step answers: when do the hands lie on top of each other? The minute hand gains 5.5° per minute, so closing a full 360° gap takes 360 ÷ 5.5 ≈ 65.45 minutes; apart from 12:00, no overlap falls on the hour. Press Play to let time run: each overlap lights its mark on the timeline below and adds to the count. Or use the slider to jump to the k-th overlap. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Clock face and overlap marks on a 12-hour timeline
@@ -154,7 +154,7 @@ recap1: The minute hand turns 6° per minute, the hour hand 0.5° per minute, so
 recap2: Angle = |30h + 0.5m − 6m|, and above 180° subtract from 360°.
 recap3: Overlaps and right angles happen when the relative turn reaches a target, so they mostly fall between the hour marks.
 modelTitle: Scope and limits of this model
-modelText: This is an ideal continuous clock: hands turn smoothly and minutes may be fractional. Some real clocks tick in whole steps, and a second hand nudges nothing here. On a 12-hour dial the hands overlap 11 times and form a right angle 22 times.
+modelText: This is an ideal continuous clock: hands turn smoothly and minutes may be fractional. On some real clocks the hands jump in steps, which this page ignores. On a 12-hour dial the hands overlap 11 times and form a right angle 22 times.
 linkRot: → Symmetry & Rotation: turning through an angle until a shape matches itself
 linkCirc: → Inscribed Angles: how angles are measured on a circle
 linkLin: → Linear Functions: why steady turning plots as a straight line
