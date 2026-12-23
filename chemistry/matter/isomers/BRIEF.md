@@ -25,3 +25,15 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct definition, a table of types, worked examples, questions.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 boiling points, 7 types, 8 examples, 9 questions.
 Sources opened: Wikipedia: Isomer, 2-Butene; LibreTexts: Structural isomerism; OEIS A000602. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Common names (n-, iso-, neopentane) | restored |
+| Link to molecules and atoms | restored |
+| Quiz answered just above it | new question (longest chain of 4) |
+| Types table used terms taught later | each type links to its section |
+| Opening repeated below | shortened |
