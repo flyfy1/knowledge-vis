@@ -14,7 +14,7 @@
     return { total, principal: P, onPrincipal, onInterest: total - P - onPrincipal, simple: simple(P, r, n) };
   }
 
-  // ---- step 1: doubling time and the rule of 72 ----
+  // ---- step 2: doubling time and the rule of 72 ----
   const doubling = r => Math.log(2) / Math.log(1 + r);
   const rule72 = r => 72 / (100 * r);
   const rule72Err = r => rule72(r) / doubling(r) - 1; // > 0: the rule overestimates the wait
@@ -25,7 +25,7 @@
     return { lo: a, hi: b };
   }
 
-  // ---- step 2: compounding frequency ----
+  // ---- step 1: compounding frequency ----
   // Growth factor over one year when the nominal annual rate r is credited m times (m = Infinity: continuous).
   const factor = (r, m, t = 1) => (m === Infinity ? Math.exp(r * t) : Math.pow(1 + r / m, m * t));
   // Balance over the first year: steps at each crediting date (continuous: smooth).
@@ -38,6 +38,11 @@
   const dfac = (r, t) => Math.pow(1 + r, -t);
   // Percentage fall in present value when the rate rises by dr.
   const pvDrop = (r, t, dr) => 1 - dfac(r + dr, t) / dfac(r, t);
+
+  // ---- step 4: saving C at the end of each year ----
+  const fvSave = (C, r, n) => (r === 0 ? C * n : C * (Math.pow(1 + r, n) - 1) / r);
+  // First year in which the interest so far exceeds everything paid in.
+  function saveCross(r) { for (let n = 1; n <= 400; n++) if (fvSave(1, r, n) > 2 * n) return n; return null; }
 
   // ---- step 4: three offers ----
   // Each offer is a list of [year, amount]; the present value is the sum of discounted amounts.
@@ -89,7 +94,7 @@
     return { M, months, years: yearsOut, totalInterest, halfBal: half, crossMonth: cross ? cross.k : null };
   }
 
-  const api = { P0, simple, compound, split, doubling, rule72, rule72Err, rule72Band, factor, within, ear, FREQS, pv, dfac, pvDrop, OFFERS, OFFER_IDS, pvFlows, annuityPV, bestOffer, crossRate, offerSwitches, payment, schedule };
+  const api = { P0, simple, compound, split, doubling, rule72, rule72Err, rule72Band, factor, within, ear, FREQS, pv, dfac, pvDrop, OFFERS, OFFER_IDS, pvFlows, annuityPV, fvSave, saveCross, bestOffer, crossRate, offerSwitches, payment, schedule };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.CI_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,3 +1,5 @@
-<div class="stage"><canvas class="cv" id="cv2" data-ratio="0.6" data-wide="0.4" role="img" data-i18n-aria="s2cv"></canvas></div>
-<div class="ctl"><label for="r2" data-i18n="lblRate"></label><input type="range" id="r2" data-step="2" min="2" max="24" step="1" value="6"><output id="r2v">6</output></div>
-<p class="readout" id="ro2" aria-live="polite"></p>
+<div class="stage"><canvas id="c2" height="440" role="img" data-i18n-aria="c2a"></canvas></div>
+<p class="legend"><span class="lg"><span class="sw sw-line sw-cyan"></span><span data-i18n="lgGrowth"></span></span><span class="lg"><span class="sw sw-dot sw-orange"></span><span data-i18n="lgDoubles"></span></span><span class="lg"><span class="sw sw-line sw-green"></span><span data-i18n="lgErr"></span></span></p>
+<div class="controls"><label><span data-i18n="rSlider"></span><output id="r2v"></output><input id="r2" data-step="2" type="range" min="0.01" max="0.30" step="0.005" value="0.08"></label></div>
+<div class="btn-row"><button class="btn toggle" id="axLog" type="button" data-step="2" data-i18n="axLog"></button><button class="btn toggle" id="axLin" type="button" data-step="2" data-i18n="axLin"></button></div>
+<p class="readout" id="rd2" aria-live="polite"></p>

@@ -786,20 +786,6 @@
       "originalSourceRevision": "405aedf95ad1734c7a7d0888563ef2a00853fbc1",
       "previousSourceRevision": "405aedf95ad1734c7a7d0888563ef2a00853fbc1"
     },
-    "cc-clock-angles": {
-      "developer": "Claude Code",
-      "edition": "claude-code-clock-angles-20261109",
-      "kind": "original",
-      "sourceRevision": "8e5f9286db9edadb54b1ebc5afb859699b5befd7",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《时钟与角度 · 两根针的赛跑》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Clocks & Angles · A Race Between Two Hands"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/clock-angles/index.html",
-      "originalSourceRevision": "405aedf95ad1734c7a7d0888563ef2a00853fbc1",
-      "previousSourceRevision": "405aedf95ad1734c7a7d0888563ef2a00853fbc1"
-    },
     "cc-inequalities": {
       "developer": "Claude Code",
       "edition": "claude-code-inequalities-20261109",
@@ -2637,18 +2623,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/ethics-decisions/index.html"
-    },
-    "cc-compound-interest": {
-      "developer": "Claude Code",
-      "edition": "claude-code-compound-interest-20261109",
-      "kind": "original",
-      "sourceRevision": "06732eb620258f2818b310629011f9d186f44657",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《复利与贴现 · 时间是钱的形状》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Compound Interest & Discounting · Time Is the Shape of Money"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/compound-interest/index.html"
     },
     "cc-stocks-bonds": {
       "developer": "Claude Code",

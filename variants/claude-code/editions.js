@@ -576,11 +576,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "clock-angles",
-  "original": "clock-angles",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "decision-trees",
   "original": "decision-trees",
   "model": "claude-opus-5-5"
@@ -728,11 +723,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "cnn-feature-maps",
   "original": "cnn-feature-maps",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "compound-interest",
-  "original": "compound-interest",
   "model": "claude-opus-5-5"
  },
  {
