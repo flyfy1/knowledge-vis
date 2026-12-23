@@ -427,6 +427,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-standard-deviation-means",
   "what-causes-the-northern-lights",
   "how-film-editing-works",
+  "what-killed-the-dinosaurs",
   "scarcity-moves"
 ];
 
@@ -2401,6 +2402,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有设计者也没有目标，新物种是怎么冒出来的？人是猴子变的吗？从变异、选择、遗传漂变讲到物种形成、生命树、眼睛的来历和证据，配六个可以动手的模型。", en: "How does evolution work with no designer and no goal? Mutation, natural selection, genetic drift, new species, and whether humans evolved from monkeys." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "进化", en: "Evolution" }, { zh: "物种形成", en: "Speciation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/how-evolution-works/", created: "2026-12-23"
+  },
+  {
+    slug: "what-killed-the-dinosaurs",
+    title: { zh: "恐龙是怎么灭绝的：小行星、火山和五次大灭绝", en: "What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions" },
+    desc: { zh: "6600 万年前一颗小行星撞上墨西哥，天黑了几个月到两年，食物网从底层垮掉。证据是怎么找到的，火山占多大份，谁活了下来，五次大灭绝怎么比，今天算不算第六次。配六个能动手的模型。", en: "An asteroid hit Mexico 66 million years ago, the sky went dark and food webs failed. How we know, what volcanoes did, and whether a sixth extinction has begun." },
+    tags: [{ zh: "恐龙", en: "Dinosaurs" }, { zh: "大灭绝", en: "Mass extinction" }, { zh: "小行星", en: "Asteroids" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/what-killed-the-dinosaurs/", created: "2026-12-24"
   },
   {
     slug: "what-plastic-is",

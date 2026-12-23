@@ -1758,6 +1758,17 @@ chapters.push(
   ['平均镜头长度', 'average shot length', FILMCUT + '#ch9'],
   ['竖屏短视频的镜头长度', 'short video shot length', FILMCUT + '#ch10'],
 );
+// what-killed-the-dinosaurs (2026-12-24, biology/ecology).
+const DINO = 'biology/ecology/what-killed-the-dinosaurs/';
+chapters.push(
+  ['化石记录不完整', 'incomplete fossil record', DINO + '#ch2'],
+  ['铱层', 'iridium layer', DINO + '#ch3'],
+  ['希克苏鲁伯', 'Chicxulub', DINO + '#ch4'],
+  ['撞击冬季', 'asteroid winter', DINO + '#ch6'],
+  ['五次大灭绝', 'mass extinctions', DINO + '#ch9'],
+  ['第六次大灭绝', 'sixth mass extinction', DINO + '#ch10'],
+  ['德干火山', 'Deccan Traps', DINO + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1944,6 +1955,11 @@ for (const q of ['极光', 'aurora', '极光是怎么形成的', 'what causes th
 for (const q of ['蒙太奇是什么', 'film editing']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === FILMCUT, `"${q}" opens the page ${FILMCUT} itself (got ${hit && hit.href})`);
+}
+// what-killed-the-dinosaurs: the question of the whole page opens the page itself.
+for (const q of ['恐龙是怎么灭绝的', 'what killed the dinosaurs']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DINO, `"${q}" opens the page ${DINO} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

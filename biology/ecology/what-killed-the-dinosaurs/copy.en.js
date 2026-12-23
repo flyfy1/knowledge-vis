@@ -392,13 +392,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Biology",
   "site.crumb.sub": "Ecology & Evolution",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step1\">its step 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../../earth/climate/why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
-  "site.rel.2": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
-  "site.rel.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
-  "site.rel.5": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
-  "site.rel.6": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>",
-  "site.rel.7": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>",
-  "site.rel.8": "<a href=\"../how-evolution-works/\">How Evolution Works</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>"
 };

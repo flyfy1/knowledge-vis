@@ -116,7 +116,7 @@ const STR = {
     nav1: "能量",
     k1: "能量",
     x1p1: "动物吃下的能量大多用来维持生命，变成热散掉，只有约一成变成自己的身体，留给下一级。所以<strong>每往上一级，能量大约只剩十分之一</strong>，食物链通常只有三到五级，很少更长。美国佛罗里达州银泉的实测里，生产者每年每平方米约 20 819 千卡，三级消费者只剩 21 千卡（<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems\" rel=\"noopener\">OpenStax</a>）。",
-    s2e: "图里用最长的那条食物链：浮游藻类 → 浮游动物 → 蜻蜓幼虫 → 小鱼 → 狗鱼 → 苍鹭。设藻类每年在每平方米水面固定 10 000 kJ（教学用数字）。上一级吃下去的能量里，只有一部分变成自己的身体、能再被下一级吃到；这个比例叫<strong>能量传递效率</strong>，常说约 10%，实际多在 5%–20% 之间。其余的大部分在<strong>呼吸作用</strong>（细胞「烧」养料来维持生命）里变成热散失，另有一些是没被吃掉的部分、粪便和尸体，交给<strong>分解者</strong>（细菌、真菌）。下图柱高是每一级得到的能量，虚线框是它下面那一级的能量：两者之差就是这一步传递中丢掉的部分（<a href=\"../energy-pyramid/#step1\">能量金字塔：丢掉的能量去了哪里</a>）。水里的氮和磷太多，藻类会疯长，见<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">《污水处理的流程和化粪池原理》第 6 章</a>。",
+    s2e: "图里用最长的那条食物链：浮游藻类 → 浮游动物 → 蜻蜓幼虫 → 小鱼 → 狗鱼 → 苍鹭。设藻类每年在每平方米水面固定 10 000 kJ（教学用数字）。上一级吃下去的能量里，只有一部分变成自己的身体、能再被下一级吃到；这个比例叫<strong>能量传递效率</strong>，常说约 10%，实际多在 5%–20% 之间。其余的大部分在<strong>呼吸作用</strong>（细胞「烧」养料来维持生命）里变成热散失，另有一些是没被吃掉的部分、粪便和尸体，交给<strong>分解者</strong>（细菌、真菌）。下图柱高是每一级得到的能量，虚线框是它下面那一级的能量：两者之差就是这一步传递中丢掉的部分（<a href=\"../energy-pyramid/#step1\">能量金字塔：丢掉的能量去了哪里</a>）。水里的氮和磷太多，藻类会疯长，见<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">《污水处理的流程和化粪池原理》第 6 章</a>。要是阳光断了几年，这条链会怎样，见<a href=\"../what-killed-the-dinosaurs/#ch7\">《恐龙是怎么灭绝的》第 7 章</a>。",
     s2t: "为什么吃得越「高」，能量越少？",
     s2lgBar: "柱：这一级得到的能量（kJ / m² / 年）",
     s2lgGhost: "虚线框：供给它的那一级的能量",
@@ -224,7 +224,8 @@ const STR = {
     "site.crumb.cat": "生物",
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../what-killed-the-dinosaurs/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -341,7 +342,7 @@ const STR = {
     nav1: "Energy",
     k1: "Energy",
     x1p1: "Animals burn most of what they eat to stay alive, and it leaves as heat. Only about a tenth becomes body that the next level can eat. So <strong>each level has roughly a tenth of the energy below it</strong>, and chains are rarely longer than five levels or so. Measurements at Silver Springs, Florida, give about 20,819 kcal per square metre a year for the producers and only 21 for the tertiary consumers (<a class=\"xlink\" href=\"https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems\" rel=\"noopener\">OpenStax</a>).",
-    s2e: "The figure uses the longest chain: algae → zooplankton → dragonfly nymphs → small fish → pike → herons. Say the algae capture 10,000 kJ per square metre of water each year (a teaching number). Of what one level eats, only part becomes its own body that the next level can eat; that share is the <strong>energy transfer efficiency</strong>, usually quoted as about 10% and in practice mostly between 5% and 20%. Most of the rest leaves as heat through <strong>respiration</strong> (cells “burning” food to stay alive); some is uneaten parts, droppings and dead bodies, which go to the <strong>decomposers</strong> (bacteria and fungi). Bar height is the energy each level receives; the dashed box is the energy of the level beneath it, so the gap between them is what was lost in that transfer (<a href=\"../energy-pyramid/#step1\">Energy pyramid: where the lost energy goes</a>). Too much nitrogen and phosphorus in water makes algae grow out of control; see <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">How Sewage Treatment and Septic Tanks Work, chapter 6</a>.",
+    s2e: "The figure uses the longest chain: algae → zooplankton → dragonfly nymphs → small fish → pike → herons. Say the algae capture 10,000 kJ per square metre of water each year (a teaching number). Of what one level eats, only part becomes its own body that the next level can eat; that share is the <strong>energy transfer efficiency</strong>, usually quoted as about 10% and in practice mostly between 5% and 20%. Most of the rest leaves as heat through <strong>respiration</strong> (cells “burning” food to stay alive); some is uneaten parts, droppings and dead bodies, which go to the <strong>decomposers</strong> (bacteria and fungi). Bar height is the energy each level receives; the dashed box is the energy of the level beneath it, so the gap between them is what was lost in that transfer (<a href=\"../energy-pyramid/#step1\">Energy pyramid: where the lost energy goes</a>). Too much nitrogen and phosphorus in water makes algae grow out of control; see <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">How Sewage Treatment and Septic Tanks Work, chapter 6</a>. For what happens to such a chain when sunlight fails, see <a href=\"../what-killed-the-dinosaurs/#ch7\">What Killed the Dinosaurs?, chapter 7</a>.",
     s2t: "Why is there less energy the higher up you eat?",
     s2lgBar: "Bar: energy this level receives (kJ / m² / year)",
     s2lgGhost: "Dashed box: energy of the level that feeds it",
@@ -449,7 +450,8 @@ const STR = {
     "site.crumb.cat": "Biology",
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.1": "<a href=\"../what-killed-the-dinosaurs/\">What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions</a>: <a href=\"../what-killed-the-dinosaurs/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

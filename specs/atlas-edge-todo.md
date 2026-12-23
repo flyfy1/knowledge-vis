@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3142 linked page pairs · 2007 covered by an atlas edge · 14 with no concept on one side · **1121 to do**.
+3157 linked page pairs · 2013 covered by an atlas edge · 14 with no concept on one side · **1130 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -72,6 +72,10 @@ anchor; a link to the page top has no anchor).
 ## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `why-the-planet-warms#ch1` → `seasons-orbit#step0`: planetary-energy-balance → ?
+
+## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `why-the-planet-warms#ch7` → `what-killed-the-dinosaurs#ch6`: ocean-lag → impact-winter
 
 ## 天为什么是蓝的 / Why Is the Sky Blue? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
@@ -1791,9 +1795,37 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
 
+## 进化是怎么发生的 / How Evolution Works → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-evolution-works#ch6` → `what-killed-the-dinosaurs#ch1`: common-ancestry-phylogeny → ?
+
 ## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
 
 - `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 进化是怎么发生的 / How Evolution Works
+
+- `what-killed-the-dinosaurs#ch1` → `how-evolution-works#ch6`: ? → common-ancestry-phylogeny
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-killed-the-dinosaurs#ch4` → `how-the-solar-system-formed#ch9`: chicxulub-impact → ?
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `what-killed-the-dinosaurs#ch4` → `mechanical-energy#step5`: chicxulub-impact → ?
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `what-killed-the-dinosaurs#ch6` → `why-the-planet-warms#ch5`: impact-winter → climate-feedbacks
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
+
+- `what-killed-the-dinosaurs#ch7` → `energy-pyramid#step1`: ? → energy-pyramid
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
+
+- `what-killed-the-dinosaurs#ch11` → `momentum-collision#step2`: dinosaur-extinction-frontier → momentum-collision
 
 ## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles
 
@@ -2782,6 +2814,10 @@ anchor; a link to the page top has no anchor).
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-the-solar-system-formed#ch7` → `what-causes-tides#ch9`: giant-impact-moon → ?
+
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-the-solar-system-formed#ch9` → `what-killed-the-dinosaurs#ch4`: ? → chicxulub-impact
 
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 

@@ -500,7 +500,7 @@ Stand at 1 au in the snow line lab of Chapter 3 and there is only rock underfoot
 
 Probably several sources contributed. How much each gave is **not settled** <span class="tag di">Disputed</span>.
 
-The asteroid samples come from only a few bodies and are weighed in grams, so be careful about applying them to the whole outer Solar System. The total mass of the small bodies is an indirect estimate too. {.take}
+The asteroid samples come from only a few bodies and are weighed in grams, so be careful about applying them to the whole outer Solar System. The total mass of the small bodies is an indirect estimate too. For the size of the one that hit the Earth 66 million years ago, see [[what-killed-the-dinosaurs#ch4|What Killed the Dinosaurs?, chapter 4]]. {.take}
 
 ## Do other planetary systems look like ours? (2026) {#ch10}
 

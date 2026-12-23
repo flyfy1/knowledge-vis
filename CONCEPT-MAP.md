@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1976 个概念 · 3434 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1983 个概念 · 3444 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3247,6 +3247,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
 | 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | ../childhood/learning/why-children-draw-that-way/#ch1 | why-children-draw-that-way |
+| 西格诺尔–利普斯效应 / The Signor–Lipps effect | ../biology/ecology/what-killed-the-dinosaurs/#ch2 | what-killed-the-dinosaurs |
 | 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | ../health/body/what-sleep-does/#ch1 | what-sleep-does |
 | 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
@@ -3266,6 +3267,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
+| 铱层与小行星撞击说 / The iridium layer and the impact hypothesis | ../biology/ecology/what-killed-the-dinosaurs/#ch3 | what-killed-the-dinosaurs |
 | 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | ../psychology/cognition/how-the-brain-divides-its-work/#ch3 | how-the-brain-divides-its-work |
 | 卢里亚—德尔布吕克起伏实验 / The Luria–Delbrück fluctuation test | ../biology/cells/how-bacteria-beat-antibiotics/#ch3 | how-bacteria-beat-antibiotics |
 | 棉花糖实验的重做：预测力缩小了多少 / The marshmallow test replicated: how much prediction is left | ../childhood/mind/can-children-wait/#ch3 | can-children-wait |
@@ -3289,6 +3291,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | ../psychology/emotion/what-stress-does/#ch4 | what-stress-does |
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
+| 希克苏鲁伯陨石坑 / The Chicxulub crater | ../biology/ecology/what-killed-the-dinosaurs/#ch4 | what-killed-the-dinosaurs |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
 | 皮层地图与可塑性：地盘移动不等于重新布线 / Cortical maps and plasticity: a moved border is not new wiring | ../psychology/cognition/how-the-brain-divides-its-work/#ch5 | how-the-brain-divides-its-work |
 | 争吵和满意度，谁影响谁 / Do arguments cause unhappiness, or the reverse? | ../psychology/social/what-couples-arguments-predict/#ch6 | what-couples-arguments-predict |
@@ -3333,6 +3336,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
 | 后见之明偏差：我早就知道 / Hindsight bias: I knew it all along | ../psychology/cognition/why-we-believe-wrong-things/#ch6 | why-we-believe-wrong-things |
 | 质粒与基因的水平转移 / Plasmids and horizontal gene transfer | ../biology/cells/how-bacteria-beat-antibiotics/#ch5 | how-bacteria-beat-antibiotics |
+| 撞击冬天 / Impact winter | ../biology/ecology/what-killed-the-dinosaurs/#ch6 | what-killed-the-dinosaurs |
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
@@ -3355,6 +3359,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 五次生物大灭绝 / The five mass extinctions | ../biology/ecology/what-killed-the-dinosaurs/#ch9 | what-killed-the-dinosaurs |
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | 全基因组关联分析 / Genome-wide association studies | ../biology/cells/how-genes-become-traits/#ch6 | how-genes-become-traits |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
@@ -3381,6 +3386,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 逆火效应：纠正会适得其反吗 / The backfire effect: do corrections make it worse? | ../psychology/cognition/why-we-believe-wrong-things/#ch9 | why-we-believe-wrong-things |
+| 背景灭绝率与第六次大灭绝 / Background extinction rate and the sixth extinction | ../biology/ecology/what-killed-the-dinosaurs/#ch10 | what-killed-the-dinosaurs |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 伴侣研究的前沿：还不知道什么 / The frontier of couples research: what is not known | ../psychology/social/what-couples-arguments-predict/#ch11 | what-couples-arguments-predict |
@@ -3411,6 +3417,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | ../biology/ecology/what-killed-the-dinosaurs/#ch11 | what-killed-the-dinosaurs |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
@@ -4743,7 +4750,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-415 个页面拥有 1973 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+416 个页面拥有 1980 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7239,6 +7246,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | `biology/ecology/how-evolution-works/#ch6` |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | `biology/ecology/how-evolution-works/#ch7` |
 | 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | `biology/ecology/how-evolution-works/#ch10` |
+
+### 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+`biology/ecology/what-killed-the-dinosaurs/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 西格诺尔–利普斯效应 / The Signor–Lipps effect | `biology/ecology/what-killed-the-dinosaurs/#ch2` |
+| 铱层与小行星撞击说 / The iridium layer and the impact hypothesis | `biology/ecology/what-killed-the-dinosaurs/#ch3` |
+| 希克苏鲁伯陨石坑 / The Chicxulub crater | `biology/ecology/what-killed-the-dinosaurs/#ch4` |
+| 撞击冬天 / Impact winter | `biology/ecology/what-killed-the-dinosaurs/#ch6` |
+| 五次生物大灭绝 / The five mass extinctions | `biology/ecology/what-killed-the-dinosaurs/#ch9` |
+| 背景灭绝率与第六次大灭绝 / Background extinction rate and the sixth extinction | `biology/ecology/what-killed-the-dinosaurs/#ch10` |
+| 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | `biology/ecology/what-killed-the-dinosaurs/#ch11` |
 
 ### 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean?
 

@@ -53,16 +53,65 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "food-web",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "carbon-cycle",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-the-planet-warms",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
   "poisson-process",
-  "how-rocks-form",
-  "how-the-solar-system-formed",
-  "mechanical-energy",
-  "why-the-planet-warms",
-  "food-web",
-  "carbon-cycle",
-  "how-evolution-works"
+  "mechanical-energy"
  ],
  "bindings": [
   "ch2.miss",

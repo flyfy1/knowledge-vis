@@ -30,6 +30,15 @@
    ]
   },
   {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "carbon-cycle",
    "links": [
     {

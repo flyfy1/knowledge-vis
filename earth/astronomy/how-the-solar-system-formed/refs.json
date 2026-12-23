@@ -73,6 +73,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch9.limit",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch10.p3",
    "to": "kepler-orbits",
    "anchor": "step5"
@@ -84,6 +89,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
   {
    "from": "how-stars-live-and-die",
    "links": [

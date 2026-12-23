@@ -18,6 +18,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch7"
+  },
+  {
    "from": "s4e",
    "to": "population-ecology",
    "anchor": "step2"
@@ -39,6 +44,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "where-wastewater-goes",
    "links": [

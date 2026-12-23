@@ -132,7 +132,7 @@ s3step: "Step 3 · "
 s3k: Where the carbon goes
 :::
 
-<b>This step answers: where does the emitted carbon actually go?</b> Carbon is conserved: cumulative emissions = air gain + land gain + ocean gain (surface plus deep). Drag the year to see the three shares change; in the readout the three parts add up to the cumulative emissions. Mixing into the deep ocean takes decades to centuries, so the ocean’s share grows with time. A far slower store is limestone; see [[how-rocks-form#ch4|The Rock Cycle, chapter 4]]. {#s3e .explain}
+<b>This step answers: where does the emitted carbon actually go?</b> Carbon is conserved: cumulative emissions = air gain + land gain + ocean gain (surface plus deep). Drag the year to see the three shares change; in the readout the three parts add up to the cumulative emissions. Mixing into the deep ocean takes decades to centuries, so the ocean’s share grows with time. A far slower store is limestone; see [[how-rocks-form#ch4|The Rock Cycle, chapter 4]]. For how sudden rises in carbon in the past relate to mass extinctions, see [[what-killed-the-dinosaurs#ch9|What Killed the Dinosaurs?, chapter 9]]. {#s3e .explain}
 
 ::: html step3-2
 s3cv: A stacked bar splitting cumulative emissions into air, land and ocean

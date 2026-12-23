@@ -392,13 +392,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "生物",
   "site.crumb.sub": "生态与进化",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step1\">该课第 1 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
-  "site.rel.2": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>",
-  "site.rel.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
-  "site.rel.5": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
-  "site.rel.6": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>",
-  "site.rel.7": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>",
-  "site.rel.8": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>"
 };

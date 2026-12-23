@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1976,
-    "edges": 3434,
+    "nodes": 1983,
+    "edges": 3444,
     "trails": 14,
     "questions": 124,
-    "fragments": 386
+    "fragments": 387
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15585,6 +15585,158 @@
       ]
     },
     {
+      "concept": "signor-lipps-effect",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "signor-lipps-effect",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "iridium-layer",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "iridium-layer",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "chicxulub-impact",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "chicxulub-impact",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "impact-winter",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "impact-winter",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "five-mass-extinctions",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "five-mass-extinctions",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "background-extinction-rate",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "background-extinction-rate",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "dinosaur-extinction-frontier",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "dinosaur-extinction-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
       "concept": "stick-slip-elastic-rebound",
       "page": "plate-tectonics",
       "taughtBy": [
@@ -25008,10 +25160,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4197429,
+  "sizeBytes": 4208127,
   "questionsBytes": 173006,
-  "combinedBytes": 4370435,
-  "indexBytes": 78499,
+  "combinedBytes": 4381133,
+  "indexBytes": 78731,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 218334,
@@ -25026,16 +25178,16 @@
     "systems.edges": 144784,
     "systems.questions": 21577,
     "measurement.nodes": 71900,
-    "measurement.edges": 268442,
+    "measurement.edges": 268918,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
     "matter.edges": 111308,
     "matter.questions": 7898,
-    "life.nodes": 186635,
-    "life.edges": 186784,
+    "life.nodes": 191299,
+    "life.edges": 191205,
     "life.questions": 2806,
     "earth.nodes": 81153,
-    "earth.edges": 120037,
+    "earth.edges": 121327,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 491548,
@@ -25053,7 +25205,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
-    "titles.zh.life": 9515,
+    "titles.zh.life": 9715,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
@@ -25064,7 +25216,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
-    "titles.en.life": 11506,
+    "titles.en.life": 11732,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
@@ -25077,7 +25229,7 @@
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
-    "titles.zh.life": 9515,
+    "titles.zh.life": 9715,
     "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
@@ -25088,7 +25240,7 @@
     "titles.en.systems": 2479,
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
-    "titles.en.life": 11506,
+    "titles.en.life": 11732,
     "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
@@ -25098,5 +25250,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 105954
+  "upfrontBytes": 106186
 }

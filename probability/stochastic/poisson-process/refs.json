@@ -43,6 +43,15 @@
    ]
   },
   {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-a-blockchain-agrees",
    "links": [
     {
