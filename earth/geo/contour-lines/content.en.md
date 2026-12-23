@@ -52,7 +52,7 @@ Paper is flat, a hill is 3D — where do the rings come from? {#s0h2 .sub tag=h3
 Imagine slicing the hill with a horizontal plane at height H. Every point where the plane meets the surface is at height H, so that curve is one contour line. Slice at equal height steps, look straight down, and you get rings. Drag “slice height”: the top picture is a side view of the hill, the bottom is the map seen from above, and the contours already cut stay on it. The side view runs through the middle of the main peak, so the small knoll at lower right shows only on the map. {#s0e .explain}
 
 ::: html step0-1
-s0stage: Top: a side cross-section of the hill and the horizontal slicing plane; bottom: the map from directly above, one contour every 10 m; the bright line is the current slice
+s0stage: Top: a side cross-section of the hill and the horizontal slicing plane; bottom: the map from directly above, one contour every 10 m; the orange line is the current slice, the thick white one is 50 m
 s0canvas: A side cross-section of the hill and its contour map: as the slicing plane rises, rings appear one by one
 s0h: Slice height
 s0reset: Put the plane back on the ground
@@ -61,7 +61,7 @@ s0reset: Put the plane back on the ground
 Takeaway: each cut gives one line, and here the cuts are 10 m apart. The terrain is made up; real maps choose the interval to suit scale and terrain (such as 5, 10 or 20 m). {#s0result .readout i18n=text}
 
 ::: strings
-s0ro: Slice height {h} m: {n} contour lines cut so far (one every {iv} m); the highest is at {top} m.
+s0ro: Slice height {h} m: contour lines cut so far: {n} (one every {iv} m); the highest is at {top} m.
 s0roNone: Slice height {h} m: no contour line cut yet (there is one every {iv} m).
 :::
 
@@ -85,6 +85,7 @@ s1y: Probe up–down
 Takeaway: the closer the contours, the shorter the gap and the steeper the slope; the sparser, the gentler. Slope comes from a finite difference; the map is 1000 m wide with made-up heights, and the gap idea holds where neighbouring lines run roughly parallel. {#s1result .readout i18n=text}
 
 ::: strings
+s1roTop: "Probe altitude {z} m: this is the summit. The ground is level here, so there is no neighbouring line to measure to."
 s1ro: Probe altitude {z} m; the horizontal gap between neighbouring contours ({iv} m apart) is about {d} m and the slope is about {a}° ({kind}).
 s1gentle: gentle slope
 s1mid: moderate slope
@@ -112,7 +113,7 @@ s2iv: Contour interval
 Takeaway: a bump taller than one interval always shows; a lower one shows only if a line happens to cross it. A larger interval gives a more generalised map, a smaller one more detail. Holds for this made-up terrain, drawn from a regular grid, so lines are slightly jagged. {#s2result .readout i18n=text}
 
 ::: strings
-s2ro: {ter}: highest point about {top} m, interval {iv} m, {n} contour lines drawn. {note}
+s2ro: {ter}: highest point about {top} m, interval {iv} m, contour lines drawn: {n}. {note}
 s2lost: Note: at this interval no line makes a separate ring around the smaller rise; at most a bulge in the lines hints at it.
 s2ok: Note: at this interval the main landforms are all drawn.
 :::
