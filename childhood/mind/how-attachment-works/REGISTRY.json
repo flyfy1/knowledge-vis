@@ -1,0 +1,232 @@
+{
+  "slug": "how-attachment-works",
+  "path": "childhood/mind/how-attachment-works/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "依恋是怎么回事，它到底决定多少",
+    "en": "Attachment in Children: How It Works, and How Much It Decides"
+  },
+  "desc": {
+    "zh": "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。",
+    "en": "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models."
+  },
+  "tags": [
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "依恋",
+      "en": "Attachment"
+    },
+    {
+      "zh": "养育",
+      "en": "Parenting"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "attachment-behavioural-system",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "依恋行为系统：孩子为什么黏人",
+        "en": "The attachment behavioural system: why children cling"
+      },
+      "desc": {
+        "zh": "害怕、累、不舒服时打开，靠近熟悉的大人后关上的一套找人保护的本事；对象可以不止一个。",
+        "en": "A system for finding protection: it switches on when a child is frightened, tired or unwell and off once a familiar adult is close. There can be more than one such adult."
+      },
+      "aliases": {
+        "zh": [
+          "依恋",
+          "依恋理论",
+          "孩子黏人",
+          "分离焦虑",
+          "认生"
+        ],
+        "en": [
+          "attachment",
+          "attachment theory",
+          "clingy child",
+          "separation anxiety",
+          "stranger anxiety"
+        ]
+      },
+      "relatedPages": [
+        "natural-selection",
+        "why-children-melt-down"
+      ]
+    },
+    {
+      "id": "secure-base-control-loop",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "安全基地：安慰和独立的循环",
+        "en": "The secure base: a loop of comfort and exploring"
+      },
+      "desc": {
+        "zh": "大人是出发的基地，也是受惊时的避风港；孩子调节的是和大人的距离，平静下来才走远。",
+        "en": "The adult is a base to explore from and a haven in alarm. The child regulates distance, and roams once calm."
+      },
+      "aliases": {
+        "zh": [
+          "安全基地",
+          "安全感",
+          "避风港"
+        ],
+        "en": [
+          "secure base",
+          "safe haven",
+          "exploration from a secure base"
+        ]
+      },
+      "relatedPages": [
+        "inverted-pendulum",
+        "pid-control",
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "strange-situation-patterns",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "陌生情境和四种依恋类型",
+        "en": "The Strange Situation and the four patterns"
+      },
+      "desc": {
+        "zh": "约 21 分钟、两次分离和重逢，看一两岁的孩子怎样用某一个大人。2023 年汇总：安全 51.6%，回避 14.7%，抗拒 10.2%，混乱 23.5%。",
+        "en": "About 21 minutes with two separations and reunions, showing how a one-year-old uses one adult. Pooled in 2023: secure 51.6%, avoidant 14.7%, resistant 10.2%, disorganised 23.5%."
+      },
+      "aliases": {
+        "zh": [
+          "陌生情境",
+          "安全型依恋",
+          "回避型",
+          "矛盾型",
+          "混乱型依恋"
+        ],
+        "en": [
+          "Strange Situation",
+          "secure attachment",
+          "insecure attachment",
+          "avoidant attachment",
+          "disorganised attachment"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "sensitivity-transmission-gap",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "父母的敏感和传递的缺口",
+        "en": "Parental sensitivity and the transmission gap"
+      },
+      "desc": {
+        "zh": "敏感的照顾和安全型依恋的相关约 0.25；父母谈童年的方式和孩子的安全相关 0.31，其中只有约四分之一经过敏感。",
+        "en": "Sensitive care correlates with security at about 0.25. How parents talk about their childhood correlates at 0.31, and only about a quarter of that runs through sensitivity."
+      },
+      "aliases": {
+        "zh": [
+          "父母敏感度",
+          "依恋的代际传递",
+          "怎样建立安全型依恋"
+        ],
+        "en": [
+          "parental sensitivity",
+          "transmission gap",
+          "intergenerational transmission of attachment"
+        ]
+      },
+      "relatedPages": [
+        "regression-correlation",
+        "discipline-that-works"
+      ]
+    },
+    {
+      "id": "attachment-outcome-effect-sizes",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "依恋能预测多少",
+        "en": "How much attachment predicts"
+      },
+      "desc": {
+        "zh": "安全和不安全的孩子后来平均差 0.39（同伴）、0.31（行为）、0.15（情绪）个标准差；猜一个孩子的将来，只比抛硬币好一点。",
+        "en": "Later gaps between secure and insecure children: 0.39 standard deviations for peers, 0.31 for behaviour, 0.15 for emotional problems. For one child, little better than a coin."
+      },
+      "aliases": {
+        "zh": [
+          "不安全型依恋的影响",
+          "依恋对孩子将来的影响"
+        ],
+        "en": [
+          "effects of insecure attachment",
+          "attachment and later behaviour"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "attachment-stability-prototype",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "依恋会跟一辈子吗：链条和树根",
+        "en": "Does attachment last? The chain and the root"
+      },
+      "desc": {
+        "zh": "幼儿期两次测量相关约 0.28；从 15 个月到 18 岁，最大的一项研究里是 0.04。成人的依恋风格问卷是另一把尺子。",
+        "en": "Two measurements in early childhood correlate at about 0.28; from 15 months to 18 years, 0.04 in the largest study. Adult attachment style quizzes are a different ruler."
+      },
+      "aliases": {
+        "zh": [
+          "依恋类型测试",
+          "成人依恋",
+          "依恋风格",
+          "回避型依恋恋人"
+        ],
+        "en": [
+          "attachment style quiz",
+          "adult attachment style",
+          "stability of attachment",
+          "prototype model of attachment"
+        ]
+      },
+      "relatedPages": [
+        "markov-chains"
+      ]
+    },
+    {
+      "id": "attachment-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "依恋研究的前沿（2026）",
+        "en": "The frontier of attachment research (2026)"
+      },
+      "desc": {
+        "zh": "两万次陌生情境的汇总、追到 30 岁的研究、52 位学者的共识声明，以及还没补上的缺口。",
+        "en": "Twenty thousand Strange Situations, a study followed to thirty, a consensus statement by 52 scholars, and the gaps that remain."
+      },
+      "aliases": {
+        "zh": [
+          "依恋研究前沿"
+        ],
+        "en": [
+          "attachment research frontier"
+        ]
+      },
+      "relatedPages": [
+        "why-children-melt-down"
+      ]
+    }
+  ]
+}
