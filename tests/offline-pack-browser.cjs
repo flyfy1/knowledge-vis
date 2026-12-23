@@ -150,7 +150,8 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
       await page.evaluate(k => { const n = [...document.querySelectorAll('main p, .step p')].filter(e => e.getClientRects().length && !e.closest('output,[aria-live]')).map(e => [...e.childNodes].find(c => c.nodeType === 3 && c.data.trim().length > 20)).filter(Boolean)[k]; n.parentElement.scrollIntoView({block: 'center', behavior: 'instant'}); const r = document.createRange(), s = n.data.search(/\S/); r.setStart(n, s); r.setEnd(n, s + 14); getSelection().removeAllRanges(); getSelection().addRange(r); }, i);
       await page.locator('kg-reader .tools').waitFor();
     };
-    const notes = () => page.evaluate(() => window.KGReader.store.notes().then(l => l.filter(n => n.dirty !== 'del')));
+    const notes = () => page.evaluate(() => window.KGReader.store.notes().then(l => l.filter(n => n.dirty !== 'del' && n.mine)));
+    await page.evaluate(() => window.KGReader.store.profile({name: 'Pilot'})); // with shared notes a name is asked for once
     await pick(0); await page.locator('kg-reader .tools button').first().tap();
     await pick(1); await page.locator('kg-reader .tools button').nth(1).tap(); await page.locator('kg-reader textarea').fill('written on the plane'); await page.locator('kg-reader form button[type=submit]').tap();
     await until('two notes', async () => (await notes()).length === 2);
@@ -183,7 +184,7 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     await page.waitForFunction(() => window.KGReader); await until('sent', async () => { const w = await page.evaluate(() => window.KGReader.store.waiting()); return !w.notes && !w.progress; }, 15000);
     const other = await open({}), p2 = await other.newPage();
     await p2.goto(SITE + '/', {waitUntil: 'load'}); await login(p2, who);
-    const there = await p2.evaluate(() => window.KGReader.store.notes());
+    const there = (await p2.evaluate(() => window.KGReader.store.notes())).filter(n => n.mine);
     assert.deepEqual(there.map(n => n.body || '').sort(), ['', 'edited on the plane'], 'once on the second device');
     assert.equal((await p2.evaluate(k => window.KGReader.store.progress(k), essay)).pct, 100);
     await other.browser().close();
@@ -201,7 +202,7 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     await page.goto(SITE + essay, {waitUntil: 'load'}); await page.waitForFunction(() => window.KGReader && window.KGReader.notes); await page.waitForTimeout(1200);
     assert.equal((await notes()).length, marked.length, 'no note lost by the update');
     assert.equal((await notes()).filter((ids => n => ids.includes(n.id))(await page.evaluate(() => [...window.KGReader.notes.placed().keys()]))).length, 1, 'one on its words, one unattached');
-    await page.locator('kg-reader .open').click(); assert.equal(await page.locator('kg-reader .note').count(), 2, 'both listed'); await shot('o-unattached-390');
+    await page.locator('kg-reader .open').click(); assert.equal(await page.locator('kg-reader .note:has([data-key^=edit])').count(), 2, 'both listed'); await shot('o-unattached-390');
 
     /* 7. The installed app saves everything without being asked. */
     await page.evaluate(async () => { localStorage.setItem('test-installed', '1'); await window.KGOffline.clear(); localStorage.removeItem('kg-pack'); });
