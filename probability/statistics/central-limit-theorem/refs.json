@@ -3,6 +3,16 @@
  "page": "central-limit-theorem",
  "refs": [
   {
+   "from": "s1e",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s3e",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "why-performance-ratings-go-wrong",
    "anchor": "ch5"
@@ -15,10 +25,6 @@
     {
      "from": "ch2",
      "to": "step2"
-    },
-    {
-     "from": "ch2",
-     "to": "step3"
     }
    ]
   },
@@ -49,15 +55,6 @@
    ]
   },
   {
-   "from": "how-much-risk-is-worth-taking",
-   "links": [
-    {
-     "from": null,
-     "to": "step3"
-    }
-   ]
-  },
-  {
    "from": "bar-charts",
    "links": [
     {
@@ -71,7 +68,7 @@
    "links": [
     {
      "from": null,
-     "to": "step3"
+     "to": "step2"
     },
     {
      "from": "ch6",
@@ -125,6 +122,23 @@
    ]
   },
   {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
+    },
+    {
+     "from": "ch8",
+     "to": "step3"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "bandit-arms",
    "links": [
     {
@@ -166,10 +180,6 @@
     {
      "from": "ch2",
      "to": "step2"
-    },
-    {
-     "from": "ch2",
-     "to": "step3"
     }
    ]
   },

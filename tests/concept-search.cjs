@@ -1724,6 +1724,17 @@ chapters.push(
   ['塑料能回收几次', 'downcycling', PLASTIC + '#ch10'],
   ['可堆肥塑料', 'biodegradable vs compostable', PLASTIC + '#ch11'],
 );
+// what-standard-deviation-means (2026-12-24, probability/statistics).
+const STDEV = 'probability/statistics/what-standard-deviation-means/';
+chapters.push(
+  ['标准差怎么算', 'how to calculate standard deviation', STDEV + '#ch2'],
+  ['方差和标准差的区别', 'variance vs standard deviation', STDEV + '#ch4'],
+  ['为什么除以n-1', 'why divide by n-1', STDEV + '#ch5'],
+  ['68-95-99.7法则', 'empirical rule', STDEV + '#ch6'],
+  ['标准差和标准误的区别', 'standard deviation vs standard error', STDEV + '#ch8'],
+  ['误差传递', 'combining uncertainties', STDEV + '#ch9'],
+  ['离群值', 'median absolute deviation', STDEV + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1956,
-    "edges": 3400,
+    "nodes": 1962,
+    "edges": 3413,
     "trails": 14,
     "questions": 124,
-    "fragments": 383
+    "fragments": 384
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -87,8 +87,8 @@
       "concept": "geometric-brownian-motion",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12308,8 +12308,8 @@
       "concept": "shot-noise-frame-stacking",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12591,8 +12591,8 @@
       "concept": "small-sample-variability",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12678,8 +12678,8 @@
       "concept": "questions-to-ask-of-a-number",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12693,8 +12693,8 @@
       "concept": "random-walk-sqrt-t",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12745,8 +12745,8 @@
       "concept": "fat-tails-levy-stable",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -13475,8 +13475,8 @@
       "concept": "benchmark-noise",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -16443,6 +16443,163 @@
       "taughtBy": [
         "action-potential",
         "resting-potential"
+      ]
+    },
+    {
+      "concept": "calculate-standard-deviation",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "calculate-standard-deviation",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bessel-correction",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "bessel-correction",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "why-probability-fools-us",
+      "taughtBy": [
+        "monty-hall-problem",
+        "information-protocol",
+        "bertrands-box-paradox",
+        "boy-or-girl-paradox",
+        "birthday-problem",
+        "law-of-truly-large-numbers",
+        "probability-intuition-frontier"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "robust-spread-mad",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "robust-spread-mad",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
       ]
     },
     {
@@ -22120,8 +22277,8 @@
       "concept": "performance-bell-or-long-tail",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -24643,10 +24800,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4161233,
+  "sizeBytes": 4174077,
   "questionsBytes": 173006,
-  "combinedBytes": 4334239,
-  "indexBytes": 77785,
+  "combinedBytes": 4347083,
+  "indexBytes": 78035,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 218334,
@@ -24660,8 +24817,8 @@
     "systems.nodes": 45956,
     "systems.edges": 144784,
     "systems.questions": 21577,
-    "measurement.nodes": 66743,
-    "measurement.edges": 262739,
+    "measurement.nodes": 71969,
+    "measurement.edges": 268442,
     "measurement.questions": 30126,
     "matter.nodes": 93680,
     "matter.edges": 110870,
@@ -24673,10 +24830,10 @@
     "earth.edges": 114484,
     "earth.questions": 6822,
     "computing.nodes": 515757,
-    "computing.edges": 490646,
+    "computing.edges": 491106,
     "computing.questions": 2766,
     "society.nodes": 416402,
-    "society.edges": 575061,
+    "society.edges": 575530,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 140850,
@@ -24686,7 +24843,7 @@
     "titles.zh.waves": 3864,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3299,
+    "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
@@ -24697,7 +24854,7 @@
     "titles.en.waves": 4677,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3773,
+    "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
@@ -24710,7 +24867,7 @@
     "titles.zh.waves": 3864,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3299,
+    "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
@@ -24721,7 +24878,7 @@
     "titles.en.waves": 4677,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3773,
+    "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
@@ -24733,5 +24890,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 105240
+  "upfrontBytes": 105490
 }

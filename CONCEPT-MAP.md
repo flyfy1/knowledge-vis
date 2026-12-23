@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1956 个概念 · 3400 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1962 个概念 · 3413 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3008,6 +3008,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories | ../probability/statistics/mean-median-mode/#step1 | mean-median-mode#step1 |
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | ../probability/basics/probability-frequency/#step1 | probability-frequency#step1 |
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
+| 标准差怎么算：六步 / How to calculate standard deviation | ../probability/statistics/what-standard-deviation-means/#ch2 | what-standard-deviation-means |
 | 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
@@ -3022,6 +3023,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 均值回归 / Regression to the mean | ../probability/everyday/numbers-lie/#c1 | numbers-lie |
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
+| 方差 / Variance | ../probability/statistics/what-standard-deviation-means/#ch4 | what-standard-deviation-means, central-limit-theorem#step3 |
+| 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
@@ -3029,6 +3032,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
 | 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
+| 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
@@ -3036,8 +3040,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
+| 标准差和标准误的区别 / Standard deviation vs standard error | ../probability/statistics/what-standard-deviation-means/#ch8 | what-standard-deviation-means |
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
+| 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | ../probability/statistics/what-standard-deviation-means/#ch9 | what-standard-deviation-means |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
@@ -3046,6 +3052,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
+| 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | ../probability/statistics/what-standard-deviation-means/#ch10 | what-standard-deviation-means |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
@@ -3073,7 +3080,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 随机游走与 √t 定律 / Random Walks and the √t Law | ../probability/stochastic/random-walks/#ch2 | random-walks |
 | 风险池化与保险 / Risk Pooling & Insurance | ../probability/stochastic/risk-pooling/#step1 | risk-pooling#step1 |
 | 信号检测论 · 敏感度 d′ 与判据 / Signal detection theory · sensitivity d′ and criterion | ../psychology/cognition/signal-detection/#step3 | signal-detection#step3 |
-| 方差 / Variance | ../probability/statistics/central-limit-theorem/#step3 | central-limit-theorem#step3 |
 | 布朗运动与扩散 / Brownian Motion and Diffusion | ../probability/stochastic/random-walks/#ch3 | random-walks |
 | 随机对照试验：为什么抛硬币分组管用 / Randomised controlled trials: why a coin toss works | ../probability/inference/how-we-know-what-causes-what/#ch2 | how-we-know-what-causes-what |
 | 双重差分：前后对比加对照组 / Difference in differences: before and after, against a control group | ../probability/inference/how-we-know-what-causes-what/#ch3 | how-we-know-what-causes-what |
@@ -4723,7 +4729,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-412 个页面拥有 1953 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+413 个页面拥有 1959 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -5550,7 +5556,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step2` |
-| 方差 / Variance | `probability/statistics/central-limit-theorem/#step3` |
 
 ### Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
@@ -9053,6 +9058,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 断点回归：门槛两边的人 / Regression discontinuity: people on either side of a cut-off | `probability/inference/how-we-know-what-causes-what/#ch5` |
 | 统计功效与可重复性危机 / Statistical power and the replication crisis | `probability/inference/how-we-know-what-causes-what/#ch6` |
 | 因果推断的前沿（2026） / The frontier of causal inference (2026) | `probability/inference/how-we-know-what-causes-what/#ch7` |
+
+### 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+`probability/statistics/what-standard-deviation-means/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 标准差怎么算：六步 / How to calculate standard deviation | `probability/statistics/what-standard-deviation-means/#ch2` |
+| 方差 / Variance | `probability/statistics/what-standard-deviation-means/#ch4` |
+| 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | `probability/statistics/what-standard-deviation-means/#ch5` |
+| 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | `probability/statistics/what-standard-deviation-means/#ch6` |
+| 标准差和标准误的区别 / Standard deviation vs standard error | `probability/statistics/what-standard-deviation-means/#ch8` |
+| 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | `probability/statistics/what-standard-deviation-means/#ch9` |
+| 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | `probability/statistics/what-standard-deviation-means/#ch10` |
 
 ### 随机游走与布朗运动 / Random Walks and Brownian Motion
 

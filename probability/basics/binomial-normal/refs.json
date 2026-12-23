@@ -127,6 +127,15 @@
    ]
   },
   {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "poisson-process",
    "links": [
     {

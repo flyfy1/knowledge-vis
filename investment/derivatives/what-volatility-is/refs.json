@@ -83,7 +83,17 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "random-walks",
   "binomial-normal",

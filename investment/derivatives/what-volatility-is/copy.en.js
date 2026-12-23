@@ -345,6 +345,8 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Investment",
   "site.crumb.sub": "Derivatives",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../../probability/statistics/what-standard-deviation-means/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",

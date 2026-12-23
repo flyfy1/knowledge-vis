@@ -86,7 +86,7 @@ Step 2 · Distance from the center {#s2k .step-kicker i18n=text fill=1}
 ## Variance turns “how spread out?” into one number {#s2t}
 
 ::: prose step2-2
-The farther an outcome is from the mean, the larger its squared cost. Variance averages those costs with probability; standard deviation returns to the original units. {#s2e .explain i18n=text fill=1}
+The farther an outcome is from the mean, the larger its squared cost. Variance averages those costs with probability; standard deviation returns to the original units. For the difference between the two, see [[what-standard-deviation-means#ch4|Standard Deviation vs Variance, chapter 4]]. {#s2e .explain fill=1}
 :::
 
 ::: strings

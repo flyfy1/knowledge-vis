@@ -220,6 +220,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
   }
  ],
  "related": [],

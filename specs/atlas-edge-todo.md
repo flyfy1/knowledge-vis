@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3091 linked page pairs · 1975 covered by an atlas edge · 14 with no concept on one side · **1102 to do**.
+3113 linked page pairs · 1990 covered by an atlas edge · 14 with no concept on one side · **1109 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2147,7 +2147,10 @@ anchor; a link to the page top has no anchor).
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `noise-into-pictures#ch2` → `central-limit-theorem#step2`: forward-diffusion-process → gaussian
-- `noise-into-pictures#ch2` → `central-limit-theorem#step3`: forward-diffusion-process → variance
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `noise-into-pictures#ch2` → `what-standard-deviation-means#ch4`: forward-diffusion-process → variance
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
@@ -4083,6 +4086,26 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-know-what-causes-what#ch3` → `why-performance-ratings-go-wrong#ch4`: difference-in-differences → ?
 
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `what-standard-deviation-means#ch6` → `why-probability-fools-us#ch8`: empirical-rule-chebyshev → law-of-truly-large-numbers
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `what-standard-deviation-means#ch7` → `what-tests-measure#ch1`: ? → iq-score-norms
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `what-standard-deviation-means#ch8` → `how-science-decides#ch8`: sd-vs-standard-error → ?
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-standard-deviation-means#ch8` → `hypothesis-testing`: sd-vs-standard-error → ?
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `what-standard-deviation-means#ch9` → `what-volatility-is#ch1`: independent-errors-in-quadrature → realized-volatility-estimators
+
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `random-walks#ch1` → `probability-distribution`
@@ -4334,6 +4357,10 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
 
 - `what-stress-does#ch10` → `what-a-smartwatch-can-measure#ch7`: stress-research-frontier → ?
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `what-tests-measure#ch1` → `what-standard-deviation-means#ch7`: iq-score-norms → ?
 
 ## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
 

@@ -5784,6 +5784,21 @@
       "path": "chemistry/matter/what-plastic-is/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-standard-deviation-means": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-standard-deviation-means-20261224",
+      "kind": "original",
+      "sourceRevision": "ae2e16763b23ae3898c49545725736f29419c0ca",
+      "previousSourceRevision": "ae2e16763b23ae3898c49545725736f29419c0ca",
+      "scope": {
+        "zh": "整篇长文从零编写：标准差是什么意思？；标准差怎么算？一步一步来；为什么要平方？极差和平均距离不行吗；标准差和方差有什么区别？；为什么要除以 n−1，不是 n？；68–95–99.7 法则什么时候不成立？；z 分数：两门考试，哪门考得更好？；标准差和标准误有什么区别？；两份误差合在一起有多大？；有异常值的时候，标准差还能用吗？；怎样报告一个标准差才算诚实？",
+        "en": "Whole essay written from scratch: What does standard deviation mean?; How do you calculate standard deviation?; Why square the differences?; What is the difference between variance and standard deviation?; Why divide by n − 1 and not n?; When does the 68–95–99.7 rule fail?; What is a z-score, and how does it compare two exams?; Standard deviation vs standard error: which one do you need?; How do you combine two standard deviations?; Does standard deviation still work with outliers?; How should you report a standard deviation?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "probability/statistics/what-standard-deviation-means/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -30,7 +30,7 @@ STEP 0 · SEE THE VARIATION {#s0k .step-kicker i18n=text}
 ## Sample means have a distribution of their own {#s0t}
 
 ::: prose step0-2
-Repeated samples do not give identical means. They stay near μ, while the standard error **SE = σ/√n** narrows as n grows. This curve is a teaching model, not a claim about a real study. {#s0e .explain}
+Repeated samples do not give identical means. They stay near μ, while the standard error **SE = σ/√n** narrows as n grows. This curve is a teaching model, not a claim about a real study. For how a standard error differs from a standard deviation, see [[what-standard-deviation-means#ch8|Standard Deviation vs Variance, chapter 8]]. {#s0e .explain}
 :::
 
 ::: strings

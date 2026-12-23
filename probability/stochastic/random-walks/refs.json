@@ -24,8 +24,8 @@
   },
   {
    "from": "ch2.p3",
-   "to": "central-limit-theorem",
-   "anchor": "step3"
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
   },
   {
    "from": "ch2.limit",
@@ -387,6 +387,19 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

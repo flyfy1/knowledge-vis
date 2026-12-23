@@ -423,6 +423,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-coffee-and-tea-extract",
   "how-a-camera-makes-a-picture",
   "what-plastic-is",
+  "what-standard-deviation-means",
   "scarcity-moves"
 ];
 
@@ -3265,6 +3266,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "吃早饭的孩子成绩好，是早饭的功劳吗？两件事总是一起出现，怎么判断是一个引起了另一个？这篇从因果图讲起：混杂、反向因果和选择，随机对照试验，双重差分，工具变量，断点回归，统计功效和可重复性危机，六个可以动手的模型，最后是合成控制、因果森林和 2026 年大规模重复研究的前沿。", en: "Do children who eat breakfast do better at school because of the breakfast? When two things always appear together, how can we tell that one causes the other? Starting from causal diagrams: confounding, reverse causation and selection, randomised trials, difference in differences, instrumental variables, regression discontinuity, statistical power and the replication crisis, with six hands-on models, ending at the frontier of synthetic control, causal forests and the large replication projects of 2026." },
     tags: [{ zh: "因果推断", en: "Causal Inference" }, { zh: "计量经济学", en: "Econometrics" }, { zh: "实验设计", en: "Experimental Design" }, { zh: "长文", en: "Long-form Essay" }],
     category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/how-we-know-what-causes-what/", created: "2026-12-02"
+  },
+  {
+    slug: "what-standard-deviation-means",
+    title: { zh: "标准差和方差的区别：数据散得有多开", en: "Standard Deviation vs Variance: What Spread Really Tells You" },
+    desc: { zh: "标准差是什么意思，怎么一步一步算出来，和方差有什么区别，为什么除以 n−1？可以输入自己的数，看每一步。还讲标准差和标准误、68–95–99.7 法则什么时候不成立。", en: "How to calculate standard deviation step by step, how it differs from variance, and why you divide by n − 1. Type in your own numbers and see every step." },
+    tags: [{ zh: "标准差", en: "Standard Deviation" }, { zh: "方差", en: "Variance" }, { zh: "描述统计", en: "Descriptive Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "statistics", stage: "senior", status: "live", path: "probability/statistics/what-standard-deviation-means/", created: "2026-12-24"
   },
   {
     slug: "random-walks",

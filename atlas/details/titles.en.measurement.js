@@ -7,6 +7,7 @@ Density
 Mean, Median, Mode · Three “Averages”, Three Stories
 Probability & frequency · the law of large numbers
 Binomial to normal
+How to calculate standard deviation
 Confidence intervals & standard error
 Estimation & uncertainty
 Falsifiability: say what would prove it wrong
@@ -21,6 +22,8 @@ Regression & Correlation
 Regression to the mean
 Titration curves and indicators
 Valid vs sound arguments: truth is about statements, validity about the link
+Variance
+Why divide by n − 1: Bessel's correction
 Four conditional inferences: two valid, two invalid
 How the news reached you: does the host know?
 Neural correlates of consciousness: rivalry, masking and blindsight
@@ -28,6 +31,7 @@ The problem of induction: why theories cannot be proved
 Small samples swing more
 Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
+The 68–95–99.7 rule and Chebyshev's inequality
 Global workspace, ignition and its rivals
 Survivorship bias
 Testing a syllogism with a Venn diagram
@@ -35,8 +39,10 @@ The boy or girl paradox
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
 Many comparisons
+Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
 The birthday paradox: 23 people are enough
+Combining two errors: squares add when they are unrelated
 The mind–body problem: physicalism, dualism, panpsychism, illusionism
 Paradigm shift: Kuhn and Lakatos
 Simpson's paradox and confounding
@@ -45,6 +51,7 @@ Base-rate neglect
 The demarcation problem: science vs pseudoscience
 The law of truly large numbers: why coincidences are common
 Are animals or AI conscious? The criteria and why they disagree
+Outliers and robust spread: the MAD
 Slippery slope: the probability of a chain
 Machines and arguments: the frontier (December 2026)
 The frontier: rival theories tested together (December 2026)
@@ -72,7 +79,6 @@ Probability models
 Random Walks and the √t Law
 Risk Pooling & Insurance
 Signal detection theory · sensitivity d′ and criterion
-Variance
 Brownian Motion and Diffusion
 Randomised controlled trials: why a coin toss works
 Difference in differences: before and after, against a control group

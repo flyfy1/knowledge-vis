@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "risk-return",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "when-buyers-cant-see-quality",
@@ -85,6 +91,15 @@
     {
      "from": null,
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step1"
     }
    ]
   },
