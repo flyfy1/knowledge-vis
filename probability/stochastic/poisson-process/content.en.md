@@ -79,7 +79,7 @@ s1k: The gaps between arrivals
 
 This step asks: what pattern do the gaps between neighbouring arrivals follow? Measure every gap and draw a histogram (bar height is “density”: the share of gaps in a bin divided by the bin width, so the areas add up to 1). The orange line is the theoretical **exponential distribution** λ·e<sup>−λt</sup>, with mean 1/λ. **What to do:** press “Add samples” repeatedly: the cyan bars settle onto the orange line. With few samples they are ragged; the shape only emerges with many. Change λ: the whole curve stretches sideways but keeps its shape, and the shortest gaps are always the most common. {#s1e .explain}
 
-Why exponential? “The gap is longer than t” means “nothing happens in the next t”, and the table in step 0 gives that chance as e<sup>−λt</sup>. At t = 1/λ it is e<sup>−1</sup> ≈ 37%: only about a third of the gaps are longer than average. {#s1d .explain}
+Why exponential? “The gap is longer than t” means “nothing happens in the next t”, and the table in step 0 gives that chance as e<sup>−λt</sup>. At t = 1/λ it is e<sup>−1</sup> ≈ 37%: only a little over a third of the gaps are longer than average. {#s1d .explain}
 
 ::: html step1-2
 s1cv: Gap histogram (cyan bars) and the exponential curve (orange line)
