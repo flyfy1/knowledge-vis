@@ -3943,8 +3943,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-sets-an-exchange-rate-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：汇率是一种价格与国际收支、巨无霸指数与购买力平价、实际汇率、利率平价与远期、汇率超调、套息交易与崩盘、不可能三角、用储备守固定汇率、外币债与资产负债表效应、人民币中间价与有管理的浮动、美元为什么是世界货币、2026 年底的去美元化证据、读汇率新闻的方法",
         "en": "Whole essay written from scratch: the exchange rate as a price and the balance of payments, the Big Mac index and purchasing-power parity, the real exchange rate, interest parity and forwards, overshooting, the carry trade and its crashes, the impossible trinity, defending a peg with reserves, foreign-currency debt and balance-sheet effects, the renminbi fixing and managed float, why the dollar is the world's currency, the de-dollarisation evidence at the end of 2026, reading an exchange-rate headline"
@@ -3988,7 +3988,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-prices-rise-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：货币数量论、需求冲击与供给冲击、菲利普斯曲线、通胀预期与锚定、工资–物价螺旋、财政与铸币税、通缩与债务通缩、日本和中国的长期低通胀、恶性通胀、2021–2026 年两轮通胀的分解、读物价新闻时问的五件事",
         "en": "Whole essay written from scratch: the quantity theory of money, demand and supply shocks, the Phillips curve, inflation expectations and anchoring, the wage–price spiral, fiscal policy and seigniorage, deflation and debt deflation, long low inflation in Japan and China, hyperinflation, decomposing the 2021–2026 inflations, five questions to ask about price news"
@@ -3997,14 +3997,14 @@
       "path": "economics/macro/what-makes-prices-rise/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking unavailable",
-      "previousSourceRevision": "25bdda4c42788c1f84a65c4b00f330a8336f627c"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "who-pays-a-tariff": {
       "developer": "Claude Code",
       "edition": "claude-code-who-pays-a-tariff-20261202",
       "kind": "original",
-      "sourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
       "scope": {
         "zh": "整篇长文从零编写：关税是一道楔子与弹性决定的归宿、全国福利账与最优关税、比较优势、S − I = CA 与贸易逆差、汇率抵消报复和改道、出口管制与卡脖子点、用双重差分量转嫁率、2026 年 11 月的证据前沿、读关税新闻时问的五件事",
         "en": "Whole essay written from scratch: a tariff as a wedge and incidence set by elasticities, the national welfare ledger and the optimal tariff, comparative advantage, S − I = CA and trade deficits, exchange-rate offsets, retaliation and diversion, export controls and chokepoints, measuring pass-through with difference in differences, the evidence frontier in November 2026, five questions to ask about tariff news"
@@ -4033,8 +4033,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-crisis-spreads-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：不靠存款的银行、回购与折扣率、回购挤兑与折扣率螺旋、杠杆目标与顺周期、共同持仓与甩卖传染、2022 年英国养老金危机、Eisenberg–Noe 债务网络、明斯基与信贷周期、证券化与影子银行、2020 年 3 月的美债抛售、2026 年 12 月非银行金融的前沿、听到“风险可控”时问的五件事",
         "en": "Whole essay written from scratch: banks without deposits, repo and haircuts, the run on repo and the haircut spiral, leverage targets and procyclicality, common holdings and fire-sale contagion, the 2022 UK pensions crisis, the Eisenberg–Noe debt network, Minsky and the credit cycle, securitisation and shadow banking, the March 2020 Treasury sell-off, the non-bank frontier in December 2026, five questions to ask when told the risk is under control"
@@ -4078,7 +4078,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-banks-run-20261202",
       "kind": "original",
-      "sourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：银行的账本：借短，贷长；杠杆：一张很薄的垫子；缺现金，还是资不抵债；挤兑是一个关于预期的博弈；没做坏账，也会亏：利率风险；一家倒，一串倒：甩卖、影子银行与 2008 年；三道防线：保险、最后贷款人、资本规则；前沿在哪（2026 年 11 月）；看一家银行，先问五个问题",
         "en": "Whole essay written from scratch: The Bank's Ledger: Borrow Short, Lend Long; Leverage: A Very Thin Cushion; Out of Cash, or Insolvent?; The Run as a Game of Expectations; No Bad Loans, Still a Loss: Interest-Rate Risk; One Falls, Then Others: Fire Sales, Shadow Banks and 2008; Three Lines of Defense: Insurance, the Lender of Last Resort, Capital Rules; Where the Frontier Is (November 2026); Five Questions to Ask About a Bank"
@@ -4087,13 +4087,13 @@
       "path": "economics/money/why-banks-run/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
+      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc"
     },
     "why-recessions-happen": {
       "developer": "Claude Code",
       "edition": "claude-code-why-recessions-happen-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "scope": {
         "zh": "整篇长文从零编写：一个人省钱是美德，所有人一起省是衰退；加速数：投资跟着销售的变化走；两样合起来，经济会自己摆；库存：零售少卖一成，工厂为什么少产三成；冲击从哪里来；信贷：好的时候借得多，坏的时候一起还；谁在踩刹车，踩得准不准；周期能预测吗；前沿在哪：2020 年以来该来没来、来了很短；听到“衰退风险上升”时问的五件事",
         "en": "Whole essay written from scratch: Saving is a virtue for one person; if everyone does it, it is a recession; The accelerator: investment follows changes in sales; Two together: the economy oscillates on its own; Inventories: why a 10% drop in retail sales can cut factory output 30%; Where shocks come from; Credit: borrow a lot in good times, repay together in bad; Who is on the brakes, and how well they time it; Can cycles be predicted?; Where the frontier is: since 2020, recessions that were due but did not come, and one that came and went quickly; Five questions to ask when you hear \"recession risk is rising\""
@@ -4102,7 +4102,7 @@
       "path": "economics/macro/why-recessions-happen/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "5676c53edf56fe33a092c035ab793e017e07a57f"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-a-few-firms-win": {
       "developer": "Claude Code",
@@ -5261,7 +5261,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-caused-the-great-depression-20261223",
       "kind": "original",
-      "sourceRevision": "a7eda4fbb91a5af6cded14c42127dfa9e5a45792",
+      "sourceRevision": "60c920ae9df9470f0891b0f79d0e3a55175c18c6",
       "previousSourceRevision": "a7eda4fbb91a5af6cded14c42127dfa9e5a45792",
       "scope": {
         "zh": "整篇长文从零编写：大萧条有多严重，持续了多少年；1929 年股市崩盘是大萧条的原因吗？；银行为什么成批倒闭，倒闭为什么这么要命；东西更便宜了，人们为什么买得更少？；金本位是什么，它怎么把麻烦传到全世界？；1931 年：危机怎么从维也纳传到纽约？；哪些国家先离开金本位，先离开的恢复得更快吗？；中国用的是银子，为什么没有一起跌下去？；关税和紧缩预算让大萧条更严重了吗？；大萧条是怎么结束的，为什么用了十年？；几种解释，各自解释了哪一部分？；大萧条和 2008 年的大衰退有什么不同？",
