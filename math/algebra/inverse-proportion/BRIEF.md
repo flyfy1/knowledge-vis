@@ -31,3 +31,7 @@ Examples recomputed, all right. Corrected: in step 4 the worker slider went down
 
 Owner's decision: one edition per topic. Moved: the graph of y = k/x for any sign of k and x, with its quadrants and the gap at x = 0, now the second half of step 2 (this page only drew k > 0, x > 0). As text: why the curve never reaches the axis, and a graph made of separate points (steps 3 and 5 there), in the Q&A.
 Not borrowed: the pinned rectangle and the stretching step (steps 0 and 1 here), the four-situation sorter (step 3 here plus the first question of the Q&A).
+
+## 2026-12-23 independent review of the merge (Claude Code, claude-opus-5-6; reviewer did not do the merge)
+
+Recomputed: 0.6, 0.06, 0.0006, 120/7, quadrants for both signs, the empty case k = 0. Corrected: the readout wrote "= 1.43" for −10 ÷ (−7); rounded quotients now use ≈, and negative numbers a real minus sign.
