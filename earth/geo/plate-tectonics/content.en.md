@@ -99,7 +99,7 @@ relUnit: relative value
 
 These are relative teaching quantities: the model puts “speed × time” and “heat → deformability” on one ledger to expose causal direction, not make a real forecast. {#s2h .hint i18n=text}
 
-## What makes the plates move, and how far do they get? {#step4 h2=s4t}
+## What causes the movement of tectonic plates, and how far do they get? {#step4 h2=s4t}
 
 ::: strings
 nav4: Causes & speed
