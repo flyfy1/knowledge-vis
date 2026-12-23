@@ -253,7 +253,7 @@ It is bigger than any atom it contains, but not than every atom: a caesium atom 
 
 Can an atom be split? {#q6 .sub tag=h3 i18n=text}
 
-Not by a chemical change, which only rearranges electrons and bonds. A nuclear reaction can split the nucleus and turn one element into others; that is what happens in [[how-a-reactor-stays-critical#ch1|a nuclear reactor]]. {#a6 .explain}
+Not by a chemical change, which only rearranges electrons and bonds. A nuclear reaction can split the nucleus and turn one element into others; that is what happens in [[how-a-reactor-stays-critical#ch2|a nuclear reactor]]. {#a6 .explain}
 
 What holds a molecule together? {#q7 .sub tag=h3 i18n=text}
 

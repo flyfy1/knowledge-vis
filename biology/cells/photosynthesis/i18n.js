@@ -115,7 +115,7 @@ const STRINGS = {
     who_both: "两块板一样高，两样都缺。",
     s5t: "一整天下来，植物是赚了糖还是亏了糖？",
     s5k: "第 5 步 · 一天的账",
-    s5e: "这一步要回答：白天造糖、全天呼吸，一天下来的<strong>净收入</strong>是多少？下图上半部分是一天里的光强（晴天 6 点日出、12 点最强、18 点日落），下半部分把每个时刻的净光合速率累加起来，画成<strong>累计净收入</strong>：往上走是在攒糖，往下走是在消耗。数值都用前面的同一个模型算，单位是「示意单位 × 小时」。按「播放这一天」，再换天气或 CO₂ 浓度对比。",
+    s5e: "这一步要回答：白天造糖、全天呼吸，一天下来的<strong>净收入</strong>是多少？下图上半部分是一天里的光强（晴天 6 点日出、12 点最强、18 点日落），下半部分把每个时刻的净光合速率累加起来，画成<strong>累计净收入</strong>：往上走是在攒糖，往下走是在消耗。数值都用前面的同一个模型算，单位是「示意单位 × 小时」。按「播放这一天」，再换天气或 CO₂ 浓度对比。把全球植物的这笔收支加起来，就是<a href=\"../../../earth/climate/carbon-cycle/#step0\">碳循环</a>中陆地的那一部分。",
     c5a: "一天之中的光强和累计净收入",
     weather: "天气",
     sunny: "晴天",
@@ -153,7 +153,7 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../ecology/energy-pyramid/\">能量金字塔 · 为什么顶级捕食者那么少</a>：<a href=\"../../ecology/energy-pyramid/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../ecology/food-web/\">食物网</a>：<a href=\"../../ecology/food-web/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/climate/carbon-cycle/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     pageTitle: "Photosynthesis · A Sugar Factory Run by Light",
@@ -266,7 +266,7 @@ const STRINGS = {
     who_both: "The planks are level; both are equally short.",
     s5t: "Over a whole day, does a plant come out ahead on sugar or behind?",
     s5k: "Step 5 · A day's accounts",
-    s5e: "The question here: sugar is made in daylight and burned around the clock, so what is the day's <strong>net income</strong>? The upper part of the chart below shows light across a day (on a sunny day, sunrise at 6, brightest at 12, sunset at 18). The lower part adds up the net rate moment by moment into a <strong>running net income</strong>: rising means saving sugar, falling means spending it. Everything is computed with the same model as before, in \"illustrative units × hours\". Press \"Play the day\", then change the weather or the CO₂ level and compare.",
+    s5e: "The question here: sugar is made in daylight and burned around the clock, so what is the day's <strong>net income</strong>? The upper part of the chart below shows light across a day (on a sunny day, sunrise at 6, brightest at 12, sunset at 18). The lower part adds up the net rate moment by moment into a <strong>running net income</strong>: rising means saving sugar, falling means spending it. Everything is computed with the same model as before, in \"illustrative units × hours\". Press \"Play the day\", then change the weather or the CO₂ level and compare. Added up over all plants, this income and spending is the land part of the <a href=\"../../../earth/climate/carbon-cycle/#step0\">carbon cycle</a>.",
     c5a: "Light and running net income over one day",
     weather: "Weather",
     sunny: "sunny",
@@ -304,7 +304,7 @@ const STRINGS = {
     "site.bl.2": "<a href=\"../../ecology/energy-pyramid/\">The Energy Pyramid · Why Top Predators Are Rare</a>: <a href=\"../../ecology/energy-pyramid/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../ecology/food-web/\">Food Webs</a>: <a href=\"../../ecology/food-web/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/climate/carbon-cycle/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

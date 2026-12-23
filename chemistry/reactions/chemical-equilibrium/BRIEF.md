@@ -58,3 +58,12 @@ The final step now maps each preceding interaction to one claim: equal rates exp
 line, material shifts balance, temperature changes the endpoint, and a catalyst changes speed only.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+Title and description now start with the search term (titleKey is docTitle); step 0 opens with a definition and the K expression; step 4 ends with a Le Chatelier table; step 6 (worked examples, before the wrap-up) and step 7 (Q&A) are new.
+Numbers recomputed from app.js constants: K = 0.02/0.03 = 0.667, 144 A / 96 B of 240; after +30 A, Q = 0.552, new balance 162 / 108. HI example: K = 50, x = 0.7795, [H2] = 0.2205, [HI] = 1.559.
+Fixed: the two closing links showed raw slugs ("reaction-rates", "mass-conservation") in both languages. All step-0 to step-4 buttons and readouts tested in English.
+Links in: reaction-rates#step5, which-way-reactions-go (now anchored to step 0).
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+Examples 1 and 2 recomputed and confirmed. Fixed: example 1 sent readers to step 2 for 162 / 108, but that seeded run settles at 153.4 / 116.6 (now stated); example 1 did not say it leaves out step 0, which uses equal probabilities; step 4 told readers to turn on a catalyst that has no switch; the "Does K change?" header broke inside a word at 390 px.

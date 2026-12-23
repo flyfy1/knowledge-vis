@@ -68,7 +68,7 @@ s2step: "STEP 2 · "
 s2k: VOLUME k³
 :::
 
-This step answers: by what factor does volume grow? A small cube of edge 1 has volume 1. A big cube of edge k needs k layers of k × k blocks, k³ blocks. Covering its surface takes 6 faces of k² squares each, 6k² squares in all, still k² times the area. {#s2e .explain}
+This step answers: by what factor does volume grow? A small cube of edge 1 has volume 1. A big cube of edge k needs k layers of k × k blocks, k³ blocks. Covering its surface takes 6 faces of k² squares each, 6k² squares in all, still k² times the area. [[solid-geometry#step1|Solid geometry]] applies the same factors to boxes and lists the formulas for other solids. {#s2e .explain}
 
 ::: html step2-2
 s2cv: A big cube of edge k made from unit cubes

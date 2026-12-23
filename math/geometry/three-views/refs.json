@@ -7,6 +7,10 @@
    "from": "solid-geometry",
    "links": [
     {
+     "from": "step7",
+     "to": "step1"
+    },
+    {
      "from": "step5",
      "to": "step0"
     }

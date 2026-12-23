@@ -253,7 +253,7 @@ O₂ 是原子还是分子？ {#q1 .sub tag=h3 i18n=text}
 
 原子能再分吗？ {#q6 .sub tag=h3 i18n=text}
 
-化学变化分不开原子，它只改变电子和化学键。核反应可以让原子核分裂，把一种元素变成别的元素，[[how-a-reactor-stays-critical#ch1|核反应堆]]里发生的就是这种反应。 {#a6 .explain}
+化学变化分不开原子，它只改变电子和化学键。核反应可以让原子核分裂，把一种元素变成别的元素，[[how-a-reactor-stays-critical#ch2|核反应堆]]里发生的就是这种反应。 {#a6 .explain}
 
 是什么把分子里的原子连在一起？ {#q7 .sub tag=h3 i18n=text}
 

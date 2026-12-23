@@ -3,7 +3,7 @@ lang: en
 ---
 
 ::: strings
-docTitle: Chemical Equilibrium · Still Moving at Balance
+docTitle: "Chemical Equilibrium: K, Le Chatelier and Worked Examples"
 back: ← Knowledge Index
 pageTitle: Chemical Equilibrium
 tagline: Balance does not mean the reaction stopped: forward and reverse directions run at the same rate, so the headcount looks steady while particles keep moving.
@@ -28,13 +28,17 @@ noChange: No disturbance yet
 settle: At balance
 :::
 
-## A steady headcount does not mean nobody moves {#step0 h2=step0t}
+## What is chemical equilibrium? {#step0 h2=step0t}
 
 ::: strings
 nav0: 0 Dynamic balance
 :::
 
 STEP 0 · DYNAMIC BALANCE {#step0k .step-kicker i18n=text}
+
+A reversible reaction is at **chemical equilibrium** when its forward and reverse reactions run at the same rate. The amounts of reactants and products then stay constant, although both reactions keep going, which is why it is called a **dynamic equilibrium**. In a closed container at constant temperature the same balance is reached from either side. Where it lies is given by the **equilibrium constant K**: for aA + bB ⇌ cC + dD, **K = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)**, using the concentrations at equilibrium. For a given reaction, K depends only on temperature. {#s0a .explain}
+
+A steady headcount does not mean nobody moves {#s0h .sub tag=h3 i18n=text}
 
 Start with a mixture already near balance. The number of B particles barely changes, but A ⇌ B conversion events still happen. The question is simple: if the curve is flat, did the reaction stop? Bet first, then reveal the event counter. {#step0e .explain i18n=text}
 
@@ -178,12 +182,84 @@ STEP 4 · CATALYST {#step4k .step-kicker i18n=text}
 
 Run two copies from the same initial state and the same random seed. The catalyst multiplies forward and reverse probabilities by the same factor. The chart overlays both B curves; compare the frame each run covers 80% of the way, and the final B share. {#step4e .explain i18n=text}
 
-Start without a catalyst, then turn it on: compare frames to balance and check whether the final B share stays the same. {#step4bridge .hint i18n=text}
+Both runs are drawn together: compare their frames to balance and check whether the final B share stays the same. {#step4bridge .hint i18n=text}
 
 ::: html step4-1
 :::
 
 A catalyst changes the time to balance, not the thermodynamic balance position. {#step4hint .hint i18n=text}
+
+Le Chatelier’s principle: what shifts an equilibrium {#s4h .sub tag=h3 i18n=text}
+
+**Le Chatelier’s principle** says that when a system at equilibrium is disturbed, it shifts in the direction that partly offsets the change. It predicts the direction; K tells you how far. {#s4b .explain}
+
+::: html step4-2
+lcH1: Change
+lcH2: Shift
+lcH3: Does K change?
+lc1: Add a reactant or remove a product (dissolved or gas)
+lc1a: Toward the products
+lc1b: "No"
+lc2: Squeeze a gas mixture into a smaller volume
+lc2a: Toward the side with fewer gas molecules; none if both sides have the same number
+lc2b: "No"
+lc3: Raise the temperature
+lc3a: In the direction that absorbs heat
+lc3b: "Yes"
+lc4: Add a catalyst
+lc4a: None; equilibrium is reached sooner
+lc4b: "No"
+lc5: Add an unreactive gas at constant volume
+lc5a: None (ideal gases)
+lc5b: "No"
+:::
+
+## How do you calculate with the equilibrium constant? {#step6 h2=step6t}
+
+::: strings
+nav6: Worked example
+:::
+
+WORKED EXAMPLES {#step6k .step-kicker i18n=text}
+
+Example 1: this page’s A ⇌ B model {#s6h1 .sub tag=h3 i18n=text}
+
+In steps 1 to 4, at the baseline temperature, each A has a 0.02 chance per frame of turning into B and each B a 0.03 chance of turning back. There are 240 particles. {#s6a .explain}
+
+::: html step6-1
+ex1: "Equal rates: 0.02 × A = 0.03 × B, so K = B/A = 0.02/0.03 ≈ 0.67"
+ex2: "With A + B = 240: A = 144 and B = 96, a B share of 40%"
+ex3: "Now add 30 A. At that moment Q = 96/174 ≈ 0.55, below K, so the net change runs toward B"
+ex4: "New balance with 270 particles: A = 162 and B = 108. The ratio is 0.67 again"
+:::
+
+Of the 30 particles added, 12 end up as B. A falls from 174 to 162 but not back to 144: the shift offsets only part of the push, and K has not moved. You can try this in step 2 with the slider at 30. That run settles at about 153 A and 117 B, not exactly 162 and 108: its particles convert at random, and with so few of them the counts wander by several either way. {#s6b .explain}
+
+Example 2: H₂ + I₂ ⇌ 2HI {#s6h2 .sub tag=h3 i18n=text}
+
+Start with 1.00 mol/L each of H₂ and I₂ and no HI. Take K = 50, about right near 450 °C. If x mol/L of H₂ reacts, the balance is [H₂] = [I₂] = 1.00 − x and [HI] = 2x. {#s6c .explain}
+
+::: html step6-2
+ex5: "K = (2x)² / (1.00 − x)² = 50"
+ex6: "Take the square root: 2x / (1.00 − x) = 7.07"
+ex7: "Solve: x = 7.07 / 9.07 ≈ 0.78"
+ex8: "[H₂] = [I₂] ≈ 0.22 mol/L and [HI] ≈ 1.56 mol/L. Check: 1.56² / 0.22² ≈ 50"
+:::
+
+Which way will a reaction go? Compare Q with K {#s6h3 .sub tag=h3 i18n=text}
+
+The **reaction quotient Q** has the same formula as K but uses the concentrations at this moment, whether or not the system is at equilibrium. {#s6d .explain}
+
+::: html step6-3
+qH1: Compare
+qH2: Net reaction
+qk1: "Q < K"
+qk1a: Forward, making more product
+qk2: Q = K
+qk2a: None; the system is at equilibrium
+qk3: "Q > K"
+qk3a: Reverse, making more reactant
+:::
 
 ## Explain “equilibrium” to someone else {#step5 h2=step5t}
 
@@ -200,6 +276,42 @@ Four moves, four ideas: equal rates explain the flat line; adding material shift
 ::: html step5-1
 modelTitle: Model boundary
 modelBody: This page uses finite particles, discrete frames, and probabilistic A ⇌ B events to build intuition. The temperature effect is qualitative, not an Arrhenius calculation; particle count is not a real concentration scale.
-ratesLink: → Back to reaction-rates: where rates come from
-massLink: → Continue to mass-conservation: the conservation ledger
+ratesLink: → Reaction rates: where the two rates come from
+massLink: → Conservation of mass: why no atom is lost along the way
 :::
+
+## Questions people ask about chemical equilibrium {#step7 h2=step7t}
+
+::: strings
+nav7: Q&A
+:::
+
+QUESTIONS AND COMMON MISTAKES {#step7k .step-kicker i18n=text}
+
+Are the concentrations of reactants and products equal at equilibrium? {#q1 .sub tag=h3 i18n=text}
+
+Usually not. The rates are equal; the amounts are whatever K requires. In example 1 the balance is 144 A to 96 B, and in example 2 there is about seven times as much HI as H₂. {#a1 .explain}
+
+Does a large K mean a fast reaction? {#q2 .sub tag=h3 i18n=text}
+
+No. K says how far the reaction goes, not how quickly. Hydrogen and oxygen have an enormous K for forming water, yet the mixture can sit unchanged at room temperature until a spark or a catalyst starts it. Speed is the subject of [[reaction-rates#step0|reaction rates]]. {#a2 .explain}
+
+Does adding a reactant change K? {#q3 .sub tag=h3 i18n=text}
+
+No. It changes Q. The reaction then runs until Q equals the same K again. For a given reaction only a change of temperature changes K. {#a3 .explain}
+
+Do solids and pure liquids appear in K? {#q4 .sub tag=h3 i18n=text}
+
+No. The concentration of a pure solid or liquid does not change as its amount changes, so it is left out. For CaCO₃(s) ⇌ CaO(s) + CO₂(g), K is simply [CO₂]. {#a4 .explain}
+
+Why is ammonia made hot, if heating shifts the balance back? {#q5 .sub tag=h3 i18n=text}
+
+N₂ + 3H₂ ⇌ 2NH₃ gives out heat, so a lower temperature would give a larger share of ammonia. It would also be far too slow. Plants accept a smaller share at roughly 400–500 °C with an iron catalyst, use high pressure because the product side has fewer gas molecules, and keep removing the ammonia while recycling the unreacted gas. {#a5 .explain}
+
+Is equilibrium the same as a steady state? {#q6 .sub tag=h3 i18n=text}
+
+No. A candle flame also looks constant, but only because wax and oxygen keep flowing in. A system at equilibrium stays as it is with nothing supplied. {#a6 .explain}
+
+Where is equilibrium used next? {#q7 .sub tag=h3 i18n=text}
+
+Acids are the most common case: [[acid-base-equilibrium#step1|the constant Ka]] is a K for a weak acid splitting in water, and [[buffer-capacity#step0|buffers]] rely on its shift. To see where K itself comes from, read [[which-way-reactions-go#ch6|Which Way a Reaction Goes, chapter 6]]. {#a7 .explain}

@@ -14,3 +14,8 @@ button.active{border-color:var(--selected);background:#4c3423}
 @media(max-width:520px){.ctl{grid-template-columns:1fr 4rem}.ctl label{grid-column:1/-1}.stage{padding:4px}}
 
 .ctl input[type=text]{background:#101d2a;color:var(--ink);border:1px solid #36536a;border-radius:8px;min-height:44px;padding:6px 10px;width:100%}
+.sub{font-size:1.12rem;line-height:1.4;margin:24px 0 6px}
+.explain strong{color:var(--selected);font-weight:600}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.cmp thead th{color:var(--primary)}.cmp tbody th{font-weight:500;color:var(--ink);min-width:5.4em}
+.calc{color:#d3e1e7;margin:12px 0;padding-left:1.4em}.calc li{margin:4px 0}
+@media(max-width:520px){.cmp{font-size:.8rem}.cmp th,.cmp td{padding:6px 5px}}

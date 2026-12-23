@@ -18,3 +18,13 @@ Beam spread (0), convection loop (1), Coriolis deflection and f (2), Hadley, Fer
 No continents, no moisture or latent heat, no jet streams; the 1/cos spread and cos φ heating ignore axial tilt; the toy loop speed and sinusoidal monsoon difference are teaching devices, not data; the wetness index is a cosine, not rainfall.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：共用的 `text()` 加了标注避让和限界（同一次绘制中重叠的标注错开一行，文字不伸出画布），见 specs/reviews/canvas-text-survey-20261109.md。第 3 步的两行图例改到画布下方的 HTML 段落里，可以换行。修后 `tests/canvas-text-overlap.cjs --sweep` 通过。
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+Title and description now start with the search term; step 0 opens with a definition; added a three-cell table (step 3), worked examples (step 6, placed before the finale) and Q&A (step 7).
+Numbers recomputed: f(45°) 1.031e-4 /s; 10 m/s gives 1.03e-3 m/s2, 0.052 m after 10 s, 6.68 km after 1 h; Ωa 464.6 m/s, u(30°) 134 m/s, u(60°) 697 m/s; annual-mean pole/equator insolation about 0.4.
+Fixed: "becomes an westerly" and "becomes an no deflection" (step 2); step 3 called the equator a westerly belt; the 1/cos spread was silently capped at 20 near the poles; step 5 labelled the two shifts with wetness 0.25 differently (float noise); the zh step 2 heading called an equatorward wind a south wind.
+Step 1 now has the south pole on the left, as in the later charts.
+Links in: climate-energy#step0, seasons-orbit#step2.
+
+## 2026-12-23 independent review (Claude Code, claude-opus-5-6; a different session from the rewrite)
+Example 1 and 2 recomputed and confirmed. Fixed: step 2 asks about wind blowing toward the equator but opened at 30°, where the model draws a poleward push (now 20°); step 3 called ±30° and ±60° the middle of a belt; the step 0 label called cos φ the annual mean, against the 40% stated beside it; "real winds never get that fast" (individual jet streaks can come close) now speaks of average winds; the zh monsoon readout read "land is −10 K than sea".

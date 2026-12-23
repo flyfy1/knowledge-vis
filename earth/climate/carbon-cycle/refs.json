@@ -1,11 +1,31 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "carbon-cycle",
- "refs": [],
+ "refs": [
+  {
+   "from": "a5",
+   "to": "photosynthesis",
+   "anchor": "step2"
+  },
+  {
+   "from": "a7",
+   "to": "climate-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "a7",
+   "to": "why-the-planet-warms",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "photosynthesis",
    "links": [
+    {
+     "from": "step5",
+     "to": "step0"
+    },
     {
      "from": "step6",
      "to": "step0"
@@ -18,6 +38,15 @@
     {
      "from": "ch11",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "climate-energy",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step0"
     }
    ]
   },

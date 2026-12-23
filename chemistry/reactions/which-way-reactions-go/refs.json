@@ -10,7 +10,7 @@
   {
    "from": "hero.note",
    "to": "chemical-equilibrium",
-   "anchor": null
+   "anchor": "step0"
   },
   {
    "from": "hero.note",
@@ -95,7 +95,7 @@
   {
    "from": "ch5.p1",
    "to": "chemical-equilibrium",
-   "anchor": null
+   "anchor": "step0"
   },
   {
    "from": "ch6.p9",
@@ -155,11 +155,33 @@
  ],
  "backlinks": [
   {
+   "from": "chemical-equilibrium",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "what-exercise-changes",
    "links": [
     {
      "from": "ch1",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch1"
+    },
+    {
+     "from": "step5",
+     "to": "ch1"
     }
    ]
   },
@@ -179,11 +201,9 @@
  ],
  "related": [
   "thermodynamics",
-  "carnot-cycle",
   "entropy",
   "kinetic-theory",
   "activation-energy",
-  "chemical-equilibrium",
   "acid-base-equilibrium",
   "dissolution-saturation",
   "reaction-rates",

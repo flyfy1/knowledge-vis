@@ -60,7 +60,9 @@ const STR = {
     "site.crumb.aria": "页面位置",
     "site.crumb.home": "首页",
     "site.crumb.cat": "数学基础",
-    "site.crumb.sub": "几何"
+    "site.crumb.sub": "几何",
+    "site.bl.title": "被这些页面引用",
+    "site.bl.1": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Space diagonal · Pythagoras twice",
@@ -121,7 +123,9 @@ const STR = {
     "site.crumb.aria": "Breadcrumb",
     "site.crumb.home": "Home",
     "site.crumb.cat": "Mathematical Foundations",
-    "site.crumb.sub": "Geometry"
+    "site.crumb.sub": "Geometry",
+    "site.bl.title": "Linked from",
+    "site.bl.1": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang;

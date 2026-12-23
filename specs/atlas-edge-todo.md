@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1857 linked page pairs · 1117 covered by an atlas edge · 14 with no concept on one side · **726 to do**.
+1870 linked page pairs · 1126 covered by an atlas edge · 14 with no concept on one side · **730 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射 · 拐弯的规矩 / Reflection & Refraction · How Light Bends
 
@@ -492,6 +492,10 @@ anchor; a link to the page top has no anchor).
 - `derivative#step3` → `parabola#step2`: ? → parabola
 - `derivative#step5` → `parabola#step2`: ? → parabola
 
+## 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `lens#step5` → `gravitational-lensing#step0`
+
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
 - `exponents-logarithms#step0` → `linear-functions#step0`
@@ -555,6 +559,10 @@ anchor; a link to the page top has no anchor).
 ## 种群增长 · S 形曲线从哪来 / Population Growth · Where the S-Curve Comes From → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `logistic-growth#step5` → `chemical-equilibrium#step2`
+
+## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 缓冲溶液 · 把 pH 稳住 / Buffer Capacity · Holding pH Steady
+
+- `chemical-equilibrium#step7` → `buffer-capacity#step0`
 
 ## 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance → 质量守恒 · 原子一个都不丢 / Mass Conservation · Not a Single Atom Lost
 
@@ -737,7 +745,7 @@ anchor; a link to the page top has no anchor).
 
 ## 分子与原子 / Atoms and Molecules → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
-- `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
+- `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
@@ -968,6 +976,10 @@ anchor; a link to the page top has no anchor).
 
 - `real-number-line#step5` → `coordinate-plane#step0`
 
+## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
+
+- `similarity-scaling#step2` → `solid-geometry#step1`: similarity-scaling → ?
+
 ## 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `similarity-scaling#step5` → `area-model#step0`
@@ -1060,10 +1072,10 @@ anchor; a link to the page top has no anchor).
 
 - `carnot-cycle#step0` → `why-the-industrial-revolution-started-in-britain#ch7`: ? → steam-engine-duty-efficiency
 
-## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
 
-- `carnot-cycle#step6` → `entropy#step0`
-- `carnot-cycle#step5` → `entropy#step0`
+- `carnot-cycle#step6` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
+- `carnot-cycle#step5` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
 
 ## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
@@ -1116,19 +1128,21 @@ anchor; a link to the page top has no anchor).
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
 
+- `gravitational-lensing#step7` → `lens#step0`
 - `gravitational-lensing#step5` → `lens#step2`: ? → convex-lens
 
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
 
 - `gravitational-lensing#step5` → `cosmology-expansion#step0`
 
+## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `gravity-orbits#step0` → `gravitational-lensing#step0`
+- `gravity-orbits#step5` → `gravitational-lensing#step0`
+
 ## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 地球公转与四季 / Earth’s Orbit & the Seasons
 
 - `gravity-orbits#step5` → `seasons-orbit#step1`
-
-## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
-
-- `gravity-orbits#step5` → `gravitational-lensing#step0`
 
 ## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
 
@@ -1246,6 +1260,10 @@ anchor; a link to the page top has no anchor).
 ## 最短路 · 从起点像洪水一样漫开 / Shortest Path · Flooding Out From the Start → 网络流 · 一封消息的旅程 / Network Flow · A Message’s Journey
 
 - `shortest-path#step5` → `tcp-congestion#step0`
+
+## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 相似与缩放 · 长度、面积、体积各变几倍 / Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently
+
+- `solid-geometry#step7` → `similarity-scaling#step2`: ? → similarity-scaling
 
 ## 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
 

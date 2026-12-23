@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "reaction-rates",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "chemical-equilibrium",
+   "anchor": "step0"
+  }
+ ],
  "backlinks": [
   {
    "from": "enzymes",
@@ -28,6 +34,10 @@
   {
    "from": "chemical-equilibrium",
    "links": [
+    {
+     "from": "step7",
+     "to": "step0"
+    },
     {
      "from": "step5",
      "to": "step1"

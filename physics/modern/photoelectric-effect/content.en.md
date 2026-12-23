@@ -34,7 +34,7 @@ o5: Switching the light on
 o5a: Electrons appear at once, even in dim light
 :::
 
-A continuous wave cannot explain the second, third and fifth rows; light that arrives in packets explains them all. Heinrich Hertz noticed the effect in 1887, Philipp Lenard measured it in 1902, and Albert Einstein explained it in 1905 using packets of energy, an idea Max Planck had introduced for [[blackbody-radiation#step5|the glow of hot objects]]. {#s0b .explain}
+If light were only a continuous wave, brighter light should give faster electrons, any colour should work if bright enough, and dim light should need time to build up. None of that is seen. Light that arrives in packets explains every row. Heinrich Hertz noticed the effect in 1887, Philipp Lenard measured it in 1902, and Albert Einstein explained it in 1905 using packets of energy, an idea Max Planck had introduced for [[blackbody-radiation#step5|the glow of hot objects]]. {#s0b .explain}
 
 See it happen: photons in, electrons out {#s0h .sub tag=h3 i18n=text}
 
@@ -66,7 +66,7 @@ nav1: 1 Energy ledger
 ::: html step1-1
 :::
 
-This step answers: where does a photon's energy go? One photon hands all of its energy hf to one electron; φ of it is spent escaping the metal and the rest becomes kinetic energy: **E_k,max = hf − φ** (the maximum, for electrons leaving from the surface). If hf < φ one photon is not enough and the electron stays; several photons cannot pool their energy. The frequency where hf = φ is the **threshold frequency** f₀ = φ/h. In the figure the cyan bar is hf, the orange line is φ, the green part is the leftover kinetic energy; the meter on the right shows the photocurrent (the number of electrons), proportional to intensity. {#s1e .explain}
+This step answers: where does a photon's energy go? One photon hands all of its energy hf to one electron; φ of it is spent escaping the metal and the rest becomes kinetic energy: **E<sub>k,max</sub> = hf − φ** (the maximum, for electrons leaving from the surface). If hf < φ one photon is not enough and the electron stays; several photons cannot pool their energy. The frequency where hf = φ is the **threshold frequency** f₀ = φ/h. In the figure the cyan bar is hf, the orange line is φ, the green part is the leftover kinetic energy; the meter on the right shows the photocurrent (the number of electrons), proportional to intensity. {#s1e .explain}
 
 ::: html step1-2
 s1o: Choose sodium and raise f slowly from 3: the moment the bar top passes the orange line, kinetic energy and current appear. Then push the intensity to the maximum while keeping f below threshold: the current stays zero. Switch to zinc: where does the threshold move?
@@ -91,7 +91,7 @@ nav2: 2 Measure h
 ::: html step2-1
 :::
 
-This step answers: can the photoelectric effect measure h? E_k,max = hf − φ is a straight line in f: the slope is h and the intercept is −φ. Drag f and press Record to add a "measured" point to the plot (with a fixed small simulated measurement error of ±0.04 eV — this is a simulation, not a real measurement). With enough points, a least-squares line fit gives h from the slope (true value 4.136×10⁻¹⁵ eV·s) and φ from the intercept. The right plot shows current against intensity: above threshold, current is proportional to intensity. {#s2e .explain}
+This step answers: can the photoelectric effect measure h? E<sub>k,max</sub> = hf − φ is a straight line in f: the slope is h and the intercept is −φ. Drag f and press Record to add a "measured" point to the plot (with a fixed small simulated measurement error of ±0.04 eV — this is a simulation, not a real measurement). With enough points, a least-squares line fit gives h from the slope (true value 4.136×10⁻¹⁵ eV·s) and φ from the intercept. The right plot shows current against intensity: above threshold, current is proportional to intensity. {#s2e .explain}
 
 ::: html step2-2
 s2o: Choose a metal and record at least 4 points at different f above threshold (the more spread out the better), and see whether the fitted h is close to 4.14; switch metal: the slope stays the same (h does not depend on the metal) and the intercept changes.
@@ -113,7 +113,7 @@ nav3: 3 Stopping voltage
 ::: html step3-1
 :::
 
-This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E_k,max, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V_s = E_k,max/e. This page assumes the electron energies are uniformly distributed from 0 to E_k,max, so I = I₀(1 − V/V_s); that is a simplification and real curves are rounder. The grey dashed curve is half the intensity: intensity changes the current, not V_s. {#s3e .explain}
+This step answers: how can you measure the maximum kinetic energy of the electrons directly? Put a retarding voltage V on the collector: electrons must climb an eV barrier to reach it. When eV just equals E<sub>k,max</sub>, even the fastest electrons fail, the photocurrent drops to zero, and that V is the **stopping voltage** V<sub>s</sub> = E<sub>k,max</sub>/e. This page assumes the electron energies are uniformly distributed from 0 to E<sub>k,max</sub>, so I = I₀(1 − V/V<sub>s</sub>); that is a simplification and real curves are rounder. The grey dashed curve is half the intensity: intensity changes the current, not V<sub>s</sub>. {#s3e .explain}
 
 ::: html step3-2
 s3o: Choose a metal, set f above threshold and sweep V from negative to positive: the current reaches zero at V = V_s; raise f and V_s moves right; compare V_s with E_k,max (the same number when E_k,max is in eV).
@@ -133,10 +133,10 @@ nav4: 4 Where waves fail
 ::: html step4-1
 :::
 
-This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A_plate/(hf) photons per second, so the first photon arrives after about hf/(I·A_plate). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately (<10⁻⁹ s), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
+This step answers: what would happen if light were a continuous wave? The wave model predicts that brighter light gives faster electrons (not seen in experiment), and that with dim light an atom must **accumulate** enough energy from the wave before releasing an electron. Estimate: an atom has a cross-section of about A = 10⁻¹⁹ m² and receives power P = I·A, so accumulating φ takes t = φ/(I·A). Photon model: the whole piece of metal (take 10⁻⁴ m²) receives I·A<sub>plate</sub>/(hf) photons per second, so the first photon arrives after about hf/(I·A<sub>plate</sub>). The bars below use a logarithmic time axis (seconds). In experiments electrons appear almost immediately (<10⁻⁹ s), consistent with the photon model. Sodium at f = 7×10¹⁴ Hz here. {#s4e .explain}
 
 ::: html step4-2
-s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from hours to the order of a second, yet it stays far longer than the blue bar (photon model, order of a billionth of a second).
+s4o: Raise the intensity from 10⁻⁴ to 1 W/m²: watch the orange bar (wave accumulation time) shrink from hours to the order of a second, yet it stays far longer than the blue bar (photon model, at most about 5 × 10⁻¹¹ s).
 lIlog: Intensity I (order of magnitude 10^x W/m²)
 :::
 
@@ -179,7 +179,7 @@ nav5: 5 Recap & check
 ::: html step5-1
 :::
 
-**Recap**: (1) light comes in photons, E = hf; (2) one photon gives its energy to one electron, E_k,max = hf − φ, with φ the work function; (3) below the threshold f₀ = φ/h there are no electrons however bright the light; (4) intensity sets only how many electrons (the current), not their maximum energy; (5) V_s = E_k,max/e; (6) the slope of the E_k,max–f line measures h. {#s5e .explain}
+**Recap**: (1) light comes in photons, E = hf; (2) one photon gives its energy to one electron, E<sub>k,max</sub> = hf − φ, with φ the work function; (3) below the threshold f₀ = φ/h there are no electrons however bright the light; (4) intensity sets only how many electrons (the current), not their maximum energy; (5) V<sub>s</sub> = E<sub>k,max</sub>/e; (6) the slope of the E<sub>k,max</sub>–f line measures h. {#s5e .explain}
 
 ::: html step5-2
 qq: Light below the threshold frequency shines on a metal and you raise its intensity to 10 times. What happens?

@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "seasons-orbit",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "atmospheric-circulation",
+   "anchor": "step5"
+  }
+ ],
  "backlinks": [
   {
    "from": "gravity-orbits",
@@ -28,6 +34,10 @@
   {
    "from": "atmospheric-circulation",
    "links": [
+    {
+     "from": "step7",
+     "to": "step2"
+    },
     {
      "from": "step5",
      "to": "step2"

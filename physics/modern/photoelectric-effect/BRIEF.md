@@ -22,3 +22,7 @@ Work functions are rounded textbook values; real quantum efficiency 0.1–10%; c
 - Google ranks the page about 7th for "photoelectric effect" with almost no clicks (cause not established). The published title now starts with the term (`docTitle`; the h1 keeps `pageTitle`). The description was fixed separately (f4549eb3) and is not touched here.
 - Step 0 opens with the definition, the equation and a table of the five observations (`figures/step0-3.html`). New step6 (worked examples, before the recap) and step7 (questions). step0–step5 ids unchanged.
 - Numbers, computed with hc = 1239.84 eV·nm: 400 nm on Na 3.10 − 2.36 = 0.74 eV, v = 5.10×10⁵ m/s; thresholds Na 525 nm / 5.71×10¹⁴ Hz, Zn 288 nm; 700 nm = 1.77 eV.
+
+## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
+- Examples recomputed: 3.10 / 0.74 eV, 1.19e-19 J, 5.10e5 m/s, 5.71e14 Hz, 525 / 288 nm: all correct.
+- Fixed: step 4 said the photon-model time is "a billionth of a second"; app.js gives 4.6e-11 s at 1e-4 W/m2 and 4.6e-15 s at 1 W/m2. The description now starts with the term. Subscripts in the explanations are set as subscripts.

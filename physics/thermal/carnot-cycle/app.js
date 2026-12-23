@@ -112,7 +112,7 @@ function render3() {
 function render4() {
   const { ctx, w, h } = setup($('cv4')), Th = S.Th4, Tc = S.Tc4, L = { x: 44, y: 14, w: w - 60, h: h - 46 }, X = q => L.x + q * L.w, Y = e => L.y + L.h - e * L.h; axes(ctx, L);
   const p = []; for (let q = 0; q <= 1.0001; q += 0.02) p.push([X(q), Y(1 - q)]); curve(ctx, p, COL.orange, 3); const q0 = Tc / Th; line(ctx, X(q0), L.y, X(q0), L.y + L.h, COL.cyan, 1.5, [4, 3]); dot(ctx, X(q0), Y(efficiency(Th, Tc)), 6, COL.cyan);
-  text(ctx, t('axRatio'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axEta'), L.x + 4, L.y + 10, { size: 11 }); [0, 0.5, 1].forEach(q => text(ctx, f1(q), X(q), L.y + L.h + 14, { align: 'center', size: 10 })); [0, 0.5, 1].forEach(e => text(ctx, f0(e * 100) + '%', L.x - 4, Y(e) + 3, { align: 'right', size: 10 }));
+  text(ctx, t('axRatio'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axEta'), L.x + 46, L.y + 10, { size: 11 }); [0, 0.5, 1].forEach(q => text(ctx, f1(q), X(q), L.y + L.h + 14, { align: 'center', size: 10 })); [0, 0.5, 1].forEach(e => text(ctx, f0(e * 100) + '%', L.x - 4, Y(e) + 3, { align: 'right', size: 10 }));
   $('ro4').textContent = t('s4ro', { Th: Th, Tc: Tc, q: f2(q0), eta: f1(efficiency(Th, Tc) * 100), need: f0(Th) });
 }
 function render5() {

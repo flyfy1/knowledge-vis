@@ -9,8 +9,8 @@
   },
   {
    "from": "s6d",
-   "to": "entropy",
-   "anchor": "step0"
+   "to": "which-way-reactions-go",
+   "anchor": "ch1"
   },
   {
    "from": "a5",

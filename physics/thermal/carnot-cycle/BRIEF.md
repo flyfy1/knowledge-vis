@@ -23,3 +23,7 @@ Ideal gas, reversible, infinitely slow cycle; nR = 1 J/K for readable numbers (m
 - Google ranks the page about 7th for "carnot cycle" with almost no clicks; the cause is not established. Title and description now start with the term and say what the page gives.
 - Step 0 opens with the definition, the formula and a table of the four steps (`figures/step0-3.html`; its 1–4 match the numbered corners of the step 2 loop). The work-is-area lab follows unchanged.
 - New step6 (worked examples, before the finale) and step7 (questions, after it); ids step0–step5 are unchanged because other pages link to them. Example 1 is step 2's default state computed with app.js (458.1, 274.9, 183.3 J, 0.4); example 2: 1 − 303.15/873.15 = 0.653.
+
+## 2026-12-23 independent review of the 2026-12-22 text (Claude Code, claude-opus-5-6; a different session from the writer)
+- Examples recomputed with app.js: 458.1 / 274.9 / 183.3 J, 40 %, 65.3 %, 41.2 / 42.0 %, 0.916 J/K: all correct.
+- Fixed: the tagline and description called it "the most efficient cycle" without "between two given temperatures" (other reversible cycles tie it); the entropy links opened the information-entropy lesson and now open which-way-reactions-go#ch1; English said both adiabats "stretch" the volume; the 900 K car-engine preset now says it is a rough figure (burning gas is briefly well above 2000 K); the step 4 axis label no longer sits under the line.

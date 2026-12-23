@@ -25,7 +25,7 @@ s0step: "Step 0 · "
 s0k: The pull weakens with distance
 :::
 
-<b>This step answers: how does gravity depend on distance?</b> Gravitation F = GMm/r² gives an acceleration g(r) = GM/r²: double the distance and the pull is a quarter. In units of the Earth’s radius R⊕, at the surface (r = 1) g ≈ 9.81 m/s², and at 2 R⊕ from the centre only about 2.45 m/s². Drag the distance and watch the dot on the curve and the length of the arrow on the right change together. {#s0e .explain}
+<b>This step answers: how does gravity depend on distance?</b> Gravitation F = GMm/r² gives an acceleration g(r) = GM/r²: double the distance and the pull is a quarter. In units of the Earth’s radius R⊕, at the surface (r = 1) g ≈ 9.81 m/s², and at 2 R⊕ from the centre only about 2.45 m/s². Drag the distance and watch the dot on the curve and the length of the arrow on the right change together. Gravity bends light too, which turns a star or a galaxy into a [[gravitational-lensing#step0|gravitational lens]]. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Gravitational acceleration falling with distance from the Earth’s centre, with the Earth and the pulled ball on the right

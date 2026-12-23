@@ -11,6 +11,12 @@ navLabel: Step navigation
 foot: Buffer Solutions · Resist Acid–Base Pushes
 acid: acid
 base: base
+cvBuffer: buffer
+cvWater: water
+cvRatio: ratio → pH
+cvDelta: ΔpH after adding 0.01 mol/L acid
+cvDilute: dilute
+cvConc: concentrated
 :::
 
 ## Watch who catches the incoming H⁺ / OH⁻ {#step0 h2=s0t}
@@ -64,7 +70,7 @@ nav2: 2 Add acid/base
 
 STEP 2 · TITRATION CURVE {#s2k .step-kicker i18n=text}
 
-Add strong acid or base along the x-axis and compare a buffer with pure water at the same starting pH. The curves come from neutralization and equilibrium at each equivalent: a buffer delays the steep pH jump, but too much input still exhausts it. {#s2e .explain}
+Add strong acid or base along the x-axis and compare a 0.1 mol/L buffer with unbuffered water that starts at the same pH. The curves come from neutralization and equilibrium at each equivalent: a buffer delays the steep pH jump, but too much input still exhausts it. {#s2e .explain}
 
 ::: html step2-1
 curveLabel: Buffer and water titration curves
@@ -73,7 +79,7 @@ baseLab: cumulative base (mol/L)
 :::
 
 ::: strings
-s2ro: net added equivalents {net} · buffer pH {buffer} · pure-water estimate {water}
+s2ro: base minus acid added {net} mol/L · buffer pH {buffer} · water pH {water}
 s2feedback: Misconception check: a buffer does not lock pH forever; once HA or A⁻ is nearly exhausted, the curve leaves the buffer region and steepens.
 :::
 
@@ -94,6 +100,7 @@ concLab: total buffer concentration C (mol/L)
 
 ::: strings
 s3ro: C = {c} mol/L · pH after {dose} mol/L acid {pH} · initial pH {initial} · ΔpH {delta}
+s3roBase: C = {c} mol/L · pH after {dose} mol/L base {pH} · initial pH {initial} · ΔpH {delta}
 s3feedback: Misconception check: capacity is not the pH number; it is the inventory that keeps pH from moving when acid/base arrives.
 :::
 
@@ -109,7 +116,7 @@ The **ratio** sets current pH; **pKa** describes the acid identity; **total conc
 
 ::: html step4-1
 modelTitle: Model assumptions
-modelBody: This lesson uses ideal concentrations, fixed temperature, and the Henderson–Hasselbalch approximation. It omits activities, water autoionization, and volume change; real titrations require full equilibrium and volume corrections.
+modelBody: This lesson uses ideal concentrations and a fixed temperature of 25 °C. Step 1 uses the Henderson–Hasselbalch formula; once acid or base is added, pH comes from a full charge balance that includes the ionization of water. Activities and volume change are left out, and real titrations need both.
 linkAcid: → Acid–base equilibrium: Ka, dilution, and common ion
 linkEq: → Chemical equilibrium: the new balance after a push
 :::

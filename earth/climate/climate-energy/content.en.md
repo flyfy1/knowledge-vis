@@ -23,7 +23,7 @@ nav0: 0 Latitude & input
 
 Step 0 · Latitude & input {#s0k .step-kicker i18n=text}
 
-Incoming solar power is approximately **solar constant × projected area**. At higher latitude the rays arrive at a shallower angle, spreading the same energy over more ground. {#s0e .explain}
+Incoming solar power is approximately **solar constant × projected area**. At higher latitude the rays arrive at a shallower angle, spreading the same energy over more ground. Moving air carries part of the tropical surplus toward the poles; [[atmospheric-circulation#step0|Atmospheric Circulation]] follows it. {#s0e .explain}
 
 ::: html step0-1
 latitude: Latitude
@@ -58,7 +58,7 @@ nav2: 2 Greenhouse effect
 
 Step 2 · Greenhouse effect {#s2k .step-kicker i18n=text}
 
-After absorbing shortwave light, the surface cools by infrared radiation. Greenhouse gases absorb and re-emit some of that infrared; the system warms until **outgoing energy = absorbed energy**. {#s2e .explain}
+After absorbing shortwave light, the surface cools by infrared radiation. Greenhouse gases absorb and re-emit some of that infrared; the system warms until **outgoing energy = absorbed energy**. How much CO₂ stays in the air is decided by the [[carbon-cycle#step0|carbon cycle]]. {#s2e .explain}
 
 ::: html step2-1
 greenhouse: Greenhouse opacity

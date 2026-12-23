@@ -1,7 +1,28 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "chemical-equilibrium",
- "refs": [],
+ "refs": [
+  {
+   "from": "a2",
+   "to": "reaction-rates",
+   "anchor": "step0"
+  },
+  {
+   "from": "a7",
+   "to": "acid-base-equilibrium",
+   "anchor": "step1"
+  },
+  {
+   "from": "a7",
+   "to": "buffer-capacity",
+   "anchor": "step0"
+  },
+  {
+   "from": "a7",
+   "to": "which-way-reactions-go",
+   "anchor": "ch6"
+  }
+ ],
  "backlinks": [
   {
    "from": "logistic-growth",
@@ -53,11 +74,11 @@
    "links": [
     {
      "from": null,
-     "to": null
+     "to": "step0"
     },
     {
      "from": "ch5",
-     "to": null
+     "to": "step0"
     }
    ]
   },

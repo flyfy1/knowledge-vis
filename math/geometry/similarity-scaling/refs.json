@@ -3,6 +3,11 @@
  "page": "similarity-scaling",
  "refs": [
   {
+   "from": "s2e",
+   "to": "solid-geometry",
+   "anchor": "step1"
+  },
+  {
    "from": "s5e",
    "to": "why-planes-fly",
    "anchor": "ch4"
@@ -32,6 +37,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "solid-geometry",
+   "links": [
+    {
+     "from": "step7",
      "to": "step2"
     }
    ]

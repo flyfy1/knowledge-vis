@@ -137,19 +137,6 @@
    ]
   },
   {
-   "from": "carnot-cycle",
-   "links": [
-    {
-     "from": "step6",
-     "to": "step0"
-    },
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "inside-a-phone",
    "links": [
     {

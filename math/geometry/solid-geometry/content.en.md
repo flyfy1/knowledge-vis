@@ -13,7 +13,7 @@ pageTitle: Solid Geometry · Turn It, Then Cut It
 tagline: View a cube from different angles, then slice it with a plane and watch the cross-section go from triangle to hexagon; see how surface area and volume scale and whether a net folds back into a cube.
 :::
 
-## Count vertices, edges and faces: what do you notice? {#step0 h2=s0t pre=1}
+## What is solid geometry? {#step0 h2=s0t pre=1}
 
 ::: strings
 nav0: 0 Points, lines, faces
@@ -23,6 +23,39 @@ nav0: 0 Points, lines, faces
 s0step: "STEP 0 · "
 s0k: The skeleton of a solid
 :::
+
+**Solid geometry** is the geometry of three-dimensional shapes: cubes, prisms, pyramids, cylinders, cones and spheres. Plane geometry works with flat figures; solid geometry adds the third dimension. Its everyday questions are how much a shape holds (its **volume**), how much covers it (its **surface area**), what shape a cut through it makes (its **cross-section**) and how it unfolds (its **net**). {#s0a .explain}
+
+::: html step0-3
+foH1: "Solid"
+foH2: "Volume"
+foH3: "Surface area"
+fo1: "Cube<br>(edge a)"
+fo1a: "a³"
+fo1b: "6a²"
+fo2: "Cuboid<br>(l × w × h)"
+fo2a: "lwh"
+fo2b: "2(lw + lh + wh)"
+fo3: "Prism<br>(base area B, base perimeter P)"
+fo3a: "Bh"
+fo3b: "2B + Ph"
+fo4: "Cylinder<br>(radius r)"
+fo4a: "πr²h"
+fo4b: "2πr² + 2πrh"
+fo5: "Pyramid<br>(base area B)"
+fo5a: "⅓Bh"
+fo5b: "B + the areas of the triangular faces"
+fo6: "Cone<br>(radius r)"
+fo6a: "⅓πr²h"
+fo6b: "πr² + πrs, with slant height s = √(r² + h²)"
+fo7: "Sphere<br>(radius r)"
+fo7a: "(4/3)πr³"
+fo7b: "4πr²"
+:::
+
+Here h is the height measured at right angles to the base. The cylinder and cone are upright ones, and the prism’s sides stand at right angles to its base. {#s0b .hint i18n=text}
+
+Count vertices, edges and faces: what do you notice? {#s0h .sub tag=h3 i18n=text}
 
 This step asks: is there a common pattern in a solid’s “skeleton”? A **vertex** (V) is a point where edges meet, an **edge** (E) is a segment where two faces meet, and a **face** (F) is a flat piece. Pick a solid and drag the two sliders to view it from different directions (left–right, up–down, so you can see its “back”). **What to do:** a cube has V = 8, E = 12, F = 6; a square pyramid 5, 8, 5; a triangular prism 6, 9, 5. The readout computes V − E + F, which is 2 for all three — **Euler’s formula**, true for convex polyhedra without holes. {#s0e .explain}
 
@@ -76,7 +109,7 @@ s2step: "STEP 2 · "
 s2k: Slicing a cube with a plane
 :::
 
-This step asks: what shapes can a plane cut out of a cube? A **cross-section** is the flat figure where a plane meets a solid. Three ways to cut: parallel to a face (always a square), slanting through along an edge (a rectangle), and perpendicular to a space diagonal (a small triangle at a corner, growing larger and becoming a **regular hexagon** in the middle, then shrinking back to a small triangle at the far end). The orange region is the section and the “position” slider pushes the plane along its normal from one end to the other. **What to do:** pick the space-diagonal cut and move the position slowly: the number of sides goes 3 → 6 → 3, and the area peaks at the midpoint (about 1.299). {#s2e .explain}
+This step asks: what shapes can a plane cut out of a cube? A **cross-section** is the flat figure where a plane meets a solid. Three ways to cut: parallel to a face (always a square), slanting through along an edge (a rectangle), and perpendicular to a space diagonal (a small triangle at a corner, growing larger and becoming a **regular hexagon** in the middle, then shrinking back to a small triangle at the far end). The orange region is the section and the “position” slider pushes the plane along its normal from one end to the other. **What to do:** pick the space-diagonal cut and move the position slowly: the number of sides goes 3 → 6 → 3, changing one third and two thirds of the way along, and the area peaks at the midpoint (about 1.299). {#s2e .explain}
 
 ::: html step2-2
 s2cv: The cube and the section made by a plane (orange): drag the position and the shape changes
@@ -112,7 +145,7 @@ s3step: "STEP 3 · "
 s3k: More ways to cut
 :::
 
-This step asks: how many sides can a plane section of a cube have? A cube has 6 faces and each face contributes at most one edge to the section, so at most 6 sides. Two sliders turn the plane’s direction (normal (nₓ, n_y, 1)) and a third pushes its position. **What to do:** try to find a **triangle, quadrilateral, pentagon and hexagon**: the four boxes at the bottom light up as you find each (only positions away from the two ends count). The pentagon is the hardest to meet: the plane must be tilted but not too near any corner. “Clear” starts the search again. {#s3e .explain}
+This step asks: how many sides can a plane section of a cube have? A cube has 6 faces and each face contributes at most one edge to the section, so at most 6 sides. Two sliders turn the plane’s direction (normal (x, y, 1)) and a third pushes its position. **What to do:** try to find a **triangle, quadrilateral, pentagon and hexagon**: the four boxes at the bottom light up as you find each (only positions away from the two ends count). The pentagon is the hardest to meet: the plane must be tilted but not too near any corner. “Clear” starts the search again. {#s3e .explain}
 
 ::: html step3-2
 s3cv: Cutting a cube with a tilted plane: the four boxes below record the side counts you have found
@@ -183,6 +216,78 @@ link2: → Pythagoras: how the space diagonal’s length is found
 link3: → Perimeter and area: how two dimensions “square up”
 :::
 
+## How do you find the volume and surface area of a solid? {#step6 h2=s6t pre=1}
+
+::: strings
+nav6: 6 Worked examples
+:::
+
+Worked examples {#s6k .step-kicker i18n=text}
+
+Example 1: a 3 × 2 × 2 box {#s6h1 .sub tag=h3 i18n=text}
+
+::: html step6-1
+ex1: "Volume: 3 × 2 × 2 = 12"
+ex2: "Surface area: 2 × (3×2 + 3×2 + 2×2) = 2 × 16 = 32"
+ex3: "Double every edge (k = 2): surface area 32 × 2² = 128 and volume 12 × 2³ = 96"
+:::
+
+This is the box step 1 opens with; set k = 2 there to see the last line. {#s6a .explain}
+
+Example 2: a pyramid with a 6 × 6 square base and height 4 {#s6h2 .sub tag=h3 i18n=text}
+
+::: html step6-2
+ex4: "Volume: ⅓ × 6² × 4 = 48"
+ex5: "Slant height, from the tip to the middle of a base edge: √(3² + 4²) = 5"
+ex6: "One triangular face: ½ × 6 × 5 = 15; four of them make 60"
+ex7: "Surface area: 36 + 60 = 96"
+:::
+
+The slant height runs along a sloping face, so it is longer than the height. Use the height for volume and the slant height for the faces. {#s6b .explain}
+
+Example 3: a cylinder, a sphere and a cone that share a radius of 3 {#s6h3 .sub tag=h3 i18n=text}
+
+::: html step6-3
+ex8: "Cylinder: π × 3² × 6 = 54π ≈ 169.6"
+ex9: "Sphere: (4/3) × π × 3³ = 36π ≈ 113.1"
+ex10: "Cone: ⅓ × π × 3² × 6 = 18π ≈ 56.5"
+ex11: "Cone : sphere : cylinder = 1 : 2 : 3"
+:::
+
+The cylinder and the cone are 6 high, the same as the sphere’s diameter, so the sphere fits exactly inside the cylinder. {#s6c .explain}
+
+## Questions people ask about solid geometry {#step7 h2=s7t pre=1}
+
+::: strings
+nav7: 7 Q&A
+:::
+
+Questions and common mistakes {#s7k .step-kicker i18n=text}
+
+Is a cylinder or a sphere a polyhedron? {#q1 .sub tag=h3 i18n=text}
+
+No. A **polyhedron** has only flat faces, like a cube, a prism or a pyramid. A cylinder, a cone and a sphere have curved surfaces. The rule V − E + F = 2 in step 0 is about polyhedra. {#a1 .explain}
+
+Why do a pyramid and a cone have a factor of one third? {#q2 .sub tag=h3 i18n=text}
+
+Their cross-sections shrink to a point as you climb. Halfway up, the section has half the width and only a quarter of the area. Adding all the slices gives one third of base area × height, as step 4 shows for a square base. The same sum works for any base shape, circles included. {#a2 .explain}
+
+If the volume doubles, how much longer are the edges? {#q3 .sub tag=h3 i18n=text}
+
+Only about 26%. Volume grows as k³, so k³ = 2 gives k ≈ 1.26. [[similarity-scaling#step2|Similarity and scaling, step 2]] builds the same rule from small cubes. {#a3 .explain}
+
+What is the longest straight line inside a box? {#q4 .sub tag=h3 i18n=text}
+
+The space diagonal, √(l² + w² + h²). For the 3 × 2 × 2 box it is √17 ≈ 4.12. [[space-diagonal#step1|Space diagonal, step 1]] finds it with two right triangles. {#a4 .explain}
+
+Can a plane cut a cube in a regular pentagon? {#q5 .sub tag=h3 i18n=text}
+
+No. A cube can be cut in a pentagon, but that section crosses five of the six faces, so it meets two pairs of opposite faces. Opposite faces are parallel and give parallel sides, while no two sides of a regular pentagon are parallel. {#a5 .explain}
+
+How do you show a solid on flat paper? {#q6 .sub tag=h3 i18n=text}
+
+Draw it from the front, the side and above. [[three-views#step1|Three views, step 1]] lets you build a stack of blocks and compare the three drawings. {#a6 .explain}
+
 Page complete. {#done .readout .success i18n=text}
 
 ::: strings
@@ -191,5 +296,5 @@ whyNo: after rolling some cell got a face that was already printed (or the cells
 s5ro: Net {n}: choose an answer, then check. Score {score}/{tot}.
 s5roOk: Correct: {why}. Score {score}/{tot}.
 s5roNo: Not quite: {why}. Score {score}/{tot}.
-docTitle: Solid Geometry · Turn It, Then Cut It
+docTitle: "Solid Geometry: 3D Shapes, Volume and Surface Area"
 :::

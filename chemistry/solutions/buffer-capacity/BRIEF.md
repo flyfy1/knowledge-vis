@@ -21,3 +21,9 @@
 - 可视化图表和读数都由这些纯函数的结果渲染，随机或动画不是定量来源。
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-23 canvas text and pH model (Claude Code, claude-opus-5-6; self-check only)
+- Canvas labels come from the string table in both languages; the language is known before the first draw, so the English page no longer draws 酸 / 碱 first.
+- Step 2's axis labels were swapped (acid was printed on the base side), and adding acid raised the pH shown for water (10.85 after 0.05 mol/L). `net` is now base minus acid everywhere.
+- Excess strong acid used pH = 1 − log c instead of −log c, and water used an invented exponential. `solvePH` now solves the charge balance; tests/core.cjs pins known limits.
+- Step 2's sliders end where the chart ends (0.18 mol/L) and the chart marks the current position; step 3 names base when base is added; the pKa slider can represent 4.8.

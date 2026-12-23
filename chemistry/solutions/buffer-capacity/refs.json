@@ -4,6 +4,15 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "chemical-equilibrium",
+   "links": [
+    {
+     "from": "step7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "acid-base-equilibrium",
    "links": [
     {

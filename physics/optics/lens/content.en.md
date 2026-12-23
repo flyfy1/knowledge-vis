@@ -203,7 +203,7 @@ nav5: 5 Finale · Three Sentences
 
 Step 5 · Finale {#s5k .step-kicker i18n=text}
 
-Same candle, same lens. Everything needed to predict the image is two watersheds plus three rays: {#s5e .explain}
+Same candle, same lens. Everything needed to predict the image is two watersheds plus three rays. (Glass is not the only thing that can form images: the mass of a galaxy does it too, as a [[gravitational-lensing#step0|gravitational lens]].) {#s5e .explain}
 
 ::: html step5-1
 c1h: One focal length splits real from virtual

@@ -6,8 +6,8 @@
     "en": "The Photoelectric Effect · Light Comes in Packets"
   },
   "desc": {
-    "zh": "光照金属：频率不到门槛，再亮也打不出电子；过了门槛，电子的最大动能只随频率走，亮度只决定个数。",
-    "en": "Light on a metal: below a threshold frequency no electrons come out however bright it is; above it, the electrons' maximum energy follows only the frequency, and brightness sets only how many."
+    "zh": "光电效应是光照在金属上打出电子的现象。本页讲清截止频率、逸出功和方程 E = hf − φ，演示遏止电压怎样测，并用例题算出动能和截止波长，附常见错误。",
+    "en": "The photoelectric effect is light knocking electrons out of a metal. See the threshold frequency, the equation E = hf − φ, worked examples and common mistakes."
   },
   "tags": [
     {
@@ -59,6 +59,6 @@
       "end": ""
     }
   },
-  "version": "20261222d",
+  "version": "20261223a",
   "titleKey": "docTitle"
 }

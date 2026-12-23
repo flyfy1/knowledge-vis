@@ -76,21 +76,21 @@ const BOXES = ['A', 'L', 'S', 'D', 'F'], BCOL = { A: '#67d7f9', L: '#74dfaa', S:
 function boxPos(w, h) { return { F: [w * 0.5, h * 0.15], A: [w * 0.5, h * 0.44], L: [w * 0.16, h * 0.6], S: [w * 0.84, h * 0.52], D: [w * 0.84, h * 0.86] }; }
 function render0() {
   const { ctx, w, h } = setup($('cv0')), pos = boxPos(w, h), info = boxInfo(S.box), f = fluxes({ A: P.A0, L: P.L0, S: P.S0, D: P.D0 });
-  const arr = (a, b, fl, off, col) => { const A = pos[a], B = pos[b], dx = B[0] - A[0], dy = B[1] - A[1], d = Math.hypot(dx, dy), nx = -dy / d, ny = dx / d, r1 = 34, r2 = 38; arrow(ctx, A[0] + dx / d * r1 + nx * off, A[1] + dy / d * r1 + ny * off, B[0] - dx / d * r2 + nx * off, B[1] - dy / d * r2 + ny * off, col || '#6f93a8', 1 + Math.sqrt(fl) * 0.28); };
+  const arr = (a, b, fl, off, col) => { const A = pos[a], B = pos[b], dx = B[0] - A[0], dy = B[1] - A[1], d = Math.hypot(dx, dy), nx = -dy / d, ny = dx / d, r1 = a === 'D' ? 47 : 34, r2 = b === 'D' ? 47 : 38; /* the deep-ocean box is taller */ arrow(ctx, A[0] + dx / d * r1 + nx * off, A[1] + dy / d * r1 + ny * off, B[0] - dx / d * r2 + nx * off, B[1] - dy / d * r2 + ny * off, col || '#6f93a8', 1 + Math.sqrt(fl) * 0.28); };
   arr('A', 'L', f.phot, 8); arr('L', 'A', f.resp, 8); arr('A', 'S', f.up, 8); arr('S', 'A', f.outg, 8); arr('S', 'D', f.sd, 8); arr('D', 'S', f.ds, 8); arr('F', 'A', 10, 0, COL.red);
-  BOXES.forEach(id => { const [x, y] = pos[id], side = 26 + 13 * Math.log10(boxInfo(id).stock) * 1.0, on = id === S.box; ctx.fillStyle = BCOL[id]; ctx.globalAlpha = on ? 1 : 0.55; ctx.fillRect(x - side / 2, y - side / 2, side, side * 0.8); ctx.globalAlpha = 1; if (on) { ctx.strokeStyle = COL.orange; ctx.lineWidth = 3; ctx.strokeRect(x - side / 2, y - side / 2, side, side * 0.8); }
-    text(ctx, t('box_' + id), x, y - side * 0.5 + 16, { align: 'center', size: 11, color: '#0a0e14', bold: true }); text(ctx, f0(boxInfo(id).stock), x, y + side * 0.3 - 7, { align: 'center', size: 11, color: '#0a0e14' }); });
+  BOXES.forEach(id => { const [x, y] = pos[id], side = 26 + 13 * Math.log10(boxInfo(id).stock) * 1.0, on = id === S.box, ink = id === 'A' || id === 'L' ? '#0a0e14' : COL.ink; ctx.fillStyle = BCOL[id]; ctx.globalAlpha = on ? 1 : 0.55; ctx.fillRect(x - side / 2, y - side / 2, side, side * 0.8); ctx.globalAlpha = 1; if (on) { ctx.strokeStyle = COL.orange; ctx.lineWidth = 3; ctx.strokeRect(x - side / 2, y - side / 2, side, side * 0.8); }
+    text(ctx, t('box_' + id), x, y - side * 0.5 + 16, { align: 'center', size: 11, color: ink, bold: true }); text(ctx, f0(boxInfo(id).stock), x, y + side * 0.3 - 7, { align: 'center', size: 11, color: ink }); });
   text(ctx, t('lblSize'), 8, h - 6, { size: 10 });
   BOXES.forEach(id => { const b = $('bx' + id); if (b) { b.classList.toggle('active', id === S.box); b.setAttribute('aria-pressed', id === S.box ? 'true' : 'false'); } });
   $('ro0').textContent = t('s0ro', { name: t('box_' + S.box), stock: f0(info.stock), inn: f0(info.inn), out: f0(info.out), turn: info.turn >= 100 ? f0(info.turn) : f1(info.turn), note: t('note_' + S.box) });
 }
 function render1() {
-  const { ctx, w, h } = setup($('cv1')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, net = netLand(S.imb), years = 50, lo = 250, hi = 350, X = yy => L.x + yy / years * L.w, Y = pp => L.y + L.h - (pp - lo) / (hi - lo) * L.h;
+  const { ctx, w, h } = setup($('cv1')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, net = netLand(S.imb), years = 50, lo = 100, hi = 550, X = yy => L.x + yy / years * L.w, Y = pp => L.y + L.h - (pp - lo) / (hi - lo) * L.h;
   axes(ctx, L); const base = toPpm(P.A0), human = 10 / P.ppm;
   line(ctx, L.x, Y(base), L.x + L.w, Y(base), COL.muted, 1, [4, 4]);
-  curve(ctx, [[X(0), Y(base)], [X(years), Y(base + human * years)]], COL.red, 2); text(ctx, t('lblHuman'), X(years) - 4, Y(base + human * years) + 14, { align: 'right', size: 11, color: COL.red });
-  curve(ctx, [[X(0), Y(base)], [X(years), Y(base - net / P.ppm * years)]], COL.orange, 3); text(ctx, t('lblImb'), X(years) - 4, Y(base - net / P.ppm * years) - 6, { align: 'right', size: 11, color: COL.orange });
-  [0, 25, 50].forEach(yy => text(ctx, yy + '', X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [250, 300, 350].forEach(pp => text(ctx, pp + '', L.x - 4, Y(pp) + 3, { align: 'right', size: 10 }));
+  curve(ctx, [[X(0), Y(base)], [X(years), Y(base + human * years)]], COL.red, 2); text(ctx, t('lblHuman'), X(years) - 4, Y(base + human * years) - 6, { align: 'right', size: 11, color: COL.red });
+  curve(ctx, [[X(0), Y(base)], [X(years), Y(base - net / P.ppm * years)]], COL.orange, 3); text(ctx, t('lblImb'), X(years) - 4, Y(base - net / P.ppm * years) + (net > 0 ? 14 : -6), { align: 'right', size: 11, color: COL.orange });
+  [0, 25, 50].forEach(yy => text(ctx, yy + '', X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); [100, 200, 300, 400, 500].forEach(pp => text(ctx, pp + '', L.x - 4, Y(pp) + 3, { align: 'right', size: 10 }));
   text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
   $('ro1').textContent = t('s1ro', { p: S.imb, net: f1(net), ppm: f1(net / P.ppm), share: f0(Math.abs(net) / 10 * 100), dir: net > 0 ? t('dirDown') : net < 0 ? t('dirUp') : t('dirFlat') });
 }
@@ -115,6 +115,7 @@ function render3() {
 function render4() {
   const { ctx, w, h } = setup($('cv4')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, ys = S.stop4, tr = simulate(stopAt(10, ys), 300), hi = Math.max(400, Math.ceil(toPpm(Math.max.apply(null, tr.map(s => s.A))) / 20) * 20 + 20);
   const P4 = curvePlot(ctx, L, [{ data: tr, col: COL.orange, lw: 3 }], 300, 260, hi); line(ctx, P4.X(ys), L.y, P4.X(ys), L.y + L.h, COL.red, 1.5, [4, 3]); text(ctx, t('lblStop'), P4.X(ys) + 4, L.y + 12, { size: 11, color: COL.red });
+  [300, 350, 400, 450, 500].filter(v => v < hi).forEach(pp => text(ctx, pp + '', L.x - 4, P4.Y(pp) + 3, { align: 'right', size: 10 }));
   [0, 100, 200, 300].forEach(yy => text(ctx, yy + '', P4.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
   const pk = tr[ys].A - P.A0, later = tr[Math.min(300, ys + 100)].A - P.A0; dot(ctx, P4.X(Math.min(300, ys + 100)), P4.Y(toPpm(tr[Math.min(300, ys + 100)].A)), 5, COL.cyan);
   $('ro4').textContent = t('s4ro', { ys: ys, pk: f0(toPpm(pk + P.A0)), later: f0(toPpm(later + P.A0)), rem: f0(later / pk * 100), end: f0(toPpm(tr[300].A)) });
@@ -122,6 +123,7 @@ function render4() {
 function render5() {
   const { ctx, w, h } = setup($('cv5')), L = { x: 44, y: 14, w: w - 60, h: h - 46 }, cols = [COL.red, COL.orange, COL.green, COL.cyan], trs = SCEN.map(f => simulate(f, 150));
   const P5 = curvePlot(ctx, L, trs.map((d, i) => ({ data: d, col: cols[i], lw: i === S.sc ? 3.5 : 1.2 })), 150, 260, 620);
+  [300, 400, 500, 600].forEach(pp => text(ctx, pp + '', L.x - 4, P5.Y(pp) + 3, { align: 'right', size: 10 }));
   [0, 50, 100, 150].forEach(yy => text(ctx, yy + '', P5.X(yy), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axPpm'), L.x + 4, L.y + 10, { size: 11 });
   scenName.forEach((k, i) => { const b = $('sc' + i); b.classList.toggle('active', i === S.sc); b.setAttribute('aria-pressed', i === S.sc ? 'true' : 'false'); });
   const tr = trs[S.sc], pk = Math.max.apply(null, tr.map(s => s.A));

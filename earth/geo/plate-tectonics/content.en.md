@@ -40,9 +40,9 @@ Step 1 · Three boundaries {#s1k .step-kicker i18n=text}
 They differ in how the two plates move relative to each other: apart (**divergent**), together (**convergent**) or sideways (**transform**). Choose a type in the diagram; the arrows show the relative motion and the line below names the common result. {#s1e .explain}
 
 ::: html step1-1
-divergent: Divergent · 分离
-convergent: Convergent · 汇聚
-transform: Transform · 转换
+divergent: Divergent
+convergent: Convergent
+transform: Transform
 :::
 
 ::: html step1-2
@@ -74,7 +74,7 @@ rCon: "Subduction zone: one plate sinks; water it releases makes the mantle abov
 rTra: "Transform fault: the plates slide sideways, and stored stress is released as earthquakes."
 cDiv: new crust + ridge
 cCon: trench + volcano
-cTra: fault + earthquakes
+cTra: seen from above · fault + earthquakes
 cNew: new oceanic crust
 :::
 
@@ -147,9 +147,9 @@ chkNo: Select all three evidence cards first, then check.
 
 **Young sea floor, old continents.** Sea floor is youngest at the ridges and older farther away. Almost none of it is older than about 200 million years, because older floor has sunk back into the mantle; some continental rocks are about 4 billion years old. {#s3b .explain}
 
-**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and reach depths of up to about 700 km farther inland, tracing the sinking plate. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
+**Earthquakes that get deeper.** Under a trench, earthquakes start shallow and get deeper in the direction the plate is sinking, down to about 700 km, tracing its path. [[seismic-waves#step1|Seismic Waves]] shows how each one is located, and [[what-magnitude-means#ch1|What “Magnitude 7” Really Means]] shows how a locked fault stores strain. {#s3c .explain}
 
-**Fossils and coastlines.** South America and Africa fit together like puzzle pieces, and fossils of the same freshwater reptile, *Mesosaurus*, are found on both. {#s3d .explain}
+**Fossils and coastlines.** South America and Africa fit together like puzzle pieces, and fossils of the same small reptile, *Mesosaurus*, which could hardly have swum across an ocean, are found on both. {#s3d .explain}
 
 **Direct measurement.** GPS stations fixed to the ground on different plates drift apart or together by centimetres a year, at rates close to those worked out from the sea floor. {#s3f .explain}
 

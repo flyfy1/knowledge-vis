@@ -9,7 +9,7 @@
   <title>缓冲溶液 · 抵抗酸碱扰动</title>
   <link rel="stylesheet" href="style.css?v=20261029-runtime-fix">
   <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=20261117a"></script>
+<script src="i18n.js?v=20261223b"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261121a">
 </head>
@@ -54,7 +54,7 @@
         <p class="explain" data-i18n-html="s1e">在固定温度下，<strong>pH = pKa + log([A⁻]/[HA])</strong>。pKa 是酸的身份；比值决定当前 pH。拖动两个旋钮，观察同一个 pKa 下只改比值会怎样。</p>
         <div class="stage"><canvas id="s1-canvas" height="270" role="img" data-i18n-aria="canvasLabel" aria-label="缓冲溶液粒子和 pH 可视化"></canvas></div>
         <div class="controls">
-          <label><span data-i18n="pKaLab">pKa</span><output id="s1-pka-val"></output><input id="s1-pka" type="range" min="2" max="9" step="0.5" value="4.8"></label>
+          <label><span data-i18n="pKaLab">pKa</span><output id="s1-pka-val"></output><input id="s1-pka" type="range" min="2" max="9" step="0.1" value="4.8"></label>
           <label><span data-i18n="ratioLab">[A⁻]/[HA] 比值</span><output id="s1-ratio-val"></output><input id="s1-ratio" type="range" min="0.1" max="10" step="0.1" value="1"></label>
         </div>
         <p class="readout" id="s1-ro" aria-live="polite"></p>
@@ -64,11 +64,11 @@
     <section class="step" id="step2" data-step="2">
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s2k">第 2 步 · 滴定曲线</p><h2 data-i18n="s2t">缓冲区是“平”，不是“永远不变”</h2>
-        <p class="explain" data-i18n-html="s2e">沿横轴加入强酸或强碱，比较相同初始 pH 的缓冲液与纯水。曲线由每个当量的中和与平衡计算得到：缓冲液会延迟 pH 的剧烈变化，但加得太多仍会耗尽。</p>
+        <p class="explain" data-i18n-html="s2e">沿横轴加入强酸或强碱，比较 0.1 mol/L 缓冲液与初始 pH 相同、但没有缓冲能力的水。曲线由每个当量的中和与平衡计算得到：缓冲液会延迟 pH 的剧烈变化，但加得太多仍会耗尽。</p>
         <div class="stage"><canvas id="s2-canvas" height="330" role="img" data-i18n-aria="curveLabel" aria-label="缓冲液与纯水的滴定曲线"></canvas></div>
         <div class="controls">
-          <label><span data-i18n="acidLab">累计外加酸（mol/L）</span><output id="s2-acid-val"></output><input id="s2-acid-range" type="range" min="0" max="1.8" step="0.05" value="0"></label>
-          <label><span data-i18n="baseLab">累计外加碱（mol/L）</span><output id="s2-base-val"></output><input id="s2-base-range" type="range" min="0" max="1.8" step="0.05" value="0"></label>
+          <label><span data-i18n="acidLab">累计外加酸（mol/L）</span><output id="s2-acid-val"></output><input id="s2-acid-range" type="range" min="0" max="0.18" step="0.01" value="0"></label>
+          <label><span data-i18n="baseLab">累计外加碱（mol/L）</span><output id="s2-base-val"></output><input id="s2-base-range" type="range" min="0" max="0.18" step="0.01" value="0"></label>
         </div>
         <button class="btn" type="button" id="s2-reset" data-i18n="reset">重置本步</button>
         <p class="readout" id="s2-ro" aria-live="polite"></p>
@@ -92,7 +92,7 @@
       <div class="step-inner">
         <p class="step-kicker" data-i18n="s4k">第 4 步 · 收束</p><h2 data-i18n="s4t">把三件事分开，缓冲就不神秘</h2>
         <p class="explain" data-i18n-html="s4e"><strong>比值</strong>决定当前 pH；<strong>pKa</strong>描述酸的身份；<strong>总浓度</strong>决定能中和多少外来酸碱。缓冲区通常围绕 pH ≈ pKa，且 HA 与 A⁻ 都要有可观的库存。</p>
-        <div class="finale"><h3 data-i18n="modelTitle">模型假设</h3><p data-i18n="modelBody">本页用理想浓度、固定温度与 Henderson–Hasselbalch 近似建立直觉；忽略活度、水的自解离和体积变化。真实滴定中应使用完整平衡和体积修正。</p><a href="../acid-base-equilibrium/#step1" data-i18n="linkAcid">→ 回到酸碱平衡：看 Ka、稀释与共同离子</a><a href="../../reactions/chemical-equilibrium/#step2" data-i18n="linkEq">→ 去化学平衡：看扰动后的新平衡</a></div>
+        <div class="finale"><h3 data-i18n="modelTitle">模型假设</h3><p data-i18n="modelBody">本页用理想浓度和固定温度（25 °C）。第 1 步用 Henderson–Hasselbalch 公式；加入酸或碱之后，pH 由完整的电荷平衡算出，包含水的自解离。没有考虑活度和体积变化，真实滴定中两者都要修正。</p><a href="../acid-base-equilibrium/#step1" data-i18n="linkAcid">→ 回到酸碱平衡：看 Ka、稀释与共同离子</a><a href="../../reactions/chemical-equilibrium/#step2" data-i18n="linkEq">→ 去化学平衡：看扰动后的新平衡</a></div>
       </div>
     </section>
   </main>
@@ -100,15 +100,16 @@
   <div class="step-inner">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../acid-base-equilibrium/">酸碱平衡 · 分子在两边来回走</a>：<a href="../acid-base-equilibrium/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../ph-scale/">pH 标度</a>：<a href="../ph-scale/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../titration-curves/">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href="../titration-curves/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/">酱油是怎么酿出来的</a>：<a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10">该文第 10 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../reactions/chemical-equilibrium/">化学平衡 · 人数不变，人还在跑</a>：<a href="../../reactions/chemical-equilibrium/#step7">该课第 7 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../acid-base-equilibrium/">酸碱平衡 · 分子在两边来回走</a>：<a href="../acid-base-equilibrium/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../ph-scale/">pH 标度</a>：<a href="../ph-scale/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../titration-curves/">滴定曲线 · 终点附近 pH 的“悬崖”</a>：<a href="../titration-curves/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/">酱油是怎么酿出来的</a>：<a href="../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10">该文第 10 章</a></li>
     </ul>
   </div>
 </section>
   <footer class="site-foot" data-i18n="foot">缓冲溶液 · 抵抗酸碱扰动</footer>
-  <script src="app.js?v=20261029-runtime-fix"></script>
+  <script src="app.js?v=20261223b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261121a"></script>
 </body>
 </html>
