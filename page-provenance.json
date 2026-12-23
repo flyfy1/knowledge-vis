@@ -22,7 +22,7 @@
         "zh": "复数操作的键盘输入与边界处理",
         "en": "Keyboard operation and complex-number input boundaries"
       },
-      "originalAuthorship": "not asserted; prior contributions retained",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to what-is-eulers-number added by a Claude Code registrar session on 2026-12-24 (commit 0804228fa)",
       "path": "math/algebra/complex-numbers/index.html",
       "previousSourceRevision": "f60206b085b573f39957895900b60e7f92ba1a73",
       "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md"
@@ -2233,8 +2233,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-body-in-balance-20261111",
       "kind": "original",
-      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
-      "previousSourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "scope": {
         "zh": "整篇长文从零编写：负反馈与调定点、发烧、药物半衰期与稳态、酒精的零级代谢、治疗窗、抗生素选择与群体免疫",
         "en": "Whole essay written from scratch: negative feedback and set points, fever, drug half-life and plateaus, zero-order alcohol clearance, the therapeutic window, antibiotic selection and herd immunity"
@@ -2331,7 +2331,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-planet-warms-20261111",
       "kind": "original",
-      "sourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
       "scope": {
         "zh": "整篇长文从零编写：能量平衡、单层与多层大气、排放高度、二氧化碳“饱和”与对数强迫、气候反馈、敏感度区间与海洋的拖延",
         "en": "Whole essay written from scratch: energy balance, one and many atmospheric layers, emission height, CO₂ “saturation” and logarithmic forcing, climate feedbacks, the sensitivity range and the ocean’s lag"
@@ -2339,7 +2339,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-11 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "earth/climate/why-the-planet-warms/index.html",
       "originalSourceRevision": "73e5581b508fe435a27caee5bbffdcabcc0d88fb",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
+      "previousSourceRevision": "b44f18b59e51f52ae5a0f364c034febebff53ca4"
     },
     "why-the-sky-is-blue": {
       "developer": "Claude Code",
@@ -2713,7 +2713,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-pixels-reach-a-screen-20261115",
       "kind": "original",
-      "sourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda",
+      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
       "scope": {
         "zh": "整篇长文从零编写：帧缓冲、像素时钟与消隐、撕裂与垂直同步、可变刷新率与低帧率补偿、显示引擎与合成器和颜色管线、DisplayPort 与 HDMI 链路、DSC 与 4:2:0、时序控制器与一行的充电时间、LCD 与 OLED 和运动模糊、HDR 与 PQ 曲线、从点击到屏幕的延迟、显示前沿",
         "en": "Whole essay written from scratch: the framebuffer, pixel clock and blanking, tearing and vsync, variable refresh and low framerate compensation, the display engine, compositor and colour pipeline, DisplayPort and HDMI links, DSC and 4:2:0, the timing controller and row time, LCD, OLED and motion blur, HDR and the PQ curve, click-to-photon latency, the display frontier"
@@ -2721,7 +2721,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-pixels-reach-a-screen-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-pixels-reach-a-screen/index.html",
       "originalSourceRevision": "3e6bf23d4915087961f4098abf08f7a2b518d589",
-      "previousSourceRevision": "c3cef443bee88cb580a52b84e8efa8466f3d1f20"
+      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
     },
     "how-power-reaches-the-cpu": {
       "developer": "Claude Code",
@@ -2864,14 +2864,14 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fusion-is-hard-20261118",
       "kind": "original",
-      "sourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "整篇长文从零编写：质量亏损、库仑势垒、隧穿与反应率、劳森判据、磁约束、装置尺寸与 SPARC / ITER 的零维估算、惯性约束、几种 Q、氚与中子等工程难关、截至 2026 年的前沿、为什么总是“还要三十年”",
         "en": "Whole essay written from scratch: the mass defect, the Coulomb barrier, tunnelling and reaction rates, the Lawson criterion, magnetic confinement, machine size and a 0-D estimate of SPARC and ITER, inertial confinement, the several kinds of Q, tritium, neutrons and other engineering hurdles, the frontier as of 2026, why it is always “thirty years away”"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished by Claude Code (claude-fable-5-2); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2) and revised accordingly, with the review completed by a third session. See the page BRIEF.md and specs/reviews/why-fusion-is-hard-review-20261118.md.",
       "path": "physics/modern/why-fusion-is-hard/index.html",
-      "previousSourceRevision": "25ab7a91e9bdd23db7f4c82f29881c41fd9b7f34"
+      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be"
     },
     "why-batteries-hold-so-little": {
       "developer": "Claude Code",
@@ -3480,8 +3480,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-electricity-reaches-you-20261202",
       "kind": "original",
-      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
-      "previousSourceRevision": "7ec5879c501700bf92378cdec74e36352704613f",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "previousSourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
       "scope": {
         "zh": "整篇长文从零编写：电线里没有仓库；调速器：几秒钟内把汽门开大；你来当一天调度员；为什么要升到几十万伏；变压器，和交流电为什么赢了；三根线为什么够用；谁来发电：一条排好的队；太阳落山的那三个小时；把中午的电搬到晚上；大停电是怎么发生的；下次再按开关",
         "en": "Whole essay written from scratch: There is no warehouse in the wires; Governors: opening the valves within seconds; You play grid operator for a day; Why go up to hundreds of kilovolts; The transformer, and why AC won; Why three wires are enough; Who generates: a queue already set; The three hours after sunset; Moving midday power to the evening; How a blackout happens; Next time you flip the switch"
@@ -4089,7 +4089,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-exercise-changes-20261210",
       "kind": "original",
-      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
       "scope": {
         "zh": "整篇长文从零编写：运动到底改变了身体什么",
         "en": "Whole essay written from scratch: What Exercise Changes in the Body"
@@ -4098,13 +4098,13 @@
       "path": "health/body/what-exercise-changes/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "2f95de1e28dc358d598fc465b0811caf7a70bd16"
+      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044"
     },
     "how-to-read-a-medical-study": {
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4113,7 +4113,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "df392b3c25ed574c0a3bf252019c0a4f86d84b4b"
+      "previousSourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4384,8 +4384,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-perspective-works-20261223",
       "kind": "original",
-      "sourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
-      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
+      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
       "scope": {
         "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
         "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
@@ -4429,8 +4429,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-stars-live-and-die-20261223",
       "kind": "original",
-      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
-      "previousSourceRevision": "3f2b4bb692309b247ef5fe296ddcf9579947c7be",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "previousSourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
       "scope": {
         "zh": "整篇长文从零编写：恒星是怎么形成的？一团撑不住自己的冷气体；恒星靠什么撑住自己？引力往里压，压强往外顶；为什么越重的恒星越短命？；赫罗图怎么看？一张恒星的人口普查；氢烧完了会怎样？红巨星；太阳最后会变成什么？白矮星；大质量恒星为什么烧到铁就停？；超新星是什么？一次塌缩变成的爆炸；你身上的元素从哪来？；关于恒星，还有哪些事不知道？（2026）；抬头看星星的颜色，能知道什么？",
         "en": "Whole essay written from scratch: How are stars formed? A cold cloud that cannot hold itself up; What holds a star up? Gravity in, pressure out; Why do massive stars die young?; How do you read the Hertzsprung–Russell diagram?; What happens when a star runs out of hydrogen? The red giant; What will happen to the Sun? The white dwarf; Why do massive stars stop at iron?; What is a supernova? A collapse that turns into an explosion; Where do the elements in your body come from?; What do we still not know about stars? (2026); What can you tell from the colour of a star?"
@@ -4489,8 +4489,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
-      "previousSourceRevision": "6b981988f33e3d77365e9677fd61e112d34d19f0",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "previousSourceRevision": "3449e1431fa4935f6849cbc5ff3e9dd294e77b28",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4609,7 +4609,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-compound-interest-20261223",
       "kind": "original",
-      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-23 起取代本地址上的原版；平息贷款和每年存钱两部分来自原版（Claude Sonnet）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-23 it replaces the earlier lesson at this address, from which the flat-rate loan and yearly-saving sections come (Claude Sonnet)"
@@ -4618,7 +4618,7 @@
       "path": "investment/rates/compound-interest/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "0196134b1edb0d5ecf87055b9bf5d37b4c87b15c"
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478"
     },
     "combustion-triangle": {
       "developer": "Claude Code",
@@ -4954,8 +4954,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-a-smartwatch-can-measure-20261223",
       "kind": "original",
-      "sourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
-      "previousSourceRevision": "766b098138384f5bddee0a8edb09d64c0d72c001",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "previousSourceRevision": "255e939b32ed3782c4296280a727d4ef0d46a044",
       "scope": {
         "zh": "整篇长文从零编写：手表里到底有哪些传感器？；手表背面的绿光是怎么数心跳的？；运动时手表测的心率准吗？；心率变异性是什么，为什么少一拍就全乱了？；手表怎么测血氧？肤色会影响准确度吗？；手表算的卡路里准吗？；手表怎么知道我的压力、睡眠和最大摄氧量？；手表测血压准吗？；手表提醒房颤或高血压，有几成是真的？；还有哪些问题没有答案？；手表的数据该怎么看，什么时候该看医生？",
         "en": "Whole essay written from scratch: What sensors does a smartwatch have?; How does the green light on a watch count heartbeats?; Are smartwatch heart rates accurate during exercise?; What is heart rate variability, and why does one missed beat ruin it?; How does a watch measure blood oxygen, and does skin tone matter?; How accurate are smartwatches for calories burned?; How does a smartwatch measure stress, sleep and VO₂ max?; How does a smartwatch measure blood pressure, and is it accurate?; If a watch warns of AFib or high blood pressure, how often is it right?; What do we still not know about smartwatch data?; How should you read smartwatch data, and when should you see a doctor?"
@@ -5044,8 +5044,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-switching-tasks-costs-20261223",
       "kind": "original",
-      "sourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
-      "previousSourceRevision": "43f96b0053e4ca481867eee462f630661e5e68a4",
+      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
+      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
       "scope": {
         "zh": "整篇长文从零编写：切换任务会慢多少？先测一次自己；切换一次要多久？“浪费 40% 的时间”从哪来？；能同时做两件事吗？走路、听歌、开车看手机；只被打断几秒，为什么会做错步骤？；被打断后要 23 分钟才能重新专心吗？；注意力残留是什么？打断一定是坏事吗？；几件事轮着做，为什么件件都晚？；经常开很多窗口的人，注意力更差吗？；番茄钟、关通知、留整块时间，有用吗？；前沿：关于切换，还有什么不知道？；什么时候值得切换？",
         "en": "Whole essay written from scratch: How much does switching tasks slow you down? Test yourself; How long does task switching take, and does it waste 40% of your time?; Can you really do two things at once? Walking, music, phones at the wheel; Why do a few seconds of interruption cause mistakes?; Does it take 23 minutes to refocus after an interruption?; What is attention residue, and are interruptions always bad?; Why does working on everything at once make everything late?; Do heavy media multitaskers have worse attention?; Does the Pomodoro Technique work? And turning off notifications, or time blocking?; The frontier: what is still unknown about switching?; When is it worth switching tasks?"
@@ -5104,7 +5104,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-logistic-growth-20261223",
       "kind": "original",
-      "sourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7",
+      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；S 形与 J 形对照表、算例、阶段表和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of S-curve and J-curve, the worked example, the table of phases and the questions are new, by claude-opus-5-6"
@@ -5113,7 +5113,7 @@
       "path": "biology/ecology/logistic-growth/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587"
+      "previousSourceRevision": "5aa906ce07e5672c176c6e996b8d238ec82b41d7"
     },
     "auction-basics": {
       "developer": "Claude Code",
@@ -5147,7 +5147,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-atomic-structure-20261223",
       "kind": "original",
-      "sourceRevision": "59dc3b1db5fb648b99a6ffd42cc0bf28c10b9ae3",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；三种粒子对照表、前 20 号元素表、同位素、例题和问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the table of the three particles, the table of the first 20 elements, isotopes, the worked examples and the questions are new, by claude-opus-5-6"
@@ -5155,7 +5155,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8ad591fc900164db571776b7e1112108512c538b, variants/claude-code/atomic-structure/); promoted to this address on 2026-12-23 by Claude Code (claude-opus-5-6), which added a table of the three particles, isotopes, the first 20 elements, worked examples in place of the quiz of the earlier lesson, and questions; self-checked, no independent review yet",
       "path": "chemistry/matter/atomic-structure/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
+      "previousSourceRevision": "59dc3b1db5fb648b99a6ffd42cc0bf28c10b9ae3"
     },
     "kalman": {
       "developer": "Claude Code",
@@ -5176,8 +5177,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gps-finds-you-20261223",
       "kind": "original",
-      "sourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
-      "previousSourceRevision": "0ba2030d48577a89ff30c6eb7436537c9e824847",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
+      "previousSourceRevision": "ca9db42acbc9d0582e8711f1b23a3d899e5870dc",
       "scope": {
         "zh": "整篇长文从零编写：GPS 是怎么定位的？；GPS 为什么需要四颗卫星？；信号比噪声还弱，手机怎么收到？；卫星挤在一边，误差为什么会放大？；GPS 的精度到底是多少米？；高楼之间，定位为什么会漂移？；GPS 真的需要相对论吗？每天错 11 公里是怎么回事？；室内和隧道里，手机靠什么定位？；卫星知道我在哪吗？信号能被干扰或伪造吗？；北斗和 GPS 有什么不同？还能更准吗？（2026 年 12 月）；手机定位漂移怎么办？",
         "en": "Whole essay written from scratch: How does GPS work?; Why does GPS need 4 satellites?; How does a phone hear a signal weaker than the noise?; Why do bunched satellites make the error bigger?; How accurate is GPS?; Why is GPS wrong between tall buildings?; Does GPS really need relativity? Where does \"11 km a day\" come from?; How does your phone find you indoors and in tunnels?; Can GPS satellites track you? Can GPS be jammed or faked?; How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026); What should you do when your location is wrong?"
@@ -5340,7 +5341,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-magnetic-force-20261224",
       "kind": "original",
-      "sourceRevision": "dbc486c5e1061265fac877551d104c215b819822",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；左手定则、质子算例、四种粒子的数值表、速度选择器（含图）、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the hand rule, the proton worked out, the table of four particles, the velocity selector with its figure and the questions are new, by claude-opus-5-6"
@@ -5348,7 +5349,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (51bac1b0780ff1099ed00b038ea2a0cf7e4c86e8, variants/claude-code/magnetic-force/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added the hand rule, a worked example, a table of four particles, the velocity selector of the earlier lesson with a new figure, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "physics/electromagnetism/magnetic-force/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "dbc486c5e1061265fac877551d104c215b819822"
     },
     "density": {
       "developer": "Claude Code",
@@ -5383,7 +5385,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-taylor-series-20261224",
       "kind": "original",
-      "sourceRevision": "016bba887beed23fad362a7020c6951be9844400",
+      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定义、sin 0.5 与误差算例、常用展开式表、与傅里叶级数的对比、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the definition, the examples for sin 0.5 and its error, the table of common series, the comparison with Fourier series and the questions are new, by claude-opus-5-6"
@@ -5391,7 +5393,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (303209d17c00aa7ca2061396a294d9c633acdbe8, variants/claude-code/taylor-series/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a definition, worked examples, a table of common series, a comparison with Fourier series (a subject of the earlier lesson) and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "math/calculus/taylor-series/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "016bba887beed23fad362a7020c6951be9844400"
     },
     "meiosis": {
       "developer": "Claude Code",
@@ -5481,7 +5484,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-food-web-20261224",
       "kind": "original",
-      "sourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；食物链与食物网的区别、营养级表、能量算例、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of chain and web, the table of trophic levels, the energy example and the questions are new, by claude-opus-5-6"
@@ -5490,7 +5493,7 @@
       "path": "biology/ecology/food-web/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "318de8f16a58487c27c680b8f42c4b53e65c2d3f"
+      "previousSourceRevision": "9a99367e389f41dda96d2fa8f055b815be2f025e"
     },
     "isomers": {
       "developer": "Claude Code",
@@ -5625,8 +5628,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-solar-system-formed-20261224",
       "kind": "original",
-      "sourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
-      "previousSourceRevision": "1e6300d5d88c6a385e418f3ec52f888868adfc1b",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "previousSourceRevision": "d8c2fe74bbd3a98c4a083855b6cf9f13cd2dceb1",
       "scope": {
         "zh": "整篇长文从零编写：太阳系有什么线索？同一个平面，同一个方向；气体云为什么会变成一个扁盘？；为什么里面是岩石，外面是巨行星？雪线；尘埃怎么变成星子？一米的坎；岩石行星是怎么长成的？；木星为什么那么大？巨行星又搬过家吗？；月亮是撞出来的吗？；太阳系的年龄是怎么量出来的？；剩下的边角料说了什么？小行星、彗星和水；别的行星系也是这样吗？（2026）；你自己能看到什么？",
         "en": "Whole essay written from scratch: What are the clues? One plane, one direction; Why did the gas cloud become a flat disc?; Why are the inner planets rocky and the outer ones giants? The snow line; How does dust become planetesimals? The metre barrier; How did the rocky planets form?; Why is Jupiter so big, and did the giant planets move?; How was the Moon formed?; How do we know the age of the Solar System?; What do the leftovers tell us? Asteroids, comets and water; Do other planetary systems look like ours? (2026); What can you see for yourself?"
@@ -5640,8 +5643,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-rocks-form-20261224",
       "kind": "original",
-      "sourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
-      "previousSourceRevision": "2a6a4e93cba375a8ebd8a9830d30e572794f5a8c",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
+      "previousSourceRevision": "a9d66d99d477acfe9f1070c5e1ce0f1793b9da35",
       "scope": {
         "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
         "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
@@ -5655,8 +5658,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-fluids-flow-20261223",
       "kind": "original",
-      "sourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
-      "previousSourceRevision": "f05358f7c3fa30eae991ff6726e1eb33cc90e85e",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
+      "previousSourceRevision": "201d6edad19053cd1e5bf51820e02138a3de941f",
       "scope": {
         "zh": "整篇长文从零编写：黏度是什么？蜂蜜为什么流得慢；为什么捏住水管，水就喷得更快；伯努利原理怎么理解？为什么流得快的地方压强低；伯努利原理的三个常见误用；管子细一半，流量为什么只剩十六分之一；层流和湍流的区别：雷诺数是什么；卡门涡街：障碍物后面为什么会甩出漩涡；阻力是怎么来的？雨滴为什么砸不伤人；边界层是什么？高尔夫球为什么有小坑；湍流：哪些已经知道，哪些还不知道（2026）；回家就能看的几件事",
         "en": "Whole essay written from scratch: What is viscosity, and why does honey pour so slowly?; Why does water speed up when you pinch a hose?; Bernoulli's principle explained: why is pressure lower where fluid moves faster?; Three common Bernoulli misconceptions; Halve a pipe's width: why does only a sixteenth of the flow get through?; Laminar vs turbulent flow: what is the Reynolds number?; The Kármán vortex street: why do obstacles shed vortices?; What causes drag, and why don't raindrops hurt?; What is a boundary layer, and why do golf balls have dimples?; Turbulence: what is known and what is not (2026); Fluid dynamics you can see at home"
@@ -5805,7 +5808,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-causes-the-northern-lights-20261224",
       "kind": "original",
-      "sourceRevision": "95e7caf436729b84290194f01e636dcf0312ca97",
+      "sourceRevision": "2b9e2ad5597a16c30917635d93d80d0d6c45fa60",
       "previousSourceRevision": "95e7caf436729b84290194f01e636dcf0312ca97",
       "scope": {
         "zh": "整篇长文从零编写：极光长什么样，在哪里能看到？；极光为什么有绿、红、紫？；太阳到底送来了什么？；太阳的粒子为什么不会从两极直接灌进来？；极光的能量从哪来？地球背后的磁尾；太阳风暴来了，极光为什么会往南扩？；太阳活动周期和极光预报：能提前多久知道？；太阳风暴有多危险？电网、卫星和导航；人类怎么弄懂极光的？从五色光到人造卫星；别的行星有极光吗？还有什么没弄懂（2026）；怎样才能看到极光？",
@@ -5820,7 +5823,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-film-editing-works-20261224",
       "kind": "original",
-      "sourceRevision": "3260192c3572ea05ed7933d85954097696ca37e2",
+      "sourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
       "previousSourceRevision": "3260192c3572ea05ed7933d85954097696ca37e2",
       "scope": {
         "zh": "整篇长文从零编写：静止的画为什么会动？；放电影的灯一亮一灭，为什么不觉得闪？；剪辑有哪几种？；180 度轴线是什么？越了轴会怎样？；为什么要在动作中间剪？；看电影时，大家的眼睛在看哪？；专门去数，还会漏掉多少剪辑？；蒙太奇是什么？库里肖夫效应是真的吗？；一百年来，镜头真的越来越短吗？；前沿：短视频和头戴设备改变了什么？；怎样看懂一场戏的剪辑？",
@@ -5835,7 +5838,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-killed-the-dinosaurs-20261224",
       "kind": "original",
-      "sourceRevision": "fc2e7fd2a07c7ac558227069ee8361a99f9e7cb5",
+      "sourceRevision": "139baf6b83c4103ed5eb837c420230934590e46d",
       "previousSourceRevision": "fc2e7fd2a07c7ac558227069ee8361a99f9e7cb5",
       "scope": {
         "zh": "整篇长文从零编写：恐龙灭绝时，谁死了，谁活了下来？；恐龙是突然灭绝的，还是慢慢衰落的？；是谁发现恐龙死于小行星？铱层的故事；希克苏鲁伯陨石坑在哪里，撞击有多大？；小行星撞击后的几小时、几天里发生了什么？；撞击之后的冬天有多冷，多黑？；为什么恐龙死了，鸟、鳄鱼和哺乳动物却活了下来？；是火山还是小行星灭绝了恐龙？；五次生物大灭绝是哪五次，哪一次最严重？；我们正在经历第六次大灭绝吗？；小行星还会撞地球吗，现在能挡住吗？",
@@ -5850,7 +5853,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-eulers-number-20261224",
       "kind": "original",
-      "sourceRevision": "17be78c0e7ce0602a3aba36e1f44ec734568b6ab",
+      "sourceRevision": "0804228fa48629f37248d51a5cfe3b436ec65e85",
       "previousSourceRevision": "17be78c0e7ce0602a3aba36e1f44ec734568b6ab",
       "scope": {
         "zh": "整篇长文从零编写：自然常数 e 是什么，有什么用？；复利和 e 有什么关系？；e 的 x 次方为什么特别？陡度等于高度；自然对数为什么叫“自然”？；e 的数值怎么算？1 + 1 + 1/2 + 1/6 + …；37% 法则：1/e 为什么总在概率里出现？；冷却、药物和放射性衰变：为什么是同一个方程？；欧拉公式和欧拉恒等式：e 的虚数次方是什么意思？；正态分布的钟形曲线里为什么也有 e？；e 是无理数还是超越数？e + π 呢？；e 是谁发现的，为什么叫 e？",
@@ -5865,7 +5868,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-blood-pressure-means-20261224",
       "kind": "original",
-      "sourceRevision": "e01b536513b64dfc9a3c2a33b5c69180544b8af0",
+      "sourceRevision": "3e90b4bf0dba3326346fe739be61600e3d08c95d",
       "previousSourceRevision": "e01b536513b64dfc9a3c2a33b5c69180544b8af0",
       "scope": {
         "zh": "整篇长文从零编写：血压的两个数字是什么意思？；心脏两次跳动之间，血压为什么不会降到零？；高血压是怎么引起的？；年纪大了，为什么高压升、低压反而降？；动脉是怎么堵住的？；为什么医院量的和家里量的不一样？；血压多少算正常，多少算高？；降压有多大好处，又有什么坏处？；少盐、减重、运动、少喝酒，各能降多少？；前沿：新药、基因和还没弄清的事；在家怎么量血压才准，什么时候要求助？",

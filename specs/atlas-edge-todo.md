@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3204 linked page pairs · 2039 covered by an atlas edge · 14 with no concept on one side · **1151 to do**.
+3205 linked page pairs · 2039 covered by an atlas edge · 14 with no concept on one side · **1152 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -32,6 +32,10 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
+
+## 身体是怎么稳住的 / How the Body Keeps Things Steady → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
+
+- `body-in-balance#ch7` → `what-blood-pressure-means#ch3`: cardiac-output-budget → blood-pressure-regulation
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
