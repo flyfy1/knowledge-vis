@@ -252,7 +252,7 @@ OFFLINE_BASE_URL=https://knowledge.integ.life/ NODE_PATH=… node tests/offline-
   pack is downloaded again. Asset copies the old worker keyed under `/en/` stay until clearing (still used offline).
 - A background tab holding the `kg-offline-auto` lock is throttled by the browser and keeps the visible tab from
   prefetching until it finishes or closes.
-- `/site-nav.js?v=sn-20261223c` is edge-cached by Cloudflare (`max-age=14400`, HIT): the search-modal change reaches
+- `/site-nav.js?v=sn-20261223d` is edge-cached by Cloudflare (`max-age=14400`, HIT): the search-modal change reaches
   readers within up to 4 h edge + 4 h browser cache unless the `?v=` is bumped site-wide.
 
 ## Not done / later
