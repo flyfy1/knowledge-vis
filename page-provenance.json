@@ -4744,8 +4744,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-planes-fly-20261222",
       "kind": "original",
-      "sourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
-      "previousSourceRevision": "5615e1066aea0bb538a9610d92fe963fa2e9f80b",
+      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
+      "previousSourceRevision": "2b9024342e30924334ce588a2adc1a09818a0087",
       "scope": {
         "zh": "整篇长文从零编写：机翼上面的空气为什么更快？常见解释错在哪；升力是怎么产生的：压强差，还是把空气往下推？；是什么让上表面的空气更快？；飞机为什么会失速？；飞机的阻力从哪来？；机翼为什么要做得又细又长？；发动机全停了，飞机还能飞多远？；喷气发动机的推力从哪来？；飞机能飞多远？；未来的飞机会是什么样？（2026）；坐在窗边能看到什么？",
         "en": "Whole essay written from scratch: Why does air move faster over a wing? The usual answer is wrong; How do wings generate lift: pressure difference, or pushing air down?; What makes the air above a wing faster?; Why do planes stall?; What causes drag on an airplane?; Why are airplane wings long and thin?; How far can a plane glide without engines?; How do jet engines produce thrust?; How far can a plane fly on its fuel?; What will planes look like in the future? (2026); What can you see from a window seat?"
@@ -5194,7 +5194,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-rockets-reach-orbit-20261223",
       "kind": "original",
-      "sourceRevision": "348f0038893400b64a316c7ce151b8cdcbb84c1a",
+      "sourceRevision": "5d00cfe7d79dfbdd250c813d0d53072661453e8c",
       "previousSourceRevision": "348f0038893400b64a316c7ce151b8cdcbb84c1a",
       "scope": {
         "zh": "整篇长文从零编写：太空里没有空气，火箭推的是什么？；火箭方程是怎么推出来的？；轨道是高度的事，还是速度的事？；火箭为什么要分级？；入轨途中，速度都损失在哪里？；火箭喷管为什么是钟形的？；怎么换到更高的轨道，怎么去月球？；返回地球时，为什么会那么热？；火箭回收为什么能省钱？；现在走到哪一步了？（2026 年 12 月）；怎么看懂一场火箭发射直播？",
