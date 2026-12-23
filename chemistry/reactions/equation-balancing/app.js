@@ -212,7 +212,7 @@ function draw2() {
 function hintText(rx, coefs) {
   const h = M.hint(rx, coefs), sp = M.species(rx);
   if (!h) return t('hintDone');
-  if (h.idx >= 0) return t('hintFix', { el: h.el, L: cf(h.L), R: cf(h.R), f: M.pretty(sp[h.idx]), to: h.to });
+  if (h.idx >= 0) return t(h.both ? 'hintBoth' : 'hintFix', { el: h.el, L: cf(h.L), R: cf(h.R), f: M.pretty(sp[h.idx]), to: h.to });
   const per = [...new Set(sp.filter(f => M.parse(f)[h.el]).map(f => M.parse(f)[h.el]))].join(document.documentElement.lang.startsWith('zh') ? '、' : ', ');
   return t('hintLcm', { el: h.el, L: cf(h.L), R: cf(h.R), per, lcm: h.lcm });
 }

@@ -99,7 +99,15 @@
       cands.push({ i, need, broken, side: left === shortLeft ? 0 : 1, n: Object.keys(parse(f)).length });
     });
     cands.sort((p, q) => p.broken - q.broken || p.side - q.side || p.n - q.n);
-    if (cands.length) return { el, L: t.L, R: t.R, idx: cands[0].i, to: cands[0].need };
+    if (cands.length) {
+      // The smallest multiple of the simplest answer that covers the current coefficients. A single change is
+      // offered only if it raises a coefficient towards it and tips no level scale, so following hints always ends.
+      const s = solve(rx)[0]; let k = Math.max(1, ...coefs.map((v, i) => Math.ceil(v / s[i]))); if (s.some(v => v * k > 12)) k = 1;
+      const one = cands.find(c => !c.broken && c.need > coefs[c.i] && c.need <= k * s[c.i]);
+      if (one) return { el, L: t.L, R: t.R, idx: one.i, to: one.need };
+      const i = sp.findIndex((f, j) => parse(f)[el] && coefs[j] !== k * s[j]);
+      if (i >= 0) return { el, L: t.L, R: t.R, idx: i, to: k * s[i], both: true };
+    }
     const per = sp.filter(f => parse(f)[el]).map(f => parse(f)[el]);
     return { el, L: t.L, R: t.R, idx: -1, to: null, lcm: per.reduce((a, b) => a / gcd(a, b) * b, 1) };
   }
