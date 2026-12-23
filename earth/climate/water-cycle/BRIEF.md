@@ -32,3 +32,13 @@ Sources opened: NOAA (steps; average precipitation 980 mm), NASA (7% per °C, ni
 Read: both languages against each other and against the model, and every readout of every control on the live site at 1280 and 390 px (no console errors, no overflow; the same text at both widths).
 Corrected wording in readouts only: "filled A 1-litre bottle", "about < 1 cloud droplets", "1 drops simulated".
 Recomputed without a difference: 9.5 days, 3232 years, 0.95 m, three quarters on the sea, saturation at five temperatures, drying times, fall speeds.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| Three stores settling with temperature | restored in step 5 as one store, the air: start level and warming. The old model let rain rise as fast as vapour; now vapour +7% and rain +2% per degree. IPCC AR6 chapter 8 (1 to 3%) read in a search extract, the page itself refused the fetch |
+| Dew point used without a definition; fog | both explained in step 1, fog also in the readout |
+| "Reservoir" used before it was explained | explained in step 4, where it first appears |
+| Quiz asked for the ten days printed just above it | replaced by a lake to work out |
+| The list of steps appears in the opening, the table and one answer | left: the opening is the direct answer, the table adds where water moves, the answer covers a separate question |

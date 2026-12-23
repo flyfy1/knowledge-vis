@@ -25,8 +25,8 @@ boxGround: "Groundwater"
 boxIce: "Ice"
 year: "{v} yr"
 day: "{v} d"
-correct: "Right. The air holds only 12.7 thousand km³ but loses 486 thousand km³ a year, so 12.7 ÷ 486 years ≈ {d} days."
-wrong: "Think again: the air holds very little water, but a lot of rain and snow leaves it every year. Use “water ÷ outflow per year”."
+correct: "Right. Water in the lake ÷ outflow per day = 60 ÷ 2 = 30 days. The level stays the same because as much water flows in as out."
+wrong: "Think of the bathtub: the level is steady, but the water inside keeps being swapped. Use “water in the lake ÷ outflow per day”."
 :::
 
 ## What is the water cycle? {#step0 h2=s1t pre=1}
@@ -105,7 +105,7 @@ nav1: "Clouds"
 s2k: "Clouds"
 :::
 
-At what height, and why, does invisible vapour turn into a visible cloud? Air can only hold so much water vapour; holding the most it can is called being **saturated**, and that limit shrinks as the air gets colder. Here we measure it as the most grams of vapour one kilogram of air can hold. When wind pushes air up a slope, or warm air rises on its own, the pressure higher up is lower ([[pressure#step3|Pressure: why the air pressure drops with height]]), so the air expands and cools; before any cloud forms it cools about 9.8 °C for every kilometre it rises. The vapour it carries stays the same while the limit keeps shrinking. The height where they meet is the **cloud base**. Above it the extra vapour **condenses** into tiny droplets, and that is a cloud. Condensing releases heat, so rising air cools more slowly inside a cloud. In the “Vapour per kg of air” chart height runs up the side and grams of vapour per kilogram of air run across. {#s2e .explain}
+At what height, and why, does invisible vapour turn into a visible cloud? Air can only hold so much water vapour; holding the most it can is called being **saturated**, and that limit shrinks as the air gets colder. Here we measure it as the most grams of vapour one kilogram of air can hold. When wind pushes air up a slope, or warm air rises on its own, the pressure higher up is lower ([[pressure#step3|Pressure: why the air pressure drops with height]]), so the air expands and cools; before any cloud forms it cools about 9.8 °C for every kilometre it rises. The vapour it carries stays the same while the limit keeps shrinking. The height where they meet is the **cloud base**. If the air at the foot is already saturated, the cloud starts at the ground, and we call it **fog**. The temperature at which vapour in the air starts to condense is its **dew point**; it falls by only about 1.8 °C per kilometre, so the cooling air catches up with it. Above the cloud base the extra vapour **condenses** into tiny droplets, and that is a cloud. Condensing releases heat, so rising air cools more slowly inside a cloud. In the “Vapour per kg of air” chart height runs up the side and grams of vapour per kilogram of air run across. {#s2e .explain}
 
 ::: html step1-2
 c2a: "A parcel of air on the slope"
@@ -125,6 +125,7 @@ What to try: press “Push the air up the mountain” and watch the parcel cool 
 ::: strings
 s2readout: "At {z} m: {T} °C, it can hold at most {ws} g/kg, it carries {vap} g/kg of vapour, and {cloud} g/kg has condensed into droplets. {base}"
 s2base: "The cloud base is at about {b} m (dew point at the foot {td} °C)."
+s2fog: "The air is already saturated at the foot, so fog forms right at the ground (dew point {td} °C)."
 s2nobase: "Still not saturated at 4000 m, so no cloud forms (dew point at the foot {td} °C)."
 :::
 
@@ -206,7 +207,7 @@ nav4: "A drop’s journey"
 s5k: "One drop’s journey"
 :::
 
-On average, how long does a drop spend in each place? Think of each reservoir as a bathtub: a tap fills it and a drain empties it. When in and out are equal the amount in the tub stays the same, but the water inside keeps being swapped. The average time a drop spends in the tub is its **residence time**, which equals “water in the tub ÷ water flowing out per year”. The top picture shows five reservoirs and how much water moves between them each year (thousand cubic kilometres per year; thicker arrows carry more). Press “Release one drop” and the drop takes 10 random legs: how long it stays and where it goes next are drawn by lot, weighted by the real flows. In the bottom chart each grid line is ×10, from 1 day to 100,000 years; hollow rings are the residence times from the formula, and solid dots are the average stays of every simulated drop so far. {#s5e .explain}
+On average, how long does a drop spend in each place? Scientists call any place that stores water, such as the ocean or the air, a **reservoir**. Think of each one as a bathtub: a tap fills it and a drain empties it. When in and out are equal the amount in the tub stays the same, but the water inside keeps being swapped. The average time a drop spends in the tub is its **residence time**, which equals “water in the tub ÷ water flowing out per year”. The top picture shows five reservoirs and how much water moves between them each year (thousand cubic kilometres per year; thicker arrows carry more). Press “Release one drop” and the drop takes 10 random legs: how long it stays and where it goes next are drawn by lot, weighted by the real flows. In the bottom chart each grid line is ×10, from 1 day to 100,000 years; hollow rings are the residence times from the formula, and solid dots are the average stays of every simulated drop so far. {#s5e .explain}
 
 ::: html step4-2
 c5a: "Water moving between five reservoirs (thousand km³/yr)"
@@ -234,15 +235,15 @@ How much water moves each year {#flh .sub tag=h3 i18n=text}
 fl0a: "Flow"
 fl0b: "Per year (km³)"
 fl1a: "Evaporation from the ocean"
-fl1b: "413 000"
+fl1b: "413,000"
 fl2a: "Rain and snow on the ocean"
-fl2b: "373 000"
+fl2b: "373,000"
 fl3a: "Rain and snow on land"
-fl3b: "113 000"
+fl3b: "113,000"
 fl4a: "Evaporation and transpiration from land"
-fl4b: "73 000"
+fl4b: "73,000"
 fl5a: "Rivers, ice and groundwater back to the ocean"
-fl5b: "40 000"
+fl5b: "40,000"
 :::
 
 The books balance: the ocean gives off 40,000 more than falls back on it. Wind carries that part over land, where it falls as rain and snow, and rivers bring it home. Spread over the whole Earth, 486,000 km³ of water would be 0.95 m deep; NOAA gives <a class="xlink" href="https://www.noaa.gov/jetstream/atmosphere/hydro" rel="noopener">about 980 mm</a> for the average yearly precipitation, close to that. The figures are from Trenberth and colleagues (2007), and <a class="xlink" href="https://courses.ems.psu.edu/meteo7/book/export/html/2353" rel="noopener">a Penn State course page</a> gives the same ones; other studies differ by a few to some ten percent. {#flp .explain}
@@ -265,7 +266,7 @@ nav6: "Where it is"
 s0k: "Take stock"
 :::
 
-Where is Earth’s water kept, and how much is in each place? Scientists call each place that holds water a **reservoir** (not a dam, just “somewhere water is stored”): the ocean, glaciers and ice sheets, groundwater, lakes, water in the soil, water vapour in the air, rivers, and the water inside living things. There are three bars below. The first is all of the water. The second takes the tiny “everything except the ocean” piece at the right end of the first bar and **zooms in** until it fills a whole bar. The third does the same with the “everything except ice and groundwater” piece of the second bar. The numbers are scientists’ global estimates (Trenberth and colleagues, 2007). {#s0e .explain}
+Where is Earth’s water kept, and how much is in each place? The reservoirs are the ocean, glaciers and ice sheets, groundwater, lakes, water in the soil, water vapour in the air, rivers, and the water inside living things. There are three bars below. The first is all of the water. The second takes the tiny “everything except the ocean” piece at the right end of the first bar and **zooms in** until it fills a whole bar. The third does the same with the “everything except ice and groundwater” piece of the second bar. The numbers are scientists’ global estimates (Trenberth and colleagues, 2007). {#s0e .explain}
 
 ::: html step6-2
 bottle: "A 1-litre bottle"
@@ -305,24 +306,48 @@ Warmer water evaporates faster, and warmer air can hold more vapour: about 7% mo
 tp0a: "Air temperature"
 tp0b: "Most vapour 1 m³ of air can hold"
 tp0c: "A puddle 1 cm deep dries in"
-tp1a: "0 ℃"
+tp1a: "0 °C"
 tp1b: "4.8 g"
 tp1c: "12.6 days"
-tp2a: "10 ℃"
+tp2a: "10 °C"
 tp2b: "9.4 g"
 tp2c: "6.3 days"
-tp3a: "20 ℃"
+tp3a: "20 °C"
 tp3b: "17.3 g"
 tp3c: "3.3 days"
-tp4a: "30 ℃"
+tp4a: "30 °C"
 tp4b: "30.3 g"
 tp4c: "1.8 days"
-tp5a: "40 ℃"
+tp5a: "40 °C"
 tp5b: "51.0 g"
 tp5c: "1.0 days"
 :::
 
 The last column comes from the puddle formula above, at 50% relative humidity with no wind and without the Sun heating the water directly. Water vapour is itself a greenhouse gas: warming adds vapour, and the vapour adds warming; see [[climate-feedback#step0|climate feedback]]. {#s7p .explain}
+
+What does warming do to the water in the air? {#wmh .sub tag=h3 i18n=text}
+
+Think of the air as a bathtub again, as for a drop’s journey above: evaporation fills it, rain empties it. When the tub holds too little, more flows in than out and the level climbs; when it holds too much, the level falls. Either way it settles where the two flows are equal. Warming raises that level by about 7% per degree, but rain and snow over the whole Earth grow more slowly, by about 1 to 3% per degree (<a class="xlink" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-8/" rel="noopener">IPCC report, chapter 8</a>). {#wme .explain}
+
+::: html step5-2
+c7: "Line graph: water in the air over 60 days, settling at a steady level that depends on the warming"
+f7a: "Water in the air at the start (% of today’s)"
+f7b: "Warming of the whole Earth"
+:::
+
+What to try: start the air at 0% and watch how soon it fills up again. Then start at 200%. Next set the warming to 3 °C and compare how long a drop stays in the air: about 9.5 days today, about 11 with 3 °C, because the vapour grows faster than the rain that carries it away. {#wmhint .hint i18n=text}
+
+The model uses today’s 12,700 km³ of vapour and 486,000 km³ of rain and snow a year, adds 7% vapour and 2% rain per degree, and treats the whole air as one well-mixed tub. Real rain falls unevenly, so this gives the size of the change, not a forecast. {#wmn .explain}
+
+::: strings
+g7: "Water in the air (thousand km³) over 60 days"
+g7s: "steady level"
+r7: "Warming {dT} °C: the air settles at {ss} thousand km³ ({pv}), and {rain} thousand km³ of rain and snow fall each year ({pr}). A drop stays in the air {tau} days on average. {st}"
+r7same: "the same as today"
+r7more: "{p}% more than today"
+r7far: "Starting from {a} thousand km³, half of the gap to the steady level is closed after {h} days and 95% of it after {n} days."
+r7at: "The start is already the steady level, so the line stays flat."
+:::
 
 ## Common questions about the water cycle {#step7 h2=s8t}
 
@@ -367,10 +392,10 @@ s6k: "Summary"
 :::
 
 ::: html step8-2
-quizPrompt: "Quick check: on average, how long does it take to replace all the water vapour in the air?"
-quizA: "About 10 days"
-quizB: "About 1 year"
-quizC: "About 3000 years"
+quizPrompt: "Quick check: on average, a lake holds 60 million m³ of water, and a river carries 2 million m³ out of it each day. The level stays the same. How long does a drop stay in the lake on average?"
+quizA: "30 days"
+quizB: "120 days"
+quizC: "For ever, because the level does not change"
 check: "Check"
 boundary: "Scope: the numbers here are global averages and vary a lot from place to place and season to season. The sections on evaporation, clouds, rain and landing are simplified teaching models: evaporation ignores sunshine heating the water; pressure follows a fixed rule with height; fall speeds use a piecewise approximation; soaking uses representative values and ignores evaporation during the storm. The ice and groundwater flows in the drop’s journey are this page’s approximations."
 linksTitle: "Where to go next"
