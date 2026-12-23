@@ -144,7 +144,7 @@ const STR = {
     fq2: "稳定的干涉图样需要什么条件？",
     fa2: "两列波要是同一种波、有重叠、频率相同、相位差固定。满足这些条件的波叫<strong>相干波</strong>。两盏普通的灯照在一起看不到条纹，因为普通光的相位在随机变化，快得眼睛跟不上。",
     fq3: "哪里能看到或听到干涉？",
-    fa3: "<a href=\"../../../arts/colour/what-colour-is/#ch7\">肥皂泡</a>的颜色来自薄膜两面反射的光。降噪耳机会播放与外界声音相反的波。吉他弦上，一列波和它的反射波相加，成为节点永远不动的<a href=\"../standing-wave/#step1\">驻波</a>。",
+    fa3: "<a href=\"../../../arts/colour/what-colour-is/#ch7\">肥皂泡</a>的颜色来自薄膜两面反射的光。<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">降噪耳机</a>会播放与外界声音相反的波。吉他弦上，一列波和它的反射波相加，成为节点永远不动的<a href=\"../standing-wave/#step1\">驻波</a>。",
     fq4: "干涉和衍射有什么区别？",
     fa4: "衍射是波经过边缘或小孔之后向外散开；干涉是重叠的波相加。<a href=\"../../modern/double-slit/#step0\">双缝实验</a>两样都要用到：光从每条缝散开，散开的两列波再互相干涉，形成条纹。",
     fq5: "两列波的频率稍有不同会怎样？",
@@ -173,8 +173,9 @@ const STR = {
     "site.bl.13": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.14": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.15": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../standing-wave/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
+    "site.bl.16": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.18": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
   },
   en: {
     docTitle: "Wave Interference: Constructive vs Destructive, with Examples",
@@ -319,7 +320,7 @@ const STR = {
     fq2: "What is needed for a steady interference pattern?",
     fa2: "The waves must be of the same kind, overlap, share one frequency and keep a constant phase difference. Such waves are called <strong>coherent</strong>. Two separate lamps do not show fringes because the phase of ordinary light changes at random, far faster than the eye can follow.",
     fq3: "Where can you see or hear interference?",
-    fa3: "The colours of a <a href=\"../../../arts/colour/what-colour-is/#ch7\">soap bubble</a> come from light reflected by the two sides of the film. Noise-cancelling headphones play a wave opposite to the outside sound. On a guitar string, a wave and its reflection add up to a <a href=\"../standing-wave/#step1\">standing wave</a> with nodes that never move.",
+    fa3: "The colours of a <a href=\"../../../arts/colour/what-colour-is/#ch7\">soap bubble</a> come from light reflected by the two sides of the film. <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">Noise-cancelling headphones</a> play a wave opposite to the outside sound. On a guitar string, a wave and its reflection add up to a <a href=\"../standing-wave/#step1\">standing wave</a> with nodes that never move.",
     fq4: "What is the difference between interference and diffraction?",
     fa4: "Diffraction is a wave spreading out after it passes an edge or a gap. Interference is the adding of waves that overlap. The <a href=\"../../modern/double-slit/#step0\">double-slit experiment</a> needs both: light spreads from each slit, and the two spreading waves then interfere to make fringes.",
     fq5: "What if the two frequencies are slightly different?",
@@ -348,8 +349,9 @@ const STR = {
     "site.bl.13": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.14": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.15": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../standing-wave/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
+    "site.bl.16": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.18": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
   }
 };
 let _lang = null;

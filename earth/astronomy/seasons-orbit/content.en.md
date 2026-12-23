@@ -127,7 +127,7 @@ dt4d: "winter begins, shortest day"
 dt4e: "summer begins, longest day"
 :::
 
-These are astronomical seasons, counted from the solstices and equinoxes. Weather services often use whole months instead: June, July and August for northern summer. {#dtp .explain}
+These are astronomical seasons, counted from the solstices and equinoxes. Weather services often use whole months instead: June, July and August for northern summer. The seasons take 365.2422 days to come round, not a whole number, which is why there are leap years; see [[how-calendars-keep-time#ch1|Why Do We Have Leap Years?, chapter 1]]. {#dtp .explain}
 
 ::: strings
 m1: "Feb"

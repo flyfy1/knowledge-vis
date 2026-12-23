@@ -277,7 +277,7 @@ nav4: "Echo and thunder"
 s5k: "Echo and thunder"
 :::
 
-The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, **d = v·Δt ÷ 2**. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). {#s5e .explain}
+The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, **d = v·Δt ÷ 2**. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see [[how-noise-cancelling-works#ch3|How Does Noise Cancelling Work?, chapter 3]]. {#s5e .explain}
 
 ::: html step4-2
 lg5You: "Cyan line: you"

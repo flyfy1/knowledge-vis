@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2306 linked page pairs · 1440 covered by an atlas edge · 14 with no concept on one side · **852 to do**.
+2350 linked page pairs · 1477 covered by an atlas edge · 14 with no concept on one side · **859 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1200,6 +1200,10 @@ anchor; a link to the page top has no anchor).
 
 - `externalities#step5` → `climate-feedback#step0`
 
+## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `gravitational-lensing#step0` → `how-science-decides#ch4`
+
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 凸透镜成像 · 远近变像 / The Convex Lens · Near or Far, the Image Transforms
 
 - `gravitational-lensing#step7` → `lens#step0`
@@ -2324,6 +2328,14 @@ anchor; a link to the page top has no anchor).
 - `why-concurrent-programs-break#ch6` → `how-a-database-keeps-its-promises#ch3`: ? → serializability-conflict-graph
 - `why-concurrent-programs-break#ch10` → `how-a-database-keeps-its-promises`
 
+## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
+
+- `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
+
+## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
+
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
@@ -3236,6 +3248,23 @@ anchor; a link to the page top has no anchor).
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
 
 - `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
+- `how-science-decides#ch11` → `how-arguments-work#ch6`: ? → informal-fallacies
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `how-science-decides#ch4` → `gravitational-lensing#step0`
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `how-science-decides#ch7` → `why-we-believe-wrong-things#ch1`: demarcation-problem → confirmation-bias
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
+
+- `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 磁铁 · 铁屑显出看不见的线 / Magnets · Iron Filings Reveal Unseen Lines
 

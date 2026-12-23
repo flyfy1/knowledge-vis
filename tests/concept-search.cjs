@@ -1268,6 +1268,36 @@ chapters.push(
   ['愚昧之山', 'is the Dunning-Kruger effect real', WRONG + '#ch7'],
   ['逆火效应', 'backfire effect', WRONG + '#ch9'],
 );
+// how-science-decides (2026-12-23, philosophy/reasoning).
+const SCI = 'philosophy/reasoning/how-science-decides/';
+chapters.push(
+  ['波普尔 证伪', 'what is falsifiability', SCI + '#ch1'],
+  ['休谟问题', 'problem of induction', SCI + '#ch2'],
+  ['火神星', 'Duhem-Quine thesis', SCI + '#ch3'],
+  ['奥卡姆剃刀', "Occam's razor", SCI + '#ch5'],
+  ['范式转移', 'paradigm shift', SCI + '#ch6'],
+  ['什么是伪科学', 'pseudoscience examples', SCI + '#ch7'],
+);
+// how-noise-cancelling-works (2026-12-23, tech/home).
+const QUIET = 'tech/home/how-noise-cancelling-works/';
+chapters.push(
+  ['降噪耳机', 'noise cancelling', QUIET + '#ch1'],
+  ['为什么降噪只对低频有效', 'cancellation depth', QUIET + '#ch3'],
+  ['啸叫', 'waterbed effect', QUIET + '#ch6'],
+  ['自适应滤波', 'LMS algorithm', QUIET + '#ch7'],
+  ['被动隔音', 'passive noise isolation', QUIET + '#ch8'],
+  ['通透模式', 'transparency mode', QUIET + '#ch9'],
+);
+// how-calendars-keep-time (2026-12-23, earth/astronomy).
+const CAL = 'earth/astronomy/how-calendars-keep-time/';
+chapters.push(
+  ['闰年怎么算', 'why do we have leap years', CAL + '#ch1'],
+  ['阴历和阳历的区别', 'lunisolar calendar', CAL + '#ch2'],
+  ['格里高利历', 'Gregorian calendar', CAL + '#ch4'],
+  ['伊斯兰历', 'Islamic calendar', CAL + '#ch5'],
+  ['二十四节气', '24 solar terms', CAL + '#ch8'],
+  ['为什么有闰月', 'Chinese leap month', CAL + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

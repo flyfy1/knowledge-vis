@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s5e",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "fa2",
    "to": "seismic-waves",
    "anchor": null
@@ -114,6 +119,15 @@
     {
      "from": "step6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
     }
    ]
   },

@@ -11,9 +11,23 @@
    "from": "s0e",
    "to": "what-causes-tides",
    "anchor": "ch1"
+  },
+  {
+   "from": "s3e",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
   {
    "from": "how-stars-live-and-die",
    "links": [

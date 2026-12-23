@@ -164,7 +164,7 @@ const STR = {
     s5t: "用回声和雷声量距离",
     nav4: "回声与雷声",
     s5k: "回声与雷声",
-    s5e: "拍手声以声速 v 跑到墙，被反射后再跑回来，一共走了 2d（d 是你到墙的距离），所以回声的延迟 Δt = 2d ÷ v，反过来 <strong>d = v·Δt ÷ 2</strong>。空气的声速随温度略有变化：v ≈ 331.3 + 0.606·T（T 是摄氏温度，v 的单位是 m/s）。第一张图是你和墙；第二张图横轴是拍手后的时间，纵轴是声音的最前端离你多远：去程往上、回程往下，画成一个尖顶。人耳要把原声和回声听成两个声音，一般需要相隔约 0.1 s 以上（灰色区域里两者会混成一片）。",
+    s5e: "拍手声以声速 v 跑到墙，被反射后再跑回来，一共走了 2d（d 是你到墙的距离），所以回声的延迟 Δt = 2d ÷ v，反过来 <strong>d = v·Δt ÷ 2</strong>。空气的声速随温度略有变化：v ≈ 331.3 + 0.606·T（T 是摄氏温度，v 的单位是 m/s）。第一张图是你和墙；第二张图横轴是拍手后的时间，纵轴是声音的最前端离你多远：去程往上、回程往下，画成一个尖顶。人耳要把原声和回声听成两个声音，一般需要相隔约 0.1 s 以上（灰色区域里两者会混成一片）。同样晚一点点，低音还能抵消，高音就不行了，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">《降噪耳机原理》第 3 章</a>。",
     lg5You: "青色竖线：你",
     lg5Wall: "灰色块：墙",
     lg5Pulse: "橙色：声音的最前端",
@@ -219,7 +219,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../standing-wave/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：→ <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -384,7 +385,7 @@ const STR = {
     s5t: "How do you measure distance with an echo or thunder?",
     nav4: "Echo and thunder",
     s5k: "Echo and thunder",
-    s5e: "The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, <strong>d = v·Δt ÷ 2</strong>. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one).",
+    s5e: "The clap travels to the wall at the speed of sound v, bounces, and travels back — 2d in all, where d is your distance to the wall. So the echo arrives after Δt = 2d ÷ v, and turning that around, <strong>d = v·Δt ÷ 2</strong>. The speed of sound in air shifts a little with temperature: v ≈ 331.3 + 0.606·T (T in °C, v in m/s). The first picture shows you and the wall. In the second, across is time since the clap and up is how far the front of the sound is from you: up on the way out, down on the way back, drawing a peak. To hear the clap and its echo as two separate sounds, they usually need to be at least about 0.1 s apart (inside the grey band they blur into one). Low sounds can still be cancelled by a copy that comes a little late, and high ones cannot; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">How Does Noise Cancelling Work?, chapter 3</a>.",
     lg5You: "Cyan line: you",
     lg5Wall: "Grey block: the wall",
     lg5Pulse: "Orange: the front of the sound",
@@ -439,7 +440,8 @@ const STR = {
     "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../../../earth/geo/what-magnitude-means/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/geo/what-magnitude-means/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../standing-wave/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

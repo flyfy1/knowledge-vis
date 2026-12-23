@@ -1,0 +1,196 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-noise-cancelling-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "sound-waves",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "interference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "interference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "fourier",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "fourier",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "interference",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "sampling",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "frequency-response",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "resonance",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "pid-control",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "inverted-pendulum",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "convolution",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "lti-systems",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "gradient-descent",
+   "anchor": "step4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "gradient-descent",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "pid-control",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "interference",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "convolution",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "frequency-response",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "lti-systems",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "inverted-pendulum"
+ ],
+ "bindings": [
+  "ch2.p10",
+  "ch2.p20",
+  "ch2.p30",
+  "ch2.a30",
+  "ch3.p100",
+  "ch3.r100",
+  "ch3.d100",
+  "ch3.p1000",
+  "ch3.r1000",
+  "ch3.d1000",
+  "ch3.f20",
+  "ch3.f10",
+  "ch3.be",
+  "ch3.mm",
+  "ch3.w100",
+  "ch3.w1000",
+  "ch3.tauA",
+  "ch3.gA",
+  "ch3.mA",
+  "ch3.mB",
+  "ch3.mC",
+  "ch4.dv",
+  "ch4.move",
+  "ch4.q100",
+  "ch4.w4",
+  "ch4.z100",
+  "ch4.z1000",
+  "ch5.t2",
+  "ch5.t5",
+  "ch5.ts",
+  "ch6.low",
+  "ch6.fp",
+  "ch6.peak",
+  "ch6.lim1",
+  "ch6.lim2",
+  "ch7.hum1",
+  "ch7.rum1",
+  "ch7.his1",
+  "ch7.hum4",
+  "ch7.rum4",
+  "ch7.s0",
+  "ch7.s1",
+  "ch8.cab",
+  "ch8.voi",
+  "ch8.rise",
+  "ch9.n1",
+  "ch9.n2",
+  "ch9.r6",
+  "ch9.r20",
+  "ch10.h90"
+ ]
+}

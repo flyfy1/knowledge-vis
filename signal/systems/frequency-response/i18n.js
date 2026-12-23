@@ -138,7 +138,7 @@ const STR = {
     s4t: "相位也是性格：波形会被迟到毁掉",
     nav4: "4 相位毁波形",
     s4k: "第 4 步 · 相位",
-    s4e: "前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。反过来看，频率远低于 1/τ 的成分几乎不变弱，又都迟到大约 τ，所以变化缓慢的信号通过 RC，只是晚到，形状几乎不变。",
+    s4e: "前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。反过来看，频率远低于 1/τ 的成分几乎不变弱，又都迟到大约 τ，所以变化缓慢的信号通过 RC，只是晚到，形状几乎不变。同一段延迟，频率越高，相位差得越多，这决定了降噪耳机能消到多高的声音，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">《降噪耳机原理》第 3 章</a>。",
     s4sigLab: "测试信号",
     s4sigPulse: "脉冲串",
     s4sigSquare: "方波",
@@ -253,7 +253,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../physics/waves/resonance/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.7": "<a href=\"../../sampling/modulation/\">调制与频移 · 把信号搬上高频运走</a>：<a href=\"../../sampling/modulation/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../sampling/modulation/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.8": "<a href=\"../../transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../transforms/fourier/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Frequency Response: Bode Plots, Cutoff and Filter Design",
@@ -385,7 +386,7 @@ const STR = {
     s4t: "Phase is character too: lateness wrecks waveforms",
     nav4: "4 Phase Wrecks Waveforms",
     s4k: "Step 4 · Phase",
-    s4e: "The first three steps stared at |H|. Now the other half of the character: <strong>phase</strong>. Two boxes compete: a <strong>pure delay</strong> (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the <strong>RC low-pass</strong> (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its <strong>shape identical</strong>; the RC output has rounded edges and a tail. Two things cause that: its high frequencies come out weaker, and its components are delayed by different amounts, so they no longer line up. Below are the two phase curves and the RC’s <strong>group delay</strong> τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is the part of the damage that phase does. Turn that around: components far below 1/τ are barely weakened and all arrive about τ late, so a slowly changing signal leaves the RC later but with almost the same shape.",
+    s4e: "The first three steps stared at |H|. Now the other half of the character: <strong>phase</strong>. Two boxes compete: a <strong>pure delay</strong> (|H| identically 1 — it cuts no frequency at all — with phase −ωτ<sub>d</sub> growing linearly with frequency) and the <strong>RC low-pass</strong> (|H| cuts the highs, and its phase −atan(ωτ) is bent). Feed both the same pulse train: the delay’s output is merely late, its <strong>shape identical</strong>; the RC output has rounded edges and a tail. Two things cause that: its high frequencies come out weaker, and its components are delayed by different amounts, so they no longer line up. Below are the two phase curves and the RC’s <strong>group delay</strong> τ<sub>g</sub>(ω) = −dφ/dω, computed by numerically differentiating the phase formula: it varies with frequency, and that variation is the part of the damage that phase does. Turn that around: components far below 1/τ are barely weakened and all arrive about τ late, so a slowly changing signal leaves the RC later but with almost the same shape. For one and the same delay, the phase error grows with frequency, and that decides how high a sound headphones can cancel; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch3\">How Does Noise Cancelling Work?, chapter 3</a>.",
     s4sigLab: "Test signal",
     s4sigPulse: "Pulse train",
     s4sigSquare: "Square wave",
@@ -500,7 +501,8 @@ const STR = {
     "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../physics/waves/resonance/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.7": "<a href=\"../../sampling/modulation/\">Modulation · Shipping Signals on a Carrier</a>: <a href=\"../../sampling/modulation/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../sampling/modulation/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.8": "<a href=\"../../transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../transforms/fourier/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.9": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.10": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

@@ -6,9 +6,23 @@
    "from": "s2e",
    "to": "what-causes-tides",
    "anchor": "ch3"
+  },
+  {
+   "from": "s4e",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "moon-phases",
    "links": [

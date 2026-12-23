@@ -56,7 +56,7 @@ const STRINGS = {
     s3metrics: "Kd={kd} · 峰值超调 {overshoot}% · 收敛 {settling} · 误差换向 {crossings} 次",
     s4t: "稳定不是“越快越好”：用三条误解检查自己",
     s4k: "第 4 步 · 调参实验室",
-    s4e: "现在可以同时调 Kp、Ki、Kd。观察响应曲线、控制输出和指标，再回答下面的判断题。每个选项都对应一个真实的工程取舍：速度、超调、噪声和饱和不能同时无限变好。",
+    s4e: "现在可以同时调 Kp、Ki、Kd。观察响应曲线、控制输出和指标，再回答下面的判断题。每个选项都对应一个真实的工程取舍：速度、超调、噪声和饱和不能同时无限变好。耳机里的反馈降噪也有这样的取舍：推得太狠就会啸叫，见<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">《降噪耳机原理》第 6 章</a>。",
     setpointShort: "设定值",
     presetSoft: "温和",
     presetBalanced: "均衡",
@@ -86,7 +86,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>：<a href=\"../step-response/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "Feedback Control · Measure the gap, then choose the push",
@@ -142,7 +143,7 @@ const STRINGS = {
     s3metrics: "Kd={kd} · peak overshoot {overshoot}% · settle {settling} · error reversals {crossings}",
     s4t: "Stable does not mean “as fast as possible”: check three misconceptions",
     s4k: "Step 4 · Tuning lab",
-    s4e: "Now tune Kp, Ki and Kd together. Read the response, control effort and metrics, then answer the check below. Each option is a real engineering trade-off: speed, overshoot, noise and saturation cannot all improve without limit.",
+    s4e: "Now tune Kp, Ki and Kd together. Read the response, control effort and metrics, then answer the check below. Each option is a real engineering trade-off: speed, overshoot, noise and saturation cannot all improve without limit. Feedback inside noise-cancelling headphones faces the same trade-off, and if it pushes too hard it howls; see <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">How Does Noise Cancelling Work?, chapter 6</a>.",
     setpointShort: "Setpoint",
     presetSoft: "Gentle",
     presetBalanced: "Balanced",
@@ -172,7 +173,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>: <a href=\"../step-response/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

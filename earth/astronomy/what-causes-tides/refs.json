@@ -28,6 +28,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p3",
    "to": "resonance",
    "anchor": "step4"
@@ -64,6 +69,15 @@
     {
      "from": "step0",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-calendars-keep-time",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
     }
    ]
   },

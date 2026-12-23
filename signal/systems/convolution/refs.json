@@ -6,6 +6,11 @@
    "from": "s5e",
    "to": "how-the-brain-divides-its-work",
    "anchor": "ch8"
+  },
+  {
+   "from": "s5e",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -104,6 +109,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
     }
    ]
   },

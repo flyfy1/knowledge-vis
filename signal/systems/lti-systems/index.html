@@ -7,7 +7,7 @@
 <title>冲激与 LTI · 给系统一巴掌</title>
 <link rel="stylesheet" href="../../../page-provenance.css">
 <link rel="stylesheet" href="style.css?v=lti-sound-1">
-<script src="i18n.js?v=20261116b"></script>
+<script src="i18n.js?v=20261223a"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
@@ -129,7 +129,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s2k">第 2 步 · h 是指纹</p>
     <h2 data-i18n="s2t">h[n]：认识它，就认识系统对一切输入的回答</h2>
-    <p class="explain" data-i18n-html="s2e">现在给系统录指纹。选一个系统，第一个动作永远一样：<strong>送 δ[n]，把回答记作 h[n]</strong>。然后送进一段真信号 x[n]（灰针）。按第 1 步的分解，x 是若干份冲激分量的和；如果系统是<strong>线性</strong>的，第 k 份分量 x[k]·δ[n−k] 的回答必是 x[k]·h[n−k]（放大 x[k] 倍的那份 h）；如果还是<strong>时不变</strong>的，每份回答都平移 k 步、模样不变。于是输出 = <strong>所有「缩放平移的 h」叠起来</strong>。画里半透明的每一坨就是一份，橙针是总和。图下还有一行对账：同一段输入再按系统定义式直接递推一遍，两条路逐点比——差多少，当场报数。</p>
+    <p class="explain" data-i18n-html="s2e">现在给系统录指纹。选一个系统，第一个动作永远一样：<strong>送 δ[n]，把回答记作 h[n]</strong>。然后送进一段真信号 x[n]（灰针）。按第 1 步的分解，x 是若干份冲激分量的和；如果系统是<strong>线性</strong>的，第 k 份分量 x[k]·δ[n−k] 的回答必是 x[k]·h[n−k]（放大 x[k] 倍的那份 h）；如果还是<strong>时不变</strong>的，每份回答都平移 k 步、模样不变。于是输出 = <strong>所有「缩放平移的 h」叠起来</strong>。画里半透明的每一坨就是一份，橙针是总和。图下还有一行对账：同一段输入再按系统定义式直接递推一遍，两条路逐点比——差多少，当场报数。不送冲激也能学到这个指纹：降噪耳机一边听一边把它估出来，见<a href="../../../tech/home/how-noise-cancelling-works/#ch7">《降噪耳机原理》第 7 章</a>。</p>
     <div class="btn-row" id="s2-sys">
       <button class="btn active" data-sys="ma3" data-i18n="s2sysMa">3 点滑动平均</button>
       <button class="btn" data-sys="acc" data-i18n="s2sysAcc">指数衰减累加器</button>
@@ -323,6 +323,7 @@
       <li data-i18n-html="site.bl.2"><a href="../../control/kalman/">卡尔曼滤波 · 在预测与测量之间称重</a>：<a href="../../control/kalman/#step6">该课第 6 步</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.3"><a href="../convolution/">卷积 · 一步一交互</a>：<a href="../convolution/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a>；<a href="../convolution/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.4"><a href="../frequency-response/">频率响应与滤波 · 按频率挑食的盒子</a>：<a href="../frequency-response/#step8">该课第 8 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../frequency-response/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../tech/home/how-noise-cancelling-works/">降噪耳机原理：声音是怎么被抵消的</a>：<a href="../../../tech/home/how-noise-cancelling-works/#ch7">该文第 7 章</a> → <a href="#step2">本页第 2 步</a></li>
     </ul>
   </div>
 </section>

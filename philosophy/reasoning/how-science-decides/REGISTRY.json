@@ -1,0 +1,240 @@
+{
+  "slug": "how-science-decides",
+  "path": "philosophy/reasoning/how-science-decides/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": {
+    "zh": "可证伪性是什么意思：科学和伪科学怎么区分",
+    "en": "What Is Falsifiability? Science vs Pseudoscience"
+  },
+  "desc": {
+    "zh": "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。",
+    "en": "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience."
+  },
+  "tags": [
+    {
+      "zh": "科学哲学",
+      "en": "Philosophy of Science"
+    },
+    {
+      "zh": "科学史",
+      "en": "History of Science"
+    },
+    {
+      "zh": "证据",
+      "en": "Evidence"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "falsifiability",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "可证伪性：说清什么会证明它错",
+        "en": "Falsifiability: say what would prove it wrong"
+      },
+      "desc": {
+        "zh": "一个说法禁止某些可能看到的结果，看到了就说明它错。禁止得越多越冒险；可证伪不等于是假的，不可证伪不等于没有意义。",
+        "en": "A falsifiable claim forbids something that could be observed. The more it forbids, the more it risks. Falsifiable does not mean false, and unfalsifiable does not mean meaningless."
+      },
+      "aliases": {
+        "zh": [
+          "可证伪性",
+          "可证伪性是什么意思",
+          "可证伪性原则",
+          "波普尔 证伪",
+          "证伪主义"
+        ],
+        "en": [
+          "falsifiability",
+          "what is falsifiability",
+          "falsifiable",
+          "falsifiability in psychology",
+          "Popper falsification"
+        ]
+      },
+      "relatedPages": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "id": "problem-of-induction",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "归纳问题：理论为什么不能被证明",
+        "en": "The problem of induction: why theories cannot be proved"
+      },
+      "desc": {
+        "zh": "有限次观察证明不了“所有”，一个可靠的反例却能推翻它。“以后会像以前”本身也要靠归纳来支持。",
+        "en": "Finite observations cannot prove an “all”, while one reliable counterexample refutes it. That the future resembles the past is itself an induction."
+      },
+      "aliases": {
+        "zh": [
+          "归纳问题",
+          "休谟问题",
+          "黑天鹅 归纳",
+          "归纳",
+          "归纳法"
+        ],
+        "en": [
+          "problem of induction",
+          "Hume's problem",
+          "can a theory be proven",
+          "induction",
+          "inductive reasoning"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "auxiliary-hypotheses-duhem",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "辅助假设：预测错了，错在哪一环",
+        "en": "Auxiliary hypotheses: when a prediction fails, what is wrong?"
+      },
+      "desc": {
+        "zh": "理论要和别的假设一起才能作出预测，失败只说明整套里有错。海王星救回了牛顿，水星没有。",
+        "en": "A theory predicts only together with other assumptions, so failure shows that something in the package is wrong. Neptune rescued Newton. Mercury did not."
+      },
+      "aliases": {
+        "zh": [
+          "辅助假设",
+          "迪昂—奎因论题",
+          "特设性假设",
+          "火神星"
+        ],
+        "en": [
+          "auxiliary hypothesis",
+          "Duhem-Quine thesis",
+          "ad hoc hypothesis",
+          "planet Vulcan"
+        ]
+      },
+      "relatedPages": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "id": "simplicity-model-choice",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "简单性：贴合过去不等于猜中将来",
+        "en": "Simplicity: fitting the past is not predicting the future"
+      },
+      "desc": {
+        "zh": "可调的数越多，贴合得好越不稀奇。用 1766 年已知的行星拟合，再看它猜不猜得中后来发现的行星。",
+        "en": "The more numbers a theory can adjust, the less a good fit means. Fit the planets known in 1766, then test on those found later."
+      },
+      "aliases": {
+        "zh": [
+          "奥卡姆剃刀",
+          "简单的理论更好吗",
+          "提丢斯—波得定则"
+        ],
+        "en": [
+          "Occam's razor",
+          "simplicity in science",
+          "Titius-Bode law"
+        ]
+      },
+      "relatedPages": [
+        "overfitting"
+      ]
+    },
+    {
+      "id": "paradigm-shift",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "范式转移：库恩和拉卡托斯",
+        "en": "Paradigm shift: Kuhn and Lakatos"
+      },
+      "desc": {
+        "zh": "平时照样板解题，解不开的题积多了又有替代，整套才换。拉卡托斯看的是修补有没有带来新预测。",
+        "en": "Scientists solve puzzles by a shared model until stubborn puzzles and a better alternative replace it. Lakatos asks whether the repairs lead to new predictions."
+      },
+      "aliases": {
+        "zh": [
+          "范式转移",
+          "什么是范式转移",
+          "科学革命的结构",
+          "研究纲领"
+        ],
+        "en": [
+          "paradigm shift",
+          "what is a paradigm shift",
+          "Kuhn paradigm",
+          "research programme"
+        ]
+      },
+      "relatedPages": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "id": "demarcation-problem",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "划界问题：科学和伪科学怎么区分",
+        "en": "The demarcation problem: science vs pseudoscience"
+      },
+      "desc": {
+        "zh": "没有一条标准能一刀切开。看一组特征，再对具体的说法看具体的检验。",
+        "en": "No single test separates science from pseudoscience. Look at a group of features, then at how each specific claim did when tested."
+      },
+      "aliases": {
+        "zh": [
+          "划界问题",
+          "科学和伪科学怎么区分",
+          "什么是伪科学",
+          "什么是科学",
+          "科学方法"
+        ],
+        "en": [
+          "demarcation problem",
+          "science vs pseudoscience",
+          "what is pseudoscience",
+          "pseudoscience examples",
+          "scientific method"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "philosophy-of-science-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "科学方法的前沿（2026 年 12 月）",
+        "en": "How science works: the frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "预注册和大规模重做已经在用；预注册提高多少重复率、没法检验的物理理论算不算科学、机器能不能做研究，仍有争议。",
+        "en": "Preregistration and large replications are in use. How much preregistration helps, whether untestable physics is science, and whether machines can do research are still disputed."
+      },
+      "aliases": {
+        "zh": [
+          "弦论算科学吗",
+          "人工智能能做科学研究吗"
+        ],
+        "en": [
+          "is string theory science",
+          "can AI do science",
+          "AI scientist"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "why-we-choose-badly"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "s1e",
+   "to": "how-science-decides",
+   "anchor": "ch5"
+  },
+  {
    "from": "s3e",
    "to": "why-dynasties-cycle",
    "anchor": "ch9"
@@ -77,6 +82,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch5",
      "to": "step1"
     }
    ]
