@@ -384,7 +384,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>：→ <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/density/\">密度</a>",
-  "site.rel.2": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/density/\">密度</a>"
 };
