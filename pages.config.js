@@ -333,6 +333,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-planes-fly",
   "what-a-neural-network-is",
   "from-truth-tables-to-an-alu",
+  "how-the-immune-system-decides",
   "scarcity-moves"
 ];
 
@@ -2740,6 +2741,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
     tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "热传导", en: "Heat Conduction" }, { zh: "食品科学", en: "Food Science" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
+  },
+  {
+    slug: "how-the-immune-system-decides",
+    title: { zh: "免疫系统怎么分清敌我", en: "How the Immune System Works: Telling Friend from Foe" },
+    desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
+    tags: [{ zh: "免疫学", en: "Immunology" }, { zh: "过敏与自身免疫", en: "Allergy & Autoimmunity" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-the-immune-system-decides/", created: "2026-12-23"
   },
   {
     slug: "what-exercise-changes",

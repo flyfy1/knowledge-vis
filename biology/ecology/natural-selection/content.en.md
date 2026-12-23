@@ -61,7 +61,7 @@ nav2: 2 How strong
 ::: html step2-1
 :::
 
-This step answers: what decides how fast the colour ratio changes? Each generation dark has an advantage ratio r = w_dark / w_light over light. The log-odds of the dark share, logit(p) = ln(p/(1 − p)), rises by exactly ln r per generation, so going from p₀ to p takes [logit(p) − logit(p₀)] / ln r generations. The bigger the ratio the faster the change. The orange line is the dark-share curve for the current settings (starting at 1%) and the readout gives the generations needed to reach 50% and 90%. {#s2e .explain}
+This step answers: what decides how fast the colour ratio changes? Each generation dark has an advantage ratio r = w_dark / w_light over light. The log-odds of the dark share, logit(p) = ln(p/(1 − p)), rises by exactly ln r per generation, so going from p₀ to p takes [logit(p) − logit(p₀)] / ln r generations. The bigger the ratio the faster the change. The orange line is the dark-share curve for the current settings (starting at 1%) and the readout gives the generations needed to reach 50% and 90%. The same mix of random change and selection runs inside your body, where antibodies improve this way within weeks; see [[how-the-immune-system-decides#ch6|How the Immune System Works: Telling Friend from Foe, chapter 6]]. {#s2e .explain}
 
 ::: html step2-2
 s2o: Move the bark from 0.5 to 1: r grows from 1 and the generations needed fall sharply; raise the predation strength k for the same effect; at b = 0.5, r = 1 and nothing ever changes.

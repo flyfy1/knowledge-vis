@@ -95,8 +95,7 @@ const R = json('REGISTRY.json');
 ok('title', R.title.en === 'How the Immune System Works: Telling Friend from Foe' && R.title.zh === '免疫系统怎么分清敌我');
 ok('description length', R.desc.en.length <= 165, R.desc.en.length);
 ok('at most 6 concepts plus the frontier', R.concepts.length <= 7 && R.concepts.every(c => new RegExp(`id="${c.anchor.slice(1)}"`).test(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'))));
-// Holds for a draft; the registrar flips it when "status": "live" is added.
-ok('draft has no status', !('status' in json('page.json')));
+ok('registered as live', json('page.json').status === 'live');
 
 console.log(`${n - fails}/${n} model checks passed`);
 process.exit(fails ? 1 : 0);

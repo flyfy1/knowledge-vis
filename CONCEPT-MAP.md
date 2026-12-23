@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1487 个概念 · 2631 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1494 个概念 · 2642 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3111,6 +3111,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 遗忘曲线 / The forgetting curve | ../psychology/cognition/why-we-forget/#ch1 | why-we-forget |
 | 冈珀茨—梅克姆定律：死亡率每八年翻倍 / The Gompertz–Makeham law: mortality doubles every eight years | ../health/body/why-we-age/#ch1 | why-we-age |
 | 习惯与目标导向行为：结果贬值之后还做不做 / Habits and goal-directed action: do you still act once the outcome is devalued? | ../psychology/behaviour/how-habits-form/#ch1 | how-habits-form |
+| 先天免疫和适应性免疫 / Innate and adaptive immunity | ../health/body/how-the-immune-system-decides/#ch1 | how-the-immune-system-decides |
 | 生活评价与体验幸福感：快乐的两种量法 / Life evaluation and experienced well-being: two ways to measure happiness | ../psychology/emotion/what-makes-people-happy/#ch1 | what-makes-people-happy |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
@@ -3137,10 +3138,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二次免疫应答与记忆细胞 / Secondary response and memory cells | ../biology/body/how-vaccines-work/#ch2 | how-vaccines-work |
 | 纹状体与多巴胺：预测误差怎样把动作刻进去 / Striatum and dopamine: how prediction errors stamp in an action | ../psychology/behaviour/how-habits-form/#ch2 | how-habits-form |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
+| V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 酒精的零级消除 / Zero-order elimination of alcohol | ../biology/body/body-in-balance/#ch3 | body-in-balance |
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
+| 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
 | 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
@@ -3153,6 +3156,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 间隔效应 / The spacing effect | ../psychology/cognition/why-we-forget/#ch3 | why-we-forget |
 | 替代终点：指标好了，人未必好 / Surrogate endpoints: a better number is not a healthier person | ../health/evidence/how-to-read-a-medical-study/#ch4 | how-to-read-a-medical-study |
 | 词汇爆发：不需要开关的加速 / The vocabulary spurt: acceleration without a switch | ../childhood/learning/how-children-learn-to-talk/#ch3 | how-children-learn-to-talk |
+| 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | ../health/body/how-the-immune-system-decides/#ch6 | how-the-immune-system-decides |
 | 旁观者效应与责任分散 / The bystander effect and diffusion of responsibility | ../psychology/social/why-we-go-along/#ch5 | why-we-go-along |
 | 共同调节：静止脸、失配与修复 / Co-regulation: the still face, mismatch and repair | ../childhood/mind/why-children-melt-down/#ch4 | why-children-melt-down |
 | 肝酶相互作用、西柚汁与前药 / Liver enzyme interactions, grapefruit juice, and prodrugs | ../health/medicine/how-drugs-work/#ch6 | how-drugs-work |
@@ -3168,6 +3172,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
+| 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
@@ -3194,6 +3199,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
 | 药理学前沿：超越小分子钥匙（2026） / Pharmacology frontier: beyond small-molecule keys (2026) | ../health/medicine/how-drugs-work/#ch10 | how-drugs-work |
 | 复习工作量与目标保持率 / Review workload and target retention | ../psychology/cognition/why-we-forget/#ch6 | why-we-forget |
+| 免疫耐受与自身免疫 / Immune tolerance and autoimmune disease | ../health/body/how-the-immune-system-decides/#ch9 | how-the-immune-system-decides |
 | 从众研究的前沿：线上的从众（2026） / The frontier of conformity research: conformity online (2026) | ../psychology/social/why-we-go-along/#ch10 | why-we-go-along |
 | 剂量—反应与治疗窗 / Dose–response and the therapeutic window | ../biology/body/body-in-balance/#ch6 | body-in-balance |
 | 需要的接种率：阈值 ÷ 效力 / Coverage needed: threshold ÷ efficacy | ../biology/body/how-vaccines-work/#ch6 | how-vaccines-work |
@@ -3203,6 +3209,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
+| 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 测试效应（提取练习） / The testing effect (retrieval practice) | ../psychology/cognition/why-we-forget/#ch7 | why-we-forget |
 | 保护消退与加强针 / Waning protection and boosters | ../biology/body/how-vaccines-work/#ch7 | how-vaccines-work |
@@ -4254,7 +4261,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-344 个页面拥有 1484 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+345 个页面拥有 1491 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film
 
@@ -7580,6 +7587,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | `food/cooking/why-cooking-times-vary/#ch6` |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
+
+### 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+`health/body/how-the-immune-system-decides/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 先天免疫和适应性免疫 / Innate and adaptive immunity | `health/body/how-the-immune-system-decides/#ch1` |
+| V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | `health/body/how-the-immune-system-decides/#ch3` |
+| 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | `health/body/how-the-immune-system-decides/#ch5` |
+| 亲和力成熟：抗体越打越准 / Affinity maturation: how antibodies improve | `health/body/how-the-immune-system-decides/#ch6` |
+| 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | `health/body/how-the-immune-system-decides/#ch8` |
+| 免疫耐受与自身免疫 / Immune tolerance and autoimmune disease | `health/body/how-the-immune-system-decides/#ch9` |
+| 免疫学的前沿（2026） / The frontier of immunology (2026) | `health/body/how-the-immune-system-decides/#ch10` |
 
 ### 运动到底改变了身体什么 / What Exercise Changes in the Body
 

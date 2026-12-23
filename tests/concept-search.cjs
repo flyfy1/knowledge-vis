@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-the-immune-system-decides (2026-12-23, health/body).
+const IM = 'health/body/how-the-immune-system-decides/';
+chapters.push(
+  ['免疫系统怎么工作', 'how does the immune system work', IM + '#ch1'],
+  ['抗体多样性', 'antibody diversity', IM + '#ch3'],
+  ['克隆选择', 'clonal selection', IM + '#ch5'],
+  ['亲和力成熟', 'affinity maturation', IM + '#ch6'],
+  ['为什么会过敏', 'what causes allergies', IM + '#ch8'],
+  ['自身免疫病', 'what causes autoimmune disease', IM + '#ch9'],
+);
 // from-truth-tables-to-an-alu (2026-12-23, computing/foundations).
 const TT = 'computing/foundations/from-truth-tables-to-an-alu/';
 chapters.push(

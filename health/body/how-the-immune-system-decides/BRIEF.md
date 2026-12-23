@@ -79,3 +79,9 @@ Verdict: READY. This section replaces the **check** marks above.
 - Date-sensitive (ch10): CAR-T application for stiff person syndrome (FDA target date 15 June 2027); melanoma vaccine approval and overall survival.
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: models, zh/en text, selected facts, browser at 1280, 390 and 320
+
+## Status 2026-12-23 (registrar)
+
+Registered as health/body, stage senior. All 11 proposed edges added after checking each against its chapter. Back-links added on
+how-vaccines-work (ch1, ch2), body-in-balance (ch5), natural-selection (step 2), counting-permutations (step 2) and how-drugs-work (ch7).
+Not added: why-we-age ch6 (its subject is chronic inflammation from senescent cells; ch7 here is about acute infection).

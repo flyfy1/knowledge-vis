@@ -53,14 +53,60 @@
    "anchor": "step3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-vaccines-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-drugs-work",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "counting-permutations",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-vaccines-work",
-  "counting-permutations",
-  "natural-selection",
   "bayes-diagnostics",
-  "why-we-age",
-  "how-drugs-work"
+  "why-we-age"
  ],
  "bindings": [
   "ch2.fits",

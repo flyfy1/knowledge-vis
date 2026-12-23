@@ -332,11 +332,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "The Body",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../../biology/body/body-in-balance/#ch5\">its chapter 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>: <a href=\"../../../biology/body/how-vaccines-work/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../../biology/body/how-vaccines-work/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>: <a href=\"../../medicine/how-drugs-work/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../probability/basics/counting-permutations/\">Permutations & Combinations · Counting How Many Ways</a>: <a href=\"../../../probability/basics/counting-permutations/#step2\">its step 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/counting-permutations/\">Permutations & Combinations · Counting How Many Ways</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
-  "site.rel.5": "<a href=\"../why-we-age/\">Why We Age</a>",
-  "site.rel.6": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>"
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
+  "site.rel.2": "<a href=\"../why-we-age/\">Why We Age</a>"
 };

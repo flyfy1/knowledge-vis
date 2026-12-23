@@ -332,11 +332,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "身体",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../../biology/body/body-in-balance/#ch5\">该文第 5 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>：<a href=\"../../../biology/body/how-vaccines-work/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../biology/body/how-vaccines-work/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../medicine/how-drugs-work/\">药是怎么起作用的</a>：<a href=\"../../medicine/how-drugs-work/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/basics/counting-permutations/\">排列与组合 · 数清楚有多少种</a>：<a href=\"../../../probability/basics/counting-permutations/#step2\">该课第 2 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/counting-permutations/\">排列与组合 · 数清楚有多少种</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>",
-  "site.rel.5": "<a href=\"../why-we-age/\">人为什么会变老</a>",
-  "site.rel.6": "<a href=\"../../medicine/how-drugs-work/\">药是怎么起作用的</a>"
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>",
+  "site.rel.2": "<a href=\"../why-we-age/\">人为什么会变老</a>"
 };

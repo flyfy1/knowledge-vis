@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1487,
-    "edges": 2631,
+    "nodes": 1494,
+    "edges": 2642,
     "trails": 14,
     "questions": 124,
-    "fragments": 315
+    "fragments": 316
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6349,6 +6349,100 @@
         "pg-wal-full-page-writes",
         "pg-aio-skipscan-pgvector-frontier",
         "pg-diagnostic-checklist"
+      ]
+    },
+    {
+      "concept": "innate-vs-adaptive-immunity",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "vdj-recombination",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "clonal-selection",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "clonal-selection",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "affinity-maturation",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "affinity-maturation",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
+      ]
+    },
+    {
+      "concept": "allergy-ige-mast-cells",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "self-tolerance-autoimmunity",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "immunology-frontier",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
       ]
     },
     {
@@ -16342,13 +16436,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3312753,
+  "sizeBytes": 3325552,
   "questionsBytes": 173006,
-  "combinedBytes": 3485759,
-  "indexBytes": 59819,
+  "combinedBytes": 3498558,
+  "indexBytes": 60070,
   "chunkBytes": {
     "math.nodes": 67019,
-    "math.edges": 203042,
+    "math.edges": 203587,
     "math.questions": 36438,
     "waves.nodes": 74385,
     "waves.edges": 158983,
@@ -16360,13 +16454,13 @@
     "systems.edges": 117189,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
-    "measurement.edges": 183833,
+    "measurement.edges": 184878,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
     "matter.edges": 89624,
     "matter.questions": 7898,
-    "life.nodes": 106611,
-    "life.edges": 91200,
+    "life.nodes": 111847,
+    "life.edges": 96884,
     "life.questions": 2806,
     "earth.nodes": 41408,
     "earth.edges": 75386,
@@ -16381,12 +16475,12 @@
     "tech.edges": 103872,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 56125,
-    "titles.en": 65699
+    "titles.zh": 56392,
+    "titles.en": 66001
   },
   "titleBytes": {
-    "zh": 56125,
-    "en": 65699
+    "zh": 56392,
+    "en": 66001
   },
-  "upfrontBytes": 125518
+  "upfrontBytes": 126071
 }
