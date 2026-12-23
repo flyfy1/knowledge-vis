@@ -2982,8 +2982,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-numbers-lie-20261111",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
-      "previousSourceRevision": "cbb7f3e5b80396c78ce3e483b7ce94895d3c36bc",
+      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：辛普森悖论、平均数与中位数、幸存者偏差、均值回归、基础比率、多重比较、相对风险与古德哈特定律",
         "en": "Whole essay written from scratch: Simpson’s paradox, mean versus median, survivorship bias, regression to the mean, base rates, multiple comparisons, relative risk and Goodhart’s law"
@@ -4776,7 +4776,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec",
+      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4784,7 +4784,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",
@@ -4878,7 +4879,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-see-inside-the-body-20261210",
       "kind": "original",
-      "sourceRevision": "16619ab17fef4ba36c779d0dd1addffc45a33aa6",
+      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
       "scope": {
         "zh": "整篇长文从零编写：X 光、CT、B 超和核磁是怎么看见身体里面的",
         "en": "Whole essay written from scratch: How X-rays, CT, Ultrasound and MRI See Inside the Body"
@@ -4886,7 +4887,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "tech/medical/how-we-see-inside-the-body/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "16619ab17fef4ba36c779d0dd1addffc45a33aa6"
     },
     "why-cooking-times-vary": {
       "developer": "Claude Code",
@@ -5199,7 +5201,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "be7b8ae8e29fdd043cb85a5d41345497b09a3e74",
+      "sourceRevision": "d42ccffa2270c2ef560241676c878a011d3038ff",
       "previousSourceRevision": "be7b8ae8e29fdd043cb85a5d41345497b09a3e74",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
