@@ -1,0 +1,72 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-arguments-work",
+ "refs": [
+  {
+   "from": "ch3.p3",
+   "to": "switches-that-compute",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "numbers-lie",
+   "anchor": "c6"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "ethics-decisions",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-a-chatbot-writes",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "numbers-lie",
+   "anchor": "c10"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "switches-that-compute",
+  "how-we-know-what-causes-what",
+  "bayes-updating",
+  "numbers-lie",
+  "why-we-go-along",
+  "ethics-decisions",
+  "probability-frequency",
+  "how-a-chatbot-writes"
+ ],
+ "bindings": [
+  "ch4.strict",
+  "ch4.loose",
+  "ch4.gap",
+  "ch4.bad",
+  "ch5.queue",
+  "ch5.promo",
+  "ch5.indep",
+  "ch5.copied",
+  "ch5.worth",
+  "ch8.p5",
+  "ch8.p9",
+  "ch8.p95",
+  "ch8.half"
+ ]
+}

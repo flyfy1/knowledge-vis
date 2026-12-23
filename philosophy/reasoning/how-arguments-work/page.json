@@ -1,0 +1,27 @@
+{
+  "slug": "how-arguments-work",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；哲学上的说法和实验结果在写作时对照过公开来源，清单见 BRIEF.md；模型的判断由页面代码算出，并用另一种算法在测试里重算过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话评审并修改；没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Philosophical claims and experimental results were checked against published sources while writing, listed in BRIEF.md. The models’ verdicts come from the page’s own code and are recomputed in tests with a different algorithm. Reviewed and corrected on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session. No human expert has reviewed it."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["pct", "pts", "of", "sep", "list", "step"],
+    "ch3.s": ["P", "nP", "Q", "nQ", "R", "nR"],
+    "ch3.t": ["one", "and", "or", "if", "iff", "off"],
+    "ch3.say": ["valid", "bad", "circle", "clash"],
+    "ch4.t": ["A", "E", "I", "O"],
+    "ch4.n": ["S", "M", "P"],
+    "ch4.w": ["S", "M", "P"],
+    "ch4.say": ["valid", "bad", "void", "clash"],
+    "ch5.say": ["none", "zero", "copy", "free"],
+    "ch8.say": ["weak", "real", "moot"],
+    "ch11.l": ["v", "a", "b", "c", "d", "e", "f"],
+    "ch11.st": ["up", "down"],
+    "ch11.say": ["up", "down"]
+  }
+}
