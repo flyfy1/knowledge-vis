@@ -6,6 +6,11 @@
    "from": "s2e",
    "to": "why-planes-fly",
    "anchor": "ch7"
+  },
+  {
+   "from": "s5e",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -33,6 +38,19 @@
     {
      "from": "ch1",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch7",
+     "to": "step5"
     }
    ]
   }

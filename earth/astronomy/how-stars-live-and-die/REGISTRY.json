@@ -1,0 +1,94 @@
+{
+  "slug": "how-stars-live-and-die",
+  "path": "earth/astronomy/how-stars-live-and-die/",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "title": { "zh": "恒星的一生", "en": "The Life Cycle of a Star: How Stars Live and Die" },
+  "desc": { "zh": "恒星是一团被自身引力往里压、又被炽热气体往外顶的气体球。燃料用完以后，出生时的质量决定它变成白矮星、中子星还是黑洞。这篇用五个能动手的模型，讲清恒星的一生。", "en": "A star is gravity held off by hot gas. When the fuel runs out, its mass decides the ending: white dwarf, neutron star or black hole. With five working models." },
+  "tags": [
+    { "zh": "恒星", "en": "Stars" },
+    { "zh": "天体物理", "en": "Astrophysics" },
+    { "zh": "恒星演化", "en": "Stellar Evolution" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "hydrostatic-equilibrium-star",
+      "anchor": "#ch2",
+      "title": { "zh": "流体静力平衡：恒星为什么稳", "en": "Hydrostatic equilibrium: why stars are stable" },
+      "desc": { "zh": "每一层气体的压强托着上面的重量。中心太热就膨胀变冷，聚变随之减慢，所以恒星会自己调回平衡；没有燃料时，它越丢能量越热。", "en": "Gas pressure at every depth carries the weight above. If the centre is too hot it swells, cools and burns more slowly, so a star corrects itself; without fuel, losing energy makes it hotter." },
+      "aliases": {
+        "zh": ["流体静力平衡", "恒星靠什么撑住自己", "恒星是怎么形成的", "原恒星", "金斯质量", "太阳为什么不会爆炸"],
+        "en": ["hydrostatic equilibrium", "what holds a star up", "how are stars formed", "how do stars form", "protostar", "Jeans mass", "why doesn't the Sun explode"]
+      },
+      "relatedPages": ["gravity-orbits", "kinetic-theory", "why-fusion-is-hard", "how-a-reactor-stays-critical"]
+    },
+    {
+      "id": "main-sequence-lifetime",
+      "anchor": "#ch3",
+      "title": { "zh": "主序寿命：越重越短命", "en": "Main-sequence lifetime: heavy stars die young" },
+      "desc": { "zh": "燃料和质量成正比，亮度大约和质量的三次方以上成正比，所以越重的恒星越短命。亮度由光漏得多快决定，聚变负责补上。", "en": "Fuel grows in step with mass but brightness grows as its cube or faster, so heavy stars burn out first. The leak of light sets the brightness; fusion makes up the loss." },
+      "aliases": {
+        "zh": ["主序星", "恒星的寿命", "太阳还能活多久", "为什么大质量恒星寿命短", "质光关系"],
+        "en": ["main sequence star", "how long do stars live", "lifetime of a star", "why do massive stars die young", "mass–luminosity relation", "how long will the Sun last"]
+      },
+      "relatedPages": ["blackbody-radiation", "why-fusion-is-hard"]
+    },
+    {
+      "id": "hertzsprung-russell-diagram",
+      "anchor": "#ch4",
+      "title": { "zh": "赫罗图与星团定年", "en": "The Hertzsprung–Russell diagram and cluster ages" },
+      "desc": { "zh": "把恒星按表面温度和光度画在一张图上，主序、巨星和白矮星各成一群。星团的主序从上往下缩短，转折点给出年龄。", "en": "Plot stars by surface temperature and luminosity and they group into the main sequence, giants and white dwarfs. In a cluster the main sequence shortens from the top, and the turn-off gives the age." },
+      "aliases": {
+        "zh": ["赫罗图", "赫罗图怎么看", "红巨星", "恒星的颜色和温度", "主序转折点", "星团年龄"],
+        "en": ["HR diagram", "how to read an HR diagram", "red giant", "main sequence turn-off", "star cluster age", "what do star colors mean"]
+      },
+      "relatedPages": ["blackbody-radiation"]
+    },
+    {
+      "id": "white-dwarf-degeneracy",
+      "anchor": "#ch6",
+      "title": { "zh": "白矮星、简并压与钱德拉塞卡极限", "en": "White dwarfs, degeneracy pressure and the Chandrasekhar limit" },
+      "desc": { "zh": "挤紧的电子即使在零度也会往外顶，白矮星靠它撑住，越重越小。电子接近光速后缩小不再有用，质量上限大约是 1.4 个太阳。", "en": "Packed electrons push back even at zero temperature and hold up a white dwarf, which shrinks as it gains mass. Near light speed shrinking stops helping, so there is a limit of about 1.4 solar masses." },
+      "aliases": {
+        "zh": ["白矮星", "太阳最后会变成什么", "电子简并压", "钱德拉塞卡极限", "太阳的结局"],
+        "en": ["white dwarf", "what will happen to the Sun", "electron degeneracy pressure", "Chandrasekhar limit", "will the Sun explode", "how will the Sun die"]
+      },
+      "relatedPages": ["atomic-structure", "why-atoms-stick-together"]
+    },
+    {
+      "id": "core-collapse-supernova",
+      "anchor": "#ch8",
+      "title": { "zh": "核心塌缩超新星与中子星", "en": "Core-collapse supernovae and neutron stars" },
+      "desc": { "zh": "铁核不再放出能量，超过极限后不到一秒塌成中子星或黑洞，中微子帮忙把外层炸开；之后几个月的光来自镍-56 和钴-56 的衰变。", "en": "An iron core gives no energy; past its limit it collapses in under a second to a neutron star or black hole, and neutrinos help blow off the rest. Decaying nickel-56 and cobalt-56 light the months after." },
+      "aliases": {
+        "zh": ["超新星", "超新星是什么", "中子星", "脉冲星", "超新星1987A", "大质量恒星的结局"],
+        "en": ["supernova", "what is a supernova", "how do stars die", "neutron star", "pulsar", "SN 1987A", "why do stars explode"]
+      },
+      "relatedPages": ["what-is-a-black-hole", "why-fusion-is-hard", "how-a-reactor-stays-critical"]
+    },
+    {
+      "id": "stellar-nucleosynthesis",
+      "anchor": "#ch9",
+      "title": { "zh": "恒星核合成：元素从哪来", "en": "Stellar nucleosynthesis: where elements come from" },
+      "desc": { "zh": "大爆炸只留下氢、氦和一点锂。恒星一层层聚变到铁附近，超新星和中子星并合造出并抛出其余元素，成为后来恒星、行星和人体的原料。", "en": "The Big Bang left hydrogen, helium and a trace of lithium. Stars fuse up to about iron, and supernovae and neutron-star mergers make and scatter the rest, the raw material of later stars, planets and people." },
+      "aliases": {
+        "zh": ["元素是怎么来的", "我们都是星尘", "恒星核合成", "为什么聚变到铁就停", "金子从哪来"],
+        "en": ["nucleosynthesis", "where do elements come from", "we are made of stardust", "why does fusion stop at iron", "B2FH", "where does gold come from"]
+      },
+      "relatedPages": ["why-fusion-is-hard", "atomic-structure", "cosmology-expansion"]
+    },
+    {
+      "id": "stellar-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "恒星研究的前沿（2026）", "en": "Open questions about stars (2026)" },
+      "desc": { "zh": "白矮星结晶、超新星 1987A 的残留天体已有证据；直接塌缩成黑洞、Ia 型的起爆方式、黑洞质量空缺和第一代恒星仍有争论。", "en": "White dwarfs crystallise and SN 1987A left something behind; stars collapsing without a supernova, how type Ia ignite, the black hole mass gap and the first stars are still open." },
+      "aliases": {
+        "zh": ["第一代恒星", "失败的超新星", "参宿四会爆炸吗", "对不稳定超新星"],
+        "en": ["Population III stars", "first stars", "failed supernova", "will Betelgeuse explode", "pair-instability gap"]
+      },
+      "relatedPages": ["what-is-a-black-hole"]
+    }
+  ]
+}

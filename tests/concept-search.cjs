@@ -1170,6 +1170,36 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-an-engine-moves-a-car (2026-12-23, tech/vehicles).
+const CAR = 'tech/vehicles/how-an-engine-moves-a-car/';
+chapters.push(
+  ['压缩比', 'four-stroke engine', CAR + '#ch2'],
+  ['扭矩和马力的区别', 'torque vs horsepower', CAR + '#ch4'],
+  ['电动机的工作原理', 'how does an electric motor work', CAR + '#ch5'],
+  ['为什么市区油耗高', 'gas vs electric cars', CAR + '#ch6'],
+  ['动能回收', 'regenerative braking', CAR + '#ch7'],
+  ['电车碳排放', 'well-to-wheel', CAR + '#ch8'],
+);
+// how-the-brain-divides-its-work (2026-12-23, psychology/cognition).
+const BRAIN = 'psychology/cognition/how-the-brain-divides-its-work/';
+chapters.push(
+  ['小脑的作用', 'lobes of the brain', BRAIN + '#ch1'],
+  ['双重分离', 'double dissociation', BRAIN + '#ch3'],
+  ['神经可塑性', 'neuroplasticity', BRAIN + '#ch5'],
+  ['左脑右脑', 'left brain vs right brain', BRAIN + '#ch6'],
+  ['功能核磁共振', 'fMRI', BRAIN + '#ch8'],
+  ['默认模式网络', 'default mode network', BRAIN + '#ch9'],
+);
+// how-stars-live-and-die (2026-12-23, earth/astronomy).
+const STARS = 'earth/astronomy/how-stars-live-and-die/';
+chapters.push(
+  ['流体静力平衡', 'hydrostatic equilibrium', STARS + '#ch2'],
+  ['主序星', 'main sequence star', STARS + '#ch3'],
+  ['赫罗图', 'HR diagram', STARS + '#ch4'],
+  ['白矮星', 'white dwarf', STARS + '#ch6'],
+  ['中子星', 'neutron star', STARS + '#ch8'],
+  ['元素是怎么来的', 'where do elements come from', STARS + '#ch9'],
+);
 // how-languages-change (2026-12-23, language/change).
 const LC = 'language/change/how-languages-change/';
 chapters.push(

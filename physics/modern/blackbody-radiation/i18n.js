@@ -28,7 +28,7 @@ const STR = {
     nav2: "2 维恩位移",
     s2step: "第 2 步 · ",
     s2k: "维恩位移",
-    s2e: "<b>这一步回答：峰值波长与温度是什么关系？</b>λ<sub>max</sub>·T = b 是常数，所以温度翻倍，峰值波长减半（双对数图上是一条斜线）。人体约 310 K，峰在红外约 9.3 µm；钨丝约 2800 K，峰仍在红外；太阳表面约 5772 K，峰在可见光中部。读数同时给出公式值和在普朗克曲线上逐点找到的最大值，二者相符。",
+    s2e: "<b>这一步回答：峰值波长与温度是什么关系？</b>λ<sub>max</sub>·T = b 是常数，所以温度翻倍，峰值波长减半（双对数图上是一条斜线）。人体约 310 K，峰在红外约 9.3 µm；钨丝约 2800 K，峰仍在红外；太阳表面约 5772 K，峰在可见光中部。读数同时给出公式值和在普朗克曲线上逐点找到的最大值，二者相符。天文学家怎样用颜色和亮度给恒星排队，见<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch4\">《恒星的一生》第 4 章</a>。",
     s2cv: "峰值波长随温度变化的双对数曲线，标出人体、灯丝、太阳",
     pBody: "人体 310 K",
     pBulb: "灯丝 2800 K",
@@ -95,13 +95,14 @@ const STR = {
     "site.crumb.sub": "近代物理",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">该文第 7 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
-    "site.bl.6": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step0\">该课第 0 步</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.7": "<a href=\"../../optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../optics/why-the-sky-is-blue/#ch3\">该文第 3 章</a>；<a href=\"../../optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.2": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">恒星的一生</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch11\">该文第 11 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/astronomy/kepler-orbits/\">轨道运动 · 椭圆、速度与凌日</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.6": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">该文第 7 章</a>；<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
+    "site.bl.7": "<a href=\"../photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../photoelectric-effect/#step0\">该课第 0 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.8": "<a href=\"../../optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../optics/why-the-sky-is-blue/#ch3\">该文第 3 章</a>；<a href=\"../../optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">该文第 1 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -130,7 +131,7 @@ const STR = {
     nav2: "2 Wien shift",
     s2step: "Step 2 · ",
     s2k: "Wien displacement",
-    s2e: "<b>This step answers: how is the peak wavelength tied to the temperature?</b> λ<sub>max</sub>·T = b is a constant, so doubling T halves the peak wavelength (a straight line on log–log axes). The human body at about 310 K peaks in the infrared near 9.3 µm; a tungsten filament at about 2800 K still peaks in the infrared; the Sun’s surface at about 5772 K peaks mid-visible. The readout gives both the formula value and the maximum found point by point on the Planck curve; they agree.",
+    s2e: "<b>This step answers: how is the peak wavelength tied to the temperature?</b> λ<sub>max</sub>·T = b is a constant, so doubling T halves the peak wavelength (a straight line on log–log axes). The human body at about 310 K peaks in the infrared near 9.3 µm; a tungsten filament at about 2800 K still peaks in the infrared; the Sun’s surface at about 5772 K peaks mid-visible. The readout gives both the formula value and the maximum found point by point on the Planck curve; they agree. For how astronomers sort stars by colour and brightness, see <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch4\">How Stars Live and Die, chapter 4</a>.",
     s2cv: "Log–log curve of peak wavelength versus temperature marking body, filament and Sun",
     pBody: "Body 310 K",
     pBulb: "Filament 2800 K",
@@ -197,13 +198,14 @@ const STR = {
     "site.crumb.sub": "Modern Physics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">its chapter 7</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
-    "site.bl.6": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step0\">its step 0</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.7": "<a href=\"../../optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../optics/why-the-sky-is-blue/#ch3\">its chapter 3</a>; <a href=\"../../optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.2": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch11\">its chapter 11</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Orbital Motion · Ellipses, Speed & Transits</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../../earth/climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../earth/climate/why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.6": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch7\">its chapter 7</a>; <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch13\">its chapter 13</a>",
+    "site.bl.7": "<a href=\"../photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../photoelectric-effect/#step0\">its step 0</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.8": "<a href=\"../../optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../optics/why-the-sky-is-blue/#ch3\">its chapter 3</a>; <a href=\"../../optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch1\">its chapter 1</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

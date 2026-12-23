@@ -60,7 +60,7 @@ s2step: "Step 2 · "
 s2k: Wien displacement
 :::
 
-<b>This step answers: how is the peak wavelength tied to the temperature?</b> λ<sub>max</sub>·T = b is a constant, so doubling T halves the peak wavelength (a straight line on log–log axes). The human body at about 310 K peaks in the infrared near 9.3 µm; a tungsten filament at about 2800 K still peaks in the infrared; the Sun’s surface at about 5772 K peaks mid-visible. The readout gives both the formula value and the maximum found point by point on the Planck curve; they agree. {#s2e .explain}
+<b>This step answers: how is the peak wavelength tied to the temperature?</b> λ<sub>max</sub>·T = b is a constant, so doubling T halves the peak wavelength (a straight line on log–log axes). The human body at about 310 K peaks in the infrared near 9.3 µm; a tungsten filament at about 2800 K still peaks in the infrared; the Sun’s surface at about 5772 K peaks mid-visible. The readout gives both the formula value and the maximum found point by point on the Planck curve; they agree. For how astronomers sort stars by colour and brightness, see [[how-stars-live-and-die#ch4|How Stars Live and Die, chapter 4]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Log–log curve of peak wavelength versus temperature marking body, filament and Sun

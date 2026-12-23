@@ -16,7 +16,7 @@ nav0: 0 Sideways force
 ::: html step0-1
 :::
 
-This step answers: which way does a magnetic field push a moving charge? The **Lorentz force** is F = q v × B. Here B points straight out of the screen (the small dots) and the particle moves in the screen plane, so |F| = q v B and F is perpendicular to the velocity v. The dot is a positive charge, the cyan arrow is v, the orange arrow is F, and the dashed arc shows where the force starts to carry it. {#s0e .explain}
+This step answers: which way does a magnetic field push a moving charge? The **Lorentz force** is F = q v × B. Here B points straight out of the screen (the small dots) and the particle moves in the screen plane, so |F| = q v B and F is perpendicular to the velocity v. The dot is a positive charge, the cyan arrow is v, the orange arrow is F, and the dashed arc shows where the force starts to carry it. The same force on the current in a wire is what turns an electric motor; see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. {#s0e .explain}
 
 ::: html step0-2
 s0o: Drag the velocity angle and watch the orange arrow stay at 90° to the cyan one; make q negative and the force reverses; set q to 0 and it disappears.

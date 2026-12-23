@@ -3,6 +3,11 @@
  "page": "atomic-structure",
  "refs": [
   {
+   "from": "s2model",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch6"
+  },
+  {
    "from": "s3e",
    "to": "periodic-trends",
    "anchor": "step0"
@@ -67,6 +72,15 @@
     {
      "from": "step5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
     }
    ]
   },

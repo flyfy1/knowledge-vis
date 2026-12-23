@@ -1,0 +1,257 @@
+{
+  "slug": "how-the-brain-divides-its-work",
+  "path": "psychology/cognition/how-the-brain-divides-its-work/",
+  "category": "psychology",
+  "subtopic": "cognition",
+  "stage": "senior",
+  "title": {
+    "zh": "大脑是怎么分工的",
+    "en": "Parts of the Brain and What They Do"
+  },
+  "desc": {
+    "zh": "大脑各个区域管什么，又是怎么查出来的？从额叶、顶叶、颞叶、枕叶讲起，说清脑损伤病例、身体地图、左脑右脑、裂脑实验和彩色脑图，再教你读“某区管某事”的新闻。",
+    "en": "What does each part of the brain do, and how do we know? The four lobes, left brain vs right brain, split-brain patients and what fMRI really measures."
+  },
+  "tags": [
+    {
+      "zh": "脑科学",
+      "en": "Neuroscience"
+    },
+    {
+      "zh": "左脑右脑",
+      "en": "Left & Right Brain"
+    },
+    {
+      "zh": "脑成像",
+      "en": "Brain Imaging"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "brain-regions-overview",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "大脑各个区域的功能：四个叶、小脑和脑干",
+        "en": "Parts of the brain and their functions: lobes, cerebellum, brainstem"
+      },
+      "desc": {
+        "zh": "额叶、顶叶、颞叶、枕叶、小脑和脑干各自比较擅长什么，以及“只用了 10%”为什么不对。",
+        "en": "What the frontal, parietal, temporal and occipital lobes, cerebellum and brainstem are good at, and why the 10% claim is wrong."
+      },
+      "aliases": {
+        "zh": [
+          "大脑各个区域的功能",
+          "大脑结构图",
+          "额叶是管什么的",
+          "额叶 顶叶 颞叶 枕叶",
+          "小脑的作用",
+          "人只用了大脑的10%"
+        ],
+        "en": [
+          "parts of the brain and their functions",
+          "what does the frontal lobe do",
+          "lobes of the brain",
+          "what does the cerebellum do",
+          "do we only use 10 percent of our brain"
+        ]
+      },
+      "relatedPages": [
+        "neuroscience-basics",
+        "eye-vision"
+      ]
+    },
+    {
+      "id": "lesion-double-dissociation",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "脑损伤与双重分离：为什么要两个病人",
+        "en": "Brain lesions and double dissociation: why it takes two patients"
+      },
+      "desc": {
+        "zh": "一个病人丢甲保乙可能只是甲更难；再有一个丢乙保甲的病人，才说明两样本事不完全是一回事。",
+        "en": "One patient who loses A but keeps B may only show that A is harder; an opposite patient shows the two are not the same thing."
+      },
+      "aliases": {
+        "zh": [
+          "双重分离",
+          "脑损伤病例",
+          "布罗卡区",
+          "H.M. 病人 记忆",
+          "脑损伤研究"
+        ],
+        "en": [
+          "double dissociation",
+          "brain lesion studies",
+          "Broca's area",
+          "patient H.M.",
+          "Henry Molaison"
+        ]
+      },
+      "relatedPages": [
+        "memory-attention",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "cortical-maps-plasticity",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "皮层地图与可塑性：地盘移动不等于重新布线",
+        "en": "Cortical maps and plasticity: a moved border is not new wiring"
+      },
+      "desc": {
+        "zh": "触碰能让细胞自己排成身体地图；模型里断掉一根手指的输入，标签会马上移动，连线却可以一根没变；真人的地图会不会重组，仍有争议。",
+        "en": "Touch can organise cells into a body map; in a model, when one finger falls silent the labels move at once with no connection changed. Whether adult human maps reorganise is disputed."
+      },
+      "aliases": {
+        "zh": [
+          "皮层小人",
+          "大脑可塑性",
+          "神经可塑性",
+          "身体地图",
+          "幻肢",
+          "自组织映射"
+        ],
+        "en": [
+          "homunculus",
+          "neuroplasticity",
+          "brain plasticity",
+          "cortical remapping",
+          "can the brain rewire itself",
+          "self-organizing map"
+        ]
+      },
+      "relatedPages": [
+        "neuroscience-basics"
+      ]
+    },
+    {
+      "id": "hemisphere-lateralisation",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "左脑右脑：功能会偏向一侧，人不会",
+        "en": "Left brain vs right brain: functions lean, people do not"
+      },
+      "desc": {
+        "zh": "语言多半偏左、空间注意偏右，两个半球靠胼胝体相连；没有“左脑型”和“右脑型”的人。",
+        "en": "Language mostly leans left and spatial attention right, joined by the corpus callosum; there are no left-brained or right-brained people."
+      },
+      "aliases": {
+        "zh": [
+          "左脑右脑分工是真的吗",
+          "左脑和右脑的区别",
+          "左脑右脑",
+          "胼胝体",
+          "裂脑实验",
+          "裂脑人"
+        ],
+        "en": [
+          "left brain vs right brain",
+          "left brained or right brained",
+          "corpus callosum",
+          "split-brain patients",
+          "split-brain experiment",
+          "brain lateralization"
+        ]
+      },
+      "relatedPages": [
+        "how-children-learn-to-talk"
+      ]
+    },
+    {
+      "id": "fmri-bold-signal",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "功能核磁共振量的是什么：血流信号与统计门槛",
+        "en": "What fMRI measures: blood flow and a statistical threshold"
+      },
+      "desc": {
+        "zh": "神经活动几秒后才变成血流信号，两件事会糊成一件；上万个格子一起检验，不校正就会有假亮点。",
+        "en": "Neural activity becomes a blood signal seconds later, so two events can blur into one; testing thousands of voxels without correction creates false spots."
+      },
+      "aliases": {
+        "zh": [
+          "功能核磁共振",
+          "fMRI 原理",
+          "BOLD 信号",
+          "死鲑鱼实验",
+          "脑成像",
+          "彩色脑图"
+        ],
+        "en": [
+          "how does fMRI work",
+          "fMRI",
+          "BOLD signal",
+          "dead salmon fMRI",
+          "functional MRI",
+          "hemodynamic response"
+        ]
+      },
+      "relatedPages": [
+        "how-we-see-inside-the-body",
+        "convolution",
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "distributed-brain-networks",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "脑网络与反向推断：亮了不等于就在做这件事",
+        "en": "Brain networks and reverse inference: a lit area is not a label"
+      },
+      "desc": {
+        "zh": "一件小事动用许多区域，一个区域参与许多事，所以不能看见它亮就断定人在想什么。",
+        "en": "One act uses many areas and one area serves many acts, so seeing it light up does not tell you what someone is thinking."
+      },
+      "aliases": {
+        "zh": [
+          "脑网络",
+          "默认模式网络",
+          "反向推断",
+          "大脑各区域怎么合作"
+        ],
+        "en": [
+          "brain networks",
+          "default mode network",
+          "reverse inference",
+          "how do brain areas work together"
+        ]
+      },
+      "relatedPages": [
+        "bayes-diagnostics"
+      ]
+    },
+    {
+      "id": "brain-mapping-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "脑图谱与脑机接口的前沿（2026）",
+        "en": "The frontier of brain mapping and brain–computer interfaces (2026)"
+      },
+      "desc": {
+        "zh": "果蝇全脑连接图、小鼠和人的一立方毫米样本、把试着说话的信号变成文字的植入电极，以及仍有争议的问题。",
+        "en": "Whole fly-brain wiring diagrams, cubic-millimetre mouse and human samples, implants that turn attempted speech into text, and open disputes."
+      },
+      "aliases": {
+        "zh": [
+          "脑机接口",
+          "连接组",
+          "大脑连接图谱",
+          "脑图谱"
+        ],
+        "en": [
+          "brain-computer interface",
+          "connectome",
+          "brain mapping",
+          "speech neuroprosthesis"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-brain-divides-its-work",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "neuroscience-basics",
+   "anchor": "step0"
+  },
+  {
+   "from": "hero.note",
+   "to": "action-potential",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.l.oc",
+   "to": "eye-vision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-habits-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-we-see-inside-the-body",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "convolution",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch11.p4",
+   "to": "bayes-diagnostics",
+   "anchor": "step3"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-habits-form",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "convolution",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-we-see-inside-the-body",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "neuroscience-basics",
+  "eye-vision",
+  "memory-attention",
+  "how-we-know-what-causes-what",
+  "how-children-learn-to-talk",
+  "bayes-diagnostics"
+ ],
+ "bindings": [
+  "ch1.cxG",
+  "ch1.cxN",
+  "ch1.cbG",
+  "ch1.cbN",
+  "ch3.p1",
+  "ch3.p2",
+  "ch3.thr",
+  "ch3.half",
+  "ch5.mid",
+  "ch5.idx",
+  "ch5.idxC",
+  "ch5.ringC",
+  "ch5.minC",
+  "ch5.weakC",
+  "ch5.weakP",
+  "ch5.idx3",
+  "ch7.chance",
+  "ch7.other",
+  "ch8.peak",
+  "ch8.gap",
+  "ch8.one",
+  "ch8.dTop",
+  "ch8.dT",
+  "ch8.voxel",
+  "ch8.exp",
+  "ch8.any",
+  "ch8.exp05",
+  "ch8.anyB",
+  "ch8.spot",
+  "ch8.hit",
+  "ch8.hitB",
+  "ch10.fly",
+  "ch11.hit",
+  "ch11.fa",
+  "ch11.post",
+  "ch11.bf",
+  "ch11.base",
+  "ch11.postB",
+  "ch11.on"
+ ]
+}

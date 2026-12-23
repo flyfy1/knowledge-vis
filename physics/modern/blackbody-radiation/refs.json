@@ -3,6 +3,11 @@
  "page": "blackbody-radiation",
  "refs": [
   {
+   "from": "s2e",
+   "to": "how-stars-live-and-die",
+   "anchor": "ch4"
+  },
+  {
    "from": "s5e",
    "to": "photoelectric-effect",
    "anchor": "step0"
@@ -15,6 +20,23 @@
     {
      "from": "ch6",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": null,
+     "to": "step2"
+    },
+    {
+     "from": "ch3",
+     "to": "step3"
+    },
+    {
+     "from": "ch11",
+     "to": "step2"
     }
    ]
   },

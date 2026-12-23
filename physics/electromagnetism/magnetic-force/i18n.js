@@ -5,7 +5,7 @@ const STR={
     tagline: "从一个带电粒子在磁场里“拐弯”出发，推出圆半径、周期，再用它称离子质量、挑选速度。",
     s0t: "磁场里的力：总是垂直于速度",
     nav0: "0 力垂直于速度",
-    s0e: "这一步要回答：带电粒子在磁场里受的力朝哪个方向？<strong>洛伦兹力</strong> F = q v × B。本页磁场 B 垂直指出屏幕（画面里的小点），粒子在屏幕平面内运动，所以 F 的大小是 q v B，方向垂直于速度 v。圆点是正电荷，青色箭头是速度 v，橙色箭头是力 F，虚线弧是力会把它带出的方向。",
+    s0e: "这一步要回答：带电粒子在磁场里受的力朝哪个方向？<strong>洛伦兹力</strong> F = q v × B。本页磁场 B 垂直指出屏幕（画面里的小点），粒子在屏幕平面内运动，所以 F 的大小是 q v B，方向垂直于速度 v。圆点是正电荷，青色箭头是速度 v，橙色箭头是力 F，虚线弧是力会把它带出的方向。同样的力推着导线里的电流，就能让电动机转起来，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">《发动机和电动机的工作原理》第 5 章</a>。",
     s0o: "拖动速度方向角：看橙色箭头始终与青色箭头成 90°；把 q 改成负数，力反向；把 q 改成 0，力消失。",
     lAng: "速度方向角",
     lQ: "电荷 q",
@@ -62,14 +62,15 @@ const STR={
     "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.3": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
     "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     pageTitle: "Magnetic Force · The Force Is Always Sideways to the Velocity",
     tagline: "Start with a charged particle bending in a magnetic field, derive its radius and period, then use them to weigh ions and pick out a speed.",
     s0t: "The force in a magnetic field is always sideways to the velocity",
     nav0: "0 Sideways force",
-    s0e: "This step answers: which way does a magnetic field push a moving charge? The <strong>Lorentz force</strong> is F = q v × B. Here B points straight out of the screen (the small dots) and the particle moves in the screen plane, so |F| = q v B and F is perpendicular to the velocity v. The dot is a positive charge, the cyan arrow is v, the orange arrow is F, and the dashed arc shows where the force starts to carry it.",
+    s0e: "This step answers: which way does a magnetic field push a moving charge? The <strong>Lorentz force</strong> is F = q v × B. Here B points straight out of the screen (the small dots) and the particle moves in the screen plane, so |F| = q v B and F is perpendicular to the velocity v. The dot is a positive charge, the cyan arrow is v, the orange arrow is F, and the dashed arc shows where the force starts to carry it. The same force on the current in a wire is what turns an electric motor; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">How Car Engines and Electric Motors Work, chapter 5</a>.",
     s0o: "Drag the velocity angle and watch the orange arrow stay at 90° to the cyan one; make q negative and the force reverses; set q to 0 and it disappears.",
     lAng: "Velocity angle",
     lQ: "Charge q",
@@ -126,7 +127,8 @@ const STR={
     "site.bl.2": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.3": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
     "site.bl.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

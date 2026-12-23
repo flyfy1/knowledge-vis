@@ -234,7 +234,7 @@
     <p data-i18n-html="ch2.p6">默认学习速度下，第一轮里误差全在果汁那一刻；到第 12 轮，灯亮时的误差第一次超过果汁时的误差；到第 60 轮，灯亮时的误差接近 1，果汁时接近 0。在第 60 轮勾选“果汁没来”，最后一格的误差是 −1.00。模型做的事情只有一件：每次用误差修正预期。“误差从结果移到线索上”是这条规则自己长出来的结果，这就是为什么一个线索会变得“有吸引力”：它本身带上了预测价值。</p>
     <p data-i18n-html="ch2.p7">这对习惯意味着什么？一个线索（手机震一下、下班走进家门）一旦稳定地预示着某种奖励，它本身就会引起一阵“预期”，把注意力和动作拉过去。可是要注意，从这里到“习惯”还有好几步：预测误差教的是“值多少”，第 1 章的模型说明，当这个缓存的价值替代了对结果的实时查询，动作才变得对结果不敏感。神经科学界一般认为，背外侧纹状体依赖多巴胺信号去巩固“情境—动作”的联系，但其中的细节，尤其在人身上，仍有很多争议。</p>
     <p data-i18n-html="ch2.p8">有几种流行说法需要拆开。<strong>“多巴胺是快乐物质”</strong>：密歇根大学贝里奇等人的大鼠实验显示，几乎耗尽多巴胺的老鼠，尝到甜味时仍然有“喜欢”的面部反应，只是不再主动去争取；多巴胺更接近“想要”和“学习”，而不是“喜欢”。<strong>“刷手机让多巴胺过载，所以要戒多巴胺”</strong>：没有证据表明日常刷手机会让人的多巴胺“过载”或“耗尽”，所谓“多巴胺断食”最初的提倡者说的其实是减少触发某种行为的线索，与多巴胺本身无关（第 9 章）。<strong>“习惯存在某个脑区”</strong>：损毁实验说明某个部分是必要的，不说明习惯“存放”在那里；人脑的功能成像研究大多是相关的，而且样本小（<a href="../../../probability/inference/how-we-know-what-causes-what/#ch6">《怎么知道是 A 导致了 B》第 6 章</a>讲了小样本为什么容易夸大）。</p>
-    <p class="take" data-i18n-html="ch2.limit">这个模型是教科书式的“轻敲延迟线”时间差分模型：灯亮后每一格时间都是一个单独的状态，时间是精确的。它会让误差在中间几格“一格一格往前传”，而真实的多巴胺记录里一般看不到这种逐格移动的小峰，这是这个模型版本已知的缺陷；更复杂的版本（用模糊的时间表示）能去掉它。模型也没有“想要”和“喜欢”的区分，没有动作选择，只学“这里值多少”。</p>
+    <p class="take" data-i18n-html="ch2.limit">这个模型是教科书式的“轻敲延迟线”时间差分模型：灯亮后每一格时间都是一个单独的状态，时间是精确的。它会让误差在中间几格“一格一格往前传”，而真实的多巴胺记录里一般看不到这种逐格移动的小峰，这是这个模型版本已知的缺陷；更复杂的版本（用模糊的时间表示）能去掉它。模型也没有“想要”和“喜欢”的区分，没有动作选择，只学“这里值多少”。纹状体在大脑的什么地方，见<a href="../../cognition/how-the-brain-divides-its-work/#ch1">《大脑是怎么分工的》第 1 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -435,6 +435,10 @@
 </section>
 <section class="site-xref" id="linked-from" data-no-autolink>
   <div class="wrap">
+    <h2 data-i18n="site.bl.title">被这些页面引用</h2>
+    <ul class="xref-list">
+      <li data-i18n-html="site.bl.1"><a href="../../cognition/how-the-brain-divides-its-work/">大脑是怎么分工的</a>：<a href="../../cognition/how-the-brain-divides-its-work/#ch1">该文第 1 章</a> → <a href="#ch2">本页第 2 章</a></li>
+    </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/memory-attention/">心理与认知 · 注意、记忆与干扰</a></li>
@@ -449,10 +453,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源（从记忆整理，未逐条重新查证）。</strong>W. Wood、D. Neal，A New Look at Habits and the Habit–Goal Interface，Psychological Review 114(4)，2007。W. Wood、J. Quinn、D. Kashy，Habits in Everyday Life，JPSP 83(6)，2002。W. Wood、D. Rünger，Psychology of Habit，Annual Review of Psychology 67，2016。C. Adams、A. Dickinson，1981；C. Adams，Variations in the Sensitivity of Instrumental Responding to Reinforcer Devaluation，QJEP 34B，1982。D. Neal、W. Wood、M. Wu、D. Kurlander，The Pull of the Past，PSPB 37(11)，2011。N. Daw、Y. Niv、P. Dayan，Nature Neuroscience 8(12)，2005。H. Yin、B. Knowlton，The Role of the Basal Ganglia in Habit Formation，Nature Reviews Neuroscience 7，2006。A. Graybiel，Habits, Rituals, and the Evaluative Brain，Annual Review of Neuroscience 31，2008。W. Schultz、P. Dayan、P. R. Montague，A Neural Substrate of Prediction and Reward，Science 275，1997。K. Berridge、T. Robinson 关于“想要”和“喜欢”的研究。E. Steinberg 等，Nature Neuroscience 16，2013。</p><p>M. Maltz，Psycho-Cybernetics，1960。P. Lally、C. van Jaarsveld、H. Potts、J. Wardle，How Are Habits Formed，European Journal of Social Psychology 40(6)，2010。C. Ferster、B. F. Skinner，Schedules of Reinforcement，1957。L. Humphreys，1939。W. Wood、L. Tam、M. Witt，Changing Circumstances, Disrupting Habits，JPSP 88(6)，2005。B. Verplanken、D. Roy，Journal of Environmental Psychology 45，2016。M. Bouton 关于情境与消退的研究。P. Rozin 等，Nudge to Nobesity I，Judgment and Decision Making 6(4)，2011。N. Azrin、R. Nunn，1973。P. Gollwitzer、P. Sheeran，Advances in Experimental Social Psychology 38，2006。K. Milkman 等，PNAS 108(26)，2011。J. Quinn 等，PSPB 36(4)，2010。T. Webb、P. Sheeran，Psychological Bulletin 132(2)，2006。S. de Wit 等，Journal of Experimental Psychology: General 147(7)，2018。E. Tricomi、B. Balleine、J. O'Doherty，European Journal of Neuroscience 29，2009。B. Gardner 等关于启动习惯与执行习惯的研究。N. Kaushal、R. Rhodes，Journal of Behavioral Medicine 38，2015。J. Mindell 等，Sleep 32(5)，2009；Sleep 38(5)，2015。A. Buyalskaya 等，PNAS 120(17)，2023。K. Milkman 等，Nature 600，2021。H. Allcott、M. Gentzkow、L. Song，Digital Addiction，American Economic Review 112(7)，2022。A. Kruglanski、E. Szumowska，Perspectives on Psychological Science 15(5)，2020。世界卫生组织 ICD-11；美国精神医学会 DSM-5。</p><p><strong>模型。</strong>第 1 章：缓存价值 Q = 1 − (1 − α)^N，查表价值 = 结果现在的价值；按可靠程度加权，习惯权重 = σ²_MB / (σ²_MB + σ²_MF)，σ²_MF = s0 / (1 + κN)；测试时没有奖励，按压速度 = logistic((V − θ)/τ)，参数为挑选。第 2 章：轻敲延迟线时间差分学习，γ = 1，第 6 格之后奖励 1。第 3 章：每人自动化程度 1 − e^(−ct)，95% 天数 = ln 20 / c，呈对数正态，中位数 66 天（拉利等 2010），离散程度按 18 和 254 天落在第 2.5 和 97.5 百分位反推（本页的假设）。第 4 章：落空 k 次的可能性低于门槛即放弃；随机比率 (1 − 1/n)^k，固定比率按 25% 的比例误差记忆 n − 1。第 5 章：做的可能性 = 1 − (1 − h·m)(1 − g)，新地方的线索强度每做一次按第 3 章中位数的速度增长。第 6 章：逻辑选择模型，选旧动作的概率 = 1 / (1 + e^(−(H − 加的麻烦 + 减的麻烦)))。随机数用固定种子。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
-<script src="models.js?v=20261223a"></script>
-<script src="copy.zh.js?v=20261223a"></script>
-<script src="copy.en.js?v=20261223a" onerror="void 0"></script>
-<script src="app.js?v=20261223a"></script>
+<script src="models.js?v=20261223b"></script>
+<script src="copy.zh.js?v=20261223b"></script>
+<script src="copy.en.js?v=20261223b" onerror="void 0"></script>
+<script src="app.js?v=20261223b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261223b"></script>
 </body>
 </html>

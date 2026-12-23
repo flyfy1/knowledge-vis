@@ -178,7 +178,7 @@ nav5: 5 Three disguises
 
 Step 5 · Same skeleton, new scene {#s5k .step-kicker i18n=text}
 
-Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn. {#s5e .explain}
+Once you can see the skeleton, convolution turns up everywhere: echoes in audio, blur in photos, smoothing in data — always “each output point is a weighted sum of a neighbourhood of the input, with weights from a kernel”. Open each disguise in turn. The blood signal in a brain scan adds up in the same way; see [[how-the-brain-divides-its-work#ch8|Parts of the Brain and What They Do, chapter 8]]. {#s5e .explain}
 
 ::: html step5-1
 tabAudio: ① Audio echo

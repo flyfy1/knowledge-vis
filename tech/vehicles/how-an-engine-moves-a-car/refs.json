@@ -1,0 +1,262 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-an-engine-moves-a-car",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "thermodynamics",
+   "anchor": "step1"
+  },
+  {
+   "from": "hero.note",
+   "to": "thermodynamics",
+   "anchor": "step2"
+  },
+  {
+   "from": "hero.note",
+   "to": "mechanical-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "carnot-cycle",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "carnot-cycle",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "lever-pulley",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "magnetic-force",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "electromagnetic-induction",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "mechanical-energy",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "electromagnetic-induction",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-carbon-should-cost",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.c1",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "why-batteries-hold-so-little",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-batteries-hold-so-little",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    },
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "thermodynamics",
+  "lever-pulley",
+  "newton-laws",
+  "what-carbon-should-cost"
+ ],
+ "bindings": [
+  "ch1.fires",
+  "ch2.e8",
+  "ch2.e10",
+  "ch2.e13",
+  "ch2.h13",
+  "ch2.t2",
+  "ch2.t2c",
+  "ch2.t3",
+  "ch2.ca",
+  "ch2.r900",
+  "ch3.t15",
+  "ch3.t3",
+  "ch3.p3",
+  "ch3.lo15",
+  "ch3.loP",
+  "ch4.r1",
+  "ch4.r8",
+  "ch4.f1",
+  "ch4.f8",
+  "ch4.v1",
+  "ch4.v2",
+  "ch4.n8",
+  "ch4.n3",
+  "ch4.tTop",
+  "ch4.leaf",
+  "ch4.road110",
+  "ch4.kw110",
+  "ch4.grip",
+  "ch5.rim",
+  "ch5.f0",
+  "ch5.vb",
+  "ch5.n130",
+  "ch6.wC",
+  "ch6.wH",
+  "ch6.wCe",
+  "ch6.wHe",
+  "ch6.pC",
+  "ch6.pH",
+  "ch6.hC",
+  "ch6.hH",
+  "ch6.eC",
+  "ch6.eH",
+  "ch6.shC",
+  "ch6.shH",
+  "ch6.shhC",
+  "ch6.shhH",
+  "ch6.seC",
+  "ch6.seH",
+  "ch6.idle",
+  "ch6.idleL",
+  "ch6.marg",
+  "ch6.hC2",
+  "ch6.hH2",
+  "ch6.idC",
+  "ch6.idH",
+  "ch6.np",
+  "ch6.nh",
+  "ch6.ne",
+  "ch6.ipLo",
+  "ch6.ipHi",
+  "ch6.ipW",
+  "ch6.ihLo",
+  "ch6.ihHi",
+  "ch6.ihW",
+  "ch6.ieLo",
+  "ch6.ieHi",
+  "ch6.ieW",
+  "ch6.kwhL",
+  "ch6.eq",
+  "ch7.neg",
+  "ch7.negS",
+  "ch7.negH",
+  "ch7.eNo",
+  "ch7.eYes",
+  "ch7.hNo",
+  "ch7.hYes",
+  "ch7.rt",
+  "ch7.ke",
+  "ch7.air50",
+  "ch7.air100",
+  "ch7.airS",
+  "ch7.e90",
+  "ch7.e130",
+  "ch7.eX",
+  "ch7.pX",
+  "ch7.pBest",
+  "ch7.min",
+  "ch8.p",
+  "ch8.h",
+  "ch8.e",
+  "ch8.tail",
+  "ch8.up",
+  "ch8.eu",
+  "ch8.cn",
+  "ch8.in",
+  "ch8.coal",
+  "ch8.beH",
+  "ch8.beP",
+  "ch8.gas",
+  "ch8.coalE",
+  "ch8.gC",
+  "ch8.gH",
+  "ch8.cH",
+  "ch9.t80",
+  "ch9.t100",
+  "ch9.m1",
+  "ch9.best",
+  "ch9.x80",
+  "ch9.x100",
+  "ch9.t250",
+  "ch9.t250b",
+  "ch10.ef",
+  "ch10.efx"
+ ]
+}

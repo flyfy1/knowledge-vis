@@ -1,0 +1,97 @@
+{
+  "slug": "how-an-engine-moves-a-car",
+  "path": "tech/vehicles/how-an-engine-moves-a-car/",
+  "category": "tech",
+  "subtopic": "vehicles",
+  "stage": "senior",
+  "title": { "zh": "发动机和电动机的工作原理：油车和电车差在哪", "en": "How Car Engines and Electric Motors Work: Gas vs Electric" },
+  "desc": {
+    "zh": "发动机先把汽油烧成热，电动机直接用磁场拧动轮子。这篇讲清两者怎么工作，油车为什么要变速箱，一百公里的能量去了哪，以及用煤电的电车还干不干净。",
+    "en": "How a gas (petrol) engine and an electric motor make torque, why only one needs a gearbox, where the energy goes over 100 km, and which is cleaner."
+  },
+  "tags": [
+    { "zh": "汽车", "en": "Cars" },
+    { "zh": "发动机", "en": "Engines" },
+    { "zh": "电动车", "en": "Electric Vehicles" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "otto-cycle-compression-ratio",
+      "anchor": "#ch2",
+      "title": { "zh": "奥托循环与压缩比", "en": "The Otto cycle and compression ratio" },
+      "desc": { "zh": "理想汽油机的效率只由压缩比和气体性质决定；压得越紧，膨胀越充分，但爆震限制了压缩比。真实的好发动机最高约四成。", "en": "An ideal petrol engine's efficiency depends only on its compression ratio and the gas. Squeezing harder lets the gas expand further, but knock sets a limit; a very good real engine peaks near 40%." },
+      "aliases": {
+        "zh": ["四冲程发动机原理", "压缩比", "奥托循环", "汽油机效率", "爆震", "发动机是怎么工作的"],
+        "en": ["how does a car engine work", "four-stroke engine", "Otto cycle", "compression ratio", "engine knock", "petrol engine efficiency", "gasoline engine efficiency"]
+      },
+      "relatedPages": ["carnot-cycle", "thermodynamics"]
+    },
+    {
+      "id": "gearbox-torque-wheel-force",
+      "anchor": "#ch4",
+      "title": { "zh": "扭矩、功率与变速箱", "en": "Torque, power and the gearbox" },
+      "desc": { "zh": "功率等于扭矩乘转速。发动机的转速范围窄，又不能从零起步，要靠几副齿轮用转速换力，才能覆盖从起步到高速。", "en": "Power is torque times speed. An engine works over a narrow band of speeds and cannot start from zero, so several gears trade speed for force to cover everything from standstill to motorway." },
+      "aliases": {
+        "zh": ["扭矩和马力的区别", "扭矩曲线", "变速箱的作用", "为什么要换挡", "传动比"],
+        "en": ["torque vs horsepower", "torque curve", "why do cars need gears", "gear ratio", "what does a transmission do"]
+      },
+      "relatedPages": ["lever-pulley", "newton-laws"]
+    },
+    {
+      "id": "motor-torque-speed-curve",
+      "anchor": "#ch5",
+      "title": { "zh": "电动机怎么产生扭矩", "en": "How an electric motor makes torque" },
+      "desc": { "zh": "线圈的旋转磁场始终抢在转子磁铁前面，拧着它转；静止时就能给到最大扭矩；转快后反电动势顶住电池电压，扭矩下降而功率大致不变，所以一个减速比就够。", "en": "The coils make a rotating field that stays ahead of the rotor's magnets and twists them round, so torque is available from standstill. At speed, back-EMF uses up the battery voltage: torque falls while power stays roughly level, so one gear ratio is enough." },
+      "aliases": {
+        "zh": ["电动机原理", "电动机的工作原理", "旋转磁场", "电车为什么起步快", "反电动势", "永磁同步电机", "电车为什么没有变速箱"],
+        "en": ["how does an electric motor work", "how electric motors work", "rotating magnetic field", "electric motor torque", "instant torque", "back EMF", "permanent magnet synchronous motor", "why don't electric cars have gears", "field weakening"]
+      },
+      "relatedPages": ["magnetic-force", "electromagnetic-induction", "how-electricity-reaches-you"]
+    },
+    {
+      "id": "car-energy-ledger",
+      "anchor": "#ch6",
+      "title": { "zh": "汽车每一百公里的能量账", "en": "Where a car's energy goes over 100 km" },
+      "desc": { "zh": "车轮上的功只有滚动、风阻和刹车三笔，各种车差不多；差别在动力系统。汽油机的固定开销让它在城里尤其费油。", "en": "Work at the wheels goes to rolling, air and braking and is similar for petrol, hybrid and electric cars. The difference is the powertrain; an engine's fixed overhead makes city driving costly." },
+      "aliases": {
+        "zh": ["汽油车效率", "电动车效率", "百公里电耗", "为什么市区油耗高", "混动为什么省油"],
+        "en": ["why are electric cars more efficient", "gas vs electric cars", "petrol car efficiency", "tank-to-wheel efficiency", "kWh per 100 km", "why is city fuel economy worse", "how do hybrids save fuel"]
+      },
+      "relatedPages": ["mechanical-energy"]
+    },
+    {
+      "id": "regenerative-braking",
+      "anchor": "#ch7",
+      "title": { "zh": "动能回收与高速风阻", "en": "Regenerative braking and motorway drag" },
+      "desc": { "zh": "减速时电机变成发电机，把一部分动能送回电池；风阻的力随速度平方上升，收不回来，所以电车高速续航缩水。", "en": "When slowing, the motor becomes a generator and returns part of the kinetic energy to the battery. Air resistance grows with the square of speed and cannot be recovered, which is why range shrinks at speed." },
+      "aliases": {
+        "zh": ["动能回收", "再生制动", "电车高速续航为什么缩水", "风阻和车速"],
+        "en": ["how does regenerative braking work", "regen braking", "why do electric cars lose range at high speed", "fuel consumption vs speed"]
+      },
+      "relatedPages": ["mechanical-energy", "electromagnetic-induction"]
+    },
+    {
+      "id": "well-to-wheel-emissions",
+      "anchor": "#ch8",
+      "title": { "zh": "从油井到车轮：电车和电网", "en": "Well-to-wheel emissions and the grid" },
+      "desc": { "zh": "把炼油、发电和输电算进来，电车每公里的排放随电网碳强度直线上升；存在与混动车、汽油车打平的电网。", "en": "Counting refining, generation and transmission, an electric car's emissions per kilometre rise in a straight line with the grid's carbon intensity, with break-even grids against hybrid and petrol cars." },
+      "aliases": {
+        "zh": ["电动车真的环保吗", "煤电充电的电车", "从油井到车轮", "电车碳排放"],
+        "en": ["are electric cars really cleaner", "well-to-wheel", "electric car charged with coal", "EV vs petrol emissions", "EV break-even grid"]
+      },
+      "relatedPages": ["what-carbon-should-cost", "how-electricity-reaches-you"]
+    },
+    {
+      "id": "car-powertrain-frontier-2026",
+      "anchor": "#ch10",
+      "title": { "zh": "汽车动力的前沿（2026）", "en": "The frontier of car powertrains (2026)" },
+      "desc": { "zh": "高压缩比混动专用机、几分钟快充、固态电池和电子燃料，按已确立、已演示、仍在争论三档分开。", "en": "High-compression hybrid engines, charging in minutes, solid-state batteries and e-fuels, sorted into established, demonstrated and contested." },
+      "aliases": {
+        "zh": ["混动专用发动机热效率", "电子燃料汽车"],
+        "en": ["dedicated hybrid engine", "e-fuel cars", "most efficient petrol engine 2026"]
+      },
+      "relatedPages": ["why-batteries-hold-so-little"]
+    }
+  ]
+}

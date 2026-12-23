@@ -44,7 +44,7 @@ const STR = {
     presetLab: "快捷原子（选了它，电子数跟着 = Z）：",
     eLab: "电子数 e",
     fillBtn: "重新逐个填一次",
-    s2model: "两句模型说明：①圈只是电子的<strong>住址分区</strong>，是示意画法——电子实际不是沿着圈跑的，落座后只在本层里小幅活动。②每层 2 / 8 / 8 是<strong>初中简化排布规则</strong>，真实排布更细，高中会展开；在本页范围内（Z、e 都不超过 20）按这条规则算出的排布与课本一致。",
+    s2model: "两句模型说明：①圈只是电子的<strong>住址分区</strong>，是示意画法——电子实际不是沿着圈跑的，落座后只在本层里小幅活动。②每层 2 / 8 / 8 是<strong>初中简化排布规则</strong>，真实排布更细，高中会展开；在本页范围内（Z、e 都不超过 20）按这条规则算出的排布与课本一致。同一条“位置有限”的规则还能撑住一整颗死去的恒星，见<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">《恒星的一生》第 6 章</a>。",
     s2ro: "元素 {sym}（Z = {z}），电子数 e = {e}。排布式：<b>{cfg}</b>（从里层到外层每层各住几个，总和 = {e}）。本页写死的简化容量：第一层最多 2 个、第二层最多 8 个、第三层最多 8 个，再多就进第四层。",
     s3t: "最外层决定活泼不活泼",
     s3k: "第 3 步 · 脾气",
@@ -125,10 +125,11 @@ const STR = {
     "site.bl.3": "<a href=\"../periodic-trends/\">元素周期律：原子半径、电离能、电负性的变化规律</a>：<a href=\"../periodic-trends/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>",
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒 · 原子一个都不丢</a>：<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">恒星的一生</a>：<a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     docTitle: "Atomic Structure · One Interaction at a Time",
@@ -173,7 +174,7 @@ const STR = {
     presetLab: "Preset atoms (picking one also sets e = Z):",
     eLab: "Electrons e",
     fillBtn: "Replay the seating",
-    s2model: "Two model notes: (1) The rings are only the electrons' <strong>address zones</strong> — a diagram convention. Electrons do not actually run along the rings; once seated, an electron only shifts a little within its own layer. (2) The 2 / 8 / 8 capacities are a <strong>simplified arrangement rule for middle school</strong>; the real rules are finer and come later. Within this page's range (Z and e up to 20), this rule reproduces the textbook arrangements.",
+    s2model: "Two model notes: (1) The rings are only the electrons' <strong>address zones</strong> — a diagram convention. Electrons do not actually run along the rings; once seated, an electron only shifts a little within its own layer. (2) The 2 / 8 / 8 capacities are a <strong>simplified arrangement rule for middle school</strong>; the real rules are finer and come later. Within this page's range (Z and e up to 20), this rule reproduces the textbook arrangements. The same limit on places holds up a whole dead star; see <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">How Stars Live and Die, chapter 6</a>.",
     s2ro: "Element {sym} (Z = {z}), electrons e = {e}. Arrangement: <b>{cfg}</b> (electrons in each layer, innermost first; they add up to {e}). The fixed simplified capacities on this page: layer 1 holds at most 2, layer 2 at most 8, layer 3 at most 8; any more go to layer 4.",
     s3t: "The outermost layer decides how reactive it is",
     s3k: "STEP 3 · TEMPERAMENT",
@@ -254,10 +255,11 @@ const STR = {
     "site.bl.3": "<a href=\"../periodic-trends/\">Periodic Trends: Atomic Radius, Ionization, Electronegativity</a>: <a href=\"../periodic-trends/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>",
     "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Mass Conservation · Not a Single Atom Lost</a>: <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.7": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.6": "<a href=\"../../../earth/astronomy/how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>: <a href=\"../../../earth/astronomy/how-stars-live-and-die/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/photoelectric-effect/\">The Photoelectric Effect · Light Comes in Packets</a>: <a href=\"../../../physics/modern/photoelectric-effect/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.10": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let _lang = null;

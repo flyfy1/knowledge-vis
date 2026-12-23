@@ -33,6 +33,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p6",
    "to": "why-we-forget",
    "anchor": null
@@ -68,7 +73,17 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "memory-attention",
   "neuroscience-basics",
