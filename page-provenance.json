@@ -131,14 +131,14 @@
       "developer": "Codex",
       "edition": "codex-20261026",
       "kind": "revised",
-      "sourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
+      "sourceRevision": "2ca424700f51240611c7edc049056b3de818850d",
       "scope": {
         "zh": "法线角度、折射和全反射边界",
         "en": "Angles to the normal, refraction and total-reflection boundaries"
       },
       "originalAuthorship": "not asserted; prior contributions retained",
       "path": "physics/optics/reflection-refraction/index.html",
-      "previousSourceRevision": "cee87945439930aeacbefeb819c3ac079eb6e77c",
+      "previousSourceRevision": "2ef999fa28366108b8abbf202d73ef62375f3d78",
       "provenanceEvidence": "specs/reviews/reflection-refraction-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -333,7 +333,7 @@
       "developer": "Codex",
       "edition": "codex-interference-phase-20261026",
       "kind": "revised",
-      "sourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
+      "sourceRevision": "8bd9d5a2613ac00e1b771faf74ca9760384e30a7",
       "originalSourceRevision": "29b73a166cf152cd680ec488c3e228449d17ea75",
       "scope": {
         "zh": "连续相位、近抵消判定及图谱连接",
@@ -341,7 +341,7 @@
       },
       "retainedContributions": "Original844643ca commit credits Alberto/Muse; original course, yAt/ySum and other contributors retained; no original Codex authorship asserted",
       "path": "physics/waves/interference/index.html",
-      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "previousSourceRevision": "ffc070ea0631beca310d14810f511543f9de61ce",
       "provenanceEvidence": "specs/reviews/interference-search-rewrite-20261223.md",
       "model": "model unavailable (original page); 2026-12-23 rewrite: claude-opus-5-6",
       "thinking": "thinking unavailable (original page); 2026-12-23 rewrite: on, effort unavailable"
@@ -4639,7 +4639,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-habits-form-20261210",
       "kind": "original",
-      "sourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec",
+      "sourceRevision": "dd44a95f3cfcfe33df351134304c5913f8a03735",
       "scope": {
         "zh": "整篇长文从零编写：习惯是怎么养成的，又为什么那么难改",
         "en": "Whole essay written from scratch: How Habits Form, and Why They're Hard to Break"
@@ -4647,7 +4647,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "psychology/behaviour/how-habits-form/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "9efb3018aac2967f97eec0bb421bf16496077cec"
     },
     "what-makes-people-happy": {
       "developer": "Claude Code",

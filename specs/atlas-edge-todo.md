@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-1954 linked page pairs · 1186 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
+1957 linked page pairs · 1189 covered by an atlas edge · 14 with no concept on one side · **754 to do**.
 
 ## 冰冻肥皂泡 · 水膜里的结晶 / Frozen Soap Bubbles · Ice in a Thin Film → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -526,7 +526,7 @@ anchor; a link to the page top has no anchor).
 - `exponents-logarithms#step0` → `linear-functions#step0`
 - `exponents-logarithms#step5` → `linear-functions#step0`
 
-## 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
+## 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
 - `circle-angles#step6` → `symmetry-rotation#step2`
 
@@ -662,11 +662,11 @@ anchor; a link to the page top has no anchor).
 
 - `combustion-triangle#step5` → `mass-conservation#step4`
 
-## 圆锥曲线 / Conic Sections → 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+## 圆锥曲线 / Conic Sections → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 - `conic-sections#step5` → `circle-angles#step0`
 
-## 等高线 / Contour Lines → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
+## 等高线：怎么看懂，怎么判断坡陡坡缓 / Contour Lines: What They Are and How to Read Them → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
 - `contour-lines#step5` → `coordinate-plane#step0`
 
@@ -897,7 +897,7 @@ anchor; a link to the page top has no anchor).
 
 - `clock-angles#step5` → `symmetry-rotation#step2`
 
-## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 - `clock-angles#step5` → `circle-angles#step0`
 
@@ -3030,17 +3030,17 @@ anchor; a link to the page top has no anchor).
 
 - `random-walks#ch4` → `diversification`
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 神经科学基础 · 从静息到脉冲 / Neuroscience Basics · From Rest to Spike
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 神经科学基础 · 从静息到脉冲 / Neuroscience Basics · From Rest to Spike
 
 - `how-habits-form` → `neuroscience-basics`
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `how-habits-form` → `bandit-arms#step0`
 - `how-habits-form#ch2` → `bandit-arms#step0`: striatum-dopamine-prediction-error → ?
 - `how-habits-form#ch4` → `bandit-arms#step0`: reinforcement-schedules-variable-reward → ?
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `how-habits-form` → `why-we-choose-badly`
 - `how-habits-form#ch6` → `why-we-choose-badly`: habit-change-friction-if-then → ?
@@ -3049,15 +3049,15 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch7` → `why-we-choose-badly#ch8`: ? → behavioural-frontier
 - `how-habits-form#ch9` → `why-we-choose-badly#ch8`: habit-research-frontier → behavioural-frontier
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
 
 - `how-habits-form#ch1` → `memory-attention#step0`: habit-vs-goal-directed → working-memory-attention
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-habits-form#ch2` → `how-we-know-what-causes-what#ch6`: striatum-dopamine-prediction-error → statistical-power-replication
 
-## 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
+## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
 
 - `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
 

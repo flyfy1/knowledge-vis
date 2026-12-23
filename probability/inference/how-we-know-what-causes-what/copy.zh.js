@@ -318,7 +318,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../health/body/why-weight-is-hard-to-lose/\">体重为什么难减</a>：→ <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.8": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：→ <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.9": "<a href=\"../../../health/medicine/how-drugs-work/\">药是怎么起作用的</a>：→ <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../health/medicine/how-drugs-work/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.10": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯是怎么养成的，又为什么那么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.10": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../../psychology/behaviour/how-habits-form/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.11": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.12": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.13": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",

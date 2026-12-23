@@ -5294,7 +5294,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 指数与对数 / Exponents & logarithms | `math/algebra/exponents-logarithms/#step2` |
 
-### 圆周角 · 为什么恰好是一半 / Inscribed Angles · Why Exactly Half
+### 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
 
 `math/geometry/circle-angles/` · lesson
 
@@ -5803,7 +5803,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 圆锥曲线 / Conic sections | `math/geometry/conic-sections/#step1` |
 
-### 等高线 / Contour Lines
+### 等高线：怎么看懂，怎么判断坡陡坡缓 / Contour Lines: What They Are and How to Read Them
 
 `earth/geo/contour-lines/` · lesson
 
@@ -8000,7 +8000,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 赌徒破产与首次到达 / Gambler's Ruin and First Passage | `probability/stochastic/random-walks/#ch6` |
 | AI 扩散模型的加噪过程 / The Noising Process of AI Diffusion Models | `probability/stochastic/random-walks/#ch7` |
 
-### 习惯是怎么养成的，又为什么那么难改 / How Habits Form, and Why They're Hard to Break
+### 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
 
 `psychology/behaviour/how-habits-form/` · essay
 

@@ -217,12 +217,20 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "contour-lines",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [
   "gradient-descent",
   "taylor-series",
-  "contour-lines",
   "scarcity-moves",
   "why-a-few-firms-win",
   "how-much-risk-is-worth-taking",
