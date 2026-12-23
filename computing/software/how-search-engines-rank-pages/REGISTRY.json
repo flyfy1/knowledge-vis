@@ -4,73 +4,252 @@
   "category": "computing",
   "subtopic": "software",
   "stage": "senior",
-  "title": { "zh": "搜索引擎怎样给网页排名：好文章为什么没人来", "en": "How Search Engines Rank Pages, and Why a Good Page Gets No Visitors" },
+  "title": {
+    "zh": "搜索引擎怎样给网页排名：好文章为什么没人来",
+    "en": "How Search Engines Rank Pages, and Why a Good Page Gets No Visitors"
+  },
   "desc": {
     "zh": "好文章发出去为什么没人来？从被发现、抓取、收录、匹配、排名到被点击，一步步讲网页在哪里丢掉，怎样从外面看出卡在哪一步，AI 答案又改变了什么。",
     "en": "Why does a good page get no visitors? How search engines find, crawl, index, match and rank pages, how clicks fall by position, and what AI answers change."
   },
   "tags": [
-    { "zh": "搜索引擎", "en": "Search Engines" },
-    { "zh": "信息检索", "en": "Information Retrieval" },
-    { "zh": "互联网", "en": "The Web" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "搜索引擎",
+      "en": "Search Engines"
+    },
+    {
+      "zh": "信息检索",
+      "en": "Information Retrieval"
+    },
+    {
+      "zh": "互联网",
+      "en": "The Web"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "concepts": [
     {
       "id": "search-visibility-chain",
       "anchor": "#ch1",
-      "title": { "zh": "从发布到有人来：六道关", "en": "From published to visited: six gates" },
-      "desc": { "zh": "访问量是被抓取、被收录、被看见、被点开几个比例的乘积；一关是零，结果就是零，比例最低的关提高同样多收获最大。", "en": "Visits are a product of the rates of being crawled, indexed, seen and clicked; one zero makes the result zero, and equal gains pay most where the rate is lowest." },
-      "aliases": { "zh": ["文章发布了没人看", "网站没有流量", "SEO", "搜索引擎优化"], "en": ["why does nobody visit my website", "website gets no traffic", "SEO", "search engine optimization"] },
-      "relatedPages": ["pagerank", "how-chromium-renders-a-web-page"]
+      "title": {
+        "zh": "从发布到有人来：六道关",
+        "en": "From published to visited: six gates"
+      },
+      "desc": {
+        "zh": "访问量是被抓取、被收录、被看见、被点开几个比例的乘积；一关是零，结果就是零，比例最低的关提高同样多收获最大。",
+        "en": "Visits are a product of the rates of being crawled, indexed, seen and clicked; one zero makes the result zero, and equal gains pay most where the rate is lowest."
+      },
+      "aliases": {
+        "zh": [
+          "文章发布了没人看",
+          "网站没有流量",
+          "SEO",
+          "搜索引擎优化",
+          "搜索引擎",
+          "搜索引擎是怎么排名的",
+          "谷歌搜索"
+        ],
+        "en": [
+          "why does nobody visit my website",
+          "website gets no traffic",
+          "SEO",
+          "search engine optimization",
+          "search engine",
+          "how does google search work",
+          "google search"
+        ]
+      },
+      "relatedPages": [
+        "pagerank",
+        "how-chromium-renders-a-web-page"
+      ]
     },
     {
       "id": "web-crawling-indexing",
       "anchor": "#ch2",
-      "title": { "zh": "网页怎样被发现、抓取和收录", "en": "How pages are found, crawled and indexed" },
-      "desc": { "zh": "爬虫重读旧网页时顺着链接认识新网页；抓取过不等于收录，重复、noindex 或内容单薄都会让网页留在索引外。", "en": "Crawlers learn of new pages by rereading old ones and following links; a crawled page can still be left out as a duplicate, by noindex, or as thin." },
-      "aliases": { "zh": ["网络爬虫", "网页为什么没被收录", "已抓取 未编入索引", "站点地图", "孤儿页", "robots.txt"], "en": ["web crawler", "crawled currently not indexed", "discovered currently not indexed", "sitemap", "orphan page", "robots.txt vs noindex", "googlebot"] },
-      "relatedPages": ["how-chromium-renders-a-web-page", "pagerank"]
+      "title": {
+        "zh": "网页怎样被发现、抓取和收录",
+        "en": "How pages are found, crawled and indexed"
+      },
+      "desc": {
+        "zh": "爬虫重读旧网页时顺着链接认识新网页；抓取过不等于收录，重复、noindex 或内容单薄都会让网页留在索引外。",
+        "en": "Crawlers learn of new pages by rereading old ones and following links; a crawled page can still be left out as a duplicate, by noindex, or as thin."
+      },
+      "aliases": {
+        "zh": [
+          "网络爬虫",
+          "网页为什么没被收录",
+          "已抓取 未编入索引",
+          "站点地图",
+          "孤儿页",
+          "robots.txt"
+        ],
+        "en": [
+          "web crawler",
+          "crawled currently not indexed",
+          "discovered currently not indexed",
+          "sitemap",
+          "orphan page",
+          "robots.txt vs noindex",
+          "googlebot"
+        ]
+      },
+      "relatedPages": [
+        "how-chromium-renders-a-web-page",
+        "pagerank"
+      ]
     },
     {
       "id": "inverted-index",
       "anchor": "#ch4",
-      "title": { "zh": "倒排索引", "en": "The inverted index" },
-      "desc": { "zh": "从词到网页的名单；搜索时取出几行名单求交集，不必读网页。", "en": "Lists that go from words to pages; a search pulls a few lists and compares them instead of reading pages." },
-      "aliases": { "zh": ["反向索引", "全文检索", "搜索引擎索引"], "en": ["inverted file", "full-text search", "search index", "posting list"] },
-      "relatedPages": ["hashing", "why-a-few-words-do-most-of-the-work"]
+      "title": {
+        "zh": "倒排索引",
+        "en": "The inverted index"
+      },
+      "desc": {
+        "zh": "从词到网页的名单；搜索时取出几行名单求交集，不必读网页。",
+        "en": "Lists that go from words to pages; a search pulls a few lists and compares them instead of reading pages."
+      },
+      "aliases": {
+        "zh": [
+          "反向索引",
+          "全文检索",
+          "搜索引擎索引"
+        ],
+        "en": [
+          "inverted file",
+          "full-text search",
+          "search index",
+          "posting list"
+        ]
+      },
+      "relatedPages": [
+        "hashing",
+        "why-a-few-words-do-most-of-the-work"
+      ]
     },
     {
       "id": "bm25-term-weighting",
       "anchor": "#ch5",
-      "title": { "zh": "BM25：给词打分", "en": "BM25: scoring by words" },
-      "desc": { "zh": "少见的词分量重，重复出现逐次贬值，长网页打折；公开、可以手算的排名公式。", "en": "Rare words weigh more, repetition fades, long pages are discounted: a public ranking formula that can be worked by hand." },
-      "aliases": { "zh": ["BM25", "TF-IDF", "词频逆文档频率", "关键词权重", "堆砌关键词"], "en": ["Okapi BM25", "TF-IDF", "term weighting", "inverse document frequency", "keyword stuffing"] },
-      "relatedPages": ["why-a-few-words-do-most-of-the-work", "embeddings"]
+      "title": {
+        "zh": "BM25：给词打分",
+        "en": "BM25: scoring by words"
+      },
+      "desc": {
+        "zh": "少见的词分量重，重复出现逐次贬值，长网页打折；公开、可以手算的排名公式。",
+        "en": "Rare words weigh more, repetition fades, long pages are discounted: a public ranking formula that can be worked by hand."
+      },
+      "aliases": {
+        "zh": [
+          "BM25",
+          "TF-IDF",
+          "词频逆文档频率",
+          "关键词权重",
+          "堆砌关键词"
+        ],
+        "en": [
+          "Okapi BM25",
+          "TF-IDF",
+          "term weighting",
+          "inverse document frequency",
+          "keyword stuffing"
+        ]
+      },
+      "relatedPages": [
+        "why-a-few-words-do-most-of-the-work",
+        "embeddings"
+      ]
     },
     {
       "id": "semantic-search",
       "anchor": "#ch6",
-      "title": { "zh": "按意思匹配：语义搜索", "en": "Matching by meaning: semantic search" },
-      "desc": { "zh": "把搜索和网页放到同一张向量地图上比方向：能找到换了说法的答案，也会拉进相近但不对的。", "en": "Placing the search and the pages on one vector map finds answers worded differently, and also pulls in things that are close but wrong." },
-      "aliases": { "zh": ["语义搜索", "向量检索", "潜在语义分析"], "en": ["vector search", "dense retrieval", "latent semantic analysis", "keyword search vs semantic search"] },
-      "relatedPages": ["embeddings"]
+      "title": {
+        "zh": "按意思匹配：语义搜索",
+        "en": "Matching by meaning: semantic search"
+      },
+      "desc": {
+        "zh": "把搜索和网页放到同一张向量地图上比方向：能找到换了说法的答案，也会拉进相近但不对的。",
+        "en": "Placing the search and the pages on one vector map finds answers worded differently, and also pulls in things that are close but wrong."
+      },
+      "aliases": {
+        "zh": [
+          "语义搜索",
+          "向量检索",
+          "潜在语义分析"
+        ],
+        "en": [
+          "vector search",
+          "dense retrieval",
+          "latent semantic analysis",
+          "keyword search vs semantic search"
+        ]
+      },
+      "relatedPages": [
+        "embeddings"
+      ]
     },
     {
       "id": "click-position-bias",
       "anchor": "#ch9",
-      "title": { "zh": "点击率随排名位置下降", "en": "How clicks fall with search position" },
-      "desc": { "zh": "位置越靠后点击越少，几乎每组数字都这样；具体数字因设备、年份和搜索类型能差几倍。", "en": "Clicks fall with position in almost every set of figures; the figures differ several times over by device, year and type of search." },
-      "aliases": { "zh": ["点击率", "排名第一的点击率", "位置偏差", "标题怎样影响点击"], "en": ["click-through rate by position", "Google CTR by position", "position bias", "cascade click model", "do title tags affect clicks"] },
-      "relatedPages": ["numbers-lie", "how-we-know-what-causes-what"]
+      "title": {
+        "zh": "点击率随排名位置下降",
+        "en": "How clicks fall with search position"
+      },
+      "desc": {
+        "zh": "位置越靠后点击越少，几乎每组数字都这样；具体数字因设备、年份和搜索类型能差几倍。",
+        "en": "Clicks fall with position in almost every set of figures; the figures differ several times over by device, year and type of search."
+      },
+      "aliases": {
+        "zh": [
+          "点击率",
+          "排名第一的点击率",
+          "位置偏差",
+          "标题怎样影响点击"
+        ],
+        "en": [
+          "click-through rate by position",
+          "Google CTR by position",
+          "position bias",
+          "cascade click model",
+          "do title tags affect clicks"
+        ]
+      },
+      "relatedPages": [
+        "numbers-lie",
+        "how-we-know-what-causes-what"
+      ]
     },
     {
       "id": "ai-search-answers-frontier",
       "anchor": "#ch10",
-      "title": { "zh": "AI 答案与零点击搜索（2026）", "en": "AI answers and zero-click search (2026)" },
-      "desc": { "zh": "随机实验里 AI 概览使外部点击减少约四成；整体少多少，取决于有多少搜索带答案。", "en": "In a randomised experiment AI Overviews cut outside clicks by about four tenths; the overall loss depends on how many searches carry an answer." },
-      "aliases": { "zh": ["AI 概览", "零点击搜索", "AI 搜索影响流量"], "en": ["AI Overviews", "zero-click search", "do AI Overviews reduce clicks", "generative engine optimization"] },
-      "relatedPages": ["what-a-frontier-model-takes", "why-a-few-firms-win"]
+      "title": {
+        "zh": "AI 答案与零点击搜索（2026）",
+        "en": "AI answers and zero-click search (2026)"
+      },
+      "desc": {
+        "zh": "随机实验里 AI 概览使外部点击减少约四成；整体少多少，取决于有多少搜索带答案。",
+        "en": "In a randomised experiment AI Overviews cut outside clicks by about four tenths; the overall loss depends on how many searches carry an answer."
+      },
+      "aliases": {
+        "zh": [
+          "AI 概览",
+          "零点击搜索",
+          "AI 搜索影响流量"
+        ],
+        "en": [
+          "AI Overviews",
+          "zero-click search",
+          "do AI Overviews reduce clicks",
+          "generative engine optimization"
+        ]
+      },
+      "relatedPages": [
+        "what-a-frontier-model-takes",
+        "why-a-few-firms-win"
+      ]
     }
   ]
 }

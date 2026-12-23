@@ -1,6 +1,18 @@
 {
   "slug": "how-search-engines-rank-pages",
   "kind": "essay",
+  "created": "2026-12-23",
+  "category": "computing",
+  "subtopic": "software",
+  "stage": "senior",
+  "status": "live",
+  "path": "computing/software/how-search-engines-rank-pages/",
+  "tags": [
+    { "zh": "搜索引擎", "en": "Search Engines" },
+    { "zh": "信息检索", "en": "Information Retrieval" },
+    { "zh": "互联网", "en": "The Web" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["corpus.zh.js", "corpus.en.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
   "version": "20261223b",

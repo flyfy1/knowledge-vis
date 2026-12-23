@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2409 linked page pairs · 1519 covered by an atlas edge · 14 with no concept on one side · **876 to do**.
+2423 linked page pairs · 1530 covered by an atlas edge · 14 with no concept on one side · **879 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2045,6 +2045,18 @@ anchor; a link to the page top has no anchor).
 - `how-redis-answers-in-microseconds` → `why-compute-waits-for-memory`
 - `how-redis-answers-in-microseconds#ch1` → `why-compute-waits-for-memory#ch1`: redis-event-loop → pipeline-memory-stall
 - `how-redis-answers-in-microseconds#ch11` → `why-compute-waits-for-memory`
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `how-search-engines-rank-pages#ch7` → `numbers-lie#c5`: ? → simpsons-paradox
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-search-engines-rank-pages#ch8` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `how-search-engines-rank-pages#ch10` → `what-a-frontier-model-takes#ch10`: ai-search-answers-frontier → mixture-of-experts, speculative-decoding
 
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 硬盘里到底是什么 / What a Drive Is Made Of
 

@@ -236,8 +236,8 @@
     "en": ["phone signal"]
   },
   "pagerank": {
-    "zh": ["搜索引擎", "搜索引擎是怎么排名的", "网页排名", "谷歌搜索"],
-    "en": ["search engine", "how does google search work", "google search", "page rank"]
+    "zh": ["网页排名"],
+    "en": ["page rank"]
   },
   "llm-sampling": {
     "zh": ["大语言模型"],

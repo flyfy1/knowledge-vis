@@ -134,7 +134,7 @@ say.asyncAfter: The <code>async</code> script finished downloading after HTML co
 
 At the defaults (30 ms external CSS, 70 ms JS split between fetch and execution), turning <code>HTMLPreloadScanner</code> on lets <code>app.js</code> start downloading at 2 ms alongside the stylesheet, finishing <code>DOMContentLoaded</code> at {=ch2.blockDcl} ms. Uncheck the preload scanner and the parser does not even discover <code>app.js</code> until 16 ms, pushing completion out to {=ch2.noPreDcl} ms—costing {=ch2.saved} ms of idle wait. Switch the mode to <code>defer</code> and HTML tokenization races straight past without pausing, pulling First Paint down to {=ch2.deferFp} ms even though the script finishes running at {=ch2.deferDcl} ms. Drag CSS time above 50 ms to watch even an already-downloaded blocking script wait idly until purple CSSOM completes.
 
-The model omits: TCP/TLS connection setup, incremental UTF-8 decoder chunking, legacy <code>document.write()</code> parser re-entry, and non-blocking conditional stylesheets such as <code>media="print"</code>. {.take}
+The model omits: TCP/TLS connection setup, incremental UTF-8 decoder chunking, legacy <code>document.write()</code> parser re-entry, and non-blocking conditional stylesheets such as <code>media="print"</code>. A search engine may have to render a page like this too before it can index it; see [[how-search-engines-rank-pages#ch2|How Search Engines Rank Pages, chapter 2]]. {.take}
 
 ## Style calculation: right-to-left matching & InvalidationSets {#ch3}
 

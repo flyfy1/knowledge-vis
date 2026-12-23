@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1693 个概念 · 2968 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1700 个概念 · 2980 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3393,6 +3393,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | N 管拉低，P 管拉高：晶体管当开关 / NMOS pulls down, PMOS pulls up: the transistor as a switch | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch2 | how-a-transistor-becomes-a-gate |
 | 进程、线程与上下文切换 / Processes, threads and the context switch | ../computing/systems/how-an-os-shares-a-cpu/#ch1 | how-an-os-shares-a-cpu |
 | 开关组成逻辑门 / Switches Make Logic Gates | ../computing/systems/switches-that-compute/#ch1 | switches-that-compute |
+| 从发布到有人来：六道关 / From published to visited: six gates | ../computing/software/how-search-engines-rank-pages/#ch1 | how-search-engines-rank-pages |
 | 线程交错：为什么并发的错误难复现 / Thread interleavings: why race bugs are hard to reproduce | ../computing/systems/why-concurrent-programs-break/#ch1 | why-concurrent-programs-break |
 | token 与 BPE 分词 / Tokens and BPE tokenization | ../computing/ml/how-a-chatbot-writes/#ch1 | how-a-chatbot-writes |
 | 图灵机：纸带、读写头和一张有限的规则表 / The Turing machine: a tape, a head and a finite rule table | ../computing/foundations/what-computers-cannot-compute/#ch1 | what-computers-cannot-compute |
@@ -3407,11 +3408,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 调度的两把尺子：周转时间与响应时间 / Two yardsticks for a scheduler: turnaround and response time | ../computing/systems/how-an-os-shares-a-cpu/#ch2 | how-an-os-shares-a-cpu |
 | 积之和：任何真值表都能变成电路 / Sum of products: any truth table becomes a circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch2 | from-truth-tables-to-an-alu |
 | 通用图灵机与丘奇–图灵论题 / The universal Turing machine and the Church–Turing thesis | ../computing/foundations/what-computers-cannot-compute/#ch3 | what-computers-cannot-compute |
+| 网页怎样被发现、抓取和收录 / How pages are found, crawled and indexed | ../computing/software/how-search-engines-rank-pages/#ch2 | how-search-engines-rank-pages |
 | 二进制计数 / Counting in Binary | ../computing/systems/switches-that-compute/#ch3 | switches-that-compute |
 | 字符编码与乱码：从 ASCII、GBK 到锟斤拷 / Character encodings and mojibake: ASCII, GBK and garbled text | ../computing/foundations/how-everything-becomes-bits/#ch4 | how-everything-becomes-bits |
 | 条件变量与信号量 / Condition variables and semaphores | ../computing/systems/why-concurrent-programs-break/#ch3 | why-concurrent-programs-break |
 | 对角线法：程序可数，函数不可数 / The diagonal argument: programs are countable, functions are not | ../computing/foundations/what-computers-cannot-compute/#ch5 | what-computers-cannot-compute |
 | 隐藏层与激活函数 / Hidden layers and activation functions | ../computing/ml/what-a-neural-network-is/#ch3 | what-a-neural-network-is |
+| 倒排索引 / The inverted index | ../computing/software/how-search-engines-rank-pages/#ch4 | how-search-engines-rank-pages |
 | 卡诺图：把相邻的 1 圈在一起 / Karnaugh maps: circling neighbouring 1s | ../computing/foundations/from-truth-tables-to-an-alu/#ch3 | from-truth-tables-to-an-alu |
 | 逻辑电平的恢复：为什么数字电路能串几十亿级 / Logic-level restoration: why digital circuits can chain billions of stages | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch4 | how-a-transistor-becomes-a-gate |
 | LSM 树：攒成一批，顺序写下，后台合并 / LSM trees: batch in memory, write in order, merge later | ../computing/systems/how-data-is-found-on-disk/#ch5 | how-data-is-found-on-disk |
@@ -3419,6 +3422,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | n 元模型与数据稀疏 / n-gram models and data sparsity | ../computing/ml/how-a-chatbot-writes/#ch3 | how-a-chatbot-writes |
 | 可串行化、冲突图与两阶段锁 / Serializability, the conflict graph and two-phase locking | ../computing/systems/how-a-database-keeps-its-promises/#ch3 | how-a-database-keeps-its-promises |
 | 布隆过滤器：不读盘就知道这里没有 / Bloom filters: knowing a key is absent without looking | ../computing/systems/how-data-is-found-on-disk/#ch6 | how-data-is-found-on-disk |
+| BM25：给词打分 / BM25: scoring by words | ../computing/software/how-search-engines-rank-pages/#ch5 | how-search-engines-rank-pages |
 | 上拉网络与下拉网络：CMOS 门的对偶结构 / Pull-up and pull-down networks: the dual structure of a CMOS gate | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch5 | how-a-transistor-becomes-a-gate |
 | 死锁：四个必要条件与锁排序 / Deadlock: four conditions and lock ordering | ../computing/systems/why-concurrent-programs-break/#ch4 | why-concurrent-programs-break |
 | 译码器与查找表：改数据就改了电路 / Decoders and lookup tables: change the data, change the circuit | ../computing/foundations/from-truth-tables-to-an-alu/#ch4 | from-truth-tables-to-an-alu |
@@ -3437,10 +3441,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 优先级反转与优先级继承 / Priority inversion and priority inheritance | ../computing/systems/how-an-os-shares-a-cpu/#ch6 | how-an-os-shares-a-cpu |
 | 莱斯定理：程序行为的问题都不可判定 / Rice's theorem: questions about program behaviour are undecidable | ../computing/foundations/what-computers-cannot-compute/#ch7 | what-computers-cannot-compute |
 | 读放大、写放大、空间放大不能三样都要 / Read, write and space amplification: you cannot have all three | ../computing/systems/how-data-is-found-on-disk/#ch7 | how-data-is-found-on-disk |
+| 按意思匹配：语义搜索 / Matching by meaning: semantic search | ../computing/software/how-search-engines-rank-pages/#ch6 | how-search-engines-rank-pages |
 | softmax 与损失函数 / Softmax and the loss function | ../computing/ml/what-a-neural-network-is/#ch5 | what-a-neural-network-is |
 | 补码与溢出 / Two's Complement and Overflow | ../computing/systems/switches-that-compute/#ch5 | switches-that-compute |
 | 预写日志与崩溃恢复（ARIES 的想法） / Write-ahead logging and crash recovery (the ARIES idea) | ../computing/systems/how-a-database-keeps-its-promises/#ch6 | how-a-database-keeps-its-promises |
 | 同一串位，不同读法：类型、文件头和魔数 / The same bits, read different ways: types, headers and magic numbers | ../computing/foundations/how-everything-becomes-bits/#ch8 | how-everything-becomes-bits |
+| 点击率随排名位置下降 / How clicks fall with search position | ../computing/software/how-search-engines-rank-pages/#ch9 | how-search-engines-rank-pages |
 | 逻辑晶体管的前沿（2026 年 12 月） / The frontier of logic transistors (December 2026) | ../computing/foundations/how-a-transistor-becomes-a-gate/#ch9 | how-a-transistor-becomes-a-gate |
 | 可计算性的前沿（2026 年 12 月） / The computability frontier (December 2026) | ../computing/foundations/what-computers-cannot-compute/#ch10 | what-computers-cannot-compute |
 | 锁存器与亚稳态 / Latches and Metastability | ../computing/systems/switches-that-compute/#ch6 | switches-that-compute |
@@ -3451,6 +3457,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 存储引擎的前沿：学习型索引、向量索引、对象存储 / Storage engine frontier: learned indexes, vector indexes, object storage | ../computing/systems/how-data-is-found-on-disk/#ch10 | how-data-is-found-on-disk |
 | 采样温度、top-k 与 top-p / Sampling temperature, top-k and top-p | ../computing/ml/how-a-chatbot-writes/#ch6 | how-a-chatbot-writes |
 | 事务的前沿：确定性数据库、同步时钟与分布式 SQL / Transaction frontier: deterministic databases, synchronized clocks, distributed SQL | ../computing/systems/how-a-database-keeps-its-promises/#ch10 | how-a-database-keeps-its-promises |
+| AI 答案与零点击搜索（2026） / AI answers and zero-click search (2026) | ../computing/software/how-search-engines-rank-pages/#ch10 | how-search-engines-rank-pages |
 | 时钟、触发器与计数器 / Clocks, Flip-Flops and Counters | ../computing/systems/switches-that-compute/#ch7 | switches-that-compute |
 | 并发编程的前沿（2026） / The frontier of concurrent programming (2026) | ../computing/systems/why-concurrent-programs-break/#ch9 | why-concurrent-programs-break |
 | 编码的前沿（2026 年 12 月） / The frontier of encoding (December 2026) | ../computing/foundations/how-everything-becomes-bits/#ch10 | how-everything-becomes-bits |
@@ -4460,7 +4467,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-374 个页面拥有 1690 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+375 个页面拥有 1697 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7310,6 +7317,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Redis Cluster 16,384 哈希槽与 {hash-tag} / Redis Cluster 16,384 hash slots & {hash-tag} | `computing/software/how-redis-answers-in-microseconds/#ch9` |
 | SCAN 逆二进制游标与扩缩容遍历 / Reverse-binary SCAN cursor across resizes | `computing/software/how-redis-answers-in-microseconds/#ch9` |
 | Redis 8 Vector Sets、kvobj 与无共享架构 / Redis 8 Vector Sets, kvobj & shared-nothing engines | `computing/software/how-redis-answers-in-microseconds/#ch10` |
+
+### 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors
+
+`computing/software/how-search-engines-rank-pages/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 从发布到有人来：六道关 / From published to visited: six gates | `computing/software/how-search-engines-rank-pages/#ch1` |
+| 网页怎样被发现、抓取和收录 / How pages are found, crawled and indexed | `computing/software/how-search-engines-rank-pages/#ch2` |
+| 倒排索引 / The inverted index | `computing/software/how-search-engines-rank-pages/#ch4` |
+| BM25：给词打分 / BM25: scoring by words | `computing/software/how-search-engines-rank-pages/#ch5` |
+| 按意思匹配：语义搜索 / Matching by meaning: semantic search | `computing/software/how-search-engines-rank-pages/#ch6` |
+| 点击率随排名位置下降 / How clicks fall with search position | `computing/software/how-search-engines-rank-pages/#ch9` |
+| AI 答案与零点击搜索（2026） / AI answers and zero-click search (2026) | `computing/software/how-search-engines-rank-pages/#ch10` |
 
 ### SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
 

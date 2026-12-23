@@ -1335,6 +1335,16 @@ chapters.push(
   ['南北卷', 'regional exam quotas', KEJU + '#ch6'],
   ['八股文', 'eight-legged essay', KEJU + '#ch7'],
 );
+// how-search-engines-rank-pages (2026-12-23, computing/software).
+const SEEK = 'computing/software/how-search-engines-rank-pages/';
+chapters.push(
+  ['搜索引擎', 'how does google search work', SEEK + '#ch1'],
+  ['网络爬虫', 'crawled currently not indexed', SEEK + '#ch2'],
+  ['倒排索引', 'inverted index', SEEK + '#ch4'],
+  ['BM25', 'TF-IDF', SEEK + '#ch5'],
+  ['语义搜索', 'semantic search', SEEK + '#ch6'],
+  ['零点击搜索', 'AI Overviews', SEEK + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

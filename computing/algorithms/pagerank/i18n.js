@@ -87,7 +87,7 @@ const STR = {
     s5t: "收束：重要 = 被重要的页面链接",
     nav5: "5 终章",
     s5k: "第 5 步 · 终章",
-    s5e: "PageRank 把「重要」定义成随机冲浪者长期停留的概率：它既可以模拟，也可以迭代算出；入链数多不一定重要，来自重要页面的链接分量更重。",
+    s5e: "PageRank 把「重要」定义成随机冲浪者长期停留的概率：它既可以模拟，也可以迭代算出；入链数多不一定重要，来自重要页面的链接分量更重。链接只是搜索排名的一部分，其余见<a href=\"../../software/how-search-engines-rank-pages/#ch7\">《搜索引擎怎样给网页排名》第 7 章</a>。",
     c1t: "入链数会误导",
     c1b: "X 入链更多，Y 的入链却来自重要页面，名次更高（第 0 步）。",
     c2t: "随机冲浪者",
@@ -97,7 +97,7 @@ const STR = {
     c4t: "链接的质量",
     c4b: "来自重要页面的一条链接胜过一群小页面（第 4 步）。",
     modelT: "模型与局限",
-    modelB: "这是一个 8 个页面的玩具网络，没有出链为零的页面（代码里对它们均分得分，但图里没有）；真实搜索排序用到许多信号，PageRank 只是早期的一种；真实网页图规模巨大，还要处理反作弊。第 1 步用固定随机种子模拟，其余步骤用精确迭代。",
+    modelB: "这是一个 8 个页面的玩具网络，没有出链为零的页面（代码里对它们均分得分，但图里没有）；真实搜索排序用到许多信号，PageRank 是谷歌最早的一种，谷歌的排名系统说明里至今仍把它列为核心系统之一；真实网页图规模巨大，还要处理反作弊。第 1 步用固定随机种子模拟，其余步骤用精确迭代。",
     linksT: "想从别处继续",
     link1: "特征向量 · 幂迭代：PageRank 的迭代就是幂迭代",
     link2: "图算法 · 图是地图：节点与边的基本语言",
@@ -108,9 +108,10 @@ const STR = {
     "site.crumb.sub": "算法",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../shortest-path/\">最短路 · 从起点像洪水一样漫开</a>：<a href=\"../shortest-path/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/stochastic/markov-chains/#step8\">该课第 8 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../software/how-search-engines-rank-pages/\">搜索引擎怎样给网页排名：好文章为什么没人来</a>：<a href=\"../../software/how-search-engines-rank-pages/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../probability/stochastic/markov-chains/#step8\">该课第 8 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     docTitle: "PageRank · Where the Random Surfer Ends Up",
@@ -199,7 +200,7 @@ const STR = {
     s5t: "Wrap-up: important = linked to by important pages",
     nav5: "5 Finale",
     s5k: "Step 5 · Finale",
-    s5e: "PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more.",
+    s5e: "PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more. Links are only part of how search results are ranked; for the rest see <a href=\"../../software/how-search-engines-rank-pages/#ch7\">How Search Engines Rank Pages, chapter 7</a>.",
     c1t: "In-link counts can mislead",
     c1b: "X has more in-links, but Y’s in-link comes from an important page and ranks higher (step 0).",
     c2t: "The random surfer",
@@ -209,7 +210,7 @@ const STR = {
     c4t: "Link quality",
     c4b: "One link from an important page beats a crowd of tiny pages (step 4).",
     modelT: "Model and limits",
-    modelB: "This is a toy network of 8 pages with no page lacking outgoing links (the code spreads such a page’s score evenly, but none appears in the graph); real search ranking uses many signals and PageRank was only an early one; real web graphs are enormous and need spam defences. Step 1 is a simulation with a fixed random seed; the other steps use exact iteration.",
+    modelB: "This is a toy network of 8 pages with no page lacking outgoing links (the code spreads such a page’s score evenly, but none appears in the graph); real search ranking uses many signals; PageRank was one of Google’s first, and Google’s guide to its ranking systems still lists it among its core systems; real web graphs are enormous and need spam defences. Step 1 is a simulation with a fixed random seed; the other steps use exact iteration.",
     linksT: "Continue elsewhere",
     link1: "Eigenvectors · power iteration: the PageRank iteration is power iteration",
     link2: "Graph algorithms · the graph as a map: the basic language of nodes and edges",
@@ -220,9 +221,10 @@ const STR = {
     "site.crumb.sub": "Algorithms",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../shortest-path/\">Shortest Path · Flooding Out From the Start</a>: <a href=\"../shortest-path/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/stochastic/markov-chains/#step8\">its step 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../software/how-search-engines-rank-pages/\">How Search Engines Rank Pages, and Why a Good Page Gets No Visitors</a>: <a href=\"../../software/how-search-engines-rank-pages/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../probability/stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../../probability/stochastic/markov-chains/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../probability/stochastic/markov-chains/#step8\">its step 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

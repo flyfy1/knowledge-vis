@@ -5223,6 +5223,21 @@
       "path": "history/states/how-the-keju-selected-officials/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-search-engines-rank-pages": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-search-engines-rank-pages-20261223",
+      "kind": "original",
+      "sourceRevision": "4aa286600e3f8e4823ea127acbcf59a933e3c914",
+      "previousSourceRevision": "4aa286600e3f8e4823ea127acbcf59a933e3c914",
+      "scope": {
+        "zh": "整篇长文从零编写：文章发布以后会发生什么；搜索引擎怎样发现新网页；网页抓取了，为什么没被收录；搜索引擎怎样找到含有这些词的网页；关键词怎样变成分数：手算一次 BM25；没有写那个词，为什么也能被搜到；对上了的网页，怎样排出先后；哪些排名因素有证据，哪些只是传说；排名第一能拿到多少点击，标题有多大作用；AI 答案放在搜索结果上面，改变了什么；我的网页卡在哪一步：一张自查清单",
+        "en": "Whole essay written from scratch: What happens after you publish a page?; How do search engines find a new page?; Why is my page crawled but not indexed?; How does a search engine find pages with your words?; How is a page scored? BM25 worked out by hand; Why can a page be found without the exact words?; How are matching pages put in order?; Which ranking factors have evidence, and which are myths?; How many clicks does the first result get, and does the title matter?; What do AI answers above the search results change?; Where is my page stuck? A checklist"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-23; reviewed on 2026-12-23 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "computing/software/how-search-engines-rank-pages/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

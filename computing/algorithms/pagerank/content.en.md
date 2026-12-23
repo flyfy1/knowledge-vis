@@ -162,7 +162,7 @@ nav5: 5 Finale
 
 Step 5 · Finale {#s5k .step-kicker i18n=text}
 
-PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more. {#s5e .explain i18n=text}
+PageRank defines “important” as the long-run probability of a random surfer being on a page: it can be simulated or computed by iteration; many in-links do not guarantee importance, and a link from an important page weighs more. Links are only part of how search results are ranked; for the rest see [[how-search-engines-rank-pages#ch7|How Search Engines Rank Pages, chapter 7]]. {#s5e .explain i18n=text}
 
 ::: html step5-1
 c1t: In-link counts can mislead
@@ -174,7 +174,7 @@ c3b: Spread scores along links repeatedly and it converges in tens of rounds; la
 c4t: Link quality
 c4b: One link from an important page beats a crowd of tiny pages (step 4).
 modelT: Model and limits
-modelB: This is a toy network of 8 pages with no page lacking outgoing links (the code spreads such a page’s score evenly, but none appears in the graph); real search ranking uses many signals and PageRank was only an early one; real web graphs are enormous and need spam defences. Step 1 is a simulation with a fixed random seed; the other steps use exact iteration.
+modelB: This is a toy network of 8 pages with no page lacking outgoing links (the code spreads such a page’s score evenly, but none appears in the graph); real search ranking uses many signals; PageRank was one of Google’s first, and Google’s guide to its ranking systems still lists it among its core systems; real web graphs are enormous and need spam defences. Step 1 is a simulation with a fixed random seed; the other steps use exact iteration.
 :::
 
 Continue elsewhere {#linksT tag=h3 i18n=text}

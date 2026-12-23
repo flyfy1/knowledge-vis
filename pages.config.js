@@ -373,6 +373,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-rockets-reach-orbit",
   "why-strangers-cooperate",
   "how-the-keju-selected-officials",
+  "how-search-engines-rank-pages",
   "scarcity-moves"
 ];
 
@@ -2523,6 +2524,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一条 SET user:42 \"alice\" 或 ZRANGEBYSCORE 请求发出去，Redis 的主事件循环几乎在微秒级把结果写回套接字。这篇按 Redis 8.0 的设计与源码规格，把这一趟往返拆开：单线程事件循环与锁竞争、RESP2/RESP3 与管道、redisObject 的 44 字节 embstr 与 listpack、渐进式双表 rehash、带跨度的 ZSET 跳表、Redis 8 多线程网络 I/O、BGSAVE 写时复制与多部分 AOF、采样过期与近似 LRU / Morris 计数器 LFU、16,384 集群槽位与逆二进制 SCAN 游标，以及 Vector Sets 与无共享前沿架构。十一个可动手模型都用页面里重写的同一套算法运行。", en: "Send one SET user:42 \"alice\" or ZRANGEBYSCORE request and Redis's main event loop writes the reply back to the socket in microseconds. Following Redis 8.0 internals and specs, this essay unpacks that round-trip: the lock-free event loop, RESP2/RESP3 and pipelining, redisObject's 44-byte embstr cliff and listpack, progressive two-table rehashing, span-indexed ZSET skiplists, Redis 8 threaded network I/O, BGSAVE fork copy-on-write and multi-part AOF, active expiration and approximate LRU / Morris-counter LFU, 16,384 cluster hash slots and reverse-binary SCAN cursors, plus Vector Sets and shared-nothing frontiers. Eleven hands-on models run the exact underlying algorithms in the page." },
     tags: [{ zh: "Redis", en: "Redis" }, { zh: "内存存储", en: "In-Memory Store" }, { zh: "事件循环", en: "Event Loop" }, { zh: "软件原理", en: "How Software Works" }, { zh: "长文", en: "Long-form Essay" }],
     category: "computing", subtopic: "software", stage: "university", status: "live", path: "computing/software/how-redis-answers-in-microseconds/", created: "2026-11-21"
+  },
+  {
+    slug: "how-search-engines-rank-pages",
+    title: { zh: "搜索引擎怎样给网页排名：好文章为什么没人来", en: "How Search Engines Rank Pages, and Why a Good Page Gets No Visitors" },
+    desc: { zh: "好文章发出去为什么没人来？从被发现、抓取、收录、匹配、排名到被点击，一步步讲网页在哪里丢掉，怎样从外面看出卡在哪一步，AI 答案又改变了什么。", en: "Why does a good page get no visitors? How search engines find, crawl, index, match and rank pages, how clicks fall by position, and what AI answers change." },
+    tags: [{ zh: "搜索引擎", en: "Search Engines" }, { zh: "信息检索", en: "Information Retrieval" }, { zh: "互联网", en: "The Web" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "computing", subtopic: "software", stage: "senior", status: "live", path: "computing/software/how-search-engines-rank-pages/", created: "2026-12-23"
   },
   {
     slug: "how-sqlite-fits-a-database-in-one-file",

@@ -8,6 +8,7 @@ Machine learning: examples instead of rules
 NMOS pulls down, PMOS pulls up: the transistor as a switch
 Processes, threads and the context switch
 Switches Make Logic Gates
+From published to visited: six gates
 Thread interleavings: why race bugs are hard to reproduce
 Tokens and BPE tokenization
 The Turing machine: a tape, a head and a finite rule table
@@ -22,11 +23,13 @@ Predicting the next token (bigram model)
 Two yardsticks for a scheduler: turnaround and response time
 Sum of products: any truth table becomes a circuit
 The universal Turing machine and the Church–Turing thesis
+How pages are found, crawled and indexed
 Counting in Binary
 Character encodings and mojibake: ASCII, GBK and garbled text
 Condition variables and semaphores
 The diagonal argument: programs are countable, functions are not
 Hidden layers and activation functions
+The inverted index
 Karnaugh maps: circling neighbouring 1s
 Logic-level restoration: why digital circuits can chain billions of stages
 LSM trees: batch in memory, write in order, merge later
@@ -34,6 +37,7 @@ The multilevel feedback queue: guessing the future from the past
 n-gram models and data sparsity
 Serializability, the conflict graph and two-phase locking
 Bloom filters: knowing a key is absent without looking
+BM25: scoring by words
 Pull-up and pull-down networks: the dual structure of a CMOS gate
 Deadlock: four conditions and lock ordering
 Decoders and lookup tables: change the data, change the circuit
@@ -52,10 +56,12 @@ Lock-free programming, the CAS loop and the ABA problem
 Priority inversion and priority inheritance
 Rice's theorem: questions about program behaviour are undecidable
 Read, write and space amplification: you cannot have all three
+Matching by meaning: semantic search
 Softmax and the loss function
 Two's Complement and Overflow
 Write-ahead logging and crash recovery (the ARIES idea)
 The same bits, read different ways: types, headers and magic numbers
+How clicks fall with search position
 The frontier of logic transistors (December 2026)
 The computability frontier (December 2026)
 Latches and Metastability
@@ -66,6 +72,7 @@ Shift and add: how circuits multiply
 Storage engine frontier: learned indexes, vector indexes, object storage
 Sampling temperature, top-k and top-p
 Transaction frontier: deterministic databases, synchronized clocks, distributed SQL
+AI answers and zero-click search (2026)
 Clocks, Flip-Flops and Counters
 The frontier of concurrent programming (2026)
 The frontier of encoding (December 2026)

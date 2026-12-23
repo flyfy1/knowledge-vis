@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "what-a-neural-network-is",
    "anchor": "ch7"
+  },
+  {
+   "from": "s1e",
+   "to": "how-search-engines-rank-pages",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -68,6 +73,19 @@
     {
      "from": "ch7",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-search-engines-rank-pages",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    },
+    {
+     "from": "ch6",
+     "to": "step4"
     }
    ]
   },

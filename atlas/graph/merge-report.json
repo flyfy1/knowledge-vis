@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1693,
-    "edges": 2968,
+    "nodes": 1700,
+    "edges": 2980,
     "trails": 14,
     "questions": 124,
-    "fragments": 345
+    "fragments": 346
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -7153,6 +7153,169 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "search-visibility-chain",
+      "page": "pagerank",
+      "taughtBy": [
+        "pagerank"
+      ]
+    },
+    {
+      "concept": "search-visibility-chain",
+      "page": "how-chromium-renders-a-web-page",
+      "taughtBy": [
+        "chromium-renderingng-pipeline",
+        "chromium-html-parser-blocking",
+        "chromium-style-invalidation",
+        "chromium-layoutng-thrashing",
+        "chromium-property-trees",
+        "chromium-paint-layer-explosion",
+        "chromium-tiling-checkerboarding",
+        "chromium-viz-surface-aggregation",
+        "chromium-compositor-isolation",
+        "chromium-graphite-frontier",
+        "chromium-jank-troubleshooting"
+      ]
+    },
+    {
+      "concept": "web-crawling-indexing",
+      "page": "how-chromium-renders-a-web-page",
+      "taughtBy": [
+        "chromium-renderingng-pipeline",
+        "chromium-html-parser-blocking",
+        "chromium-style-invalidation",
+        "chromium-layoutng-thrashing",
+        "chromium-property-trees",
+        "chromium-paint-layer-explosion",
+        "chromium-tiling-checkerboarding",
+        "chromium-viz-surface-aggregation",
+        "chromium-compositor-isolation",
+        "chromium-graphite-frontier",
+        "chromium-jank-troubleshooting"
+      ]
+    },
+    {
+      "concept": "web-crawling-indexing",
+      "page": "pagerank",
+      "taughtBy": [
+        "pagerank"
+      ]
+    },
+    {
+      "concept": "inverted-index",
+      "page": "hashing",
+      "taughtBy": [
+        "hashing"
+      ]
+    },
+    {
+      "concept": "inverted-index",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "bm25-term-weighting",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "bm25-term-weighting",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
+      ]
+    },
+    {
+      "concept": "semantic-search",
+      "page": "embeddings",
+      "taughtBy": [
+        "embeddings"
+      ]
+    },
+    {
+      "concept": "click-position-bias",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "click-position-bias",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "ai-search-answers-frontier",
+      "page": "what-a-frontier-model-takes",
+      "taughtBy": [
+        "transformer-block",
+        "induction-head",
+        "residual-layernorm",
+        "parameters-flops",
+        "training-loss-curve",
+        "scaling-laws-chinchilla",
+        "training-cost",
+        "lora-finetuning",
+        "benchmark-noise",
+        "kv-cache",
+        "inference-roofline",
+        "quantization",
+        "mixture-of-experts",
+        "speculative-decoding",
+        "interpretability-ablation",
+        "frontier-2026",
+        "reading-ai-news"
+      ]
+    },
+    {
+      "concept": "ai-search-answers-frontier",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
       ]
     },
     {
@@ -19975,13 +20138,13 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3690262,
+  "sizeBytes": 3702823,
   "questionsBytes": 173006,
-  "combinedBytes": 3863268,
-  "indexBytes": 67996,
+  "combinedBytes": 3875829,
+  "indexBytes": 68241,
   "chunkBytes": {
-    "math.nodes": 67070,
-    "math.edges": 206869,
+    "math.nodes": 66945,
+    "math.edges": 207781,
     "math.questions": 36438,
     "waves.nodes": 80533,
     "waves.edges": 170385,
@@ -20004,11 +20167,11 @@
     "earth.nodes": 64364,
     "earth.edges": 102971,
     "earth.questions": 6822,
-    "computing.nodes": 510579,
-    "computing.edges": 480610,
+    "computing.nodes": 515725,
+    "computing.edges": 486342,
     "computing.questions": 2766,
     "society.nodes": 343575,
-    "society.edges": 497103,
+    "society.edges": 498539,
     "society.questions": 3743,
     "tech.nodes": 64372,
     "tech.edges": 118222,
@@ -20022,7 +20185,7 @@
     "titles.zh.matter": 3943,
     "titles.zh.life": 7023,
     "titles.zh.earth": 2918,
-    "titles.zh.computing": 24616,
+    "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
     "titles.en.math": 3191,
@@ -20033,7 +20196,7 @@
     "titles.en.matter": 4761,
     "titles.en.life": 8497,
     "titles.en.earth": 3498,
-    "titles.en.computing": 27221,
+    "titles.en.computing": 27455,
     "titles.en.society": 17260,
     "titles.en.tech": 3710
   },
@@ -20046,7 +20209,7 @@
     "titles.zh.matter": 3943,
     "titles.zh.life": 7023,
     "titles.zh.earth": 2918,
-    "titles.zh.computing": 24616,
+    "titles.zh.computing": 24823,
     "titles.zh.society": 14701,
     "titles.zh.tech": 3134,
     "titles.en.math": 3191,
@@ -20057,13 +20220,13 @@
     "titles.en.matter": 4761,
     "titles.en.life": 8497,
     "titles.en.earth": 3498,
-    "titles.en.computing": 27221,
+    "titles.en.computing": 27455,
     "titles.en.society": 17260,
     "titles.en.tech": 3710
   },
   "largestTitles": [
     "titles.en.computing",
-    27221
+    27455
   ],
-  "upfrontBytes": 95217
+  "upfrontBytes": 95696
 }
