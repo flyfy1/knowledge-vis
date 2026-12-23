@@ -3973,8 +3973,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-some-countries-got-rich-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
-      "previousSourceRevision": "07a21b1bc9d36fb46f425c2f9a865d4e913fffb0",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
       "scope": {
         "zh": "整篇长文从零编写：增长率的复利、生产函数与边际回报递减、索洛模型与稳态、条件收敛、增长核算与 TFP、想法的非竞争性与内生增长、学习曲线与光伏、东亚和中国的追赶与中等收入陷阱、AI 的任务模型与哈尔滕定理、J 曲线与最早的证据、2026 年 11 月的前沿、读到“生产率要起飞了”时问的五个问题",
         "en": "Whole essay written from scratch: compounding growth rates, the production function and diminishing returns, the Solow model and the steady state, conditional convergence, growth accounting and TFP, non-rival ideas and endogenous growth, learning curves and solar power, East Asian and Chinese catch-up and the middle-income trap, the AI task model and Hulten's theorem, the J-curve and the earliest evidence, the frontier in November 2026, five questions to ask when productivity is said to be about to take off"
@@ -4048,7 +4048,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-where-taxes-fall-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：楔子：税插在买家和卖家之间；谁写在税单上不重要；损失随税率的平方增长；税收的驼峰；边际税率、平均税率与断崖；增值税：同一道楔子放在不同位置；补贴是反方向的楔子；限价：短缺、排队、质量；十年以后；对走不了的东西征税：土地；前沿在哪（2026 年 12 月）；读到税和限价的新闻时，问四件事",
         "en": "Whole essay written from scratch: The wedge: a tax sits between buyer and seller; Who is named on the tax bill does not matter; Loss grows with the square of the rate; The revenue hump; Marginal and average tax rates, and the cliff; VAT: the same wedge in different places; A subsidy is a wedge in reverse; Price caps: shortages, queues, quality; Ten years later; Taxing what cannot move: land; Where the frontier is (December 2026); Four questions for any story about tax or price caps"
@@ -4057,13 +4057,13 @@
       "path": "economics/public-finance/where-taxes-fall/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "a536a42e264922342bd5863a43e6e502c8a68ad1"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "where-wages-come-from": {
       "developer": "Claude Code",
       "edition": "claude-code-where-wages-come-from-20261202",
       "kind": "original",
-      "sourceRevision": "84824397eaad8b12e8a5053569637c004872f74c",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：工资是对“多你一个人多出多少”的出价；雇主只有一家的时候：买方垄断；最低工资：同一条规定，在两种市场里效果相反；技能溢价：教育和技术的赛跑；机器替代的是任务，不是职业；替代、生产率和新任务：工资是涨是跌；瓶颈：最慢的那一环决定整体；鲍莫尔成本病：没进步的行业为什么越来越贵；劳动份额：蛋糕变大，和分到多少，是两件事；前沿在哪（2026 年 11 月）；收尾：读到“AI 将取代 X% 的工作”时，问五件事",
         "en": "Whole essay written from scratch: A wage is a bid for what one more person adds; When there is only one employer: monopsony; The minimum wage: one rule, opposite effects in two kinds of market; The skill premium: the race between education and technology; Machines replace tasks, not jobs; Displacement, productivity and new tasks: do wages rise or fall?; Bottlenecks: the slowest link sets the pace; Baumol's cost disease: why stagnant sectors get more expensive; The labour share: a bigger pie and a slice of it are different things; The frontier (November 2026); Wrap-up: when you read \"AI will replace X% of jobs\", ask five things"
@@ -4072,7 +4072,7 @@
       "path": "economics/labour/where-wages-come-from/index.html",
       "model": "claude-opus-5-5 (English: claude-haiku-5-5)",
       "thinking": "thinking default",
-      "previousSourceRevision": "f57a214e436bcac89c528b8fbccfc5bcb2ef6583"
+      "previousSourceRevision": "84824397eaad8b12e8a5053569637c004872f74c"
     },
     "why-banks-run": {
       "developer": "Claude Code",
@@ -4378,8 +4378,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-small-choices-become-big-patterns-20261202",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
-      "previousSourceRevision": "c51873e4b64f6ae92b4557c7568b2c281b2cade6",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
       "scope": {
         "zh": "整篇长文从零编写：稍微偏好一点，就分成两片；多少人先做我才跟：阈值与雪崩；六个人就能连到任何人；少数节点连着大多数：枢纽从哪来；你的朋友比你朋友多；东西在网络上怎么传；前沿在哪（2026 年 12 月）：在几千万人身上做实验；收尾：看到“爆红”和“突然”，问三件事",
         "en": "Whole essay written from scratch: A slight preference is enough to split the city in two; How many must go first before I follow: thresholds and cascades; Six people to anyone; A few nodes link to most: where hubs come from; Your friends have more friends than you; How things spread on a network; Where the frontier is (December 2026): experiments on tens of millions of people; Wrap-up: when something goes viral or suddenly tips, ask three questions"
@@ -4820,7 +4820,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4829,7 +4829,7 @@
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "28b09c97074c5f7eaf0268c7b6376ba84f49efff"
+      "previousSourceRevision": "efcc3c8044079ccf6fcecce19848a97782e7f4d2"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -5231,7 +5231,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-the-black-death-changed-20261223",
       "kind": "original",
-      "sourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
+      "sourceRevision": "6d7d4177af19c6ba1cd7b908ea82942d00990074",
       "previousSourceRevision": "cbae98c357f91c5db642e1f884b09fde56c12d59",
       "scope": {
         "zh": "整篇长文从零编写：黑死病是什么，从哪里来？；黑死病是怎么传播的：老鼠、跳蚤还是人？；黑死病传播得有多快？；黑死病到底死了多少人？；黑死病是怎么结束的？；为什么黑死病以后工资会上涨？；国王能用法律把工资压回去吗？；黑死病终结了封建制度吗？；黑死病时，为什么犹太人被当成替罪羊？；黑死病让欧洲变富了吗？西欧以外呢？；古 DNA 说清了什么，今天的疫情像它吗？",
