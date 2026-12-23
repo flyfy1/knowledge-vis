@@ -1495,27 +1495,34 @@ A forecast for after AI
 How GPS finds you: pseudoranges and clock bias
 Inertia and grid frequency
 Evaporation absorbs heat, condensation releases it: refrigerants and boiling point
+The Otto cycle and compression ratio
 X-ray attenuation: why bone shows up white
 Accelerometer: a proof mass on a spring
 CT: rebuilding a slice from projections (Radon transform and filtered back-projection)
+Torque, power and the gearbox
 Governor droop and automatic generation control
 The vapour-compression cycle: compress, condense, throttle, evaporate
 The coefficient of performance and its Carnot ceiling
 Why dead reckoning drifts
 Following the load curve
+How an electric motor makes torque
 Ultrasound: echo timing, acoustic impedance and Doppler
 Capacitive touch and interpolation
+Where a car's energy goes over 100 km
 Heat pumps in the cold: balance point, backup heat and defrost
 Why transmission uses high voltage
 MRI: precession, T1/T2 and k-space
 How much heat a house loses: UA, degree days and the heating bill
 Radiation dose: millisieverts, background and common scans
+Regenerative braking and motorway drag
 Shot noise and frame stacking
 The transformer and AC vs DC
 The medical imaging frontier: photon-counting CT, total-body PET, portable and ultra-high-field MRI
 Metamerism: how a screen fools the eye
 The refrigerant bill: ozone and global warming potential
 Three-phase power
+Well-to-wheel emissions and the grid
+The frontier of car powertrains (2026)
 The duck curve and net load
 The heat pump frontier: houses as batteries, cold-climate field data, industrial high-temperature heat pumps
 Compression: store only the surprise

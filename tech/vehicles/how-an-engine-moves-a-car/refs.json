@@ -78,18 +78,71 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-batteries-hold-so-little",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "electromagnetic-induction",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    },
+    {
+     "from": "step2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "magnetic-force",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "mechanical-energy",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "carnot-cycle",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-electricity-reaches-you",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "carnot-cycle",
   "thermodynamics",
   "lever-pulley",
   "newton-laws",
-  "magnetic-force",
-  "electromagnetic-induction",
-  "how-electricity-reaches-you",
-  "mechanical-energy",
-  "what-carbon-should-cost",
-  "why-batteries-hold-so-little"
+  "what-carbon-should-cost"
  ],
  "bindings": [
   "ch1.fires",

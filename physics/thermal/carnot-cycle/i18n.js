@@ -70,7 +70,7 @@ const STR = {
     nav4: "4 效率上限",
     s4step: "第 4 步 · ",
     s4k: "效率上限",
-    s4e: "<b>这一步回答：效率能不能做到 100%？</b>η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub>（温度用开尔文）。冷源越冷、热源越热，效率越高；要到 100%，T<sub>c</sub> 必须是绝对零度。第二定律还说：工作在同样两个温度之间的任何热机，效率都不会超过卡诺循环。点三个预设：蒸汽轮机量级、汽车发动机量级、海洋温差发电（温差很小，上限很低）。其中汽车发动机的 900 K 只是粗略取值：气缸里燃气的温度会短暂超过 2000 K。实际机器还有摩擦、散热，达不到这个上限。",
+    s4e: "<b>这一步回答：效率能不能做到 100%？</b>η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub>（温度用开尔文）。冷源越冷、热源越热，效率越高；要到 100%，T<sub>c</sub> 必须是绝对零度。第二定律还说：工作在同样两个温度之间的任何热机，效率都不会超过卡诺循环。点三个预设：蒸汽轮机量级、汽车发动机量级、海洋温差发电（温差很小，上限很低）。其中汽车发动机的 900 K 只是粗略取值：气缸里燃气的温度会短暂超过 2000 K。实际机器还有摩擦、散热，达不到这个上限。汽车发动机离这个上限差多少、为什么，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch2\">《发动机和电动机的工作原理》第 2 章</a>。",
     s4cv: "卡诺效率随 T_c/T_h 下降的直线，标出所选工作点",
     preSteam: "蒸汽轮机量级 800→300 K",
     preCar: "汽车发动机量级 900→300 K",
@@ -160,7 +160,8 @@ const STR = {
     "site.bl.8": "<a href=\"../thermodynamics/\">热力学 · 一口气追踪能量</a>：<a href=\"../thermodynamics/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">该文第 11 章</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页第 5 步</a>、<a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -231,7 +232,7 @@ const STR = {
     nav4: "4 The ceiling",
     s4step: "Step 4 · ",
     s4k: "The efficiency ceiling",
-    s4e: "<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling.",
+    s4e: "<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling. For how far a car engine falls short of this ceiling, and why, see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch2\">How Car Engines and Electric Motors Work, chapter 2</a>.",
     s4cv: "The Carnot efficiency falling linearly with T_c/T_h with the chosen operating point marked",
     preSteam: "Steam-turbine scale 800→300 K",
     preCar: "Car-engine scale 900→300 K",
@@ -321,7 +322,8 @@ const STR = {
     "site.bl.8": "<a href=\"../thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>: <a href=\"../thermodynamics/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.10": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch11\">its chapter 11</a>",
-    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step4\">this page step 4</a>"
+    "site.bl.11": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page step 5</a>, <a href=\"#step4\">this page step 4</a>",
+    "site.bl.12": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

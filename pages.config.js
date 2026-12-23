@@ -123,7 +123,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "energy", name: { zh: "能源与电网", en: "Energy & the Grid" } },
     { id: "networks", name: { zh: "网络与通信", en: "Networks & Communication" } },
     { id: "home", name: { zh: "家里的机器", en: "Machines at Home" } },
-    { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } }
+    { id: "medical", name: { zh: "医学影像与设备", en: "Medical Imaging & Devices" } },
+    { id: "vehicles", name: { zh: "汽车", en: "Vehicles" } }
   ],
   "economics": [
     { id: "money", name: { zh: "货币与银行", en: "Money & Banking" } },
@@ -346,6 +347,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-languages-change",
   "how-stars-live-and-die",
   "how-the-brain-divides-its-work",
+  "how-an-engine-moves-a-car",
   "scarcity-moves"
 ];
 
@@ -3096,6 +3098,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "从硅里的电子讲到 2nm、高数值孔径 EUV 和背面供电：十个可以拖动的模型，看清晶体管密度、每瓦性能、每颗良品的成本和光刻分辨率分别被什么卡住。", en: "From electrons in silicon to 2 nm, high-NA EUV and backside power: ten draggable models that show what holds back transistor density, performance per watt, cost per good die and lithographic resolution." },
     tags: [{ zh: "半导体", en: "Semiconductors" }, { zh: "晶体管", en: "Transistors" }, { zh: "光刻", en: "Lithography" }, { zh: "前沿", en: "Frontier" }, { zh: "长文", en: "Long-form Essay" }],
     category: "tech", subtopic: "semiconductors", stage: "university", status: "live", path: "tech/semiconductors/why-chips-are-hard/", created: "2026-11-18"
+  },
+  {
+    slug: "how-an-engine-moves-a-car",
+    title: { zh: "发动机和电动机的工作原理：油车和电车差在哪", en: "How Car Engines and Electric Motors Work: Gas vs Electric" },
+    desc: { zh: "发动机先把汽油烧成热，电动机直接用磁场拧动轮子。这篇讲清两者怎么工作，油车为什么要变速箱，一百公里的能量去了哪，以及用煤电的电车还干不干净。", en: "How a gas (petrol) engine and an electric motor make torque, why only one needs a gearbox, where the energy goes over 100 km, and which is cleaner." },
+    tags: [{ zh: "汽车", en: "Cars" }, { zh: "发动机", en: "Engines" }, { zh: "电动车", en: "Electric Vehicles" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "tech", subtopic: "vehicles", stage: "senior", status: "live", path: "tech/vehicles/how-an-engine-moves-a-car/", created: "2026-12-23"
   }
 ];
 /* ===== END GENERATED: KNOWLEDGE_PAGES ===== */

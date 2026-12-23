@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1555,
-    "edges": 2746,
+    "nodes": 1562,
+    "edges": 2760,
     "trails": 14,
     "questions": 124,
-    "fragments": 325
+    "fragments": 326
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -2557,6 +2557,127 @@
         "loan-amortisation",
         "monetary-transmission",
         "purchasing-power-parity"
+      ]
+    },
+    {
+      "concept": "otto-cycle-compression-ratio",
+      "page": "carnot-cycle",
+      "taughtBy": [
+        "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "otto-cycle-compression-ratio",
+      "page": "thermodynamics",
+      "taughtBy": [
+        "first-law-thermodynamics"
+      ]
+    },
+    {
+      "concept": "gearbox-torque-wheel-force",
+      "page": "lever-pulley",
+      "taughtBy": [
+        "lever-pulley"
+      ]
+    },
+    {
+      "concept": "gearbox-torque-wheel-force",
+      "page": "newton-laws",
+      "taughtBy": [
+        "newton-laws"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "motor-torque-speed-curve",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "car-energy-ledger",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "regenerative-braking",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "regenerative-braking",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "well-to-wheel-emissions",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "well-to-wheel-emissions",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "car-powertrain-frontier-2026",
+      "page": "why-batteries-hold-so-little",
+      "taughtBy": [
+        "cell-voltage-half-reactions",
+        "specific-capacity-energy-density",
+        "open-circuit-voltage-curve",
+        "solid-state-diffusion-particle",
+        "cc-cv-fast-charging",
+        "thermal-runaway",
+        "battery-ageing-sei",
+        "battery-learning-curve",
+        "battery-frontier-2026"
       ]
     },
     {
@@ -17609,28 +17730,28 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 3444288,
+  "sizeBytes": 3459185,
   "questionsBytes": 173006,
-  "combinedBytes": 3617294,
-  "indexBytes": 62342,
+  "combinedBytes": 3632191,
+  "indexBytes": 62620,
   "chunkBytes": {
     "math.nodes": 67019,
     "math.edges": 205061,
     "math.questions": 36438,
     "waves.nodes": 80345,
-    "waves.edges": 164457,
+    "waves.edges": 164842,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 87424,
+    "circuits.edges": 89941,
     "circuits.questions": 12351,
     "systems.nodes": 36301,
-    "systems.edges": 119517,
+    "systems.edges": 119960,
     "systems.questions": 21577,
     "measurement.nodes": 46144,
     "measurement.edges": 188854,
     "measurement.questions": 30126,
     "matter.nodes": 74163,
-    "matter.edges": 90605,
+    "matter.edges": 91105,
     "matter.questions": 7898,
     "life.nodes": 122512,
     "life.edges": 106315,
@@ -17642,18 +17763,18 @@
     "computing.edges": 479109,
     "computing.questions": 2766,
     "society.nodes": 312661,
-    "society.edges": 467855,
+    "society.edges": 468273,
     "society.questions": 3743,
-    "tech.nodes": 53177,
-    "tech.edges": 104336,
+    "tech.nodes": 59292,
+    "tech.edges": 111080,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh": 58940,
-    "titles.en": 69058
+    "titles.zh": 59152,
+    "titles.en": 69313
   },
   "titleBytes": {
-    "zh": 58940,
-    "en": 69058
+    "zh": 59152,
+    "en": 69313
   },
-  "upfrontBytes": 131400
+  "upfrontBytes": 131933
 }

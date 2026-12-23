@@ -88,7 +88,8 @@ const STR = {
     "site.bl.9": "<a href=\"../../modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.10": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.11": "<a href=\"../kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>：<a href=\"../kinetic-theory/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：→ <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge index",
@@ -177,7 +178,8 @@ const STR = {
     "site.bl.9": "<a href=\"../../modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../modern/how-a-reactor-stays-critical/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.10": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step7\">its step 7</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.11": "<a href=\"../kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>: <a href=\"../kinetic-theory/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.12": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.13": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>"
   }
 };
 function getLang() { try { const x = localStorage.getItem('knowledge-lang'); if (x && STR[x]) return x; } catch (_) {} return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'; }

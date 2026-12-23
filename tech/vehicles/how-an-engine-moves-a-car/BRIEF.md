@@ -98,3 +98,10 @@ City and highway errors pooled, 10th to 90th percentile (worst underestimate): p
 READY. Corrected: accuracy statement and its test; reluctance torque and other motor types (ch5); power-station efficiencies are full-load tests (EIA table 8.2); size of the heating-value mismatch (ch8); electric low-speed optimum (ch7); figures 4 and 5 were numbered out of order; dates and years; sources added for octane, roof boxes and tyre pressure (fueleconomy.gov octane.shtml, driveHabits.jsp, maintain.jsp, 2025 archive copies).
 Still from general knowledge: late intake closing, torque-converter role, two-speed electric cars, iron saturation, reluctance torque raising the best angle, peak torque only briefly. Geely and BYD figures remain makers' claims; no published independent test report found.
 Verified-By: Claude Code (claude-opus-5-6), separate review session; cold read zh and en, main sources reopened, energy model rerun on independent cars, model, browser and canvas checks
+
+## Status 2026-12-23 (registrar)
+
+Registered as tech/vehicles (new subtopic 汽车 / Vehicles), stage senior; the Chinese kicker now uses that name. All 14 proposed edges added after
+checking each against its chapter (contrast becomes the atlas type connection). Back-links added on carnot-cycle (step 4), electromagnetic-induction
+(steps 1 and 2), magnetic-force (step 0), mechanical-energy (step 5), why-batteries-hold-so-little (ch5) and how-electricity-reaches-you (ch6).
+why-planes-fly is not linked: it covers lift, not engines.

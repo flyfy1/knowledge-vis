@@ -133,7 +133,7 @@ s4step: "Step 4 · "
 s4k: The efficiency ceiling
 :::
 
-<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling. {#s4e .explain}
+<b>This step answers: can the efficiency ever reach 100%?</b> η = W/Q<sub>h</sub> = 1 − T<sub>c</sub>/T<sub>h</sub> (temperatures in kelvin). A colder sink and a hotter source raise it; reaching 100% would need T<sub>c</sub> at absolute zero. The second law adds that no engine working between the same two temperatures can beat the Carnot cycle. The three presets are of the order of a steam turbine, a car engine and an ocean-thermal plant (a tiny temperature gap, so a low ceiling). The 900 K is only a rough figure for a car engine: burning gas in the cylinder is briefly well above 2000 K. Real machines also have friction and heat leaks and fall short of the ceiling. For how far a car engine falls short of this ceiling, and why, see [[how-an-engine-moves-a-car#ch2|How Car Engines and Electric Motors Work, chapter 2]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The Carnot efficiency falling linearly with T_c/T_h with the chosen operating point marked

@@ -1168,6 +1168,16 @@ for (const [q, href] of [['RAG', 'computing/ml/what-a-frontier-model-takes/#ch10
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
 }
+// how-an-engine-moves-a-car (2026-12-23, tech/vehicles).
+const CAR = 'tech/vehicles/how-an-engine-moves-a-car/';
+chapters.push(
+  ['压缩比', 'four-stroke engine', CAR + '#ch2'],
+  ['扭矩和马力的区别', 'torque vs horsepower', CAR + '#ch4'],
+  ['电动机的工作原理', 'how does an electric motor work', CAR + '#ch5'],
+  ['为什么市区油耗高', 'gas vs electric cars', CAR + '#ch6'],
+  ['动能回收', 'regenerative braking', CAR + '#ch7'],
+  ['电车碳排放', 'well-to-wheel', CAR + '#ch8'],
+);
 // how-the-brain-divides-its-work (2026-12-23, psychology/cognition).
 const BRAIN = 'psychology/cognition/how-the-brain-divides-its-work/';
 chapters.push(

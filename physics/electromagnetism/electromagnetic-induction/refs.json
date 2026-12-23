@@ -1,7 +1,18 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "electromagnetic-induction",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch5"
+  },
+  {
+   "from": "s2e",
+   "to": "how-an-engine-moves-a-car",
+   "anchor": "ch7"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-electricity-is-priced",
@@ -52,6 +63,19 @@
     {
      "from": "ch5",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-an-engine-moves-a-car",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    },
+    {
+     "from": "ch7",
+     "to": "step2"
     }
    ]
   }
