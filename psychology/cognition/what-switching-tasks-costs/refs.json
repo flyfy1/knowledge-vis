@@ -1,0 +1,81 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-switching-tasks-costs",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-an-os-shares-a-cpu",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p1",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-an-os-shares-a-cpu",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-habits-form",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "memory-attention",
+  "how-an-os-shares-a-cpu",
+  "numbers-lie",
+  "how-to-read-a-medical-study",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.lo",
+  "ch1.hi",
+  "ch1.lo4",
+  "ch1.hi4",
+  "ch2.s1",
+  "ch2.s2",
+  "ch2.s3",
+  "ch2.thin",
+  "ch3.wait",
+  "ch3.rt2",
+  "ch3.alone",
+  "ch3.short",
+  "ch3.metres",
+  "ch4.raw",
+  "ch4.x",
+  "ch4.xLo",
+  "ch4.xHi",
+  "ch5.med",
+  "ch7.turn",
+  "ch7.mix",
+  "ch7.b1",
+  "ch7.b2",
+  "ch7.lastC",
+  "ch7.lostH",
+  "ch7.sTurn",
+  "ch7.sMix",
+  "ch7.sAvgT",
+  "ch7.sAvgM",
+  "ch8.pair",
+  "ch8.r2"
+ ]
+}

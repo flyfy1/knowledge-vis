@@ -1,0 +1,24 @@
+{
+  "slug": "what-switching-tasks-costs",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261223b",
+  "provenanceNote": {
+    "zh": "由 Claude 于 2026-12-23 写成，写作时对照过论文全文、摘要或官方页面，页脚分开列出；2026 年 12 月 23 日由另一个 AI 会话独立复核并修改，没有心理学家看过。逐条来源见 BRIEF.md。",
+    "en": "Written by Claude on 2026-12-23 and checked while writing against full papers, abstracts or official pages, listed separately in the footer. Independently reviewed and corrected by a separate AI session on 23 December 2026; no psychologist has read it. Sources are itemised in BRIEF.md."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/ch*-model.html"] }],
+  "dynamicKeys": {
+    "u": ["day", "days", "x", "ms", "sec", "min", "hour"],
+    "ch1.cue": ["par", "mag"],
+    "ch1.st": ["ready", "again", "warm", "count"],
+    "ch1.btn": ["go", "again", "stop"],
+    "ch1.cv": ["you", "fake"],
+    "ch1.say": ["fake", "few", "clear", "unclear"],
+    "ch3.say": ["wait", "free"],
+    "ch4.say": ["near", "far"],
+    "ch7.say": ["free", "lose", "short"],
+    "ch7.cv": ["turn", "mix"]
+  }
+}
