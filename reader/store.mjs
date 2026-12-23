@@ -19,10 +19,12 @@ export class ApiError extends Error { constructor(status, code) { super(code); t
 export async function api(method, path, body) {
   let res;
   try {
-    res = await fetch(API + path, {method, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(25000) : undefined,
+    res = await fetch(API + path, {method, credentials: 'include', cache: 'no-store', signal: AbortSignal.timeout ? AbortSignal.timeout(12000) : undefined,
       headers: body === undefined ? {} : {'Content-Type': 'application/json'}, body: body === undefined ? undefined : JSON.stringify(body)});
   } catch (e) { throw new ApiError(0, 'offline'); }
-  const data = await res.json().catch(() => ({}));
+  // An answer that is not ours (the login page of a Wi-Fi) counts as no connection.
+  const data = await res.json().catch(() => null);
+  if (!data || typeof data !== 'object') throw new ApiError(0, 'offline');
   if (!res.ok) throw new ApiError(res.status, data.error || 'server');
   return data;
 }
@@ -211,6 +213,11 @@ export class ReaderStore extends EventTarget {
           const cur = await done(ns.get(r.id));
           if (cur && cur.seq === seqN.get(r.id)) await done(ns.put({...cur, stuck: r.error}));
         } else if (r.note) await take(r.note, r);
+        else if (r.status === 'ok') {
+          // Deleted, and nothing comes back for a note the server never had: written and deleted without a network.
+          const cur = await done(ns.get(r.id));
+          if (cur && cur.dirty === 'del' && cur.seq === seqN.get(r.id)) await done(ns.delete(r.id));
+        }
       }
       const answeredIds = new Set(out.results.filter(r => r.note).map(r => r.id));
       for (const n of out.notes) if (!answeredIds.has(n.id)) await take(n, null);

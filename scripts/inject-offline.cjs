@@ -18,7 +18,7 @@ const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|l
 const SCHEMA = 2;
 const MAX_NEIGHBOURS = 12;
 const AUTO_PAGE_MAX = 3 * 1024 * 1024; // pages above this (the atlas, 11 MB) are never prefetched automatically
-const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
+const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/offline-pack.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
 const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-provenance.css', '/lesson-shell.js', '/lesson-shell.css', '/canvas-label-guard.js', '/edition-compare.css',
   // Family bar (inject-family-bar.cjs, specs/family-bar.md): the modules static.js imports are not in any page's markup.
   '/family-bar.js', '/family-bar.css', '/vendor/integ-ui-0.8.2/static.js', '/vendor/integ-ui-0.8.2/labels.js',
@@ -186,7 +186,7 @@ function inject(root, release) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
   if (!release || !/^[a-zA-Z0-9._-]+$/.test(release)) throw new Error('Release id required');
-  for (const f of ['sw.mjs', 'offline-sync.mjs', 'manifest.webmanifest', 'offline/index.html', 'icons/icon-192.png', 'icons/icon-512.png']) {
+  for (const f of ['sw.mjs', 'offline-sync.mjs', 'offline-pack.mjs', 'manifest.webmanifest', 'offline/index.html', 'icons/icon-192.png', 'icons/icon-512.png']) {
     if (!fs.existsSync(path.join(root, f))) throw new Error('Missing ' + f);
   }
   const htmlFiles = [], allFiles = [];
