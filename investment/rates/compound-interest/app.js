@@ -14,7 +14,7 @@ const OKEY = { now: 'offerNow', stream: 'offerStream', later: 'offerLater' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
 // Trim trailing zeros only when there is a decimal point; show −0 as 0.
-const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s.replace(/^-/, '−'); };
 const pct = (v, d = 1) => fmt(v * 100, d) + '%';
 const group = v => { const s = String(Math.round(Math.abs(v))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); return (v < -0.5 ? '−' : '') + s; };
 const money = v => t('money', { v: group(v) });
@@ -135,7 +135,7 @@ function draw2() {
   curve(ctx, b, M.rule72Err, 0.01, 0.30, C.green, 2.2);
   vguide(ctx, b.x(r), b.P.t, b.P.b); dot(ctx, b.x(r), b.y(M.rule72Err(r)), 5.5, C.cyan, C.bg);
   const band = M.rule72Band(0.02);
-  $('rd2').textContent = t('s2readout', { r: pct(r), T: fmt(T, 2), R: fmt(M.rule72(r), 2), e: (M.rule72Err(r) >= 0 ? '+' : '') + pct(M.rule72Err(r), 1), k: k40, g: fmt(g40, g40 < 100 ? 1 : 0), lo: pct(band.lo, 1), hi: pct(band.hi, 1) });
+  $('rd2').textContent = t('s2readout', { r: pct(r), T: fmt(T, 2), R: fmt(M.rule72(r), 2), e: (M.rule72Err(r) >= 0 ? '+' : '') + pct(M.rule72Err(r), 1), k: k40, g: g40 < 100 ? fmt(g40, 1) : Math.round(g40).toLocaleString('en-US'), lo: pct(band.lo, 1), hi: pct(band.hi, 1) });
 }
 
 /* ---------- step 1: compounding frequency ---------- */
@@ -167,7 +167,9 @@ function draw1() {
   curve(ctx, B, lx => M.ear(r, Math.pow(10, lx)), 0, Math.log10(365), C.grey, 1.4);
   M.FREQS.forEach(m => dot(ctx, B.x(xOf(m)), B.y(M.ear(r, m)), m === mm ? 6.5 : 4.5, C.orange, m === mm ? C.text : C.bg));
   const e = M.ear(r, mm);
-  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: fmt((hi - e) * 100, 3) });
+  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: hi - e > 0 && (hi - e) * 100 < 0.001 ? '<0.001' : fmt((hi - e) * 100, 3) });
+  const yrs = num('t1'), D = 10000, A1 = D * M.factor(r, 1, yrs), Am = D * M.factor(r, mm, yrs), Ac = D * M.factor(r, Infinity, yrs); $('t1v').textContent = String(yrs);
+  $('rd1y').textContent = t(mm === 1 ? 's1yearly' : mm === Infinity ? 's1cont' : 's1years', { t: yrs, A: money(Am), A1: money(A1), d: money(Math.round(Am) - Math.round(A1)), g: money(Math.round(Ac) - Math.round(Am)) });
 }
 
 /* ---------- step 3: discounting ---------- */
@@ -266,7 +268,7 @@ function setup() {
     const ok = !!choice && choice.value === 'b';
     $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong'; showQuiz();
   });
-  $('r1').addEventListener('input', draw1);
+  ['r1', 't1'].forEach(id => $(id).addEventListener('input', draw1));
   ['r3', 't3'].forEach(id => $(id).addEventListener('input', draw3));
   $('r4').addEventListener('input', draw4);
   ['C4', 'rs4', 'n4'].forEach(id => $(id).addEventListener('input', drawSave));
