@@ -1,0 +1,133 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-the-solar-system-formed",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "kepler-orbits",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "gravity-orbits",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "particles-states",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-the-planet-warms",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "kepler-orbits",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "chaos-threebody",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "momentum-collision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "seasons-orbit",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "resonance",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "seismic-waves",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "kepler-orbits",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch11.q3",
+   "to": "plate-tectonics",
+   "anchor": "step0"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "kepler-orbits",
+  "gravity-orbits",
+  "why-the-planet-warms",
+  "blackbody-radiation",
+  "particles-states",
+  "momentum-collision",
+  "chaos-threebody",
+  "resonance",
+  "moon-phases",
+  "seismic-waves",
+  "seasons-orbit",
+  "how-a-reactor-stays-critical",
+  "plate-tectonics"
+ ],
+ "bindings": [
+  "ch1.mass",
+  "ch1.spin",
+  "ch1.jup",
+  "ch2.tff",
+  "ch2.a",
+  "ch2.w",
+  "ch2.edge",
+  "ch2.sec",
+  "ch2.brk",
+  "ch3.gain",
+  "ch3.t1",
+  "ch3.t5",
+  "ch3.snow",
+  "ch3.early",
+  "ch3.v883",
+  "ch3.need",
+  "ch3.warm",
+  "ch3.cold",
+  "ch3.lo",
+  "ch3.hi",
+  "ch4.wind",
+  "ch4.t40",
+  "ch5.n0",
+  "ch5.n",
+  "ch5.m1",
+  "ch5.m2",
+  "ch5.nlo",
+  "ch5.nhi",
+  "ch5.mlo",
+  "ch5.mhi",
+  "ch5.n3",
+  "ch5.m3",
+  "ch5.s3",
+  "ch6.start",
+  "ch6.pluto",
+  "ch8.slope",
+  "ch8.g5",
+  "ch8.g8",
+  "ch8.s45",
+  "ch8.fit",
+  "ch8.fit56",
+  "ch8.h8",
+  "ch8.h5",
+  "ch10.count"
+ ]
+}
