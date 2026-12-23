@@ -8,10 +8,9 @@
 <link rel="stylesheet" href="style.css?v=20261223a">
 <script src="../../../pages.config.js?v=20261223-ba498387">
 </script>
-<script src="i18n.js?v=20261223d">
+<script src="i18n.js?v=20261223s">
 </script>
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31aabc">
-  <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261223c">
 </head>
 <body>
@@ -44,7 +43,6 @@
 <button type="button" data-lang="en">EN</button>
 </div>
 </header>
-<p class="edition-compare"><a href="../../../variants/claude-code/reflection-refraction/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
 <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel" aria-label="步骤导航">
 <a class="nav-step" href="#step0" data-nav="0" data-i18n="nav0">
 </a>
@@ -322,6 +320,8 @@
 <ol class="calc"><li data-i18n-html="ex4">入射光线与反射光线：夹角是入射角的两倍，所以入射角为 <b>45°</b> 时互相垂直。</li><li data-i18n-html="ex5">反射光线与折射光线：tan θ₁ = n₂/n₁ 时互相垂直。空气到水，θ₁ = arctan 1.33 ≈ <b>53.1°</b>，θ₂ ≈ 36.9°。这个角叫布儒斯特角，此时反射光是完全偏振的。</li></ol>
 <h3 class="sub" data-i18n="s5h3">水池、玻璃块和光速</h3>
 <ol class="calc"><li data-i18n-html="ex6">从正上方看，1.2 米深的水池看起来只有约 1.2/1.33 ≈ <b>0.90 米</b>深。</li><li data-i18n-html="ex7">光在 n = 1.5 的玻璃里射向空气，入射角超过 arcsin(1/1.5) ≈ <b>41.8°</b> 就会全反射；水的界限是 48.8°。</li><li data-i18n-html="ex8">光在水里的速度是 c/n ≈ 299,800/1.33 ≈ <b>225,000 千米/秒</b>。</li></ol>
+<h3 class="sub" data-i18n="s5h4">光纤怎样把光关在里面？</h3>
+<ol class="calc"><li data-i18n-html="ex9">光从空气射进一根直玻璃棒（n = 1.5）的平整端面。无论多斜，折射后与棒轴的夹角都小于 41.8°，所以碰到侧壁时的入射角大于 48.2°。</li><li data-i18n-html="ex10">这超过了玻璃对空气的临界角 41.8°，于是每次碰壁都全反射，光一路弹到另一头。</li><li data-i18n-html="ex11">真正的光纤外面包着折射率略低的一层，例如 1.46。临界角变成 arcsin(1.46/1.5) ≈ 76.7°，只有与轴的夹角在约 <b>20°</b> 以内射入的光才关得住：sin θ = √(1.5² − 1.46²) ≈ 0.344。包层能防止灰尘或相邻的光纤碰到纤芯，把光漏出去。</li></ol>
 </div>
 </section>
 <section class="step" id="step6" data-step="6">
@@ -333,7 +333,7 @@
 <h3 class="sub" data-i18n="fq2">光能同时反射和折射吗？</h3>
 <p class="explain" data-i18n-html="fa2">能。光垂直射向水面时，约 2% 被反射，其余进入水中。光越贴近水面斜射，反射的比例越大。水中的光超过临界角后会全部反射回去，见第 3 步。</p>
 <h3 class="sub" data-i18n="fq3">水里的吸管为什么看起来断了？</h3>
-<p class="explain" data-i18n-html="fa3">水下那一段发出的光，离开水面时会拐弯。眼睛以为光走直线，就把那一段看得比实际高。第 4 步用一条鱼画出了同样的效果。</p>
+<p class="explain" data-i18n-html="fa3">水下那一段发出的光，离开水面时会拐弯。眼睛以为光走直线，就把那一段看得比实际高。看得越斜，水下的东西显得越浅。第 4 步用一条鱼画出了同样的效果。</p>
 <h3 class="sub" data-i18n="fq4">彩虹是反射还是折射形成的？</h3>
 <p class="explain" data-i18n-html="fa4">两者都有。阳光进入雨滴时折射，在雨滴背面反射，出来时再折射一次。水对不同颜色的折射率略有差别，所以各种颜色从不同方向出来。本页的模型对所有颜色只用一个折射率。</p>
 <h3 class="sub" data-i18n="fq5">其他波也会反射和折射吗？</h3>
