@@ -1691,6 +1691,17 @@ chapters.push(
   ['板眼', 'odd time signatures', RHYTHM + '#ch10'],
   ['怎么数拍子', 'how to count beats in a song', RHYTHM + '#ch11'],
 );
+// how-coffee-and-tea-extract (2026-12-24, food/drinks).
+const COFFEE = 'food/drinks/how-coffee-and-tea-extract/';
+chapters.push(
+  ['咖啡萃取率', 'coffee to water ratio', COFFEE + '#ch1'],
+  ['研磨度和萃取', 'coffee grind size', COFFEE + '#ch2'],
+  ['通道效应', 'espresso channeling', COFFEE + '#ch5'],
+  ['六大茶类', 'types of tea', COFFEE + '#ch7'],
+  ['茶为什么会涩', 'why is tea bitter', COFFEE + '#ch8'],
+  ['咖啡因半衰期', 'caffeine half-life', COFFEE + '#ch9'],
+  ['冷萃咖啡酸不酸', 'is cold brew less acidic', COFFEE + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

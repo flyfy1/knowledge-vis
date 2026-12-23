@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "how-tap-water-reaches-you",
    "anchor": "ch4"
+  },
+  {
+   "from": "s1e",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch6"
   }
  ],
  "backlinks": [
@@ -45,6 +50,15 @@
    "links": [
     {
      "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch6",
      "to": "step1"
     }
    ]

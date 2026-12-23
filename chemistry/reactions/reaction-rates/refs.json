@@ -107,6 +107,15 @@
    ]
   },
   {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {

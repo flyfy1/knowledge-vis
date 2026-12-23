@@ -157,7 +157,7 @@ In **REM sleep** the eyes dart about under the lids while the muscles of the arm
 
 "REM means dreaming" is not quite right either. People woken from the other stages can report a dream or a thought about half the time, though it is usually shorter and plainer.
 
-The share of deep sleep changes with age. A 2004 analysis of 65 studies and more than 3,500 people found that it falls through adulthood; a 2019 analysis of 169 studies found no clear decline. Both agree that total sleep gets shorter, by about 10 minutes per decade in the later one. Somewhat less deep sleep in later life is a common pattern. Whether someone who is asleep and dreaming counts as conscious depends on what the word means; see [[what-consciousness-is#ch1|What Is Consciousness?, chapter 1]]. {.take}
+The share of deep sleep changes with age. A 2004 analysis of 65 studies and more than 3,500 people found that it falls through adulthood; a 2019 analysis of 169 studies found no clear decline. Both agree that total sleep gets shorter, by about 10 minutes per decade in the later one. Somewhat less deep sleep in later life is a common pattern. Whether someone who is asleep and dreaming counts as conscious depends on what the word means; see [[what-consciousness-is#ch1|What Is Consciousness?, chapter 1]]. For what has been measured about caffeine and sleep, see [[how-coffee-and-tea-extract#ch9|How Coffee and Tea Give Up Their Flavour, chapter 9]]. {.take}
 
 ## How Accurate Are Sleep Trackers? {#ch4}
 

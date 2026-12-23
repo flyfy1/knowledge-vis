@@ -25,7 +25,7 @@ const STR = {
     s1t: "pH 3 和 pH 6 的酸，到底差多少倍？",
     nav1: "1 差 1 是 10 倍",
     s1k: "第 1 步 · 差 1 是 10 倍",
-    s1e: "这一步要回答：pH 差 3，酸的「劲」是差 3 倍吗？不是。pH = −log₁₀[H⁺]，<strong>[H⁺]</strong> 指每升溶液里氢离子的物质的量（mol/L，数越大越酸）。pH 每降 1，[H⁺] 变成 10 倍，所以 pH 相差 Δ，[H⁺] 相差 10^Δ 倍。拖两个滑杆，看左边柱子（pH 刻度）差多少格，右边就差多少个「10 倍」。",
+    s1e: "这一步要回答：pH 差 3，酸的「劲」是差 3 倍吗？不是。pH = −log₁₀[H⁺]，<strong>[H⁺]</strong> 指每升溶液里氢离子的物质的量（mol/L，数越大越酸）。pH 每降 1，[H⁺] 变成 10 倍，所以 pH 相差 Δ，[H⁺] 相差 10^Δ 倍。拖两个滑杆，看左边柱子（pH 刻度）差多少格，右边就差多少个「10 倍」。pH 几乎一样的冷萃和热咖啡，里面的酸可以不一样多，见<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">《咖啡和茶是怎么泡出味道的》第 6 章</a>。",
     s1stage: "左：两个溶液的 pH 柱（越长越酸，长度 = 14 − pH）；右：同样两个溶液的 [H⁺] 倍数",
     s1canvas: "A、B 两个溶液的 pH 对比：pH 差几格，氢离子浓度就差 10 的几次方倍",
     s1a: "溶液 A 的 pH",
@@ -121,9 +121,10 @@ const STR = {
     "site.bl.2": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
+    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -149,7 +150,7 @@ const STR = {
     s1t: "How many times stronger is a pH 3 acid than a pH 6 one?",
     nav1: "1 One step = ×10",
     s1k: "Step 1 · One step = ×10",
-    s1e: "This step asks: if pH differs by 3, is the acid 3 times as strong? No. pH = −log₁₀[H⁺], and <strong>[H⁺]</strong> is the amount of hydrogen ions per litre (mol/L; bigger means more acidic). Each pH drop of 1 multiplies [H⁺] by 10, so a pH difference of Δ means [H⁺] differs by 10^Δ. Drag the two sliders: the gap between the pH bars on the left shows how many “×10”s you get on the right.",
+    s1e: "This step asks: if pH differs by 3, is the acid 3 times as strong? No. pH = −log₁₀[H⁺], and <strong>[H⁺]</strong> is the amount of hydrogen ions per litre (mol/L; bigger means more acidic). Each pH drop of 1 multiplies [H⁺] by 10, so a pH difference of Δ means [H⁺] differs by 10^Δ. Drag the two sliders: the gap between the pH bars on the left shows how many “×10”s you get on the right. Cold brew and hot coffee of almost the same pH can still hold different amounts of acid; see <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">How Coffee and Tea Give Up Their Flavour, chapter 6</a>.",
     s1stage: "Left: pH bars for two solutions (longer = more acidic, length = 14 − pH); right: how many times more [H⁺] they hold",
     s1canvas: "Two solutions A and B: the pH gap in steps sets the hydrogen ion ratio as a power of ten",
     s1a: "pH of solution A",
@@ -245,9 +246,10 @@ const STR = {
     "site.bl.2": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
+    "site.bl.5": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.8": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = null;

@@ -63,18 +63,67 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "ph-scale",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-sleep-does",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "dissolution-saturation",
-  "random-walks",
-  "why-cooking-times-vary",
   "enzymes",
   "how-soy-sauce-gets-its-flavor",
   "why-spicy-is-not-a-taste",
-  "body-in-balance",
-  "how-drugs-work",
-  "what-sleep-does",
-  "ph-scale"
+  "how-drugs-work"
  ],
  "bindings": [
   "ch1.drip",

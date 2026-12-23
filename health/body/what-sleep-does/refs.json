@@ -23,6 +23,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "frequency-response",
    "anchor": "step5"
@@ -89,6 +94,15 @@
    "links": [
     {
      "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch9",
      "to": null
     }
    ]

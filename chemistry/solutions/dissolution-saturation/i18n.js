@@ -36,7 +36,7 @@ const STR = {
     s2t: "饱和以后，溶解停了吗？",
     nav2: "2 动态平衡",
     s2k: "第 2 步 · 动态平衡",
-    s2e: "这一步要回答：杯底还有固体、溶液已饱和时，溶解真的停了吗？模型：固体表面不断往水里溶解（速率 kd，g/s），溶液里的颗粒也不断回到固体表面结晶（速率与浓度成正比）。<strong>动态平衡</strong>指两个相反的过程速率相等，宏观上不再变化。按「开始」，看两条速率线靠拢，以及杯里的量停止变化。",
+    s2e: "这一步要回答：杯底还有固体、溶液已饱和时，溶解真的停了吗？模型：固体表面不断往水里溶解（速率 kd，g/s），溶液里的颗粒也不断回到固体表面结晶（速率与浓度成正比）。<strong>动态平衡</strong>指两个相反的过程速率相等，宏观上不再变化。按「开始」，看两条速率线靠拢，以及杯里的量停止变化。泡咖啡时多半还没到饱和就停了，溶出来多少看的是快慢，见<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">《咖啡和茶是怎么泡出味道的》第 2 章</a>。",
     s2stage: "上：两条速率线（溶解 / 结晶，g/s）随时间靠拢；下：溶解量与剩余固体量（g）随时间的变化",
     s2canvas: "随时间展开的曲线：溶解速率和结晶速率靠拢到相等，溶解量趋于定值",
     s2m: "放入的固体总量",
@@ -114,9 +114,10 @@ const STR = {
     "site.crumb.sub": "溶液与酸碱",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../reactions/which-way-reactions-go/#ch6\">该文第 6 章</a>",
-    "site.bl.2": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.4": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
+    "site.bl.2": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -153,7 +154,7 @@ const STR = {
     s2t: "Once saturated, has dissolving stopped?",
     nav2: "2 Dynamic balance",
     s2k: "Step 2 · Dynamic balance",
-    s2e: "This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). <strong>Dynamic equilibrium</strong> means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off.",
+    s2e: "This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). <strong>Dynamic equilibrium</strong> means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">How Coffee and Tea Give Up Their Flavour, chapter 2</a>.",
     s2stage: "Top: two rate lines (dissolving / crystallising, g/s) closing in over time; bottom: dissolved amount and remaining solid (g) over time",
     s2canvas: "Time curves: dissolving and crystallising rates converge to equal and the dissolved amount levels off",
     s2m: "Total solid put in",
@@ -231,9 +232,10 @@ const STR = {
     "site.crumb.sub": "Solutions, Acids & Bases",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../reactions/which-way-reactions-go/#ch6\">its chapter 6</a>",
-    "site.bl.2": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.3": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.4": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
+    "site.bl.2": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

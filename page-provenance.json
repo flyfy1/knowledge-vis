@@ -5739,6 +5739,21 @@
       "path": "arts/music/why-rhythm-moves-us/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-coffee-and-tea-extract": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-coffee-and-tea-extract-20261224",
+      "kind": "original",
+      "sourceRevision": "2139c01c6201d507ca6b9f5c08300f69ecb99163",
+      "previousSourceRevision": "2139c01c6201d507ca6b9f5c08300f69ecb99163",
+      "scope": {
+        "zh": "整篇长文从零编写：一杯咖啡的浓淡和萃取，怎么算？；真的是先出酸、后出甜、最后出苦吗？；为什么磨得越细，出味越快？；萃取率 18% 到 22% 真是“黄金区”吗？；意式为什么要加压，为什么会又酸又苦？；水温要多高，冷萃真的不酸吗？；六大茶类差在哪里，只是氧化程度吗？；茶为什么会涩、会苦，怎么泡才不会？；一杯有多少咖啡因，在身体里留多久？；还有哪些问题没有定论？；一杯不好喝，先调哪个？",
+        "en": "Whole essay written from scratch: How do you work out extraction yield and strength?; Does sour really come out first, then sweet, then bitter?; Why does a finer grind brew faster?; Is an extraction yield of 18% to 22% really ideal?; Why does espresso need pressure, and why can it be sour and bitter at once?; How hot should the water be, and is cold brew really less acidic?; Are the six types of tea just degrees of oxidation?; Why does tea taste bitter and dry, and how do you avoid it?; How much caffeine is in a cup, and how long does it stay?; What is still unsettled?; My cup tastes bad. What should I change first?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/drinks/how-coffee-and-tea-extract/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

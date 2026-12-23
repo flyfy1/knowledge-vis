@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1935,
-    "edges": 3365,
+    "nodes": 1942,
+    "edges": 3375,
     "trails": 14,
     "questions": 124,
-    "fragments": 380
+    "fragments": 381
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3833,6 +3833,118 @@
         "gpu-memory-hierarchy",
         "gpu-frontier-2026",
         "gpu-code-checklist"
+      ]
+    },
+    {
+      "concept": "coffee-extraction-yield-strength",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "coffee-extraction-kinetics",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "coffee-extraction-kinetics",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "six-tea-types-processing",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "six-tea-types-processing",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "tea-astringency",
+      "page": "why-spicy-is-not-a-taste",
+      "taughtBy": [
+        "capsaicin-trpv1",
+        "sichuan-pepper-tingle",
+        "scoville-scale",
+        "burn-log-dose",
+        "capsaicin-desensitisation",
+        "spicy-food-health-evidence",
+        "spicy-frontier"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
+      "concept": "coffee-tea-frontier",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
       ]
     },
     {
@@ -24307,10 +24419,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4124918,
+  "sizeBytes": 4136362,
   "questionsBytes": 173006,
-  "combinedBytes": 4297924,
-  "indexBytes": 77026,
+  "combinedBytes": 4309368,
+  "indexBytes": 77277,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 217923,
@@ -24322,16 +24434,16 @@
     "circuits.edges": 92254,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 143035,
+    "systems.edges": 143494,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 261857,
+    "measurement.edges": 262302,
     "measurement.questions": 30126,
-    "matter.nodes": 83336,
-    "matter.edges": 101291,
+    "matter.nodes": 88583,
+    "matter.edges": 105693,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 185124,
+    "life.edges": 185941,
     "life.questions": 2806,
     "earth.nodes": 75375,
     "earth.edges": 114484,
@@ -24351,7 +24463,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
-    "titles.zh.matter": 3943,
+    "titles.zh.matter": 4190,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
@@ -24362,7 +24474,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
-    "titles.en.matter": 4761,
+    "titles.en.matter": 5040,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
@@ -24375,7 +24487,7 @@
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
     "titles.zh.measurement": 3299,
-    "titles.zh.matter": 3943,
+    "titles.zh.matter": 4190,
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
@@ -24386,7 +24498,7 @@
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
     "titles.en.measurement": 3773,
-    "titles.en.matter": 4761,
+    "titles.en.matter": 5040,
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
@@ -24397,5 +24509,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 104481
+  "upfrontBytes": 104732
 }

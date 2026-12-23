@@ -70,7 +70,7 @@ nav2: 2 Dynamic balance
 
 Step 2 · Dynamic balance {#s2k .step-kicker i18n=text}
 
-This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). **Dynamic equilibrium** means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. {#s2e .explain}
+This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). **Dynamic equilibrium** means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see [[how-coffee-and-tea-extract#ch2|How Coffee and Tea Give Up Their Flavour, chapter 2]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Top: two rate lines (dissolving / crystallising, g/s) closing in over time; bottom: dissolved amount and remaining solid (g) over time

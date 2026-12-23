@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3037 linked page pairs · 1933 covered by an atlas edge · 14 with no concept on one side · **1090 to do**.
+3055 linked page pairs · 1946 covered by an atlas edge · 14 with no concept on one side · **1095 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -3204,6 +3204,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
 
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `how-coffee-and-tea-extract#ch7` → `how-soy-sauce-gets-its-flavor`: six-tea-types-processing → ?
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-coffee-and-tea-extract#ch8` → `why-spicy-is-not-a-taste`: tea-astringency → ?
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
+
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
 - `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
@@ -3274,6 +3290,10 @@ anchor; a link to the page top has no anchor).
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
 
 - `what-sleep-does#ch3` → `what-consciousness-is#ch1`: rem-vs-deep-sleep → ?
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+- `what-sleep-does#ch3` → `how-coffee-and-tea-extract#ch9`: rem-vs-deep-sleep → caffeine-half-life
 
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 

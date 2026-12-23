@@ -63,6 +63,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p2",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -221,6 +226,15 @@
   },
   {
    "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
    "links": [
     {
      "from": "ch2",
