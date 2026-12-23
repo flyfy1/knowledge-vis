@@ -21,14 +21,14 @@ addStrings({
     going: '在读', done: '读完了', subjects: '按学科', of: (a, b) => a + ' / ' + b + ' 篇', account: '账户', finishedOn: d => d + ' 读完',
     nameLabel: '显示的名字', nameHelp: '别的读者看到的名字，40 个字以内。不要用邮箱。', nameSaved: '名字已保存。', bad_name: '名字要有 1 到 40 个字。', name_is_email: '这看起来是邮箱地址，请换一个名字。',
     wipe: '删除我的账户和数据', wipeTitle: '删除账户和数据？', wipeText: '服务器和这台设备上的阅读进度和笔记会全部删除，不能恢复。你在 auth.integ.life 的登录账户不受影响。', wipeGo: '全部删除', wiped: '已经删除。', wipeOffline: '删除需要网络。现在没有连接，或服务器没有回应。',
-    synced: d => '已同步（' + d + '）', never: '还没有同步过', syncing: '正在同步…', idle: '', failed: '没有成功，请稍后再试。', someTitle: '这个页面', myNotes: '我的笔记', noNotes: '还没有笔记。在文章里选中一段文字，就能高亮或写批注。', aReply: '一条回复', seenByReaders: '登录的读者都能看到', seenByMe: '只有我能看到', waitingOne: '等待发送', logoutNow: '退出登录在右上角的菜单里。'
+    synced: d => '已同步（' + d + '）', never: '还没有同步过', syncing: '正在同步…', idle: '', failed: '没有成功，请稍后再试。', someTitle: '这个页面', myNotes: '我的笔记', noNotes: '还没有笔记。在文章里选中一段文字，就能高亮或写批注。', aReply: '一条回复', reports: '被举报的笔记', ratings: '读者的评价', ratingsWho: '只有管理员看得到这一部分。', ratingLine: (a, b) => a + ' 有帮助 · ' + b + ' 没帮助', reportedBy: n => n + ' 人举报', hideIt: '隐藏', keepIt: '没问题，保留', nobody: '读者', seenByReaders: '登录的读者都能看到', seenByMe: '只有我能看到', waitingOne: '等待发送', logoutNow: '退出登录在右上角的菜单里。'
   },
   en: {
     title: 'My reading', out1: 'Log in to see here what you are reading and what you have finished.', none: 'Nothing recorded yet. Open a page, read for a few minutes, and come back.', toHome: 'Pick something on the home page',
     going: 'In progress', done: 'Finished', subjects: 'By subject', of: (a, b) => a + ' of ' + b, account: 'Account', finishedOn: d => 'finished ' + d,
     nameLabel: 'Display name', nameHelp: 'The name other readers see, up to 40 characters. Please do not use your email address.', nameSaved: 'Name saved.', bad_name: 'A name needs 1 to 40 characters.', name_is_email: 'That looks like an email address. Please choose another name.',
     wipe: 'Delete my account and data', wipeTitle: 'Delete account and data?', wipeText: 'All your reading progress and notes are deleted from the server and from this device, and cannot be brought back. Your login account at auth.integ.life is not affected.', wipeGo: 'Delete everything', wiped: 'Deleted.', wipeOffline: 'Deleting needs a connection. There is none, or the server did not answer.',
-    synced: d => 'Synced (' + d + ')', never: 'Not synced yet', syncing: 'Syncing…', idle: '', failed: 'That did not work. Please try again later.', someTitle: 'This page', myNotes: 'My notes', noNotes: 'No notes yet. Select some text in an essay to highlight it or to comment.', aReply: 'A reply', seenByReaders: 'Logged-in readers can see this', seenByMe: 'Only I can see this', waitingOne: 'waiting to be sent', logoutNow: 'You log out in the menu at the top right.'
+    synced: d => 'Synced (' + d + ')', never: 'Not synced yet', syncing: 'Syncing…', idle: '', failed: 'That did not work. Please try again later.', someTitle: 'This page', myNotes: 'My notes', noNotes: 'No notes yet. Select some text in an essay to highlight it or to comment.', aReply: 'A reply', reports: 'Reported notes', ratings: 'Readers’ ratings', ratingsWho: 'Only administrators see this part.', ratingLine: (a, b) => a + ' helpful · ' + b + ' not helpful', reportedBy: n => n + (n === 1 ? ' report' : ' reports'), hideIt: 'Hide', keepIt: 'Fine, keep it', nobody: 'Reader', seenByReaders: 'Logged-in readers can see this', seenByMe: 'Only I can see this', waitingOne: 'waiting to be sent', logoutNow: 'You log out in the menu at the top right.'
   }
 });
 
@@ -85,6 +85,31 @@ async function notesPart() {
   return [section(t('myNotes'), mine.length ? [...pages].map(([page, list], i) => h('details', {open: i < 3}, h('summary', null, titleOf(page) + ' (' + list.length + ')'), h('ul', {class: 'list'}, list.map(item)))) : h('p', {class: 'dim'}, t('noNotes')))];
 }
 
+// Only for administrators: what readers have reported. Asked from the server each time, never kept on the device.
+let reports = [], ratings = [];
+async function loadReports() {
+  if (!store.reader.admin) return;
+  try {
+    if (store.mode === 'shared') reports = (await api('GET', '/v1/admin/reports')).reports;
+    if (store.rating) ratings = (await api('GET', '/v1/admin/ratings')).pages;
+  } catch (e) { return; }
+  draw();
+}
+function ratingsPart() {
+  if (!store.reader.admin || !ratings.length) return [];
+  return [section(t('ratings'), h('p', {class: 'dim'}, t('ratingsWho')), h('ul', {class: 'list'}, ratings.map(r => h('li', {class: 'mynote', 'data-rated': r.page},
+    h('a', {href: pageHref(r.page, lang())}, titleOf(r.page)), h('p', {class: 'dim'}, t('ratingLine', r.helpful, r.not)),
+    r.texts.map(x => h('p', null, (x.value > 0 ? '👍 ' : '👎 ') + x.text + ' ', h('span', {class: 'num'}, day(x.edited))))))))];
+}
+function reportsPart() {
+  if (!store.reader.admin || !reports.length) return [];
+  const decide = (n, hidden) => async () => { try { await api('POST', '/v1/admin/notes/' + n.id, {hidden}); await loadReports(); store.sync(); } catch (e) { toast(t('failed')); } };
+  return [section(t('reports'), h('ul', {class: 'list'}, reports.map(({note: n, reasons, count}) => h('li', {class: 'mynote', 'data-report': n.id},
+    h('a', {href: pageHref(n.page, n.lang) + '#kg-note=' + (n.parent || n.id)}, titleOf(n.page)), h('p', null, (n.author || t('nobody')) + ': ', n.body ? bodyNodes(n.body) : n.sel ? n.sel.quote : ''),
+    h('p', {class: 'dim'}, t('reportedBy', count) + reasons.filter(Boolean).map(r => ' · ' + r).join('')),
+    h('div', {class: 'row'}, h('button', {type: 'button', class: 'hot', onclick: decide(n, true)}, t('hideIt')), h('button', {type: 'button', onclick: decide(n, false)}, t('keepIt')))))))];
+}
+
 let drawing = 0;
 async function draw() {
   frame();
@@ -97,7 +122,7 @@ async function draw() {
   status();
   const all = await store.allProgress(), best = bySlug(all), going = unfinished([...best.values()]);
   const finished = [...best.values()].filter(r => r.finished).sort((a, b) => b.finished - a.finished);
-  const parts = await notesPart();
+  const parts = [...reportsPart(), ...ratingsPart(), ...await notesPart()];
   if (turn !== drawing) return;
   if (box.contains(document.activeElement) && document.activeElement.matches('input,textarea')) return; // do not take a field away from under the typing
   const totals = new Map();
@@ -123,6 +148,7 @@ function use(s) {
   store.addEventListener('change', draw);
   store.addEventListener('state', status);
   draw();
+  loadReports();
 }
 frame();
 if (window.KGReader) use(window.KGReader.store);
