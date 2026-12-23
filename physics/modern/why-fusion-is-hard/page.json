@@ -32,5 +32,10 @@
   "stage": "university",
   "status": "live",
   "path": "physics/modern/why-fusion-is-hard/",
-  "created": "2026-11-18"
+  "created": "2026-11-18",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写，由 Claude Code（claude-fable-5-2）收尾；英文稿由 Claude Code（claude-haiku-5-5）翻译；2026-11-18 经另一个 Claude Code 会话（claude-fable-5-2）独立评审并按评审修订，再由第三个会话补完评审。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5) and finished with Claude Code (claude-fable-5-2); the English copy was translated with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2) and revised accordingly, with the review completed by a third session."
+  },
+  "layout": "framed"
 }

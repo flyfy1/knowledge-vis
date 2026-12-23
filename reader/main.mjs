@@ -3,7 +3,7 @@
 const v = new URL(import.meta.url).search;
 const S = await import('./store.mjs' + v);
 const {t, h, lang, dialog, toast} = await import('./ui.mjs' + v);
-const {pageHref} = await import('./core.mjs' + v);
+const {pageHref, notesHere} = await import('./core.mjs' + v);
 
 let bar = null, store = null, waiting = {progress: 0, notes: 0, stuck: 0};
 
@@ -53,7 +53,8 @@ let painted = '';
 async function refresh() {
   if (store.closed) return;
   waiting = await store.waiting();
-  const key = [store.state === 'syncing' ? painted.split('|')[0] : store.state, waiting.progress + waiting.notes, store.reader.name, lang()].join('|');
+  const state = store.state === 'syncing' ? painted.split('|')[0] : store.state;
+  const key = [state, state === 'offline' ? waiting.progress + waiting.notes : 0, store.reader.name, lang()].join('|'); // only what the menu shows
   if (key !== painted) { painted = key; paintBar(); }
 }
 
@@ -95,8 +96,18 @@ export async function start(theBar) {
   const {track} = await import('./progress.mjs' + v);
   listMarks(store);
   const tracker = await track(store);
-  store.watch();
   window.KGReader = {store, tracker}; // tests, and the "my reading" page
+  // The server says whether notes are on; until it has answered once there are none to show.
+  let asked = false;
+  const notes = async () => {
+    if (asked || store.mode === 'off' || !notesHere(location.pathname)) return;
+    asked = true;
+    const {startNotes} = await import('./notes.mjs' + v);
+    window.KGReader.notes = await startNotes(store);
+  };
+  store.addEventListener('state', notes);
+  await notes();
+  store.watch();
   dispatchEvent(new Event('kg-reader'));
   return store;
 }

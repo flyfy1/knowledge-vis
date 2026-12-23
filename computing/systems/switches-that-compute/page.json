@@ -41,5 +41,10 @@
   "status": "live",
   "path": "computing/systems/switches-that-compute/",
   "created": "2026-11-11",
-  "order": 120
+  "order": 120,
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-5）从零编写；英文稿由 Claude Code（claude-haiku-5-5）起草；2026-11-11 经另一个 Claude Code 会话独立评审并按评审修订（同一模型；跨模型评审待做）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-5); the English copy was drafted with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-11 by a separate Claude Code session and revised accordingly (same model; cross-model review pending)."
+  },
+  "layout": "framed"
 }

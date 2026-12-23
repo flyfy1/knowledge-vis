@@ -37,5 +37,14 @@
   "status": "live",
   "path": "computing/ml/how-hybrid-attention-remembers/",
   "created": "2026-11-13",
-  "order": 200
+  "order": 200,
+  "layout": "framed",
+  "table": {
+    "type": "global",
+    "names": {
+      "zh": "COPY_ZH",
+      "en": "COPY_EN"
+    },
+    "nested": true
+  }
 }

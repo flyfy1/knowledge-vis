@@ -1,7 +1,6 @@
 # Reader accounts
 
-Added 2026-12-23. A reader who logs in sees how far they have read; highlights, comments and a fully offline installed
-app follow in later steps. Reading never needs an account.
+Added 2026-12-23. A reader who logs in sees how far they have read, and can highlight and comment on any text. Reading never needs an account.
 
 ## Parts
 
@@ -20,6 +19,10 @@ app follow in later steps. Reading never needs an account.
 | `reader/ui.mjs` | strings (zh, en), styles, dialogs, short messages; all in one shadow root |
 | `reader/progress.mjs` | sections of a page, the reading clock, the last place |
 | `reader/marks.mjs` | marks on the home and subject lists, "continue reading" |
+| `reader/anchor.mjs` | where a note belongs in a text; no DOM |
+| `reader/paint.mjs` | from the page to the text index, from a selection to a note's place, painting |
+| `reader/notes.mjs` | toolbar, panel, writing, replies, reports |
+| `reader/text.mjs` | what readers write, as text nodes and safe links |
 | `reader/my-reading.mjs` | `/my-reading/` and `/en/my-reading/` |
 | `reader/main.mjs` | entry, account menu, login prompt |
 
@@ -56,6 +59,41 @@ change, when the connection returns, when the page comes to the front, and after
 - The place is written after about five seconds at one spot; opening a page at its top does not overwrite it.
 - The other edition of a lesson (`/variants/<edition>/<slug>/`) counts for the same card and the same total.
 
+## Notes
+
+The API decides (`KAPI_NOTES`): `off` = no notes and `notes.mjs` is not loaded; `own` = readers see only their own notes,
+and all are saved as private; `shared` = notes can be public, with replies, reports and hiding by the administrator.
+Notes work on every page except the home page, the atlas and the account pages (`notesHere` in `core.mjs`).
+
+- Selecting text shows a toolbar: highlight (`H`) or comment (`C`). On touch screens it sits below the selection, because
+  the system's own menu is above it.
+- The panel (a sheet on phones) lists the page's notes in reading order. A press on a quote goes to the text; a press on a
+  highlight opens its note, and again the next one below it when several overlap. `Esc` closes.
+- A page in the other language has its own text, so its notes are counted and linked, not mixed in.
+- A note edited on two devices: the later edit stays, the other text is shown in the note until its author drops it.
+
+## Anchors
+
+A note keeps the quoted text, 32 characters before and after it, its position, its section and its language. White space
+is ignored everywhere.
+
+- The words must be there exactly. There is no fuzzy matching.
+- Among several places the surroundings decide: one side unchanged, or half of both. If two places look alike, only the
+  unmoved one is taken.
+- If the surroundings were rewritten, a phrase of 24 letters or 8 Chinese characters that occurs once is still taken.
+- Otherwise the note is listed as unattached.
+
+Not text for notes: buttons, fields, sliders, live read-outs (`output`, `aria-live`), canvases and SVG labels, because
+labs rewrite them. Formulas are ordinary HTML on this site and can be highlighted.
+
+The page's text nodes are never changed. A `MutationObserver` looks again when text changes, at most every 1.5 seconds.
+
+## Painting
+
+CSS Custom Highlight API; without it, boxes over the text that let the pointer through. Overlaps are cut into stretches,
+each painted once, stronger with every further note. Own notes are amber with a solid line, others' blue with a dotted
+line. Nothing is printed.
+
 ## User text
 
 Untrusted: it enters the page only through text nodes. `tests/reader-core.cjs` refuses `innerHTML` and the like anywhere
@@ -63,6 +101,7 @@ in `reader/`. A web address becomes a link with `rel="nofollow ugc noopener"`.
 
 ## Checks
 
-- `node tests/reader-core.cjs` (run by `deploy-pi.py`).
+- `node tests/reader-core.cjs` and `node tests/reader-anchor.cjs` (run by `deploy-pi.py`).
 - Browser, on this machine only, with invented users: integ-auth in demo mode on 18991, the API on 18990, a built package
-  on 18951, then `node tests/reader-progress-browser.cjs`. `READER_SHOTS=<dir>` keeps screenshots.
+  on 18951, then `node tests/reader-progress-browser.cjs`
+  and `node tests/reader-notes-browser.cjs` (API with `KAPI_NOTES=own`). `READER_SHOTS=<dir>` keeps screenshots.
