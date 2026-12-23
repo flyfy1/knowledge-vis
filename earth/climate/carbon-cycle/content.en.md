@@ -138,6 +138,8 @@ s3k: Where the carbon goes
 s3cv: A stacked bar splitting cumulative emissions into air, land and ocean
 :::
 
+**Why can the ocean not just take it all?** Most CO₂ that dissolves in seawater is held only by reacting with carbonate, and each bit used leaves less for the next. As a result, every extra 1% of carbon in surface water pushes CO₂ back into the air about 10% harder. This multiplier is called the **buffer factor**, or Revelle factor, and the model here uses 10. So the surface soon comes back into balance with the air, and the rest has to wait for slow mixing into the deep ocean. {#s3b .explain}
+
 ## If emissions stopped suddenly, would CO₂ fall back right away? {#step4 h2=s4t pre=1}
 
 ::: strings
@@ -155,6 +157,24 @@ s4k: After emissions stop
 s4cv: CO₂ over 300 years when emissions stop in the chosen year
 lblStopYr: Stop year
 :::
+
+The atoms are swapped; the excess remains {#s4h .sub tag=h3 i18n=text}
+
+Suppose 100 GtC is added to the pre-industrial air all at once, and those carbon atoms are marked. The cyan line shows the marked atoms still in the air; the orange line shows how much extra carbon the air still holds. Drag the year and compare them. {#s4b .explain}
+
+::: html step4-3
+s4cvb: Two falling curves; the marked carbon atoms leave the air quickly while the air’s extra carbon falls much more slowly
+lblPulseYr: Years since it was added
+lgTag: marked atoms
+lgExtra: extra carbon
+:::
+
+::: strings
+axPct: percentage left
+s4rob: "Year {t} after the addition: {tag}% of the marked atoms are still in the air, and {ex}% of the extra carbon."
+:::
+
+The marked atoms leave fast because the air trades so much carbon with plants and the sea surface every year. But each one that leaves is usually replaced by an unmarked one coming back. Only a net outflow lowers the total. {#s4c .explain}
 
 ::: strings
 s2ro0: E = 0: at year {yr} the air is at {ppm} ppm, the pre-industrial level.
@@ -275,6 +295,10 @@ Only in part. A growing forest stores carbon, but a mature one takes up and rele
 What does the extra CO₂ do? {#q7 .sub tag=h3 i18n=text}
 
 In the air it strengthens the greenhouse effect: [[climate-energy#step2|Climate Energy Ledger, step 2]] shows the mechanism, and [[why-the-planet-warms#ch1|Why the Planet Warms]] works through the evidence. In the sea it forms carbonic acid, which has lowered the pH of surface water by about 0.1 since before industry. {#a7 .explain}
+
+How far must emissions fall to hold CO₂ at a fixed level? {#q8 .sub tag=h3 i18n=text}
+
+Holding the level steady does not mean holding emissions steady: they have to keep falling. In this page’s model, 10 GtC a year brings the air to 450 ppm after about 72 years. To stay there, emissions must drop at once to about 6.2 GtC a year, to about 3.2 after 50 years and about 2.4 after 200. Land and the surface ocean gradually catch up with the higher level, so each year they take up less. The figures show the trend and are not a forecast. {#a8 .explain}
 
 Page complete. {#done .readout .success i18n=text}
 

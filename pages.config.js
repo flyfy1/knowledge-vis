@@ -1978,8 +1978,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "碳循环 · 大气里的碳去了哪里", en: "The Carbon Cycle · Where the Atmosphere’s Carbon Goes" },
     desc: { zh: "碳循环是碳在大气、陆地、海洋和岩石之间的流动。本页用可操作的账本看每个碳库有多大、流量有多少，并用算例说明排放的二氧化碳去了哪里、为什么降得慢。", en: "The carbon cycle moves carbon among air, land, ocean and rock. See how big each store is, work out where emitted CO₂ ends up, and why its level falls so slowly." },
     tags: [{ zh: "地球与太空", en: "Earth & Space" }],
-    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/carbon-cycle/" }, defaultEdition: "original"
+    category: "earth", subtopic: "climate", stage: "senior", status: "live", path: "earth/climate/carbon-cycle/", created: "2026-10-30"
   },
   {
     slug: "carnot-cycle",

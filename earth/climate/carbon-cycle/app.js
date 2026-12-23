@@ -61,6 +61,19 @@ function simulate(E, years) { const dt = 0.25; let s = { A: P.A0, L: P.L0, S: P.
     s = { A: s.A + dt * (e + f.resp + f.outg - f.phot - f.up), L: s.L + dt * (f.phot - f.resp), S: s.S + dt * (f.up - f.outg - f.sd + f.ds), D: s.D + dt * (f.sd - f.ds), cum: s.cum + dt * e };
     if ((step + 1) % 4 === 0) out.push(Object.assign({ t: (step + 1) * dt }, s)); }
   return out; }
+/* Add `pulse` GtC to the balanced air at once and mark those atoms. ex = extra carbon still in the air, tag = marked atoms still in the air (both as shares of the pulse).
+   Marked atoms ride the gross flows in proportion to their share of each reservoir. One entry per year. */
+function pulseRun(pulse, years) { const dt = 0.25; let s = { A: P.A0 + pulse, L: P.L0, S: P.S0, D: P.D0 }, g = { A: pulse, L: 0, S: 0, D: 0 }; const out = [{ t: 0, tag: 1, ex: 1 }];
+  for (let i = 0; i < years / dt; i++) { const f = fluxes(s), al = f.phot * g.A / s.A, as = f.up * g.A / s.A, la = f.resp * g.L / s.L, sa = f.outg * g.S / s.S, sd = f.sd * g.S / s.S, ds = f.ds * g.D / s.D;
+    g = { A: g.A + dt * (la + sa - al - as), L: g.L + dt * (al - la), S: g.S + dt * (as - sa - sd + ds), D: g.D + dt * (sd - ds) };
+    s = { A: s.A + dt * (f.resp + f.outg - f.phot - f.up), L: s.L + dt * (f.phot - f.resp), S: s.S + dt * (f.up - f.outg - f.sd + f.ds), D: s.D + dt * (f.sd - f.ds) };
+    if ((i + 1) % 4 === 0) out.push({ t: (i + 1) * dt, tag: g.A / pulse, ex: (s.A - P.A0) / pulse, sum: (g.A + g.L + g.S + g.D) / pulse }); }
+  return out; }
+/* Emit 10 GtC/yr until the air reaches `ppm`, then emit exactly the net uptake so that it stays there. */
+function holdRun(ppm, years) { const dt = 0.25; let s = { A: P.A0, L: P.L0, S: P.S0, D: P.D0 }, held = -1; const emit = [];
+  for (let i = 0; i < 4000; i++) { const f = fluxes(s), net = f.phot + f.up - f.resp - f.outg; if (held < 0 && toPpm(s.A) >= ppm) held = i * dt; const e = held < 0 ? 10 : net; if (held >= 0) { emit.push(e); if (emit.length > years / dt) break; }
+    s = { A: s.A + dt * (e - net), L: s.L + dt * (f.phot - f.resp), S: s.S + dt * (f.up - f.outg - f.sd + f.ds), D: s.D + dt * (f.sd - f.ds) }; }
+  return { held, at: y => emit[Math.round(y / dt)] }; }
 const constE = e => () => e;
 const stopAt = (e, y) => t => (t < y ? e : 0);
 const SCEN = [t => 10, t => (t < 30 ? 10 : 5), t => Math.max(0, 10 * (1 - t / 50)), t => 0];
@@ -71,7 +84,7 @@ function boxInfo(id) { const f = fluxes({ A: P.A0, L: P.L0, S: P.S0, D: P.D0 });
   return Object.assign({ turn: B.stock / B.out }, B); }
 const netLand = pct => P.phot * pct / 100;                       // GtC/yr drawn out of the air when photosynthesis exceeds respiration by pct %
 const f1 = v => (Math.round(v * 10) / 10).toFixed(1), f0 = v => String(Math.round(v)), f2 = v => (Math.round(v * 100) / 100).toFixed(2);
-const S = { box: 'A', imb: 3, E2: 10, yr2: 100, E3: 10, t3: 100, stop4: 50, sc: 0 };
+const S = { box: 'A', imb: 3, E2: 10, yr2: 100, E3: 10, t3: 100, stop4: 50, sc: 0, t6: 10 };
 const BOXES = ['A', 'L', 'S', 'D', 'F'], BCOL = { A: '#67d7f9', L: '#74dfaa', S: '#4e83aa', D: '#2b5a85', F: '#b6644e' };
 function boxPos(w, h) { return { F: [w * 0.5, h * 0.15], A: [w * 0.5, h * 0.44], L: [w * 0.16, h * 0.6], S: [w * 0.84, h * 0.52], D: [w * 0.84, h * 0.86] }; }
 function render0() {
@@ -129,7 +142,18 @@ function render5() {
   const tr = trs[S.sc], pk = Math.max.apply(null, tr.map(s => s.A));
   $('ro5').textContent = t('s5ro', { name: t(scenName[S.sc]), pk: f0(toPpm(pk)), end: f0(toPpm(tr[150].A)), cum: f0(tr[150].cum) });
 }
+function render6() {
+  const { ctx, w, h } = setup($('cv6')), L = { x: 44, y: 28, w: w - 60, h: h - 60 }, tr = pulseRun(100, 200), X = y => L.x + y / 200 * L.w, Y = v => L.y + L.h - v * L.h, st = tr[S.t6];
+  axes(ctx, L); [0, 25, 50, 75, 100].forEach(v => { line(ctx, L.x, Y(v / 100), L.x + L.w, Y(v / 100), '#1d3040', 1); text(ctx, v + '', L.x - 4, Y(v / 100) + 3, { align: 'right', size: 10 }); });
+  [0, 50, 100, 150, 200].forEach(v => text(ctx, v + '', X(v), L.y + L.h + 14, { align: 'center', size: 10 }));
+  curve(ctx, tr.map(q => [X(q.t), Y(q.ex)]), COL.orange, 3); curve(ctx, tr.map(q => [X(q.t), Y(q.tag)]), COL.cyan, 3);
+  line(ctx, X(S.t6), L.y, X(S.t6), L.y + L.h, COL.muted, 1.2, [4, 3]); dot(ctx, X(S.t6), Y(st.ex), 6, COL.orange); dot(ctx, X(S.t6), Y(st.tag), 6, COL.cyan);
+  text(ctx, t('axPct'), 8, 14, { size: 11 }); text(ctx, t('axYear'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 });
+  text(ctx, t('lgExtra'), X(110), Y(tr[110].ex) - 10, { size: 12, color: COL.orange, bold: true }); text(ctx, t('lgTag'), X(110), Y(tr[110].tag) - 8, { size: 12, color: COL.cyan, bold: true });
+  $('ro6').textContent = t('s4rob', { t: S.t6, tag: f0(st.tag * 100), ex: f0(st.ex * 100) });
+}
 function wire() {
+  slider('t6', v => { S.t6 = v; render6(); });
   BOXES.forEach(id => $('bx' + id).addEventListener('click', () => { S.box = id; render0(); }));
   slider('imb1', v => { S.imb = v; render1(); }); slider('E2', v => { S.E2 = v; render2(); }); slider('yr2', v => { S.yr2 = v; render2(); });
   slider('E3', v => { S.E3 = v; render3(); }); slider('t3', v => { S.t3 = v; render3(); }); slider('stop4', v => { S.stop4 = v; render4(); });
@@ -137,7 +161,7 @@ function wire() {
 }
 
 /* boot */
-const RENDERS = [render0, render1, render2, render3, render4, render5];
+const RENDERS = [render0, render1, render2, render3, render4, render5, render6];
 function renderAll() { RENDERS.forEach(f => f()); }
 function boot() {
   initLang();
@@ -152,4 +176,4 @@ function boot() {
 }
 if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { P, toPpm, fluxes, simulate, constE, stopAt, SCEN, airborne, boxInfo, netLand };
+if (typeof module !== 'undefined') module.exports = { P, toPpm, fluxes, simulate, constE, stopAt, SCEN, airborne, boxInfo, netLand, pulseRun, holdRun };
