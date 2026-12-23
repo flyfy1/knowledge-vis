@@ -20,3 +20,7 @@
 - `node tests/graph-algorithms.cjs`
 - `node --check graph-algorithms/app.js`
 - `node --check graph-algorithms/i18n.js`
+
+## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
+
+The canvas took its height from the height attribute, which it had just overwritten with the pixel height, so on screens with a pixel ratio above 1 it grew on every redraw. The first height is now remembered.
