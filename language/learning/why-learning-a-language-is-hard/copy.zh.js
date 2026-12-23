@@ -349,12 +349,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "语言与语言学",
+  "site.crumb.sub": "语言学习",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../../change/how-a-home-language-gets-lost/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../phonology/vowel-space/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/phonemes/\">语音与音位 · 从口腔到对立</a>",
-  "site.rel.3": "<a href=\"../../phonology/vowel-space/\">元音空间 · 用两个共振峰给元音定位</a>",
-  "site.rel.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
-  "site.rel.5": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

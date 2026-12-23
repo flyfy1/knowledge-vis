@@ -126,7 +126,7 @@ s2readout: {word} /{ipa}/ F1 / F2 (Hz): men {m1} / {m2} · women {w1} / {w2} · 
 
 Step 3 · Absolute frequency only {#s3k .step-kicker i18n=text}
 
-This step asks: if you label a point as whichever vowel is closest by absolute frequency, what happens? Treat the men’s ten average points as **templates**. For each of the women’s or children’s vowel averages, find the **nearest men’s template** (straight-line distance on the log F1–F2 plane; F1 and F2 are the first and second formants, the two lowest peaks the vocal tract amplifies); the arrow points to it. Green means recognised correctly, red means wrong. {#s3e .explain}
+This step asks: if you label a point as whichever vowel is closest by absolute frequency, what happens? Treat the men’s ten average points as **templates**. For each of the women’s or children’s vowel averages, find the **nearest men’s template** (straight-line distance on the log F1–F2 plane; F1 and F2 are the first and second formants, the two lowest peaks the vocal tract amplifies); the arrow points to it. Green means recognised correctly, red means wrong. Adults hearing a foreign language also tend to sort a strange sound into the nearest one of their own; see [[why-learning-a-language-is-hard#ch2|How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 2]]. {#s3e .explain}
 
 ::: html step3-1
 :::

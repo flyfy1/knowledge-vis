@@ -24,7 +24,7 @@ const I18N = {
     s2t: "音节不是一团声音：它有可见的槽位",
     nav2: "2 音节骨架",
     s2k: "第 2 步 · 音节骨架",
-    s2e: "选择一个词，再点它的音段。一个典型音节由<strong>起首</strong>、<strong>核</strong>、<strong>韵尾</strong>组成：核是必需的峰值，另外两格可以为空。",
+    s2e: "选择一个词，再点它的音段。一个典型音节由<strong>起首</strong>、<strong>核</strong>、<strong>韵尾</strong>组成：核是必需的峰值，另外两格可以为空。外语里的音为什么有时听不出差别，见<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">《学会一门外语要多久，成年人为什么学得慢》第 2 章</a>。",
     onset: "起首 Onset",
     nucleus: "核 Nucleus",
     coda: "韵尾 Coda",
@@ -135,9 +135,10 @@ const I18N = {
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">该文第 2 章</a>",
     "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">母语会忘吗：孩子为什么慢慢不说家里的语言了</a>：<a href=\"../../change/how-a-home-language-gets-lost/#ch1\">该文第 1 章</a>",
     "site.bl.3": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../change/how-languages-change/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../vowel-space/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>、<a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Speech Sounds & Phonemes · From Mouth to Contrast",
@@ -162,7 +163,7 @@ const I18N = {
     s2t: "A syllable is not a blur: it has slots",
     nav2: "2 Syllable Frame",
     s2k: "Step 2 · Syllable Frame",
-    s2e: "Choose a word, then click a segment. A typical syllable has <strong>onset</strong>, <strong>nucleus</strong>, and <strong>coda</strong>: the nucleus is the required peak; the other slots can be empty.",
+    s2e: "Choose a word, then click a segment. A typical syllable has <strong>onset</strong>, <strong>nucleus</strong>, and <strong>coda</strong>: the nucleus is the required peak; the other slots can be empty. For why some foreign sounds are hard to tell apart, see <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 2</a>.",
     onset: "Onset",
     nucleus: "Nucleus",
     coda: "Coda",
@@ -273,9 +274,10 @@ const I18N = {
     "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch2\">its chapter 2</a>",
     "site.bl.2": "<a href=\"../../change/how-a-home-language-gets-lost/\">Can You Forget Your Native Language? How Families Lose or Keep a Home Language</a>: <a href=\"../../change/how-a-home-language-gets-lost/#ch1\">its chapter 1</a>",
     "site.bl.3": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../change/how-languages-change/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../vowel-space/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>, <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let lang=localStorage.getItem('knowledge-lang')||'zh';

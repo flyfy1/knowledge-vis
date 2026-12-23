@@ -145,6 +145,15 @@
    ]
   },
   {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-the-brain-divides-its-work",
    "links": [
     {

@@ -63,6 +63,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p3",
    "to": "binomial-normal",
    "anchor": "step3"
@@ -111,6 +116,11 @@
    "from": "ch8.limit",
    "to": "how-attachment-works",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch4"
   },
   {
    "from": "ch9.p1",
@@ -173,6 +183,31 @@
     {
      "from": "ch10",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": null,
+     "to": "ch6"
+    },
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch8"
     }
    ]
   },

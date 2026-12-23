@@ -95,7 +95,7 @@ window.ESSAY_COPY.zh = {
   "ch4.p3": "成年后才离开的人呢？施密德（Monika Schmid）和杜塞尔多普（Elise Dusseldorp）测了两组移居国外的德国人，共 106 个，和 53 个没有移居的人比。移居者平均有一些差别。可是平时用得多不多、多想保住它，都只能很弱地预测谁差得多。德博特（Kees de Bot）和克莱因（Michael Clyne）隔了十六年再去测澳大利亚的荷兰移民，当年还说得好的人，没有测出衰退。这批人本来就是说得好的，不能代表所有人。",
   "ch4.p4": "普查还给了一个大得多的样本。英国统计局把约 1% 的人口前后几次普查连起来看：1991 年说会威尔士语的人里，有 16.6% 在 2001 年说不会。这里面有真的忘了，也有对“会”的标准变了。1992 年的另一项调查问得更直接：小时候家里多半说威尔士语的成年人，<strong>85% 仍然流利，3% 一点也不会说了</strong>。",
   "ch4.p5": "卡在嘴边的词、夹进来的外语、变慢的句子，都是大人常见的变化。它们不等于语言没了。",
-  "ch4.limit": "年龄为什么有这么大差别，还没有定论。可能是脑在变，也可能是十二岁的孩子已经会读会写，有老朋友，能自己选择听什么。收养研究把这些全拿走，移民研究又全混在一起。",
+  "ch4.limit": "年龄为什么有这么大差别，还没有定论。可能是脑在变，也可能是十二岁的孩子已经会读会写，有老朋友，能自己选择听什么。收养研究把这些全拿走，移民研究又全混在一起。反过来，几岁开始学一门外语还来得及，见<a href=\"../../learning/why-learning-a-language-is-hard/#ch4\">《学会一门外语要多久，成年人为什么学得慢》第 4 章</a>。",
   "ch5.title": "要听多少才够？“30%”有根据吗？",
   "toc.ch5": "要听多少才够",
   "ch5.law": "听得多，平均会得多，这一点有根据。“低于某个百分比就学不会”，没有。",
@@ -338,7 +338,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step2\">该课第 2 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.4": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.6": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.4": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>",
+  "site.bl.5": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.7": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>"
 };

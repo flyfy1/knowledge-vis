@@ -89,6 +89,15 @@
    ]
   },
   {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-habits-form",
    "links": [
     {

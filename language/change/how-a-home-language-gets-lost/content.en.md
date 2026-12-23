@@ -162,7 +162,7 @@ The census offers a much larger sample. The British statistics office links the 
 
 Words stuck on the tip of the tongue, borrowed words and slower sentences are common in adults. They do not mean the language has gone.
 
-Why age matters so much is not settled. The brain may be changing. Or a twelve-year-old can already read and write, has old friends, and can choose what to listen to. Adoption takes all of that away at once, and migration mixes it all together. {.take}
+Why age matters so much is not settled. The brain may be changing. Or a twelve-year-old can already read and write, has old friends, and can choose what to listen to. Adoption takes all of that away at once, and migration mixes it all together. For the opposite question, how late one can start a new language, see [[why-learning-a-language-is-hard#ch4|How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 4]]. {.take}
 
 ## How much exposure does a bilingual child need? Is "30%" real? {#ch5}
 

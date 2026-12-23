@@ -197,7 +197,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "phonology", name: { zh: "语音与音系", en: "Phonetics & Phonology" } },
     { id: "statistics", name: { zh: "语言统计", en: "Language Statistics" } },
     { id: "writing", name: { zh: "文字", en: "Writing" } },
-    { id: "change", name: { zh: "语言变化", en: "Language Change" } }
+    { id: "change", name: { zh: "语言变化", en: "Language Change" } },
+    { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
     { id: "music", name: { zh: "音乐", en: "Music" } },
@@ -414,6 +415,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-fluids-flow",
   "why-cities-grow",
   "where-wastewater-goes",
+  "why-learning-a-language-is-hard",
   "scarcity-moves"
 ];
 
@@ -3116,6 +3118,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有人决定要改，为什么一千年前的话今天听不懂了？从不再押韵的唐诗和英诗讲起：音变为什么成规律、怎样倒推祖先语言、一个新说法怎样沿 S 形曲线普及、选择和漂变怎么分、实词怎样磨成虚词、声调从哪来、方言和语言的界线，以及用词汇算分家时间为什么不准。六个可以动手的模型。", en: "Why do languages change when nobody decides to change them? Lost rhymes, Grimm's law, how new words spread, where tones come from, and language vs dialect." },
     tags: [{ zh: "语言变化", en: "Language Change" }, { zh: "历史语言学", en: "Historical Linguistics" }, { zh: "方言", en: "Dialects" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-languages-change/", created: "2026-12-23"
+  },
+  {
+    slug: "why-learning-a-language-is-hard",
+    title: { zh: "学会一门外语要多久，成年人为什么学得慢", en: "How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?" },
+    desc: { zh: "美国外交官学法语约 30 周，学汉语约 88 周，而且是全天学。时间花在哪里：听不出的音、背不完的词、说不出口的句子。有没有年龄的门槛，哪些学法有对照研究。", en: "How long does it take to learn a language? About 30 weeks full time for French, 88 for Chinese. Where the hours go, what age changes, and what helps." },
+    tags: [{ zh: "外语学习", en: "Language Learning" }, { zh: "记忆", en: "Memory" }, { zh: "语音", en: "Speech Sounds" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "learning", stage: "senior", status: "live", path: "language/learning/why-learning-a-language-is-hard/", created: "2026-12-24"
   },
   {
     slug: "why-a-few-words-do-most-of-the-work",

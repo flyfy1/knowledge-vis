@@ -1658,6 +1658,17 @@ chapters.push(
   ['湿巾能冲马桶吗', 'can you flush wet wipes', SEWAGE + '#ch11'],
   ['污水监测疫情', 'wastewater surveillance', SEWAGE + '#ch10'],
 );
+// why-learning-a-language-is-hard (2026-12-24, language/learning).
+const L2 = 'language/learning/why-learning-a-language-is-hard/';
+chapters.push(
+  ['学会一门外语要多少小时', 'how long does it take to learn a language', L2 + '#ch1'],
+  ['听不出外语的音', 'high variability phonetic training', L2 + '#ch2'],
+  ['第二语言关键期', 'best age to learn a language', L2 + '#ch4'],
+  ['词汇覆盖率', 'vocabulary coverage', L2 + '#ch5'],
+  ['外语语法要不要学', 'should you study grammar', L2 + '#ch7'],
+  ['可理解输入', 'comprehensible input', L2 + '#ch8'],
+  ['用App学外语有用吗', 'can you learn a language with an app', L2 + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(

@@ -13,6 +13,16 @@
    "anchor": "ch6"
   },
   {
+   "from": "hero.note",
+   "to": "how-a-home-language-gets-lost",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-languages-change",
+   "anchor": null
+  },
+  {
    "from": "ch2.p1",
    "to": "how-children-learn-to-talk",
    "anchor": "ch2"
@@ -68,6 +78,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch9.p6",
+   "to": "what-keeps-us-going",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch2"
@@ -78,13 +93,67 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-a-home-language-gets-lost",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-we-forget",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-children-learn-to-talk",
-  "phonemes",
-  "vowel-space",
-  "why-a-few-words-do-most-of-the-work",
-  "why-we-forget",
   "memory-attention",
   "how-we-know-what-causes-what"
  ],

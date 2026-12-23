@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1914,
-    "edges": 3335,
+    "nodes": 1921,
+    "edges": 3346,
     "trails": 14,
     "questions": 124,
-    "fragments": 377
+    "fragments": 378
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -21108,6 +21108,118 @@
       ]
     },
     {
+      "concept": "language-distance-hours",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "foreign-accent-perception",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "foreign-accent-perception",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "foreign-accent-perception",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "second-language-critical-period",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "vocabulary-coverage-comprehension",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "explicit-implicit-grammar",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "comprehensible-input-output",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "comprehensible-input-output",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "second-language-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "bubbles-limits-to-arbitrage",
       "page": "what-a-stock-is-worth",
       "taughtBy": [
@@ -24007,10 +24119,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4090705,
+  "sizeBytes": 4103602,
   "questionsBytes": 173006,
-  "combinedBytes": 4263711,
-  "indexBytes": 76233,
+  "combinedBytes": 4276608,
+  "indexBytes": 76527,
   "chunkBytes": {
     "math.nodes": 72088,
     "math.edges": 217481,
@@ -24025,13 +24137,13 @@
     "systems.edges": 143035,
     "systems.questions": 21577,
     "measurement.nodes": 66743,
-    "measurement.edges": 260982,
+    "measurement.edges": 261442,
     "measurement.questions": 30126,
     "matter.nodes": 83336,
     "matter.edges": 101291,
     "matter.questions": 7898,
     "life.nodes": 186635,
-    "life.edges": 181991,
+    "life.edges": 184697,
     "life.questions": 2806,
     "earth.nodes": 75375,
     "earth.edges": 114484,
@@ -24039,8 +24151,8 @@
     "computing.nodes": 515757,
     "computing.edges": 490228,
     "computing.questions": 2766,
-    "society.nodes": 405460,
-    "society.edges": 566564,
+    "society.nodes": 411302,
+    "society.edges": 571565,
     "society.questions": 3743,
     "tech.nodes": 85387,
     "tech.edges": 140398,
@@ -24055,7 +24167,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17838,
+    "titles.zh.society": 18106,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -24066,7 +24178,7 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 20741,
+    "titles.en.society": 21097,
     "titles.en.tech": 4894
   },
   "titleBytes": {
@@ -24079,7 +24191,7 @@
     "titles.zh.life": 9515,
     "titles.zh.earth": 3294,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 17838,
+    "titles.zh.society": 18106,
     "titles.zh.tech": 4093,
     "titles.en.math": 3582,
     "titles.en.waves": 4106,
@@ -24090,12 +24202,12 @@
     "titles.en.life": 11506,
     "titles.en.earth": 4001,
     "titles.en.computing": 27455,
-    "titles.en.society": 20741,
+    "titles.en.society": 21097,
     "titles.en.tech": 4894
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 103688
+  "upfrontBytes": 103982
 }

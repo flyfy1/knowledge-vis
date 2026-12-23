@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p2",
    "to": "hashing",
    "anchor": "step0"
@@ -179,6 +184,19 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

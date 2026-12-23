@@ -23,6 +23,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch7.p6",
    "to": "markov-chains",
    "anchor": null
@@ -67,6 +72,15 @@
     {
      "from": "ch8",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": null,
+     "to": null
     }
    ]
   },

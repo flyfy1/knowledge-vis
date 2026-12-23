@@ -6,6 +6,11 @@
    "from": "s1e",
    "to": "how-languages-change",
    "anchor": "ch1"
+  },
+  {
+   "from": "s3e",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -32,6 +37,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch2",
      "to": "step1"
     }
    ]

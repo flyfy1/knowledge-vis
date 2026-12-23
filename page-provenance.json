@@ -5693,6 +5693,21 @@
       "path": "tech/water/where-wastewater-goes/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-learning-a-language-is-hard": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-learning-a-language-is-hard-20261224",
+      "kind": "original",
+      "sourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
+      "previousSourceRevision": "c863958cd8fe938e13542232cbac453781c97f74",
+      "scope": {
+        "zh": "整篇长文从零编写：学会一门外语要多少小时？；为什么有些音我就是听不出来？；口音改得掉吗？成年人还能把耳朵练回来吗？；几岁学外语最好？过了年龄就学不会吗？；多少词汇量才能看懂英文？；怎么背单词才不会忘？；语法要专门学，还是多听就会？；为什么看得懂，却说不出口？；为什么学到中级就不进步了？；用 App 或和 AI 聊天能学会外语吗？；给自己排一年的计划",
+        "en": "Whole essay written from scratch: How many hours does it take to learn a language?; Why can't I hear the difference between some sounds?; Can adults train their ear and lose an accent?; Is there a critical period for learning a second language?; How many words do you need to know?; What is the best way to memorise vocabulary?; Should you study grammar or just pick it up?; Why can I understand a language but not speak it?; Why do I stop improving at the intermediate level?; Can you learn a language with an app or an AI?; How to learn a language in a year: a plan"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/learning/why-learning-a-language-is-hard/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -482,6 +482,15 @@
    ]
   },
   {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-arguments-work",
    "links": [
     {

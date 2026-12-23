@@ -58,7 +58,7 @@ nav2: 2 Syllable Frame
 
 Step 2 · Syllable Frame {#s2k .step-kicker i18n=text}
 
-Choose a word, then click a segment. A typical syllable has **onset**, **nucleus**, and **coda**: the nucleus is the required peak; the other slots can be empty. {#s2e .explain}
+Choose a word, then click a segment. A typical syllable has **onset**, **nucleus**, and **coda**: the nucleus is the required peak; the other slots can be empty. For why some foreign sounds are hard to tell apart, see [[why-learning-a-language-is-hard#ch2|How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 2]]. {#s2e .explain}
 
 ::: html step2-1
 onset: Onset

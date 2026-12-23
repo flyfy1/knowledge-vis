@@ -22,6 +22,7 @@ Hypothetical bias: stated price and paid price
 The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
+How many hours it takes to learn a language
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
 Chinese is a morphosyllabic script: neither pictures nor ideographs
@@ -46,6 +47,7 @@ The Domestication Syndrome
 The tempo effect: postponement lowers period fertility
 The First Coins
 Bid shading: from second price to first price
+Why adults can't hear some foreign sounds
 Comparing Gini coefficients by country
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
@@ -86,6 +88,7 @@ Population momentum: the people already born set the next decades
 Search ad slots: the generalized second-price auction
 Prosecutor's fallacy
 Regional examination quotas
+Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
 The shrinking tax base: heavier loads, more flight
@@ -122,6 +125,7 @@ r > g and the tail of the wealth distribution
 Dynamic pricing and the last seats
 The Statute of Labourers: Capping Wages by Law
 Tonogenesis: where tones come from
+Vocabulary coverage: how many words you need to understand
 Brooks's law: adding people to a late project
 China's silver standard in the 1930s
 Pinyin input and Unicode: guessing characters, numbering them once
@@ -132,6 +136,7 @@ Costly punishment and cooperation
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
 Many rough tests or one good one
+Explicit and implicit grammar learning
 Does false news spread faster?
 Forced ranking and rank and yank
 The friendship paradox: your friends have more friends
@@ -155,6 +160,7 @@ Hidden limits: why good deals break down
 Can you predict what will go viral?
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
+Input and output: why you understand but can't speak
 Open questions about testing demand (2026)
 Epidemics and Scapegoats
 How Farming Spread
@@ -196,6 +202,7 @@ Ancient DNA and the Black Death: Open Questions (2026)
 Personalized pricing: what has been measured (2026)
 The frontier of project forecasting: what is not known
 Open Questions About Religion and Society
+Learning a language with apps and AI: what is unknown
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
 Inflation, the real rate and the opportunity cost of prepaying

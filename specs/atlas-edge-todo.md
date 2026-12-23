@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-2996 linked page pairs · 1910 covered by an atlas edge · 14 with no concept on one side · **1072 to do**.
+3012 linked page pairs · 1920 covered by an atlas edge · 14 with no concept on one side · **1078 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -698,6 +698,10 @@ anchor; a link to the page top has no anchor).
 ## 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
 
 - `phonemes#step1` → `how-a-home-language-gets-lost#ch1`: phonemes → first-language-attrition
+
+## 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `phonemes#step2` → `why-learning-a-language-is-hard#ch2`: ? → foreign-accent-perception
 
 ## 二维线性变换 · 矩阵如何挪动平面 / 2D Linear Transformations · How Matrices Move the Plane → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
@@ -3731,6 +3735,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-home-language-gets-lost#ch1` → `phonemes`: first-language-attrition → ?
 
+## 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `how-a-home-language-gets-lost#ch4` → `why-learning-a-language-is-hard#ch4`: ? → second-language-critical-period
+
 ## 语言为什么会变 / Why Languages Change → 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
 
 - `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
@@ -3743,6 +3751,22 @@ anchor; a link to the page top has no anchor).
 ## 语言为什么会变 / Why Languages Change → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `how-languages-change#ch10` → `how-children-learn-to-talk#ch2`: language-change-frontier → perceptual-narrowing-speech
+
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
+
+- `why-learning-a-language-is-hard` → `how-a-home-language-gets-lost`
+
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 语言为什么会变 / Why Languages Change
+
+- `why-learning-a-language-is-hard#ch1` → `how-languages-change`: language-distance-hours → ?
+
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 语音与音位 · 从口腔到对立 / Speech Sounds & Phonemes · From Mouth to Contrast
+
+- `why-learning-a-language-is-hard#ch2` → `phonemes#step1`: foreign-accent-perception → phonemes
+
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 
