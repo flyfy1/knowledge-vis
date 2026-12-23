@@ -1,0 +1,224 @@
+{
+  "slug": "how-data-is-found-on-disk",
+  "path": "computing/systems/how-data-is-found-on-disk/",
+  "category": "computing",
+  "subtopic": "systems",
+  "stage": "senior",
+  "title": {
+    "zh": "数据库索引怎么从一亿行里找到一行",
+    "en": "How Database Indexes Work: B-Trees vs LSM Trees"
+  },
+  "desc": {
+    "zh": "数据库索引为什么能从一亿行里只读三四页就找到一行？从 B 树、页分裂、联合索引和覆盖索引，讲到 LSM 树、布隆过滤器、写放大与缓冲池，最后是怎么选引擎、该不该加索引。六个模型可以亲手试。",
+    "en": "How a database index finds one row in 100 million by reading three or four pages: B-trees, composite indexes, LSM trees, Bloom filters, and which to use."
+  },
+  "tags": [
+    {
+      "zh": "数据库",
+      "en": "Databases"
+    },
+    {
+      "zh": "索引",
+      "en": "Indexes"
+    },
+    {
+      "zh": "存储引擎",
+      "en": "Storage Engines"
+    },
+    {
+      "zh": "计算机基础",
+      "en": "CS Fundamentals"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "b-tree-fanout",
+      "title": {
+        "zh": "B 树：扇出几百，一亿行三四层",
+        "en": "B-trees: a fan-out of hundreds, three or four levels"
+      },
+      "desc": {
+        "zh": "磁盘按整页交货，所以要数读了几页。B+ 树让一个节点占满一页，一次选几百条路之一，一亿行只有三四层，上层还能常驻内存；写满的页一分为二，树从根往上长。",
+        "en": "Disks deliver whole pages, so count page reads. A B+ tree fills a page with each node and picks one of hundreds of branches per read, so 100 million rows need three or four levels, the upper ones cached. Full pages split and the tree grows from the root."
+      },
+      "anchor": "#ch2",
+      "aliases": {
+        "zh": [
+          "索引",
+          "数据库索引",
+          "B 树",
+          "B+ 树",
+          "页分裂",
+          "数据库索引原理",
+          "数据库为什么用 B+ 树"
+        ],
+        "en": [
+          "database index",
+          "B-tree",
+          "B+ tree",
+          "page split",
+          "how does a database index work",
+          "b-tree height",
+          "b-tree fanout"
+        ]
+      },
+      "relatedPages": [
+        "binary-search",
+        "how-sqlite-fits-a-database-in-one-file"
+      ]
+    },
+    {
+      "id": "composite-covering-index",
+      "title": {
+        "zh": "联合索引、最左前缀与覆盖索引",
+        "en": "Composite indexes, the leftmost prefix and covering indexes"
+      },
+      "desc": {
+        "zh": "索引是另一份排好序的拷贝，只有在它的顺序里挨在一起的一段才快。等号列放前、范围列放后；查到指针后还要回表，覆盖索引把要的列也放进叶子，省掉回表。",
+        "en": "An index is another sorted copy and is fast only for a contiguous stretch of its order. Put equality columns first and the range column after; each match still needs a table lookup unless a covering index holds every column the query wants."
+      },
+      "anchor": "#ch4",
+      "aliases": {
+        "zh": [
+          "联合索引",
+          "覆盖索引",
+          "最左前缀",
+          "回表",
+          "有索引为什么还是慢"
+        ],
+        "en": [
+          "composite index",
+          "covering index",
+          "leftmost prefix",
+          "multicolumn index",
+          "why is my query slow with an index"
+        ]
+      },
+      "relatedPages": [
+        "how-postgresql-runs-a-query"
+      ]
+    },
+    {
+      "id": "lsm-tree-compaction",
+      "title": {
+        "zh": "LSM 树：攒成一批，顺序写下，后台合并",
+        "en": "LSM trees: batch in memory, write in order, merge later"
+      },
+      "desc": {
+        "zh": "写入先进内存表，满了就按键排好写成不再修改的文件，后台逐层合并。把落点分散的随机写换成少数几次顺序写；代价是查找要看多个文件，合并会反复重写数据。",
+        "en": "Writes go to a memtable, are flushed as sorted files that never change, and are merged level by level in the background. Scattered random writes become a few sequential ones; the price is searching several files and rewriting data during compaction."
+      },
+      "anchor": "#ch5",
+      "aliases": {
+        "zh": [
+          "LSM 树",
+          "LSM",
+          "compaction",
+          "内存表",
+          "B 树和 LSM 树的区别"
+        ],
+        "en": [
+          "LSM tree",
+          "log-structured merge tree",
+          "compaction",
+          "memtable",
+          "B-tree vs LSM tree",
+          "sstable"
+        ]
+      },
+      "relatedPages": [
+        "how-kafka-stores-a-stream",
+        "what-a-drive-is-made-of"
+      ]
+    },
+    {
+      "id": "bloom-filter",
+      "title": {
+        "zh": "布隆过滤器：不读盘就知道这里没有",
+        "en": "Bloom filters: knowing a key is absent without looking"
+      },
+      "desc": {
+        "zh": "每个键在一排比特里置几个 1。查的时候碰到一个 0，就肯定没有；全是 1 只是也许有。每个键 10 比特、7 个哈希，误报约 0.8%，与键的长短无关。",
+        "en": "Each key sets a few bits to 1. Meeting a single 0 on lookup proves the key is absent; all 1s means only maybe. Ten bits per key and seven hashes give about 0.8% false positives, whatever the key length."
+      },
+      "anchor": "#ch6",
+      "aliases": {
+        "zh": [
+          "布隆过滤器",
+          "布隆过滤器误报率"
+        ],
+        "en": [
+          "Bloom filter",
+          "false positive rate of a bloom filter",
+          "bits per key"
+        ]
+      },
+      "relatedPages": [
+        "hashing"
+      ]
+    },
+    {
+      "id": "rum-amplification-tradeoff",
+      "title": {
+        "zh": "读放大、写放大、空间放大不能三样都要",
+        "en": "Read, write and space amplification: you cannot have all three"
+      },
+      "desc": {
+        "zh": "合并得勤，读得快、占得少，但反复重写；合并得懒则相反。分级合并每层重写约 (T−1)/2 次、每层一个文件；分层每层约 (T−1)/T 次、最多 T−1 个文件。RUM 猜想说三项开销压低两项，第三项就变差。",
+        "en": "Eager merging gives fast reads and little space but rewrites data repeatedly; lazy merging does the opposite. Leveling rewrites a row about (T−1)/2 times per level with one file each; tiering about (T−1)/T times with up to T−1 files. The RUM conjecture: lower two overheads and the third rises."
+      },
+      "anchor": "#ch7",
+      "aliases": {
+        "zh": [
+          "写放大",
+          "读放大",
+          "空间放大",
+          "RUM 猜想",
+          "分级合并和分层合并"
+        ],
+        "en": [
+          "write amplification",
+          "read amplification",
+          "space amplification",
+          "RUM conjecture",
+          "leveled vs tiered compaction"
+        ]
+      },
+      "relatedPages": [
+        "why-nvme-is-fast"
+      ]
+    },
+    {
+      "id": "storage-engine-frontier",
+      "title": {
+        "zh": "存储引擎的前沿：学习型索引、向量索引、对象存储",
+        "en": "Storage engine frontier: learned indexes, vector indexes, object storage"
+      },
+      "desc": {
+        "zh": "截至 2026 年 12 月：HNSW 向量索引与跳跃扫描已在用；学习型索引在论文与 Bigtable 实验中有收益，但看场景；建在对象存储上的 LSM 与向量索引多是厂商自己的说法。",
+        "en": "As of December 2026: HNSW vector indexes and skip scan are in use; learned indexes help in papers and a Bigtable experiment, depending on the setting; LSM trees and vectors on object storage rest mostly on vendor claims."
+      },
+      "anchor": "#ch10",
+      "aliases": {
+        "zh": [
+          "学习型索引",
+          "向量索引",
+          "HNSW"
+        ],
+        "en": [
+          "learned index",
+          "vector index",
+          "HNSW",
+          "LSM on object storage"
+        ]
+      },
+      "relatedPages": [
+        "embeddings"
+      ]
+    }
+  ]
+}

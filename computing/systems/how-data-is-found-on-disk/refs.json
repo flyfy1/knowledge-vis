@@ -1,0 +1,204 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-data-is-found-on-disk",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "binary-search",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "sorting",
+   "anchor": "step4"
+  },
+  {
+   "from": "hero.note",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-sqlite-fits-a-database-in-one-file",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "what-a-drive-is-made-of",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p9",
+   "to": "how-redis-answers-in-microseconds",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-sqlite-fits-a-database-in-one-file",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.w1",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.w3",
+   "to": "sorting",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "how-kafka-stores-a-stream",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p8",
+   "to": "what-a-drive-is-made-of",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "hashing",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-virtual-memory-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-cpu-caches-work",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-nvme-is-fast",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.e1",
+   "to": "embeddings",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-sqlite-fits-a-database-in-one-file",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-postgresql-runs-a-query",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.links",
+   "to": "how-a-database-keeps-its-promises",
+   "anchor": null
+  },
+  {
+   "from": "ch11.links",
+   "to": "what-a-drive-is-made-of",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "binary-search",
+  "how-sqlite-fits-a-database-in-one-file",
+  "how-postgresql-runs-a-query",
+  "how-kafka-stores-a-stream",
+  "what-a-drive-is-made-of",
+  "hashing",
+  "why-nvme-is-fast",
+  "embeddings"
+ ],
+ "bindings": [
+  "p.comp",
+  "p.pages",
+  "p.file",
+  "p.hdd",
+  "p.ssd",
+  "h.per",
+  "h.leaves",
+  "h.l2",
+  "h.l3",
+  "h.h",
+  "h.innerMB",
+  "h.gb",
+  "h.inner",
+  "h.full",
+  "h.big",
+  "h.wide",
+  "h.widePer",
+  "s.rand",
+  "s.asc",
+  "s.edge",
+  "c.pages",
+  "c.cityM",
+  "c.cityT",
+  "c.cityCov",
+  "c.bothM",
+  "c.bothAll",
+  "c.rangeS",
+  "c.rangeM",
+  "c.rangeAc",
+  "c.ageIp",
+  "c.ageT",
+  "c.ageM",
+  "e.bAll",
+  "e.lAll",
+  "e.x",
+  "e.bJ",
+  "e.lJ",
+  "e.bAmp",
+  "e.lAmp",
+  "e.rdB",
+  "e.rdL",
+  "e.apB",
+  "e.apL",
+  "e.noB",
+  "e.withB",
+  "e.leaves",
+  "e.inner",
+  "e.innerHit",
+  "e.leafHit",
+  "e.space",
+  "f.p10",
+  "f.z10",
+  "f.o10",
+  "f.p16",
+  "f.waste",
+  "f.mb",
+  "f.bpw",
+  "d.lW",
+  "d.lR",
+  "d.lS",
+  "d.tW",
+  "d.tR",
+  "d.tS",
+  "d.2W",
+  "d.2R"
+ ]
+}
