@@ -3150,7 +3150,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-soy-sauce-gets-its-flavor-20261112",
       "kind": "original",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "scope": {
         "zh": "整篇长文从零编写：曲床的发热与散热、黄豆与小麦的物料衡算、盐水里乳酸菌与酵母的接力、颜色与温度、香气来源、氨基酸态氮与等级、酿造与酸水解、钠",
         "en": "Whole essay written from scratch: heat balance of a koji bed, the soybean and wheat mass balance, the hand-over from lactic bacteria to yeast in brine, colour against temperature, sources of aroma, amino-acid nitrogen and grades, brewed versus acid-hydrolysed, sodium"
@@ -3158,7 +3158,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-12 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "food/flavor/how-soy-sauce-gets-its-flavor/index.html",
       "originalSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7",
-      "previousSourceRevision": "e08f81bbda26e3e33d91f1f7fe8a04b3f4f3f6e7"
+      "previousSourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b"
     },
     "how-hybrid-attention-remembers": {
       "developer": "Antigravity",
@@ -4894,7 +4894,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-cooking-times-vary-20261210",
       "kind": "original",
-      "sourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "scope": {
         "zh": "整篇长文从零编写：一块肉要煮多久",
         "en": "Whole essay written from scratch: How Long Food Takes to Cook"
@@ -4902,7 +4902,8 @@
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-5) directly in the Markdown site template on 2026-12-10 and independently reviewed; see the page BRIEF.md",
       "path": "food/cooking/why-cooking-times-vary/index.html",
       "model": "claude-opus-5-5",
-      "thinking": "thinking default"
+      "thinking": "thinking default",
+      "previousSourceRevision": "8ba027b4abe1d93f3080127affbf7320fe6c63d9"
     },
     "how-machines-agree": {
       "developer": "Claude Code",
@@ -5306,7 +5307,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bread-rises-20261223",
       "kind": "original",
-      "sourceRevision": "1f466eb471b902ea6fec4b5db2183a9b153f1d9f",
+      "sourceRevision": "49cb613b85826475ec329958bb6b86b85c07cd67",
       "previousSourceRevision": "1f466eb471b902ea6fec4b5db2183a9b153f1d9f",
       "scope": {
         "zh": "整篇长文从零编写：一团面从和面到出锅，经过了什么？；面筋是什么，非揉不可吗？；含水量是什么意思，该加多少水？；酵母是怎么让面团发起来的？；为什么我的面团发不起来？；酸面种和老面靠什么发？；进炉以后，面团为什么还会再胀一截？；面团是在几度变成面包的？；蒸和烤差在哪，馒头为什么没有脆皮？；还有什么没弄清，什么其实有争议？；这次失败了，怎么查原因？",
