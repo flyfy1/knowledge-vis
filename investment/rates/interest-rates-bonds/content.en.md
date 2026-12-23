@@ -147,6 +147,7 @@ s4cv: Present values of 2-year and 10-year bonds against the rate: the long one 
 
 ::: strings
 s4ro: At a rate of {r}%: the 2-year bond is worth {p2} ({d2}% against principal), the 10-year {p10} ({d10}%). The further the rate is from 5%, the more the long bond moves, up or down.
+xYr: "years"
 lblShort: 2-year
 lblLong: 10-year
 :::

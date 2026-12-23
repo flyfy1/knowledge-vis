@@ -74,7 +74,7 @@ function render0() {
     text(ctx, k + '', L.x + (k - 0.5) * bw, L.y + L.h + 14, { align: 'center', size: 10 });
   }
   text(ctx, t('lblCoupon') + ' 50', L.x, L.y + L.h + 30, { size: 11, color: COL.orange });
-  text(ctx, t('lblPrincipal') + ' 1000', L.x + 120, L.y + L.h + 30, { size: 11, color: COL.cyan });
+  text(ctx, t('lblPrincipal') + ' ' + money(1000), L.x + 120, L.y + L.h + 30, { size: 11, color: COL.cyan });
   $('ro0').textContent = t('s0ro');
 }
 function render1() {
@@ -89,6 +89,7 @@ function render1() {
   line(ctx, X(S.t1), L.y, X(S.t1), L.y + L.h, COL.ink, 1.5, [4, 3]);
   dot(ctx, X(S.t1), Y(pv(1000, r, S.t1)), 5, COL.cyan);
   [0, 5, 10].forEach(tt => text(ctx, tt + '', X(tt), L.y + L.h + 14, { align: 'center', size: 10 }));
+  text(ctx, t('lblYears'), L.x + L.w, L.y + L.h + 30, { align: 'right', size: 11 });
   $('ro1').textContent = t('s1ro', { t: S.t1, r: S.r1, pv: money(pv(1000, r, S.t1)) });
 }
 function render2() {
@@ -115,7 +116,7 @@ function render3() {
   ctx.fillStyle = COL.orange; ctx.fillRect(L.x, Y(old), bw, L.y + L.h - Y(old));
   ctx.fillStyle = COL.cyan; ctx.fillRect(L.x + bw + 40, Y(1000), bw, L.y + L.h - Y(1000));
   text(ctx, money(Math.round(old)), L.x + bw / 2, Y(old) - 6, { align: 'center', size: 12, color: COL.orange });
-  text(ctx, '1000', L.x + bw + 40 + bw / 2, Y(1000) - 6, { align: 'center', size: 12, color: COL.cyan });
+  text(ctx, money(1000), L.x + bw + 40 + bw / 2, Y(1000) - 6, { align: 'center', size: 12, color: COL.cyan });
   text(ctx, t('lblOldBond'), L.x + bw / 2, L.y + L.h + 16, { align: 'center', size: 11, color: COL.orange });
   text(ctx, t('lblNewBond'), L.x + bw + 40 + bw / 2, L.y + L.h + 16, { align: 'center', size: 11, color: COL.cyan });
   $('ro3').textContent = t(S.r3 > 5 ? 's3ro' : S.r3 < 5 ? 's3roUp' : 's3roEq', { r: S.r3, p: old.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/, ','), g: Math.abs(S.r3 - 5) * 10, gap: Math.abs(1000 - old).toFixed(2) });
@@ -160,6 +161,7 @@ function render6() {
     ctx.fillStyle = COL.orange; ctx.fillRect(X(k) - bar / 2, Y(p), bar, L.y + L.h - Y(p));
     if (k === 1 || k === n || k % (n > 12 ? 5 : n > 6 && w < 560 ? 2 : 1) === 0 && n - k > (n > 12 ? 2 : 0.5)) text(ctx, k + '', X(k), h - 8, { align: 'center', size: 11, free: true });
   }
+  text(ctx, t('xYr'), L.x - 6, h - 8, { align: 'right', size: 11, free: true });
   const D = duration(c, n, 1000, r), x = X(D), y = L.y + L.h + 3; ctx.fillStyle = COL.cyan; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 8, y + 14); ctx.lineTo(x + 8, y + 14); ctx.closePath(); ctx.fill();
   text(ctx, D.toFixed(1), x + (x > w - 60 ? -12 : 12), y + 13, { align: x > w - 60 ? 'right' : 'left', size: 12, color: COL.cyan, bold: true, free: true });
   const P0 = bondPV(c, n, 1000, r), P1 = bondPV(c, n, 1000, r + 0.01), sg = v => (v < 0 ? '−' : '') + Math.abs(v).toFixed(2);
@@ -176,6 +178,8 @@ function render5() {
   curve(ctx, pts, COL.orange, 2.5);
   line(ctx, X(5), L.y, X(5), L.y + L.h, COL.ink, 1.5, [4, 3]);
   dot(ctx, X(5), Y(1000), 5, COL.cyan);
+  [1, 5, 10].forEach(rr => text(ctx, rr + '%', X(rr), L.y + L.h + 14, { align: 'center', size: 10 }));
+  text(ctx, t('lblRate'), L.x + L.w, L.y + L.h + 30, { align: 'right', size: 11 });
   text(ctx, t('lblBondPV'), L.x + L.w - 6, L.y + 16, { align: 'right', size: 12, color: COL.orange });
 }
 function wire() {
