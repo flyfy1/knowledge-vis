@@ -479,3 +479,4 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | food-web | 整页换成 Claude 版；新增食物链与食物网区别、营养级表、能量算例、问答；锚点按原版主题，新增 #step6、#step7 算例、#step8 问答 |
 | isomers | 整页换成 Claude 版；新增类型表、书写异构体例题、问答；锚点按原版主题，沸点移到 #step6，新增 #step7 类型、#step8 例题、#step9 问答 |
 | decision-trees | 整页换成 Claude 版；重新制作给新学生分类的图；新增打网球数据集完整算例、问答；锚点按原版主题，新增 #step6、#step7、#step8 算例、#step9 问答 |
+| patterns-sequences | 整页换成 Claude 版；重新制作点阵台阶图；新增找规律步骤、火柴棒例题、常见规律表、问答；锚点按原版主题，新增 #step6 至 #step9 |

@@ -2,17 +2,25 @@
   "slug": "patterns-sequences",
   "kind": "lesson",
   "title": {
-    "zh": "找规律 · 不画也能报出第 100 个",
-    "en": "Patterns · Name the 100th Without Drawing It"
+    "zh": "找规律：怎样找出规律、算出第 n 个（图解和例题）",
+    "en": "Number Patterns: How to Find the Rule and the nth Term"
   },
   "desc": {
-    "zh": "用火柴棒摆图形：数出前几个，找到“每次多几根”，就能直接算出任意第 n 个。",
-    "en": "Build shapes from matchsticks: count the first few, find how many are added each time, then compute any figure n directly."
+    "zh": "找规律的方法：先算相邻两个数的差，差不变就写成「差 × n + 一个数」。用拼桌子和火柴棒图解，算出第 100 个，附常见数列表、差会变的规律、例题和问答。",
+    "en": "Find the rule in a number pattern: subtract neighbours, and if the difference stays the same the rule is difference × n plus a number. With pictures, examples and a table."
   },
   "tags": [
     {
-      "zh": "数学基础",
-      "en": "Mathematical Foundations"
+      "zh": "找规律",
+      "en": "Number Patterns"
+    },
+    {
+      "zh": "第 n 个",
+      "en": "nth Term"
+    },
+    {
+      "zh": "等差",
+      "en": "Common Difference"
     }
   ],
   "category": "math",
@@ -23,38 +31,6 @@
   "created": "2026-10-30",
   "order": 1630,
   "layout": "lesson",
-  "enCjk": [
-    "foot"
-  ],
-  "legacyLayout": {
-    "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
-    "section": {
-      "open": "<section class=\"step\" id=\"{id}\" data-step=\"{n}\"><div class=\"step-inner\">",
-      "close": "</div></section>"
-    },
-    "indent": "",
-    "leads": {
-      "step0-1": "\n",
-      "step1-1": "\n",
-      "step2-1": "\n",
-      "step3-1": "\n",
-      "step4-1": "\n",
-      "step5-1": "\n",
-      "done": "\n"
-    },
-    "mainGaps": [
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n",
-      "\n"
-    ],
-    "stepNav": {
-      "item": "<a href=\"#{id}\" data-i18n=\"{key}\"></a>",
-      "end": ""
-    }
-  },
-  "version": "20261223a"
+  "version": "20261224zb",
+  "titleKey": "docTitle"
 }

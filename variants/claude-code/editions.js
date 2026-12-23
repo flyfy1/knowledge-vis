@@ -396,11 +396,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "patterns-sequences",
-  "original": "patterns-sequences",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "ph-scale",
   "original": "ph-scale",
   "model": "claude-opus-5-5"

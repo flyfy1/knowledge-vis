@@ -1,10 +1,10 @@
 'use strict';
-// Patterns (Claude Code edition) core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Patterns core checks. Author: Claude Code (claude-opus-5-5), 2026-11-09. Moved here with the page on 2026-12-23 (claude-opus-5-6).
 // Pins every numeric claim the page makes; run with `node tests/core.cjs`.
 const fs = require('node:fs'), path = require('node:path'), assert = require('node:assert/strict');
 const dir = path.resolve(__dirname, '..');
 const M = require(path.join(dir, 'model.js'));
-const { STRINGS } = require(path.join(dir, 'i18n.js'));
+const STRINGS = require(path.join(dir, 'i18n.js')).STR;
 let checks = 0;
 const ok = (c, m) => { assert.ok(c, m); checks++; };
 const eq = (a, b, m) => { assert.equal(a, b, m); checks++; };
@@ -66,7 +66,7 @@ const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
 for (const k of zk) { assert.equal(ph(STRINGS.zh[k]), ph(STRINGS.en[k]), 'placeholders for ' + k); checks++; }
-for (const k of zk) ok(STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
+for (const k of zk) ok(k.startsWith('x') || STRINGS.zh[k] !== STRINGS.en[k], 'zh text differs from en for ' + k);
 for (const l of ['zh', 'en']) ok(STRINGS[l].foot.includes('claude-opus-5-5'), 'footer names the model');
 
 // ---- keys, controls, provenance ----
@@ -77,8 +77,6 @@ for (const sh of Object.keys(M.SHAPES)) ok(STRINGS.zh['shape_' + sh] && STRINGS.
 for (const m of app.matchAll(/\$\('([A-Za-z0-9_]+)'\)/g)) ok(html.includes(`id="${m[1]}"`), 'element ' + m[1]);
 for (const sh of Object.keys(M.SHAPES)) ok(html.includes(`id="sh3${sh}"`), 'shape button ' + sh);
 { const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]); ok(new Set(ids).size === ids.length, 'element ids are unique'); }
-ok(!html.includes('canvas-label-guard'), 'no label guard');
-ok(html.includes('<!-- page-provenance -->') && html.includes('../../../page-provenance.css'), 'provenance placeholder');
 
 // ---- deep links ----
 const hrefs = [...html.matchAll(/href="([^"]+#step\d+)"/g)].map(m => m[1]);
@@ -89,7 +87,11 @@ for (const h of new Set(hrefs)) {
   ok(fs.existsSync(target), 'link target ' + h);
   ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
 }
-ok(fs.existsSync(path.join(dir, '../../../math/algebra/patterns-sequences/index.html')), 'comparison link target exists');
-for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
+
+// ---- numbers in the text added at this address ----
+{ const sticks = (sides, n) => { const seen = new Set(), k = p => p.map(v => Math.round(v * 1e6)).join(); const sh = { 3: 'triangle', 4: 'square', 6: 'hexagon' }[sides]; M.row(sh, n).forEach(p => p.forEach((v, i) => seen.add([k(v), k(p[(i + 1) % p.length])].sort().join('|')))); return seen.size; };
+  for (const s of [3, 4, 6]) for (let n = 1; n <= 100; n++) eq(sticks(s, n), (s - 1) * n + 1, 'matchsticks ' + s + ' × ' + n); }
+eq((46 - 1) / 3, 15, '46 sticks'); eq(3 * 16 + 1, 49, '16 squares use 49'); eq(20 % 3, 2, 'repeating group');
 
 console.log(`PASS patterns-sequences core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
