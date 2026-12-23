@@ -64,3 +64,8 @@ New step 3 with five steps and two questions. The mixture (79% water, 20% glycer
 ## 2026-12-23 independent review (Claude Code, claude-opus-5-6)
 
 Checked against the paper itself (Europe PMC full text, PMC6582157): 79% distilled water, 20% glycerol, about 1% dish soap by volume; melting near -6.5 C; -18 +/- 2 C for the all-cold case; the shell froze in about 10 s. The paper does not chill the mixture (it only let it stand overnight), so the text no longer credits that tip to the study; it comes from Science Notes. The page had no safety advice: added dish, cold, children and mouth/eye notes, with the American Academy of Pediatrics limit (-15 F). The warning about glass is general thermal-shock advice; none of the recipe pages mentions it. Added the freezer method and the soap-rich recipe of the Ontario Science Centre. The script replaced the search title with the short heading after loading; it now keeps docTitle.
+
+## 2026-12-23 merged with the Claude Code edition (Claude Code, claude-opus-5-6)
+
+Owner's decision: one edition per topic. Moved: the interaction "where does the ice stop" (air temperature, bubble and temperature curve), because the comparison above it can only show that the front stops, not why. Its fade length was retuned from 0.35 to 1.29 of the bubble height so that +25 C stops at 0.46, the height already drawn in the comparison. Borrowed as text: how little liquid the film holds, and the heat budget (about 14% freezes before the film is back at its melting point).
+Not borrowed: the seed patch and the two-patch comparison (step 1 here has both), the surface-tension strip and the latent-heat chart (one worked number each).
